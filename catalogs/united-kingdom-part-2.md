@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `3,488` across `102` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `3,494` across `102` issuing authorities  
 **Catalog Volumes:** [Part 1](united-kingdom.md) | **[Part 2 (Current)]** | [Part 3](united-kingdom-part-3.md)  
-**Last Automated Sync:** `2026-11-28 19:55 UTC`
+**Last Automated Sync:** `2026-11-28 20:58 UTC`
 
 ---
 
@@ -21,8 +21,8 @@
 - **[Department for Education](https://www.indexdata.org/united-kingdom/department-for-education/)** (`157` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-education/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-education/feed/)
 - **[Home Office](https://www.indexdata.org/united-kingdom/home-office/)** (`149` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/home-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/home-office/feed/)
 - **[Department for Environment, Food and Rural Affairs](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/)** (`144` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/feed/)
+- **[Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)** (`131` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
 - **[Department for Energy Security and Net Zero](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/)** (`128` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/feed/)
-- **[Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)** (`125` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
 - **[Department for Business and Trade](https://www.indexdata.org/united-kingdom/department-for-business-and-trade/)** (`119` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-business-and-trade/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-business-and-trade/feed/)
 - **[Department of Health and Social Care](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/)** (`102` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/feed/)
 - **[Traffic Commissioners for Great Britain](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/)** (`97` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/) | [RSS Feed](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/feed/)
@@ -118,7 +118,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 3,488)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 3,494)
 
 ### [HM Government Legislation](https://www.indexdata.org/united-kingdom/hm-government-legislation/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-government-legislation/](https://www.indexdata.org/united-kingdom/hm-government-legislation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government-legislation/feed/)
@@ -507,8 +507,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-govern
 - `[`UKSI-2024-1080`]` **[The Access to the Countryside (Coastal Margin) (Newquay to Penzance) (No. 1) Order 2024](https://www.indexdata.org/the-access-to-the-countryside-coastal-margin-newquay-to-penzance-no-1-order-2024/)** — `2024-10-30` | `4 Pages`
 - `[`UKSI-2024-1079`]` **[The Access to the Countryside (Coastal Margin) (Marsland Mouth to Newquay) (No. 1) Order 2024](https://www.indexdata.org/the-access-to-the-countryside-coastal-margin-marsland-mouth-to-newquay-no-1-order-2024/)** — `2024-10-30` | `4 Pages`
 - `[`UKSI-2024-1078`]` **[The Limited Liability Partnerships (Application of Company Law) (No. 2) Regulations 2024](https://www.indexdata.org/the-limited-liability-partnerships-application-of-company-law-no-2-regulations-2024/)** — `2024-10-29` | `4 Pages`
-- `[`UKSI-2024-1064`]` **[The Medical Certificate of Cause of Death (Amendment) Regulations 2024](https://www.indexdata.org/the-medical-certificate-of-cause-of-death-amendment-regulations-2024/)** — `2024-10-24` | `8 Pages`
-- `[`UKSI-2024-1060`]` **[The Court Martial Appeal Court (Amendment) Rules 2024](https://www.indexdata.org/the-court-martial-appeal-court-amendment-rules-2024/)** — `2024-10-23` | `8 Pages`
 
 ### [HM Treasury](https://www.indexdata.org/united-kingdom/hm-treasury/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-treasury/](https://www.indexdata.org/united-kingdom/hm-treasury/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-treasury/feed/)
@@ -720,7 +718,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-treasu
 - `[`UKSI-2024-1100`]` **[The Free Zone (Customs Site No. 5 Liverpool) Designation Order 2024](https://www.indexdata.org/the-free-zone-customs-site-no-5-liverpool-designation-order-2024/)** — `2024-11-05` | `4 Pages`
 - `[`UKSI-2024-1083`]` **[The Insurance and Reinsurance Undertakings (Prudential Requirements) (Amendment and Miscellaneous Provisions) Regulations 2024](https://www.indexdata.org/the-insurance-and-reinsurance-undertakings-prudential-requirements-amendment-and-miscellaneous-provisions-regulations-2024/)** — `2024-10-31` | `12 Pages`
 - `[`UKSI-2024-1090`]` **[The Insolvency Practitioners (Amendment and Transitional Provisions) Regulations 2024](https://www.indexdata.org/the-insolvency-practitioners-amendment-and-transitional-provisions-regulations-2024/)** — `2024-10-30` | `8 Pages`
-- `[`UKSI-2024-1071`]` **[The Financial Services and Markets Act 2023 (Commencement No. 8) Regulations 2024](https://www.indexdata.org/the-financial-services-and-markets-act-2023-commencement-no-8-regulations-2024/)** — `2024-10-28` | `12 Pages`
 
 ### [Department for Transport](https://www.indexdata.org/united-kingdom/department-for-transport/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-transport/](https://www.indexdata.org/united-kingdom/department-for-transport/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-transport/feed/)
@@ -1085,7 +1082,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/home-offi
 - `[`UKSI-2024-1111`]` **[The Police Act 1997 (Criminal Records) (Amendment) Regulations 2024](https://www.indexdata.org/the-police-act-1997-criminal-records-amendment-regulations-2024/)** — `2024-11-05` | `2 Pages`
 - `[`UKSI-2024-1108`]` **[The Economic Crime and Corporate Transparency Act 2023 (Commencement No. 3) Regulations 2024](https://www.indexdata.org/the-economic-crime-and-corporate-transparency-act-2023-commencement-no-3-regulations-2024/)** — `2024-11-05` | `4 Pages`
 - `[`UKSI-2024-1085`]` **[The Nationality, Immigration and Asylum Act 2002 (Juxtaposed Controls) (Amendment) Order 2024](https://www.indexdata.org/the-nationality-immigration-and-asylum-act-2002-juxtaposed-controls-amendment-order-2024/)** — `2024-10-31` | `2 Pages`
-- `[`UKSI-2024-1067`]` **[Criminal Law, England And Wales](https://www.indexdata.org/criminal-law-england-and-wales-2/)** — `2024-10-24` | `2 Pages`
 
 ### [Department for Education](https://www.indexdata.org/united-kingdom/department-for-education/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-education/](https://www.indexdata.org/united-kingdom/department-for-education/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-education/feed/)
@@ -1187,8 +1183,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 - `[`UKSI-2024-1206`]` **[The Government of Wales Act 2006 (Devolved Welsh Authorities) (Amendment) Order 2024](https://www.indexdata.org/the-government-of-wales-act-2006-devolved-welsh-authorities-amendment-order-2024/)** — `2024-11-06` | `2 Pages`
 - `[`UKSI-2024-1122`]` **[The Education (Inspectors of Education and Training in Wales) Order 2024](https://www.indexdata.org/the-education-inspectors-of-education-and-training-in-wales-order-2024/)** — `2024-11-06` | `2 Pages`
 - `[`UKSI-2024-1118`]` **[The Inspectors of Education, Children’s Services and Skills (No. 3) Order 2024](https://www.indexdata.org/the-inspectors-of-education-childrens-services-and-skills-no-3-order-2024/)** — `2024-11-06` | `2 Pages`
-- `[`UKSI-2024-1063`]` **[The Power to Award Degrees etc. (Lamda Limited) (Amendment) Order 2024](https://www.indexdata.org/the-power-to-award-degrees-etc-lamda-limited-amendment-order-2024/)** — `2024-10-24` | `2 Pages`
-- `[`UKSI-2024-1058`]` **[The Diocese of Ely (Educational Endowments) (Wormegay Church of England School) Order 2024](https://www.indexdata.org/the-diocese-of-ely-educational-endowments-wormegay-church-of-england-school-order-2024/)** — `2024-10-23` | `4 Pages`
 
 ### [Department for Business and Trade](https://www.indexdata.org/united-kingdom/department-for-business-and-trade/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-business-and-trade/](https://www.indexdata.org/united-kingdom/department-for-business-and-trade/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-business-and-trade/feed/)
@@ -1656,12 +1650,23 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/ministry-
 ### [Environment Agency](https://www.indexdata.org/united-kingdom/environment-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/environment-agency/](https://www.indexdata.org/united-kingdom/environment-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/environment-agency/feed/)
 
+- `[`UK-DGOV-7527b3ba-aa6-028642e0-00f`]` **[Small Streams Network Analysis Ready Data (NCEA) — Small_Streams_Sampling_Framework_Report_V1.1.pdf](https://www.indexdata.org/small-streams-network-analysis-ready-data-ncea-small_streams_sampling_framework_report_v1-1-pdf/)** — `2026-10-30` | `35 Pages`
+- `[`UK-DGOV-67a734bb-2b7-e468d35a-d14`]` **[Rivers and Sea defended and undefended flood risk depths – climate change — Rivers_and_Sea_Defended_and_Undefended_Depths_Product_Description.pdf](https://www.indexdata.org/rivers-and-sea-defended-and-undefended-flood-risk-depths-climate-change-rivers_and_sea_defended_and_undefended_depths_product_description-pdf/)** — `2026-10-30` | `10 Pages`
+- `[`UK-DGOV-4564c349-ce0-fce3a4bd-fa6`]` **[Seagrass Analysis Ready Data (NCEA) — LIT 11560 - Intertidal seagrass monitoring for Water Framework Directive (WFD) purposes_redacted.pdf](https://www.indexdata.org/seagrass-analysis-ready-data-ncea-lit-11560-intertidal-seagrass-monitoring-for-water-framework-directive-wfd-purposes_redacted-pdf/)** — `2026-10-30` | `10 Pages`
+- `[`UK-DGOV-4564c349-ce0-9fa778e5-23c`]` **[Seagrass Analysis Ready Data (NCEA) — NCEA Seagrass Network Methods Summary Version 1.1 October 2026.pdf](https://www.indexdata.org/seagrass-analysis-ready-data-ncea-ncea-seagrass-network-methods-summary-version-1-1-october-2026-pdf/)** — `2026-10-30` | `5 Pages`
 - `[`UK-DGOV-4564c349-ce0-5f47113f-de8`]` **[Seagrass Analysis Ready Data (NCEA) — EA Subtidal Seagrass Drop Camera Survey Method - EXTERNAL.pdf](https://www.indexdata.org/seagrass-analysis-ready-data-ncea-ea-subtidal-seagrass-drop-camera-survey-method-external-pdf/)** — `2026-10-30` | `5 Pages`
 - `[`UK-DGOV-4564c349-ce0-2dce491f-b15`]` **[Seagrass Analysis Ready Data (NCEA) — NCEA Seagrass Monitoring Framework Report Version 1.1 October 2026.pdf](https://www.indexdata.org/seagrass-analysis-ready-data-ncea-ncea-seagrass-monitoring-framework-report-version-1-1-october-2026-pdf/)** — `2026-10-30` | `32 Pages`
 - `[`UK-DGOV-4564c349-ce0-2c3f208a-80b`]` **[Seagrass Analysis Ready Data (NCEA) — Intertidal Seagrass Drone Survey Methodology.pdf](https://www.indexdata.org/seagrass-analysis-ready-data-ncea-intertidal-seagrass-drone-survey-methodology-pdf/)** — `2026-10-30` | `6 Pages`
 - `[`UK-DGOV-4564c349-ce0-10d0cf60-aa2`]` **[Seagrass Analysis Ready Data (NCEA) — EA Subtidal Seagrass Image Analysis Guidance v4.2 - EXTERNAL.pdf](https://www.indexdata.org/seagrass-analysis-ready-data-ncea-ea-subtidal-seagrass-image-analysis-guidance-v4-2-external-pdf/)** — `2026-10-30` | `6 Pages`
 - `[`UK-DGOV-2b1dc7a4-ff9-a45be695-8cf`]` **[Rivers and Sea 3.3% defended flood risk depths – present day — Rivers_and_Sea_Defended_and_Undefended_Depths_Product_Description.pdf](https://www.indexdata.org/rivers-and-sea-3-3-defended-flood-risk-depths-present-day-rivers_and_sea_defended_and_undefended_depths_product_description-pdf/)** — `2026-10-30` | `10 Pages`
 - `[`UK-DGOV-1589b7ec-230-d4c568fb-f56`]` **[Rivers and Sea defended and undefended flood risk extents - present day — Rivers and Sea Defended and Undefended Product Description.pdf](https://www.indexdata.org/rivers-and-sea-defended-and-undefended-flood-risk-extents-present-day-rivers-and-sea-defended-and-undefended-product-description-pdf/)** — `2026-10-30` | `9 Pages`
+
+### [British Geological Survey](https://www.indexdata.org/united-kingdom/british-geological-survey/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/british-geological-survey/](https://www.indexdata.org/united-kingdom/british-geological-survey/) | [RSS Feed](https://www.indexdata.org/united-kingdom/british-geological-survey/feed/)
+
+- `[`UK-DGOV-70b78c87-05e-d0142457-6c4`]` **[Photos, XRF elements, total N and C, and isotopic data (d18O, d13C) from Deep Sea Drilling Project Site 225 cores, central Red Sea — Deep Sea Drilling project Report](https://www.indexdata.org/photos-xrf-elements-total-n-and-c-and-isotopic-data-d18o-d13c-from-deep-sea-drilling-project-site-225-cores-central-red-sea-deep-sea-drilling-project-report/)** — `2026-10-30` | `56 Pages`
+- `[`UK-DGOV-5b97702b-c55-aabf183b-2c3`]` **[EU Project Report: SiteChar - Characterisation of European CO2 storage, Final Report — Resource locator](https://www.indexdata.org/eu-project-report-sitechar-characterisation-of-european-co2-storage-final-report-resource-locator/)** — `2026-10-30` | `31 Pages`
+- `[`UK-DGOV-091eaae6-318-d8707634-386`]` **[EU Project Report: The RISCS Guide - A guide to potential impacts of leakage from CO2 storage — Resource locator](https://www.indexdata.org/eu-project-report-the-riscs-guide-a-guide-to-potential-impacts-of-leakage-from-co2-storage-resource-locator/)** — `2026-10-30` | `70 Pages`
 
 ### [Department for Digital, Culture, Media and Sport](https://www.indexdata.org/united-kingdom/department-for-digital-culture-media-and-sport/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-digital-culture-media-and-sport/](https://www.indexdata.org/united-kingdom/department-for-digital-culture-media-and-sport/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-digital-culture-media-and-sport/feed/)
@@ -1675,11 +1680,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/office-of
 
 - `[`UKSI-2026-1133`]` **[The Wireless Telegraphy (Exemption) (Amendment) (No. 3) Regulations 2026](https://www.indexdata.org/the-wireless-telegraphy-exemption-amendment-no-3-regulations-2026/)** — `2026-10-27` | `2 Pages`
 - `[`UKSI-2026-1132`]` **[The Wireless Telegraphy (Dynamic Spectrum Access Devices) (Exemption) Regulations 2026](https://www.indexdata.org/the-wireless-telegraphy-dynamic-spectrum-access-devices-exemption-regulations-2026/)** — `2026-10-27` | `8 Pages`
-
-### [British Geological Survey](https://www.indexdata.org/united-kingdom/british-geological-survey/)
-Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/british-geological-survey/](https://www.indexdata.org/united-kingdom/british-geological-survey/) | [RSS Feed](https://www.indexdata.org/united-kingdom/british-geological-survey/feed/)
-
-- `[`UK-DGOV-091eaae6-318-d8707634-386`]` **[EU Project Report: The RISCS Guide - A guide to potential impacts of leakage from CO2 storage — Resource locator](https://www.indexdata.org/eu-project-report-the-riscs-guide-a-guide-to-potential-impacts-of-leakage-from-co2-storage-resource-locator/)** — `2026-10-30` | `70 Pages`
 
 ### [Department for Business, Innovation, Science and Trade](https://www.indexdata.org/united-kingdom/department-for-business-innovation-science-and-trade/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-business-innovation-science-and-trade/](https://www.indexdata.org/united-kingdom/department-for-business-innovation-science-and-trade/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-business-innovation-science-and-trade/feed/)
