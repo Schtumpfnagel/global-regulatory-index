@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `3,487` across `102` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `3,488` across `102` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-kingdom-part-2.md) | [Part 3](united-kingdom-part-3.md)  
-**Last Automated Sync:** `2026-11-28 18:56 UTC`
+**Last Automated Sync:** `2026-11-28 19:55 UTC`
 
 ---
 
@@ -32,7 +32,7 @@
 - **[Ministry of Defence](https://www.indexdata.org/united-kingdom/ministry-of-defence/)** (`75` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ministry-of-defence/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-defence/feed/)
 - **[HM Government](https://www.indexdata.org/united-kingdom/hm-government/)** (`67` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government/feed/)
 - **[Animal and Plant Health Agency](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/)** (`48` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/feed/)
-- **[Department for Environment, Food & Rural Affairs](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/)** (`41` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/feed/)
+- **[Department for Environment, Food & Rural Affairs](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/)** (`42` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/feed/)
 - **[Marine Management Organisation](https://www.indexdata.org/united-kingdom/marine-management-organisation/)** (`32` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/marine-management-organisation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/marine-management-organisation/feed/)
 - **[British Geological Survey](https://www.indexdata.org/united-kingdom/british-geological-survey/)** (`24` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/british-geological-survey/) | [RSS Feed](https://www.indexdata.org/united-kingdom/british-geological-survey/feed/)
 - **[Natural History Museum](https://www.indexdata.org/united-kingdom/natural-history-museum/)** (`24` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/natural-history-museum/) | [RSS Feed](https://www.indexdata.org/united-kingdom/natural-history-museum/feed/)
@@ -118,7 +118,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 3,487)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 3,488)
 
 ### [HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
@@ -715,7 +715,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/environme
 - `[`UK-DGOV-67a734bb-2b7-e468d35a-d14`]` **[Rivers and Sea defended and undefended flood risk depths – climate change — Rivers_and_Sea_Defended_and_Undefended_Depths_Product_Description.pdf](https://www.indexdata.org/rivers-and-sea-defended-and-undefended-flood-risk-depths-climate-change-rivers_and_sea_defended_and_undefended_depths_product_description-pdf/)** — `2026-10-30` | `10 Pages`
 - `[`UK-DGOV-4564c349-ce0-fce3a4bd-fa6`]` **[Seagrass Analysis Ready Data (NCEA) — LIT 11560 - Intertidal seagrass monitoring for Water Framework Directive (WFD) purposes_redacted.pdf](https://www.indexdata.org/seagrass-analysis-ready-data-ncea-lit-11560-intertidal-seagrass-monitoring-for-water-framework-directive-wfd-purposes_redacted-pdf/)** — `2026-10-30` | `10 Pages`
 - `[`UK-DGOV-4564c349-ce0-9fa778e5-23c`]` **[Seagrass Analysis Ready Data (NCEA) — NCEA Seagrass Network Methods Summary Version 1.1 October 2026.pdf](https://www.indexdata.org/seagrass-analysis-ready-data-ncea-ncea-seagrass-network-methods-summary-version-1-1-october-2026-pdf/)** — `2026-10-30` | `5 Pages`
-- `[`UK-DGOV-4564c349-ce0-5f47113f-de8`]` **[Seagrass Analysis Ready Data (NCEA) — EA Subtidal Seagrass Drop Camera Survey Method - EXTERNAL.pdf](https://www.indexdata.org/seagrass-analysis-ready-data-ncea-ea-subtidal-seagrass-drop-camera-survey-method-external-pdf/)** — `2026-10-30` | `5 Pages`
 
 ### [HM Government](https://www.indexdata.org/united-kingdom/hm-government/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-government/](https://www.indexdata.org/united-kingdom/hm-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government/feed/)
@@ -959,6 +958,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/animal-an
 ### [Department for Environment, Food & Rural Affairs](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/feed/)
 
+- `[`UK-GOV-14bfa375-c355-46d0-b752-01b0ee04235f-1`]` **[Bird flu: second near Coningsby, East Lindsey, Lincolnshire (AIV2026/38) — Download the declaration of a Protection and Surveillance Zone](https://www.indexdata.org/bird-flu-second-near-coningsby-east-lindsey-lincolnshire-aiv2026-38-download-the-declaration-of-a-protection-and-surveillance-zone/)** — `2026-11-28` | `16 Pages`
 - `[`UK-GOV-c41355e3-a50c-4c72-ba0b-e56bdd62e779-3`]` **[Genetically modified organisms: John Innes Centre (26/R52/01) — Part B: Information about the release application to be included on the public register](https://www.indexdata.org/genetically-modified-organisms-john-innes-centre-26-r52-01-part-b-information-about-the-release-application-to-be-included-on-the-public-register/)** — `2026-11-27` | `4 Pages`
 - `[`UK-GOV-c41355e3-a50c-4c72-ba0b-e56bdd62e779-2`]` **[Genetically modified organisms: John Innes Centre (26/R52/01) — Part A2 to A6: Application from John Innes Centre to release a GMO](https://www.indexdata.org/genetically-modified-organisms-john-innes-centre-26-r52-01-part-a2-to-a6-application-from-john-innes-centre-to-release-a-gmo/)** — `2026-11-27` | `13 Pages`
 - `[`UK-GOV-c41355e3-a50c-4c72-ba0b-e56bdd62e779-1`]` **[Genetically modified organisms: John Innes Centre (26/R52/01) — Part A1: Application from John Innes Centre to release a GMO](https://www.indexdata.org/genetically-modified-organisms-john-innes-centre-26-r52-01-part-a1-application-from-john-innes-centre-to-release-a-gmo/)** — `2026-11-27` | `29 Pages`
