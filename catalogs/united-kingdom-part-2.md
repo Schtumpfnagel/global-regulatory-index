@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `3,494` across `102` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `3,497` across `102` issuing authorities  
 **Catalog Volumes:** [Part 1](united-kingdom.md) | **[Part 2 (Current)]** | [Part 3](united-kingdom-part-3.md)  
-**Last Automated Sync:** `2026-11-29 17:01 UTC`
+**Last Automated Sync:** `2026-11-29 17:57 UTC`
 
 ---
 
@@ -32,9 +32,9 @@
 - **[Ministry of Defence](https://www.indexdata.org/united-kingdom/ministry-of-defence/)** (`75` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ministry-of-defence/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-defence/feed/)
 - **[HM Government](https://www.indexdata.org/united-kingdom/hm-government/)** (`67` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government/feed/)
 - **[Animal and Plant Health Agency](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/)** (`48` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/feed/)
-- **[Department for Environment, Food & Rural Affairs](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/)** (`42` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/feed/)
+- **[Department for Environment, Food & Rural Affairs](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/)** (`44` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/feed/)
 - **[Marine Management Organisation](https://www.indexdata.org/united-kingdom/marine-management-organisation/)** (`32` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/marine-management-organisation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/marine-management-organisation/feed/)
-- **[British Geological Survey](https://www.indexdata.org/united-kingdom/british-geological-survey/)** (`24` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/british-geological-survey/) | [RSS Feed](https://www.indexdata.org/united-kingdom/british-geological-survey/feed/)
+- **[British Geological Survey](https://www.indexdata.org/united-kingdom/british-geological-survey/)** (`25` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/british-geological-survey/) | [RSS Feed](https://www.indexdata.org/united-kingdom/british-geological-survey/feed/)
 - **[Natural History Museum](https://www.indexdata.org/united-kingdom/natural-history-museum/)** (`24` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/natural-history-museum/) | [RSS Feed](https://www.indexdata.org/united-kingdom/natural-history-museum/feed/)
 - **[HM Land Registry](https://www.indexdata.org/united-kingdom/hm-land-registry/)** (`23` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-land-registry/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-land-registry/feed/)
 - **[Offshore Petroleum Regulator for Environment and Decommissioning](https://www.indexdata.org/united-kingdom/offshore-petroleum-regulator-for-environment-and-decommissioning/)** (`23` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/offshore-petroleum-regulator-for-environment-and-decommissioning/) | [RSS Feed](https://www.indexdata.org/united-kingdom/offshore-petroleum-regulator-for-environment-and-decommissioning/feed/)
@@ -118,7 +118,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 3,494)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 3,497)
 
 ### [HM Government Legislation](https://www.indexdata.org/united-kingdom/hm-government-legislation/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-government-legislation/](https://www.indexdata.org/united-kingdom/hm-government-legislation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government-legislation/feed/)
@@ -973,7 +973,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/ministry-
 - `[`UKSI-2024-1184`]` **[The Staffordshire (Electoral Changes) Order 2024](https://www.indexdata.org/the-staffordshire-electoral-changes-order-2024/)** — `2024-11-12` | `12 Pages`
 - `[`UKSI-2024-1182`]` **[The Calderdale (Electoral Changes) Order 2024](https://www.indexdata.org/the-calderdale-electoral-changes-order-2024/)** — `2024-11-12` | `8 Pages`
 - `[`UKSI-2024-1181`]` **[The Coventry (Electoral Changes) Order 2024](https://www.indexdata.org/the-coventry-electoral-changes-order-2024/)** — `2024-11-12` | `8 Pages`
-- `[`UKSI-2024-1073`]` **[The Housing (Right to Buy) (Limits on Discount) (England) Order 2024](https://www.indexdata.org/the-housing-right-to-buy-limits-on-discount-england-order-2024/)** — `2024-10-28` | `8 Pages`
 
 ### [Home Office](https://www.indexdata.org/united-kingdom/home-office/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/home-office/](https://www.indexdata.org/united-kingdom/home-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/home-office/feed/)
@@ -1279,7 +1278,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 - `[`UKSI-2024-1226`]` **[The Digital Markets, Competition and Consumers Act 2024 (Commencement No. 1 and Savings and Transitional Provisions) Regulations 2024](https://www.indexdata.org/the-digital-markets-competition-and-consumers-act-2024-commencement-no-1-and-savings-and-transitional-provisions-regulations-2024/)** — `2024-11-25` | `16 Pages`
 - `[`UKSI-2024-1231`]` **[The Radio Equipment (Amendment) (Northern Ireland) Regulations 2024](https://www.indexdata.org/the-radio-equipment-amendment-northern-ireland-regulations-2024/)** — `2024-11-21` | `12 Pages`
 - `[`UKSI-2024-1077`]` **[The Trade Marks (International Registration) (Amendment) Order 2024](https://www.indexdata.org/the-trade-marks-international-registration-amendment-order-2024/)** — `2024-10-28` | `2 Pages`
-- `[`UKSI-2024-1075`]` **[The Supplementary Protection Certificates (Amendments Relating to the Windsor Framework) Regulations 2024](https://www.indexdata.org/the-supplementary-protection-certificates-amendments-relating-to-the-windsor-framework-regulations-2024/)** — `2024-10-28` | `8 Pages`
 
 ### [Department for Energy Security and Net Zero](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/feed/)
@@ -1629,7 +1627,22 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/ministry-
 - `[`UKSI-2024-1283`]` **[TRIBUNALS AND INQUIRIES](https://www.indexdata.org/tribunals-and-inquiries/)** — `2024-12-02` | `8 Pages`
 - `[`UKSI-2024-1217`]` **[The Prison and Young Offender Institution (Interception of Communications) (Amendment) Rules 2024](https://www.indexdata.org/the-prison-and-young-offender-institution-interception-of-communications-amendment-rules-2024/)** — `2024-11-21` | `4 Pages`
 - `[`UKSI-2024-1131`]` **[The Crown Court (Amendment No. 2) Rules 2024](https://www.indexdata.org/the-crown-court-amendment-no-2-rules-2024/)** — `2024-11-06` | `8 Pages`
-- `[`UKSI-2024-1074`]` **[The Civil and Criminal Legal Aid (Financial Resources and Contribution Orders) (Amendment) Regulations 2024](https://www.indexdata.org/the-civil-and-criminal-legal-aid-financial-resources-and-contribution-orders-amendment-regulations-2024/)** — `2024-10-28` | `24 Pages`
+
+### [Environment Agency](https://www.indexdata.org/united-kingdom/environment-agency/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/environment-agency/](https://www.indexdata.org/united-kingdom/environment-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/environment-agency/feed/)
+
+- `[`UK-DGOV-9d5e56d5-771-06a37b85-3d8`]` **[Rivers and Sea 3.3% defended flood risk depths – climate change — Rivers_and_Sea_Defended_and_Undefended_Depths_Product_Description.pdf](https://www.indexdata.org/rivers-and-sea-3-3-defended-flood-risk-depths-climate-change-rivers_and_sea_defended_and_undefended_depths_product_description-pdf/)** — `2026-10-30` | `10 Pages`
+- `[`UK-DGOV-7527b3ba-aa6-d5ffdce8-a15`]` **[Small Streams Network Analysis Ready Data (NCEA) — Small Streams Network Field and Laboratory Method Summary.pdf](https://www.indexdata.org/small-streams-network-analysis-ready-data-ncea-small-streams-network-field-and-laboratory-method-summary-pdf/)** — `2026-10-30` | `19 Pages`
+- `[`UK-DGOV-7527b3ba-aa6-028642e0-00f`]` **[Small Streams Network Analysis Ready Data (NCEA) — Small_Streams_Sampling_Framework_Report_V1.1.pdf](https://www.indexdata.org/small-streams-network-analysis-ready-data-ncea-small_streams_sampling_framework_report_v1-1-pdf/)** — `2026-10-30` | `35 Pages`
+- `[`UK-DGOV-67a734bb-2b7-e468d35a-d14`]` **[Rivers and Sea defended and undefended flood risk depths – climate change — Rivers_and_Sea_Defended_and_Undefended_Depths_Product_Description.pdf](https://www.indexdata.org/rivers-and-sea-defended-and-undefended-flood-risk-depths-climate-change-rivers_and_sea_defended_and_undefended_depths_product_description-pdf/)** — `2026-10-30` | `10 Pages`
+- `[`UK-DGOV-4564c349-ce0-fce3a4bd-fa6`]` **[Seagrass Analysis Ready Data (NCEA) — LIT 11560 - Intertidal seagrass monitoring for Water Framework Directive (WFD) purposes_redacted.pdf](https://www.indexdata.org/seagrass-analysis-ready-data-ncea-lit-11560-intertidal-seagrass-monitoring-for-water-framework-directive-wfd-purposes_redacted-pdf/)** — `2026-10-30` | `10 Pages`
+- `[`UK-DGOV-4564c349-ce0-9fa778e5-23c`]` **[Seagrass Analysis Ready Data (NCEA) — NCEA Seagrass Network Methods Summary Version 1.1 October 2026.pdf](https://www.indexdata.org/seagrass-analysis-ready-data-ncea-ncea-seagrass-network-methods-summary-version-1-1-october-2026-pdf/)** — `2026-10-30` | `5 Pages`
+- `[`UK-DGOV-4564c349-ce0-5f47113f-de8`]` **[Seagrass Analysis Ready Data (NCEA) — EA Subtidal Seagrass Drop Camera Survey Method - EXTERNAL.pdf](https://www.indexdata.org/seagrass-analysis-ready-data-ncea-ea-subtidal-seagrass-drop-camera-survey-method-external-pdf/)** — `2026-10-30` | `5 Pages`
+- `[`UK-DGOV-4564c349-ce0-2dce491f-b15`]` **[Seagrass Analysis Ready Data (NCEA) — NCEA Seagrass Monitoring Framework Report Version 1.1 October 2026.pdf](https://www.indexdata.org/seagrass-analysis-ready-data-ncea-ncea-seagrass-monitoring-framework-report-version-1-1-october-2026-pdf/)** — `2026-10-30` | `32 Pages`
+- `[`UK-DGOV-4564c349-ce0-2c3f208a-80b`]` **[Seagrass Analysis Ready Data (NCEA) — Intertidal Seagrass Drone Survey Methodology.pdf](https://www.indexdata.org/seagrass-analysis-ready-data-ncea-intertidal-seagrass-drone-survey-methodology-pdf/)** — `2026-10-30` | `6 Pages`
+- `[`UK-DGOV-4564c349-ce0-10d0cf60-aa2`]` **[Seagrass Analysis Ready Data (NCEA) — EA Subtidal Seagrass Image Analysis Guidance v4.2 - EXTERNAL.pdf](https://www.indexdata.org/seagrass-analysis-ready-data-ncea-ea-subtidal-seagrass-image-analysis-guidance-v4-2-external-pdf/)** — `2026-10-30` | `6 Pages`
+- `[`UK-DGOV-2b1dc7a4-ff9-a45be695-8cf`]` **[Rivers and Sea 3.3% defended flood risk depths – present day — Rivers_and_Sea_Defended_and_Undefended_Depths_Product_Description.pdf](https://www.indexdata.org/rivers-and-sea-3-3-defended-flood-risk-depths-present-day-rivers_and_sea_defended_and_undefended_depths_product_description-pdf/)** — `2026-10-30` | `10 Pages`
+- `[`UK-DGOV-1589b7ec-230-d4c568fb-f56`]` **[Rivers and Sea defended and undefended flood risk extents - present day — Rivers and Sea Defended and Undefended Product Description.pdf](https://www.indexdata.org/rivers-and-sea-defended-and-undefended-flood-risk-extents-present-day-rivers-and-sea-defended-and-undefended-product-description-pdf/)** — `2026-10-30` | `9 Pages`
 
 ### [Ministry of Defence](https://www.indexdata.org/united-kingdom/ministry-of-defence/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/ministry-of-defence/](https://www.indexdata.org/united-kingdom/ministry-of-defence/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-defence/feed/)
@@ -1647,23 +1660,10 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/ministry-
 - `[`UKPGA-2025-23`]` **[Armed Forces Commissioner Act 2025](https://www.indexdata.org/armed-forces-commissioner-act-2025/)** — `2025-09-03` | `20 Pages`
 - `[`UKSI-2024-1120`]` **[The Armed Forces Act 2006 (Continuation) Order 2024](https://www.indexdata.org/the-armed-forces-act-2006-continuation-order-2024/)** — `2024-11-06` | `2 Pages`
 
-### [Environment Agency](https://www.indexdata.org/united-kingdom/environment-agency/)
-Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/environment-agency/](https://www.indexdata.org/united-kingdom/environment-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/environment-agency/feed/)
-
-- `[`UK-DGOV-7527b3ba-aa6-028642e0-00f`]` **[Small Streams Network Analysis Ready Data (NCEA) — Small_Streams_Sampling_Framework_Report_V1.1.pdf](https://www.indexdata.org/small-streams-network-analysis-ready-data-ncea-small_streams_sampling_framework_report_v1-1-pdf/)** — `2026-10-30` | `35 Pages`
-- `[`UK-DGOV-67a734bb-2b7-e468d35a-d14`]` **[Rivers and Sea defended and undefended flood risk depths – climate change — Rivers_and_Sea_Defended_and_Undefended_Depths_Product_Description.pdf](https://www.indexdata.org/rivers-and-sea-defended-and-undefended-flood-risk-depths-climate-change-rivers_and_sea_defended_and_undefended_depths_product_description-pdf/)** — `2026-10-30` | `10 Pages`
-- `[`UK-DGOV-4564c349-ce0-fce3a4bd-fa6`]` **[Seagrass Analysis Ready Data (NCEA) — LIT 11560 - Intertidal seagrass monitoring for Water Framework Directive (WFD) purposes_redacted.pdf](https://www.indexdata.org/seagrass-analysis-ready-data-ncea-lit-11560-intertidal-seagrass-monitoring-for-water-framework-directive-wfd-purposes_redacted-pdf/)** — `2026-10-30` | `10 Pages`
-- `[`UK-DGOV-4564c349-ce0-9fa778e5-23c`]` **[Seagrass Analysis Ready Data (NCEA) — NCEA Seagrass Network Methods Summary Version 1.1 October 2026.pdf](https://www.indexdata.org/seagrass-analysis-ready-data-ncea-ncea-seagrass-network-methods-summary-version-1-1-october-2026-pdf/)** — `2026-10-30` | `5 Pages`
-- `[`UK-DGOV-4564c349-ce0-5f47113f-de8`]` **[Seagrass Analysis Ready Data (NCEA) — EA Subtidal Seagrass Drop Camera Survey Method - EXTERNAL.pdf](https://www.indexdata.org/seagrass-analysis-ready-data-ncea-ea-subtidal-seagrass-drop-camera-survey-method-external-pdf/)** — `2026-10-30` | `5 Pages`
-- `[`UK-DGOV-4564c349-ce0-2dce491f-b15`]` **[Seagrass Analysis Ready Data (NCEA) — NCEA Seagrass Monitoring Framework Report Version 1.1 October 2026.pdf](https://www.indexdata.org/seagrass-analysis-ready-data-ncea-ncea-seagrass-monitoring-framework-report-version-1-1-october-2026-pdf/)** — `2026-10-30` | `32 Pages`
-- `[`UK-DGOV-4564c349-ce0-2c3f208a-80b`]` **[Seagrass Analysis Ready Data (NCEA) — Intertidal Seagrass Drone Survey Methodology.pdf](https://www.indexdata.org/seagrass-analysis-ready-data-ncea-intertidal-seagrass-drone-survey-methodology-pdf/)** — `2026-10-30` | `6 Pages`
-- `[`UK-DGOV-4564c349-ce0-10d0cf60-aa2`]` **[Seagrass Analysis Ready Data (NCEA) — EA Subtidal Seagrass Image Analysis Guidance v4.2 - EXTERNAL.pdf](https://www.indexdata.org/seagrass-analysis-ready-data-ncea-ea-subtidal-seagrass-image-analysis-guidance-v4-2-external-pdf/)** — `2026-10-30` | `6 Pages`
-- `[`UK-DGOV-2b1dc7a4-ff9-a45be695-8cf`]` **[Rivers and Sea 3.3% defended flood risk depths – present day — Rivers_and_Sea_Defended_and_Undefended_Depths_Product_Description.pdf](https://www.indexdata.org/rivers-and-sea-3-3-defended-flood-risk-depths-present-day-rivers_and_sea_defended_and_undefended_depths_product_description-pdf/)** — `2026-10-30` | `10 Pages`
-- `[`UK-DGOV-1589b7ec-230-d4c568fb-f56`]` **[Rivers and Sea defended and undefended flood risk extents - present day — Rivers and Sea Defended and Undefended Product Description.pdf](https://www.indexdata.org/rivers-and-sea-defended-and-undefended-flood-risk-extents-present-day-rivers-and-sea-defended-and-undefended-product-description-pdf/)** — `2026-10-30` | `9 Pages`
-
 ### [British Geological Survey](https://www.indexdata.org/united-kingdom/british-geological-survey/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/british-geological-survey/](https://www.indexdata.org/united-kingdom/british-geological-survey/) | [RSS Feed](https://www.indexdata.org/united-kingdom/british-geological-survey/feed/)
 
+- `[`UK-DGOV-9da9a6f0-023-7f5401aa-06f`]` **[Local and moment magnitudes of Preston New Road seismicity, 2018-2019 (NERC Grant NE/R018006/1) — Published Paper](https://www.indexdata.org/local-and-moment-magnitudes-of-preston-new-road-seismicity-2018-2019-nerc-grant-ne-r018006-1-published-paper/)** — `2026-10-30` | `32 Pages`
 - `[`UK-DGOV-70b78c87-05e-d0142457-6c4`]` **[Photos, XRF elements, total N and C, and isotopic data (d18O, d13C) from Deep Sea Drilling Project Site 225 cores, central Red Sea — Deep Sea Drilling project Report](https://www.indexdata.org/photos-xrf-elements-total-n-and-c-and-isotopic-data-d18o-d13c-from-deep-sea-drilling-project-site-225-cores-central-red-sea-deep-sea-drilling-project-report/)** — `2026-10-30` | `56 Pages`
 - `[`UK-DGOV-5b97702b-c55-aabf183b-2c3`]` **[EU Project Report: SiteChar - Characterisation of European CO2 storage, Final Report — Resource locator](https://www.indexdata.org/eu-project-report-sitechar-characterisation-of-european-co2-storage-final-report-resource-locator/)** — `2026-10-30` | `31 Pages`
 - `[`UK-DGOV-091eaae6-318-d8707634-386`]` **[EU Project Report: The RISCS Guide - A guide to potential impacts of leakage from CO2 storage — Resource locator](https://www.indexdata.org/eu-project-report-the-riscs-guide-a-guide-to-potential-impacts-of-leakage-from-co2-storage-resource-locator/)** — `2026-10-30` | `70 Pages`
