@@ -6,7 +6,7 @@
 **Wikidata Sovereign Entity:** [`Q45`](https://www.wikidata.org/wiki/Q45)  
 **Governing Open-Government Framework:** *Lei n.º 68/2021*  
 **Total Indexed Dossiers in Portugal:** `59` across `6` issuing authorities  
-**Last Automated Sync:** `2026-11-29 13:58 UTC`
+**Last Automated Sync:** `2026-11-29 15:03 UTC`
 
 ---
 
@@ -53,9 +53,9 @@ Canonical Authority Archive: [https://www.indexdata.org/portugal/institute-for-m
 Canonical Authority Archive: [https://www.indexdata.org/portugal/high-council-for-the-judiciary-csm/](https://www.indexdata.org/portugal/high-council-for-the-judiciary-csm/) | [RSS Feed](https://www.indexdata.org/portugal/high-council-for-the-judiciary-csm/feed/)
 
 - `[`PT-CSM-WP-55012`]` **[Produtividade Digital, Gestão Documental em Cloud e Copilot no Microsoft 365_21h_CSM](https://www.indexdata.org/produtividade-digital-gestao-documental-em-cloud-e-copilot-no-microsoft-365_21h_csm/)** — `2026-11-01` | `2 Pages`
-- `[`PT-CSM-WP-55011`]` **[Plano formativo &#8211; Cibersegurança e Ciber-Higiene](https://www.indexdata.org/plano-formativo-ciberseguranca-e-ciber-higiene/)** — `2026-11-01` | `2 Pages`
-- `[`PT-CSM-WP-55010`]` **[Plano de Formação &#8211; Vítimas Esp Vulneráveis](https://www.indexdata.org/plano-de-formacao-vitimas-esp-vulneraveis/)** — `2026-11-01` | `6 Pages`
-- `[`PT-CSM-WP-55009`]` **[Plano de Formação &#8211; Saúde Seg Trabalho &#8211; JP](https://www.indexdata.org/plano-de-formacao-saude-seg-trabalho-jp/)** — `2026-11-01` | `5 Pages`
+- `[`PT-CSM-WP-55011`]` **[Plano formativo – Cibersegurança e Ciber-Higiene](https://www.indexdata.org/plano-formativo-ciberseguranca-e-ciber-higiene/)** — `2026-11-01` | `2 Pages`
+- `[`PT-CSM-WP-55010`]` **[Plano de Formação – Vítimas Esp Vulneráveis](https://www.indexdata.org/plano-de-formacao-vitimas-esp-vulneraveis/)** — `2026-11-01` | `6 Pages`
+- `[`PT-CSM-WP-55009`]` **[Plano de Formação – Saúde Seg Trabalho – JP](https://www.indexdata.org/plano-de-formacao-saude-seg-trabalho-jp/)** — `2026-11-01` | `5 Pages`
 - `[`PT-CSM-WP-54992`]` **[div190_2026](https://www.indexdata.org/div190_2026/)** — `2026-11-01` | `4 Pages`
 - `[`PT-CSM-WP-54977`]` **[2026_relatório_centros_educativos](https://www.indexdata.org/2026_relatorio_centros_educativos/)** — `2026-11-01` | `73 Pages`
 - `[`PT-CSM-WP-54950`]` **[2026_IC_Inovação_e_Colaboração](https://www.indexdata.org/2026_ic_inovacao_e_colaboracao/)** — `2026-11-01` | `5 Pages`

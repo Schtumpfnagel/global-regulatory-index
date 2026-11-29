@@ -5,12 +5,12 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/philippines/feed/](https://www.indexdata.org/philippines/feed/)  
 **Wikidata Sovereign Entity:** [`Q928`](https://www.wikidata.org/wiki/Q928)  
 **Governing Open-Government Framework:** *R.A. 8293 § 176.1 & Open Data Philippines Policy*  
-**Total Indexed Dossiers in Philippines:** `641` across `12` issuing authorities  
-**Last Automated Sync:** `2026-11-29 13:58 UTC`
+**Total Indexed Dossiers in Philippines:** `642` across `13` issuing authorities  
+**Last Automated Sync:** `2026-11-29 15:03 UTC`
 
 ---
 
-## Issuing Authorities in Philippines (12 Authorities)
+## Issuing Authorities in Philippines (13 Authorities)
 
 - **[Department of Agriculture](https://www.indexdata.org/philippines/department-of-agriculture/)** (`208` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/department-of-agriculture/) | [RSS Feed](https://www.indexdata.org/philippines/department-of-agriculture/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/philippines/food-and-drug-administration/)** (`106` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/philippines/food-and-drug-administration/feed/)
@@ -23,11 +23,12 @@
 - **[Philippine Carabao Center](https://www.indexdata.org/philippines/philippine-carabao-center/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/philippine-carabao-center/) | [RSS Feed](https://www.indexdata.org/philippines/philippine-carabao-center/feed/)
 - **[Food and Nutrition Research Institute](https://www.indexdata.org/philippines/food-and-nutrition-research-institute/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/food-and-nutrition-research-institute/) | [RSS Feed](https://www.indexdata.org/philippines/food-and-nutrition-research-institute/feed/)
 - **[Philippine Rice Research Institute](https://www.indexdata.org/philippines/philippine-rice-research-institute/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/philippine-rice-research-institute/) | [RSS Feed](https://www.indexdata.org/philippines/philippine-rice-research-institute/feed/)
+- **[Philippine Textile Research Institute](https://www.indexdata.org/philippines/philippine-textile-research-institute/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/philippine-textile-research-institute/) | [RSS Feed](https://www.indexdata.org/philippines/philippine-textile-research-institute/feed/)
 - **[Science Education Institute](https://www.indexdata.org/philippines/science-education-institute/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/science-education-institute/) | [RSS Feed](https://www.indexdata.org/philippines/science-education-institute/feed/)
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–641 of 641)
+## Indexed Statutory & Regulatory Dossiers (Records 1–642 of 642)
 
 ### [Department of Agriculture](https://www.indexdata.org/philippines/department-of-agriculture/)
 Canonical Authority Archive: [https://www.indexdata.org/philippines/department-of-agriculture/](https://www.indexdata.org/philippines/department-of-agriculture/) | [RSS Feed](https://www.indexdata.org/philippines/department-of-agriculture/feed/)
@@ -712,6 +713,11 @@ Canonical Authority Archive: [https://www.indexdata.org/philippines/food-and-nut
 Canonical Authority Archive: [https://www.indexdata.org/philippines/philippine-rice-research-institute/](https://www.indexdata.org/philippines/philippine-rice-research-institute/) | [RSS Feed](https://www.indexdata.org/philippines/philippine-rice-research-institute/feed/)
 
 - `[`PH-OA-W3037133474`]` **[Why are so Many Children Stunted in the Philippines?](https://www.indexdata.org/why-are-so-many-children-stunted-in-the-philippines/)** — `2020-06-01` | `67 Pages`
+
+### [Philippine Textile Research Institute](https://www.indexdata.org/philippines/philippine-textile-research-institute/)
+Canonical Authority Archive: [https://www.indexdata.org/philippines/philippine-textile-research-institute/](https://www.indexdata.org/philippines/philippine-textile-research-institute/) | [RSS Feed](https://www.indexdata.org/philippines/philippine-textile-research-institute/feed/)
+
+- `[`PH-OA-W7213554805`]` **[How Schools Decide: Learning Continuity During Climate-Related Disruption in the Philippines](https://www.indexdata.org/how-schools-decide-learning-continuity-during-climate-related-disruption-in-the-philippines/)** — `2026-09-28` | `98 Pages`
 
 ### [Science Education Institute](https://www.indexdata.org/philippines/science-education-institute/)
 Canonical Authority Archive: [https://www.indexdata.org/philippines/science-education-institute/](https://www.indexdata.org/philippines/science-education-institute/) | [RSS Feed](https://www.indexdata.org/philippines/science-education-institute/feed/)
