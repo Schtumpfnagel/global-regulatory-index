@@ -5,16 +5,16 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/spain/feed/](https://www.indexdata.org/spain/feed/)  
 **Wikidata Sovereign Entity:** [`Q29`](https://www.wikidata.org/wiki/Q29)  
 **Governing Open-Government Framework:** *Art. 13 TRLPI (RDL 1/1996) & Law 37/2007 on Re-use of Public Sector Information (RD 1495/2011)*  
-**Total Indexed Dossiers in Spain:** `44` across `10` issuing authorities  
-**Last Automated Sync:** `2026-11-29 15:03 UTC`
+**Total Indexed Dossiers in Spain:** `45` across `10` issuing authorities  
+**Last Automated Sync:** `2026-11-29 15:59 UTC`
 
 ---
 
 ## Issuing Authorities in Spain (10 Authorities)
 
+- **[Center for Energy, Environmental and Technological Research (CIEMAT)](https://www.indexdata.org/spain/center-for-energy-environmental-and-technological-research-ciemat/)** (`8` dossiers) — [Authority Archive](https://www.indexdata.org/spain/center-for-energy-environmental-and-technological-research-ciemat/) | [RSS Feed](https://www.indexdata.org/spain/center-for-energy-environmental-and-technological-research-ciemat/feed/)
 - **[Government of Spain (Datos.gob.es)](https://www.indexdata.org/spain/government-of-spain-datos-gob-es/)** (`8` dossiers) — [Authority Archive](https://www.indexdata.org/spain/government-of-spain-datos-gob-es/) | [RSS Feed](https://www.indexdata.org/spain/government-of-spain-datos-gob-es/feed/)
 - **[National Institute of Aerospace Technology (Instituto Nacional de Técnica Aeroespacial - INTA)](https://www.indexdata.org/spain/national-institute-of-aerospace-technology-instituto-nacional-de-t-cnica-aeroespacial-inta/)** (`8` dossiers) — [Authority Archive](https://www.indexdata.org/spain/national-institute-of-aerospace-technology-instituto-nacional-de-t-cnica-aeroespacial-inta/) | [RSS Feed](https://www.indexdata.org/spain/national-institute-of-aerospace-technology-instituto-nacional-de-t-cnica-aeroespacial-inta/feed/)
-- **[Center for Energy, Environmental and Technological Research (CIEMAT)](https://www.indexdata.org/spain/center-for-energy-environmental-and-technological-research-ciemat/)** (`7` dossiers) — [Authority Archive](https://www.indexdata.org/spain/center-for-energy-environmental-and-technological-research-ciemat/) | [RSS Feed](https://www.indexdata.org/spain/center-for-energy-environmental-and-technological-research-ciemat/feed/)
 - **[Ombudsman of Spain (Defensor del Pueblo)](https://www.indexdata.org/spain/ombudsman-of-spain-defensor-del-pueblo/)** (`7` dossiers) — [Authority Archive](https://www.indexdata.org/spain/ombudsman-of-spain-defensor-del-pueblo/) | [RSS Feed](https://www.indexdata.org/spain/ombudsman-of-spain-defensor-del-pueblo/feed/)
 - **[Spanish National Research Council (CSIC)](https://www.indexdata.org/spain/spanish-national-research-council-csic/)** (`6` dossiers) — [Authority Archive](https://www.indexdata.org/spain/spanish-national-research-council-csic/) | [RSS Feed](https://www.indexdata.org/spain/spanish-national-research-council-csic/feed/)
 - **[National Institute for Aerospace Technology (Instituto Nacional de Técnica Aeroespacial - INTA)](https://www.indexdata.org/spain/national-institute-for-aerospace-technology-instituto-nacional-de-t-cnica-aeroespacial-inta/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/spain/national-institute-for-aerospace-technology-instituto-nacional-de-t-cnica-aeroespacial-inta/) | [RSS Feed](https://www.indexdata.org/spain/national-institute-for-aerospace-technology-instituto-nacional-de-t-cnica-aeroespacial-inta/feed/)
@@ -25,7 +25,19 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–44 of 44)
+## Indexed Statutory & Regulatory Dossiers (Records 1–45 of 45)
+
+### [Center for Energy, Environmental and Technological Research (CIEMAT)](https://www.indexdata.org/spain/center-for-energy-environmental-and-technological-research-ciemat/)
+Canonical Authority Archive: [https://www.indexdata.org/spain/center-for-energy-environmental-and-technological-research-ciemat/](https://www.indexdata.org/spain/center-for-energy-environmental-and-technological-research-ciemat/) | [RSS Feed](https://www.indexdata.org/spain/center-for-energy-environmental-and-technological-research-ciemat/feed/)
+
+- `[`ES-CIEMAT-20.500.14855-5873`]` **[A suspect and non-target approach to unveil the chemical fingerprint of a multi-environment indoor dust](https://www.indexdata.org/a-suspect-and-non-target-approach-to-unveil-the-chemical-fingerprint-of-a-multi-environment-indoor-dust/)** — `2026-10-01` | `12 Pages`
+- `[`ES-CIEMAT-20.500.14855-5871`]` **[A Snapshot of Pesticide Residues in Human, Animal, and Environmental Samples Across 10 European Countries](https://www.indexdata.org/a-snapshot-of-pesticide-residues-in-human-animal-and-environmental-samples-across-10-european-countries/)** — `2026-09-30` | `28 Pages`
+- `[`ES-CIEMAT-20.500.14855-5860`]` **[Environmental benefits of a new recyclable thermoplastic resin for wind turbine blades](https://www.indexdata.org/environmental-benefits-of-a-new-recyclable-thermoplastic-resin-for-wind-turbine-blades/)** — `2026-09-13` | `16 Pages`
+- `[`ES-CIEMAT-20.500.14855-5859`]` **[A 15-year atmospheric record of intentionally produced persistent organic pollutants in Spain: Spatial gradients, thermodynamic fractionation, and temporal trends.](https://www.indexdata.org/a-15-year-atmospheric-record-of-intentionally-produced-persistent-organic-pollutants-in-spain-spatial-gradients-thermodynamic-fractionation-and-temporal-trends/)** — `2026-07-31` | `11 Pages`
+- `[`ES-CIEMAT-20.500.14855-5858`]` **[Integrated assessment of tire and rubber wear-derived compounds in wastewater treatment systems and receiving environments](https://www.indexdata.org/integrated-assessment-of-tire-and-rubber-wear-derived-compounds-in-wastewater-treatment-systems-and-receiving-environments/)** — `2026-07-30` | `9 Pages`
+- `[`ES-CIEMAT-20.500.14855-5876`]` **[Leaching and drying of herbaceous bales with different density to improve their combustion performance](https://www.indexdata.org/leaching-and-drying-of-herbaceous-bales-with-different-density-to-improve-their-combustion-performance/)** — `2026-07-22` | `9 Pages`
+- `[`ES-CIEMAT-20.500.14855-5875`]` **[Quality assessment of olive stones and nut shells for residential combustion applications](https://www.indexdata.org/quality-assessment-of-olive-stones-and-nut-shells-for-residential-combustion-applications/)** — `2026-06-25` | `12 Pages`
+- `[`ES-OA-W7219463425`]` **[Spremembe emisij ključnih onesnaževal kot posledica izvajanja ukrepov v sektorjih, ki so blizu prebivalstvu](https://www.indexdata.org/spremembe-emisij-kljucnih-onesnazeval-kot-posledica-izvajanja-ukrepov-v-sektorjih-ki-so-blizu-prebivalstvu/)** — `2025-09-22` | `12 Pages`
 
 ### [Government of Spain (Datos.gob.es)](https://www.indexdata.org/spain/government-of-spain-datos-gob-es/)
 Canonical Authority Archive: [https://www.indexdata.org/spain/government-of-spain-datos-gob-es/](https://www.indexdata.org/spain/government-of-spain-datos-gob-es/) | [RSS Feed](https://www.indexdata.org/spain/government-of-spain-datos-gob-es/feed/)
@@ -50,17 +62,6 @@ Canonical Authority Archive: [https://www.indexdata.org/spain/national-institute
 - `[`ES-INTA-20.500.12666-1860`]` **[Upper limits on atmospheric abundances of KELT-11b and WASP-69b from a retrieval approach](https://www.indexdata.org/upper-limits-on-atmospheric-abundances-of-kelt-11b-and-wasp-69b-from-a-retrieval-approach/)** — `2025-12-12` | `18 Pages`
 - `[`ES-INTA-20.500.12666-1636`]` **[Hot Corrosion and Mechanical Performance of Aluminide Coated Austenitic Steel](https://www.indexdata.org/hot-corrosion-and-mechanical-performance-of-aluminide-coated-austenitic-steel/)** — `2025-11-18` | `13 Pages`
 - `[`ES-INTA-20.500.12666-1796`]` **[Evaluation of the uncertainty of the spectral UV irradiance measured by double- and single-monochromator Brewer spectrophotometers](https://www.indexdata.org/evaluation-of-the-uncertainty-of-the-spectral-uv-irradiance-measured-by-double-and-single-monochromator-brewer-spectrophotometers/)** — `2025-10-30` | `22 Pages`
-
-### [Center for Energy, Environmental and Technological Research (CIEMAT)](https://www.indexdata.org/spain/center-for-energy-environmental-and-technological-research-ciemat/)
-Canonical Authority Archive: [https://www.indexdata.org/spain/center-for-energy-environmental-and-technological-research-ciemat/](https://www.indexdata.org/spain/center-for-energy-environmental-and-technological-research-ciemat/) | [RSS Feed](https://www.indexdata.org/spain/center-for-energy-environmental-and-technological-research-ciemat/feed/)
-
-- `[`ES-CIEMAT-20.500.14855-5873`]` **[A suspect and non-target approach to unveil the chemical fingerprint of a multi-environment indoor dust](https://www.indexdata.org/a-suspect-and-non-target-approach-to-unveil-the-chemical-fingerprint-of-a-multi-environment-indoor-dust/)** — `2026-10-01` | `12 Pages`
-- `[`ES-CIEMAT-20.500.14855-5871`]` **[A Snapshot of Pesticide Residues in Human, Animal, and Environmental Samples Across 10 European Countries](https://www.indexdata.org/a-snapshot-of-pesticide-residues-in-human-animal-and-environmental-samples-across-10-european-countries/)** — `2026-09-30` | `28 Pages`
-- `[`ES-CIEMAT-20.500.14855-5860`]` **[Environmental benefits of a new recyclable thermoplastic resin for wind turbine blades](https://www.indexdata.org/environmental-benefits-of-a-new-recyclable-thermoplastic-resin-for-wind-turbine-blades/)** — `2026-09-13` | `16 Pages`
-- `[`ES-CIEMAT-20.500.14855-5859`]` **[A 15-year atmospheric record of intentionally produced persistent organic pollutants in Spain: Spatial gradients, thermodynamic fractionation, and temporal trends.](https://www.indexdata.org/a-15-year-atmospheric-record-of-intentionally-produced-persistent-organic-pollutants-in-spain-spatial-gradients-thermodynamic-fractionation-and-temporal-trends/)** — `2026-07-31` | `11 Pages`
-- `[`ES-CIEMAT-20.500.14855-5858`]` **[Integrated assessment of tire and rubber wear-derived compounds in wastewater treatment systems and receiving environments](https://www.indexdata.org/integrated-assessment-of-tire-and-rubber-wear-derived-compounds-in-wastewater-treatment-systems-and-receiving-environments/)** — `2026-07-30` | `9 Pages`
-- `[`ES-CIEMAT-20.500.14855-5876`]` **[Leaching and drying of herbaceous bales with different density to improve their combustion performance](https://www.indexdata.org/leaching-and-drying-of-herbaceous-bales-with-different-density-to-improve-their-combustion-performance/)** — `2026-07-22` | `9 Pages`
-- `[`ES-CIEMAT-20.500.14855-5875`]` **[Quality assessment of olive stones and nut shells for residential combustion applications](https://www.indexdata.org/quality-assessment-of-olive-stones-and-nut-shells-for-residential-combustion-applications/)** — `2026-06-25` | `12 Pages`
 
 ### [Ombudsman of Spain (Defensor del Pueblo)](https://www.indexdata.org/spain/ombudsman-of-spain-defensor-del-pueblo/)
 Canonical Authority Archive: [https://www.indexdata.org/spain/ombudsman-of-spain-defensor-del-pueblo/](https://www.indexdata.org/spain/ombudsman-of-spain-defensor-del-pueblo/) | [RSS Feed](https://www.indexdata.org/spain/ombudsman-of-spain-defensor-del-pueblo/feed/)
