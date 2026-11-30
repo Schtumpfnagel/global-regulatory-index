@@ -4,8 +4,8 @@
 **Canonical Jurisdiction Archive Hub:** [https://www.indexdata.org/international/](https://www.indexdata.org/international/)  
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/international/feed/](https://www.indexdata.org/international/feed/)  
 **Governing Open-Government Framework:** *WB OA Policy / CC BY 3.0 IGO & CC BY 4.0*  
-**Total Indexed Dossiers in International:** `1,393` across `29` issuing authorities  
-**Last Automated Sync:** `2026-11-30 20:56 UTC`
+**Total Indexed Dossiers in International:** `1,396` across `29` issuing authorities  
+**Last Automated Sync:** `2026-11-30 21:57 UTC`
 
 ---
 
@@ -13,7 +13,7 @@
 
 - **[European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)** (`274` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/) | [Wikidata `Q1377617`](https://www.wikidata.org/wiki/Q1377617)
 - **[Food and Agriculture Organization (FAO)](https://www.indexdata.org/international/food-and-agriculture-organization-fao/)** (`230` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao/feed/) | [Wikidata `Q82151`](https://www.wikidata.org/wiki/Q82151)
-- **[World Bank](https://www.indexdata.org/international/world-bank/)** (`220` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/) | [Wikidata `Q7164`](https://www.wikidata.org/wiki/Q7164)
+- **[World Bank](https://www.indexdata.org/international/world-bank/)** (`223` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/) | [Wikidata `Q7164`](https://www.wikidata.org/wiki/Q7164)
 - **[European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)** (`115` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/) | [Wikidata `Q899683`](https://www.wikidata.org/wiki/Q899683)
 - **[European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/)** (`109` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/feed/) | [Wikidata `Q806640`](https://www.wikidata.org/wiki/Q806640)
 - **[Organisation for Economic Co-operation and Development (OECD)](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/)** (`108` dossiers) — [Authority Archive](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/) | [RSS Feed](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/feed/) | [Wikidata `Q41550`](https://www.wikidata.org/wiki/Q41550)
@@ -43,7 +43,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,393 of 1,393)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,396 of 1,396)
 
 ### [European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-securities-and-markets-authority-esma/](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/)
@@ -560,6 +560,9 @@ Canonical Authority Archive: [https://www.indexdata.org/international/food-and-a
 ### [World Bank](https://www.indexdata.org/international/world-bank/)
 Canonical Authority Archive: [https://www.indexdata.org/international/world-bank/](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/)
 
+- `[`WB-WDS-217732`]` **[Restoring the Financial Sustainability and Equity of Colombia’s Health System - Diagnosis and a Phased Reform Roadmap](https://www.indexdata.org/restoring-the-financial-sustainability-and-equity-of-colombias-health-system-diagnosis-and-a-phased-reform-roadmap/)** — `2026-11-30` | `42 Pages`
+- `[`WB-WDS-217729`]` **[Policy Brief: Sustainable Immunization Financing in Ghana in the Context of Gavi Transition](https://www.indexdata.org/policy-brief-sustainable-immunization-financing-in-ghana-in-the-context-of-gavi-transition/)** — `2026-11-30` | `13 Pages`
+- `[`WB-WDS-217728`]` **[Policy Brief: Strengthening claims management in Ghana’s National Health Insurance Scheme (NHIS)](https://www.indexdata.org/policy-brief-strengthening-claims-management-in-ghanas-national-health-insurance-scheme-nhis/)** — `2026-11-30` | `9 Pages`
 - `[`WB-WDS-217704`]` **[Papua New Guinea Education Budget Brief 2026](https://www.indexdata.org/papua-new-guinea-education-budget-brief-2026/)** — `2026-11-30` | `46 Pages`
 - `[`WB-WDS-217696`]` **[Sahel and West Africa Coastal Countries (SAWAC) Umbrella Program : An Overview](https://www.indexdata.org/sahel-and-west-africa-coastal-countries-sawac-umbrella-program-an-overview/)** — `2026-11-30` | `2 Pages`
 - `[`WB-WDS-217695`]` **[Announcement of First fund to finance the Transformation of Textile and Apparel Industry Supply Chains, With Up to 400 Million Dollar on November 19, 2026](https://www.indexdata.org/announcement-of-first-fund-to-finance-the-transformation-of-textile-and-apparel-industry-supply-chains-with-up-to-400-million-dollar-on-november-19-2026/)** — `2026-11-30` | `6 Pages`

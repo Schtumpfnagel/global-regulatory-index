@@ -5,14 +5,14 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/philippines/feed/](https://www.indexdata.org/philippines/feed/)  
 **Wikidata Sovereign Entity:** [`Q928`](https://www.wikidata.org/wiki/Q928)  
 **Governing Open-Government Framework:** *R.A. 8293 § 176.1 & Open Data Philippines Policy*  
-**Total Indexed Dossiers in Philippines:** `655` across `13` issuing authorities  
-**Last Automated Sync:** `2026-11-30 20:56 UTC`
+**Total Indexed Dossiers in Philippines:** `661` across `13` issuing authorities  
+**Last Automated Sync:** `2026-11-30 21:57 UTC`
 
 ---
 
 ## Issuing Authorities in Philippines (13 Authorities)
 
-- **[Department of Agriculture](https://www.indexdata.org/philippines/department-of-agriculture/)** (`211` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/department-of-agriculture/) | [RSS Feed](https://www.indexdata.org/philippines/department-of-agriculture/feed/)
+- **[Department of Agriculture](https://www.indexdata.org/philippines/department-of-agriculture/)** (`217` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/department-of-agriculture/) | [RSS Feed](https://www.indexdata.org/philippines/department-of-agriculture/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/philippines/food-and-drug-administration/)** (`106` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/philippines/food-and-drug-administration/feed/)
 - **[National Privacy Commission](https://www.indexdata.org/philippines/national-privacy-commission/)** (`80` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/national-privacy-commission/) | [RSS Feed](https://www.indexdata.org/philippines/national-privacy-commission/feed/)
 - **[Maritime Industry Authority](https://www.indexdata.org/philippines/maritime-industry-authority/)** (`78` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/maritime-industry-authority/) | [RSS Feed](https://www.indexdata.org/philippines/maritime-industry-authority/feed/)
@@ -28,11 +28,17 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–655 of 655)
+## Indexed Statutory & Regulatory Dossiers (Records 1–661 of 661)
 
 ### [Department of Agriculture](https://www.indexdata.org/philippines/department-of-agriculture/)
 Canonical Authority Archive: [https://www.indexdata.org/philippines/department-of-agriculture/](https://www.indexdata.org/philippines/department-of-agriculture/) | [RSS Feed](https://www.indexdata.org/philippines/department-of-agriculture/feed/)
 
+- `[`PH-DA-114592`]` **[Daily Cigarette Price Monitoring November 30, 2026](https://www.indexdata.org/daily-cigarette-price-monitoring-november-30-2026/)** — `2026-11-30` | `15 Pages`
+- `[`PH-DA-114591`]` **[Daily Cigarette Price Monitoring November 29, 2026](https://www.indexdata.org/daily-cigarette-price-monitoring-november-29-2026/)** — `2026-11-30` | `15 Pages`
+- `[`PH-DA-114590`]` **[Daily Cigarette Price Monitoring November 28, 2026](https://www.indexdata.org/daily-cigarette-price-monitoring-november-28-2026/)** — `2026-11-30` | `15 Pages`
+- `[`PH-DA-114589`]` **[Daily Cigarette Price Monitoring November 27, 2026](https://www.indexdata.org/daily-cigarette-price-monitoring-november-27-2026/)** — `2026-11-30` | `15 Pages`
+- `[`PH-DA-114588`]` **[Daily Price Index November 30, 2026](https://www.indexdata.org/daily-price-index-november-30-2026/)** — `2026-11-30` | `12 Pages`
+- `[`PH-DA-114587`]` **[Daily Price Index November 29, 2026](https://www.indexdata.org/daily-price-index-november-29-2026/)** — `2026-11-30` | `12 Pages`
 - `[`PH-DA-114580`]` **[November-30-2026-Cigarette-Prevailing-Retail-Prices-in-NCR](https://www.indexdata.org/november-30-2026-cigarette-prevailing-retail-prices-in-ncr/)** — `2026-11-30` | `15 Pages`
 - `[`PH-DA-114578`]` **[November 30, 2026 DPI AFC](https://www.indexdata.org/november-30-2026-dpi-afc/)** — `2026-11-30` | `12 Pages`
 - `[`PH-DA-114576`]` **[November-29-2026-Cigarette-Prevailing-Retail-Prices-in-NCR](https://www.indexdata.org/november-29-2026-cigarette-prevailing-retail-prices-in-ncr/)** — `2026-11-29` | `15 Pages`
