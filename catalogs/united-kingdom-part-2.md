@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `3,520` across `103` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `3,523` across `103` issuing authorities  
 **Catalog Volumes:** [Part 1](united-kingdom.md) | **[Part 2 (Current)]** | [Part 3](united-kingdom-part-3.md)  
-**Last Automated Sync:** `2026-11-30 10:57 UTC`
+**Last Automated Sync:** `2026-11-30 11:56 UTC`
 
 ---
 
@@ -15,7 +15,7 @@
 
 - **[HM Government Legislation](https://www.indexdata.org/united-kingdom/hm-government-legislation/)** (`501` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-government-legislation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government-legislation/feed/)
 - **[HM Treasury](https://www.indexdata.org/united-kingdom/hm-treasury/)** (`304` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-treasury/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-treasury/feed/)
-- **[HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)** (`293` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
+- **[HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)** (`296` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
 - **[Ministry of Housing, Communities and Local Government](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/)** (`207` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/feed/)
 - **[Department for Transport](https://www.indexdata.org/united-kingdom/department-for-transport/)** (`198` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-transport/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-transport/feed/)
 - **[Department for Education](https://www.indexdata.org/united-kingdom/department-for-education/)** (`160` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-education/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-education/feed/)
@@ -119,7 +119,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 3,520)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 3,523)
 
 ### [HM Government Legislation](https://www.indexdata.org/united-kingdom/hm-government-legislation/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-government-legislation/](https://www.indexdata.org/united-kingdom/hm-government-legislation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government-legislation/feed/)
@@ -703,9 +703,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-treasu
 - `[`UKSI-2024-1186`]` **[The Alcoholic Products (Excise Duty) (Amendment) Regulations 2024](https://www.indexdata.org/the-alcoholic-products-excise-duty-amendment-regulations-2024/)** — `2024-11-18` | `12 Pages`
 - `[`UKSI-2024-1116`]` **[The Insurance and Reinsurance Undertakings (Overseas Insurance Regime, Transitional Provisions, etc.) Regulations 2024](https://www.indexdata.org/the-insurance-and-reinsurance-undertakings-overseas-insurance-regime-transitional-provisions-etc-regulations-2024/)** — `2024-11-06` | `16 Pages`
 - `[`UKSI-2024-1115`]` **[The Financial Services and Markets Act 2023 (Consequential Amendments) Regulations 2024](https://www.indexdata.org/the-financial-services-and-markets-act-2023-consequential-amendments-regulations-2024/)** — `2024-11-06` | `4 Pages`
-- `[`UKSI-2024-1106`]` **[The Free Zone (Customs Site No. 1 Thames) Designation (Amendment) Order 2024](https://www.indexdata.org/the-free-zone-customs-site-no-1-thames-designation-amendment-order-2024/)** — `2024-11-05` | `2 Pages`
-- `[`UKSI-2024-1105`]` **[The Free Zone (Customs Site No. 1 Inverness & Cromarty Firth Green) Designation Order 2024](https://www.indexdata.org/the-free-zone-customs-site-no-1-inverness-cromarty-firth-green-designation-order-2024/)** — `2024-11-05` | `4 Pages`
-- `[`UKSI-2024-1104`]` **[The Free Zone (Customs Site No. 1 Humber) Designation Order 2024](https://www.indexdata.org/the-free-zone-customs-site-no-1-humber-designation-order-2024/)** — `2024-11-05` | `4 Pages`
 
 ### [Department for Transport](https://www.indexdata.org/united-kingdom/department-for-transport/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-transport/](https://www.indexdata.org/united-kingdom/department-for-transport/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-transport/feed/)
@@ -1624,6 +1621,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/ministry-
 ### [Environment Agency](https://www.indexdata.org/united-kingdom/environment-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/environment-agency/](https://www.indexdata.org/united-kingdom/environment-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/environment-agency/feed/)
 
+- `[`UK-DGOV-e4e3c85c-07d-917e092d-1cc`]` **[Rivers and Sea 3.3% defended flood risk extents - climate change — Rivers and Sea Defended and Undefended Product Description.pdf](https://www.indexdata.org/rivers-and-sea-3-3-defended-flood-risk-extents-climate-change-rivers-and-sea-defended-and-undefended-product-description-pdf/)** — `2026-10-30` | `9 Pages`
 - `[`UK-DGOV-e4698ae1-184-8feddea6-fb5`]` **[Rivers and Sea defended and undefended flood risk depths – present day — Rivers_and_Sea_Defended_and_Undefended_Depths_Product_Description.pdf](https://www.indexdata.org/rivers-and-sea-defended-and-undefended-flood-risk-depths-present-day-rivers_and_sea_defended_and_undefended_depths_product_description-pdf/)** — `2026-10-30` | `10 Pages`
 - `[`UK-DGOV-cc447d2e-2f2-074ada12-f8a`]` **[Rivers and Sea defended and undefended flood risk extents - climate change — Rivers and Sea Defended and Undefended Product Description.pdf](https://www.indexdata.org/rivers-and-sea-defended-and-undefended-flood-risk-extents-climate-change-rivers-and-sea-defended-and-undefended-product-description-pdf/)** — `2026-10-30` | `9 Pages`
 - `[`UK-DGOV-bea5ab31-96b-d55d7fd4-4d2`]` **[Saltmarsh Analysis-Ready Data (NCEA) — PM_1125 - Saltmarsh mapping standard.pdf](https://www.indexdata.org/saltmarsh-analysis-ready-data-ncea-pm_1125-saltmarsh-mapping-standard-pdf/)** — `2026-10-30` | `38 Pages`
@@ -1663,6 +1661,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/ministry-
 ### [British Geological Survey](https://www.indexdata.org/united-kingdom/british-geological-survey/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/british-geological-survey/](https://www.indexdata.org/united-kingdom/british-geological-survey/) | [RSS Feed](https://www.indexdata.org/united-kingdom/british-geological-survey/feed/)
 
+- `[`UK-DGOV-fd4d6d4d-4c5-081c93ce-823`]` **[Airborne geophysical data from HiRES1 project — IR/03/112 - The High Resolution Airborne Resource and Environmental Survey- (Phase 1) (HiRES-1): background, data processing and dissemination and future prospects - Report](https://www.indexdata.org/airborne-geophysical-data-from-hires1-project-ir-03-112-the-high-resolution-airborne-resource-and-environmental-survey-phase-1-hires-1-background-data-processing-and-dissemination-a/)** — `2026-10-30` | `36 Pages`
 - `[`UK-DGOV-c043db10-4db-78f5f9b0-681`]` **[EU Project Report: RISC - Research into Impacts and Safety in CO2 Storage, Final Report — Resource locator](https://www.indexdata.org/eu-project-report-risc-research-into-impacts-and-safety-in-co2-storage-final-report-resource-locator/)** — `2026-10-30` | `42 Pages`
 - `[`UK-DGOV-9da9a6f0-023-7f5401aa-06f`]` **[Local and moment magnitudes of Preston New Road seismicity, 2018-2019 (NERC Grant NE/R018006/1) — Published Paper](https://www.indexdata.org/local-and-moment-magnitudes-of-preston-new-road-seismicity-2018-2019-nerc-grant-ne-r018006-1-published-paper/)** — `2026-10-30` | `32 Pages`
 - `[`UK-DGOV-70b78c87-05e-d0142457-6c4`]` **[Photos, XRF elements, total N and C, and isotopic data (d18O, d13C) from Deep Sea Drilling Project Site 225 cores, central Red Sea — Deep Sea Drilling project Report](https://www.indexdata.org/photos-xrf-elements-total-n-and-c-and-isotopic-data-d18o-d13c-from-deep-sea-drilling-project-site-225-cores-central-red-sea-deep-sea-drilling-project-report/)** — `2026-10-30` | `56 Pages`
@@ -1681,6 +1680,11 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/office-of
 
 - `[`UKSI-2026-1133`]` **[The Wireless Telegraphy (Exemption) (Amendment) (No. 3) Regulations 2026](https://www.indexdata.org/the-wireless-telegraphy-exemption-amendment-no-3-regulations-2026/)** — `2026-10-27` | `2 Pages`
 - `[`UKSI-2026-1132`]` **[The Wireless Telegraphy (Dynamic Spectrum Access Devices) (Exemption) Regulations 2026](https://www.indexdata.org/the-wireless-telegraphy-dynamic-spectrum-access-devices-exemption-regulations-2026/)** — `2026-10-27` | `8 Pages`
+
+### [Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
+
+- `[`UK-JUD-132541`]` **[Courts and Tribunals Judiciary: Use of AI for the Preparation of Court Document](https://www.indexdata.org/courts-and-tribunals-judiciary-use-of-ai-for-the-preparation-of-court-document/)** — `2026-10-30` | `50 Pages`
 
 ### [Department for Business, Innovation, Science and Trade](https://www.indexdata.org/united-kingdom/department-for-business-innovation-science-and-trade/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-business-innovation-science-and-trade/](https://www.indexdata.org/united-kingdom/department-for-business-innovation-science-and-trade/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-business-innovation-science-and-trade/feed/)
