@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `3,516` across `103` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `3,520` across `103` issuing authorities  
 **Catalog Volumes:** [Part 1](united-kingdom.md) | **[Part 2 (Current)]** | [Part 3](united-kingdom-part-3.md)  
-**Last Automated Sync:** `2026-11-30 09:59 UTC`
+**Last Automated Sync:** `2026-11-30 10:57 UTC`
 
 ---
 
@@ -15,10 +15,10 @@
 
 - **[HM Government Legislation](https://www.indexdata.org/united-kingdom/hm-government-legislation/)** (`501` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-government-legislation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government-legislation/feed/)
 - **[HM Treasury](https://www.indexdata.org/united-kingdom/hm-treasury/)** (`304` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-treasury/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-treasury/feed/)
-- **[HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)** (`292` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
+- **[HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)** (`293` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
 - **[Ministry of Housing, Communities and Local Government](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/)** (`207` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/feed/)
 - **[Department for Transport](https://www.indexdata.org/united-kingdom/department-for-transport/)** (`198` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-transport/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-transport/feed/)
-- **[Department for Education](https://www.indexdata.org/united-kingdom/department-for-education/)** (`157` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-education/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-education/feed/)
+- **[Department for Education](https://www.indexdata.org/united-kingdom/department-for-education/)** (`160` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-education/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-education/feed/)
 - **[Home Office](https://www.indexdata.org/united-kingdom/home-office/)** (`150` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/home-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/home-office/feed/)
 - **[Department for Environment, Food and Rural Affairs](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/)** (`144` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/feed/)
 - **[Department for Energy Security and Net Zero](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/)** (`132` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/feed/)
@@ -119,7 +119,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 3,516)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 3,520)
 
 ### [HM Government Legislation](https://www.indexdata.org/united-kingdom/hm-government-legislation/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-government-legislation/](https://www.indexdata.org/united-kingdom/hm-government-legislation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government-legislation/feed/)
@@ -706,9 +706,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-treasu
 - `[`UKSI-2024-1106`]` **[The Free Zone (Customs Site No. 1 Thames) Designation (Amendment) Order 2024](https://www.indexdata.org/the-free-zone-customs-site-no-1-thames-designation-amendment-order-2024/)** — `2024-11-05` | `2 Pages`
 - `[`UKSI-2024-1105`]` **[The Free Zone (Customs Site No. 1 Inverness & Cromarty Firth Green) Designation Order 2024](https://www.indexdata.org/the-free-zone-customs-site-no-1-inverness-cromarty-firth-green-designation-order-2024/)** — `2024-11-05` | `4 Pages`
 - `[`UKSI-2024-1104`]` **[The Free Zone (Customs Site No. 1 Humber) Designation Order 2024](https://www.indexdata.org/the-free-zone-customs-site-no-1-humber-designation-order-2024/)** — `2024-11-05` | `4 Pages`
-- `[`UKSI-2024-1103`]` **[The Free Zone (Customs Site No. 4 Liverpool) Designation Order 2024](https://www.indexdata.org/the-free-zone-customs-site-no-4-liverpool-designation-order-2024/)** — `2024-11-05` | `4 Pages`
-- `[`UKSI-2024-1102`]` **[The Free Zone (Customs Site No. 6 Liverpool) Designation Order 2024](https://www.indexdata.org/the-free-zone-customs-site-no-6-liverpool-designation-order-2024/)** — `2024-11-05` | `4 Pages`
-- `[`UKSI-2024-1100`]` **[The Free Zone (Customs Site No. 5 Liverpool) Designation Order 2024](https://www.indexdata.org/the-free-zone-customs-site-no-5-liverpool-designation-order-2024/)** — `2024-11-05` | `4 Pages`
 
 ### [Department for Transport](https://www.indexdata.org/united-kingdom/department-for-transport/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-transport/](https://www.indexdata.org/united-kingdom/department-for-transport/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-transport/feed/)
@@ -1174,6 +1171,8 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 ### [Department for Environment, Food and Rural Affairs](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/feed/)
 
+- `[`UK-DGOV-dd2a5b45-984-fc151ffb-ccc`]` **[Organogram of Staff Roles & Salaries — Organogram, as of 30/06/2010 (from legacy dataset)](https://www.indexdata.org/organogram-of-staff-roles-salaries-organogram-as-of-30-06-2010-from-legacy-dataset/)** — `2026-10-30` | `39 Pages`
+- `[`UK-DGOV-dd2a5b45-984-6d0c706c-ac8`]` **[Organogram of Staff Roles & Salaries — Organogram, as of 01/03/2011 (from legacy dataset)](https://www.indexdata.org/organogram-of-staff-roles-salaries-organogram-as-of-01-03-2011-from-legacy-dataset/)** — `2026-10-30` | `38 Pages`
 - `[`UK-DGOV-b92627b0-dd7-d5107809-c1b`]` **[Non-EU countries approved to export animals and animal products to Great Britain — Poultry and poultry products &#91;EUR 2008/ 798&#93;](https://www.indexdata.org/non-eu-countries-approved-to-export-animals-and-animal-products-to-great-britain-poultry-and-poultry-products-eur-2008-798/)** — `2026-10-30` | `21 Pages`
 - `[`UK-DGOV-b92627b0-dd7-c8ec84cc-080`]` **[Non-EU countries approved to export animals and animal products to Great Britain — Milk and milk products &#91;EUR 2010/ 605&#93;](https://www.indexdata.org/non-eu-countries-approved-to-export-animals-and-animal-products-to-great-britain-milk-and-milk-products-eur-2010-605/)** — `2026-10-30` | `5 Pages`
 - `[`UK-DGOV-b92627b0-dd7-bdc768f5-9bb`]` **[Non-EU countries approved to export animals and animal products to Great Britain — Equidae &#91;EUR 2018/ 659&#93;](https://www.indexdata.org/non-eu-countries-approved-to-export-animals-and-animal-products-to-great-britain-equidae-eur-2018-659/)** — `2026-10-30` | `10 Pages`
@@ -1517,7 +1516,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 - `[`UKSI-2024-1250`]` **[The National Health Service (Ophthalmic Services and Optical Charges and Payments) (Amendment) Regulations 2024](https://www.indexdata.org/the-national-health-service-ophthalmic-services-and-optical-charges-and-payments-amendment-regulations-2024/)** — `2024-11-27` | `12 Pages`
 - `[`UKSI-2024-1205`]` **[The Health and Care Act 2022 (Further Consequential Amendments) Regulations 2024](https://www.indexdata.org/the-health-and-care-act-2022-further-consequential-amendments-regulations-2024/)** — `2024-11-21` | `12 Pages`
 - `[`UKSI-2024-1110`]` **[The Medicines (Gonadotrophin-Releasing Hormone Analogues) (Emergency Prohibition) (Extension) (No. 2) Order 2024 (revoked)](https://www.indexdata.org/the-medicines-gonadotrophin-releasing-hormone-analogues-emergency-prohibition-extension-no-2-order-2024-revoked/)** — `2024-11-06` | `8 Pages`
-- `[`UKSI-2024-1125`]` **[The Human Medicines (Amendments Relating to Naloxone and Transfers of Functions) Regulations 2024](https://www.indexdata.org/the-human-medicines-amendments-relating-to-naloxone-and-transfers-of-functions-regulations-2024/)** — `2024-11-04` | `12 Pages`
 
 ### [Department for Work and Pensions](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/feed/)
@@ -1626,6 +1624,8 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/ministry-
 ### [Environment Agency](https://www.indexdata.org/united-kingdom/environment-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/environment-agency/](https://www.indexdata.org/united-kingdom/environment-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/environment-agency/feed/)
 
+- `[`UK-DGOV-e4698ae1-184-8feddea6-fb5`]` **[Rivers and Sea defended and undefended flood risk depths – present day — Rivers_and_Sea_Defended_and_Undefended_Depths_Product_Description.pdf](https://www.indexdata.org/rivers-and-sea-defended-and-undefended-flood-risk-depths-present-day-rivers_and_sea_defended_and_undefended_depths_product_description-pdf/)** — `2026-10-30` | `10 Pages`
+- `[`UK-DGOV-cc447d2e-2f2-074ada12-f8a`]` **[Rivers and Sea defended and undefended flood risk extents - climate change — Rivers and Sea Defended and Undefended Product Description.pdf](https://www.indexdata.org/rivers-and-sea-defended-and-undefended-flood-risk-extents-climate-change-rivers-and-sea-defended-and-undefended-product-description-pdf/)** — `2026-10-30` | `9 Pages`
 - `[`UK-DGOV-bea5ab31-96b-d55d7fd4-4d2`]` **[Saltmarsh Analysis-Ready Data (NCEA) — PM_1125 - Saltmarsh mapping standard.pdf](https://www.indexdata.org/saltmarsh-analysis-ready-data-ncea-pm_1125-saltmarsh-mapping-standard-pdf/)** — `2026-10-30` | `38 Pages`
 - `[`UK-DGOV-bea5ab31-96b-914f554e-798`]` **[Saltmarsh Analysis-Ready Data (NCEA) — NCEA Saltmarsh Network Methods Summary.pdf](https://www.indexdata.org/saltmarsh-analysis-ready-data-ncea-ncea-saltmarsh-network-methods-summary-pdf/)** — `2026-10-30` | `5 Pages`
 - `[`UK-DGOV-bea5ab31-96b-2167273b-558`]` **[Saltmarsh Analysis-Ready Data (NCEA) — NCEA Saltmarsh Monitoring Framework Report Version 1.1 October 2026.pdf](https://www.indexdata.org/saltmarsh-analysis-ready-data-ncea-ncea-saltmarsh-monitoring-framework-report-version-1-1-october-2026-pdf/)** — `2026-10-30` | `39 Pages`

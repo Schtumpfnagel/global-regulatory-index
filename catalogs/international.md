@@ -4,8 +4,8 @@
 **Canonical Jurisdiction Archive Hub:** [https://www.indexdata.org/international/](https://www.indexdata.org/international/)  
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/international/feed/](https://www.indexdata.org/international/feed/)  
 **Governing Open-Government Framework:** *WB OA Policy / CC BY 3.0 IGO & CC BY 4.0*  
-**Total Indexed Dossiers in International:** `1,389` across `29` issuing authorities  
-**Last Automated Sync:** `2026-11-30 09:59 UTC`
+**Total Indexed Dossiers in International:** `1,391` across `29` issuing authorities  
+**Last Automated Sync:** `2026-11-30 10:57 UTC`
 
 ---
 
@@ -13,7 +13,7 @@
 
 - **[European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)** (`274` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/) | [Wikidata `Q1377617`](https://www.wikidata.org/wiki/Q1377617)
 - **[Food and Agriculture Organization (FAO)](https://www.indexdata.org/international/food-and-agriculture-organization-fao/)** (`230` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao/feed/) | [Wikidata `Q82151`](https://www.wikidata.org/wiki/Q82151)
-- **[World Bank](https://www.indexdata.org/international/world-bank/)** (`217` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/) | [Wikidata `Q7164`](https://www.wikidata.org/wiki/Q7164)
+- **[World Bank](https://www.indexdata.org/international/world-bank/)** (`219` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/) | [Wikidata `Q7164`](https://www.wikidata.org/wiki/Q7164)
 - **[European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)** (`115` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/) | [Wikidata `Q899683`](https://www.wikidata.org/wiki/Q899683)
 - **[European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/)** (`109` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/feed/) | [Wikidata `Q806640`](https://www.wikidata.org/wiki/Q806640)
 - **[Organisation for Economic Co-operation and Development (OECD)](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/)** (`108` dossiers) — [Authority Archive](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/) | [RSS Feed](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/feed/) | [Wikidata `Q41550`](https://www.wikidata.org/wiki/Q41550)
@@ -43,7 +43,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,389 of 1,389)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,391 of 1,391)
 
 ### [European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-securities-and-markets-authority-esma/](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/)
@@ -562,6 +562,8 @@ Canonical Authority Archive: [https://www.indexdata.org/international/world-bank
 
 - `[`WB-WDS-217696`]` **[Sahel and West Africa Coastal Countries (SAWAC) Umbrella Program : An Overview](https://www.indexdata.org/sahel-and-west-africa-coastal-countries-sawac-umbrella-program-an-overview/)** — `2026-11-30` | `2 Pages`
 - `[`WB-WDS-217695`]` **[Announcement of First fund to finance the Transformation of Textile and Apparel Industry Supply Chains, With Up to 400 Million Dollar on November 19, 2026](https://www.indexdata.org/announcement-of-first-fund-to-finance-the-transformation-of-textile-and-apparel-industry-supply-chains-with-up-to-400-million-dollar-on-november-19-2026/)** — `2026-11-30` | `6 Pages`
+- `[`WB-WDS-208245`]` **[Student Learning and Teacher Quality in East New Britain, Papua New Guinea : Figures and Tables for the Report Design](https://www.indexdata.org/student-learning-and-teacher-quality-in-east-new-britain-papua-new-guinea-figures-and-tables-for-the-report-design/)** — `2026-11-30` | `370 Pages`
+- `[`WB-WDS-208233`]` **[Student Learning and Teacher Quality in East New Britain, Papua New Guinea : Executive Summary](https://www.indexdata.org/student-learning-and-teacher-quality-in-east-new-britain-papua-new-guinea-executive-summary/)** — `2026-11-30` | `12 Pages`
 - `[`WB-WDS-217674`]` **[Moving Millions: A Roadmap for Achieving Sustainable Urban Mobility Across Nigerian Cities](https://www.indexdata.org/moving-millions-a-roadmap-for-achieving-sustainable-urban-mobility-across-nigerian-cities/)** — `2026-11-27` | `131 Pages`
 - `[`WB-WDS-217623`]` **[Announcement of IFC Backs Jordan’s Private Sector with Five Projects to Boost Water, Energy, Finance, Manufacturing and Jobs on November 19, 2026](https://www.indexdata.org/announcement-of-ifc-backs-jordans-private-sector-with-five-projects-to-boost-water-energy-finance-manufacturing-and-jobs-on-november-19-2026/)** — `2026-11-27` | `5 Pages`
 - `[`WB-WDS-217621`]` **[Announcement of Global Financing Coalition Finances a Water Project Worth Over 6 Billion Dollar to Transform Jordan’s Water Security on November 26, 2026](https://www.indexdata.org/announcement-of-global-financing-coalition-finances-a-water-project-worth-over-6-billion-dollar-to-transform-jordans-water-security-on-november-26-2026/)** — `2026-11-27` | `6 Pages`
