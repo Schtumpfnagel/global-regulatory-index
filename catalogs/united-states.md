@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `15,794` across `251` issuing authorities  
+**Total Indexed Dossiers in United States:** `15,795` across `251` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-11-30 19:59 UTC`
+**Last Automated Sync:** `2026-11-30 20:56 UTC`
 
 ---
 
@@ -82,8 +82,8 @@
 - **[Mine Safety and Health Administration](https://www.indexdata.org/united-states/mine-safety-and-health-administration/)** (`37` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/mine-safety-and-health-administration/) | [RSS Feed](https://www.indexdata.org/united-states/mine-safety-and-health-administration/feed/)
 - **[Employment and Training Administration](https://www.indexdata.org/united-states/employment-and-training-administration/)** (`36` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/employment-and-training-administration/) | [RSS Feed](https://www.indexdata.org/united-states/employment-and-training-administration/feed/)
 - **[National Oceanic and Atmospheric Administration (NOAA)](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration-noaa/)** (`36` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration-noaa/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration-noaa/feed/)
+- **[National Aeronautics and Space Administration (NASA)](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/)** (`35` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/) | [RSS Feed](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/feed/)
 - **[U.S. Government Accountability Office (GAO)](https://www.indexdata.org/united-states/u-s-government-accountability-office-gao/)** (`35` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-government-accountability-office-gao/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-government-accountability-office-gao/feed/)
-- **[National Aeronautics and Space Administration (NASA)](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/)** (`34` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/) | [RSS Feed](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/feed/)
 - **[Pension Benefit Guaranty Corporation](https://www.indexdata.org/united-states/pension-benefit-guaranty-corporation/)** (`33` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/pension-benefit-guaranty-corporation/) | [RSS Feed](https://www.indexdata.org/united-states/pension-benefit-guaranty-corporation/feed/)
 - **[Employee Benefits Security Administration](https://www.indexdata.org/united-states/employee-benefits-security-administration/)** (`31` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/employee-benefits-security-administration/) | [RSS Feed](https://www.indexdata.org/united-states/employee-benefits-security-administration/feed/)
 - **[U.S. Geological Survey (USGS)](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/)** (`30` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/feed/)
@@ -267,7 +267,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 15,794)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 15,795)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -1161,6 +1161,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/united-sta
 ### [National Aeronautics and Space Administration (NASA)](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/) | [RSS Feed](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/feed/)
 
+- `[`US-NASA-NTRS-20260011141`]` **[The Dynamics of Stratospherically Injected Chemically Inert Aerosols](https://www.indexdata.org/the-dynamics-of-stratospherically-injected-chemically-inert-aerosols/)** — `2026-11-30` | `28 Pages`
 - `[`US-NASA-NTRS-20260008689`]` **[Composite RVE Generator Version 1 User Manual](https://www.indexdata.org/composite-rve-generator-version-1-user-manual/)** — `2026-11-06` | `34 Pages`
 - `[`US-NASA-NTRS-20260010365`]` **[UTM Airspace Prioritization Flight Activity After-Action Report](https://www.indexdata.org/utm-airspace-prioritization-flight-activity-after-action-report/)** — `2026-11-04` | `33 Pages`
 - `[`US-NASA-NTRS-20260009645`]` **[Broad Application Whipple Equation](https://www.indexdata.org/broad-application-whipple-equation/)** — `2026-11-03` | `15 Pages`
@@ -1353,7 +1354,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-govern
 - `[`US-GAO-gao-26-108442`]` **[Department of Housing and Urban Development: 2025 Workforce and Spending Changes](https://www.indexdata.org/department-of-housing-and-urban-development-2025-workforce-and-spending-changes/)** — `2026-10-14` | `39 Pages`
 - `[`US-GAO-gao-26-108157`]` **[Federal Law Enforcement: CBP and ICE Should Improve Body-Worn Camera Program Management](https://www.indexdata.org/federal-law-enforcement-cbp-and-ice-should-improve-body-worn-camera-program-management/)** — `2026-10-14` | `45 Pages`
 - `[`US-GAO-gao-27-108551`]` **[Army Corps of Engineers: Determinations That Projects Do Not Need Environmental Mitigation Should Be Clarified](https://www.indexdata.org/army-corps-of-engineers-determinations-that-projects-do-not-need-environmental-mitigation-should-be-clarified/)** — `2026-10-08` | `11 Pages`
-- `[`US-GAO-gao-26-108040`]` **[Geothermal Energy: Bureau of Land Management Should Improve Permitting Process as Development Demand Grows on Federal Lands](https://www.indexdata.org/geothermal-energy-bureau-of-land-management-should-improve-permitting-process-as-development-demand-grows-on-federal-lands/)** — `2026-10-08` | `36 Pages`
 
 ### [U.S. Department of Transportation (USDOT)](https://www.indexdata.org/united-states/u-s-department-of-transportation-usdot/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-department-of-transportation-usdot/](https://www.indexdata.org/united-states/u-s-department-of-transportation-usdot/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-department-of-transportation-usdot/feed/)
