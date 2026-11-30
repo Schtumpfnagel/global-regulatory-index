@@ -5,14 +5,14 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/austria/feed/](https://www.indexdata.org/austria/feed/)  
 **Wikidata Sovereign Entity:** [`Q40`](https://www.wikidata.org/wiki/Q40)  
 **Governing Open-Government Framework:** *UrhG § 7 / IWG 2022 / CC BY 4.0*  
-**Total Indexed Dossiers in Austria:** `205` across `27` issuing authorities  
-**Last Automated Sync:** `2026-11-30 11:56 UTC`
+**Total Indexed Dossiers in Austria:** `206` across `27` issuing authorities  
+**Last Automated Sync:** `2026-11-30 12:56 UTC`
 
 ---
 
 ## Issuing Authorities in Austria (27 Authorities)
 
-- **[Austrian Academy of Sciences (Österreichische Akademie der Wissenschaften - ÖAW)](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/)** (`58` dossiers) — [Authority Archive](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/) | [RSS Feed](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/feed/)
+- **[Austrian Academy of Sciences (Österreichische Akademie der Wissenschaften - ÖAW)](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/)** (`59` dossiers) — [Authority Archive](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/) | [RSS Feed](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/feed/)
 - **[Federal Chancellery of Austria (Bundeskanzleramt)](https://www.indexdata.org/austria/federal-chancellery-of-austria-bundeskanzleramt/)** (`48` dossiers) — [Authority Archive](https://www.indexdata.org/austria/federal-chancellery-of-austria-bundeskanzleramt/) | [RSS Feed](https://www.indexdata.org/austria/federal-chancellery-of-austria-bundeskanzleramt/feed/)
 - **[Austrian National Public Health Institute (Gesundheit Österreich GmbH - GÖG)](https://www.indexdata.org/austria/austrian-national-public-health-institute-gesundheit-sterreich-gmbh-g-g/)** (`32` dossiers) — [Authority Archive](https://www.indexdata.org/austria/austrian-national-public-health-institute-gesundheit-sterreich-gmbh-g-g/) | [RSS Feed](https://www.indexdata.org/austria/austrian-national-public-health-institute-gesundheit-sterreich-gmbh-g-g/feed/)
 - **[Oesterreichische Nationalbank (OeNB)](https://www.indexdata.org/austria/oesterreichische-nationalbank-oenb/)** (`23` dossiers) — [Authority Archive](https://www.indexdata.org/austria/oesterreichische-nationalbank-oenb/) | [RSS Feed](https://www.indexdata.org/austria/oesterreichische-nationalbank-oenb/feed/)
@@ -42,7 +42,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–205 of 205)
+## Indexed Statutory & Regulatory Dossiers (Records 1–206 of 206)
 
 ### [Austrian Academy of Sciences (Österreichische Akademie der Wissenschaften - ÖAW)](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/)
 Canonical Authority Archive: [https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/) | [RSS Feed](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/feed/)
@@ -54,6 +54,7 @@ Canonical Authority Archive: [https://www.indexdata.org/austria/austrian-academy
 - `[`AT-STAT-OEAW-W7239348153`]` **[$k$-ary Legendre pairs](https://www.indexdata.org/k-ary-legendre-pairs/)** — `2026-11-23` | `15 Pages`
 - `[`AT-STAT-OEAW-W7237129356`]` **[Standardised multi-sensor geolocator data for bird migration ecology](https://www.indexdata.org/standardised-multi-sensor-geolocator-data-for-bird-migration-ecology/)** — `2026-11-20` | `12 Pages`
 - `[`AT-STAT-OEAW-W7203719561`]` **[Engineering Discrete Local Dynamics in Globally Driven Dual-Species Atom Arrays](https://www.indexdata.org/engineering-discrete-local-dynamics-in-globally-driven-dual-species-atom-arrays/)** — `2026-11-20` | `23 Pages`
+- `[`AT-STAT-OEAW-W7237183915`]` **[The sanctuary of the lower city at Alinda in Karia](https://www.indexdata.org/the-sanctuary-of-the-lower-city-at-alinda-in-karia/)** — `2026-11-19` | `48 Pages`
 - `[`AT-STAT-OEAW-W7237000003`]` **[Full Rank and Stable Sampling of $\tanh$ Networks](https://www.indexdata.org/full-rank-and-stable-sampling-of-tanh-networks/)** — `2026-11-19` | `32 Pages`
 - `[`AT-STAT-OEAW-W7236685336`]` **[Mitigating brittleness in ceramics via transformation- and twinning-induced plasticity](https://www.indexdata.org/mitigating-brittleness-in-ceramics-via-transformation-and-twinning-induced-plasticity/)** — `2026-11-19` | `14 Pages`
 - `[`AT-STAT-OEAW-W7236778432`]` **[Qubit-qumode simulation of molecular torsion in photoisomerization](https://www.indexdata.org/qubit-qumode-simulation-of-molecular-torsion-in-photoisomerization/)** — `2026-11-17` | `24 Pages`

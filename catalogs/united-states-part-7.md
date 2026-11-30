@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `15,780` across `249` issuing authorities  
+**Total Indexed Dossiers in United States:** `15,781` across `249` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | **[Part 7 (Current)]** | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-11-30 11:56 UTC`
+**Last Automated Sync:** `2026-11-30 12:56 UTC`
 
 ---
 
@@ -85,13 +85,13 @@
 - **[U.S. Government Accountability Office (GAO)](https://www.indexdata.org/united-states/u-s-government-accountability-office-gao/)** (`35` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-government-accountability-office-gao/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-government-accountability-office-gao/feed/)
 - **[Pension Benefit Guaranty Corporation](https://www.indexdata.org/united-states/pension-benefit-guaranty-corporation/)** (`33` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/pension-benefit-guaranty-corporation/) | [RSS Feed](https://www.indexdata.org/united-states/pension-benefit-guaranty-corporation/feed/)
 - **[Employee Benefits Security Administration](https://www.indexdata.org/united-states/employee-benefits-security-administration/)** (`31` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/employee-benefits-security-administration/) | [RSS Feed](https://www.indexdata.org/united-states/employee-benefits-security-administration/feed/)
+- **[National Aeronautics and Space Administration (NASA)](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/)** (`29` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/) | [RSS Feed](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/feed/)
 - **[U.S. Geological Survey (USGS)](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/)** (`29` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/feed/)
 - **[Commerce Department](https://www.indexdata.org/united-states/commerce-department/)** (`28` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/commerce-department/) | [RSS Feed](https://www.indexdata.org/united-states/commerce-department/feed/)
 - **[Copyright Office, Library of Congress](https://www.indexdata.org/united-states/copyright-office-library-of-congress/)** (`28` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/copyright-office-library-of-congress/) | [RSS Feed](https://www.indexdata.org/united-states/copyright-office-library-of-congress/feed/)
 - **[Federal Procurement Policy Office](https://www.indexdata.org/united-states/federal-procurement-policy-office/)** (`28` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-procurement-policy-office/) | [RSS Feed](https://www.indexdata.org/united-states/federal-procurement-policy-office/feed/)
 - **[Federal Transit Administration](https://www.indexdata.org/united-states/federal-transit-administration/)** (`28` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-transit-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-transit-administration/feed/)
 - **[Food and Nutrition Service](https://www.indexdata.org/united-states/food-and-nutrition-service/)** (`28` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-nutrition-service/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-nutrition-service/feed/)
-- **[National Aeronautics and Space Administration (NASA)](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/)** (`28` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/) | [RSS Feed](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/feed/)
 - **[Federal Highway Administration (FHWA)](https://www.indexdata.org/united-states/federal-highway-administration-fhwa/)** (`27` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-highway-administration-fhwa/) | [RSS Feed](https://www.indexdata.org/united-states/federal-highway-administration-fhwa/feed/)
 - **[Copyright Royalty Board](https://www.indexdata.org/united-states/copyright-royalty-board/)** (`26` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/copyright-royalty-board/) | [RSS Feed](https://www.indexdata.org/united-states/copyright-royalty-board/feed/)
 - **[Surface Transportation Board](https://www.indexdata.org/united-states/surface-transportation-board/)** (`24` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/surface-transportation-board/) | [RSS Feed](https://www.indexdata.org/united-states/surface-transportation-board/feed/)
@@ -265,7 +265,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 9,001–10,500 of 15,780)
+## Indexed Statutory & Regulatory Dossiers (Records 9,001–10,500 of 15,781)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
@@ -1226,7 +1226,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/fish-and-w
 - `[`2024-17249`]` **[Endangered and Threatened Wildlife and Plants; Endangered Species Status for the Long Valley Speckled Dace](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-endangered-species-status-for-the-long-valley-speckled-dace/)** — `2024-08-08` | `14 Pages`
 - `[`2024-16982`]` **[Endangered and Threatened Wildlife and Plants; Endangered Status for the Eastern Regal Fritillary, and Threatened Status With Section 4(d) Rule for the Western Regal Fritillary](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-endangered-status-for-the-eastern-regal-fritillary-and-threatened-status-with-section-4d-rule-for-the-western-regal-fritillary/)** — `2024-08-06` | `22 Pages`
 - `[`2024-16984`]` **[National Wildlife Refuge System; 2024-2025 Station-Specific Hunting and Sport Fishing Regulations](https://www.indexdata.org/national-wildlife-refuge-system-2024-2025-station-specific-hunting-and-sport-fishing-regulations-2/)** — `2024-08-02` | `14 Pages`
-- `[`2024-16749`]` **[Endangered and Threatened Wildlife and Plants; 6-Month Extension of Final Determination on the Proposed Endangered Species Status for the Toothless Blindcat and the Widemouth Blindcat](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-6-month-extension-of-final-determination-on-the-proposed-endangered-species-status-for-the-toothless-blindcat-and-the-widemouth-blindcat/)** — `2024-08-01` | `3 Pages`
 
 ### [Office of the Secretary](https://www.indexdata.org/united-states/office-of-the-secretary/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/office-of-the-secretary/](https://www.indexdata.org/united-states/office-of-the-secretary/) | [RSS Feed](https://www.indexdata.org/united-states/office-of-the-secretary/feed/)
@@ -1411,6 +1410,28 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/veterans-a
 - `[`2024-18419`]` **[Veteran Readiness and Employment Program: Delegation of Concurrence for Entitlement Extensions](https://www.indexdata.org/veteran-readiness-and-employment-program-delegation-of-concurrence-for-entitlement-extensions/)** — `2024-08-16` | `2 Pages`
 - `[`2024-17316`]` **[Veterans Legacy Grants Program Improvements](https://www.indexdata.org/veterans-legacy-grants-program-improvements-2/)** — `2024-08-12` | `4 Pages`
 
+### [Agricultural Marketing Service](https://www.indexdata.org/united-states/agricultural-marketing-service/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/agricultural-marketing-service/](https://www.indexdata.org/united-states/agricultural-marketing-service/) | [RSS Feed](https://www.indexdata.org/united-states/agricultural-marketing-service/feed/)
+
+- `[`2024-28214`]` **[Marketing Order Regulating the Handling of Spearmint Oil Produced in the Far West; Revision of the Salable Quantity and Allotment Percentage for Class 3 (Native) Spearmint Oil for the 2024-2025 Marketing Year](https://www.indexdata.org/marketing-order-regulating-the-handling-of-spearmint-oil-produced-in-the-far-west-revision-of-the-salable-quantity-and-allotment-percentage-for-class-3-native-spearmint-oil-for-the-2024-2025-market-2/)** — `2024-12-04` | `5 Pages`
+- `[`2024-27228`]` **[Milk in the Northeast and Other Marketing Areas; Final Decision on Proposed Amendments to Marketing Agreements and Orders](https://www.indexdata.org/milk-in-the-northeast-and-other-marketing-areas-final-decision-on-proposed-amendments-to-marketing-agreements-and-orders/)** — `2024-12-02` | `122 Pages`
+- `[`2024-27605`]` **[Walnuts Grown in California; Increased Assessment Rate](https://www.indexdata.org/walnuts-grown-in-california-increased-assessment-rate/)** — `2024-11-26` | `4 Pages`
+- `[`2024-27383`]` **[Pears Grown in Oregon and Washington; Marketing Order Approval Requirement](https://www.indexdata.org/pears-grown-in-oregon-and-washington-marketing-order-approval-requirement/)** — `2024-11-22` | `3 Pages`
+- `[`2024-26787`]` **[Soybean Promotion and Research: Adjustments to Representation on the United Soybean Board](https://www.indexdata.org/soybean-promotion-and-research-adjustments-to-representation-on-the-united-soybean-board/)** — `2024-11-18` | `4 Pages`
+- `[`2024-24733`]` **[Pistachios Grown in California, Arizona and New Mexico; Decreased Assessment Rate](https://www.indexdata.org/pistachios-grown-in-california-arizona-and-new-mexico-decreased-assessment-rate-2/)** — `2024-10-30` | `3 Pages`
+- `[`2024-24773`]` **[Pears Grown in Oregon and Washington; Increased Assessment Rate for Fresh Pears](https://www.indexdata.org/pears-grown-in-oregon-and-washington-increased-assessment-rate-for-fresh-pears-2/)** — `2024-10-24` | `4 Pages`
+- `[`2024-23528`]` **[Price Discovery and Competition in Markets for Fed Cattle](https://www.indexdata.org/price-discovery-and-competition-in-markets-for-fed-cattle/)** — `2024-10-11` | `19 Pages`
+- `[`2024-23192`]` **[Formulas for Calculating Hourly and Unit Fees for FGIS Services](https://www.indexdata.org/formulas-for-calculating-hourly-and-unit-fees-for-fgis-services-2/)** — `2024-10-08` | `8 Pages`
+- `[`2024-22213`]` **[Irish Potatoes Grown in Certain Designated Counties in Idaho, and Malheur County, Oregon; Increased Assessment Rate](https://www.indexdata.org/irish-potatoes-grown-in-certain-designated-counties-in-idaho-and-malheur-county-oregon-increased-assessment-rate-2/)** — `2024-09-27` | `4 Pages`
+- `[`2024-21522`]` **[Avocados Grown in South Florida and Imported Avocados; Change in Maturity Requirements](https://www.indexdata.org/avocados-grown-in-south-florida-and-imported-avocados-change-in-maturity-requirements-2/)** — `2024-09-20` | `4 Pages`
+- `[`2024-20783`]` **[Cotton Board Rules and Regulations: Adjusting Supplemental Assessment on Imports (2024 Amendments)](https://www.indexdata.org/cotton-board-rules-and-regulations-adjusting-supplemental-assessment-on-imports-2024-amendments/)** — `2024-09-16` | `16 Pages`
+- `[`2024-20079`]` **[Raisins Produced From Grapes Grown in California; Recommended Decision and Opportunity To File Written Exceptions to Proposed Amendment of Marketing Order No. 989](https://www.indexdata.org/raisins-produced-from-grapes-grown-in-california-recommended-decision-and-opportunity-to-file-written-exceptions-to-proposed-amendment-of-marketing-order-no-989/)** — `2024-09-13` | `16 Pages`
+- `[`2024-18709`]` **[Onions Grown in South Texas; Increased Assessment Rate](https://www.indexdata.org/onions-grown-in-south-texas-increased-assessment-rate/)** — `2024-08-21` | `3 Pages`
+- `[`2024-18287`]` **[Walnuts Grown in California; Increased Assessment Rate](https://www.indexdata.org/walnuts-grown-in-california-increased-assessment-rate-2/)** — `2024-08-16` | `3 Pages`
+- `[`2024-17902`]` **[Tart Cherries Grown in the States of Michigan, et al.; Free and Restricted Percentages for the 2023-24 Crop Year](https://www.indexdata.org/tart-cherries-grown-in-the-states-of-michigan-et-al-free-and-restricted-percentages-for-the-2023-24-crop-year/)** — `2024-08-12` | `6 Pages`
+- `[`2024-17378`]` **[National Organic Program: 2025 Sunset Review and Substance Renewals](https://www.indexdata.org/national-organic-program-2025-sunset-review-and-substance-renewals/)** — `2024-08-08` | `3 Pages`
+- `[`2024-16960`]` **[Onions Grown in South Texas; Redistricting and Reapportionment of Committee Membership](https://www.indexdata.org/onions-grown-in-south-texas-redistricting-and-reapportionment-of-committee-membership/)** — `2024-08-02` | `4 Pages`
+
 ### [Energy Department](https://www.indexdata.org/united-states/energy-department/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/energy-department/](https://www.indexdata.org/united-states/energy-department/) | [RSS Feed](https://www.indexdata.org/united-states/energy-department/feed/)
 
@@ -1432,27 +1453,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/energy-dep
 - `[`2024-19072`]` **[Energy Conservation Program: Energy Conservation Standards for Commercial Refrigerators, Freezers, and Refrigerator-Freezers](https://www.indexdata.org/energy-conservation-program-energy-conservation-standards-for-commercial-refrigerators-freezers-and-refrigerator-freezers-3/)** — `2024-08-28` | `46 Pages`
 - `[`2024-16450`]` **[Unified Agenda of Federal Regulatory and Deregulatory Actions](https://www.indexdata.org/unified-agenda-of-federal-regulatory-and-deregulatory-actions-4/)** — `2024-08-16` | `5 Pages`
 - `[`2024-17474`]` **[Energy Conservation Program: Energy Conservation Standards for Consumer Conventional Cooking Products](https://www.indexdata.org/energy-conservation-program-energy-conservation-standards-for-consumer-conventional-cooking-products-2/)** — `2024-08-12` | `15 Pages`
-
-### [Agricultural Marketing Service](https://www.indexdata.org/united-states/agricultural-marketing-service/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/agricultural-marketing-service/](https://www.indexdata.org/united-states/agricultural-marketing-service/) | [RSS Feed](https://www.indexdata.org/united-states/agricultural-marketing-service/feed/)
-
-- `[`2024-27228`]` **[Milk in the Northeast and Other Marketing Areas; Final Decision on Proposed Amendments to Marketing Agreements and Orders](https://www.indexdata.org/milk-in-the-northeast-and-other-marketing-areas-final-decision-on-proposed-amendments-to-marketing-agreements-and-orders/)** — `2024-12-02` | `122 Pages`
-- `[`2024-27605`]` **[Walnuts Grown in California; Increased Assessment Rate](https://www.indexdata.org/walnuts-grown-in-california-increased-assessment-rate/)** — `2024-11-26` | `4 Pages`
-- `[`2024-27383`]` **[Pears Grown in Oregon and Washington; Marketing Order Approval Requirement](https://www.indexdata.org/pears-grown-in-oregon-and-washington-marketing-order-approval-requirement/)** — `2024-11-22` | `3 Pages`
-- `[`2024-26787`]` **[Soybean Promotion and Research: Adjustments to Representation on the United Soybean Board](https://www.indexdata.org/soybean-promotion-and-research-adjustments-to-representation-on-the-united-soybean-board/)** — `2024-11-18` | `4 Pages`
-- `[`2024-24733`]` **[Pistachios Grown in California, Arizona and New Mexico; Decreased Assessment Rate](https://www.indexdata.org/pistachios-grown-in-california-arizona-and-new-mexico-decreased-assessment-rate-2/)** — `2024-10-30` | `3 Pages`
-- `[`2024-24773`]` **[Pears Grown in Oregon and Washington; Increased Assessment Rate for Fresh Pears](https://www.indexdata.org/pears-grown-in-oregon-and-washington-increased-assessment-rate-for-fresh-pears-2/)** — `2024-10-24` | `4 Pages`
-- `[`2024-23528`]` **[Price Discovery and Competition in Markets for Fed Cattle](https://www.indexdata.org/price-discovery-and-competition-in-markets-for-fed-cattle/)** — `2024-10-11` | `19 Pages`
-- `[`2024-23192`]` **[Formulas for Calculating Hourly and Unit Fees for FGIS Services](https://www.indexdata.org/formulas-for-calculating-hourly-and-unit-fees-for-fgis-services-2/)** — `2024-10-08` | `8 Pages`
-- `[`2024-22213`]` **[Irish Potatoes Grown in Certain Designated Counties in Idaho, and Malheur County, Oregon; Increased Assessment Rate](https://www.indexdata.org/irish-potatoes-grown-in-certain-designated-counties-in-idaho-and-malheur-county-oregon-increased-assessment-rate-2/)** — `2024-09-27` | `4 Pages`
-- `[`2024-21522`]` **[Avocados Grown in South Florida and Imported Avocados; Change in Maturity Requirements](https://www.indexdata.org/avocados-grown-in-south-florida-and-imported-avocados-change-in-maturity-requirements-2/)** — `2024-09-20` | `4 Pages`
-- `[`2024-20783`]` **[Cotton Board Rules and Regulations: Adjusting Supplemental Assessment on Imports (2024 Amendments)](https://www.indexdata.org/cotton-board-rules-and-regulations-adjusting-supplemental-assessment-on-imports-2024-amendments/)** — `2024-09-16` | `16 Pages`
-- `[`2024-20079`]` **[Raisins Produced From Grapes Grown in California; Recommended Decision and Opportunity To File Written Exceptions to Proposed Amendment of Marketing Order No. 989](https://www.indexdata.org/raisins-produced-from-grapes-grown-in-california-recommended-decision-and-opportunity-to-file-written-exceptions-to-proposed-amendment-of-marketing-order-no-989/)** — `2024-09-13` | `16 Pages`
-- `[`2024-18709`]` **[Onions Grown in South Texas; Increased Assessment Rate](https://www.indexdata.org/onions-grown-in-south-texas-increased-assessment-rate/)** — `2024-08-21` | `3 Pages`
-- `[`2024-18287`]` **[Walnuts Grown in California; Increased Assessment Rate](https://www.indexdata.org/walnuts-grown-in-california-increased-assessment-rate-2/)** — `2024-08-16` | `3 Pages`
-- `[`2024-17902`]` **[Tart Cherries Grown in the States of Michigan, et al.; Free and Restricted Percentages for the 2023-24 Crop Year](https://www.indexdata.org/tart-cherries-grown-in-the-states-of-michigan-et-al-free-and-restricted-percentages-for-the-2023-24-crop-year/)** — `2024-08-12` | `6 Pages`
-- `[`2024-17378`]` **[National Organic Program: 2025 Sunset Review and Substance Renewals](https://www.indexdata.org/national-organic-program-2025-sunset-review-and-substance-renewals/)** — `2024-08-08` | `3 Pages`
-- `[`2024-16960`]` **[Onions Grown in South Texas; Redistricting and Reapportionment of Committee Membership](https://www.indexdata.org/onions-grown-in-south-texas-redistricting-and-reapportionment-of-committee-membership/)** — `2024-08-02` | `4 Pages`
 
 ### [Consumer Product Safety Commission](https://www.indexdata.org/united-states/consumer-product-safety-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/consumer-product-safety-commission/](https://www.indexdata.org/united-states/consumer-product-safety-commission/) | [RSS Feed](https://www.indexdata.org/united-states/consumer-product-safety-commission/feed/)

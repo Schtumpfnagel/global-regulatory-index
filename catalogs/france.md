@@ -5,14 +5,14 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/france/feed/](https://www.indexdata.org/france/feed/)  
 **Wikidata Sovereign Entity:** [`Q142`](https://www.wikidata.org/wiki/Q142)  
 **Governing Open-Government Framework:** *CRPA Art. L321-1 to L323-7 / Loi n° 2016-1321*  
-**Total Indexed Dossiers in France:** `696` across `19` issuing authorities  
-**Last Automated Sync:** `2026-11-30 11:56 UTC`
+**Total Indexed Dossiers in France:** `697` across `19` issuing authorities  
+**Last Automated Sync:** `2026-11-30 12:56 UTC`
 
 ---
 
 ## Issuing Authorities in France (19 Authorities)
 
-- **[Financial Markets Authority (Autorité des marchés financiers - AMF)](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/)** (`438` dossiers) — [Authority Archive](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/) | [RSS Feed](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/feed/)
+- **[Financial Markets Authority (Autorité des marchés financiers - AMF)](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/)** (`439` dossiers) — [Authority Archive](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/) | [RSS Feed](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/feed/)
 - **[French Agricultural Research Centre for International Development (CIRAD)](https://www.indexdata.org/france/french-agricultural-research-centre-for-international-development-cirad/)** (`39` dossiers) — [Authority Archive](https://www.indexdata.org/france/french-agricultural-research-centre-for-international-development-cirad/) | [RSS Feed](https://www.indexdata.org/france/french-agricultural-research-centre-for-international-development-cirad/feed/)
 - **[Banque de France](https://www.indexdata.org/france/banque-de-france/)** (`35` dossiers) — [Authority Archive](https://www.indexdata.org/france/banque-de-france/) | [RSS Feed](https://www.indexdata.org/france/banque-de-france/feed/)
 - **[National Institute of Statistics and Economic Studies (INSEE)](https://www.indexdata.org/france/national-institute-of-statistics-and-economic-studies-insee/)** (`34` dossiers) — [Authority Archive](https://www.indexdata.org/france/national-institute-of-statistics-and-economic-studies-insee/) | [RSS Feed](https://www.indexdata.org/france/national-institute-of-statistics-and-economic-studies-insee/feed/)
@@ -34,7 +34,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–696 of 696)
+## Indexed Statutory & Regulatory Dossiers (Records 1–697 of 697)
 
 ### [Financial Markets Authority (Autorité des marchés financiers - AMF)](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/)
 Canonical Authority Archive: [https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/) | [RSS Feed](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/feed/)
@@ -45,6 +45,7 @@ Canonical Authority Archive: [https://www.indexdata.org/france/financial-markets
 - `[`FR-INFOFI-115910_20261130`]` **[Valneva Announces New IXIARO® Supply Contract with the U.S. Government Worth a Minimum of $53 Million — Inside Information](https://www.indexdata.org/valneva-announces-new-ixiaro-supply-contract-with-the-u-s-government-worth-a-minimum-of-53-million-inside-information/)** — `2026-11-30` | `2 Pages`
 - `[`FR-INFOFI-083847_20261130`]` **[CE marking of VIDAS® Aspergillus Galactomannan Ag: bioMérieux launches an automated immunoassay designed to support the earlier detection of invasive aspergillosis, one of the world’s most critical fungal infections — Inside Information](https://www.indexdata.org/ce-marking-of-vidas-aspergillus-galactomannan-ag-biomerieux-launches-an-automated-immunoassay-designed-to-support-the-earlier-detection-of-invasive-aspergillosis-one-of-the-worlds-mos/)** — `2026-11-30` | `2 Pages`
 - `[`FR-INFOFI-082468_20261130`]` **[Capital B confirms the acquisition of 7 BTC for EUR 0.43 million, the holding of a total of 3,561 BTC, and a BTC Yield of 2.26% YTD — Inside Information](https://www.indexdata.org/capital-b-confirms-the-acquisition-of-7-btc-for-eur-0-43-million-the-holding-of-a-total-of-3561-btc-and-a-btc-yield-of-2-26-ytd-inside-information/)** — `2026-11-30` | `11 Pages`
+- `[`FR-INFOFI-115912_20261128`]` **[Guerbet secures its medium-term liquidity: Comprehensive agreement finalised with creditors on extending its financing maturities — Inside Information](https://www.indexdata.org/guerbet-secures-its-medium-term-liquidity-comprehensive-agreement-finalised-with-creditors-on-extending-its-financing-maturities-inside-information/)** — `2026-11-28` | `5 Pages`
 - `[`FR-INFOFI-656766_20261127`]` **[Agreement with EDL for the Disposal of Technology Assets Relating to the Myrian® Solution — Inside Information](https://www.indexdata.org/agreement-with-edl-for-the-disposal-of-technology-assets-relating-to-the-myrian-solution-inside-information/)** — `2026-11-27` | `2 Pages`
 - `[`FR-INFOFI-170369_20261127`]` **[Inside Information / Operations of the issuer (acquisitions, sales...)](https://www.indexdata.org/inside-information-operations-of-the-issuer-acquisitions-sales-3/)** — `2026-11-27` | `2 Pages`
 - `[`FR-INFOFI-115835_20261127`]` **[VALLOUREC : Monthly information relating to the total number of voting rights and shares comprising the share capital — Total number of voting rights and capital](https://www.indexdata.org/vallourec-monthly-information-relating-to-the-total-number-of-voting-rights-and-shares-comprising-the-share-capital-total-number-of-voting-rights-and-capital-2/)** — `2026-11-27` | `3 Pages`
@@ -789,7 +790,7 @@ Canonical Authority Archive: [https://www.indexdata.org/france/french-research-i
 ### [Directorate of Legal and Administrative Information (Direction de l'information légale et administrative - DILA)](https://www.indexdata.org/france/directorate-of-legal-and-administrative-information-direction-de-l-information-l-gale-et-administrative-dila/)
 Canonical Authority Archive: [https://www.indexdata.org/france/directorate-of-legal-and-administrative-information-direction-de-l-information-l-gale-et-administrative-dila/](https://www.indexdata.org/france/directorate-of-legal-and-administrative-information-direction-de-l-information-l-gale-et-administrative-dila/) | [RSS Feed](https://www.indexdata.org/france/directorate-of-legal-and-administrative-information-direction-de-l-information-l-gale-et-administrative-dila/feed/)
 
-- `[`FR-DILA-ANN-api-lannuaire-administration-locale-competence-geographique-documentation_technique_api_annuaire_administration_competence_geographique_pdf`]` **[api-lannuaire-administration-locale-competence-geographique — Documentation-technique-API-Annuaire-administration-competence-geographique](https://www.indexdata.org/api-lannuaire-administration-locale-competence-geographique-documentation-technique-api-annuaire-administration-competence-geographique-439/)** — `2024-03-26` | `7 Pages`
+- `[`FR-DILA-ANN-api-lannuaire-administration-locale-competence-geographique-documentation_technique_api_annuaire_administration_competence_geographique_pdf`]` **[api-lannuaire-administration-locale-competence-geographique — Documentation-technique-API-Annuaire-administration-competence-geographique](https://www.indexdata.org/api-lannuaire-administration-locale-competence-geographique-documentation-technique-api-annuaire-administration-competence-geographique-440/)** — `2024-03-26` | `7 Pages`
 - `[`FR-DILA-ANN-api-lannuaire-administration-documentation_technique_api_annuaire_de_l_administration_pdf`]` **[api-lannuaire-administration — Documentation-technique-API-Annuaire-de-l-administration](https://www.indexdata.org/api-lannuaire-administration-documentation-technique-api-annuaire-de-l-administration/)** — `2023-12-11` | `9 Pages`
 
 ### [National Commission on Informatics and Liberty (Commission nationale de l'informatique et des libertés - CNIL)](https://www.indexdata.org/france/national-commission-on-informatics-and-liberty-commission-nationale-de-l-informatique-et-des-libert-s-cnil/)

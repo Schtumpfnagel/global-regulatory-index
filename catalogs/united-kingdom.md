@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `3,523` across `103` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `3,526` across `103` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-kingdom-part-2.md) | [Part 3](united-kingdom-part-3.md)  
-**Last Automated Sync:** `2026-11-30 11:56 UTC`
+**Last Automated Sync:** `2026-11-30 12:56 UTC`
 
 ---
 
@@ -15,14 +15,14 @@
 
 - **[HM Government Legislation](https://www.indexdata.org/united-kingdom/hm-government-legislation/)** (`501` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-government-legislation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government-legislation/feed/)
 - **[HM Treasury](https://www.indexdata.org/united-kingdom/hm-treasury/)** (`304` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-treasury/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-treasury/feed/)
-- **[HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)** (`296` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
+- **[HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)** (`297` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
 - **[Ministry of Housing, Communities and Local Government](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/)** (`207` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/feed/)
 - **[Department for Transport](https://www.indexdata.org/united-kingdom/department-for-transport/)** (`198` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-transport/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-transport/feed/)
 - **[Department for Education](https://www.indexdata.org/united-kingdom/department-for-education/)** (`160` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-education/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-education/feed/)
 - **[Home Office](https://www.indexdata.org/united-kingdom/home-office/)** (`150` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/home-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/home-office/feed/)
 - **[Department for Environment, Food and Rural Affairs](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/)** (`144` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/feed/)
+- **[Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)** (`133` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
 - **[Department for Energy Security and Net Zero](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/)** (`132` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/feed/)
-- **[Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)** (`131` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
 - **[Department for Business and Trade](https://www.indexdata.org/united-kingdom/department-for-business-and-trade/)** (`119` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-business-and-trade/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-business-and-trade/feed/)
 - **[Department of Health and Social Care](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/)** (`102` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/feed/)
 - **[Traffic Commissioners for Great Britain](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/)** (`97` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/) | [RSS Feed](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/feed/)
@@ -119,11 +119,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 3,523)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 3,526)
 
 ### [HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
 
+- `[`UK-GOV-e8096419-d5c7-48f3-bb57-eabd89be4577-1`]` **[159 The Uplands, Palacefields, Runcorn, WA7 2UD:MAN/00ET/MRA/2026/0106 — WA7 2UD_MAN/00ET/MRA/2026/0106_Decision](https://www.indexdata.org/159-the-uplands-palacefields-runcorn-wa7-2udman-00et-mra-2026-0106-wa7-2ud_man-00et-mra-2026-0106_decision/)** — `2026-11-30` | `5 Pages`
 - `[`UK-GOV-dc75b6f9-80b6-46aa-b1bf-348be248782c-1`]` **[Ms A Robertson v Aberdeenshire Council: 134822/2007 — Ms A Robertson v Aberdeenshire Council: 134822/2007 - Strike Out](https://www.indexdata.org/ms-a-robertson-v-aberdeenshire-council-134822-2007-ms-a-robertson-v-aberdeenshire-council-134822-2007-strike-out/)** — `2026-11-30` | `2 Pages`
 - `[`UK-GOV-d64a09c3-da40-4545-9747-bd8ab9cd737c-1`]` **[Ms L Furney v R Dobreva: 2301223/2026 — Ms L Furney v R Dobreva: 2301223/2026 - Strike Out](https://www.indexdata.org/ms-l-furney-v-r-dobreva-2301223-2026-ms-l-furney-v-r-dobreva-2301223-2026-strike-out/)** — `2026-11-30` | `2 Pages`
 - `[`UK-GOV-c323f47d-11c7-47ea-9355-108a5f2840b5-1`]` **[Ms E J Pirie v Aberdeenshire Council: 118253/2008 — Ms E J Pirie v Aberdeenshire Council: 118253/2008 - Strike Out](https://www.indexdata.org/ms-e-j-pirie-v-aberdeenshire-council-118253-2008-ms-e-j-pirie-v-aberdeenshire-council-118253-2008-strike-out/)** — `2026-11-30` | `2 Pages`
@@ -424,6 +425,8 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts
 ### [Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
 
+- `[`UK-JUD-133918`]` **[Courts and Tribunals Judiciary: 262011 Fixed Costs PD19B COP final for webpage](https://www.indexdata.org/courts-and-tribunals-judiciary-262011-fixed-costs-pd19b-cop-final-for-webpage/)** — `2026-11-30` | `7 Pages`
+- `[`UK-JUD-133911`]` **[Courts and Tribunals Judiciary: Richmond FOR HAND DOWN](https://www.indexdata.org/courts-and-tribunals-judiciary-richmond-for-hand-down/)** — `2026-11-30` | `27 Pages`
 - `[`UK-JUD-133883`]` **[Courts and Tribunals Judiciary: Ngo v Guardian CA-2025-003218 – Respondent’s Replacement Skeleton Argument 20102026](https://www.indexdata.org/courts-and-tribunals-judiciary-ngo-v-guardian-ca-2025-003218-respondents-replacement-skeleton-argument-20102026/)** — `2026-11-28` | `24 Pages`
 - `[`UK-JUD-133882`]` **[Courts and Tribunals Judiciary: CA-2025-003218 – Appellant’s Replacement Skeleton Argument](https://www.indexdata.org/courts-and-tribunals-judiciary-ca-2025-003218-appellants-replacement-skeleton-argument/)** — `2026-11-28` | `23 Pages`
 - `[`UK-JUD-133879`]` **[Courts and Tribunals Judiciary: CA-2026-000160 – Secretary of State’s Replacement Skeleton Argument 16.10.26](https://www.indexdata.org/courts-and-tribunals-judiciary-ca-2026-000160-secretary-of-states-replacement-skeleton-argument-16-10-26/)** — `2026-11-28` | `24 Pages`
@@ -551,9 +554,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/courts-an
 - `[`UK-JUD-132568`]` **[Courts and Tribunals Judiciary: R (Meta, X, TikTok) -v- OFCOM press summary](https://www.indexdata.org/courts-and-tribunals-judiciary-r-meta-x-tiktok-v-ofcom-press-summary/)** — `2026-10-30` | `3 Pages`
 - `[`UK-JUD-132567`]` **[Courts and Tribunals Judiciary: R (Meta X TikTok) v OFCOM FINAL jdgmnt for 30 October](https://www.indexdata.org/courts-and-tribunals-judiciary-r-meta-x-tiktok-v-ofcom-final-jdgmnt-for-30-october/)** — `2026-10-30` | `46 Pages`
 - `[`UK-JUD-132564`]` **[Courts and Tribunals Judiciary: PJSC VTB Bank -v- HM Treasury and VTB Capital PLC (in administration) media summary](https://www.indexdata.org/courts-and-tribunals-judiciary-pjsc-vtb-bank-v-hm-treasury-and-vtb-capital-plc-in-administration-media-summary/)** — `2026-10-30` | `8 Pages`
-- `[`UK-JUD-132563`]` **[Courts and Tribunals Judiciary: PJSC VTB Bank -v- HM Treasury and VTB Capital PLC (in administration)](https://www.indexdata.org/courts-and-tribunals-judiciary-pjsc-vtb-bank-v-hm-treasury-and-vtb-capital-plc-in-administration/)** — `2026-10-30` | `34 Pages`
-- `[`UK-JUD-132548`]` **[Courts and Tribunals Judiciary: Hugh Burgess – Prevention of future deaths report – 2026-0413_Published](https://www.indexdata.org/courts-and-tribunals-judiciary-hugh-burgess-prevention-of-future-deaths-report-2026-0413_published/)** — `2026-10-30` | `3 Pages`
-- `[`UK-JUD-132545`]` **[Courts and Tribunals Judiciary: Alexander Mulroney – Prevention of future deaths report – 2026-0396_published](https://www.indexdata.org/courts-and-tribunals-judiciary-alexander-mulroney-prevention-of-future-deaths-report-2026-0396_published/)** — `2026-10-30` | `3 Pages`
 
 ### [Traffic Commissioners for Great Britain](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/) | [RSS Feed](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/feed/)
