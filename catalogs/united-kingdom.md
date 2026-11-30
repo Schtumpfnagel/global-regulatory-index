@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `3,504` across `103` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `3,506` across `103` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-kingdom-part-2.md) | [Part 3](united-kingdom-part-3.md)  
-**Last Automated Sync:** `2026-11-30 07:58 UTC`
+**Last Automated Sync:** `2026-11-30 08:59 UTC`
 
 ---
 
@@ -45,7 +45,7 @@
 - **[Department for Business, Innovation, Science and Trade](https://www.indexdata.org/united-kingdom/department-for-business-innovation-science-and-trade/)** (`14` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-business-innovation-science-and-trade/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-business-innovation-science-and-trade/feed/)
 - **[Foreign, Commonwealth & Development Office](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/)** (`14` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/feed/)
 - **[Maritime and Coastguard Agency](https://www.indexdata.org/united-kingdom/maritime-and-coastguard-agency/)** (`14` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/maritime-and-coastguard-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/maritime-and-coastguard-agency/feed/)
-- **[National Audit Office](https://www.indexdata.org/united-kingdom/national-audit-office/)** (`13` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/national-audit-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/national-audit-office/feed/)
+- **[National Audit Office](https://www.indexdata.org/united-kingdom/national-audit-office/)** (`14` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/national-audit-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/national-audit-office/feed/)
 - **[Natural England](https://www.indexdata.org/united-kingdom/natural-england/)** (`13` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/natural-england/) | [RSS Feed](https://www.indexdata.org/united-kingdom/natural-england/feed/)
 - **[Office for Product Safety and Standards](https://www.indexdata.org/united-kingdom/office-for-product-safety-and-standards/)** (`13` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/office-for-product-safety-and-standards/) | [RSS Feed](https://www.indexdata.org/united-kingdom/office-for-product-safety-and-standards/feed/)
 - **[HM Prison and Probation Service](https://www.indexdata.org/united-kingdom/hm-prison-and-probation-service/)** (`12` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-prison-and-probation-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-prison-and-probation-service/feed/)
@@ -71,13 +71,13 @@
 - **[Gov Facility Services Limited](https://www.indexdata.org/united-kingdom/gov-facility-services-limited/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/gov-facility-services-limited/) | [RSS Feed](https://www.indexdata.org/united-kingdom/gov-facility-services-limited/feed/)
 - **[Legal Aid Agency](https://www.indexdata.org/united-kingdom/legal-aid-agency/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/legal-aid-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/legal-aid-agency/feed/)
 - **[Teaching Regulation Agency](https://www.indexdata.org/united-kingdom/teaching-regulation-agency/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/teaching-regulation-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/teaching-regulation-agency/feed/)
+- **[UK Health Security Agency](https://www.indexdata.org/united-kingdom/uk-health-security-agency/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/uk-health-security-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/uk-health-security-agency/feed/)
 - **[UK Parliament — Regulatory Policy Committee](https://www.indexdata.org/united-kingdom/uk-parliament-regulatory-policy-committee/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/uk-parliament-regulatory-policy-committee/) | [RSS Feed](https://www.indexdata.org/united-kingdom/uk-parliament-regulatory-policy-committee/feed/)
 - **[Border Force](https://www.indexdata.org/united-kingdom/border-force/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/border-force/) | [RSS Feed](https://www.indexdata.org/united-kingdom/border-force/feed/)
 - **[Government Commercial Function](https://www.indexdata.org/united-kingdom/government-commercial-function/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/government-commercial-function/) | [RSS Feed](https://www.indexdata.org/united-kingdom/government-commercial-function/feed/)
 - **[Homes England](https://www.indexdata.org/united-kingdom/homes-england/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/homes-england/) | [RSS Feed](https://www.indexdata.org/united-kingdom/homes-england/feed/)
 - **[Secretary of State](https://www.indexdata.org/united-kingdom/secretary-of-state/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/secretary-of-state/) | [RSS Feed](https://www.indexdata.org/united-kingdom/secretary-of-state/feed/)
 - **[Transport for Greater Manchester](https://www.indexdata.org/united-kingdom/transport-for-greater-manchester/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/transport-for-greater-manchester/) | [RSS Feed](https://www.indexdata.org/united-kingdom/transport-for-greater-manchester/feed/)
-- **[UK Health Security Agency](https://www.indexdata.org/united-kingdom/uk-health-security-agency/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/uk-health-security-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/uk-health-security-agency/feed/)
 - **[Companies House](https://www.indexdata.org/united-kingdom/companies-house/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/companies-house/) | [RSS Feed](https://www.indexdata.org/united-kingdom/companies-house/feed/)
 - **[Education and Skills Funding Agency](https://www.indexdata.org/united-kingdom/education-and-skills-funding-agency/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/education-and-skills-funding-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/education-and-skills-funding-agency/feed/)
 - **[Independent Chief Inspector of Borders and Immigration](https://www.indexdata.org/united-kingdom/independent-chief-inspector-of-borders-and-immigration/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/independent-chief-inspector-of-borders-and-immigration/) | [RSS Feed](https://www.indexdata.org/united-kingdom/independent-chief-inspector-of-borders-and-immigration/feed/)
@@ -119,7 +119,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 3,504)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 3,506)
 
 ### [HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
@@ -1107,8 +1107,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 - `[`UK-DGOV-b92627b0-dd7-bdc768f5-9bb`]` **[Non-EU countries approved to export animals and animal products to Great Britain — Equidae &#91;EUR 2018/ 659&#93;](https://www.indexdata.org/non-eu-countries-approved-to-export-animals-and-animal-products-to-great-britain-equidae-eur-2018-659/)** — `2026-10-30` | `10 Pages`
 - `[`UK-DGOV-b92627b0-dd7-b87b0c49-67f`]` **[Non-EU countries approved to export animals and animal products to Great Britain — Residue control plans &#91;EUDN 2011/ 163&#93;](https://www.indexdata.org/non-eu-countries-approved-to-export-animals-and-animal-products-to-great-britain-residue-control-plans-eudn-2011-163/)** — `2026-10-30` | `6 Pages`
 - `[`UK-DGOV-b92627b0-dd7-ad06ccfe-62f`]` **[Non-EU countries approved to export animals and animal products to Great Britain — Bovine embryos &#91;EUDN 2006/ 168&#93;](https://www.indexdata.org/non-eu-countries-approved-to-export-animals-and-animal-products-to-great-britain-bovine-embryos-eudn-2006-168/)** — `2026-10-30` | `3 Pages`
-- `[`UK-DGOV-b92627b0-dd7-a4f24da7-3e1`]` **[Non-EU countries approved to export animals and animal products to Great Britain — Animal by-products &#91;142/2011&#93;](https://www.indexdata.org/non-eu-countries-approved-to-export-animals-and-animal-products-to-great-britain-animal-by-products-142-2011/)** — `2026-10-30` | `6 Pages`
-- `[`UK-DGOV-b92627b0-dd7-912dfa61-9dd`]` **[Non-EU countries approved to export animals and animal products to Great Britain — Other fishery products &#91;2019/626&#93;](https://www.indexdata.org/non-eu-countries-approved-to-export-animals-and-animal-products-to-great-britain-other-fishery-products-2019-626/)** — `2026-10-30` | `8 Pages`
 
 ### [Department for Education](https://www.indexdata.org/united-kingdom/department-for-education/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-education/](https://www.indexdata.org/united-kingdom/department-for-education/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-education/feed/)
@@ -1428,6 +1426,24 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/maritime-
 - `[`UK-GOV-4f3dce26-6a19-4b6c-98af-9c64666c2455-1`]` **[MSN 1862 (M) - Amendment 1 - UK Requirements for Deck Ratings](https://www.indexdata.org/msn-1862-m-amendment-1-uk-requirements-for-deck-ratings/)** — `2026-11-01` | `26 Pages`
 - `[`UK-GOV-25bea314-33fa-4bba-adcf-173f2134a05a-1`]` **[MSN 1863 (M+F) - Amendment 1 - UK Requirements for Engine Room Ratings](https://www.indexdata.org/msn-1863-mf-amendment-1-uk-requirements-for-engine-room-ratings/)** — `2026-11-01` | `17 Pages`
 
+### [National Audit Office](https://www.indexdata.org/united-kingdom/national-audit-office/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/national-audit-office/](https://www.indexdata.org/united-kingdom/national-audit-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/national-audit-office/feed/)
+
+- `[`UK-NAO-64757`]` **[National Audit Office: 018207 DSI candidate 2026](https://www.indexdata.org/national-audit-office-018207-dsi-candidate-2026/)** — `2026-11-30` | `9 Pages`
+- `[`UK-NAO-64744`]` **[National Audit Office: DSI Candidate Pack 2026](https://www.indexdata.org/national-audit-office-dsi-candidate-pack-2026/)** — `2026-11-27` | `9 Pages`
+- `[`UK-NAO-64660`]` **[National Audit Office: hm revenue customs do 2025 26](https://www.indexdata.org/national-audit-office-hm-revenue-customs-do-2025-26/)** — `2026-11-19` | `25 Pages`
+- `[`UK-NAO-64652`]` **[National Audit Office: BBC savings and reinvestment](https://www.indexdata.org/national-audit-office-bbc-savings-and-reinvestment/)** — `2026-11-18` | `52 Pages`
+- `[`UK-NAO-64651`]` **[National Audit Office: BBC savings and reinvestment summary](https://www.indexdata.org/national-audit-office-bbc-savings-and-reinvestment-summary/)** — `2026-11-18` | `10 Pages`
+- `[`UK-NAO-64624`]` **[National Audit Office: Risk-management-in-government-improving-capability-and-decision‑making-summary](https://www.indexdata.org/national-audit-office-risk-management-in-government-improving-capability-and-decision-making-summary/)** — `2026-11-17` | `13 Pages`
+- `[`UK-NAO-64623`]` **[National Audit Office: Risk-management-in-government-improving-capability-and-decision‑making](https://www.indexdata.org/national-audit-office-risk-management-in-government-improving-capability-and-decision-making/)** — `2026-11-17` | `52 Pages`
+- `[`UK-NAO-64559`]` **[National Audit Office: reducing radicalisation the prevent programme summary](https://www.indexdata.org/national-audit-office-reducing-radicalisation-the-prevent-programme-summary/)** — `2026-11-11` | `13 Pages`
+- `[`UK-NAO-64542`]` **[National Audit Office: defra 2025 26](https://www.indexdata.org/national-audit-office-defra-2025-26/)** — `2026-11-10` | `23 Pages`
+- `[`UK-NAO-64536`]` **[National Audit Office: nao board agenda 21 07 26](https://www.indexdata.org/national-audit-office-nao-board-agenda-21-07-26/)** — `2026-11-10` | `2 Pages`
+- `[`UK-NAO-64535`]` **[National Audit Office: nao board minutes 21 07 26](https://www.indexdata.org/national-audit-office-nao-board-minutes-21-07-26/)** — `2026-11-10` | `6 Pages`
+- `[`UK-NAO-64512`]` **[National Audit Office: restructuring of integrated care boards summary](https://www.indexdata.org/national-audit-office-restructuring-of-integrated-care-boards-summary/)** — `2026-11-03` | `11 Pages`
+- `[`UK-NAO-64511`]` **[National Audit Office: restructuring of integrated care boards](https://www.indexdata.org/national-audit-office-restructuring-of-integrated-care-boards/)** — `2026-11-03` | `56 Pages`
+- `[`UK-NAO-64501`]` **[National Audit Office: hm treasury do 2025 26](https://www.indexdata.org/national-audit-office-hm-treasury-do-2025-26/)** — `2026-11-03` | `22 Pages`
+
 ### [Department for Business, Innovation, Science and Trade](https://www.indexdata.org/united-kingdom/department-for-business-innovation-science-and-trade/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-business-innovation-science-and-trade/](https://www.indexdata.org/united-kingdom/department-for-business-innovation-science-and-trade/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-business-innovation-science-and-trade/feed/)
 
@@ -1444,23 +1460,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 - `[`UK-GOV-9004953c-87ec-4439-9619-9f814512335a-3`]` **[Designated standards: radio equipment — Designated standards: radio equipment – notice of publication, 25 September 2025](https://www.indexdata.org/designated-standards-radio-equipment-designated-standards-radio-equipment-notice-of-publication-25-september-2025/)** — `2026-11-03` | `29 Pages`
 - `[`UK-GOV-9004953c-87ec-4439-9619-9f814512335a-2`]` **[Designated standards: radio equipment — Designated standards: radio equipment – notice of publication, 21 January 2026](https://www.indexdata.org/designated-standards-radio-equipment-designated-standards-radio-equipment-notice-of-publication-21-january-2026/)** — `2026-11-03` | `28 Pages`
 - `[`UK-GOV-9004953c-87ec-4439-9619-9f814512335a-1`]` **[Designated standards: radio equipment — Designated standards: radio equipment – notice of publication, 3 November 2026](https://www.indexdata.org/designated-standards-radio-equipment-designated-standards-radio-equipment-notice-of-publication-3-november-2026/)** — `2026-11-03` | `32 Pages`
-
-### [National Audit Office](https://www.indexdata.org/united-kingdom/national-audit-office/)
-Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/national-audit-office/](https://www.indexdata.org/united-kingdom/national-audit-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/national-audit-office/feed/)
-
-- `[`UK-NAO-64744`]` **[National Audit Office: DSI Candidate Pack 2026](https://www.indexdata.org/national-audit-office-dsi-candidate-pack-2026/)** — `2026-11-27` | `9 Pages`
-- `[`UK-NAO-64660`]` **[National Audit Office: hm revenue customs do 2025 26](https://www.indexdata.org/national-audit-office-hm-revenue-customs-do-2025-26/)** — `2026-11-19` | `25 Pages`
-- `[`UK-NAO-64652`]` **[National Audit Office: BBC savings and reinvestment](https://www.indexdata.org/national-audit-office-bbc-savings-and-reinvestment/)** — `2026-11-18` | `52 Pages`
-- `[`UK-NAO-64651`]` **[National Audit Office: BBC savings and reinvestment summary](https://www.indexdata.org/national-audit-office-bbc-savings-and-reinvestment-summary/)** — `2026-11-18` | `10 Pages`
-- `[`UK-NAO-64624`]` **[National Audit Office: Risk-management-in-government-improving-capability-and-decision‑making-summary](https://www.indexdata.org/national-audit-office-risk-management-in-government-improving-capability-and-decision-making-summary/)** — `2026-11-17` | `13 Pages`
-- `[`UK-NAO-64623`]` **[National Audit Office: Risk-management-in-government-improving-capability-and-decision‑making](https://www.indexdata.org/national-audit-office-risk-management-in-government-improving-capability-and-decision-making/)** — `2026-11-17` | `52 Pages`
-- `[`UK-NAO-64559`]` **[National Audit Office: reducing radicalisation the prevent programme summary](https://www.indexdata.org/national-audit-office-reducing-radicalisation-the-prevent-programme-summary/)** — `2026-11-11` | `13 Pages`
-- `[`UK-NAO-64542`]` **[National Audit Office: defra 2025 26](https://www.indexdata.org/national-audit-office-defra-2025-26/)** — `2026-11-10` | `23 Pages`
-- `[`UK-NAO-64536`]` **[National Audit Office: nao board agenda 21 07 26](https://www.indexdata.org/national-audit-office-nao-board-agenda-21-07-26/)** — `2026-11-10` | `2 Pages`
-- `[`UK-NAO-64535`]` **[National Audit Office: nao board minutes 21 07 26](https://www.indexdata.org/national-audit-office-nao-board-minutes-21-07-26/)** — `2026-11-10` | `6 Pages`
-- `[`UK-NAO-64512`]` **[National Audit Office: restructuring of integrated care boards summary](https://www.indexdata.org/national-audit-office-restructuring-of-integrated-care-boards-summary/)** — `2026-11-03` | `11 Pages`
-- `[`UK-NAO-64511`]` **[National Audit Office: restructuring of integrated care boards](https://www.indexdata.org/national-audit-office-restructuring-of-integrated-care-boards/)** — `2026-11-03` | `56 Pages`
-- `[`UK-NAO-64501`]` **[National Audit Office: hm treasury do 2025 26](https://www.indexdata.org/national-audit-office-hm-treasury-do-2025-26/)** — `2026-11-03` | `22 Pages`
 
 ### [Natural England](https://www.indexdata.org/united-kingdom/natural-england/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/natural-england/](https://www.indexdata.org/united-kingdom/natural-england/) | [RSS Feed](https://www.indexdata.org/united-kingdom/natural-england/feed/)
@@ -1783,6 +1782,14 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/teaching-
 - `[`UK-GOV-0ac00951-0717-4bd7-a396-436c5e9f2db2-1`]` **[Teacher misconduct panel outcome: Ms Evangelina Tsadiosou — Prohibition order: Ms Evangelina Tsadiosou](https://www.indexdata.org/teacher-misconduct-panel-outcome-ms-evangelina-tsadiosou-prohibition-order-ms-evangelina-tsadiosou/)** — `2026-11-13` | `23 Pages`
 - `[`UK-GOV-ce2eddc5-7958-489d-8b5c-4ffd1b425402-1`]` **[Teacher misconduct panel outcome: Mr Sam Piggott — Prohibition order: Mr Sam Piggott](https://www.indexdata.org/teacher-misconduct-panel-outcome-mr-sam-piggott-prohibition-order-mr-sam-piggott/)** — `2026-11-05` | `34 Pages`
 
+### [UK Health Security Agency](https://www.indexdata.org/united-kingdom/uk-health-security-agency/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/uk-health-security-agency/](https://www.indexdata.org/united-kingdom/uk-health-security-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/uk-health-security-agency/feed/)
+
+- `[`UK-GOV-5f54c4a2-7631-11e4-a3cb-005056011aef-1`]` **[Complete routine immunisation schedule — Complete routine immunisation schedule from 1 September 2026 (print version)](https://www.indexdata.org/complete-routine-immunisation-schedule-complete-routine-immunisation-schedule-from-1-september-2026-print-version/)** — `2026-11-30` | `2 Pages`
+- `[`UK-GOV-d446c753-58da-49a4-bdfc-4dfc01d72d12-1`]` **[Vaccinations for older adults — Guide to vaccinations for adults over 65](https://www.indexdata.org/vaccinations-for-older-adults-guide-to-vaccinations-for-adults-over-65/)** — `2026-11-19` | `20 Pages`
+- `[`UK-GOV-d91e113f-f694-476e-9aab-6b5222169394-1`]` **[UK Field Epidemiology Training Programme (UKFETP) — UK Field Epidemiology Training Programme Prospectus 2027](https://www.indexdata.org/uk-field-epidemiology-training-programme-ukfetp-uk-field-epidemiology-training-programme-prospectus-2027/)** — `2026-11-17` | `24 Pages`
+- `[`UK-GOV-5dc374f8-7631-11e4-a3cb-005056011aef-1`]` **[Pneumococcal: the green book chapter](https://www.indexdata.org/pneumococcal-the-green-book-chapter/)** — `2026-11-03` | `14 Pages`
+
 ### [UK Parliament — Regulatory Policy Committee](https://www.indexdata.org/united-kingdom/uk-parliament-regulatory-policy-committee/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/uk-parliament-regulatory-policy-committee/](https://www.indexdata.org/united-kingdom/uk-parliament-regulatory-policy-committee/) | [RSS Feed](https://www.indexdata.org/united-kingdom/uk-parliament-regulatory-policy-committee/feed/)
 
@@ -1825,13 +1832,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/transport
 - `[`UK-DGOV-136be10f-166-9d03c71d-b0f`]` **[GM bus routes (1:25,000 scale map data) — Supporting Information](https://www.indexdata.org/gm-bus-routes-125000-scale-map-data-supporting-information/)** — `2026-11-29` | `6 Pages`
 - `[`UK-DGOV-d9dfbf0a-3cd-ec7bb52f-6d0`]` **[GM Accessibility Levels (GMAL) — Guide to how GMAL is calculated](https://www.indexdata.org/gm-accessibility-levels-gmal-guide-to-how-gmal-is-calculated/)** — `2026-11-12` | `5 Pages`
 - `[`UK-DGOV-d9dfbf0a-3cd-a8f67c3e-05b`]` **[GM Accessibility Levels (GMAL) — Supporting Information](https://www.indexdata.org/gm-accessibility-levels-gmal-supporting-information/)** — `2026-11-12` | `5 Pages`
-
-### [UK Health Security Agency](https://www.indexdata.org/united-kingdom/uk-health-security-agency/)
-Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/uk-health-security-agency/](https://www.indexdata.org/united-kingdom/uk-health-security-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/uk-health-security-agency/feed/)
-
-- `[`UK-GOV-d446c753-58da-49a4-bdfc-4dfc01d72d12-1`]` **[Vaccinations for older adults — Guide to vaccinations for adults over 65](https://www.indexdata.org/vaccinations-for-older-adults-guide-to-vaccinations-for-adults-over-65/)** — `2026-11-19` | `20 Pages`
-- `[`UK-GOV-d91e113f-f694-476e-9aab-6b5222169394-1`]` **[UK Field Epidemiology Training Programme (UKFETP) — UK Field Epidemiology Training Programme Prospectus 2027](https://www.indexdata.org/uk-field-epidemiology-training-programme-ukfetp-uk-field-epidemiology-training-programme-prospectus-2027/)** — `2026-11-17` | `24 Pages`
-- `[`UK-GOV-5dc374f8-7631-11e4-a3cb-005056011aef-1`]` **[Pneumococcal: the green book chapter](https://www.indexdata.org/pneumococcal-the-green-book-chapter/)** — `2026-11-03` | `14 Pages`
 
 ### [Companies House](https://www.indexdata.org/united-kingdom/companies-house/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/companies-house/](https://www.indexdata.org/united-kingdom/companies-house/) | [RSS Feed](https://www.indexdata.org/united-kingdom/companies-house/feed/)
