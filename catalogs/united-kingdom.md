@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `3,498` across `102` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `3,500` across `102` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-kingdom-part-2.md) | [Part 3](united-kingdom-part-3.md)  
-**Last Automated Sync:** `2026-11-29 23:55 UTC`
+**Last Automated Sync:** `2026-11-30 00:57 UTC`
 
 ---
 
@@ -22,7 +22,7 @@
 - **[Home Office](https://www.indexdata.org/united-kingdom/home-office/)** (`149` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/home-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/home-office/feed/)
 - **[Department for Environment, Food and Rural Affairs](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/)** (`144` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/feed/)
 - **[Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)** (`131` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
-- **[Department for Energy Security and Net Zero](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/)** (`128` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/feed/)
+- **[Department for Energy Security and Net Zero](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/)** (`130` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/feed/)
 - **[Department for Business and Trade](https://www.indexdata.org/united-kingdom/department-for-business-and-trade/)** (`119` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-business-and-trade/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-business-and-trade/feed/)
 - **[Department of Health and Social Care](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/)** (`102` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/feed/)
 - **[Traffic Commissioners for Great Britain](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/)** (`97` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/) | [RSS Feed](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/feed/)
@@ -118,7 +118,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 3,498)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 3,500)
 
 ### [HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
@@ -1040,8 +1040,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 - `[`UK-DGOV-b92627b0-dd7-674b81ca-39d`]` **[Non-EU countries approved to export animals and animal products to Great Britain — Bivalve molluscs, echinoderms, tunicates and marine gastropods &#91;2019/626&#93;](https://www.indexdata.org/non-eu-countries-approved-to-export-animals-and-animal-products-to-great-britain-bivalve-molluscs-echinoderms-tunicates-and-marine-gastropods-2019-626/)** — `2026-10-30` | `3 Pages`
 - `[`UK-DGOV-b92627b0-dd7-4ce32200-270`]` **[Non-EU countries approved to export animals and animal products to Great Britain — Meat Products (EUDN 2007/777)](https://www.indexdata.org/non-eu-countries-approved-to-export-animals-and-animal-products-to-great-britain-meat-products-eudn-2007-777/)** — `2026-10-30` | `11 Pages`
 - `[`UK-DGOV-b92627b0-dd7-4531ce93-2ba`]` **[Non-EU countries approved to export animals and animal products to Great Britain — Live aquatic animals &#91;(EC) No 1251/2008&#93;](https://www.indexdata.org/non-eu-countries-approved-to-export-animals-and-animal-products-to-great-britain-live-aquatic-animals-ec-no-1251-2008/)** — `2026-10-30` | `3 Pages`
-- `[`UK-DGOV-b92627b0-dd7-1cdb3e33-070`]` **[Non-EU countries approved to export animals and animal products to Great Britain — Frogs’ legs and snails &#91;2019/626&#93;](https://www.indexdata.org/non-eu-countries-approved-to-export-animals-and-animal-products-to-great-britain-frogs-legs-and-snails-2019-626/)** — `2026-10-30` | `7 Pages`
-- `[`UK-DGOV-b92627b0-dd7-174a4330-0f5`]` **[Non-EU countries approved to export animals and animal products to Great Britain — Fresh meat of ungulates &#91;EUR 2010/ 206&#93;](https://www.indexdata.org/non-eu-countries-approved-to-export-animals-and-animal-products-to-great-britain-fresh-meat-of-ungulates-eur-2010-206/)** — `2026-10-30` | `11 Pages`
 
 ### [Marine Management Organisation](https://www.indexdata.org/united-kingdom/marine-management-organisation/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/marine-management-organisation/](https://www.indexdata.org/united-kingdom/marine-management-organisation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/marine-management-organisation/feed/)
@@ -1601,6 +1599,18 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/rochdale-
 - `[`UK-DGOV-1ed5d69d-324-78d5f123-700`]` **[Invitation to tender — Jan-Mar 2019 Invitation to Tender (pdf)](https://www.indexdata.org/invitation-to-tender-jan-mar-2019-invitation-to-tender-pdf/)** — `2026-11-05` | `2 Pages`
 - `[`UK-DGOV-1ed5d69d-324-645c7115-d65`]` **[Invitation to tender — Apr-Jun 2019 Invitation to Tender (pdf)](https://www.indexdata.org/invitation-to-tender-apr-jun-2019-invitation-to-tender-pdf/)** — `2026-11-05` | `2 Pages`
 
+### [Department for Energy Security and Net Zero](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/feed/)
+
+- `[`UK-GOV-eba9c5bb-9150-4c4d-bfc3-8990a5bfb837-2`]` **[Apply for the Heat Network Efficiency Scheme (HNES) Round 14 — Heat Network Efficiency Scheme (HNES): overview](https://www.indexdata.org/apply-for-the-heat-network-efficiency-scheme-hnes-round-14-heat-network-efficiency-scheme-hnes-overview/)** — `2026-11-30` | `16 Pages`
+- `[`UK-GOV-eba9c5bb-9150-4c4d-bfc3-8990a5bfb837-1`]` **[Apply for the Heat Network Efficiency Scheme (HNES) Round 14 — Heat Network Efficiency Scheme (HNES): guidance for applicants](https://www.indexdata.org/apply-for-the-heat-network-efficiency-scheme-hnes-round-14-heat-network-efficiency-scheme-hnes-guidance-for-applicants/)** — `2026-11-30` | `83 Pages`
+- `[`UKSI-2026-1222`]` **[The Electricity (Individual Exemption from the Requirement for a Transmission Licence) (Dogger Bank A) (Amendment) Order 2026](https://www.indexdata.org/the-electricity-individual-exemption-from-the-requirement-for-a-transmission-licence-dogger-bank-a-amendment-order-2026/)** — `2026-11-18` | `2 Pages`
+- `[`UK-GOV-5e2e81e5-7631-11e4-a3cb-005056011aef-19`]` **[Oil and gas: inspection strategy and enforcement activity — The Offshore Environmental Civil Sanctions Regulations 2018 – Guidance Document (updated December 2020).](https://www.indexdata.org/oil-and-gas-inspection-strategy-and-enforcement-activity-the-offshore-environmental-civil-sanctions-regulations-2018-guidance-document-updated-december-2020/)** — `2026-11-13` | `25 Pages`
+- `[`UK-GOV-05d317a6-56f3-47cf-9a1f-7f2660ecd9fe-3`]` **[Voluntary carbon and nature markets: raising integrity — Voluntary carbon and nature markets: raising integrity - summary of responses](https://www.indexdata.org/voluntary-carbon-and-nature-markets-raising-integrity-voluntary-carbon-and-nature-markets-raising-integrity-summary-of-responses/)** — `2026-11-12` | `64 Pages`
+- `[`UK-GOV-05d317a6-56f3-47cf-9a1f-7f2660ecd9fe-2`]` **[Voluntary carbon and nature markets: raising integrity — Voluntary carbon and nature markets: raising integrity - government response](https://www.indexdata.org/voluntary-carbon-and-nature-markets-raising-integrity-voluntary-carbon-and-nature-markets-raising-integrity-government-response/)** — `2026-11-12` | `35 Pages`
+- `[`UK-GOV-05d317a6-56f3-47cf-9a1f-7f2660ecd9fe-1`]` **[Voluntary carbon and nature markets: raising integrity — Voluntary carbon and nature markets: raising integrity - consultation document](https://www.indexdata.org/voluntary-carbon-and-nature-markets-raising-integrity-voluntary-carbon-and-nature-markets-raising-integrity-consultation-document/)** — `2026-11-12` | `73 Pages`
+- `[`UKSI-2026-1151`]` **[The Contracts for Difference (Electricity Supplier Obligations) (Amendment) Regulations 2026](https://www.indexdata.org/the-contracts-for-difference-electricity-supplier-obligations-amendment-regulations-2026/)** — `2026-11-02` | `2 Pages`
+
 ### [Driver and Vehicle Standards Agency](https://www.indexdata.org/united-kingdom/driver-and-vehicle-standards-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/driver-and-vehicle-standards-agency/](https://www.indexdata.org/united-kingdom/driver-and-vehicle-standards-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/driver-and-vehicle-standards-agency/feed/)
 
@@ -1669,16 +1679,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/building-
 - `[`UK-GOV-a2cf3e7a-e9e6-45a0-8ba5-32c057afd949-4`]` **[Resources for communications network providers — 30 June 2020: Market Engagement Event Slide Deck](https://www.indexdata.org/resources-for-communications-network-providers-30-june-2020-market-engagement-event-slide-deck/)** — `2026-11-18` | `49 Pages`
 - `[`UK-GOV-a2cf3e7a-e9e6-45a0-8ba5-32c057afd949-2`]` **[Resources for communications network providers — 23 June 2020: Market Engagement Event Slide Deck](https://www.indexdata.org/resources-for-communications-network-providers-23-june-2020-market-engagement-event-slide-deck/)** — `2026-11-18` | `41 Pages`
 - `[`UK-GOV-a2cf3e7a-e9e6-45a0-8ba5-32c057afd949-1`]` **[Resources for communications network providers — February 2020: Market engagement presentation](https://www.indexdata.org/resources-for-communications-network-providers-february-2020-market-engagement-presentation/)** — `2026-11-18` | `37 Pages`
-
-### [Department for Energy Security and Net Zero](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/)
-Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/feed/)
-
-- `[`UKSI-2026-1222`]` **[The Electricity (Individual Exemption from the Requirement for a Transmission Licence) (Dogger Bank A) (Amendment) Order 2026](https://www.indexdata.org/the-electricity-individual-exemption-from-the-requirement-for-a-transmission-licence-dogger-bank-a-amendment-order-2026/)** — `2026-11-18` | `2 Pages`
-- `[`UK-GOV-5e2e81e5-7631-11e4-a3cb-005056011aef-19`]` **[Oil and gas: inspection strategy and enforcement activity — The Offshore Environmental Civil Sanctions Regulations 2018 – Guidance Document (updated December 2020).](https://www.indexdata.org/oil-and-gas-inspection-strategy-and-enforcement-activity-the-offshore-environmental-civil-sanctions-regulations-2018-guidance-document-updated-december-2020/)** — `2026-11-13` | `25 Pages`
-- `[`UK-GOV-05d317a6-56f3-47cf-9a1f-7f2660ecd9fe-3`]` **[Voluntary carbon and nature markets: raising integrity — Voluntary carbon and nature markets: raising integrity - summary of responses](https://www.indexdata.org/voluntary-carbon-and-nature-markets-raising-integrity-voluntary-carbon-and-nature-markets-raising-integrity-summary-of-responses/)** — `2026-11-12` | `64 Pages`
-- `[`UK-GOV-05d317a6-56f3-47cf-9a1f-7f2660ecd9fe-2`]` **[Voluntary carbon and nature markets: raising integrity — Voluntary carbon and nature markets: raising integrity - government response](https://www.indexdata.org/voluntary-carbon-and-nature-markets-raising-integrity-voluntary-carbon-and-nature-markets-raising-integrity-government-response/)** — `2026-11-12` | `35 Pages`
-- `[`UK-GOV-05d317a6-56f3-47cf-9a1f-7f2660ecd9fe-1`]` **[Voluntary carbon and nature markets: raising integrity — Voluntary carbon and nature markets: raising integrity - consultation document](https://www.indexdata.org/voluntary-carbon-and-nature-markets-raising-integrity-voluntary-carbon-and-nature-markets-raising-integrity-consultation-document/)** — `2026-11-12` | `73 Pages`
-- `[`UKSI-2026-1151`]` **[The Contracts for Difference (Electricity Supplier Obligations) (Amendment) Regulations 2026](https://www.indexdata.org/the-contracts-for-difference-electricity-supplier-obligations-amendment-regulations-2026/)** — `2026-11-02` | `2 Pages`
 
 ### [Cabinet Office](https://www.indexdata.org/united-kingdom/cabinet-office/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/cabinet-office/](https://www.indexdata.org/united-kingdom/cabinet-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/cabinet-office/feed/)
