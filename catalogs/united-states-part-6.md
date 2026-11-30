@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `15,792` across `251` issuing authorities  
+**Total Indexed Dossiers in United States:** `15,793` across `251` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | **[Part 6 (Current)]** | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-11-30 17:03 UTC`
+**Last Automated Sync:** `2026-11-30 17:57 UTC`
 
 ---
 
@@ -86,7 +86,7 @@
 - **[National Aeronautics and Space Administration (NASA)](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/)** (`33` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/) | [RSS Feed](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/feed/)
 - **[Pension Benefit Guaranty Corporation](https://www.indexdata.org/united-states/pension-benefit-guaranty-corporation/)** (`33` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/pension-benefit-guaranty-corporation/) | [RSS Feed](https://www.indexdata.org/united-states/pension-benefit-guaranty-corporation/feed/)
 - **[Employee Benefits Security Administration](https://www.indexdata.org/united-states/employee-benefits-security-administration/)** (`31` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/employee-benefits-security-administration/) | [RSS Feed](https://www.indexdata.org/united-states/employee-benefits-security-administration/feed/)
-- **[U.S. Geological Survey (USGS)](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/)** (`29` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/feed/)
+- **[U.S. Geological Survey (USGS)](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/)** (`30` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/feed/)
 - **[Commerce Department](https://www.indexdata.org/united-states/commerce-department/)** (`28` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/commerce-department/) | [RSS Feed](https://www.indexdata.org/united-states/commerce-department/feed/)
 - **[Copyright Office, Library of Congress](https://www.indexdata.org/united-states/copyright-office-library-of-congress/)** (`28` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/copyright-office-library-of-congress/) | [RSS Feed](https://www.indexdata.org/united-states/copyright-office-library-of-congress/feed/)
 - **[Federal Procurement Policy Office](https://www.indexdata.org/united-states/federal-procurement-policy-office/)** (`28` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-procurement-policy-office/) | [RSS Feed](https://www.indexdata.org/united-states/federal-procurement-policy-office/feed/)
@@ -267,7 +267,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 7,501–9,000 of 15,792)
+## Indexed Statutory & Regulatory Dossiers (Records 7,501–9,000 of 15,793)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
@@ -1432,6 +1432,25 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/food-and-d
 - `[`2024-30362`]` **[Monterey Mushrooms, LLC; Filing of Food Additive Petition](https://www.indexdata.org/monterey-mushrooms-llc-filing-of-food-additive-petition/)** — `2024-12-26` | `2 Pages`
 - `[`2024-30261`]` **[Nonprescription Drug Product With an Additional Condition for Nonprescription Use](https://www.indexdata.org/nonprescription-drug-product-with-an-additional-condition-for-nonprescription-use-3/)** — `2024-12-26` | `44 Pages`
 
+### [Housing and Urban Development Department](https://www.indexdata.org/united-states/housing-and-urban-development-department/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/housing-and-urban-development-department/](https://www.indexdata.org/united-states/housing-and-urban-development-department/) | [RSS Feed](https://www.indexdata.org/united-states/housing-and-urban-development-department/feed/)
+
+- `[`2025-07961`]` **[Affirmatively Furthering Fair Housing Revisions; Extension of Comment Period](https://www.indexdata.org/affirmatively-furthering-fair-housing-revisions-extension-of-comment-period/)** — `2025-05-07` | `2 Pages`
+- `[`2025-06492`]` **[HOME Investment Partnerships Program: Program Updates and Streamlining-Delay of Effective Date, Withdrawal, and Correction](https://www.indexdata.org/home-investment-partnerships-program-program-updates-and-streamlining-delay-of-effective-date-withdrawal-and-correction/)** — `2025-04-17` | `3 Pages`
+- `[`2025-03360`]` **[Affirmatively Furthering Fair Housing Revisions](https://www.indexdata.org/affirmatively-furthering-fair-housing-revisions/)** — `2025-03-03` | `6 Pages`
+- `[`2025-03038`]` **[Manufactured Home Construction and Safety Standards; Postponing Effective Date](https://www.indexdata.org/manufactured-home-construction-and-safety-standards-postponing-effective-date/)** — `2025-02-25` | `2 Pages`
+- `[`2025-02088`]` **[HOME Investment Partnerships Program: Program Updates and Streamlining-Delay of Effective Date](https://www.indexdata.org/home-investment-partnerships-program-program-updates-and-streamlining-delay-of-effective-date/)** — `2025-02-03` | `2 Pages`
+- `[`2025-01300`]` **[Strengthening the Section 184 Indian Housing Loan Guarantee Program; Extension of Compliance Date](https://www.indexdata.org/strengthening-the-section-184-indian-housing-loan-guarantee-program-extension-of-compliance-date-2/)** — `2025-01-17` | `2 Pages`
+- `[`2025-00981`]` **[Affirmatively Furthering Fair Housing; Withdrawal](https://www.indexdata.org/affirmatively-furthering-fair-housing-withdrawal/)** — `2025-01-16` | `2 Pages`
+- `[`2024-29824`]` **[HOME Investment Partnerships Program: Program Updates and Streamlining](https://www.indexdata.org/home-investment-partnerships-program-program-updates-and-streamlining/)** — `2025-01-06` | `150 Pages`
+- `[`2024-31401`]` **[Housing Opportunity Through Modernization Act: Implementation of Sections 102, 103, and 104; Extension of Compliance Date and Safe Harbor Implementation](https://www.indexdata.org/housing-opportunity-through-modernization-act-implementation-of-sections-102-103-and-104-extension-of-compliance-date-and-safe-harbor-implementation/)** — `2024-12-31` | `2 Pages`
+- `[`2024-30260`]` **[HUD's Implementation of OMB's Guidance for Federal Financial Assistance](https://www.indexdata.org/huds-implementation-of-ombs-guidance-for-federal-financial-assistance/)** — `2024-12-31` | `28 Pages`
+- `[`2024-29682`]` **[Adoption of 2020 Core Based Statistical Area Standards; Correction](https://www.indexdata.org/adoption-of-2020-core-based-statistical-area-standards-correction/)** — `2024-12-17` | `2 Pages`
+- `[`2024-29390`]` **[Disbursing Multifamily Mortgage Proceeds: Permitting Mortgagees To Disburse Mortgage Proceeds With Mortgagor-Provided Funds](https://www.indexdata.org/disbursing-multifamily-mortgage-proceeds-permitting-mortgagees-to-disburse-mortgage-proceeds-with-mortgagor-provided-funds/)** — `2024-12-13` | `5 Pages`
+- `[`2024-28861`]` **[30-Day Notification Requirement Prior To Termination of Lease for Nonpayment of Rent](https://www.indexdata.org/30-day-notification-requirement-prior-to-termination-of-lease-for-nonpayment-of-rent-2/)** — `2024-12-13` | `35 Pages`
+- `[`2024-28706`]` **[Federal Housing Administration (FHA): Single Family Sale Program](https://www.indexdata.org/federal-housing-administration-fha-single-family-sale-program/)** — `2024-12-11` | `15 Pages`
+- `[`2024-28450`]` **[Adoption of 2020 Core Based Statistical Area Standards](https://www.indexdata.org/adoption-of-2020-core-based-statistical-area-standards/)** — `2024-12-06` | `4 Pages`
+
 ### [National Aeronautics and Space Administration](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-aeronautics-and-space-administration/](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration/feed/)
 
@@ -1506,24 +1525,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/consumer-f
 - `[`2024-29292`]` **[Fair Credit Reporting Act (Regulation V); Identity Theft and Coerced Debt](https://www.indexdata.org/fair-credit-reporting-act-regulation-v-identity-theft-and-coerced-debt/)** — `2024-12-13` | `2 Pages`
 - `[`2024-28690`]` **[Protecting Americans From Harmful Data Broker Practices (Regulation V)](https://www.indexdata.org/protecting-americans-from-harmful-data-broker-practices-regulation-v/)** — `2024-12-13` | `61 Pages`
 - `[`2024-27836`]` **[Defining Larger Participants of a Market for General-Use Digital Consumer Payment Applications](https://www.indexdata.org/defining-larger-participants-of-a-market-for-general-use-digital-consumer-payment-applications/)** — `2024-12-10` | `73 Pages`
-
-### [Housing and Urban Development Department](https://www.indexdata.org/united-states/housing-and-urban-development-department/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/housing-and-urban-development-department/](https://www.indexdata.org/united-states/housing-and-urban-development-department/) | [RSS Feed](https://www.indexdata.org/united-states/housing-and-urban-development-department/feed/)
-
-- `[`2025-06492`]` **[HOME Investment Partnerships Program: Program Updates and Streamlining-Delay of Effective Date, Withdrawal, and Correction](https://www.indexdata.org/home-investment-partnerships-program-program-updates-and-streamlining-delay-of-effective-date-withdrawal-and-correction/)** — `2025-04-17` | `3 Pages`
-- `[`2025-03360`]` **[Affirmatively Furthering Fair Housing Revisions](https://www.indexdata.org/affirmatively-furthering-fair-housing-revisions/)** — `2025-03-03` | `6 Pages`
-- `[`2025-03038`]` **[Manufactured Home Construction and Safety Standards; Postponing Effective Date](https://www.indexdata.org/manufactured-home-construction-and-safety-standards-postponing-effective-date/)** — `2025-02-25` | `2 Pages`
-- `[`2025-02088`]` **[HOME Investment Partnerships Program: Program Updates and Streamlining-Delay of Effective Date](https://www.indexdata.org/home-investment-partnerships-program-program-updates-and-streamlining-delay-of-effective-date/)** — `2025-02-03` | `2 Pages`
-- `[`2025-01300`]` **[Strengthening the Section 184 Indian Housing Loan Guarantee Program; Extension of Compliance Date](https://www.indexdata.org/strengthening-the-section-184-indian-housing-loan-guarantee-program-extension-of-compliance-date-2/)** — `2025-01-17` | `2 Pages`
-- `[`2025-00981`]` **[Affirmatively Furthering Fair Housing; Withdrawal](https://www.indexdata.org/affirmatively-furthering-fair-housing-withdrawal/)** — `2025-01-16` | `2 Pages`
-- `[`2024-29824`]` **[HOME Investment Partnerships Program: Program Updates and Streamlining](https://www.indexdata.org/home-investment-partnerships-program-program-updates-and-streamlining/)** — `2025-01-06` | `150 Pages`
-- `[`2024-31401`]` **[Housing Opportunity Through Modernization Act: Implementation of Sections 102, 103, and 104; Extension of Compliance Date and Safe Harbor Implementation](https://www.indexdata.org/housing-opportunity-through-modernization-act-implementation-of-sections-102-103-and-104-extension-of-compliance-date-and-safe-harbor-implementation/)** — `2024-12-31` | `2 Pages`
-- `[`2024-30260`]` **[HUD's Implementation of OMB's Guidance for Federal Financial Assistance](https://www.indexdata.org/huds-implementation-of-ombs-guidance-for-federal-financial-assistance/)** — `2024-12-31` | `28 Pages`
-- `[`2024-29682`]` **[Adoption of 2020 Core Based Statistical Area Standards; Correction](https://www.indexdata.org/adoption-of-2020-core-based-statistical-area-standards-correction/)** — `2024-12-17` | `2 Pages`
-- `[`2024-29390`]` **[Disbursing Multifamily Mortgage Proceeds: Permitting Mortgagees To Disburse Mortgage Proceeds With Mortgagor-Provided Funds](https://www.indexdata.org/disbursing-multifamily-mortgage-proceeds-permitting-mortgagees-to-disburse-mortgage-proceeds-with-mortgagor-provided-funds/)** — `2024-12-13` | `5 Pages`
-- `[`2024-28861`]` **[30-Day Notification Requirement Prior To Termination of Lease for Nonpayment of Rent](https://www.indexdata.org/30-day-notification-requirement-prior-to-termination-of-lease-for-nonpayment-of-rent-2/)** — `2024-12-13` | `35 Pages`
-- `[`2024-28706`]` **[Federal Housing Administration (FHA): Single Family Sale Program](https://www.indexdata.org/federal-housing-administration-fha-single-family-sale-program/)** — `2024-12-11` | `15 Pages`
-- `[`2024-28450`]` **[Adoption of 2020 Core Based Statistical Area Standards](https://www.indexdata.org/adoption-of-2020-core-based-statistical-area-standards/)** — `2024-12-06` | `4 Pages`
 
 ### [Homeland Security Department](https://www.indexdata.org/united-states/homeland-security-department/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/homeland-security-department/](https://www.indexdata.org/united-states/homeland-security-department/) | [RSS Feed](https://www.indexdata.org/united-states/homeland-security-department/feed/)
@@ -1635,19 +1636,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-custom
 - `[`2024-31331`]` **[Automated Commercial Environment (ACE) Electronic Export Manifest for Rail Cargo](https://www.indexdata.org/automated-commercial-environment-ace-electronic-export-manifest-for-rail-cargo-2/)** — `2025-01-13` | `46 Pages`
 - `[`2024-31204`]` **[Civil Monetary Penalty Adjustments for Inflation](https://www.indexdata.org/civil-monetary-penalty-adjustments-for-inflation-2/)** — `2025-01-02` | `14 Pages`
 
-### [Veterans Affairs Department](https://www.indexdata.org/united-states/veterans-affairs-department/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/veterans-affairs-department/](https://www.indexdata.org/united-states/veterans-affairs-department/) | [RSS Feed](https://www.indexdata.org/united-states/veterans-affairs-department/feed/)
-
-- `[`2024-29907`]` **[Post-9/11 Improvements, Fry Scholarship, and Interval Payments Amendments](https://www.indexdata.org/post-9-11-improvements-fry-scholarship-and-interval-payments-amendments/)** — `2025-01-16` | `35 Pages`
-- `[`2025-00094`]` **[Federal Civil Penalties Inflation Adjustment Act Amendments](https://www.indexdata.org/federal-civil-penalties-inflation-adjustment-act-amendments/)** — `2025-01-10` | `2 Pages`
-- `[`2024-31776`]` **[Presumptive Service Connection for Leukemias, Multiple Myelomas, Myelodysplastic Syndromes, and Myelofibrosis Due to Exposure to Fine Particulate Matter](https://www.indexdata.org/presumptive-service-connection-for-leukemias-multiple-myelomas-myelodysplastic-syndromes-and-myelofibrosis-due-to-exposure-to-fine-particulate-matter/)** — `2025-01-10` | `8 Pages`
-- `[`2024-31494`]` **[Exempting Whole Health Well-Being Services From Copayment](https://www.indexdata.org/exempting-whole-health-well-being-services-from-copayment-2/)** — `2025-01-03` | `4 Pages`
-- `[`2024-31220`]` **[Presumptive Service Connection for Bladder, Ureter, and Related Genitourinary Cancers Due to Exposure to Fine Particulate Matter](https://www.indexdata.org/presumptive-service-connection-for-bladder-ureter-and-related-genitourinary-cancers-due-to-exposure-to-fine-particulate-matter/)** — `2025-01-02` | `8 Pages`
-- `[`2024-31230`]` **[Veterans Legacy Grants Program Improvements](https://www.indexdata.org/veterans-legacy-grants-program-improvements/)** — `2024-12-31` | `3 Pages`
-- `[`2024-28999`]` **[Updates to Waiver of Charges for Copayments](https://www.indexdata.org/updates-to-waiver-of-charges-for-copayments-2/)** — `2024-12-17` | `4 Pages`
-- `[`2024-28079`]` **[Amendments to the Program of Comprehensive Assistance for Family Caregivers](https://www.indexdata.org/amendments-to-the-program-of-comprehensive-assistance-for-family-caregivers/)** — `2024-12-06` | `54 Pages`
-- `[`2024-28138`]` **[Servicemembers' Group Life Insurance and Veterans' Group Life Insurance-Accelerated Benefit Option Regulation Update](https://www.indexdata.org/servicemembers-group-life-insurance-and-veterans-group-life-insurance-accelerated-benefit-option-regulation-update-2/)** — `2024-12-05` | `5 Pages`
-
 ### [Drug Enforcement Administration](https://www.indexdata.org/united-states/drug-enforcement-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/drug-enforcement-administration/](https://www.indexdata.org/united-states/drug-enforcement-administration/) | [RSS Feed](https://www.indexdata.org/united-states/drug-enforcement-administration/feed/)
 
@@ -1695,6 +1683,18 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/health-and
 - `[`2024-30311`]` **[Privacy Act; Implementation](https://www.indexdata.org/privacy-act-implementation-3/)** — `2024-12-23` | `4 Pages`
 - `[`2024-29583`]` **[Possession, Use, and Transfer of Select Agents and Toxins; Biennial Review of the List of Select Agents and Toxins](https://www.indexdata.org/possession-use-and-transfer-of-select-agents-and-toxins-biennial-review-of-the-list-of-select-agents-and-toxins/)** — `2024-12-17` | `12 Pages`
 - `[`2024-28475`]` **[Clinical Trials Registration and Results Information Submission](https://www.indexdata.org/clinical-trials-registration-and-results-information-submission/)** — `2024-12-09` | `2 Pages`
+
+### [Veterans Affairs Department](https://www.indexdata.org/united-states/veterans-affairs-department/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/veterans-affairs-department/](https://www.indexdata.org/united-states/veterans-affairs-department/) | [RSS Feed](https://www.indexdata.org/united-states/veterans-affairs-department/feed/)
+
+- `[`2024-29907`]` **[Post-9/11 Improvements, Fry Scholarship, and Interval Payments Amendments](https://www.indexdata.org/post-9-11-improvements-fry-scholarship-and-interval-payments-amendments/)** — `2025-01-16` | `35 Pages`
+- `[`2025-00094`]` **[Federal Civil Penalties Inflation Adjustment Act Amendments](https://www.indexdata.org/federal-civil-penalties-inflation-adjustment-act-amendments/)** — `2025-01-10` | `2 Pages`
+- `[`2024-31776`]` **[Presumptive Service Connection for Leukemias, Multiple Myelomas, Myelodysplastic Syndromes, and Myelofibrosis Due to Exposure to Fine Particulate Matter](https://www.indexdata.org/presumptive-service-connection-for-leukemias-multiple-myelomas-myelodysplastic-syndromes-and-myelofibrosis-due-to-exposure-to-fine-particulate-matter/)** — `2025-01-10` | `8 Pages`
+- `[`2024-31494`]` **[Exempting Whole Health Well-Being Services From Copayment](https://www.indexdata.org/exempting-whole-health-well-being-services-from-copayment-2/)** — `2025-01-03` | `4 Pages`
+- `[`2024-31220`]` **[Presumptive Service Connection for Bladder, Ureter, and Related Genitourinary Cancers Due to Exposure to Fine Particulate Matter](https://www.indexdata.org/presumptive-service-connection-for-bladder-ureter-and-related-genitourinary-cancers-due-to-exposure-to-fine-particulate-matter/)** — `2025-01-02` | `8 Pages`
+- `[`2024-31230`]` **[Veterans Legacy Grants Program Improvements](https://www.indexdata.org/veterans-legacy-grants-program-improvements/)** — `2024-12-31` | `3 Pages`
+- `[`2024-28999`]` **[Updates to Waiver of Charges for Copayments](https://www.indexdata.org/updates-to-waiver-of-charges-for-copayments-2/)** — `2024-12-17` | `4 Pages`
+- `[`2024-28079`]` **[Amendments to the Program of Comprehensive Assistance for Family Caregivers](https://www.indexdata.org/amendments-to-the-program-of-comprehensive-assistance-for-family-caregivers/)** — `2024-12-06` | `54 Pages`
 
 ### [Alcohol and Tobacco Tax and Trade Bureau](https://www.indexdata.org/united-states/alcohol-and-tobacco-tax-and-trade-bureau/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/alcohol-and-tobacco-tax-and-trade-bureau/](https://www.indexdata.org/united-states/alcohol-and-tobacco-tax-and-trade-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/alcohol-and-tobacco-tax-and-trade-bureau/feed/)

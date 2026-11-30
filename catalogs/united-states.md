@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `15,792` across `251` issuing authorities  
+**Total Indexed Dossiers in United States:** `15,793` across `251` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-11-30 17:03 UTC`
+**Last Automated Sync:** `2026-11-30 17:57 UTC`
 
 ---
 
@@ -86,7 +86,7 @@
 - **[National Aeronautics and Space Administration (NASA)](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/)** (`33` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/) | [RSS Feed](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/feed/)
 - **[Pension Benefit Guaranty Corporation](https://www.indexdata.org/united-states/pension-benefit-guaranty-corporation/)** (`33` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/pension-benefit-guaranty-corporation/) | [RSS Feed](https://www.indexdata.org/united-states/pension-benefit-guaranty-corporation/feed/)
 - **[Employee Benefits Security Administration](https://www.indexdata.org/united-states/employee-benefits-security-administration/)** (`31` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/employee-benefits-security-administration/) | [RSS Feed](https://www.indexdata.org/united-states/employee-benefits-security-administration/feed/)
-- **[U.S. Geological Survey (USGS)](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/)** (`29` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/feed/)
+- **[U.S. Geological Survey (USGS)](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/)** (`30` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/feed/)
 - **[Commerce Department](https://www.indexdata.org/united-states/commerce-department/)** (`28` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/commerce-department/) | [RSS Feed](https://www.indexdata.org/united-states/commerce-department/feed/)
 - **[Copyright Office, Library of Congress](https://www.indexdata.org/united-states/copyright-office-library-of-congress/)** (`28` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/copyright-office-library-of-congress/) | [RSS Feed](https://www.indexdata.org/united-states/copyright-office-library-of-congress/feed/)
 - **[Federal Procurement Policy Office](https://www.indexdata.org/united-states/federal-procurement-policy-office/)** (`28` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-procurement-policy-office/) | [RSS Feed](https://www.indexdata.org/united-states/federal-procurement-policy-office/feed/)
@@ -267,7 +267,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 15,792)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 15,793)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -612,7 +612,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-
 - `[`US-CHRG-119hhrg64581`]` **[House Hearing, 119th Congress - MEMBER DAY HEARING ON PROPOSED RULES CHANGES FOR THE 120TH CONGRESS](https://www.indexdata.org/house-hearing-119th-congress-member-day-hearing-on-proposed-rules-changes-for-the-120th-congress/)** — `2026-10-09` | `45 Pages`
 - `[`US-CHRG-119hhrg64573`]` **[Serial No. 119-75 - UNEQUAL TREATMENT: ADDRESSING THE DRIVERS OF UNAFFORDABILITY FOR ORAL CHEMOTHERAPY](https://www.indexdata.org/serial-no-119-75-unequal-treatment-addressing-the-drivers-of-unaffordability-for-oral-chemotherapy/)** — `2026-10-09` | `26 Pages`
 - `[`US-CHRG-119hhrg64202`]` **[Serial No. 119-43 - FUNDING LAPSE AND SECURITY GAPS: ASSESSING THE HARMFUL IMPACTS OF THE DHS SHUTDOWN ON AMERICANS, PART I](https://www.indexdata.org/serial-no-119-43-funding-lapse-and-security-gaps-assessing-the-harmful-impacts-of-the-dhs-shutdown-on-americans-part-i/)** — `2026-10-08` | `180 Pages`
-- `[`US-CHRG-119hhrg64107`]` **[Serial No. 119-64 - OVERSIGHT OF THE EXPORT-IMPORT BANK](https://www.indexdata.org/serial-no-119-64-oversight-of-the-export-import-bank/)** — `2026-10-08` | `89 Pages`
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
@@ -1235,6 +1234,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/environmen
 ### [U.S. Geological Survey (USGS)](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-geological-survey-usgs/](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/feed/)
 
+- `[`US-DOI-USGS-cir1572`]` **[U.S. Geological Survey Water-Use Data and Research program assessment 2015–24](https://www.indexdata.org/u-s-geological-survey-water-use-data-and-research-program-assessment-2015-24/)** — `2026-11-30` | `29 Pages`
 - `[`US-DOI-USGS-sir20265082`]` **[Decision analysis in support of proactive planning for chronic wasting disease in Vermont](https://www.indexdata.org/decision-analysis-in-support-of-proactive-planning-for-chronic-wasting-disease-in-vermont/)** — `2026-11-25` | `68 Pages`
 - `[`US-DOI-USGS-sir20265077`]` **[Hydrogeologic setting and distribution of chloride in groundwater at selected Adirondack monitoring sites near Lake Placid, Essex County, New York](https://www.indexdata.org/hydrogeologic-setting-and-distribution-of-chloride-in-groundwater-at-selected-adirondack-monitoring-sites-near-lake-placid-essex-county-new-york/)** — `2026-11-20` | `52 Pages`
 - `[`US-DOI-USGS-fs20263035`]` **[Assessment of undiscovered oil and gas resources in the Muglad and Melut Basins of the Sud Province of Africa, 2026](https://www.indexdata.org/assessment-of-undiscovered-oil-and-gas-resources-in-the-muglad-and-melut-basins-of-the-sud-province-of-africa-2026/)** — `2026-11-18` | `4 Pages`
