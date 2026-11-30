@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `15,793` across `251` issuing authorities  
+**Total Indexed Dossiers in United States:** `15,794` across `251` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | **[Part 5 (Current)]** | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-11-30 18:56 UTC`
+**Last Automated Sync:** `2026-11-30 19:59 UTC`
 
 ---
 
@@ -83,7 +83,7 @@
 - **[Employment and Training Administration](https://www.indexdata.org/united-states/employment-and-training-administration/)** (`36` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/employment-and-training-administration/) | [RSS Feed](https://www.indexdata.org/united-states/employment-and-training-administration/feed/)
 - **[National Oceanic and Atmospheric Administration (NOAA)](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration-noaa/)** (`36` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration-noaa/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration-noaa/feed/)
 - **[U.S. Government Accountability Office (GAO)](https://www.indexdata.org/united-states/u-s-government-accountability-office-gao/)** (`35` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-government-accountability-office-gao/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-government-accountability-office-gao/feed/)
-- **[National Aeronautics and Space Administration (NASA)](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/)** (`33` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/) | [RSS Feed](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/feed/)
+- **[National Aeronautics and Space Administration (NASA)](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/)** (`34` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/) | [RSS Feed](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/feed/)
 - **[Pension Benefit Guaranty Corporation](https://www.indexdata.org/united-states/pension-benefit-guaranty-corporation/)** (`33` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/pension-benefit-guaranty-corporation/) | [RSS Feed](https://www.indexdata.org/united-states/pension-benefit-guaranty-corporation/feed/)
 - **[Employee Benefits Security Administration](https://www.indexdata.org/united-states/employee-benefits-security-administration/)** (`31` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/employee-benefits-security-administration/) | [RSS Feed](https://www.indexdata.org/united-states/employee-benefits-security-administration/feed/)
 - **[U.S. Geological Survey (USGS)](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/)** (`30` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/feed/)
@@ -267,7 +267,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 6,001–7,500 of 15,793)
+## Indexed Statutory & Regulatory Dossiers (Records 6,001–7,500 of 15,794)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
@@ -582,6 +582,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-av
 ### [Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/environmental-protection-agency/](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
 
+- `[`2025-17081`]` **[Air Plan Approval; Texas; Reasonably Available Control Technology in the Dallas-Fort Worth Ozone Nonattainment Area](https://www.indexdata.org/air-plan-approval-texas-reasonably-available-control-technology-in-the-dallas-fort-worth-ozone-nonattainment-area-2/)** — `2025-09-05` | `3 Pages`
 - `[`2025-17080`]` **[Air Plan Approval; Texas; Reasonably Available Control Technology in the Houston-Galveston-Brazoria Ozone Nonattainment Area](https://www.indexdata.org/air-plan-approval-texas-reasonably-available-control-technology-in-the-houston-galveston-brazoria-ozone-nonattainment-area-2/)** — `2025-09-05` | `3 Pages`
 - `[`2025-17064`]` **[Air Plan Approval; West Virginia; Revision to the State Operating Permits Program Under Title V of the Clean Air Act To Revise 45 Code of State Rules 33; Acid Rain Provisions and Permits](https://www.indexdata.org/air-plan-approval-west-virginia-revision-to-the-state-operating-permits-program-under-title-v-of-the-clean-air-act-to-revise-45-code-of-state-rules-33-acid-rain-provisions-and-permits/)** — `2025-09-05` | `3 Pages`
 - `[`2025-17061`]` **[Air Plan Approval; California; State Implementation Plan Revision for Chico, Modesto and Stockton Carbon Monoxide Maintenance Areas](https://www.indexdata.org/air-plan-approval-california-state-implementation-plan-revision-for-chico-modesto-and-stockton-carbon-monoxide-maintenance-areas/)** — `2025-09-05` | `3 Pages`
@@ -794,7 +795,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/environmen
 - `[`2025-07938`]` **[Air Plan Approval; Colorado; Interim Final Determination To Stay and Defer Sanctions in the Denver Metro/North Front Range 2008 Ozone Nonattainment Area](https://www.indexdata.org/air-plan-approval-colorado-interim-final-determination-to-stay-and-defer-sanctions-in-the-denver-metro-north-front-range-2008-ozone-nonattainment-area-2/)** — `2025-05-08` | `3 Pages`
 - `[`2025-07937`]` **[Air Plan Approval; Colorado; Serious Attainment Plan Contingency Measures for the 2008 8-Hour Ozone National Ambient Air Quality Standards for the Denver Metro/North Front Range Nonattainment Area](https://www.indexdata.org/air-plan-approval-colorado-serious-attainment-plan-contingency-measures-for-the-2008-8-hour-ozone-national-ambient-air-quality-standards-for-the-denver-metro-north-front-range-nonattainment-area/)** — `2025-05-08` | `13 Pages`
 - `[`2025-07861`]` **[Air Plan Approval; Ohio; Nitrogen Oxide Budget Program](https://www.indexdata.org/air-plan-approval-ohio-nitrogen-oxide-budget-program-2/)** — `2025-05-08` | `3 Pages`
-- `[`2025-07860`]` **[Air Plan Approval; Ohio; Nitrogen Oxide Budget Program](https://www.indexdata.org/air-plan-approval-ohio-nitrogen-oxide-budget-program/)** — `2025-05-08` | `2 Pages`
 
 ### [Coast Guard](https://www.indexdata.org/united-states/coast-guard/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guard/](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)

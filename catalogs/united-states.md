@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `15,793` across `251` issuing authorities  
+**Total Indexed Dossiers in United States:** `15,794` across `251` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-11-30 18:56 UTC`
+**Last Automated Sync:** `2026-11-30 19:59 UTC`
 
 ---
 
@@ -83,7 +83,7 @@
 - **[Employment and Training Administration](https://www.indexdata.org/united-states/employment-and-training-administration/)** (`36` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/employment-and-training-administration/) | [RSS Feed](https://www.indexdata.org/united-states/employment-and-training-administration/feed/)
 - **[National Oceanic and Atmospheric Administration (NOAA)](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration-noaa/)** (`36` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration-noaa/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration-noaa/feed/)
 - **[U.S. Government Accountability Office (GAO)](https://www.indexdata.org/united-states/u-s-government-accountability-office-gao/)** (`35` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-government-accountability-office-gao/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-government-accountability-office-gao/feed/)
-- **[National Aeronautics and Space Administration (NASA)](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/)** (`33` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/) | [RSS Feed](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/feed/)
+- **[National Aeronautics and Space Administration (NASA)](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/)** (`34` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/) | [RSS Feed](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/feed/)
 - **[Pension Benefit Guaranty Corporation](https://www.indexdata.org/united-states/pension-benefit-guaranty-corporation/)** (`33` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/pension-benefit-guaranty-corporation/) | [RSS Feed](https://www.indexdata.org/united-states/pension-benefit-guaranty-corporation/feed/)
 - **[Employee Benefits Security Administration](https://www.indexdata.org/united-states/employee-benefits-security-administration/)** (`31` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/employee-benefits-security-administration/) | [RSS Feed](https://www.indexdata.org/united-states/employee-benefits-security-administration/feed/)
 - **[U.S. Geological Survey (USGS)](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/)** (`30` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/feed/)
@@ -267,7 +267,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 15,793)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 15,794)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -611,7 +611,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-
 - `[`US-CRPT-119hrpt835`]` **[H. Rept. 119-835](https://www.indexdata.org/h-rept-119-835/)** — `2026-10-09` | `6 Pages`
 - `[`US-CHRG-119hhrg64581`]` **[House Hearing, 119th Congress - MEMBER DAY HEARING ON PROPOSED RULES CHANGES FOR THE 120TH CONGRESS](https://www.indexdata.org/house-hearing-119th-congress-member-day-hearing-on-proposed-rules-changes-for-the-120th-congress/)** — `2026-10-09` | `45 Pages`
 - `[`US-CHRG-119hhrg64573`]` **[Serial No. 119-75 - UNEQUAL TREATMENT: ADDRESSING THE DRIVERS OF UNAFFORDABILITY FOR ORAL CHEMOTHERAPY](https://www.indexdata.org/serial-no-119-75-unequal-treatment-addressing-the-drivers-of-unaffordability-for-oral-chemotherapy/)** — `2026-10-09` | `26 Pages`
-- `[`US-CHRG-119hhrg64202`]` **[Serial No. 119-43 - FUNDING LAPSE AND SECURITY GAPS: ASSESSING THE HARMFUL IMPACTS OF THE DHS SHUTDOWN ON AMERICANS, PART I](https://www.indexdata.org/serial-no-119-43-funding-lapse-and-security-gaps-assessing-the-harmful-impacts-of-the-dhs-shutdown-on-americans-part-i/)** — `2026-10-08` | `180 Pages`
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
@@ -1170,6 +1169,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/national-a
 - `[`US-NASA-NTRS-20260009602`]` **[Process Specification for the Heat Treatment of Aluminum Alloys](https://www.indexdata.org/process-specification-for-the-heat-treatment-of-aluminum-alloys/)** — `2026-11-02` | `11 Pages`
 - `[`US-NASA-NTRS-20260009580`]` **[Process Specification for the Manual Arc Welding of Carbon Steel and Nickel Alloy Hardware](https://www.indexdata.org/process-specification-for-the-manual-arc-welding-of-carbon-steel-and-nickel-alloy-hardware/)** — `2026-11-02` | `26 Pages`
 - `[`US-NASA-NTRS-20260008527`]` **[SEILER-Net: Statistical Estimation of Lightning From Environmental Predictors Using A Regression Neural Network](https://www.indexdata.org/seiler-net-statistical-estimation-of-lightning-from-environmental-predictors-using-a-regression-neural-network/)** — `2026-11-02` | `12 Pages`
+- `[`US-NASA-SCI-1529555`]` **[X-ray-STDT-Charter 2026-Final](https://www.indexdata.org/x-ray-stdt-charter-2026-final-4/)** — `2026-11-01` | `3 Pages`
 - `[`US-NASA-SCI-1529362`]` **[X-ray-STDT Charter 2026-Final](https://www.indexdata.org/x-ray-stdt-charter-2026-final-3/)** — `2026-11-01` | `3 Pages`
 - `[`US-NASA-SCI-1529360`]` **[X-ray-DCL Astro2030 STDTs-Final](https://www.indexdata.org/x-ray-dcl-astro2030-stdts-final/)** — `2026-11-01` | `2 Pages`
 - `[`US-NASA-SCI-1529290`]` **[X-ray-STDT Charter 2026-Final](https://www.indexdata.org/x-ray-stdt-charter-2026-final-2/)** — `2026-11-01` | `3 Pages`

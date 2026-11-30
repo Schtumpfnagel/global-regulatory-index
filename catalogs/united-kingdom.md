@@ -5,13 +5,13 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `3,537` across `104` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `3,542` across `106` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-kingdom-part-2.md) | [Part 3](united-kingdom-part-3.md)  
-**Last Automated Sync:** `2026-11-30 18:56 UTC`
+**Last Automated Sync:** `2026-11-30 19:59 UTC`
 
 ---
 
-## Issuing Authorities in United Kingdom (104 Authorities)
+## Issuing Authorities in United Kingdom (106 Authorities)
 
 - **[HM Government Legislation](https://www.indexdata.org/united-kingdom/hm-government-legislation/)** (`501` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-government-legislation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government-legislation/feed/)
 - **[HM Treasury](https://www.indexdata.org/united-kingdom/hm-treasury/)** (`304` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-treasury/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-treasury/feed/)
@@ -28,7 +28,7 @@
 - **[Traffic Commissioners for Great Britain](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/)** (`97` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/) | [RSS Feed](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/feed/)
 - **[Ministry of Justice](https://www.indexdata.org/united-kingdom/ministry-of-justice/)** (`87` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ministry-of-justice/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-justice/feed/)
 - **[Department for Work and Pensions](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/)** (`80` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/feed/)
-- **[Environment Agency](https://www.indexdata.org/united-kingdom/environment-agency/)** (`77` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/environment-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/environment-agency/feed/)
+- **[Environment Agency](https://www.indexdata.org/united-kingdom/environment-agency/)** (`80` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/environment-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/environment-agency/feed/)
 - **[Ministry of Defence](https://www.indexdata.org/united-kingdom/ministry-of-defence/)** (`75` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ministry-of-defence/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-defence/feed/)
 - **[HM Government](https://www.indexdata.org/united-kingdom/hm-government/)** (`67` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government/feed/)
 - **[Animal and Plant Health Agency](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/)** (`48` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/feed/)
@@ -107,8 +107,10 @@
 - **[Office of the Public Guardian](https://www.indexdata.org/united-kingdom/office-of-the-public-guardian/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/office-of-the-public-guardian/) | [RSS Feed](https://www.indexdata.org/united-kingdom/office-of-the-public-guardian/feed/)
 - **[Ofqual](https://www.indexdata.org/united-kingdom/ofqual/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ofqual/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ofqual/feed/)
 - **[OpenDataNI](https://www.indexdata.org/united-kingdom/opendatani/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/opendatani/) | [RSS Feed](https://www.indexdata.org/united-kingdom/opendatani/feed/)
+- **[Prime Minister's Office, No 10](https://www.indexdata.org/united-kingdom/prime-minister-s-office-no-10/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/prime-minister-s-office-no-10/) | [RSS Feed](https://www.indexdata.org/united-kingdom/prime-minister-s-office-no-10/feed/)
 - **[Privy Council](https://www.indexdata.org/united-kingdom/privy-council/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/privy-council/) | [RSS Feed](https://www.indexdata.org/united-kingdom/privy-council/feed/)
 - **[Registrar General for England and Wales](https://www.indexdata.org/united-kingdom/registrar-general-for-england-and-wales/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/registrar-general-for-england-and-wales/) | [RSS Feed](https://www.indexdata.org/united-kingdom/registrar-general-for-england-and-wales/feed/)
+- **[Reserve Forces' and Cadets' Associations](https://www.indexdata.org/united-kingdom/reserve-forces-and-cadets-associations/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/reserve-forces-and-cadets-associations/) | [RSS Feed](https://www.indexdata.org/united-kingdom/reserve-forces-and-cadets-associations/feed/)
 - **[Secretary of State and the Lord Chancellor](https://www.indexdata.org/united-kingdom/secretary-of-state-and-the-lord-chancellor/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/secretary-of-state-and-the-lord-chancellor/) | [RSS Feed](https://www.indexdata.org/united-kingdom/secretary-of-state-and-the-lord-chancellor/feed/)
 - **[Secretary of State for Education](https://www.indexdata.org/united-kingdom/secretary-of-state-for-education/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/secretary-of-state-for-education/) | [RSS Feed](https://www.indexdata.org/united-kingdom/secretary-of-state-for-education/feed/)
 - **[Secretary of State for Environment, Food and Rural Affairs](https://www.indexdata.org/united-kingdom/secretary-of-state-for-environment-food-and-rural-affairs/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/secretary-of-state-for-environment-food-and-rural-affairs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/secretary-of-state-for-environment-food-and-rural-affairs/feed/)
@@ -120,7 +122,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 3,537)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 3,542)
 
 ### [HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
@@ -727,6 +729,9 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-govern
 ### [Environment Agency](https://www.indexdata.org/united-kingdom/environment-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/environment-agency/](https://www.indexdata.org/united-kingdom/environment-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/environment-agency/feed/)
 
+- `[`UK-DGOV-d7acc576-0ea-ffef7dc2-7d1`]` **[AIMS Building Compounds — AIMS_Building_Compounds_product_description.pdf](https://www.indexdata.org/aims-building-compounds-aims_building_compounds_product_description-pdf/)** — `2026-11-30` | `5 Pages`
+- `[`UK-DGOV-cc76738e-fc1-9acf776f-52f`]` **[AIMS Spatial Flood Defences (inc. standardised attributes) — AIMS Spatial Flood Defences Product Description.pdf](https://www.indexdata.org/aims-spatial-flood-defences-inc-standardised-attributes-aims-spatial-flood-defences-product-description-pdf/)** — `2026-11-30` | `6 Pages`
+- `[`UK-DGOV-b9d1e95e-0e8-c438c5b9-d56`]` **[AIMS Channel — AIMS_Channel_product_description.pdf](https://www.indexdata.org/aims-channel-aims_channel_product_description-pdf/)** — `2026-11-30` | `5 Pages`
 - `[`UK-DGOV-ff48e392-ab6-d1aedd93-749`]` **[Flood Map for Planning – Surface Water Spatial Planning Depths – Climate Change — Surface Water Spatial Planning Product Description.pdf](https://www.indexdata.org/flood-map-for-planning-surface-water-spatial-planning-depths-climate-change-surface-water-spatial-planning-product-description-pdf-2/)** — `2026-11-20` | `9 Pages`
 - `[`UK-DGOV-e4698ae1-184-096e9026-3d9`]` **[Rivers and Sea defended and undefended flood risk depths – present day — Rivers_and_Sea_Defended_and_Undefended_Depths_Product_Description.pdf](https://www.indexdata.org/rivers-and-sea-defended-and-undefended-flood-risk-depths-present-day-rivers_and_sea_defended_and_undefended_depths_product_description-pdf-2/)** — `2026-11-20` | `10 Pages`
 - `[`UK-DGOV-dfd734fb-cc6-c258aeef-9ea`]` **[Flood Map for Planning – Surface Water Spatial Planning Extents – Present Day — Surface Water Spatial Planning Product Description.pdf](https://www.indexdata.org/flood-map-for-planning-surface-water-spatial-planning-extents-present-day-surface-water-spatial-planning-product-description-pdf-2/)** — `2026-11-20` | `9 Pages`
@@ -1347,25 +1352,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/uk-visas-
 - `[`UK-GOV-cb554ffd-0b1c-4dad-938f-3fd533c16a91-1`]` **[Ethiopia: country policy and information notes — Country policy and information note: sufficiency of protection, Ethiopia, October 2026](https://www.indexdata.org/ethiopia-country-policy-and-information-notes-country-policy-and-information-note-sufficiency-of-protection-ethiopia-october-2026/)** — `2026-11-13` | `74 Pages`
 - `[`UK-GOV-7c9f4e17-3192-4980-b950-5e3f6e4505e0-1`]` **[Family life and exceptional circumstances: caseworker guidance — Family life (as a partner or parent) and exceptional circumstances](https://www.indexdata.org/family-life-and-exceptional-circumstances-caseworker-guidance-family-life-as-a-partner-or-parent-and-exceptional-circumstances/)** — `2026-11-05` | `91 Pages`
 
-### [HM Treasury](https://www.indexdata.org/united-kingdom/hm-treasury/)
-Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-treasury/](https://www.indexdata.org/united-kingdom/hm-treasury/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-treasury/feed/)
-
-- `[`UK-GOV-d20bdb61-884f-4b30-9fb9-0fabb63a6496-2`]` **[Treasury Minutes – November 2026 — Treasury Minutes - November 2026 (Accessible)](https://www.indexdata.org/treasury-minutes-november-2026-treasury-minutes-november-2026-accessible/)** — `2026-11-26` | `35 Pages`
-- `[`UK-GOV-d20bdb61-884f-4b30-9fb9-0fabb63a6496-1`]` **[Treasury Minutes – November 2026 — Treasury Minutes - November 2026](https://www.indexdata.org/treasury-minutes-november-2026-treasury-minutes-november-2026/)** — `2026-11-26` | `40 Pages`
-- `[`UKSI-2026-1218`]` **[The Individual Savings Account (Amendment and Revocation) Regulations 2026](https://www.indexdata.org/the-individual-savings-account-amendment-and-revocation-regulations-2026/)** — `2026-11-19` | `7 Pages`
-- `[`UKSI-2026-1217`]` **[The Value Added Tax (Drugs and Medicines) (Health and Welfare) Order 2026](https://www.indexdata.org/the-value-added-tax-drugs-and-medicines-health-and-welfare-order-2026/)** — `2026-11-19` | `2 Pages`
-- `[`UKSI-2026-1219`]` **[The Financial Services and Markets Act 2000 (Cryptoassets) (Miscellaneous Amendments) Regulations 2026](https://www.indexdata.org/the-financial-services-and-markets-act-2000-cryptoassets-miscellaneous-amendments-regulations-2026/)** — `2026-11-18` | `12 Pages`
-- `[`UKSI-2026-1215`]` **[The Financial Services and Markets Act 2023 (Addition of Relevant Enactments) Regulations 2026](https://www.indexdata.org/the-financial-services-and-markets-act-2023-addition-of-relevant-enactments-regulations-2026/)** — `2026-11-18` | `4 Pages`
-- `[`UKSI-2026-1206`]` **[The Bank Levy (Definitions and Amendments) Regulations 2026](https://www.indexdata.org/the-bank-levy-definitions-and-amendments-regulations-2026/)** — `2026-11-16` | `4 Pages`
-- `[`UKSI-2026-1203`]` **[The Critical Third Parties (Designation) (Amendment) Regulations 2026](https://www.indexdata.org/the-critical-third-parties-designation-amendment-regulations-2026/)** — `2026-11-16` | `2 Pages`
-- `[`UKSI-2026-1183`]` **[The Collective Investment Schemes (Amendment etc.) (EU Exit) (Amendment) Regulations 2026](https://www.indexdata.org/the-collective-investment-schemes-amendment-etc-eu-exit-amendment-regulations-2026/)** — `2026-11-10` | `2 Pages`
-- `[`UK-GOV-908aba65-a6f6-4251-b428-c9ca8f2824ab-2`]` **[OSCAR guidance for Budgeting (Plans and Outturn) — Outturn recording guidance for OSCAR](https://www.indexdata.org/oscar-guidance-for-budgeting-plans-and-outturn-outturn-recording-guidance-for-oscar/)** — `2026-11-10` | `102 Pages`
-- `[`UK-GOV-908aba65-a6f6-4251-b428-c9ca8f2824ab-1`]` **[OSCAR guidance for Budgeting (Plans and Outturn) — Plans recording guidance for OSCAR](https://www.indexdata.org/oscar-guidance-for-budgeting-plans-and-outturn-plans-recording-guidance-for-oscar/)** — `2026-11-10` | `97 Pages`
-- `[`UK-GOV-04a67d60-7303-40e6-bf00-c32acf202469-1`]` **[Analysis of the impact of government energy support on household incomes in England](https://www.indexdata.org/analysis-of-the-impact-of-government-energy-support-on-household-incomes-in-england/)** — `2026-11-03` | `5 Pages`
-- `[`UKSI-2026-1155`]` **[The Customs (Tariff and Miscellaneous Amendments) (No. 7) Regulations 2026](https://www.indexdata.org/the-customs-tariff-and-miscellaneous-amendments-no-7-regulations-2026/)** — `2026-11-02` | `4 Pages`
-- `[`UKSI-2026-1154`]` **[The Financial Services (Gibraltar) (Amendment) (EU Exit) Regulations 2026](https://www.indexdata.org/the-financial-services-gibraltar-amendment-eu-exit-regulations-2026/)** — `2026-11-02` | `2 Pages`
-- `[`UKPGA-2026-28`]` **[Sovereign Grant Act 2026](https://www.indexdata.org/sovereign-grant-act-2026/)** — `2026-11-02` | `9 Pages`
-
 ### [Medicines and Healthcare products Regulatory Agency](https://www.indexdata.org/united-kingdom/medicines-and-healthcare-products-regulatory-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/medicines-and-healthcare-products-regulatory-agency/](https://www.indexdata.org/united-kingdom/medicines-and-healthcare-products-regulatory-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/medicines-and-healthcare-products-regulatory-agency/feed/)
 
@@ -1420,6 +1406,24 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/foreign-c
 - `[`UK-GOV-afa320c6-4d57-4b3e-add0-47ef39af8011-40`]` **[Russia: list of designations and sanctions notices — Sanctions Notice, Russia, 17 November 2026](https://www.indexdata.org/russia-list-of-designations-and-sanctions-notices-sanctions-notice-russia-17-november-2026/)** — `2026-11-20` | `4 Pages`
 - `[`UK-GOV-bcaf7da2-49f0-4d7c-a169-b1f26011a589-1`]` **[UK/Korea: Agreement on the Protection of Classified Military Information &#91;TS No.44/2026&#93;](https://www.indexdata.org/uk-korea-agreement-on-the-protection-of-classified-military-information-ts-no-44-2026/)** — `2026-11-09` | `15 Pages`
 - `[`UK-GOV-11a74320-cdb0-45e4-931f-53d099e38416-1`]` **[Hong Kong International Convention for the Safe and Environmentally Sound Recycling of Ships, 2009 &#91;MS No.12/2026&#93;](https://www.indexdata.org/hong-kong-international-convention-for-the-safe-and-environmentally-sound-recycling-of-ships-2009-ms-no-12-2026/)** — `2026-11-09` | `64 Pages`
+
+### [HM Treasury](https://www.indexdata.org/united-kingdom/hm-treasury/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-treasury/](https://www.indexdata.org/united-kingdom/hm-treasury/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-treasury/feed/)
+
+- `[`UK-GOV-d20bdb61-884f-4b30-9fb9-0fabb63a6496-2`]` **[Treasury Minutes – November 2026 — Treasury Minutes - November 2026 (Accessible)](https://www.indexdata.org/treasury-minutes-november-2026-treasury-minutes-november-2026-accessible/)** — `2026-11-26` | `35 Pages`
+- `[`UK-GOV-d20bdb61-884f-4b30-9fb9-0fabb63a6496-1`]` **[Treasury Minutes – November 2026 — Treasury Minutes - November 2026](https://www.indexdata.org/treasury-minutes-november-2026-treasury-minutes-november-2026/)** — `2026-11-26` | `40 Pages`
+- `[`UKSI-2026-1218`]` **[The Individual Savings Account (Amendment and Revocation) Regulations 2026](https://www.indexdata.org/the-individual-savings-account-amendment-and-revocation-regulations-2026/)** — `2026-11-19` | `7 Pages`
+- `[`UKSI-2026-1217`]` **[The Value Added Tax (Drugs and Medicines) (Health and Welfare) Order 2026](https://www.indexdata.org/the-value-added-tax-drugs-and-medicines-health-and-welfare-order-2026/)** — `2026-11-19` | `2 Pages`
+- `[`UKSI-2026-1219`]` **[The Financial Services and Markets Act 2000 (Cryptoassets) (Miscellaneous Amendments) Regulations 2026](https://www.indexdata.org/the-financial-services-and-markets-act-2000-cryptoassets-miscellaneous-amendments-regulations-2026/)** — `2026-11-18` | `12 Pages`
+- `[`UKSI-2026-1215`]` **[The Financial Services and Markets Act 2023 (Addition of Relevant Enactments) Regulations 2026](https://www.indexdata.org/the-financial-services-and-markets-act-2023-addition-of-relevant-enactments-regulations-2026/)** — `2026-11-18` | `4 Pages`
+- `[`UKSI-2026-1206`]` **[The Bank Levy (Definitions and Amendments) Regulations 2026](https://www.indexdata.org/the-bank-levy-definitions-and-amendments-regulations-2026/)** — `2026-11-16` | `4 Pages`
+- `[`UKSI-2026-1203`]` **[The Critical Third Parties (Designation) (Amendment) Regulations 2026](https://www.indexdata.org/the-critical-third-parties-designation-amendment-regulations-2026/)** — `2026-11-16` | `2 Pages`
+- `[`UKSI-2026-1183`]` **[The Collective Investment Schemes (Amendment etc.) (EU Exit) (Amendment) Regulations 2026](https://www.indexdata.org/the-collective-investment-schemes-amendment-etc-eu-exit-amendment-regulations-2026/)** — `2026-11-10` | `2 Pages`
+- `[`UK-GOV-908aba65-a6f6-4251-b428-c9ca8f2824ab-2`]` **[OSCAR guidance for Budgeting (Plans and Outturn) — Outturn recording guidance for OSCAR](https://www.indexdata.org/oscar-guidance-for-budgeting-plans-and-outturn-outturn-recording-guidance-for-oscar/)** — `2026-11-10` | `102 Pages`
+- `[`UK-GOV-908aba65-a6f6-4251-b428-c9ca8f2824ab-1`]` **[OSCAR guidance for Budgeting (Plans and Outturn) — Plans recording guidance for OSCAR](https://www.indexdata.org/oscar-guidance-for-budgeting-plans-and-outturn-plans-recording-guidance-for-oscar/)** — `2026-11-10` | `97 Pages`
+- `[`UK-GOV-04a67d60-7303-40e6-bf00-c32acf202469-1`]` **[Analysis of the impact of government energy support on household incomes in England](https://www.indexdata.org/analysis-of-the-impact-of-government-energy-support-on-household-incomes-in-england/)** — `2026-11-03` | `5 Pages`
+- `[`UKSI-2026-1155`]` **[The Customs (Tariff and Miscellaneous Amendments) (No. 7) Regulations 2026](https://www.indexdata.org/the-customs-tariff-and-miscellaneous-amendments-no-7-regulations-2026/)** — `2026-11-02` | `4 Pages`
+- `[`UKSI-2026-1154`]` **[The Financial Services (Gibraltar) (Amendment) (EU Exit) Regulations 2026](https://www.indexdata.org/the-financial-services-gibraltar-amendment-eu-exit-regulations-2026/)** — `2026-11-02` | `2 Pages`
 
 ### [National Audit Office](https://www.indexdata.org/united-kingdom/national-audit-office/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/national-audit-office/](https://www.indexdata.org/united-kingdom/national-audit-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/national-audit-office/feed/)
@@ -1490,22 +1494,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/office-fo
 - `[`UK-GOV-4e5cc6c9-892d-4875-915e-2b75e8ba11a8-1`]` **[Experiences of harms from smart products in the home — Experiences of harms from smart products in the home report](https://www.indexdata.org/experiences-of-harms-from-smart-products-in-the-home-experiences-of-harms-from-smart-products-in-the-home-report/)** — `2026-11-17` | `53 Pages`
 - `[`UK-GOV-c5ead714-6431-4f5e-a69c-1308a63644e1-1`]` **[Product Recall: ELKA Rainwear Chemical Coverall with Helmet Hood (2611-0030) — Link to Product Image and PDF](https://www.indexdata.org/product-recall-elka-rainwear-chemical-coverall-with-helmet-hood-2611-0030-link-to-product-image-and-pdf/)** — `2026-11-12` | `2 Pages`
 
-### [Maritime and Coastguard Agency](https://www.indexdata.org/united-kingdom/maritime-and-coastguard-agency/)
-Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/maritime-and-coastguard-agency/](https://www.indexdata.org/united-kingdom/maritime-and-coastguard-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/maritime-and-coastguard-agency/feed/)
-
-- `[`UK-GOV-5f20a45e-7631-11e4-a3cb-005056011aef-9`]` **[Survey and inspection of fishing vessels chapters 1 to 17 (MSIS 27) — Chapter 7: Structural fire protection (MSIS 27)](https://www.indexdata.org/survey-and-inspection-of-fishing-vessels-chapters-1-to-17-msis-27-chapter-7-structural-fire-protection-msis-27/)** — `2026-11-13` | `21 Pages`
-- `[`UK-GOV-5f20a45e-7631-11e4-a3cb-005056011aef-8`]` **[Survey and inspection of fishing vessels chapters 1 to 17 (MSIS 27) — Chapter 6: Electrical equipment and installations (MSIS 27)](https://www.indexdata.org/survey-and-inspection-of-fishing-vessels-chapters-1-to-17-msis-27-chapter-6-electrical-equipment-and-installations-msis-27/)** — `2026-11-13` | `18 Pages`
-- `[`UK-GOV-5f20a45e-7631-11e4-a3cb-005056011aef-7`]` **[Survey and inspection of fishing vessels chapters 1 to 17 (MSIS 27) — Chapter 5: Bilge pumping arrangements (MSIS 27)](https://www.indexdata.org/survey-and-inspection-of-fishing-vessels-chapters-1-to-17-msis-27-chapter-5-bilge-pumping-arrangements-msis-27/)** — `2026-11-13` | `16 Pages`
-- `[`UK-GOV-5f20a45e-7631-11e4-a3cb-005056011aef-6`]` **[Survey and inspection of fishing vessels chapters 1 to 17 (MSIS 27) — Chapter 4: Machinery (MSIS 27)](https://www.indexdata.org/survey-and-inspection-of-fishing-vessels-chapters-1-to-17-msis-27-chapter-4-machinery-msis-27/)** — `2026-11-13` | `53 Pages`
-- `[`UK-GOV-5f20a45e-7631-11e4-a3cb-005056011aef-5`]` **[Survey and inspection of fishing vessels chapters 1 to 17 (MSIS 27) — Chapter 3: Stability part C (MSIS 27)](https://www.indexdata.org/survey-and-inspection-of-fishing-vessels-chapters-1-to-17-msis-27-chapter-3-stability-part-c-msis-27/)** — `2026-11-13` | `30 Pages`
-- `[`UK-GOV-5f20a45e-7631-11e4-a3cb-005056011aef-4`]` **[Survey and inspection of fishing vessels chapters 1 to 17 (MSIS 27) — Chapter 3: Stability part B (MSIS 27)](https://www.indexdata.org/survey-and-inspection-of-fishing-vessels-chapters-1-to-17-msis-27-chapter-3-stability-part-b-msis-27/)** — `2026-11-13` | `61 Pages`
-- `[`UK-GOV-5f20a45e-7631-11e4-a3cb-005056011aef-3`]` **[Survey and inspection of fishing vessels chapters 1 to 17 (MSIS 27) — Chapter 3: Stability part A (MSIS 27)](https://www.indexdata.org/survey-and-inspection-of-fishing-vessels-chapters-1-to-17-msis-27-chapter-3-stability-part-a-msis-27/)** — `2026-11-13` | `19 Pages`
-- `[`UK-GOV-5f20a45e-7631-11e4-a3cb-005056011aef-21`]` **[Survey and inspection of fishing vessels chapters 1 to 17 (MSIS 27) — MSIS 27 chapter 1 appendix B](https://www.indexdata.org/survey-and-inspection-of-fishing-vessels-chapters-1-to-17-msis-27-msis-27-chapter-1-appendix-b/)** — `2026-11-13` | `40 Pages`
-- `[`UK-GOV-d8b328dc-24e4-4c8a-a5dd-e093eec06210-1`]` **[Use and perceptions of the definition of 'pleasure vessel'](https://www.indexdata.org/use-and-perceptions-of-the-definition-of-pleasure-vessel/)** — `2026-11-10` | `13 Pages`
-- `[`UK-GOV-2274d4a4-1c1e-43d2-9387-94db5d4c3e16-2`]` **[Royal Navy Memorandums of Understanding — Engineering Royal Naval Conversion Flow Diagrams](https://www.indexdata.org/royal-navy-memorandums-of-understanding-engineering-royal-naval-conversion-flow-diagrams/)** — `2026-11-03` | `6 Pages`
-- `[`UK-GOV-691ad336-1984-4453-a51c-9a7259a3a91a-1`]` **[How to apply for a UK Certificate of Proficiency for Able Seafarer Engine — Able seafarer engine CoP (MSF 4284)](https://www.indexdata.org/how-to-apply-for-a-uk-certificate-of-proficiency-for-able-seafarer-engine-able-seafarer-engine-cop-msf-4284/)** — `2026-11-01` | `4 Pages`
-- `[`UK-GOV-5f209bab-7631-11e4-a3cb-005056011aef-1`]` **[How to apply for a UK Certificate of Proficiency for Able Seafarer Deck — MSF 4310 Application for a certificate of proficiency as able seafarer deck regulation II/5](https://www.indexdata.org/how-to-apply-for-a-uk-certificate-of-proficiency-for-able-seafarer-deck-msf-4310-application-for-a-certificate-of-proficiency-as-able-seafarer-deck-regulation-ii-5/)** — `2026-11-01` | `4 Pages`
-
 ### [Veterinary Medicines Directorate](https://www.indexdata.org/united-kingdom/veterinary-medicines-directorate/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/veterinary-medicines-directorate/](https://www.indexdata.org/united-kingdom/veterinary-medicines-directorate/) | [RSS Feed](https://www.indexdata.org/united-kingdom/veterinary-medicines-directorate/feed/)
 
@@ -1552,20 +1540,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-passpo
 - `[`UK-GOV-5e16d17e-7631-11e4-a3cb-005056011aef-1`]` **[Application form to correct details on a death registration](https://www.indexdata.org/application-form-to-correct-details-on-a-death-registration/)** — `2026-11-09` | `4 Pages`
 - `[`UK-GOV-5e16d134-7631-11e4-a3cb-005056011aef-1`]` **[Application form to remove the wrong father's details from a birth registration](https://www.indexdata.org/application-form-to-remove-the-wrong-fathers-details-from-a-birth-registration/)** — `2026-11-09` | `4 Pages`
 
-### [Department for Energy Security and Net Zero](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/)
-Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/feed/)
-
-- `[`UK-GOV-eba9c5bb-9150-4c4d-bfc3-8990a5bfb837-2`]` **[Apply for the Heat Network Efficiency Scheme (HNES) Round 14 — Heat Network Efficiency Scheme (HNES): overview](https://www.indexdata.org/apply-for-the-heat-network-efficiency-scheme-hnes-round-14-heat-network-efficiency-scheme-hnes-overview/)** — `2026-11-30` | `16 Pages`
-- `[`UK-GOV-eba9c5bb-9150-4c4d-bfc3-8990a5bfb837-1`]` **[Apply for the Heat Network Efficiency Scheme (HNES) Round 14 — Heat Network Efficiency Scheme (HNES): guidance for applicants](https://www.indexdata.org/apply-for-the-heat-network-efficiency-scheme-hnes-round-14-heat-network-efficiency-scheme-hnes-guidance-for-applicants/)** — `2026-11-30` | `83 Pages`
-- `[`UK-GOV-bd49a24b-4348-4d3b-93cd-639e17c7e71b-1`]` **[Metrics to assess overheating risk in UK houses using home energy survey data — Metrics to assess overheating risk in UK houses based on home energy survey data](https://www.indexdata.org/metrics-to-assess-overheating-risk-in-uk-houses-using-home-energy-survey-data-metrics-to-assess-overheating-risk-in-uk-houses-based-on-home-energy-survey-data/)** — `2026-11-30` | `168 Pages`
-- `[`UK-GOV-9983d47a-5ffb-4c96-ab87-fee4e6a05f24-1`]` **[Global Whole Life Carbon Tracker](https://www.indexdata.org/global-whole-life-carbon-tracker/)** — `2026-11-30` | `115 Pages`
-- `[`UKSI-2026-1222`]` **[The Electricity (Individual Exemption from the Requirement for a Transmission Licence) (Dogger Bank A) (Amendment) Order 2026](https://www.indexdata.org/the-electricity-individual-exemption-from-the-requirement-for-a-transmission-licence-dogger-bank-a-amendment-order-2026/)** — `2026-11-18` | `2 Pages`
-- `[`UK-GOV-5e2e81e5-7631-11e4-a3cb-005056011aef-19`]` **[Oil and gas: inspection strategy and enforcement activity — The Offshore Environmental Civil Sanctions Regulations 2018 – Guidance Document (updated December 2020).](https://www.indexdata.org/oil-and-gas-inspection-strategy-and-enforcement-activity-the-offshore-environmental-civil-sanctions-regulations-2018-guidance-document-updated-december-2020/)** — `2026-11-13` | `25 Pages`
-- `[`UK-GOV-05d317a6-56f3-47cf-9a1f-7f2660ecd9fe-3`]` **[Voluntary carbon and nature markets: raising integrity — Voluntary carbon and nature markets: raising integrity - summary of responses](https://www.indexdata.org/voluntary-carbon-and-nature-markets-raising-integrity-voluntary-carbon-and-nature-markets-raising-integrity-summary-of-responses/)** — `2026-11-12` | `64 Pages`
-- `[`UK-GOV-05d317a6-56f3-47cf-9a1f-7f2660ecd9fe-2`]` **[Voluntary carbon and nature markets: raising integrity — Voluntary carbon and nature markets: raising integrity - government response](https://www.indexdata.org/voluntary-carbon-and-nature-markets-raising-integrity-voluntary-carbon-and-nature-markets-raising-integrity-government-response/)** — `2026-11-12` | `35 Pages`
-- `[`UK-GOV-05d317a6-56f3-47cf-9a1f-7f2660ecd9fe-1`]` **[Voluntary carbon and nature markets: raising integrity — Voluntary carbon and nature markets: raising integrity - consultation document](https://www.indexdata.org/voluntary-carbon-and-nature-markets-raising-integrity-voluntary-carbon-and-nature-markets-raising-integrity-consultation-document/)** — `2026-11-12` | `73 Pages`
-- `[`UKSI-2026-1151`]` **[The Contracts for Difference (Electricity Supplier Obligations) (Amendment) Regulations 2026](https://www.indexdata.org/the-contracts-for-difference-electricity-supplier-obligations-amendment-regulations-2026/)** — `2026-11-02` | `2 Pages`
-
 ### [Department of Health and Social Care](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/feed/)
 
@@ -1580,6 +1554,20 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 - `[`UKSI-2026-1184`]` **[The National Health Service (Pharmaceutical and Local Pharmaceutical Services) (Amendment) (No. 3) Regulations 2026](https://www.indexdata.org/the-national-health-service-pharmaceutical-and-local-pharmaceutical-services-amendment-no-3-regulations-2026/)** — `2026-11-11` | `8 Pages`
 - `[`UK-GOV-c1dcb42a-b78b-44da-a00b-cafbf6d11044-1`]` **[Free sugars in processed fruit and vegetables: SACN statement — Free sugars in processed fruit and vegetables: SACN statement - full report](https://www.indexdata.org/free-sugars-in-processed-fruit-and-vegetables-sacn-statement-free-sugars-in-processed-fruit-and-vegetables-sacn-statement-full-report/)** — `2026-11-10` | `63 Pages`
 
+### [Maritime and Coastguard Agency](https://www.indexdata.org/united-kingdom/maritime-and-coastguard-agency/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/maritime-and-coastguard-agency/](https://www.indexdata.org/united-kingdom/maritime-and-coastguard-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/maritime-and-coastguard-agency/feed/)
+
+- `[`UK-GOV-5f20a45e-7631-11e4-a3cb-005056011aef-9`]` **[Survey and inspection of fishing vessels chapters 1 to 17 (MSIS 27) — Chapter 7: Structural fire protection (MSIS 27)](https://www.indexdata.org/survey-and-inspection-of-fishing-vessels-chapters-1-to-17-msis-27-chapter-7-structural-fire-protection-msis-27/)** — `2026-11-13` | `21 Pages`
+- `[`UK-GOV-5f20a45e-7631-11e4-a3cb-005056011aef-8`]` **[Survey and inspection of fishing vessels chapters 1 to 17 (MSIS 27) — Chapter 6: Electrical equipment and installations (MSIS 27)](https://www.indexdata.org/survey-and-inspection-of-fishing-vessels-chapters-1-to-17-msis-27-chapter-6-electrical-equipment-and-installations-msis-27/)** — `2026-11-13` | `18 Pages`
+- `[`UK-GOV-5f20a45e-7631-11e4-a3cb-005056011aef-7`]` **[Survey and inspection of fishing vessels chapters 1 to 17 (MSIS 27) — Chapter 5: Bilge pumping arrangements (MSIS 27)](https://www.indexdata.org/survey-and-inspection-of-fishing-vessels-chapters-1-to-17-msis-27-chapter-5-bilge-pumping-arrangements-msis-27/)** — `2026-11-13` | `16 Pages`
+- `[`UK-GOV-5f20a45e-7631-11e4-a3cb-005056011aef-6`]` **[Survey and inspection of fishing vessels chapters 1 to 17 (MSIS 27) — Chapter 4: Machinery (MSIS 27)](https://www.indexdata.org/survey-and-inspection-of-fishing-vessels-chapters-1-to-17-msis-27-chapter-4-machinery-msis-27/)** — `2026-11-13` | `53 Pages`
+- `[`UK-GOV-5f20a45e-7631-11e4-a3cb-005056011aef-5`]` **[Survey and inspection of fishing vessels chapters 1 to 17 (MSIS 27) — Chapter 3: Stability part C (MSIS 27)](https://www.indexdata.org/survey-and-inspection-of-fishing-vessels-chapters-1-to-17-msis-27-chapter-3-stability-part-c-msis-27/)** — `2026-11-13` | `30 Pages`
+- `[`UK-GOV-5f20a45e-7631-11e4-a3cb-005056011aef-4`]` **[Survey and inspection of fishing vessels chapters 1 to 17 (MSIS 27) — Chapter 3: Stability part B (MSIS 27)](https://www.indexdata.org/survey-and-inspection-of-fishing-vessels-chapters-1-to-17-msis-27-chapter-3-stability-part-b-msis-27/)** — `2026-11-13` | `61 Pages`
+- `[`UK-GOV-5f20a45e-7631-11e4-a3cb-005056011aef-3`]` **[Survey and inspection of fishing vessels chapters 1 to 17 (MSIS 27) — Chapter 3: Stability part A (MSIS 27)](https://www.indexdata.org/survey-and-inspection-of-fishing-vessels-chapters-1-to-17-msis-27-chapter-3-stability-part-a-msis-27/)** — `2026-11-13` | `19 Pages`
+- `[`UK-GOV-5f20a45e-7631-11e4-a3cb-005056011aef-21`]` **[Survey and inspection of fishing vessels chapters 1 to 17 (MSIS 27) — MSIS 27 chapter 1 appendix B](https://www.indexdata.org/survey-and-inspection-of-fishing-vessels-chapters-1-to-17-msis-27-msis-27-chapter-1-appendix-b/)** — `2026-11-13` | `40 Pages`
+- `[`UK-GOV-d8b328dc-24e4-4c8a-a5dd-e093eec06210-1`]` **[Use and perceptions of the definition of 'pleasure vessel'](https://www.indexdata.org/use-and-perceptions-of-the-definition-of-pleasure-vessel/)** — `2026-11-10` | `13 Pages`
+- `[`UK-GOV-2274d4a4-1c1e-43d2-9387-94db5d4c3e16-2`]` **[Royal Navy Memorandums of Understanding — Engineering Royal Naval Conversion Flow Diagrams](https://www.indexdata.org/royal-navy-memorandums-of-understanding-engineering-royal-naval-conversion-flow-diagrams/)** — `2026-11-03` | `6 Pages`
+
 ### [NHS England](https://www.indexdata.org/united-kingdom/nhs-england/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/nhs-england/](https://www.indexdata.org/united-kingdom/nhs-england/) | [RSS Feed](https://www.indexdata.org/united-kingdom/nhs-england/feed/)
 
@@ -1593,6 +1581,19 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/nhs-engla
 - `[`UK-GOV-fa0d7da0-d7b6-460b-814b-5d0fd314dcd6-2`]` **[Cervical screening: colposcopy — Cervical screening: having a colposcopy (Arabic)](https://www.indexdata.org/cervical-screening-colposcopy-cervical-screening-having-a-colposcopy-arabic/)** — `2026-11-13` | `12 Pages`
 - `[`UK-GOV-fa0d7da0-d7b6-460b-814b-5d0fd314dcd6-11`]` **[Cervical screening: colposcopy — Cervical screening: having a colposcopy (Urdu)](https://www.indexdata.org/cervical-screening-colposcopy-cervical-screening-having-a-colposcopy-urdu/)** — `2026-11-13` | `12 Pages`
 - `[`UK-GOV-fa0d7da0-d7b6-460b-814b-5d0fd314dcd6-10`]` **[Cervical screening: colposcopy — Cervical screening: having a colposcopy (Punjabi)](https://www.indexdata.org/cervical-screening-colposcopy-cervical-screening-having-a-colposcopy-punjabi/)** — `2026-11-13` | `12 Pages`
+
+### [Department for Energy Security and Net Zero](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/feed/)
+
+- `[`UK-GOV-eba9c5bb-9150-4c4d-bfc3-8990a5bfb837-2`]` **[Apply for the Heat Network Efficiency Scheme (HNES) Round 14 — Heat Network Efficiency Scheme (HNES): overview](https://www.indexdata.org/apply-for-the-heat-network-efficiency-scheme-hnes-round-14-heat-network-efficiency-scheme-hnes-overview/)** — `2026-11-30` | `16 Pages`
+- `[`UK-GOV-eba9c5bb-9150-4c4d-bfc3-8990a5bfb837-1`]` **[Apply for the Heat Network Efficiency Scheme (HNES) Round 14 — Heat Network Efficiency Scheme (HNES): guidance for applicants](https://www.indexdata.org/apply-for-the-heat-network-efficiency-scheme-hnes-round-14-heat-network-efficiency-scheme-hnes-guidance-for-applicants/)** — `2026-11-30` | `83 Pages`
+- `[`UK-GOV-bd49a24b-4348-4d3b-93cd-639e17c7e71b-1`]` **[Metrics to assess overheating risk in UK houses using home energy survey data — Metrics to assess overheating risk in UK houses based on home energy survey data](https://www.indexdata.org/metrics-to-assess-overheating-risk-in-uk-houses-using-home-energy-survey-data-metrics-to-assess-overheating-risk-in-uk-houses-based-on-home-energy-survey-data/)** — `2026-11-30` | `168 Pages`
+- `[`UK-GOV-9983d47a-5ffb-4c96-ab87-fee4e6a05f24-1`]` **[Global Whole Life Carbon Tracker](https://www.indexdata.org/global-whole-life-carbon-tracker/)** — `2026-11-30` | `115 Pages`
+- `[`UKSI-2026-1222`]` **[The Electricity (Individual Exemption from the Requirement for a Transmission Licence) (Dogger Bank A) (Amendment) Order 2026](https://www.indexdata.org/the-electricity-individual-exemption-from-the-requirement-for-a-transmission-licence-dogger-bank-a-amendment-order-2026/)** — `2026-11-18` | `2 Pages`
+- `[`UK-GOV-5e2e81e5-7631-11e4-a3cb-005056011aef-19`]` **[Oil and gas: inspection strategy and enforcement activity — The Offshore Environmental Civil Sanctions Regulations 2018 – Guidance Document (updated December 2020).](https://www.indexdata.org/oil-and-gas-inspection-strategy-and-enforcement-activity-the-offshore-environmental-civil-sanctions-regulations-2018-guidance-document-updated-december-2020/)** — `2026-11-13` | `25 Pages`
+- `[`UK-GOV-05d317a6-56f3-47cf-9a1f-7f2660ecd9fe-3`]` **[Voluntary carbon and nature markets: raising integrity — Voluntary carbon and nature markets: raising integrity - summary of responses](https://www.indexdata.org/voluntary-carbon-and-nature-markets-raising-integrity-voluntary-carbon-and-nature-markets-raising-integrity-summary-of-responses/)** — `2026-11-12` | `64 Pages`
+- `[`UK-GOV-05d317a6-56f3-47cf-9a1f-7f2660ecd9fe-2`]` **[Voluntary carbon and nature markets: raising integrity — Voluntary carbon and nature markets: raising integrity - government response](https://www.indexdata.org/voluntary-carbon-and-nature-markets-raising-integrity-voluntary-carbon-and-nature-markets-raising-integrity-government-response/)** — `2026-11-12` | `35 Pages`
+- `[`UK-GOV-05d317a6-56f3-47cf-9a1f-7f2660ecd9fe-1`]` **[Voluntary carbon and nature markets: raising integrity — Voluntary carbon and nature markets: raising integrity - consultation document](https://www.indexdata.org/voluntary-carbon-and-nature-markets-raising-integrity-voluntary-carbon-and-nature-markets-raising-integrity-consultation-document/)** — `2026-11-12` | `73 Pages`
 
 ### [Department for Work and Pensions](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/feed/)
@@ -1677,16 +1678,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/building-
 - `[`UK-GOV-a2cf3e7a-e9e6-45a0-8ba5-32c057afd949-2`]` **[Resources for communications network providers — 23 June 2020: Market Engagement Event Slide Deck](https://www.indexdata.org/resources-for-communications-network-providers-23-june-2020-market-engagement-event-slide-deck/)** — `2026-11-18` | `41 Pages`
 - `[`UK-GOV-a2cf3e7a-e9e6-45a0-8ba5-32c057afd949-1`]` **[Resources for communications network providers — February 2020: Market engagement presentation](https://www.indexdata.org/resources-for-communications-network-providers-february-2020-market-engagement-presentation/)** — `2026-11-18` | `37 Pages`
 
-### [Department for Digital, Culture, Media and Sport](https://www.indexdata.org/united-kingdom/department-for-digital-culture-media-and-sport/)
-Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-digital-culture-media-and-sport/](https://www.indexdata.org/united-kingdom/department-for-digital-culture-media-and-sport/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-digital-culture-media-and-sport/feed/)
-
-- `[`UK-GOV-8bfb73db-a696-4b3b-8fea-fa4d47d4e0b4-1`]` **[Share the Essential Digital Skills Framework — Essential Digital Skills Framework - Partner pack](https://www.indexdata.org/share-the-essential-digital-skills-framework-essential-digital-skills-framework-partner-pack/)** — `2026-11-30` | `12 Pages`
-- `[`UK-GOV-5b277e8e-dad0-4302-8d4c-d3068089ab79-1`]` **[Telecoms Minister Ian Murray writes to telecoms bosses — Minister Murrary letter to telecoms CEOs](https://www.indexdata.org/telecoms-minister-ian-murray-writes-to-telecoms-bosses-minister-murrary-letter-to-telecoms-ceos/)** — `2026-11-30` | `2 Pages`
-- `[`UKSI-2026-1201`]` **[The Online Safety Act 2023 (Commencement No. 8) Regulations 2026](https://www.indexdata.org/the-online-safety-act-2023-commencement-no-8-regulations-2026/)** — `2026-11-11` | `4 Pages`
-- `[`UKSI-2026-1179`]` **[The Radio Selection Services (Designation) Regulations 2026](https://www.indexdata.org/the-radio-selection-services-designation-regulations-2026/)** — `2026-11-10` | `4 Pages`
-- `[`UK-GOV-03a4663f-565d-45c7-983f-ca6b2dbeb4df-1`]` **[2026 Remembrance Sunday commemorations: order of service](https://www.indexdata.org/2026-remembrance-sunday-commemorations-order-of-service/)** — `2026-11-08` | `4 Pages`
-- `[`UKSI-2026-1149`]` **[The Charities (Russell-Cotes Art Gallery and Museum) Order 2026](https://www.indexdata.org/the-charities-russell-cotes-art-gallery-and-museum-order-2026/)** — `2026-11-02` | `12 Pages`
-
 ### [Cabinet Office](https://www.indexdata.org/united-kingdom/cabinet-office/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/cabinet-office/](https://www.indexdata.org/united-kingdom/cabinet-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/cabinet-office/feed/)
 
@@ -1704,6 +1695,15 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/civil-nuc
 - `[`UK-GOV-5f65a883-7631-11e4-a3cb-005056011aef-3`]` **[Our governance - Civil Nuclear Police Authority — Terms of reference for the CNPA Board](https://www.indexdata.org/our-governance-civil-nuclear-police-authority-terms-of-reference-for-the-cnpa-board/)** — `2026-11-17` | `6 Pages`
 - `[`UK-GOV-5f65a883-7631-11e4-a3cb-005056011aef-2`]` **[Our governance - Civil Nuclear Police Authority — Terms of reference for the Audit, Risk and Finance Committee](https://www.indexdata.org/our-governance-civil-nuclear-police-authority-terms-of-reference-for-the-audit-risk-and-finance-committee/)** — `2026-11-17` | `5 Pages`
 - `[`UK-GOV-5f65a883-7631-11e4-a3cb-005056011aef-1`]` **[Our governance - Civil Nuclear Police Authority — Terms of Reference for the Senior Appointments Committee](https://www.indexdata.org/our-governance-civil-nuclear-police-authority-terms-of-reference-for-the-senior-appointments-committee/)** — `2026-11-17` | `4 Pages`
+
+### [Department for Digital, Culture, Media and Sport](https://www.indexdata.org/united-kingdom/department-for-digital-culture-media-and-sport/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-digital-culture-media-and-sport/](https://www.indexdata.org/united-kingdom/department-for-digital-culture-media-and-sport/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-digital-culture-media-and-sport/feed/)
+
+- `[`UK-GOV-8bfb73db-a696-4b3b-8fea-fa4d47d4e0b4-1`]` **[Share the Essential Digital Skills Framework — Essential Digital Skills Framework - Partner pack](https://www.indexdata.org/share-the-essential-digital-skills-framework-essential-digital-skills-framework-partner-pack/)** — `2026-11-30` | `12 Pages`
+- `[`UK-GOV-5b277e8e-dad0-4302-8d4c-d3068089ab79-1`]` **[Telecoms Minister Ian Murray writes to telecoms bosses — Minister Murrary letter to telecoms CEOs](https://www.indexdata.org/telecoms-minister-ian-murray-writes-to-telecoms-bosses-minister-murrary-letter-to-telecoms-ceos/)** — `2026-11-30` | `2 Pages`
+- `[`UKSI-2026-1201`]` **[The Online Safety Act 2023 (Commencement No. 8) Regulations 2026](https://www.indexdata.org/the-online-safety-act-2023-commencement-no-8-regulations-2026/)** — `2026-11-11` | `4 Pages`
+- `[`UKSI-2026-1179`]` **[The Radio Selection Services (Designation) Regulations 2026](https://www.indexdata.org/the-radio-selection-services-designation-regulations-2026/)** — `2026-11-10` | `4 Pages`
+- `[`UK-GOV-03a4663f-565d-45c7-983f-ca6b2dbeb4df-1`]` **[2026 Remembrance Sunday commemorations: order of service](https://www.indexdata.org/2026-remembrance-sunday-commemorations-order-of-service/)** — `2026-11-08` | `4 Pages`
 
 ### [Forestry Commission](https://www.indexdata.org/united-kingdom/forestry-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/forestry-commission/](https://www.indexdata.org/united-kingdom/forestry-commission/) | [RSS Feed](https://www.indexdata.org/united-kingdom/forestry-commission/feed/)
@@ -1971,6 +1971,11 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/opendatan
 
 - `[`UK-DGOV-c1acee5b-a40-6fba35d3-b59`]` **[Ulsterbus and Goldliner Timetable Data — bus ATCO-cif specification](https://www.indexdata.org/ulsterbus-and-goldliner-timetable-data-bus-atco-cif-specification/)** — `2026-11-20` | `9 Pages`
 
+### [Prime Minister's Office, No 10](https://www.indexdata.org/united-kingdom/prime-minister-s-office-no-10/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/prime-minister-s-office-no-10/](https://www.indexdata.org/united-kingdom/prime-minister-s-office-no-10/) | [RSS Feed](https://www.indexdata.org/united-kingdom/prime-minister-s-office-no-10/feed/)
+
+- `[`UK-GOV-65240524-de3d-4e00-8c24-898b744c47d3-1`]` **[PM letter to Liaison Committee on AI: 30 November 2026](https://www.indexdata.org/pm-letter-to-liaison-committee-on-ai-30-november-2026/)** — `2026-11-30` | `2 Pages`
+
 ### [Privy Council](https://www.indexdata.org/united-kingdom/privy-council/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/privy-council/](https://www.indexdata.org/united-kingdom/privy-council/) | [RSS Feed](https://www.indexdata.org/united-kingdom/privy-council/feed/)
 
@@ -1980,6 +1985,11 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/privy-cou
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/registrar-general-for-england-and-wales/](https://www.indexdata.org/united-kingdom/registrar-general-for-england-and-wales/) | [RSS Feed](https://www.indexdata.org/united-kingdom/registrar-general-for-england-and-wales/feed/)
 
 - `[`UKSI-2026-1172`]` **[The Registration of Births and Deaths (Amendment) Regulations 2026](https://www.indexdata.org/the-registration-of-births-and-deaths-amendment-regulations-2026/)** — `2026-11-09` | `44 Pages`
+
+### [Reserve Forces' and Cadets' Associations](https://www.indexdata.org/united-kingdom/reserve-forces-and-cadets-associations/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/reserve-forces-and-cadets-associations/](https://www.indexdata.org/united-kingdom/reserve-forces-and-cadets-associations/) | [RSS Feed](https://www.indexdata.org/united-kingdom/reserve-forces-and-cadets-associations/feed/)
+
+- `[`UK-GOV-ae30697f-c0c1-4cb2-af51-067fce2e5b06-1`]` **[Cadet Action Plan — Cadet Action Plan 2026-2035](https://www.indexdata.org/cadet-action-plan-cadet-action-plan-2026-2035/)** — `2026-11-30` | `31 Pages`
 
 ### [Secretary of State for Environment, Food and Rural Affairs](https://www.indexdata.org/united-kingdom/secretary-of-state-for-environment-food-and-rural-affairs/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/secretary-of-state-for-environment-food-and-rural-affairs/](https://www.indexdata.org/united-kingdom/secretary-of-state-for-environment-food-and-rural-affairs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/secretary-of-state-for-environment-food-and-rural-affairs/feed/)
