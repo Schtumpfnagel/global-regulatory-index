@@ -5,22 +5,22 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/italy/feed/](https://www.indexdata.org/italy/feed/)  
 **Wikidata Sovereign Entity:** [`Q38`](https://www.wikidata.org/wiki/Q38)  
 **Governing Open-Government Framework:** *Decreto Legislativo n. 36/2006 & Legge n. 633/1941 art. 5*  
-**Total Indexed Dossiers in Italy:** `85` across `5` issuing authorities  
-**Last Automated Sync:** `2026-11-30 14:49 UTC`
+**Total Indexed Dossiers in Italy:** `88` across `5` issuing authorities  
+**Last Automated Sync:** `2026-11-30 15:59 UTC`
 
 ---
 
 ## Issuing Authorities in Italy (5 Authorities)
 
 - **[National Institute for Public Policy Analysis (INAPP)](https://www.indexdata.org/italy/national-institute-for-public-policy-analysis-inapp/)** (`40` dossiers) — [Authority Archive](https://www.indexdata.org/italy/national-institute-for-public-policy-analysis-inapp/) | [RSS Feed](https://www.indexdata.org/italy/national-institute-for-public-policy-analysis-inapp/feed/)
-- **[Italian Civil Aviation Authority (ENAC)](https://www.indexdata.org/italy/italian-civil-aviation-authority-enac/)** (`18` dossiers) — [Authority Archive](https://www.indexdata.org/italy/italian-civil-aviation-authority-enac/) | [RSS Feed](https://www.indexdata.org/italy/italian-civil-aviation-authority-enac/feed/)
+- **[Italian Civil Aviation Authority (ENAC)](https://www.indexdata.org/italy/italian-civil-aviation-authority-enac/)** (`21` dossiers) — [Authority Archive](https://www.indexdata.org/italy/italian-civil-aviation-authority-enac/) | [RSS Feed](https://www.indexdata.org/italy/italian-civil-aviation-authority-enac/feed/)
 - **[National Research Council of Italy (CNR)](https://www.indexdata.org/italy/national-research-council-of-italy-cnr/)** (`17` dossiers) — [Authority Archive](https://www.indexdata.org/italy/national-research-council-of-italy-cnr/) | [RSS Feed](https://www.indexdata.org/italy/national-research-council-of-italy-cnr/feed/)
 - **[Italian National Institute of Statistics (ISTAT)](https://www.indexdata.org/italy/italian-national-institute-of-statistics-istat/)** (`7` dossiers) — [Authority Archive](https://www.indexdata.org/italy/italian-national-institute-of-statistics-istat/) | [RSS Feed](https://www.indexdata.org/italy/italian-national-institute-of-statistics-istat/feed/)
 - **[National Institute for Astrophysics (INAF)](https://www.indexdata.org/italy/national-institute-for-astrophysics-inaf/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/italy/national-institute-for-astrophysics-inaf/) | [RSS Feed](https://www.indexdata.org/italy/national-institute-for-astrophysics-inaf/feed/)
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–85 of 85)
+## Indexed Statutory & Regulatory Dossiers (Records 1–88 of 88)
 
 ### [National Institute for Public Policy Analysis (INAPP)](https://www.indexdata.org/italy/national-institute-for-public-policy-analysis-inapp/)
 Canonical Authority Archive: [https://www.indexdata.org/italy/national-institute-for-public-policy-analysis-inapp/](https://www.indexdata.org/italy/national-institute-for-public-policy-analysis-inapp/) | [RSS Feed](https://www.indexdata.org/italy/national-institute-for-public-policy-analysis-inapp/feed/)
@@ -69,6 +69,9 @@ Canonical Authority Archive: [https://www.indexdata.org/italy/national-institute
 ### [Italian Civil Aviation Authority (ENAC)](https://www.indexdata.org/italy/italian-civil-aviation-authority-enac/)
 Canonical Authority Archive: [https://www.indexdata.org/italy/italian-civil-aviation-authority-enac/](https://www.indexdata.org/italy/italian-civil-aviation-authority-enac/) | [RSS Feed](https://www.indexdata.org/italy/italian-civil-aviation-authority-enac/feed/)
 
+- `[`IT-ENAC-84233`]` **[carta dei servizi 2026 Lampedusa](https://www.indexdata.org/carta-dei-servizi-2026-lampedusa/)** — `2026-11-30` | `51 Pages`
+- `[`IT-ENAC-84231`]` **[261130 Roadmap AAM](https://www.indexdata.org/261130-roadmap-aam/)** — `2026-11-30` | `12 Pages`
+- `[`IT-ENAC-84229`]` **[261130 PSN AAM](https://www.indexdata.org/261130-psn-aam/)** — `2026-11-30` | `17 Pages`
 - `[`IT-ENAC-84204`]` **[Comunicazione – Sciopero generale del 4 dicembre 2026 – 24 ore Handling](https://www.indexdata.org/comunicazione-sciopero-generale-del-4-dicembre-2026-24-ore-handling/)** — `2026-11-30` | `3 Pages`
 - `[`IT-ENAC-84156`]` **[slideshow autismo pdf 3 web 1](https://www.indexdata.org/slideshow-autismo-pdf-3-web-1/)** — `2026-11-27` | `26 Pages`
 - `[`IT-ENAC-84143`]` **[BROCHURE PROGETTO AUTISMO](https://www.indexdata.org/brochure-progetto-autismo/)** — `2026-11-27` | `4 Pages`
