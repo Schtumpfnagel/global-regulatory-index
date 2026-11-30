@@ -5,15 +5,15 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/france/feed/](https://www.indexdata.org/france/feed/)  
 **Wikidata Sovereign Entity:** [`Q142`](https://www.wikidata.org/wiki/Q142)  
 **Governing Open-Government Framework:** *CRPA Art. L321-1 to L323-7 / Loi n° 2016-1321*  
-**Total Indexed Dossiers in France:** `697` across `19` issuing authorities  
-**Last Automated Sync:** `2026-11-30 15:59 UTC`
+**Total Indexed Dossiers in France:** `702` across `19` issuing authorities  
+**Last Automated Sync:** `2026-11-30 17:03 UTC`
 
 ---
 
 ## Issuing Authorities in France (19 Authorities)
 
-- **[Financial Markets Authority (Autorité des marchés financiers - AMF)](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/)** (`439` dossiers) — [Authority Archive](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/) | [RSS Feed](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/feed/)
-- **[French Agricultural Research Centre for International Development (CIRAD)](https://www.indexdata.org/france/french-agricultural-research-centre-for-international-development-cirad/)** (`39` dossiers) — [Authority Archive](https://www.indexdata.org/france/french-agricultural-research-centre-for-international-development-cirad/) | [RSS Feed](https://www.indexdata.org/france/french-agricultural-research-centre-for-international-development-cirad/feed/)
+- **[Financial Markets Authority (Autorité des marchés financiers - AMF)](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/)** (`440` dossiers) — [Authority Archive](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/) | [RSS Feed](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/feed/)
+- **[French Agricultural Research Centre for International Development (CIRAD)](https://www.indexdata.org/france/french-agricultural-research-centre-for-international-development-cirad/)** (`43` dossiers) — [Authority Archive](https://www.indexdata.org/france/french-agricultural-research-centre-for-international-development-cirad/) | [RSS Feed](https://www.indexdata.org/france/french-agricultural-research-centre-for-international-development-cirad/feed/)
 - **[Banque de France](https://www.indexdata.org/france/banque-de-france/)** (`35` dossiers) — [Authority Archive](https://www.indexdata.org/france/banque-de-france/) | [RSS Feed](https://www.indexdata.org/france/banque-de-france/feed/)
 - **[National Institute of Statistics and Economic Studies (INSEE)](https://www.indexdata.org/france/national-institute-of-statistics-and-economic-studies-insee/)** (`34` dossiers) — [Authority Archive](https://www.indexdata.org/france/national-institute-of-statistics-and-economic-studies-insee/) | [RSS Feed](https://www.indexdata.org/france/national-institute-of-statistics-and-economic-studies-insee/feed/)
 - **[Bretagne Développement Innovation (BDI)](https://www.indexdata.org/france/bretagne-d-veloppement-innovation-bdi/)** (`29` dossiers) — [Authority Archive](https://www.indexdata.org/france/bretagne-d-veloppement-innovation-bdi/) | [RSS Feed](https://www.indexdata.org/france/bretagne-d-veloppement-innovation-bdi/feed/)
@@ -34,11 +34,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–697 of 697)
+## Indexed Statutory & Regulatory Dossiers (Records 1–702 of 702)
 
 ### [Financial Markets Authority (Autorité des marchés financiers - AMF)](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/)
 Canonical Authority Archive: [https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/) | [RSS Feed](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/feed/)
 
+- `[`FR-INFOFI-116064_20261130`]` **[STMicroelectronics Announces Status of Common Share Repurchase Program — Acquisition or disposal of the issuer's own shares](https://www.indexdata.org/stmicroelectronics-announces-status-of-common-share-repurchase-program-acquisition-or-disposal-of-the-issuers-own-shares-5/)** — `2026-11-30` | `2 Pages`
 - `[`FR-INFOFI-116002_20261130`]` **[DBV Technologies Announces FDA Acceptance of Biologics License Application for the VIASKIN® Peanut Patch in Children Aged 4 through 7 Years — Inside Information](https://www.indexdata.org/dbv-technologies-announces-fda-acceptance-of-biologics-license-application-for-the-viaskin-peanut-patch-in-children-aged-4-through-7-years-inside-information/)** — `2026-11-30` | `3 Pages`
 - `[`FR-INFOFI-116000_20261130`]` **[Plesio : Extension of consents from Quatrim creditors — Inside Information](https://www.indexdata.org/plesio-extension-of-consents-from-quatrim-creditors-inside-information/)** — `2026-11-30` | `2 Pages`
 - `[`FR-INFOFI-115923_20261130`]` **[HP renews its trust in Solutions30 for three years across seven European countries — Inside Information](https://www.indexdata.org/hp-renews-its-trust-in-solutions30-for-three-years-across-seven-european-countries-inside-information/)** — `2026-11-30` | `2 Pages`
@@ -482,6 +483,10 @@ Canonical Authority Archive: [https://www.indexdata.org/france/financial-markets
 ### [French Agricultural Research Centre for International Development (CIRAD)](https://www.indexdata.org/france/french-agricultural-research-centre-for-international-development-cirad/)
 Canonical Authority Archive: [https://www.indexdata.org/france/french-agricultural-research-centre-for-international-development-cirad/](https://www.indexdata.org/france/french-agricultural-research-centre-for-international-development-cirad/) | [RSS Feed](https://www.indexdata.org/france/french-agricultural-research-centre-for-international-development-cirad/feed/)
 
+- `[`FR-CIRAD-620273`]` **[Interactions between plant growth and soil moisture determine the N2O source strength of farmed landscape depressions](https://www.indexdata.org/interactions-between-plant-growth-and-soil-moisture-determine-the-n2o-source-strength-of-farmed-landscape-depressions/)** — `2026-11-30` | `19 Pages`
+- `[`FR-CIRAD-620272`]` **[Cacao in the Mississippian World: Archaeogenomic evidence for #T. cacao# consumption at the Etowah Site, Georgia](https://www.indexdata.org/cacao-in-the-mississippian-world-archaeogenomic-evidence-for-t-cacao-consumption-at-the-etowah-site-georgia/)** — `2026-11-30` | `14 Pages`
+- `[`FR-CIRAD-620268`]` **[Characterization and evolutionary history of novel SARS-CoV-2-related viruses in bats from Cambodia](https://www.indexdata.org/characterization-and-evolutionary-history-of-novel-sars-cov-2-related-viruses-in-bats-from-cambodia/)** — `2026-11-30` | `13 Pages`
+- `[`FR-CIRAD-620249`]` **[On the role of geometric representations for ultra-fine-grained crop variety identification](https://www.indexdata.org/on-the-role-of-geometric-representations-for-ultra-fine-grained-crop-variety-identification/)** — `2026-11-30` | `29 Pages`
 - `[`FR-CIRAD-620267`]` **[Hidden hurdles in agricultural water scarcity assessments: A case study in China](https://www.indexdata.org/hidden-hurdles-in-agricultural-water-scarcity-assessments-a-case-study-in-china/)** — `2026-11-27` | `16 Pages`
 - `[`FR-CIRAD-620258`]` **[From prediction to meaning, from knowledge to practice: revisiting the cis-regulatory code in plants](https://www.indexdata.org/from-prediction-to-meaning-from-knowledge-to-practice-revisiting-the-cis-regulatory-code-in-plants/)** — `2026-11-27` | `16 Pages`
 - `[`FR-CIRAD-620257`]` **[Are stripped oils a suitable model for studying lipid oxidation and antioxidant mechanisms in emulsions?](https://www.indexdata.org/are-stripped-oils-a-suitable-model-for-studying-lipid-oxidation-and-antioxidant-mechanisms-in-emulsions/)** — `2026-11-27` | `13 Pages`
@@ -790,7 +795,7 @@ Canonical Authority Archive: [https://www.indexdata.org/france/french-research-i
 ### [Directorate of Legal and Administrative Information (Direction de l'information légale et administrative - DILA)](https://www.indexdata.org/france/directorate-of-legal-and-administrative-information-direction-de-l-information-l-gale-et-administrative-dila/)
 Canonical Authority Archive: [https://www.indexdata.org/france/directorate-of-legal-and-administrative-information-direction-de-l-information-l-gale-et-administrative-dila/](https://www.indexdata.org/france/directorate-of-legal-and-administrative-information-direction-de-l-information-l-gale-et-administrative-dila/) | [RSS Feed](https://www.indexdata.org/france/directorate-of-legal-and-administrative-information-direction-de-l-information-l-gale-et-administrative-dila/feed/)
 
-- `[`FR-DILA-ANN-api-lannuaire-administration-locale-competence-geographique-documentation_technique_api_annuaire_administration_competence_geographique_pdf`]` **[api-lannuaire-administration-locale-competence-geographique — Documentation-technique-API-Annuaire-administration-competence-geographique](https://www.indexdata.org/api-lannuaire-administration-locale-competence-geographique-documentation-technique-api-annuaire-administration-competence-geographique-443/)** — `2024-03-26` | `7 Pages`
+- `[`FR-DILA-ANN-api-lannuaire-administration-locale-competence-geographique-documentation_technique_api_annuaire_administration_competence_geographique_pdf`]` **[api-lannuaire-administration-locale-competence-geographique — Documentation-technique-API-Annuaire-administration-competence-geographique](https://www.indexdata.org/api-lannuaire-administration-locale-competence-geographique-documentation-technique-api-annuaire-administration-competence-geographique-444/)** — `2024-03-26` | `7 Pages`
 - `[`FR-DILA-ANN-api-lannuaire-administration-documentation_technique_api_annuaire_de_l_administration_pdf`]` **[api-lannuaire-administration — Documentation-technique-API-Annuaire-de-l-administration](https://www.indexdata.org/api-lannuaire-administration-documentation-technique-api-annuaire-de-l-administration/)** — `2023-12-11` | `9 Pages`
 
 ### [National Commission on Informatics and Liberty (Commission nationale de l'informatique et des libertés - CNIL)](https://www.indexdata.org/france/national-commission-on-informatics-and-liberty-commission-nationale-de-l-informatique-et-des-libert-s-cnil/)
