@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `3,527` across `103` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `3,530` across `103` issuing authorities  
 **Catalog Volumes:** [Part 1](united-kingdom.md) | [Part 2](united-kingdom-part-2.md) | **[Part 3 (Current)]**  
-**Last Automated Sync:** `2026-11-30 14:00 UTC`
+**Last Automated Sync:** `2026-11-30 14:49 UTC`
 
 ---
 
@@ -50,11 +50,11 @@
 - **[Natural England](https://www.indexdata.org/united-kingdom/natural-england/)** (`13` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/natural-england/) | [RSS Feed](https://www.indexdata.org/united-kingdom/natural-england/feed/)
 - **[Office for Product Safety and Standards](https://www.indexdata.org/united-kingdom/office-for-product-safety-and-standards/)** (`13` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/office-for-product-safety-and-standards/) | [RSS Feed](https://www.indexdata.org/united-kingdom/office-for-product-safety-and-standards/feed/)
 - **[Veterinary Medicines Directorate](https://www.indexdata.org/united-kingdom/veterinary-medicines-directorate/)** (`12` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/veterinary-medicines-directorate/) | [RSS Feed](https://www.indexdata.org/united-kingdom/veterinary-medicines-directorate/feed/)
+- **[Driver and Vehicle Standards Agency](https://www.indexdata.org/united-kingdom/driver-and-vehicle-standards-agency/)** (`11` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/driver-and-vehicle-standards-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/driver-and-vehicle-standards-agency/feed/)
 - **[HM Passport Office](https://www.indexdata.org/united-kingdom/hm-passport-office/)** (`11` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-passport-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-passport-office/feed/)
 - **[NHS England](https://www.indexdata.org/united-kingdom/nhs-england/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/nhs-england/) | [RSS Feed](https://www.indexdata.org/united-kingdom/nhs-england/feed/)
 - **[Department for Digital, Culture, Media and Sport](https://www.indexdata.org/united-kingdom/department-for-digital-culture-media-and-sport/)** (`9` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-digital-culture-media-and-sport/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-digital-culture-media-and-sport/feed/)
 - **[Rochdale Borough Council](https://www.indexdata.org/united-kingdom/rochdale-borough-council/)** (`9` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/rochdale-borough-council/) | [RSS Feed](https://www.indexdata.org/united-kingdom/rochdale-borough-council/feed/)
-- **[Driver and Vehicle Standards Agency](https://www.indexdata.org/united-kingdom/driver-and-vehicle-standards-agency/)** (`8` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/driver-and-vehicle-standards-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/driver-and-vehicle-standards-agency/feed/)
 - **[HM Revenue & Customs](https://www.indexdata.org/united-kingdom/hm-revenue-customs/)** (`8` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-revenue-customs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-revenue-customs/feed/)
 - **[Planning Inspectorate](https://www.indexdata.org/united-kingdom/planning-inspectorate/)** (`8` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/planning-inspectorate/) | [RSS Feed](https://www.indexdata.org/united-kingdom/planning-inspectorate/feed/)
 - **[UK Parliament — Committee on Fuel Poverty](https://www.indexdata.org/united-kingdom/uk-parliament-committee-on-fuel-poverty/)** (`8` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/uk-parliament-committee-on-fuel-poverty/) | [RSS Feed](https://www.indexdata.org/united-kingdom/uk-parliament-committee-on-fuel-poverty/feed/)
@@ -119,7 +119,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 3,001–3,527 of 3,527)
+## Indexed Statutory & Regulatory Dossiers (Records 3,001–3,530 of 3,530)
 
 ### [HM Government Legislation](https://www.indexdata.org/united-kingdom/hm-government-legislation/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-government-legislation/](https://www.indexdata.org/united-kingdom/hm-government-legislation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government-legislation/feed/)
@@ -253,6 +253,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-govern
 ### [HM Treasury](https://www.indexdata.org/united-kingdom/hm-treasury/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-treasury/](https://www.indexdata.org/united-kingdom/hm-treasury/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-treasury/feed/)
 
+- `[`UKSI-2024-1115`]` **[The Financial Services and Markets Act 2023 (Consequential Amendments) Regulations 2024](https://www.indexdata.org/the-financial-services-and-markets-act-2023-consequential-amendments-regulations-2024/)** — `2024-11-06` | `4 Pages`
 - `[`UKSI-2024-1106`]` **[The Free Zone (Customs Site No. 1 Thames) Designation (Amendment) Order 2024](https://www.indexdata.org/the-free-zone-customs-site-no-1-thames-designation-amendment-order-2024/)** — `2024-11-05` | `2 Pages`
 - `[`UKSI-2024-1105`]` **[The Free Zone (Customs Site No. 1 Inverness & Cromarty Firth Green) Designation Order 2024](https://www.indexdata.org/the-free-zone-customs-site-no-1-inverness-cromarty-firth-green-designation-order-2024/)** — `2024-11-05` | `4 Pages`
 - `[`UKSI-2024-1104`]` **[The Free Zone (Customs Site No. 1 Humber) Designation Order 2024](https://www.indexdata.org/the-free-zone-customs-site-no-1-humber-designation-order-2024/)** — `2024-11-05` | `4 Pages`
@@ -440,6 +441,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 ### [Home Office](https://www.indexdata.org/united-kingdom/home-office/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/home-office/](https://www.indexdata.org/united-kingdom/home-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/home-office/feed/)
 
+- `[`UKSI-2024-1114`]` **[The Police Act 1997 (Criminal Records and Registration) (Isle of Man) (Amendment) Regulations 2024](https://www.indexdata.org/the-police-act-1997-criminal-records-and-registration-isle-of-man-amendment-regulations-2024/)** — `2024-11-05` | `4 Pages`
 - `[`UKSI-2024-1113`]` **[The Police Act 1997 (Criminal Records and Registration) (Jersey) (Amendment) Regulations 2024](https://www.indexdata.org/the-police-act-1997-criminal-records-and-registration-jersey-amendment-regulations-2024/)** — `2024-11-05` | `2 Pages`
 - `[`UKSI-2024-1112`]` **[The Police Act 1997 (Criminal Records and Registration) (Guernsey) (Amendment) Regulations 2024](https://www.indexdata.org/the-police-act-1997-criminal-records-and-registration-guernsey-amendment-regulations-2024/)** — `2024-11-05` | `4 Pages`
 - `[`UKSI-2024-1111`]` **[The Police Act 1997 (Criminal Records) (Amendment) Regulations 2024](https://www.indexdata.org/the-police-act-1997-criminal-records-amendment-regulations-2024/)** — `2024-11-05` | `2 Pages`
@@ -551,6 +553,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 ### [Department of Health and Social Care](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/feed/)
 
+- `[`UKSI-2024-1110`]` **[The Medicines (Gonadotrophin-Releasing Hormone Analogues) (Emergency Prohibition) (Extension) (No. 2) Order 2024 (revoked)](https://www.indexdata.org/the-medicines-gonadotrophin-releasing-hormone-analogues-emergency-prohibition-extension-no-2-order-2024-revoked/)** — `2024-11-06` | `8 Pages`
 - `[`UKSI-2024-1125`]` **[The Human Medicines (Amendments Relating to Naloxone and Transfers of Functions) Regulations 2024](https://www.indexdata.org/the-human-medicines-amendments-relating-to-naloxone-and-transfers-of-functions-regulations-2024/)** — `2024-11-04` | `12 Pages`
 - `[`UKSI-2024-1086`]` **[The National Health Service (Charges for Drugs and Appliances) (Amendment) (No. 2) Regulations 2024](https://www.indexdata.org/the-national-health-service-charges-for-drugs-and-appliances-amendment-no-2-regulations-2024/)** — `2024-10-31` | `2 Pages`
 - `[`UKSI-2024-980`]` **[The Dudley Integrated Health and Care National Health Service Trust (Dissolution) Order 2024](https://www.indexdata.org/the-dudley-integrated-health-and-care-national-health-service-trust-dissolution-order-2024/)** — `2024-09-25` | `2 Pages`

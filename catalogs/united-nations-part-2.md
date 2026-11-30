@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,044` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,053` across `171` issuing authorities  
 **Catalog Volumes:** [Part 1](united-nations.md) | **[Part 2 (Current)]** | [Part 3](united-nations-part-3.md) | [Part 4](united-nations-part-4.md) | [Part 5](united-nations-part-5.md)  
-**Last Automated Sync:** `2026-11-30 14:00 UTC`
+**Last Automated Sync:** `2026-11-30 14:49 UTC`
 
 ---
 
@@ -22,7 +22,7 @@
 - **[UN Human Rights Council & Treaty Bodies](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/)** (`270` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/feed/)
 - **[UN Development Programme (UNDP)](https://www.indexdata.org/united-nations/un-development-programme-undp/)** (`250` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-development-programme-undp/) | [RSS Feed](https://www.indexdata.org/united-nations/un-development-programme-undp/feed/) | [Wikidata `Q161718`](https://www.wikidata.org/wiki/Q161718)
 - **[United Nations Secretariat](https://www.indexdata.org/united-nations/united-nations-secretariat/)** (`197` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/united-nations-secretariat/) | [RSS Feed](https://www.indexdata.org/united-nations/united-nations-secretariat/feed/)
-- **[UN High Commissioner for Refugees (UNHCR)](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/)** (`181` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/) | [RSS Feed](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/feed/) | [Wikidata `Q132551`](https://www.wikidata.org/wiki/Q132551)
+- **[UN High Commissioner for Refugees (UNHCR)](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/)** (`190` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/) | [RSS Feed](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/feed/) | [Wikidata `Q132551`](https://www.wikidata.org/wiki/Q132551)
 - **[UN Economic and Social Council (ECOSOC)](https://www.indexdata.org/united-nations/un-economic-and-social-council-ecosoc/)** (`100` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-economic-and-social-council-ecosoc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-economic-and-social-council-ecosoc/feed/)
 - **[UN Trade and Development (UNCTAD)](https://www.indexdata.org/united-nations/un-trade-and-development-unctad/)** (`96` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-trade-and-development-unctad/) | [RSS Feed](https://www.indexdata.org/united-nations/un-trade-and-development-unctad/feed/) | [Wikidata `Q182000`](https://www.wikidata.org/wiki/Q182000)
 - **[Programmes and Funds](https://www.indexdata.org/united-nations/programmes-and-funds/)** (`82` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/programmes-and-funds/) | [RSS Feed](https://www.indexdata.org/united-nations/programmes-and-funds/feed/)
@@ -187,7 +187,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 7,044)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 7,053)
 
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
@@ -828,12 +828,13 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-a
 - `[`UN-A-CONF.241-INF-1-Rev.1`]` **[Information for participants — 15th United Nations Congress on Crime Prevention and Criminal Justice Abu Dhabi, 26 September-1 October 2026](https://www.indexdata.org/a-conf-241-inf-1-rev-1-information-for-participants-15th-united-nations-congress-on-crime-prevention-and-criminal-justice-abu-dhabi-26-september-1-october-2026/)** — `2026-04-22` | `16 Pages`
 - `[`UN-A-80-L.57`]` **[Organization of the 2026 high-level meeting on HIV/AIDS — draft resolution](https://www.indexdata.org/a-80-l-57-organization-of-the-2026-high-level-meeting-on-hiv-aids-draft-resolution/)** — `2026-04-22` | `4 Pages`
 - `[`UN-A-80-713`]` **[Letter dated 17 April 2026 from the Permanent Representative of the Russian Federation to the United Nations addressed to the Secretary-General](https://www.indexdata.org/a-80-713-letter-dated-17-april-2026-from-the-permanent-representative-of-the-russian-federation-to-the-united-nations-addressed-to-the-secretary-general/)** — `2026-04-22` | `3 Pages`
-- `[`UN-A-HRC-62-48-Add.1`]` **[Visit to Zimbabwe — report of the Working Group on Discrimination against Women and Girls](https://www.indexdata.org/a-hrc-62-48-add-1-visit-to-zimbabwe-report-of-the-working-group-on-discrimination-against-women-and-girls/)** — `2026-04-21` | `23 Pages`
-- `[`UN-A-HRC-62-45-Add.1`]` **[Visit to Chile — report of the Special Rapporteur on the Rights to Freedom of Peaceful Assembly and of Association, Gina Romero](https://www.indexdata.org/a-hrc-62-45-add-1-visit-to-chile-report-of-the-special-rapporteur-on-the-rights-to-freedom-of-peaceful-assembly-and-of-association-gina-romero/)** — `2026-04-21` | `16 Pages`
 
 ### [Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/human-rights-bodies/](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
 
+- `[`UN-CRPD-C-BWA-1`]` **[Initial report submitted by Botswana under article 35 of the Convention, due in 2025 — Convention on the Rights of Persons with Disabilities](https://www.indexdata.org/crpd-c-bwa-1-initial-report-submitted-by-botswana-under-article-35-of-the-convention-due-in-2025-convention-on-the-rights-of-persons-with-disabilities/)** — `2026-07-06` | `35 Pages`
+- `[`UN-CERD-C-SVK-14`]` **[Fourteenth periodic report submitted by Slovakia under article 9 of the Convention, due in 2025 — International Convention on the Elimination of All Forms of Racial Discrimination](https://www.indexdata.org/cerd-c-svk-14-fourteenth-periodic-report-submitted-by-slovakia-under-article-9-of-the-convention-due-in-2025-international-convention-on-the-elimination-of-all-forms-of-racial-discriminat/)** — `2026-07-06` | `37 Pages`
+- `[`UN-CED-C-SR.560`]` **[Summary record of the 560th meeting, held at the Palais Wilson, Geneva, on Tuesday, 10 March 2026 — Committee on Enforced Disappearances, 30th session](https://www.indexdata.org/ced-c-sr-560-summary-record-of-the-560th-meeting-held-at-the-palais-wilson-geneva-on-tuesday-10-march-2026-committee-on-enforced-disappearances-30th-session/)** — `2026-07-06` | `8 Pages`
 - `[`UN-CRPD-C-TLS-1`]` **[Initial report submitted by Timor-Leste under article 35 of the Convention, due in 2025 — Convention on the Rights of Persons with Disabilities](https://www.indexdata.org/crpd-c-tls-1-initial-report-submitted-by-timor-leste-under-article-35-of-the-convention-due-in-2025-convention-on-the-rights-of-persons-with-disabilities/)** — `2026-07-02` | `36 Pages`
 - `[`UN-CAT-C-ARM-FCO-5-Add.1`]` **[Information received from Armenia on follow-up to the concluding observations on its fifth periodic report — Committee against Torture : addendum](https://www.indexdata.org/cat-c-arm-fco-5-add-1-information-received-from-armenia-on-follow-up-to-the-concluding-observations-on-its-fifth-periodic-report-committee-against-torture-addendum/)** — `2026-07-02` | `8 Pages`
 - `[`UN-CRPD-C-SR.819`]` **[Summary record of the 819th meeting, held at the Palais des Nations, Geneva, on Tuesday, 10 March 2026 — Committee on the Rights of Persons with Disabilities, 34th session](https://www.indexdata.org/crpd-c-sr-819-summary-record-of-the-819th-meeting-held-at-the-palais-des-nations-geneva-on-tuesday-10-march-2026-committee-on-the-rights-of-persons-with-disabilities-34th-session/)** — `2026-07-01` | `10 Pages`
@@ -1002,7 +1003,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/human-rig
 - `[`UN-CCPR-C-SEN-QPR-6`]` **[List of issues prior to submission of the 6th periodic report of Senegal — Human Rights Committee](https://www.indexdata.org/ccpr-c-sen-qpr-6-list-of-issues-prior-to-submission-of-the-6th-periodic-report-of-senegal-human-rights-committee/)** — `2026-04-22` | `7 Pages`
 - `[`UN-CCPR-C-HUN-QPR-7`]` **[List of issues prior to submission of the 7th periodic report of Hungary — Human Rights Committee](https://www.indexdata.org/ccpr-c-hun-qpr-7-list-of-issues-prior-to-submission-of-the-7th-periodic-report-of-hungary-human-rights-committee/)** — `2026-04-22` | `7 Pages`
 - `[`UN-CCPR-C-145-D-3697-2020`]` **[Views adopted by the Committee under the Optional Protocol, concerning communication No. 3697/2020 — Human Rights Committee](https://www.indexdata.org/ccpr-c-145-d-3697-2020-views-adopted-by-the-committee-under-the-optional-protocol-concerning-communication-no-3697-2020-human-rights-committee/)** — `2026-04-22` | `20 Pages`
-- `[`UN-CCPR-C-SR.4261`]` **[Summary record (partial) of the 4261st meeting, held at the Palais Wilson, Geneva, on Monday, 2 March 2026 — Human Rights Committee, 145th session](https://www.indexdata.org/ccpr-c-sr-4261-summary-record-partial-of-the-4261st-meeting-held-at-the-palais-wilson-geneva-on-monday-2-march-2026-human-rights-committee-145th-session/)** — `2026-04-21` | `3 Pages`
 
 ### [Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/economic-and-social-council/](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
@@ -1768,7 +1768,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/collectiv
 ### [Commission on the Limits of the Continental Shelf](https://www.indexdata.org/united-nations/commission-on-the-limits-of-the-continental-shelf/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/commission-on-the-limits-of-the-continental-shelf/](https://www.indexdata.org/united-nations/commission-on-the-limits-of-the-continental-shelf/) | [RSS Feed](https://www.indexdata.org/united-nations/commission-on-the-limits-of-the-continental-shelf/feed/)
 
-- `[`UN-CLCS-67-L.1`]` **[Provisional agenda — Commission on the Limits of the Continental Shelf, 67th session, New York, 6 July-7 August 2026](https://www.indexdata.org/clcs-67-l-1-provisional-agenda-commission-on-the-limits-of-the-continental-shelf-67th-session-new-york-6-july-7-august-2026/)** — `2026-04-21` | `2 Pages`
+- `[`UN-CLCS-67-1`]` **[Agenda — Commission on the Limits of the Continental Shelf, 67th session, New York, 6 July-7 August 2026](https://www.indexdata.org/clcs-67-1-agenda-commission-on-the-limits-of-the-continental-shelf-67th-session-new-york-6-july-7-august-2026/)** — `2026-07-06` | `2 Pages`
 
 ### [Council of the Technology Bank for the Least Developed Countries](https://www.indexdata.org/united-nations/council-of-the-technology-bank-for-the-least-developed-countries/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/council-of-the-technology-bank-for-the-least-developed-countries/](https://www.indexdata.org/united-nations/council-of-the-technology-bank-for-the-least-developed-countries/) | [RSS Feed](https://www.indexdata.org/united-nations/council-of-the-technology-bank-for-the-least-developed-countries/feed/)

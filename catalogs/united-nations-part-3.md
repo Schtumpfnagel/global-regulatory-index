@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,044` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,053` across `171` issuing authorities  
 **Catalog Volumes:** [Part 1](united-nations.md) | [Part 2](united-nations-part-2.md) | **[Part 3 (Current)]** | [Part 4](united-nations-part-4.md) | [Part 5](united-nations-part-5.md)  
-**Last Automated Sync:** `2026-11-30 14:00 UTC`
+**Last Automated Sync:** `2026-11-30 14:49 UTC`
 
 ---
 
@@ -22,7 +22,7 @@
 - **[UN Human Rights Council & Treaty Bodies](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/)** (`270` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/feed/)
 - **[UN Development Programme (UNDP)](https://www.indexdata.org/united-nations/un-development-programme-undp/)** (`250` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-development-programme-undp/) | [RSS Feed](https://www.indexdata.org/united-nations/un-development-programme-undp/feed/) | [Wikidata `Q161718`](https://www.wikidata.org/wiki/Q161718)
 - **[United Nations Secretariat](https://www.indexdata.org/united-nations/united-nations-secretariat/)** (`197` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/united-nations-secretariat/) | [RSS Feed](https://www.indexdata.org/united-nations/united-nations-secretariat/feed/)
-- **[UN High Commissioner for Refugees (UNHCR)](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/)** (`181` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/) | [RSS Feed](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/feed/) | [Wikidata `Q132551`](https://www.wikidata.org/wiki/Q132551)
+- **[UN High Commissioner for Refugees (UNHCR)](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/)** (`190` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/) | [RSS Feed](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/feed/) | [Wikidata `Q132551`](https://www.wikidata.org/wiki/Q132551)
 - **[UN Economic and Social Council (ECOSOC)](https://www.indexdata.org/united-nations/un-economic-and-social-council-ecosoc/)** (`100` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-economic-and-social-council-ecosoc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-economic-and-social-council-ecosoc/feed/)
 - **[UN Trade and Development (UNCTAD)](https://www.indexdata.org/united-nations/un-trade-and-development-unctad/)** (`96` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-trade-and-development-unctad/) | [RSS Feed](https://www.indexdata.org/united-nations/un-trade-and-development-unctad/feed/) | [Wikidata `Q182000`](https://www.wikidata.org/wiki/Q182000)
 - **[Programmes and Funds](https://www.indexdata.org/united-nations/programmes-and-funds/)** (`82` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/programmes-and-funds/) | [RSS Feed](https://www.indexdata.org/united-nations/programmes-and-funds/feed/)
@@ -187,11 +187,13 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 7,044)
+## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 7,053)
 
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 
+- `[`UN-A-HRC-62-48-Add.1`]` **[Visit to Zimbabwe — report of the Working Group on Discrimination against Women and Girls](https://www.indexdata.org/a-hrc-62-48-add-1-visit-to-zimbabwe-report-of-the-working-group-on-discrimination-against-women-and-girls/)** — `2026-04-21` | `23 Pages`
+- `[`UN-A-HRC-62-45-Add.1`]` **[Visit to Chile — report of the Special Rapporteur on the Rights to Freedom of Peaceful Assembly and of Association, Gina Romero](https://www.indexdata.org/a-hrc-62-45-add-1-visit-to-chile-report-of-the-special-rapporteur-on-the-rights-to-freedom-of-peaceful-assembly-and-of-association-gina-romero/)** — `2026-04-21` | `16 Pages`
 - `[`UN-A-HRC-62-45`]` **[Unmasking the chilling effects of the digital surveillance ecosystem — the erosion of assembly and association rights : report of the Special Rapporteur on the Rights to Freedom of Peaceful Assembly and of Association, Gina Romero](https://www.indexdata.org/a-hrc-62-45-unmasking-the-chilling-effects-of-the-digital-surveillance-ecosystem-the-erosion-of-assembly-and-association-rights-report-of-the-special-rapporteur-on-the-rights-to-freedom/)** — `2026-04-21` | `25 Pages`
 - `[`UN-A-HRC-62-42-Add.1`]` **[Visit to Rwanda — report of the Special Rapporteur on Extreme Poverty and Human Rights, Olivier De Schutter](https://www.indexdata.org/a-hrc-62-42-add-1-visit-to-rwanda-report-of-the-special-rapporteur-on-extreme-poverty-and-human-rights-olivier-de-schutter/)** — `2026-04-21` | `20 Pages`
 - `[`UN-A-HRC-62-40`]` **[Truth, justice and reparation for persons affected by leprosy — a human rights framework to address historical and systematic forced segregation and discrimination : report of the Special Rapporteur on the Elimination of Discrimination against Persons Affected by Leprosy (Hansen's disease) and Their Family Members, Beatriz Miranda-Galarza](https://www.indexdata.org/a-hrc-62-40-truth-justice-and-reparation-for-persons-affected-by-leprosy-a-human-rights-framework-to-address-historical-and-systematic-forced-segregation-and-discrimination-report-of-th/)** — `2026-04-21` | `17 Pages`
@@ -1250,6 +1252,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/security-
 ### [Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/human-rights-bodies/](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
 
+- `[`UN-CCPR-C-SR.4261`]` **[Summary record (partial) of the 4261st meeting, held at the Palais Wilson, Geneva, on Monday, 2 March 2026 — Human Rights Committee, 145th session](https://www.indexdata.org/ccpr-c-sr-4261-summary-record-partial-of-the-4261st-meeting-held-at-the-palais-wilson-geneva-on-monday-2-march-2026-human-rights-committee-145th-session/)** — `2026-04-21` | `3 Pages`
 - `[`UN-CERD-C-SR.3196`]` **[Summary record of the 3196th meeting, held at the Palais Wilson, Geneva, on Monday, 13 April 2026 — Committee on the Elimination of Racial Discrimination, 117th session](https://www.indexdata.org/cerd-c-sr-3196-summary-record-of-the-3196th-meeting-held-at-the-palais-wilson-geneva-on-monday-13-april-2026-committee-on-the-elimination-of-racial-discrimination-117th-session/)** — `2026-04-20` | `5 Pages`
 - `[`UN-CED-C-30-2`]` **[Report on requests for urgent action submitted under article 30 of the Convention — Committee on Enforced Disappearances](https://www.indexdata.org/ced-c-30-2-report-on-requests-for-urgent-action-submitted-under-article-30-of-the-convention-committee-on-enforced-disappearances/)** — `2026-04-20` | `20 Pages`
 - `[`UN-CRPD-C-PAN-Q-2-4`]` **[List of issues in relation to the combined 2nd to 4th periodic reports of Panama — Committee on the Rights of Persons with Disabilities](https://www.indexdata.org/crpd-c-pan-q-2-4-list-of-issues-in-relation-to-the-combined-2nd-to-4th-periodic-reports-of-panama-committee-on-the-rights-of-persons-with-disabilities/)** — `2026-04-17` | `9 Pages`
@@ -1541,10 +1544,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/economic-
 - `[`UN-E-2026-9-Add.11`]` **[Election of 2 members of the International Narcotics Control Board from among candidates nominated by the World Health Organization — note](https://www.indexdata.org/e-2026-9-add-11-election-of-2-members-of-the-international-narcotics-control-board-from-among-candidates-nominated-by-the-world-health-organization-note/)** — `2026-01-20` | `12 Pages`
 - `[`UN-E-2026-49`]` **[Letter dated 13 January 2026 from the Permanent Representative of Türkiye to the United Nations addressed to the Secretary-General](https://www.indexdata.org/e-2026-49-letter-dated-13-january-2026-from-the-permanent-representative-of-turkiye-to-the-united-nations-addressed-to-the-secretary-general/)** — `2026-01-20` | `4 Pages`
 - `[`UN-E-2026-100-Add.1`]` **[Annotated agenda of the 2026 session of the Economic and Social Council — addendum](https://www.indexdata.org/e-2026-100-add-1-annotated-agenda-of-the-2026-session-of-the-economic-and-social-council-addendum/)** — `2026-01-20` | `5 Pages`
-- `[`UN-E-CN.6-2026-NGO-217`]` **[Statement](https://www.indexdata.org/e-cn-6-2026-ngo-217-statement/)** — `2026-01-19` | `5 Pages`
-- `[`UN-E-CN.6-2026-NGO-216`]` **[Statement](https://www.indexdata.org/e-cn-6-2026-ngo-216-statement/)** — `2026-01-19` | `5 Pages`
-- `[`UN-E-CN.6-2026-NGO-215`]` **[Statement](https://www.indexdata.org/e-cn-6-2026-ngo-215-statement/)** — `2026-01-19` | `4 Pages`
-- `[`UN-E-CN.6-2026-NGO-214`]` **[Statement](https://www.indexdata.org/e-cn-6-2026-ngo-214-statement/)** — `2026-01-19` | `3 Pages`
 
 ### [Programmes and Funds](https://www.indexdata.org/united-nations/programmes-and-funds/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/programmes-and-funds/](https://www.indexdata.org/united-nations/programmes-and-funds/) | [RSS Feed](https://www.indexdata.org/united-nations/programmes-and-funds/feed/)
@@ -1691,6 +1690,13 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/united-ki
 - `[`UN-NPT-CONF.2026-WP.9`]` **[Nuclear regulatory task force — working paper](https://www.indexdata.org/npt-conf-2026-wp-9-nuclear-regulatory-task-force-working-paper/)** — `2026-03-02` | `4 Pages`
 - `[`UN-NPT-CONF.2026-WP.8`]` **[Good practice in international collaboration on peaceful uses and non-proliferation — working paper](https://www.indexdata.org/npt-conf-2026-wp-8-good-practice-in-international-collaboration-on-peaceful-uses-and-non-proliferation-working-paper/)** — `2026-03-02` | `5 Pages`
 
+### [Commission on the Limits of the Continental Shelf](https://www.indexdata.org/united-nations/commission-on-the-limits-of-the-continental-shelf/)
+Canonical Authority Archive: [https://www.indexdata.org/united-nations/commission-on-the-limits-of-the-continental-shelf/](https://www.indexdata.org/united-nations/commission-on-the-limits-of-the-continental-shelf/) | [RSS Feed](https://www.indexdata.org/united-nations/commission-on-the-limits-of-the-continental-shelf/feed/)
+
+- `[`UN-CLCS-67-L.1`]` **[Provisional agenda — Commission on the Limits of the Continental Shelf, 67th session, New York, 6 July-7 August 2026](https://www.indexdata.org/clcs-67-l-1-provisional-agenda-commission-on-the-limits-of-the-continental-shelf-67th-session-new-york-6-july-7-august-2026/)** — `2026-04-21` | `2 Pages`
+- `[`UN-SPLOS-36-10`]` **[Letter dated 31 March 2026 from the Chair of the Commission on the Limits of the Continental Shelf addressed to the President of the 36th Meeting of States Parties](https://www.indexdata.org/splos-36-10-letter-dated-31-march-2026-from-the-chair-of-the-commission-on-the-limits-of-the-continental-shelf-addressed-to-the-president-of-the-36th-meeting-of-states-parties/)** — `2026-03-31` | `6 Pages`
+- `[`UN-CLCS-66-2`]` **[Progress of work in the Commission on the Limits of the Continental Shelf — statement](https://www.indexdata.org/clcs-66-2-progress-of-work-in-the-commission-on-the-limits-of-the-continental-shelf-statement/)** — `2026-03-31` | `12 Pages`
+
 ### [International Tribunal for the Law of the Sea](https://www.indexdata.org/united-nations/international-tribunal-for-the-law-of-the-sea/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/international-tribunal-for-the-law-of-the-sea/](https://www.indexdata.org/united-nations/international-tribunal-for-the-law-of-the-sea/) | [RSS Feed](https://www.indexdata.org/united-nations/international-tribunal-for-the-law-of-the-sea/feed/)
 
@@ -1711,12 +1717,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/united-na
 - `[`UN-SPLOS-36-9`]` **[Election of 7 members of the Tribunal — International Tribunal for the Law of the Sea : note](https://www.indexdata.org/splos-36-9-election-of-7-members-of-the-tribunal-international-tribunal-for-the-law-of-the-sea-note/)** — `2026-04-01` | `3 Pages`
 - `[`UN-SPLOS-36-L.1`]` **[Provisional agenda — United Nations Convention on the Law of the Sea, Meeting of States Parties, 36th meeting, New York, 15–19 June 2026](https://www.indexdata.org/splos-36-l-1-provisional-agenda-united-nations-convention-on-the-law-of-the-sea-meeting-of-states-parties-36th-meeting-new-york-15-19-june-2026/)** — `2026-03-30` | `2 Pages`
 - `[`UN-SPLOS-36-7`]` **[Curricula vitae of candidates nominated by States Parties for election to the International Tribunal for the Law of the Sea — note](https://www.indexdata.org/splos-36-7-curricula-vitae-of-candidates-nominated-by-states-parties-for-election-to-the-international-tribunal-for-the-law-of-the-sea-note/)** — `2026-03-30` | `14 Pages`
-
-### [Commission on the Limits of the Continental Shelf](https://www.indexdata.org/united-nations/commission-on-the-limits-of-the-continental-shelf/)
-Canonical Authority Archive: [https://www.indexdata.org/united-nations/commission-on-the-limits-of-the-continental-shelf/](https://www.indexdata.org/united-nations/commission-on-the-limits-of-the-continental-shelf/) | [RSS Feed](https://www.indexdata.org/united-nations/commission-on-the-limits-of-the-continental-shelf/feed/)
-
-- `[`UN-SPLOS-36-10`]` **[Letter dated 31 March 2026 from the Chair of the Commission on the Limits of the Continental Shelf addressed to the President of the 36th Meeting of States Parties](https://www.indexdata.org/splos-36-10-letter-dated-31-march-2026-from-the-chair-of-the-commission-on-the-limits-of-the-continental-shelf-addressed-to-the-president-of-the-36th-meeting-of-states-parties/)** — `2026-03-31` | `6 Pages`
-- `[`UN-CLCS-66-2`]` **[Progress of work in the Commission on the Limits of the Continental Shelf — statement](https://www.indexdata.org/clcs-66-2-progress-of-work-in-the-commission-on-the-limits-of-the-continental-shelf-statement/)** — `2026-03-31` | `12 Pages`
 
 ### [Non-Proliferation and Disarmament Initiative (NPDI)](https://www.indexdata.org/united-nations/non-proliferation-and-disarmament-initiative-npdi/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/non-proliferation-and-disarmament-initiative-npdi/](https://www.indexdata.org/united-nations/non-proliferation-and-disarmament-initiative-npdi/) | [RSS Feed](https://www.indexdata.org/united-nations/non-proliferation-and-disarmament-initiative-npdi/feed/)

@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `15,788` across `250` issuing authorities  
+**Total Indexed Dossiers in United States:** `15,789` across `250` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-11-30 14:00 UTC`
+**Last Automated Sync:** `2026-11-30 14:49 UTC`
 
 ---
 
@@ -41,7 +41,7 @@
 - **[Homeland Security Department](https://www.indexdata.org/united-states/homeland-security-department/)** (`101` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/homeland-security-department/) | [RSS Feed](https://www.indexdata.org/united-states/homeland-security-department/feed/)
 - **[Consumer Financial Protection Bureau](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/)** (`97` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/feed/)
 - **[Surface Mining Reclamation and Enforcement Office](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/)** (`90` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/) | [RSS Feed](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/feed/)
-- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`89` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
+- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`90` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
 - **[Federal Energy Regulatory Commission](https://www.indexdata.org/united-states/federal-energy-regulatory-commission/)** (`88` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-energy-regulatory-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-energy-regulatory-commission/feed/)
 - **[Consumer Product Safety Commission](https://www.indexdata.org/united-states/consumer-product-safety-commission/)** (`87` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/consumer-product-safety-commission/) | [RSS Feed](https://www.indexdata.org/united-states/consumer-product-safety-commission/feed/)
 - **[National Aeronautics and Space Administration](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration/)** (`87` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration/feed/)
@@ -266,7 +266,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 15,788)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 15,789)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -742,6 +742,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/united-sta
 - `[`US-CHRG-119shrg64579`]` **[S. Hrg. 119-520 - SABOTAGE IN THE BALTIC SEA, IMPLICATIONS FOR EUROPEAN SECURITY, AND LESSONS FOR THE INDO-PACIFIC](https://www.indexdata.org/s-hrg-119-520-sabotage-in-the-baltic-sea-implications-for-european-security-and-lessons-for-the-indo-pacific/)** — `2026-11-01` | `38 Pages`
 - `[`US-CHRG-119shrg64416`]` **[S. Hrg. 119-508 - REBUILDING AMERICAN CRITICAL MINERALS SUPPLY CHAINS](https://www.indexdata.org/s-hrg-119-508-rebuilding-american-critical-minerals-supply-chains/)** — `2026-11-01` | `65 Pages`
 - `[`US-CHRG-119shrg64395`]` **[S. Hrg. 119-507 - LIABILITY OR DENIABILITY? PLATFORM POWER AS SECTION 230 TURNS 30](https://www.indexdata.org/s-hrg-119-507-liability-or-deniability-platform-power-as-section-230-turns-30/)** — `2026-11-01` | `171 Pages`
+- `[`US-CHRG-119shrg64357`]` **[S. Hrg. 119-502 - BEYOND OUR SHORES: THE GLOBAL REACH OF MEXICAN DRUG CARTELS AND RISKS TO U.S. NATIONAL SECURITY](https://www.indexdata.org/s-hrg-119-502-beyond-our-shores-the-global-reach-of-mexican-drug-cartels-and-risks-to-u-s-national-security/)** — `2026-11-01` | `55 Pages`
 - `[`US-CHRG-119shrg64300`]` **[S. Hrg. 119-491 - HEARING ON THE NOMINATION OF KEVIN LILLY TO BE ASSISTANT SECRETARY FOR FISH AND WILDLIFE OF THE U.S. DEPARTMENT OF THE INTERIOR](https://www.indexdata.org/s-hrg-119-491-hearing-on-the-nomination-of-kevin-lilly-to-be-assistant-secretary-for-fish-and-wildlife-of-the-u-s-department-of-the-interior/)** — `2026-11-01` | `48 Pages`
 - `[`US-CHRG-119shrg64230`]` **[S. Hrg. 119-486 - OPEN HEARING: NOMINATION OF THE HONORABLE WALTER "JAY" CLAYTON III TO BE DIRECTOR OF NATIONAL INTELLIGENCE](https://www.indexdata.org/s-hrg-119-486-open-hearing-nomination-of-the-honorable-walter-jay-clayton-iii-to-be-director-of-national-intelligence/)** — `2026-11-01` | `182 Pages`
 - `[`US-CHRG-119shrg63976`]` **[S. Hrg. 119-436 - THE FEDERAL HIGHWAY ADMINISTRATION'S PROPOSED FISCAL YEAR 2027 BUDGET](https://www.indexdata.org/s-hrg-119-436-the-federal-highway-administrations-proposed-fiscal-year-2027-budget/)** — `2026-11-01` | `62 Pages`
@@ -2162,11 +2163,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/great-lake
 Canonical Authority Archive: [https://www.indexdata.org/united-states/indian-affairs-bureau/](https://www.indexdata.org/united-states/indian-affairs-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/indian-affairs-bureau/feed/)
 
 - `[`2026-21474`]` **[Civil Penalties Inflation Adjustments; Annual Adjustments](https://www.indexdata.org/civil-penalties-inflation-adjustments-annual-adjustments/)** — `2026-10-20` | `3 Pages`
-
-### [Indian Health Service](https://www.indexdata.org/united-states/indian-health-service/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/indian-health-service/](https://www.indexdata.org/united-states/indian-health-service/) | [RSS Feed](https://www.indexdata.org/united-states/indian-health-service/feed/)
-
-- `[`2026-20685`]` **[Removal of Obsolete Portion of Regulation Relating to Care and Treatment of Ineligible Individuals](https://www.indexdata.org/removal-of-obsolete-portion-of-regulation-relating-to-care-and-treatment-of-ineligible-individuals/)** — `2026-10-08` | `2 Pages`
 
 ### [Institute of Museum and Library Services](https://www.indexdata.org/united-states/institute-of-museum-and-library-services/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/institute-of-museum-and-library-services/](https://www.indexdata.org/united-states/institute-of-museum-and-library-services/) | [RSS Feed](https://www.indexdata.org/united-states/institute-of-museum-and-library-services/feed/)

@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,044` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,053` across `171` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-nations-part-2.md) | [Part 3](united-nations-part-3.md) | [Part 4](united-nations-part-4.md) | [Part 5](united-nations-part-5.md)  
-**Last Automated Sync:** `2026-11-30 14:00 UTC`
+**Last Automated Sync:** `2026-11-30 14:49 UTC`
 
 ---
 
@@ -22,7 +22,7 @@
 - **[UN Human Rights Council & Treaty Bodies](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/)** (`270` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/feed/)
 - **[UN Development Programme (UNDP)](https://www.indexdata.org/united-nations/un-development-programme-undp/)** (`250` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-development-programme-undp/) | [RSS Feed](https://www.indexdata.org/united-nations/un-development-programme-undp/feed/) | [Wikidata `Q161718`](https://www.wikidata.org/wiki/Q161718)
 - **[United Nations Secretariat](https://www.indexdata.org/united-nations/united-nations-secretariat/)** (`197` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/united-nations-secretariat/) | [RSS Feed](https://www.indexdata.org/united-nations/united-nations-secretariat/feed/)
-- **[UN High Commissioner for Refugees (UNHCR)](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/)** (`181` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/) | [RSS Feed](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/feed/) | [Wikidata `Q132551`](https://www.wikidata.org/wiki/Q132551)
+- **[UN High Commissioner for Refugees (UNHCR)](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/)** (`190` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/) | [RSS Feed](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/feed/) | [Wikidata `Q132551`](https://www.wikidata.org/wiki/Q132551)
 - **[UN Economic and Social Council (ECOSOC)](https://www.indexdata.org/united-nations/un-economic-and-social-council-ecosoc/)** (`100` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-economic-and-social-council-ecosoc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-economic-and-social-council-ecosoc/feed/)
 - **[UN Trade and Development (UNCTAD)](https://www.indexdata.org/united-nations/un-trade-and-development-unctad/)** (`96` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-trade-and-development-unctad/) | [RSS Feed](https://www.indexdata.org/united-nations/un-trade-and-development-unctad/feed/) | [Wikidata `Q182000`](https://www.wikidata.org/wiki/Q182000)
 - **[Programmes and Funds](https://www.indexdata.org/united-nations/programmes-and-funds/)** (`82` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/programmes-and-funds/) | [RSS Feed](https://www.indexdata.org/united-nations/programmes-and-funds/feed/)
@@ -187,7 +187,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 7,044)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 7,053)
 
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
@@ -1461,9 +1461,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/human-rig
 - `[`UN-CED-C-IRQ-QSA-AI-1`]` **[Stand-alone request to Iraq for additional information under article 29 (4) of the Convention — Committee on Enforced Disappearances : note](https://www.indexdata.org/ced-c-irq-qsa-ai-1-stand-alone-request-to-iraq-for-additional-information-under-article-29-4-of-the-convention-committee-on-enforced-disappearances-note/)** — `2026-07-09` | `2 Pages`
 - `[`UN-CRC-C-BDI-3-5`]` **[Combined 3rd to 5th periodic reports submitted by Burundi under article 44 of the Convention, due in 2015 — Convention on the Rights of the Child](https://www.indexdata.org/crc-c-bdi-3-5-combined-3rd-to-5th-periodic-reports-submitted-by-burundi-under-article-44-of-the-convention-due-in-2015-convention-on-the-rights-of-the-child/)** — `2026-07-08` | `27 Pages`
 - `[`UN-CRPD-C-SR.822`]` **[Summary record of the 822nd meeting, held at the Palais des Nations, Geneva, on Wednesday, 11 March 2026 — Committee on the Rights of Persons with Disabilities, 34th session](https://www.indexdata.org/crpd-c-sr-822-summary-record-of-the-822nd-meeting-held-at-the-palais-des-nations-geneva-on-wednesday-11-march-2026-committee-on-the-rights-of-persons-with-disabilities-34th-session/)** — `2026-07-06` | `12 Pages`
-- `[`UN-CRPD-C-BWA-1`]` **[Initial report submitted by Botswana under article 35 of the Convention, due in 2025 — Convention on the Rights of Persons with Disabilities](https://www.indexdata.org/crpd-c-bwa-1-initial-report-submitted-by-botswana-under-article-35-of-the-convention-due-in-2025-convention-on-the-rights-of-persons-with-disabilities/)** — `2026-07-06` | `35 Pages`
-- `[`UN-CERD-C-SVK-14`]` **[Fourteenth periodic report submitted by Slovakia under article 9 of the Convention, due in 2025 — International Convention on the Elimination of All Forms of Racial Discrimination](https://www.indexdata.org/cerd-c-svk-14-fourteenth-periodic-report-submitted-by-slovakia-under-article-9-of-the-convention-due-in-2025-international-convention-on-the-elimination-of-all-forms-of-racial-discriminat/)** — `2026-07-06` | `37 Pages`
-- `[`UN-CED-C-SR.560`]` **[Summary record of the 560th meeting, held at the Palais Wilson, Geneva, on Tuesday, 10 March 2026 — Committee on Enforced Disappearances, 30th session](https://www.indexdata.org/ced-c-sr-560-summary-record-of-the-560th-meeting-held-at-the-palais-wilson-geneva-on-tuesday-10-march-2026-committee-on-enforced-disappearances-30th-session/)** — `2026-07-06` | `8 Pages`
 
 ### [Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/economic-and-social-council/](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
@@ -1570,8 +1567,12 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-high-c
 - `[`UNHCR-HDX-1575`]` **[Ethiopia - Standardised Expanded Nutrition Survey (SENS), Gambella - 2024](https://www.indexdata.org/ethiopia-standardised-expanded-nutrition-survey-sens-gambella-2024/)** — `2026-10-08` | `109 Pages`
 - `[`UNHCR-HDX-1574`]` **[Ethiopia - Standardised Expanded Nutrition Survey (SENS), Assosa - 2024](https://www.indexdata.org/ethiopia-standardised-expanded-nutrition-survey-sens-assosa-2024/)** — `2026-10-08` | `88 Pages`
 - `[`UNHCR-NADA-1573`]` **[Vulnerability Assessment of Syrian Refugees in Lebanon, 2026](https://www.indexdata.org/vulnerability-assessment-of-syrian-refugees-in-lebanon-2026/)** — `2026-10-07` | `122 Pages`
+- `[`UNHCR-HDX-1340`]` **[Ethiopia - Standardized Expanded Nutrition Survey (SENS), Mirqaan refugee camp - 2024](https://www.indexdata.org/ethiopia-standardized-expanded-nutrition-survey-sens-mirqaan-refugee-camp-2024/)** — `2026-09-25` | `60 Pages`
 - `[`UNHCR-NADA-1568`]` **[Lebanon — Protection Monitoring - Q2 2025](https://www.indexdata.org/lebanon-protection-monitoring-q2-2025/)** — `2026-09-18` | `143 Pages`
 - `[`UNHCR-HDX-1427`]` **[Malaysia - Well-Being and Labor Market Outcomes - 2023-2024](https://www.indexdata.org/malaysia-well-being-and-labor-market-outcomes-2023-2024/)** — `2026-09-11` | `38 Pages`
+- `[`UNHCR-HDX-1350`]` **[Ethiopia - Standardised Expanded Nutrition Survey (SENS), Alemwach - 2023](https://www.indexdata.org/ethiopia-standardised-expanded-nutrition-survey-sens-alemwach-2023/)** — `2026-08-21` | `63 Pages`
+- `[`UNHCR-HDX-1354`]` **[Bangladesh - Standardised Expanded Nutrition Survey (SENS), Cox’s Bazar - 2024](https://www.indexdata.org/bangladesh-standardised-expanded-nutrition-survey-sens-coxs-bazar-2024/)** — `2026-08-18` | `85 Pages`
+- `[`UNHCR-HDX-1341`]` **[Bangladesh - Standardized Expanded Nutrition Survey (SENS), Bhasan Char - 2024](https://www.indexdata.org/bangladesh-standardized-expanded-nutrition-survey-sens-bhasan-char-2024/)** — `2026-08-18` | `67 Pages`
 - `[`UNHCR-NADA-1559`]` **[Malawi — Livelihoods Programme Monitoring Beneficiary Survey, 2024](https://www.indexdata.org/malawi-livelihoods-programme-monitoring-beneficiary-survey-2024/)** — `2026-07-28` | `167 Pages`
 - `[`UNHCR-NADA-1558`]` **[Cameroon — Livelihoods Programme Monitoring Beneficiary Survey, 2024](https://www.indexdata.org/cameroon-livelihoods-programme-monitoring-beneficiary-survey-2024/)** — `2026-07-28` | `167 Pages`
 - `[`UNHCR-NADA-1557`]` **[Congo (Democratic Republic of the) — Livelihoods Programme Monitoring Beneficiary Survey, 2024](https://www.indexdata.org/congo-democratic-republic-of-the-livelihoods-programme-monitoring-beneficiary-survey-2024/)** — `2026-07-28` | `169 Pages`
@@ -1738,12 +1739,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-trade-
 - `[`UNCTAD-TFT-MEDIA-3846`]` **[1.1 Course Description SITS 2026](https://www.indexdata.org/1-1-course-description-sits-2026/)** — `2026-10-01` | `2 Pages`
 - `[`UNCTAD-TFT-MEDIA-3842`]` **[3.1 SITS E-learning_Registration Instruction](https://www.indexdata.org/3-1-sits-e-learning_registration-instruction/)** — `2026-10-01` | `5 Pages`
 
-### [Commission on the Limits of the Continental Shelf](https://www.indexdata.org/united-nations/commission-on-the-limits-of-the-continental-shelf/)
-Canonical Authority Archive: [https://www.indexdata.org/united-nations/commission-on-the-limits-of-the-continental-shelf/](https://www.indexdata.org/united-nations/commission-on-the-limits-of-the-continental-shelf/) | [RSS Feed](https://www.indexdata.org/united-nations/commission-on-the-limits-of-the-continental-shelf/feed/)
-
-- `[`UN-CLCS-67-2`]` **[Progress of work in the Commission on the Limits of the Continental Shelf — statement](https://www.indexdata.org/clcs-67-2-progress-of-work-in-the-commission-on-the-limits-of-the-continental-shelf-statement/)** — `2026-08-17` | `14 Pages`
-- `[`UN-CLCS-67-1`]` **[Agenda — Commission on the Limits of the Continental Shelf, 67th session, New York, 6 July-7 August 2026](https://www.indexdata.org/clcs-67-1-agenda-commission-on-the-limits-of-the-continental-shelf-67th-session-new-york-6-july-7-august-2026/)** — `2026-07-06` | `2 Pages`
-
 ### [Secretariat](https://www.indexdata.org/united-nations/secretariat/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/secretariat/](https://www.indexdata.org/united-nations/secretariat/) | [RSS Feed](https://www.indexdata.org/united-nations/secretariat/feed/)
 
@@ -1755,6 +1750,11 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/united-na
 
 - `[`UN-TPNW-2026-1`]` **[Provisional agenda — Review Conference of the Parties to the Treaty on the Prohibition of Nuclear Weapons, New York, 30 November–4 December 2026](https://www.indexdata.org/tpnw-2026-1-provisional-agenda-review-conference-of-the-parties-to-the-treaty-on-the-prohibition-of-nuclear-weapons-new-york-30-november-4-december-2026/)** — `2026-10-06` | `2 Pages`
 - `[`UN-TPNW-2026-INF-3`]` **[Indicative timetable — Review Conference of the Parties to the Treaty on the Prohibition of Nuclear Weapons, New York, 30 November–4 December 2026](https://www.indexdata.org/tpnw-2026-inf-3-indicative-timetable-review-conference-of-the-parties-to-the-treaty-on-the-prohibition-of-nuclear-weapons-new-york-30-november-4-december-2026/)** — `2026-10-05` | `6 Pages`
+
+### [Commission on the Limits of the Continental Shelf](https://www.indexdata.org/united-nations/commission-on-the-limits-of-the-continental-shelf/)
+Canonical Authority Archive: [https://www.indexdata.org/united-nations/commission-on-the-limits-of-the-continental-shelf/](https://www.indexdata.org/united-nations/commission-on-the-limits-of-the-continental-shelf/) | [RSS Feed](https://www.indexdata.org/united-nations/commission-on-the-limits-of-the-continental-shelf/feed/)
+
+- `[`UN-CLCS-67-2`]` **[Progress of work in the Commission on the Limits of the Continental Shelf — statement](https://www.indexdata.org/clcs-67-2-progress-of-work-in-the-commission-on-the-limits-of-the-continental-shelf-statement/)** — `2026-08-17` | `14 Pages`
 
 ### [Executive Office of the Secretary-General](https://www.indexdata.org/united-nations/executive-office-of-the-secretary-general/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/executive-office-of-the-secretary-general/](https://www.indexdata.org/united-nations/executive-office-of-the-secretary-general/) | [RSS Feed](https://www.indexdata.org/united-nations/executive-office-of-the-secretary-general/feed/)

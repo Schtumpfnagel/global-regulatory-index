@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,044` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,053` across `171` issuing authorities  
 **Catalog Volumes:** [Part 1](united-nations.md) | [Part 2](united-nations-part-2.md) | [Part 3](united-nations-part-3.md) | **[Part 4 (Current)]** | [Part 5](united-nations-part-5.md)  
-**Last Automated Sync:** `2026-11-30 14:00 UTC`
+**Last Automated Sync:** `2026-11-30 14:49 UTC`
 
 ---
 
@@ -22,7 +22,7 @@
 - **[UN Human Rights Council & Treaty Bodies](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/)** (`270` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/feed/)
 - **[UN Development Programme (UNDP)](https://www.indexdata.org/united-nations/un-development-programme-undp/)** (`250` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-development-programme-undp/) | [RSS Feed](https://www.indexdata.org/united-nations/un-development-programme-undp/feed/) | [Wikidata `Q161718`](https://www.wikidata.org/wiki/Q161718)
 - **[United Nations Secretariat](https://www.indexdata.org/united-nations/united-nations-secretariat/)** (`197` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/united-nations-secretariat/) | [RSS Feed](https://www.indexdata.org/united-nations/united-nations-secretariat/feed/)
-- **[UN High Commissioner for Refugees (UNHCR)](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/)** (`181` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/) | [RSS Feed](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/feed/) | [Wikidata `Q132551`](https://www.wikidata.org/wiki/Q132551)
+- **[UN High Commissioner for Refugees (UNHCR)](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/)** (`190` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/) | [RSS Feed](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/feed/) | [Wikidata `Q132551`](https://www.wikidata.org/wiki/Q132551)
 - **[UN Economic and Social Council (ECOSOC)](https://www.indexdata.org/united-nations/un-economic-and-social-council-ecosoc/)** (`100` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-economic-and-social-council-ecosoc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-economic-and-social-council-ecosoc/feed/)
 - **[UN Trade and Development (UNCTAD)](https://www.indexdata.org/united-nations/un-trade-and-development-unctad/)** (`96` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-trade-and-development-unctad/) | [RSS Feed](https://www.indexdata.org/united-nations/un-trade-and-development-unctad/feed/) | [Wikidata `Q182000`](https://www.wikidata.org/wiki/Q182000)
 - **[Programmes and Funds](https://www.indexdata.org/united-nations/programmes-and-funds/)** (`82` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/programmes-and-funds/) | [RSS Feed](https://www.indexdata.org/united-nations/programmes-and-funds/feed/)
@@ -187,7 +187,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 4,501–6,000 of 7,044)
+## Indexed Statutory & Regulatory Dossiers (Records 4,501–6,000 of 7,053)
 
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
@@ -606,15 +606,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-a
 - `[`UN-A-RES-79-177`]` **[The role of the Ombudsman and mediator institutions in the promotion and protection of human rights, good governance and the rule of law — resolution](https://www.indexdata.org/a-res-79-177-the-role-of-the-ombudsman-and-mediator-institutions-in-the-promotion-and-protection-of-human-rights-good-governance-and-the-rule-of-law-resolution/)** — `2024-12-19` | `6 Pages`
 - `[`UN-A-RES-79-174`]` **[Freedom of religion and belief — resolution](https://www.indexdata.org/a-res-79-174-freedom-of-religion-and-belief-resolution/)** — `2024-12-19` | `6 Pages`
 - `[`UN-A-RES-79-171`]` **[The right to food — resolution](https://www.indexdata.org/a-res-79-171-the-right-to-food-resolution/)** — `2024-12-19` | `13 Pages`
-- `[`UN-A-RES-79-170`]` **[The right to development — resolution](https://www.indexdata.org/a-res-79-170-the-right-to-development-resolution/)** — `2024-12-19` | `12 Pages`
-- `[`UN-A-RES-79-169`]` **[Promotion of peace as a vital requirement for the full enjoyment of all human rights by all — resolution](https://www.indexdata.org/a-res-79-169-promotion-of-peace-as-a-vital-requirement-for-the-full-enjoyment-of-all-human-rights-by-all-resolution/)** — `2024-12-19` | `4 Pages`
-- `[`UN-A-RES-79-166`]` **[Enhancement of international cooperation in the field of human rights — resolution](https://www.indexdata.org/a-res-79-166-enhancement-of-international-cooperation-in-the-field-of-human-rights-resolution/)** — `2024-12-19` | `4 Pages`
-- `[`UN-A-RES-79-165`]` **[Human rights treaty body system — resolution](https://www.indexdata.org/a-res-79-165-human-rights-treaty-body-system-resolution/)** — `2024-12-19` | `4 Pages`
-- `[`UN-A-RES-79-164`]` **[Universal realization of the right of peoples to self-determination — resolution](https://www.indexdata.org/a-res-79-164-universal-realization-of-the-right-of-peoples-to-self-determination-resolution/)** — `2024-12-19` | `2 Pages`
-- `[`UN-A-RES-79-163`]` **[The right of the Palestinian people to self-determination — resolution](https://www.indexdata.org/a-res-79-163-the-right-of-the-palestinian-people-to-self-determination-resolution/)** — `2024-12-19` | `2 Pages`
-- `[`UN-A-RES-79-162`]` **[Use of mercenaries as a means of violating human rights and impeding the exercise of the right of peoples to self-determination — resolution](https://www.indexdata.org/a-res-79-162-use-of-mercenaries-as-a-means-of-violating-human-rights-and-impeding-the-exercise-of-the-right-of-peoples-to-self-determination-resolution/)** — `2024-12-19` | `4 Pages`
-- `[`UN-A-RES-79-161`]` **[A global call for concrete action for the elimination of racism, racial discrimination, xenophobia and related intolerance and the comprehensive implementation of and follow-up to the Durban Declaration and Programme of Action — resolution](https://www.indexdata.org/a-res-79-161-a-global-call-for-concrete-action-for-the-elimination-of-racism-racial-discrimination-xenophobia-and-related-intolerance-and-the-comprehensive-implementation-of-and-follow-up-to-the-d/)** — `2024-12-19` | `11 Pages`
-- `[`UN-A-RES-79-160`]` **[Combating glorification of Nazism, neo-Nazism and other practices that contribute to fuelling contemporary forms of racism, racial discrimination, xenophobia and related intolerance — resolution](https://www.indexdata.org/a-res-79-160-combating-glorification-of-nazism-neo-nazism-and-other-practices-that-contribute-to-fuelling-contemporary-forms-of-racism-racial-discrimination-xenophobia-and-related-intolerance/)** — `2024-12-19` | `11 Pages`
 
 ### [UN General Assembly (UNGA)](https://www.indexdata.org/united-nations/un-general-assembly-unga/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-general-assembly-unga/](https://www.indexdata.org/united-nations/un-general-assembly-unga/) | [RSS Feed](https://www.indexdata.org/united-nations/un-general-assembly-unga/feed/)
@@ -1262,6 +1253,10 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-human-
 ### [Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/economic-and-social-council/](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
 
+- `[`UN-E-CN.6-2026-NGO-217`]` **[Statement](https://www.indexdata.org/e-cn-6-2026-ngo-217-statement/)** — `2026-01-19` | `5 Pages`
+- `[`UN-E-CN.6-2026-NGO-216`]` **[Statement](https://www.indexdata.org/e-cn-6-2026-ngo-216-statement/)** — `2026-01-19` | `5 Pages`
+- `[`UN-E-CN.6-2026-NGO-215`]` **[Statement](https://www.indexdata.org/e-cn-6-2026-ngo-215-statement/)** — `2026-01-19` | `4 Pages`
+- `[`UN-E-CN.6-2026-NGO-214`]` **[Statement](https://www.indexdata.org/e-cn-6-2026-ngo-214-statement/)** — `2026-01-19` | `3 Pages`
 - `[`UN-E-CN.6-2026-NGO-213`]` **[Statement](https://www.indexdata.org/e-cn-6-2026-ngo-213-statement/)** — `2026-01-19` | `4 Pages`
 - `[`UN-E-CN.6-2026-NGO-211`]` **[Statement](https://www.indexdata.org/e-cn-6-2026-ngo-211-statement/)** — `2026-01-19` | `2 Pages`
 - `[`UN-E-CN.6-2026-NGO-210`]` **[Statement](https://www.indexdata.org/e-cn-6-2026-ngo-210-statement/)** — `2026-01-19` | `5 Pages`
@@ -1649,6 +1644,11 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-high-c
 - `[`UNHCR-HDX-1441`]` **[Sudan - Livelihoods Programme Monitoring Beneficiary Survey, 2023](https://www.indexdata.org/sudan-livelihoods-programme-monitoring-beneficiary-survey-2023/)** — `2025-12-12` | `192 Pages`
 - `[`UNHCR-NADA-1423`]` **[Zambia — Forced Displacement Survey, 2025](https://www.indexdata.org/zambia-forced-displacement-survey-2025/)** — `2025-11-19` | `5 Pages`
 - `[`UNHCR-NADA-1421`]` **[Pakistan — Forced Displacement Survey, 2024](https://www.indexdata.org/pakistan-forced-displacement-survey-2024/)** — `2025-11-19` | `5 Pages`
+- `[`UNHCR-HDX-1357`]` **[Djibouti - Standardised Expanded Nutrition Survey (SENS), Markazi Camp - 2023](https://www.indexdata.org/djibouti-standardised-expanded-nutrition-survey-sens-markazi-camp-2023/)** — `2025-10-01` | `76 Pages`
+- `[`UNHCR-HDX-1356`]` **[Djibouti - Standardised Expanded Nutrition Survey (SENS), Holl-Holl Camp - 2023](https://www.indexdata.org/djibouti-standardised-expanded-nutrition-survey-sens-holl-holl-camp-2023/)** — `2025-10-01` | `79 Pages`
+- `[`UNHCR-HDX-1355`]` **[Djibouti - Standardised Expanded Nutrition Survey (SENS), Ali Addeh Camp - 2023](https://www.indexdata.org/djibouti-standardised-expanded-nutrition-survey-sens-ali-addeh-camp-2023/)** — `2025-10-01` | `78 Pages`
+- `[`UNHCR-HDX-1353`]` **[Uganda - Results Monitoring Survey (RMS), CATI - 2024](https://www.indexdata.org/uganda-results-monitoring-survey-rms-cati-2024/)** — `2025-10-01` | `93 Pages`
+- `[`UNHCR-HDX-1352`]` **[Uganda - Results Monitoring Survey (RMS), CAPI - 2024](https://www.indexdata.org/uganda-results-monitoring-survey-rms-capi-2024/)** — `2025-10-01` | `119 Pages`
 - `[`UNHCR-NADA-1273`]` **[Ukraine — Survey of intentions and perspectives of IDPs #3 - February 2024](https://www.indexdata.org/ukraine-survey-of-intentions-and-perspectives-of-idps-3-february-2024/)** — `2025-07-09` | `93 Pages`
 - `[`UNHCR-NADA-1342`]` **[Austria, Cyprus, Germany...and 2 more — Intentions Survey with Syrian Refugees and Asylum-Seekers in Europe - 2025](https://www.indexdata.org/austria-cyprus-germany-and-2-more-intentions-survey-with-syrian-refugees-and-asylum-seekers-in-europe-2025/)** — `2025-07-01` | `27 Pages`
 - `[`UNHCR-NADA-1351`]` **[Afghanistan — Community-Based Protection Monitoring - 2024](https://www.indexdata.org/afghanistan-community-based-protection-monitoring-2024/)** — `2025-06-26` | `291 Pages`
