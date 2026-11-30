@@ -5,8 +5,8 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/japan/feed/](https://www.indexdata.org/japan/feed/)  
 **Wikidata Sovereign Entity:** [`Q17`](https://www.wikidata.org/wiki/Q17)  
 **Governing Open-Government Framework:** *Copyright Act, Act No. 48 of 1970, Article 13*  
-**Total Indexed Dossiers in Japan:** `109` across `13` issuing authorities  
-**Last Automated Sync:** `2026-11-30 12:56 UTC`
+**Total Indexed Dossiers in Japan:** `111` across `13` issuing authorities  
+**Last Automated Sync:** `2026-11-30 14:00 UTC`
 
 ---
 
@@ -16,8 +16,8 @@
 - **[National Agriculture and Food Research Organization (NARO)](https://www.indexdata.org/japan/national-agriculture-and-food-research-organization-naro/)** (`24` dossiers) — [Authority Archive](https://www.indexdata.org/japan/national-agriculture-and-food-research-organization-naro/) | [RSS Feed](https://www.indexdata.org/japan/national-agriculture-and-food-research-organization-naro/feed/)
 - **[Ministry of Justice of Japan (MOJ)](https://www.indexdata.org/japan/ministry-of-justice-of-japan-moj/)** (`11` dossiers) — [Authority Archive](https://www.indexdata.org/japan/ministry-of-justice-of-japan-moj/) | [RSS Feed](https://www.indexdata.org/japan/ministry-of-justice-of-japan-moj/feed/)
 - **[Forestry and Forest Products Research Institute (FFPRI)](https://www.indexdata.org/japan/forestry-and-forest-products-research-institute-ffpri/)** (`8` dossiers) — [Authority Archive](https://www.indexdata.org/japan/forestry-and-forest-products-research-institute-ffpri/) | [RSS Feed](https://www.indexdata.org/japan/forestry-and-forest-products-research-institute-ffpri/feed/)
+- **[Ministry of Health, Labour and Welfare of Japan (MHLW)](https://www.indexdata.org/japan/ministry-of-health-labour-and-welfare-of-japan-mhlw/)** (`8` dossiers) — [Authority Archive](https://www.indexdata.org/japan/ministry-of-health-labour-and-welfare-of-japan-mhlw/) | [RSS Feed](https://www.indexdata.org/japan/ministry-of-health-labour-and-welfare-of-japan-mhlw/feed/)
 - **[Personal Information Protection Commission of Japan (PPC)](https://www.indexdata.org/japan/personal-information-protection-commission-of-japan-ppc/)** (`7` dossiers) — [Authority Archive](https://www.indexdata.org/japan/personal-information-protection-commission-of-japan-ppc/) | [RSS Feed](https://www.indexdata.org/japan/personal-information-protection-commission-of-japan-ppc/feed/)
-- **[Ministry of Health, Labour and Welfare of Japan (MHLW)](https://www.indexdata.org/japan/ministry-of-health-labour-and-welfare-of-japan-mhlw/)** (`6` dossiers) — [Authority Archive](https://www.indexdata.org/japan/ministry-of-health-labour-and-welfare-of-japan-mhlw/) | [RSS Feed](https://www.indexdata.org/japan/ministry-of-health-labour-and-welfare-of-japan-mhlw/feed/)
 - **[Ministry of Land, Infrastructure, Transport and Tourism of Japan (MLIT)](https://www.indexdata.org/japan/ministry-of-land-infrastructure-transport-and-tourism-of-japan-mlit/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/japan/ministry-of-land-infrastructure-transport-and-tourism-of-japan-mlit/) | [RSS Feed](https://www.indexdata.org/japan/ministry-of-land-infrastructure-transport-and-tourism-of-japan-mlit/feed/)
 - **[Ministry of the Environment of Japan (MOE)](https://www.indexdata.org/japan/ministry-of-the-environment-of-japan-moe/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/japan/ministry-of-the-environment-of-japan-moe/) | [RSS Feed](https://www.indexdata.org/japan/ministry-of-the-environment-of-japan-moe/feed/)
 - **[Shizuoka City](https://www.indexdata.org/japan/shizuoka-city/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/japan/shizuoka-city/) | [RSS Feed](https://www.indexdata.org/japan/shizuoka-city/feed/)
@@ -28,7 +28,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–109 of 109)
+## Indexed Statutory & Regulatory Dossiers (Records 1–111 of 111)
 
 ### [Fukuoka City](https://www.indexdata.org/japan/fukuoka-city/)
 Canonical Authority Archive: [https://www.indexdata.org/japan/fukuoka-city/](https://www.indexdata.org/japan/fukuoka-city/) | [RSS Feed](https://www.indexdata.org/japan/fukuoka-city/feed/)
@@ -125,6 +125,18 @@ Canonical Authority Archive: [https://www.indexdata.org/japan/forestry-and-fores
 - `[`JP-FFPRI-2006869`]` **[Phytophthora cinnamomi causes root rot of Larix kaempferi seedlings](https://www.indexdata.org/phytophthora-cinnamomi-causes-root-rot-of-larix-kaempferi-seedlings/)** — `2026-09-29` | `5 Pages`
 - `[`JP-FFPRI-2006867`]` **[Glowing cradles: Hatching larvae of the longhorn beetle Schwarzerium quadricolle remain in fluorescent eggshells](https://www.indexdata.org/glowing-cradles-hatching-larvae-of-the-longhorn-beetle-schwarzerium-quadricolle-remain-in-fluorescent-eggshells/)** — `2026-09-28` | `5 Pages`
 
+### [Ministry of Health, Labour and Welfare of Japan (MHLW)](https://www.indexdata.org/japan/ministry-of-health-labour-and-welfare-of-japan-mhlw/)
+Canonical Authority Archive: [https://www.indexdata.org/japan/ministry-of-health-labour-and-welfare-of-japan-mhlw/](https://www.indexdata.org/japan/ministry-of-health-labour-and-welfare-of-japan-mhlw/) | [RSS Feed](https://www.indexdata.org/japan/ministry-of-health-labour-and-welfare-of-japan-mhlw/feed/)
+
+- `[`JP-EGOV-6C7AFDA6`]` **[Summary_en.pdf](https://www.indexdata.org/summary_en-pdf/)** — `2026-05-21` | `14 Pages`
+- `[`JP-EGOV-99E87E97`]` **[Ministry of Health, Labour and Welfare of Japan (MHLW) — Official Regulatory Document (2023-03-13)](https://www.indexdata.org/ministry-of-health-labour-and-welfare-of-japan-mhlw-official-regulatory-document-2023-03-13/)** — `2024-01-24` | `9 Pages`
+- `[`JP-EGOV-BB82168C`]` **[Annual Health, Labour and Welfare Report 2013-2014 (Summary)](https://www.indexdata.org/annual-health-labour-and-welfare-report-2013-2014-summary/)** — `2015-01-23` | `13 Pages`
+- `[`JP-EGOV-3A5E89C2`]` **[Ministry of Health, Labour and Welfare of Japan (MHLW) — Official Regulatory Document (2014-09-20)](https://www.indexdata.org/ministry-of-health-labour-and-welfare-of-japan-mhlw-official-regulatory-document-2014-09-20/)** — `2014-09-20` | `2 Pages`
+- `[`JP-EGOV-2D5FC2FD`]` **[Ministry of Health, Labour and Welfare of Japan (MHLW) — Official Regulatory Document (2014-09-20)](https://www.indexdata.org/ministry-of-health-labour-and-welfare-of-japan-mhlw-official-regulatory-document-2014-09-20-2/)** — `2014-09-20` | `7 Pages`
+- `[`JP-EGOV-CBB44B35`]` **[Annual Health, Labour and Welfare Report 2012-2013(References; Summary)](https://www.indexdata.org/annual-health-labour-and-welfare-report-2012-2013references-summary/)** — `2014-02-12` | `15 Pages`
+- `[`JP-EGOV-974BB682`]` **[Annual Health, Labour and Welfare Report 2011-2012 (Summary)](https://www.indexdata.org/annual-health-labour-and-welfare-report-2011-2012-summary/)** — `2013-03-31` | `12 Pages`
+- `[`JP-EGOV-95ACDA9D`]` **[Annual Health, Labour and Welfare Report 2010-2011 (Summary)](https://www.indexdata.org/annual-health-labour-and-welfare-report-2010-2011-summary/)** — `2012-03-31` | `65 Pages`
+
 ### [Personal Information Protection Commission of Japan (PPC)](https://www.indexdata.org/japan/personal-information-protection-commission-of-japan-ppc/)
 Canonical Authority Archive: [https://www.indexdata.org/japan/personal-information-protection-commission-of-japan-ppc/](https://www.indexdata.org/japan/personal-information-protection-commission-of-japan-ppc/) | [RSS Feed](https://www.indexdata.org/japan/personal-information-protection-commission-of-japan-ppc/feed/)
 
@@ -135,16 +147,6 @@ Canonical Authority Archive: [https://www.indexdata.org/japan/personal-informati
 - `[`JP-EGOV-A64BB553`]` **[Personal Information Protection Commission of Japan (PPC) — 261001 Shiryou 1 (2026-10-02)](https://www.indexdata.org/personal-information-protection-commission-of-japan-ppc-261001-shiryou-1-2026-10-02/)** — `2026-10-02` | `53 Pages`
 - `[`JP-EGOV-33950364`]` **[Personal Information Protection Commission of Japan (PPC) — 260909 Shiryou 1 (2026-09-10)](https://www.indexdata.org/personal-information-protection-commission-of-japan-ppc-260909-shiryou-1-2026-09-10/)** — `2026-09-10` | `4 Pages`
 - `[`JP-EGOV-89531551`]` **[Personal Information Protection Commission of Japan (PPC) — 260902 Shiryou 1 (2026-09-03)](https://www.indexdata.org/personal-information-protection-commission-of-japan-ppc-260902-shiryou-1-2026-09-03/)** — `2026-09-03` | `6 Pages`
-
-### [Ministry of Health, Labour and Welfare of Japan (MHLW)](https://www.indexdata.org/japan/ministry-of-health-labour-and-welfare-of-japan-mhlw/)
-Canonical Authority Archive: [https://www.indexdata.org/japan/ministry-of-health-labour-and-welfare-of-japan-mhlw/](https://www.indexdata.org/japan/ministry-of-health-labour-and-welfare-of-japan-mhlw/) | [RSS Feed](https://www.indexdata.org/japan/ministry-of-health-labour-and-welfare-of-japan-mhlw/feed/)
-
-- `[`JP-EGOV-6C7AFDA6`]` **[Summary_en.pdf](https://www.indexdata.org/summary_en-pdf/)** — `2026-05-21` | `14 Pages`
-- `[`JP-EGOV-99E87E97`]` **[Ministry of Health, Labour and Welfare of Japan (MHLW) — Official Regulatory Document (2023-03-13)](https://www.indexdata.org/ministry-of-health-labour-and-welfare-of-japan-mhlw-official-regulatory-document-2023-03-13/)** — `2024-01-24` | `9 Pages`
-- `[`JP-EGOV-BB82168C`]` **[Annual Health, Labour and Welfare Report 2013-2014 (Summary)](https://www.indexdata.org/annual-health-labour-and-welfare-report-2013-2014-summary/)** — `2015-01-23` | `13 Pages`
-- `[`JP-EGOV-CBB44B35`]` **[Annual Health, Labour and Welfare Report 2012-2013(References; Summary)](https://www.indexdata.org/annual-health-labour-and-welfare-report-2012-2013references-summary/)** — `2014-02-12` | `15 Pages`
-- `[`JP-EGOV-974BB682`]` **[Annual Health, Labour and Welfare Report 2011-2012 (Summary)](https://www.indexdata.org/annual-health-labour-and-welfare-report-2011-2012-summary/)** — `2013-03-31` | `12 Pages`
-- `[`JP-EGOV-95ACDA9D`]` **[Annual Health, Labour and Welfare Report 2010-2011 (Summary)](https://www.indexdata.org/annual-health-labour-and-welfare-report-2010-2011-summary/)** — `2012-03-31` | `65 Pages`
 
 ### [Ministry of Land, Infrastructure, Transport and Tourism of Japan (MLIT)](https://www.indexdata.org/japan/ministry-of-land-infrastructure-transport-and-tourism-of-japan-mlit/)
 Canonical Authority Archive: [https://www.indexdata.org/japan/ministry-of-land-infrastructure-transport-and-tourism-of-japan-mlit/](https://www.indexdata.org/japan/ministry-of-land-infrastructure-transport-and-tourism-of-japan-mlit/) | [RSS Feed](https://www.indexdata.org/japan/ministry-of-land-infrastructure-transport-and-tourism-of-japan-mlit/feed/)

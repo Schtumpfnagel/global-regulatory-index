@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `3,526` across `103` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `3,527` across `103` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-kingdom-part-2.md) | [Part 3](united-kingdom-part-3.md)  
-**Last Automated Sync:** `2026-11-30 12:56 UTC`
+**Last Automated Sync:** `2026-11-30 14:00 UTC`
 
 ---
 
@@ -52,8 +52,8 @@
 - **[Veterinary Medicines Directorate](https://www.indexdata.org/united-kingdom/veterinary-medicines-directorate/)** (`12` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/veterinary-medicines-directorate/) | [RSS Feed](https://www.indexdata.org/united-kingdom/veterinary-medicines-directorate/feed/)
 - **[HM Passport Office](https://www.indexdata.org/united-kingdom/hm-passport-office/)** (`11` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-passport-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-passport-office/feed/)
 - **[NHS England](https://www.indexdata.org/united-kingdom/nhs-england/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/nhs-england/) | [RSS Feed](https://www.indexdata.org/united-kingdom/nhs-england/feed/)
+- **[Department for Digital, Culture, Media and Sport](https://www.indexdata.org/united-kingdom/department-for-digital-culture-media-and-sport/)** (`9` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-digital-culture-media-and-sport/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-digital-culture-media-and-sport/feed/)
 - **[Rochdale Borough Council](https://www.indexdata.org/united-kingdom/rochdale-borough-council/)** (`9` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/rochdale-borough-council/) | [RSS Feed](https://www.indexdata.org/united-kingdom/rochdale-borough-council/feed/)
-- **[Department for Digital, Culture, Media and Sport](https://www.indexdata.org/united-kingdom/department-for-digital-culture-media-and-sport/)** (`8` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-digital-culture-media-and-sport/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-digital-culture-media-and-sport/feed/)
 - **[Driver and Vehicle Standards Agency](https://www.indexdata.org/united-kingdom/driver-and-vehicle-standards-agency/)** (`8` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/driver-and-vehicle-standards-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/driver-and-vehicle-standards-agency/feed/)
 - **[HM Revenue & Customs](https://www.indexdata.org/united-kingdom/hm-revenue-customs/)** (`8` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-revenue-customs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-revenue-customs/feed/)
 - **[Planning Inspectorate](https://www.indexdata.org/united-kingdom/planning-inspectorate/)** (`8` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/planning-inspectorate/) | [RSS Feed](https://www.indexdata.org/united-kingdom/planning-inspectorate/feed/)
@@ -119,7 +119,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 3,526)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 3,527)
 
 ### [HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
@@ -553,7 +553,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/courts-an
 - `[`UK-JUD-132571`]` **[Courts and Tribunals Judiciary: Dean Hayden – Prevention of future deaths report – 2026-0424_Published](https://www.indexdata.org/courts-and-tribunals-judiciary-dean-hayden-prevention-of-future-deaths-report-2026-0424_published/)** — `2026-10-30` | `5 Pages`
 - `[`UK-JUD-132568`]` **[Courts and Tribunals Judiciary: R (Meta, X, TikTok) -v- OFCOM press summary](https://www.indexdata.org/courts-and-tribunals-judiciary-r-meta-x-tiktok-v-ofcom-press-summary/)** — `2026-10-30` | `3 Pages`
 - `[`UK-JUD-132567`]` **[Courts and Tribunals Judiciary: R (Meta X TikTok) v OFCOM FINAL jdgmnt for 30 October](https://www.indexdata.org/courts-and-tribunals-judiciary-r-meta-x-tiktok-v-ofcom-final-jdgmnt-for-30-october/)** — `2026-10-30` | `46 Pages`
-- `[`UK-JUD-132564`]` **[Courts and Tribunals Judiciary: PJSC VTB Bank -v- HM Treasury and VTB Capital PLC (in administration) media summary](https://www.indexdata.org/courts-and-tribunals-judiciary-pjsc-vtb-bank-v-hm-treasury-and-vtb-capital-plc-in-administration-media-summary/)** — `2026-10-30` | `8 Pages`
 
 ### [Traffic Commissioners for Great Britain](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/) | [RSS Feed](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/feed/)
@@ -1678,6 +1677,16 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/building-
 - `[`UK-GOV-a2cf3e7a-e9e6-45a0-8ba5-32c057afd949-2`]` **[Resources for communications network providers — 23 June 2020: Market Engagement Event Slide Deck](https://www.indexdata.org/resources-for-communications-network-providers-23-june-2020-market-engagement-event-slide-deck/)** — `2026-11-18` | `41 Pages`
 - `[`UK-GOV-a2cf3e7a-e9e6-45a0-8ba5-32c057afd949-1`]` **[Resources for communications network providers — February 2020: Market engagement presentation](https://www.indexdata.org/resources-for-communications-network-providers-february-2020-market-engagement-presentation/)** — `2026-11-18` | `37 Pages`
 
+### [Department for Digital, Culture, Media and Sport](https://www.indexdata.org/united-kingdom/department-for-digital-culture-media-and-sport/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-digital-culture-media-and-sport/](https://www.indexdata.org/united-kingdom/department-for-digital-culture-media-and-sport/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-digital-culture-media-and-sport/feed/)
+
+- `[`UK-GOV-8bfb73db-a696-4b3b-8fea-fa4d47d4e0b4-1`]` **[Share the Essential Digital Skills Framework — Essential Digital Skills Framework - Partner pack](https://www.indexdata.org/share-the-essential-digital-skills-framework-essential-digital-skills-framework-partner-pack/)** — `2026-11-30` | `12 Pages`
+- `[`UK-GOV-5b277e8e-dad0-4302-8d4c-d3068089ab79-1`]` **[Telecoms Minister Ian Murray writes to telecoms bosses — Minister Murrary letter to telecoms CEOs](https://www.indexdata.org/telecoms-minister-ian-murray-writes-to-telecoms-bosses-minister-murrary-letter-to-telecoms-ceos/)** — `2026-11-30` | `2 Pages`
+- `[`UKSI-2026-1201`]` **[The Online Safety Act 2023 (Commencement No. 8) Regulations 2026](https://www.indexdata.org/the-online-safety-act-2023-commencement-no-8-regulations-2026/)** — `2026-11-11` | `4 Pages`
+- `[`UKSI-2026-1179`]` **[The Radio Selection Services (Designation) Regulations 2026](https://www.indexdata.org/the-radio-selection-services-designation-regulations-2026/)** — `2026-11-10` | `4 Pages`
+- `[`UK-GOV-03a4663f-565d-45c7-983f-ca6b2dbeb4df-1`]` **[2026 Remembrance Sunday commemorations: order of service](https://www.indexdata.org/2026-remembrance-sunday-commemorations-order-of-service/)** — `2026-11-08` | `4 Pages`
+- `[`UKSI-2026-1149`]` **[The Charities (Russell-Cotes Art Gallery and Museum) Order 2026](https://www.indexdata.org/the-charities-russell-cotes-art-gallery-and-museum-order-2026/)** — `2026-11-02` | `12 Pages`
+
 ### [Cabinet Office](https://www.indexdata.org/united-kingdom/cabinet-office/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/cabinet-office/](https://www.indexdata.org/united-kingdom/cabinet-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/cabinet-office/feed/)
 
@@ -1695,15 +1704,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/civil-nuc
 - `[`UK-GOV-5f65a883-7631-11e4-a3cb-005056011aef-3`]` **[Our governance - Civil Nuclear Police Authority — Terms of reference for the CNPA Board](https://www.indexdata.org/our-governance-civil-nuclear-police-authority-terms-of-reference-for-the-cnpa-board/)** — `2026-11-17` | `6 Pages`
 - `[`UK-GOV-5f65a883-7631-11e4-a3cb-005056011aef-2`]` **[Our governance - Civil Nuclear Police Authority — Terms of reference for the Audit, Risk and Finance Committee](https://www.indexdata.org/our-governance-civil-nuclear-police-authority-terms-of-reference-for-the-audit-risk-and-finance-committee/)** — `2026-11-17` | `5 Pages`
 - `[`UK-GOV-5f65a883-7631-11e4-a3cb-005056011aef-1`]` **[Our governance - Civil Nuclear Police Authority — Terms of Reference for the Senior Appointments Committee](https://www.indexdata.org/our-governance-civil-nuclear-police-authority-terms-of-reference-for-the-senior-appointments-committee/)** — `2026-11-17` | `4 Pages`
-
-### [Department for Digital, Culture, Media and Sport](https://www.indexdata.org/united-kingdom/department-for-digital-culture-media-and-sport/)
-Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-digital-culture-media-and-sport/](https://www.indexdata.org/united-kingdom/department-for-digital-culture-media-and-sport/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-digital-culture-media-and-sport/feed/)
-
-- `[`UK-GOV-8bfb73db-a696-4b3b-8fea-fa4d47d4e0b4-1`]` **[Share the Essential Digital Skills Framework — Essential Digital Skills Framework - Partner pack](https://www.indexdata.org/share-the-essential-digital-skills-framework-essential-digital-skills-framework-partner-pack/)** — `2026-11-30` | `12 Pages`
-- `[`UKSI-2026-1201`]` **[The Online Safety Act 2023 (Commencement No. 8) Regulations 2026](https://www.indexdata.org/the-online-safety-act-2023-commencement-no-8-regulations-2026/)** — `2026-11-11` | `4 Pages`
-- `[`UKSI-2026-1179`]` **[The Radio Selection Services (Designation) Regulations 2026](https://www.indexdata.org/the-radio-selection-services-designation-regulations-2026/)** — `2026-11-10` | `4 Pages`
-- `[`UK-GOV-03a4663f-565d-45c7-983f-ca6b2dbeb4df-1`]` **[2026 Remembrance Sunday commemorations: order of service](https://www.indexdata.org/2026-remembrance-sunday-commemorations-order-of-service/)** — `2026-11-08` | `4 Pages`
-- `[`UKSI-2026-1149`]` **[The Charities (Russell-Cotes Art Gallery and Museum) Order 2026](https://www.indexdata.org/the-charities-russell-cotes-art-gallery-and-museum-order-2026/)** — `2026-11-02` | `12 Pages`
 
 ### [Forestry Commission](https://www.indexdata.org/united-kingdom/forestry-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/forestry-commission/](https://www.indexdata.org/united-kingdom/forestry-commission/) | [RSS Feed](https://www.indexdata.org/united-kingdom/forestry-commission/feed/)
