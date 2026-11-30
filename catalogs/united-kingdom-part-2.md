@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `3,503` across `103` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `3,504` across `103` issuing authorities  
 **Catalog Volumes:** [Part 1](united-kingdom.md) | **[Part 2 (Current)]** | [Part 3](united-kingdom-part-3.md)  
-**Last Automated Sync:** `2026-11-30 05:56 UTC`
+**Last Automated Sync:** `2026-11-30 06:58 UTC`
 
 ---
 
@@ -35,8 +35,8 @@
 - **[Department for Environment, Food & Rural Affairs](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/)** (`44` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/feed/)
 - **[Marine Management Organisation](https://www.indexdata.org/united-kingdom/marine-management-organisation/)** (`32` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/marine-management-organisation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/marine-management-organisation/feed/)
 - **[British Geological Survey](https://www.indexdata.org/united-kingdom/british-geological-survey/)** (`25` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/british-geological-survey/) | [RSS Feed](https://www.indexdata.org/united-kingdom/british-geological-survey/feed/)
+- **[HM Land Registry](https://www.indexdata.org/united-kingdom/hm-land-registry/)** (`24` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-land-registry/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-land-registry/feed/)
 - **[Natural History Museum](https://www.indexdata.org/united-kingdom/natural-history-museum/)** (`24` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/natural-history-museum/) | [RSS Feed](https://www.indexdata.org/united-kingdom/natural-history-museum/feed/)
-- **[HM Land Registry](https://www.indexdata.org/united-kingdom/hm-land-registry/)** (`23` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-land-registry/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-land-registry/feed/)
 - **[Offshore Petroleum Regulator for Environment and Decommissioning](https://www.indexdata.org/united-kingdom/offshore-petroleum-regulator-for-environment-and-decommissioning/)** (`23` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/offshore-petroleum-regulator-for-environment-and-decommissioning/) | [RSS Feed](https://www.indexdata.org/united-kingdom/offshore-petroleum-regulator-for-environment-and-decommissioning/feed/)
 - **[Competition and Markets Authority](https://www.indexdata.org/united-kingdom/competition-and-markets-authority/)** (`17` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/competition-and-markets-authority/) | [RSS Feed](https://www.indexdata.org/united-kingdom/competition-and-markets-authority/feed/)
 - **[Government Legal Department](https://www.indexdata.org/united-kingdom/government-legal-department/)** (`17` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/government-legal-department/) | [RSS Feed](https://www.indexdata.org/united-kingdom/government-legal-department/feed/)
@@ -119,7 +119,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 3,503)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 3,504)
 
 ### [HM Government Legislation](https://www.indexdata.org/united-kingdom/hm-government-legislation/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-government-legislation/](https://www.indexdata.org/united-kingdom/hm-government-legislation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government-legislation/feed/)
@@ -715,7 +715,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-treasu
 - `[`UKSI-2024-1102`]` **[The Free Zone (Customs Site No. 6 Liverpool) Designation Order 2024](https://www.indexdata.org/the-free-zone-customs-site-no-6-liverpool-designation-order-2024/)** — `2024-11-05` | `4 Pages`
 - `[`UKSI-2024-1100`]` **[The Free Zone (Customs Site No. 5 Liverpool) Designation Order 2024](https://www.indexdata.org/the-free-zone-customs-site-no-5-liverpool-designation-order-2024/)** — `2024-11-05` | `4 Pages`
 - `[`UKSI-2024-1083`]` **[The Insurance and Reinsurance Undertakings (Prudential Requirements) (Amendment and Miscellaneous Provisions) Regulations 2024](https://www.indexdata.org/the-insurance-and-reinsurance-undertakings-prudential-requirements-amendment-and-miscellaneous-provisions-regulations-2024/)** — `2024-10-31` | `12 Pages`
-- `[`UKSI-2024-1090`]` **[The Insolvency Practitioners (Amendment and Transitional Provisions) Regulations 2024](https://www.indexdata.org/the-insolvency-practitioners-amendment-and-transitional-provisions-regulations-2024/)** — `2024-10-30` | `8 Pages`
 
 ### [Department for Transport](https://www.indexdata.org/united-kingdom/department-for-transport/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-transport/](https://www.indexdata.org/united-kingdom/department-for-transport/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-transport/feed/)
@@ -1278,6 +1277,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 ### [Department for Environment, Food and Rural Affairs](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/feed/)
 
+- `[`UK-DGOV-b92627b0-dd7-76ff2eeb-591`]` **[Non-EU countries approved to export animals and animal products to Great Britain — Live ungulates &#91;EUR 2010/ 206&#93;](https://www.indexdata.org/non-eu-countries-approved-to-export-animals-and-animal-products-to-great-britain-live-ungulates-eur-2010-206/)** — `2026-10-30` | `4 Pages`
 - `[`UK-DGOV-b92627b0-dd7-674b81ca-39d`]` **[Non-EU countries approved to export animals and animal products to Great Britain — Bivalve molluscs, echinoderms, tunicates and marine gastropods &#91;2019/626&#93;](https://www.indexdata.org/non-eu-countries-approved-to-export-animals-and-animal-products-to-great-britain-bivalve-molluscs-echinoderms-tunicates-and-marine-gastropods-2019-626/)** — `2026-10-30` | `3 Pages`
 - `[`UK-DGOV-b92627b0-dd7-4ce32200-270`]` **[Non-EU countries approved to export animals and animal products to Great Britain — Meat Products (EUDN 2007/777)](https://www.indexdata.org/non-eu-countries-approved-to-export-animals-and-animal-products-to-great-britain-meat-products-eudn-2007-777/)** — `2026-10-30` | `11 Pages`
 - `[`UK-DGOV-b92627b0-dd7-4531ce93-2ba`]` **[Non-EU countries approved to export animals and animal products to Great Britain — Live aquatic animals &#91;(EC) No 1251/2008&#93;](https://www.indexdata.org/non-eu-countries-approved-to-export-animals-and-animal-products-to-great-britain-live-aquatic-animals-ec-no-1251-2008/)** — `2026-10-30` | `3 Pages`
