@@ -5,14 +5,14 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/france/feed/](https://www.indexdata.org/france/feed/)  
 **Wikidata Sovereign Entity:** [`Q142`](https://www.wikidata.org/wiki/Q142)  
 **Governing Open-Government Framework:** *CRPA Art. L321-1 to L323-7 / Loi n° 2016-1321*  
-**Total Indexed Dossiers in France:** `713` across `19` issuing authorities  
-**Last Automated Sync:** `2026-11-30 23:56 UTC`
+**Total Indexed Dossiers in France:** `714` across `19` issuing authorities  
+**Last Automated Sync:** `2026-12-01 00:55 UTC`
 
 ---
 
 ## Issuing Authorities in France (19 Authorities)
 
-- **[Financial Markets Authority (Autorité des marchés financiers - AMF)](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/)** (`451` dossiers) — [Authority Archive](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/) | [RSS Feed](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/feed/)
+- **[Financial Markets Authority (Autorité des marchés financiers - AMF)](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/)** (`452` dossiers) — [Authority Archive](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/) | [RSS Feed](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/feed/)
 - **[French Agricultural Research Centre for International Development (CIRAD)](https://www.indexdata.org/france/french-agricultural-research-centre-for-international-development-cirad/)** (`43` dossiers) — [Authority Archive](https://www.indexdata.org/france/french-agricultural-research-centre-for-international-development-cirad/) | [RSS Feed](https://www.indexdata.org/france/french-agricultural-research-centre-for-international-development-cirad/feed/)
 - **[Banque de France](https://www.indexdata.org/france/banque-de-france/)** (`35` dossiers) — [Authority Archive](https://www.indexdata.org/france/banque-de-france/) | [RSS Feed](https://www.indexdata.org/france/banque-de-france/feed/)
 - **[National Institute of Statistics and Economic Studies (INSEE)](https://www.indexdata.org/france/national-institute-of-statistics-and-economic-studies-insee/)** (`34` dossiers) — [Authority Archive](https://www.indexdata.org/france/national-institute-of-statistics-and-economic-studies-insee/) | [RSS Feed](https://www.indexdata.org/france/national-institute-of-statistics-and-economic-studies-insee/feed/)
@@ -34,7 +34,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–713 of 713)
+## Indexed Statutory & Regulatory Dossiers (Records 1–714 of 714)
 
 ### [Financial Markets Authority (Autorité des marchés financiers - AMF)](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/)
 Canonical Authority Archive: [https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/) | [RSS Feed](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/feed/)
@@ -49,6 +49,7 @@ Canonical Authority Archive: [https://www.indexdata.org/france/financial-markets
 - `[`FR-INFOFI-116000_20261130`]` **[Plesio : Extension of consents from Quatrim creditors — Inside Information](https://www.indexdata.org/plesio-extension-of-consents-from-quatrim-creditors-inside-information/)** — `2026-11-30` | `2 Pages`
 - `[`FR-INFOFI-115923_20261130`]` **[HP renews its trust in Solutions30 for three years across seven European countries — Inside Information](https://www.indexdata.org/hp-renews-its-trust-in-solutions30-for-three-years-across-seven-european-countries-inside-information/)** — `2026-11-30` | `2 Pages`
 - `[`FR-INFOFI-115910_20261130`]` **[Valneva Announces New IXIARO® Supply Contract with the U.S. Government Worth a Minimum of $53 Million — Inside Information](https://www.indexdata.org/valneva-announces-new-ixiaro-supply-contract-with-the-u-s-government-worth-a-minimum-of-53-million-inside-information/)** — `2026-11-30` | `2 Pages`
+- `[`FR-INFOFI-083862_20261130`]` **[Biophytis welcomes Republic Healthcare's action to join its Hong Kong Joint Venture — Inside Information](https://www.indexdata.org/biophytis-welcomes-republic-healthcares-action-to-join-its-hong-kong-joint-venture-inside-information/)** — `2026-11-30` | `2 Pages`
 - `[`FR-INFOFI-083861_20261130`]` **[Disclosure of trading in own shares from November 24th, 2026, to November 27th, 2026. Detailed information per transaction. — Acquisition or disposal of the issuer's own shares](https://www.indexdata.org/disclosure-of-trading-in-own-shares-from-november-24th-2026-to-november-27th-2026-detailed-information-per-transaction-acquisition-or-disposal-of-the-issuers-own-shares/)** — `2026-11-30` | `10 Pages`
 - `[`FR-INFOFI-083859_20261130`]` **[Disclosure of trading in own shares from November 24th, 2026, to November 27th, 2026. — Acquisition or disposal of the issuer's own shares](https://www.indexdata.org/disclosure-of-trading-in-own-shares-from-november-24th-2026-to-november-27th-2026-acquisition-or-disposal-of-the-issuers-own-shares/)** — `2026-11-30` | `2 Pages`
 - `[`FR-INFOFI-083854_20261130`]` **[Aéroports de Paris SA - Groupe ADP Board of Directors Authorises the Signing of the 2027-2034 Economic Regulation Agreement — Inside Information](https://www.indexdata.org/aeroports-de-paris-sa-groupe-adp-board-of-directors-authorises-the-signing-of-the-2027-2034-economic-regulation-agreement-inside-information/)** — `2026-11-30` | `3 Pages`
@@ -806,7 +807,7 @@ Canonical Authority Archive: [https://www.indexdata.org/france/french-research-i
 ### [Directorate of Legal and Administrative Information (Direction de l'information légale et administrative - DILA)](https://www.indexdata.org/france/directorate-of-legal-and-administrative-information-direction-de-l-information-l-gale-et-administrative-dila/)
 Canonical Authority Archive: [https://www.indexdata.org/france/directorate-of-legal-and-administrative-information-direction-de-l-information-l-gale-et-administrative-dila/](https://www.indexdata.org/france/directorate-of-legal-and-administrative-information-direction-de-l-information-l-gale-et-administrative-dila/) | [RSS Feed](https://www.indexdata.org/france/directorate-of-legal-and-administrative-information-direction-de-l-information-l-gale-et-administrative-dila/feed/)
 
-- `[`FR-DILA-ANN-api-lannuaire-administration-locale-competence-geographique-documentation_technique_api_annuaire_administration_competence_geographique_pdf`]` **[api-lannuaire-administration-locale-competence-geographique — Documentation-technique-API-Annuaire-administration-competence-geographique](https://www.indexdata.org/api-lannuaire-administration-locale-competence-geographique-documentation-technique-api-annuaire-administration-competence-geographique-451/)** — `2024-03-26` | `7 Pages`
+- `[`FR-DILA-ANN-api-lannuaire-administration-locale-competence-geographique-documentation_technique_api_annuaire_administration_competence_geographique_pdf`]` **[api-lannuaire-administration-locale-competence-geographique — Documentation-technique-API-Annuaire-administration-competence-geographique](https://www.indexdata.org/api-lannuaire-administration-locale-competence-geographique-documentation-technique-api-annuaire-administration-competence-geographique-452/)** — `2024-03-26` | `7 Pages`
 - `[`FR-DILA-ANN-api-lannuaire-administration-documentation_technique_api_annuaire_de_l_administration_pdf`]` **[api-lannuaire-administration — Documentation-technique-API-Annuaire-de-l-administration](https://www.indexdata.org/api-lannuaire-administration-documentation-technique-api-annuaire-de-l-administration/)** — `2023-12-11` | `9 Pages`
 
 ### [National Commission on Informatics and Liberty (Commission nationale de l'informatique et des libertés - CNIL)](https://www.indexdata.org/france/national-commission-on-informatics-and-liberty-commission-nationale-de-l-informatique-et-des-libert-s-cnil/)
