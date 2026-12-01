@@ -5,8 +5,8 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/ireland/feed/](https://www.indexdata.org/ireland/feed/)  
 **Wikidata Sovereign Entity:** [`Q27`](https://www.wikidata.org/wiki/Q27)  
 **Governing Open-Government Framework:** *PSI License / CC BY 4.0 / Oireachtas Open Data PSI Licence (S.I. No. 279/2005, S.I. No. 525/2015 & S.I. No. 376/2021)*  
-**Total Indexed Dossiers in Ireland:** `228` across `41` issuing authorities  
-**Last Automated Sync:** `2026-12-01 10:57 UTC`
+**Total Indexed Dossiers in Ireland:** `231` across `41` issuing authorities  
+**Last Automated Sync:** `2026-12-01 11:58 UTC`
 
 ---
 
@@ -15,11 +15,11 @@
 - **[Dáil Éireann](https://www.indexdata.org/ireland/d-il-ireann/)** (`32` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/d-il-ireann/) | [RSS Feed](https://www.indexdata.org/ireland/d-il-ireann/feed/)
 - **[Economic and Social Research Institute (ESRI)](https://www.indexdata.org/ireland/economic-and-social-research-institute-esri/)** (`16` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/economic-and-social-research-institute-esri/) | [RSS Feed](https://www.indexdata.org/ireland/economic-and-social-research-institute-esri/feed/)
 - **[Revenue Commissioners](https://www.indexdata.org/ireland/revenue-commissioners/)** (`13` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/revenue-commissioners/) | [RSS Feed](https://www.indexdata.org/ireland/revenue-commissioners/feed/)
+- **[The Arts Council](https://www.indexdata.org/ireland/the-arts-council/)** (`12` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/the-arts-council/) | [RSS Feed](https://www.indexdata.org/ireland/the-arts-council/feed/)
 - **[Health Research Board (HRB)](https://www.indexdata.org/ireland/health-research-board-hrb/)** (`11` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/health-research-board-hrb/) | [RSS Feed](https://www.indexdata.org/ireland/health-research-board-hrb/feed/)
 - **[Marine Institute](https://www.indexdata.org/ireland/marine-institute/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/marine-institute/) | [RSS Feed](https://www.indexdata.org/ireland/marine-institute/feed/)
 - **[Minister for Justice, Home Affairs and Migration](https://www.indexdata.org/ireland/minister-for-justice-home-affairs-and-migration/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/minister-for-justice-home-affairs-and-migration/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-justice-home-affairs-and-migration/feed/)
 - **[Seanad Éireann](https://www.indexdata.org/ireland/seanad-ireann/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/seanad-ireann/) | [RSS Feed](https://www.indexdata.org/ireland/seanad-ireann/feed/)
-- **[The Arts Council](https://www.indexdata.org/ireland/the-arts-council/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/the-arts-council/) | [RSS Feed](https://www.indexdata.org/ireland/the-arts-council/feed/)
 - **[Department of Housing, Local Government and Heritage](https://www.indexdata.org/ireland/department-of-housing-local-government-and-heritage/)** (`8` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/department-of-housing-local-government-and-heritage/) | [RSS Feed](https://www.indexdata.org/ireland/department-of-housing-local-government-and-heritage/feed/)
 - **[Irish Human Rights and Equality Commission (IHREC)](https://www.indexdata.org/ireland/irish-human-rights-and-equality-commission-ihrec/)** (`8` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/irish-human-rights-and-equality-commission-ihrec/) | [RSS Feed](https://www.indexdata.org/ireland/irish-human-rights-and-equality-commission-ihrec/feed/)
 - **[National Treasury Management Agency (NTMA)](https://www.indexdata.org/ireland/national-treasury-management-agency-ntma/)** (`8` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/national-treasury-management-agency-ntma/) | [RSS Feed](https://www.indexdata.org/ireland/national-treasury-management-agency-ntma/feed/)
@@ -31,10 +31,10 @@
 - **[The Pensions Authority](https://www.indexdata.org/ireland/the-pensions-authority/)** (`6` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/the-pensions-authority/) | [RSS Feed](https://www.indexdata.org/ireland/the-pensions-authority/feed/)
 - **[Minister for Climate, Energy and the Environment](https://www.indexdata.org/ireland/minister-for-climate-energy-and-the-environment/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/minister-for-climate-energy-and-the-environment/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-climate-energy-and-the-environment/feed/)
 - **[Minister for Children, Disability and Equality](https://www.indexdata.org/ireland/minister-for-children-disability-and-equality/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/minister-for-children-disability-and-equality/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-children-disability-and-equality/feed/)
+- **[Minister for Culture, Communications and Sport](https://www.indexdata.org/ireland/minister-for-culture-communications-and-sport/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/minister-for-culture-communications-and-sport/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-culture-communications-and-sport/feed/)
 - **[Minister for Social Protection](https://www.indexdata.org/ireland/minister-for-social-protection/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/minister-for-social-protection/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-social-protection/feed/)
 - **[Commission for Communications Regulation (ComReg)](https://www.indexdata.org/ireland/commission-for-communications-regulation-comreg/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/commission-for-communications-regulation-comreg/) | [RSS Feed](https://www.indexdata.org/ireland/commission-for-communications-regulation-comreg/feed/)
 - **[Geological Survey Ireland](https://www.indexdata.org/ireland/geological-survey-ireland/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/geological-survey-ireland/) | [RSS Feed](https://www.indexdata.org/ireland/geological-survey-ireland/feed/)
-- **[Minister for Culture, Communications and Sport](https://www.indexdata.org/ireland/minister-for-culture-communications-and-sport/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/minister-for-culture-communications-and-sport/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-culture-communications-and-sport/feed/)
 - **[Minister for Enterprise, Tourism and Employment](https://www.indexdata.org/ireland/minister-for-enterprise-tourism-and-employment/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/minister-for-enterprise-tourism-and-employment/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-enterprise-tourism-and-employment/feed/)
 - **[Minister for Public Expenditure, National Development Plan Delivery and Reform](https://www.indexdata.org/ireland/minister-for-public-expenditure-national-development-plan-delivery-and-reform/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/minister-for-public-expenditure-national-development-plan-delivery-and-reform/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-public-expenditure-national-development-plan-delivery-and-reform/feed/)
 - **[Minister for Transport](https://www.indexdata.org/ireland/minister-for-transport/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/minister-for-transport/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-transport/feed/)
@@ -56,7 +56,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–228 of 228)
+## Indexed Statutory & Regulatory Dossiers (Records 1–231 of 231)
 
 ### [Dáil Éireann](https://www.indexdata.org/ireland/d-il-ireann/)
 Canonical Authority Archive: [https://www.indexdata.org/ireland/d-il-ireann/](https://www.indexdata.org/ireland/d-il-ireann/) | [RSS Feed](https://www.indexdata.org/ireland/d-il-ireann/feed/)
@@ -131,6 +131,22 @@ Canonical Authority Archive: [https://www.indexdata.org/ireland/revenue-commissi
 - `[`IE-DATAGOV-cfe11834-1898-4f`]` **[Revenue net receipts by taxhead](https://www.indexdata.org/revenue-net-receipts-by-taxhead/)** — `2004-06-01` | `3 Pages`
 - `[`IE-DATAGOV-58cf6b83-8568-4b`]` **[Excise Licences](https://www.indexdata.org/excise-licences/)** — `2004-06-01` | `6 Pages`
 
+### [The Arts Council](https://www.indexdata.org/ireland/the-arts-council/)
+Canonical Authority Archive: [https://www.indexdata.org/ireland/the-arts-council/](https://www.indexdata.org/ireland/the-arts-council/) | [RSS Feed](https://www.indexdata.org/ireland/the-arts-council/feed/)
+
+- `[`IE-AC-37311`]` **[2027 Scéim Camchuairte Saothair – Babhta 2 Treoirlínte](https://www.indexdata.org/2027-sceim-camchuairte-saothair-babhta-2-treoirlinte/)** — `2026-12-01` | `41 Pages`
+- `[`IE-AC-37304`]` **[2027 Touring Guidelines Round 2](https://www.indexdata.org/2027-touring-guidelines-round-2/)** — `2026-12-01` | `37 Pages`
+- `[`IE-AC-37290`]` **[RP Communications Officer – Content](https://www.indexdata.org/rp-communications-officer-content/)** — `2026-11-27` | `3 Pages`
+- `[`IE-AC-37271`]` **[An 2028 Scéim Camchuairte Saothair – Réamhphleanáil](https://www.indexdata.org/an-2028-sceim-camchuairte-saothair-reamhphleanail/)** — `2026-11-26` | `46 Pages`
+- `[`IE-AC-37264`]` **[2028 Advance Planning Touring Guidelines](https://www.indexdata.org/2028-advance-planning-touring-guidelines/)** — `2026-11-26` | `43 Pages`
+- `[`IE-AC-36895`]` **[COCandidateInformationBooklet](https://www.indexdata.org/cocandidateinformationbooklet/)** — `2026-11-10` | `8 Pages`
+- `[`IE-AC-36894`]` **[RP Traditional Arts Assistant Oct26](https://www.indexdata.org/rp-traditional-arts-assistant-oct26/)** — `2026-11-10` | `3 Pages`
+- `[`IE-AC-36832`]` **[School Coordinator Calendar](https://www.indexdata.org/school-coordinator-calendar/)** — `2026-11-04` | `3 Pages`
+- `[`IE-AC-36610`]` **[2027 Visual Arts Bursary Award, Round 1 Guidelines](https://www.indexdata.org/2027-visual-arts-bursary-award-round-1-guidelines/)** — `2026-11-02` | `56 Pages`
+- `[`IE-AC-36605`]` **[2027 Children and Young People’s Arts Bursary Award Guidelines, Round 1 (1)](https://www.indexdata.org/2027-children-and-young-peoples-arts-bursary-award-guidelines-round-1-1/)** — `2026-11-02` | `47 Pages`
+- `[`IE-AC-36601`]` **[2027 Dámhachtain Sparánachta Ceoil Treoirlínte](https://www.indexdata.org/2027-damhachtain-sparanachta-ceoil-treoirlinte/)** — `2026-11-02` | `52 Pages`
+- `[`IE-AC-36598`]` **[2027 Dámhachtain Sparánachta na nAmharc-Ealaíon Babhta 1 Treoirlínte](https://www.indexdata.org/2027-damhachtain-sparanachta-na-namharc-ealaion-babhta-1-treoirlinte/)** — `2026-11-02` | `60 Pages`
+
 ### [Health Research Board (HRB)](https://www.indexdata.org/ireland/health-research-board-hrb/)
 Canonical Authority Archive: [https://www.indexdata.org/ireland/health-research-board-hrb/](https://www.indexdata.org/ireland/health-research-board-hrb/) | [RSS Feed](https://www.indexdata.org/ireland/health-research-board-hrb/feed/)
 
@@ -187,20 +203,6 @@ Canonical Authority Archive: [https://www.indexdata.org/ireland/seanad-ireann/](
 - `[`IE-BILL-2026-60`]` **[Electoral (Amendment) (Voting Age) Bill 2026](https://www.indexdata.org/electoral-amendment-voting-age-bill-2026/)** — `2026-06-10` | `8 Pages`
 - `[`IE-BILL-2026-56`]` **[Prohibition of Lethal Autonomous Weapons Systems Bill 2026](https://www.indexdata.org/prohibition-of-lethal-autonomous-weapons-systems-bill-2026/)** — `2026-05-27` | `8 Pages`
 - `[`IE-BILL-2026-55`]` **[Air Navigation and Transport (Amendment) Bill 2026](https://www.indexdata.org/air-navigation-and-transport-amendment-bill-2026/)** — `2026-05-27` | `10 Pages`
-
-### [The Arts Council](https://www.indexdata.org/ireland/the-arts-council/)
-Canonical Authority Archive: [https://www.indexdata.org/ireland/the-arts-council/](https://www.indexdata.org/ireland/the-arts-council/) | [RSS Feed](https://www.indexdata.org/ireland/the-arts-council/feed/)
-
-- `[`IE-AC-37290`]` **[RP Communications Officer – Content](https://www.indexdata.org/rp-communications-officer-content/)** — `2026-11-27` | `3 Pages`
-- `[`IE-AC-37271`]` **[An 2028 Scéim Camchuairte Saothair – Réamhphleanáil](https://www.indexdata.org/an-2028-sceim-camchuairte-saothair-reamhphleanail/)** — `2026-11-26` | `46 Pages`
-- `[`IE-AC-37264`]` **[2028 Advance Planning Touring Guidelines](https://www.indexdata.org/2028-advance-planning-touring-guidelines/)** — `2026-11-26` | `43 Pages`
-- `[`IE-AC-36895`]` **[COCandidateInformationBooklet](https://www.indexdata.org/cocandidateinformationbooklet/)** — `2026-11-10` | `8 Pages`
-- `[`IE-AC-36894`]` **[RP Traditional Arts Assistant Oct26](https://www.indexdata.org/rp-traditional-arts-assistant-oct26/)** — `2026-11-10` | `3 Pages`
-- `[`IE-AC-36832`]` **[School Coordinator Calendar](https://www.indexdata.org/school-coordinator-calendar/)** — `2026-11-04` | `3 Pages`
-- `[`IE-AC-36610`]` **[2027 Visual Arts Bursary Award, Round 1 Guidelines](https://www.indexdata.org/2027-visual-arts-bursary-award-round-1-guidelines/)** — `2026-11-02` | `56 Pages`
-- `[`IE-AC-36605`]` **[2027 Children and Young People’s Arts Bursary Award Guidelines, Round 1 (1)](https://www.indexdata.org/2027-children-and-young-peoples-arts-bursary-award-guidelines-round-1-1/)** — `2026-11-02` | `47 Pages`
-- `[`IE-AC-36601`]` **[2027 Dámhachtain Sparánachta Ceoil Treoirlínte](https://www.indexdata.org/2027-damhachtain-sparanachta-ceoil-treoirlinte/)** — `2026-11-02` | `52 Pages`
-- `[`IE-AC-36598`]` **[2027 Dámhachtain Sparánachta na nAmharc-Ealaíon Babhta 1 Treoirlínte](https://www.indexdata.org/2027-damhachtain-sparanachta-na-namharc-ealaion-babhta-1-treoirlinte/)** — `2026-11-02` | `60 Pages`
 
 ### [Department of Housing, Local Government and Heritage](https://www.indexdata.org/ireland/department-of-housing-local-government-and-heritage/)
 Canonical Authority Archive: [https://www.indexdata.org/ireland/department-of-housing-local-government-and-heritage/](https://www.indexdata.org/ireland/department-of-housing-local-government-and-heritage/) | [RSS Feed](https://www.indexdata.org/ireland/department-of-housing-local-government-and-heritage/feed/)
@@ -319,6 +321,14 @@ Canonical Authority Archive: [https://www.indexdata.org/ireland/minister-for-chi
 - `[`IE-BILL-2026-88`]` **[Disability (Amendment) Bill 2026](https://www.indexdata.org/disability-amendment-bill-2026/)** — `2026-09-18` | `12 Pages`
 - `[`IE-ACT-2026-8`]` **[Assisted Decision-Making (Capacity) (Amendment) Act 2026](https://www.indexdata.org/assisted-decision-making-capacity-amendment-act-2026/)** — `2026-03-31` | `7 Pages`
 
+### [Minister for Culture, Communications and Sport](https://www.indexdata.org/ireland/minister-for-culture-communications-and-sport/)
+Canonical Authority Archive: [https://www.indexdata.org/ireland/minister-for-culture-communications-and-sport/](https://www.indexdata.org/ireland/minister-for-culture-communications-and-sport/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-culture-communications-and-sport/feed/)
+
+- `[`IE-ACT-2026-39`]` **[Media Regulation Act 2026](https://www.indexdata.org/media-regulation-act-2026/)** — `2026-11-25` | `45 Pages`
+- `[`IE-BILL-2026-54`]` **[Broadcasting (Amendment) Bill 2026](https://www.indexdata.org/broadcasting-amendment-bill-2026/)** — `2026-09-22` | `76 Pages`
+- `[`IE-ACT-2026-28`]` **[Postal and Telecommunications Services (Amendment) Act 2026](https://www.indexdata.org/postal-and-telecommunications-services-amendment-act-2026/)** — `2026-07-20` | `5 Pages`
+- `[`IE-ACT-2025-15`]` **[Irish Film Board (Amendment) Act 2025](https://www.indexdata.org/irish-film-board-amendment-act-2025/)** — `2025-12-16` | `5 Pages`
+
 ### [Minister for Social Protection](https://www.indexdata.org/ireland/minister-for-social-protection/)
 Canonical Authority Archive: [https://www.indexdata.org/ireland/minister-for-social-protection/](https://www.indexdata.org/ireland/minister-for-social-protection/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-social-protection/feed/)
 
@@ -340,13 +350,6 @@ Canonical Authority Archive: [https://www.indexdata.org/ireland/geological-surve
 - `[`IE-GSI-10193`]` **[Groundwater Response Matrix for Out Wintering Pads (OWPs)](https://www.indexdata.org/groundwater-response-matrix-for-out-wintering-pads-owps/)** — `2026-08-12` | `3 Pages`
 - `[`IE-GSI-9406`]` **[TOSCO expedition 1.0](https://www.indexdata.org/tosco-expedition-1-0/)** — `2026-07-21` | `2 Pages`
 - `[`IE-GSI-9405`]` **[TOSCO expedition](https://www.indexdata.org/tosco-expedition/)** — `2026-07-21` | `2 Pages`
-
-### [Minister for Culture, Communications and Sport](https://www.indexdata.org/ireland/minister-for-culture-communications-and-sport/)
-Canonical Authority Archive: [https://www.indexdata.org/ireland/minister-for-culture-communications-and-sport/](https://www.indexdata.org/ireland/minister-for-culture-communications-and-sport/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-culture-communications-and-sport/feed/)
-
-- `[`IE-BILL-2026-54`]` **[Broadcasting (Amendment) Bill 2026](https://www.indexdata.org/broadcasting-amendment-bill-2026/)** — `2026-09-22` | `76 Pages`
-- `[`IE-ACT-2026-28`]` **[Postal and Telecommunications Services (Amendment) Act 2026](https://www.indexdata.org/postal-and-telecommunications-services-amendment-act-2026/)** — `2026-07-20` | `5 Pages`
-- `[`IE-ACT-2025-15`]` **[Irish Film Board (Amendment) Act 2025](https://www.indexdata.org/irish-film-board-amendment-act-2025/)** — `2025-12-16` | `5 Pages`
 
 ### [Minister for Enterprise, Tourism and Employment](https://www.indexdata.org/ireland/minister-for-enterprise-tourism-and-employment/)
 Canonical Authority Archive: [https://www.indexdata.org/ireland/minister-for-enterprise-tourism-and-employment/](https://www.indexdata.org/ireland/minister-for-enterprise-tourism-and-employment/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-enterprise-tourism-and-employment/feed/)
