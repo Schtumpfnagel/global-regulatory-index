@@ -5,13 +5,13 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/canada/feed/](https://www.indexdata.org/canada/feed/)  
 **Wikidata Sovereign Entity:** [`Q16`](https://www.wikidata.org/wiki/Q16)  
 **Governing Open-Government Framework:** *Reproduction of Federal Law Order (SI/97-5)*  
-**Total Indexed Dossiers in Canada:** `5,398` across `34` issuing authorities  
+**Total Indexed Dossiers in Canada:** `5,399` across `35` issuing authorities  
 **Catalog Volumes:** [Part 1](canada.md) | [Part 2](canada-part-2.md) | [Part 3](canada-part-3.md) | **[Part 4 (Current)]**  
-**Last Automated Sync:** `2026-12-01 18:00 UTC`
+**Last Automated Sync:** `2026-12-01 18:57 UTC`
 
 ---
 
-## Issuing Authorities in Canada (34 Authorities)
+## Issuing Authorities in Canada (35 Authorities)
 
 - **[Department of Justice Canada](https://www.indexdata.org/canada/department-of-justice-canada/)** (`3,423` dossiers) — [Authority Archive](https://www.indexdata.org/canada/department-of-justice-canada/) | [RSS Feed](https://www.indexdata.org/canada/department-of-justice-canada/feed/)
 - **[Transport Canada](https://www.indexdata.org/canada/transport-canada/)** (`639` dossiers) — [Authority Archive](https://www.indexdata.org/canada/transport-canada/) | [RSS Feed](https://www.indexdata.org/canada/transport-canada/feed/)
@@ -40,6 +40,7 @@
 - **[Government of Ontario](https://www.indexdata.org/canada/government-of-ontario/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-ontario/) | [RSS Feed](https://www.indexdata.org/canada/government-of-ontario/feed/)
 - **[Canada Economic Development for Quebec Regions](https://www.indexdata.org/canada/canada-economic-development-for-quebec-regions/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/canada/canada-economic-development-for-quebec-regions/) | [RSS Feed](https://www.indexdata.org/canada/canada-economic-development-for-quebec-regions/feed/)
 - **[Canada Revenue Agency](https://www.indexdata.org/canada/canada-revenue-agency/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/canada/canada-revenue-agency/) | [RSS Feed](https://www.indexdata.org/canada/canada-revenue-agency/feed/)
+- **[Defence Construction Canada](https://www.indexdata.org/canada/defence-construction-canada/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/canada/defence-construction-canada/) | [RSS Feed](https://www.indexdata.org/canada/defence-construction-canada/feed/)
 - **[Department of Indian Affairs and Northern Development](https://www.indexdata.org/canada/department-of-indian-affairs-and-northern-development/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/canada/department-of-indian-affairs-and-northern-development/) | [RSS Feed](https://www.indexdata.org/canada/department-of-indian-affairs-and-northern-development/feed/)
 - **[Government of Nova Scotia](https://www.indexdata.org/canada/government-of-nova-scotia/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-nova-scotia/) | [RSS Feed](https://www.indexdata.org/canada/government-of-nova-scotia/feed/)
 - **[Government of Quebec — Ministry of Ministère des Ressources naturelles et des Forêts](https://www.indexdata.org/canada/government-of-quebec-ministry-of-minist-re-des-ressources-naturelles-et-des-for-ts/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-quebec-ministry-of-minist-re-des-ressources-naturelles-et-des-for-ts/) | [RSS Feed](https://www.indexdata.org/canada/government-of-quebec-ministry-of-minist-re-des-ressources-naturelles-et-des-for-ts/feed/)
@@ -50,11 +51,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 4,501–5,398 of 5,398)
+## Indexed Statutory & Regulatory Dossiers (Records 4,501–5,399 of 5,399)
 
 ### [Department of Justice Canada](https://www.indexdata.org/canada/department-of-justice-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-justice-canada/](https://www.indexdata.org/canada/department-of-justice-canada/) | [RSS Feed](https://www.indexdata.org/canada/department-of-justice-canada/feed/)
 
+- `[`R-5.4`]` **[Remote Sensing Space Systems Act](https://www.indexdata.org/remote-sensing-space-systems-act/)** — `2026-09-30` | `30 Pages`
 - `[`R-4.9`]` **[Regional Development Incentives Act](https://www.indexdata.org/regional-development-incentives-act/)** — `2026-09-30` | `19 Pages`
 - `[`R-4.7`]` **[Referendum Act](https://www.indexdata.org/referendum-act/)** — `2026-09-30` | `35 Pages`
 - `[`R-4.6`]` **[Reduction of Recidivism Framework Act](https://www.indexdata.org/reduction-of-recidivism-framework-act/)** — `2026-09-30` | `6 Pages`
