@@ -4,15 +4,15 @@
 **Canonical Jurisdiction Archive Hub:** [https://www.indexdata.org/international/](https://www.indexdata.org/international/)  
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/international/feed/](https://www.indexdata.org/international/feed/)  
 **Governing Open-Government Framework:** *WB OA Policy / CC BY 3.0 IGO & CC BY 4.0*  
-**Total Indexed Dossiers in International:** `1,417` across `29` issuing authorities  
-**Last Automated Sync:** `2026-12-01 21:56 UTC`
+**Total Indexed Dossiers in International:** `1,418` across `29` issuing authorities  
+**Last Automated Sync:** `2026-12-01 22:56 UTC`
 
 ---
 
 ## Issuing Authorities in International (29 Authorities)
 
 - **[European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)** (`274` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/) | [Wikidata `Q1377617`](https://www.wikidata.org/wiki/Q1377617)
-- **[World Bank](https://www.indexdata.org/international/world-bank/)** (`231` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/) | [Wikidata `Q7164`](https://www.wikidata.org/wiki/Q7164)
+- **[World Bank](https://www.indexdata.org/international/world-bank/)** (`232` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/) | [Wikidata `Q7164`](https://www.wikidata.org/wiki/Q7164)
 - **[Food and Agriculture Organization (FAO)](https://www.indexdata.org/international/food-and-agriculture-organization-fao/)** (`230` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao/feed/) | [Wikidata `Q82151`](https://www.wikidata.org/wiki/Q82151)
 - **[European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)** (`117` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/) | [Wikidata `Q899683`](https://www.wikidata.org/wiki/Q899683)
 - **[European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/)** (`113` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/feed/) | [Wikidata `Q806640`](https://www.wikidata.org/wiki/Q806640)
@@ -43,7 +43,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,417 of 1,417)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,418 of 1,418)
 
 ### [European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-securities-and-markets-authority-esma/](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/)
@@ -329,6 +329,7 @@ Canonical Authority Archive: [https://www.indexdata.org/international/world-bank
 - `[`WB-WPS-11509`]` **[Climate Change and Polarization: Some Inconvenient Evidence from Sub-Saharan Africa](https://www.indexdata.org/climate-change-and-polarization-some-inconvenient-evidence-from-sub-saharan-africa/)** — `2026-12-01` | `33 Pages`
 - `[`WB-WPS-11508`]` **[Willing but Constrained: Perceptions, Aspirations and Barriers to Agri-Food Employment in the MENA Region](https://www.indexdata.org/willing-but-constrained-perceptions-aspirations-and-barriers-to-agri-food-employment-in-the-mena-region/)** — `2026-12-01` | `22 Pages`
 - `[`WB-WPS-11507`]` **[Ebola Misinformation, Trust, and Preparedness in a Large City at the Edge of an Outbreak: A Population-Based Survey in Bukavu, Democratic Republic of Congo](https://www.indexdata.org/ebola-misinformation-trust-and-preparedness-in-a-large-city-at-the-edge-of-an-outbreak-a-population-based-survey-in-bukavu-democratic-republic-of-congo/)** — `2026-12-01` | `50 Pages`
+- `[`WB-WDS-217778`]` **[Philippines Economic Update : Strengthening the Foundations for Firm Growth](https://www.indexdata.org/philippines-economic-update-strengthening-the-foundations-for-firm-growth/)** — `2026-12-01` | `58 Pages`
 - `[`WB-WDS-217772`]` **[Managing Demographic Change: Lessons from Select European Countries](https://www.indexdata.org/managing-demographic-change-lessons-from-select-european-countries/)** — `2026-12-01` | `121 Pages`
 - `[`WB-WDS-217771`]` **[Understanding Beneficiary Behavior: Integrating Behavioral Insights to Strengthen Development Impact](https://www.indexdata.org/understanding-beneficiary-behavior-integrating-behavioral-insights-to-strengthen-development-impact/)** — `2026-12-01` | `59 Pages`
 - `[`WB-WDS-217770`]` **[Understanding the Links Between Conflict, Fragility, and Corruption: A Practical Guide from the Literature](https://www.indexdata.org/understanding-the-links-between-conflict-fragility-and-corruption-a-practical-guide-from-the-literature/)** — `2026-12-01` | `66 Pages`

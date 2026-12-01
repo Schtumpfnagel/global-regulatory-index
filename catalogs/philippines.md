@@ -5,14 +5,14 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/philippines/feed/](https://www.indexdata.org/philippines/feed/)  
 **Wikidata Sovereign Entity:** [`Q928`](https://www.wikidata.org/wiki/Q928)  
 **Governing Open-Government Framework:** *R.A. 8293 § 176.1 & Open Data Philippines Policy*  
-**Total Indexed Dossiers in Philippines:** `687` across `13` issuing authorities  
-**Last Automated Sync:** `2026-12-01 21:56 UTC`
+**Total Indexed Dossiers in Philippines:** `691` across `13` issuing authorities  
+**Last Automated Sync:** `2026-12-01 22:56 UTC`
 
 ---
 
 ## Issuing Authorities in Philippines (13 Authorities)
 
-- **[Department of Agriculture](https://www.indexdata.org/philippines/department-of-agriculture/)** (`232` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/department-of-agriculture/) | [RSS Feed](https://www.indexdata.org/philippines/department-of-agriculture/feed/)
+- **[Department of Agriculture](https://www.indexdata.org/philippines/department-of-agriculture/)** (`236` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/department-of-agriculture/) | [RSS Feed](https://www.indexdata.org/philippines/department-of-agriculture/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/philippines/food-and-drug-administration/)** (`109` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/philippines/food-and-drug-administration/feed/)
 - **[National Privacy Commission](https://www.indexdata.org/philippines/national-privacy-commission/)** (`80` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/national-privacy-commission/) | [RSS Feed](https://www.indexdata.org/philippines/national-privacy-commission/feed/)
 - **[Maritime Industry Authority](https://www.indexdata.org/philippines/maritime-industry-authority/)** (`78` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/maritime-industry-authority/) | [RSS Feed](https://www.indexdata.org/philippines/maritime-industry-authority/feed/)
@@ -28,7 +28,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–687 of 687)
+## Indexed Statutory & Regulatory Dossiers (Records 1–691 of 691)
 
 ### [Department of Agriculture](https://www.indexdata.org/philippines/department-of-agriculture/)
 Canonical Authority Archive: [https://www.indexdata.org/philippines/department-of-agriculture/](https://www.indexdata.org/philippines/department-of-agriculture/) | [RSS Feed](https://www.indexdata.org/philippines/department-of-agriculture/feed/)
@@ -36,6 +36,10 @@ Canonical Authority Archive: [https://www.indexdata.org/philippines/department-o
 - `[`PH-DA-114673`]` **[so1660 s2026](https://www.indexdata.org/so1660-s2026/)** — `2026-12-01` | `3 Pages`
 - `[`PH-DA-114671`]` **[so1658 s2026](https://www.indexdata.org/so1658-s2026/)** — `2026-12-01` | `3 Pages`
 - `[`PH-DA-114670`]` **[so1657 s2026](https://www.indexdata.org/so1657-s2026/)** — `2026-12-01` | `2 Pages`
+- `[`PH-DA-114666`]` **[jm01 s2026](https://www.indexdata.org/jm01-s2026/)** — `2026-12-01` | `3 Pages`
+- `[`PH-DA-114662`]` **[Price Monitoring December 1, 2026](https://www.indexdata.org/price-monitoring-december-1-2026/)** — `2026-12-01` | `6 Pages`
+- `[`PH-DA-114659`]` **[Daily Cigarette Price Monitoring December 1, 2026](https://www.indexdata.org/daily-cigarette-price-monitoring-december-1-2026/)** — `2026-12-01` | `15 Pages`
+- `[`PH-DA-114658`]` **[Daily Price Index December 1, 2026](https://www.indexdata.org/daily-price-index-december-1-2026/)** — `2026-12-01` | `12 Pages`
 - `[`PH-DA-114656`]` **[December-1-2026-Cigarette-Prevailing-Retail-Prices-in-NCR](https://www.indexdata.org/december-1-2026-cigarette-prevailing-retail-prices-in-ncr/)** — `2026-12-01` | `15 Pages`
 - `[`PH-DA-114647`]` **[mc34 s2026](https://www.indexdata.org/mc34-s2026/)** — `2026-12-01` | `15 Pages`
 - `[`PH-DA-114645`]` **[December 1, 2026 DPI AFC](https://www.indexdata.org/december-1-2026-dpi-afc/)** — `2026-12-01` | `12 Pages`
