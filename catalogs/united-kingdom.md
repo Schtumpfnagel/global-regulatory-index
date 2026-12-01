@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `3,574` across `107` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `3,577` across `107` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-kingdom-part-2.md) | [Part 3](united-kingdom-part-3.md)  
-**Last Automated Sync:** `2026-12-01 16:58 UTC`
+**Last Automated Sync:** `2026-12-01 18:00 UTC`
 
 ---
 
@@ -16,11 +16,11 @@
 - **[HM Government Legislation](https://www.indexdata.org/united-kingdom/hm-government-legislation/)** (`501` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-government-legislation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government-legislation/feed/)
 - **[HM Treasury](https://www.indexdata.org/united-kingdom/hm-treasury/)** (`305` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-treasury/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-treasury/feed/)
 - **[HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)** (`297` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
-- **[Ministry of Housing, Communities and Local Government](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/)** (`207` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/feed/)
+- **[Ministry of Housing, Communities and Local Government](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/)** (`209` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/feed/)
 - **[Department for Transport](https://www.indexdata.org/united-kingdom/department-for-transport/)** (`199` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-transport/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-transport/feed/)
 - **[Department for Education](https://www.indexdata.org/united-kingdom/department-for-education/)** (`160` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-education/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-education/feed/)
 - **[Home Office](https://www.indexdata.org/united-kingdom/home-office/)** (`151` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/home-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/home-office/feed/)
-- **[Department for Environment, Food and Rural Affairs](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/)** (`144` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/feed/)
+- **[Department for Environment, Food and Rural Affairs](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/)** (`145` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/feed/)
 - **[Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)** (`141` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
 - **[Department for Energy Security and Net Zero](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/)** (`133` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/feed/)
 - **[Department for Business and Trade](https://www.indexdata.org/united-kingdom/department-for-business-and-trade/)** (`119` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-business-and-trade/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-business-and-trade/feed/)
@@ -123,7 +123,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 3,574)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 3,577)
 
 ### [HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
@@ -973,6 +973,8 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 ### [Ministry of Housing, Communities and Local Government](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/feed/)
 
+- `[`UKSI-2026-1264`]` **[The Non-Domestic Rating (Alteration of Lists and Appeals) (England) (Amendment) Regulations 2026](https://www.indexdata.org/the-non-domestic-rating-alteration-of-lists-and-appeals-england-amendment-regulations-2026/)** — `2026-12-01` | `4 Pages`
+- `[`UKSI-2026-1262`]` **[The Local Government (Structural Changes) (Miscellaneous Amendments and Modification) Regulations 2026](https://www.indexdata.org/the-local-government-structural-changes-miscellaneous-amendments-and-modification-regulations-2026/)** — `2026-11-30` | `8 Pages`
 - `[`UK-GOV-b99b2e66-9f5b-4325-b1ac-e46b13e8cdac-9`]` **[England 2014 to 2020 European Structural and Investment Funds — View the 2019 determination here](https://www.indexdata.org/england-2014-to-2020-european-structural-and-investment-funds-view-the-2019-determination-here/)** — `2026-11-27` | `7 Pages`
 - `[`UK-GOV-b99b2e66-9f5b-4325-b1ac-e46b13e8cdac-8`]` **[England 2014 to 2020 European Structural and Investment Funds — ESF Annual Implementation Report 2017](https://www.indexdata.org/england-2014-to-2020-european-structural-and-investment-funds-esf-annual-implementation-report-2017/)** — `2026-11-27` | `79 Pages`
 - `[`UK-GOV-b99b2e66-9f5b-4325-b1ac-e46b13e8cdac-7`]` **[England 2014 to 2020 European Structural and Investment Funds — Citizen's Summary 2018](https://www.indexdata.org/england-2014-to-2020-european-structural-and-investment-funds-citizens-summary-2018/)** — `2026-11-27` | `24 Pages`
@@ -1013,9 +1015,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/ministry-
 - `[`UK-GOV-892fd976-42b0-4ba7-a951-0f9a4784142b-2`]` **[Apply to vote by proxy if you're in the armed forces - paper form — Application to vote by proxy in Scotland for members of the armed forces](https://www.indexdata.org/apply-to-vote-by-proxy-if-youre-in-the-armed-forces-paper-form-application-to-vote-by-proxy-in-scotland-for-members-of-the-armed-forces/)** — `2026-11-03` | `2 Pages`
 - `[`UK-GOV-892fd976-42b0-4ba7-a951-0f9a4784142b-1`]` **[Apply to vote by proxy if you're in the armed forces - paper form — Application to vote by proxy in England for members of the armed forces](https://www.indexdata.org/apply-to-vote-by-proxy-if-youre-in-the-armed-forces-paper-form-application-to-vote-by-proxy-in-england-for-members-of-the-armed-forces/)** — `2026-11-03` | `2 Pages`
 - `[`UK-GOV-745b6014-5ef6-4b37-a7c7-eb476f21f6ad-3`]` **[Apply to vote by proxy due to attendance on an educational course - paper form — Application to vote by proxy in Wales due to attendance on an educational course](https://www.indexdata.org/apply-to-vote-by-proxy-due-to-attendance-on-an-educational-course-paper-form-application-to-vote-by-proxy-in-wales-due-to-attendance-on-an-educational-course/)** — `2026-11-03` | `5 Pages`
-- `[`UK-GOV-745b6014-5ef6-4b37-a7c7-eb476f21f6ad-2`]` **[Apply to vote by proxy due to attendance on an educational course - paper form — Application to vote by proxy in Scotland due to attendance on an educational course](https://www.indexdata.org/apply-to-vote-by-proxy-due-to-attendance-on-an-educational-course-paper-form-application-to-vote-by-proxy-in-scotland-due-to-attendance-on-an-educational-course/)** — `2026-11-03` | `5 Pages`
-- `[`UK-GOV-745b6014-5ef6-4b37-a7c7-eb476f21f6ad-1`]` **[Apply to vote by proxy due to attendance on an educational course - paper form — Application to vote by proxy in England due to attendance on an educational course](https://www.indexdata.org/apply-to-vote-by-proxy-due-to-attendance-on-an-educational-course-paper-form-application-to-vote-by-proxy-in-england-due-to-attendance-on-an-educational-course/)** — `2026-11-03` | `5 Pages`
-- `[`UK-GOV-7394a851-df93-4968-8fd6-969713c82733-3`]` **[Apply to vote by proxy at a particular election or referendum - paper form — Application to vote by proxy in Wales at a particular election](https://www.indexdata.org/apply-to-vote-by-proxy-at-a-particular-election-or-referendum-paper-form-application-to-vote-by-proxy-in-wales-at-a-particular-election/)** — `2026-11-03` | `2 Pages`
 
 ### [Department for Transport](https://www.indexdata.org/united-kingdom/department-for-transport/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-transport/](https://www.indexdata.org/united-kingdom/department-for-transport/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-transport/feed/)
@@ -1208,6 +1207,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/offshore-
 ### [Department for Environment, Food and Rural Affairs](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/feed/)
 
+- `[`UKSI-2026-1259`]` **[The Official Controls (Extension of Transitional Periods) (Amendment) Regulations 2026](https://www.indexdata.org/the-official-controls-extension-of-transitional-periods-amendment-regulations-2026/)** — `2026-11-30` | `4 Pages`
 - `[`UKSI-2026-1257`]` **[The Persistent Organic Pollutants (Amendment) Regulations 2026](https://www.indexdata.org/the-persistent-organic-pollutants-amendment-regulations-2026/)** — `2026-11-27` | `9 Pages`
 - `[`UKSI-2026-1237`]` **[The Water Supply and Sewerage Services (Customer Service Standards) (Amendment) Regulations 2026](https://www.indexdata.org/the-water-supply-and-sewerage-services-customer-service-standards-amendment-regulations-2026/)** — `2026-11-24` | `4 Pages`
 - `[`UK-DGOV-4698a65d-1a3-1e0a2685-3d3`]` **[EU and EFTA countries approved to export animals and animal products to Great Britain — Poultry and poultry products &#91;EUR 2008/ 798&#93;](https://www.indexdata.org/eu-and-efta-countries-approved-to-export-animals-and-animal-products-to-great-britain-poultry-and-poultry-products-eur-2008-798/)** — `2026-11-12` | `23 Pages`
