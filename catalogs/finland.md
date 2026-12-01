@@ -5,8 +5,8 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/finland/feed/](https://www.indexdata.org/finland/feed/)  
 **Wikidata Sovereign Entity:** [`Q33`](https://www.wikidata.org/wiki/Q33)  
 **Governing Open-Government Framework:** *Copyright Act (404/1961) § 9 & Act on the Openness of Government Activities (621/1999) / CC BY 4.0*  
-**Total Indexed Dossiers in Finland:** `74` across `13` issuing authorities  
-**Last Automated Sync:** `2026-12-01 06:31 UTC`
+**Total Indexed Dossiers in Finland:** `75` across `13` issuing authorities  
+**Last Automated Sync:** `2026-12-01 07:39 UTC`
 
 ---
 
@@ -14,7 +14,7 @@
 
 - **[National Audit Office of Finland (VTV)](https://www.indexdata.org/finland/national-audit-office-of-finland-vtv/)** (`34` dossiers) — [Authority Archive](https://www.indexdata.org/finland/national-audit-office-of-finland-vtv/) | [RSS Feed](https://www.indexdata.org/finland/national-audit-office-of-finland-vtv/feed/)
 - **[Natural Resources Institute Finland (Luke)](https://www.indexdata.org/finland/natural-resources-institute-finland-luke/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/finland/natural-resources-institute-finland-luke/) | [RSS Feed](https://www.indexdata.org/finland/natural-resources-institute-finland-luke/feed/)
-- **[Sitra (The Finnish Innovation Fund)](https://www.indexdata.org/finland/sitra-the-finnish-innovation-fund/)** (`8` dossiers) — [Authority Archive](https://www.indexdata.org/finland/sitra-the-finnish-innovation-fund/) | [RSS Feed](https://www.indexdata.org/finland/sitra-the-finnish-innovation-fund/feed/)
+- **[Sitra (The Finnish Innovation Fund)](https://www.indexdata.org/finland/sitra-the-finnish-innovation-fund/)** (`9` dossiers) — [Authority Archive](https://www.indexdata.org/finland/sitra-the-finnish-innovation-fund/) | [RSS Feed](https://www.indexdata.org/finland/sitra-the-finnish-innovation-fund/feed/)
 - **[Finnish Environment Institute (SYKE)](https://www.indexdata.org/finland/finnish-environment-institute-syke/)** (`6` dossiers) — [Authority Archive](https://www.indexdata.org/finland/finnish-environment-institute-syke/) | [RSS Feed](https://www.indexdata.org/finland/finnish-environment-institute-syke/feed/)
 - **[Ministry of Education and Culture of Finland (Opetus- ja kulttuuriministeriö)](https://www.indexdata.org/finland/ministry-of-education-and-culture-of-finland-opetus-ja-kulttuuriministeri/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/finland/ministry-of-education-and-culture-of-finland-opetus-ja-kulttuuriministeri/) | [RSS Feed](https://www.indexdata.org/finland/ministry-of-education-and-culture-of-finland-opetus-ja-kulttuuriministeri/feed/)
 - **[Finnish Government (Valtioneuvosto)](https://www.indexdata.org/finland/finnish-government-valtioneuvosto/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/finland/finnish-government-valtioneuvosto/) | [RSS Feed](https://www.indexdata.org/finland/finnish-government-valtioneuvosto/feed/)
@@ -28,7 +28,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–74 of 74)
+## Indexed Statutory & Regulatory Dossiers (Records 1–75 of 75)
 
 ### [National Audit Office of Finland (VTV)](https://www.indexdata.org/finland/national-audit-office-of-finland-vtv/)
 Canonical Authority Archive: [https://www.indexdata.org/finland/national-audit-office-of-finland-vtv/](https://www.indexdata.org/finland/national-audit-office-of-finland-vtv/) | [RSS Feed](https://www.indexdata.org/finland/national-audit-office-of-finland-vtv/feed/)
@@ -86,6 +86,7 @@ Canonical Authority Archive: [https://www.indexdata.org/finland/natural-resource
 Canonical Authority Archive: [https://www.indexdata.org/finland/sitra-the-finnish-innovation-fund/](https://www.indexdata.org/finland/sitra-the-finnish-innovation-fund/) | [RSS Feed](https://www.indexdata.org/finland/sitra-the-finnish-innovation-fund/feed/)
 
 - `[`FI-SITRA-217582`]` **[261126 Rules of the Competition – EU CERC Business Awards 2027](https://www.indexdata.org/261126-rules-of-the-competition-eu-cerc-business-awards-2027/)** — `2026-11-26` | `17 Pages`
+- `[`FI-SITRA-217311`]` **[Sitra Kokemuksellinen ennakointi EN web](https://www.indexdata.org/sitra-kokemuksellinen-ennakointi-en-web/)** — `2026-11-24` | `54 Pages`
 - `[`FI-SITRA-216832`]` **[261113 Rules of the Competition – EU CERC Business Awards 2027](https://www.indexdata.org/261113-rules-of-the-competition-eu-cerc-business-awards-2027/)** — `2026-11-19` | `17 Pages`
 - `[`FI-SITRA-214503`]` **[WCEF_2026_Summary report_fixed](https://www.indexdata.org/wcef_2026_summary-report_fixed/)** — `2026-10-27` | `20 Pages`
 - `[`FI-SITRA-214221`]` **[VALO2 non-small cell lung cancer (NSCLC) pilot_lessons learned](https://www.indexdata.org/valo2-non-small-cell-lung-cancer-nsclc-pilot_lessons-learned/)** — `2026-10-24` | `67 Pages`

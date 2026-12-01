@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `15,809` across `252` issuing authorities  
+**Total Indexed Dossiers in United States:** `15,813` across `252` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | **[Part 11 (Current)]**  
-**Last Automated Sync:** `2026-12-01 06:31 UTC`
+**Last Automated Sync:** `2026-12-01 07:39 UTC`
 
 ---
 
@@ -18,7 +18,7 @@
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,191` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`913` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`534` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`394` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`398` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`311` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
 - **[Energy Department](https://www.indexdata.org/united-states/energy-department/)** (`261` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/energy-department/) | [RSS Feed](https://www.indexdata.org/united-states/energy-department/feed/)
@@ -268,11 +268,13 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 15,001–15,809 of 15,809)
+## Indexed Statutory & Regulatory Dossiers (Records 15,001–15,813 of 15,813)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
 
+- `[`2023-15782`]` **[Amendment of United States Area Navigation (RNAV) Route T-282; Ruby, AK](https://www.indexdata.org/amendment-of-united-states-area-navigation-rnav-route-t-282-ruby-ak/)** — `2023-07-27` | `3 Pages`
+- `[`2023-15781`]` **[Establishment of Area Navigation (RNAV) Route T-719 in the Vicinity of Sitka, AK](https://www.indexdata.org/establishment-of-area-navigation-rnav-route-t-719-in-the-vicinity-of-sitka-ak/)** — `2023-07-27` | `3 Pages`
 - `[`2023-15589`]` **[Amendment of United States Area Navigation (RNAV) Route T-277; Point Lay, AK.](https://www.indexdata.org/amendment-of-united-states-area-navigation-rnav-route-t-277-point-lay-ak/)** — `2023-07-27` | `2 Pages`
 - `[`2023-15862`]` **[Airworthiness Directives; Bombardier, Inc., Airplanes](https://www.indexdata.org/airworthiness-directives-bombardier-inc-airplanes-103/)** — `2023-07-26` | `4 Pages`
 - `[`2023-15853`]` **[Draft Policy Statement Regarding Classification of Type Design Changes That Would Materially Alter Safety Critical Information as Major Type Design Changes](https://www.indexdata.org/draft-policy-statement-regarding-classification-of-type-design-changes-that-would-materially-alter-safety-critical-information-as-major-type-design-changes/)** — `2023-07-26` | `2 Pages`
@@ -790,6 +792,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-co
 ### [Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/fish-and-wildlife-service/](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
 
+- `[`2023-15739`]` **[Endangered and Threatened Wildlife and Plants; Endangered Species Status for the Fluminense Swallowtail, Harris' Mimic Swallowtail, and Hahnel's Amazonian Swallowtail](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-endangered-species-status-for-the-fluminense-swallowtail-harris-mimic-swallowtail-and-hahnels-amazonian-swallowtail/)** — `2023-07-27` | `11 Pages`
 - `[`2023-15143`]` **[Endangered and Threatened Wildlife and Plants; Threatened Species Status With Section 4(d) Rule for Green Floater and Designation of Critical Habitat](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-threatened-species-status-with-section-4d-rule-for-green-floater-and-designation-of-critical-habitat/)** — `2023-07-26` | `56 Pages`
 - `[`2023-15621`]` **[Endangered and Threatened Wildlife and Plants; Two Species Not Warranted for Listing as Endangered or Threatened Species](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-two-species-not-warranted-for-listing-as-endangered-or-threatened-species-4/)** — `2023-07-25` | `5 Pages`
 - `[`2023-15373`]` **[Seizure and Forfeiture Procedures](https://www.indexdata.org/seizure-and-forfeiture-procedures/)** — `2023-07-25` | `19 Pages`
@@ -818,6 +821,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/fish-and-w
 ### [Energy Department](https://www.indexdata.org/united-states/energy-department/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/energy-department/](https://www.indexdata.org/united-states/energy-department/) | [RSS Feed](https://www.indexdata.org/united-states/energy-department/feed/)
 
+- `[`2023-15725`]` **[Energy Conservation Program: Test Procedure for Dishwashers](https://www.indexdata.org/energy-conservation-program-test-procedure-for-dishwashers/)** — `2023-07-27` | `8 Pages`
 - `[`2023-14543`]` **[Unified Agenda of Federal Regulatory and Deregulatory Actions](https://www.indexdata.org/unified-agenda-of-federal-regulatory-and-deregulatory-actions-13/)** — `2023-07-27` | `4 Pages`
 - `[`2023-14980`]` **[Energy Conservation Program: Test Procedure for Dehumidifiers](https://www.indexdata.org/energy-conservation-program-test-procedure-for-dehumidifiers/)** — `2023-07-26` | `21 Pages`
 - `[`2023-12461`]` **[Organizational Changes in Certain Department of Energy Health, Safety, and Security Regulations](https://www.indexdata.org/organizational-changes-in-certain-department-of-energy-health-safety-and-security-regulations/)** — `2023-06-26` | `7 Pages`

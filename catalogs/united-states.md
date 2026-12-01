@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `15,809` across `252` issuing authorities  
+**Total Indexed Dossiers in United States:** `15,813` across `252` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-01 06:31 UTC`
+**Last Automated Sync:** `2026-12-01 07:39 UTC`
 
 ---
 
@@ -18,7 +18,7 @@
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,191` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`913` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`534` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`394` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`398` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`311` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
 - **[Energy Department](https://www.indexdata.org/united-states/energy-department/)** (`261` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/energy-department/) | [RSS Feed](https://www.indexdata.org/united-states/energy-department/feed/)
@@ -268,11 +268,15 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 15,809)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 15,813)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 
+- `[`US-BILLS-119hres1676ih`]` **[H. Res. 1676 (IH) - Supporting the designation of November 2026 as "National Homeless Children and Youth Awareness Month".](https://www.indexdata.org/h-res-1676-ih-supporting-the-designation-of-november-2026-as-national-homeless-children-and-youth-awareness-month/)** — `2026-12-01` | `4 Pages`
+- `[`US-BILLS-119hr11167ih`]` **[H.R. 11167 (IH) - Stamp Out Lung Cancer Act](https://www.indexdata.org/h-r-11167-ih-stamp-out-lung-cancer-act/)** — `2026-12-01` | `3 Pages`
+- `[`US-BILLS-119hr11153ih`]` **[H.R. 11153 (IH) - Protecting Americans from All-Hazards Preparedness Act](https://www.indexdata.org/h-r-11153-ih-protecting-americans-from-all-hazards-preparedness-act/)** — `2026-12-01` | `64 Pages`
+- `[`US-BILLS-119hr11092ih`]` **[H.R. 11092 (IH) - Policing Insider Trading in Prediction Markets Act of 2026](https://www.indexdata.org/h-r-11092-ih-policing-insider-trading-in-prediction-markets-act-of-2026/)** — `2026-12-01` | `10 Pages`
 - `[`US-BILLS-119hr10959ih`]` **[H.R. 10959 (IH) - Right to Re-Enroll Act of 2026](https://www.indexdata.org/h-r-10959-ih-right-to-re-enroll-act-of-2026/)** — `2026-11-07` | `5 Pages`
 - `[`US-BILLS-119hr10958ih`]` **[H.R. 10958 (IH) - Clothing Microplastic Transparency Act of 2026](https://www.indexdata.org/h-r-10958-ih-clothing-microplastic-transparency-act-of-2026/)** — `2026-11-07` | `3 Pages`
 - `[`US-BILLS-119hr10957ih`]` **[H.R. 10957 (IH) - Plastics Understanding and Removal through Government Evaluation Act](https://www.indexdata.org/h-r-10957-ih-plastics-understanding-and-removal-through-government-evaluation-act/)** — `2026-11-07` | `8 Pages`
@@ -606,8 +610,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-
 - `[`US-CPRT-119HPRT63812`]` **[CP: 119-14 - FULL COMMITTEE BUSINESS MEETING MARK-UP OF SEVERAL BILLS FOR THE COMMITTEE ON OVERSIGHT AND GOVERNMENT REFORM](https://www.indexdata.org/cp-119-14-full-committee-business-meeting-mark-up-of-several-bills-for-the-committee-on-oversight-and-government-reform/)** — `2026-10-13` | `20 Pages`
 - `[`US-CPRT-119HPRT63747`]` **[CP: 119-13 - FULL COMMITTEE BUSINESS MEETING MARK-UP OF SEVERAL BILLS FOR THE COMMITTEE ON OVERSIGHT AND GOVERNMENT REFORM](https://www.indexdata.org/cp-119-13-full-committee-business-meeting-mark-up-of-several-bills-for-the-committee-on-oversight-and-government-reform/)** — `2026-10-13` | `35 Pages`
 - `[`US-CPRT-119HPRT63305`]` **[CP: 119-12 - FULL COMMITTEE BUSINESS MEETING MARK-UP OF SEVERAL BILLS FOR THE COMMITTEE ON OVERSIGHT AND GOVERNMENT REFORM](https://www.indexdata.org/cp-119-12-full-committee-business-meeting-mark-up-of-several-bills-for-the-committee-on-oversight-and-government-reform/)** — `2026-10-13` | `34 Pages`
-- `[`US-CRPT-119hrpt839`]` **[H. Rept. 119-839](https://www.indexdata.org/h-rept-119-839/)** — `2026-10-09` | `25 Pages`
-- `[`US-CRPT-119hrpt838`]` **[H. Rept. 119-838](https://www.indexdata.org/h-rept-119-838/)** — `2026-10-09` | `37 Pages`
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
@@ -795,7 +797,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/united-sta
 - `[`US-CHRG-119shrg63886`]` **[S. Hrg. 119-424 - THE PRESIDENT'S BUDGET REQUEST FOR THE U.S. FOREST SERVICE FOR FISCAL YEAR 2027](https://www.indexdata.org/s-hrg-119-424-the-presidents-budget-request-for-the-u-s-forest-service-for-fiscal-year-2027/)** — `2026-10-16` | `73 Pages`
 - `[`US-CHRG-119shrg64322`]` **[S. Hrg. 119-494 - OVERSIGHT OF THE FEDERAL ENERGY REGULATORY COMMISSION](https://www.indexdata.org/s-hrg-119-494-oversight-of-the-federal-energy-regulatory-commission/)** — `2026-10-13` | `117 Pages`
 - `[`US-CRPT-119srpt145`]` **[S. Rept. 119-145](https://www.indexdata.org/s-rept-119-145/)** — `2026-10-10` | `116 Pages`
-- `[`US-CRPT-119srpt155`]` **[S. Rept. 119-155](https://www.indexdata.org/s-rept-119-155/)** — `2026-10-09` | `8 Pages`
 
 ### [Centers for Disease Control and Prevention (CDC)](https://www.indexdata.org/united-states/centers-for-disease-control-and-prevention-cdc/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/centers-for-disease-control-and-prevention-cdc/](https://www.indexdata.org/united-states/centers-for-disease-control-and-prevention-cdc/) | [RSS Feed](https://www.indexdata.org/united-states/centers-for-disease-control-and-prevention-cdc/feed/)
@@ -1264,7 +1265,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-geolog
 - `[`US-DOI-USGS-sir20265042`]` **[A spatial analysis of the groundwater emergence flood hazard in Long Island, New York, and coastal areas surrounding Long Island Sound in New York, Connecticut, and Rhode Island](https://www.indexdata.org/a-spatial-analysis-of-the-groundwater-emergence-flood-hazard-in-long-island-new-york-and-coastal-areas-surrounding-long-island-sound-in-new-york-connecticut-and-rhode-island/)** — `2026-10-15` | `36 Pages`
 - `[`US-DOI-USGS-fs20263026`]` **[Global Fiducials Library](https://www.indexdata.org/global-fiducials-library/)** — `2026-10-14` | `2 Pages`
 - `[`US-DOI-USGS-dr1233`]` **[Terrain-based map of mélange and intact rock at the junction of Coastal and Central Belt rocks of the Franciscan Complex between Gualala and Ukiah, northern California Coast Ranges](https://www.indexdata.org/terrain-based-map-of-melange-and-intact-rock-at-the-junction-of-coastal-and-central-belt-rocks-of-the-franciscan-complex-between-gualala-and-ukiah-northern-california-coast-ranges/)** — `2026-10-14` | `28 Pages`
-- `[`US-DOI-USGS-dr1234`]` **[Range-wide population trend analysis for greater sage-grouse ( Centrocercus urophasianus )—Updated 1960–2025](https://www.indexdata.org/range-wide-population-trend-analysis-for-greater-sage-grouse-centrocercus-urophasianus-updated-1960-2025/)** — `2026-10-09` | `56 Pages`
 
 ### [Coast Guard](https://www.indexdata.org/united-states/coast-guard/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guard/](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
