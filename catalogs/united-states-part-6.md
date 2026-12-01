@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `15,841` across `254` issuing authorities  
+**Total Indexed Dossiers in United States:** `15,842` across `254` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | **[Part 6 (Current)]** | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-01 15:04 UTC`
+**Last Automated Sync:** `2026-12-01 16:02 UTC`
 
 ---
 
@@ -77,8 +77,8 @@
 - **[Rural Housing Service](https://www.indexdata.org/united-states/rural-housing-service/)** (`41` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/rural-housing-service/) | [RSS Feed](https://www.indexdata.org/united-states/rural-housing-service/feed/)
 - **[Animal and Plant Health Inspection Service](https://www.indexdata.org/united-states/animal-and-plant-health-inspection-service/)** (`40` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/animal-and-plant-health-inspection-service/) | [RSS Feed](https://www.indexdata.org/united-states/animal-and-plant-health-inspection-service/feed/)
 - **[State of Hawaii — Department of Land and Natural Resources](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/)** (`40` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/) | [RSS Feed](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/feed/)
+- **[National Aeronautics and Space Administration (NASA)](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/)** (`39` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/) | [RSS Feed](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/feed/)
 - **[Patent and Trademark Office](https://www.indexdata.org/united-states/patent-and-trademark-office/)** (`39` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/patent-and-trademark-office/) | [RSS Feed](https://www.indexdata.org/united-states/patent-and-trademark-office/feed/)
-- **[National Aeronautics and Space Administration (NASA)](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/)** (`38` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/) | [RSS Feed](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/feed/)
 - **[National Oceanic and Atmospheric Administration (NOAA)](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration-noaa/)** (`38` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration-noaa/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration-noaa/feed/)
 - **[National Park Service](https://www.indexdata.org/united-states/national-park-service/)** (`38` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-park-service/) | [RSS Feed](https://www.indexdata.org/united-states/national-park-service/feed/)
 - **[Mine Safety and Health Administration](https://www.indexdata.org/united-states/mine-safety-and-health-administration/)** (`37` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/mine-safety-and-health-administration/) | [RSS Feed](https://www.indexdata.org/united-states/mine-safety-and-health-administration/feed/)
@@ -270,7 +270,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 7,501–9,000 of 15,841)
+## Indexed Statutory & Regulatory Dossiers (Records 7,501–9,000 of 15,842)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
@@ -713,7 +713,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-av
 - `[`2024-28750`]` **[Amendment of VOR Federal Airways V-68, V-76, V-212, V-222, and V-558, and United States Area Navigation Route T-220 in the Vicinity of Industry, TX](https://www.indexdata.org/amendment-of-vor-federal-airways-v-68-v-76-v-212-v-222-and-v-558-and-united-states-area-navigation-route-t-220-in-the-vicinity-of-industry-tx-2/)** — `2024-12-09` | `3 Pages`
 - `[`2024-28727`]` **[Amendment of Jet Route J-538 and VOR Federal Airways V-129; Establishment of Canadian RNAV Routes Q-828, Q-945, Q-971, and T-797; and Revocation of Jet Routes J-483 and J-562; Northcentral United States](https://www.indexdata.org/amendment-of-jet-route-j-538-and-vor-federal-airways-v-129-establishment-of-canadian-rnav-routes-q-828-q-945-q-971-and-t-797-and-revocation-of-jet-routes-j-483-and-j-562-northcentral-united-stat/)** — `2024-12-09` | `4 Pages`
 - `[`2024-28726`]` **[Amendment of Jet Routes J-60 and J-82, and VOR Federal Airways V-8, V-55, and V-221; and Revocation of VOR Federal Airways V-92 and V-126 in the Vicinity of Goshen, IN](https://www.indexdata.org/amendment-of-jet-routes-j-60-and-j-82-and-vor-federal-airways-v-8-v-55-and-v-221-and-revocation-of-vor-federal-airways-v-92-and-v-126-in-the-vicinity-of-goshen-in-2/)** — `2024-12-09` | `3 Pages`
-- `[`2024-28725`]` **[Amendment of Jet Routes J-26, J-64 and J-181, and VOR Federal Airways V-10 and V-156; and Revocation of VOR Federal Airway V-262 in the Vicinity of Bradford, IL](https://www.indexdata.org/amendment-of-jet-routes-j-26-j-64-and-j-181-and-vor-federal-airways-v-10-and-v-156-and-revocation-of-vor-federal-airway-v-262-in-the-vicinity-of-bradford-il-2/)** — `2024-12-09` | `3 Pages`
 
 ### [Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/environmental-protection-agency/](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
@@ -1277,6 +1276,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/internal-r
 ### [Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/food-and-drug-administration/](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 
+- `[`2025-08250`]` **[Listing of Color Additives Exempt From Certification; Galdieria Extract Blue](https://www.indexdata.org/listing-of-color-additives-exempt-from-certification-galdieria-extract-blue/)** — `2025-05-12` | `5 Pages`
 - `[`2025-08249`]` **[Listing of Color Additives Exempt From Certification; Calcium Phosphate](https://www.indexdata.org/listing-of-color-additives-exempt-from-certification-calcium-phosphate/)** — `2025-05-12` | `5 Pages`
 - `[`2025-08248`]` **[Listing of Color Additives Exempt From Certification; Butterfly Pea Flower Extract](https://www.indexdata.org/listing-of-color-additives-exempt-from-certification-butterfly-pea-flower-extract/)** — `2025-05-12` | `4 Pages`
 - `[`2025-08204`]` **[Food Labeling: Front-of-Package Nutrition Information; Extension of Comment Period](https://www.indexdata.org/food-labeling-front-of-package-nutrition-information-extension-of-comment-period/)** — `2025-05-09` | `2 Pages`

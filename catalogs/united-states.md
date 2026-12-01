@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `15,841` across `254` issuing authorities  
+**Total Indexed Dossiers in United States:** `15,842` across `254` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-01 15:04 UTC`
+**Last Automated Sync:** `2026-12-01 16:02 UTC`
 
 ---
 
@@ -77,8 +77,8 @@
 - **[Rural Housing Service](https://www.indexdata.org/united-states/rural-housing-service/)** (`41` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/rural-housing-service/) | [RSS Feed](https://www.indexdata.org/united-states/rural-housing-service/feed/)
 - **[Animal and Plant Health Inspection Service](https://www.indexdata.org/united-states/animal-and-plant-health-inspection-service/)** (`40` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/animal-and-plant-health-inspection-service/) | [RSS Feed](https://www.indexdata.org/united-states/animal-and-plant-health-inspection-service/feed/)
 - **[State of Hawaii — Department of Land and Natural Resources](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/)** (`40` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/) | [RSS Feed](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/feed/)
+- **[National Aeronautics and Space Administration (NASA)](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/)** (`39` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/) | [RSS Feed](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/feed/)
 - **[Patent and Trademark Office](https://www.indexdata.org/united-states/patent-and-trademark-office/)** (`39` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/patent-and-trademark-office/) | [RSS Feed](https://www.indexdata.org/united-states/patent-and-trademark-office/feed/)
-- **[National Aeronautics and Space Administration (NASA)](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/)** (`38` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/) | [RSS Feed](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/feed/)
 - **[National Oceanic and Atmospheric Administration (NOAA)](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration-noaa/)** (`38` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration-noaa/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration-noaa/feed/)
 - **[National Park Service](https://www.indexdata.org/united-states/national-park-service/)** (`38` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-park-service/) | [RSS Feed](https://www.indexdata.org/united-states/national-park-service/feed/)
 - **[Mine Safety and Health Administration](https://www.indexdata.org/united-states/mine-safety-and-health-administration/)** (`37` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/mine-safety-and-health-administration/) | [RSS Feed](https://www.indexdata.org/united-states/mine-safety-and-health-administration/feed/)
@@ -270,7 +270,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 15,841)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 15,842)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -609,7 +609,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-
 - `[`US-CRPT-119hrpt1`]` **[H. Rept. 119-1](https://www.indexdata.org/h-rept-119-1/)** — `2026-10-15` | `4 Pages`
 - `[`US-CHRG-119hhrg64650`]` **[Serial No. 119-19 - HEARING FOR THE PURPOSE OF RECEIVING TESTIMONY FROM THE HONORABLE MICHAEL S. SELIG, CHAIRMAN, U.S. COMMODITY FUTURES TRADING COMMISSION](https://www.indexdata.org/serial-no-119-19-hearing-for-the-purpose-of-receiving-testimony-from-the-honorable-michael-s-selig-chairman-u-s-commodity-futures-trading-commission/)** — `2026-10-15` | `161 Pages`
 - `[`US-CPRT-119HPRT64436`]` **[CP: 119-14 - &#91;ERRATA&#93; FULL COMMITTEE BUSINESS MEETING MARK-UP OF SEVERAL BILLS FOR THE COMMITTEE ON OVERSIGHT AND GOVERNMENT REFORM](https://www.indexdata.org/cp-119-14-errata-full-committee-business-meeting-mark-up-of-several-bills-for-the-committee-on-oversight-and-government-reform/)** — `2026-10-13` | `2 Pages`
-- `[`US-CPRT-119HPRT64429`]` **[CP: 119-13 - &#91;ERRATA&#93; FULL COMMITTEE BUSINESS MEETING MARK-UP OF SEVERAL BILLS FOR THE COMMITTEE ON OVERSIGHT AND GOVERNMENT REFORM](https://www.indexdata.org/cp-119-13-errata-full-committee-business-meeting-mark-up-of-several-bills-for-the-committee-on-oversight-and-government-reform/)** — `2026-10-13` | `2 Pages`
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
@@ -1083,6 +1082,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/state-of-h
 ### [National Aeronautics and Space Administration (NASA)](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/) | [RSS Feed](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/feed/)
 
+- `[`US-NASA-SCI-1530046`]` **[Science Paper: Example PDF Document, PDF (4.38 MB)](https://www.indexdata.org/science-paper-example-pdf-document-pdf-4-38-mb/)** — `2026-12-01` | `14 Pages`
 - `[`US-NASA-NTRS-20260011124`]` **[Radiation-Induced Parkinson Disease and the Potential Consequences for Space Exploration](https://www.indexdata.org/radiation-induced-parkinson-disease-and-the-potential-consequences-for-space-exploration/)** — `2026-12-01` | `23 Pages`
 - `[`US-NASA-NTRS-20260010786`]` **[Demonstration of A Photonic Circuit Wavefront Sensor](https://www.indexdata.org/demonstration-of-a-photonic-circuit-wavefront-sensor/)** — `2026-12-01` | `17 Pages`
 - `[`US-NASA-NTRS-20260003090`]` **[A Review of Cryogenic Transfer Line Chilldown and Implications for Liquid Hydrogen Systems](https://www.indexdata.org/a-review-of-cryogenic-transfer-line-chilldown-and-implications-for-liquid-hydrogen-systems/)** — `2026-12-01` | `59 Pages`

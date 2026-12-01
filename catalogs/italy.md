@@ -5,14 +5,14 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/italy/feed/](https://www.indexdata.org/italy/feed/)  
 **Wikidata Sovereign Entity:** [`Q38`](https://www.wikidata.org/wiki/Q38)  
 **Governing Open-Government Framework:** *Decreto Legislativo n. 36/2006 & Legge n. 633/1941 art. 5*  
-**Total Indexed Dossiers in Italy:** `89` across `5` issuing authorities  
-**Last Automated Sync:** `2026-12-01 15:04 UTC`
+**Total Indexed Dossiers in Italy:** `90` across `5` issuing authorities  
+**Last Automated Sync:** `2026-12-01 16:02 UTC`
 
 ---
 
 ## Issuing Authorities in Italy (5 Authorities)
 
-- **[National Institute for Public Policy Analysis (INAPP)](https://www.indexdata.org/italy/national-institute-for-public-policy-analysis-inapp/)** (`41` dossiers) — [Authority Archive](https://www.indexdata.org/italy/national-institute-for-public-policy-analysis-inapp/) | [RSS Feed](https://www.indexdata.org/italy/national-institute-for-public-policy-analysis-inapp/feed/)
+- **[National Institute for Public Policy Analysis (INAPP)](https://www.indexdata.org/italy/national-institute-for-public-policy-analysis-inapp/)** (`42` dossiers) — [Authority Archive](https://www.indexdata.org/italy/national-institute-for-public-policy-analysis-inapp/) | [RSS Feed](https://www.indexdata.org/italy/national-institute-for-public-policy-analysis-inapp/feed/)
 - **[Italian Civil Aviation Authority (ENAC)](https://www.indexdata.org/italy/italian-civil-aviation-authority-enac/)** (`21` dossiers) — [Authority Archive](https://www.indexdata.org/italy/italian-civil-aviation-authority-enac/) | [RSS Feed](https://www.indexdata.org/italy/italian-civil-aviation-authority-enac/feed/)
 - **[National Research Council of Italy (CNR)](https://www.indexdata.org/italy/national-research-council-of-italy-cnr/)** (`17` dossiers) — [Authority Archive](https://www.indexdata.org/italy/national-research-council-of-italy-cnr/) | [RSS Feed](https://www.indexdata.org/italy/national-research-council-of-italy-cnr/feed/)
 - **[Italian National Institute of Statistics (ISTAT)](https://www.indexdata.org/italy/italian-national-institute-of-statistics-istat/)** (`7` dossiers) — [Authority Archive](https://www.indexdata.org/italy/italian-national-institute-of-statistics-istat/) | [RSS Feed](https://www.indexdata.org/italy/italian-national-institute-of-statistics-istat/feed/)
@@ -20,11 +20,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–89 of 89)
+## Indexed Statutory & Regulatory Dossiers (Records 1–90 of 90)
 
 ### [National Institute for Public Policy Analysis (INAPP)](https://www.indexdata.org/italy/national-institute-for-public-policy-analysis-inapp/)
 Canonical Authority Archive: [https://www.indexdata.org/italy/national-institute-for-public-policy-analysis-inapp/](https://www.indexdata.org/italy/national-institute-for-public-policy-analysis-inapp/) | [RSS Feed](https://www.indexdata.org/italy/national-institute-for-public-policy-analysis-inapp/feed/)
 
+- `[`IT-INAPP-7172`]` **[The territorial dimension of VET: multilevel governance and spatial disparities in four european countries](https://www.indexdata.org/the-territorial-dimension-of-vet-multilevel-governance-and-spatial-disparities-in-four-european-countries/)** — `2026-11-24` | `15 Pages`
 - `[`IT-INAPP-7171`]` **[Network-conditioned multi-directional. Composite Indicator for youth labour-market integration in european regions](https://www.indexdata.org/network-conditioned-multi-directional-composite-indicator-for-youth-labour-market-integration-in-european-regions/)** — `2026-11-24` | `16 Pages`
 - `[`IT-INAPP-7137`]` **[From OPAC to knowledge graph IN.LOD and the semantic enrichment of institutional library ecosystems](https://www.indexdata.org/from-opac-to-knowledge-graph-in-lod-and-the-semantic-enrichment-of-institutional-library-ecosystems/)** — `2026-11-18` | `25 Pages`
 - `[`IT-INAPP-7134`]` **[Skills and occupational mobility in the green transition: evidence from italian administrative data](https://www.indexdata.org/skills-and-occupational-mobility-in-the-green-transition-evidence-from-italian-administrative-data/)** — `2026-11-18` | `59 Pages`
