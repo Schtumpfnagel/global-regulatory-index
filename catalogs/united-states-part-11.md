@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `15,813` across `252` issuing authorities  
+**Total Indexed Dossiers in United States:** `15,815` across `252` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | **[Part 11 (Current)]**  
-**Last Automated Sync:** `2026-12-01 07:39 UTC`
+**Last Automated Sync:** `2026-12-01 08:49 UTC`
 
 ---
 
@@ -40,8 +40,8 @@
 - **[Postal Service](https://www.indexdata.org/united-states/postal-service/)** (`104` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/postal-service/) | [RSS Feed](https://www.indexdata.org/united-states/postal-service/feed/)
 - **[Homeland Security Department](https://www.indexdata.org/united-states/homeland-security-department/)** (`101` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/homeland-security-department/) | [RSS Feed](https://www.indexdata.org/united-states/homeland-security-department/feed/)
 - **[Consumer Financial Protection Bureau](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/)** (`97` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/feed/)
+- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`92` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
 - **[Surface Mining Reclamation and Enforcement Office](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/)** (`90` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/) | [RSS Feed](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/feed/)
-- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`90` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
 - **[Federal Energy Regulatory Commission](https://www.indexdata.org/united-states/federal-energy-regulatory-commission/)** (`88` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-energy-regulatory-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-energy-regulatory-commission/feed/)
 - **[Consumer Product Safety Commission](https://www.indexdata.org/united-states/consumer-product-safety-commission/)** (`87` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/consumer-product-safety-commission/) | [RSS Feed](https://www.indexdata.org/united-states/consumer-product-safety-commission/feed/)
 - **[National Aeronautics and Space Administration](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration/)** (`87` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration/feed/)
@@ -268,11 +268,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 15,001–15,813 of 15,813)
+## Indexed Statutory & Regulatory Dossiers (Records 15,001–15,815 of 15,815)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
 
+- `[`2023-15783`]` **[Amendment of Class D and Class E Airspace, and Removal of Class E Airspace; Jupiter, FL](https://www.indexdata.org/amendment-of-class-d-and-class-e-airspace-and-removal-of-class-e-airspace-jupiter-fl-2/)** — `2023-07-27` | `3 Pages`
 - `[`2023-15782`]` **[Amendment of United States Area Navigation (RNAV) Route T-282; Ruby, AK](https://www.indexdata.org/amendment-of-united-states-area-navigation-rnav-route-t-282-ruby-ak/)** — `2023-07-27` | `3 Pages`
 - `[`2023-15781`]` **[Establishment of Area Navigation (RNAV) Route T-719 in the Vicinity of Sitka, AK](https://www.indexdata.org/establishment-of-area-navigation-rnav-route-t-719-in-the-vicinity-of-sitka-ak/)** — `2023-07-27` | `3 Pages`
 - `[`2023-15589`]` **[Amendment of United States Area Navigation (RNAV) Route T-277; Point Lay, AK.](https://www.indexdata.org/amendment-of-united-states-area-navigation-rnav-route-t-277-point-lay-ak/)** — `2023-07-27` | `2 Pages`
@@ -516,6 +517,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-av
 ### [Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/environmental-protection-agency/](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
 
+- `[`2023-15810`]` **[Air Plan Approval; West Virginia; 2022 Amendments to West Virginia's Ambient Air Quality Standards](https://www.indexdata.org/air-plan-approval-west-virginia-2022-amendments-to-west-virginias-ambient-air-quality-standards/)** — `2023-07-27` | `3 Pages`
 - `[`2023-15498`]` **[Approval and Promulgation of Implementation Plans; Revisions to the California State Implementation Plan; San Francisco Bay Area](https://www.indexdata.org/approval-and-promulgation-of-implementation-plans-revisions-to-the-california-state-implementation-plan-san-francisco-bay-area-2/)** — `2023-07-27` | `4 Pages`
 - `[`2023-14551`]` **[Spring 2023 Unified Agenda of Regulatory and Deregulatory Actions](https://www.indexdata.org/spring-2023-unified-agenda-of-regulatory-and-deregulatory-actions/)** — `2023-07-27` | `9 Pages`
 - `[`2023-15801`]` **[Receipt of a Pesticide Petition Filed for Residues of Pesticide Chemicals in or on Various Commodities (June 2023)](https://www.indexdata.org/receipt-of-a-pesticide-petition-filed-for-residues-of-pesticide-chemicals-in-or-on-various-commodities-june-2023/)** — `2023-07-26` | `2 Pages`

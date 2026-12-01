@@ -5,8 +5,8 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/philippines/feed/](https://www.indexdata.org/philippines/feed/)  
 **Wikidata Sovereign Entity:** [`Q928`](https://www.wikidata.org/wiki/Q928)  
 **Governing Open-Government Framework:** *R.A. 8293 § 176.1 & Open Data Philippines Policy*  
-**Total Indexed Dossiers in Philippines:** `677` across `13` issuing authorities  
-**Last Automated Sync:** `2026-12-01 07:39 UTC`
+**Total Indexed Dossiers in Philippines:** `681` across `13` issuing authorities  
+**Last Automated Sync:** `2026-12-01 08:49 UTC`
 
 ---
 
@@ -18,7 +18,7 @@
 - **[Maritime Industry Authority](https://www.indexdata.org/philippines/maritime-industry-authority/)** (`78` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/maritime-industry-authority/) | [RSS Feed](https://www.indexdata.org/philippines/maritime-industry-authority/feed/)
 - **[Board of Investments](https://www.indexdata.org/philippines/board-of-investments/)** (`53` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/board-of-investments/) | [RSS Feed](https://www.indexdata.org/philippines/board-of-investments/feed/)
 - **[Commission on Human Rights](https://www.indexdata.org/philippines/commission-on-human-rights/)** (`52` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/commission-on-human-rights/) | [RSS Feed](https://www.indexdata.org/philippines/commission-on-human-rights/feed/)
-- **[Cooperative Development Authority](https://www.indexdata.org/philippines/cooperative-development-authority/)** (`41` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/cooperative-development-authority/) | [RSS Feed](https://www.indexdata.org/philippines/cooperative-development-authority/feed/)
+- **[Cooperative Development Authority](https://www.indexdata.org/philippines/cooperative-development-authority/)** (`45` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/cooperative-development-authority/) | [RSS Feed](https://www.indexdata.org/philippines/cooperative-development-authority/feed/)
 - **[Government Procurement Policy Board](https://www.indexdata.org/philippines/government-procurement-policy-board/)** (`30` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/government-procurement-policy-board/) | [RSS Feed](https://www.indexdata.org/philippines/government-procurement-policy-board/feed/)
 - **[Philippine Carabao Center](https://www.indexdata.org/philippines/philippine-carabao-center/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/philippine-carabao-center/) | [RSS Feed](https://www.indexdata.org/philippines/philippine-carabao-center/feed/)
 - **[Food and Nutrition Research Institute](https://www.indexdata.org/philippines/food-and-nutrition-research-institute/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/food-and-nutrition-research-institute/) | [RSS Feed](https://www.indexdata.org/philippines/food-and-nutrition-research-institute/feed/)
@@ -28,7 +28,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–677 of 677)
+## Indexed Statutory & Regulatory Dossiers (Records 1–681 of 681)
 
 ### [Department of Agriculture](https://www.indexdata.org/philippines/department-of-agriculture/)
 Canonical Authority Archive: [https://www.indexdata.org/philippines/department-of-agriculture/](https://www.indexdata.org/philippines/department-of-agriculture/) | [RSS Feed](https://www.indexdata.org/philippines/department-of-agriculture/feed/)
@@ -655,6 +655,10 @@ Canonical Authority Archive: [https://www.indexdata.org/philippines/commission-o
 ### [Cooperative Development Authority](https://www.indexdata.org/philippines/cooperative-development-authority/)
 Canonical Authority Archive: [https://www.indexdata.org/philippines/cooperative-development-authority/](https://www.indexdata.org/philippines/cooperative-development-authority/) | [RSS Feed](https://www.indexdata.org/philippines/cooperative-development-authority/feed/)
 
+- `[`PH-CDA-71756`]` **[RFQ 2026 – 233 TOYOTA PMS (1)](https://www.indexdata.org/rfq-2026-233-toyota-pms-1/)** — `2026-12-01` | `2 Pages`
+- `[`PH-CDA-71755`]` **[RFQ – 2026- 251 AIRCON CLEANING (1)](https://www.indexdata.org/rfq-2026-251-aircon-cleaning-1/)** — `2026-12-01` | `2 Pages`
+- `[`PH-CDA-71754`]` **[RFQ – 2026- 249 PEST CONTROL SERVICE EPA (1)](https://www.indexdata.org/rfq-2026-249-pest-control-service-epa-1/)** — `2026-12-01` | `3 Pages`
+- `[`PH-CDA-71753`]` **[RFQ – 2026- 250 PURIFIED WATER EPA (2)](https://www.indexdata.org/rfq-2026-250-purified-water-epa-2/)** — `2026-12-01` | `2 Pages`
 - `[`PH-CDA-71644`]` **[Cooperative Statistics as of December 2025 (1).xlsx – Data Website](https://www.indexdata.org/cooperative-statistics-as-of-december-2025-1-xlsx-data-website/)** — `2026-11-23` | `2 Pages`
 - `[`PH-CDA-71544`]` **[CDA REGION V NGPA Indicative-Final-Updated-APP .xlsx – APP VS 2 – Melvin Astibe](https://www.indexdata.org/cda-region-v-ngpa-indicative-final-updated-app-xlsx-app-vs-2-melvin-astibe/)** — `2026-11-16` | `3 Pages`
 - `[`PH-CDA-71185`]` **[RFQ Procurement of Full board Accommodation Services – Koronadal Sept 27-Oct 2](https://www.indexdata.org/rfq-procurement-of-full-board-accommodation-services-koronadal-sept-27-oct-2/)** — `2026-10-23` | `3 Pages`

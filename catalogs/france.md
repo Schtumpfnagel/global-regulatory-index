@@ -5,14 +5,14 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/france/feed/](https://www.indexdata.org/france/feed/)  
 **Wikidata Sovereign Entity:** [`Q142`](https://www.wikidata.org/wiki/Q142)  
 **Governing Open-Government Framework:** *CRPA Art. L321-1 to L323-7 / Loi n° 2016-1321*  
-**Total Indexed Dossiers in France:** `714` across `19` issuing authorities  
-**Last Automated Sync:** `2026-12-01 07:39 UTC`
+**Total Indexed Dossiers in France:** `718` across `19` issuing authorities  
+**Last Automated Sync:** `2026-12-01 08:49 UTC`
 
 ---
 
 ## Issuing Authorities in France (19 Authorities)
 
-- **[Financial Markets Authority (Autorité des marchés financiers - AMF)](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/)** (`452` dossiers) — [Authority Archive](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/) | [RSS Feed](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/feed/)
+- **[Financial Markets Authority (Autorité des marchés financiers - AMF)](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/)** (`456` dossiers) — [Authority Archive](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/) | [RSS Feed](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/feed/)
 - **[French Agricultural Research Centre for International Development (CIRAD)](https://www.indexdata.org/france/french-agricultural-research-centre-for-international-development-cirad/)** (`43` dossiers) — [Authority Archive](https://www.indexdata.org/france/french-agricultural-research-centre-for-international-development-cirad/) | [RSS Feed](https://www.indexdata.org/france/french-agricultural-research-centre-for-international-development-cirad/feed/)
 - **[Banque de France](https://www.indexdata.org/france/banque-de-france/)** (`35` dossiers) — [Authority Archive](https://www.indexdata.org/france/banque-de-france/) | [RSS Feed](https://www.indexdata.org/france/banque-de-france/feed/)
 - **[National Institute of Statistics and Economic Studies (INSEE)](https://www.indexdata.org/france/national-institute-of-statistics-and-economic-studies-insee/)** (`34` dossiers) — [Authority Archive](https://www.indexdata.org/france/national-institute-of-statistics-and-economic-studies-insee/) | [RSS Feed](https://www.indexdata.org/france/national-institute-of-statistics-and-economic-studies-insee/feed/)
@@ -34,13 +34,17 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–714 of 714)
+## Indexed Statutory & Regulatory Dossiers (Records 1–718 of 718)
 
 ### [Financial Markets Authority (Autorité des marchés financiers - AMF)](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/)
 Canonical Authority Archive: [https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/) | [RSS Feed](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/feed/)
 
+- `[`FR-INFOFI-116236_20261201`]` **[Unibail-Rodamco-Westfield becomes Westfield Group — Inside Information](https://www.indexdata.org/unibail-rodamco-westfield-becomes-westfield-group-inside-information/)** — `2026-12-01` | `3 Pages`
+- `[`FR-INFOFI-116215_20261201`]` **[AFL announces the acquisition of French covered bond vehicle — Inside Information](https://www.indexdata.org/afl-announces-the-acquisition-of-french-covered-bond-vehicle-inside-information/)** — `2026-12-01` | `2 Pages`
+- `[`FR-INFOFI-083865_20261201`]` **[CDA - 2025 2026 - Full year results — Inside Information](https://www.indexdata.org/cda-2025-2026-full-year-results-inside-information/)** — `2026-12-01` | `14 Pages`
 - `[`FR-INFOFI-116196_20261130`]` **[Haffner Energy and Mundi Énergies Finalize Terms for the Next Phase of Their Equity Investment Program — Inside Information](https://www.indexdata.org/haffner-energy-and-mundi-energies-finalize-terms-for-the-next-phase-of-their-equity-investment-program-inside-information/)** — `2026-11-30` | `3 Pages`
 - `[`FR-INFOFI-116188_20261130`]` **[Lexibook Press Release Results S1 2026-2027 — Half yearly financial reports and audit reports/limited reviews](https://www.indexdata.org/lexibook-press-release-results-s1-2026-2027-half-yearly-financial-reports-and-audit-reports-limited-reviews/)** — `2026-11-30` | `6 Pages`
+- `[`FR-INFOFI-116182_20261130`]` **[Coface appoints Julio Lopez as Group Business Technology Director — Information and report on corporate governance](https://www.indexdata.org/coface-appoints-julio-lopez-as-group-business-technology-director-information-and-report-on-corporate-governance/)** — `2026-11-30` | `2 Pages`
 - `[`FR-INFOFI-116164_20261130`]` **[FORVIA COMPLETES SALE OF INTERIORS TO APOLLO FUNDS, STRENGTHENING STRATEGIC FOCUS AND FINANCIAL STRUCTURE - NET DEBT REDUCTION OF €1.1 BILLION — Inside Information](https://www.indexdata.org/forvia-completes-sale-of-interiors-to-apollo-funds-strengthening-strategic-focus-and-financial-structure-net-debt-reduction-of-e1-1-billion-inside-information/)** — `2026-11-30` | `4 Pages`
 - `[`FR-INFOFI-116152_20261130`]` **[LECTRA: Share buyback program - Aggregated disclosure of transactions in own shares carried out from November 23 to November 27, 2026 — Acquisition or disposal of the issuer's own shares](https://www.indexdata.org/lectra-share-buyback-program-aggregated-disclosure-of-transactions-in-own-shares-carried-out-from-november-23-to-november-27-2026-acquisition-or-disposal-of-the-issuers-own-shares/)** — `2026-11-30` | `2 Pages`
 - `[`FR-INFOFI-116147_20261130`]` **[ARGAN, CORSALIS and Onet Logistique & Production announce the delivery of the Sorigny logistics platform — Inside Information](https://www.indexdata.org/argan-corsalis-and-onet-logistique-production-announce-the-delivery-of-the-sorigny-logistics-platform-inside-information/)** — `2026-11-30` | `4 Pages`
@@ -807,7 +811,7 @@ Canonical Authority Archive: [https://www.indexdata.org/france/french-research-i
 ### [Directorate of Legal and Administrative Information (Direction de l'information légale et administrative - DILA)](https://www.indexdata.org/france/directorate-of-legal-and-administrative-information-direction-de-l-information-l-gale-et-administrative-dila/)
 Canonical Authority Archive: [https://www.indexdata.org/france/directorate-of-legal-and-administrative-information-direction-de-l-information-l-gale-et-administrative-dila/](https://www.indexdata.org/france/directorate-of-legal-and-administrative-information-direction-de-l-information-l-gale-et-administrative-dila/) | [RSS Feed](https://www.indexdata.org/france/directorate-of-legal-and-administrative-information-direction-de-l-information-l-gale-et-administrative-dila/feed/)
 
-- `[`FR-DILA-ANN-api-lannuaire-administration-locale-competence-geographique-documentation_technique_api_annuaire_administration_competence_geographique_pdf`]` **[api-lannuaire-administration-locale-competence-geographique — Documentation-technique-API-Annuaire-administration-competence-geographique](https://www.indexdata.org/api-lannuaire-administration-locale-competence-geographique-documentation-technique-api-annuaire-administration-competence-geographique-459/)** — `2024-03-26` | `7 Pages`
+- `[`FR-DILA-ANN-api-lannuaire-administration-locale-competence-geographique-documentation_technique_api_annuaire_administration_competence_geographique_pdf`]` **[api-lannuaire-administration-locale-competence-geographique — Documentation-technique-API-Annuaire-administration-competence-geographique](https://www.indexdata.org/api-lannuaire-administration-locale-competence-geographique-documentation-technique-api-annuaire-administration-competence-geographique-460/)** — `2024-03-26` | `7 Pages`
 - `[`FR-DILA-ANN-api-lannuaire-administration-documentation_technique_api_annuaire_de_l_administration_pdf`]` **[api-lannuaire-administration — Documentation-technique-API-Annuaire-de-l-administration](https://www.indexdata.org/api-lannuaire-administration-documentation-technique-api-annuaire-de-l-administration/)** — `2023-12-11` | `9 Pages`
 
 ### [National Commission on Informatics and Liberty (Commission nationale de l'informatique et des libertés - CNIL)](https://www.indexdata.org/france/national-commission-on-informatics-and-liberty-commission-nationale-de-l-informatique-et-des-libert-s-cnil/)

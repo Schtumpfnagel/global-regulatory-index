@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `15,813` across `252` issuing authorities  
+**Total Indexed Dossiers in United States:** `15,815` across `252` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | **[Part 2 (Current)]** | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-01 07:39 UTC`
+**Last Automated Sync:** `2026-12-01 08:49 UTC`
 
 ---
 
@@ -40,8 +40,8 @@
 - **[Postal Service](https://www.indexdata.org/united-states/postal-service/)** (`104` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/postal-service/) | [RSS Feed](https://www.indexdata.org/united-states/postal-service/feed/)
 - **[Homeland Security Department](https://www.indexdata.org/united-states/homeland-security-department/)** (`101` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/homeland-security-department/) | [RSS Feed](https://www.indexdata.org/united-states/homeland-security-department/feed/)
 - **[Consumer Financial Protection Bureau](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/)** (`97` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/feed/)
+- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`92` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
 - **[Surface Mining Reclamation and Enforcement Office](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/)** (`90` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/) | [RSS Feed](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/feed/)
-- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`90` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
 - **[Federal Energy Regulatory Commission](https://www.indexdata.org/united-states/federal-energy-regulatory-commission/)** (`88` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-energy-regulatory-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-energy-regulatory-commission/feed/)
 - **[Consumer Product Safety Commission](https://www.indexdata.org/united-states/consumer-product-safety-commission/)** (`87` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/consumer-product-safety-commission/) | [RSS Feed](https://www.indexdata.org/united-states/consumer-product-safety-commission/feed/)
 - **[National Aeronautics and Space Administration](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration/)** (`87` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration/feed/)
@@ -268,7 +268,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 15,813)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 15,815)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
@@ -1181,6 +1181,36 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/personnel-
 - `[`2026-12811`]` **[Ensuring Consistent and Rigorous Standards for the Senior Executive Service Candidate Development Programs](https://www.indexdata.org/ensuring-consistent-and-rigorous-standards-for-the-senior-executive-service-candidate-development-programs/)** — `2026-06-25` | `12 Pages`
 - `[`2026-12581`]` **[Federal Employees' Retirement System; Present Value Conversion Factors for Spouses of Deceased Separated Employees](https://www.indexdata.org/federal-employees-retirement-system-present-value-conversion-factors-for-spouses-of-deceased-separated-employees/)** — `2026-06-23` | `3 Pages`
 
+### [United States Congress](https://www.indexdata.org/united-states/united-states-congress/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/united-states-congress/](https://www.indexdata.org/united-states/united-states-congress/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-congress/feed/)
+
+- `[`US-PLAW-121`]` **[American Music Tourism Act of 2025](https://www.indexdata.org/american-music-tourism-act-of-2025/)** — `2026-10-09` | `2 Pages`
+- `[`US-PLAW-120`]` **[Billion Dollar Boondoggle Act of 2025](https://www.indexdata.org/billion-dollar-boondoggle-act-of-2025/)** — `2026-10-07` | `2 Pages`
+- `[`US-PLAW-119publ115`]` **[Public Law 119 - 115 - An act to designate the General George C. Marshall House, in the Commonwealth of Virginia, as an affiliated area of the National Park System, and for other purposes.](https://www.indexdata.org/public-law-119-115-an-act-to-designate-the-general-george-c-marshall-house-in-the-commonwealth-of-virginia-as-an-affiliated-area-of-the-national-park-system-and-for-other-purposes/)** — `2026-10-07` | `2 Pages`
+- `[`US-PLAW-119`]` **[Improving Social Security's Service to Victims of Identity Theft Act](https://www.indexdata.org/improving-social-securitys-service-to-victims-of-identity-theft-act/)** — `2026-10-07` | `2 Pages`
+- `[`US-PLAW-119publ93`]` **[Public Law 119 - 93 - Cape Fox Land Entitlement Finalization Act of 2025](https://www.indexdata.org/public-law-119-93-cape-fox-land-entitlement-finalization-act-of-2025/)** — `2026-10-06` | `2 Pages`
+- `[`US-PLAW-119publ114`]` **[Public Law 119 - 114 - An act to provide for the equitable settlement of certain Indian land disputes regarding land in Illinois, and for other purposes.](https://www.indexdata.org/public-law-119-114-an-act-to-provide-for-the-equitable-settlement-of-certain-indian-land-disputes-regarding-land-in-illinois-and-for-other-purposes/)** — `2026-10-06` | `2 Pages`
+- `[`US-PLAW-119publ112`]` **[Public Law 119 - 112 - Hydropower Licensing Transparency Act](https://www.indexdata.org/public-law-119-112-hydropower-licensing-transparency-act/)** — `2026-10-06` | `2 Pages`
+- `[`US-PLAW-119publ111`]` **[Public Law 119 - 111 - Lindsey O. Graham Sanctioning Russia and Iran Act of 2026](https://www.indexdata.org/public-law-119-111-lindsey-o-graham-sanctioning-russia-and-iran-act-of-2026/)** — `2026-10-06` | `25 Pages`
+- `[`US-CHRG-119jhrg64365`]` **[Joint Hearing, 119th Congress - Russia's Exploitation and Engagement in Africa](https://www.indexdata.org/joint-hearing-119th-congress-russias-exploitation-and-engagement-in-africa/)** — `2026-10-06` | `20 Pages`
+- `[`US-PLAW-116`]` **[Modernizing Access to Our Public Oceans Act](https://www.indexdata.org/modernizing-access-to-our-public-oceans-act/)** — `2026-09-25` | `4 Pages`
+- `[`US-PLAW-115`]` **[An act to designate the General George C. Marshall House, in the Commonwealth of Virginia, as an affiliated area of the National Park System, and for other purposes.](https://www.indexdata.org/an-act-to-designate-the-general-george-c-marshall-house-in-the-commonwealth-of-virginia-as-an-affiliated-area-of-the-national-park-system-and-for-other-purposes/)** — `2026-09-25` | `2 Pages`
+- `[`US-PLAW-114`]` **[An act to provide for the equitable settlement of certain Indian land disputes regarding land in Illinois, and for other purposes.](https://www.indexdata.org/an-act-to-provide-for-the-equitable-settlement-of-certain-indian-land-disputes-regarding-land-in-illinois-and-for-other-purposes/)** — `2026-09-25` | `2 Pages`
+- `[`US-PLAW-112`]` **[Hydropower Licensing Transparency Act](https://www.indexdata.org/hydropower-licensing-transparency-act/)** — `2026-09-25` | `2 Pages`
+- `[`US-PLAW-119publ110`]` **[Public Law 119 - 110 - Prison Staff Safety Enhancement Act](https://www.indexdata.org/public-law-119-110-prison-staff-safety-enhancement-act/)** — `2026-09-23` | `3 Pages`
+- `[`US-PLAW-119publ108`]` **[Public Law 119 - 108 - Doug LaMalfa Federal Disaster Tax Relief Certainty Act](https://www.indexdata.org/public-law-119-108-doug-lamalfa-federal-disaster-tax-relief-certainty-act/)** — `2026-09-23` | `3 Pages`
+- `[`US-PLAW-119publ106`]` **[Public Law 119 - 106 - Stop Secret Spending Act of 2025](https://www.indexdata.org/public-law-119-106-stop-secret-spending-act-of-2025/)** — `2026-09-21` | `5 Pages`
+- `[`US-PLAW-119publ103`]` **[Public Law 119 - 103 - Continuing Appropriations and Extensions Act, 2027](https://www.indexdata.org/public-law-119-103-continuing-appropriations-and-extensions-act-2027/)** — `2026-09-21` | `24 Pages`
+- `[`US-PLAW-111`]` **[Lindsey O. Graham Sanctioning Russia and Iran Act of 2026](https://www.indexdata.org/lindsey-o-graham-sanctioning-russia-and-iran-act-of-2026/)** — `2026-09-18` | `25 Pages`
+- `[`US-PLAW-110`]` **[Prison Staff Safety Enhancement Act](https://www.indexdata.org/prison-staff-safety-enhancement-act/)** — `2026-09-16` | `3 Pages`
+- `[`US-CDOC-119tdoc2`]` **[Treaty Doc. 119-2 - TAX CONVENTION WITH CROATIA AND PROTOCOL AMENDING THE TAX CONVENTION WITH CROATIA](https://www.indexdata.org/treaty-doc-119-2-tax-convention-with-croatia-and-protocol-amending-the-tax-convention-with-croatia/)** — `2026-09-15` | `63 Pages`
+- `[`US-PLAW-108`]` **[Doug LaMalfa Federal Disaster Tax Relief Certainty Act](https://www.indexdata.org/doug-lamalfa-federal-disaster-tax-relief-certainty-act/)** — `2026-09-11` | `3 Pages`
+- `[`US-PLAW-106`]` **[Stop Secret Spending Act of 2025](https://www.indexdata.org/stop-secret-spending-act-of-2025/)** — `2026-09-11` | `5 Pages`
+- `[`US-PLAW-105`]` **[An act to remove restrictions from a parcel of land in Paducah, Kentucky.](https://www.indexdata.org/an-act-to-remove-restrictions-from-a-parcel-of-land-in-paducah-kentucky/)** — `2026-09-11` | `2 Pages`
+- `[`US-PLAW-103`]` **[Continuing Appropriations and Extensions Act, 2027](https://www.indexdata.org/continuing-appropriations-and-extensions-act-2027/)** — `2026-09-02` | `24 Pages`
+- `[`US-PLAW-102`]` **[Emergency Conservation Program Improvement Act of 2025](https://www.indexdata.org/emergency-conservation-program-improvement-act-of-2025/)** — `2026-07-12` | `2 Pages`
+- `[`US-PLAW-101`]` **[21st Century ROAD to Housing Act](https://www.indexdata.org/21st-century-road-to-housing-act/)** — `2026-07-11` | `140 Pages`
+
 ### [Nuclear Regulatory Commission](https://www.indexdata.org/united-states/nuclear-regulatory-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/nuclear-regulatory-commission/](https://www.indexdata.org/united-states/nuclear-regulatory-commission/) | [RSS Feed](https://www.indexdata.org/united-states/nuclear-regulatory-commission/feed/)
 
@@ -1238,35 +1268,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/pipeline-a
 - `[`2026-15569`]` **[Pipeline Safety: Electronic Retention of Part 194 Response Plans](https://www.indexdata.org/pipeline-safety-electronic-retention-of-part-194-response-plans/)** — `2026-07-31` | `2 Pages`
 - `[`2026-14193`]` **[Pipeline Safety: Crimson Pipeline LP's Petition for Declaratory Order Regarding the Requirements for Baseline Integrity Assessments](https://www.indexdata.org/pipeline-safety-crimson-pipeline-lps-petition-for-declaratory-order-regarding-the-requirements-for-baseline-integrity-assessments/)** — `2026-07-14` | `2 Pages`
 - `[`2026-13805`]` **[Pipeline Safety: Repair Criteria for Hazardous Liquid and Gas Transmission Pipelines](https://www.indexdata.org/pipeline-safety-repair-criteria-for-hazardous-liquid-and-gas-transmission-pipelines/)** — `2026-07-08` | `35 Pages`
-
-### [United States Congress](https://www.indexdata.org/united-states/united-states-congress/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/united-states-congress/](https://www.indexdata.org/united-states/united-states-congress/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-congress/feed/)
-
-- `[`US-PLAW-120`]` **[Billion Dollar Boondoggle Act of 2025](https://www.indexdata.org/billion-dollar-boondoggle-act-of-2025/)** — `2026-10-07` | `2 Pages`
-- `[`US-PLAW-119publ115`]` **[Public Law 119 - 115 - An act to designate the General George C. Marshall House, in the Commonwealth of Virginia, as an affiliated area of the National Park System, and for other purposes.](https://www.indexdata.org/public-law-119-115-an-act-to-designate-the-general-george-c-marshall-house-in-the-commonwealth-of-virginia-as-an-affiliated-area-of-the-national-park-system-and-for-other-purposes/)** — `2026-10-07` | `2 Pages`
-- `[`US-PLAW-119`]` **[Improving Social Security's Service to Victims of Identity Theft Act](https://www.indexdata.org/improving-social-securitys-service-to-victims-of-identity-theft-act/)** — `2026-10-07` | `2 Pages`
-- `[`US-PLAW-119publ93`]` **[Public Law 119 - 93 - Cape Fox Land Entitlement Finalization Act of 2025](https://www.indexdata.org/public-law-119-93-cape-fox-land-entitlement-finalization-act-of-2025/)** — `2026-10-06` | `2 Pages`
-- `[`US-PLAW-119publ114`]` **[Public Law 119 - 114 - An act to provide for the equitable settlement of certain Indian land disputes regarding land in Illinois, and for other purposes.](https://www.indexdata.org/public-law-119-114-an-act-to-provide-for-the-equitable-settlement-of-certain-indian-land-disputes-regarding-land-in-illinois-and-for-other-purposes/)** — `2026-10-06` | `2 Pages`
-- `[`US-PLAW-119publ112`]` **[Public Law 119 - 112 - Hydropower Licensing Transparency Act](https://www.indexdata.org/public-law-119-112-hydropower-licensing-transparency-act/)** — `2026-10-06` | `2 Pages`
-- `[`US-PLAW-119publ111`]` **[Public Law 119 - 111 - Lindsey O. Graham Sanctioning Russia and Iran Act of 2026](https://www.indexdata.org/public-law-119-111-lindsey-o-graham-sanctioning-russia-and-iran-act-of-2026/)** — `2026-10-06` | `25 Pages`
-- `[`US-CHRG-119jhrg64365`]` **[Joint Hearing, 119th Congress - Russia's Exploitation and Engagement in Africa](https://www.indexdata.org/joint-hearing-119th-congress-russias-exploitation-and-engagement-in-africa/)** — `2026-10-06` | `20 Pages`
-- `[`US-PLAW-116`]` **[Modernizing Access to Our Public Oceans Act](https://www.indexdata.org/modernizing-access-to-our-public-oceans-act/)** — `2026-09-25` | `4 Pages`
-- `[`US-PLAW-115`]` **[An act to designate the General George C. Marshall House, in the Commonwealth of Virginia, as an affiliated area of the National Park System, and for other purposes.](https://www.indexdata.org/an-act-to-designate-the-general-george-c-marshall-house-in-the-commonwealth-of-virginia-as-an-affiliated-area-of-the-national-park-system-and-for-other-purposes/)** — `2026-09-25` | `2 Pages`
-- `[`US-PLAW-114`]` **[An act to provide for the equitable settlement of certain Indian land disputes regarding land in Illinois, and for other purposes.](https://www.indexdata.org/an-act-to-provide-for-the-equitable-settlement-of-certain-indian-land-disputes-regarding-land-in-illinois-and-for-other-purposes/)** — `2026-09-25` | `2 Pages`
-- `[`US-PLAW-112`]` **[Hydropower Licensing Transparency Act](https://www.indexdata.org/hydropower-licensing-transparency-act/)** — `2026-09-25` | `2 Pages`
-- `[`US-PLAW-119publ110`]` **[Public Law 119 - 110 - Prison Staff Safety Enhancement Act](https://www.indexdata.org/public-law-119-110-prison-staff-safety-enhancement-act/)** — `2026-09-23` | `3 Pages`
-- `[`US-PLAW-119publ108`]` **[Public Law 119 - 108 - Doug LaMalfa Federal Disaster Tax Relief Certainty Act](https://www.indexdata.org/public-law-119-108-doug-lamalfa-federal-disaster-tax-relief-certainty-act/)** — `2026-09-23` | `3 Pages`
-- `[`US-PLAW-119publ106`]` **[Public Law 119 - 106 - Stop Secret Spending Act of 2025](https://www.indexdata.org/public-law-119-106-stop-secret-spending-act-of-2025/)** — `2026-09-21` | `5 Pages`
-- `[`US-PLAW-119publ103`]` **[Public Law 119 - 103 - Continuing Appropriations and Extensions Act, 2027](https://www.indexdata.org/public-law-119-103-continuing-appropriations-and-extensions-act-2027/)** — `2026-09-21` | `24 Pages`
-- `[`US-PLAW-111`]` **[Lindsey O. Graham Sanctioning Russia and Iran Act of 2026](https://www.indexdata.org/lindsey-o-graham-sanctioning-russia-and-iran-act-of-2026/)** — `2026-09-18` | `25 Pages`
-- `[`US-PLAW-110`]` **[Prison Staff Safety Enhancement Act](https://www.indexdata.org/prison-staff-safety-enhancement-act/)** — `2026-09-16` | `3 Pages`
-- `[`US-CDOC-119tdoc2`]` **[Treaty Doc. 119-2 - TAX CONVENTION WITH CROATIA AND PROTOCOL AMENDING THE TAX CONVENTION WITH CROATIA](https://www.indexdata.org/treaty-doc-119-2-tax-convention-with-croatia-and-protocol-amending-the-tax-convention-with-croatia/)** — `2026-09-15` | `63 Pages`
-- `[`US-PLAW-108`]` **[Doug LaMalfa Federal Disaster Tax Relief Certainty Act](https://www.indexdata.org/doug-lamalfa-federal-disaster-tax-relief-certainty-act/)** — `2026-09-11` | `3 Pages`
-- `[`US-PLAW-106`]` **[Stop Secret Spending Act of 2025](https://www.indexdata.org/stop-secret-spending-act-of-2025/)** — `2026-09-11` | `5 Pages`
-- `[`US-PLAW-105`]` **[An act to remove restrictions from a parcel of land in Paducah, Kentucky.](https://www.indexdata.org/an-act-to-remove-restrictions-from-a-parcel-of-land-in-paducah-kentucky/)** — `2026-09-11` | `2 Pages`
-- `[`US-PLAW-103`]` **[Continuing Appropriations and Extensions Act, 2027](https://www.indexdata.org/continuing-appropriations-and-extensions-act-2027/)** — `2026-09-02` | `24 Pages`
-- `[`US-PLAW-102`]` **[Emergency Conservation Program Improvement Act of 2025](https://www.indexdata.org/emergency-conservation-program-improvement-act-of-2025/)** — `2026-07-12` | `2 Pages`
-- `[`US-PLAW-101`]` **[21st Century ROAD to Housing Act](https://www.indexdata.org/21st-century-road-to-housing-act/)** — `2026-07-11` | `140 Pages`
 
 ### [Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/fish-and-wildlife-service/](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
@@ -1409,24 +1410,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/energy-dep
 - `[`2026-13347`]` **[Rescinding New Construction Requirements Related to Nondiscrimination in Federally Assisted Programs or Activities](https://www.indexdata.org/rescinding-new-construction-requirements-related-to-nondiscrimination-in-federally-assisted-programs-or-activities/)** — `2026-07-01` | `2 Pages`
 - `[`2026-13304`]` **[Rescinding Regulations Related to Nondiscrimination on the Basis of Sex in Education Programs or Activities Receiving Federal Financial Assistance](https://www.indexdata.org/rescinding-regulations-related-to-nondiscrimination-on-the-basis-of-sex-in-education-programs-or-activities-receiving-federal-financial-assistance/)** — `2026-07-01` | `2 Pages`
 
-### [Agricultural Marketing Service](https://www.indexdata.org/united-states/agricultural-marketing-service/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/agricultural-marketing-service/](https://www.indexdata.org/united-states/agricultural-marketing-service/) | [RSS Feed](https://www.indexdata.org/united-states/agricultural-marketing-service/feed/)
-
-- `[`2026-20792`]` **[Raisins Produced From Grapes Grown in California; Order Amending Marketing Order No. 989](https://www.indexdata.org/raisins-produced-from-grapes-grown-in-california-order-amending-marketing-order-no-989/)** — `2026-10-09` | `6 Pages`
-- `[`2026-20622`]` **[Almonds Grown in California; Amendment to the Marketing Order](https://www.indexdata.org/almonds-grown-in-california-amendment-to-the-marketing-order/)** — `2026-10-08` | `4 Pages`
-- `[`2026-19887`]` **[Almonds Grown in California; Extension of Inedible Disposition Obligation Deadline](https://www.indexdata.org/almonds-grown-in-california-extension-of-inedible-disposition-obligation-deadline/)** — `2026-09-29` | `3 Pages`
-- `[`2026-19389`]` **[Softwood Lumber Board Assessment Rate Clarification and Changes to Membership](https://www.indexdata.org/softwood-lumber-board-assessment-rate-clarification-and-changes-to-membership/)** — `2026-09-22` | `7 Pages`
-- `[`2026-17715`]` **[Honey Packers and Importers; Increased Assessment Rate](https://www.indexdata.org/honey-packers-and-importers-increased-assessment-rate/)** — `2026-08-31` | `3 Pages`
-- `[`2026-17512`]` **[Tart Cherries Grown in the States of Michigan, et al.; Free and Restricted Percentages for the 2024-2025 Crop Year](https://www.indexdata.org/tart-cherries-grown-in-the-states-of-michigan-et-al-free-and-restricted-percentages-for-the-2024-2025-crop-year/)** — `2026-08-27` | `6 Pages`
-- `[`2026-17511`]` **[Olives Grown in California; Decreased Assessment Rate](https://www.indexdata.org/olives-grown-in-california-decreased-assessment-rate/)** — `2026-08-27` | `4 Pages`
-- `[`2026-17510`]` **[Sweet Cherries Grown in Designated Counties in Washington; Modification of Handling Regulations](https://www.indexdata.org/sweet-cherries-grown-in-designated-counties-in-washington-modification-of-handling-regulations/)** — `2026-08-27` | `4 Pages`
-- `[`2026-17296`]` **[Membership Adjustment of the Mushroom Council](https://www.indexdata.org/membership-adjustment-of-the-mushroom-council/)** — `2026-08-25` | `4 Pages`
-- `[`2026-16723`]` **[Walnuts Grown in California; Changes to Administrative Requirements](https://www.indexdata.org/walnuts-grown-in-california-changes-to-administrative-requirements/)** — `2026-08-17` | `4 Pages`
-- `[`2026-15525`]` **[Clingstone Peach Diversion Program; Amendment of Program Regulations](https://www.indexdata.org/clingstone-peach-diversion-program-amendment-of-program-regulations/)** — `2026-07-31` | `10 Pages`
-- `[`2026-14927`]` **[Spearmint Oil Produced in the Far West; Salable Quantities and Allotment Percentages for the 2026-2027 Marketing Year](https://www.indexdata.org/spearmint-oil-produced-in-the-far-west-salable-quantities-and-allotment-percentages-for-the-2026-2027-marketing-year/)** — `2026-07-23` | `7 Pages`
-- `[`2026-14918`]` **[Grapes Grown in a Designated Area of Southeastern California; Decreased Assessment Rate](https://www.indexdata.org/grapes-grown-in-a-designated-area-of-southeastern-california-decreased-assessment-rate/)** — `2026-07-23` | `3 Pages`
-- `[`2026-12563`]` **[Cotton Board Rules and Regulations: Adjusting Supplemental Assessment on Imports (2025 Amendments)](https://www.indexdata.org/cotton-board-rules-and-regulations-adjusting-supplemental-assessment-on-imports-2025-amendments/)** — `2026-06-23` | `16 Pages`
-
 ### [State Department](https://www.indexdata.org/united-states/state-department/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/state-department/](https://www.indexdata.org/united-states/state-department/) | [RSS Feed](https://www.indexdata.org/united-states/state-department/feed/)
 
@@ -1444,6 +1427,23 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/state-depa
 - `[`2026-15450`]` **[Exchange Visitor Program-Termination of Program Participation, Extension of Program and Reinstatement to Valid Program Status](https://www.indexdata.org/exchange-visitor-program-termination-of-program-participation-extension-of-program-and-reinstatement-to-valid-program-status/)** — `2026-07-30` | `7 Pages`
 - `[`2026-14943`]` **[International Traffic in Arms Regulations: USML Category I Firearm Suppressors](https://www.indexdata.org/international-traffic-in-arms-regulations-usml-category-i-firearm-suppressors/)** — `2026-07-23` | `3 Pages`
 - `[`2026-13860`]` **[Rescinding Portions of Department of State Title VI Regulations To Conform More Closely With the Statutory Text and To Implement Executive Order 14281](https://www.indexdata.org/rescinding-portions-of-department-of-state-title-vi-regulations-to-conform-more-closely-with-the-statutory-text-and-to-implement-executive-order-14281/)** — `2026-07-09` | `7 Pages`
+
+### [Agricultural Marketing Service](https://www.indexdata.org/united-states/agricultural-marketing-service/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/agricultural-marketing-service/](https://www.indexdata.org/united-states/agricultural-marketing-service/) | [RSS Feed](https://www.indexdata.org/united-states/agricultural-marketing-service/feed/)
+
+- `[`2026-20792`]` **[Raisins Produced From Grapes Grown in California; Order Amending Marketing Order No. 989](https://www.indexdata.org/raisins-produced-from-grapes-grown-in-california-order-amending-marketing-order-no-989/)** — `2026-10-09` | `6 Pages`
+- `[`2026-20622`]` **[Almonds Grown in California; Amendment to the Marketing Order](https://www.indexdata.org/almonds-grown-in-california-amendment-to-the-marketing-order/)** — `2026-10-08` | `4 Pages`
+- `[`2026-19887`]` **[Almonds Grown in California; Extension of Inedible Disposition Obligation Deadline](https://www.indexdata.org/almonds-grown-in-california-extension-of-inedible-disposition-obligation-deadline/)** — `2026-09-29` | `3 Pages`
+- `[`2026-19389`]` **[Softwood Lumber Board Assessment Rate Clarification and Changes to Membership](https://www.indexdata.org/softwood-lumber-board-assessment-rate-clarification-and-changes-to-membership/)** — `2026-09-22` | `7 Pages`
+- `[`2026-17715`]` **[Honey Packers and Importers; Increased Assessment Rate](https://www.indexdata.org/honey-packers-and-importers-increased-assessment-rate/)** — `2026-08-31` | `3 Pages`
+- `[`2026-17512`]` **[Tart Cherries Grown in the States of Michigan, et al.; Free and Restricted Percentages for the 2024-2025 Crop Year](https://www.indexdata.org/tart-cherries-grown-in-the-states-of-michigan-et-al-free-and-restricted-percentages-for-the-2024-2025-crop-year/)** — `2026-08-27` | `6 Pages`
+- `[`2026-17511`]` **[Olives Grown in California; Decreased Assessment Rate](https://www.indexdata.org/olives-grown-in-california-decreased-assessment-rate/)** — `2026-08-27` | `4 Pages`
+- `[`2026-17510`]` **[Sweet Cherries Grown in Designated Counties in Washington; Modification of Handling Regulations](https://www.indexdata.org/sweet-cherries-grown-in-designated-counties-in-washington-modification-of-handling-regulations/)** — `2026-08-27` | `4 Pages`
+- `[`2026-17296`]` **[Membership Adjustment of the Mushroom Council](https://www.indexdata.org/membership-adjustment-of-the-mushroom-council/)** — `2026-08-25` | `4 Pages`
+- `[`2026-16723`]` **[Walnuts Grown in California; Changes to Administrative Requirements](https://www.indexdata.org/walnuts-grown-in-california-changes-to-administrative-requirements/)** — `2026-08-17` | `4 Pages`
+- `[`2026-15525`]` **[Clingstone Peach Diversion Program; Amendment of Program Regulations](https://www.indexdata.org/clingstone-peach-diversion-program-amendment-of-program-regulations/)** — `2026-07-31` | `10 Pages`
+- `[`2026-14927`]` **[Spearmint Oil Produced in the Far West; Salable Quantities and Allotment Percentages for the 2026-2027 Marketing Year](https://www.indexdata.org/spearmint-oil-produced-in-the-far-west-salable-quantities-and-allotment-percentages-for-the-2026-2027-marketing-year/)** — `2026-07-23` | `7 Pages`
+- `[`2026-14918`]` **[Grapes Grown in a Designated Area of Southeastern California; Decreased Assessment Rate](https://www.indexdata.org/grapes-grown-in-a-designated-area-of-southeastern-california-decreased-assessment-rate/)** — `2026-07-23` | `3 Pages`
 
 ### [Education Department](https://www.indexdata.org/united-states/education-department/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/education-department/](https://www.indexdata.org/united-states/education-department/) | [RSS Feed](https://www.indexdata.org/united-states/education-department/feed/)
@@ -1588,6 +1588,20 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/transporta
 - `[`2026-13295`]` **[Procedures in Regulating and Enforcing Unfair or Deceptive Practices](https://www.indexdata.org/procedures-in-regulating-and-enforcing-unfair-or-deceptive-practices/)** — `2026-07-01` | `7 Pages`
 - `[`2026-13294`]` **[Enhancing Flexibility of Air Fare Price Advertising](https://www.indexdata.org/enhancing-flexibility-of-air-fare-price-advertising-2/)** — `2026-07-01` | `9 Pages`
 
+### [United States Senate](https://www.indexdata.org/united-states/united-states-senate/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/united-states-senate/](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
+
+- `[`US-CRPT-119srpt145`]` **[S. Rept. 119-145](https://www.indexdata.org/s-rept-119-145/)** — `2026-10-10` | `116 Pages`
+- `[`US-CRPT-119srpt155`]` **[S. Rept. 119-155](https://www.indexdata.org/s-rept-119-155/)** — `2026-10-09` | `8 Pages`
+- `[`US-CHRG-119shrg65530`]` **[S. Hrg. 119-538 - NOMINATION OF DAVID CUMMINS, NOMINEE TO BE ADMINISTRATOR, TRANSPORTATION SECURITY ADMINISTRATION, DEPARTMENT OF HOMELAND SECURITY](https://www.indexdata.org/s-hrg-119-538-nomination-of-david-cummins-nominee-to-be-administrator-transportation-security-administration-department-of-homeland-security/)** — `2026-10-07` | `53 Pages`
+- `[`US-CHRG-119shrg64381`]` **[S. Hrg. 119-503 - EXPOSING FRAUD IN AMERICA](https://www.indexdata.org/s-hrg-119-503-exposing-fraud-in-america/)** — `2026-10-07` | `167 Pages`
+- `[`US-CRPT-119srpt153`]` **[S. Rept. 119-153](https://www.indexdata.org/s-rept-119-153/)** — `2026-10-06` | `5 Pages`
+- `[`US-CRPT-119srpt148`]` **[S. Rept. 119-148](https://www.indexdata.org/s-rept-119-148/)** — `2026-10-06` | `5 Pages`
+- `[`US-CRPT-119srpt147`]` **[S. Rept. 119-147](https://www.indexdata.org/s-rept-119-147/)** — `2026-10-06` | `5 Pages`
+- `[`US-CRPT-119srpt146`]` **[S. Rept. 119-146](https://www.indexdata.org/s-rept-119-146/)** — `2026-10-06` | `15 Pages`
+- `[`US-CHRG-119shrg64123`]` **[S. Hrg. 119-475 - NOMINATIONS OF HON. JAMES A. CROWELL IV, HON. STUART G. NASH, CHRISTOPHER M. DEBONO, MICHAEL C. DILORENZO, SHARON E. GOODIE, CRAIG E. LEEN, CHRISTINE M. MACEY, AND JOHN B. TIMMER](https://www.indexdata.org/s-hrg-119-475-nominations-of-hon-james-a-crowell-iv-hon-stuart-g-nash-christopher-m-debono-michael-c-dilorenzo-sharon-e-goodie-craig-e-leen-christine-m-macey-and-john-b-timmer/)** — `2026-10-06` | `226 Pages`
+- `[`US-CHRG-119shrg64122`]` **[S. Hrg. 119-474 - NOMINATIONS OF HON. BRADFORD WILSON, HAL DUNCAN, BRIAN CAVANAUGH, DAVID CUMMINS, CAMERON HAMILTON, DON R. BERTHIAUME, JR., CHARLES BALDIS, JAMES WOODRUFF, JEFFREY BRODSKY, WILLIAM GALLO, AND CHARLTON ALLEN](https://www.indexdata.org/s-hrg-119-474-nominations-of-hon-bradford-wilson-hal-duncan-brian-cavanaugh-david-cummins-cameron-hamilton-don-r-berthiaume-jr-charles-baldis-james-woodruff-jeffrey-brodsky-william-ga/)** — `2026-10-06` | `815 Pages`
+
 ### [Children and Families Administration](https://www.indexdata.org/united-states/children-and-families-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/children-and-families-administration/](https://www.indexdata.org/united-states/children-and-families-administration/) | [RSS Feed](https://www.indexdata.org/united-states/children-and-families-administration/feed/)
 
@@ -1626,31 +1640,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/food-and-d
 - `[`2026-19074`]` **[Medical Devices; Exemption From Premarket Notification: Radiology Computer-Aided Detection and/or Diagnosis Devices and Computer-Aided Triage and Notification Devices](https://www.indexdata.org/medical-devices-exemption-from-premarket-notification-radiology-computer-aided-detection-and-or-diagnosis-devices-and-computer-aided-triage-and-notification-devices/)** — `2026-09-17` | `3 Pages`
 - `[`2026-18612`]` **[Medical Devices; Cardiovascular Devices; Classification of the Cardiovascular Machine Learning-Based Notification Software](https://www.indexdata.org/medical-devices-cardiovascular-devices-classification-of-the-cardiovascular-machine-learning-based-notification-software/)** — `2026-09-11` | `3 Pages`
 - `[`2026-18433`]` **[Medical Devices; Cardiovascular Devices; Classification of the Mechanical Deviation Device for Esophageal Protection During Cardiac Ablation Procedures](https://www.indexdata.org/medical-devices-cardiovascular-devices-classification-of-the-mechanical-deviation-device-for-esophageal-protection-during-cardiac-ablation-procedures/)** — `2026-09-10` | `3 Pages`
-
-### [United States Senate](https://www.indexdata.org/united-states/united-states-senate/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/united-states-senate/](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
-
-- `[`US-CRPT-119srpt155`]` **[S. Rept. 119-155](https://www.indexdata.org/s-rept-119-155/)** — `2026-10-09` | `8 Pages`
-- `[`US-CHRG-119shrg65530`]` **[S. Hrg. 119-538 - NOMINATION OF DAVID CUMMINS, NOMINEE TO BE ADMINISTRATOR, TRANSPORTATION SECURITY ADMINISTRATION, DEPARTMENT OF HOMELAND SECURITY](https://www.indexdata.org/s-hrg-119-538-nomination-of-david-cummins-nominee-to-be-administrator-transportation-security-administration-department-of-homeland-security/)** — `2026-10-07` | `53 Pages`
-- `[`US-CHRG-119shrg64381`]` **[S. Hrg. 119-503 - EXPOSING FRAUD IN AMERICA](https://www.indexdata.org/s-hrg-119-503-exposing-fraud-in-america/)** — `2026-10-07` | `167 Pages`
-- `[`US-CRPT-119srpt153`]` **[S. Rept. 119-153](https://www.indexdata.org/s-rept-119-153/)** — `2026-10-06` | `5 Pages`
-- `[`US-CRPT-119srpt148`]` **[S. Rept. 119-148](https://www.indexdata.org/s-rept-119-148/)** — `2026-10-06` | `5 Pages`
-- `[`US-CRPT-119srpt147`]` **[S. Rept. 119-147](https://www.indexdata.org/s-rept-119-147/)** — `2026-10-06` | `5 Pages`
-- `[`US-CRPT-119srpt146`]` **[S. Rept. 119-146](https://www.indexdata.org/s-rept-119-146/)** — `2026-10-06` | `15 Pages`
-- `[`US-CHRG-119shrg64123`]` **[S. Hrg. 119-475 - NOMINATIONS OF HON. JAMES A. CROWELL IV, HON. STUART G. NASH, CHRISTOPHER M. DEBONO, MICHAEL C. DILORENZO, SHARON E. GOODIE, CRAIG E. LEEN, CHRISTINE M. MACEY, AND JOHN B. TIMMER](https://www.indexdata.org/s-hrg-119-475-nominations-of-hon-james-a-crowell-iv-hon-stuart-g-nash-christopher-m-debono-michael-c-dilorenzo-sharon-e-goodie-craig-e-leen-christine-m-macey-and-john-b-timmer/)** — `2026-10-06` | `226 Pages`
-- `[`US-CHRG-119shrg64122`]` **[S. Hrg. 119-474 - NOMINATIONS OF HON. BRADFORD WILSON, HAL DUNCAN, BRIAN CAVANAUGH, DAVID CUMMINS, CAMERON HAMILTON, DON R. BERTHIAUME, JR., CHARLES BALDIS, JAMES WOODRUFF, JEFFREY BRODSKY, WILLIAM GALLO, AND CHARLTON ALLEN](https://www.indexdata.org/s-hrg-119-474-nominations-of-hon-bradford-wilson-hal-duncan-brian-cavanaugh-david-cummins-cameron-hamilton-don-r-berthiaume-jr-charles-baldis-james-woodruff-jeffrey-brodsky-william-ga/)** — `2026-10-06` | `815 Pages`
-
-### [Federal Procurement Policy Office](https://www.indexdata.org/united-states/federal-procurement-policy-office/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-procurement-policy-office/](https://www.indexdata.org/united-states/federal-procurement-policy-office/) | [RSS Feed](https://www.indexdata.org/united-states/federal-procurement-policy-office/feed/)
-
-- `[`2026-19162`]` **[Federal Acquisition Regulation: Revolutionary FAR Overhaul Parts 8, 12, 13, 15, 38, 44, and 51](https://www.indexdata.org/federal-acquisition-regulation-revolutionary-far-overhaul-parts-8-12-13-15-38-44-and-51/)** — `2026-09-18` | `69 Pages`
-- `[`2026-19160`]` **[Federal Acquisition Regulation: Revolutionary Federal Acquisition Regulation Overhaul Parts 16, 17, and 35](https://www.indexdata.org/federal-acquisition-regulation-revolutionary-federal-acquisition-regulation-overhaul-parts-16-17-and-35/)** — `2026-09-18` | `56 Pages`
-- `[`2026-19159`]` **[Federal Acquisition Regulation: Revolutionary Federal Acquisition Regulation Overhaul Parts 9, 27, and 47](https://www.indexdata.org/federal-acquisition-regulation-revolutionary-federal-acquisition-regulation-overhaul-parts-9-27-and-47/)** — `2026-09-18` | `100 Pages`
-- `[`2026-19158`]` **[Federal Acquisition Regulation: Revolutionary Federal Acquisition Regulation Overhaul Parts 14, 28, 36, and 52](https://www.indexdata.org/federal-acquisition-regulation-revolutionary-federal-acquisition-regulation-overhaul-parts-14-28-36-and-52/)** — `2026-09-18` | `49 Pages`
-- `[`2026-17903`]` **[Conformance of Cost Accounting Standards to Generally Accepted Accounting Principles for CAS 407 Use of Standard Costs for Direct Material and Direct Labor](https://www.indexdata.org/conformance-of-cost-accounting-standards-to-generally-accepted-accounting-principles-for-cas-407-use-of-standard-costs-for-direct-material-and-direct-labor/)** — `2026-09-01` | `3 Pages`
-- `[`2026-17901`]` **[Increase of Monetary Thresholds and Other Matters Related to Cost Accounting Standards Program Requirements](https://www.indexdata.org/increase-of-monetary-thresholds-and-other-matters-related-to-cost-accounting-standards-program-requirements/)** — `2026-09-01` | `5 Pages`
-- `[`2026-13764`]` **[Conformance of Cost Accounting Standards to Generally Accepted Accounting Principles for Cost Accounting Standards 404, 408, 409, and 411](https://www.indexdata.org/conformance-of-cost-accounting-standards-to-generally-accepted-accounting-principles-for-cost-accounting-standards-404-408-409-and-411/)** — `2026-07-08` | `5 Pages`
-- `[`2026-12562`]` **[Federal Acquisition Regulation: Revolutionary Federal Acquisition Regulation Overhaul Parts 3 and 49](https://www.indexdata.org/federal-acquisition-regulation-revolutionary-federal-acquisition-regulation-overhaul-parts-3-and-49/)** — `2026-06-23` | `67 Pages`
 
 ### [Financial Crimes Enforcement Network](https://www.indexdata.org/united-states/financial-crimes-enforcement-network/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/financial-crimes-enforcement-network/](https://www.indexdata.org/united-states/financial-crimes-enforcement-network/) | [RSS Feed](https://www.indexdata.org/united-states/financial-crimes-enforcement-network/feed/)
@@ -1696,6 +1685,17 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-de
 - `[`2026-13192`]` **[Assessments Thresholds, Rate Schedules, and Adjustments](https://www.indexdata.org/assessments-thresholds-rate-schedules-and-adjustments/)** — `2026-06-30` | `45 Pages`
 - `[`2026-13191`]` **[Resolution Submissions Required for Covered Insured Depository Institutions](https://www.indexdata.org/resolution-submissions-required-for-covered-insured-depository-institutions/)** — `2026-06-30` | `23 Pages`
 - `[`2026-13123`]` **[Disclosure of Information](https://www.indexdata.org/disclosure-of-information/)** — `2026-06-30` | `27 Pages`
+
+### [Federal Procurement Policy Office](https://www.indexdata.org/united-states/federal-procurement-policy-office/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-procurement-policy-office/](https://www.indexdata.org/united-states/federal-procurement-policy-office/) | [RSS Feed](https://www.indexdata.org/united-states/federal-procurement-policy-office/feed/)
+
+- `[`2026-19162`]` **[Federal Acquisition Regulation: Revolutionary FAR Overhaul Parts 8, 12, 13, 15, 38, 44, and 51](https://www.indexdata.org/federal-acquisition-regulation-revolutionary-far-overhaul-parts-8-12-13-15-38-44-and-51/)** — `2026-09-18` | `69 Pages`
+- `[`2026-19160`]` **[Federal Acquisition Regulation: Revolutionary Federal Acquisition Regulation Overhaul Parts 16, 17, and 35](https://www.indexdata.org/federal-acquisition-regulation-revolutionary-federal-acquisition-regulation-overhaul-parts-16-17-and-35/)** — `2026-09-18` | `56 Pages`
+- `[`2026-19159`]` **[Federal Acquisition Regulation: Revolutionary Federal Acquisition Regulation Overhaul Parts 9, 27, and 47](https://www.indexdata.org/federal-acquisition-regulation-revolutionary-federal-acquisition-regulation-overhaul-parts-9-27-and-47/)** — `2026-09-18` | `100 Pages`
+- `[`2026-19158`]` **[Federal Acquisition Regulation: Revolutionary Federal Acquisition Regulation Overhaul Parts 14, 28, 36, and 52](https://www.indexdata.org/federal-acquisition-regulation-revolutionary-federal-acquisition-regulation-overhaul-parts-14-28-36-and-52/)** — `2026-09-18` | `49 Pages`
+- `[`2026-17903`]` **[Conformance of Cost Accounting Standards to Generally Accepted Accounting Principles for CAS 407 Use of Standard Costs for Direct Material and Direct Labor](https://www.indexdata.org/conformance-of-cost-accounting-standards-to-generally-accepted-accounting-principles-for-cas-407-use-of-standard-costs-for-direct-material-and-direct-labor/)** — `2026-09-01` | `3 Pages`
+- `[`2026-17901`]` **[Increase of Monetary Thresholds and Other Matters Related to Cost Accounting Standards Program Requirements](https://www.indexdata.org/increase-of-monetary-thresholds-and-other-matters-related-to-cost-accounting-standards-program-requirements/)** — `2026-09-01` | `5 Pages`
+- `[`2026-13764`]` **[Conformance of Cost Accounting Standards to Generally Accepted Accounting Principles for Cost Accounting Standards 404, 408, 409, and 411](https://www.indexdata.org/conformance-of-cost-accounting-standards-to-generally-accepted-accounting-principles-for-cost-accounting-standards-404-408-409-and-411/)** — `2026-07-08` | `5 Pages`
 
 ### [Justice Department](https://www.indexdata.org/united-states/justice-department/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/justice-department/](https://www.indexdata.org/united-states/justice-department/) | [RSS Feed](https://www.indexdata.org/united-states/justice-department/feed/)
