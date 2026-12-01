@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `15,842` across `254` issuing authorities  
+**Total Indexed Dossiers in United States:** `15,845` across `254` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | **[Part 8 (Current)]** | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-01 16:02 UTC`
+**Last Automated Sync:** `2026-12-01 16:58 UTC`
 
 ---
 
@@ -116,10 +116,10 @@
 - **[Transportation Department](https://www.indexdata.org/united-states/transportation-department/)** (`17` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/transportation-department/) | [RSS Feed](https://www.indexdata.org/united-states/transportation-department/feed/)
 - **[Defense Department](https://www.indexdata.org/united-states/defense-department/)** (`16` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/defense-department/) | [RSS Feed](https://www.indexdata.org/united-states/defense-department/feed/)
 - **[Executive Office for Immigration Review](https://www.indexdata.org/united-states/executive-office-for-immigration-review/)** (`16` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/executive-office-for-immigration-review/) | [RSS Feed](https://www.indexdata.org/united-states/executive-office-for-immigration-review/feed/)
+- **[Executive Office of the President (The White House)](https://www.indexdata.org/united-states/executive-office-of-the-president-the-white-house/)** (`16` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/executive-office-of-the-president-the-white-house/) | [RSS Feed](https://www.indexdata.org/united-states/executive-office-of-the-president-the-white-house/feed/)
 - **[Farm Credit Administration](https://www.indexdata.org/united-states/farm-credit-administration/)** (`15` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/farm-credit-administration/) | [RSS Feed](https://www.indexdata.org/united-states/farm-credit-administration/feed/)
 - **[Maritime Administration](https://www.indexdata.org/united-states/maritime-administration/)** (`15` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/maritime-administration/) | [RSS Feed](https://www.indexdata.org/united-states/maritime-administration/feed/)
 - **[Corporation for National and Community Service](https://www.indexdata.org/united-states/corporation-for-national-and-community-service/)** (`14` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/corporation-for-national-and-community-service/) | [RSS Feed](https://www.indexdata.org/united-states/corporation-for-national-and-community-service/feed/)
-- **[Executive Office of the President (The White House)](https://www.indexdata.org/united-states/executive-office-of-the-president-the-white-house/)** (`14` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/executive-office-of-the-president-the-white-house/) | [RSS Feed](https://www.indexdata.org/united-states/executive-office-of-the-president-the-white-house/feed/)
 - **[Legal Services Corporation](https://www.indexdata.org/united-states/legal-services-corporation/)** (`14` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/legal-services-corporation/) | [RSS Feed](https://www.indexdata.org/united-states/legal-services-corporation/feed/)
 - **[Farm Service Agency](https://www.indexdata.org/united-states/farm-service-agency/)** (`13` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/farm-service-agency/) | [RSS Feed](https://www.indexdata.org/united-states/farm-service-agency/feed/)
 - **[Railroad Retirement Board](https://www.indexdata.org/united-states/railroad-retirement-board/)** (`12` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/railroad-retirement-board/) | [RSS Feed](https://www.indexdata.org/united-states/railroad-retirement-board/feed/)
@@ -221,6 +221,7 @@
 - **[U.S. Department of the Treasury](https://www.indexdata.org/united-states/u-s-department-of-the-treasury/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-department-of-the-treasury/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-department-of-the-treasury/feed/)
 - **[U.S. Fish and Wildlife Service (USFWS)](https://www.indexdata.org/united-states/u-s-fish-and-wildlife-service-usfws/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-fish-and-wildlife-service-usfws/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-fish-and-wildlife-service-usfws/feed/)
 - **[U.S. International Development Finance Corporation](https://www.indexdata.org/united-states/u-s-international-development-finance-corporation/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-international-development-finance-corporation/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-international-development-finance-corporation/feed/)
+- **[Unified Carrier Registration Plan](https://www.indexdata.org/united-states/unified-carrier-registration-plan/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/unified-carrier-registration-plan/) | [RSS Feed](https://www.indexdata.org/united-states/unified-carrier-registration-plan/feed/)
 - **[United States Mint](https://www.indexdata.org/united-states/united-states-mint/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-mint/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-mint/feed/)
 - **[Agency for Toxic Substances and Disease Registry (ATSDR)](https://www.indexdata.org/united-states/agency-for-toxic-substances-and-disease-registry-atsdr/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/agency-for-toxic-substances-and-disease-registry-atsdr/) | [RSS Feed](https://www.indexdata.org/united-states/agency-for-toxic-substances-and-disease-registry-atsdr/feed/)
 - **[Air Force Department](https://www.indexdata.org/united-states/air-force-department/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/air-force-department/) | [RSS Feed](https://www.indexdata.org/united-states/air-force-department/feed/)
@@ -265,16 +266,16 @@
 - **[U.S. Maritime Administration (MARAD)](https://www.indexdata.org/united-states/u-s-maritime-administration-marad/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-maritime-administration-marad/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-maritime-administration-marad/feed/)
 - **[U.S. National Science Foundation (NSF)](https://www.indexdata.org/united-states/u-s-national-science-foundation-nsf/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-national-science-foundation-nsf/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-national-science-foundation-nsf/feed/)
 - **[Under-Secretary for Economic Affairs](https://www.indexdata.org/united-states/under-secretary-for-economic-affairs/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/under-secretary-for-economic-affairs/) | [RSS Feed](https://www.indexdata.org/united-states/under-secretary-for-economic-affairs/feed/)
-- **[Unified Carrier Registration Plan](https://www.indexdata.org/united-states/unified-carrier-registration-plan/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/unified-carrier-registration-plan/) | [RSS Feed](https://www.indexdata.org/united-states/unified-carrier-registration-plan/feed/)
 - **[United States Agency for Global Media](https://www.indexdata.org/united-states/united-states-agency-for-global-media/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-agency-for-global-media/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-agency-for-global-media/feed/)
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 10,501–12,000 of 15,842)
+## Indexed Statutory & Regulatory Dossiers (Records 10,501–12,000 of 15,845)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
 
+- `[`2024-17338`]` **[Airworthiness Directives; The Boeing Company Airplanes](https://www.indexdata.org/airworthiness-directives-the-boeing-company-airplanes-204/)** — `2024-08-06` | `3 Pages`
 - `[`2024-17157`]` **[Special Conditions: Northwest Aerospace Technologies, Inc (NAT), Boeing Model 787-9 Airplane; Installation of High Wall Suites](https://www.indexdata.org/special-conditions-northwest-aerospace-technologies-inc-nat-boeing-model-787-9-airplane-installation-of-high-wall-suites-2/)** — `2024-08-06` | `3 Pages`
 - `[`2024-17179`]` **[Amendment of Class D and Class E Airspace; Gainesville, FL](https://www.indexdata.org/amendment-of-class-d-and-class-e-airspace-gainesville-fl-2/)** — `2024-08-05` | `2 Pages`
 - `[`2024-17118`]` **[Standard Instrument Approach Procedures, and Takeoff Minimums and Obstacle Departure Procedures; Miscellaneous Amendments](https://www.indexdata.org/standard-instrument-approach-procedures-and-takeoff-minimums-and-obstacle-departure-procedures-miscellaneous-amendments-108/)** — `2024-08-05` | `3 Pages`
@@ -794,11 +795,11 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/environmen
 - `[`2024-07450`]` **[Mercury Criterion To Protect Aquatic Life in Idaho](https://www.indexdata.org/mercury-criterion-to-protect-aquatic-life-in-idaho/)** — `2024-04-09` | `18 Pages`
 - `[`2024-07349`]` **[Air Plan Approval; District of Columbia; Removal of Stage II Gasoline Vapor Recovery Program Requirements](https://www.indexdata.org/air-plan-approval-district-of-columbia-removal-of-stage-ii-gasoline-vapor-recovery-program-requirements/)** — `2024-04-08` | `4 Pages`
 - `[`2024-07262`]` **[Significant New Use Rules on Certain Chemical Substances (21-4.F)](https://www.indexdata.org/significant-new-use-rules-on-certain-chemical-substances-21-4-f/)** — `2024-04-08` | `18 Pages`
-- `[`2024-07199`]` **[Approval of Implementation Plans for Air Quality Planning Purposes; State of Nevada; Clark County Second 10-Year Maintenance Plan for the 1997 8-Hour Ozone Standard](https://www.indexdata.org/approval-of-implementation-plans-for-air-quality-planning-purposes-state-of-nevada-clark-county-second-10-year-maintenance-plan-for-the-1997-8-hour-ozone-standard/)** — `2024-04-05` | `3 Pages`
 
 ### [Coast Guard](https://www.indexdata.org/united-states/coast-guard/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guard/](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 
+- `[`2024-17289`]` **[Safety Zone; Lower Mississippi River, Mile Marker 229.2 Baton Rouge to Mile Marker 92.7 New Orleans, LA](https://www.indexdata.org/safety-zone-lower-mississippi-river-mile-marker-229-2-baton-rouge-to-mile-marker-92-7-new-orleans-la/)** — `2024-08-06` | `3 Pages`
 - `[`2024-17223`]` **[Drawbridge Operation Regulation; Gulf Intracoastal Waterway, Osprey, FL](https://www.indexdata.org/drawbridge-operation-regulation-gulf-intracoastal-waterway-osprey-fl-3/)** — `2024-08-06` | `2 Pages`
 - `[`2024-17061`]` **[Exemption for Active-Duty Uniformed Service Members From Merchant Mariner Credentialing Fees](https://www.indexdata.org/exemption-for-active-duty-uniformed-service-members-from-merchant-mariner-credentialing-fees/)** — `2024-08-06` | `12 Pages`
 - `[`2024-17183`]` **[Special Local Regulations; Recurring Marine Events, Sector Key West, Update; Correction](https://www.indexdata.org/special-local-regulations-recurring-marine-events-sector-key-west-update-correction/)** — `2024-08-05` | `2 Pages`
@@ -969,11 +970,11 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guar
 - `[`2024-07367`]` **[Drawbridge Operation Regulation; Maumee River, Toledo, OH](https://www.indexdata.org/drawbridge-operation-regulation-maumee-river-toledo-oh/)** — `2024-04-08` | `3 Pages`
 - `[`2024-07366`]` **[Drawbridge Operation Regulation; Milwaukee, Menomonee, and Kinnikinnic Rivers, and South Menomonee and Burnham Canals](https://www.indexdata.org/drawbridge-operation-regulation-milwaukee-menomonee-and-kinnikinnic-rivers-and-south-menomonee-and-burnham-canals-2/)** — `2024-04-08` | `3 Pages`
 - `[`2024-07235`]` **[Security Zone; Cooper River, Charleston, SC](https://www.indexdata.org/security-zone-cooper-river-charleston-sc-2/)** — `2024-04-05` | `3 Pages`
-- `[`2024-07228`]` **[Safety Zone; Heavy Weather and Natural or Other Disasters in San Juan Captain of the Port Zone, Sector San Juan](https://www.indexdata.org/safety-zone-heavy-weather-and-natural-or-other-disasters-in-san-juan-captain-of-the-port-zone-sector-san-juan/)** — `2024-04-05` | `4 Pages`
 
 ### [National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
 
+- `[`2024-17295`]` **[International Fisheries; Western and Central Pacific Fisheries for Highly Migratory Species; Changes to Bigeye Tuna Catch Limits in Longline Fisheries](https://www.indexdata.org/international-fisheries-western-and-central-pacific-fisheries-for-highly-migratory-species-changes-to-bigeye-tuna-catch-limits-in-longline-fisheries/)** — `2024-08-06` | `3 Pages`
 - `[`2024-17152`]` **[Endangered and Threatened Wildlife and Plants; Protective Regulations for the Oceanic Whitetip Shark (Carcharhinus longimanus), Public Hearings](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-protective-regulations-for-the-oceanic-whitetip-shark-carcharhinus-longimanus-public-hearings/)** — `2024-08-05` | `2 Pages`
 - `[`2024-17037`]` **[Fisheries of the Northeastern United States; Framework Adjustment 16 to the Mackerel, Squid, and Butterfish Fishery Management Plan](https://www.indexdata.org/fisheries-of-the-northeastern-united-states-framework-adjustment-16-to-the-mackerel-squid-and-butterfish-fishery-management-plan-2/)** — `2024-08-05` | `4 Pages`
 - `[`2024-17107`]` **[Atlantic Highly Migratory Species; Atlantic Bluefin Tuna Fisheries; Closure of the Harpoon Category Fishery for 2024](https://www.indexdata.org/atlantic-highly-migratory-species-atlantic-bluefin-tuna-fisheries-closure-of-the-harpoon-category-fishery-for-2024/)** — `2024-08-02` | `2 Pages`
@@ -1812,15 +1813,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/national-p
 - `[`2024-08998`]` **[Chattahoochee River National Recreation Area; Bicycling](https://www.indexdata.org/chattahoochee-river-national-recreation-area-bicycling-2/)** — `2024-05-22` | `5 Pages`
 - `[`2024-10836`]` **[National Capital Region; Event at President's Park](https://www.indexdata.org/national-capital-region-event-at-presidents-park/)** — `2024-05-17` | `4 Pages`
 
-### [Surface Mining Reclamation and Enforcement Office](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/) | [RSS Feed](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/feed/)
-
-- `[`2024-16540`]` **[Montana Regulatory Program; Reopening Comment Period](https://www.indexdata.org/montana-regulatory-program-reopening-comment-period/)** — `2024-07-30` | `2 Pages`
-- `[`2024-16539`]` **[Wyoming Regulatory Program](https://www.indexdata.org/wyoming-regulatory-program-6/)** — `2024-07-30` | `3 Pages`
-- `[`2024-16536`]` **[Wyoming Regulatory Program](https://www.indexdata.org/wyoming-regulatory-program-7/)** — `2024-07-30` | `3 Pages`
-- `[`2024-07248`]` **[Ten-Day Notices and Corrective Action for State Regulatory Program Issues](https://www.indexdata.org/ten-day-notices-and-corrective-action-for-state-regulatory-program-issues/)** — `2024-04-09` | `23 Pages`
-- `[`2024-07205`]` **[Civil Monetary Penalty Inflation Adjustments](https://www.indexdata.org/civil-monetary-penalty-inflation-adjustments-3/)** — `2024-04-05` | `4 Pages`
-
 ### [Justice Department](https://www.indexdata.org/united-states/justice-department/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/justice-department/](https://www.indexdata.org/united-states/justice-department/) | [RSS Feed](https://www.indexdata.org/united-states/justice-department/feed/)
 
@@ -1844,6 +1836,14 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/rural-hous
 - `[`2024-13697`]` **[Single Family Housing Section 504 Repair Pilot](https://www.indexdata.org/single-family-housing-section-504-repair-pilot/)** — `2024-06-24` | `2 Pages`
 - `[`2024-12559`]` **[Single Family Housing Section 504 Home Repair Loans and Grants in Presidentially Declared Disaster Areas Pilot Program](https://www.indexdata.org/single-family-housing-section-504-home-repair-loans-and-grants-in-presidentially-declared-disaster-areas-pilot-program/)** — `2024-06-07` | `2 Pages`
 - `[`2024-09446`]` **[Update to Methodology and Formulas for Allocation of Loan and Grant Program Funds](https://www.indexdata.org/update-to-methodology-and-formulas-for-allocation-of-loan-and-grant-program-funds/)** — `2024-05-01` | `3 Pages`
+
+### [Surface Mining Reclamation and Enforcement Office](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/) | [RSS Feed](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/feed/)
+
+- `[`2024-16540`]` **[Montana Regulatory Program; Reopening Comment Period](https://www.indexdata.org/montana-regulatory-program-reopening-comment-period/)** — `2024-07-30` | `2 Pages`
+- `[`2024-16539`]` **[Wyoming Regulatory Program](https://www.indexdata.org/wyoming-regulatory-program-6/)** — `2024-07-30` | `3 Pages`
+- `[`2024-16536`]` **[Wyoming Regulatory Program](https://www.indexdata.org/wyoming-regulatory-program-7/)** — `2024-07-30` | `3 Pages`
+- `[`2024-07248`]` **[Ten-Day Notices and Corrective Action for State Regulatory Program Issues](https://www.indexdata.org/ten-day-notices-and-corrective-action-for-state-regulatory-program-issues/)** — `2024-04-09` | `23 Pages`
 
 ### [Agency for International Development](https://www.indexdata.org/united-states/agency-for-international-development/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/agency-for-international-development/](https://www.indexdata.org/united-states/agency-for-international-development/) | [RSS Feed](https://www.indexdata.org/united-states/agency-for-international-development/feed/)
