@@ -4,8 +4,8 @@
 **Canonical Jurisdiction Archive Hub:** [https://www.indexdata.org/international/](https://www.indexdata.org/international/)  
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/international/feed/](https://www.indexdata.org/international/feed/)  
 **Governing Open-Government Framework:** *WB OA Policy / CC BY 3.0 IGO & CC BY 4.0*  
-**Total Indexed Dossiers in International:** `1,406` across `29` issuing authorities  
-**Last Automated Sync:** `2026-12-01 13:58 UTC`
+**Total Indexed Dossiers in International:** `1,407` across `29` issuing authorities  
+**Last Automated Sync:** `2026-12-01 15:04 UTC`
 
 ---
 
@@ -21,7 +21,7 @@
 - **[European Insurance and Occupational Pensions Authority (EIOPA)](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/)** (`80` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/) | [RSS Feed](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/feed/) | [Wikidata `Q1377613`](https://www.wikidata.org/wiki/Q1377613)
 - **[European Banking Authority (EBA)](https://www.indexdata.org/international/european-banking-authority-eba/)** (`51` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-banking-authority-eba/) | [RSS Feed](https://www.indexdata.org/international/european-banking-authority-eba/feed/) | [Wikidata `Q1377610`](https://www.wikidata.org/wiki/Q1377610)
 - **[European Central Bank (ECB)](https://www.indexdata.org/international/european-central-bank-ecb/)** (`38` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-central-bank-ecb/) | [RSS Feed](https://www.indexdata.org/international/european-central-bank-ecb/feed/) | [Wikidata `Q8901`](https://www.wikidata.org/wiki/Q8901)
-- **[World Intellectual Property Organization (WIPO)](https://www.indexdata.org/international/world-intellectual-property-organization-wipo/)** (`21` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-intellectual-property-organization-wipo/) | [RSS Feed](https://www.indexdata.org/international/world-intellectual-property-organization-wipo/feed/) | [Wikidata `Q177773`](https://www.wikidata.org/wiki/Q177773)
+- **[World Intellectual Property Organization (WIPO)](https://www.indexdata.org/international/world-intellectual-property-organization-wipo/)** (`22` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-intellectual-property-organization-wipo/) | [RSS Feed](https://www.indexdata.org/international/world-intellectual-property-organization-wipo/feed/) | [Wikidata `Q177773`](https://www.wikidata.org/wiki/Q177773)
 - **[Food and Agriculture Organization (FAO) — FAO Council](https://www.indexdata.org/international/food-and-agriculture-organization-fao-fao-council/)** (`19` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao-fao-council/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao-fao-council/feed/)
 - **[World Bank — Energy Sector Management Assistance Program (ESMAP)](https://www.indexdata.org/international/world-bank-energy-sector-management-assistance-program-esmap/)** (`9` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank-energy-sector-management-assistance-program-esmap/) | [RSS Feed](https://www.indexdata.org/international/world-bank-energy-sector-management-assistance-program-esmap/feed/)
 - **[International Labour Organization (ILO)](https://www.indexdata.org/international/international-labour-organization-ilo/)** (`7` dossiers) — [Authority Archive](https://www.indexdata.org/international/international-labour-organization-ilo/) | [RSS Feed](https://www.indexdata.org/international/international-labour-organization-ilo/feed/) | [Wikidata `Q54129`](https://www.wikidata.org/wiki/Q54129)
@@ -43,7 +43,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,406 of 1,406)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,407 of 1,407)
 
 ### [European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-securities-and-markets-authority-esma/](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/)
@@ -1414,6 +1414,7 @@ Canonical Authority Archive: [https://www.indexdata.org/international/world-inte
 - `[`WIPO-60592`]` **[Women, Innovation and Impact — Illustrating the Global Progress of WIPO’s First IP and Gender Action Plan](https://www.indexdata.org/women-innovation-and-impact-illustrating-the-global-progress-of-wipos-first-ip-and-gender-action-plan/)** — `2026-09-16` | `36 Pages`
 - `[`WIPO-60467`]` **[WIPO IPC-Green Technology Concordance — A Harmonized Classification Methodology](https://www.indexdata.org/wipo-ipc-green-technology-concordance-a-harmonized-classification-methodology/)** — `2026-08-27` | `61 Pages`
 - `[`WIPO-60465`]` **[Country Perspectives — Mexico’s Journey](https://www.indexdata.org/country-perspectives-mexicos-journey/)** — `2026-08-26` | `26 Pages`
+- `[`WIPO-60368`]` **[Patenting in Deep Science Startups and Spinouts](https://www.indexdata.org/patenting-in-deep-science-startups-and-spinouts/)** — `2026-07-14` | `78 Pages`
 - `[`WIPO-60364`]` **[The Creative Ecosystem of the Philippines — National Diagnostic Report](https://www.indexdata.org/the-creative-ecosystem-of-the-philippines-national-diagnostic-report/)** — `2026-07-08` | `99 Pages`
 - `[`WIPO-60265`]` **[TISCs Report 2025 — Building Strong Frameworks for Innovation Support](https://www.indexdata.org/tiscs-report-2025-building-strong-frameworks-for-innovation-support/)** — `2026-05-22` | `48 Pages`
 - `[`WIPO-60252`]` **[Patent Trends Update in GenAI](https://www.indexdata.org/patent-trends-update-in-genai/)** — `2026-05-22` | `24 Pages`
