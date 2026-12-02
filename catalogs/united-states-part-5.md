@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `15,866` across `254` issuing authorities  
+**Total Indexed Dossiers in United States:** `15,867` across `254` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | **[Part 5 (Current)]** | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-02 11:03 UTC`
+**Last Automated Sync:** `2026-12-02 11:59 UTC`
 
 ---
 
@@ -18,7 +18,7 @@
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,191` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`916` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`534` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`406` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`407` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`311` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
 - **[Energy Department](https://www.indexdata.org/united-states/energy-department/)** (`261` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/energy-department/) | [RSS Feed](https://www.indexdata.org/united-states/energy-department/feed/)
@@ -270,7 +270,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 6,001–7,500 of 15,866)
+## Indexed Statutory & Regulatory Dossiers (Records 6,001–7,500 of 15,867)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
@@ -577,7 +577,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-av
 - `[`2025-08501`]` **[Airworthiness Directives; The Boeing Company Airplanes](https://www.indexdata.org/airworthiness-directives-the-boeing-company-airplanes-124/)** — `2025-05-14` | `3 Pages`
 - `[`2025-08496`]` **[Agency Advisory Circular: Reduced Reliability Flight Safety System Design, Test, and Documentation](https://www.indexdata.org/agency-advisory-circular-reduced-reliability-flight-safety-system-design-test-and-documentation/)** — `2025-05-14` | `11 Pages`
 - `[`2025-08379`]` **[Renaming of Gulf of Mexico High and Gulf of Mexico Low Offshore Airspace Areas](https://www.indexdata.org/renaming-of-gulf-of-mexico-high-and-gulf-of-mexico-low-offshore-airspace-areas/)** — `2025-05-14` | `2 Pages`
-- `[`2025-08353`]` **[Amendment of Class E Airspace; Tarboro, NC](https://www.indexdata.org/amendment-of-class-e-airspace-tarboro-nc/)** — `2025-05-14` | `2 Pages`
 
 ### [Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/environmental-protection-agency/](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
@@ -1592,6 +1591,21 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-tr
 - `[`2025-12140`]` **[Transit Asset Management](https://www.indexdata.org/transit-asset-management/)** — `2025-07-01` | `2 Pages`
 - `[`2025-12139`]` **[Organization, Functions, and Procedures](https://www.indexdata.org/organization-functions-and-procedures/)** — `2025-07-01` | `8 Pages`
 
+### [Agricultural Marketing Service](https://www.indexdata.org/united-states/agricultural-marketing-service/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/agricultural-marketing-service/](https://www.indexdata.org/united-states/agricultural-marketing-service/) | [RSS Feed](https://www.indexdata.org/united-states/agricultural-marketing-service/feed/)
+
+- `[`2025-17700`]` **[Domestic Dates Produced or Packed in Riverside County, California; Decreased Assessment Rate](https://www.indexdata.org/domestic-dates-produced-or-packed-in-riverside-county-california-decreased-assessment-rate-2/)** — `2025-09-12` | `3 Pages`
+- `[`2025-16409`]` **[Oranges and Grapefruit Grown in Lower Rio Grande Valley in Texas; Increased Assessment Rate](https://www.indexdata.org/oranges-and-grapefruit-grown-in-lower-rio-grande-valley-in-texas-increased-assessment-rate-2/)** — `2025-08-27` | `4 Pages`
+- `[`2025-10717`]` **[Christmas Tree Promotion, Research, and Information Order](https://www.indexdata.org/christmas-tree-promotion-research-and-information-order-2/)** — `2025-06-13` | `6 Pages`
+- `[`2025-10671`]` **[Marketing Order Regulating the Handling of Spearmint Oil Produced in the Far West; Revision of the Salable Quantity and Allotment Percentage for Class 3 (Native) Spearmint Oil for the 2024-2025 Marketing Year](https://www.indexdata.org/marketing-order-regulating-the-handling-of-spearmint-oil-produced-in-the-far-west-revision-of-the-salable-quantity-and-allotment-percentage-for-class-3-native-spearmint-oil-for-the-2024-2025-market/)** — `2025-06-12` | `5 Pages`
+- `[`2025-10469`]` **[Updates to the Popcorn Promotion, Research, and Consumer Information Order](https://www.indexdata.org/updates-to-the-popcorn-promotion-research-and-consumer-information-order-2/)** — `2025-06-10` | `3 Pages`
+- `[`2025-10053`]` **[Paper and Paper-Based Packaging Promotion, Research and Information Order; Continuance Referendum and Moratorium on Assessment Collection](https://www.indexdata.org/paper-and-paper-based-packaging-promotion-research-and-information-order-continuance-referendum-and-moratorium-on-assessment-collection/)** — `2025-06-03` | `2 Pages`
+- `[`2025-09552`]` **[Tobacco Grading and Inspections Services-Rescission of Regulations Establishing Tobacco Price Support Provisions](https://www.indexdata.org/tobacco-grading-and-inspections-services-rescission-of-regulations-establishing-tobacco-price-support-provisions/)** — `2025-05-30` | `3 Pages`
+- `[`2025-09697`]` **[Rescinding Natural Grass Sod Promotion, Research, and Information Order; Referendum Procedures](https://www.indexdata.org/rescinding-natural-grass-sod-promotion-research-and-information-order-referendum-procedures/)** — `2025-05-29` | `3 Pages`
+- `[`2025-09582`]` **[Rescission of the Dairy Donation Program](https://www.indexdata.org/rescission-of-the-dairy-donation-program/)** — `2025-05-29` | `3 Pages`
+- `[`2025-09550`]` **[Tobacco Grading and Inspections Services-Rescission of Tobacco Quota Provisions](https://www.indexdata.org/tobacco-grading-and-inspections-services-rescission-of-tobacco-quota-provisions/)** — `2025-05-29` | `3 Pages`
+- `[`2025-09553`]` **[Tobacco Grading and Inspections Services-Rescission of Obsolete Import Grading and Pesticide Testing Provisions](https://www.indexdata.org/tobacco-grading-and-inspections-services-rescission-of-obsolete-import-grading-and-pesticide-testing-provisions/)** — `2025-05-28` | `2 Pages`
+
 ### [Surface Mining Reclamation and Enforcement Office](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/) | [RSS Feed](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/feed/)
 
@@ -1606,20 +1620,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/surface-mi
 - `[`2025-11906`]` **[Wyoming Regulatory Program](https://www.indexdata.org/wyoming-regulatory-program-3/)** — `2025-06-27` | `3 Pages`
 - `[`2025-10999`]` **[Rescission of the “Ten-Day Notices and Corrective Action for State Regulatory Program Issues” Rule, Issued April 9, 2024](https://www.indexdata.org/rescission-of-the-ten-day-notices-and-corrective-action-for-state-regulatory-program-issues-rule-issued-april-9-2024-2/)** — `2025-06-16` | `7 Pages`
 - `[`2025-10064`]` **[Civil Monetary Penalty Inflation Adjustments](https://www.indexdata.org/civil-monetary-penalty-inflation-adjustments/)** — `2025-06-03` | `5 Pages`
-
-### [Agricultural Marketing Service](https://www.indexdata.org/united-states/agricultural-marketing-service/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/agricultural-marketing-service/](https://www.indexdata.org/united-states/agricultural-marketing-service/) | [RSS Feed](https://www.indexdata.org/united-states/agricultural-marketing-service/feed/)
-
-- `[`2025-16409`]` **[Oranges and Grapefruit Grown in Lower Rio Grande Valley in Texas; Increased Assessment Rate](https://www.indexdata.org/oranges-and-grapefruit-grown-in-lower-rio-grande-valley-in-texas-increased-assessment-rate-2/)** — `2025-08-27` | `4 Pages`
-- `[`2025-10717`]` **[Christmas Tree Promotion, Research, and Information Order](https://www.indexdata.org/christmas-tree-promotion-research-and-information-order-2/)** — `2025-06-13` | `6 Pages`
-- `[`2025-10671`]` **[Marketing Order Regulating the Handling of Spearmint Oil Produced in the Far West; Revision of the Salable Quantity and Allotment Percentage for Class 3 (Native) Spearmint Oil for the 2024-2025 Marketing Year](https://www.indexdata.org/marketing-order-regulating-the-handling-of-spearmint-oil-produced-in-the-far-west-revision-of-the-salable-quantity-and-allotment-percentage-for-class-3-native-spearmint-oil-for-the-2024-2025-market/)** — `2025-06-12` | `5 Pages`
-- `[`2025-10469`]` **[Updates to the Popcorn Promotion, Research, and Consumer Information Order](https://www.indexdata.org/updates-to-the-popcorn-promotion-research-and-consumer-information-order-2/)** — `2025-06-10` | `3 Pages`
-- `[`2025-10053`]` **[Paper and Paper-Based Packaging Promotion, Research and Information Order; Continuance Referendum and Moratorium on Assessment Collection](https://www.indexdata.org/paper-and-paper-based-packaging-promotion-research-and-information-order-continuance-referendum-and-moratorium-on-assessment-collection/)** — `2025-06-03` | `2 Pages`
-- `[`2025-09552`]` **[Tobacco Grading and Inspections Services-Rescission of Regulations Establishing Tobacco Price Support Provisions](https://www.indexdata.org/tobacco-grading-and-inspections-services-rescission-of-regulations-establishing-tobacco-price-support-provisions/)** — `2025-05-30` | `3 Pages`
-- `[`2025-09697`]` **[Rescinding Natural Grass Sod Promotion, Research, and Information Order; Referendum Procedures](https://www.indexdata.org/rescinding-natural-grass-sod-promotion-research-and-information-order-referendum-procedures/)** — `2025-05-29` | `3 Pages`
-- `[`2025-09582`]` **[Rescission of the Dairy Donation Program](https://www.indexdata.org/rescission-of-the-dairy-donation-program/)** — `2025-05-29` | `3 Pages`
-- `[`2025-09550`]` **[Tobacco Grading and Inspections Services-Rescission of Tobacco Quota Provisions](https://www.indexdata.org/tobacco-grading-and-inspections-services-rescission-of-tobacco-quota-provisions/)** — `2025-05-29` | `3 Pages`
-- `[`2025-09553`]` **[Tobacco Grading and Inspections Services-Rescission of Obsolete Import Grading and Pesticide Testing Provisions](https://www.indexdata.org/tobacco-grading-and-inspections-services-rescission-of-obsolete-import-grading-and-pesticide-testing-provisions/)** — `2025-05-28` | `2 Pages`
 
 ### [Drug Enforcement Administration](https://www.indexdata.org/united-states/drug-enforcement-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/drug-enforcement-administration/](https://www.indexdata.org/united-states/drug-enforcement-administration/) | [RSS Feed](https://www.indexdata.org/united-states/drug-enforcement-administration/feed/)

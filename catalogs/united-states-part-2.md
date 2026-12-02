@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `15,866` across `254` issuing authorities  
+**Total Indexed Dossiers in United States:** `15,867` across `254` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | **[Part 2 (Current)]** | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-02 11:03 UTC`
+**Last Automated Sync:** `2026-12-02 11:59 UTC`
 
 ---
 
@@ -18,7 +18,7 @@
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,191` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`916` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`534` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`406` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`407` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`311` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
 - **[Energy Department](https://www.indexdata.org/united-states/energy-department/)** (`261` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/energy-department/) | [RSS Feed](https://www.indexdata.org/united-states/energy-department/feed/)
@@ -270,7 +270,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 15,866)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 15,867)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
@@ -746,7 +746,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guar
 - `[`2026-12822`]` **[Limited Access Areas; Marine Events Within Captain of the Port Eastern Great Lakes Zone](https://www.indexdata.org/limited-access-areas-marine-events-within-captain-of-the-port-eastern-great-lakes-zone/)** — `2026-06-25` | `2 Pages`
 - `[`2026-12821`]` **[Safety Zone; Lake Erie, Put-In-Bay, OH](https://www.indexdata.org/safety-zone-lake-erie-put-in-bay-oh/)** — `2026-06-25` | `2 Pages`
 - `[`2026-12820`]` **[Safety Zone; Erie Canal, North Tonawanda, NY](https://www.indexdata.org/safety-zone-erie-canal-north-tonawanda-ny/)** — `2026-06-25` | `2 Pages`
-- `[`2026-12819`]` **[Special Local Regulation; Great Lakes Annual Marine Events-Cuyahoga River, Cleveland, OH](https://www.indexdata.org/special-local-regulation-great-lakes-annual-marine-events-cuyahoga-river-cleveland-oh-2/)** — `2026-06-25` | `3 Pages`
 
 ### [Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/environmental-protection-agency/](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
@@ -1918,6 +1917,13 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/treasury-d
 - `[`2026-16796`]` **[GENIUS Act Regulations on Payment Stablecoin Issuance, Offer, and Sale](https://www.indexdata.org/genius-act-regulations-on-payment-stablecoin-issuance-offer-and-sale/)** — `2026-08-18` | `24 Pages`
 - `[`2026-15720`]` **[Rescinding Portions of Department of the Treasury Title VI Regulations To Conform More Closely With the Statutory Text and To Implement an Executive Order](https://www.indexdata.org/rescinding-portions-of-department-of-the-treasury-title-vi-regulations-to-conform-more-closely-with-the-statutory-text-and-to-implement-an-executive-order/)** — `2026-08-03` | `7 Pages`
 
+### [Congressional Research Service (CRS)](https://www.indexdata.org/united-states/congressional-research-service-crs/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/congressional-research-service-crs/](https://www.indexdata.org/united-states/congressional-research-service-crs/) | [RSS Feed](https://www.indexdata.org/united-states/congressional-research-service-crs/feed/)
+
+- `[`US-CRS-IN12747`]` **[H-1B Executive Actions in 2026](https://www.indexdata.org/h-1b-executive-actions-in-2026/)** — `2026-10-14` | `3 Pages`
+- `[`US-CRS-IN12746`]` **[The Bipartisan American Affordability and Jobs Act of 2026 and the Federal Energy Regulatory Commission’s Backstop Siting Authority](https://www.indexdata.org/the-bipartisan-american-affordability-and-jobs-act-of-2026-and-the-federal-energy-regulatory-commissions-backstop-siting-authority/)** — `2026-10-14` | `3 Pages`
+- `[`US-CRS-IN12745`]` **[Hurricane Isaias: Brief Overview of FEMA Programs, Resources, and Selected Issues](https://www.indexdata.org/hurricane-isaias-brief-overview-of-fema-programs-resources-and-selected-issues/)** — `2026-10-13` | `4 Pages`
+
 ### [Employment and Training Administration](https://www.indexdata.org/united-states/employment-and-training-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/employment-and-training-administration/](https://www.indexdata.org/united-states/employment-and-training-administration/) | [RSS Feed](https://www.indexdata.org/united-states/employment-and-training-administration/feed/)
 
@@ -2004,12 +2010,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/commodity-
 
 - `[`2026-13878`]` **[Supplemental Disaster Assistance Programs, Marketing Assistance Loans, and Sugar Provisions](https://www.indexdata.org/supplemental-disaster-assistance-programs-marketing-assistance-loans-and-sugar-provisions/)** — `2026-07-09` | `23 Pages`
 - `[`2026-13571`]` **[Organic Certification Cost Share Program (OCCSP)](https://www.indexdata.org/organic-certification-cost-share-program-occsp/)** — `2026-07-06` | `7 Pages`
-
-### [Congressional Research Service (CRS)](https://www.indexdata.org/united-states/congressional-research-service-crs/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/congressional-research-service-crs/](https://www.indexdata.org/united-states/congressional-research-service-crs/) | [RSS Feed](https://www.indexdata.org/united-states/congressional-research-service-crs/feed/)
-
-- `[`US-CRS-IN12746`]` **[The Bipartisan American Affordability and Jobs Act of 2026 and the Federal Energy Regulatory Commission’s Backstop Siting Authority](https://www.indexdata.org/the-bipartisan-american-affordability-and-jobs-act-of-2026-and-the-federal-energy-regulatory-commissions-backstop-siting-authority/)** — `2026-10-14` | `3 Pages`
-- `[`US-CRS-IN12745`]` **[Hurricane Isaias: Brief Overview of FEMA Programs, Resources, and Selected Issues](https://www.indexdata.org/hurricane-isaias-brief-overview-of-fema-programs-resources-and-selected-issues/)** — `2026-10-13` | `4 Pages`
 
 ### [Defense Acquisition Regulations System](https://www.indexdata.org/united-states/defense-acquisition-regulations-system/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/defense-acquisition-regulations-system/](https://www.indexdata.org/united-states/defense-acquisition-regulations-system/) | [RSS Feed](https://www.indexdata.org/united-states/defense-acquisition-regulations-system/feed/)

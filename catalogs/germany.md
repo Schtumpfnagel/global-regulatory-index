@@ -5,22 +5,22 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/germany/feed/](https://www.indexdata.org/germany/feed/)  
 **Wikidata Sovereign Entity:** [`Q183`](https://www.wikidata.org/wiki/Q183)  
 **Governing Open-Government Framework:** *UrhG § 5 / DL-DE->BY-2.0*  
-**Total Indexed Dossiers in Germany:** `156` across `5` issuing authorities  
-**Last Automated Sync:** `2026-12-02 11:03 UTC`
+**Total Indexed Dossiers in Germany:** `158` across `5` issuing authorities  
+**Last Automated Sync:** `2026-12-02 11:59 UTC`
 
 ---
 
 ## Issuing Authorities in Germany (5 Authorities)
 
 - **[Federal Ministry of Justice (BMJ)](https://www.indexdata.org/germany/federal-ministry-of-justice-bmj/)** (`113` dossiers) — [Authority Archive](https://www.indexdata.org/germany/federal-ministry-of-justice-bmj/) | [RSS Feed](https://www.indexdata.org/germany/federal-ministry-of-justice-bmj/feed/)
-- **[Robert Koch Institute (RKI)](https://www.indexdata.org/germany/robert-koch-institute-rki/)** (`13` dossiers) — [Authority Archive](https://www.indexdata.org/germany/robert-koch-institute-rki/) | [RSS Feed](https://www.indexdata.org/germany/robert-koch-institute-rki/feed/)
+- **[Robert Koch Institute (RKI)](https://www.indexdata.org/germany/robert-koch-institute-rki/)** (`15` dossiers) — [Authority Archive](https://www.indexdata.org/germany/robert-koch-institute-rki/) | [RSS Feed](https://www.indexdata.org/germany/robert-koch-institute-rki/feed/)
 - **[Federal Agency for Nature Conservation (Bundesamt für Naturschutz - BfN)](https://www.indexdata.org/germany/federal-agency-for-nature-conservation-bundesamt-f-r-naturschutz-bfn/)** (`11` dossiers) — [Authority Archive](https://www.indexdata.org/germany/federal-agency-for-nature-conservation-bundesamt-f-r-naturschutz-bfn/) | [RSS Feed](https://www.indexdata.org/germany/federal-agency-for-nature-conservation-bundesamt-f-r-naturschutz-bfn/feed/)
 - **[Federal Environment Agency (Umweltbundesamt - UBA)](https://www.indexdata.org/germany/federal-environment-agency-umweltbundesamt-uba/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/germany/federal-environment-agency-umweltbundesamt-uba/) | [RSS Feed](https://www.indexdata.org/germany/federal-environment-agency-umweltbundesamt-uba/feed/)
 - **[Physikalisch-Technische Bundesanstalt (PTB)](https://www.indexdata.org/germany/physikalisch-technische-bundesanstalt-ptb/)** (`9` dossiers) — [Authority Archive](https://www.indexdata.org/germany/physikalisch-technische-bundesanstalt-ptb/) | [RSS Feed](https://www.indexdata.org/germany/physikalisch-technische-bundesanstalt-ptb/feed/)
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–156 of 156)
+## Indexed Statutory & Regulatory Dossiers (Records 1–158 of 158)
 
 ### [Federal Ministry of Justice (BMJ)](https://www.indexdata.org/germany/federal-ministry-of-justice-bmj/)
 Canonical Authority Archive: [https://www.indexdata.org/germany/federal-ministry-of-justice-bmj/](https://www.indexdata.org/germany/federal-ministry-of-justice-bmj/) | [RSS Feed](https://www.indexdata.org/germany/federal-ministry-of-justice-bmj/feed/)
@@ -142,7 +142,9 @@ Canonical Authority Archive: [https://www.indexdata.org/germany/federal-ministry
 ### [Robert Koch Institute (RKI)](https://www.indexdata.org/germany/robert-koch-institute-rki/)
 Canonical Authority Archive: [https://www.indexdata.org/germany/robert-koch-institute-rki/](https://www.indexdata.org/germany/robert-koch-institute-rki/) | [RSS Feed](https://www.indexdata.org/germany/robert-koch-institute-rki/feed/)
 
+- `[`DE-RKI-14628`]` **[The Robert Koch Institute’s COVID-19 lessons learned process: public health and social measures](https://www.indexdata.org/the-robert-koch-institutes-covid-19-lessons-learned-process-public-health-and-social-measures/)** — `2026-12-02` | `22 Pages`
 - `[`DE-RKI-14608`]` **[COVID-19 Lessons-Learned-Prozess des Robert Koch-Instituts: Public Health and Social Measures](https://www.indexdata.org/covid-19-lessons-learned-prozess-des-robert-koch-instituts-public-health-and-social-measures/)** — `2026-12-02` | `24 Pages`
+- `[`DE-RKI-14595`]` **[Work intensity, resources and self-rated health in a European comparison: Results from the European Working Conditions Survey 2024](https://www.indexdata.org/work-intensity-resources-and-self-rated-health-in-a-european-comparison-results-from-the-european-working-conditions-survey-2024/)** — `2026-12-02` | `13 Pages`
 - `[`DE-RKI-14633`]` **[European Men-Who-Have-Sex-With-Men Inter-net Survey (EMIS-2024). National Report Germany](https://www.indexdata.org/european-men-who-have-sex-with-men-inter-net-survey-emis-2024-national-report-germany/)** — `2026-11-27` | `295 Pages`
 - `[`DE-RKI-14616`]` **[The Robert Koch Institute’s COVID-19 lessons learned process: Scientific assessment for future pandemics.](https://www.indexdata.org/the-robert-koch-institutes-covid-19-lessons-learned-process-scientific-assessment-for-future-pandemics/)** — `2026-11-25` | `2 Pages`
 - `[`DE-RKI-14586`]` **[The Robert Koch Institute’s COVID-19 lessons learned process: managing the COVID-19 pandemic in Germany – social determinants, interactions with non-communicable diseases and long-term effects](https://www.indexdata.org/the-robert-koch-institutes-covid-19-lessons-learned-process-managing-the-covid-19-pandemic-in-germany-social-determinants-interactions-with-non-communicable-diseases-and-long-term/)** — `2026-11-25` | `16 Pages`

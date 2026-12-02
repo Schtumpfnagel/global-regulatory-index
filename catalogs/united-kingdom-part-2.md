@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `3,642` across `109` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `3,646` across `109` issuing authorities  
 **Catalog Volumes:** [Part 1](united-kingdom.md) | **[Part 2 (Current)]** | [Part 3](united-kingdom-part-3.md)  
-**Last Automated Sync:** `2026-12-02 11:03 UTC`
+**Last Automated Sync:** `2026-12-02 11:59 UTC`
 
 ---
 
@@ -15,12 +15,12 @@
 
 - **[HM Government Legislation](https://www.indexdata.org/united-kingdom/hm-government-legislation/)** (`501` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-government-legislation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government-legislation/feed/)
 - **[HM Treasury](https://www.indexdata.org/united-kingdom/hm-treasury/)** (`305` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-treasury/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-treasury/feed/)
-- **[HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)** (`301` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
+- **[HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)** (`302` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
 - **[Ministry of Housing, Communities and Local Government](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/)** (`212` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/feed/)
 - **[Department for Transport](https://www.indexdata.org/united-kingdom/department-for-transport/)** (`199` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-transport/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-transport/feed/)
 - **[Department for Education](https://www.indexdata.org/united-kingdom/department-for-education/)** (`163` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-education/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-education/feed/)
 - **[Home Office](https://www.indexdata.org/united-kingdom/home-office/)** (`152` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/home-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/home-office/feed/)
-- **[Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)** (`148` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
+- **[Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)** (`151` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
 - **[Department for Environment, Food and Rural Affairs](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/)** (`145` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/feed/)
 - **[Department for Energy Security and Net Zero](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/)** (`133` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/feed/)
 - **[Department for Business and Trade](https://www.indexdata.org/united-kingdom/department-for-business-and-trade/)** (`119` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-business-and-trade/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-business-and-trade/feed/)
@@ -125,7 +125,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 3,642)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 3,646)
 
 ### [HM Government Legislation](https://www.indexdata.org/united-kingdom/hm-government-legislation/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-government-legislation/](https://www.indexdata.org/united-kingdom/hm-government-legislation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government-legislation/feed/)
@@ -485,7 +485,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-govern
 - `[`UKSI-2024-1391`]` **[The Rivenhall Generating Station Extension Order 2024](https://www.indexdata.org/the-rivenhall-generating-station-extension-order-2024/)** — `2024-12-19` | `8 Pages`
 - `[`UKSI-2024-1371`]` **[The Local Digital Television Programme Services (Amendment) Order 2024](https://www.indexdata.org/the-local-digital-television-programme-services-amendment-order-2024/)** — `2024-12-19` | `8 Pages`
 - `[`UKSI-2024-1379`]` **[The Recognition of Professional Qualifications and Implementation of International Recognition Agreements (Amendment) (Extension to Switzerland etc.) Regulations 2024](https://www.indexdata.org/the-recognition-of-professional-qualifications-and-implementation-of-international-recognition-agreements-amendment-extension-to-switzerland-etc-regulations-2024/)** — `2024-12-18` | `20 Pages`
-- `[`UKSI-2024-1372`]` **[The Proceeds of Crime Act 2002 (Search, Seizure and Detention of Property: Code of Practice) (Northern Ireland) Order 2024](https://www.indexdata.org/the-proceeds-of-crime-act-2002-search-seizure-and-detention-of-property-code-of-practice-northern-ireland-order-2024/)** — `2024-12-18` | `2 Pages`
 
 ### [HM Treasury](https://www.indexdata.org/united-kingdom/hm-treasury/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-treasury/](https://www.indexdata.org/united-kingdom/hm-treasury/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-treasury/feed/)
@@ -922,8 +921,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 - `[`UKSI-2025-117`]` **[The Greater Lincolnshire Combined County Authority Regulations 2025](https://www.indexdata.org/the-greater-lincolnshire-combined-county-authority-regulations-2025/)** — `2025-02-04` | `32 Pages`
 - `[`UKSI-2025-115`]` **[The Devon and Torbay Combined County Authority Regulations 2025](https://www.indexdata.org/the-devon-and-torbay-combined-county-authority-regulations-2025/)** — `2025-02-04` | `20 Pages`
 - `[`UKSI-2025-113`]` **[The Hull and East Yorkshire Combined Authority Order 2025](https://www.indexdata.org/the-hull-and-east-yorkshire-combined-authority-order-2025/)** — `2025-02-04` | `32 Pages`
-- `[`UKSI-2024-1370`]` **[The Road Transport (International Passenger Services) (Amendment) Regulations 2024](https://www.indexdata.org/the-road-transport-international-passenger-services-amendment-regulations-2024/)** — `2024-12-18` | `20 Pages`
-- `[`UKSI-2024-1367`]` **[The Air Navigation (Dangerous Goods) (Amendment) Regulations 2024](https://www.indexdata.org/the-air-navigation-dangerous-goods-amendment-regulations-2024/)** — `2024-12-18` | `2 Pages`
 
 ### [Department for Education](https://www.indexdata.org/united-kingdom/department-for-education/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-education/](https://www.indexdata.org/united-kingdom/department-for-education/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-education/feed/)
@@ -1215,7 +1212,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 - `[`UKSI-2025-100`]` **[The Greenhouse Gas Emissions Trading Scheme (Amendment) Order 2025](https://www.indexdata.org/the-greenhouse-gas-emissions-trading-scheme-amendment-order-2025/)** — `2025-02-05` | `12 Pages`
 - `[`UKSI-2025-9`]` **[The Ivory Act 2018 (Meaning of “Ivory” and Miscellaneous Amendments) Regulations 2025](https://www.indexdata.org/the-ivory-act-2018-meaning-of-ivory-and-miscellaneous-amendments-regulations-2025/)** — `2025-01-07` | `4 Pages`
 - `[`UKSI-2025-13`]` **[The Official Controls (Plant Health) and Phytosanitary Conditions (Amendment) Regulations 2025](https://www.indexdata.org/the-official-controls-plant-health-and-phytosanitary-conditions-amendment-regulations-2025/)** — `2025-01-07` | `20 Pages`
-- `[`UKSI-2024-1366`]` **[Climate Change](https://www.indexdata.org/climate-change-2/)** — `2024-12-18` | `20 Pages`
 
 ### [Department for Business and Trade](https://www.indexdata.org/united-kingdom/department-for-business-and-trade/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-business-and-trade/](https://www.indexdata.org/united-kingdom/department-for-business-and-trade/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-business-and-trade/feed/)
@@ -1620,6 +1616,20 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/ministry-
 - `[`UKSI-2025-1096`]` **[The Armed Forces Act 2006 (Continuation) Order 2025](https://www.indexdata.org/the-armed-forces-act-2006-continuation-order-2025/)** — `2025-10-15` | `2 Pages`
 - `[`UKPGA-2025-23`]` **[Armed Forces Commissioner Act 2025](https://www.indexdata.org/armed-forces-commissioner-act-2025/)** — `2025-09-03` | `20 Pages`
 
+### [Animal and Plant Health Agency](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/feed/)
+
+- `[`UK-DGOV-e769d17f-71f-c78ee5a5-ee6`]` **[List of Type 2 (Long Journey) Authorised Transporters — Authorised Transporters July 2022](https://www.indexdata.org/list-of-type-2-long-journey-authorised-transporters-authorised-transporters-july-2022/)** — `2026-11-04` | `15 Pages`
+- `[`UK-DGOV-e769d17f-71f-c3f2263a-285`]` **[List of Type 2 (Long Journey) Authorised Transporters — Authorised Transporters November 2026](https://www.indexdata.org/list-of-type-2-long-journey-authorised-transporters-authorised-transporters-november-2026/)** — `2026-11-04` | `43 Pages`
+- `[`UK-DGOV-e769d17f-71f-bff7fef2-e67`]` **[List of Type 2 (Long Journey) Authorised Transporters — Authorised Transporters October 2026](https://www.indexdata.org/list-of-type-2-long-journey-authorised-transporters-authorised-transporters-october-2026/)** — `2026-11-04` | `43 Pages`
+- `[`UK-DGOV-e769d17f-71f-be33b4c0-e4b`]` **[List of Type 2 (Long Journey) Authorised Transporters — Authorised Transporters February 2024](https://www.indexdata.org/list-of-type-2-long-journey-authorised-transporters-authorised-transporters-february-2024/)** — `2026-11-04` | `43 Pages`
+- `[`UK-DGOV-e769d17f-71f-bd9b3f3b-a4e`]` **[List of Type 2 (Long Journey) Authorised Transporters — Authorised Transporters July 2023](https://www.indexdata.org/list-of-type-2-long-journey-authorised-transporters-authorised-transporters-july-2023/)** — `2026-11-04` | `43 Pages`
+- `[`UK-DGOV-e769d17f-71f-bd8e903e-313`]` **[List of Type 2 (Long Journey) Authorised Transporters — Authorised Transporters January 2023](https://www.indexdata.org/list-of-type-2-long-journey-authorised-transporters-authorised-transporters-january-2023/)** — `2026-11-04` | `42 Pages`
+- `[`UK-DGOV-e769d17f-71f-bce5a969-36f`]` **[List of Type 2 (Long Journey) Authorised Transporters — Authorised Transporters May 2023](https://www.indexdata.org/list-of-type-2-long-journey-authorised-transporters-authorised-transporters-may-2023/)** — `2026-11-04` | `40 Pages`
+- `[`UK-DGOV-e769d17f-71f-b30cfcbd-fdb`]` **[List of Type 2 (Long Journey) Authorised Transporters — Authorised Transporters November 2022](https://www.indexdata.org/list-of-type-2-long-journey-authorised-transporters-authorised-transporters-november-2022/)** — `2026-11-04` | `43 Pages`
+- `[`UK-DGOV-e769d17f-71f-b307f3b6-809`]` **[List of Type 2 (Long Journey) Authorised Transporters — Authorised Transporters April 2026](https://www.indexdata.org/list-of-type-2-long-journey-authorised-transporters-authorised-transporters-april-2026/)** — `2026-11-04` | `44 Pages`
+- `[`UK-DGOV-e769d17f-71f-a96a8b1e-ab3`]` **[List of Type 2 (Long Journey) Authorised Transporters — Authorised Transporters October 2023](https://www.indexdata.org/list-of-type-2-long-journey-authorised-transporters-authorised-transporters-october-2023/)** — `2026-11-04` | `40 Pages`
+
 ### [Department for Environment, Food & Rural Affairs](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/feed/)
 
@@ -1642,16 +1652,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts
 - `[`UK-GOV-3dabab12-de37-41ac-90db-79d8854d15b4-1`]` **[137 Montague Road Leytonstone London E11 3EW:LON/00BH/MRA/2026/0073 — E11 3EW_LON/00BH/MRA/2026/0073_Decision](https://www.indexdata.org/137-montague-road-leytonstone-london-e11-3ewlon-00bh-mra-2026-0073-e11-3ew_lon-00bh-mra-2026-0073_decision/)** — `2026-11-03` | `6 Pages`
 - `[`UK-GOV-336dc536-3bce-437a-9610-77ef20c0d273-1`]` **[Apartment 102, Manor Mills, Ingram Street, Leeds LS11 9BN:MAN/00DA/MRA/2026/0137 — LS11 9BN_MAN/00DA/MRA/2026/0137_Decision](https://www.indexdata.org/apartment-102-manor-mills-ingram-street-leeds-ls11-9bnman-00da-mra-2026-0137-ls11-9bn_man-00da-mra-2026-0137_decision/)** — `2026-11-03` | `4 Pages`
 - `[`UK-GOV-0e2da017-1c1c-4e71-adc7-59e5c28be863-1`]` **[28 Ewart Crescent, Simonside, South Shields, Tyne and Wear, NE34 9EL:MAN/00CL/MRA/2026/0123 — NE34 9EL_MAN/00CL/MRA/2026/0123_Decision](https://www.indexdata.org/28-ewart-crescent-simonside-south-shields-tyne-and-wear-ne34-9elman-00cl-mra-2026-0123-ne34-9el_man-00cl-mra-2026-0123_decision/)** — `2026-11-03` | `7 Pages`
-
-### [Animal and Plant Health Agency](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/)
-Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/feed/)
-
-- `[`UK-DGOV-e769d17f-71f-bd9b3f3b-a4e`]` **[List of Type 2 (Long Journey) Authorised Transporters — Authorised Transporters July 2023](https://www.indexdata.org/list-of-type-2-long-journey-authorised-transporters-authorised-transporters-july-2023/)** — `2026-11-04` | `43 Pages`
-- `[`UK-DGOV-e769d17f-71f-bd8e903e-313`]` **[List of Type 2 (Long Journey) Authorised Transporters — Authorised Transporters January 2023](https://www.indexdata.org/list-of-type-2-long-journey-authorised-transporters-authorised-transporters-january-2023/)** — `2026-11-04` | `42 Pages`
-- `[`UK-DGOV-e769d17f-71f-bce5a969-36f`]` **[List of Type 2 (Long Journey) Authorised Transporters — Authorised Transporters May 2023](https://www.indexdata.org/list-of-type-2-long-journey-authorised-transporters-authorised-transporters-may-2023/)** — `2026-11-04` | `40 Pages`
-- `[`UK-DGOV-e769d17f-71f-b30cfcbd-fdb`]` **[List of Type 2 (Long Journey) Authorised Transporters — Authorised Transporters November 2022](https://www.indexdata.org/list-of-type-2-long-journey-authorised-transporters-authorised-transporters-november-2022/)** — `2026-11-04` | `43 Pages`
-- `[`UK-DGOV-e769d17f-71f-b307f3b6-809`]` **[List of Type 2 (Long Journey) Authorised Transporters — Authorised Transporters April 2026](https://www.indexdata.org/list-of-type-2-long-journey-authorised-transporters-authorised-transporters-april-2026/)** — `2026-11-04` | `44 Pages`
-- `[`UK-DGOV-e769d17f-71f-a96a8b1e-ab3`]` **[List of Type 2 (Long Journey) Authorised Transporters — Authorised Transporters October 2023](https://www.indexdata.org/list-of-type-2-long-journey-authorised-transporters-authorised-transporters-october-2023/)** — `2026-11-04` | `40 Pages`
 
 ### [British Geological Survey](https://www.indexdata.org/united-kingdom/british-geological-survey/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/british-geological-survey/](https://www.indexdata.org/united-kingdom/british-geological-survey/) | [RSS Feed](https://www.indexdata.org/united-kingdom/british-geological-survey/feed/)
