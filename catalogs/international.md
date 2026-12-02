@@ -4,8 +4,8 @@
 **Canonical Jurisdiction Archive Hub:** [https://www.indexdata.org/international/](https://www.indexdata.org/international/)  
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/international/feed/](https://www.indexdata.org/international/feed/)  
 **Governing Open-Government Framework:** *WB OA Policy / CC BY 3.0 IGO & CC BY 4.0*  
-**Total Indexed Dossiers in International:** `1,421` across `29` issuing authorities  
-**Last Automated Sync:** `2026-12-02 01:43 UTC`
+**Total Indexed Dossiers in International:** `1,422` across `29` issuing authorities  
+**Last Automated Sync:** `2026-12-02 02:54 UTC`
 
 ---
 
@@ -14,7 +14,7 @@
 - **[European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)** (`274` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/) | [Wikidata `Q1377617`](https://www.wikidata.org/wiki/Q1377617)
 - **[World Bank](https://www.indexdata.org/international/world-bank/)** (`232` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/) | [Wikidata `Q7164`](https://www.wikidata.org/wiki/Q7164)
 - **[Food and Agriculture Organization (FAO)](https://www.indexdata.org/international/food-and-agriculture-organization-fao/)** (`230` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao/feed/) | [Wikidata `Q82151`](https://www.wikidata.org/wiki/Q82151)
-- **[European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)** (`118` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/) | [Wikidata `Q899683`](https://www.wikidata.org/wiki/Q899683)
+- **[European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)** (`119` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/) | [Wikidata `Q899683`](https://www.wikidata.org/wiki/Q899683)
 - **[European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/)** (`113` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/feed/) | [Wikidata `Q806640`](https://www.wikidata.org/wiki/Q806640)
 - **[Organisation for Economic Co-operation and Development (OECD)](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/)** (`111` dossiers) — [Authority Archive](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/) | [RSS Feed](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/feed/) | [Wikidata `Q41550`](https://www.wikidata.org/wiki/Q41550)
 - **[European Court of Auditors (ECA)](https://www.indexdata.org/international/european-court-of-auditors-eca/)** (`83` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-court-of-auditors-eca/) | [RSS Feed](https://www.indexdata.org/international/european-court-of-auditors-eca/feed/) | [Wikidata `Q8919`](https://www.wikidata.org/wiki/Q8919)
@@ -43,7 +43,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,421 of 1,421)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,422 of 1,422)
 
 ### [European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-securities-and-markets-authority-esma/](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/)
@@ -876,6 +876,7 @@ Canonical Authority Archive: [https://www.indexdata.org/international/european-f
 - `[`EFSA-CELLAR-B53DDBD9-CBD0-11EE-B9D9-01AA75ED71A1`]` **[The European food risk assessment fellowship programme. Series 6, 2022-2023.](https://www.indexdata.org/the-european-food-risk-assessment-fellowship-programme-series-6-2022-2023/)** — `2024-02-14` | `172 Pages`
 - `[`EFSA-CELLAR-A475CFD5-CA2C-11EE-95D9-01AA75ED71A1`]` **[Programming document 2024-2026 : science, safe food, sustainability.](https://www.indexdata.org/programming-document-2024-2026-science-safe-food-sustainability/)** — `2024-02-09` | `152 Pages`
 - `[`EFSA-CELLAR-57083FF6-CA40-11EE-95D9-01AA75ED71A1`]` **[Draft Programming Document 2025-2027 : science, safe food, sustainability.](https://www.indexdata.org/draft-programming-document-2025-2027-science-safe-food-sustainability/)** — `2024-02-09` | `148 Pages`
+- `[`EFSA-KJ-10516616`]` **[Effectiveness of methods for controlling wild boar movement (wild boar separation): protocol for literature review and scenarios definition](https://www.indexdata.org/effectiveness-of-methods-for-controlling-wild-boar-movement-wild-boar-separation-protocol-for-literature-review-and-scenarios-definition/)** — `2024-01-16` | `17 Pages`
 - `[`EFSA-KJ-10418302`]` **[Summary Report of Zoonoses, Alimentary and Water-borne Infections in the Slovak Republic in 2022](https://www.indexdata.org/summary-report-of-zoonoses-alimentary-and-water-borne-infections-in-the-slovak-republic-in-2022/)** — `2023-12-21` | `25 Pages`
 - `[`EFSA-KJ-10649052`]` **[Guidelines of the Scientific Committee of the Spanish Agency for Food Safety and Nutrition (AESAN) on the information required to perform the assessment of processing aids that are intended to be used in the preparation and production of food](https://www.indexdata.org/guidelines-of-the-scientific-committee-of-the-spanish-agency-for-food-safety-and-nutrition-aesan-on-the-information-required-to-perform-the-assessment-of-processing-aids-that-are-intended-to-be-used/)** — `2023-12-14` | `14 Pages`
 - `[`EFSA-KJ-10374035`]` **[Webinar on NoBa Land Cover Retriever – A web app for retrieving CORINE Land Cover data needed in the statistical assessment and planning of quarantine pest surveys](https://www.indexdata.org/webinar-on-noba-land-cover-retriever-a-web-app-for-retrieving-corine-land-cover-data-needed-in-the-statistical-assessment-and-planning-of-quarantine-pest-surveys/)** — `2023-12-14` | `17 Pages`
