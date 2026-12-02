@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,061` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,062` across `171` issuing authorities  
 **Catalog Volumes:** [Part 1](united-nations.md) | [Part 2](united-nations-part-2.md) | [Part 3](united-nations-part-3.md) | [Part 4](united-nations-part-4.md) | **[Part 5 (Current)]**  
-**Last Automated Sync:** `2026-12-02 13:57 UTC`
+**Last Automated Sync:** `2026-12-02 15:08 UTC`
 
 ---
 
@@ -64,6 +64,7 @@
 - **[President of the Thirteenth Meeting of States Parties to the Convention on Cluster Munitions](https://www.indexdata.org/united-nations/president-of-the-thirteenth-meeting-of-states-parties-to-the-convention-on-cluster-munitions/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/president-of-the-thirteenth-meeting-of-states-parties-to-the-convention-on-cluster-munitions/) | [RSS Feed](https://www.indexdata.org/united-nations/president-of-the-thirteenth-meeting-of-states-parties-to-the-convention-on-cluster-munitions/feed/)
 - **[Republic of Kazakhstan](https://www.indexdata.org/united-nations/republic-of-kazakhstan/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/republic-of-kazakhstan/) | [RSS Feed](https://www.indexdata.org/united-nations/republic-of-kazakhstan/feed/)
 - **[Review Conference of the Parties to the Treaty on the Non-Proliferation of Nuclear Weapons](https://www.indexdata.org/united-nations/review-conference-of-the-parties-to-the-treaty-on-the-non-proliferation-of-nuclear-weapons/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/review-conference-of-the-parties-to-the-treaty-on-the-non-proliferation-of-nuclear-weapons/) | [RSS Feed](https://www.indexdata.org/united-nations/review-conference-of-the-parties-to-the-treaty-on-the-non-proliferation-of-nuclear-weapons/feed/)
+- **[Review Conference of the Parties to the Treaty on the Prohibition of Nuclear Weapons](https://www.indexdata.org/united-nations/review-conference-of-the-parties-to-the-treaty-on-the-prohibition-of-nuclear-weapons/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/review-conference-of-the-parties-to-the-treaty-on-the-prohibition-of-nuclear-weapons/) | [RSS Feed](https://www.indexdata.org/united-nations/review-conference-of-the-parties-to-the-treaty-on-the-prohibition-of-nuclear-weapons/feed/)
 - **[Technology Bank for the Least Developed Countries](https://www.indexdata.org/united-nations/technology-bank-for-the-least-developed-countries/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/technology-bank-for-the-least-developed-countries/) | [RSS Feed](https://www.indexdata.org/united-nations/technology-bank-for-the-least-developed-countries/feed/)
 - **[United Nations 2026 Review Conference of the Parties to the Treaty on the Non-Proliferation of Nuclear Weapons](https://www.indexdata.org/united-nations/united-nations-2026-review-conference-of-the-parties-to-the-treaty-on-the-non-proliferation-of-nuclear-weapons/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/united-nations-2026-review-conference-of-the-parties-to-the-treaty-on-the-non-proliferation-of-nuclear-weapons/) | [RSS Feed](https://www.indexdata.org/united-nations/united-nations-2026-review-conference-of-the-parties-to-the-treaty-on-the-non-proliferation-of-nuclear-weapons/feed/)
 - **[United Nations Secretary-General](https://www.indexdata.org/united-nations/united-nations-secretary-general/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/united-nations-secretary-general/) | [RSS Feed](https://www.indexdata.org/united-nations/united-nations-secretary-general/feed/)
@@ -155,7 +156,6 @@
 - **[Republic of South Africa](https://www.indexdata.org/united-nations/republic-of-south-africa/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/republic-of-south-africa/) | [RSS Feed](https://www.indexdata.org/united-nations/republic-of-south-africa/feed/)
 - **[Republic of Türkiye](https://www.indexdata.org/united-nations/republic-of-t-rkiye/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/republic-of-t-rkiye/) | [RSS Feed](https://www.indexdata.org/united-nations/republic-of-t-rkiye/feed/)
 - **[Research and Training Institutions](https://www.indexdata.org/united-nations/research-and-training-institutions/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/research-and-training-institutions/) | [RSS Feed](https://www.indexdata.org/united-nations/research-and-training-institutions/feed/)
-- **[Review Conference of the Parties to the Treaty on the Prohibition of Nuclear Weapons](https://www.indexdata.org/united-nations/review-conference-of-the-parties-to-the-treaty-on-the-prohibition-of-nuclear-weapons/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/review-conference-of-the-parties-to-the-treaty-on-the-prohibition-of-nuclear-weapons/) | [RSS Feed](https://www.indexdata.org/united-nations/review-conference-of-the-parties-to-the-treaty-on-the-prohibition-of-nuclear-weapons/feed/)
 - **[Secretariat of the Convention on Cluster Munitions](https://www.indexdata.org/united-nations/secretariat-of-the-convention-on-cluster-munitions/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/secretariat-of-the-convention-on-cluster-munitions/) | [RSS Feed](https://www.indexdata.org/united-nations/secretariat-of-the-convention-on-cluster-munitions/feed/)
 - **[State Service of Ukraine for Geodesy, Cartography and Cadastre](https://www.indexdata.org/united-nations/state-service-of-ukraine-for-geodesy-cartography-and-cadastre/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/state-service-of-ukraine-for-geodesy-cartography-and-cadastre/) | [RSS Feed](https://www.indexdata.org/united-nations/state-service-of-ukraine-for-geodesy-cartography-and-cadastre/feed/)
 - **[States Parties to the Treaty for the Prohibition of Nuclear Weapons in Latin America and the Caribbean (Treaty of Tlatelolco)](https://www.indexdata.org/united-nations/states-parties-to-the-treaty-for-the-prohibition-of-nuclear-weapons-in-latin-america-and-the-caribbean-treaty-of-tlatelolco/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/states-parties-to-the-treaty-for-the-prohibition-of-nuclear-weapons-in-latin-america-and-the-caribbean-treaty-of-tlatelolco/) | [RSS Feed](https://www.indexdata.org/united-nations/states-parties-to-the-treaty-for-the-prohibition-of-nuclear-weapons-in-latin-america-and-the-caribbean-treaty-of-tlatelolco/feed/)
@@ -187,7 +187,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 6,001–7,061 of 7,061)
+## Indexed Statutory & Regulatory Dossiers (Records 6,001–7,062 of 7,062)
 
 ### [UN Development Programme (UNDP)](https://www.indexdata.org/united-nations/un-development-programme-undp/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-development-programme-undp/](https://www.indexdata.org/united-nations/un-development-programme-undp/) | [RSS Feed](https://www.indexdata.org/united-nations/un-development-programme-undp/feed/)
@@ -418,6 +418,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-develo
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 
+- `[`UN-A-RES-79-177`]` **[The role of the Ombudsman and mediator institutions in the promotion and protection of human rights, good governance and the rule of law — resolution](https://www.indexdata.org/a-res-79-177-the-role-of-the-ombudsman-and-mediator-institutions-in-the-promotion-and-protection-of-human-rights-good-governance-and-the-rule-of-law-resolution/)** — `2024-12-19` | `6 Pages`
 - `[`UN-A-RES-79-174`]` **[Freedom of religion and belief — resolution](https://www.indexdata.org/a-res-79-174-freedom-of-religion-and-belief-resolution/)** — `2024-12-19` | `6 Pages`
 - `[`UN-A-RES-79-171`]` **[The right to food — resolution](https://www.indexdata.org/a-res-79-171-the-right-to-food-resolution/)** — `2024-12-19` | `13 Pages`
 - `[`UN-A-RES-79-170`]` **[The right to development — resolution](https://www.indexdata.org/a-res-79-170-the-right-to-development-resolution/)** — `2024-12-19` | `12 Pages`

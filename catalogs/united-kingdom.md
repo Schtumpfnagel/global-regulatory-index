@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `3,647` across `109` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `3,648` across `109` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-kingdom-part-2.md) | [Part 3](united-kingdom-part-3.md)  
-**Last Automated Sync:** `2026-12-02 13:57 UTC`
+**Last Automated Sync:** `2026-12-02 15:08 UTC`
 
 ---
 
@@ -18,7 +18,7 @@
 - **[HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)** (`302` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
 - **[Ministry of Housing, Communities and Local Government](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/)** (`212` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/feed/)
 - **[Department for Transport](https://www.indexdata.org/united-kingdom/department-for-transport/)** (`199` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-transport/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-transport/feed/)
-- **[Department for Education](https://www.indexdata.org/united-kingdom/department-for-education/)** (`163` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-education/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-education/feed/)
+- **[Department for Education](https://www.indexdata.org/united-kingdom/department-for-education/)** (`164` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-education/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-education/feed/)
 - **[Home Office](https://www.indexdata.org/united-kingdom/home-office/)** (`152` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/home-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/home-office/feed/)
 - **[Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)** (`151` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
 - **[Department for Environment, Food and Rural Affairs](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/)** (`145` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/feed/)
@@ -125,7 +125,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 3,647)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 3,648)
 
 ### [HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
@@ -959,7 +959,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/animal-an
 - `[`UK-DGOV-e769d17f-71f-ea33aae8-465`]` **[List of Type 2 (Long Journey) Authorised Transporters — Authorised Transporters October 2022](https://www.indexdata.org/list-of-type-2-long-journey-authorised-transporters-authorised-transporters-october-2022/)** — `2026-11-04` | `42 Pages`
 - `[`UK-DGOV-e769d17f-71f-e70dfe57-810`]` **[List of Type 2 (Long Journey) Authorised Transporters — Authorised Transporters November 2025](https://www.indexdata.org/list-of-type-2-long-journey-authorised-transporters-authorised-transporters-november-2025/)** — `2026-11-04` | `46 Pages`
 - `[`UK-DGOV-e769d17f-71f-e44e42e6-46f`]` **[List of Type 2 (Long Journey) Authorised Transporters — Authorised Transporters October 2024](https://www.indexdata.org/list-of-type-2-long-journey-authorised-transporters-authorised-transporters-october-2024/)** — `2026-11-04` | `43 Pages`
-- `[`UK-DGOV-e769d17f-71f-dfb6f4e4-53d`]` **[List of Type 2 (Long Journey) Authorised Transporters — Authorised Transporters September 2026](https://www.indexdata.org/list-of-type-2-long-journey-authorised-transporters-authorised-transporters-september-2026/)** — `2026-11-04` | `43 Pages`
 
 ### [Marine Management Organisation](https://www.indexdata.org/united-kingdom/marine-management-organisation/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/marine-management-organisation/](https://www.indexdata.org/united-kingdom/marine-management-organisation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/marine-management-organisation/feed/)
@@ -1116,6 +1115,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 - `[`UK-GOV-ed981838-c366-4b44-8e4d-edf5496820a0-1`]` **[FE Commissioner intervention: Richmond and Hillcroft Adult Community College 2026 — FE Commissioner intervention assessment summary report: Richmond and Hillcroft Adult Community College](https://www.indexdata.org/fe-commissioner-intervention-richmond-and-hillcroft-adult-community-college-2026-fe-commissioner-intervention-assessment-summary-report-richmond-and-hillcroft-adult-community-college/)** — `2026-12-01` | `15 Pages`
 - `[`UK-GOV-7b1c202d-2d55-4423-8b31-6d12ee3df48e-2`]` **[Revised notice to improve: Richmond and Hillcroft Adult Community College — Closed notice to improve: Richmond and Hillcroft Adult Community College](https://www.indexdata.org/revised-notice-to-improve-richmond-and-hillcroft-adult-community-college-closed-notice-to-improve-richmond-and-hillcroft-adult-community-college/)** — `2026-12-01` | `5 Pages`
 - `[`UK-GOV-7b1c202d-2d55-4423-8b31-6d12ee3df48e-1`]` **[Revised notice to improve: Richmond and Hillcroft Adult Community College](https://www.indexdata.org/revised-notice-to-improve-richmond-and-hillcroft-adult-community-college/)** — `2026-12-01` | `6 Pages`
+- `[`UKSI-2026-1263`]` **[The Requirements for School Food and Drink Regulations 2026](https://www.indexdata.org/the-requirements-for-school-food-and-drink-regulations-2026/)** — `2026-11-30` | `20 Pages`
 - `[`UK-GOV-b2f70e45-26e2-4786-aac1-4d3a7f85af35-1`]` **[Investigation outcome report: E-Training Ltd](https://www.indexdata.org/investigation-outcome-report-e-training-ltd/)** — `2026-11-30` | `4 Pages`
 - `[`UK-GOV-9d57b72d-5eed-4157-8244-4290e101bb84-1`]` **[Achieving data and digital excellence in children’s social care — Achieving data and digital excellence in children's social care](https://www.indexdata.org/achieving-data-and-digital-excellence-in-childrens-social-care-achieving-data-and-digital-excellence-in-childrens-social-care/)** — `2026-11-30` | `66 Pages`
 - `[`UK-GOV-8f894446-9384-471b-8b58-9a020c1d8ef4-1`]` **[Investigation outcome report: Twin Training International Ltd](https://www.indexdata.org/investigation-outcome-report-twin-training-international-ltd/)** — `2026-11-30` | `3 Pages`
