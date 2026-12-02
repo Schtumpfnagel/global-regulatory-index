@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `15,867` across `254` issuing authorities  
+**Total Indexed Dossiers in United States:** `15,873` across `254` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | **[Part 2 (Current)]** | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-02 11:59 UTC`
+**Last Automated Sync:** `2026-12-02 12:58 UTC`
 
 ---
 
@@ -94,6 +94,7 @@
 - **[Food and Nutrition Service](https://www.indexdata.org/united-states/food-and-nutrition-service/)** (`28` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-nutrition-service/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-nutrition-service/feed/)
 - **[Federal Highway Administration (FHWA)](https://www.indexdata.org/united-states/federal-highway-administration-fhwa/)** (`27` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-highway-administration-fhwa/) | [RSS Feed](https://www.indexdata.org/united-states/federal-highway-administration-fhwa/feed/)
 - **[Copyright Royalty Board](https://www.indexdata.org/united-states/copyright-royalty-board/)** (`26` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/copyright-royalty-board/) | [RSS Feed](https://www.indexdata.org/united-states/copyright-royalty-board/feed/)
+- **[National Marine Fisheries Service (NOAA Fisheries)](https://www.indexdata.org/united-states/national-marine-fisheries-service-noaa-fisheries/)** (`25` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-marine-fisheries-service-noaa-fisheries/) | [RSS Feed](https://www.indexdata.org/united-states/national-marine-fisheries-service-noaa-fisheries/feed/)
 - **[Surface Transportation Board](https://www.indexdata.org/united-states/surface-transportation-board/)** (`24` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/surface-transportation-board/) | [RSS Feed](https://www.indexdata.org/united-states/surface-transportation-board/feed/)
 - **[U.S. Department of Transportation (USDOT)](https://www.indexdata.org/united-states/u-s-department-of-transportation-usdot/)** (`23` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-department-of-transportation-usdot/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-department-of-transportation-usdot/feed/)
 - **[Federal Housing Finance Agency](https://www.indexdata.org/united-states/federal-housing-finance-agency/)** (`22` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-housing-finance-agency/) | [RSS Feed](https://www.indexdata.org/united-states/federal-housing-finance-agency/feed/)
@@ -104,7 +105,6 @@
 - **[Federal Labor Relations Authority](https://www.indexdata.org/united-states/federal-labor-relations-authority/)** (`19` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-labor-relations-authority/) | [RSS Feed](https://www.indexdata.org/united-states/federal-labor-relations-authority/feed/)
 - **[Federal Railroad Administration (FRA)](https://www.indexdata.org/united-states/federal-railroad-administration-fra/)** (`19` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-railroad-administration-fra/) | [RSS Feed](https://www.indexdata.org/united-states/federal-railroad-administration-fra/feed/)
 - **[Food Safety and Inspection Service](https://www.indexdata.org/united-states/food-safety-and-inspection-service/)** (`19` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-safety-and-inspection-service/) | [RSS Feed](https://www.indexdata.org/united-states/food-safety-and-inspection-service/feed/)
-- **[National Marine Fisheries Service (NOAA Fisheries)](https://www.indexdata.org/united-states/national-marine-fisheries-service-noaa-fisheries/)** (`19` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-marine-fisheries-service-noaa-fisheries/) | [RSS Feed](https://www.indexdata.org/united-states/national-marine-fisheries-service-noaa-fisheries/feed/)
 - **[Engineers Corps](https://www.indexdata.org/united-states/engineers-corps/)** (`18` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/engineers-corps/) | [RSS Feed](https://www.indexdata.org/united-states/engineers-corps/feed/)
 - **[Executive Office of the President (The White House)](https://www.indexdata.org/united-states/executive-office-of-the-president-the-white-house/)** (`18` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/executive-office-of-the-president-the-white-house/) | [RSS Feed](https://www.indexdata.org/united-states/executive-office-of-the-president-the-white-house/feed/)
 - **[Treasury Department](https://www.indexdata.org/united-states/treasury-department/)** (`18` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/treasury-department/) | [RSS Feed](https://www.indexdata.org/united-states/treasury-department/feed/)
@@ -270,7 +270,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 15,867)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 15,873)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
@@ -742,10 +742,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guar
 - `[`2026-12838`]` **[Safety Zone; Rainy Lake, City of Ranier, MN](https://www.indexdata.org/safety-zone-rainy-lake-city-of-ranier-mn/)** — `2026-06-25` | `2 Pages`
 - `[`2026-12828`]` **[Safety Zone; Ohio River, Newport, KY](https://www.indexdata.org/safety-zone-ohio-river-newport-ky/)** — `2026-06-25` | `2 Pages`
 - `[`2026-12827`]` **[Safety Zone; Ohio River, North Bend, OH](https://www.indexdata.org/safety-zone-ohio-river-north-bend-oh/)** — `2026-06-25` | `2 Pages`
-- `[`2026-12823`]` **[Special Local Regulation; Sandusky Bay, Sandusky, OH](https://www.indexdata.org/special-local-regulation-sandusky-bay-sandusky-oh/)** — `2026-06-25` | `2 Pages`
-- `[`2026-12822`]` **[Limited Access Areas; Marine Events Within Captain of the Port Eastern Great Lakes Zone](https://www.indexdata.org/limited-access-areas-marine-events-within-captain-of-the-port-eastern-great-lakes-zone/)** — `2026-06-25` | `2 Pages`
-- `[`2026-12821`]` **[Safety Zone; Lake Erie, Put-In-Bay, OH](https://www.indexdata.org/safety-zone-lake-erie-put-in-bay-oh/)** — `2026-06-25` | `2 Pages`
-- `[`2026-12820`]` **[Safety Zone; Erie Canal, North Tonawanda, NY](https://www.indexdata.org/safety-zone-erie-canal-north-tonawanda-ny/)** — `2026-06-25` | `2 Pages`
 
 ### [Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/environmental-protection-agency/](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
@@ -1493,6 +1489,23 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-ra
 - `[`2026-15605`]` **[Qualification and Certification of Locomotive Engineers and Conductors; English Language Proficiency and Other Requirements](https://www.indexdata.org/qualification-and-certification-of-locomotive-engineers-and-conductors-english-language-proficiency-and-other-requirements/)** — `2026-07-31` | `19 Pages`
 - `[`2026-14160`]` **[Certification of Dispatchers; Extension of Comment Period](https://www.indexdata.org/certification-of-dispatchers-extension-of-comment-period/)** — `2026-07-14` | `2 Pages`
 
+### [U.S. Government Accountability Office (GAO)](https://www.indexdata.org/united-states/u-s-government-accountability-office-gao/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-government-accountability-office-gao/](https://www.indexdata.org/united-states/u-s-government-accountability-office-gao/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-government-accountability-office-gao/feed/)
+
+- `[`US-GAO-gao-26-108157`]` **[Federal Law Enforcement: CBP and ICE Should Improve Body-Worn Camera Program Management](https://www.indexdata.org/federal-law-enforcement-cbp-and-ice-should-improve-body-worn-camera-program-management/)** — `2026-10-14` | `45 Pages`
+- `[`US-GAO-gao-27-108551`]` **[Army Corps of Engineers: Determinations That Projects Do Not Need Environmental Mitigation Should Be Clarified](https://www.indexdata.org/army-corps-of-engineers-determinations-that-projects-do-not-need-environmental-mitigation-should-be-clarified/)** — `2026-10-08` | `11 Pages`
+- `[`US-GAO-gao-26-108040`]` **[Geothermal Energy: Bureau of Land Management Should Improve Permitting Process as Development Demand Grows on Federal Lands](https://www.indexdata.org/geothermal-energy-bureau-of-land-management-should-improve-permitting-process-as-development-demand-grows-on-federal-lands/)** — `2026-10-08` | `36 Pages`
+- `[`US-GAO-gao-27-108496`]` **[Economic Development Administration: Better Coordination with Regional Commissions and Performance Management Needed](https://www.indexdata.org/economic-development-administration-better-coordination-with-regional-commissions-and-performance-management-needed/)** — `2026-10-07` | `73 Pages`
+- `[`US-GAO-gao-27-108416`]` **[IT Dashboard: Selected Agencies’ Investment Ratings Fail to Fully Consider Risks](https://www.indexdata.org/it-dashboard-selected-agencies-investment-ratings-fail-to-fully-consider-risks/)** — `2026-10-07` | `73 Pages`
+- `[`US-GAO-gao-27-107676`]` **[Precision Navigation Systems: Challenges Remain with Fielding New Capabilities](https://www.indexdata.org/precision-navigation-systems-challenges-remain-with-fielding-new-capabilities/)** — `2026-10-07` | `58 Pages`
+- `[`US-GAO-gao-27-108874`]` **[Mortgage Lending: Newly Enacted Restrictions May Help Curb Unwanted Solicitations While Preserving Comparison Shopping](https://www.indexdata.org/mortgage-lending-newly-enacted-restrictions-may-help-curb-unwanted-solicitations-while-preserving-comparison-shopping/)** — `2026-10-06` | `18 Pages`
+- `[`US-GAO-gao-27-108853`]` **[Rural Health Transformation Program: Early Implementation Actions and Monitoring Plans](https://www.indexdata.org/rural-health-transformation-program-early-implementation-actions-and-monitoring-plans/)** — `2026-10-06` | `11 Pages`
+- `[`US-GAO-gao-27-108740`]` **[Quantum Computing: Federal Actions Needed to Prepare for Emerging Cyber Threat](https://www.indexdata.org/quantum-computing-federal-actions-needed-to-prepare-for-emerging-cyber-threat/)** — `2026-10-06` | `60 Pages`
+- `[`US-GAO-gao-26-107937`]` **[Disability Employment: DOL Should Enhance Monitoring and Guidance for Federal Contractors](https://www.indexdata.org/disability-employment-dol-should-enhance-monitoring-and-guidance-for-federal-contractors/)** — `2026-10-06` | `41 Pages`
+- `[`US-GAO-gao-26-107393`]` **[Medicare Part D: Payments and Contracts Between Pharmacies and Plan Sponsors That Are Vertically Integrated &#91;Reissued with revisions on Oct. 6, 2026&#93;](https://www.indexdata.org/medicare-part-d-payments-and-contracts-between-pharmacies-and-plan-sponsors-that-are-vertically-integrated-reissued-with-revisions-on-oct-6-2026/)** — `2026-10-06` | `46 Pages`
+- `[`US-GAO-gao-27-108692`]` **[Concrete Masonry Promotion Program: Commerce Could Enhance Its Oversight Controls](https://www.indexdata.org/concrete-masonry-promotion-program-commerce-could-enhance-its-oversight-controls/)** — `2026-10-05` | `31 Pages`
+- `[`US-GAO-gao-27-109056`]` **[Innovation in Action: Getting You Up to Speed on Manufacturing](https://www.indexdata.org/innovation-in-action-getting-you-up-to-speed-on-manufacturing/)** — `2026-10-02` | `2 Pages`
+
 ### [Commodity Futures Trading Commission](https://www.indexdata.org/united-states/commodity-futures-trading-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/commodity-futures-trading-commission/](https://www.indexdata.org/united-states/commodity-futures-trading-commission/) | [RSS Feed](https://www.indexdata.org/united-states/commodity-futures-trading-commission/feed/)
 
@@ -1540,22 +1553,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/national-h
 - `[`2026-12981`]` **[Federal Motor Vehicle Safety Standards; Modernization of FMVSS No. 135 To Accommodate ADS-Equipped Vehicles](https://www.indexdata.org/federal-motor-vehicle-safety-standards-modernization-of-fmvss-no-135-to-accommodate-ads-equipped-vehicles/)** — `2026-06-26` | `20 Pages`
 - `[`2026-12980`]` **[ADS-Equipped Vehicle Safety, Transparency, and Evaluation Program; Withdrawal](https://www.indexdata.org/ads-equipped-vehicle-safety-transparency-and-evaluation-program-withdrawal/)** — `2026-06-26` | `3 Pages`
 - `[`2026-12912`]` **[Response to Petition for Reconsideration, Federal Motor Vehicle Safety Standards; Seat Belt Assembly Anchorages](https://www.indexdata.org/response-to-petition-for-reconsideration-federal-motor-vehicle-safety-standards-seat-belt-assembly-anchorages/)** — `2026-06-26` | `8 Pages`
-
-### [U.S. Government Accountability Office (GAO)](https://www.indexdata.org/united-states/u-s-government-accountability-office-gao/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-government-accountability-office-gao/](https://www.indexdata.org/united-states/u-s-government-accountability-office-gao/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-government-accountability-office-gao/feed/)
-
-- `[`US-GAO-gao-27-108551`]` **[Army Corps of Engineers: Determinations That Projects Do Not Need Environmental Mitigation Should Be Clarified](https://www.indexdata.org/army-corps-of-engineers-determinations-that-projects-do-not-need-environmental-mitigation-should-be-clarified/)** — `2026-10-08` | `11 Pages`
-- `[`US-GAO-gao-26-108040`]` **[Geothermal Energy: Bureau of Land Management Should Improve Permitting Process as Development Demand Grows on Federal Lands](https://www.indexdata.org/geothermal-energy-bureau-of-land-management-should-improve-permitting-process-as-development-demand-grows-on-federal-lands/)** — `2026-10-08` | `36 Pages`
-- `[`US-GAO-gao-27-108496`]` **[Economic Development Administration: Better Coordination with Regional Commissions and Performance Management Needed](https://www.indexdata.org/economic-development-administration-better-coordination-with-regional-commissions-and-performance-management-needed/)** — `2026-10-07` | `73 Pages`
-- `[`US-GAO-gao-27-108416`]` **[IT Dashboard: Selected Agencies’ Investment Ratings Fail to Fully Consider Risks](https://www.indexdata.org/it-dashboard-selected-agencies-investment-ratings-fail-to-fully-consider-risks/)** — `2026-10-07` | `73 Pages`
-- `[`US-GAO-gao-27-107676`]` **[Precision Navigation Systems: Challenges Remain with Fielding New Capabilities](https://www.indexdata.org/precision-navigation-systems-challenges-remain-with-fielding-new-capabilities/)** — `2026-10-07` | `58 Pages`
-- `[`US-GAO-gao-27-108874`]` **[Mortgage Lending: Newly Enacted Restrictions May Help Curb Unwanted Solicitations While Preserving Comparison Shopping](https://www.indexdata.org/mortgage-lending-newly-enacted-restrictions-may-help-curb-unwanted-solicitations-while-preserving-comparison-shopping/)** — `2026-10-06` | `18 Pages`
-- `[`US-GAO-gao-27-108853`]` **[Rural Health Transformation Program: Early Implementation Actions and Monitoring Plans](https://www.indexdata.org/rural-health-transformation-program-early-implementation-actions-and-monitoring-plans/)** — `2026-10-06` | `11 Pages`
-- `[`US-GAO-gao-27-108740`]` **[Quantum Computing: Federal Actions Needed to Prepare for Emerging Cyber Threat](https://www.indexdata.org/quantum-computing-federal-actions-needed-to-prepare-for-emerging-cyber-threat/)** — `2026-10-06` | `60 Pages`
-- `[`US-GAO-gao-26-107937`]` **[Disability Employment: DOL Should Enhance Monitoring and Guidance for Federal Contractors](https://www.indexdata.org/disability-employment-dol-should-enhance-monitoring-and-guidance-for-federal-contractors/)** — `2026-10-06` | `41 Pages`
-- `[`US-GAO-gao-26-107393`]` **[Medicare Part D: Payments and Contracts Between Pharmacies and Plan Sponsors That Are Vertically Integrated &#91;Reissued with revisions on Oct. 6, 2026&#93;](https://www.indexdata.org/medicare-part-d-payments-and-contracts-between-pharmacies-and-plan-sponsors-that-are-vertically-integrated-reissued-with-revisions-on-oct-6-2026/)** — `2026-10-06` | `46 Pages`
-- `[`US-GAO-gao-27-108692`]` **[Concrete Masonry Promotion Program: Commerce Could Enhance Its Oversight Controls](https://www.indexdata.org/concrete-masonry-promotion-program-commerce-could-enhance-its-oversight-controls/)** — `2026-10-05` | `31 Pages`
-- `[`US-GAO-gao-27-109056`]` **[Innovation in Action: Getting You Up to Speed on Manufacturing](https://www.indexdata.org/innovation-in-action-getting-you-up-to-speed-on-manufacturing/)** — `2026-10-02` | `2 Pages`
 
 ### [Securities and Exchange Commission](https://www.indexdata.org/united-states/securities-and-exchange-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/securities-and-exchange-commission/](https://www.indexdata.org/united-states/securities-and-exchange-commission/) | [RSS Feed](https://www.indexdata.org/united-states/securities-and-exchange-commission/feed/)
@@ -1721,6 +1718,16 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/surface-mi
 - `[`2026-16136`]` **[Ohio Regulatory Program](https://www.indexdata.org/ohio-regulatory-program/)** — `2026-08-07` | `35 Pages`
 - `[`2026-14245`]` **[Montana Regulatory Program](https://www.indexdata.org/montana-regulatory-program-5/)** — `2026-07-15` | `8 Pages`
 - `[`2026-14244`]` **[Montana Regulatory Program](https://www.indexdata.org/montana-regulatory-program-4/)** — `2026-07-15` | `6 Pages`
+
+### [Congressional Research Service (CRS)](https://www.indexdata.org/united-states/congressional-research-service-crs/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/congressional-research-service-crs/](https://www.indexdata.org/united-states/congressional-research-service-crs/) | [RSS Feed](https://www.indexdata.org/united-states/congressional-research-service-crs/feed/)
+
+- `[`US-CRS-R49487`]` **[Russia’s Arctic Military Posture: Considerations for Congress](https://www.indexdata.org/russias-arctic-military-posture-considerations-for-congress/)** — `2026-10-14` | `12 Pages`
+- `[`US-CRS-R49486`]` **[Clean Water Act Permitting: Overview and Policy Issues](https://www.indexdata.org/clean-water-act-permitting-overview-and-policy-issues/)** — `2026-10-14` | `45 Pages`
+- `[`US-CRS-LSB11489`]` **[SEC Proposes Rescission of the Shareholder Proposal Rule](https://www.indexdata.org/sec-proposes-rescission-of-the-shareholder-proposal-rule/)** — `2026-10-14` | `6 Pages`
+- `[`US-CRS-IN12747`]` **[H-1B Executive Actions in 2026](https://www.indexdata.org/h-1b-executive-actions-in-2026/)** — `2026-10-14` | `3 Pages`
+- `[`US-CRS-IN12746`]` **[The Bipartisan American Affordability and Jobs Act of 2026 and the Federal Energy Regulatory Commission’s Backstop Siting Authority](https://www.indexdata.org/the-bipartisan-american-affordability-and-jobs-act-of-2026-and-the-federal-energy-regulatory-commissions-backstop-siting-authority/)** — `2026-10-14` | `3 Pages`
+- `[`US-CRS-IN12745`]` **[Hurricane Isaias: Brief Overview of FEMA Programs, Resources, and Selected Issues](https://www.indexdata.org/hurricane-isaias-brief-overview-of-fema-programs-resources-and-selected-issues/)** — `2026-10-13` | `4 Pages`
 
 ### [Federal Trade Commission](https://www.indexdata.org/united-states/federal-trade-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-trade-commission/](https://www.indexdata.org/united-states/federal-trade-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-trade-commission/feed/)
@@ -1917,13 +1924,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/treasury-d
 - `[`2026-16796`]` **[GENIUS Act Regulations on Payment Stablecoin Issuance, Offer, and Sale](https://www.indexdata.org/genius-act-regulations-on-payment-stablecoin-issuance-offer-and-sale/)** — `2026-08-18` | `24 Pages`
 - `[`2026-15720`]` **[Rescinding Portions of Department of the Treasury Title VI Regulations To Conform More Closely With the Statutory Text and To Implement an Executive Order](https://www.indexdata.org/rescinding-portions-of-department-of-the-treasury-title-vi-regulations-to-conform-more-closely-with-the-statutory-text-and-to-implement-an-executive-order/)** — `2026-08-03` | `7 Pages`
 
-### [Congressional Research Service (CRS)](https://www.indexdata.org/united-states/congressional-research-service-crs/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/congressional-research-service-crs/](https://www.indexdata.org/united-states/congressional-research-service-crs/) | [RSS Feed](https://www.indexdata.org/united-states/congressional-research-service-crs/feed/)
-
-- `[`US-CRS-IN12747`]` **[H-1B Executive Actions in 2026](https://www.indexdata.org/h-1b-executive-actions-in-2026/)** — `2026-10-14` | `3 Pages`
-- `[`US-CRS-IN12746`]` **[The Bipartisan American Affordability and Jobs Act of 2026 and the Federal Energy Regulatory Commission’s Backstop Siting Authority](https://www.indexdata.org/the-bipartisan-american-affordability-and-jobs-act-of-2026-and-the-federal-energy-regulatory-commissions-backstop-siting-authority/)** — `2026-10-14` | `3 Pages`
-- `[`US-CRS-IN12745`]` **[Hurricane Isaias: Brief Overview of FEMA Programs, Resources, and Selected Issues](https://www.indexdata.org/hurricane-isaias-brief-overview-of-fema-programs-resources-and-selected-issues/)** — `2026-10-13` | `4 Pages`
-
 ### [Employment and Training Administration](https://www.indexdata.org/united-states/employment-and-training-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/employment-and-training-administration/](https://www.indexdata.org/united-states/employment-and-training-administration/) | [RSS Feed](https://www.indexdata.org/united-states/employment-and-training-administration/feed/)
 
@@ -1980,6 +1980,13 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-depart
 - `[`US-VA-VHA-3150`]` **[RIO Contact List](https://www.indexdata.org/rio-contact-list/)** — `2026-10-01` | `28 Pages`
 - `[`US-VA-VHA-3145`]` **[CBIAR-Direct-Post-FY27-508 FINAL](https://www.indexdata.org/cbiar-direct-post-fy27-508-final/)** — `2026-09-01` | `2 Pages`
 
+### [U.S. Geological Survey (USGS)](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-geological-survey-usgs/](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/feed/)
+
+- `[`US-DOI-USGS-fs20263026`]` **[Global Fiducials Library](https://www.indexdata.org/global-fiducials-library/)** — `2026-10-14` | `2 Pages`
+- `[`US-DOI-USGS-dr1233`]` **[Terrain-based map of mélange and intact rock at the junction of Coastal and Central Belt rocks of the Franciscan Complex between Gualala and Ukiah, northern California Coast Ranges](https://www.indexdata.org/terrain-based-map-of-melange-and-intact-rock-at-the-junction-of-coastal-and-central-belt-rocks-of-the-franciscan-complex-between-gualala-and-ukiah-northern-california-coast-ranges/)** — `2026-10-14` | `28 Pages`
+- `[`US-DOI-USGS-dr1234`]` **[Range-wide population trend analysis for greater sage-grouse ( Centrocercus urophasianus )—Updated 1960–2025](https://www.indexdata.org/range-wide-population-trend-analysis-for-greater-sage-grouse-centrocercus-urophasianus-updated-1960-2025/)** — `2026-10-09` | `56 Pages`
+
 ### [Veterans Affairs Department](https://www.indexdata.org/united-states/veterans-affairs-department/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/veterans-affairs-department/](https://www.indexdata.org/united-states/veterans-affairs-department/) | [RSS Feed](https://www.indexdata.org/united-states/veterans-affairs-department/feed/)
 
@@ -2010,12 +2017,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/commodity-
 
 - `[`2026-13878`]` **[Supplemental Disaster Assistance Programs, Marketing Assistance Loans, and Sugar Provisions](https://www.indexdata.org/supplemental-disaster-assistance-programs-marketing-assistance-loans-and-sugar-provisions/)** — `2026-07-09` | `23 Pages`
 - `[`2026-13571`]` **[Organic Certification Cost Share Program (OCCSP)](https://www.indexdata.org/organic-certification-cost-share-program-occsp/)** — `2026-07-06` | `7 Pages`
-
-### [Defense Acquisition Regulations System](https://www.indexdata.org/united-states/defense-acquisition-regulations-system/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/defense-acquisition-regulations-system/](https://www.indexdata.org/united-states/defense-acquisition-regulations-system/) | [RSS Feed](https://www.indexdata.org/united-states/defense-acquisition-regulations-system/feed/)
-
-- `[`2026-12826`]` **[Defense Federal Acquisition Regulation Supplement: Certification Requirement for Military Recruitment Advertising (DFARS Case 2024-D022)](https://www.indexdata.org/defense-federal-acquisition-regulation-supplement-certification-requirement-for-military-recruitment-advertising-dfars-case-2024-d022/)** — `2026-06-25` | `5 Pages`
-- `[`2026-12825`]` **[Defense Federal Acquisition Regulation Supplement: Small Purchase Exception for the Acquisition of U.S. Flags (DFARS Case 2024-D013)](https://www.indexdata.org/defense-federal-acquisition-regulation-supplement-small-purchase-exception-for-the-acquisition-of-u-s-flags-dfars-case-2024-d013/)** — `2026-06-25` | `5 Pages`
 
 ### [Federal Highway Administration](https://www.indexdata.org/united-states/federal-highway-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-highway-administration/](https://www.indexdata.org/united-states/federal-highway-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-highway-administration/feed/)
@@ -2257,11 +2258,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/social-sec
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-customs-and-border-protection/](https://www.indexdata.org/united-states/u-s-customs-and-border-protection/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-customs-and-border-protection/feed/)
 
 - `[`2026-17354`]` **[Establishment of Four Customs-Enforcement Areas](https://www.indexdata.org/establishment-of-four-customs-enforcement-areas/)** — `2026-08-25` | `4 Pages`
-
-### [U.S. Geological Survey (USGS)](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-geological-survey-usgs/](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/feed/)
-
-- `[`US-DOI-USGS-dr1234`]` **[Range-wide population trend analysis for greater sage-grouse ( Centrocercus urophasianus )—Updated 1960–2025](https://www.indexdata.org/range-wide-population-trend-analysis-for-greater-sage-grouse-centrocercus-urophasianus-updated-1960-2025/)** — `2026-10-09` | `56 Pages`
 
 ### [Workers' Compensation Programs Office](https://www.indexdata.org/united-states/workers-compensation-programs-office/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/workers-compensation-programs-office/](https://www.indexdata.org/united-states/workers-compensation-programs-office/) | [RSS Feed](https://www.indexdata.org/united-states/workers-compensation-programs-office/feed/)

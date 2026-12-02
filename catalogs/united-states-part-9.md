@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `15,867` across `254` issuing authorities  
+**Total Indexed Dossiers in United States:** `15,873` across `254` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | **[Part 9 (Current)]** | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-02 11:59 UTC`
+**Last Automated Sync:** `2026-12-02 12:58 UTC`
 
 ---
 
@@ -94,6 +94,7 @@
 - **[Food and Nutrition Service](https://www.indexdata.org/united-states/food-and-nutrition-service/)** (`28` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-nutrition-service/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-nutrition-service/feed/)
 - **[Federal Highway Administration (FHWA)](https://www.indexdata.org/united-states/federal-highway-administration-fhwa/)** (`27` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-highway-administration-fhwa/) | [RSS Feed](https://www.indexdata.org/united-states/federal-highway-administration-fhwa/feed/)
 - **[Copyright Royalty Board](https://www.indexdata.org/united-states/copyright-royalty-board/)** (`26` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/copyright-royalty-board/) | [RSS Feed](https://www.indexdata.org/united-states/copyright-royalty-board/feed/)
+- **[National Marine Fisheries Service (NOAA Fisheries)](https://www.indexdata.org/united-states/national-marine-fisheries-service-noaa-fisheries/)** (`25` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-marine-fisheries-service-noaa-fisheries/) | [RSS Feed](https://www.indexdata.org/united-states/national-marine-fisheries-service-noaa-fisheries/feed/)
 - **[Surface Transportation Board](https://www.indexdata.org/united-states/surface-transportation-board/)** (`24` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/surface-transportation-board/) | [RSS Feed](https://www.indexdata.org/united-states/surface-transportation-board/feed/)
 - **[U.S. Department of Transportation (USDOT)](https://www.indexdata.org/united-states/u-s-department-of-transportation-usdot/)** (`23` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-department-of-transportation-usdot/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-department-of-transportation-usdot/feed/)
 - **[Federal Housing Finance Agency](https://www.indexdata.org/united-states/federal-housing-finance-agency/)** (`22` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-housing-finance-agency/) | [RSS Feed](https://www.indexdata.org/united-states/federal-housing-finance-agency/feed/)
@@ -104,7 +105,6 @@
 - **[Federal Labor Relations Authority](https://www.indexdata.org/united-states/federal-labor-relations-authority/)** (`19` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-labor-relations-authority/) | [RSS Feed](https://www.indexdata.org/united-states/federal-labor-relations-authority/feed/)
 - **[Federal Railroad Administration (FRA)](https://www.indexdata.org/united-states/federal-railroad-administration-fra/)** (`19` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-railroad-administration-fra/) | [RSS Feed](https://www.indexdata.org/united-states/federal-railroad-administration-fra/feed/)
 - **[Food Safety and Inspection Service](https://www.indexdata.org/united-states/food-safety-and-inspection-service/)** (`19` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-safety-and-inspection-service/) | [RSS Feed](https://www.indexdata.org/united-states/food-safety-and-inspection-service/feed/)
-- **[National Marine Fisheries Service (NOAA Fisheries)](https://www.indexdata.org/united-states/national-marine-fisheries-service-noaa-fisheries/)** (`19` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-marine-fisheries-service-noaa-fisheries/) | [RSS Feed](https://www.indexdata.org/united-states/national-marine-fisheries-service-noaa-fisheries/feed/)
 - **[Engineers Corps](https://www.indexdata.org/united-states/engineers-corps/)** (`18` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/engineers-corps/) | [RSS Feed](https://www.indexdata.org/united-states/engineers-corps/feed/)
 - **[Executive Office of the President (The White House)](https://www.indexdata.org/united-states/executive-office-of-the-president-the-white-house/)** (`18` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/executive-office-of-the-president-the-white-house/) | [RSS Feed](https://www.indexdata.org/united-states/executive-office-of-the-president-the-white-house/feed/)
 - **[Treasury Department](https://www.indexdata.org/united-states/treasury-department/)** (`18` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/treasury-department/) | [RSS Feed](https://www.indexdata.org/united-states/treasury-department/feed/)
@@ -270,11 +270,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 12,001–13,500 of 15,867)
+## Indexed Statutory & Regulatory Dossiers (Records 12,001–13,500 of 15,873)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
 
+- `[`2024-07438`]` **[Airworthiness Directives; General Electric Company Engines, and Various Restricted Category Rotorcraft](https://www.indexdata.org/airworthiness-directives-general-electric-company-engines-and-various-restricted-category-rotorcraft/)** — `2024-04-08` | `4 Pages`
 - `[`2024-07245`]` **[Amendment of Class D and Class E Airspace; Lewisburg, WV](https://www.indexdata.org/amendment-of-class-d-and-class-e-airspace-lewisburg-wv-2/)** — `2024-04-08` | `3 Pages`
 - `[`2024-07243`]` **[Amendment of Class D and Class E Airspace; Wallops Island, VA](https://www.indexdata.org/amendment-of-class-d-and-class-e-airspace-wallops-island-va/)** — `2024-04-08` | `2 Pages`
 - `[`2024-07242`]` **[Standard Instrument Approach Procedures, and Takeoff Minimums and Obstacle Departure Procedures; Miscellaneous Amendments](https://www.indexdata.org/standard-instrument-approach-procedures-and-takeoff-minimums-and-obstacle-departure-procedures-miscellaneous-amendments-124/)** — `2024-04-08` | `2 Pages`
@@ -646,8 +647,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-av
 - `[`2023-26662`]` **[Airworthiness Directives; Dassault Aviation Airplanes](https://www.indexdata.org/airworthiness-directives-dassault-aviation-airplanes-49/)** — `2023-12-06` | `3 Pages`
 - `[`2023-26649`]` **[Airworthiness Directives; Rolls-Royce Deutschland Ltd & Co KG Engines](https://www.indexdata.org/airworthiness-directives-rolls-royce-deutschland-ltd-co-kg-engines-45/)** — `2023-12-06` | `3 Pages`
 - `[`2023-26636`]` **[Airworthiness Directives; Honeywell International Inc. Engines](https://www.indexdata.org/airworthiness-directives-honeywell-international-inc-engines/)** — `2023-12-06` | `4 Pages`
-- `[`2023-26633`]` **[Standard Instrument Approach Procedures, and Takeoff Minimums and Obstacle Departure Procedures; Miscellaneous Amendments](https://www.indexdata.org/standard-instrument-approach-procedures-and-takeoff-minimums-and-obstacle-departure-procedures-miscellaneous-amendments-142/)** — `2023-12-05` | `3 Pages`
-- `[`2023-26628`]` **[Standard Instrument Approach Procedures, and Takeoff Minimums and Obstacle Departure Procedures; Miscellaneous Amendments](https://www.indexdata.org/standard-instrument-approach-procedures-and-takeoff-minimums-and-obstacle-departure-procedures-miscellaneous-amendments-141/)** — `2023-12-05` | `2 Pages`
 
 ### [Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/environmental-protection-agency/](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
@@ -826,6 +825,112 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/environmen
 - `[`2023-26750`]` **[Hazardous Waste Generator Improvements Rule, the Hazardous Waste Pharmaceuticals Rule, and the Definition of Solid Waste Rule; Technical Corrections](https://www.indexdata.org/hazardous-waste-generator-improvements-rule-the-hazardous-waste-pharmaceuticals-rule-and-the-definition-of-solid-waste-rule-technical-corrections-2/)** — `2023-12-06` | `4 Pages`
 - `[`2023-26148`]` **[National Primary Drinking Water Regulations for Lead and Copper: Improvements (LCRI)](https://www.indexdata.org/national-primary-drinking-water-regulations-for-lead-and-copper-improvements-lcri-2/)** — `2023-12-06` | `213 Pages`
 
+### [Coast Guard](https://www.indexdata.org/united-states/coast-guard/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guard/](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
+
+- `[`2024-07454`]` **[Safety Zone; Chesapeake Bay, Approaches to Baltimore Harbor, MD](https://www.indexdata.org/safety-zone-chesapeake-bay-approaches-to-baltimore-harbor-md-2/)** — `2024-04-08` | `3 Pages`
+- `[`2024-07369`]` **[Safety Zone; Cape Fear River, Wilmington, NC](https://www.indexdata.org/safety-zone-cape-fear-river-wilmington-nc/)** — `2024-04-08` | `3 Pages`
+- `[`2024-07368`]` **[Drawbridge Operation Regulation; Black River, Lorain, OH](https://www.indexdata.org/drawbridge-operation-regulation-black-river-lorain-oh/)** — `2024-04-08` | `3 Pages`
+- `[`2024-07367`]` **[Drawbridge Operation Regulation; Maumee River, Toledo, OH](https://www.indexdata.org/drawbridge-operation-regulation-maumee-river-toledo-oh/)** — `2024-04-08` | `3 Pages`
+- `[`2024-07366`]` **[Drawbridge Operation Regulation; Milwaukee, Menomonee, and Kinnikinnic Rivers, and South Menomonee and Burnham Canals](https://www.indexdata.org/drawbridge-operation-regulation-milwaukee-menomonee-and-kinnikinnic-rivers-and-south-menomonee-and-burnham-canals-2/)** — `2024-04-08` | `3 Pages`
+- `[`2024-07235`]` **[Security Zone; Cooper River, Charleston, SC](https://www.indexdata.org/security-zone-cooper-river-charleston-sc-2/)** — `2024-04-05` | `3 Pages`
+- `[`2024-07228`]` **[Safety Zone; Heavy Weather and Natural or Other Disasters in San Juan Captain of the Port Zone, Sector San Juan](https://www.indexdata.org/safety-zone-heavy-weather-and-natural-or-other-disasters-in-san-juan-captain-of-the-port-zone-sector-san-juan/)** — `2024-04-05` | `4 Pages`
+- `[`2024-07079`]` **[Safety Zone; Kokosing ROV Survey Operation, Straits of Mackinac, MI](https://www.indexdata.org/safety-zone-kokosing-rov-survey-operation-straits-of-mackinac-mi/)** — `2024-04-04` | `3 Pages`
+- `[`2024-06922`]` **[Navigation and Navigable Waters, and Shipping; Technical, Organizational, and Conforming Amendments](https://www.indexdata.org/navigation-and-navigable-waters-and-shipping-technical-organizational-and-conforming-amendments-2/)** — `2024-04-03` | `8 Pages`
+- `[`2024-06932`]` **[Security Zone; Lower Mississippi River, Mile Marker 94 to 97 Above Head of Passes, New Orleans LA](https://www.indexdata.org/security-zone-lower-mississippi-river-mile-marker-94-to-97-above-head-of-passes-new-orleans-la-2/)** — `2024-04-02` | `2 Pages`
+- `[`2024-06930`]` **[Safety Zone; Narragansett Bay, Newport, RI](https://www.indexdata.org/safety-zone-narragansett-bay-newport-ri-2/)** — `2024-04-02` | `4 Pages`
+- `[`2024-06436`]` **[Safety Zone; Anclote River, Tarpon Springs, FL](https://www.indexdata.org/safety-zone-anclote-river-tarpon-springs-fl/)** — `2024-03-27` | `3 Pages`
+- `[`2024-06409`]` **[Safety Zone; Coastal Virginia Offshore Wind-Commercial Wind Farm Project Area, Outer Continental Shelf, Lease OCS-A 0483, Offshore Virginia, Atlantic Ocean](https://www.indexdata.org/safety-zone-coastal-virginia-offshore-wind-commercial-wind-farm-project-area-outer-continental-shelf-lease-ocs-a-0483-offshore-virginia-atlantic-ocean/)** — `2024-03-26` | `7 Pages`
+- `[`2024-06244`]` **[Special Local Regulation; Red River, Shreveport, LA](https://www.indexdata.org/special-local-regulation-red-river-shreveport-la-2/)** — `2024-03-25` | `3 Pages`
+- `[`2024-06224`]` **[Regulated Navigation Area; NW Natural Gasco Sediment Site Field Pilot Study, Willamette River, Portland, Oregon](https://www.indexdata.org/regulated-navigation-area-nw-natural-gasco-sediment-site-field-pilot-study-willamette-river-portland-oregon-2/)** — `2024-03-25` | `4 Pages`
+- `[`2024-05904`]` **[Safety Zone; Gulf of Mexico, Marathon, FL](https://www.indexdata.org/safety-zone-gulf-of-mexico-marathon-fl/)** — `2024-03-22` | `3 Pages`
+- `[`2024-06017`]` **[Safety Zone, Delaware River, Camden, NJ](https://www.indexdata.org/safety-zone-delaware-river-camden-nj/)** — `2024-03-21` | `2 Pages`
+- `[`2024-06015`]` **[Special Local Regulation; Bonita Tideway, Brigantine, NJ](https://www.indexdata.org/special-local-regulation-bonita-tideway-brigantine-nj/)** — `2024-03-21` | `3 Pages`
+- `[`2024-05992`]` **[Safety Zone; Revolution Wind Farm Project Area, Outer Continental Shelf, Lease OCS-A 0486, Offshore Rhode Island, Atlantic Ocean](https://www.indexdata.org/safety-zone-revolution-wind-farm-project-area-outer-continental-shelf-lease-ocs-a-0486-offshore-rhode-island-atlantic-ocean-3/)** — `2024-03-21` | `8 Pages`
+- `[`2024-05930`]` **[Drawbridge Operation Regulation; Atlantic Intracoastal Waterway, Beaufort, SC](https://www.indexdata.org/drawbridge-operation-regulation-atlantic-intracoastal-waterway-beaufort-sc-3/)** — `2024-03-20` | `2 Pages`
+- `[`2024-05803`]` **[Safety Zone; Storms With High Winds; Sector Maryland-National Capital Region Captain of the Port Zone](https://www.indexdata.org/safety-zone-storms-with-high-winds-sector-maryland-national-capital-region-captain-of-the-port-zone/)** — `2024-03-20` | `4 Pages`
+- `[`2024-05586`]` **[Safety Zones; Coast Guard Sector Ohio Valley Annual and Recurring Safety Zones Update](https://www.indexdata.org/safety-zones-coast-guard-sector-ohio-valley-annual-and-recurring-safety-zones-update/)** — `2024-03-15` | `7 Pages`
+- `[`2024-05422`]` **[Safety Zone; Reoccurring Firework Displays Near Convention Center on the Mobile River, Mobile, AL](https://www.indexdata.org/safety-zone-reoccurring-firework-displays-near-convention-center-on-the-mobile-river-mobile-al-2/)** — `2024-03-14` | `3 Pages`
+- `[`2024-05397`]` **[Special Local Regulation; Mission Bay, San Diego, CA](https://www.indexdata.org/special-local-regulation-mission-bay-san-diego-ca/)** — `2024-03-14` | `3 Pages`
+- `[`2024-04351`]` **[Mariner Credentialing Program Transformation](https://www.indexdata.org/mariner-credentialing-program-transformation-2/)** — `2024-03-14` | `36 Pages`
+- `[`2024-05339`]` **[Safety Zone; Inner Harbor, Baltimore MD](https://www.indexdata.org/safety-zone-inner-harbor-baltimore-md-3/)** — `2024-03-13` | `3 Pages`
+- `[`2024-05205`]` **[Safety Zone; Gulf of Mexico and South Bay, Boca Chica Beach, TX](https://www.indexdata.org/safety-zone-gulf-of-mexico-and-south-bay-boca-chica-beach-tx-3/)** — `2024-03-12` | `3 Pages`
+- `[`2024-05130`]` **[Safety Zone; Indian Island, Port Townsend Bay, WA](https://www.indexdata.org/safety-zone-indian-island-port-townsend-bay-wa/)** — `2024-03-11` | `3 Pages`
+- `[`2024-05089`]` **[Security Zone; Cooper River, Charleston County, SC](https://www.indexdata.org/security-zone-cooper-river-charleston-county-sc/)** — `2024-03-11` | `4 Pages`
+- `[`2024-05009`]` **[Special Local Regulations; Recurring Marine Events, Sector St. Petersburg](https://www.indexdata.org/special-local-regulations-recurring-marine-events-sector-st-petersburg-7/)** — `2024-03-08` | `4 Pages`
+- `[`2024-05008`]` **[Regulated Navigation Area; Tampa Bay, Tampa, FL](https://www.indexdata.org/regulated-navigation-area-tampa-bay-tampa-fl/)** — `2024-03-08` | `3 Pages`
+- `[`2024-05007`]` **[Drawbridge Operation Regulation; Old River, Between Victoria Island and Byron Tract, CA](https://www.indexdata.org/drawbridge-operation-regulation-old-river-between-victoria-island-and-byron-tract-ca/)** — `2024-03-08` | `3 Pages`
+- `[`2024-04952`]` **[Drawbridge Operation Regulation; Portage River, Port Clinton, OH](https://www.indexdata.org/drawbridge-operation-regulation-portage-river-port-clinton-oh/)** — `2024-03-08` | `4 Pages`
+- `[`2024-04951`]` **[Safety Zone; St. Petersburg, Florida](https://www.indexdata.org/safety-zone-st-petersburg-florida/)** — `2024-03-08` | `3 Pages`
+- `[`2024-04872`]` **[Safety Zone; Sabine River, Orange, TX](https://www.indexdata.org/safety-zone-sabine-river-orange-tx-2/)** — `2024-03-07` | `3 Pages`
+- `[`2024-04841`]` **[Regulated Navigation Area; St. Louis River/Duluth-Superior Harbor, Duluth, MN](https://www.indexdata.org/regulated-navigation-area-st-louis-river-duluth-superior-harbor-duluth-mn/)** — `2024-03-07` | `6 Pages`
+- `[`2024-04274`]` **[Drawbridge Operation Regulation; Ashtabula River, Ashtabula, OH](https://www.indexdata.org/drawbridge-operation-regulation-ashtabula-river-ashtabula-oh/)** — `2024-02-29` | `3 Pages`
+- `[`2024-03463`]` **[Drawbridge Operation Regulation; Long Creek, Nassau County, NY](https://www.indexdata.org/drawbridge-operation-regulation-long-creek-nassau-county-ny/)** — `2024-02-23` | `2 Pages`
+- `[`2024-03462`]` **[Drawbridge Operation Regulation; Sloop Channel, Nassau County, NY](https://www.indexdata.org/drawbridge-operation-regulation-sloop-channel-nassau-county-ny-2/)** — `2024-02-23` | `3 Pages`
+- `[`2024-03590`]` **[Safety Zone, Installation Area for Offshore Wind Power Transmission Export Cables, Atlantic Ocean, Virginia Beach, Virginia](https://www.indexdata.org/safety-zone-installation-area-for-offshore-wind-power-transmission-export-cables-atlantic-ocean-virginia-beach-virginia/)** — `2024-02-22` | `3 Pages`
+- `[`2024-03075`]` **[Cybersecurity in the Marine Transportation System](https://www.indexdata.org/cybersecurity-in-the-marine-transportation-system-2/)** — `2024-02-22` | `111 Pages`
+- `[`2024-03486`]` **[Security Zone; Port Valdez and Valdez Narrows, Valdez, AK](https://www.indexdata.org/security-zone-port-valdez-and-valdez-narrows-valdez-ak-2/)** — `2024-02-21` | `3 Pages`
+- `[`2024-03455`]` **[Drawbridge Operation Regulation; Reynolds Channel, Atlantic Beach, NY](https://www.indexdata.org/drawbridge-operation-regulation-reynolds-channel-atlantic-beach-ny-2/)** — `2024-02-21` | `3 Pages`
+- `[`2024-03406`]` **[Safety Zone; Laguna Madre, South Padre Island, TX](https://www.indexdata.org/safety-zone-laguna-madre-south-padre-island-tx-6/)** — `2024-02-20` | `3 Pages`
+- `[`2024-03369`]` **[Emergency Safety Zone; Pacific Ocean, Bodega Bay, CA](https://www.indexdata.org/emergency-safety-zone-pacific-ocean-bodega-bay-ca/)** — `2024-02-16` | `3 Pages`
+- `[`2024-03235`]` **[Special Local Regulations; Sector Ohio Valley Annual and Recurring Special Local Regulations](https://www.indexdata.org/special-local-regulations-sector-ohio-valley-annual-and-recurring-special-local-regulations/)** — `2024-02-16` | `5 Pages`
+- `[`2024-02703`]` **[Safety Zone; Biscayne Bay, Homestead, FL](https://www.indexdata.org/safety-zone-biscayne-bay-homestead-fl/)** — `2024-02-12` | `4 Pages`
+- `[`2024-02701`]` **[Safety Zone; Fireworks Scattering; San Francisco Bay, San Francisco, CA](https://www.indexdata.org/safety-zone-fireworks-scattering-san-francisco-bay-san-francisco-ca/)** — `2024-02-12` | `3 Pages`
+- `[`2024-02704`]` **[Safety Zones; Delaware River Dredging, Marcus Hook, PA](https://www.indexdata.org/safety-zones-delaware-river-dredging-marcus-hook-pa-4/)** — `2024-02-09` | `3 Pages`
+- `[`2024-02410`]` **[Great Lakes Pilotage Rates-2024 Annual Review](https://www.indexdata.org/great-lakes-pilotage-rates-2024-annual-review/)** — `2024-02-09` | `35 Pages`
+- `[`2024-02404`]` **[Safety Zones in Reentry Sites; Jacksonville, Florida](https://www.indexdata.org/safety-zones-in-reentry-sites-jacksonville-florida/)** — `2024-02-07` | `2 Pages`
+- `[`2024-02389`]` **[Drawbridge Operation Regulation; Okeechobee Waterway, Stuart, FL](https://www.indexdata.org/drawbridge-operation-regulation-okeechobee-waterway-stuart-fl-5/)** — `2024-02-06` | `2 Pages`
+- `[`2024-02187`]` **[Drawbridge Operation Regulation; Okeechobee Waterway, Stuart, FL](https://www.indexdata.org/drawbridge-operation-regulation-okeechobee-waterway-stuart-fl-6/)** — `2024-02-05` | `3 Pages`
+- `[`2024-02127`]` **[Safety Zone; Military Ocean Terminal Concord Safety Zone, Suisun Bay, Concord, CA](https://www.indexdata.org/safety-zone-military-ocean-terminal-concord-safety-zone-suisun-bay-concord-ca/)** — `2024-02-02` | `2 Pages`
+- `[`2024-02084`]` **[Drawbridge Operation Regulation; Atlantic Intracoastal Waterway, Jupiter, FL](https://www.indexdata.org/drawbridge-operation-regulation-atlantic-intracoastal-waterway-jupiter-fl-2/)** — `2024-02-02` | `2 Pages`
+- `[`2024-01857`]` **[Safety Zone; North Pacific Ocean, Dutch Harbor, AK](https://www.indexdata.org/safety-zone-north-pacific-ocean-dutch-harbor-ak/)** — `2024-01-30` | `3 Pages`
+- `[`2024-01548`]` **[Safety Zone; Atlantic Ocean, Virginia Beach, Virginia](https://www.indexdata.org/safety-zone-atlantic-ocean-virginia-beach-virginia/)** — `2024-01-26` | `3 Pages`
+- `[`2024-01546`]` **[Safety Zone; Coastal Virginia Offshore Wind-Commercial Wind Farm Project Area, Outer Continental Shelf, Lease OCS-A 0483, Offshore Virginia, Atlantic Ocean](https://www.indexdata.org/safety-zone-coastal-virginia-offshore-wind-commercial-wind-farm-project-area-outer-continental-shelf-lease-ocs-a-0483-offshore-virginia-atlantic-ocean-2/)** — `2024-01-26` | `10 Pages`
+- `[`2024-01499`]` **[Safety Zone; Ports of Los Angeles and Long Beach, San Pedro Bay, CA](https://www.indexdata.org/safety-zone-ports-of-los-angeles-and-long-beach-san-pedro-bay-ca/)** — `2024-01-25` | `3 Pages`
+- `[`2024-01497`]` **[Safety Zone; Choctawhatchee Bay, FL](https://www.indexdata.org/safety-zone-choctawhatchee-bay-fl-2/)** — `2024-01-25` | `3 Pages`
+- `[`2024-01450`]` **[Safety Zone; Ohio River Mile Markers 2.5-3, Brunot Island, PA](https://www.indexdata.org/safety-zone-ohio-river-mile-markers-2-5-3-brunot-island-pa/)** — `2024-01-25` | `3 Pages`
+- `[`2024-01417`]` **[Security Zone; Lower Mississippi River, Mile Marker 94 to 97 Above Head of Passes, New Orleans, LA](https://www.indexdata.org/security-zone-lower-mississippi-river-mile-marker-94-to-97-above-head-of-passes-new-orleans-la-3/)** — `2024-01-25` | `2 Pages`
+- `[`2024-01360`]` **[Drawbridge Operation Regulation; Mianus River, Greenwich, CT](https://www.indexdata.org/drawbridge-operation-regulation-mianus-river-greenwich-ct/)** — `2024-01-24` | `2 Pages`
+- `[`2024-01359`]` **[Drawbridge Operation Regulation; Housatonic River, Stratford, CT](https://www.indexdata.org/drawbridge-operation-regulation-housatonic-river-stratford-ct/)** — `2024-01-24` | `3 Pages`
+- `[`2024-01358`]` **[Drawbridge Operation Regulation; Saugatuck River, Westport, CT](https://www.indexdata.org/drawbridge-operation-regulation-saugatuck-river-westport-ct/)** — `2024-01-24` | `3 Pages`
+- `[`2024-01186`]` **[Safety Zones; Coast Guard Sector Ohio Valley Annual and Recurring Safety Zones Update](https://www.indexdata.org/safety-zones-coast-guard-sector-ohio-valley-annual-and-recurring-safety-zones-update-2/)** — `2024-01-23` | `8 Pages`
+- `[`2024-00757`]` **[Shipping Safety Fairways Along the Atlantic Coast](https://www.indexdata.org/shipping-safety-fairways-along-the-atlantic-coast-2/)** — `2024-01-19` | `27 Pages`
+- `[`2024-00875`]` **[Safety Zone; Storms With High Winds; Sector Maryland-National Capital Region Captain of the Port Zone](https://www.indexdata.org/safety-zone-storms-with-high-winds-sector-maryland-national-capital-region-captain-of-the-port-zone-2/)** — `2024-01-18` | `3 Pages`
+- `[`2024-00765`]` **[Special Local Regulations; Recurring Marine Events, Sector St. Petersburg](https://www.indexdata.org/special-local-regulations-recurring-marine-events-sector-st-petersburg-8/)** — `2024-01-17` | `2 Pages`
+- `[`2024-00694`]` **[Safety Zone; Little Potato Slough, Stockton, CA](https://www.indexdata.org/safety-zone-little-potato-slough-stockton-ca-2/)** — `2024-01-16` | `3 Pages`
+- `[`2024-00437`]` **[Safety Zone; North Pacific Ocean, Dutch Harbor, AK](https://www.indexdata.org/safety-zone-north-pacific-ocean-dutch-harbor-ak-2/)** — `2024-01-10` | `2 Pages`
+- `[`2024-00004`]` **[Safety Zone; North Pacific Ocean, Dutch Harbor, AK](https://www.indexdata.org/safety-zone-north-pacific-ocean-dutch-harbor-ak-3/)** — `2024-01-04` | `2 Pages`
+- `[`C1-2023-25026`]` **[2022 Liquid Chemical Categorization Updates](https://www.indexdata.org/2022-liquid-chemical-categorization-updates/)** — `2023-12-29` | `2 Pages`
+- `[`2023-28757`]` **[Safety Zone; Fireworks Display, Pacific Ocean, Westport, WA](https://www.indexdata.org/safety-zone-fireworks-display-pacific-ocean-westport-wa/)** — `2023-12-29` | `3 Pages`
+- `[`2023-28756`]` **[Safety Zone; Laguna Madre, South Padre Island, TX](https://www.indexdata.org/safety-zone-laguna-madre-south-padre-island-tx-7/)** — `2023-12-29` | `3 Pages`
+- `[`2023-28656`]` **[Establish Anchorage Ground; Rice Island Anchorage, Columbia River, Oregon and Washington](https://www.indexdata.org/establish-anchorage-ground-rice-island-anchorage-columbia-river-oregon-and-washington-2/)** — `2023-12-28` | `3 Pages`
+- `[`2023-28654`]` **[Establish Anchorage Ground; Crims Island Anchorage, Columbia River, Oregon and Washington](https://www.indexdata.org/establish-anchorage-ground-crims-island-anchorage-columbia-river-oregon-and-washington/)** — `2023-12-28` | `3 Pages`
+- `[`2023-28652`]` **[Establish Anchorage Ground; Port Westward Anchorage, Columbia River, Oregon and Washington](https://www.indexdata.org/establish-anchorage-ground-port-westward-anchorage-columbia-river-oregon-and-washington-3/)** — `2023-12-28` | `3 Pages`
+- `[`2023-28650`]` **[Safety Zone; Erie Canal, North Tonawanda, NY](https://www.indexdata.org/safety-zone-erie-canal-north-tonawanda-ny-3/)** — `2023-12-28` | `3 Pages`
+- `[`2023-28645`]` **[Drawbridge Operation Regulation; River Rouge, Detroit, MI](https://www.indexdata.org/drawbridge-operation-regulation-river-rouge-detroit-mi/)** — `2023-12-28` | `3 Pages`
+- `[`2023-28632`]` **[Safety Zone; Marina Del Rey, California](https://www.indexdata.org/safety-zone-marina-del-rey-california-2/)** — `2023-12-28` | `3 Pages`
+- `[`2023-28631`]` **[Safety Zone; Marina del Rey, California](https://www.indexdata.org/safety-zone-marina-del-rey-california/)** — `2023-12-28` | `2 Pages`
+- `[`2023-28112`]` **[User Fees for Inspected Towing Vessels](https://www.indexdata.org/user-fees-for-inspected-towing-vessels/)** — `2023-12-28` | `14 Pages`
+- `[`2023-28146`]` **[Drawbridge Operation Regulation; Turner Cut, Near Stockton, CA](https://www.indexdata.org/drawbridge-operation-regulation-turner-cut-near-stockton-ca/)** — `2023-12-21` | `3 Pages`
+- `[`2023-28103`]` **[Coast Guard Sector Sault Sainte Marie; Sector Name Conforming Amendment](https://www.indexdata.org/coast-guard-sector-sault-sainte-marie-sector-name-conforming-amendment/)** — `2023-12-21` | `3 Pages`
+- `[`2023-28001`]` **[Safety Zone; Laguna de Lobina, Culebra, Puerto Rico](https://www.indexdata.org/safety-zone-laguna-de-lobina-culebra-puerto-rico/)** — `2023-12-20` | `3 Pages`
+- `[`2023-27943`]` **[Coast Guard Sector Buffalo; Sector Name Conforming Amendment](https://www.indexdata.org/coast-guard-sector-buffalo-sector-name-conforming-amendment/)** — `2023-12-20` | `3 Pages`
+- `[`2023-27842`]` **[Safety Zone; Lower Mississippi River, Mile Markers 94 to 97 Above Head of Passes, New Orleans, LA](https://www.indexdata.org/safety-zone-lower-mississippi-river-mile-markers-94-to-97-above-head-of-passes-new-orleans-la/)** — `2023-12-19` | `2 Pages`
+- `[`2023-27774`]` **[Safety Zone; South Fork Wind Farm Project Area, Outer Continental Shelf, Lease OCS-A 0517, Offshore Rhode Island, Atlantic Ocean](https://www.indexdata.org/safety-zone-south-fork-wind-farm-project-area-outer-continental-shelf-lease-ocs-a-0517-offshore-rhode-island-atlantic-ocean/)** — `2023-12-19` | `4 Pages`
+- `[`2023-27757`]` **[Safety Zone, Illinois River MM 165-166, Peoria, IL](https://www.indexdata.org/safety-zone-illinois-river-mm-165-166-peoria-il/)** — `2023-12-18` | `3 Pages`
+- `[`2023-27738`]` **[Safety Zone; Upper Galveston Bay, Kemah, TX](https://www.indexdata.org/safety-zone-upper-galveston-bay-kemah-tx-4/)** — `2023-12-18` | `2 Pages`
+- `[`2023-27617`]` **[Drawbridge Operation Regulation; Atlantic Intracoastal Waterway, Savannah, GA](https://www.indexdata.org/drawbridge-operation-regulation-atlantic-intracoastal-waterway-savannah-ga/)** — `2023-12-15` | `2 Pages`
+- `[`2023-27507`]` **[Safety Zone; Annual Fireworks Displays and Other Events in the Eighth Coast Guard District Requiring Safety Zones](https://www.indexdata.org/safety-zone-annual-fireworks-displays-and-other-events-in-the-eighth-coast-guard-district-requiring-safety-zones-2/)** — `2023-12-14` | `2 Pages`
+- `[`2023-27385`]` **[Drawbridge Operation Regulation; Saginaw River, Bay City, MI](https://www.indexdata.org/drawbridge-operation-regulation-saginaw-river-bay-city-mi/)** — `2023-12-13` | `3 Pages`
+- `[`2023-27306`]` **[Special Local Regulations; Sector Ohio Valley Annual and Recurring Special Local Regulations](https://www.indexdata.org/special-local-regulations-sector-ohio-valley-annual-and-recurring-special-local-regulations-2/)** — `2023-12-13` | `7 Pages`
+- `[`2023-27090`]` **[Safety Zone; Fireworks Display; Hood River, Hood River, Oregon](https://www.indexdata.org/safety-zone-fireworks-display-hood-river-hood-river-oregon/)** — `2023-12-12` | `3 Pages`
+- `[`2023-27036`]` **[Safety Zone; Kaneohe Bay, Oahu, HI-Navy P8 Aircraft Salvage Operations](https://www.indexdata.org/safety-zone-kaneohe-bay-oahu-hi-navy-p8-aircraft-salvage-operations/)** — `2023-12-12` | `3 Pages`
+- `[`2023-27038`]` **[Special Local Regulation; Lake Havasu, Lake Havasu City, AZ](https://www.indexdata.org/special-local-regulation-lake-havasu-lake-havasu-city-az-5/)** — `2023-12-08` | `3 Pages`
+- `[`2023-26986`]` **[Drawbridge Operation Regulation; Atlantic Intracoastal Waterway, Addison Point, FL](https://www.indexdata.org/drawbridge-operation-regulation-atlantic-intracoastal-waterway-addison-point-fl/)** — `2023-12-08` | `2 Pages`
+- `[`2023-26808`]` **[Safety Zone; Lahaina Boat Basin, Maui, HI-Emergency Operations and Port Recovery](https://www.indexdata.org/safety-zone-lahaina-boat-basin-maui-hi-emergency-operations-and-port-recovery/)** — `2023-12-08` | `3 Pages`
+- `[`2023-26850`]` **[Drawbridge Operation Regulation; Okeechobee Waterway, Stuart, FL](https://www.indexdata.org/drawbridge-operation-regulation-okeechobee-waterway-stuart-fl-7/)** — `2023-12-07` | `2 Pages`
+- `[`2023-26844`]` **[Special Local Regulations; Marine Events Within the Captain of the Port Charleston](https://www.indexdata.org/special-local-regulations-marine-events-within-the-captain-of-the-port-charleston-4/)** — `2023-12-07` | `2 Pages`
+
 ### [National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
 
@@ -931,113 +1036,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/national-o
 - `[`2023-26807`]` **[Fisheries of the Exclusive Economic Zone Off Alaska; Gulf of Alaska; Proposed 2024 and 2025 Harvest Specifications for Groundfish](https://www.indexdata.org/fisheries-of-the-exclusive-economic-zone-off-alaska-gulf-of-alaska-proposed-2024-and-2025-harvest-specifications-for-groundfish/)** — `2023-12-07` | `20 Pages`
 - `[`2023-26639`]` **[Fisheries of the Exclusive Economic Zone Off Alaska; Bering Sea and Aleutian Islands; Revised Final 2023 and 2024 Harvest Specifications for Groundfish](https://www.indexdata.org/fisheries-of-the-exclusive-economic-zone-off-alaska-bering-sea-and-aleutian-islands-revised-final-2023-and-2024-harvest-specifications-for-groundfish/)** — `2023-12-06` | `5 Pages`
 - `[`2023-26707`]` **[Fisheries of the Exclusive Economic Zone Off Alaska; Bering Sea and Aleutian Islands; Proposed 2024 and 2025 Harvest Specifications for Groundfish](https://www.indexdata.org/fisheries-of-the-exclusive-economic-zone-off-alaska-bering-sea-and-aleutian-islands-proposed-2024-and-2025-harvest-specifications-for-groundfish/)** — `2023-12-05` | `19 Pages`
-- `[`2023-26655`]` **[Adjustment to Sector Annual Catch Entitlements Under the Northeast Multispecies Fishery Management Plan](https://www.indexdata.org/adjustment-to-sector-annual-catch-entitlements-under-the-northeast-multispecies-fishery-management-plan/)** — `2023-12-05` | `6 Pages`
-
-### [Coast Guard](https://www.indexdata.org/united-states/coast-guard/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guard/](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
-
-- `[`2024-07369`]` **[Safety Zone; Cape Fear River, Wilmington, NC](https://www.indexdata.org/safety-zone-cape-fear-river-wilmington-nc/)** — `2024-04-08` | `3 Pages`
-- `[`2024-07368`]` **[Drawbridge Operation Regulation; Black River, Lorain, OH](https://www.indexdata.org/drawbridge-operation-regulation-black-river-lorain-oh/)** — `2024-04-08` | `3 Pages`
-- `[`2024-07367`]` **[Drawbridge Operation Regulation; Maumee River, Toledo, OH](https://www.indexdata.org/drawbridge-operation-regulation-maumee-river-toledo-oh/)** — `2024-04-08` | `3 Pages`
-- `[`2024-07366`]` **[Drawbridge Operation Regulation; Milwaukee, Menomonee, and Kinnikinnic Rivers, and South Menomonee and Burnham Canals](https://www.indexdata.org/drawbridge-operation-regulation-milwaukee-menomonee-and-kinnikinnic-rivers-and-south-menomonee-and-burnham-canals-2/)** — `2024-04-08` | `3 Pages`
-- `[`2024-07235`]` **[Security Zone; Cooper River, Charleston, SC](https://www.indexdata.org/security-zone-cooper-river-charleston-sc-2/)** — `2024-04-05` | `3 Pages`
-- `[`2024-07228`]` **[Safety Zone; Heavy Weather and Natural or Other Disasters in San Juan Captain of the Port Zone, Sector San Juan](https://www.indexdata.org/safety-zone-heavy-weather-and-natural-or-other-disasters-in-san-juan-captain-of-the-port-zone-sector-san-juan/)** — `2024-04-05` | `4 Pages`
-- `[`2024-07079`]` **[Safety Zone; Kokosing ROV Survey Operation, Straits of Mackinac, MI](https://www.indexdata.org/safety-zone-kokosing-rov-survey-operation-straits-of-mackinac-mi/)** — `2024-04-04` | `3 Pages`
-- `[`2024-06922`]` **[Navigation and Navigable Waters, and Shipping; Technical, Organizational, and Conforming Amendments](https://www.indexdata.org/navigation-and-navigable-waters-and-shipping-technical-organizational-and-conforming-amendments-2/)** — `2024-04-03` | `8 Pages`
-- `[`2024-06932`]` **[Security Zone; Lower Mississippi River, Mile Marker 94 to 97 Above Head of Passes, New Orleans LA](https://www.indexdata.org/security-zone-lower-mississippi-river-mile-marker-94-to-97-above-head-of-passes-new-orleans-la-2/)** — `2024-04-02` | `2 Pages`
-- `[`2024-06930`]` **[Safety Zone; Narragansett Bay, Newport, RI](https://www.indexdata.org/safety-zone-narragansett-bay-newport-ri-2/)** — `2024-04-02` | `4 Pages`
-- `[`2024-06436`]` **[Safety Zone; Anclote River, Tarpon Springs, FL](https://www.indexdata.org/safety-zone-anclote-river-tarpon-springs-fl/)** — `2024-03-27` | `3 Pages`
-- `[`2024-06409`]` **[Safety Zone; Coastal Virginia Offshore Wind-Commercial Wind Farm Project Area, Outer Continental Shelf, Lease OCS-A 0483, Offshore Virginia, Atlantic Ocean](https://www.indexdata.org/safety-zone-coastal-virginia-offshore-wind-commercial-wind-farm-project-area-outer-continental-shelf-lease-ocs-a-0483-offshore-virginia-atlantic-ocean/)** — `2024-03-26` | `7 Pages`
-- `[`2024-06244`]` **[Special Local Regulation; Red River, Shreveport, LA](https://www.indexdata.org/special-local-regulation-red-river-shreveport-la-2/)** — `2024-03-25` | `3 Pages`
-- `[`2024-06224`]` **[Regulated Navigation Area; NW Natural Gasco Sediment Site Field Pilot Study, Willamette River, Portland, Oregon](https://www.indexdata.org/regulated-navigation-area-nw-natural-gasco-sediment-site-field-pilot-study-willamette-river-portland-oregon-2/)** — `2024-03-25` | `4 Pages`
-- `[`2024-05904`]` **[Safety Zone; Gulf of Mexico, Marathon, FL](https://www.indexdata.org/safety-zone-gulf-of-mexico-marathon-fl/)** — `2024-03-22` | `3 Pages`
-- `[`2024-06017`]` **[Safety Zone, Delaware River, Camden, NJ](https://www.indexdata.org/safety-zone-delaware-river-camden-nj/)** — `2024-03-21` | `2 Pages`
-- `[`2024-06015`]` **[Special Local Regulation; Bonita Tideway, Brigantine, NJ](https://www.indexdata.org/special-local-regulation-bonita-tideway-brigantine-nj/)** — `2024-03-21` | `3 Pages`
-- `[`2024-05992`]` **[Safety Zone; Revolution Wind Farm Project Area, Outer Continental Shelf, Lease OCS-A 0486, Offshore Rhode Island, Atlantic Ocean](https://www.indexdata.org/safety-zone-revolution-wind-farm-project-area-outer-continental-shelf-lease-ocs-a-0486-offshore-rhode-island-atlantic-ocean-3/)** — `2024-03-21` | `8 Pages`
-- `[`2024-05930`]` **[Drawbridge Operation Regulation; Atlantic Intracoastal Waterway, Beaufort, SC](https://www.indexdata.org/drawbridge-operation-regulation-atlantic-intracoastal-waterway-beaufort-sc-3/)** — `2024-03-20` | `2 Pages`
-- `[`2024-05803`]` **[Safety Zone; Storms With High Winds; Sector Maryland-National Capital Region Captain of the Port Zone](https://www.indexdata.org/safety-zone-storms-with-high-winds-sector-maryland-national-capital-region-captain-of-the-port-zone/)** — `2024-03-20` | `4 Pages`
-- `[`2024-05586`]` **[Safety Zones; Coast Guard Sector Ohio Valley Annual and Recurring Safety Zones Update](https://www.indexdata.org/safety-zones-coast-guard-sector-ohio-valley-annual-and-recurring-safety-zones-update/)** — `2024-03-15` | `7 Pages`
-- `[`2024-05422`]` **[Safety Zone; Reoccurring Firework Displays Near Convention Center on the Mobile River, Mobile, AL](https://www.indexdata.org/safety-zone-reoccurring-firework-displays-near-convention-center-on-the-mobile-river-mobile-al-2/)** — `2024-03-14` | `3 Pages`
-- `[`2024-05397`]` **[Special Local Regulation; Mission Bay, San Diego, CA](https://www.indexdata.org/special-local-regulation-mission-bay-san-diego-ca/)** — `2024-03-14` | `3 Pages`
-- `[`2024-04351`]` **[Mariner Credentialing Program Transformation](https://www.indexdata.org/mariner-credentialing-program-transformation-2/)** — `2024-03-14` | `36 Pages`
-- `[`2024-05339`]` **[Safety Zone; Inner Harbor, Baltimore MD](https://www.indexdata.org/safety-zone-inner-harbor-baltimore-md-3/)** — `2024-03-13` | `3 Pages`
-- `[`2024-05205`]` **[Safety Zone; Gulf of Mexico and South Bay, Boca Chica Beach, TX](https://www.indexdata.org/safety-zone-gulf-of-mexico-and-south-bay-boca-chica-beach-tx-3/)** — `2024-03-12` | `3 Pages`
-- `[`2024-05130`]` **[Safety Zone; Indian Island, Port Townsend Bay, WA](https://www.indexdata.org/safety-zone-indian-island-port-townsend-bay-wa/)** — `2024-03-11` | `3 Pages`
-- `[`2024-05089`]` **[Security Zone; Cooper River, Charleston County, SC](https://www.indexdata.org/security-zone-cooper-river-charleston-county-sc/)** — `2024-03-11` | `4 Pages`
-- `[`2024-05009`]` **[Special Local Regulations; Recurring Marine Events, Sector St. Petersburg](https://www.indexdata.org/special-local-regulations-recurring-marine-events-sector-st-petersburg-7/)** — `2024-03-08` | `4 Pages`
-- `[`2024-05008`]` **[Regulated Navigation Area; Tampa Bay, Tampa, FL](https://www.indexdata.org/regulated-navigation-area-tampa-bay-tampa-fl/)** — `2024-03-08` | `3 Pages`
-- `[`2024-05007`]` **[Drawbridge Operation Regulation; Old River, Between Victoria Island and Byron Tract, CA](https://www.indexdata.org/drawbridge-operation-regulation-old-river-between-victoria-island-and-byron-tract-ca/)** — `2024-03-08` | `3 Pages`
-- `[`2024-04952`]` **[Drawbridge Operation Regulation; Portage River, Port Clinton, OH](https://www.indexdata.org/drawbridge-operation-regulation-portage-river-port-clinton-oh/)** — `2024-03-08` | `4 Pages`
-- `[`2024-04951`]` **[Safety Zone; St. Petersburg, Florida](https://www.indexdata.org/safety-zone-st-petersburg-florida/)** — `2024-03-08` | `3 Pages`
-- `[`2024-04872`]` **[Safety Zone; Sabine River, Orange, TX](https://www.indexdata.org/safety-zone-sabine-river-orange-tx-2/)** — `2024-03-07` | `3 Pages`
-- `[`2024-04841`]` **[Regulated Navigation Area; St. Louis River/Duluth-Superior Harbor, Duluth, MN](https://www.indexdata.org/regulated-navigation-area-st-louis-river-duluth-superior-harbor-duluth-mn/)** — `2024-03-07` | `6 Pages`
-- `[`2024-04274`]` **[Drawbridge Operation Regulation; Ashtabula River, Ashtabula, OH](https://www.indexdata.org/drawbridge-operation-regulation-ashtabula-river-ashtabula-oh/)** — `2024-02-29` | `3 Pages`
-- `[`2024-03463`]` **[Drawbridge Operation Regulation; Long Creek, Nassau County, NY](https://www.indexdata.org/drawbridge-operation-regulation-long-creek-nassau-county-ny/)** — `2024-02-23` | `2 Pages`
-- `[`2024-03462`]` **[Drawbridge Operation Regulation; Sloop Channel, Nassau County, NY](https://www.indexdata.org/drawbridge-operation-regulation-sloop-channel-nassau-county-ny-2/)** — `2024-02-23` | `3 Pages`
-- `[`2024-03590`]` **[Safety Zone, Installation Area for Offshore Wind Power Transmission Export Cables, Atlantic Ocean, Virginia Beach, Virginia](https://www.indexdata.org/safety-zone-installation-area-for-offshore-wind-power-transmission-export-cables-atlantic-ocean-virginia-beach-virginia/)** — `2024-02-22` | `3 Pages`
-- `[`2024-03075`]` **[Cybersecurity in the Marine Transportation System](https://www.indexdata.org/cybersecurity-in-the-marine-transportation-system-2/)** — `2024-02-22` | `111 Pages`
-- `[`2024-03486`]` **[Security Zone; Port Valdez and Valdez Narrows, Valdez, AK](https://www.indexdata.org/security-zone-port-valdez-and-valdez-narrows-valdez-ak-2/)** — `2024-02-21` | `3 Pages`
-- `[`2024-03455`]` **[Drawbridge Operation Regulation; Reynolds Channel, Atlantic Beach, NY](https://www.indexdata.org/drawbridge-operation-regulation-reynolds-channel-atlantic-beach-ny-2/)** — `2024-02-21` | `3 Pages`
-- `[`2024-03406`]` **[Safety Zone; Laguna Madre, South Padre Island, TX](https://www.indexdata.org/safety-zone-laguna-madre-south-padre-island-tx-6/)** — `2024-02-20` | `3 Pages`
-- `[`2024-03369`]` **[Emergency Safety Zone; Pacific Ocean, Bodega Bay, CA](https://www.indexdata.org/emergency-safety-zone-pacific-ocean-bodega-bay-ca/)** — `2024-02-16` | `3 Pages`
-- `[`2024-03235`]` **[Special Local Regulations; Sector Ohio Valley Annual and Recurring Special Local Regulations](https://www.indexdata.org/special-local-regulations-sector-ohio-valley-annual-and-recurring-special-local-regulations/)** — `2024-02-16` | `5 Pages`
-- `[`2024-02703`]` **[Safety Zone; Biscayne Bay, Homestead, FL](https://www.indexdata.org/safety-zone-biscayne-bay-homestead-fl/)** — `2024-02-12` | `4 Pages`
-- `[`2024-02701`]` **[Safety Zone; Fireworks Scattering; San Francisco Bay, San Francisco, CA](https://www.indexdata.org/safety-zone-fireworks-scattering-san-francisco-bay-san-francisco-ca/)** — `2024-02-12` | `3 Pages`
-- `[`2024-02704`]` **[Safety Zones; Delaware River Dredging, Marcus Hook, PA](https://www.indexdata.org/safety-zones-delaware-river-dredging-marcus-hook-pa-4/)** — `2024-02-09` | `3 Pages`
-- `[`2024-02410`]` **[Great Lakes Pilotage Rates-2024 Annual Review](https://www.indexdata.org/great-lakes-pilotage-rates-2024-annual-review/)** — `2024-02-09` | `35 Pages`
-- `[`2024-02404`]` **[Safety Zones in Reentry Sites; Jacksonville, Florida](https://www.indexdata.org/safety-zones-in-reentry-sites-jacksonville-florida/)** — `2024-02-07` | `2 Pages`
-- `[`2024-02389`]` **[Drawbridge Operation Regulation; Okeechobee Waterway, Stuart, FL](https://www.indexdata.org/drawbridge-operation-regulation-okeechobee-waterway-stuart-fl-5/)** — `2024-02-06` | `2 Pages`
-- `[`2024-02187`]` **[Drawbridge Operation Regulation; Okeechobee Waterway, Stuart, FL](https://www.indexdata.org/drawbridge-operation-regulation-okeechobee-waterway-stuart-fl-6/)** — `2024-02-05` | `3 Pages`
-- `[`2024-02127`]` **[Safety Zone; Military Ocean Terminal Concord Safety Zone, Suisun Bay, Concord, CA](https://www.indexdata.org/safety-zone-military-ocean-terminal-concord-safety-zone-suisun-bay-concord-ca/)** — `2024-02-02` | `2 Pages`
-- `[`2024-02084`]` **[Drawbridge Operation Regulation; Atlantic Intracoastal Waterway, Jupiter, FL](https://www.indexdata.org/drawbridge-operation-regulation-atlantic-intracoastal-waterway-jupiter-fl-2/)** — `2024-02-02` | `2 Pages`
-- `[`2024-01857`]` **[Safety Zone; North Pacific Ocean, Dutch Harbor, AK](https://www.indexdata.org/safety-zone-north-pacific-ocean-dutch-harbor-ak/)** — `2024-01-30` | `3 Pages`
-- `[`2024-01548`]` **[Safety Zone; Atlantic Ocean, Virginia Beach, Virginia](https://www.indexdata.org/safety-zone-atlantic-ocean-virginia-beach-virginia/)** — `2024-01-26` | `3 Pages`
-- `[`2024-01546`]` **[Safety Zone; Coastal Virginia Offshore Wind-Commercial Wind Farm Project Area, Outer Continental Shelf, Lease OCS-A 0483, Offshore Virginia, Atlantic Ocean](https://www.indexdata.org/safety-zone-coastal-virginia-offshore-wind-commercial-wind-farm-project-area-outer-continental-shelf-lease-ocs-a-0483-offshore-virginia-atlantic-ocean-2/)** — `2024-01-26` | `10 Pages`
-- `[`2024-01499`]` **[Safety Zone; Ports of Los Angeles and Long Beach, San Pedro Bay, CA](https://www.indexdata.org/safety-zone-ports-of-los-angeles-and-long-beach-san-pedro-bay-ca/)** — `2024-01-25` | `3 Pages`
-- `[`2024-01497`]` **[Safety Zone; Choctawhatchee Bay, FL](https://www.indexdata.org/safety-zone-choctawhatchee-bay-fl-2/)** — `2024-01-25` | `3 Pages`
-- `[`2024-01450`]` **[Safety Zone; Ohio River Mile Markers 2.5-3, Brunot Island, PA](https://www.indexdata.org/safety-zone-ohio-river-mile-markers-2-5-3-brunot-island-pa/)** — `2024-01-25` | `3 Pages`
-- `[`2024-01417`]` **[Security Zone; Lower Mississippi River, Mile Marker 94 to 97 Above Head of Passes, New Orleans, LA](https://www.indexdata.org/security-zone-lower-mississippi-river-mile-marker-94-to-97-above-head-of-passes-new-orleans-la-3/)** — `2024-01-25` | `2 Pages`
-- `[`2024-01360`]` **[Drawbridge Operation Regulation; Mianus River, Greenwich, CT](https://www.indexdata.org/drawbridge-operation-regulation-mianus-river-greenwich-ct/)** — `2024-01-24` | `2 Pages`
-- `[`2024-01359`]` **[Drawbridge Operation Regulation; Housatonic River, Stratford, CT](https://www.indexdata.org/drawbridge-operation-regulation-housatonic-river-stratford-ct/)** — `2024-01-24` | `3 Pages`
-- `[`2024-01358`]` **[Drawbridge Operation Regulation; Saugatuck River, Westport, CT](https://www.indexdata.org/drawbridge-operation-regulation-saugatuck-river-westport-ct/)** — `2024-01-24` | `3 Pages`
-- `[`2024-01186`]` **[Safety Zones; Coast Guard Sector Ohio Valley Annual and Recurring Safety Zones Update](https://www.indexdata.org/safety-zones-coast-guard-sector-ohio-valley-annual-and-recurring-safety-zones-update-2/)** — `2024-01-23` | `8 Pages`
-- `[`2024-00757`]` **[Shipping Safety Fairways Along the Atlantic Coast](https://www.indexdata.org/shipping-safety-fairways-along-the-atlantic-coast-2/)** — `2024-01-19` | `27 Pages`
-- `[`2024-00875`]` **[Safety Zone; Storms With High Winds; Sector Maryland-National Capital Region Captain of the Port Zone](https://www.indexdata.org/safety-zone-storms-with-high-winds-sector-maryland-national-capital-region-captain-of-the-port-zone-2/)** — `2024-01-18` | `3 Pages`
-- `[`2024-00765`]` **[Special Local Regulations; Recurring Marine Events, Sector St. Petersburg](https://www.indexdata.org/special-local-regulations-recurring-marine-events-sector-st-petersburg-8/)** — `2024-01-17` | `2 Pages`
-- `[`2024-00694`]` **[Safety Zone; Little Potato Slough, Stockton, CA](https://www.indexdata.org/safety-zone-little-potato-slough-stockton-ca-2/)** — `2024-01-16` | `3 Pages`
-- `[`2024-00437`]` **[Safety Zone; North Pacific Ocean, Dutch Harbor, AK](https://www.indexdata.org/safety-zone-north-pacific-ocean-dutch-harbor-ak-2/)** — `2024-01-10` | `2 Pages`
-- `[`2024-00004`]` **[Safety Zone; North Pacific Ocean, Dutch Harbor, AK](https://www.indexdata.org/safety-zone-north-pacific-ocean-dutch-harbor-ak-3/)** — `2024-01-04` | `2 Pages`
-- `[`C1-2023-25026`]` **[2022 Liquid Chemical Categorization Updates](https://www.indexdata.org/2022-liquid-chemical-categorization-updates/)** — `2023-12-29` | `2 Pages`
-- `[`2023-28757`]` **[Safety Zone; Fireworks Display, Pacific Ocean, Westport, WA](https://www.indexdata.org/safety-zone-fireworks-display-pacific-ocean-westport-wa/)** — `2023-12-29` | `3 Pages`
-- `[`2023-28756`]` **[Safety Zone; Laguna Madre, South Padre Island, TX](https://www.indexdata.org/safety-zone-laguna-madre-south-padre-island-tx-7/)** — `2023-12-29` | `3 Pages`
-- `[`2023-28656`]` **[Establish Anchorage Ground; Rice Island Anchorage, Columbia River, Oregon and Washington](https://www.indexdata.org/establish-anchorage-ground-rice-island-anchorage-columbia-river-oregon-and-washington-2/)** — `2023-12-28` | `3 Pages`
-- `[`2023-28654`]` **[Establish Anchorage Ground; Crims Island Anchorage, Columbia River, Oregon and Washington](https://www.indexdata.org/establish-anchorage-ground-crims-island-anchorage-columbia-river-oregon-and-washington/)** — `2023-12-28` | `3 Pages`
-- `[`2023-28652`]` **[Establish Anchorage Ground; Port Westward Anchorage, Columbia River, Oregon and Washington](https://www.indexdata.org/establish-anchorage-ground-port-westward-anchorage-columbia-river-oregon-and-washington-3/)** — `2023-12-28` | `3 Pages`
-- `[`2023-28650`]` **[Safety Zone; Erie Canal, North Tonawanda, NY](https://www.indexdata.org/safety-zone-erie-canal-north-tonawanda-ny-3/)** — `2023-12-28` | `3 Pages`
-- `[`2023-28645`]` **[Drawbridge Operation Regulation; River Rouge, Detroit, MI](https://www.indexdata.org/drawbridge-operation-regulation-river-rouge-detroit-mi/)** — `2023-12-28` | `3 Pages`
-- `[`2023-28632`]` **[Safety Zone; Marina Del Rey, California](https://www.indexdata.org/safety-zone-marina-del-rey-california-2/)** — `2023-12-28` | `3 Pages`
-- `[`2023-28631`]` **[Safety Zone; Marina del Rey, California](https://www.indexdata.org/safety-zone-marina-del-rey-california/)** — `2023-12-28` | `2 Pages`
-- `[`2023-28112`]` **[User Fees for Inspected Towing Vessels](https://www.indexdata.org/user-fees-for-inspected-towing-vessels/)** — `2023-12-28` | `14 Pages`
-- `[`2023-28146`]` **[Drawbridge Operation Regulation; Turner Cut, Near Stockton, CA](https://www.indexdata.org/drawbridge-operation-regulation-turner-cut-near-stockton-ca/)** — `2023-12-21` | `3 Pages`
-- `[`2023-28103`]` **[Coast Guard Sector Sault Sainte Marie; Sector Name Conforming Amendment](https://www.indexdata.org/coast-guard-sector-sault-sainte-marie-sector-name-conforming-amendment/)** — `2023-12-21` | `3 Pages`
-- `[`2023-28001`]` **[Safety Zone; Laguna de Lobina, Culebra, Puerto Rico](https://www.indexdata.org/safety-zone-laguna-de-lobina-culebra-puerto-rico/)** — `2023-12-20` | `3 Pages`
-- `[`2023-27943`]` **[Coast Guard Sector Buffalo; Sector Name Conforming Amendment](https://www.indexdata.org/coast-guard-sector-buffalo-sector-name-conforming-amendment/)** — `2023-12-20` | `3 Pages`
-- `[`2023-27842`]` **[Safety Zone; Lower Mississippi River, Mile Markers 94 to 97 Above Head of Passes, New Orleans, LA](https://www.indexdata.org/safety-zone-lower-mississippi-river-mile-markers-94-to-97-above-head-of-passes-new-orleans-la/)** — `2023-12-19` | `2 Pages`
-- `[`2023-27774`]` **[Safety Zone; South Fork Wind Farm Project Area, Outer Continental Shelf, Lease OCS-A 0517, Offshore Rhode Island, Atlantic Ocean](https://www.indexdata.org/safety-zone-south-fork-wind-farm-project-area-outer-continental-shelf-lease-ocs-a-0517-offshore-rhode-island-atlantic-ocean/)** — `2023-12-19` | `4 Pages`
-- `[`2023-27757`]` **[Safety Zone, Illinois River MM 165-166, Peoria, IL](https://www.indexdata.org/safety-zone-illinois-river-mm-165-166-peoria-il/)** — `2023-12-18` | `3 Pages`
-- `[`2023-27738`]` **[Safety Zone; Upper Galveston Bay, Kemah, TX](https://www.indexdata.org/safety-zone-upper-galveston-bay-kemah-tx-4/)** — `2023-12-18` | `2 Pages`
-- `[`2023-27617`]` **[Drawbridge Operation Regulation; Atlantic Intracoastal Waterway, Savannah, GA](https://www.indexdata.org/drawbridge-operation-regulation-atlantic-intracoastal-waterway-savannah-ga/)** — `2023-12-15` | `2 Pages`
-- `[`2023-27507`]` **[Safety Zone; Annual Fireworks Displays and Other Events in the Eighth Coast Guard District Requiring Safety Zones](https://www.indexdata.org/safety-zone-annual-fireworks-displays-and-other-events-in-the-eighth-coast-guard-district-requiring-safety-zones-2/)** — `2023-12-14` | `2 Pages`
-- `[`2023-27385`]` **[Drawbridge Operation Regulation; Saginaw River, Bay City, MI](https://www.indexdata.org/drawbridge-operation-regulation-saginaw-river-bay-city-mi/)** — `2023-12-13` | `3 Pages`
-- `[`2023-27306`]` **[Special Local Regulations; Sector Ohio Valley Annual and Recurring Special Local Regulations](https://www.indexdata.org/special-local-regulations-sector-ohio-valley-annual-and-recurring-special-local-regulations-2/)** — `2023-12-13` | `7 Pages`
-- `[`2023-27090`]` **[Safety Zone; Fireworks Display; Hood River, Hood River, Oregon](https://www.indexdata.org/safety-zone-fireworks-display-hood-river-hood-river-oregon/)** — `2023-12-12` | `3 Pages`
-- `[`2023-27036`]` **[Safety Zone; Kaneohe Bay, Oahu, HI-Navy P8 Aircraft Salvage Operations](https://www.indexdata.org/safety-zone-kaneohe-bay-oahu-hi-navy-p8-aircraft-salvage-operations/)** — `2023-12-12` | `3 Pages`
-- `[`2023-27038`]` **[Special Local Regulation; Lake Havasu, Lake Havasu City, AZ](https://www.indexdata.org/special-local-regulation-lake-havasu-lake-havasu-city-az-5/)** — `2023-12-08` | `3 Pages`
-- `[`2023-26986`]` **[Drawbridge Operation Regulation; Atlantic Intracoastal Waterway, Addison Point, FL](https://www.indexdata.org/drawbridge-operation-regulation-atlantic-intracoastal-waterway-addison-point-fl/)** — `2023-12-08` | `2 Pages`
-- `[`2023-26808`]` **[Safety Zone; Lahaina Boat Basin, Maui, HI-Emergency Operations and Port Recovery](https://www.indexdata.org/safety-zone-lahaina-boat-basin-maui-hi-emergency-operations-and-port-recovery/)** — `2023-12-08` | `3 Pages`
-- `[`2023-26850`]` **[Drawbridge Operation Regulation; Okeechobee Waterway, Stuart, FL](https://www.indexdata.org/drawbridge-operation-regulation-okeechobee-waterway-stuart-fl-7/)** — `2023-12-07` | `2 Pages`
-- `[`2023-26844`]` **[Special Local Regulations; Marine Events Within the Captain of the Port Charleston](https://www.indexdata.org/special-local-regulations-marine-events-within-the-captain-of-the-port-charleston-4/)** — `2023-12-07` | `2 Pages`
-- `[`2023-26675`]` **[Safety Zone; Fireworks Display, Pacific Ocean, Westport, WA](https://www.indexdata.org/safety-zone-fireworks-display-pacific-ocean-westport-wa-2/)** — `2023-12-05` | `3 Pages`
 
 ### [Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-communications-commission/](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
@@ -1124,6 +1122,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-co
 ### [Office of the Secretary](https://www.indexdata.org/united-states/office-of-the-secretary/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/office-of-the-secretary/](https://www.indexdata.org/united-states/office-of-the-secretary/) | [RSS Feed](https://www.indexdata.org/united-states/office-of-the-secretary/feed/)
 
+- `[`2024-05583`]` **[Disadvantaged Business Enterprise and Airport Concession Disadvantaged Business Enterprise Program Implementation Modifications](https://www.indexdata.org/disadvantaged-business-enterprise-and-airport-concession-disadvantaged-business-enterprise-program-implementation-modifications/)** — `2024-04-09` | `82 Pages`
 - `[`2024-07034`]` **[Petitions for Rulemaking, Amendment, or Repeal; Technical Amendment](https://www.indexdata.org/petitions-for-rulemaking-amendment-or-repeal-technical-amendment/)** — `2024-04-04` | `2 Pages`
 - `[`2024-05428`]` **[Semiannual Agenda of Regulations](https://www.indexdata.org/semiannual-agenda-of-regulations-2/)** — `2024-03-14` | `5 Pages`
 - `[`2024-05142`]` **[Privacy Act of 1974; Implementation](https://www.indexdata.org/privacy-act-of-1974-implementation-19/)** — `2024-03-12` | `3 Pages`
@@ -1189,7 +1188,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/fish-and-w
 - `[`2023-27966`]` **[Endangered and Threatened Wildlife and Plants; Ten Species Not Warranted for Listing as Endangered or Threatened Species](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-ten-species-not-warranted-for-listing-as-endangered-or-threatened-species/)** — `2023-12-20` | `6 Pages`
 - `[`2023-27741`]` **[Endangered and Threatened Wildlife and Plants; Endangered Species Status for West Virginia Spring Salamander and Designation of Critical Habitat](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-endangered-species-status-for-west-virginia-spring-salamander-and-designation-of-critical-habitat-2/)** — `2023-12-20` | `24 Pages`
 - `[`2023-26853`]` **[Endangered and Threatened Wildlife and Plants; Endangered Species Status for the Toothless Blindcat and the Widemouth Blindcat; Extension of Comment Period](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-endangered-species-status-for-the-toothless-blindcat-and-the-widemouth-blindcat-extension-of-comment-period/)** — `2023-12-07` | `2 Pages`
-- `[`2023-26579`]` **[Endangered and Threatened Wildlife and Plants: Threatened Status With Section 4(d) Rule for the Northern and Southern Distinct Population Segments of the Western Spadefoot](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-threatened-status-with-section-4d-rule-for-the-northern-and-southern-distinct-population-segments-of-the-western-spadefoot/)** — `2023-12-05` | `27 Pages`
 
 ### [Energy Department](https://www.indexdata.org/united-states/energy-department/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/energy-department/](https://www.indexdata.org/united-states/energy-department/) | [RSS Feed](https://www.indexdata.org/united-states/energy-department/feed/)
@@ -1349,28 +1347,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/nuclear-re
 - `[`2023-27961`]` **[Draft Regulatory Guide: Installation, Inspection, and Testing for Class 1E Power, Instrumentation, and Control Equipment at Production and Utilization Facilities](https://www.indexdata.org/draft-regulatory-guide-installation-inspection-and-testing-for-class-1e-power-instrumentation-and-control-equipment-at-production-and-utilization-facilities/)** — `2023-12-20` | `2 Pages`
 - `[`2023-27070`]` **[Regulatory Guide: Damping Values for Seismic Design of Nuclear Power Plants](https://www.indexdata.org/regulatory-guide-damping-values-for-seismic-design-of-nuclear-power-plants/)** — `2023-12-11` | `2 Pages`
 
-### [Veterans Affairs Department](https://www.indexdata.org/united-states/veterans-affairs-department/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/veterans-affairs-department/](https://www.indexdata.org/united-states/veterans-affairs-department/) | [RSS Feed](https://www.indexdata.org/united-states/veterans-affairs-department/feed/)
-
-- `[`2024-07040`]` **[Instructions for Determining Eligibility for In Vitro Fertilization (IVF) Benefit](https://www.indexdata.org/instructions-for-determining-eligibility-for-in-vitro-fertilization-ivf-benefit/)** — `2024-04-04` | `4 Pages`
-- `[`2024-05138`]` **[Schedule for Rating Disabilities: The Digestive System](https://www.indexdata.org/schedule-for-rating-disabilities-the-digestive-system/)** — `2024-03-20` | `20 Pages`
-- `[`2024-04895`]` **[Clarification of VA's Processing of Survivors Benefits Claims](https://www.indexdata.org/clarification-of-vas-processing-of-survivors-benefits-claims-2/)** — `2024-03-11` | `5 Pages`
-- `[`2024-04884`]` **[Loan Guaranty: Revisions to VA-Guaranteed or Insured Interest Rate Reduction Refinancing Loans](https://www.indexdata.org/loan-guaranty-revisions-to-va-guaranteed-or-insured-interest-rate-reduction-refinancing-loans/)** — `2024-03-07` | `6 Pages`
-- `[`2024-04202`]` **[Processing Applications for Health Care, Sergeant First Class Heath Robinson Honoring Our Promise To Address Comprehensive Toxics Act of 2022, or the Honoring Our PACT Act of 2022](https://www.indexdata.org/processing-applications-for-health-care-sergeant-first-class-heath-robinson-honoring-our-promise-to-address-comprehensive-toxics-act-of-2022-or-the-honoring-our-pact-act-of-2022/)** — `2024-03-05` | `2 Pages`
-- `[`2024-04442`]` **[Agency Ethics Officials](https://www.indexdata.org/agency-ethics-officials/)** — `2024-03-04` | `2 Pages`
-- `[`2024-04275`]` **[Reproductive Health Services](https://www.indexdata.org/reproductive-health-services-3/)** — `2024-03-04` | `24 Pages`
-- `[`2024-03127`]` **[Beneficiary Travel and Special Mode Transportation Under 38 U.S.C. 111 Within the United States](https://www.indexdata.org/beneficiary-travel-and-special-mode-transportation-under-38-u-s-c-111-within-the-united-states/)** — `2024-02-15` | `2 Pages`
-- `[`2024-02590`]` **[Updating VA Adjudication Regulations for Disability or Death Benefit Claims Related to Exposure to Certain Herbicide Agents](https://www.indexdata.org/updating-va-adjudication-regulations-for-disability-or-death-benefit-claims-related-to-exposure-to-certain-herbicide-agents/)** — `2024-02-12` | `11 Pages`
-- `[`2024-02183`]` **[Outer Burial Receptacles](https://www.indexdata.org/outer-burial-receptacles-2/)** — `2024-02-06` | `6 Pages`
-- `[`2024-00629`]` **[85/15 Rule Calculations, Waiver Criteria, and Reports](https://www.indexdata.org/85-15-rule-calculations-waiver-criteria-and-reports/)** — `2024-01-16` | `10 Pages`
-- `[`2024-00353`]` **[Federal Civil Penalties Inflation Adjustment Act Amendments](https://www.indexdata.org/federal-civil-penalties-inflation-adjustment-act-amendments-2/)** — `2024-01-10` | `3 Pages`
-- `[`2023-28726`]` **[Changes in Rates VA Pays for Special Modes of Transportation; Delay of Effective Date](https://www.indexdata.org/changes-in-rates-va-pays-for-special-modes-of-transportation-delay-of-effective-date/)** — `2023-12-29` | `2 Pages`
-- `[`2023-28241`]` **[Exceptions to Applying the Bilateral Factor in VA Disability Calculations](https://www.indexdata.org/exceptions-to-applying-the-bilateral-factor-in-va-disability-calculations/)** — `2023-12-27` | `3 Pages`
-- `[`2023-28100`]` **[Fee Reasonableness Reviews; Effect of Loss of Accreditation on Direct Payment](https://www.indexdata.org/fee-reasonableness-reviews-effect-of-loss-of-accreditation-on-direct-payment-2/)** — `2023-12-21` | `6 Pages`
-- `[`2023-27176`]` **[Active Service Pay](https://www.indexdata.org/active-service-pay/)** — `2023-12-12` | `5 Pages`
-- `[`2023-27068`]` **[Loan Guaranty: Minimum Property Requirements for VA-Guaranteed and Direct Loans](https://www.indexdata.org/loan-guaranty-minimum-property-requirements-for-va-guaranteed-and-direct-loans/)** — `2023-12-11` | `3 Pages`
-- `[`2023-26625`]` **[VA Veteran Readiness and Employment Program: Removal of Regulation Regarding Repayment of Training and Rehabilitation Supplies](https://www.indexdata.org/va-veteran-readiness-and-employment-program-removal-of-regulation-regarding-repayment-of-training-and-rehabilitation-supplies/)** — `2023-12-05` | `3 Pages`
-
 ### [Education Department](https://www.indexdata.org/united-states/education-department/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/education-department/](https://www.indexdata.org/united-states/education-department/) | [RSS Feed](https://www.indexdata.org/united-states/education-department/feed/)
 
@@ -1412,6 +1388,27 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-tr
 - `[`2023-28669`]` **[Trade Regulation Rule on Unfair or Deceptive Fees](https://www.indexdata.org/trade-regulation-rule-on-unfair-or-deceptive-fees-3/)** — `2024-01-02` | `2 Pages`
 - `[`2023-26966`]` **[Care Labeling Rule](https://www.indexdata.org/care-labeling-rule/)** — `2023-12-08` | `2 Pages`
 - `[`2023-26946`]` **[Negative Option Rule](https://www.indexdata.org/negative-option-rule-2/)** — `2023-12-08` | `5 Pages`
+
+### [Veterans Affairs Department](https://www.indexdata.org/united-states/veterans-affairs-department/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/veterans-affairs-department/](https://www.indexdata.org/united-states/veterans-affairs-department/) | [RSS Feed](https://www.indexdata.org/united-states/veterans-affairs-department/feed/)
+
+- `[`2024-07040`]` **[Instructions for Determining Eligibility for In Vitro Fertilization (IVF) Benefit](https://www.indexdata.org/instructions-for-determining-eligibility-for-in-vitro-fertilization-ivf-benefit/)** — `2024-04-04` | `4 Pages`
+- `[`2024-05138`]` **[Schedule for Rating Disabilities: The Digestive System](https://www.indexdata.org/schedule-for-rating-disabilities-the-digestive-system/)** — `2024-03-20` | `20 Pages`
+- `[`2024-04895`]` **[Clarification of VA's Processing of Survivors Benefits Claims](https://www.indexdata.org/clarification-of-vas-processing-of-survivors-benefits-claims-2/)** — `2024-03-11` | `5 Pages`
+- `[`2024-04884`]` **[Loan Guaranty: Revisions to VA-Guaranteed or Insured Interest Rate Reduction Refinancing Loans](https://www.indexdata.org/loan-guaranty-revisions-to-va-guaranteed-or-insured-interest-rate-reduction-refinancing-loans/)** — `2024-03-07` | `6 Pages`
+- `[`2024-04202`]` **[Processing Applications for Health Care, Sergeant First Class Heath Robinson Honoring Our Promise To Address Comprehensive Toxics Act of 2022, or the Honoring Our PACT Act of 2022](https://www.indexdata.org/processing-applications-for-health-care-sergeant-first-class-heath-robinson-honoring-our-promise-to-address-comprehensive-toxics-act-of-2022-or-the-honoring-our-pact-act-of-2022/)** — `2024-03-05` | `2 Pages`
+- `[`2024-04442`]` **[Agency Ethics Officials](https://www.indexdata.org/agency-ethics-officials/)** — `2024-03-04` | `2 Pages`
+- `[`2024-04275`]` **[Reproductive Health Services](https://www.indexdata.org/reproductive-health-services-3/)** — `2024-03-04` | `24 Pages`
+- `[`2024-03127`]` **[Beneficiary Travel and Special Mode Transportation Under 38 U.S.C. 111 Within the United States](https://www.indexdata.org/beneficiary-travel-and-special-mode-transportation-under-38-u-s-c-111-within-the-united-states/)** — `2024-02-15` | `2 Pages`
+- `[`2024-02590`]` **[Updating VA Adjudication Regulations for Disability or Death Benefit Claims Related to Exposure to Certain Herbicide Agents](https://www.indexdata.org/updating-va-adjudication-regulations-for-disability-or-death-benefit-claims-related-to-exposure-to-certain-herbicide-agents/)** — `2024-02-12` | `11 Pages`
+- `[`2024-02183`]` **[Outer Burial Receptacles](https://www.indexdata.org/outer-burial-receptacles-2/)** — `2024-02-06` | `6 Pages`
+- `[`2024-00629`]` **[85/15 Rule Calculations, Waiver Criteria, and Reports](https://www.indexdata.org/85-15-rule-calculations-waiver-criteria-and-reports/)** — `2024-01-16` | `10 Pages`
+- `[`2024-00353`]` **[Federal Civil Penalties Inflation Adjustment Act Amendments](https://www.indexdata.org/federal-civil-penalties-inflation-adjustment-act-amendments-2/)** — `2024-01-10` | `3 Pages`
+- `[`2023-28726`]` **[Changes in Rates VA Pays for Special Modes of Transportation; Delay of Effective Date](https://www.indexdata.org/changes-in-rates-va-pays-for-special-modes-of-transportation-delay-of-effective-date/)** — `2023-12-29` | `2 Pages`
+- `[`2023-28241`]` **[Exceptions to Applying the Bilateral Factor in VA Disability Calculations](https://www.indexdata.org/exceptions-to-applying-the-bilateral-factor-in-va-disability-calculations/)** — `2023-12-27` | `3 Pages`
+- `[`2023-28100`]` **[Fee Reasonableness Reviews; Effect of Loss of Accreditation on Direct Payment](https://www.indexdata.org/fee-reasonableness-reviews-effect-of-loss-of-accreditation-on-direct-payment-2/)** — `2023-12-21` | `6 Pages`
+- `[`2023-27176`]` **[Active Service Pay](https://www.indexdata.org/active-service-pay/)** — `2023-12-12` | `5 Pages`
+- `[`2023-27068`]` **[Loan Guaranty: Minimum Property Requirements for VA-Guaranteed and Direct Loans](https://www.indexdata.org/loan-guaranty-minimum-property-requirements-for-va-guaranteed-and-direct-loans/)** — `2023-12-11` | `3 Pages`
 
 ### [Centers for Medicare & Medicaid Services](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/) | [RSS Feed](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/feed/)
@@ -1608,6 +1605,18 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/homeland-s
 - `[`2024-00645`]` **[Guam-Commonwealth of the Northern Mariana Islands (CNMI) Visa Waiver Program Automation and Electronic Travel Authorization; Creation of CNMI Economic Vitality & Security Travel Authorization Program (EVS-TAP)](https://www.indexdata.org/guam-commonwealth-of-the-northern-mariana-islands-cnmi-visa-waiver-program-automation-and-electronic-travel-authorization-creation-of-cnmi-economic-vitality-security-travel-authorization-program/)** — `2024-01-18` | `33 Pages`
 - `[`2023-28529`]` **[Adjustment to Premium Processing Fees](https://www.indexdata.org/adjustment-to-premium-processing-fees-2/)** — `2023-12-28` | `12 Pages`
 
+### [Alcohol and Tobacco Tax and Trade Bureau](https://www.indexdata.org/united-states/alcohol-and-tobacco-tax-and-trade-bureau/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/alcohol-and-tobacco-tax-and-trade-bureau/](https://www.indexdata.org/united-states/alcohol-and-tobacco-tax-and-trade-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/alcohol-and-tobacco-tax-and-trade-bureau/feed/)
+
+- `[`2024-07395`]` **[Establishment of the Comptche Viticultural Area](https://www.indexdata.org/establishment-of-the-comptche-viticultural-area/)** — `2024-04-08` | `4 Pages`
+- `[`2024-05476`]` **[Establishment of the Contra Costa Viticultural Area and Modification of the San Francisco Bay and Central Coast Viticultural Areas](https://www.indexdata.org/establishment-of-the-contra-costa-viticultural-area-and-modification-of-the-san-francisco-bay-and-central-coast-viticultural-areas/)** — `2024-03-15` | `6 Pages`
+- `[`2024-01877`]` **[Expansion of the Red Hills Lake County Viticultural Area](https://www.indexdata.org/expansion-of-the-red-hills-lake-county-viticultural-area/)** — `2024-02-05` | `3 Pages`
+- `[`2024-00887`]` **[Civil Monetary Penalty Inflation Adjustment-Alcoholic Beverage Labeling Act](https://www.indexdata.org/civil-monetary-penalty-inflation-adjustment-alcoholic-beverage-labeling-act-2/)** — `2024-01-18` | `2 Pages`
+- `[`2024-00060`]` **[Proposed Establishment of the Nashoba Valley Viticultural Area](https://www.indexdata.org/proposed-establishment-of-the-nashoba-valley-viticultural-area/)** — `2024-01-05` | `5 Pages`
+- `[`2024-00059`]` **[Proposed Establishment of the Conneaut Creek Viticultural Area](https://www.indexdata.org/proposed-establishment-of-the-conneaut-creek-viticultural-area/)** — `2024-01-05` | `5 Pages`
+- `[`2024-00058`]` **[Proposed Establishment of the Tryon Foothills Viticultural Area](https://www.indexdata.org/proposed-establishment-of-the-tryon-foothills-viticultural-area/)** — `2024-01-05` | `6 Pages`
+- `[`2024-00057`]` **[Proposed Renaming of the Mendocino Ridge Viticultural Area](https://www.indexdata.org/proposed-renaming-of-the-mendocino-ridge-viticultural-area/)** — `2024-01-05` | `4 Pages`
+
 ### [Comptroller of the Currency](https://www.indexdata.org/united-states/comptroller-of-the-currency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/comptroller-of-the-currency/](https://www.indexdata.org/united-states/comptroller-of-the-currency/) | [RSS Feed](https://www.indexdata.org/united-states/comptroller-of-the-currency/feed/)
 
@@ -1632,6 +1641,18 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-mo
 - `[`2024-00262`]` **[Fees for the Unified Carrier Registration Plan and Agreement](https://www.indexdata.org/fees-for-the-unified-carrier-registration-plan-and-agreement-5/)** — `2024-01-09` | `7 Pages`
 - `[`2024-00016`]` **[General Technical, Organizational, Conforming, and Correcting Amendments to the Federal Motor Carrier Safety Regulations; Correction](https://www.indexdata.org/general-technical-organizational-conforming-and-correcting-amendments-to-the-federal-motor-carrier-safety-regulations-correction/)** — `2024-01-05` | `2 Pages`
 
+### [Personnel Management Office](https://www.indexdata.org/united-states/personnel-management-office/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/personnel-management-office/](https://www.indexdata.org/united-states/personnel-management-office/) | [RSS Feed](https://www.indexdata.org/united-states/personnel-management-office/feed/)
+
+- `[`2024-06815`]` **[Upholding Civil Service Protections and Merit System Principles](https://www.indexdata.org/upholding-civil-service-protections-and-merit-system-principles/)** — `2024-04-09` | `68 Pages`
+- `[`2024-02402`]` **[Bar to Appointment of Persons Who Fail To Register Under Selective Service Law](https://www.indexdata.org/bar-to-appointment-of-persons-who-fail-to-register-under-selective-service-law/)** — `2024-02-07` | `9 Pages`
+- `[`2024-01940`]` **[Federal Employees Health Benefits Program: Modification of Effective Date of Coverage for Employees With an Initial Opportunity To Enroll](https://www.indexdata.org/federal-employees-health-benefits-program-modification-of-effective-date-of-coverage-for-employees-with-an-initial-opportunity-to-enroll/)** — `2024-02-01` | `5 Pages`
+- `[`2024-01337`]` **[Advancing Pay Equity in Governmentwide Pay Systems](https://www.indexdata.org/advancing-pay-equity-in-governmentwide-pay-systems/)** — `2024-01-30` | `21 Pages`
+- `[`2024-01086`]` **[Prevailing Rate Systems; North American Industry Classification System Based Federal Wage System Wage Surveys](https://www.indexdata.org/prevailing-rate-systems-north-american-industry-classification-system-based-federal-wage-system-wage-surveys/)** — `2024-01-24` | `4 Pages`
+- `[`2024-01085`]` **[Program Fraud Civil Remedies: Civil Monetary Penalty Inflation Adjustment](https://www.indexdata.org/program-fraud-civil-remedies-civil-monetary-penalty-inflation-adjustment-2/)** — `2024-01-22` | `2 Pages`
+- `[`2023-28458`]` **[Time-Limited Promotions](https://www.indexdata.org/time-limited-promotions-2/)** — `2023-12-27` | `7 Pages`
+- `[`2023-26723`]` **[Appointment of Current and Former Land Management Employees](https://www.indexdata.org/appointment-of-current-and-former-land-management-employees/)** — `2023-12-06` | `6 Pages`
+
 ### [Postal Service](https://www.indexdata.org/united-states/postal-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/postal-service/](https://www.indexdata.org/united-states/postal-service/) | [RSS Feed](https://www.indexdata.org/united-states/postal-service/feed/)
 
@@ -1643,17 +1664,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/postal-ser
 - `[`2023-27760`]` **[International Mailing Services: Price Changes](https://www.indexdata.org/international-mailing-services-price-changes-4/)** — `2023-12-18` | `3 Pages`
 - `[`2023-27643`]` **[New Mailing Standards for Hazardous Materials Outer Packaging and Nonregulated Toxic Materials](https://www.indexdata.org/new-mailing-standards-for-hazardous-materials-outer-packaging-and-nonregulated-toxic-materials-2/)** — `2023-12-15` | `3 Pages`
 - `[`2023-26923`]` **[New Mailing Standards for Domestic Mailing Services Products](https://www.indexdata.org/new-mailing-standards-for-domestic-mailing-services-products-7/)** — `2023-12-08` | `4 Pages`
-
-### [Alcohol and Tobacco Tax and Trade Bureau](https://www.indexdata.org/united-states/alcohol-and-tobacco-tax-and-trade-bureau/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/alcohol-and-tobacco-tax-and-trade-bureau/](https://www.indexdata.org/united-states/alcohol-and-tobacco-tax-and-trade-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/alcohol-and-tobacco-tax-and-trade-bureau/feed/)
-
-- `[`2024-05476`]` **[Establishment of the Contra Costa Viticultural Area and Modification of the San Francisco Bay and Central Coast Viticultural Areas](https://www.indexdata.org/establishment-of-the-contra-costa-viticultural-area-and-modification-of-the-san-francisco-bay-and-central-coast-viticultural-areas/)** — `2024-03-15` | `6 Pages`
-- `[`2024-01877`]` **[Expansion of the Red Hills Lake County Viticultural Area](https://www.indexdata.org/expansion-of-the-red-hills-lake-county-viticultural-area/)** — `2024-02-05` | `3 Pages`
-- `[`2024-00887`]` **[Civil Monetary Penalty Inflation Adjustment-Alcoholic Beverage Labeling Act](https://www.indexdata.org/civil-monetary-penalty-inflation-adjustment-alcoholic-beverage-labeling-act-2/)** — `2024-01-18` | `2 Pages`
-- `[`2024-00060`]` **[Proposed Establishment of the Nashoba Valley Viticultural Area](https://www.indexdata.org/proposed-establishment-of-the-nashoba-valley-viticultural-area/)** — `2024-01-05` | `5 Pages`
-- `[`2024-00059`]` **[Proposed Establishment of the Conneaut Creek Viticultural Area](https://www.indexdata.org/proposed-establishment-of-the-conneaut-creek-viticultural-area/)** — `2024-01-05` | `5 Pages`
-- `[`2024-00058`]` **[Proposed Establishment of the Tryon Foothills Viticultural Area](https://www.indexdata.org/proposed-establishment-of-the-tryon-foothills-viticultural-area/)** — `2024-01-05` | `6 Pages`
-- `[`2024-00057`]` **[Proposed Renaming of the Mendocino Ridge Viticultural Area](https://www.indexdata.org/proposed-renaming-of-the-mendocino-ridge-viticultural-area/)** — `2024-01-05` | `4 Pages`
 
 ### [Employment and Training Administration](https://www.indexdata.org/united-states/employment-and-training-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/employment-and-training-administration/](https://www.indexdata.org/united-states/employment-and-training-administration/) | [RSS Feed](https://www.indexdata.org/united-states/employment-and-training-administration/feed/)
@@ -1676,17 +1686,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-hi
 - `[`2024-00373`]` **[National Performance Management Measures; Extenuating Circumstances, Highway Performance Monitoring System Data Field Names, Safety Performance Measure, Pavement Condition Measure, and Freight Performance Measure](https://www.indexdata.org/national-performance-management-measures-extenuating-circumstances-highway-performance-monitoring-system-data-field-names-safety-performance-measure-pavement-condition-measure-and-freight-perform-2/)** — `2024-01-25` | `16 Pages`
 - `[`2023-27178`]` **[National Standards for Traffic Control Devices; the Manual on Uniform Traffic Control Devices for Streets and Highways; Revision](https://www.indexdata.org/national-standards-for-traffic-control-devices-the-manual-on-uniform-traffic-control-devices-for-streets-and-highways-revision-2/)** — `2023-12-19` | `25 Pages`
 - `[`2023-26019`]` **[National Performance Management Measures; Assessing Performance of the National Highway System, Greenhouse Gas Emissions Measure](https://www.indexdata.org/national-performance-management-measures-assessing-performance-of-the-national-highway-system-greenhouse-gas-emissions-measure-2/)** — `2023-12-07` | `31 Pages`
-
-### [Personnel Management Office](https://www.indexdata.org/united-states/personnel-management-office/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/personnel-management-office/](https://www.indexdata.org/united-states/personnel-management-office/) | [RSS Feed](https://www.indexdata.org/united-states/personnel-management-office/feed/)
-
-- `[`2024-02402`]` **[Bar to Appointment of Persons Who Fail To Register Under Selective Service Law](https://www.indexdata.org/bar-to-appointment-of-persons-who-fail-to-register-under-selective-service-law/)** — `2024-02-07` | `9 Pages`
-- `[`2024-01940`]` **[Federal Employees Health Benefits Program: Modification of Effective Date of Coverage for Employees With an Initial Opportunity To Enroll](https://www.indexdata.org/federal-employees-health-benefits-program-modification-of-effective-date-of-coverage-for-employees-with-an-initial-opportunity-to-enroll/)** — `2024-02-01` | `5 Pages`
-- `[`2024-01337`]` **[Advancing Pay Equity in Governmentwide Pay Systems](https://www.indexdata.org/advancing-pay-equity-in-governmentwide-pay-systems/)** — `2024-01-30` | `21 Pages`
-- `[`2024-01086`]` **[Prevailing Rate Systems; North American Industry Classification System Based Federal Wage System Wage Surveys](https://www.indexdata.org/prevailing-rate-systems-north-american-industry-classification-system-based-federal-wage-system-wage-surveys/)** — `2024-01-24` | `4 Pages`
-- `[`2024-01085`]` **[Program Fraud Civil Remedies: Civil Monetary Penalty Inflation Adjustment](https://www.indexdata.org/program-fraud-civil-remedies-civil-monetary-penalty-inflation-adjustment-2/)** — `2024-01-22` | `2 Pages`
-- `[`2023-28458`]` **[Time-Limited Promotions](https://www.indexdata.org/time-limited-promotions-2/)** — `2023-12-27` | `7 Pages`
-- `[`2023-26723`]` **[Appointment of Current and Former Land Management Employees](https://www.indexdata.org/appointment-of-current-and-former-land-management-employees/)** — `2023-12-06` | `6 Pages`
 
 ### [Small Business Administration](https://www.indexdata.org/united-states/small-business-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/small-business-administration/](https://www.indexdata.org/united-states/small-business-administration/) | [RSS Feed](https://www.indexdata.org/united-states/small-business-administration/feed/)
@@ -1933,6 +1932,13 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-ma
 - `[`2024-00354`]` **[Inflation Adjustment of Civil Monetary Penalties](https://www.indexdata.org/inflation-adjustment-of-civil-monetary-penalties-8/)** — `2024-01-10` | `2 Pages`
 - `[`2023-27783`]` **[Carrier Automated Tariffs](https://www.indexdata.org/carrier-automated-tariffs/)** — `2024-01-02` | `9 Pages`
 
+### [Federal Railroad Administration](https://www.indexdata.org/united-states/federal-railroad-administration/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-railroad-administration/](https://www.indexdata.org/united-states/federal-railroad-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-railroad-administration/feed/)
+
+- `[`2024-06625`]` **[Train Crew Size Safety Requirements](https://www.indexdata.org/train-crew-size-safety-requirements/)** — `2024-04-09` | `64 Pages`
+- `[`2024-01074`]` **[Emergency Escape Breathing Apparatus Standards](https://www.indexdata.org/emergency-escape-breathing-apparatus-standards-2/)** — `2024-01-26` | `23 Pages`
+- `[`2023-26133`]` **[Freight Car Safety Standards Implementing the Infrastructure Investment and Jobs Act](https://www.indexdata.org/freight-car-safety-standards-implementing-the-infrastructure-investment-and-jobs-act-2/)** — `2023-12-08` | `17 Pages`
+
 ### [Federal Reserve System](https://www.indexdata.org/united-states/federal-reserve-system/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-reserve-system/](https://www.indexdata.org/united-states/federal-reserve-system/) | [RSS Feed](https://www.indexdata.org/united-states/federal-reserve-system/feed/)
 
@@ -2000,12 +2006,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-em
 
 - `[`2024-02204`]` **[National Flood Insurance Program: Standard Flood Insurance Policy, Homeowner Flood Form](https://www.indexdata.org/national-flood-insurance-program-standard-flood-insurance-policy-homeowner-flood-form/)** — `2024-02-06` | `46 Pages`
 - `[`2024-00677`]` **[Individual Assistance Program Equity](https://www.indexdata.org/individual-assistance-program-equity/)** — `2024-01-22` | `136 Pages`
-
-### [Federal Railroad Administration](https://www.indexdata.org/united-states/federal-railroad-administration/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-railroad-administration/](https://www.indexdata.org/united-states/federal-railroad-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-railroad-administration/feed/)
-
-- `[`2024-01074`]` **[Emergency Escape Breathing Apparatus Standards](https://www.indexdata.org/emergency-escape-breathing-apparatus-standards-2/)** — `2024-01-26` | `23 Pages`
-- `[`2023-26133`]` **[Freight Car Safety Standards Implementing the Infrastructure Investment and Jobs Act](https://www.indexdata.org/freight-car-safety-standards-implementing-the-infrastructure-investment-and-jobs-act-2/)** — `2023-12-08` | `17 Pages`
 
 ### [Federal Transit Administration](https://www.indexdata.org/united-states/federal-transit-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-transit-administration/](https://www.indexdata.org/united-states/federal-transit-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-transit-administration/feed/)

@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,057` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,058` across `171` issuing authorities  
 **Catalog Volumes:** [Part 1](united-nations.md) | [Part 2](united-nations-part-2.md) | [Part 3](united-nations-part-3.md) | **[Part 4 (Current)]** | [Part 5](united-nations-part-5.md)  
-**Last Automated Sync:** `2026-12-02 11:59 UTC`
+**Last Automated Sync:** `2026-12-02 12:58 UTC`
 
 ---
 
@@ -16,7 +16,7 @@
 - **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,027` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 - **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`539` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
 - **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`510` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
-- **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`502` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
+- **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`503` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
 - **[UN General Assembly (UNGA)](https://www.indexdata.org/united-nations/un-general-assembly-unga/)** (`462` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-general-assembly-unga/) | [RSS Feed](https://www.indexdata.org/united-nations/un-general-assembly-unga/feed/)
 - **[UN Security Council (UNSC)](https://www.indexdata.org/united-nations/un-security-council-unsc/)** (`348` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-security-council-unsc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-security-council-unsc/feed/)
 - **[UN Human Rights Council & Treaty Bodies](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/)** (`270` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/feed/)
@@ -187,7 +187,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 4,501–6,000 of 7,057)
+## Indexed Statutory & Regulatory Dossiers (Records 4,501–6,000 of 7,058)
 
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
@@ -604,7 +604,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-a
 - `[`UN-A-RES-79-180`]` **[Combating intolerance, negative stereotyping, stigmatization, discrimination, incitement to violence and violence against persons, based on religion or belief — resolution](https://www.indexdata.org/a-res-79-180-combating-intolerance-negative-stereotyping-stigmatization-discrimination-incitement-to-violence-and-violence-against-persons-based-on-religion-or-belief-resolution/)** — `2024-12-19` | `6 Pages`
 - `[`UN-A-RES-79-179`]` **[Moratorium on the use of the death penalty — resolution](https://www.indexdata.org/a-res-79-179-moratorium-on-the-use-of-the-death-penalty-resolution/)** — `2024-12-19` | `5 Pages`
 - `[`UN-A-RES-79-177`]` **[The role of the Ombudsman and mediator institutions in the promotion and protection of human rights, good governance and the rule of law — resolution](https://www.indexdata.org/a-res-79-177-the-role-of-the-ombudsman-and-mediator-institutions-in-the-promotion-and-protection-of-human-rights-good-governance-and-the-rule-of-law-resolution/)** — `2024-12-19` | `6 Pages`
-- `[`UN-A-RES-79-174`]` **[Freedom of religion and belief — resolution](https://www.indexdata.org/a-res-79-174-freedom-of-religion-and-belief-resolution/)** — `2024-12-19` | `6 Pages`
 
 ### [UN General Assembly (UNGA)](https://www.indexdata.org/united-nations/un-general-assembly-unga/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-general-assembly-unga/](https://www.indexdata.org/united-nations/un-general-assembly-unga/) | [RSS Feed](https://www.indexdata.org/united-nations/un-general-assembly-unga/feed/)
@@ -1591,6 +1590,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/human-rig
 ### [Security Council](https://www.indexdata.org/united-nations/security-council/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/security-council/](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
 
+- `[`UN-S-2026-35`]` **[Letter dated 16 January 2026 from the Permanent Representative of the Bolivarian Republic of Venezuela to the United Nations addressed to the President of the Security Council](https://www.indexdata.org/s-2026-35-letter-dated-16-january-2026-from-the-permanent-representative-of-the-bolivarian-republic-of-venezuela-to-the-united-nations-addressed-to-the-president-of-the-security-council/)** — `2026-01-19` | `2 Pages`
 - `[`UN-S-2026-32`]` **[Letter dated 14 January 2026 from the Secretary-General addressed to the President of the Security Council](https://www.indexdata.org/s-2026-32-letter-dated-14-january-2026-from-the-secretary-general-addressed-to-the-president-of-the-security-council/)** — `2026-01-15` | `20 Pages`
 - `[`UN-S-2026-31`]` **[United Nations Integrated Office in Haiti — report of the Secretary-General](https://www.indexdata.org/s-2026-31-united-nations-integrated-office-in-haiti-report-of-the-secretary-general/)** — `2026-01-15` | `27 Pages`
 - `[`UN-S-2026-30`]` **[Letter dated 14 January 2026 from the Permanent Representative of the Islamic Republic of Iran to the United Nations addressed to the Secretary-General](https://www.indexdata.org/s-2026-30-letter-dated-14-january-2026-from-the-permanent-representative-of-the-islamic-republic-of-iran-to-the-united-nations-addressed-to-the-secretary-general/)** — `2026-01-14` | `2 Pages`

@@ -5,16 +5,16 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `3,646` across `109` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `3,647` across `109` issuing authorities  
 **Catalog Volumes:** [Part 1](united-kingdom.md) | **[Part 2 (Current)]** | [Part 3](united-kingdom-part-3.md)  
-**Last Automated Sync:** `2026-12-02 11:59 UTC`
+**Last Automated Sync:** `2026-12-02 12:58 UTC`
 
 ---
 
 ## Issuing Authorities in United Kingdom (109 Authorities)
 
 - **[HM Government Legislation](https://www.indexdata.org/united-kingdom/hm-government-legislation/)** (`501` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-government-legislation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government-legislation/feed/)
-- **[HM Treasury](https://www.indexdata.org/united-kingdom/hm-treasury/)** (`305` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-treasury/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-treasury/feed/)
+- **[HM Treasury](https://www.indexdata.org/united-kingdom/hm-treasury/)** (`306` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-treasury/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-treasury/feed/)
 - **[HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)** (`302` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
 - **[Ministry of Housing, Communities and Local Government](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/)** (`212` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/feed/)
 - **[Department for Transport](https://www.indexdata.org/united-kingdom/department-for-transport/)** (`199` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-transport/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-transport/feed/)
@@ -125,7 +125,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 3,646)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 3,647)
 
 ### [HM Government Legislation](https://www.indexdata.org/united-kingdom/hm-government-legislation/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-government-legislation/](https://www.indexdata.org/united-kingdom/hm-government-legislation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government-legislation/feed/)
@@ -1025,7 +1025,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 - `[`UKSI-2025-94`]` **[EDUCATION, ENGLAND](https://www.indexdata.org/education-england/)** — `2025-01-28` | `2 Pages`
 - `[`UKSI-2025-42`]` **[The School and Early Years Finance (England) Regulations 2025](https://www.indexdata.org/the-school-and-early-years-finance-england-regulations-2025/)** — `2025-01-16` | `72 Pages`
 - `[`UKSI-2024-1376`]` **[The Power to Award Degrees etc. (Warwickshire College) Order 2024](https://www.indexdata.org/the-power-to-award-degrees-etc-warwickshire-college-order-2024/)** — `2024-12-18` | `2 Pages`
-- `[`UKSI-2024-1375`]` **[The Power to Award Degrees etc. (Warwickshire College) Order of Council 2014 (Amendment) Order 2024](https://www.indexdata.org/the-power-to-award-degrees-etc-warwickshire-college-order-of-council-2014-amendment-order-2024/)** — `2024-12-18` | `2 Pages`
 
 ### [Home Office](https://www.indexdata.org/united-kingdom/home-office/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/home-office/](https://www.indexdata.org/united-kingdom/home-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/home-office/feed/)
@@ -1601,6 +1600,21 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/courts-an
 - `[`UK-JUD-132545`]` **[Courts and Tribunals Judiciary: Alexander Mulroney – Prevention of future deaths report – 2026-0396_published](https://www.indexdata.org/courts-and-tribunals-judiciary-alexander-mulroney-prevention-of-future-deaths-report-2026-0396_published/)** — `2026-10-30` | `3 Pages`
 - `[`UK-JUD-132541`]` **[Courts and Tribunals Judiciary: Use of AI for the Preparation of Court Document](https://www.indexdata.org/courts-and-tribunals-judiciary-use-of-ai-for-the-preparation-of-court-document/)** — `2026-10-30` | `50 Pages`
 
+### [Animal and Plant Health Agency](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/feed/)
+
+- `[`UK-DGOV-e769d17f-71f-d164c793-355`]` **[List of Type 2 (Long Journey) Authorised Transporters — Authorised Transporters December 2025](https://www.indexdata.org/list-of-type-2-long-journey-authorised-transporters-authorised-transporters-december-2025/)** — `2026-11-04` | `47 Pages`
+- `[`UK-DGOV-e769d17f-71f-c78ee5a5-ee6`]` **[List of Type 2 (Long Journey) Authorised Transporters — Authorised Transporters July 2022](https://www.indexdata.org/list-of-type-2-long-journey-authorised-transporters-authorised-transporters-july-2022/)** — `2026-11-04` | `15 Pages`
+- `[`UK-DGOV-e769d17f-71f-c3f2263a-285`]` **[List of Type 2 (Long Journey) Authorised Transporters — Authorised Transporters November 2026](https://www.indexdata.org/list-of-type-2-long-journey-authorised-transporters-authorised-transporters-november-2026/)** — `2026-11-04` | `43 Pages`
+- `[`UK-DGOV-e769d17f-71f-bff7fef2-e67`]` **[List of Type 2 (Long Journey) Authorised Transporters — Authorised Transporters October 2026](https://www.indexdata.org/list-of-type-2-long-journey-authorised-transporters-authorised-transporters-october-2026/)** — `2026-11-04` | `43 Pages`
+- `[`UK-DGOV-e769d17f-71f-be33b4c0-e4b`]` **[List of Type 2 (Long Journey) Authorised Transporters — Authorised Transporters February 2024](https://www.indexdata.org/list-of-type-2-long-journey-authorised-transporters-authorised-transporters-february-2024/)** — `2026-11-04` | `43 Pages`
+- `[`UK-DGOV-e769d17f-71f-bd9b3f3b-a4e`]` **[List of Type 2 (Long Journey) Authorised Transporters — Authorised Transporters July 2023](https://www.indexdata.org/list-of-type-2-long-journey-authorised-transporters-authorised-transporters-july-2023/)** — `2026-11-04` | `43 Pages`
+- `[`UK-DGOV-e769d17f-71f-bd8e903e-313`]` **[List of Type 2 (Long Journey) Authorised Transporters — Authorised Transporters January 2023](https://www.indexdata.org/list-of-type-2-long-journey-authorised-transporters-authorised-transporters-january-2023/)** — `2026-11-04` | `42 Pages`
+- `[`UK-DGOV-e769d17f-71f-bce5a969-36f`]` **[List of Type 2 (Long Journey) Authorised Transporters — Authorised Transporters May 2023](https://www.indexdata.org/list-of-type-2-long-journey-authorised-transporters-authorised-transporters-may-2023/)** — `2026-11-04` | `40 Pages`
+- `[`UK-DGOV-e769d17f-71f-b30cfcbd-fdb`]` **[List of Type 2 (Long Journey) Authorised Transporters — Authorised Transporters November 2022](https://www.indexdata.org/list-of-type-2-long-journey-authorised-transporters-authorised-transporters-november-2022/)** — `2026-11-04` | `43 Pages`
+- `[`UK-DGOV-e769d17f-71f-b307f3b6-809`]` **[List of Type 2 (Long Journey) Authorised Transporters — Authorised Transporters April 2026](https://www.indexdata.org/list-of-type-2-long-journey-authorised-transporters-authorised-transporters-april-2026/)** — `2026-11-04` | `44 Pages`
+- `[`UK-DGOV-e769d17f-71f-a96a8b1e-ab3`]` **[List of Type 2 (Long Journey) Authorised Transporters — Authorised Transporters October 2023](https://www.indexdata.org/list-of-type-2-long-journey-authorised-transporters-authorised-transporters-october-2023/)** — `2026-11-04` | `40 Pages`
+
 ### [Ministry of Defence](https://www.indexdata.org/united-kingdom/ministry-of-defence/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/ministry-of-defence/](https://www.indexdata.org/united-kingdom/ministry-of-defence/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-defence/feed/)
 
@@ -1615,20 +1629,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/ministry-
 - `[`UKSI-2026-21`]` **[The Armed Forces (Service Complaints) (Amendment) Regulations 2026](https://www.indexdata.org/the-armed-forces-service-complaints-amendment-regulations-2026/)** — `2026-01-07` | `2 Pages`
 - `[`UKSI-2025-1096`]` **[The Armed Forces Act 2006 (Continuation) Order 2025](https://www.indexdata.org/the-armed-forces-act-2006-continuation-order-2025/)** — `2025-10-15` | `2 Pages`
 - `[`UKPGA-2025-23`]` **[Armed Forces Commissioner Act 2025](https://www.indexdata.org/armed-forces-commissioner-act-2025/)** — `2025-09-03` | `20 Pages`
-
-### [Animal and Plant Health Agency](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/)
-Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/feed/)
-
-- `[`UK-DGOV-e769d17f-71f-c78ee5a5-ee6`]` **[List of Type 2 (Long Journey) Authorised Transporters — Authorised Transporters July 2022](https://www.indexdata.org/list-of-type-2-long-journey-authorised-transporters-authorised-transporters-july-2022/)** — `2026-11-04` | `15 Pages`
-- `[`UK-DGOV-e769d17f-71f-c3f2263a-285`]` **[List of Type 2 (Long Journey) Authorised Transporters — Authorised Transporters November 2026](https://www.indexdata.org/list-of-type-2-long-journey-authorised-transporters-authorised-transporters-november-2026/)** — `2026-11-04` | `43 Pages`
-- `[`UK-DGOV-e769d17f-71f-bff7fef2-e67`]` **[List of Type 2 (Long Journey) Authorised Transporters — Authorised Transporters October 2026](https://www.indexdata.org/list-of-type-2-long-journey-authorised-transporters-authorised-transporters-october-2026/)** — `2026-11-04` | `43 Pages`
-- `[`UK-DGOV-e769d17f-71f-be33b4c0-e4b`]` **[List of Type 2 (Long Journey) Authorised Transporters — Authorised Transporters February 2024](https://www.indexdata.org/list-of-type-2-long-journey-authorised-transporters-authorised-transporters-february-2024/)** — `2026-11-04` | `43 Pages`
-- `[`UK-DGOV-e769d17f-71f-bd9b3f3b-a4e`]` **[List of Type 2 (Long Journey) Authorised Transporters — Authorised Transporters July 2023](https://www.indexdata.org/list-of-type-2-long-journey-authorised-transporters-authorised-transporters-july-2023/)** — `2026-11-04` | `43 Pages`
-- `[`UK-DGOV-e769d17f-71f-bd8e903e-313`]` **[List of Type 2 (Long Journey) Authorised Transporters — Authorised Transporters January 2023](https://www.indexdata.org/list-of-type-2-long-journey-authorised-transporters-authorised-transporters-january-2023/)** — `2026-11-04` | `42 Pages`
-- `[`UK-DGOV-e769d17f-71f-bce5a969-36f`]` **[List of Type 2 (Long Journey) Authorised Transporters — Authorised Transporters May 2023](https://www.indexdata.org/list-of-type-2-long-journey-authorised-transporters-authorised-transporters-may-2023/)** — `2026-11-04` | `40 Pages`
-- `[`UK-DGOV-e769d17f-71f-b30cfcbd-fdb`]` **[List of Type 2 (Long Journey) Authorised Transporters — Authorised Transporters November 2022](https://www.indexdata.org/list-of-type-2-long-journey-authorised-transporters-authorised-transporters-november-2022/)** — `2026-11-04` | `43 Pages`
-- `[`UK-DGOV-e769d17f-71f-b307f3b6-809`]` **[List of Type 2 (Long Journey) Authorised Transporters — Authorised Transporters April 2026](https://www.indexdata.org/list-of-type-2-long-journey-authorised-transporters-authorised-transporters-april-2026/)** — `2026-11-04` | `44 Pages`
-- `[`UK-DGOV-e769d17f-71f-a96a8b1e-ab3`]` **[List of Type 2 (Long Journey) Authorised Transporters — Authorised Transporters October 2023](https://www.indexdata.org/list-of-type-2-long-journey-authorised-transporters-authorised-transporters-october-2023/)** — `2026-11-04` | `40 Pages`
 
 ### [Department for Environment, Food & Rural Affairs](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/feed/)
