@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,058` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,061` across `171` issuing authorities  
 **Catalog Volumes:** [Part 1](united-nations.md) | [Part 2](united-nations-part-2.md) | [Part 3](united-nations-part-3.md) | [Part 4](united-nations-part-4.md) | **[Part 5 (Current)]**  
-**Last Automated Sync:** `2026-12-02 12:58 UTC`
+**Last Automated Sync:** `2026-12-02 13:57 UTC`
 
 ---
 
@@ -22,7 +22,7 @@
 - **[UN Human Rights Council & Treaty Bodies](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/)** (`270` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/feed/)
 - **[UN Development Programme (UNDP)](https://www.indexdata.org/united-nations/un-development-programme-undp/)** (`250` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-development-programme-undp/) | [RSS Feed](https://www.indexdata.org/united-nations/un-development-programme-undp/feed/) | [Wikidata `Q161718`](https://www.wikidata.org/wiki/Q161718)
 - **[United Nations Secretariat](https://www.indexdata.org/united-nations/united-nations-secretariat/)** (`197` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/united-nations-secretariat/) | [RSS Feed](https://www.indexdata.org/united-nations/united-nations-secretariat/feed/)
-- **[UN High Commissioner for Refugees (UNHCR)](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/)** (`193` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/) | [RSS Feed](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/feed/) | [Wikidata `Q132551`](https://www.wikidata.org/wiki/Q132551)
+- **[UN High Commissioner for Refugees (UNHCR)](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/)** (`196` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/) | [RSS Feed](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/feed/) | [Wikidata `Q132551`](https://www.wikidata.org/wiki/Q132551)
 - **[UN Economic and Social Council (ECOSOC)](https://www.indexdata.org/united-nations/un-economic-and-social-council-ecosoc/)** (`100` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-economic-and-social-council-ecosoc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-economic-and-social-council-ecosoc/feed/)
 - **[UN Trade and Development (UNCTAD)](https://www.indexdata.org/united-nations/un-trade-and-development-unctad/)** (`96` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-trade-and-development-unctad/) | [RSS Feed](https://www.indexdata.org/united-nations/un-trade-and-development-unctad/feed/) | [Wikidata `Q182000`](https://www.wikidata.org/wiki/Q182000)
 - **[Programmes and Funds](https://www.indexdata.org/united-nations/programmes-and-funds/)** (`82` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/programmes-and-funds/) | [RSS Feed](https://www.indexdata.org/united-nations/programmes-and-funds/feed/)
@@ -187,7 +187,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 6,001–7,058 of 7,058)
+## Indexed Statutory & Regulatory Dossiers (Records 6,001–7,061 of 7,061)
 
 ### [UN Development Programme (UNDP)](https://www.indexdata.org/united-nations/un-development-programme-undp/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-development-programme-undp/](https://www.indexdata.org/united-nations/un-development-programme-undp/) | [RSS Feed](https://www.indexdata.org/united-nations/un-development-programme-undp/feed/)
@@ -578,6 +578,9 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-high-c
 - `[`UNHCR-HDX-1032`]` **[Estonia - Multi-Sector Needs Assessment (MSNA) - 2023](https://www.indexdata.org/estonia-multi-sector-needs-assessment-msna-2023/)** — `2024-09-23` | `221 Pages`
 - `[`UNHCR-HDX-1021`]` **[Ethiopia - Baseline-Endline Panel Survey of Refugee Cooperative Members in UNHCR Sub-office Operational Area of Melkadida, Ethiopia, 2023](https://www.indexdata.org/ethiopia-baseline-endline-panel-survey-of-refugee-cooperative-members-in-unhcr-sub-office-operational-area-of-melkadida-ethiopia-2023/)** — `2024-09-23` | `129 Pages`
 - `[`UNHCR-HDX-1023`]` **[Slovakia - Multi-Sector Needs Assessment (MSNA) - 2023](https://www.indexdata.org/slovakia-multi-sector-needs-assessment-msna-2023/)** — `2024-09-20` | `407 Pages`
+- `[`UNHCR-HDX-1041`]` **[Lithuania - Multi-Sector Needs Assessment (MSNA) - 2023](https://www.indexdata.org/lithuania-multi-sector-needs-assessment-msna-2023/)** — `2024-09-06` | `219 Pages`
+- `[`UNHCR-HDX-1040`]` **[Romania - Multi-Sector Needs Assessment (MSNA) - 2023](https://www.indexdata.org/romania-multi-sector-needs-assessment-msna-2023/)** — `2024-09-06` | `5 Pages`
+- `[`UNHCR-HDX-1038`]` **[Republic of Moldova - Multi-Sector Needs Assessment (MSNA) - 2023](https://www.indexdata.org/republic-of-moldova-multi-sector-needs-assessment-msna-2023/)** — `2024-09-06` | `367 Pages`
 - `[`UNHCR-HDX-1037`]` **[Hungary - Multi-Sector Needs Assessment (MSNA) - 2023](https://www.indexdata.org/hungary-multi-sector-needs-assessment-msna-2023/)** — `2024-09-06` | `358 Pages`
 - `[`UNHCR-HDX-1035`]` **[Latvia - Multi-Sector Needs Assessment (MSNA) - 2023](https://www.indexdata.org/latvia-multi-sector-needs-assessment-msna-2023/)** — `2024-09-06` | `205 Pages`
 - `[`UNHCR-HDX-1024`]` **[Czechia - Multi-Sector Needs Assessment (MSNA) - 2023](https://www.indexdata.org/czechia-multi-sector-needs-assessment-msna-2023/)** — `2024-09-06` | `390 Pages`
