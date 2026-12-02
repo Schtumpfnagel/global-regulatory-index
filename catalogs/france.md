@@ -5,14 +5,14 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/france/feed/](https://www.indexdata.org/france/feed/)  
 **Wikidata Sovereign Entity:** [`Q142`](https://www.wikidata.org/wiki/Q142)  
 **Governing Open-Government Framework:** *CRPA Art. L321-1 to L323-7 / Loi n° 2016-1321*  
-**Total Indexed Dossiers in France:** `763` across `19` issuing authorities  
-**Last Automated Sync:** `2026-12-02 17:32 UTC`
+**Total Indexed Dossiers in France:** `764` across `19` issuing authorities  
+**Last Automated Sync:** `2026-12-02 18:50 UTC`
 
 ---
 
 ## Issuing Authorities in France (19 Authorities)
 
-- **[Financial Markets Authority (Autorité des marchés financiers - AMF)](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/)** (`480` dossiers) — [Authority Archive](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/) | [RSS Feed](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/feed/)
+- **[Financial Markets Authority (Autorité des marchés financiers - AMF)](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/)** (`481` dossiers) — [Authority Archive](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/) | [RSS Feed](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/feed/)
 - **[French Agricultural Research Centre for International Development (CIRAD)](https://www.indexdata.org/france/french-agricultural-research-centre-for-international-development-cirad/)** (`57` dossiers) — [Authority Archive](https://www.indexdata.org/france/french-agricultural-research-centre-for-international-development-cirad/) | [RSS Feed](https://www.indexdata.org/france/french-agricultural-research-centre-for-international-development-cirad/feed/)
 - **[Banque de France](https://www.indexdata.org/france/banque-de-france/)** (`35` dossiers) — [Authority Archive](https://www.indexdata.org/france/banque-de-france/) | [RSS Feed](https://www.indexdata.org/france/banque-de-france/feed/)
 - **[National Institute of Statistics and Economic Studies (INSEE)](https://www.indexdata.org/france/national-institute-of-statistics-and-economic-studies-insee/)** (`34` dossiers) — [Authority Archive](https://www.indexdata.org/france/national-institute-of-statistics-and-economic-studies-insee/) | [RSS Feed](https://www.indexdata.org/france/national-institute-of-statistics-and-economic-studies-insee/feed/)
@@ -34,7 +34,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–763 of 763)
+## Indexed Statutory & Regulatory Dossiers (Records 1–764 of 764)
 
 ### [Financial Markets Authority (Autorité des marchés financiers - AMF)](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/)
 Canonical Authority Archive: [https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/) | [RSS Feed](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/feed/)
@@ -44,6 +44,7 @@ Canonical Authority Archive: [https://www.indexdata.org/france/financial-markets
 - `[`FR-INFOFI-116472_20261202`]` **[Kering Jewelry Day: Accelerating the jewelry journey — Inside Information](https://www.indexdata.org/kering-jewelry-day-accelerating-the-jewelry-journey-inside-information/)** — `2026-12-02` | `6 Pages`
 - `[`FR-INFOFI-116443_20261202`]` **[Press Release: Sanofi appoints Khadija Ben Hammada as Chief People Officer — Inside Information](https://www.indexdata.org/press-release-sanofi-appoints-khadija-ben-hammada-as-chief-people-officer-inside-information/)** — `2026-12-02` | `2 Pages`
 - `[`FR-INFOFI-116406_20261202`]` **[Transgene Appoints Guilhaume Debroas as Director of Investor Relations and Corporate Communication — Inside Information](https://www.indexdata.org/transgene-appoints-guilhaume-debroas-as-director-of-investor-relations-and-corporate-communication-inside-information/)** — `2026-12-02` | `2 Pages`
+- `[`FR-INFOFI-082515_20261202`]` **[MONTHLY NEWSLETTER - DECEMBER 2026 — Inside Information](https://www.indexdata.org/monthly-newsletter-december-2026-inside-information/)** — `2026-12-02` | `3 Pages`
 - `[`FR-INFOFI-170403_20261201`]` **[Inside Information / Operations of the issuer (acquisitions, sales...)](https://www.indexdata.org/inside-information-operations-of-the-issuer-acquisitions-sales-4/)** — `2026-12-01` | `3 Pages`
 - `[`FR-INFOFI-170401_20261201`]` **[Inside Information / Other news releases](https://www.indexdata.org/inside-information-other-news-releases-69/)** — `2026-12-01` | `2 Pages`
 - `[`FR-INFOFI-170391_20261201`]` **[Inside Information / Other news releases](https://www.indexdata.org/inside-information-other-news-releases-70/)** — `2026-12-01` | `2 Pages`

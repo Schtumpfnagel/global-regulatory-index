@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/canada/feed/](https://www.indexdata.org/canada/feed/)  
 **Wikidata Sovereign Entity:** [`Q16`](https://www.wikidata.org/wiki/Q16)  
 **Governing Open-Government Framework:** *Reproduction of Federal Law Order (SI/97-5)*  
-**Total Indexed Dossiers in Canada:** `5,402` across `35` issuing authorities  
+**Total Indexed Dossiers in Canada:** `5,403` across `35` issuing authorities  
 **Catalog Volumes:** [Part 1](canada.md) | [Part 2](canada-part-2.md) | **[Part 3 (Current)]** | [Part 4](canada-part-4.md)  
-**Last Automated Sync:** `2026-12-02 17:32 UTC`
+**Last Automated Sync:** `2026-12-02 18:50 UTC`
 
 ---
 
@@ -36,8 +36,8 @@
 - **[Governor in Council](https://www.indexdata.org/canada/governor-in-council/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/canada/governor-in-council/) | [RSS Feed](https://www.indexdata.org/canada/governor-in-council/feed/)
 - **[Telefilm Canada](https://www.indexdata.org/canada/telefilm-canada/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/canada/telefilm-canada/) | [RSS Feed](https://www.indexdata.org/canada/telefilm-canada/feed/)
 - **[Government of Alberta](https://www.indexdata.org/canada/government-of-alberta/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-alberta/) | [RSS Feed](https://www.indexdata.org/canada/government-of-alberta/feed/)
+- **[Government of British Columbia](https://www.indexdata.org/canada/government-of-british-columbia/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-british-columbia/) | [RSS Feed](https://www.indexdata.org/canada/government-of-british-columbia/feed/)
 - **[Government of Ontario](https://www.indexdata.org/canada/government-of-ontario/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-ontario/) | [RSS Feed](https://www.indexdata.org/canada/government-of-ontario/feed/)
-- **[Government of British Columbia](https://www.indexdata.org/canada/government-of-british-columbia/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-british-columbia/) | [RSS Feed](https://www.indexdata.org/canada/government-of-british-columbia/feed/)
 - **[Canada Economic Development for Quebec Regions](https://www.indexdata.org/canada/canada-economic-development-for-quebec-regions/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/canada/canada-economic-development-for-quebec-regions/) | [RSS Feed](https://www.indexdata.org/canada/canada-economic-development-for-quebec-regions/feed/)
 - **[Canada Revenue Agency](https://www.indexdata.org/canada/canada-revenue-agency/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/canada/canada-revenue-agency/) | [RSS Feed](https://www.indexdata.org/canada/canada-revenue-agency/feed/)
 - **[Defence Construction Canada](https://www.indexdata.org/canada/defence-construction-canada/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/canada/defence-construction-canada/) | [RSS Feed](https://www.indexdata.org/canada/defence-construction-canada/feed/)
@@ -51,11 +51,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 5,402)
+## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 5,403)
 
 ### [Department of Justice Canada](https://www.indexdata.org/canada/department-of-justice-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-justice-canada/](https://www.indexdata.org/canada/department-of-justice-canada/) | [RSS Feed](https://www.indexdata.org/canada/department-of-justice-canada/feed/)
 
+- `[`SOR-2002-109`]` **[Indian Timber Harvesting Regulations](https://www.indexdata.org/indian-timber-harvesting-regulations/)** — `2026-09-30` | `8 Pages`
 - `[`SOR-2002-105`]` **[Notice of Branch Closure (Cooperative Credit Associations) Regulations](https://www.indexdata.org/notice-of-branch-closure-cooperative-credit-associations-regulations/)** — `2026-09-30` | `13 Pages`
 - `[`SOR-2002-104`]` **[Notice of Branch Closure (Banks) Regulations](https://www.indexdata.org/notice-of-branch-closure-banks-regulations/)** — `2026-09-30` | `3 Pages`
 - `[`SOR-2002-103`]` **[Name Use (Affiliates of Banks, or Bank Holding Companies, that Are Not Widely Held) Regulations](https://www.indexdata.org/name-use-affiliates-of-banks-or-bank-holding-companies-that-are-not-widely-held-regulations/)** — `2026-09-30` | `3 Pages`
@@ -1051,7 +1052,6 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-jus
 - `[`R-7.4`]` **[Returned Soldiers’ Insurance Act](https://www.indexdata.org/returned-soldiers-insurance-act/)** — `2026-09-30` | `14 Pages`
 - `[`R-7.3`]` **[Restoring Rail Service Act](https://www.indexdata.org/restoring-rail-service-act/)** — `2026-09-30` | `10 Pages`
 - `[`R-7.2`]` **[Restoring Mail Delivery for Canadians Act](https://www.indexdata.org/restoring-mail-delivery-for-canadians-act/)** — `2026-09-30` | `11 Pages`
-- `[`R-7`]` **[Resources and Technical Surveys Act](https://www.indexdata.org/resources-and-technical-surveys-act/)** — `2026-09-30` | `7 Pages`
 
 ### [Transport Canada](https://www.indexdata.org/canada/transport-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/transport-canada/](https://www.indexdata.org/canada/transport-canada/) | [RSS Feed](https://www.indexdata.org/canada/transport-canada/feed/)
