@@ -5,13 +5,13 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `3,591` across `107` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `3,593` across `108` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-kingdom-part-2.md) | [Part 3](united-kingdom-part-3.md)  
-**Last Automated Sync:** `2026-12-02 04:01 UTC`
+**Last Automated Sync:** `2026-12-02 04:59 UTC`
 
 ---
 
-## Issuing Authorities in United Kingdom (107 Authorities)
+## Issuing Authorities in United Kingdom (108 Authorities)
 
 - **[HM Government Legislation](https://www.indexdata.org/united-kingdom/hm-government-legislation/)** (`501` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-government-legislation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government-legislation/feed/)
 - **[HM Treasury](https://www.indexdata.org/united-kingdom/hm-treasury/)** (`305` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-treasury/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-treasury/feed/)
@@ -84,6 +84,7 @@
 - **[Education and Skills Funding Agency](https://www.indexdata.org/united-kingdom/education-and-skills-funding-agency/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/education-and-skills-funding-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/education-and-skills-funding-agency/feed/)
 - **[Independent Chief Inspector of Borders and Immigration](https://www.indexdata.org/united-kingdom/independent-chief-inspector-of-borders-and-immigration/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/independent-chief-inspector-of-borders-and-immigration/) | [RSS Feed](https://www.indexdata.org/united-kingdom/independent-chief-inspector-of-borders-and-immigration/feed/)
 - **[Marine Accident Investigation Branch](https://www.indexdata.org/united-kingdom/marine-accident-investigation-branch/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/marine-accident-investigation-branch/) | [RSS Feed](https://www.indexdata.org/united-kingdom/marine-accident-investigation-branch/feed/)
+- **[Serious Fraud Office](https://www.indexdata.org/united-kingdom/serious-fraud-office/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/serious-fraud-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/serious-fraud-office/feed/)
 - **[UK Defence Innovation](https://www.indexdata.org/united-kingdom/uk-defence-innovation/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/uk-defence-innovation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/uk-defence-innovation/feed/)
 - **[Youth Justice Board for England and Wales](https://www.indexdata.org/united-kingdom/youth-justice-board-for-england-and-wales/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/youth-justice-board-for-england-and-wales/) | [RSS Feed](https://www.indexdata.org/united-kingdom/youth-justice-board-for-england-and-wales/feed/)
 - **[Building Safety Regulator](https://www.indexdata.org/united-kingdom/building-safety-regulator/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/building-safety-regulator/) | [RSS Feed](https://www.indexdata.org/united-kingdom/building-safety-regulator/feed/)
@@ -123,7 +124,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 3,591)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 3,593)
 
 ### [HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
@@ -1466,22 +1467,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/office-fo
 - `[`UK-GOV-4e5cc6c9-892d-4875-915e-2b75e8ba11a8-1`]` **[Experiences of harms from smart products in the home — Experiences of harms from smart products in the home report](https://www.indexdata.org/experiences-of-harms-from-smart-products-in-the-home-experiences-of-harms-from-smart-products-in-the-home-report/)** — `2026-11-17` | `53 Pages`
 - `[`UK-GOV-c5ead714-6431-4f5e-a69c-1308a63644e1-1`]` **[Product Recall: ELKA Rainwear Chemical Coverall with Helmet Hood (2611-0030) — Link to Product Image and PDF](https://www.indexdata.org/product-recall-elka-rainwear-chemical-coverall-with-helmet-hood-2611-0030-link-to-product-image-and-pdf/)** — `2026-11-12` | `2 Pages`
 
-### [Department for Business, Innovation, Science and Trade](https://www.indexdata.org/united-kingdom/department-for-business-innovation-science-and-trade/)
-Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-business-innovation-science-and-trade/](https://www.indexdata.org/united-kingdom/department-for-business-innovation-science-and-trade/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-business-innovation-science-and-trade/feed/)
-
-- `[`UK-GOV-beffd8f9-85f7-4c38-9365-76c17f3e430a-1`]` **[British Industrial Competitiveness Scheme: business guidance — British Industrial Competitiveness Scheme offline application form](https://www.indexdata.org/british-industrial-competitiveness-scheme-business-guidance-british-industrial-competitiveness-scheme-offline-application-form/)** — `2026-11-30` | `30 Pages`
-- `[`UK-GOV-91d17740-692c-4e86-9ede-f18ac21ec974-1`]` **[Right of trade unions to access workplaces: code of practice](https://www.indexdata.org/right-of-trade-unions-to-access-workplaces-code-of-practice/)** — `2026-11-27` | `45 Pages`
-- `[`UK-GOV-dbe6d24a-0a1c-4108-bc36-c20eb5f5369c-3`]` **[Designated standards: machinery — Designated standards: machinery – notice of publication, 04 June 2026](https://www.indexdata.org/designated-standards-machinery-designated-standards-machinery-notice-of-publication-04-june-2026/)** — `2026-11-26` | `85 Pages`
-- `[`UK-GOV-dbe6d24a-0a1c-4108-bc36-c20eb5f5369c-2`]` **[Designated standards: machinery — Designated standards: machinery – notice of publication, 08 August 2026](https://www.indexdata.org/designated-standards-machinery-designated-standards-machinery-notice-of-publication-08-august-2026/)** — `2026-11-26` | `83 Pages`
-- `[`UK-GOV-dbe6d24a-0a1c-4108-bc36-c20eb5f5369c-1`]` **[Designated standards: machinery — Designated standards: machinery – notice of publication, 26 November 2026](https://www.indexdata.org/designated-standards-machinery-designated-standards-machinery-notice-of-publication-26-november-2026/)** — `2026-11-26` | `98 Pages`
-- `[`UK-GOV-15796496-a7da-4952-a6c1-4597fecaf32e-3`]` **[Designated standards: pressure equipment — Designated standards: pressure equipment – notice of publication, 12 April 2025](https://www.indexdata.org/designated-standards-pressure-equipment-designated-standards-pressure-equipment-notice-of-publication-12-april-2025/)** — `2026-11-26` | `21 Pages`
-- `[`UK-GOV-15796496-a7da-4952-a6c1-4597fecaf32e-2`]` **[Designated standards: pressure equipment — Designated standards: pressure equipment – notice of publication, 18 March 2026](https://www.indexdata.org/designated-standards-pressure-equipment-designated-standards-pressure-equipment-notice-of-publication-18-march-2026/)** — `2026-11-26` | `22 Pages`
-- `[`UK-GOV-15796496-a7da-4952-a6c1-4597fecaf32e-1`]` **[Designated standards: pressure equipment — Designated standards: pressure equipment – notice of publication, 26 November 2026](https://www.indexdata.org/designated-standards-pressure-equipment-designated-standards-pressure-equipment-notice-of-publication-26-november-2026/)** — `2026-11-26` | `25 Pages`
-- `[`UKSI-2026-1193`]` **[The Statement of Trade Union Rights Regulations 2026](https://www.indexdata.org/the-statement-of-trade-union-rights-regulations-2026/)** — `2026-11-12` | `12 Pages`
-- `[`UKSI-2026-1182`]` **[The Feed-in Tariffs (Amendment) (British Industrial Competitiveness Scheme Excluded Electricity) Order 2026](https://www.indexdata.org/the-feed-in-tariffs-amendment-british-industrial-competitiveness-scheme-excluded-electricity-order-2026/)** — `2026-11-10` | `2 Pages`
-- `[`UK-GOV-9004953c-87ec-4439-9619-9f814512335a-4`]` **[Designated standards: radio equipment — Designated standards: radio equipment – notice of publication, 19 July 2025](https://www.indexdata.org/designated-standards-radio-equipment-designated-standards-radio-equipment-notice-of-publication-19-july-2025/)** — `2026-11-03` | `32 Pages`
-- `[`UK-GOV-9004953c-87ec-4439-9619-9f814512335a-3`]` **[Designated standards: radio equipment — Designated standards: radio equipment – notice of publication, 25 September 2025](https://www.indexdata.org/designated-standards-radio-equipment-designated-standards-radio-equipment-notice-of-publication-25-september-2025/)** — `2026-11-03` | `29 Pages`
-
 ### [HM Treasury](https://www.indexdata.org/united-kingdom/hm-treasury/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-treasury/](https://www.indexdata.org/united-kingdom/hm-treasury/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-treasury/feed/)
 
@@ -1558,6 +1543,20 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/intellect
 - `[`UK-GOV-b3cb0f77-91ef-4879-aa5d-e968be5abb9b-1`]` **[Design hearing decision: O/0992/26](https://www.indexdata.org/design-hearing-decision-o-0992-26/)** — `2026-11-11` | `35 Pages`
 - `[`UK-GOV-5f503267-7631-11e4-a3cb-005056011aef-1`]` **[Renewal of design registration — Renewal of design registration (Designs Form DF9A)](https://www.indexdata.org/renewal-of-design-registration-renewal-of-design-registration-designs-form-df9a/)** — `2026-11-05` | `4 Pages`
 - `[`UK-GOV-5f4f1e44-7631-11e4-a3cb-005056011aef-1`]` **[Renewal of trade mark registration — Renewal of trade mark registration (Form TM11)](https://www.indexdata.org/renewal-of-trade-mark-registration-renewal-of-trade-mark-registration-form-tm11/)** — `2026-11-05` | `4 Pages`
+
+### [Department for Business, Innovation, Science and Trade](https://www.indexdata.org/united-kingdom/department-for-business-innovation-science-and-trade/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-business-innovation-science-and-trade/](https://www.indexdata.org/united-kingdom/department-for-business-innovation-science-and-trade/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-business-innovation-science-and-trade/feed/)
+
+- `[`UK-GOV-beffd8f9-85f7-4c38-9365-76c17f3e430a-1`]` **[British Industrial Competitiveness Scheme: business guidance — British Industrial Competitiveness Scheme offline application form](https://www.indexdata.org/british-industrial-competitiveness-scheme-business-guidance-british-industrial-competitiveness-scheme-offline-application-form/)** — `2026-11-30` | `30 Pages`
+- `[`UK-GOV-91d17740-692c-4e86-9ede-f18ac21ec974-1`]` **[Right of trade unions to access workplaces: code of practice](https://www.indexdata.org/right-of-trade-unions-to-access-workplaces-code-of-practice/)** — `2026-11-27` | `45 Pages`
+- `[`UK-GOV-dbe6d24a-0a1c-4108-bc36-c20eb5f5369c-3`]` **[Designated standards: machinery — Designated standards: machinery – notice of publication, 04 June 2026](https://www.indexdata.org/designated-standards-machinery-designated-standards-machinery-notice-of-publication-04-june-2026/)** — `2026-11-26` | `85 Pages`
+- `[`UK-GOV-dbe6d24a-0a1c-4108-bc36-c20eb5f5369c-2`]` **[Designated standards: machinery — Designated standards: machinery – notice of publication, 08 August 2026](https://www.indexdata.org/designated-standards-machinery-designated-standards-machinery-notice-of-publication-08-august-2026/)** — `2026-11-26` | `83 Pages`
+- `[`UK-GOV-dbe6d24a-0a1c-4108-bc36-c20eb5f5369c-1`]` **[Designated standards: machinery — Designated standards: machinery – notice of publication, 26 November 2026](https://www.indexdata.org/designated-standards-machinery-designated-standards-machinery-notice-of-publication-26-november-2026/)** — `2026-11-26` | `98 Pages`
+- `[`UK-GOV-15796496-a7da-4952-a6c1-4597fecaf32e-3`]` **[Designated standards: pressure equipment — Designated standards: pressure equipment – notice of publication, 12 April 2025](https://www.indexdata.org/designated-standards-pressure-equipment-designated-standards-pressure-equipment-notice-of-publication-12-april-2025/)** — `2026-11-26` | `21 Pages`
+- `[`UK-GOV-15796496-a7da-4952-a6c1-4597fecaf32e-2`]` **[Designated standards: pressure equipment — Designated standards: pressure equipment – notice of publication, 18 March 2026](https://www.indexdata.org/designated-standards-pressure-equipment-designated-standards-pressure-equipment-notice-of-publication-18-march-2026/)** — `2026-11-26` | `22 Pages`
+- `[`UK-GOV-15796496-a7da-4952-a6c1-4597fecaf32e-1`]` **[Designated standards: pressure equipment — Designated standards: pressure equipment – notice of publication, 26 November 2026](https://www.indexdata.org/designated-standards-pressure-equipment-designated-standards-pressure-equipment-notice-of-publication-26-november-2026/)** — `2026-11-26` | `25 Pages`
+- `[`UKSI-2026-1193`]` **[The Statement of Trade Union Rights Regulations 2026](https://www.indexdata.org/the-statement-of-trade-union-rights-regulations-2026/)** — `2026-11-12` | `12 Pages`
+- `[`UKSI-2026-1182`]` **[The Feed-in Tariffs (Amendment) (British Industrial Competitiveness Scheme Excluded Electricity) Order 2026](https://www.indexdata.org/the-feed-in-tariffs-amendment-british-industrial-competitiveness-scheme-excluded-electricity-order-2026/)** — `2026-11-10` | `2 Pages`
 
 ### [Department for Energy Security and Net Zero](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/feed/)
@@ -1860,6 +1859,12 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/secretary
 
 - `[`UKSI-2026-1244`]` **[The Proceeds of Crime Act 2002 (References to Financial Investigators) (England and Wales and Northern Ireland) (Amendment) Order 2026](https://www.indexdata.org/the-proceeds-of-crime-act-2002-references-to-financial-investigators-england-and-wales-and-northern-ireland-amendment-order-2026/)** — `2026-11-24` | `12 Pages`
 - `[`UKSI-2026-1162`]` **[The Strategic Planning Authorities (Spatial Development Strategy) Regulations 2026](https://www.indexdata.org/the-strategic-planning-authorities-spatial-development-strategy-regulations-2026/)** — `2026-11-04` | `12 Pages`
+
+### [Serious Fraud Office](https://www.indexdata.org/united-kingdom/serious-fraud-office/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/serious-fraud-office/](https://www.indexdata.org/united-kingdom/serious-fraud-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/serious-fraud-office/feed/)
+
+- `[`UK-GOV-4ef9a2a8-0ae2-4e0f-b656-ba3b0b653187-7`]` **[FOI Log - November 2026 — 2026-092](https://www.indexdata.org/foi-log-november-2026-2026-092/)** — `2026-12-01` | `2 Pages`
+- `[`UK-GOV-4ef9a2a8-0ae2-4e0f-b656-ba3b0b653187-6`]` **[FOI Log - November 2026 — 2026-091](https://www.indexdata.org/foi-log-november-2026-2026-091/)** — `2026-12-01` | `2 Pages`
 
 ### [UK Defence Innovation](https://www.indexdata.org/united-kingdom/uk-defence-innovation/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/uk-defence-innovation/](https://www.indexdata.org/united-kingdom/uk-defence-innovation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/uk-defence-innovation/feed/)

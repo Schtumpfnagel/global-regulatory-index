@@ -5,8 +5,8 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/philippines/feed/](https://www.indexdata.org/philippines/feed/)  
 **Wikidata Sovereign Entity:** [`Q928`](https://www.wikidata.org/wiki/Q928)  
 **Governing Open-Government Framework:** *R.A. 8293 § 176.1 & Open Data Philippines Policy*  
-**Total Indexed Dossiers in Philippines:** `700` across `13` issuing authorities  
-**Last Automated Sync:** `2026-12-02 04:01 UTC`
+**Total Indexed Dossiers in Philippines:** `702` across `13` issuing authorities  
+**Last Automated Sync:** `2026-12-02 04:59 UTC`
 
 ---
 
@@ -14,7 +14,7 @@
 
 - **[Department of Agriculture](https://www.indexdata.org/philippines/department-of-agriculture/)** (`237` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/department-of-agriculture/) | [RSS Feed](https://www.indexdata.org/philippines/department-of-agriculture/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/philippines/food-and-drug-administration/)** (`116` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/philippines/food-and-drug-administration/feed/)
-- **[National Privacy Commission](https://www.indexdata.org/philippines/national-privacy-commission/)** (`80` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/national-privacy-commission/) | [RSS Feed](https://www.indexdata.org/philippines/national-privacy-commission/feed/)
+- **[National Privacy Commission](https://www.indexdata.org/philippines/national-privacy-commission/)** (`82` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/national-privacy-commission/) | [RSS Feed](https://www.indexdata.org/philippines/national-privacy-commission/feed/)
 - **[Maritime Industry Authority](https://www.indexdata.org/philippines/maritime-industry-authority/)** (`79` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/maritime-industry-authority/) | [RSS Feed](https://www.indexdata.org/philippines/maritime-industry-authority/feed/)
 - **[Board of Investments](https://www.indexdata.org/philippines/board-of-investments/)** (`53` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/board-of-investments/) | [RSS Feed](https://www.indexdata.org/philippines/board-of-investments/feed/)
 - **[Commission on Human Rights](https://www.indexdata.org/philippines/commission-on-human-rights/)** (`52` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/commission-on-human-rights/) | [RSS Feed](https://www.indexdata.org/philippines/commission-on-human-rights/feed/)
@@ -28,7 +28,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–700 of 700)
+## Indexed Statutory & Regulatory Dossiers (Records 1–702 of 702)
 
 ### [Department of Agriculture](https://www.indexdata.org/philippines/department-of-agriculture/)
 Canonical Authority Archive: [https://www.indexdata.org/philippines/department-of-agriculture/](https://www.indexdata.org/philippines/department-of-agriculture/) | [RSS Feed](https://www.indexdata.org/philippines/department-of-agriculture/feed/)
@@ -394,6 +394,8 @@ Canonical Authority Archive: [https://www.indexdata.org/philippines/food-and-dru
 ### [National Privacy Commission](https://www.indexdata.org/philippines/national-privacy-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/philippines/national-privacy-commission/](https://www.indexdata.org/philippines/national-privacy-commission/) | [RSS Feed](https://www.indexdata.org/philippines/national-privacy-commission/feed/)
 
+- `[`PH-NPC-54424`]` **[NPC Advisory Opinion No. 2026-012 Redacted](https://www.indexdata.org/npc-advisory-opinion-no-2026-012-redacted/)** — `2026-12-02` | `6 Pages`
+- `[`PH-NPC-54423`]` **[NPC Advisory Opinion No. 2026-013 redacted](https://www.indexdata.org/npc-advisory-opinion-no-2026-013-redacted/)** — `2026-12-02` | `7 Pages`
 - `[`PH-NPC-54414`]` **[24 Nov 2026 Circular - Updated Guidelines on the Conduct of PIA - newspaper pub](https://www.indexdata.org/24-nov-2026-circular-updated-guidelines-on-the-conduct-of-pia-newspaper-pub/)** — `2026-11-27` | `20 Pages`
 - `[`PH-NPC-54407`]` **[Furniture and Fixtures](https://www.indexdata.org/furniture-and-fixtures/)** — `2026-11-27` | `3 Pages`
 - `[`PH-NPC-54400`]` **[NPC Advisory Opinion No. 2026-013 DISCLOSURE OF CCTV FOOTAGE TO LAW ENFORCEMENT dedacted](https://www.indexdata.org/npc-advisory-opinion-no-2026-013-disclosure-of-cctv-footage-to-law-enforcement-dedacted/)** — `2026-11-24` | `7 Pages`
