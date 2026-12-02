@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/canada/feed/](https://www.indexdata.org/canada/feed/)  
 **Wikidata Sovereign Entity:** [`Q16`](https://www.wikidata.org/wiki/Q16)  
 **Governing Open-Government Framework:** *Reproduction of Federal Law Order (SI/97-5)*  
-**Total Indexed Dossiers in Canada:** `5,403` across `35` issuing authorities  
+**Total Indexed Dossiers in Canada:** `5,404` across `35` issuing authorities  
 **Catalog Volumes:** [Part 1](canada.md) | **[Part 2 (Current)]** | [Part 3](canada-part-3.md) | [Part 4](canada-part-4.md)  
-**Last Automated Sync:** `2026-12-02 20:27 UTC`
+**Last Automated Sync:** `2026-12-02 21:36 UTC`
 
 ---
 
@@ -32,7 +32,7 @@
 - **[Government of Yukon](https://www.indexdata.org/canada/government-of-yukon/)** (`30` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-yukon/) | [RSS Feed](https://www.indexdata.org/canada/government-of-yukon/feed/)
 - **[International Development Research Centre](https://www.indexdata.org/canada/international-development-research-centre/)** (`18` dossiers) — [Authority Archive](https://www.indexdata.org/canada/international-development-research-centre/) | [RSS Feed](https://www.indexdata.org/canada/international-development-research-centre/feed/)
 - **[Department of National Defence](https://www.indexdata.org/canada/department-of-national-defence/)** (`17` dossiers) — [Authority Archive](https://www.indexdata.org/canada/department-of-national-defence/) | [RSS Feed](https://www.indexdata.org/canada/department-of-national-defence/feed/)
-- **[Government of Northwest Territories](https://www.indexdata.org/canada/government-of-northwest-territories/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-northwest-territories/) | [RSS Feed](https://www.indexdata.org/canada/government-of-northwest-territories/feed/)
+- **[Government of Northwest Territories](https://www.indexdata.org/canada/government-of-northwest-territories/)** (`11` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-northwest-territories/) | [RSS Feed](https://www.indexdata.org/canada/government-of-northwest-territories/feed/)
 - **[Governor in Council](https://www.indexdata.org/canada/governor-in-council/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/canada/governor-in-council/) | [RSS Feed](https://www.indexdata.org/canada/governor-in-council/feed/)
 - **[Telefilm Canada](https://www.indexdata.org/canada/telefilm-canada/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/canada/telefilm-canada/) | [RSS Feed](https://www.indexdata.org/canada/telefilm-canada/feed/)
 - **[Government of Alberta](https://www.indexdata.org/canada/government-of-alberta/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-alberta/) | [RSS Feed](https://www.indexdata.org/canada/government-of-alberta/feed/)
@@ -51,7 +51,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 5,403)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 5,404)
 
 ### [Department of Justice Canada](https://www.indexdata.org/canada/department-of-justice-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-justice-canada/](https://www.indexdata.org/canada/department-of-justice-canada/) | [RSS Feed](https://www.indexdata.org/canada/department-of-justice-canada/feed/)
@@ -1042,6 +1042,7 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-jus
 ### [Transport Canada](https://www.indexdata.org/canada/transport-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/transport-canada/](https://www.indexdata.org/canada/transport-canada/) | [RSS Feed](https://www.indexdata.org/canada/transport-canada/feed/)
 
+- `[`SOR-78-373`]` **[Canadian Manufactured Goods Exported Drawback Regulations](https://www.indexdata.org/canadian-manufactured-goods-exported-drawback-regulations/)** — `2026-09-30` | `8 Pages`
 - `[`SOR-78-307`]` **[Ontario Fresh Grape Information (Interprovincial and Export) Regulations](https://www.indexdata.org/ontario-fresh-grape-information-interprovincial-and-export-regulations/)** — `2026-09-30` | `13 Pages`
 - `[`SOR-62-91`]` **[Support Organizations Superannuation Regulations](https://www.indexdata.org/support-organizations-superannuation-regulations/)** — `2026-09-30` | `5 Pages`
 - `[`SOR-49-42`]` **[Regulations re school fees and transportation costs for children of certain Government employees](https://www.indexdata.org/regulations-re-school-fees-and-transportation-costs-for-children-of-certain-government-employees/)** — `2026-09-30` | `7 Pages`
@@ -1509,7 +1510,6 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/crown-indigenous-
 - `[`SOR-2005-1`]` **[Northwest Territories Sex Offender Information Registration Regulations](https://www.indexdata.org/northwest-territories-sex-offender-information-registration-regulations/)** — `2026-09-30` | `6 Pages`
 - `[`SOR-2004-321`]` **[Nunavut Sex Offender Information Registration Regulations](https://www.indexdata.org/nunavut-sex-offender-information-registration-regulations/)** — `2026-09-30` | `7 Pages`
 - `[`SOR-2002-253`]` **[Application of Regulations made under paragraph 33(1)(m) or (n) of the Northwest Territories Waters Act in Nunavut Order](https://www.indexdata.org/application-of-regulations-made-under-paragraph-331m-or-n-of-the-northwest-territories-waters-act-in-nunavut-order/)** — `2026-09-30` | `5 Pages`
-- `[`SOR-2002-11`]` **[Order Authorizing Federal Employees to Acquire Interests in Certain Lands in the Northwest Territories (Order No. 05, 2001)](https://www.indexdata.org/order-authorizing-federal-employees-to-acquire-interests-in-certain-lands-in-the-northwest-territories-order-no-05-2001/)** — `2026-09-30` | `6 Pages`
 
 ### [Environment and Climate Change Canada](https://www.indexdata.org/canada/environment-and-climate-change-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/environment-and-climate-change-canada/](https://www.indexdata.org/canada/environment-and-climate-change-canada/) | [RSS Feed](https://www.indexdata.org/canada/environment-and-climate-change-canada/feed/)

@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/canada/feed/](https://www.indexdata.org/canada/feed/)  
 **Wikidata Sovereign Entity:** [`Q16`](https://www.wikidata.org/wiki/Q16)  
 **Governing Open-Government Framework:** *Reproduction of Federal Law Order (SI/97-5)*  
-**Total Indexed Dossiers in Canada:** `5,403` across `35` issuing authorities  
+**Total Indexed Dossiers in Canada:** `5,404` across `35` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](canada-part-2.md) | [Part 3](canada-part-3.md) | [Part 4](canada-part-4.md)  
-**Last Automated Sync:** `2026-12-02 20:27 UTC`
+**Last Automated Sync:** `2026-12-02 21:36 UTC`
 
 ---
 
@@ -32,7 +32,7 @@
 - **[Government of Yukon](https://www.indexdata.org/canada/government-of-yukon/)** (`30` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-yukon/) | [RSS Feed](https://www.indexdata.org/canada/government-of-yukon/feed/)
 - **[International Development Research Centre](https://www.indexdata.org/canada/international-development-research-centre/)** (`18` dossiers) — [Authority Archive](https://www.indexdata.org/canada/international-development-research-centre/) | [RSS Feed](https://www.indexdata.org/canada/international-development-research-centre/feed/)
 - **[Department of National Defence](https://www.indexdata.org/canada/department-of-national-defence/)** (`17` dossiers) — [Authority Archive](https://www.indexdata.org/canada/department-of-national-defence/) | [RSS Feed](https://www.indexdata.org/canada/department-of-national-defence/feed/)
-- **[Government of Northwest Territories](https://www.indexdata.org/canada/government-of-northwest-territories/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-northwest-territories/) | [RSS Feed](https://www.indexdata.org/canada/government-of-northwest-territories/feed/)
+- **[Government of Northwest Territories](https://www.indexdata.org/canada/government-of-northwest-territories/)** (`11` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-northwest-territories/) | [RSS Feed](https://www.indexdata.org/canada/government-of-northwest-territories/feed/)
 - **[Governor in Council](https://www.indexdata.org/canada/governor-in-council/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/canada/governor-in-council/) | [RSS Feed](https://www.indexdata.org/canada/governor-in-council/feed/)
 - **[Telefilm Canada](https://www.indexdata.org/canada/telefilm-canada/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/canada/telefilm-canada/) | [RSS Feed](https://www.indexdata.org/canada/telefilm-canada/feed/)
 - **[Government of Alberta](https://www.indexdata.org/canada/government-of-alberta/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-alberta/) | [RSS Feed](https://www.indexdata.org/canada/government-of-alberta/feed/)
@@ -51,7 +51,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 5,403)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 5,404)
 
 ### [Department of Justice Canada](https://www.indexdata.org/canada/department-of-justice-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-justice-canada/](https://www.indexdata.org/canada/department-of-justice-canada/) | [RSS Feed](https://www.indexdata.org/canada/department-of-justice-canada/feed/)
@@ -1224,7 +1224,6 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/transport-canada/
 - `[`SOR-78-73`]` **[Canada Shipping Act Gold Franc Conversion Regulations](https://www.indexdata.org/canada-shipping-act-gold-franc-conversion-regulations/)** — `2026-09-30` | `5 Pages`
 - `[`SOR-78-657`]` **[Sept-Iles Airport Zoning Regulations](https://www.indexdata.org/sept-iles-airport-zoning-regulations/)** — `2026-09-30` | `22 Pages`
 - `[`SOR-78-384`]` **[General Import Permit No. 19](https://www.indexdata.org/general-import-permit-no-19/)** — `2026-09-30` | `3 Pages`
-- `[`SOR-78-373`]` **[Canadian Manufactured Goods Exported Drawback Regulations](https://www.indexdata.org/canadian-manufactured-goods-exported-drawback-regulations/)** — `2026-09-30` | `8 Pages`
 
 ### [Department of Finance Canada](https://www.indexdata.org/canada/department-of-finance-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-finance-canada/](https://www.indexdata.org/canada/department-of-finance-canada/) | [RSS Feed](https://www.indexdata.org/canada/department-of-finance-canada/feed/)
@@ -1557,6 +1556,20 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/fisheries-and-oce
 - `[`SOR-82-611`]` **[St. Anthony Fisheries Limited Regulations](https://www.indexdata.org/st-anthony-fisheries-limited-regulations/)** — `2026-09-30` | `6 Pages`
 - `[`SOR-80-64`]` **[Northwest Atlantic Fisheries Organization Privileges and Immunities Order](https://www.indexdata.org/northwest-atlantic-fisheries-organization-privileges-and-immunities-order/)** — `2026-09-30` | `3 Pages`
 
+### [Government of Northwest Territories](https://www.indexdata.org/canada/government-of-northwest-territories/)
+Canonical Authority Archive: [https://www.indexdata.org/canada/government-of-northwest-territories/](https://www.indexdata.org/canada/government-of-northwest-territories/) | [RSS Feed](https://www.indexdata.org/canada/government-of-northwest-territories/feed/)
+
+- `[`CA-OPEN-9f5ae44b-8bc2-eaae-f3cb`]` **[Blank community map of Fort Mcpherson](https://www.indexdata.org/blank-community-map-of-fort-mcpherson-2/)** — `2026-12-02` | `2 Pages`
+- `[`CA-OPEN-a800e17b-5c79-f46b-532f`]` **[Mineral Tenure All — Mineral Tenure Viewer User Manual](https://www.indexdata.org/mineral-tenure-all-mineral-tenure-viewer-user-manual/)** — `2026-11-18` | `19 Pages`
+- `[`CA-OPEN-9e17b0bc-8ad5-07ad-601e`]` **[Commissioner of Lands Administration Atlas Website — Atlas Map Viewer User Manual](https://www.indexdata.org/commissioner-of-lands-administration-atlas-website-atlas-map-viewer-user-manual/)** — `2026-11-18` | `26 Pages`
+- `[`CA-OPEN-945d430c-03e6-5869-27b5`]` **[NWT Species and Habitat Viewer — Species and Habitat Viewer Map Legend](https://www.indexdata.org/nwt-species-and-habitat-viewer-species-and-habitat-viewer-map-legend/)** — `2026-11-18` | `4 Pages`
+- `[`CA-OPEN-0c2daee6-af2e-e019-a235`]` **[NWT Cumulative Impact Monitoring Program (CIMP) Inventory of Landscape Change Web Viewer — Inventory of Landscape Change Map Legend](https://www.indexdata.org/nwt-cumulative-impact-monitoring-program-cimp-inventory-of-landscape-change-web-viewer-inventory-of-landscape-change-map-legend/)** — `2026-11-18` | `2 Pages`
+- `[`CA-OPEN-9f5ae44b-8bc2-eaae-f3cb-6e40b3ef19f3`]` **[Blank community map of Fort Mcpherson](https://www.indexdata.org/blank-community-map-of-fort-mcpherson/)** — `2026-10-28` | `2 Pages`
+- `[`CA-OPEN-945d430c-03e6-5869-27b5-b897a086938a`]` **[NWT Species and Habitat Viewer](https://www.indexdata.org/nwt-species-and-habitat-viewer/)** — `2026-10-28` | `4 Pages`
+- `[`CA-OPEN-0c2daee6-af2e-e019-a235-594d97399118`]` **[NWT Cumulative Impact Monitoring Program (CIMP) Inventory of Landscape Change Web Viewer](https://www.indexdata.org/nwt-cumulative-impact-monitoring-program-cimp-inventory-of-landscape-change-web-viewer/)** — `2026-10-28` | `2 Pages`
+- `[`CA-OPEN-a800e17b-5c79-f46b-532f-c119b2bb7b42`]` **[Mineral Tenure All](https://www.indexdata.org/mineral-tenure-all/)** — `2026-10-27` | `19 Pages`
+- `[`CA-OPEN-9e17b0bc-8ad5-07ad-601e-700183763829`]` **[Commissioner of Lands Administration Atlas Website](https://www.indexdata.org/commissioner-of-lands-administration-atlas-website/)** — `2026-10-27` | `26 Pages`
+
 ### [Agriculture and Agri-Food Canada](https://www.indexdata.org/canada/agriculture-and-agri-food-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/agriculture-and-agri-food-canada/](https://www.indexdata.org/canada/agriculture-and-agri-food-canada/) | [RSS Feed](https://www.indexdata.org/canada/agriculture-and-agri-food-canada/feed/)
 
@@ -1569,19 +1582,6 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/agriculture-and-a
 - `[`SOR-94-789`]` **[Scientific or Technical Assistance Fees Order (Research Branch — Agriculture)](https://www.indexdata.org/scientific-or-technical-assistance-fees-order-research-branch-agriculture/)** — `2026-09-30` | `3 Pages`
 - `[`SOR-90-288`]` **[Meat Inspection Regulations, 1990](https://www.indexdata.org/meat-inspection-regulations-1990/)** — `2026-09-30` | `3 Pages`
 - `[`SOR-83-593`]` **[Feeds Regulations, 1983](https://www.indexdata.org/feeds-regulations-1983/)** — `2026-09-30` | `3 Pages`
-
-### [Government of Northwest Territories](https://www.indexdata.org/canada/government-of-northwest-territories/)
-Canonical Authority Archive: [https://www.indexdata.org/canada/government-of-northwest-territories/](https://www.indexdata.org/canada/government-of-northwest-territories/) | [RSS Feed](https://www.indexdata.org/canada/government-of-northwest-territories/feed/)
-
-- `[`CA-OPEN-a800e17b-5c79-f46b-532f`]` **[Mineral Tenure All — Mineral Tenure Viewer User Manual](https://www.indexdata.org/mineral-tenure-all-mineral-tenure-viewer-user-manual/)** — `2026-11-18` | `19 Pages`
-- `[`CA-OPEN-9e17b0bc-8ad5-07ad-601e`]` **[Commissioner of Lands Administration Atlas Website — Atlas Map Viewer User Manual](https://www.indexdata.org/commissioner-of-lands-administration-atlas-website-atlas-map-viewer-user-manual/)** — `2026-11-18` | `26 Pages`
-- `[`CA-OPEN-945d430c-03e6-5869-27b5`]` **[NWT Species and Habitat Viewer — Species and Habitat Viewer Map Legend](https://www.indexdata.org/nwt-species-and-habitat-viewer-species-and-habitat-viewer-map-legend/)** — `2026-11-18` | `4 Pages`
-- `[`CA-OPEN-0c2daee6-af2e-e019-a235`]` **[NWT Cumulative Impact Monitoring Program (CIMP) Inventory of Landscape Change Web Viewer — Inventory of Landscape Change Map Legend](https://www.indexdata.org/nwt-cumulative-impact-monitoring-program-cimp-inventory-of-landscape-change-web-viewer-inventory-of-landscape-change-map-legend/)** — `2026-11-18` | `2 Pages`
-- `[`CA-OPEN-9f5ae44b-8bc2-eaae-f3cb-6e40b3ef19f3`]` **[Blank community map of Fort Mcpherson](https://www.indexdata.org/blank-community-map-of-fort-mcpherson/)** — `2026-10-28` | `2 Pages`
-- `[`CA-OPEN-945d430c-03e6-5869-27b5-b897a086938a`]` **[NWT Species and Habitat Viewer](https://www.indexdata.org/nwt-species-and-habitat-viewer/)** — `2026-10-28` | `4 Pages`
-- `[`CA-OPEN-0c2daee6-af2e-e019-a235-594d97399118`]` **[NWT Cumulative Impact Monitoring Program (CIMP) Inventory of Landscape Change Web Viewer](https://www.indexdata.org/nwt-cumulative-impact-monitoring-program-cimp-inventory-of-landscape-change-web-viewer/)** — `2026-10-28` | `2 Pages`
-- `[`CA-OPEN-a800e17b-5c79-f46b-532f-c119b2bb7b42`]` **[Mineral Tenure All](https://www.indexdata.org/mineral-tenure-all/)** — `2026-10-27` | `19 Pages`
-- `[`CA-OPEN-9e17b0bc-8ad5-07ad-601e-700183763829`]` **[Commissioner of Lands Administration Atlas Website](https://www.indexdata.org/commissioner-of-lands-administration-atlas-website/)** — `2026-10-27` | `26 Pages`
 
 ### [Telefilm Canada](https://www.indexdata.org/canada/telefilm-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/telefilm-canada/](https://www.indexdata.org/canada/telefilm-canada/) | [RSS Feed](https://www.indexdata.org/canada/telefilm-canada/feed/)
