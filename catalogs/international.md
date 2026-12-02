@@ -4,15 +4,15 @@
 **Canonical Jurisdiction Archive Hub:** [https://www.indexdata.org/international/](https://www.indexdata.org/international/)  
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/international/feed/](https://www.indexdata.org/international/feed/)  
 **Governing Open-Government Framework:** *WB OA Policy / CC BY 3.0 IGO & CC BY 4.0*  
-**Total Indexed Dossiers in International:** `1,449` across `29` issuing authorities  
-**Last Automated Sync:** `2026-12-02 22:13 UTC`
+**Total Indexed Dossiers in International:** `1,451` across `29` issuing authorities  
+**Last Automated Sync:** `2026-12-02 23:21 UTC`
 
 ---
 
 ## Issuing Authorities in International (29 Authorities)
 
 - **[European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)** (`289` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/) | [Wikidata `Q1377617`](https://www.wikidata.org/wiki/Q1377617)
-- **[World Bank](https://www.indexdata.org/international/world-bank/)** (`236` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/) | [Wikidata `Q7164`](https://www.wikidata.org/wiki/Q7164)
+- **[World Bank](https://www.indexdata.org/international/world-bank/)** (`238` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/) | [Wikidata `Q7164`](https://www.wikidata.org/wiki/Q7164)
 - **[Food and Agriculture Organization (FAO)](https://www.indexdata.org/international/food-and-agriculture-organization-fao/)** (`232` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao/feed/) | [Wikidata `Q82151`](https://www.wikidata.org/wiki/Q82151)
 - **[European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)** (`120` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/) | [Wikidata `Q899683`](https://www.wikidata.org/wiki/Q899683)
 - **[European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/)** (`114` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/feed/) | [Wikidata `Q806640`](https://www.wikidata.org/wiki/Q806640)
@@ -43,7 +43,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,449 of 1,449)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,451 of 1,451)
 
 ### [European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-securities-and-markets-authority-esma/](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/)
@@ -341,6 +341,8 @@ Canonical Authority Archive: [https://www.indexdata.org/international/european-s
 ### [World Bank](https://www.indexdata.org/international/world-bank/)
 Canonical Authority Archive: [https://www.indexdata.org/international/world-bank/](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/)
 
+- `[`WB-WPS-11510`]` **[Economy-wide Benefits of Improved Hydrometeorological Forecasts and Services in Cambodia](https://www.indexdata.org/economy-wide-benefits-of-improved-hydrometeorological-forecasts-and-services-in-cambodia/)** — `2026-12-02` | `45 Pages`
+- `[`WB-WDS-217833`]` **[Where Paths Divide - Transforming Secondary Education in Latin America and the Caribbean](https://www.indexdata.org/where-paths-divide-transforming-secondary-education-in-latin-america-and-the-caribbean-3/)** — `2026-12-02` | `178 Pages`
 - `[`WB-WDS-217829`]` **[Functional Review of the Palestinian Ministry of Health](https://www.indexdata.org/functional-review-of-the-palestinian-ministry-of-health/)** — `2026-12-02` | `36 Pages`
 - `[`WB-WDS-217827`]` **[Global Road Safety Facility (GRSF) Annual Report 2026](https://www.indexdata.org/global-road-safety-facility-grsf-annual-report-2026/)** — `2026-12-02` | `54 Pages`
 - `[`WB-WDS-217606`]` **[South Africa Economic Update : Under Pressure - Tackling South Africa’s Water Supply and Sanitation Crisis](https://www.indexdata.org/south-africa-economic-update-under-pressure-tackling-south-africas-water-supply-and-sanitation-crisis/)** — `2026-12-02` | `56 Pages`
