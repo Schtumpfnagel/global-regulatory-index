@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `15,851` across `254` issuing authorities  
+**Total Indexed Dossiers in United States:** `15,853` across `254` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-02 06:59 UTC`
+**Last Automated Sync:** `2026-12-02 07:59 UTC`
 
 ---
 
@@ -18,7 +18,7 @@
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,191` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`913` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`534` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`403` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`404` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`311` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
 - **[Energy Department](https://www.indexdata.org/united-states/energy-department/)** (`261` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/energy-department/) | [RSS Feed](https://www.indexdata.org/united-states/energy-department/feed/)
@@ -40,7 +40,7 @@
 - **[Federal Railroad Administration](https://www.indexdata.org/united-states/federal-railroad-administration/)** (`104` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-railroad-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-railroad-administration/feed/)
 - **[Homeland Security Department](https://www.indexdata.org/united-states/homeland-security-department/)** (`101` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/homeland-security-department/) | [RSS Feed](https://www.indexdata.org/united-states/homeland-security-department/feed/)
 - **[Consumer Financial Protection Bureau](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/)** (`97` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/feed/)
-- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`94` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
+- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`95` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
 - **[Surface Mining Reclamation and Enforcement Office](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/)** (`90` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/) | [RSS Feed](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/feed/)
 - **[Federal Energy Regulatory Commission](https://www.indexdata.org/united-states/federal-energy-regulatory-commission/)** (`88` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-energy-regulatory-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-energy-regulatory-commission/feed/)
 - **[Consumer Product Safety Commission](https://www.indexdata.org/united-states/consumer-product-safety-commission/)** (`87` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/consumer-product-safety-commission/) | [RSS Feed](https://www.indexdata.org/united-states/consumer-product-safety-commission/feed/)
@@ -270,12 +270,13 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 15,851)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 15,853)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 
 - `[`US-CRPT-119hrpt887`]` **[H. Rept. 119-887](https://www.indexdata.org/h-rept-119-887/)** — `2026-12-01` | `16 Pages`
+- `[`US-BILLS-119hres1681ih`]` **[H. Res. 1681 (IH) - Commemorating and supporting the goals of World AIDS Day.](https://www.indexdata.org/h-res-1681-ih-commemorating-and-supporting-the-goals-of-world-aids-day/)** — `2026-12-01` | `9 Pages`
 - `[`US-BILLS-119hres1677ih`]` **[H. Res. 1677 (IH) - Supporting the goals and ideals of "Eye Donation Month".](https://www.indexdata.org/h-res-1677-ih-supporting-the-goals-and-ideals-of-eye-donation-month/)** — `2026-12-01` | `3 Pages`
 - `[`US-BILLS-119hres1676ih`]` **[H. Res. 1676 (IH) - Supporting the designation of November 2026 as "National Homeless Children and Youth Awareness Month".](https://www.indexdata.org/h-res-1676-ih-supporting-the-designation-of-november-2026-as-national-homeless-children-and-youth-awareness-month/)** — `2026-12-01` | `4 Pages`
 - `[`US-BILLS-119hr185eh`]` **[H.R. 185 (EH) - Epstein Files Transparency Act II](https://www.indexdata.org/h-r-185-eh-epstein-files-transparency-act-ii/)** — `2026-12-01` | `20 Pages`
@@ -707,7 +708,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-av
 - `[`2026-21009`]` **[Airworthiness Directives; The Boeing Company Airplanes](https://www.indexdata.org/airworthiness-directives-the-boeing-company-airplanes/)** — `2026-10-14` | `3 Pages`
 - `[`2026-21008`]` **[Airworthiness Directives; Baykar Piaggio Aerospace S.p.A. (Type Certificate Previously Held by Piaggio Aviation S.p.A.) Airplanes](https://www.indexdata.org/airworthiness-directives-baykar-piaggio-aerospace-s-p-a-type-certificate-previously-held-by-piaggio-aviation-s-p-a-airplanes/)** — `2026-10-14` | `4 Pages`
 - `[`2026-20987`]` **[Amendment of Domestic Very High Frequency Omnidirectional Range (VOR) Federal Airways V-16, V-35, V-37, V-53, V-133, V-136, V-143, V-259, V-310, V-364, V-409, V-415, V-454, and V-605; Eastern United States](https://www.indexdata.org/amendment-of-domestic-very-high-frequency-omnidirectional-range-vor-federal-airways-v-16-v-35-v-37-v-53-v-133-v-136-v-143-v-259-v-310-v-364-v-409-v-415-v-454-and-v-605-eastern-united-s/)** — `2026-10-14` | `4 Pages`
-- `[`2026-20974`]` **[Amendment of Boundaries for Restricted Areas R-5301, R-5302B, and R-5302C; NC](https://www.indexdata.org/amendment-of-boundaries-for-restricted-areas-r-5301-r-5302b-and-r-5302c-nc/)** — `2026-10-14` | `3 Pages`
 
 ### [United States Senate](https://www.indexdata.org/united-states/united-states-senate/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/united-states-senate/](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
@@ -716,6 +716,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/united-sta
 - `[`US-BILLS-119s921eah`]` **[S. 921 (EAH) - Tyler’s Law](https://www.indexdata.org/s-921-eah-tylers-law/)** — `2026-12-01` | `6 Pages`
 - `[`US-BILLS-119s5789is`]` **[S. 5789 (IS) - Sunlight on SuperPACs Act of 2026](https://www.indexdata.org/s-5789-is-sunlight-on-superpacs-act-of-2026/)** — `2026-12-01` | `6 Pages`
 - `[`US-BILLS-119s5782is`]` **[S. 5782 (IS) - Provide Rigorous Oversight To Optimize Connectivity and Offset Latency Act](https://www.indexdata.org/s-5782-is-provide-rigorous-oversight-to-optimize-connectivity-and-offset-latency-act/)** — `2026-12-01` | `19 Pages`
+- `[`US-BILLS-119s4600es`]` **[S. 4600 (ES) - South China Sea Strategy Act of 2026](https://www.indexdata.org/s-4600-es-south-china-sea-strategy-act-of-2026/)** — `2026-12-01` | `8 Pages`
 - `[`US-CHRG-119shrg65604`]` **[S. Hrg. 119-550 - THE DEPARTMENT'S CYBER FORCE GENERATION PLAN AND THE ASSOCIATED IMPLEMENTATION PLAN](https://www.indexdata.org/s-hrg-119-550-the-departments-cyber-force-generation-plan-and-the-associated-implementation-plan/)** — `2026-11-05` | `42 Pages`
 - `[`US-CHRG-119shrg65595`]` **[S. Hrg. 119-548 - THE NEED FOR SPEED: HOW TECHNOLOGICAL ADVANCES ARE DRIVING TRANSPORTATION INNOVATION](https://www.indexdata.org/s-hrg-119-548-the-need-for-speed-how-technological-advances-are-driving-transportation-innovation/)** — `2026-11-05` | `140 Pages`
 - `[`US-CHRG-119shrg64351`]` **[S. Hrg. 119-499 - COUNTING THE COST: COMMUNIST CHINA'S TOLL ON OLDER AMERICANS' HEALTH, FINANCES, AND SECURITY](https://www.indexdata.org/s-hrg-119-499-counting-the-cost-communist-chinas-toll-on-older-americans-health-finances-and-security/)** — `2026-11-03` | `79 Pages`
@@ -2167,11 +2168,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-tr
 Canonical Authority Archive: [https://www.indexdata.org/united-states/fiscal-service/](https://www.indexdata.org/united-states/fiscal-service/) | [RSS Feed](https://www.indexdata.org/united-states/fiscal-service/feed/)
 
 - `[`2026-21069`]` **[Sale and Issue of Marketable Book-Entry Treasury Bills, Notes, and Bonds](https://www.indexdata.org/sale-and-issue-of-marketable-book-entry-treasury-bills-notes-and-bonds/)** — `2026-10-15` | `5 Pages`
-
-### [Food And Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/food-and-drug-administration/](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
-
-- `[`2026-20979`]` **[Food Additives Permitted in Feed and Drinking Water of Animals; Chromium Propionate](https://www.indexdata.org/food-additives-permitted-in-feed-and-drinking-water-of-animals-chromium-propionate/)** — `2026-10-14` | `2 Pages`
 
 ### [Great Lakes St. Lawrence Seaway Development Corporation](https://www.indexdata.org/united-states/great-lakes-st-lawrence-seaway-development-corporation/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/great-lakes-st-lawrence-seaway-development-corporation/](https://www.indexdata.org/united-states/great-lakes-st-lawrence-seaway-development-corporation/) | [RSS Feed](https://www.indexdata.org/united-states/great-lakes-st-lawrence-seaway-development-corporation/feed/)

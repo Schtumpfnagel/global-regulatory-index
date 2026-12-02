@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `15,851` across `254` issuing authorities  
+**Total Indexed Dossiers in United States:** `15,853` across `254` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | **[Part 8 (Current)]** | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-02 06:59 UTC`
+**Last Automated Sync:** `2026-12-02 07:59 UTC`
 
 ---
 
@@ -18,7 +18,7 @@
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,191` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`913` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`534` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`403` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`404` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`311` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
 - **[Energy Department](https://www.indexdata.org/united-states/energy-department/)** (`261` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/energy-department/) | [RSS Feed](https://www.indexdata.org/united-states/energy-department/feed/)
@@ -40,7 +40,7 @@
 - **[Federal Railroad Administration](https://www.indexdata.org/united-states/federal-railroad-administration/)** (`104` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-railroad-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-railroad-administration/feed/)
 - **[Homeland Security Department](https://www.indexdata.org/united-states/homeland-security-department/)** (`101` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/homeland-security-department/) | [RSS Feed](https://www.indexdata.org/united-states/homeland-security-department/feed/)
 - **[Consumer Financial Protection Bureau](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/)** (`97` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/feed/)
-- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`94` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
+- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`95` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
 - **[Surface Mining Reclamation and Enforcement Office](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/)** (`90` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/) | [RSS Feed](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/feed/)
 - **[Federal Energy Regulatory Commission](https://www.indexdata.org/united-states/federal-energy-regulatory-commission/)** (`88` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-energy-regulatory-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-energy-regulatory-commission/feed/)
 - **[Consumer Product Safety Commission](https://www.indexdata.org/united-states/consumer-product-safety-commission/)** (`87` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/consumer-product-safety-commission/) | [RSS Feed](https://www.indexdata.org/united-states/consumer-product-safety-commission/feed/)
@@ -270,7 +270,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 10,501–12,000 of 15,851)
+## Indexed Statutory & Regulatory Dossiers (Records 10,501–12,000 of 15,853)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
@@ -594,11 +594,11 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-av
 - `[`2024-07245`]` **[Amendment of Class D and Class E Airspace; Lewisburg, WV](https://www.indexdata.org/amendment-of-class-d-and-class-e-airspace-lewisburg-wv-2/)** — `2024-04-08` | `3 Pages`
 - `[`2024-07243`]` **[Amendment of Class D and Class E Airspace; Wallops Island, VA](https://www.indexdata.org/amendment-of-class-d-and-class-e-airspace-wallops-island-va/)** — `2024-04-08` | `2 Pages`
 - `[`2024-07242`]` **[Standard Instrument Approach Procedures, and Takeoff Minimums and Obstacle Departure Procedures; Miscellaneous Amendments](https://www.indexdata.org/standard-instrument-approach-procedures-and-takeoff-minimums-and-obstacle-departure-procedures-miscellaneous-amendments-124/)** — `2024-04-08` | `2 Pages`
-- `[`2024-07241`]` **[Standard Instrument Approach Procedures, and Takeoff Minimums and Obstacle Departure Procedures; Miscellaneous Amendments](https://www.indexdata.org/standard-instrument-approach-procedures-and-takeoff-minimums-and-obstacle-departure-procedures-miscellaneous-amendments-123/)** — `2024-04-08` | `2 Pages`
 
 ### [Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/environmental-protection-agency/](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
 
+- `[`2024-17182`]` **[Air Plan Approval; Kansas; Regional Haze](https://www.indexdata.org/air-plan-approval-kansas-regional-haze/)** — `2024-08-07` | `11 Pages`
 - `[`2024-17188`]` **[Ethanol, 2,2′,2″-nitrilotris, Compd. With α-Hydro-hydroxypoly (Oxy-1,2-ethanediyl) Ether With N-&#91;4-&#91;&#91;4-&#91;Bis(2-hydroxyethyl)amino&#93;phenyl&#93;(2,4-disulfophenyl)methylene&#93;-2,5-cyclohexadien-1-ylidene&#93;-2-hydroxy-N-(2-hydroxyethyl)ethanaminium Inner Salt (1:4:1); Tolerance Exemption](https://www.indexdata.org/ethanol-22%e2%80%b22%e2%80%b3-nitrilotris-compd-with-%ce%b1-hydro-hydroxypoly-oxy-12-ethanediyl-ether-with-n-4-4-bis2-hydroxyethylaminophenyl24-disulfophenylmethylene-25-cyclohexa/)** — `2024-08-06` | `4 Pages`
 - `[`2024-17091`]` **[Air Plan Approval and Conditional Approval; Colorado; Regulation Numbers 7 and 21 and RACT Requirements for the 2008 8-Hour Ozone Standard for the Denver Metro/North Front Range Nonattainment Area](https://www.indexdata.org/air-plan-approval-and-conditional-approval-colorado-regulation-numbers-7-and-21-and-ract-requirements-for-the-2008-8-hour-ozone-standard-for-the-denver-metro-north-front-range-nonattainment-area/)** — `2024-08-06` | `9 Pages`
 - `[`2024-17087`]` **[Air Plan Approval; Colorado; Interim Final Determination To Stay and Defer Sanctions in the Denver Metro/North Front Range 2008 Ozone Nonattainment Area](https://www.indexdata.org/air-plan-approval-colorado-interim-final-determination-to-stay-and-defer-sanctions-in-the-denver-metro-north-front-range-2008-ozone-nonattainment-area-3/)** — `2024-08-06` | `4 Pages`
@@ -1082,7 +1082,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/national-o
 - `[`2024-07650`]` **[Fisheries of the Northeastern United States; 2024 and Projected 2025 Specifications for the Atlantic Mackerel Fishery](https://www.indexdata.org/fisheries-of-the-northeastern-united-states-2024-and-projected-2025-specifications-for-the-atlantic-mackerel-fishery/)** — `2024-04-12` | `3 Pages`
 - `[`2024-07559`]` **[Takes of Marine Mammals Incidental to Specified Activities; Taking Marine Mammals Incidental to U.S. Space Force Launches and Supporting Activities at Vandenberg Space Force Base, Vandenberg, California](https://www.indexdata.org/takes-of-marine-mammals-incidental-to-specified-activities-taking-marine-mammals-incidental-to-u-s-space-force-launches-and-supporting-activities-at-vandenberg-space-force-base-vandenberg-californ/)** — `2024-04-10` | `23 Pages`
 - `[`2024-07483`]` **[Fisheries of the Exclusive Economic Zone Off Alaska; Reallocation of Pacific Cod in the Bering Sea and Aleutian Islands Management Area](https://www.indexdata.org/fisheries-of-the-exclusive-economic-zone-off-alaska-reallocation-of-pacific-cod-in-the-bering-sea-and-aleutian-islands-management-area-11/)** — `2024-04-09` | `2 Pages`
-- `[`2024-07140`]` **[Atlantic Highly Migratory Species; Updates Regarding Sea Turtle Careful Release Equipment and Techniques](https://www.indexdata.org/atlantic-highly-migratory-species-updates-regarding-sea-turtle-careful-release-equipment-and-techniques-2/)** — `2024-04-08` | `7 Pages`
 
 ### [Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-communications-commission/](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
@@ -1879,6 +1878,13 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/equal-empl
 - `[`2024-12029`]` **[Procedures for Previously Exempt State and Local Government Employee Complaints of Employment Discrimination Under Section 304 of the Government Employee Rights Act of 1991](https://www.indexdata.org/procedures-for-previously-exempt-state-and-local-government-employee-complaints-of-employment-discrimination-under-section-304-of-the-government-employee-rights-act-of-1991/)** — `2024-06-04` | `4 Pages`
 - `[`2024-07527`]` **[Implementation of the Pregnant Workers Fairness Act](https://www.indexdata.org/implementation-of-the-pregnant-workers-fairness-act/)** — `2024-04-19` | `125 Pages`
 
+### [Federal Deposit Insurance Corporation](https://www.indexdata.org/united-states/federal-deposit-insurance-corporation/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-deposit-insurance-corporation/](https://www.indexdata.org/united-states/federal-deposit-insurance-corporation/) | [RSS Feed](https://www.indexdata.org/united-states/federal-deposit-insurance-corporation/feed/)
+
+- `[`2024-17327`]` **[Fair Hiring in Banking Act](https://www.indexdata.org/fair-hiring-in-banking-act/)** — `2024-08-07` | `15 Pages`
+- `[`2024-13982`]` **[Resolution Plans Required for Insured Depository Institutions With $100 Billion or More in Total Assets; Informational Filings Required for Insured Depository Institutions With at Least $50 Billion but Less Than $100 Billion in Total Assets](https://www.indexdata.org/resolution-plans-required-for-insured-depository-institutions-with-100-billion-or-more-in-total-assets-informational-filings-required-for-insured-depository-institutions-with-at-least-50-billion-bu/)** — `2024-07-09` | `38 Pages`
+- `[`2024-08020`]` **[Request for Comment on Proposed Statement of Policy on Bank Merger Transactions](https://www.indexdata.org/request-for-comment-on-proposed-statement-of-policy-on-bank-merger-transactions/)** — `2024-04-19` | `23 Pages`
+
 ### [Federal Maritime Commission](https://www.indexdata.org/united-states/federal-maritime-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-maritime-commission/](https://www.indexdata.org/united-states/federal-maritime-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-maritime-commission/feed/)
 
@@ -2006,12 +2012,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/executive-
 
 - `[`2024-12435`]` **[Securing the Border](https://www.indexdata.org/securing-the-border-2/)** — `2024-06-07` | `63 Pages`
 - `[`2024-11121`]` **[Efficient Case and Docket Management in Immigration Proceedings](https://www.indexdata.org/efficient-case-and-docket-management-in-immigration-proceedings/)** — `2024-05-29` | `54 Pages`
-
-### [Federal Deposit Insurance Corporation](https://www.indexdata.org/united-states/federal-deposit-insurance-corporation/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-deposit-insurance-corporation/](https://www.indexdata.org/united-states/federal-deposit-insurance-corporation/) | [RSS Feed](https://www.indexdata.org/united-states/federal-deposit-insurance-corporation/feed/)
-
-- `[`2024-13982`]` **[Resolution Plans Required for Insured Depository Institutions With $100 Billion or More in Total Assets; Informational Filings Required for Insured Depository Institutions With at Least $50 Billion but Less Than $100 Billion in Total Assets](https://www.indexdata.org/resolution-plans-required-for-insured-depository-institutions-with-100-billion-or-more-in-total-assets-informational-filings-required-for-insured-depository-institutions-with-at-least-50-billion-bu/)** — `2024-07-09` | `38 Pages`
-- `[`2024-08020`]` **[Request for Comment on Proposed Statement of Policy on Bank Merger Transactions](https://www.indexdata.org/request-for-comment-on-proposed-statement-of-policy-on-bank-merger-transactions/)** — `2024-04-19` | `23 Pages`
 
 ### [Federal Emergency Management Agency](https://www.indexdata.org/united-states/federal-emergency-management-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-emergency-management-agency/](https://www.indexdata.org/united-states/federal-emergency-management-agency/) | [RSS Feed](https://www.indexdata.org/united-states/federal-emergency-management-agency/feed/)

@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,056` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,057` across `171` issuing authorities  
 **Catalog Volumes:** [Part 1](united-nations.md) | [Part 2](united-nations-part-2.md) | **[Part 3 (Current)]** | [Part 4](united-nations-part-4.md) | [Part 5](united-nations-part-5.md)  
-**Last Automated Sync:** `2026-12-02 06:59 UTC`
+**Last Automated Sync:** `2026-12-02 07:59 UTC`
 
 ---
 
@@ -16,7 +16,7 @@
 - **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,027` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 - **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`539` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
 - **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`510` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
-- **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`501` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
+- **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`502` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
 - **[UN General Assembly (UNGA)](https://www.indexdata.org/united-nations/un-general-assembly-unga/)** (`462` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-general-assembly-unga/) | [RSS Feed](https://www.indexdata.org/united-nations/un-general-assembly-unga/feed/)
 - **[UN Security Council (UNSC)](https://www.indexdata.org/united-nations/un-security-council-unsc/)** (`348` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-security-council-unsc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-security-council-unsc/feed/)
 - **[UN Human Rights Council & Treaty Bodies](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/)** (`270` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/feed/)
@@ -187,7 +187,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 7,056)
+## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 7,057)
 
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
@@ -1592,7 +1592,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/united-na
 - `[`UN-NV-2026-6`]` **[Diplomatic relations between Republic of Moldova and Guinea-Bissau as of 17 March 2026](https://www.indexdata.org/nv-2026-6-diplomatic-relations-between-republic-of-moldova-and-guinea-bissau-as-of-17-march-2026/)** — `2026-03-17` | `5 Pages`
 - `[`UN-NV-2026-5`]` **[Diplomatic relations between Armenia and Samoa as of 5 March 2026](https://www.indexdata.org/nv-2026-5-diplomatic-relations-between-armenia-and-samoa-as-of-5-march-2026/)** — `2026-03-05` | `4 Pages`
 - `[`UN-NV-2026-4`]` **[Diplomatic relations between Gambia and El Salvador as of 24 February 2026](https://www.indexdata.org/nv-2026-4-diplomatic-relations-between-gambia-and-el-salvador-as-of-24-february-2026/)** — `2026-02-24` | `4 Pages`
-- `[`UN-NV-2026-2`]` **[Diplomatic relations between Timor-Leste and Burundi as of 19 January 2026](https://www.indexdata.org/nv-2026-2-diplomatic-relations-between-timor-leste-and-burundi-as-of-19-january-2026/)** — `2026-01-19` | `5 Pages`
 
 ### [2026 Review Conference of the Parties to the Treaty on the Non-Proliferation of Nuclear Weapons](https://www.indexdata.org/united-nations/2026-review-conference-of-the-parties-to-the-treaty-on-the-non-proliferation-of-nuclear-weapons/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/2026-review-conference-of-the-parties-to-the-treaty-on-the-non-proliferation-of-nuclear-weapons/](https://www.indexdata.org/united-nations/2026-review-conference-of-the-parties-to-the-treaty-on-the-non-proliferation-of-nuclear-weapons/) | [RSS Feed](https://www.indexdata.org/united-nations/2026-review-conference-of-the-parties-to-the-treaty-on-the-non-proliferation-of-nuclear-weapons/feed/)
@@ -1758,6 +1757,11 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/european-
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/federal-foreign-office-of-germany/](https://www.indexdata.org/united-nations/federal-foreign-office-of-germany/) | [RSS Feed](https://www.indexdata.org/united-nations/federal-foreign-office-of-germany/feed/)
 
 - `[`UN-NPT-CONF.2026-32`]` **[Implementation of the action plan of the 2010 Review Conference of the Parties to the Treaty on the Non-Proliferation of Nuclear Weapons — report](https://www.indexdata.org/npt-conf-2026-32-implementation-of-the-action-plan-of-the-2010-review-conference-of-the-parties-to-the-treaty-on-the-non-proliferation-of-nuclear-weapons-report/)** — `2026-04-02` | `15 Pages`
+
+### [French Republic](https://www.indexdata.org/united-nations/french-republic/)
+Canonical Authority Archive: [https://www.indexdata.org/united-nations/french-republic/](https://www.indexdata.org/united-nations/french-republic/) | [RSS Feed](https://www.indexdata.org/united-nations/french-republic/feed/)
+
+- `[`UN-NPT-CONF.2026-35`]` **[Report submitted by France under actions 5, 20 and 21 of the Final Document of the 2010 Review Conference of the Parties to the Treaty on the Non-Proliferation of Nuclear Weapons (2022–2026) — report](https://www.indexdata.org/npt-conf-2026-35-report-submitted-by-france-under-actions-5-20-and-21-of-the-final-document-of-the-2010-review-conference-of-the-parties-to-the-treaty-on-the-non-proliferation-of-nuclear-weapons-2/)** — `2026-04-21` | `58 Pages`
 
 ### [Government of Algeria](https://www.indexdata.org/united-nations/government-of-algeria/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/government-of-algeria/](https://www.indexdata.org/united-nations/government-of-algeria/) | [RSS Feed](https://www.indexdata.org/united-nations/government-of-algeria/feed/)

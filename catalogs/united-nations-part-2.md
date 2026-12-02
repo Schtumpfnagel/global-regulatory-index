@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,056` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,057` across `171` issuing authorities  
 **Catalog Volumes:** [Part 1](united-nations.md) | **[Part 2 (Current)]** | [Part 3](united-nations-part-3.md) | [Part 4](united-nations-part-4.md) | [Part 5](united-nations-part-5.md)  
-**Last Automated Sync:** `2026-12-02 06:59 UTC`
+**Last Automated Sync:** `2026-12-02 07:59 UTC`
 
 ---
 
@@ -16,7 +16,7 @@
 - **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,027` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 - **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`539` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
 - **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`510` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
-- **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`501` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
+- **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`502` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
 - **[UN General Assembly (UNGA)](https://www.indexdata.org/united-nations/un-general-assembly-unga/)** (`462` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-general-assembly-unga/) | [RSS Feed](https://www.indexdata.org/united-nations/un-general-assembly-unga/feed/)
 - **[UN Security Council (UNSC)](https://www.indexdata.org/united-nations/un-security-council-unsc/)** (`348` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-security-council-unsc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-security-council-unsc/feed/)
 - **[UN Human Rights Council & Treaty Bodies](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/)** (`270` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/feed/)
@@ -187,7 +187,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 7,056)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 7,057)
 
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
@@ -832,6 +832,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-a
 ### [Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/human-rights-bodies/](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
 
+- `[`UN-CRPD-C-SR.822`]` **[Summary record of the 822nd meeting, held at the Palais des Nations, Geneva, on Wednesday, 11 March 2026 — Committee on the Rights of Persons with Disabilities, 34th session](https://www.indexdata.org/crpd-c-sr-822-summary-record-of-the-822nd-meeting-held-at-the-palais-des-nations-geneva-on-wednesday-11-march-2026-committee-on-the-rights-of-persons-with-disabilities-34th-session/)** — `2026-07-06` | `12 Pages`
 - `[`UN-CRPD-C-BWA-1`]` **[Initial report submitted by Botswana under article 35 of the Convention, due in 2025 — Convention on the Rights of Persons with Disabilities](https://www.indexdata.org/crpd-c-bwa-1-initial-report-submitted-by-botswana-under-article-35-of-the-convention-due-in-2025-convention-on-the-rights-of-persons-with-disabilities/)** — `2026-07-06` | `35 Pages`
 - `[`UN-CERD-C-SVK-14`]` **[Fourteenth periodic report submitted by Slovakia under article 9 of the Convention, due in 2025 — International Convention on the Elimination of All Forms of Racial Discrimination](https://www.indexdata.org/cerd-c-svk-14-fourteenth-periodic-report-submitted-by-slovakia-under-article-9-of-the-convention-due-in-2025-international-convention-on-the-elimination-of-all-forms-of-racial-discriminat/)** — `2026-07-06` | `37 Pages`
 - `[`UN-CED-C-SR.560`]` **[Summary record of the 560th meeting, held at the Palais Wilson, Geneva, on Tuesday, 10 March 2026 — Committee on Enforced Disappearances, 30th session](https://www.indexdata.org/ced-c-sr-560-summary-record-of-the-560th-meeting-held-at-the-palais-wilson-geneva-on-tuesday-10-march-2026-committee-on-enforced-disappearances-30th-session/)** — `2026-07-06` | `8 Pages`
@@ -1784,11 +1785,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/credentia
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/france-and-the-united-kingdom-of-great-britain-and-northern-ireland/](https://www.indexdata.org/united-nations/france-and-the-united-kingdom-of-great-britain-and-northern-ireland/) | [RSS Feed](https://www.indexdata.org/united-nations/france-and-the-united-kingdom-of-great-britain-and-northern-ireland/feed/)
 
 - `[`UN-NPT-CONF.2026-WP.61`]` **[Responsible practices in an increasingly artificial intelligence-driven security environment — working paper](https://www.indexdata.org/npt-conf-2026-wp-61-responsible-practices-in-an-increasingly-artificial-intelligence-driven-security-environment-working-paper/)** — `2026-05-04` | `3 Pages`
-
-### [French Republic](https://www.indexdata.org/united-nations/french-republic/)
-Canonical Authority Archive: [https://www.indexdata.org/united-nations/french-republic/](https://www.indexdata.org/united-nations/french-republic/) | [RSS Feed](https://www.indexdata.org/united-nations/french-republic/feed/)
-
-- `[`UN-NPT-CONF.2026-35`]` **[Report submitted by France under actions 5, 20 and 21 of the Final Document of the 2010 Review Conference of the Parties to the Treaty on the Non-Proliferation of Nuclear Weapons (2022–2026) — report](https://www.indexdata.org/npt-conf-2026-35-report-submitted-by-france-under-actions-5-20-and-21-of-the-final-document-of-the-2010-review-conference-of-the-parties-to-the-treaty-on-the-non-proliferation-of-nuclear-weapons-2/)** — `2026-04-21` | `58 Pages`
 
 ### [French Republic, United Kingdom of Great Britain and Northern Ireland, and United States of America](https://www.indexdata.org/united-nations/french-republic-united-kingdom-of-great-britain-and-northern-ireland-and-united-states-of-america/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/french-republic-united-kingdom-of-great-britain-and-northern-ireland-and-united-states-of-america/](https://www.indexdata.org/united-nations/french-republic-united-kingdom-of-great-britain-and-northern-ireland-and-united-states-of-america/) | [RSS Feed](https://www.indexdata.org/united-nations/french-republic-united-kingdom-of-great-britain-and-northern-ireland-and-united-states-of-america/feed/)

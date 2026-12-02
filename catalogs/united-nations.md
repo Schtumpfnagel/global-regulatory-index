@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,056` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,057` across `171` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-nations-part-2.md) | [Part 3](united-nations-part-3.md) | [Part 4](united-nations-part-4.md) | [Part 5](united-nations-part-5.md)  
-**Last Automated Sync:** `2026-12-02 06:59 UTC`
+**Last Automated Sync:** `2026-12-02 07:59 UTC`
 
 ---
 
@@ -16,7 +16,7 @@
 - **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,027` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 - **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`539` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
 - **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`510` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
-- **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`501` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
+- **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`502` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
 - **[UN General Assembly (UNGA)](https://www.indexdata.org/united-nations/un-general-assembly-unga/)** (`462` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-general-assembly-unga/) | [RSS Feed](https://www.indexdata.org/united-nations/un-general-assembly-unga/feed/)
 - **[UN Security Council (UNSC)](https://www.indexdata.org/united-nations/un-security-council-unsc/)** (`348` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-security-council-unsc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-security-council-unsc/feed/)
 - **[UN Human Rights Council & Treaty Bodies](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/)** (`270` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/feed/)
@@ -187,7 +187,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 7,056)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 7,057)
 
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
@@ -1340,6 +1340,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/security-
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/human-rights-bodies/](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
 
 - `[`UN-CRC-C-OPSC-IRN-RQ-1`]` **[Replies of the Islamic Republic of Iran to the list of issues in relation to its report submitted under article 12 (1) of the Optional Protocol to the Convention on the Rights of the Child on the Sale of Children, Child Prostitution and Child Pornography](https://www.indexdata.org/crc-c-opsc-irn-rq-1-replies-of-the-islamic-republic-of-iran-to-the-list-of-issues-in-relation-to-its-report-submitted-under-article-12-1-of-the-optional-protocol-to-the-convention-on-the-rights-of/)** — `2026-11-27` | `19 Pages`
+- `[`UN-CRC-C-IRN-RQ-5-6`]` **[Replies of the Islamic Republic of Iran to the list of issues in relation to its combined 5th and 6th periodic reports — Convention on the Rights of the Child](https://www.indexdata.org/crc-c-irn-rq-5-6-replies-of-the-islamic-republic-of-iran-to-the-list-of-issues-in-relation-to-its-combined-5th-and-6th-periodic-reports-convention-on-the-rights-of-the-child/)** — `2026-11-27` | `22 Pages`
 - `[`UN-CRC-C-NPL-RQ-6-7`]` **[Replies of Nepal to the list of issues in relation to its combined 6th and 7th periodic reports — Convention on the Rights of the Child](https://www.indexdata.org/crc-c-npl-rq-6-7-replies-of-nepal-to-the-list-of-issues-in-relation-to-its-combined-6th-and-7th-periodic-reports-convention-on-the-rights-of-the-child/)** — `2026-11-26` | `21 Pages`
 - `[`UN-CCPR-C-146-D-4419-2023`]` **[Decision adopted by the Committee under the Optional Protocol, concerning communication No. 4419/2023 — Human Rights Committee](https://www.indexdata.org/ccpr-c-146-d-4419-2023-decision-adopted-by-the-committee-under-the-optional-protocol-concerning-communication-no-4419-2023-human-rights-committee/)** — `2026-11-26` | `2 Pages`
 - `[`UN-CCPR-C-146-D-4095-2022`]` **[Decision adopted by the Committee under the Optional Protocol, concerning communication No. 4095/2022 — Human Rights Committee](https://www.indexdata.org/ccpr-c-146-d-4095-2022-decision-adopted-by-the-committee-under-the-optional-protocol-concerning-communication-no-4095-2022-human-rights-committee/)** — `2026-11-26` | `2 Pages`
@@ -1460,7 +1461,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/human-rig
 - `[`UN-CMW-C-LSO-Q-2`]` **[List of issues in relation to the 2nd periodic report of Lesotho — Committee on the Protection of the Rights of All Migrant Workers and Members of Their Families](https://www.indexdata.org/cmw-c-lso-q-2-list-of-issues-in-relation-to-the-2nd-periodic-report-of-lesotho-committee-on-the-protection-of-the-rights-of-all-migrant-workers-and-members-of-their-families/)** — `2026-07-09` | `9 Pages`
 - `[`UN-CED-C-IRQ-QSA-AI-1`]` **[Stand-alone request to Iraq for additional information under article 29 (4) of the Convention — Committee on Enforced Disappearances : note](https://www.indexdata.org/ced-c-irq-qsa-ai-1-stand-alone-request-to-iraq-for-additional-information-under-article-29-4-of-the-convention-committee-on-enforced-disappearances-note/)** — `2026-07-09` | `2 Pages`
 - `[`UN-CRC-C-BDI-3-5`]` **[Combined 3rd to 5th periodic reports submitted by Burundi under article 44 of the Convention, due in 2015 — Convention on the Rights of the Child](https://www.indexdata.org/crc-c-bdi-3-5-combined-3rd-to-5th-periodic-reports-submitted-by-burundi-under-article-44-of-the-convention-due-in-2015-convention-on-the-rights-of-the-child/)** — `2026-07-08` | `27 Pages`
-- `[`UN-CRPD-C-SR.822`]` **[Summary record of the 822nd meeting, held at the Palais des Nations, Geneva, on Wednesday, 11 March 2026 — Committee on the Rights of Persons with Disabilities, 34th session](https://www.indexdata.org/crpd-c-sr-822-summary-record-of-the-822nd-meeting-held-at-the-palais-des-nations-geneva-on-wednesday-11-march-2026-committee-on-the-rights-of-persons-with-disabilities-34th-session/)** — `2026-07-06` | `12 Pages`
 
 ### [Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/economic-and-social-council/](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
