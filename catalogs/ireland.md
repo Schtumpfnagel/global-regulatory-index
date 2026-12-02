@@ -5,8 +5,8 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/ireland/feed/](https://www.indexdata.org/ireland/feed/)  
 **Wikidata Sovereign Entity:** [`Q27`](https://www.wikidata.org/wiki/Q27)  
 **Governing Open-Government Framework:** *PSI License / CC BY 4.0 / Oireachtas Open Data PSI Licence (S.I. No. 279/2005, S.I. No. 525/2015 & S.I. No. 376/2021)*  
-**Total Indexed Dossiers in Ireland:** `232` across `41` issuing authorities  
-**Last Automated Sync:** `2026-12-02 02:54 UTC`
+**Total Indexed Dossiers in Ireland:** `234` across `41` issuing authorities  
+**Last Automated Sync:** `2026-12-02 04:01 UTC`
 
 ---
 
@@ -20,10 +20,10 @@
 - **[Marine Institute](https://www.indexdata.org/ireland/marine-institute/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/marine-institute/) | [RSS Feed](https://www.indexdata.org/ireland/marine-institute/feed/)
 - **[Minister for Justice, Home Affairs and Migration](https://www.indexdata.org/ireland/minister-for-justice-home-affairs-and-migration/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/minister-for-justice-home-affairs-and-migration/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-justice-home-affairs-and-migration/feed/)
 - **[Seanad Éireann](https://www.indexdata.org/ireland/seanad-ireann/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/seanad-ireann/) | [RSS Feed](https://www.indexdata.org/ireland/seanad-ireann/feed/)
+- **[Irish Fiscal Advisory Council](https://www.indexdata.org/ireland/irish-fiscal-advisory-council/)** (`9` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/irish-fiscal-advisory-council/) | [RSS Feed](https://www.indexdata.org/ireland/irish-fiscal-advisory-council/feed/)
 - **[Department of Housing, Local Government and Heritage](https://www.indexdata.org/ireland/department-of-housing-local-government-and-heritage/)** (`8` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/department-of-housing-local-government-and-heritage/) | [RSS Feed](https://www.indexdata.org/ireland/department-of-housing-local-government-and-heritage/feed/)
 - **[Irish Human Rights and Equality Commission (IHREC)](https://www.indexdata.org/ireland/irish-human-rights-and-equality-commission-ihrec/)** (`8` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/irish-human-rights-and-equality-commission-ihrec/) | [RSS Feed](https://www.indexdata.org/ireland/irish-human-rights-and-equality-commission-ihrec/feed/)
 - **[National Treasury Management Agency (NTMA)](https://www.indexdata.org/ireland/national-treasury-management-agency-ntma/)** (`8` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/national-treasury-management-agency-ntma/) | [RSS Feed](https://www.indexdata.org/ireland/national-treasury-management-agency-ntma/feed/)
-- **[Irish Fiscal Advisory Council](https://www.indexdata.org/ireland/irish-fiscal-advisory-council/)** (`7` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/irish-fiscal-advisory-council/) | [RSS Feed](https://www.indexdata.org/ireland/irish-fiscal-advisory-council/feed/)
 - **[Minister for Finance](https://www.indexdata.org/ireland/minister-for-finance/)** (`7` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/minister-for-finance/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-finance/feed/)
 - **[Minister for Health](https://www.indexdata.org/ireland/minister-for-health/)** (`7` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/minister-for-health/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-health/feed/)
 - **[Minister for Housing, Local Government and Heritage](https://www.indexdata.org/ireland/minister-for-housing-local-government-and-heritage/)** (`7` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/minister-for-housing-local-government-and-heritage/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-housing-local-government-and-heritage/feed/)
@@ -56,7 +56,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–232 of 232)
+## Indexed Statutory & Regulatory Dossiers (Records 1–234 of 234)
 
 ### [Dáil Éireann](https://www.indexdata.org/ireland/d-il-ireann/)
 Canonical Authority Archive: [https://www.indexdata.org/ireland/d-il-ireann/](https://www.indexdata.org/ireland/d-il-ireann/) | [RSS Feed](https://www.indexdata.org/ireland/d-il-ireann/feed/)
@@ -205,6 +205,19 @@ Canonical Authority Archive: [https://www.indexdata.org/ireland/seanad-ireann/](
 - `[`IE-BILL-2026-56`]` **[Prohibition of Lethal Autonomous Weapons Systems Bill 2026](https://www.indexdata.org/prohibition-of-lethal-autonomous-weapons-systems-bill-2026/)** — `2026-05-27` | `8 Pages`
 - `[`IE-BILL-2026-55`]` **[Air Navigation and Transport (Amendment) Bill 2026](https://www.indexdata.org/air-navigation-and-transport-amendment-bill-2026/)** — `2026-05-27` | `10 Pages`
 
+### [Irish Fiscal Advisory Council](https://www.indexdata.org/ireland/irish-fiscal-advisory-council/)
+Canonical Authority Archive: [https://www.indexdata.org/ireland/irish-fiscal-advisory-council/](https://www.indexdata.org/ireland/irish-fiscal-advisory-council/) | [RSS Feed](https://www.indexdata.org/ireland/irish-fiscal-advisory-council/feed/)
+
+- `[`IE-IFAC-11893`]` **[Online-appendix-Fiscal-Assessment-Report-December-2026](https://www.indexdata.org/online-appendix-fiscal-assessment-report-december-2026/)** — `2026-12-01` | `11 Pages`
+- `[`IE-IFAC-11866`]` **[Endorsement-Note-Autumn-2026](https://www.indexdata.org/endorsement-note-autumn-2026/)** — `2026-12-01` | `11 Pages`
+- `[`IE-IFAC-11818`]` **[2025 FOI Disclosure Log](https://www.indexdata.org/2025-foi-disclosure-log/)** — `2026-11-26` | `3 Pages`
+- `[`IE-IFAC-11682`]` **[Flash Release Budget 2027](https://www.indexdata.org/flash-release-budget-2027/)** — `2026-10-07` | `9 Pages`
+- `[`IE-IFAC-11671`]` **[Flash Release Budget 2027](https://www.indexdata.org/flash-release-budget-2027-2/)** — `2026-10-06` | `9 Pages`
+- `[`IE-IFAC-11670`]` **[Flash Release Budget 2027](https://www.indexdata.org/flash-release-budget-2027-3/)** — `2026-10-06` | `9 Pages`
+- `[`IE-IFAC-11638`]` **[Fiscal Council Press Release Peer Review 2026](https://www.indexdata.org/fiscal-council-press-release-peer-review-2026/)** — `2026-09-11` | `3 Pages`
+- `[`IE-IFAC-11636`]` **[OECD-review-of-the-Irish-Fiscal-Advisory-Council-2026](https://www.indexdata.org/oecd-review-of-the-irish-fiscal-advisory-council-2026/)** — `2026-09-10` | `37 Pages`
+- `[`IE-IFAC-11627`]` **[Supporting items for Pre-Budget Statement, Budget 2027](https://www.indexdata.org/supporting-items-for-pre-budget-statement-budget-2027/)** — `2026-08-24` | `2 Pages`
+
 ### [Department of Housing, Local Government and Heritage](https://www.indexdata.org/ireland/department-of-housing-local-government-and-heritage/)
 Canonical Authority Archive: [https://www.indexdata.org/ireland/department-of-housing-local-government-and-heritage/](https://www.indexdata.org/ireland/department-of-housing-local-government-and-heritage/) | [RSS Feed](https://www.indexdata.org/ireland/department-of-housing-local-government-and-heritage/feed/)
 
@@ -240,17 +253,6 @@ Canonical Authority Archive: [https://www.indexdata.org/ireland/national-treasur
 - `[`IE-NTMA-ntma-annual-report-financial-statements-20`]` **[NTMA Annual Report Financial Statements 2025](https://www.indexdata.org/ntma-annual-report-financial-statements-2025/)** — `2026-07-08` | `356 Pages`
 - `[`IE-NTMA-carbon-fund-annual-report-2025`]` **[Carbon Fund Annual Report 2025](https://www.indexdata.org/carbon-fund-annual-report-2025/)** — `2026-07-08` | `14 Pages`
 - `[`IE-NTMA-ntma-climate-strategy-2026-final`]` **[NTMA Climate Strategy 2026 final](https://www.indexdata.org/ntma-climate-strategy-2026-final/)** — `2026-07-01` | `13 Pages`
-
-### [Irish Fiscal Advisory Council](https://www.indexdata.org/ireland/irish-fiscal-advisory-council/)
-Canonical Authority Archive: [https://www.indexdata.org/ireland/irish-fiscal-advisory-council/](https://www.indexdata.org/ireland/irish-fiscal-advisory-council/) | [RSS Feed](https://www.indexdata.org/ireland/irish-fiscal-advisory-council/feed/)
-
-- `[`IE-IFAC-11818`]` **[2025 FOI Disclosure Log](https://www.indexdata.org/2025-foi-disclosure-log/)** — `2026-11-26` | `3 Pages`
-- `[`IE-IFAC-11682`]` **[Flash Release Budget 2027](https://www.indexdata.org/flash-release-budget-2027/)** — `2026-10-07` | `9 Pages`
-- `[`IE-IFAC-11671`]` **[Flash Release Budget 2027](https://www.indexdata.org/flash-release-budget-2027-2/)** — `2026-10-06` | `9 Pages`
-- `[`IE-IFAC-11670`]` **[Flash Release Budget 2027](https://www.indexdata.org/flash-release-budget-2027-3/)** — `2026-10-06` | `9 Pages`
-- `[`IE-IFAC-11638`]` **[Fiscal Council Press Release Peer Review 2026](https://www.indexdata.org/fiscal-council-press-release-peer-review-2026/)** — `2026-09-11` | `3 Pages`
-- `[`IE-IFAC-11636`]` **[OECD-review-of-the-Irish-Fiscal-Advisory-Council-2026](https://www.indexdata.org/oecd-review-of-the-irish-fiscal-advisory-council-2026/)** — `2026-09-10` | `37 Pages`
-- `[`IE-IFAC-11627`]` **[Supporting items for Pre-Budget Statement, Budget 2027](https://www.indexdata.org/supporting-items-for-pre-budget-statement-budget-2027/)** — `2026-08-24` | `2 Pages`
 
 ### [Minister for Finance](https://www.indexdata.org/ireland/minister-for-finance/)
 Canonical Authority Archive: [https://www.indexdata.org/ireland/minister-for-finance/](https://www.indexdata.org/ireland/minister-for-finance/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-finance/feed/)
