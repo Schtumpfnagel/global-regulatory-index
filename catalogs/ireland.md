@@ -5,8 +5,8 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/ireland/feed/](https://www.indexdata.org/ireland/feed/)  
 **Wikidata Sovereign Entity:** [`Q27`](https://www.wikidata.org/wiki/Q27)  
 **Governing Open-Government Framework:** *PSI License / CC BY 4.0 / Oireachtas Open Data PSI Licence (S.I. No. 279/2005, S.I. No. 525/2015 & S.I. No. 376/2021)*  
-**Total Indexed Dossiers in Ireland:** `237` across `41` issuing authorities  
-**Last Automated Sync:** `2026-12-02 16:10 UTC`
+**Total Indexed Dossiers in Ireland:** `238` across `41` issuing authorities  
+**Last Automated Sync:** `2026-12-02 17:32 UTC`
 
 ---
 
@@ -15,8 +15,8 @@
 - **[Dáil Éireann](https://www.indexdata.org/ireland/d-il-ireann/)** (`32` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/d-il-ireann/) | [RSS Feed](https://www.indexdata.org/ireland/d-il-ireann/feed/)
 - **[Economic and Social Research Institute (ESRI)](https://www.indexdata.org/ireland/economic-and-social-research-institute-esri/)** (`16` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/economic-and-social-research-institute-esri/) | [RSS Feed](https://www.indexdata.org/ireland/economic-and-social-research-institute-esri/feed/)
 - **[Health Research Board (HRB)](https://www.indexdata.org/ireland/health-research-board-hrb/)** (`14` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/health-research-board-hrb/) | [RSS Feed](https://www.indexdata.org/ireland/health-research-board-hrb/feed/)
+- **[The Arts Council](https://www.indexdata.org/ireland/the-arts-council/)** (`14` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/the-arts-council/) | [RSS Feed](https://www.indexdata.org/ireland/the-arts-council/feed/)
 - **[Revenue Commissioners](https://www.indexdata.org/ireland/revenue-commissioners/)** (`13` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/revenue-commissioners/) | [RSS Feed](https://www.indexdata.org/ireland/revenue-commissioners/feed/)
-- **[The Arts Council](https://www.indexdata.org/ireland/the-arts-council/)** (`13` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/the-arts-council/) | [RSS Feed](https://www.indexdata.org/ireland/the-arts-council/feed/)
 - **[Marine Institute](https://www.indexdata.org/ireland/marine-institute/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/marine-institute/) | [RSS Feed](https://www.indexdata.org/ireland/marine-institute/feed/)
 - **[Minister for Justice, Home Affairs and Migration](https://www.indexdata.org/ireland/minister-for-justice-home-affairs-and-migration/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/minister-for-justice-home-affairs-and-migration/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-justice-home-affairs-and-migration/feed/)
 - **[Seanad Éireann](https://www.indexdata.org/ireland/seanad-ireann/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/seanad-ireann/) | [RSS Feed](https://www.indexdata.org/ireland/seanad-ireann/feed/)
@@ -56,7 +56,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–237 of 237)
+## Indexed Statutory & Regulatory Dossiers (Records 1–238 of 238)
 
 ### [Dáil Éireann](https://www.indexdata.org/ireland/d-il-ireann/)
 Canonical Authority Archive: [https://www.indexdata.org/ireland/d-il-ireann/](https://www.indexdata.org/ireland/d-il-ireann/) | [RSS Feed](https://www.indexdata.org/ireland/d-il-ireann/feed/)
@@ -132,6 +132,24 @@ Canonical Authority Archive: [https://www.indexdata.org/ireland/health-research-
 - `[`IE-HRB-33226`]` **[HRB Public Review Form General](https://www.indexdata.org/hrb-public-review-form-general/)** — `2026-10-16` | `7 Pages`
 - `[`IE-HRB-33066`]` **[Evidence review on assitive technology](https://www.indexdata.org/evidence-review-on-assitive-technology/)** — `2026-10-05` | `249 Pages`
 
+### [The Arts Council](https://www.indexdata.org/ireland/the-arts-council/)
+Canonical Authority Archive: [https://www.indexdata.org/ireland/the-arts-council/](https://www.indexdata.org/ireland/the-arts-council/) | [RSS Feed](https://www.indexdata.org/ireland/the-arts-council/feed/)
+
+- `[`IE-AC-37374`]` **[Arts and Health Policy Statement](https://www.indexdata.org/arts-and-health-policy-statement/)** — `2026-12-02` | `11 Pages`
+- `[`IE-AC-37324`]` **[CATs.pdf](https://www.indexdata.org/cats-pdf/)** — `2026-12-01` | `41 Pages`
+- `[`IE-AC-37311`]` **[2027 Scéim Camchuairte Saothair – Babhta 2 Treoirlínte](https://www.indexdata.org/2027-sceim-camchuairte-saothair-babhta-2-treoirlinte/)** — `2026-12-01` | `41 Pages`
+- `[`IE-AC-37304`]` **[2027 Touring Guidelines Round 2](https://www.indexdata.org/2027-touring-guidelines-round-2/)** — `2026-12-01` | `37 Pages`
+- `[`IE-AC-37290`]` **[RP Communications Officer – Content](https://www.indexdata.org/rp-communications-officer-content/)** — `2026-11-27` | `3 Pages`
+- `[`IE-AC-37271`]` **[An 2028 Scéim Camchuairte Saothair – Réamhphleanáil](https://www.indexdata.org/an-2028-sceim-camchuairte-saothair-reamhphleanail/)** — `2026-11-26` | `46 Pages`
+- `[`IE-AC-37264`]` **[2028 Advance Planning Touring Guidelines](https://www.indexdata.org/2028-advance-planning-touring-guidelines/)** — `2026-11-26` | `43 Pages`
+- `[`IE-AC-36895`]` **[COCandidateInformationBooklet](https://www.indexdata.org/cocandidateinformationbooklet/)** — `2026-11-10` | `8 Pages`
+- `[`IE-AC-36894`]` **[RP Traditional Arts Assistant Oct26](https://www.indexdata.org/rp-traditional-arts-assistant-oct26/)** — `2026-11-10` | `3 Pages`
+- `[`IE-AC-36832`]` **[School Coordinator Calendar](https://www.indexdata.org/school-coordinator-calendar/)** — `2026-11-04` | `3 Pages`
+- `[`IE-AC-36610`]` **[2027 Visual Arts Bursary Award, Round 1 Guidelines](https://www.indexdata.org/2027-visual-arts-bursary-award-round-1-guidelines/)** — `2026-11-02` | `56 Pages`
+- `[`IE-AC-36605`]` **[2027 Children and Young People’s Arts Bursary Award Guidelines, Round 1 (1)](https://www.indexdata.org/2027-children-and-young-peoples-arts-bursary-award-guidelines-round-1-1/)** — `2026-11-02` | `47 Pages`
+- `[`IE-AC-36601`]` **[2027 Dámhachtain Sparánachta Ceoil Treoirlínte](https://www.indexdata.org/2027-damhachtain-sparanachta-ceoil-treoirlinte/)** — `2026-11-02` | `52 Pages`
+- `[`IE-AC-36598`]` **[2027 Dámhachtain Sparánachta na nAmharc-Ealaíon Babhta 1 Treoirlínte](https://www.indexdata.org/2027-damhachtain-sparanachta-na-namharc-ealaion-babhta-1-treoirlinte/)** — `2026-11-02` | `60 Pages`
+
 ### [Revenue Commissioners](https://www.indexdata.org/ireland/revenue-commissioners/)
 Canonical Authority Archive: [https://www.indexdata.org/ireland/revenue-commissioners/](https://www.indexdata.org/ireland/revenue-commissioners/) | [RSS Feed](https://www.indexdata.org/ireland/revenue-commissioners/feed/)
 
@@ -148,23 +166,6 @@ Canonical Authority Archive: [https://www.indexdata.org/ireland/revenue-commissi
 - `[`IE-DATAGOV-a2ab6535-d020-46`]` **[Costs of tax expenditures (credits, allowances and reliefs)](https://www.indexdata.org/costs-of-tax-expenditures-credits-allowances-and-reliefs/)** — `2005-06-01` | `22 Pages`
 - `[`IE-DATAGOV-cfe11834-1898-4f`]` **[Revenue net receipts by taxhead](https://www.indexdata.org/revenue-net-receipts-by-taxhead/)** — `2004-06-01` | `3 Pages`
 - `[`IE-DATAGOV-58cf6b83-8568-4b`]` **[Excise Licences](https://www.indexdata.org/excise-licences/)** — `2004-06-01` | `6 Pages`
-
-### [The Arts Council](https://www.indexdata.org/ireland/the-arts-council/)
-Canonical Authority Archive: [https://www.indexdata.org/ireland/the-arts-council/](https://www.indexdata.org/ireland/the-arts-council/) | [RSS Feed](https://www.indexdata.org/ireland/the-arts-council/feed/)
-
-- `[`IE-AC-37324`]` **[CATs.pdf](https://www.indexdata.org/cats-pdf/)** — `2026-12-01` | `41 Pages`
-- `[`IE-AC-37311`]` **[2027 Scéim Camchuairte Saothair – Babhta 2 Treoirlínte](https://www.indexdata.org/2027-sceim-camchuairte-saothair-babhta-2-treoirlinte/)** — `2026-12-01` | `41 Pages`
-- `[`IE-AC-37304`]` **[2027 Touring Guidelines Round 2](https://www.indexdata.org/2027-touring-guidelines-round-2/)** — `2026-12-01` | `37 Pages`
-- `[`IE-AC-37290`]` **[RP Communications Officer – Content](https://www.indexdata.org/rp-communications-officer-content/)** — `2026-11-27` | `3 Pages`
-- `[`IE-AC-37271`]` **[An 2028 Scéim Camchuairte Saothair – Réamhphleanáil](https://www.indexdata.org/an-2028-sceim-camchuairte-saothair-reamhphleanail/)** — `2026-11-26` | `46 Pages`
-- `[`IE-AC-37264`]` **[2028 Advance Planning Touring Guidelines](https://www.indexdata.org/2028-advance-planning-touring-guidelines/)** — `2026-11-26` | `43 Pages`
-- `[`IE-AC-36895`]` **[COCandidateInformationBooklet](https://www.indexdata.org/cocandidateinformationbooklet/)** — `2026-11-10` | `8 Pages`
-- `[`IE-AC-36894`]` **[RP Traditional Arts Assistant Oct26](https://www.indexdata.org/rp-traditional-arts-assistant-oct26/)** — `2026-11-10` | `3 Pages`
-- `[`IE-AC-36832`]` **[School Coordinator Calendar](https://www.indexdata.org/school-coordinator-calendar/)** — `2026-11-04` | `3 Pages`
-- `[`IE-AC-36610`]` **[2027 Visual Arts Bursary Award, Round 1 Guidelines](https://www.indexdata.org/2027-visual-arts-bursary-award-round-1-guidelines/)** — `2026-11-02` | `56 Pages`
-- `[`IE-AC-36605`]` **[2027 Children and Young People’s Arts Bursary Award Guidelines, Round 1 (1)](https://www.indexdata.org/2027-children-and-young-peoples-arts-bursary-award-guidelines-round-1-1/)** — `2026-11-02` | `47 Pages`
-- `[`IE-AC-36601`]` **[2027 Dámhachtain Sparánachta Ceoil Treoirlínte](https://www.indexdata.org/2027-damhachtain-sparanachta-ceoil-treoirlinte/)** — `2026-11-02` | `52 Pages`
-- `[`IE-AC-36598`]` **[2027 Dámhachtain Sparánachta na nAmharc-Ealaíon Babhta 1 Treoirlínte](https://www.indexdata.org/2027-damhachtain-sparanachta-na-namharc-ealaion-babhta-1-treoirlinte/)** — `2026-11-02` | `60 Pages`
 
 ### [Marine Institute](https://www.indexdata.org/ireland/marine-institute/)
 Canonical Authority Archive: [https://www.indexdata.org/ireland/marine-institute/](https://www.indexdata.org/ireland/marine-institute/) | [RSS Feed](https://www.indexdata.org/ireland/marine-institute/feed/)

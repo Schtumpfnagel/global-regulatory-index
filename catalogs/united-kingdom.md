@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `3,648` across `109` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `3,649` across `109` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-kingdom-part-2.md) | [Part 3](united-kingdom-part-3.md)  
-**Last Automated Sync:** `2026-12-02 16:10 UTC`
+**Last Automated Sync:** `2026-12-02 17:32 UTC`
 
 ---
 
@@ -19,8 +19,8 @@
 - **[Ministry of Housing, Communities and Local Government](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/)** (`212` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/feed/)
 - **[Department for Transport](https://www.indexdata.org/united-kingdom/department-for-transport/)** (`199` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-transport/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-transport/feed/)
 - **[Department for Education](https://www.indexdata.org/united-kingdom/department-for-education/)** (`164` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-education/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-education/feed/)
+- **[Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)** (`152` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
 - **[Home Office](https://www.indexdata.org/united-kingdom/home-office/)** (`152` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/home-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/home-office/feed/)
-- **[Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)** (`151` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
 - **[Department for Environment, Food and Rural Affairs](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/)** (`145` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/feed/)
 - **[Department for Energy Security and Net Zero](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/)** (`133` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/feed/)
 - **[Department for Business and Trade](https://www.indexdata.org/united-kingdom/department-for-business-and-trade/)** (`119` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-business-and-trade/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-business-and-trade/feed/)
@@ -125,7 +125,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 3,648)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 3,649)
 
 ### [HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
@@ -429,6 +429,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts
 ### [Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
 
+- `[`UK-JUD-134059`]` **[Courts and Tribunals Judiciary: R -v- Mears and Parfrey](https://www.indexdata.org/courts-and-tribunals-judiciary-r-v-mears-and-parfrey/)** — `2026-12-02` | `15 Pages`
 - `[`UK-JUD-134028`]` **[Courts and Tribunals Judiciary: Business and Property Work at Central London County Court Annex A Directions Template](https://www.indexdata.org/courts-and-tribunals-judiciary-business-and-property-work-at-central-london-county-court-annex-a-directions-template/)** — `2026-12-01` | `5 Pages`
 - `[`UK-JUD-134027`]` **[Courts and Tribunals Judiciary: Business and Property Work at Central London County Court Annex C Claim for an Order Extending Time for Registering a Charge](https://www.indexdata.org/courts-and-tribunals-judiciary-business-and-property-work-at-central-london-county-court-annex-c-claim-for-an-order-extending-time-for-registering-a-charge/)** — `2026-12-01` | `2 Pages`
 - `[`UK-JUD-134026`]` **[Courts and Tribunals Judiciary: Business and Property Work at Central London County Court Annex B Skeleton Argument protocol](https://www.indexdata.org/courts-and-tribunals-judiciary-business-and-property-work-at-central-london-county-court-annex-b-skeleton-argument-protocol/)** — `2026-12-01` | `2 Pages`
@@ -958,7 +959,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/animal-an
 - `[`UK-DGOV-e769d17f-71f-ec741305-425`]` **[List of Type 2 (Long Journey) Authorised Transporters — Authorised Transporters January 2024](https://www.indexdata.org/list-of-type-2-long-journey-authorised-transporters-authorised-transporters-january-2024/)** — `2026-11-04` | `43 Pages`
 - `[`UK-DGOV-e769d17f-71f-ea33aae8-465`]` **[List of Type 2 (Long Journey) Authorised Transporters — Authorised Transporters October 2022](https://www.indexdata.org/list-of-type-2-long-journey-authorised-transporters-authorised-transporters-october-2022/)** — `2026-11-04` | `42 Pages`
 - `[`UK-DGOV-e769d17f-71f-e70dfe57-810`]` **[List of Type 2 (Long Journey) Authorised Transporters — Authorised Transporters November 2025](https://www.indexdata.org/list-of-type-2-long-journey-authorised-transporters-authorised-transporters-november-2025/)** — `2026-11-04` | `46 Pages`
-- `[`UK-DGOV-e769d17f-71f-e44e42e6-46f`]` **[List of Type 2 (Long Journey) Authorised Transporters — Authorised Transporters October 2024](https://www.indexdata.org/list-of-type-2-long-journey-authorised-transporters-authorised-transporters-october-2024/)** — `2026-11-04` | `43 Pages`
 
 ### [Marine Management Organisation](https://www.indexdata.org/united-kingdom/marine-management-organisation/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/marine-management-organisation/](https://www.indexdata.org/united-kingdom/marine-management-organisation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/marine-management-organisation/feed/)
