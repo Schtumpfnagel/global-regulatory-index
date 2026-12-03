@@ -5,14 +5,14 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/austria/feed/](https://www.indexdata.org/austria/feed/)  
 **Wikidata Sovereign Entity:** [`Q40`](https://www.wikidata.org/wiki/Q40)  
 **Governing Open-Government Framework:** *UrhG § 7 / IWG 2022 / CC BY 4.0*  
-**Total Indexed Dossiers in Austria:** `210` across `27` issuing authorities  
-**Last Automated Sync:** `2026-12-03 17:20 UTC`
+**Total Indexed Dossiers in Austria:** `215` across `27` issuing authorities  
+**Last Automated Sync:** `2026-12-03 18:26 UTC`
 
 ---
 
 ## Issuing Authorities in Austria (27 Authorities)
 
-- **[Austrian Academy of Sciences (Österreichische Akademie der Wissenschaften - ÖAW)](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/)** (`63` dossiers) — [Authority Archive](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/) | [RSS Feed](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/feed/)
+- **[Austrian Academy of Sciences (Österreichische Akademie der Wissenschaften - ÖAW)](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/)** (`68` dossiers) — [Authority Archive](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/) | [RSS Feed](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/feed/)
 - **[Federal Chancellery of Austria (Bundeskanzleramt)](https://www.indexdata.org/austria/federal-chancellery-of-austria-bundeskanzleramt/)** (`48` dossiers) — [Authority Archive](https://www.indexdata.org/austria/federal-chancellery-of-austria-bundeskanzleramt/) | [RSS Feed](https://www.indexdata.org/austria/federal-chancellery-of-austria-bundeskanzleramt/feed/)
 - **[Austrian National Public Health Institute (Gesundheit Österreich GmbH - GÖG)](https://www.indexdata.org/austria/austrian-national-public-health-institute-gesundheit-sterreich-gmbh-g-g/)** (`32` dossiers) — [Authority Archive](https://www.indexdata.org/austria/austrian-national-public-health-institute-gesundheit-sterreich-gmbh-g-g/) | [RSS Feed](https://www.indexdata.org/austria/austrian-national-public-health-institute-gesundheit-sterreich-gmbh-g-g/feed/)
 - **[Oesterreichische Nationalbank (OeNB)](https://www.indexdata.org/austria/oesterreichische-nationalbank-oenb/)** (`23` dossiers) — [Authority Archive](https://www.indexdata.org/austria/oesterreichische-nationalbank-oenb/) | [RSS Feed](https://www.indexdata.org/austria/oesterreichische-nationalbank-oenb/feed/)
@@ -42,16 +42,21 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–210 of 210)
+## Indexed Statutory & Regulatory Dossiers (Records 1–215 of 215)
 
 ### [Austrian Academy of Sciences (Österreichische Akademie der Wissenschaften - ÖAW)](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/)
 Canonical Authority Archive: [https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/) | [RSS Feed](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/feed/)
 
+- `[`AT-STAT-OEAW-W7222436159`]` **[Autophagy-Related Genetic Variants Are Associated with Prostate Cancer Susceptibility and Immune and Inflammatory Phenotypes](https://www.indexdata.org/autophagy-related-genetic-variants-are-associated-with-prostate-cancer-susceptibility-and-immune-and-inflammatory-phenotypes/)** — `2026-12-02` | `23 Pages`
+- `[`AT-STAT-OEAW-W7166691243`]` **[Photonic violation of Wigner’s inequality](https://www.indexdata.org/photonic-violation-of-wigners-inequality/)** — `2026-12-02` | `10 Pages`
+- `[`AT-STAT-OEAW-W7163877609`]` **[Spatial and hierarchical strain partitioning across the mouse Achilles tendon enthesis](https://www.indexdata.org/spatial-and-hierarchical-strain-partitioning-across-the-mouse-achilles-tendon-enthesis/)** — `2026-12-01` | `37 Pages`
+- `[`AT-STAT-OEAW-W7241984012`]` **[Between Semantic Vision and Archaeological Practice: Institutional Conditions for Sustainable Semantic Integration – Evidence from the Austrian Archaeological Institute](https://www.indexdata.org/between-semantic-vision-and-archaeological-practice-institutional-conditions-for-sustainable-semantic-integration-evidence-from-the-austrian-archaeological-institute/)** — `2026-11-30` | `15 Pages`
 - `[`AT-STAT-OEAW-W7165667758`]` **[Collective Enhancement in Sideband Cooling of Ion Crystals](https://www.indexdata.org/collective-enhancement-in-sideband-cooling-of-ion-crystals/)** — `2026-11-30` | `12 Pages`
 - `[`AT-STAT-OEAW-W7240263577`]` **[Master Narratives of the Antes: The Historian’s Craft between Imperial Rhetoric, Marxism, Nation Building, and Eurasianism](https://www.indexdata.org/master-narratives-of-the-antes-the-historians-craft-between-imperial-rhetoric-marxism-nation-building-and-eurasianism/)** — `2026-11-27` | `20 Pages`
 - `[`AT-STAT-OEAW-W7241610684`]` **[Characterization and Kinematic Equivalence of Bennett 5-Spaces](https://www.indexdata.org/characterization-and-kinematic-equivalence-of-bennett-5-spaces/)** — `2026-11-26` | `27 Pages`
 - `[`AT-STAT-OEAW-W7240026524`]` **[Brief communication: The Potential of Time-Domain Electromagnetic Measurements to Delineate Rock Glacier Geometry](https://www.indexdata.org/brief-communication-the-potential-of-time-domain-electromagnetic-measurements-to-delineate-rock-glacier-geometry/)** — `2026-11-26` | `16 Pages`
 - `[`AT-STAT-OEAW-W7241594373`]` **[Missing Carbon on a sub-Neptune: The Carbon-poor, High-Metallicity Atmosphere of GJ 9827d](https://www.indexdata.org/missing-carbon-on-a-sub-neptune-the-carbon-poor-high-metallicity-atmosphere-of-gj-9827d/)** — `2026-11-25` | `43 Pages`
+- `[`AT-STAT-OEAW-W7238815849`]` **[The GAPS programme at TNG. LXXXIII. Orbital refinement and atmospheric investigation of TOI-1518 b (BD+66 1610 b)](https://www.indexdata.org/the-gaps-programme-at-tng-lxxxiii-orbital-refinement-and-atmospheric-investigation-of-toi-1518-b-bd66-1610-b/)** — `2026-11-25` | `20 Pages`
 - `[`AT-STAT-OEAW-W7136196627`]` **[Superposed quantum evolutions across chaotic and regular regimes](https://www.indexdata.org/superposed-quantum-evolutions-across-chaotic-and-regular-regimes/)** — `2026-11-25` | `15 Pages`
 - `[`AT-STAT-OEAW-W7239365058`]` **[The Science Chapter of the Einstein Telescope Geometry Comparison Report](https://www.indexdata.org/the-science-chapter-of-the-einstein-telescope-geometry-comparison-report/)** — `2026-11-23` | `83 Pages`
 - `[`AT-STAT-OEAW-W7239348153`]` **[$k$-ary Legendre pairs](https://www.indexdata.org/k-ary-legendre-pairs/)** — `2026-11-23` | `15 Pages`

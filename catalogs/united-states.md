@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `15,931` across `254` issuing authorities  
+**Total Indexed Dossiers in United States:** `15,932` across `254` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-03 17:20 UTC`
+**Last Automated Sync:** `2026-12-03 18:26 UTC`
 
 ---
 
@@ -18,7 +18,7 @@
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,192` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`917` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`535` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`416` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`417` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`312` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
 - **[Energy Department](https://www.indexdata.org/united-states/energy-department/)** (`261` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/energy-department/) | [RSS Feed](https://www.indexdata.org/united-states/energy-department/feed/)
@@ -270,7 +270,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 15,931)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 15,932)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -285,6 +285,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-
 - `[`US-BILLS-119hres1681ih`]` **[H. Res. 1681 (IH) - Commemorating and supporting the goals of World AIDS Day.](https://www.indexdata.org/h-res-1681-ih-commemorating-and-supporting-the-goals-of-world-aids-day/)** — `2026-12-01` | `9 Pages`
 - `[`US-BILLS-119hres1677ih`]` **[H. Res. 1677 (IH) - Supporting the goals and ideals of "Eye Donation Month".](https://www.indexdata.org/h-res-1677-ih-supporting-the-goals-and-ideals-of-eye-donation-month/)** — `2026-12-01` | `3 Pages`
 - `[`US-BILLS-119hres1676ih`]` **[H. Res. 1676 (IH) - Supporting the designation of November 2026 as "National Homeless Children and Youth Awareness Month".](https://www.indexdata.org/h-res-1676-ih-supporting-the-designation-of-november-2026-as-national-homeless-children-and-youth-awareness-month/)** — `2026-12-01` | `4 Pages`
+- `[`US-BILLS-119hr8495rh`]` **[H.R. 8495 (RH) - Financial Services and General Government Appropriations Act, 2027](https://www.indexdata.org/h-r-8495-rh-financial-services-and-general-government-appropriations-act-2027/)** — `2026-12-01` | `200 Pages`
 - `[`US-BILLS-119hr4624enr`]` **[H.R. 4624 (ENR) - Muhammad Ali American Boxing Revival Act of 2026](https://www.indexdata.org/h-r-4624-enr-muhammad-ali-american-boxing-revival-act-of-2026/)** — `2026-12-01` | `13 Pages`
 - `[`US-BILLS-119hr185eh`]` **[H.R. 185 (EH) - Epstein Files Transparency Act II](https://www.indexdata.org/h-r-185-eh-epstein-files-transparency-act-ii/)** — `2026-12-01` | `20 Pages`
 - `[`US-BILLS-119hr1669eh`]` **[H.R. 1669 (EH) - An Act To amend the Public Health Service Act to reauthorize the Stop, Observe, Ask, and Respond to Health and Wellness Training Program.](https://www.indexdata.org/h-r-1669-eh-an-act-to-amend-the-public-health-service-act-to-reauthorize-the-stop-observe-ask-and-respond-to-health-and-wellness-training-program/)** — `2026-12-01` | `4 Pages`
@@ -1511,7 +1512,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-govern
 - `[`US-GAO-gao-27-108176`]` **[Tax Filing: IRS Should Enhance Ghost Preparer Identification and Compliance Efforts in a Comprehensive Preparer Strategy](https://www.indexdata.org/tax-filing-irs-should-enhance-ghost-preparer-identification-and-compliance-efforts-in-a-comprehensive-preparer-strategy/)** — `2026-10-16` | `59 Pages`
 - `[`US-GAO-gao-27-108142`]` **[Textile Circular Economy: Policy Options for the U.S.](https://www.indexdata.org/textile-circular-economy-policy-options-for-the-u-s/)** — `2026-10-16` | `64 Pages`
 - `[`US-GAO-gao-27-108094`]` **[Critical Minerals: Limited Available Information on the Full Extent of Foreign Investment in Mining on Federal Lands](https://www.indexdata.org/critical-minerals-limited-available-information-on-the-full-extent-of-foreign-investment-in-mining-on-federal-lands/)** — `2026-10-16` | `19 Pages`
-- `[`US-GAO-gao-27-108063`]` **[Nuclear Waste: Future Land Use Planning at Selected DOE Cleanup Sites](https://www.indexdata.org/nuclear-waste-future-land-use-planning-at-selected-doe-cleanup-sites/)** — `2026-10-16` | `52 Pages`
 
 ### [National Credit Union Administration](https://www.indexdata.org/united-states/national-credit-union-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-credit-union-administration/](https://www.indexdata.org/united-states/national-credit-union-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-credit-union-administration/feed/)

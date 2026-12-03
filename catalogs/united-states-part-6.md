@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `15,931` across `254` issuing authorities  
+**Total Indexed Dossiers in United States:** `15,932` across `254` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | **[Part 6 (Current)]** | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-03 17:20 UTC`
+**Last Automated Sync:** `2026-12-03 18:26 UTC`
 
 ---
 
@@ -18,7 +18,7 @@
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,192` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`917` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`535` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`416` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`417` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`312` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
 - **[Energy Department](https://www.indexdata.org/united-states/energy-department/)** (`261` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/energy-department/) | [RSS Feed](https://www.indexdata.org/united-states/energy-department/feed/)
@@ -270,7 +270,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 7,501–9,000 of 15,931)
+## Indexed Statutory & Regulatory Dossiers (Records 7,501–9,000 of 15,932)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
@@ -708,6 +708,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-av
 ### [Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/environmental-protection-agency/](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
 
+- `[`2025-08705`]` **[North Dakota: Approval of State Coal Combustion Residuals Permit Program](https://www.indexdata.org/north-dakota-approval-of-state-coal-combustion-residuals-permit-program-2/)** — `2025-05-16` | `12 Pages`
 - `[`2025-08658`]` **[Hydrogen Fluoride; TSCA Section 21 Petition for Rulemaking Under TSCA Section 6; Reasons for Agency Response; Denial of Requested Rulemaking](https://www.indexdata.org/hydrogen-fluoride-tsca-section-21-petition-for-rulemaking-under-tsca-section-6-reasons-for-agency-response-denial-of-requested-rulemaking/)** — `2025-05-15` | `4 Pages`
 - `[`2025-08508`]` **[L-Arginine in Pesticide Formulations; Exemption From the Requirement for a Tolerance](https://www.indexdata.org/l-arginine-in-pesticide-formulations-exemption-from-the-requirement-for-a-tolerance/)** — `2025-05-14` | `5 Pages`
 - `[`2025-08072`]` **[Air Plan Approval; South Dakota; Regional Haze Plan for the Second Implementation Period](https://www.indexdata.org/air-plan-approval-south-dakota-regional-haze-plan-for-the-second-implementation-period-2/)** — `2025-05-14` | `15 Pages`
@@ -1244,7 +1245,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/fish-and-w
 - `[`2024-29125`]` **[Endangered and Threatened Wildlife and Plants; Endangered Species Status for Puerto Rican Skink, Lesser Virgin Islands Skink, and Virgin Islands Bronze Skink and Designation of Critical Habitat; Threatened Species Status With Section 4(d) Rule for Culebra Skink and Designation of Critical Habitat; Not Warranted Species Status for Mona Skink, Greater Virgin Islands Skink, Greater Saint Croix Skink, and Lesser Saint Croix Skink](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-endangered-species-status-for-puerto-rican-skink-lesser-virgin-islands-skink-and-virgin-islands-bronze-skink-and-designation-of-critical-habitat-threa/)** — `2024-12-19` | `52 Pages`
 - `[`2024-28729`]` **[Endangered and Threatened Wildlife and Plants; Endangered Species Status for Suckley's Cuckoo Bumble Bee](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-endangered-species-status-for-suckleys-cuckoo-bumble-bee/)** — `2024-12-17` | `18 Pages`
 - `[`2024-28352`]` **[Endangered and Threatened Wildlife and Plants; Endangered Species Status for Eastern Hellbender](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-endangered-species-status-for-eastern-hellbender/)** — `2024-12-13` | `15 Pages`
-- `[`2024-28316`]` **[Endangered and Threatened Wildlife and Plants; Designation of Critical Habitat for the Rayed Bean, Sheepnose, Snuffbox, and Spectaclecase Mussels](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-designation-of-critical-habitat-for-the-rayed-bean-sheepnose-snuffbox-and-spectaclecase-mussels-3/)** — `2024-12-13` | `107 Pages`
 
 ### [Internal Revenue Service](https://www.indexdata.org/united-states/internal-revenue-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/internal-revenue-service/](https://www.indexdata.org/united-states/internal-revenue-service/) | [RSS Feed](https://www.indexdata.org/united-states/internal-revenue-service/feed/)

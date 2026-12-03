@@ -4,17 +4,17 @@
 **Canonical Jurisdiction Archive Hub:** [https://www.indexdata.org/international/](https://www.indexdata.org/international/)  
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/international/feed/](https://www.indexdata.org/international/feed/)  
 **Governing Open-Government Framework:** *WB OA Policy / CC BY 3.0 IGO & CC BY 4.0*  
-**Total Indexed Dossiers in International:** `1,463` across `29` issuing authorities  
-**Last Automated Sync:** `2026-12-03 17:20 UTC`
+**Total Indexed Dossiers in International:** `1,466` across `29` issuing authorities  
+**Last Automated Sync:** `2026-12-03 18:26 UTC`
 
 ---
 
 ## Issuing Authorities in International (29 Authorities)
 
 - **[European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)** (`290` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/) | [Wikidata `Q1377617`](https://www.wikidata.org/wiki/Q1377617)
-- **[World Bank](https://www.indexdata.org/international/world-bank/)** (`240` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/) | [Wikidata `Q7164`](https://www.wikidata.org/wiki/Q7164)
+- **[World Bank](https://www.indexdata.org/international/world-bank/)** (`241` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/) | [Wikidata `Q7164`](https://www.wikidata.org/wiki/Q7164)
 - **[Food and Agriculture Organization (FAO)](https://www.indexdata.org/international/food-and-agriculture-organization-fao/)** (`232` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao/feed/) | [Wikidata `Q82151`](https://www.wikidata.org/wiki/Q82151)
-- **[European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/)** (`121` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/feed/) | [Wikidata `Q806640`](https://www.wikidata.org/wiki/Q806640)
+- **[European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/)** (`123` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/feed/) | [Wikidata `Q806640`](https://www.wikidata.org/wiki/Q806640)
 - **[European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)** (`120` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/) | [Wikidata `Q899683`](https://www.wikidata.org/wiki/Q899683)
 - **[Organisation for Economic Co-operation and Development (OECD)](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/)** (`111` dossiers) — [Authority Archive](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/) | [RSS Feed](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/feed/) | [Wikidata `Q41550`](https://www.wikidata.org/wiki/Q41550)
 - **[European Court of Auditors (ECA)](https://www.indexdata.org/international/european-court-of-auditors-eca/)** (`85` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-court-of-auditors-eca/) | [RSS Feed](https://www.indexdata.org/international/european-court-of-auditors-eca/feed/) | [Wikidata `Q8919`](https://www.wikidata.org/wiki/Q8919)
@@ -43,7 +43,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,463 of 1,463)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,466 of 1,466)
 
 ### [European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-securities-and-markets-authority-esma/](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/)
@@ -342,6 +342,7 @@ Canonical Authority Archive: [https://www.indexdata.org/international/european-s
 ### [World Bank](https://www.indexdata.org/international/world-bank/)
 Canonical Authority Archive: [https://www.indexdata.org/international/world-bank/](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/)
 
+- `[`WB-WDS-40142720`]` **[Labor Management Plan NORTHEASTERN ROAD-CORRIDOR ASSET MANAGEMENT PROJECT 2 (P514937)](https://www.indexdata.org/labor-management-plan-northeastern-road-corridor-asset-management-project-2-p514937/)** — `2026-12-03` | `48 Pages`
 - `[`WB-WDS-217854`]` **[Announcement of World Bank Group Taps Global Insurers for 7 Billion Dollar to Expand Lending and Create Jobs in Emerging Markets on November 30, 2026](https://www.indexdata.org/announcement-of-world-bank-group-taps-global-insurers-for-7-billion-dollar-to-expand-lending-and-create-jobs-in-emerging-markets-on-november-30-2026/)** — `2026-12-03` | `4 Pages`
 - `[`WB-WPS-11510`]` **[Economy-wide Benefits of Improved Hydrometeorological Forecasts and Services in Cambodia](https://www.indexdata.org/economy-wide-benefits-of-improved-hydrometeorological-forecasts-and-services-in-cambodia/)** — `2026-12-02` | `45 Pages`
 - `[`WB-WDS-217834`]` **[Human Capital Policies in a World of Demographic Divergence - Overview](https://www.indexdata.org/human-capital-policies-in-a-world-of-demographic-divergence-overview/)** — `2026-12-02` | `11 Pages`
@@ -822,9 +823,11 @@ Canonical Authority Archive: [https://www.indexdata.org/international/food-and-a
 ### [European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/feed/)
 
+- `[`ECDC-OA-W7242333495`]` **[Diverging trends in cervical and thoracolumbar spinal cord injuries in Germany: projections to 2050](https://www.indexdata.org/diverging-trends-in-cervical-and-thoracolumbar-spinal-cord-injuries-in-germany-projections-to-2050/)** — `2026-12-02` | `9 Pages`
 - `[`ECDC-DOC-HEPATITIS-B-ANNUAL-EPIDEMIOLOGICAL-REPORT-2025`]` **[Hepatitis B - Annual Epidemiological Report for 2025](https://www.indexdata.org/hepatitis-b-annual-epidemiological-report-for-2025/)** — `2026-12-02` | `10 Pages`
 - `[`ECDC-DOC-GUIDELINES-PREVENTION-TREPONEMA-PALLIDUM-TRANSMI`]` **[Guidelines on the prevention of Treponema pallidum transmission through substances of human origin](https://www.indexdata.org/guidelines-on-the-prevention-of-treponema-pallidum-transmission-through-substances-of-human-origin/)** — `2026-12-01` | `54 Pages`
 - `[`ECDC-CELLAR-4647899A-EE00-11F1-A9C0-01AA75ED71A1`]` **[Prevention of Treponema pallidum transmission through substances of human origin : technical guidelines supporting EU Regulation 2024/1938 on standards of quality and safety for substances of human origin intended for human application](https://www.indexdata.org/prevention-of-treponema-pallidum-transmission-through-substances-of-human-origin-technical-guidelines-supporting-eu-regulation-2024-1938-on-standards-of-quality-and-safety-for-substances-of-human-or/)** — `2026-12-01` | `54 Pages`
+- `[`ECDC-OA-W7241591584`]` **[Exploratory Clustering of Influenza Vaccination Beliefs Among Tunisian Healthcare Workers](https://www.indexdata.org/exploratory-clustering-of-influenza-vaccination-beliefs-among-tunisian-healthcare-workers/)** — `2026-11-30` | `19 Pages`
 - `[`ECDC-DOC-PROGRESS-REPORT-CONTINUUM-HIV-CARE-2026-2025-DAT`]` **[Progress report on the continuum of HIV care, 2026 (2025 data) - Monitoring implementation of the Dublin Declaration on partnership to fight HIV/AIDS in Europe and Central Asia](https://www.indexdata.org/progress-report-on-the-continuum-of-hiv-care-2026-2025-data-monitoring-implementation-of-the-dublin-declaration-on-partnership-to-fight-hiv-aids-in-europe-and-central-asia-2/)** — `2026-11-30` | `40 Pages`
 - `[`ECDC-DOC-PRE-EXPOSURE-PROPHYLAXIS-HIV-PREVENTION-EUROPE-A`]` **[Pre-exposure prophylaxis for HIV prevention in Europe and Central Asia: Monitoring the implementation of the Dublin Declaration on partnership to fight HIV/AIDS in Europe and Central Asia: 2026 progress report (2025 data)](https://www.indexdata.org/pre-exposure-prophylaxis-for-hiv-prevention-in-europe-and-central-asia-monitoring-the-implementation-of-the-dublin-declaration-on-partnership-to-fight-hiv-aids-in-europe-and-central-asia-2026-progre/)** — `2026-11-30` | `43 Pages`
 - `[`ECDC-DOC-JOINT-ANIMAL-AND-PUBLIC-HEALTH-RISK-ASSESSMENT-S`]` **[Joint animal and public health risk assessment of Shamonda virus in the European Union](https://www.indexdata.org/joint-animal-and-public-health-risk-assessment-of-shamonda-virus-in-the-european-union/)** — `2026-11-30` | `60 Pages`
