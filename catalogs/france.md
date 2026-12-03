@@ -5,8 +5,8 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/france/feed/](https://www.indexdata.org/france/feed/)  
 **Wikidata Sovereign Entity:** [`Q142`](https://www.wikidata.org/wiki/Q142)  
 **Governing Open-Government Framework:** *CRPA Art. L321-1 to L323-7 / Loi n° 2016-1321*  
-**Total Indexed Dossiers in France:** `793` across `20` issuing authorities  
-**Last Automated Sync:** `2026-12-03 14:10 UTC`
+**Total Indexed Dossiers in France:** `794` across `20` issuing authorities  
+**Last Automated Sync:** `2026-12-03 15:09 UTC`
 
 ---
 
@@ -17,7 +17,7 @@
 - **[Banque de France](https://www.indexdata.org/france/banque-de-france/)** (`35` dossiers) — [Authority Archive](https://www.indexdata.org/france/banque-de-france/) | [RSS Feed](https://www.indexdata.org/france/banque-de-france/feed/)
 - **[National Institute of Statistics and Economic Studies (INSEE)](https://www.indexdata.org/france/national-institute-of-statistics-and-economic-studies-insee/)** (`34` dossiers) — [Authority Archive](https://www.indexdata.org/france/national-institute-of-statistics-and-economic-studies-insee/) | [RSS Feed](https://www.indexdata.org/france/national-institute-of-statistics-and-economic-studies-insee/feed/)
 - **[Bretagne Développement Innovation (BDI)](https://www.indexdata.org/france/bretagne-d-veloppement-innovation-bdi/)** (`29` dossiers) — [Authority Archive](https://www.indexdata.org/france/bretagne-d-veloppement-innovation-bdi/) | [RSS Feed](https://www.indexdata.org/france/bretagne-d-veloppement-innovation-bdi/feed/)
-- **[Ministry of Higher Education and Research — Recherche Data Gouv](https://www.indexdata.org/france/ministry-of-higher-education-and-research-recherche-data-gouv/)** (`22` dossiers) — [Authority Archive](https://www.indexdata.org/france/ministry-of-higher-education-and-research-recherche-data-gouv/) | [RSS Feed](https://www.indexdata.org/france/ministry-of-higher-education-and-research-recherche-data-gouv/feed/)
+- **[Ministry of Higher Education and Research — Recherche Data Gouv](https://www.indexdata.org/france/ministry-of-higher-education-and-research-recherche-data-gouv/)** (`23` dossiers) — [Authority Archive](https://www.indexdata.org/france/ministry-of-higher-education-and-research-recherche-data-gouv/) | [RSS Feed](https://www.indexdata.org/france/ministry-of-higher-education-and-research-recherche-data-gouv/feed/)
 - **[French Institute of Oriental Archaeology (IFAO)](https://www.indexdata.org/france/french-institute-of-oriental-archaeology-ifao/)** (`20` dossiers) — [Authority Archive](https://www.indexdata.org/france/french-institute-of-oriental-archaeology-ifao/) | [RSS Feed](https://www.indexdata.org/france/french-institute-of-oriental-archaeology-ifao/feed/)
 - **[Interministerial Digital Directorate (Direction interministérielle du numérique - DINUM)](https://www.indexdata.org/france/interministerial-digital-directorate-direction-interminist-rielle-du-num-rique-dinum/)** (`19` dossiers) — [Authority Archive](https://www.indexdata.org/france/interministerial-digital-directorate-direction-interminist-rielle-du-num-rique-dinum/) | [RSS Feed](https://www.indexdata.org/france/interministerial-digital-directorate-direction-interminist-rielle-du-num-rique-dinum/feed/)
 - **[French Polar Institute Paul-Émile Victor (Institut polaire français Paul-Émile Victor - IPEV)](https://www.indexdata.org/france/french-polar-institute-paul-mile-victor-institut-polaire-fran-ais-paul-mile-victor-ipev/)** (`16` dossiers) — [Authority Archive](https://www.indexdata.org/france/french-polar-institute-paul-mile-victor-institut-polaire-fran-ais-paul-mile-victor-ipev/) | [RSS Feed](https://www.indexdata.org/france/french-polar-institute-paul-mile-victor-institut-polaire-fran-ais-paul-mile-victor-ipev/feed/)
@@ -35,7 +35,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–793 of 793)
+## Indexed Statutory & Regulatory Dossiers (Records 1–794 of 794)
 
 ### [Financial Markets Authority (Autorité des marchés financiers - AMF)](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/)
 Canonical Authority Archive: [https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/) | [RSS Feed](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/feed/)
@@ -721,6 +721,7 @@ Canonical Authority Archive: [https://www.indexdata.org/france/bretagne-d-velopp
 ### [Ministry of Higher Education and Research — Recherche Data Gouv](https://www.indexdata.org/france/ministry-of-higher-education-and-research-recherche-data-gouv/)
 Canonical Authority Archive: [https://www.indexdata.org/france/ministry-of-higher-education-and-research-recherche-data-gouv/](https://www.indexdata.org/france/ministry-of-higher-education-and-research-recherche-data-gouv/) | [RSS Feed](https://www.indexdata.org/france/ministry-of-higher-education-and-research-recherche-data-gouv/feed/)
 
+- `[`FR-RDG-790450`]` **[AgriLoop UNIVR pilot scale PHA production database — Pesante et al 2026 Frontiers in Bioengineering and Biotechnology](https://www.indexdata.org/agriloop-univr-pilot-scale-pha-production-database-pesante-et-al-2026-frontiers-in-bioengineering-and-biotechnology/)** — `2026-12-03` | `17 Pages`
 - `[`FR-RDG-790427`]` **[Growth, functional traits, phenology, survival and light environment of eight annual arable plant species transplanted into a wheat field and into mown and unmown sown grass strips (Epoisses, France, 2009) — Cordeau et al 2009 transplant grass strips dataset description](https://www.indexdata.org/growth-functional-traits-phenology-survival-and-light-environment-of-eight-annual-arable-plant-species-transplanted-into-a-wheat-field-and-into-mown-and-unmown-sown-grass-strips-epoisses-france/)** — `2026-12-03` | `5 Pages`
 - `[`FR-RDG-790425`]` **[Vegetation dynamics, seed export with hay and weed functional traits in sown grass strips mown with or without hay removal (Epoisses, France, 2008–2010) — DataPaper Cordeau Cadet Chauvel](https://www.indexdata.org/vegetation-dynamics-seed-export-with-hay-and-weed-functional-traits-in-sown-grass-strips-mown-with-or-without-hay-removal-epoisses-france-2008-2010-datapaper-cordeau-cadet-chauv/)** — `2026-12-03` | `5 Pages`
 - `[`FR-RDG-790355`]` **[AGRIBALYSE® version 4.0 — Rapport Méthodologique Agricole AGB 4.0.](https://www.indexdata.org/agribalyse-version-4-0-rapport-methodologique-agricole-agb-4-0/)** — `2026-12-02` | `341 Pages`
@@ -885,7 +886,7 @@ Canonical Authority Archive: [https://www.indexdata.org/france/french-research-i
 ### [Directorate of Legal and Administrative Information (Direction de l'information légale et administrative - DILA)](https://www.indexdata.org/france/directorate-of-legal-and-administrative-information-direction-de-l-information-l-gale-et-administrative-dila/)
 Canonical Authority Archive: [https://www.indexdata.org/france/directorate-of-legal-and-administrative-information-direction-de-l-information-l-gale-et-administrative-dila/](https://www.indexdata.org/france/directorate-of-legal-and-administrative-information-direction-de-l-information-l-gale-et-administrative-dila/) | [RSS Feed](https://www.indexdata.org/france/directorate-of-legal-and-administrative-information-direction-de-l-information-l-gale-et-administrative-dila/feed/)
 
-- `[`FR-DILA-ANN-api-lannuaire-administration-locale-competence-geographique-documentation_technique_api_annuaire_administration_competence_geographique_pdf`]` **[api-lannuaire-administration-locale-competence-geographique — Documentation-technique-API-Annuaire-administration-competence-geographique](https://www.indexdata.org/api-lannuaire-administration-locale-competence-geographique-documentation-technique-api-annuaire-administration-competence-geographique-510/)** — `2024-03-26` | `7 Pages`
+- `[`FR-DILA-ANN-api-lannuaire-administration-locale-competence-geographique-documentation_technique_api_annuaire_administration_competence_geographique_pdf`]` **[api-lannuaire-administration-locale-competence-geographique — Documentation-technique-API-Annuaire-administration-competence-geographique](https://www.indexdata.org/api-lannuaire-administration-locale-competence-geographique-documentation-technique-api-annuaire-administration-competence-geographique-511/)** — `2024-03-26` | `7 Pages`
 - `[`FR-DILA-ANN-api-lannuaire-administration-documentation_technique_api_annuaire_de_l_administration_pdf`]` **[api-lannuaire-administration — Documentation-technique-API-Annuaire-de-l-administration](https://www.indexdata.org/api-lannuaire-administration-documentation-technique-api-annuaire-de-l-administration/)** — `2023-12-11` | `9 Pages`
 
 ### [French Agency for Ecological Transition (Agence de la transition écologique - ADEME)](https://www.indexdata.org/france/french-agency-for-ecological-transition-agence-de-la-transition-cologique-ademe/)
