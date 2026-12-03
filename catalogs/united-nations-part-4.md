@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,070` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,071` across `171` issuing authorities  
 **Catalog Volumes:** [Part 1](united-nations.md) | [Part 2](united-nations-part-2.md) | [Part 3](united-nations-part-3.md) | **[Part 4 (Current)]** | [Part 5](united-nations-part-5.md)  
-**Last Automated Sync:** `2026-12-03 20:26 UTC`
+**Last Automated Sync:** `2026-12-03 21:03 UTC`
 
 ---
 
@@ -15,7 +15,7 @@
 
 - **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,027` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 - **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`546` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
-- **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`511` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
+- **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`512` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
 - **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`503` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
 - **[UN General Assembly (UNGA)](https://www.indexdata.org/united-nations/un-general-assembly-unga/)** (`462` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-general-assembly-unga/) | [RSS Feed](https://www.indexdata.org/united-nations/un-general-assembly-unga/feed/)
 - **[UN Security Council (UNSC)](https://www.indexdata.org/united-nations/un-security-council-unsc/)** (`348` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-security-council-unsc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-security-council-unsc/feed/)
@@ -187,11 +187,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 4,501–6,000 of 7,070)
+## Indexed Statutory & Regulatory Dossiers (Records 4,501–6,000 of 7,071)
 
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 
+- `[`UN-A-HRC-S-39-L.1`]` **[Deteriorating situation of human rights in the Islamic Republic of Iran, especially in the context of the repression of nationwide protests — draft resolution](https://www.indexdata.org/a-hrc-s-39-l-1-deteriorating-situation-of-human-rights-in-the-islamic-republic-of-iran-especially-in-the-context-of-the-repression-of-nationwide-protests-draft-resolution/)** — `2026-01-21` | `3 Pages`
 - `[`UN-A-ES-10-1053`]` **[Identical letters dated 21 January 2026 from the Permanent Observer of the State of Palestine to the United Nations addressed to the Secretary-General, the President of the General Assembly and the President of the Security Council](https://www.indexdata.org/a-es-10-1053-identical-letters-dated-21-january-2026-from-the-permanent-observer-of-the-state-of-palestine-to-the-united-nations-addressed-to-the-secretary-general-the-president-of-the-general-asse/)** — `2026-01-21` | `3 Pages`
 - `[`UN-A-HRC-WG.6-52-EST-3`]` **[Summary of stakeholders' submissions on Estonia — &#91;Universal Periodic Review&#93; : report of the Office of the United Nations High Commissioner for Human Rights](https://www.indexdata.org/a-hrc-wg-6-52-est-3-summary-of-stakeholders-submissions-on-estonia-universal-periodic-review-report-of-the-office-of-the-united-nations-high-commissioner-for-human-rights/)** — `2026-01-20` | `10 Pages`
 - `[`UN-A-80-595`]` **[Letter dated 19 January 2026 from the Permanent Representative of Saudi Arabia to the United Nations addressed to the Secretary-General](https://www.indexdata.org/a-80-595-letter-dated-19-january-2026-from-the-permanent-representative-of-saudi-arabia-to-the-united-nations-addressed-to-the-secretary-general/)** — `2026-01-20` | `3 Pages`
@@ -1078,7 +1079,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-securi
 - `[`UN-S-2024-985`]` **[Letter dated 27 December 2024 from the Permanent Representative of Malta to the United Nations addressed to the President of the Security Council](https://www.indexdata.org/s-2024-985-letter-dated-27-december-2024-from-the-permanent-representative-of-malta-to-the-united-nations-addressed-to-the-president-of-the-security-council/)** — `2024-12-30` | `15 Pages`
 - `[`UN-S-2024-981`]` **[Letter dated 27 December 2024 from the Permanent Representative of Switzerland to the United Nations addressed to the President of the Security Council](https://www.indexdata.org/s-2024-981-letter-dated-27-december-2024-from-the-permanent-representative-of-switzerland-to-the-united-nations-addressed-to-the-president-of-the-security-council/)** — `2024-12-30` | `4 Pages`
 - `[`UN-S-2024-960`]` **[Credentials of the representatives, deputy representatives and alternate representatives of the members of the Security Council elected for the period 2025-2026 — Report of the Secretary-General](https://www.indexdata.org/s-2024-960-credentials-of-the-representatives-deputy-representatives-and-alternate-representatives-of-the-members-of-the-security-council-elected-for-the-period-2025-2026-report-of-the-se/)** — `2024-12-30` | `2 Pages`
-- `[`UN-S-RES-2767-2024`]` **[Resolution 2767 (2024)](https://www.indexdata.org/s-res-2767-2024-resolution-2767-2024/)** — `2024-12-27` | `13 Pages`
 
 ### [UN Human Rights Council & Treaty Bodies](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/feed/)

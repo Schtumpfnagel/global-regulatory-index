@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,070` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,071` across `171` issuing authorities  
 **Catalog Volumes:** [Part 1](united-nations.md) | [Part 2](united-nations-part-2.md) | **[Part 3 (Current)]** | [Part 4](united-nations-part-4.md) | [Part 5](united-nations-part-5.md)  
-**Last Automated Sync:** `2026-12-03 20:26 UTC`
+**Last Automated Sync:** `2026-12-03 21:03 UTC`
 
 ---
 
@@ -15,7 +15,7 @@
 
 - **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,027` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 - **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`546` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
-- **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`511` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
+- **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`512` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
 - **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`503` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
 - **[UN General Assembly (UNGA)](https://www.indexdata.org/united-nations/un-general-assembly-unga/)** (`462` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-general-assembly-unga/) | [RSS Feed](https://www.indexdata.org/united-nations/un-general-assembly-unga/feed/)
 - **[UN Security Council (UNSC)](https://www.indexdata.org/united-nations/un-security-council-unsc/)** (`348` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-security-council-unsc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-security-council-unsc/feed/)
@@ -187,7 +187,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 7,070)
+## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 7,071)
 
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
@@ -1078,7 +1078,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-a
 - `[`UN-A-81-63`]` **[Information from Non-Self-Governing Territories transmitted under Article 73 e of the Charter of the United Nations — report of the Secretary-General](https://www.indexdata.org/a-81-63-information-from-non-self-governing-territories-transmitted-under-article-73-e-of-the-charter-of-the-united-nations-report-of-the-secretary-general/)** — `2026-01-22` | `4 Pages`
 - `[`UN-A-HRC-WG.6-52-SYC-3`]` **[Summary of stakeholders' submissions on Seychelles — &#91;Universal Periodic Review&#93; : report of the Office of the United Nations High Commissioner for Human Rights](https://www.indexdata.org/a-hrc-wg-6-52-syc-3-summary-of-stakeholders-submissions-on-seychelles-universal-periodic-review-report-of-the-office-of-the-united-nations-high-commissioner-for-human-rights/)** — `2026-01-21` | `7 Pages`
 - `[`UN-A-HRC-WG.6-52-PLW-3`]` **[Summary of stakeholders' submissions on Palau — &#91;Universal Periodic Review&#93; : report of the Office of the United Nations High Commissioner for Human Rights](https://www.indexdata.org/a-hrc-wg-6-52-plw-3-summary-of-stakeholders-submissions-on-palau-universal-periodic-review-report-of-the-office-of-the-united-nations-high-commissioner-for-human-rights/)** — `2026-01-21` | `8 Pages`
-- `[`UN-A-HRC-S-39-L.1`]` **[Deteriorating situation of human rights in the Islamic Republic of Iran, especially in the context of the repression of nationwide protests — draft resolution](https://www.indexdata.org/a-hrc-s-39-l-1-deteriorating-situation-of-human-rights-in-the-islamic-republic-of-iran-especially-in-the-context-of-the-repression-of-nationwide-protests-draft-resolution/)** — `2026-01-21` | `3 Pages`
 
 ### [Security Council](https://www.indexdata.org/united-nations/security-council/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/security-council/](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
@@ -1253,6 +1252,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/security-
 ### [Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/human-rights-bodies/](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
 
+- `[`UN-CCPR-C-HUN-QPR-7`]` **[List of issues prior to submission of the 7th periodic report of Hungary — Human Rights Committee](https://www.indexdata.org/ccpr-c-hun-qpr-7-list-of-issues-prior-to-submission-of-the-7th-periodic-report-of-hungary-human-rights-committee/)** — `2026-04-22` | `7 Pages`
 - `[`UN-CCPR-C-145-D-3697-2020`]` **[Views adopted by the Committee under the Optional Protocol, concerning communication No. 3697/2020 — Human Rights Committee](https://www.indexdata.org/ccpr-c-145-d-3697-2020-views-adopted-by-the-committee-under-the-optional-protocol-concerning-communication-no-3697-2020-human-rights-committee/)** — `2026-04-22` | `20 Pages`
 - `[`UN-CCPR-C-SR.4261`]` **[Summary record (partial) of the 4261st meeting, held at the Palais Wilson, Geneva, on Monday, 2 March 2026 — Human Rights Committee, 145th session](https://www.indexdata.org/ccpr-c-sr-4261-summary-record-partial-of-the-4261st-meeting-held-at-the-palais-wilson-geneva-on-monday-2-march-2026-human-rights-committee-145th-session/)** — `2026-04-21` | `3 Pages`
 - `[`UN-CERD-C-SR.3196`]` **[Summary record of the 3196th meeting, held at the Palais Wilson, Geneva, on Monday, 13 April 2026 — Committee on the Elimination of Racial Discrimination, 117th session](https://www.indexdata.org/cerd-c-sr-3196-summary-record-of-the-3196th-meeting-held-at-the-palais-wilson-geneva-on-monday-13-april-2026-committee-on-the-elimination-of-racial-discrimination-117th-session/)** — `2026-04-20` | `5 Pages`

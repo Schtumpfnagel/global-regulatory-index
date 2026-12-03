@@ -5,14 +5,14 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/austria/feed/](https://www.indexdata.org/austria/feed/)  
 **Wikidata Sovereign Entity:** [`Q40`](https://www.wikidata.org/wiki/Q40)  
 **Governing Open-Government Framework:** *UrhG § 7 / IWG 2022 / CC BY 4.0*  
-**Total Indexed Dossiers in Austria:** `217` across `27` issuing authorities  
-**Last Automated Sync:** `2026-12-03 20:26 UTC`
+**Total Indexed Dossiers in Austria:** `219` across `27` issuing authorities  
+**Last Automated Sync:** `2026-12-03 21:03 UTC`
 
 ---
 
 ## Issuing Authorities in Austria (27 Authorities)
 
-- **[Austrian Academy of Sciences (Österreichische Akademie der Wissenschaften - ÖAW)](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/)** (`70` dossiers) — [Authority Archive](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/) | [RSS Feed](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/feed/)
+- **[Austrian Academy of Sciences (Österreichische Akademie der Wissenschaften - ÖAW)](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/)** (`72` dossiers) — [Authority Archive](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/) | [RSS Feed](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/feed/)
 - **[Federal Chancellery of Austria (Bundeskanzleramt)](https://www.indexdata.org/austria/federal-chancellery-of-austria-bundeskanzleramt/)** (`48` dossiers) — [Authority Archive](https://www.indexdata.org/austria/federal-chancellery-of-austria-bundeskanzleramt/) | [RSS Feed](https://www.indexdata.org/austria/federal-chancellery-of-austria-bundeskanzleramt/feed/)
 - **[Austrian National Public Health Institute (Gesundheit Österreich GmbH - GÖG)](https://www.indexdata.org/austria/austrian-national-public-health-institute-gesundheit-sterreich-gmbh-g-g/)** (`32` dossiers) — [Authority Archive](https://www.indexdata.org/austria/austrian-national-public-health-institute-gesundheit-sterreich-gmbh-g-g/) | [RSS Feed](https://www.indexdata.org/austria/austrian-national-public-health-institute-gesundheit-sterreich-gmbh-g-g/feed/)
 - **[Oesterreichische Nationalbank (OeNB)](https://www.indexdata.org/austria/oesterreichische-nationalbank-oenb/)** (`23` dossiers) — [Authority Archive](https://www.indexdata.org/austria/oesterreichische-nationalbank-oenb/) | [RSS Feed](https://www.indexdata.org/austria/oesterreichische-nationalbank-oenb/feed/)
@@ -42,13 +42,15 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–217 of 217)
+## Indexed Statutory & Regulatory Dossiers (Records 1–219 of 219)
 
 ### [Austrian Academy of Sciences (Österreichische Akademie der Wissenschaften - ÖAW)](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/)
 Canonical Authority Archive: [https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/) | [RSS Feed](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/feed/)
 
+- `[`AT-STAT-OEAW-W7242141006`]` **[Exploiting apoptotic vulnerabilities in lung cancer cells during KIF11 inhibition](https://www.indexdata.org/exploiting-apoptotic-vulnerabilities-in-lung-cancer-cells-during-kif11-inhibition/)** — `2026-12-02` | `44 Pages`
 - `[`AT-STAT-OEAW-W7222436159`]` **[Autophagy-Related Genetic Variants Are Associated with Prostate Cancer Susceptibility and Immune and Inflammatory Phenotypes](https://www.indexdata.org/autophagy-related-genetic-variants-are-associated-with-prostate-cancer-susceptibility-and-immune-and-inflammatory-phenotypes/)** — `2026-12-02` | `23 Pages`
 - `[`AT-STAT-OEAW-W7166691243`]` **[Photonic violation of Wigner’s inequality](https://www.indexdata.org/photonic-violation-of-wigners-inequality/)** — `2026-12-02` | `10 Pages`
+- `[`AT-STAT-OEAW-W4414000922`]` **[Multi-omics analysis of human bone marrow across fetal and adult stages informs strategies for in vitro B lymphopoiesis](https://www.indexdata.org/multi-omics-analysis-of-human-bone-marrow-across-fetal-and-adult-stages-informs-strategies-for-in-vitro-b-lymphopoiesis/)** — `2026-12-02` | `38 Pages`
 - `[`AT-STAT-OEAW-W7241959658`]` **[From gray platelet syndrome to CTLA-4 immune-dysregulation: first experience with abatacept in NBEAL2 deficiency](https://www.indexdata.org/from-gray-platelet-syndrome-to-ctla-4-immune-dysregulation-first-experience-with-abatacept-in-nbeal2-deficiency/)** — `2026-12-01` | `15 Pages`
 - `[`AT-STAT-OEAW-W7163877609`]` **[Spatial and hierarchical strain partitioning across the mouse Achilles tendon enthesis](https://www.indexdata.org/spatial-and-hierarchical-strain-partitioning-across-the-mouse-achilles-tendon-enthesis/)** — `2026-12-01` | `37 Pages`
 - `[`AT-STAT-OEAW-W7241984012`]` **[Between Semantic Vision and Archaeological Practice: Institutional Conditions for Sustainable Semantic Integration – Evidence from the Austrian Archaeological Institute](https://www.indexdata.org/between-semantic-vision-and-archaeological-practice-institutional-conditions-for-sustainable-semantic-integration-evidence-from-the-austrian-archaeological-institute/)** — `2026-11-30` | `15 Pages`

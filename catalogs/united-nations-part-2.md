@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,070` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,071` across `171` issuing authorities  
 **Catalog Volumes:** [Part 1](united-nations.md) | **[Part 2 (Current)]** | [Part 3](united-nations-part-3.md) | [Part 4](united-nations-part-4.md) | [Part 5](united-nations-part-5.md)  
-**Last Automated Sync:** `2026-12-03 20:26 UTC`
+**Last Automated Sync:** `2026-12-03 21:03 UTC`
 
 ---
 
@@ -15,7 +15,7 @@
 
 - **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,027` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 - **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`546` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
-- **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`511` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
+- **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`512` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
 - **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`503` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
 - **[UN General Assembly (UNGA)](https://www.indexdata.org/united-nations/un-general-assembly-unga/)** (`462` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-general-assembly-unga/) | [RSS Feed](https://www.indexdata.org/united-nations/un-general-assembly-unga/feed/)
 - **[UN Security Council (UNSC)](https://www.indexdata.org/united-nations/un-security-council-unsc/)** (`348` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-security-council-unsc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-security-council-unsc/feed/)
@@ -187,7 +187,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 7,070)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 7,071)
 
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
@@ -997,7 +997,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/human-rig
 - `[`UN-CED-C-IRQ-OAI-2`]` **[Concluding observations on the additional information submitted by Iraq under article 29 (4) of the Convention — Committee on Enforced Disappearances](https://www.indexdata.org/ced-c-irq-oai-2-concluding-observations-on-the-additional-information-submitted-by-iraq-under-article-29-4-of-the-convention-committee-on-enforced-disappearances/)** — `2026-04-22` | `15 Pages`
 - `[`UN-CCPR-SP-101`]` **[Election of nine members of the Human Rights Committee to replace those whose terms are due to expire on 31 December 2026 — note](https://www.indexdata.org/ccpr-sp-101-election-of-nine-members-of-the-human-rights-committee-to-replace-those-whose-terms-are-due-to-expire-on-31-december-2026-note/)** — `2026-04-22` | `27 Pages`
 - `[`UN-CCPR-C-SEN-QPR-6`]` **[List of issues prior to submission of the 6th periodic report of Senegal — Human Rights Committee](https://www.indexdata.org/ccpr-c-sen-qpr-6-list-of-issues-prior-to-submission-of-the-6th-periodic-report-of-senegal-human-rights-committee/)** — `2026-04-22` | `7 Pages`
-- `[`UN-CCPR-C-HUN-QPR-7`]` **[List of issues prior to submission of the 7th periodic report of Hungary — Human Rights Committee](https://www.indexdata.org/ccpr-c-hun-qpr-7-list-of-issues-prior-to-submission-of-the-7th-periodic-report-of-hungary-human-rights-committee/)** — `2026-04-22` | `7 Pages`
 
 ### [Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/economic-and-social-council/](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
@@ -1151,6 +1150,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/economic-
 ### [Security Council](https://www.indexdata.org/united-nations/security-council/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/security-council/](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
 
+- `[`UN-S-2026-551`]` **[Report of the Secretary-General on his mission of good offices in Cyprus](https://www.indexdata.org/s-2026-551-report-of-the-secretary-general-on-his-mission-of-good-offices-in-cyprus/)** — `2026-07-06` | `23 Pages`
 - `[`UN-S-2026-550`]` **[United Nations operation in Cyprus — report of the Secretary-General](https://www.indexdata.org/s-2026-550-united-nations-operation-in-cyprus-report-of-the-secretary-general/)** — `2026-07-06` | `14 Pages`
 - `[`UN-S-2026-549`]` **[Letter dated 2 July 2026 from the Secretary-General addressed to the President of the Security Council](https://www.indexdata.org/s-2026-549-letter-dated-2-july-2026-from-the-secretary-general-addressed-to-the-president-of-the-security-council/)** — `2026-07-06` | `10 Pages`
 - `[`UN-S-2026-548`]` **[Identical letters dated 3 July 2026 from the Permanent Representative of Bahrain to the United Nations addressed to the Secretary-General and the President of the Security Council](https://www.indexdata.org/s-2026-548-identical-letters-dated-3-july-2026-from-the-permanent-representative-of-bahrain-to-the-united-nations-addressed-to-the-secretary-general-and-the-president-of-the-security-council/)** — `2026-07-06` | `8 Pages`
