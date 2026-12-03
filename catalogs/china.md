@@ -6,7 +6,7 @@
 **Wikidata Sovereign Entity:** [`Q148`](https://www.wikidata.org/wiki/Q148)  
 **Governing Open-Government Framework:** *Copyright Law of the PRC, Art. 5(1)*  
 **Total Indexed Dossiers in China:** `55` across `22` issuing authorities  
-**Last Automated Sync:** `2026-12-03 01:42 UTC`
+**Last Automated Sync:** `2026-12-03 02:51 UTC`
 
 ---
 

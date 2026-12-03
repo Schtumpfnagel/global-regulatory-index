@@ -5,12 +5,12 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/switzerland/feed/](https://www.indexdata.org/switzerland/feed/)  
 **Wikidata Sovereign Entity:** [`Q39`](https://www.wikidata.org/wiki/Q39)  
 **Governing Open-Government Framework:** *Swiss Federal Copyright Act (CopA, SR 231.1), Art. 5 & Federal Act on OGD (EMBAG, Art. 10)*  
-**Total Indexed Dossiers in Switzerland:** `203` across `7` issuing authorities  
-**Last Automated Sync:** `2026-12-03 01:42 UTC`
+**Total Indexed Dossiers in Switzerland:** `204` across `8` issuing authorities  
+**Last Automated Sync:** `2026-12-03 02:51 UTC`
 
 ---
 
-## Issuing Authorities in Switzerland (7 Authorities)
+## Issuing Authorities in Switzerland (8 Authorities)
 
 - **[Federal Statistical Office (FSO)](https://www.indexdata.org/switzerland/federal-statistical-office-fso/)** (`127` dossiers) — [Authority Archive](https://www.indexdata.org/switzerland/federal-statistical-office-fso/) | [RSS Feed](https://www.indexdata.org/switzerland/federal-statistical-office-fso/feed/)
 - **[Federal Department of Justice and Police (FDJP)](https://www.indexdata.org/switzerland/federal-department-of-justice-and-police-fdjp/)** (`42` dossiers) — [Authority Archive](https://www.indexdata.org/switzerland/federal-department-of-justice-and-police-fdjp/) | [RSS Feed](https://www.indexdata.org/switzerland/federal-department-of-justice-and-police-fdjp/feed/)
@@ -19,10 +19,11 @@
 - **[Federal Department of Home Affairs (FDHA)](https://www.indexdata.org/switzerland/federal-department-of-home-affairs-fdha/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/switzerland/federal-department-of-home-affairs-fdha/) | [RSS Feed](https://www.indexdata.org/switzerland/federal-department-of-home-affairs-fdha/feed/)
 - **[Swiss Federal Audit Office (SFAO)](https://www.indexdata.org/switzerland/swiss-federal-audit-office-sfao/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/switzerland/swiss-federal-audit-office-sfao/) | [RSS Feed](https://www.indexdata.org/switzerland/swiss-federal-audit-office-sfao/feed/)
 - **[Federal Office of Public Health (FOPH)](https://www.indexdata.org/switzerland/federal-office-of-public-health-foph/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/switzerland/federal-office-of-public-health-foph/) | [RSS Feed](https://www.indexdata.org/switzerland/federal-office-of-public-health-foph/feed/)
+- **[Swiss National Library NL](https://www.indexdata.org/switzerland/swiss-national-library-nl/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/switzerland/swiss-national-library-nl/) | [RSS Feed](https://www.indexdata.org/switzerland/swiss-national-library-nl/feed/)
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–203 of 203)
+## Indexed Statutory & Regulatory Dossiers (Records 1–204 of 204)
 
 ### [Federal Statistical Office (FSO)](https://www.indexdata.org/switzerland/federal-statistical-office-fso/)
 Canonical Authority Archive: [https://www.indexdata.org/switzerland/federal-statistical-office-fso/](https://www.indexdata.org/switzerland/federal-statistical-office-fso/) | [RSS Feed](https://www.indexdata.org/switzerland/federal-statistical-office-fso/feed/)
@@ -254,6 +255,11 @@ Canonical Authority Archive: [https://www.indexdata.org/switzerland/swiss-federa
 Canonical Authority Archive: [https://www.indexdata.org/switzerland/federal-office-of-public-health-foph/](https://www.indexdata.org/switzerland/federal-office-of-public-health-foph/) | [RSS Feed](https://www.indexdata.org/switzerland/federal-office-of-public-health-foph/feed/)
 
 - `[`CH-OGD-13345431-7cd8-44`]` **[Health insurance premiums](https://www.indexdata.org/health-insurance-premiums/)** — `2026-09-29` | `2 Pages`
+
+### [Swiss National Library NL](https://www.indexdata.org/switzerland/swiss-national-library-nl/)
+Canonical Authority Archive: [https://www.indexdata.org/switzerland/swiss-national-library-nl/](https://www.indexdata.org/switzerland/swiss-national-library-nl/) | [RSS Feed](https://www.indexdata.org/switzerland/swiss-national-library-nl/feed/)
+
+- `[`CH-OGD-c8c3cb32-cc7e-4d`]` **[Bibliography on Swiss History (1975 - )](https://www.indexdata.org/bibliography-on-swiss-history-1975/)** — `2025-04-22` | `15 Pages`
 
 ---
 
