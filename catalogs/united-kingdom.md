@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `3,665` across `109` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `3,667` across `109` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-kingdom-part-2.md) | [Part 3](united-kingdom-part-3.md)  
-**Last Automated Sync:** `2026-12-03 09:00 UTC`
+**Last Automated Sync:** `2026-12-03 09:57 UTC`
 
 ---
 
@@ -18,7 +18,7 @@
 - **[HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)** (`302` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
 - **[Ministry of Housing, Communities and Local Government](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/)** (`212` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/feed/)
 - **[Department for Transport](https://www.indexdata.org/united-kingdom/department-for-transport/)** (`200` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-transport/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-transport/feed/)
-- **[Department for Education](https://www.indexdata.org/united-kingdom/department-for-education/)** (`164` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-education/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-education/feed/)
+- **[Department for Education](https://www.indexdata.org/united-kingdom/department-for-education/)** (`166` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-education/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-education/feed/)
 - **[Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)** (`155` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
 - **[Home Office](https://www.indexdata.org/united-kingdom/home-office/)** (`152` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/home-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/home-office/feed/)
 - **[Department for Environment, Food and Rural Affairs](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/)** (`145` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/feed/)
@@ -125,7 +125,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 3,665)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 3,667)
 
 ### [HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
@@ -415,8 +415,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts
 - `[`UK-GOV-1a1b9afc-cf79-45c3-be21-451b3f76973c-1`]` **[Flat 30, 249 High Road, Chadwell Heath, Essex, RM6 6AS: LON/00AB/MRA/2026/0245 — RM6 6AS_LON/00AB/MRA/2026/0245_Decision](https://www.indexdata.org/flat-30-249-high-road-chadwell-heath-essex-rm6-6as-lon-00ab-mra-2026-0245-rm6-6as_lon-00ab-mra-2026-0245_decision/)** — `2026-11-05` | `7 Pages`
 - `[`UK-GOV-fbbe5f2b-5267-49b4-8f9b-81ed9c373a25-2`]` **[Flat 63, William Court, 6 Hall Road, London, NW8 9PB: LON/00BK/F77/2026/0175 — Flat 63, William Court, 6 Hall Road, London, NW8 9PB: LON/OOBK/F77/2026/0175](https://www.indexdata.org/flat-63-william-court-6-hall-road-london-nw8-9pb-lon-00bk-f77-2026-0175-flat-63-william-court-6-hall-road-london-nw8-9pb-lon-oobk-f77-2026-0175-2/)** — `2026-11-04` | `5 Pages`
 - `[`UK-GOV-fbbe5f2b-5267-49b4-8f9b-81ed9c373a25-1`]` **[Flat 63, William Court, 6 Hall Road, London, NW8 9PB: LON/00BK/F77/2026/0175 — Flat 63, William Court, 6 Hall Road, London, NW8 9PB: LON/OOBK/F77/2026/0175](https://www.indexdata.org/flat-63-william-court-6-hall-road-london-nw8-9pb-lon-00bk-f77-2026-0175-flat-63-william-court-6-hall-road-london-nw8-9pb-lon-oobk-f77-2026-0175/)** — `2026-11-04` | `2 Pages`
-- `[`UK-GOV-ad5e8ba5-c5e4-4b61-a238-baeefa319ba0-1`]` **[6 St Merryn Close, Lodon SE18 2RF: LON/00AL/HMG/2026/0045 — 6 St Merryn Close - DECISION 27](https://www.indexdata.org/6-st-merryn-close-lodon-se18-2rf-lon-00al-hmg-2026-0045-6-st-merryn-close-decision-27/)** — `2026-11-04` | `22 Pages`
-- `[`UK-GOV-9d769e20-85d0-4a30-9f7b-c18148950a4e-1`]` **[31 Ruislip Court, Raleigh Close, Ruislip, HA4 6JP - LON/00AS/RTB/2025/0014](https://www.indexdata.org/31-ruislip-court-raleigh-close-ruislip-ha4-6jp-lon-00as-rtb-2025-0014/)** — `2026-11-04` | `9 Pages`
 
 ### [Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
@@ -1138,6 +1136,8 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/animal-an
 ### [Department for Education](https://www.indexdata.org/united-kingdom/department-for-education/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-education/](https://www.indexdata.org/united-kingdom/department-for-education/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-education/feed/)
 
+- `[`UK-GOV-94a899dc-4c3e-461a-ae4b-0b72614de0d9-2`]` **[Investigation outcome reports: LionHeart in the Community Limited — Investigation outcome report: LionHeart in the Community Limited (February 2026)](https://www.indexdata.org/investigation-outcome-reports-lionheart-in-the-community-limited-investigation-outcome-report-lionheart-in-the-community-limited-february-2026/)** — `2026-12-03` | `2 Pages`
+- `[`UK-GOV-94a899dc-4c3e-461a-ae4b-0b72614de0d9-1`]` **[Investigation outcome reports: LionHeart in the Community Limited — Investigation outcome report: Lionheart in the Community Limited (December 2026)](https://www.indexdata.org/investigation-outcome-reports-lionheart-in-the-community-limited-investigation-outcome-report-lionheart-in-the-community-limited-december-2026/)** — `2026-12-03` | `3 Pages`
 - `[`UK-GOV-ed981838-c366-4b44-8e4d-edf5496820a0-1`]` **[FE Commissioner intervention: Richmond and Hillcroft Adult Community College 2026 — FE Commissioner intervention assessment summary report: Richmond and Hillcroft Adult Community College](https://www.indexdata.org/fe-commissioner-intervention-richmond-and-hillcroft-adult-community-college-2026-fe-commissioner-intervention-assessment-summary-report-richmond-and-hillcroft-adult-community-college/)** — `2026-12-01` | `15 Pages`
 - `[`UK-GOV-7b1c202d-2d55-4423-8b31-6d12ee3df48e-2`]` **[Revised notice to improve: Richmond and Hillcroft Adult Community College — Closed notice to improve: Richmond and Hillcroft Adult Community College](https://www.indexdata.org/revised-notice-to-improve-richmond-and-hillcroft-adult-community-college-closed-notice-to-improve-richmond-and-hillcroft-adult-community-college/)** — `2026-12-01` | `5 Pages`
 - `[`UK-GOV-7b1c202d-2d55-4423-8b31-6d12ee3df48e-1`]` **[Revised notice to improve: Richmond and Hillcroft Adult Community College](https://www.indexdata.org/revised-notice-to-improve-richmond-and-hillcroft-adult-community-college/)** — `2026-12-01` | `6 Pages`
