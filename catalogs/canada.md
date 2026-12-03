@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/canada/feed/](https://www.indexdata.org/canada/feed/)  
 **Wikidata Sovereign Entity:** [`Q16`](https://www.wikidata.org/wiki/Q16)  
 **Governing Open-Government Framework:** *Reproduction of Federal Law Order (SI/97-5)*  
-**Total Indexed Dossiers in Canada:** `5,405` across `35` issuing authorities  
+**Total Indexed Dossiers in Canada:** `5,407` across `35` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](canada-part-2.md) | [Part 3](canada-part-3.md) | [Part 4](canada-part-4.md)  
-**Last Automated Sync:** `2026-12-03 21:03 UTC`
+**Last Automated Sync:** `2026-12-03 21:58 UTC`
 
 ---
 
@@ -30,7 +30,7 @@
 - **[Fisheries and Oceans Canada](https://www.indexdata.org/canada/fisheries-and-oceans-canada/)** (`31` dossiers) — [Authority Archive](https://www.indexdata.org/canada/fisheries-and-oceans-canada/) | [RSS Feed](https://www.indexdata.org/canada/fisheries-and-oceans-canada/feed/)
 - **[Governor General in Council](https://www.indexdata.org/canada/governor-general-in-council/)** (`31` dossiers) — [Authority Archive](https://www.indexdata.org/canada/governor-general-in-council/) | [RSS Feed](https://www.indexdata.org/canada/governor-general-in-council/feed/)
 - **[Government of Yukon](https://www.indexdata.org/canada/government-of-yukon/)** (`30` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-yukon/) | [RSS Feed](https://www.indexdata.org/canada/government-of-yukon/feed/)
-- **[International Development Research Centre](https://www.indexdata.org/canada/international-development-research-centre/)** (`19` dossiers) — [Authority Archive](https://www.indexdata.org/canada/international-development-research-centre/) | [RSS Feed](https://www.indexdata.org/canada/international-development-research-centre/feed/)
+- **[International Development Research Centre](https://www.indexdata.org/canada/international-development-research-centre/)** (`21` dossiers) — [Authority Archive](https://www.indexdata.org/canada/international-development-research-centre/) | [RSS Feed](https://www.indexdata.org/canada/international-development-research-centre/feed/)
 - **[Department of National Defence](https://www.indexdata.org/canada/department-of-national-defence/)** (`17` dossiers) — [Authority Archive](https://www.indexdata.org/canada/department-of-national-defence/) | [RSS Feed](https://www.indexdata.org/canada/department-of-national-defence/feed/)
 - **[Government of Northwest Territories](https://www.indexdata.org/canada/government-of-northwest-territories/)** (`11` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-northwest-territories/) | [RSS Feed](https://www.indexdata.org/canada/government-of-northwest-territories/feed/)
 - **[Governor in Council](https://www.indexdata.org/canada/governor-in-council/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/canada/governor-in-council/) | [RSS Feed](https://www.indexdata.org/canada/governor-in-council/feed/)
@@ -51,7 +51,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 5,405)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 5,407)
 
 ### [Department of Justice Canada](https://www.indexdata.org/canada/department-of-justice-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-justice-canada/](https://www.indexdata.org/canada/department-of-justice-canada/) | [RSS Feed](https://www.indexdata.org/canada/department-of-justice-canada/feed/)
@@ -950,7 +950,6 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-jus
 - `[`SOR-78-444`]` **[British Columbia Mushroom Order](https://www.indexdata.org/british-columbia-mushroom-order/)** — `2026-09-30` | `6 Pages`
 - `[`SOR-78-443`]` **[Newfoundland and Labrador Fishery Regulations](https://www.indexdata.org/newfoundland-and-labrador-fishery-regulations/)** — `2026-09-30` | `69 Pages`
 - `[`SOR-78-442`]` **[Prairie Farm Rehabilitation Administration Employees Regulations](https://www.indexdata.org/prairie-farm-rehabilitation-administration-employees-regulations/)** — `2026-09-30` | `5 Pages`
-- `[`SOR-78-415`]` **[Canada Cycle and Motor Company Limited Enterprise Development Regulations](https://www.indexdata.org/canada-cycle-and-motor-company-limited-enterprise-development-regulations/)** — `2026-09-30` | `5 Pages`
 
 ### [Transport Canada](https://www.indexdata.org/canada/transport-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/transport-canada/](https://www.indexdata.org/canada/transport-canada/) | [RSS Feed](https://www.indexdata.org/canada/transport-canada/feed/)
@@ -1456,6 +1455,31 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/innovation-scienc
 - `[`SOR-81-319`]` **[Telecommunications and Electronic Maintenance Services Fees Order](https://www.indexdata.org/telecommunications-and-electronic-maintenance-services-fees-order/)** — `2026-09-30` | `6 Pages`
 - `[`SOR-79-554`]` **[CRTC Telecommunications Rules of Procedure](https://www.indexdata.org/crtc-telecommunications-rules-of-procedure/)** — `2026-09-30` | `3 Pages`
 
+### [International Development Research Centre](https://www.indexdata.org/canada/international-development-research-centre/)
+Canonical Authority Archive: [https://www.indexdata.org/canada/international-development-research-centre/](https://www.indexdata.org/canada/international-development-research-centre/) | [RSS Feed](https://www.indexdata.org/canada/international-development-research-centre/feed/)
+
+- `[`CA-IDRC-10625-69942`]` **[CASIDHAI Eco-Village Plan](https://www.indexdata.org/casidhai-eco-village-plan/)** — `2026-12-01` | `44 Pages`
+- `[`CA-IDRC-10625-69941`]` **[CASIDHAI Eco-Village Plan](https://www.indexdata.org/casidhai-eco-village-plan-2/)** — `2026-12-01` | `44 Pages`
+- `[`CA-IDRC-10625-69936`]` **[Valuing Care_Assessing the potential of the care economy in South Africa](https://www.indexdata.org/valuing-care_assessing-the-potential-of-the-care-economy-in-south-africa/)** — `2026-12-01` | `40 Pages`
+- `[`CA-IDRC-10625-69923`]` **[Co-creation labs for climate adaptation Learning from the CLARE programme](https://www.indexdata.org/co-creation-labs-for-climate-adaptation-learning-from-the-clare-programme/)** — `2026-12-01` | `24 Pages`
+- `[`CA-IDRC-10625-69535`]` **[Care Proofing Nairobi's Toilets Riverbank Housing and Flood Warnings](https://www.indexdata.org/care-proofing-nairobis-toilets-riverbank-housing-and-flood-warnings-2/)** — `2026-11-01` | `7 Pages`
+- `[`CA-IDRC-10625-69534`]` **[Paid Once Never Followed Up Relocation Eviction and Finance for Women](https://www.indexdata.org/paid-once-never-followed-up-relocation-eviction-and-finance-for-women-2/)** — `2026-11-01` | `7 Pages`
+- `[`CA-IDRC-10625-69533`]` **[Care Proofing Nairobi's Toilets Riverbank Housing and Flood Warnings](https://www.indexdata.org/care-proofing-nairobis-toilets-riverbank-housing-and-flood-warnings/)** — `2026-11-01` | `7 Pages`
+- `[`CA-IDRC-10625-69532`]` **[Paid Once Never Followed Up Relocation Eviction and Finance for Women](https://www.indexdata.org/paid-once-never-followed-up-relocation-eviction-and-finance-for-women/)** — `2026-11-01` | `7 Pages`
+- `[`CA-IDRC-10625-69530`]` **[Caregivers Mental Health Belongs in Kenya's Disaster and Climate Response](https://www.indexdata.org/caregivers-mental-health-belongs-in-kenyas-disaster-and-climate-response-2/)** — `2026-11-01` | `7 Pages`
+- `[`CA-IDRC-10625-69529`]` **[Kenya's Climate and Gender Plans Are Silent on Violence After Floods](https://www.indexdata.org/kenyas-climate-and-gender-plans-are-silent-on-violence-after-floods/)** — `2026-11-01` | `7 Pages`
+- `[`CA-IDRC-10625-69528`]` **[Caregivers Mental Health Belongs in Kenya's Disaster and Climate Response](https://www.indexdata.org/caregivers-mental-health-belongs-in-kenyas-disaster-and-climate-response/)** — `2026-11-01` | `7 Pages`
+- `[`CA-IDRC-10625-69527`]` **[Final Technical Report](https://www.indexdata.org/final-technical-report/)** — `2026-11-01` | `58 Pages`
+- `[`CA-IDRC-10625-69526`]` **[Final Technical Report](https://www.indexdata.org/final-technical-report-2/)** — `2026-11-01` | `58 Pages`
+- `[`CA-IDRC-10625-69525`]` **[Zimbabwe le coût humain du boom du lithium](https://www.indexdata.org/zimbabwe-le-cout-humain-du-boom-du-lithium/)** — `2026-11-01` | `2 Pages`
+- `[`CA-IDRC-10625-69524`]` **[Ghana le changement climatique fragilise aussi ceux qui soignent](https://www.indexdata.org/ghana-le-changement-climatique-fragilise-aussi-ceux-qui-soignent/)** — `2026-11-01` | `2 Pages`
+- `[`CA-IDRC-10625-69444`]` **[Moving to impact : benefits of locally led adaptation](https://www.indexdata.org/moving-to-impact-benefits-of-locally-led-adaptation/)** — `2026-11-01` | `9 Pages`
+- `[`CA-IDRC-10625-69400`]` **[Piloting the upscaling of Community-Based Flood Early Warning Systems Durban](https://www.indexdata.org/piloting-the-upscaling-of-community-based-flood-early-warning-systems-durban/)** — `2026-10-01` | `54 Pages`
+- `[`CA-IDRC-10625-69378`]` **[Impact of Culturally Responsive Teaching Practices on Social and Emotional Development of Early Learners in Ethically Diverse Classrooms in Ghana](https://www.indexdata.org/impact-of-culturally-responsive-teaching-practices-on-social-and-emotional-development-of-early-learners-in-ethically-diverse-classrooms-in-ghana/)** — `2026-10-01` | `36 Pages`
+- `[`CA-IDRC-10625-69368`]` **[Microbiological and genomic approaches to study and characterize co and cross resistance to antimicrobial peptides in Listeria monocytogenes ATCC 19 111 variants](https://www.indexdata.org/microbiological-and-genomic-approaches-to-study-and-characterize-co-and-cross-resistance-to-antimicrobial-peptides-in-listeria-monocytogenes-atcc-19-111-variants/)** — `2026-10-01` | `57 Pages`
+- `[`CA-IDRC-10625-69363`]` **[Final Technical Report_Consejo Latinoamericano de Ciencias Sociales](https://www.indexdata.org/final-technical-report_consejo-latinoamericano-de-ciencias-sociales/)** — `2026-10-01` | `20 Pages`
+- `[`CA-IDRC-10625-69194`]` **[Help seeking for intimate partner violence in a resource-constrained setting A latent class analysis of the Nigerian demographic health survey dataset](https://www.indexdata.org/help-seeking-for-intimate-partner-violence-in-a-resource-constrained-setting-a-latent-class-analysis-of-the-nigerian-demographic-health-survey-dataset/)** — `2026-10-01` | `2 Pages`
+
 ### [Crown-Indigenous Relations and Northern Affairs Canada](https://www.indexdata.org/canada/crown-indigenous-relations-and-northern-affairs-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/crown-indigenous-relations-and-northern-affairs-canada/](https://www.indexdata.org/canada/crown-indigenous-relations-and-northern-affairs-canada/) | [RSS Feed](https://www.indexdata.org/canada/crown-indigenous-relations-and-northern-affairs-canada/feed/)
 
@@ -1479,29 +1503,6 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/crown-indigenous-
 - `[`SOR-88-315`]` **[Cree-Naskapi Band Elections Regulations](https://www.indexdata.org/cree-naskapi-band-elections-regulations/)** — `2026-09-30` | `29 Pages`
 - `[`SOR-86-490`]` **[Cree-Naskapi Long-Term Borrowing Regulations, 1986](https://www.indexdata.org/cree-naskapi-long-term-borrowing-regulations-1986/)** — `2026-09-30` | `6 Pages`
 - `[`SOR-86-1070`]` **[Cree-Naskapi Land Registry Regulations](https://www.indexdata.org/cree-naskapi-land-registry-regulations/)** — `2026-09-30` | `27 Pages`
-
-### [International Development Research Centre](https://www.indexdata.org/canada/international-development-research-centre/)
-Canonical Authority Archive: [https://www.indexdata.org/canada/international-development-research-centre/](https://www.indexdata.org/canada/international-development-research-centre/) | [RSS Feed](https://www.indexdata.org/canada/international-development-research-centre/feed/)
-
-- `[`CA-IDRC-10625-69936`]` **[Valuing Care_Assessing the potential of the care economy in South Africa](https://www.indexdata.org/valuing-care_assessing-the-potential-of-the-care-economy-in-south-africa/)** — `2026-12-01` | `40 Pages`
-- `[`CA-IDRC-10625-69923`]` **[Co-creation labs for climate adaptation Learning from the CLARE programme](https://www.indexdata.org/co-creation-labs-for-climate-adaptation-learning-from-the-clare-programme/)** — `2026-12-01` | `24 Pages`
-- `[`CA-IDRC-10625-69535`]` **[Care Proofing Nairobi's Toilets Riverbank Housing and Flood Warnings](https://www.indexdata.org/care-proofing-nairobis-toilets-riverbank-housing-and-flood-warnings-2/)** — `2026-11-01` | `7 Pages`
-- `[`CA-IDRC-10625-69534`]` **[Paid Once Never Followed Up Relocation Eviction and Finance for Women](https://www.indexdata.org/paid-once-never-followed-up-relocation-eviction-and-finance-for-women-2/)** — `2026-11-01` | `7 Pages`
-- `[`CA-IDRC-10625-69533`]` **[Care Proofing Nairobi's Toilets Riverbank Housing and Flood Warnings](https://www.indexdata.org/care-proofing-nairobis-toilets-riverbank-housing-and-flood-warnings/)** — `2026-11-01` | `7 Pages`
-- `[`CA-IDRC-10625-69532`]` **[Paid Once Never Followed Up Relocation Eviction and Finance for Women](https://www.indexdata.org/paid-once-never-followed-up-relocation-eviction-and-finance-for-women/)** — `2026-11-01` | `7 Pages`
-- `[`CA-IDRC-10625-69530`]` **[Caregivers Mental Health Belongs in Kenya's Disaster and Climate Response](https://www.indexdata.org/caregivers-mental-health-belongs-in-kenyas-disaster-and-climate-response-2/)** — `2026-11-01` | `7 Pages`
-- `[`CA-IDRC-10625-69529`]` **[Kenya's Climate and Gender Plans Are Silent on Violence After Floods](https://www.indexdata.org/kenyas-climate-and-gender-plans-are-silent-on-violence-after-floods/)** — `2026-11-01` | `7 Pages`
-- `[`CA-IDRC-10625-69528`]` **[Caregivers Mental Health Belongs in Kenya's Disaster and Climate Response](https://www.indexdata.org/caregivers-mental-health-belongs-in-kenyas-disaster-and-climate-response/)** — `2026-11-01` | `7 Pages`
-- `[`CA-IDRC-10625-69527`]` **[Final Technical Report](https://www.indexdata.org/final-technical-report/)** — `2026-11-01` | `58 Pages`
-- `[`CA-IDRC-10625-69526`]` **[Final Technical Report](https://www.indexdata.org/final-technical-report-2/)** — `2026-11-01` | `58 Pages`
-- `[`CA-IDRC-10625-69525`]` **[Zimbabwe le coût humain du boom du lithium](https://www.indexdata.org/zimbabwe-le-cout-humain-du-boom-du-lithium/)** — `2026-11-01` | `2 Pages`
-- `[`CA-IDRC-10625-69524`]` **[Ghana le changement climatique fragilise aussi ceux qui soignent](https://www.indexdata.org/ghana-le-changement-climatique-fragilise-aussi-ceux-qui-soignent/)** — `2026-11-01` | `2 Pages`
-- `[`CA-IDRC-10625-69444`]` **[Moving to impact : benefits of locally led adaptation](https://www.indexdata.org/moving-to-impact-benefits-of-locally-led-adaptation/)** — `2026-11-01` | `9 Pages`
-- `[`CA-IDRC-10625-69400`]` **[Piloting the upscaling of Community-Based Flood Early Warning Systems Durban](https://www.indexdata.org/piloting-the-upscaling-of-community-based-flood-early-warning-systems-durban/)** — `2026-10-01` | `54 Pages`
-- `[`CA-IDRC-10625-69378`]` **[Impact of Culturally Responsive Teaching Practices on Social and Emotional Development of Early Learners in Ethically Diverse Classrooms in Ghana](https://www.indexdata.org/impact-of-culturally-responsive-teaching-practices-on-social-and-emotional-development-of-early-learners-in-ethically-diverse-classrooms-in-ghana/)** — `2026-10-01` | `36 Pages`
-- `[`CA-IDRC-10625-69368`]` **[Microbiological and genomic approaches to study and characterize co and cross resistance to antimicrobial peptides in Listeria monocytogenes ATCC 19 111 variants](https://www.indexdata.org/microbiological-and-genomic-approaches-to-study-and-characterize-co-and-cross-resistance-to-antimicrobial-peptides-in-listeria-monocytogenes-atcc-19-111-variants/)** — `2026-10-01` | `57 Pages`
-- `[`CA-IDRC-10625-69363`]` **[Final Technical Report_Consejo Latinoamericano de Ciencias Sociales](https://www.indexdata.org/final-technical-report_consejo-latinoamericano-de-ciencias-sociales/)** — `2026-10-01` | `20 Pages`
-- `[`CA-IDRC-10625-69194`]` **[Help seeking for intimate partner violence in a resource-constrained setting A latent class analysis of the Nigerian demographic health survey dataset](https://www.indexdata.org/help-seeking-for-intimate-partner-violence-in-a-resource-constrained-setting-a-latent-class-analysis-of-the-nigerian-demographic-health-survey-dataset/)** — `2026-10-01` | `2 Pages`
 
 ### [Employment and Social Development Canada](https://www.indexdata.org/canada/employment-and-social-development-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/employment-and-social-development-canada/](https://www.indexdata.org/canada/employment-and-social-development-canada/) | [RSS Feed](https://www.indexdata.org/canada/employment-and-social-development-canada/feed/)
@@ -1538,7 +1539,6 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/environment-and-c
 - `[`SOR-81-401`]` **[National Parks Wildlife Regulations](https://www.indexdata.org/national-parks-wildlife-regulations/)** — `2026-09-30` | `13 Pages`
 - `[`SOR-80-9`]` **[Arctic Waters Experimental Pollution Regulations, 1979](https://www.indexdata.org/arctic-waters-experimental-pollution-regulations-1979/)** — `2026-09-30` | `3 Pages`
 - `[`SOR-80-831`]` **[Carbonated Beverage Glass Containers Regulations](https://www.indexdata.org/carbonated-beverage-glass-containers-regulations/)** — `2026-09-30` | `3 Pages`
-- `[`SOR-78-417`]` **[Arctic Waters Experimental Pollution Regulations, 1978](https://www.indexdata.org/arctic-waters-experimental-pollution-regulations-1978/)** — `2026-09-30` | `3 Pages`
 
 ### [Fisheries and Oceans Canada](https://www.indexdata.org/canada/fisheries-and-oceans-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/fisheries-and-oceans-canada/](https://www.indexdata.org/canada/fisheries-and-oceans-canada/) | [RSS Feed](https://www.indexdata.org/canada/fisheries-and-oceans-canada/feed/)

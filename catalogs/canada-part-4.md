@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/canada/feed/](https://www.indexdata.org/canada/feed/)  
 **Wikidata Sovereign Entity:** [`Q16`](https://www.wikidata.org/wiki/Q16)  
 **Governing Open-Government Framework:** *Reproduction of Federal Law Order (SI/97-5)*  
-**Total Indexed Dossiers in Canada:** `5,405` across `35` issuing authorities  
+**Total Indexed Dossiers in Canada:** `5,407` across `35` issuing authorities  
 **Catalog Volumes:** [Part 1](canada.md) | [Part 2](canada-part-2.md) | [Part 3](canada-part-3.md) | **[Part 4 (Current)]**  
-**Last Automated Sync:** `2026-12-03 21:03 UTC`
+**Last Automated Sync:** `2026-12-03 21:58 UTC`
 
 ---
 
@@ -30,7 +30,7 @@
 - **[Fisheries and Oceans Canada](https://www.indexdata.org/canada/fisheries-and-oceans-canada/)** (`31` dossiers) — [Authority Archive](https://www.indexdata.org/canada/fisheries-and-oceans-canada/) | [RSS Feed](https://www.indexdata.org/canada/fisheries-and-oceans-canada/feed/)
 - **[Governor General in Council](https://www.indexdata.org/canada/governor-general-in-council/)** (`31` dossiers) — [Authority Archive](https://www.indexdata.org/canada/governor-general-in-council/) | [RSS Feed](https://www.indexdata.org/canada/governor-general-in-council/feed/)
 - **[Government of Yukon](https://www.indexdata.org/canada/government-of-yukon/)** (`30` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-yukon/) | [RSS Feed](https://www.indexdata.org/canada/government-of-yukon/feed/)
-- **[International Development Research Centre](https://www.indexdata.org/canada/international-development-research-centre/)** (`19` dossiers) — [Authority Archive](https://www.indexdata.org/canada/international-development-research-centre/) | [RSS Feed](https://www.indexdata.org/canada/international-development-research-centre/feed/)
+- **[International Development Research Centre](https://www.indexdata.org/canada/international-development-research-centre/)** (`21` dossiers) — [Authority Archive](https://www.indexdata.org/canada/international-development-research-centre/) | [RSS Feed](https://www.indexdata.org/canada/international-development-research-centre/feed/)
 - **[Department of National Defence](https://www.indexdata.org/canada/department-of-national-defence/)** (`17` dossiers) — [Authority Archive](https://www.indexdata.org/canada/department-of-national-defence/) | [RSS Feed](https://www.indexdata.org/canada/department-of-national-defence/feed/)
 - **[Government of Northwest Territories](https://www.indexdata.org/canada/government-of-northwest-territories/)** (`11` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-northwest-territories/) | [RSS Feed](https://www.indexdata.org/canada/government-of-northwest-territories/feed/)
 - **[Governor in Council](https://www.indexdata.org/canada/governor-in-council/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/canada/governor-in-council/) | [RSS Feed](https://www.indexdata.org/canada/governor-in-council/feed/)
@@ -51,11 +51,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 4,501–5,405 of 5,405)
+## Indexed Statutory & Regulatory Dossiers (Records 4,501–5,407 of 5,407)
 
 ### [Department of Justice Canada](https://www.indexdata.org/canada/department-of-justice-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-justice-canada/](https://www.indexdata.org/canada/department-of-justice-canada/) | [RSS Feed](https://www.indexdata.org/canada/department-of-justice-canada/feed/)
 
+- `[`R-7.4`]` **[Returned Soldiers’ Insurance Act](https://www.indexdata.org/returned-soldiers-insurance-act/)** — `2026-09-30` | `14 Pages`
 - `[`R-7.3`]` **[Restoring Rail Service Act](https://www.indexdata.org/restoring-rail-service-act/)** — `2026-09-30` | `10 Pages`
 - `[`R-7.2`]` **[Restoring Mail Delivery for Canadians Act](https://www.indexdata.org/restoring-mail-delivery-for-canadians-act/)** — `2026-09-30` | `11 Pages`
 - `[`R-7`]` **[Resources and Technical Surveys Act](https://www.indexdata.org/resources-and-technical-surveys-act/)** — `2026-09-30` | `7 Pages`
@@ -612,6 +613,7 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-jus
 ### [Department of Finance Canada](https://www.indexdata.org/canada/department-of-finance-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-finance-canada/](https://www.indexdata.org/canada/department-of-finance-canada/) | [RSS Feed](https://www.indexdata.org/canada/department-of-finance-canada/feed/)
 
+- `[`R-7.36`]` **[Retail Payment Activities Act](https://www.indexdata.org/retail-payment-activities-act/)** — `2026-09-30` | `52 Pages`
 - `[`R-10.6`]` **[Royal Canadian Mounted Police Pension Continuation Act](https://www.indexdata.org/royal-canadian-mounted-police-pension-continuation-act/)** — `2026-09-30` | `38 Pages`
 - `[`P-8`]` **[Pension Fund Societies Act](https://www.indexdata.org/pension-fund-societies-act/)** — `2026-09-30` | `13 Pages`
 - `[`P-7.01`]` **[Pension Benefits Standards Act, 1985](https://www.indexdata.org/pension-benefits-standards-act-1985/)** — `2026-09-30` | `106 Pages`

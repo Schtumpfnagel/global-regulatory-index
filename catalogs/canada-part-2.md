@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/canada/feed/](https://www.indexdata.org/canada/feed/)  
 **Wikidata Sovereign Entity:** [`Q16`](https://www.wikidata.org/wiki/Q16)  
 **Governing Open-Government Framework:** *Reproduction of Federal Law Order (SI/97-5)*  
-**Total Indexed Dossiers in Canada:** `5,405` across `35` issuing authorities  
+**Total Indexed Dossiers in Canada:** `5,407` across `35` issuing authorities  
 **Catalog Volumes:** [Part 1](canada.md) | **[Part 2 (Current)]** | [Part 3](canada-part-3.md) | [Part 4](canada-part-4.md)  
-**Last Automated Sync:** `2026-12-03 21:03 UTC`
+**Last Automated Sync:** `2026-12-03 21:58 UTC`
 
 ---
 
@@ -30,7 +30,7 @@
 - **[Fisheries and Oceans Canada](https://www.indexdata.org/canada/fisheries-and-oceans-canada/)** (`31` dossiers) — [Authority Archive](https://www.indexdata.org/canada/fisheries-and-oceans-canada/) | [RSS Feed](https://www.indexdata.org/canada/fisheries-and-oceans-canada/feed/)
 - **[Governor General in Council](https://www.indexdata.org/canada/governor-general-in-council/)** (`31` dossiers) — [Authority Archive](https://www.indexdata.org/canada/governor-general-in-council/) | [RSS Feed](https://www.indexdata.org/canada/governor-general-in-council/feed/)
 - **[Government of Yukon](https://www.indexdata.org/canada/government-of-yukon/)** (`30` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-yukon/) | [RSS Feed](https://www.indexdata.org/canada/government-of-yukon/feed/)
-- **[International Development Research Centre](https://www.indexdata.org/canada/international-development-research-centre/)** (`19` dossiers) — [Authority Archive](https://www.indexdata.org/canada/international-development-research-centre/) | [RSS Feed](https://www.indexdata.org/canada/international-development-research-centre/feed/)
+- **[International Development Research Centre](https://www.indexdata.org/canada/international-development-research-centre/)** (`21` dossiers) — [Authority Archive](https://www.indexdata.org/canada/international-development-research-centre/) | [RSS Feed](https://www.indexdata.org/canada/international-development-research-centre/feed/)
 - **[Department of National Defence](https://www.indexdata.org/canada/department-of-national-defence/)** (`17` dossiers) — [Authority Archive](https://www.indexdata.org/canada/department-of-national-defence/) | [RSS Feed](https://www.indexdata.org/canada/department-of-national-defence/feed/)
 - **[Government of Northwest Territories](https://www.indexdata.org/canada/government-of-northwest-territories/)** (`11` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-northwest-territories/) | [RSS Feed](https://www.indexdata.org/canada/government-of-northwest-territories/feed/)
 - **[Governor in Council](https://www.indexdata.org/canada/governor-in-council/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/canada/governor-in-council/) | [RSS Feed](https://www.indexdata.org/canada/governor-in-council/feed/)
@@ -51,11 +51,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 5,405)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 5,407)
 
 ### [Department of Justice Canada](https://www.indexdata.org/canada/department-of-justice-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-justice-canada/](https://www.indexdata.org/canada/department-of-justice-canada/) | [RSS Feed](https://www.indexdata.org/canada/department-of-justice-canada/feed/)
 
+- `[`SOR-78-415`]` **[Canada Cycle and Motor Company Limited Enterprise Development Regulations](https://www.indexdata.org/canada-cycle-and-motor-company-limited-enterprise-development-regulations/)** — `2026-09-30` | `5 Pages`
 - `[`SOR-78-286`]` **[Railway Passenger Services Contract Regulations](https://www.indexdata.org/railway-passenger-services-contract-regulations/)** — `2026-09-30` | `8 Pages`
 - `[`SOR-78-22`]` **[Indian Economic Development Direct Loan Order](https://www.indexdata.org/indian-economic-development-direct-loan-order/)** — `2026-09-30` | `10 Pages`
 - `[`SOR-78-213`]` **[National Parks General Regulations](https://www.indexdata.org/national-parks-general-regulations/)** — `2026-09-30` | `20 Pages`
@@ -1201,7 +1202,6 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/transport-canada/
 - `[`SOR-2002-307`]` **[Marine Liability Regulations](https://www.indexdata.org/marine-liability-regulations/)** — `2026-09-30` | `3 Pages`
 - `[`SOR-2002-265`]` **[Support Orders and Support Provisions (Retail Associations) Regulations](https://www.indexdata.org/support-orders-and-support-provisions-retail-associations-regulations/)** — `2026-09-30` | `6 Pages`
 - `[`SOR-2002-264`]` **[Support Orders and Support Provisions (Banks and Authorized Foreign Banks) Regulations](https://www.indexdata.org/support-orders-and-support-provisions-banks-and-authorized-foreign-banks-regulations/)** — `2026-09-30` | `7 Pages`
-- `[`SOR-2002-138`]` **[Moose Jaw Airport Zoning Regulations](https://www.indexdata.org/moose-jaw-airport-zoning-regulations/)** — `2026-09-30` | `17 Pages`
 
 ### [Department of Finance Canada](https://www.indexdata.org/canada/department-of-finance-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-finance-canada/](https://www.indexdata.org/canada/department-of-finance-canada/) | [RSS Feed](https://www.indexdata.org/canada/department-of-finance-canada/feed/)
@@ -1305,7 +1305,6 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-fin
 - `[`SOR-2002-184`]` **[Proceeds of Crime (Money Laundering) and Terrorist Financing Regulations](https://www.indexdata.org/proceeds-of-crime-money-laundering-and-terrorist-financing-regulations/)** — `2026-09-30` | `196 Pages`
 - `[`SOR-2002-163`]` **[Guidelines Respecting Control in Fact for the Purpose of Subsection 377(1) of the Bank Act](https://www.indexdata.org/guidelines-respecting-control-in-fact-for-the-purpose-of-subsection-3771-of-the-bank-act/)** — `2026-09-30` | `8 Pages`
 - `[`SOR-2002-162`]` **[Guidelines Respecting Control in Fact for the Purpose of Subsection 407.2(1) of the Insurance Companies Act](https://www.indexdata.org/guidelines-respecting-control-in-fact-for-the-purpose-of-subsection-407-21-of-the-insurance-companies-act/)** — `2026-09-30` | `8 Pages`
-- `[`SOR-2002-133`]` **[Public Accountability Statements (Insurance Companies and Trust and Loan Companies) Regulations](https://www.indexdata.org/public-accountability-statements-insurance-companies-and-trust-and-loan-companies-regulations/)** — `2026-09-30` | `9 Pages`
 
 ### [Global Affairs Canada](https://www.indexdata.org/canada/global-affairs-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/global-affairs-canada/](https://www.indexdata.org/canada/global-affairs-canada/) | [RSS Feed](https://www.indexdata.org/canada/global-affairs-canada/feed/)
@@ -1514,6 +1513,7 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/crown-indigenous-
 ### [Environment and Climate Change Canada](https://www.indexdata.org/canada/environment-and-climate-change-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/environment-and-climate-change-canada/](https://www.indexdata.org/canada/environment-and-climate-change-canada/) | [RSS Feed](https://www.indexdata.org/canada/environment-and-climate-change-canada/feed/)
 
+- `[`SOR-78-417`]` **[Arctic Waters Experimental Pollution Regulations, 1978](https://www.indexdata.org/arctic-waters-experimental-pollution-regulations-1978/)** — `2026-09-30` | `3 Pages`
 - `[`SOR-2024-48`]` **[Fourth Session of the Intergovernmental Negotiating Committee on Plastic Pollution (Ottawa 2024 – INC-4) Privileges and Immunities Order](https://www.indexdata.org/fourth-session-of-the-intergovernmental-negotiating-committee-on-plastic-pollution-ottawa-2024-inc-4-privileges-and-immunities-order/)** — `2026-09-30` | `3 Pages`
 - `[`SOR-2024-269`]` **[Order Declaring that the Reduction of Carbon Dioxide Emissions from Coal-fired Generation of Electricity Regulations Do Not Apply in Saskatchewan, 2025](https://www.indexdata.org/order-declaring-that-the-reduction-of-carbon-dioxide-emissions-from-coal-fired-generation-of-electricity-regulations-do-not-apply-in-saskatchewan-2025/)** — `2026-09-30` | `6 Pages`
 - `[`SOR-2023-183`]` **[NATO Climate Change and Security Centre of Excellence Rights, Privileges and Immunities Order](https://www.indexdata.org/nato-climate-change-and-security-centre-of-excellence-rights-privileges-and-immunities-order/)** — `2026-09-30` | `6 Pages`
