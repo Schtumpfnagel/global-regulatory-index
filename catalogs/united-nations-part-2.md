@@ -5,16 +5,16 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,062` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,069` across `171` issuing authorities  
 **Catalog Volumes:** [Part 1](united-nations.md) | **[Part 2 (Current)]** | [Part 3](united-nations-part-3.md) | [Part 4](united-nations-part-4.md) | [Part 5](united-nations-part-5.md)  
-**Last Automated Sync:** `2026-12-03 12:57 UTC`
+**Last Automated Sync:** `2026-12-03 14:10 UTC`
 
 ---
 
 ## Issuing Authorities in United Nations (171 Authorities)
 
 - **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,027` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
-- **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`539` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
+- **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`546` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
 - **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`510` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
 - **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`503` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
 - **[UN General Assembly (UNGA)](https://www.indexdata.org/united-nations/un-general-assembly-unga/)** (`462` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-general-assembly-unga/) | [RSS Feed](https://www.indexdata.org/united-nations/un-general-assembly-unga/feed/)
@@ -187,7 +187,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 7,062)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 7,069)
 
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
@@ -823,11 +823,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-a
 - `[`UN-A-80-716`]` **[Sustained implementation of the responsibility to protect at the national, regional and multilateral levels — report of the Secretary-General](https://www.indexdata.org/a-80-716-sustained-implementation-of-the-responsibility-to-protect-at-the-national-regional-and-multilateral-levels-report-of-the-secretary-general/)** — `2026-04-23` | `12 Pages`
 - `[`UN-A-80-715`]` **[Letter dated 22 April 2026 from the Permanent Representative of the Islamic Republic of Iran to the United Nations addressed to the Secretary-General and the President of the General Assembly](https://www.indexdata.org/a-80-715-letter-dated-22-april-2026-from-the-permanent-representative-of-the-islamic-republic-of-iran-to-the-united-nations-addressed-to-the-secretary-general-and-the-president-of-the-general-assemb/)** — `2026-04-23` | `2 Pages`
 - `[`UN-A-80-714`]` **[Letter dated 16 April 2026 from the Permanent Representative of Türkiye to the United Nations addressed to the Secretary-General](https://www.indexdata.org/a-80-714-letter-dated-16-april-2026-from-the-permanent-representative-of-turkiye-to-the-united-nations-addressed-to-the-secretary-general/)** — `2026-04-23` | `7 Pages`
-- `[`UN-A-HRC-62-38`]` **[Peace and international solidarity — report of the Independent Expert on Human Rights and International Solidarity, Cecilia M. Bailliet](https://www.indexdata.org/a-hrc-62-38-peace-and-international-solidarity-report-of-the-independent-expert-on-human-rights-and-international-solidarity-cecilia-m-bailliet/)** — `2026-04-22` | `19 Pages`
-- `[`UN-A-HRC-62-31`]` **[Implementation and enhancement of international cooperation in the field of human rights — report of the United Nations High Commissioner for Human Rights](https://www.indexdata.org/a-hrc-62-31-implementation-and-enhancement-of-international-cooperation-in-the-field-of-human-rights-report-of-the-united-nations-high-commissioner-for-human-rights/)** — `2026-04-22` | `16 Pages`
-- `[`UN-A-CONF.241-INF-1-Rev.1`]` **[Information for participants — 15th United Nations Congress on Crime Prevention and Criminal Justice Abu Dhabi, 26 September-1 October 2026](https://www.indexdata.org/a-conf-241-inf-1-rev-1-information-for-participants-15th-united-nations-congress-on-crime-prevention-and-criminal-justice-abu-dhabi-26-september-1-october-2026/)** — `2026-04-22` | `16 Pages`
-- `[`UN-A-80-L.57`]` **[Organization of the 2026 high-level meeting on HIV/AIDS — draft resolution](https://www.indexdata.org/a-80-l-57-organization-of-the-2026-high-level-meeting-on-hiv-aids-draft-resolution/)** — `2026-04-22` | `4 Pages`
-- `[`UN-A-80-713`]` **[Letter dated 17 April 2026 from the Permanent Representative of the Russian Federation to the United Nations addressed to the Secretary-General](https://www.indexdata.org/a-80-713-letter-dated-17-april-2026-from-the-permanent-representative-of-the-russian-federation-to-the-united-nations-addressed-to-the-secretary-general/)** — `2026-04-22` | `3 Pages`
 
 ### [Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/human-rights-bodies/](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
@@ -1008,6 +1003,9 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/human-rig
 ### [Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/economic-and-social-council/](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
 
+- `[`UN-E-ICEF-2026-P-L.13`]` **[Country programme document — United Nations Children's Fund : Viet Nam](https://www.indexdata.org/e-icef-2026-p-l-13-country-programme-document-united-nations-childrens-fund-viet-nam/)** — `2026-07-06` | `16 Pages`
+- `[`UN-E-ICEF-2026-P-L.12`]` **[Country programme document — United Nations Children's Fund : Thailand](https://www.indexdata.org/e-icef-2026-p-l-12-country-programme-document-united-nations-childrens-fund-thailand/)** — `2026-07-06` | `16 Pages`
+- `[`UN-E-ICEF-2026-P-L.11`]` **[Country programme document — United Nations Children's Fund : Lao People's Democratic Republic](https://www.indexdata.org/e-icef-2026-p-l-11-country-programme-document-united-nations-childrens-fund-lao-peoples-democratic-republic/)** — `2026-07-06` | `15 Pages`
 - `[`UN-E-ICEF-2026-25`]` **[Provisional annotated agenda, timetable and organization of work — United Nations Children's Fund](https://www.indexdata.org/e-icef-2026-25-provisional-annotated-agenda-timetable-and-organization-of-work-united-nations-childrens-fund/)** — `2026-07-06` | `9 Pages`
 - `[`UN-E-2026-L.17`]` **[Dates and provisional agenda of the 26th session of the Committee of Experts on Public Administration — draft decision](https://www.indexdata.org/e-2026-l-17-dates-and-provisional-agenda-of-the-26th-session-of-the-committee-of-experts-on-public-administration-draft-decision/)** — `2026-07-06` | `2 Pages`
 - `[`UN-E-2026-L.15`]` **[Doha Programme of Action for the Least Developed Countries for the decade 2022–2031 — draft resolution](https://www.indexdata.org/e-2026-l-15-doha-programme-of-action-for-the-least-developed-countries-for-the-decade-2022-2031-draft-resolution/)** — `2026-07-03` | `8 Pages`
@@ -1154,6 +1152,9 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/economic-
 ### [Security Council](https://www.indexdata.org/united-nations/security-council/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/security-council/](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
 
+- `[`UN-S-2026-549`]` **[Letter dated 2 July 2026 from the Secretary-General addressed to the President of the Security Council](https://www.indexdata.org/s-2026-549-letter-dated-2-july-2026-from-the-secretary-general-addressed-to-the-president-of-the-security-council/)** — `2026-07-06` | `10 Pages`
+- `[`UN-S-2026-548`]` **[Identical letters dated 3 July 2026 from the Permanent Representative of Bahrain to the United Nations addressed to the Secretary-General and the President of the Security Council](https://www.indexdata.org/s-2026-548-identical-letters-dated-3-july-2026-from-the-permanent-representative-of-bahrain-to-the-united-nations-addressed-to-the-secretary-general-and-the-president-of-the-security-council/)** — `2026-07-06` | `8 Pages`
+- `[`UN-S-2026-10-Add.27`]` **[Summary statement of matters of which the Security Council is seized and of the stage reached in their consideration — addendum](https://www.indexdata.org/s-2026-10-add-27-summary-statement-of-matters-of-which-the-security-council-is-seized-and-of-the-stage-reached-in-their-consideration-addendum/)** — `2026-07-06` | `4 Pages`
 - `[`UN-S-2026-545`]` **[Letter dated 1 July 2026 from the Permanent Representative of the Democratic Republic of the Congo to the United Nations addressed to the Secretary-General](https://www.indexdata.org/s-2026-545-letter-dated-1-july-2026-from-the-permanent-representative-of-the-democratic-republic-of-the-congo-to-the-united-nations-addressed-to-the-secretary-general/)** — `2026-07-02` | `4 Pages`
 - `[`UN-S-2026-544`]` **[Letter dated 1 July 2026 from the Secretary-General addressed to the President of the Security Council](https://www.indexdata.org/s-2026-544-letter-dated-1-july-2026-from-the-secretary-general-addressed-to-the-president-of-the-security-council/)** — `2026-07-02` | `4 Pages`
 - `[`UN-S-2026-541`]` **[Identical letters dated 1 July 2026 from the Permanent Representative of Bahrain to the United Nations addressed to the Secretary-General and the President of the Security Council](https://www.indexdata.org/s-2026-541-identical-letters-dated-1-july-2026-from-the-permanent-representative-of-bahrain-to-the-united-nations-addressed-to-the-secretary-general-and-the-president-of-the-security-council/)** — `2026-07-01` | `9 Pages`
@@ -1277,8 +1278,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/security-
 - `[`UN-S-2026-347`]` **[Identical letters dated 22 April 2026 from the Permanent Representative of Kuwait to the United Nations addressed to the Secretary-General and the President of the Security Council](https://www.indexdata.org/s-2026-347-identical-letters-dated-22-april-2026-from-the-permanent-representative-of-kuwait-to-the-united-nations-addressed-to-the-secretary-general-and-the-president-of-the-security-council/)** — `2026-04-22` | `2 Pages`
 - `[`UN-S-2026-346`]` **[Letter dated 20 April 2026 from the Permanent Representative of Bahrain to the United Nations addressed to the Secretary-General](https://www.indexdata.org/s-2026-346-letter-dated-20-april-2026-from-the-permanent-representative-of-bahrain-to-the-united-nations-addressed-to-the-secretary-general/)** — `2026-04-22` | `4 Pages`
 - `[`UN-S-2026-345`]` **[Letter dated 21 April 2026 from the Secretary-General addressed to the President of the Security Council](https://www.indexdata.org/s-2026-345-letter-dated-21-april-2026-from-the-secretary-general-addressed-to-the-president-of-the-security-council/)** — `2026-04-22` | `3 Pages`
-- `[`UN-S-2026-321`]` **[Conflict-related sexual violence — report of the Secretary-General](https://www.indexdata.org/s-2026-321-conflict-related-sexual-violence-report-of-the-secretary-general/)** — `2026-04-21` | `35 Pages`
-- `[`UN-S-2026-317`]` **[Identical letters dated 10 April 2026 from the Permanent Representative of Saudi Arabia to the United Nations addressed to the Secretary-General and the President of the Security Council](https://www.indexdata.org/s-2026-317-identical-letters-dated-10-april-2026-from-the-permanent-representative-of-saudi-arabia-to-the-united-nations-addressed-to-the-secretary-general-and-the-president-of-the-security-council/)** — `2026-04-21` | `52 Pages`
 
 ### [UN General Assembly (UNGA)](https://www.indexdata.org/united-nations/un-general-assembly-unga/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-general-assembly-unga/](https://www.indexdata.org/united-nations/un-general-assembly-unga/) | [RSS Feed](https://www.indexdata.org/united-nations/un-general-assembly-unga/feed/)
@@ -1605,6 +1604,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/united-na
 ### [United Nations Secretariat](https://www.indexdata.org/united-nations/united-nations-secretariat/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/united-nations-secretariat/](https://www.indexdata.org/united-nations/united-nations-secretariat/) | [RSS Feed](https://www.indexdata.org/united-nations/united-nations-secretariat/feed/)
 
+- `[`UN-NV-2026-27`]` **[Diplomatic relations between Jordan and Trinidad and Tobago as of 6 July 2026](https://www.indexdata.org/nv-2026-27-diplomatic-relations-between-jordan-and-trinidad-and-tobago-as-of-6-july-2026/)** — `2026-07-06` | `4 Pages`
 - `[`UN-NV-2026-33`]` **[Diplomatic relations between The Bahamas and Lao People's Democratic Republic as of 30 June 2026](https://www.indexdata.org/nv-2026-33-diplomatic-relations-between-the-bahamas-and-lao-peoples-democratic-republic-as-of-30-june-2026/)** — `2026-06-30` | `4 Pages`
 - `[`UN-NV-2026-26`]` **[Diplomatic relations between Bahrain and Botswana as of 25 June 2026](https://www.indexdata.org/nv-2026-26-diplomatic-relations-between-bahrain-and-botswana-as-of-25-june-2026/)** — `2026-06-25` | `4 Pages`
 - `[`UN-4119981`]` **[United Nations special political missions : 1945 - 2025 — an overview](https://www.indexdata.org/4119981-united-nations-special-political-missions-1945-2025-an-overview/)** — `2026-06-24` | `107 Pages`

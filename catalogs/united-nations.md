@@ -5,16 +5,16 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,062` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,069` across `171` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-nations-part-2.md) | [Part 3](united-nations-part-3.md) | [Part 4](united-nations-part-4.md) | [Part 5](united-nations-part-5.md)  
-**Last Automated Sync:** `2026-12-03 12:57 UTC`
+**Last Automated Sync:** `2026-12-03 14:10 UTC`
 
 ---
 
 ## Issuing Authorities in United Nations (171 Authorities)
 
 - **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,027` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
-- **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`539` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
+- **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`546` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
 - **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`510` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
 - **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`503` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
 - **[UN General Assembly (UNGA)](https://www.indexdata.org/united-nations/un-general-assembly-unga/)** (`462` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-general-assembly-unga/) | [RSS Feed](https://www.indexdata.org/united-nations/un-general-assembly-unga/feed/)
@@ -187,7 +187,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 7,062)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 7,069)
 
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
@@ -1332,9 +1332,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/security-
 - `[`UN-S-2026-552`]` **[Letter dated 1 July 2026 from the Permanent Representative of the Democratic Republic of the Congo to the United Nations addressed to the Secretary-General](https://www.indexdata.org/s-2026-552-letter-dated-1-july-2026-from-the-permanent-representative-of-the-democratic-republic-of-the-congo-to-the-united-nations-addressed-to-the-secretary-general/)** — `2026-07-06` | `3 Pages`
 - `[`UN-S-2026-551`]` **[Report of the Secretary-General on his mission of good offices in Cyprus](https://www.indexdata.org/s-2026-551-report-of-the-secretary-general-on-his-mission-of-good-offices-in-cyprus/)** — `2026-07-06` | `23 Pages`
 - `[`UN-S-2026-550`]` **[United Nations operation in Cyprus — report of the Secretary-General](https://www.indexdata.org/s-2026-550-united-nations-operation-in-cyprus-report-of-the-secretary-general/)** — `2026-07-06` | `14 Pages`
-- `[`UN-S-2026-549`]` **[Letter dated 2 July 2026 from the Secretary-General addressed to the President of the Security Council](https://www.indexdata.org/s-2026-549-letter-dated-2-july-2026-from-the-secretary-general-addressed-to-the-president-of-the-security-council/)** — `2026-07-06` | `10 Pages`
-- `[`UN-S-2026-548`]` **[Identical letters dated 3 July 2026 from the Permanent Representative of Bahrain to the United Nations addressed to the Secretary-General and the President of the Security Council](https://www.indexdata.org/s-2026-548-identical-letters-dated-3-july-2026-from-the-permanent-representative-of-bahrain-to-the-united-nations-addressed-to-the-secretary-general-and-the-president-of-the-security-council/)** — `2026-07-06` | `8 Pages`
-- `[`UN-S-2026-10-Add.27`]` **[Summary statement of matters of which the Security Council is seized and of the stage reached in their consideration — addendum](https://www.indexdata.org/s-2026-10-add-27-summary-statement-of-matters-of-which-the-security-council-is-seized-and-of-the-stage-reached-in-their-consideration-addendum/)** — `2026-07-06` | `4 Pages`
 
 ### [Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/human-rights-bodies/](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
@@ -1466,6 +1463,13 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/human-rig
 ### [Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/economic-and-social-council/](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
 
+- `[`UN-E-CN.6-2027-NGO-99`]` **[Statement](https://www.indexdata.org/e-cn-6-2027-ngo-99-statement/)** — `2026-11-28` | `3 Pages`
+- `[`UN-E-CN.6-2027-NGO-98`]` **[Statement](https://www.indexdata.org/e-cn-6-2027-ngo-98-statement/)** — `2026-11-28` | `3 Pages`
+- `[`UN-E-CN.6-2027-NGO-91`]` **[Statement](https://www.indexdata.org/e-cn-6-2027-ngo-91-statement/)** — `2026-11-28` | `4 Pages`
+- `[`UN-E-CN.6-2027-NGO-90`]` **[Statement](https://www.indexdata.org/e-cn-6-2027-ngo-90-statement/)** — `2026-11-28` | `4 Pages`
+- `[`UN-E-CN.6-2027-NGO-107`]` **[Statement](https://www.indexdata.org/e-cn-6-2027-ngo-107-statement/)** — `2026-11-28` | `5 Pages`
+- `[`UN-E-CN.6-2027-NGO-106`]` **[Statement](https://www.indexdata.org/e-cn-6-2027-ngo-106-statement/)** — `2026-11-28` | `5 Pages`
+- `[`UN-E-CN.6-2027-NGO-105`]` **[Statement](https://www.indexdata.org/e-cn-6-2027-ngo-105-statement/)** — `2026-11-28` | `2 Pages`
 - `[`UN-E-2027-48`]` **[Application of an intergovernmental organization for observer status with the Economic and Social Council — letterdated 19 May 2026 from the Director General of the Labour Centre of the Organization of Islamic Cooperation addressed to the President of the Economic and Social Council](https://www.indexdata.org/e-2027-48-application-of-an-intergovernmental-organization-for-observer-status-with-the-economic-and-social-council-letterdated-19-may-2026-from-the-director-general-of-the-labour-centre-o/)** — `2026-11-19` | `2 Pages`
 - `[`UN-HRI-CORE-EST-2026`]` **[Common core document forming part of the reports of States parties — International Human Rights Instruments : Estonia](https://www.indexdata.org/hri-core-est-2026-common-core-document-forming-part-of-the-reports-of-states-parties-international-human-rights-instruments-estonia/)** — `2026-11-17` | `24 Pages`
 - `[`UN-A-C.2-80-SR.13`]` **[Summary record of the joint meeting of the Second Committee and the Economic and Social Council on "Reimagining public-investor partnerships: systems finance for inclusive sustainability transformations" — held at Headquarters, New York, on Tuesday, 14 October 2025, General Assembly, 80th session, 2nd Committee, 13th meeting and Economic and Social Council, 2026 session, 3rd meeting](https://www.indexdata.org/a-c-2-80-sr-13-summary-record-of-the-joint-meeting-of-the-second-committee-and-the-economic-and-social-council-on-reimagining-public-investor-partnerships-systems-finance-for-inclusive-sustainabi/)** — `2026-11-09` | `17 Pages`
@@ -1545,9 +1549,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/economic-
 - `[`UN-E-2026-L.19`]` **[Report of the Committee of Experts on Public Administration on its 25th session — draft resolution](https://www.indexdata.org/e-2026-l-19-report-of-the-committee-of-experts-on-public-administration-on-its-25th-session-draft-resolution/)** — `2026-07-10` | `5 Pages`
 - `[`UN-E-2026-L.18`]` **[United Nations Inter-Agency Task Force on the Prevention and Control of Noncommunicable Diseases — draft resolution](https://www.indexdata.org/e-2026-l-18-united-nations-inter-agency-task-force-on-the-prevention-and-control-of-noncommunicable-diseases-draft-resolution/)** — `2026-07-09` | `2 Pages`
 - `[`UN-E-2026-L.16`]` **[Draft Ministerial Declaration of the High-Level Segment of the 2026 session of the Economic and Social Council and the High-Level Political Forum on Sustainable Development convened under the auspices of the Council](https://www.indexdata.org/e-2026-l-16-draft-ministerial-declaration-of-the-high-level-segment-of-the-2026-session-of-the-economic-and-social-council-and-the-high-level-political-forum-on-sustainable-development-convened-unde/)** — `2026-07-09` | `20 Pages`
-- `[`UN-E-ICEF-2026-P-L.13`]` **[Country programme document — United Nations Children's Fund : Viet Nam](https://www.indexdata.org/e-icef-2026-p-l-13-country-programme-document-united-nations-childrens-fund-viet-nam/)** — `2026-07-06` | `16 Pages`
-- `[`UN-E-ICEF-2026-P-L.12`]` **[Country programme document — United Nations Children's Fund : Thailand](https://www.indexdata.org/e-icef-2026-p-l-12-country-programme-document-united-nations-childrens-fund-thailand/)** — `2026-07-06` | `16 Pages`
-- `[`UN-E-ICEF-2026-P-L.11`]` **[Country programme document — United Nations Children's Fund : Lao People's Democratic Republic](https://www.indexdata.org/e-icef-2026-p-l-11-country-programme-document-united-nations-childrens-fund-lao-peoples-democratic-republic/)** — `2026-07-06` | `15 Pages`
 
 ### [UN High Commissioner for Refugees (UNHCR)](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/) | [RSS Feed](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/feed/)
@@ -1632,7 +1633,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/united-na
 - `[`UN-NV-2026-29`]` **[Diplomatic relations between Republic of Moldova and Chad as of 17 July 2026](https://www.indexdata.org/nv-2026-29-diplomatic-relations-between-republic-of-moldova-and-chad-as-of-17-july-2026/)** — `2026-07-17` | `5 Pages`
 - `[`UN-NV-2026-34`]` **[Diplomatic relations between The Bahamas and Chad as of 16 July 2026](https://www.indexdata.org/nv-2026-34-diplomatic-relations-between-the-bahamas-and-chad-as-of-16-july-2026/)** — `2026-07-16` | `4 Pages`
 - `[`UN-NV-2026-28`]` **[Diplomatic relations between Bhutan and Brunei Darussalam as of 13 July 2026](https://www.indexdata.org/nv-2026-28-diplomatic-relations-between-bhutan-and-brunei-darussalam-as-of-13-july-2026/)** — `2026-07-13` | `4 Pages`
-- `[`UN-NV-2026-27`]` **[Diplomatic relations between Jordan and Trinidad and Tobago as of 6 July 2026](https://www.indexdata.org/nv-2026-27-diplomatic-relations-between-jordan-and-trinidad-and-tobago-as-of-6-july-2026/)** — `2026-07-06` | `4 Pages`
 
 ### [UN Human Rights Council & Treaty Bodies](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/feed/)

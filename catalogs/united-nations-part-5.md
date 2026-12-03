@@ -5,16 +5,16 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,062` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,069` across `171` issuing authorities  
 **Catalog Volumes:** [Part 1](united-nations.md) | [Part 2](united-nations-part-2.md) | [Part 3](united-nations-part-3.md) | [Part 4](united-nations-part-4.md) | **[Part 5 (Current)]**  
-**Last Automated Sync:** `2026-12-03 12:57 UTC`
+**Last Automated Sync:** `2026-12-03 14:10 UTC`
 
 ---
 
 ## Issuing Authorities in United Nations (171 Authorities)
 
 - **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,027` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
-- **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`539` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
+- **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`546` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
 - **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`510` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
 - **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`503` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
 - **[UN General Assembly (UNGA)](https://www.indexdata.org/united-nations/un-general-assembly-unga/)** (`462` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-general-assembly-unga/) | [RSS Feed](https://www.indexdata.org/united-nations/un-general-assembly-unga/feed/)
@@ -187,7 +187,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 6,001–7,062 of 7,062)
+## Indexed Statutory & Regulatory Dossiers (Records 6,001–7,069 of 7,069)
 
 ### [UN Development Programme (UNDP)](https://www.indexdata.org/united-nations/un-development-programme-undp/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-development-programme-undp/](https://www.indexdata.org/united-nations/un-development-programme-undp/) | [RSS Feed](https://www.indexdata.org/united-nations/un-development-programme-undp/feed/)
@@ -418,6 +418,12 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-develo
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 
+- `[`UN-A-C.5-79-L.26`]` **[Proposed programme budget for 2025 — report of the 5th Committee : General Assembly, 79th session](https://www.indexdata.org/a-c-5-79-l-26-proposed-programme-budget-for-2025-report-of-the-5th-committee-general-assembly-79th-session/)** — `2024-12-24` | `82 Pages`
+- `[`UN-A-C.5-79-L.22`]` **[Programme budget implications relating to the programme budget for 2025 — draft decisions](https://www.indexdata.org/a-c-5-79-l-22-programme-budget-implications-relating-to-the-programme-budget-for-2025-draft-decisions/)** — `2024-12-24` | `6 Pages`
+- `[`UN-A-79-665`]` **[Programme of Action for Landlocked Developing Countries for the Decade 2024-2034 : programme budget implications of draft resolution A/79/L.21 — report of the 5th Committee : General Assembly, 79th session](https://www.indexdata.org/a-79-665-programme-of-action-for-landlocked-developing-countries-for-the-decade-2024-2034-programme-budget-implications-of-draft-resolution-a-79-l-21-report-of-the-5th-committee-genera/)** — `2024-12-24` | `2 Pages`
+- `[`UN-A-79-652`]` **[Proposed programme budget for 2025 — report of the 5th Committee : General Assembly, 79th session](https://www.indexdata.org/a-79-652-proposed-programme-budget-for-2025-report-of-the-5th-committee-general-assembly-79th-session/)** — `2024-12-24` | `82 Pages`
+- `[`UN-A-RES-79-180`]` **[Combating intolerance, negative stereotyping, stigmatization, discrimination, incitement to violence and violence against persons, based on religion or belief — resolution](https://www.indexdata.org/a-res-79-180-combating-intolerance-negative-stereotyping-stigmatization-discrimination-incitement-to-violence-and-violence-against-persons-based-on-religion-or-belief-resolution/)** — `2024-12-19` | `6 Pages`
+- `[`UN-A-RES-79-179`]` **[Moratorium on the use of the death penalty — resolution](https://www.indexdata.org/a-res-79-179-moratorium-on-the-use-of-the-death-penalty-resolution/)** — `2024-12-19` | `5 Pages`
 - `[`UN-A-RES-79-177`]` **[The role of the Ombudsman and mediator institutions in the promotion and protection of human rights, good governance and the rule of law — resolution](https://www.indexdata.org/a-res-79-177-the-role-of-the-ombudsman-and-mediator-institutions-in-the-promotion-and-protection-of-human-rights-good-governance-and-the-rule-of-law-resolution/)** — `2024-12-19` | `6 Pages`
 - `[`UN-A-RES-79-174`]` **[Freedom of religion and belief — resolution](https://www.indexdata.org/a-res-79-174-freedom-of-religion-and-belief-resolution/)** — `2024-12-19` | `6 Pages`
 - `[`UN-A-RES-79-171`]` **[The right to food — resolution](https://www.indexdata.org/a-res-79-171-the-right-to-food-resolution/)** — `2024-12-19` | `13 Pages`
@@ -1272,6 +1278,12 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/intergove
 - `[`UN-4052100`]` **[Letter dated 1 May 2024 from Kuwait and Austria in their capacity as Co-Chairs of the Intergovernmental Negotiations on Security Council Reform to all Permanent Representatives and Permanent Observers to the United Nations](https://www.indexdata.org/4052100-letter-dated-1-may-2024-from-kuwait-and-austria-in-their-capacity-as-co-chairs-of-the-intergovernmental-negotiations-on-security-council-reform-to-all-permanent-representatives-and-permanent/)** — `2024-05-01` | `4 Pages`
 - `[`UN-4052096`]` **[Letter dated 28 March 2024 from Kuwait and Austria in their capacity as Co-Chairs of the Intergovernmental Negotiations on Security Council Reform to all Permanent Representatives and Permanent Observers to the United Nations](https://www.indexdata.org/4052096-letter-dated-28-march-2024-from-kuwait-and-austria-in-their-capacity-as-co-chairs-of-the-intergovernmental-negotiations-on-security-council-reform-to-all-permanent-representatives-and-perman/)** — `2024-03-28` | `2 Pages`
 
+### [Chief Executives Board for Coordination](https://www.indexdata.org/united-nations/chief-executives-board-for-coordination/)
+Canonical Authority Archive: [https://www.indexdata.org/united-nations/chief-executives-board-for-coordination/](https://www.indexdata.org/united-nations/chief-executives-board-for-coordination/) | [RSS Feed](https://www.indexdata.org/united-nations/chief-executives-board-for-coordination/feed/)
+
+- `[`UN-CEB-2024-HLCM-HR-11`]` **[Personnel statistics, data as at 31 December 2023 — note](https://www.indexdata.org/ceb-2024-hlcm-hr-11-personnel-statistics-data-as-at-31-december-2023-note/)** — `2024-12-20` | `218 Pages`
+- `[`UN-CEB-2022-HRN-5`]` **[Summary of conclusions of the Human Resources Network Directors retreat — Chief Executives Board for Coordination](https://www.indexdata.org/ceb-2022-hrn-5-summary-of-conclusions-of-the-human-resources-network-directors-retreat-chief-executives-board-for-coordination/)** — `2022-06-23` | `9 Pages`
+
 ### [Chief Executives Board for Coordination (CEB)](https://www.indexdata.org/united-nations/chief-executives-board-for-coordination-ceb/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/chief-executives-board-for-coordination-ceb/](https://www.indexdata.org/united-nations/chief-executives-board-for-coordination-ceb/) | [RSS Feed](https://www.indexdata.org/united-nations/chief-executives-board-for-coordination-ceb/feed/)
 
@@ -1322,11 +1334,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/brazilian
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/caribbean-community-caricom/](https://www.indexdata.org/united-nations/caribbean-community-caricom/) | [RSS Feed](https://www.indexdata.org/united-nations/caribbean-community-caricom/feed/)
 
 - `[`UN-4052150`]` **[Statement to be delivered by Her Excellency Menissa Rambally, Permanent Representative of Saint Lucia to the United Nations On behalf of the Caribbean Community (CARICOM) at the intergovernmental negotiations (IGN) on the question of equitable representation on and increase in the membership of the Security Council and other matters related to the Council](https://www.indexdata.org/4052150-statement-to-be-delivered-by-her-excellency-menissa-rambally-permanent-representative-of-saint-lucia-to-the-united-nations-on-behalf-of-the-caribbean-community-caricom-at-the-intergovernm/)** — `2023-12-13` | `4 Pages`
-
-### [Chief Executives Board for Coordination](https://www.indexdata.org/united-nations/chief-executives-board-for-coordination/)
-Canonical Authority Archive: [https://www.indexdata.org/united-nations/chief-executives-board-for-coordination/](https://www.indexdata.org/united-nations/chief-executives-board-for-coordination/) | [RSS Feed](https://www.indexdata.org/united-nations/chief-executives-board-for-coordination/feed/)
-
-- `[`UN-CEB-2022-HRN-5`]` **[Summary of conclusions of the Human Resources Network Directors retreat — Chief Executives Board for Coordination](https://www.indexdata.org/ceb-2022-hrn-5-summary-of-conclusions-of-the-human-resources-network-directors-retreat-chief-executives-board-for-coordination/)** — `2022-06-23` | `9 Pages`
 
 ### [International Bank for Reconstruction and Development (The World Bank)](https://www.indexdata.org/united-nations/international-bank-for-reconstruction-and-development-the-world-bank/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/international-bank-for-reconstruction-and-development-the-world-bank/](https://www.indexdata.org/united-nations/international-bank-for-reconstruction-and-development-the-world-bank/) | [RSS Feed](https://www.indexdata.org/united-nations/international-bank-for-reconstruction-and-development-the-world-bank/feed/)

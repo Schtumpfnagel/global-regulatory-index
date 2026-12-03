@@ -5,16 +5,16 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,062` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,069` across `171` issuing authorities  
 **Catalog Volumes:** [Part 1](united-nations.md) | [Part 2](united-nations-part-2.md) | [Part 3](united-nations-part-3.md) | **[Part 4 (Current)]** | [Part 5](united-nations-part-5.md)  
-**Last Automated Sync:** `2026-12-03 12:57 UTC`
+**Last Automated Sync:** `2026-12-03 14:10 UTC`
 
 ---
 
 ## Issuing Authorities in United Nations (171 Authorities)
 
 - **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,027` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
-- **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`539` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
+- **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`546` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
 - **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`510` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
 - **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`503` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
 - **[UN General Assembly (UNGA)](https://www.indexdata.org/united-nations/un-general-assembly-unga/)** (`462` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-general-assembly-unga/) | [RSS Feed](https://www.indexdata.org/united-nations/un-general-assembly-unga/feed/)
@@ -187,11 +187,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 4,501–6,000 of 7,062)
+## Indexed Statutory & Regulatory Dossiers (Records 4,501–6,000 of 7,069)
 
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 
+- `[`UN-A-HRC-WG.6-52-EST-3`]` **[Summary of stakeholders' submissions on Estonia — &#91;Universal Periodic Review&#93; : report of the Office of the United Nations High Commissioner for Human Rights](https://www.indexdata.org/a-hrc-wg-6-52-est-3-summary-of-stakeholders-submissions-on-estonia-universal-periodic-review-report-of-the-office-of-the-united-nations-high-commissioner-for-human-rights/)** — `2026-01-20` | `10 Pages`
 - `[`UN-A-80-595`]` **[Letter dated 19 January 2026 from the Permanent Representative of Saudi Arabia to the United Nations addressed to the Secretary-General](https://www.indexdata.org/a-80-595-letter-dated-19-january-2026-from-the-permanent-representative-of-saudi-arabia-to-the-united-nations-addressed-to-the-secretary-general/)** — `2026-01-20` | `3 Pages`
 - `[`UN-A-HRC-61-64`]` **[Fifth session of the Forum on Human Rights, Democracy and the Rule of Law — report of the Chair](https://www.indexdata.org/a-hrc-61-64-fifth-session-of-the-forum-on-human-rights-democracy-and-the-rule-of-law-report-of-the-chair/)** — `2026-01-19` | `19 Pages`
 - `[`UN-A-AC.172-2026-L.1`]` **[Annotated provisional agenda of the organizational session for 2026 — Committee on Conferences](https://www.indexdata.org/a-ac-172-2026-l-1-annotated-provisional-agenda-of-the-organizational-session-for-2026-committee-on-conferences/)** — `2026-01-19` | `5 Pages`
@@ -598,12 +599,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-a
 - `[`UN-A-C.3-79-SR.44`]` **[Summary record of the 44th meeting — 3rd Committee, held at Headquarters, New York, on Wednesday, 6 November 2024, General Assembly, 79th session](https://www.indexdata.org/a-c-3-79-sr-44-summary-record-of-the-44th-meeting-3rd-committee-held-at-headquarters-new-york-on-wednesday-6-november-2024-general-assembly-79th-session/)** — `2025-01-10` | `22 Pages`
 - `[`UN-A-C.3-79-SR.43`]` **[Summary record of the 43rd meeting — 3rd Committee, held at Headquarters, New York, on Wednesday, 6 November 2024, General Assembly, 79th session](https://www.indexdata.org/a-c-3-79-sr-43-summary-record-of-the-43rd-meeting-3rd-committee-held-at-headquarters-new-york-on-wednesday-6-november-2024-general-assembly-79th-session/)** — `2025-01-08` | `19 Pages`
 - `[`UN-A-AC.183-L.2-Add.46`]` **[Resolutions, decisions and voting records of the General Assembly, the Security Council, the Economic and Social Council and the Human Rights Council relating to the Question of Palestine — 2024](https://www.indexdata.org/a-ac-183-l-2-add-46-resolutions-decisions-and-voting-records-of-the-general-assembly-the-security-council-the-economic-and-social-council-and-the-human-rights-council-relating-to-the-question-of/)** — `2024-12-31` | `92 Pages`
-- `[`UN-A-C.5-79-L.26`]` **[Proposed programme budget for 2025 — report of the 5th Committee : General Assembly, 79th session](https://www.indexdata.org/a-c-5-79-l-26-proposed-programme-budget-for-2025-report-of-the-5th-committee-general-assembly-79th-session/)** — `2024-12-24` | `82 Pages`
-- `[`UN-A-C.5-79-L.22`]` **[Programme budget implications relating to the programme budget for 2025 — draft decisions](https://www.indexdata.org/a-c-5-79-l-22-programme-budget-implications-relating-to-the-programme-budget-for-2025-draft-decisions/)** — `2024-12-24` | `6 Pages`
-- `[`UN-A-79-665`]` **[Programme of Action for Landlocked Developing Countries for the Decade 2024-2034 : programme budget implications of draft resolution A/79/L.21 — report of the 5th Committee : General Assembly, 79th session](https://www.indexdata.org/a-79-665-programme-of-action-for-landlocked-developing-countries-for-the-decade-2024-2034-programme-budget-implications-of-draft-resolution-a-79-l-21-report-of-the-5th-committee-genera/)** — `2024-12-24` | `2 Pages`
-- `[`UN-A-79-652`]` **[Proposed programme budget for 2025 — report of the 5th Committee : General Assembly, 79th session](https://www.indexdata.org/a-79-652-proposed-programme-budget-for-2025-report-of-the-5th-committee-general-assembly-79th-session/)** — `2024-12-24` | `82 Pages`
-- `[`UN-A-RES-79-180`]` **[Combating intolerance, negative stereotyping, stigmatization, discrimination, incitement to violence and violence against persons, based on religion or belief — resolution](https://www.indexdata.org/a-res-79-180-combating-intolerance-negative-stereotyping-stigmatization-discrimination-incitement-to-violence-and-violence-against-persons-based-on-religion-or-belief-resolution/)** — `2024-12-19` | `6 Pages`
-- `[`UN-A-RES-79-179`]` **[Moratorium on the use of the death penalty — resolution](https://www.indexdata.org/a-res-79-179-moratorium-on-the-use-of-the-death-penalty-resolution/)** — `2024-12-19` | `5 Pages`
 
 ### [UN General Assembly (UNGA)](https://www.indexdata.org/united-nations/un-general-assembly-unga/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-general-assembly-unga/](https://www.indexdata.org/united-nations/un-general-assembly-unga/) | [RSS Feed](https://www.indexdata.org/united-nations/un-general-assembly-unga/feed/)
@@ -1251,6 +1246,9 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-human-
 ### [Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/economic-and-social-council/](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
 
+- `[`UN-E-2026-9-Add.11`]` **[Election of 2 members of the International Narcotics Control Board from among candidates nominated by the World Health Organization — note](https://www.indexdata.org/e-2026-9-add-11-election-of-2-members-of-the-international-narcotics-control-board-from-among-candidates-nominated-by-the-world-health-organization-note/)** — `2026-01-20` | `12 Pages`
+- `[`UN-E-2026-49`]` **[Letter dated 13 January 2026 from the Permanent Representative of Türkiye to the United Nations addressed to the Secretary-General](https://www.indexdata.org/e-2026-49-letter-dated-13-january-2026-from-the-permanent-representative-of-turkiye-to-the-united-nations-addressed-to-the-secretary-general/)** — `2026-01-20` | `4 Pages`
+- `[`UN-E-2026-100-Add.1`]` **[Annotated agenda of the 2026 session of the Economic and Social Council — addendum](https://www.indexdata.org/e-2026-100-add-1-annotated-agenda-of-the-2026-session-of-the-economic-and-social-council-addendum/)** — `2026-01-20` | `5 Pages`
 - `[`UN-E-CN.6-2026-NGO-217`]` **[Statement](https://www.indexdata.org/e-cn-6-2026-ngo-217-statement/)** — `2026-01-19` | `5 Pages`
 - `[`UN-E-CN.6-2026-NGO-216`]` **[Statement](https://www.indexdata.org/e-cn-6-2026-ngo-216-statement/)** — `2026-01-19` | `5 Pages`
 - `[`UN-E-CN.6-2026-NGO-215`]` **[Statement](https://www.indexdata.org/e-cn-6-2026-ngo-215-statement/)** — `2026-01-19` | `4 Pages`
@@ -1590,6 +1588,8 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/human-rig
 ### [Security Council](https://www.indexdata.org/united-nations/security-council/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/security-council/](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
 
+- `[`UN-S-2026-38`]` **[Letter dated 16 January 2026 from the Permanent Representative of Sierra Leone to the United Nations addressed to the President of the Security Council](https://www.indexdata.org/s-2026-38-letter-dated-16-january-2026-from-the-permanent-representative-of-sierra-leone-to-the-united-nations-addressed-to-the-president-of-the-security-council/)** — `2026-01-20` | `15 Pages`
+- `[`UN-S-2026-36`]` **[Letter dated 16 January 2026 from the Secretary-General addressed to the President of the Security Council](https://www.indexdata.org/s-2026-36-letter-dated-16-january-2026-from-the-secretary-general-addressed-to-the-president-of-the-security-council/)** — `2026-01-20` | `5 Pages`
 - `[`UN-S-2026-35`]` **[Letter dated 16 January 2026 from the Permanent Representative of the Bolivarian Republic of Venezuela to the United Nations addressed to the President of the Security Council](https://www.indexdata.org/s-2026-35-letter-dated-16-january-2026-from-the-permanent-representative-of-the-bolivarian-republic-of-venezuela-to-the-united-nations-addressed-to-the-president-of-the-security-council/)** — `2026-01-19` | `2 Pages`
 - `[`UN-S-2026-32`]` **[Letter dated 14 January 2026 from the Secretary-General addressed to the President of the Security Council](https://www.indexdata.org/s-2026-32-letter-dated-14-january-2026-from-the-secretary-general-addressed-to-the-president-of-the-security-council/)** — `2026-01-15` | `20 Pages`
 - `[`UN-S-2026-31`]` **[United Nations Integrated Office in Haiti — report of the Secretary-General](https://www.indexdata.org/s-2026-31-united-nations-integrated-office-in-haiti-report-of-the-secretary-general/)** — `2026-01-15` | `27 Pages`
@@ -1633,6 +1633,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/security-
 ### [UN High Commissioner for Refugees (UNHCR)](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/) | [RSS Feed](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/feed/)
 
+- `[`UNHCR-HDX-1121`]` **[Congo - Results Monitoring Survey (RMS) - 2023](https://www.indexdata.org/congo-results-monitoring-survey-rms-2023/)** — `2026-01-20` | `5 Pages`
 - `[`UNHCR-NADA-1426`]` **[Bangladesh: Results Monitoring Survey (RMS) - 2024](https://www.indexdata.org/bangladesh-results-monitoring-survey-rms-2024/)** — `2025-12-30` | `100 Pages`
 - `[`UNHCR-HDX-1429`]` **[Myanmar - Myanmar: Results Monitoring Survey (RMS) - 2024](https://www.indexdata.org/myanmar-myanmar-results-monitoring-survey-rms-2024/)** — `2025-12-30` | `54 Pages`
 - `[`UNHCR-NADA-1449`]` **[Sudan — Welfare Monitoring Survey Round IV, 2025](https://www.indexdata.org/sudan-welfare-monitoring-survey-round-iv-2025/)** — `2025-12-18` | `159 Pages`
@@ -1715,12 +1716,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/agency-fo
 - `[`UN-TPNW-MSP-2025-WP.1-Rev.1`]` **[Advancing the Treaty on the Prohibition of Nuclear Weapons : complementarity, universality and gender perspectives — working paper](https://www.indexdata.org/tpnw-msp-2025-wp-1-rev-1-advancing-the-treaty-on-the-prohibition-of-nuclear-weapons-complementarity-universality-and-gender-perspectives-working-paper/)** — `2025-02-24` | `4 Pages`
 - `[`UN-TPNW-MSP-2025-WP.1`]` **[Advancing the Treaty on the Prohibition of Nuclear Weapons — complementarity, universality and gender perspectives : working paper](https://www.indexdata.org/tpnw-msp-2025-wp-1-advancing-the-treaty-on-the-prohibition-of-nuclear-weapons-complementarity-universality-and-gender-perspectives-working-paper/)** — `2025-01-09` | `4 Pages`
 
-### [Chief Executives Board for Coordination](https://www.indexdata.org/united-nations/chief-executives-board-for-coordination/)
-Canonical Authority Archive: [https://www.indexdata.org/united-nations/chief-executives-board-for-coordination/](https://www.indexdata.org/united-nations/chief-executives-board-for-coordination/) | [RSS Feed](https://www.indexdata.org/united-nations/chief-executives-board-for-coordination/feed/)
-
-- `[`UN-CEB-2025-8`]` **[Report of the High-level Committee on Management on its intersessional meeting on the review of the United Nations security management system (24 November 2025, virtual) — Chief Executives Board for Coordination](https://www.indexdata.org/ceb-2025-8-report-of-the-high-level-committee-on-management-on-its-intersessional-meeting-on-the-review-of-the-united-nations-security-management-system-24-november-2025-virtual-chief-e/)** — `2026-01-14` | `12 Pages`
-- `[`UN-CEB-2024-HLCM-HR-11`]` **[Personnel statistics, data as at 31 December 2023 — note](https://www.indexdata.org/ceb-2024-hlcm-hr-11-personnel-statistics-data-as-at-31-december-2023-note/)** — `2024-12-20` | `218 Pages`
-
 ### [President of the Thirteenth Meeting of States Parties to the Convention on Cluster Munitions](https://www.indexdata.org/united-nations/president-of-the-thirteenth-meeting-of-states-parties-to-the-convention-on-cluster-munitions/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/president-of-the-thirteenth-meeting-of-states-parties-to-the-convention-on-cluster-munitions/](https://www.indexdata.org/united-nations/president-of-the-thirteenth-meeting-of-states-parties-to-the-convention-on-cluster-munitions/) | [RSS Feed](https://www.indexdata.org/united-nations/president-of-the-thirteenth-meeting-of-states-parties-to-the-convention-on-cluster-munitions/feed/)
 
@@ -1744,6 +1739,11 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/united-na
 
 - `[`UN-CEB-2025-2-Add.1`]` **[Report of the High-Level Committee on Programmes at its 50th session (Vienna, 2 and 3 October 2025) — Chief Executives Board for Coordination : &#91;addendum&#93;](https://www.indexdata.org/ceb-2025-2-add-1-report-of-the-high-level-committee-on-programmes-at-its-50th-session-vienna-2-and-3-october-2025-chief-executives-board-for-coordination-addendum/)** — `2025-12-15` | `21 Pages`
 - `[`UN-CEB-2025-6`]` **[Report of the High-level Committee on Programmes at its 50th session (Vienna, 2 and 3 October 2025) — Chief Executives Board for Coordination](https://www.indexdata.org/ceb-2025-6-report-of-the-high-level-committee-on-programmes-at-its-50th-session-vienna-2-and-3-october-2025-chief-executives-board-for-coordination/)** — `2025-12-09` | `23 Pages`
+
+### [Chief Executives Board for Coordination](https://www.indexdata.org/united-nations/chief-executives-board-for-coordination/)
+Canonical Authority Archive: [https://www.indexdata.org/united-nations/chief-executives-board-for-coordination/](https://www.indexdata.org/united-nations/chief-executives-board-for-coordination/) | [RSS Feed](https://www.indexdata.org/united-nations/chief-executives-board-for-coordination/feed/)
+
+- `[`UN-CEB-2025-8`]` **[Report of the High-level Committee on Management on its intersessional meeting on the review of the United Nations security management system (24 November 2025, virtual) — Chief Executives Board for Coordination](https://www.indexdata.org/ceb-2025-8-report-of-the-high-level-committee-on-management-on-its-intersessional-meeting-on-the-review-of-the-united-nations-security-management-system-24-november-2025-virtual-chief-e/)** — `2026-01-14` | `12 Pages`
 
 ### [Chief Executives Board for Coordination (CEB)](https://www.indexdata.org/united-nations/chief-executives-board-for-coordination-ceb/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/chief-executives-board-for-coordination-ceb/](https://www.indexdata.org/united-nations/chief-executives-board-for-coordination-ceb/) | [RSS Feed](https://www.indexdata.org/united-nations/chief-executives-board-for-coordination-ceb/feed/)
