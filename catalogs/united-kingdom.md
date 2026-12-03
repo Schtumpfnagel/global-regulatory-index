@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `3,683` across `110` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `3,684` across `110` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-kingdom-part-2.md) | [Part 3](united-kingdom-part-3.md)  
-**Last Automated Sync:** `2026-12-03 15:09 UTC`
+**Last Automated Sync:** `2026-12-03 16:13 UTC`
 
 ---
 
@@ -21,7 +21,7 @@
 - **[Department for Education](https://www.indexdata.org/united-kingdom/department-for-education/)** (`166` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-education/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-education/feed/)
 - **[Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)** (`156` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
 - **[Home Office](https://www.indexdata.org/united-kingdom/home-office/)** (`152` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/home-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/home-office/feed/)
-- **[Department for Environment, Food and Rural Affairs](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/)** (`145` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/feed/)
+- **[Department for Environment, Food and Rural Affairs](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/)** (`146` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/feed/)
 - **[Department for Energy Security and Net Zero](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/)** (`133` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/feed/)
 - **[Department for Business and Trade](https://www.indexdata.org/united-kingdom/department-for-business-and-trade/)** (`119` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-business-and-trade/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-business-and-trade/feed/)
 - **[Department of Health and Social Care](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/)** (`102` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/feed/)
@@ -126,7 +126,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 3,683)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 3,684)
 
 ### [HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
@@ -1226,6 +1226,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/natural-h
 ### [Department for Environment, Food and Rural Affairs](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/feed/)
 
+- `[`UKSI-2026-1267`]` **[The Common Organisation of the Markets in Agricultural Products (Marketing Standards and Organic Products) (Transitional Provisions) (Amendment) Regulations 2026](https://www.indexdata.org/the-common-organisation-of-the-markets-in-agricultural-products-marketing-standards-and-organic-products-transitional-provisions-amendment-regulations-2026/)** — `2026-12-02` | `8 Pages`
 - `[`UKSI-2026-1259`]` **[The Official Controls (Extension of Transitional Periods) (Amendment) Regulations 2026](https://www.indexdata.org/the-official-controls-extension-of-transitional-periods-amendment-regulations-2026/)** — `2026-11-30` | `4 Pages`
 - `[`UKSI-2026-1257`]` **[The Persistent Organic Pollutants (Amendment) Regulations 2026](https://www.indexdata.org/the-persistent-organic-pollutants-amendment-regulations-2026/)** — `2026-11-27` | `9 Pages`
 - `[`UKSI-2026-1237`]` **[The Water Supply and Sewerage Services (Customer Service Standards) (Amendment) Regulations 2026](https://www.indexdata.org/the-water-supply-and-sewerage-services-customer-service-standards-amendment-regulations-2026/)** — `2026-11-24` | `4 Pages`
@@ -1670,16 +1671,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 - `[`UKSI-2026-1207`]` **[The Social Security (Non-Benefit Payments) Regulations 2026](https://www.indexdata.org/the-social-security-non-benefit-payments-regulations-2026/)** — `2026-11-16` | `2 Pages`
 - `[`UK-GOV-3c340256-cf14-4096-a468-77a079c338f7-1`]` **[Benefit and pension rates: 2027 to 2028 — Proposed benefit and pension rates 2027 to 2028](https://www.indexdata.org/benefit-and-pension-rates-2027-to-2028-proposed-benefit-and-pension-rates-2027-to-2028/)** — `2026-11-11` | `14 Pages`
 
-### [Rochdale Borough Council](https://www.indexdata.org/united-kingdom/rochdale-borough-council/)
-Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/rochdale-borough-council/](https://www.indexdata.org/united-kingdom/rochdale-borough-council/) | [RSS Feed](https://www.indexdata.org/united-kingdom/rochdale-borough-council/feed/)
-
-- `[`UK-DGOV-d7acc439-f74-81cc7537-b23`]` **[Contract Register — STAR council contracts registers data fields explained (pdf)](https://www.indexdata.org/contract-register-star-council-contracts-registers-data-fields-explained-pdf/)** — `2026-11-05` | `3 Pages`
-- `[`UK-DGOV-1ed5d69d-324-f69b6337-910`]` **[Invitation to tender — Apr-Jun 2016 Invitation to Tender (pdf)](https://www.indexdata.org/invitation-to-tender-apr-jun-2016-invitation-to-tender-pdf/)** — `2026-11-05` | `4 Pages`
-- `[`UK-DGOV-1ed5d69d-324-e513e6ec-4d3`]` **[Invitation to tender — Oct-Dec 2022 Invitation to Tender (pdf)](https://www.indexdata.org/invitation-to-tender-oct-dec-2022-invitation-to-tender-pdf/)** — `2026-11-05` | `2 Pages`
-- `[`UK-DGOV-1ed5d69d-324-bae69797-068`]` **[Invitation to tender — Oct-Dec 2015 Invitation to Tender (pdf)](https://www.indexdata.org/invitation-to-tender-oct-dec-2015-invitation-to-tender-pdf/)** — `2026-11-05` | `4 Pages`
-- `[`UK-DGOV-1ed5d69d-324-ba27cfae-347`]` **[Invitation to tender — Oct-Dec 2016 Invitation to Tender (pdf)](https://www.indexdata.org/invitation-to-tender-oct-dec-2016-invitation-to-tender-pdf/)** — `2026-11-05` | `4 Pages`
-- `[`UK-DGOV-1ed5d69d-324-b8ff13a6-e86`]` **[Invitation to tender — Oct-Dec 2019 Invitation to Tender (pdf)](https://www.indexdata.org/invitation-to-tender-oct-dec-2019-invitation-to-tender-pdf/)** — `2026-11-05` | `2 Pages`
-
 ### [Cabinet Office](https://www.indexdata.org/united-kingdom/cabinet-office/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/cabinet-office/](https://www.indexdata.org/united-kingdom/cabinet-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/cabinet-office/feed/)
 
@@ -1742,6 +1733,15 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/regulator
 - `[`UK-GOV-61d59761-5baf-46be-b4d9-9b2f12076911-8`]` **[RSH Board minutes 2026 — RSH Board minutes - 17 February 2026 (PDF)](https://www.indexdata.org/rsh-board-minutes-2026-rsh-board-minutes-17-february-2026-pdf/)** — `2026-11-06` | `6 Pages`
 - `[`UK-GOV-61d59761-5baf-46be-b4d9-9b2f12076911-7`]` **[RSH Board minutes 2026 — RSH Board minutes - 17 March 2026 (PDF)](https://www.indexdata.org/rsh-board-minutes-2026-rsh-board-minutes-17-march-2026-pdf/)** — `2026-11-06` | `4 Pages`
 - `[`UK-GOV-61d59761-5baf-46be-b4d9-9b2f12076911-6`]` **[RSH Board minutes 2026 — RSH Board minutes - 21 April 2026 (PDF)](https://www.indexdata.org/rsh-board-minutes-2026-rsh-board-minutes-21-april-2026-pdf/)** — `2026-11-06` | `4 Pages`
+
+### [Rochdale Borough Council](https://www.indexdata.org/united-kingdom/rochdale-borough-council/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/rochdale-borough-council/](https://www.indexdata.org/united-kingdom/rochdale-borough-council/) | [RSS Feed](https://www.indexdata.org/united-kingdom/rochdale-borough-council/feed/)
+
+- `[`UK-DGOV-d7acc439-f74-81cc7537-b23`]` **[Contract Register — STAR council contracts registers data fields explained (pdf)](https://www.indexdata.org/contract-register-star-council-contracts-registers-data-fields-explained-pdf/)** — `2026-11-05` | `3 Pages`
+- `[`UK-DGOV-1ed5d69d-324-f69b6337-910`]` **[Invitation to tender — Apr-Jun 2016 Invitation to Tender (pdf)](https://www.indexdata.org/invitation-to-tender-apr-jun-2016-invitation-to-tender-pdf/)** — `2026-11-05` | `4 Pages`
+- `[`UK-DGOV-1ed5d69d-324-e513e6ec-4d3`]` **[Invitation to tender — Oct-Dec 2022 Invitation to Tender (pdf)](https://www.indexdata.org/invitation-to-tender-oct-dec-2022-invitation-to-tender-pdf/)** — `2026-11-05` | `2 Pages`
+- `[`UK-DGOV-1ed5d69d-324-bae69797-068`]` **[Invitation to tender — Oct-Dec 2015 Invitation to Tender (pdf)](https://www.indexdata.org/invitation-to-tender-oct-dec-2015-invitation-to-tender-pdf/)** — `2026-11-05` | `4 Pages`
+- `[`UK-DGOV-1ed5d69d-324-ba27cfae-347`]` **[Invitation to tender — Oct-Dec 2016 Invitation to Tender (pdf)](https://www.indexdata.org/invitation-to-tender-oct-dec-2016-invitation-to-tender-pdf/)** — `2026-11-05` | `4 Pages`
 
 ### [Serious Fraud Office](https://www.indexdata.org/united-kingdom/serious-fraud-office/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/serious-fraud-office/](https://www.indexdata.org/united-kingdom/serious-fraud-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/serious-fraud-office/feed/)

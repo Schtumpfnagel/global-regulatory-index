@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,069` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,070` across `171` issuing authorities  
 **Catalog Volumes:** [Part 1](united-nations.md) | [Part 2](united-nations-part-2.md) | [Part 3](united-nations-part-3.md) | **[Part 4 (Current)]** | [Part 5](united-nations-part-5.md)  
-**Last Automated Sync:** `2026-12-03 15:09 UTC`
+**Last Automated Sync:** `2026-12-03 16:13 UTC`
 
 ---
 
@@ -15,7 +15,7 @@
 
 - **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,027` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 - **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`546` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
-- **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`510` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
+- **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`511` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
 - **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`503` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
 - **[UN General Assembly (UNGA)](https://www.indexdata.org/united-nations/un-general-assembly-unga/)** (`462` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-general-assembly-unga/) | [RSS Feed](https://www.indexdata.org/united-nations/un-general-assembly-unga/feed/)
 - **[UN Security Council (UNSC)](https://www.indexdata.org/united-nations/un-security-council-unsc/)** (`348` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-security-council-unsc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-security-council-unsc/feed/)
@@ -187,11 +187,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 4,501–6,000 of 7,069)
+## Indexed Statutory & Regulatory Dossiers (Records 4,501–6,000 of 7,070)
 
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 
+- `[`UN-A-ES-10-1053`]` **[Identical letters dated 21 January 2026 from the Permanent Observer of the State of Palestine to the United Nations addressed to the Secretary-General, the President of the General Assembly and the President of the Security Council](https://www.indexdata.org/a-es-10-1053-identical-letters-dated-21-january-2026-from-the-permanent-observer-of-the-state-of-palestine-to-the-united-nations-addressed-to-the-secretary-general-the-president-of-the-general-asse/)** — `2026-01-21` | `3 Pages`
 - `[`UN-A-HRC-WG.6-52-EST-3`]` **[Summary of stakeholders' submissions on Estonia — &#91;Universal Periodic Review&#93; : report of the Office of the United Nations High Commissioner for Human Rights](https://www.indexdata.org/a-hrc-wg-6-52-est-3-summary-of-stakeholders-submissions-on-estonia-universal-periodic-review-report-of-the-office-of-the-united-nations-high-commissioner-for-human-rights/)** — `2026-01-20` | `10 Pages`
 - `[`UN-A-80-595`]` **[Letter dated 19 January 2026 from the Permanent Representative of Saudi Arabia to the United Nations addressed to the Secretary-General](https://www.indexdata.org/a-80-595-letter-dated-19-january-2026-from-the-permanent-representative-of-saudi-arabia-to-the-united-nations-addressed-to-the-secretary-general/)** — `2026-01-20` | `3 Pages`
 - `[`UN-A-HRC-61-64`]` **[Fifth session of the Forum on Human Rights, Democracy and the Rule of Law — report of the Chair](https://www.indexdata.org/a-hrc-61-64-fifth-session-of-the-forum-on-human-rights-democracy-and-the-rule-of-law-report-of-the-chair/)** — `2026-01-19` | `19 Pages`
@@ -1463,7 +1464,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-econom
 - `[`UN-E-RES-2026-1`]` **[Working arrangements for the 2026 session of the Economic and Social Council](https://www.indexdata.org/e-res-2026-1-working-arrangements-for-the-2026-session-of-the-economic-and-social-council/)** — `2025-09-04` | `2 Pages`
 - `[`UN-E-ICEF-2025-31`]` **[Structured dialogue on financing the results of the UNICEF Strategic Plan, 2022–2025](https://www.indexdata.org/e-icef-2025-31-structured-dialogue-on-financing-the-results-of-the-unicef-strategic-plan-2022-2025/)** — `2025-07-31` | `25 Pages`
 - `[`UN-E-CN.5-2025-7`]` **[Social resilience and social development](https://www.indexdata.org/e-cn-5-2025-7-social-resilience-and-social-development/)** — `2024-12-28` | `16 Pages`
-- `[`UN-E-CN.6-2025-3`]` **[Review and appraisal of the implementation of the Beijing Declaration and Platform for Action and the outcomes of the 23rd special session of the General Assembly — Report of the Secretary-General](https://www.indexdata.org/e-cn-6-2025-3-review-and-appraisal-of-the-implementation-of-the-beijing-declaration-and-platform-for-action-and-the-outcomes-of-the-23rd-special-session-of-the-general-assembly-report-of-t/)** — `2024-12-27` | `126 Pages`
 
 ### [United Nations Secretariat](https://www.indexdata.org/united-nations/united-nations-secretariat/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/united-nations-secretariat/](https://www.indexdata.org/united-nations/united-nations-secretariat/) | [RSS Feed](https://www.indexdata.org/united-nations/united-nations-secretariat/feed/)

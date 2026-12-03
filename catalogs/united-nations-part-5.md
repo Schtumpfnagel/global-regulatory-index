@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,069` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,070` across `171` issuing authorities  
 **Catalog Volumes:** [Part 1](united-nations.md) | [Part 2](united-nations-part-2.md) | [Part 3](united-nations-part-3.md) | [Part 4](united-nations-part-4.md) | **[Part 5 (Current)]**  
-**Last Automated Sync:** `2026-12-03 15:09 UTC`
+**Last Automated Sync:** `2026-12-03 16:13 UTC`
 
 ---
 
@@ -15,7 +15,7 @@
 
 - **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,027` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 - **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`546` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
-- **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`510` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
+- **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`511` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
 - **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`503` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
 - **[UN General Assembly (UNGA)](https://www.indexdata.org/united-nations/un-general-assembly-unga/)** (`462` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-general-assembly-unga/) | [RSS Feed](https://www.indexdata.org/united-nations/un-general-assembly-unga/feed/)
 - **[UN Security Council (UNSC)](https://www.indexdata.org/united-nations/un-security-council-unsc/)** (`348` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-security-council-unsc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-security-council-unsc/feed/)
@@ -187,7 +187,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 6,001–7,069 of 7,069)
+## Indexed Statutory & Regulatory Dossiers (Records 6,001–7,070 of 7,070)
 
 ### [UN Development Programme (UNDP)](https://www.indexdata.org/united-nations/un-development-programme-undp/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-development-programme-undp/](https://www.indexdata.org/united-nations/un-development-programme-undp/) | [RSS Feed](https://www.indexdata.org/united-nations/un-development-programme-undp/feed/)
@@ -1278,6 +1278,13 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/intergove
 - `[`UN-4052100`]` **[Letter dated 1 May 2024 from Kuwait and Austria in their capacity as Co-Chairs of the Intergovernmental Negotiations on Security Council Reform to all Permanent Representatives and Permanent Observers to the United Nations](https://www.indexdata.org/4052100-letter-dated-1-may-2024-from-kuwait-and-austria-in-their-capacity-as-co-chairs-of-the-intergovernmental-negotiations-on-security-council-reform-to-all-permanent-representatives-and-permanent/)** — `2024-05-01` | `4 Pages`
 - `[`UN-4052096`]` **[Letter dated 28 March 2024 from Kuwait and Austria in their capacity as Co-Chairs of the Intergovernmental Negotiations on Security Council Reform to all Permanent Representatives and Permanent Observers to the United Nations](https://www.indexdata.org/4052096-letter-dated-28-march-2024-from-kuwait-and-austria-in-their-capacity-as-co-chairs-of-the-intergovernmental-negotiations-on-security-council-reform-to-all-permanent-representatives-and-perman/)** — `2024-03-28` | `2 Pages`
 
+### [UN Economic and Social Council (ECOSOC)](https://www.indexdata.org/united-nations/un-economic-and-social-council-ecosoc/)
+Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-economic-and-social-council-ecosoc/](https://www.indexdata.org/united-nations/un-economic-and-social-council-ecosoc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-economic-and-social-council-ecosoc/feed/)
+
+- `[`UN-E-CN.6-2025-3`]` **[Review and appraisal of the implementation of the Beijing Declaration and Platform for Action and the outcomes of the 23rd special session of the General Assembly — Report of the Secretary-General](https://www.indexdata.org/e-cn-6-2025-3-review-and-appraisal-of-the-implementation-of-the-beijing-declaration-and-platform-for-action-and-the-outcomes-of-the-23rd-special-session-of-the-general-assembly-report-of-t/)** — `2024-12-27` | `126 Pages`
+- `[`UN-E-CN.18-2025-5`]` **[Monitoring, assessment and reporting : voluntary national reports; capacity-building for reporting; the global core set of forest-related indicators; and the next Global Forest Goals Report](https://www.indexdata.org/e-cn-18-2025-5-monitoring-assessment-and-reporting-voluntary-national-reports-capacity-building-for-reporting-the-global-core-set-of-forest-related-indicators-and-the-next-global-forest-goals/)** — `2024-12-11` | `21 Pages`
+- `[`UN-E-CN.18-2025-1`]` **[Provisional agenda and annotations — United Nations Forum on Forests, 20th session, New York, 5–9 May 2025](https://www.indexdata.org/e-cn-18-2025-1-provisional-agenda-and-annotations-united-nations-forum-on-forests-20th-session-new-york-5-9-may-2025/)** — `2024-12-11` | `7 Pages`
+
 ### [Chief Executives Board for Coordination](https://www.indexdata.org/united-nations/chief-executives-board-for-coordination/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/chief-executives-board-for-coordination/](https://www.indexdata.org/united-nations/chief-executives-board-for-coordination/) | [RSS Feed](https://www.indexdata.org/united-nations/chief-executives-board-for-coordination/feed/)
 
@@ -1307,12 +1314,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/office-of
 
 - `[`UN-4024634`]` **[Report to the Ad Hoc Liaison Committee — May 2023](https://www.indexdata.org/4024634-report-to-the-ad-hoc-liaison-committee-may-2023/)** — `2023-05-03` | `20 Pages`
 - `[`UN-4024638`]` **[Report to the Ad Hoc Liaison Committee — September 2022](https://www.indexdata.org/4024638-report-to-the-ad-hoc-liaison-committee-september-2022/)** — `2022-09-22` | `18 Pages`
-
-### [UN Economic and Social Council (ECOSOC)](https://www.indexdata.org/united-nations/un-economic-and-social-council-ecosoc/)
-Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-economic-and-social-council-ecosoc/](https://www.indexdata.org/united-nations/un-economic-and-social-council-ecosoc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-economic-and-social-council-ecosoc/feed/)
-
-- `[`UN-E-CN.18-2025-5`]` **[Monitoring, assessment and reporting : voluntary national reports; capacity-building for reporting; the global core set of forest-related indicators; and the next Global Forest Goals Report](https://www.indexdata.org/e-cn-18-2025-5-monitoring-assessment-and-reporting-voluntary-national-reports-capacity-building-for-reporting-the-global-core-set-of-forest-related-indicators-and-the-next-global-forest-goals/)** — `2024-12-11` | `21 Pages`
-- `[`UN-E-CN.18-2025-1`]` **[Provisional agenda and annotations — United Nations Forum on Forests, 20th session, New York, 5–9 May 2025](https://www.indexdata.org/e-cn-18-2025-1-provisional-agenda-and-annotations-united-nations-forum-on-forests-20th-session-new-york-5-9-may-2025/)** — `2024-12-11` | `7 Pages`
 
 ### [United Nations Official Documents](https://www.indexdata.org/united-nations/united-nations-official-documents/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/united-nations-official-documents/](https://www.indexdata.org/united-nations/united-nations-official-documents/) | [RSS Feed](https://www.indexdata.org/united-nations/united-nations-official-documents/feed/)
