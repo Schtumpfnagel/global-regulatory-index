@@ -5,15 +5,15 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/finland/feed/](https://www.indexdata.org/finland/feed/)  
 **Wikidata Sovereign Entity:** [`Q33`](https://www.wikidata.org/wiki/Q33)  
 **Governing Open-Government Framework:** *Copyright Act (404/1961) § 9 & Act on the Openness of Government Activities (621/1999) / CC BY 4.0*  
-**Total Indexed Dossiers in Finland:** `77` across `13` issuing authorities  
-**Last Automated Sync:** `2026-12-03 11:07 UTC`
+**Total Indexed Dossiers in Finland:** `79` across `13` issuing authorities  
+**Last Automated Sync:** `2026-12-03 11:59 UTC`
 
 ---
 
 ## Issuing Authorities in Finland (13 Authorities)
 
-- **[National Audit Office of Finland (VTV)](https://www.indexdata.org/finland/national-audit-office-of-finland-vtv/)** (`35` dossiers) — [Authority Archive](https://www.indexdata.org/finland/national-audit-office-of-finland-vtv/) | [RSS Feed](https://www.indexdata.org/finland/national-audit-office-of-finland-vtv/feed/)
-- **[Natural Resources Institute Finland (Luke)](https://www.indexdata.org/finland/natural-resources-institute-finland-luke/)** (`11` dossiers) — [Authority Archive](https://www.indexdata.org/finland/natural-resources-institute-finland-luke/) | [RSS Feed](https://www.indexdata.org/finland/natural-resources-institute-finland-luke/feed/)
+- **[National Audit Office of Finland (VTV)](https://www.indexdata.org/finland/national-audit-office-of-finland-vtv/)** (`36` dossiers) — [Authority Archive](https://www.indexdata.org/finland/national-audit-office-of-finland-vtv/) | [RSS Feed](https://www.indexdata.org/finland/national-audit-office-of-finland-vtv/feed/)
+- **[Natural Resources Institute Finland (Luke)](https://www.indexdata.org/finland/natural-resources-institute-finland-luke/)** (`12` dossiers) — [Authority Archive](https://www.indexdata.org/finland/natural-resources-institute-finland-luke/) | [RSS Feed](https://www.indexdata.org/finland/natural-resources-institute-finland-luke/feed/)
 - **[Sitra (The Finnish Innovation Fund)](https://www.indexdata.org/finland/sitra-the-finnish-innovation-fund/)** (`9` dossiers) — [Authority Archive](https://www.indexdata.org/finland/sitra-the-finnish-innovation-fund/) | [RSS Feed](https://www.indexdata.org/finland/sitra-the-finnish-innovation-fund/feed/)
 - **[Finnish Environment Institute (SYKE)](https://www.indexdata.org/finland/finnish-environment-institute-syke/)** (`6` dossiers) — [Authority Archive](https://www.indexdata.org/finland/finnish-environment-institute-syke/) | [RSS Feed](https://www.indexdata.org/finland/finnish-environment-institute-syke/feed/)
 - **[Ministry of Education and Culture of Finland (Opetus- ja kulttuuriministeriö)](https://www.indexdata.org/finland/ministry-of-education-and-culture-of-finland-opetus-ja-kulttuuriministeri/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/finland/ministry-of-education-and-culture-of-finland-opetus-ja-kulttuuriministeri/) | [RSS Feed](https://www.indexdata.org/finland/ministry-of-education-and-culture-of-finland-opetus-ja-kulttuuriministeri/feed/)
@@ -28,11 +28,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–77 of 77)
+## Indexed Statutory & Regulatory Dossiers (Records 1–79 of 79)
 
 ### [National Audit Office of Finland (VTV)](https://www.indexdata.org/finland/national-audit-office-of-finland-vtv/)
 Canonical Authority Archive: [https://www.indexdata.org/finland/national-audit-office-of-finland-vtv/](https://www.indexdata.org/finland/national-audit-office-of-finland-vtv/) | [RSS Feed](https://www.indexdata.org/finland/national-audit-office-of-finland-vtv/feed/)
 
+- `[`FI-VTV-29121`]` **[NAOF’s conclusions and recommendations: Accumulation of discretionary government grants](https://www.indexdata.org/naofs-conclusions-and-recommendations-accumulation-of-discretionary-government-grants/)** — `2026-12-03` | `2 Pages`
 - `[`FI-VTV-29079`]` **[NAOF’s conclusions and recommendations: Maritime transport subsidies](https://www.indexdata.org/naofs-conclusions-and-recommendations-maritime-transport-subsidies/)** — `2026-12-01` | `3 Pages`
 - `[`FI-VTV-29052`]` **[NAOF’s conclusions and recommendations: Promoting building renovation – State-subsidised housing production](https://www.indexdata.org/naofs-conclusions-and-recommendations-promoting-building-renovation-state-subsidised-housing-production/)** — `2026-11-30` | `3 Pages`
 - `[`FI-VTV-28993`]` **[NAOF’s conclusions and recommendations: Investigation of economic crimes and recovery of criminal proceeds](https://www.indexdata.org/naofs-conclusions-and-recommendations-investigation-of-economic-crimes-and-recovery-of-criminal-proceeds/)** — `2026-11-23` | `3 Pages`
@@ -72,6 +73,7 @@ Canonical Authority Archive: [https://www.indexdata.org/finland/national-audit-o
 ### [Natural Resources Institute Finland (Luke)](https://www.indexdata.org/finland/natural-resources-institute-finland-luke/)
 Canonical Authority Archive: [https://www.indexdata.org/finland/natural-resources-institute-finland-luke/](https://www.indexdata.org/finland/natural-resources-institute-finland-luke/) | [RSS Feed](https://www.indexdata.org/finland/natural-resources-institute-finland-luke/feed/)
 
+- `[`FI-LUKE-104585`]` **[Effects of light period manipulation on rainbow trout growth and its hormonal control in RAS and brackish water cages](https://www.indexdata.org/effects-of-light-period-manipulation-on-rainbow-trout-growth-and-its-hormonal-control-in-ras-and-brackish-water-cages/)** — `2026-12-03` | `13 Pages`
 - `[`FI-LUKE-104569`]` **[Life cycle assessment of orchard floor management in Southwest China: Environmental–economic trade-offs in plum production](https://www.indexdata.org/life-cycle-assessment-of-orchard-floor-management-in-southwest-china-environmental-economic-trade-offs-in-plum-production/)** — `2026-12-01` | `13 Pages`
 - `[`FI-LUKE-104558`]` **[Predicting deep rutting in forest operations using open spatial and forest machine data](https://www.indexdata.org/predicting-deep-rutting-in-forest-operations-using-open-spatial-and-forest-machine-data/)** — `2026-11-27` | `23 Pages`
 - `[`FI-LUKE-104545`]` **[Pricing nature loss: An application to land-use change in Finland](https://www.indexdata.org/pricing-nature-loss-an-application-to-land-use-change-in-finland/)** — `2026-11-26` | `14 Pages`
