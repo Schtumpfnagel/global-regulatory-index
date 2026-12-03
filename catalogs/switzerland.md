@@ -5,14 +5,14 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/switzerland/feed/](https://www.indexdata.org/switzerland/feed/)  
 **Wikidata Sovereign Entity:** [`Q39`](https://www.wikidata.org/wiki/Q39)  
 **Governing Open-Government Framework:** *Swiss Federal Copyright Act (CopA, SR 231.1), Art. 5 & Federal Act on OGD (EMBAG, Art. 10)*  
-**Total Indexed Dossiers in Switzerland:** `204` across `8` issuing authorities  
-**Last Automated Sync:** `2026-12-03 09:57 UTC`
+**Total Indexed Dossiers in Switzerland:** `205` across `8` issuing authorities  
+**Last Automated Sync:** `2026-12-03 11:07 UTC`
 
 ---
 
 ## Issuing Authorities in Switzerland (8 Authorities)
 
-- **[Federal Statistical Office (FSO)](https://www.indexdata.org/switzerland/federal-statistical-office-fso/)** (`127` dossiers) — [Authority Archive](https://www.indexdata.org/switzerland/federal-statistical-office-fso/) | [RSS Feed](https://www.indexdata.org/switzerland/federal-statistical-office-fso/feed/)
+- **[Federal Statistical Office (FSO)](https://www.indexdata.org/switzerland/federal-statistical-office-fso/)** (`128` dossiers) — [Authority Archive](https://www.indexdata.org/switzerland/federal-statistical-office-fso/) | [RSS Feed](https://www.indexdata.org/switzerland/federal-statistical-office-fso/feed/)
 - **[Federal Department of Justice and Police (FDJP)](https://www.indexdata.org/switzerland/federal-department-of-justice-and-police-fdjp/)** (`42` dossiers) — [Authority Archive](https://www.indexdata.org/switzerland/federal-department-of-justice-and-police-fdjp/) | [RSS Feed](https://www.indexdata.org/switzerland/federal-department-of-justice-and-police-fdjp/feed/)
 - **[EnviDat: the Environmental Data Portal](https://www.indexdata.org/switzerland/envidat-the-environmental-data-portal/)** (`22` dossiers) — [Authority Archive](https://www.indexdata.org/switzerland/envidat-the-environmental-data-portal/) | [RSS Feed](https://www.indexdata.org/switzerland/envidat-the-environmental-data-portal/feed/)
 - **[Federal Department of Economic Affairs, Education and Research (EAER)](https://www.indexdata.org/switzerland/federal-department-of-economic-affairs-education-and-research-eaer/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/switzerland/federal-department-of-economic-affairs-education-and-research-eaer/) | [RSS Feed](https://www.indexdata.org/switzerland/federal-department-of-economic-affairs-education-and-research-eaer/feed/)
@@ -23,7 +23,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–204 of 204)
+## Indexed Statutory & Regulatory Dossiers (Records 1–205 of 205)
 
 ### [Federal Statistical Office (FSO)](https://www.indexdata.org/switzerland/federal-statistical-office-fso/)
 Canonical Authority Archive: [https://www.indexdata.org/switzerland/federal-statistical-office-fso/](https://www.indexdata.org/switzerland/federal-statistical-office-fso/) | [RSS Feed](https://www.indexdata.org/switzerland/federal-statistical-office-fso/feed/)
@@ -61,6 +61,7 @@ Canonical Authority Archive: [https://www.indexdata.org/switzerland/federal-stat
 - `[`CH-OGD-8d1153a3-92fd-45`]` **[City Statistics - Quality of life in the cities](https://www.indexdata.org/city-statistics-quality-of-life-in-the-cities-3/)** — `2024-01-23` | `16 Pages`
 - `[`CH-OGD-44f62b25-d151-40`]` **[City Portraits 2023](https://www.indexdata.org/city-portraits-2023/)** — `2024-01-23` | `23 Pages`
 - `[`CH-OGD-4c69b994-577d-40`]` **[The impact of the COVID-19 pandemic on mortality and causes of death in Switzerland](https://www.indexdata.org/the-impact-of-the-covid-19-pandemic-on-mortality-and-causes-of-death-in-switzerland/)** — `2023-12-11` | `10 Pages`
+- `[`CH-OGD-81495436-62ea-4d`]` **[Mobility and Transport](https://www.indexdata.org/mobility-and-transport-7/)** — `2023-08-09` | `10 Pages`
 - `[`CH-OGD-12b70be6-595d-46`]` **[Agriculture and food](https://www.indexdata.org/agriculture-and-food-4/)** — `2023-06-19` | `24 Pages`
 - `[`CH-OGD-fdf128ca-fc0b-4c`]` **[Income and Living Conditions 2021](https://www.indexdata.org/income-and-living-conditions-2021/)** — `2023-05-02` | `8 Pages`
 - `[`CH-OGD-41201931-a4e9-42`]` **[Education Statistics 2022](https://www.indexdata.org/education-statistics-2022/)** — `2023-05-01` | `8 Pages`
