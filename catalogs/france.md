@@ -5,14 +5,14 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/france/feed/](https://www.indexdata.org/france/feed/)  
 **Wikidata Sovereign Entity:** [`Q142`](https://www.wikidata.org/wiki/Q142)  
 **Governing Open-Government Framework:** *CRPA Art. L321-1 to L323-7 / Loi n° 2016-1321*  
-**Total Indexed Dossiers in France:** `779` across `19` issuing authorities  
-**Last Automated Sync:** `2026-12-02 23:21 UTC`
+**Total Indexed Dossiers in France:** `781` across `19` issuing authorities  
+**Last Automated Sync:** `2026-12-03 00:31 UTC`
 
 ---
 
 ## Issuing Authorities in France (19 Authorities)
 
-- **[Financial Markets Authority (Autorité des marchés financiers - AMF)](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/)** (`496` dossiers) — [Authority Archive](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/) | [RSS Feed](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/feed/)
+- **[Financial Markets Authority (Autorité des marchés financiers - AMF)](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/)** (`498` dossiers) — [Authority Archive](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/) | [RSS Feed](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/feed/)
 - **[French Agricultural Research Centre for International Development (CIRAD)](https://www.indexdata.org/france/french-agricultural-research-centre-for-international-development-cirad/)** (`57` dossiers) — [Authority Archive](https://www.indexdata.org/france/french-agricultural-research-centre-for-international-development-cirad/) | [RSS Feed](https://www.indexdata.org/france/french-agricultural-research-centre-for-international-development-cirad/feed/)
 - **[Banque de France](https://www.indexdata.org/france/banque-de-france/)** (`35` dossiers) — [Authority Archive](https://www.indexdata.org/france/banque-de-france/) | [RSS Feed](https://www.indexdata.org/france/banque-de-france/feed/)
 - **[National Institute of Statistics and Economic Studies (INSEE)](https://www.indexdata.org/france/national-institute-of-statistics-and-economic-studies-insee/)** (`34` dossiers) — [Authority Archive](https://www.indexdata.org/france/national-institute-of-statistics-and-economic-studies-insee/) | [RSS Feed](https://www.indexdata.org/france/national-institute-of-statistics-and-economic-studies-insee/feed/)
@@ -34,7 +34,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–779 of 779)
+## Indexed Statutory & Regulatory Dossiers (Records 1–781 of 781)
 
 ### [Financial Markets Authority (Autorité des marchés financiers - AMF)](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/)
 Canonical Authority Archive: [https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/) | [RSS Feed](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/feed/)
@@ -46,6 +46,7 @@ Canonical Authority Archive: [https://www.indexdata.org/france/financial-markets
 - `[`FR-INFOFI-170415_20261202`]` **[Inside Information / Other news releases](https://www.indexdata.org/inside-information-other-news-releases-76/)** — `2026-12-02` | `2 Pages`
 - `[`FR-INFOFI-170411_20261202`]` **[Inside Information / Other news releases](https://www.indexdata.org/inside-information-other-news-releases-74/)** — `2026-12-02` | `3 Pages`
 - `[`FR-INFOFI-170409_20261202`]` **[Inside Information / Other news releases](https://www.indexdata.org/inside-information-other-news-releases-75/)** — `2026-12-02` | `3 Pages`
+- `[`FR-INFOFI-118853_20261202`]` **[JNJ-1900 Granted Fast Track Designation in Locally Advanced, Unresectable Lung Cancer — Inside Information](https://www.indexdata.org/jnj-1900-granted-fast-track-designation-in-locally-advanced-unresectable-lung-cancer-inside-information/)** — `2026-12-02` | `3 Pages`
 - `[`FR-INFOFI-116609_20261202`]` **[Societe Generale: Extraordinary share buy-back of EUR 1.25 billion — Acquisition or disposal of the issuer's own shares](https://www.indexdata.org/societe-generale-extraordinary-share-buy-back-of-eur-1-25-billion-acquisition-or-disposal-of-the-issuers-own-shares/)** — `2026-12-02` | `2 Pages`
 - `[`FR-INFOFI-116606_20261202`]` **[Westfield Group renews the Management Board mandates of Anne-Sophie Sancerre and Fabrice Mouchel for five years — Inside Information](https://www.indexdata.org/westfield-group-renews-the-management-board-mandates-of-anne-sophie-sancerre-and-fabrice-mouchel-for-five-years-inside-information/)** — `2026-12-02` | `2 Pages`
 - `[`FR-INFOFI-116600_20261202`]` **[CES 2027: FORVIA showcases how AI is transforming automotive technology — Inside Information](https://www.indexdata.org/ces-2027-forvia-showcases-how-ai-is-transforming-automotive-technology-inside-information/)** — `2026-12-02` | `5 Pages`
@@ -55,6 +56,7 @@ Canonical Authority Archive: [https://www.indexdata.org/france/financial-markets
 - `[`FR-INFOFI-116443_20261202`]` **[Press Release: Sanofi appoints Khadija Ben Hammada as Chief People Officer — Inside Information](https://www.indexdata.org/press-release-sanofi-appoints-khadija-ben-hammada-as-chief-people-officer-inside-information/)** — `2026-12-02` | `2 Pages`
 - `[`FR-INFOFI-116406_20261202`]` **[Transgene Appoints Guilhaume Debroas as Director of Investor Relations and Corporate Communication — Inside Information](https://www.indexdata.org/transgene-appoints-guilhaume-debroas-as-director-of-investor-relations-and-corporate-communication-inside-information/)** — `2026-12-02` | `2 Pages`
 - `[`FR-INFOFI-083889_20261202`]` **[Safran governance – Board of Directors’ decisions concerning the Chairman and Chief Executive Officer — Inside Information](https://www.indexdata.org/safran-governance-board-of-directors-decisions-concerning-the-chairman-and-chief-executive-officer-inside-information/)** — `2026-12-02` | `2 Pages`
+- `[`FR-INFOFI-083827_20261125`]` **[ENGIE accelerates in district heating and cooling networks in France — Inside Information](https://www.indexdata.org/engie-accelerates-in-district-heating-and-cooling-networks-in-france-inside-information/)** — `2026-12-02` | `3 Pages`
 - `[`FR-INFOFI-082535_20261202`]` **[FDE has resolved the gas hedging incident: global risk capped at EUR 43.9 million, action plan in place and strengthened cash position — Inside Information](https://www.indexdata.org/fde-has-resolved-the-gas-hedging-incident-global-risk-capped-at-eur-43-9-million-action-plan-in-place-and-strengthened-cash-position-inside-information/)** — `2026-12-02` | `3 Pages`
 - `[`FR-INFOFI-082528_20261202`]` **[MACOMPTA.FR informs the market of a cyberattack resulting in a temporary disruption to its services — Inside Information](https://www.indexdata.org/macompta-fr-informs-the-market-of-a-cyberattack-resulting-in-a-temporary-disruption-to-its-services-inside-information/)** — `2026-12-02` | `2 Pages`
 - `[`FR-INFOFI-082526_20261202`]` **[H1 2026/27: 9.1% recurring operating margin, net income impacted by a customer relationships impairment - FY 2026/27 targets refined — Inside Information](https://www.indexdata.org/h1-2026-27-9-1-recurring-operating-margin-net-income-impacted-by-a-customer-relationships-impairment-fy-2026-27-targets-refined-inside-information/)** — `2026-12-02` | `7 Pages`
@@ -872,7 +874,7 @@ Canonical Authority Archive: [https://www.indexdata.org/france/french-research-i
 ### [Directorate of Legal and Administrative Information (Direction de l'information légale et administrative - DILA)](https://www.indexdata.org/france/directorate-of-legal-and-administrative-information-direction-de-l-information-l-gale-et-administrative-dila/)
 Canonical Authority Archive: [https://www.indexdata.org/france/directorate-of-legal-and-administrative-information-direction-de-l-information-l-gale-et-administrative-dila/](https://www.indexdata.org/france/directorate-of-legal-and-administrative-information-direction-de-l-information-l-gale-et-administrative-dila/) | [RSS Feed](https://www.indexdata.org/france/directorate-of-legal-and-administrative-information-direction-de-l-information-l-gale-et-administrative-dila/feed/)
 
-- `[`FR-DILA-ANN-api-lannuaire-administration-locale-competence-geographique-documentation_technique_api_annuaire_administration_competence_geographique_pdf`]` **[api-lannuaire-administration-locale-competence-geographique — Documentation-technique-API-Annuaire-administration-competence-geographique](https://www.indexdata.org/api-lannuaire-administration-locale-competence-geographique-documentation-technique-api-annuaire-administration-competence-geographique-496/)** — `2024-03-26` | `7 Pages`
+- `[`FR-DILA-ANN-api-lannuaire-administration-locale-competence-geographique-documentation_technique_api_annuaire_administration_competence_geographique_pdf`]` **[api-lannuaire-administration-locale-competence-geographique — Documentation-technique-API-Annuaire-administration-competence-geographique](https://www.indexdata.org/api-lannuaire-administration-locale-competence-geographique-documentation-technique-api-annuaire-administration-competence-geographique-497/)** — `2024-03-26` | `7 Pages`
 - `[`FR-DILA-ANN-api-lannuaire-administration-documentation_technique_api_annuaire_de_l_administration_pdf`]` **[api-lannuaire-administration — Documentation-technique-API-Annuaire-de-l-administration](https://www.indexdata.org/api-lannuaire-administration-documentation-technique-api-annuaire-de-l-administration/)** — `2023-12-11` | `9 Pages`
 
 ### [National Commission on Informatics and Liberty (Commission nationale de l'informatique et des libertés - CNIL)](https://www.indexdata.org/france/national-commission-on-informatics-and-liberty-commission-nationale-de-l-informatique-et-des-libert-s-cnil/)
