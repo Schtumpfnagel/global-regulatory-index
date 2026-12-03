@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `15,895` across `254` issuing authorities  
+**Total Indexed Dossiers in United States:** `15,899` across `254` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | **[Part 6 (Current)]** | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-03 05:57 UTC`
+**Last Automated Sync:** `2026-12-03 06:57 UTC`
 
 ---
 
@@ -18,7 +18,7 @@
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,191` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`916` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`534` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`408` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`412` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`311` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
 - **[Energy Department](https://www.indexdata.org/united-states/energy-department/)** (`261` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/energy-department/) | [RSS Feed](https://www.indexdata.org/united-states/energy-department/feed/)
@@ -270,7 +270,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 7,501–9,000 of 15,895)
+## Indexed Statutory & Regulatory Dossiers (Records 7,501–9,000 of 15,899)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
@@ -706,7 +706,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-av
 - `[`2024-27713`]` **[Special Conditions: Skyryse, Robinson Helicopter Company Model R66 Helicopter; Interaction of Systems and Structures](https://www.indexdata.org/special-conditions-skyryse-robinson-helicopter-company-model-r66-helicopter-interaction-of-systems-and-structures/)** — `2024-12-13` | `5 Pages`
 - `[`2024-29225`]` **[Amendment of Class E Airspace; Ottumwa, IA](https://www.indexdata.org/amendment-of-class-e-airspace-ottumwa-ia/)** — `2024-12-12` | `2 Pages`
 - `[`2024-29085`]` **[Modification of Class D and Class E airspace; Abbotsford Airport, Abbotsford, BC](https://www.indexdata.org/modification-of-class-d-and-class-e-airspace-abbotsford-airport-abbotsford-bc-2/)** — `2024-12-11` | `3 Pages`
-- `[`2024-28778`]` **[Airworthiness Directives; Bombardier, Inc., Airplanes](https://www.indexdata.org/airworthiness-directives-bombardier-inc-airplanes-49/)** — `2024-12-11` | `5 Pages`
 
 ### [Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/environmental-protection-agency/](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
@@ -910,7 +909,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/environmen
 - `[`2024-28978`]` **[Renewable Fuel Standard (RFS) Program: Partial Waiver of 2024 Cellulosic Biofuel Volume Requirement and Extension of 2024 Compliance Deadline](https://www.indexdata.org/renewable-fuel-standard-rfs-program-partial-waiver-of-2024-cellulosic-biofuel-volume-requirement-and-extension-of-2024-compliance-deadline/)** — `2024-12-12` | `15 Pages`
 - `[`2024-28529`]` **[Finding of Failure To Submit State Implementation Plan Submissions for the 2008 and 2015 Ozone National Ambient Air Quality Standards; California; San Diego County Area](https://www.indexdata.org/finding-of-failure-to-submit-state-implementation-plan-submissions-for-the-2008-and-2015-ozone-national-ambient-air-quality-standards-california-san-diego-county-area/)** — `2024-12-12` | `4 Pages`
 - `[`2024-28802`]` **[Hazardous Waste Generator Improvements Rule, the Hazardous Waste Pharmaceuticals Rule, and the Definition of Solid Waste Rule; Technical Corrections](https://www.indexdata.org/hazardous-waste-generator-improvements-rule-the-hazardous-waste-pharmaceuticals-rule-and-the-definition-of-solid-waste-rule-technical-corrections/)** — `2024-12-11` | `6 Pages`
-- `[`2024-28536`]` **[Air Plan Approval; Pennsylvania; Redesignation of the Allegheny County Nonattainment Area to Attainment and Approval of the Area's Maintenance Plan for the 2010 1-Hour Primary Sulfur Dioxide National Ambient Air Quality Standard](https://www.indexdata.org/air-plan-approval-pennsylvania-redesignation-of-the-allegheny-county-nonattainment-area-to-attainment-and-approval-of-the-areas-maintenance-plan-for-the-2010-1-hour-primary-sulfur-dioxide-national-2/)** — `2024-12-11` | `10 Pages`
 
 ### [National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
@@ -1148,6 +1146,10 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-co
 ### [Energy Department](https://www.indexdata.org/united-states/energy-department/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/energy-department/](https://www.indexdata.org/united-states/energy-department/) | [RSS Feed](https://www.indexdata.org/united-states/energy-department/feed/)
 
+- `[`2025-08573`]` **[Rescinding Regulations for Loans for Minority Business Enterprises Seeking DOE Contracts and Assistance](https://www.indexdata.org/rescinding-regulations-for-loans-for-minority-business-enterprises-seeking-doe-contracts-and-assistance-2/)** — `2025-05-16` | `4 Pages`
+- `[`2025-08572`]` **[Rescinding the Production Incentives for Cellulosic Biofuels](https://www.indexdata.org/rescinding-the-production-incentives-for-cellulosic-biofuels/)** — `2025-05-16` | `3 Pages`
+- `[`2025-08570`]` **[Rescinding Obsolete Transfer of Proceedings Regulations](https://www.indexdata.org/rescinding-obsolete-transfer-of-proceedings-regulations-2/)** — `2025-05-16` | `3 Pages`
+- `[`2025-08569`]` **[Renewable Energy Production Incentives](https://www.indexdata.org/renewable-energy-production-incentives-2/)** — `2025-05-16` | `4 Pages`
 - `[`2025-08568`]` **[Rescinding Obsolete Financial Assistance Rules](https://www.indexdata.org/rescinding-obsolete-financial-assistance-rules-2/)** — `2025-05-16` | `4 Pages`
 - `[`2025-08558`]` **[Energy Conservation Program: Rescinding in Part the Amended Energy Conservation Standards for Dehumidifiers](https://www.indexdata.org/energy-conservation-program-rescinding-in-part-the-amended-energy-conservation-standards-for-dehumidifiers/)** — `2025-05-16` | `5 Pages`
 - `[`2025-08557`]` **[Nondiscrimination on the Basis of Sex in Sports Programs Arising Out of Federal Financial Assistance](https://www.indexdata.org/nondiscrimination-on-the-basis-of-sex-in-sports-programs-arising-out-of-federal-financial-assistance/)** — `2025-05-16` | `3 Pages`
@@ -1268,7 +1270,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/internal-r
 - `[`2024-29074`]` **[Rules for Supervisory Approval of Penalties](https://www.indexdata.org/rules-for-supervisory-approval-of-penalties/)** — `2024-12-23` | `7 Pages`
 - `[`2024-29651`]` **[Definition of the Term “Coverage Month” for Computing the Premium Tax Credit](https://www.indexdata.org/definition-of-the-term-coverage-month-for-computing-the-premium-tax-credit/)** — `2024-12-18` | `6 Pages`
 - `[`2024-28190`]` **[Definition of Energy Property and Rules Applicable to the Energy Credit](https://www.indexdata.org/definition-of-energy-property-and-rules-applicable-to-the-energy-credit/)** — `2024-12-12` | `63 Pages`
-- `[`2024-28372`]` **[Taxable Income or Loss and Currency Gain or Loss With Respect to a Qualified Business Unit](https://www.indexdata.org/taxable-income-or-loss-and-currency-gain-or-loss-with-respect-to-a-qualified-business-unit/)** — `2024-12-11` | `89 Pages`
 
 ### [Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/food-and-drug-administration/](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
@@ -1536,7 +1537,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/housing-an
 - `[`2024-29682`]` **[Adoption of 2020 Core Based Statistical Area Standards; Correction](https://www.indexdata.org/adoption-of-2020-core-based-statistical-area-standards-correction/)** — `2024-12-17` | `2 Pages`
 - `[`2024-29390`]` **[Disbursing Multifamily Mortgage Proceeds: Permitting Mortgagees To Disburse Mortgage Proceeds With Mortgagor-Provided Funds](https://www.indexdata.org/disbursing-multifamily-mortgage-proceeds-permitting-mortgagees-to-disburse-mortgage-proceeds-with-mortgagor-provided-funds/)** — `2024-12-13` | `5 Pages`
 - `[`2024-28861`]` **[30-Day Notification Requirement Prior To Termination of Lease for Nonpayment of Rent](https://www.indexdata.org/30-day-notification-requirement-prior-to-termination-of-lease-for-nonpayment-of-rent-2/)** — `2024-12-13` | `35 Pages`
-- `[`2024-28706`]` **[Federal Housing Administration (FHA): Single Family Sale Program](https://www.indexdata.org/federal-housing-administration-fha-single-family-sale-program/)** — `2024-12-11` | `15 Pages`
 
 ### [Homeland Security Department](https://www.indexdata.org/united-states/homeland-security-department/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/homeland-security-department/](https://www.indexdata.org/united-states/homeland-security-department/) | [RSS Feed](https://www.indexdata.org/united-states/homeland-security-department/feed/)

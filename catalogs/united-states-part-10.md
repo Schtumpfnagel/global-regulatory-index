@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `15,895` across `254` issuing authorities  
+**Total Indexed Dossiers in United States:** `15,899` across `254` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | **[Part 10 (Current)]** | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-03 05:57 UTC`
+**Last Automated Sync:** `2026-12-03 06:57 UTC`
 
 ---
 
@@ -18,7 +18,7 @@
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,191` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`916` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`534` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`408` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`412` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`311` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
 - **[Energy Department](https://www.indexdata.org/united-states/energy-department/)** (`261` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/energy-department/) | [RSS Feed](https://www.indexdata.org/united-states/energy-department/feed/)
@@ -270,11 +270,13 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 13,501–15,000 of 15,895)
+## Indexed Statutory & Regulatory Dossiers (Records 13,501–15,000 of 15,899)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
 
+- `[`2023-26672`]` **[Amendment of Jet Routes and Domestic Very High Frequency Omnidirectional Range (VOR) Federal Airways and Revocation of Jet Route; Eastern United States](https://www.indexdata.org/amendment-of-jet-routes-and-domestic-very-high-frequency-omnidirectional-range-vor-federal-airways-and-revocation-of-jet-route-eastern-united-states/)** — `2023-12-07` | `3 Pages`
+- `[`2023-26637`]` **[Airworthiness Directives; Embraer S.A. Airplanes](https://www.indexdata.org/airworthiness-directives-embraer-s-a-airplanes-20/)** — `2023-12-07` | `2 Pages`
 - `[`2023-26394`]` **[Drug and Alcohol Testing of Certificated Repair Station Employees Located Outside of the United States](https://www.indexdata.org/drug-and-alcohol-testing-of-certificated-repair-station-employees-located-outside-of-the-united-states-2/)** — `2023-12-07` | `19 Pages`
 - `[`2023-26744`]` **[Airworthiness Directives; Robinson Helicopter Company Helicopters](https://www.indexdata.org/airworthiness-directives-robinson-helicopter-company-helicopters-9/)** — `2023-12-06` | `4 Pages`
 - `[`2023-26742`]` **[Airworthiness Directives; Leonardo S.p.a. Helicopters](https://www.indexdata.org/airworthiness-directives-leonardo-s-p-a-helicopters-54/)** — `2023-12-06` | `3 Pages`
@@ -616,12 +618,11 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-av
 - `[`2023-16384`]` **[Airworthiness Directives; Embraer S.A. (Type Certificate Previously Held by Yaborã Indústria Aeronáutica S.A.; Embraer S.A.) Airplanes](https://www.indexdata.org/airworthiness-directives-embraer-s-a-type-certificate-previously-held-by-yabora-industria-aeronautica-s-a-embraer-s-a-airplanes-22/)** — `2023-08-03` | `3 Pages`
 - `[`2023-16383`]` **[Airworthiness Directives; Embraer S.A. (Type Certificate Previously Held by Yaborã Indústria Aeronáutica S.A.; Embraer S.A.) Airplanes](https://www.indexdata.org/airworthiness-directives-embraer-s-a-type-certificate-previously-held-by-yabora-industria-aeronautica-s-a-embraer-s-a-airplanes-21/)** — `2023-08-03` | `3 Pages`
 - `[`2023-16382`]` **[Airworthiness Directives; Airbus SAS Airplanes](https://www.indexdata.org/airworthiness-directives-airbus-sas-airplanes-315/)** — `2023-08-03` | `4 Pages`
-- `[`2023-16366`]` **[Airworthiness Directives; The Boeing Company Airplanes](https://www.indexdata.org/airworthiness-directives-the-boeing-company-airplanes-279/)** — `2023-08-02` | `3 Pages`
-- `[`2023-16317`]` **[Amendment of United States Area Navigation (RNAV) Route T-230; St. Paul Island, AK](https://www.indexdata.org/amendment-of-united-states-area-navigation-rnav-route-t-230-st-paul-island-ak-2/)** — `2023-08-02` | `2 Pages`
 
 ### [Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/environmental-protection-agency/](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
 
+- `[`2023-26490`]` **[Air Plan Approval; Indiana; Municipal Solid Waste Landfill State Plan Approval for Designated Facilities and Pollutants](https://www.indexdata.org/air-plan-approval-indiana-municipal-solid-waste-landfill-state-plan-approval-for-designated-facilities-and-pollutants/)** — `2023-12-07` | `3 Pages`
 - `[`2023-26750`]` **[Hazardous Waste Generator Improvements Rule, the Hazardous Waste Pharmaceuticals Rule, and the Definition of Solid Waste Rule; Technical Corrections](https://www.indexdata.org/hazardous-waste-generator-improvements-rule-the-hazardous-waste-pharmaceuticals-rule-and-the-definition-of-solid-waste-rule-technical-corrections-2/)** — `2023-12-06` | `4 Pages`
 - `[`2023-26148`]` **[National Primary Drinking Water Regulations for Lead and Copper: Improvements (LCRI)](https://www.indexdata.org/national-primary-drinking-water-regulations-for-lead-and-copper-improvements-lcri-2/)** — `2023-12-06` | `213 Pages`
 - `[`2023-26521`]` **[Air Plan Partial Approval and Partial Disapproval; AK, Fairbanks North Star Borough; 2006 24-Hour PM2.5 Serious Area and 189(d) Plan](https://www.indexdata.org/air-plan-partial-approval-and-partial-disapproval-ak-fairbanks-north-star-borough-2006-24-hour-pm2-5-serious-area-and-189d-plan/)** — `2023-12-05` | `51 Pages`
@@ -788,7 +789,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/environmen
 - `[`2023-15964`]` **[Air Plan Approval; Florida; Revision of Excess Emissions Provisions and Emission Standards; Amendments to Stationary Sources-Emission Standards](https://www.indexdata.org/air-plan-approval-florida-revision-of-excess-emissions-provisions-and-emission-standards-amendments-to-stationary-sources-emission-standards/)** — `2023-08-04` | `10 Pages`
 - `[`2023-15848`]` **[Air Plan Approval; State of Missouri; Construction Permits by Rule](https://www.indexdata.org/air-plan-approval-state-of-missouri-construction-permits-by-rule/)** — `2023-08-04` | `3 Pages`
 - `[`2023-16541`]` **[Renewable Fuel Standard (RFS) Program: Standards for 2023-2025 and Other Changes; Correction](https://www.indexdata.org/renewable-fuel-standard-rfs-program-standards-for-2023-2025-and-other-changes-correction/)** — `2023-08-03` | `2 Pages`
-- `[`2023-16274`]` **[Air Plan Approval; Georgia;](https://www.indexdata.org/air-plan-approval-georgia/)** — `2023-08-02` | `4 Pages`
 
 ### [Coast Guard](https://www.indexdata.org/united-states/coast-guard/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guard/](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
@@ -1355,7 +1355,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/centers-fo
 - `[`C1-2023-14768`]` **[Medicare Program: Hospital Outpatient Prospective Payment and Ambulatory Surgical Center Payment Systems; Quality Reporting Programs; Payment for Intensive Outpatient Services in Rural Health Clinics, Federally Qualified Health Centers, and Opioid Treatment Programs; Hospital Price Transparency; Changes to Community Mental Health Centers Conditions of Participation, Proposed Changes to the Inpatient Prospective Payment System Medicare Code Editor; Rural Emergency Hospital Conditions of Participation Technical Correction](https://www.indexdata.org/medicare-program-hospital-outpatient-prospective-payment-and-ambulatory-surgical-center-payment-systems-quality-reporting-programs-payment-for-intensive-outpatient-services-in-rural-health-clinics/)** — `2023-08-22` | `2 Pages`
 - `[`2023-16249`]` **[Medicare Program; Prospective Payment System and Consolidated Billing for Skilled Nursing Facilities; Updates to the Quality Reporting Program and Value-Based Purchasing Program for Federal Fiscal Year 2024](https://www.indexdata.org/medicare-program-prospective-payment-system-and-consolidated-billing-for-skilled-nursing-facilities-updates-to-the-quality-reporting-program-and-value-based-purchasing-program-for-federal-fiscal-yea-6/)** — `2023-08-07` | `148 Pages`
 - `[`2023-14624`]` **[Medicare and Medicaid Programs; CY 2024 Payment Policies Under the Physician Fee Schedule and Other Changes to Part B Payment and Coverage Policies; Medicare Shared Savings Program Requirements; Medicare Advantage; Medicare and Medicaid Provider and Supplier Enrollment Policies; and Basic Health Program](https://www.indexdata.org/medicare-and-medicaid-programs-cy-2024-payment-policies-under-the-physician-fee-schedule-and-other-changes-to-part-b-payment-and-coverage-policies-medicare-shared-savings-program-requirements-medic-2/)** — `2023-08-07` | `936 Pages`
-- `[`2023-16116`]` **[Medicare Program; FY 2024 Hospice Wage Index and Payment Rate Update, Hospice Conditions of Participation Updates, Hospice Quality Reporting Program Requirements, and Hospice Certifying Physician Provider Enrollment Requirements](https://www.indexdata.org/medicare-program-fy-2024-hospice-wage-index-and-payment-rate-update-hospice-conditions-of-participation-updates-hospice-quality-reporting-program-requirements-and-hospice-certifying-physician-prov/)** — `2023-08-02` | `36 Pages`
 
 ### [Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/food-and-drug-administration/](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
@@ -1445,6 +1444,22 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/defense-ac
 - `[`2023-20800`]` **[Defense Federal Acquisition Regulation Supplement: Replacement of Fluorinated Aqueous Film Forming Foam (DFARS Case 2020-D011)](https://www.indexdata.org/defense-federal-acquisition-regulation-supplement-replacement-of-fluorinated-aqueous-film-forming-foam-dfars-case-2020-d011-2/)** — `2023-09-29` | `4 Pages`
 - `[`2023-17557`]` **[Defense Federal Acquisition Regulation Supplement: Defense Commercial Solutions Opening (DFARS Case 2022-D006)](https://www.indexdata.org/defense-federal-acquisition-regulation-supplement-defense-commercial-solutions-opening-dfars-case-2022-d006/)** — `2023-08-17` | `4 Pages`
 
+### [Drug Enforcement Administration](https://www.indexdata.org/united-states/drug-enforcement-administration/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/drug-enforcement-administration/](https://www.indexdata.org/united-states/drug-enforcement-administration/) | [RSS Feed](https://www.indexdata.org/united-states/drug-enforcement-administration/feed/)
+
+- `[`2023-26694`]` **[Schedules of Controlled Substances: Placement of Nine Specific Fentanyl-Related Substances in Schedule I](https://www.indexdata.org/schedules-of-controlled-substances-placement-of-nine-specific-fentanyl-related-substances-in-schedule-i/)** — `2023-12-07` | `6 Pages`
+- `[`2023-23984`]` **[Controlled Substance Destruction Alternatives to Incineration](https://www.indexdata.org/controlled-substance-destruction-alternatives-to-incineration/)** — `2023-10-31` | `3 Pages`
+- `[`2023-23982`]` **[Schedules of Controlled Substances: Placement of Zuranolone in Schedule IV](https://www.indexdata.org/schedules-of-controlled-substances-placement-of-zuranolone-in-schedule-iv-2/)** — `2023-10-31` | `6 Pages`
+- `[`2023-23927`]` **[Designation of Halides of 4-Anilinopiperidine as List I Chemicals](https://www.indexdata.org/designation-of-halides-of-4-anilinopiperidine-as-list-i-chemicals/)** — `2023-10-31` | `8 Pages`
+- `[`2023-23379`]` **[Schedules of Controlled Substances: Temporary Placement of N-Desethyl Isotonitazene and N-Piperidinyl Etonitazene in Schedule I](https://www.indexdata.org/schedules-of-controlled-substances-temporary-placement-of-n-desethyl-isotonitazene-and-n-piperidinyl-etonitazene-in-schedule-i-2/)** — `2023-10-25` | `5 Pages`
+- `[`2023-23315`]` **[Additions to Listing of Exempt Chemical Mixtures](https://www.indexdata.org/additions-to-listing-of-exempt-chemical-mixtures/)** — `2023-10-23` | `4 Pages`
+- `[`2023-22570`]` **[Propionyl Chloride](https://www.indexdata.org/propionyl-chloride/)** — `2023-10-12` | `4 Pages`
+- `[`2023-22406`]` **[Second Temporary Extension of COVID-19 Telemedicine Flexibilities for Prescription of Controlled Medications](https://www.indexdata.org/second-temporary-extension-of-covid-19-telemedicine-flexibilities-for-prescription-of-controlled-medications/)** — `2023-10-10` | `5 Pages`
+- `[`2023-20439`]` **[Schedules of Controlled Substances: Placement of Ethylphenidate in Schedule I](https://www.indexdata.org/schedules-of-controlled-substances-placement-of-ethylphenidate-in-schedule-i-2/)** — `2023-09-22` | `7 Pages`
+- `[`2023-18885`]` **[Management of Quotas for Controlled Substances and List I Chemicals](https://www.indexdata.org/management-of-quotas-for-controlled-substances-and-list-i-chemicals/)** — `2023-08-31` | `28 Pages`
+- `[`2023-17778`]` **[Schedules of Controlled Substances: Placement of Metonitazene in Schedule I](https://www.indexdata.org/schedules-of-controlled-substances-placement-of-metonitazene-in-schedule-i/)** — `2023-08-18` | `4 Pages`
+- `[`2023-16892`]` **[Dispensing of Narcotic Drugs To Relieve Acute Withdrawal Symptoms of Opioid Use Disorder](https://www.indexdata.org/dispensing-of-narcotic-drugs-to-relieve-acute-withdrawal-symptoms-of-opioid-use-disorder/)** — `2023-08-08` | `7 Pages`
+
 ### [Consumer Product Safety Commission](https://www.indexdata.org/united-states/consumer-product-safety-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/consumer-product-safety-commission/](https://www.indexdata.org/united-states/consumer-product-safety-commission/) | [RSS Feed](https://www.indexdata.org/united-states/consumer-product-safety-commission/feed/)
 
@@ -1459,21 +1474,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/consumer-p
 - `[`2023-20333`]` **[Safety Standard for Button Cell or Coin Batteries and Consumer Products Containing Such Batteries](https://www.indexdata.org/safety-standard-for-button-cell-or-coin-batteries-and-consumer-products-containing-such-batteries-2/)** — `2023-09-21` | `23 Pages`
 - `[`2023-17350`]` **[Ban of Inclined Sleepers for Infants](https://www.indexdata.org/ban-of-inclined-sleepers-for-infants/)** — `2023-08-16` | `6 Pages`
 - `[`2023-17355`]` **[Ban of Crib Bumpers](https://www.indexdata.org/ban-of-crib-bumpers/)** — `2023-08-14` | `3 Pages`
-
-### [Drug Enforcement Administration](https://www.indexdata.org/united-states/drug-enforcement-administration/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/drug-enforcement-administration/](https://www.indexdata.org/united-states/drug-enforcement-administration/) | [RSS Feed](https://www.indexdata.org/united-states/drug-enforcement-administration/feed/)
-
-- `[`2023-23984`]` **[Controlled Substance Destruction Alternatives to Incineration](https://www.indexdata.org/controlled-substance-destruction-alternatives-to-incineration/)** — `2023-10-31` | `3 Pages`
-- `[`2023-23982`]` **[Schedules of Controlled Substances: Placement of Zuranolone in Schedule IV](https://www.indexdata.org/schedules-of-controlled-substances-placement-of-zuranolone-in-schedule-iv-2/)** — `2023-10-31` | `6 Pages`
-- `[`2023-23927`]` **[Designation of Halides of 4-Anilinopiperidine as List I Chemicals](https://www.indexdata.org/designation-of-halides-of-4-anilinopiperidine-as-list-i-chemicals/)** — `2023-10-31` | `8 Pages`
-- `[`2023-23379`]` **[Schedules of Controlled Substances: Temporary Placement of N-Desethyl Isotonitazene and N-Piperidinyl Etonitazene in Schedule I](https://www.indexdata.org/schedules-of-controlled-substances-temporary-placement-of-n-desethyl-isotonitazene-and-n-piperidinyl-etonitazene-in-schedule-i-2/)** — `2023-10-25` | `5 Pages`
-- `[`2023-23315`]` **[Additions to Listing of Exempt Chemical Mixtures](https://www.indexdata.org/additions-to-listing-of-exempt-chemical-mixtures/)** — `2023-10-23` | `4 Pages`
-- `[`2023-22570`]` **[Propionyl Chloride](https://www.indexdata.org/propionyl-chloride/)** — `2023-10-12` | `4 Pages`
-- `[`2023-22406`]` **[Second Temporary Extension of COVID-19 Telemedicine Flexibilities for Prescription of Controlled Medications](https://www.indexdata.org/second-temporary-extension-of-covid-19-telemedicine-flexibilities-for-prescription-of-controlled-medications/)** — `2023-10-10` | `5 Pages`
-- `[`2023-20439`]` **[Schedules of Controlled Substances: Placement of Ethylphenidate in Schedule I](https://www.indexdata.org/schedules-of-controlled-substances-placement-of-ethylphenidate-in-schedule-i-2/)** — `2023-09-22` | `7 Pages`
-- `[`2023-18885`]` **[Management of Quotas for Controlled Substances and List I Chemicals](https://www.indexdata.org/management-of-quotas-for-controlled-substances-and-list-i-chemicals/)** — `2023-08-31` | `28 Pages`
-- `[`2023-17778`]` **[Schedules of Controlled Substances: Placement of Metonitazene in Schedule I](https://www.indexdata.org/schedules-of-controlled-substances-placement-of-metonitazene-in-schedule-i/)** — `2023-08-18` | `4 Pages`
-- `[`2023-16892`]` **[Dispensing of Narcotic Drugs To Relieve Acute Withdrawal Symptoms of Opioid Use Disorder](https://www.indexdata.org/dispensing-of-narcotic-drugs-to-relieve-acute-withdrawal-symptoms-of-opioid-use-disorder/)** — `2023-08-08` | `7 Pages`
 
 ### [Postal Service](https://www.indexdata.org/united-states/postal-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/postal-service/](https://www.indexdata.org/united-states/postal-service/) | [RSS Feed](https://www.indexdata.org/united-states/postal-service/feed/)

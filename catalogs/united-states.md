@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `15,895` across `254` issuing authorities  
+**Total Indexed Dossiers in United States:** `15,899` across `254` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-03 05:57 UTC`
+**Last Automated Sync:** `2026-12-03 06:57 UTC`
 
 ---
 
@@ -18,7 +18,7 @@
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,191` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`916` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`534` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`408` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`412` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`311` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
 - **[Energy Department](https://www.indexdata.org/united-states/energy-department/)** (`261` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/energy-department/) | [RSS Feed](https://www.indexdata.org/united-states/energy-department/feed/)
@@ -270,7 +270,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 15,895)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 15,899)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -285,6 +285,10 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-
 - `[`US-BILLS-119hres1676ih`]` **[H. Res. 1676 (IH) - Supporting the designation of November 2026 as "National Homeless Children and Youth Awareness Month".](https://www.indexdata.org/h-res-1676-ih-supporting-the-designation-of-november-2026-as-national-homeless-children-and-youth-awareness-month/)** — `2026-12-01` | `4 Pages`
 - `[`US-BILLS-119hr185eh`]` **[H.R. 185 (EH) - Epstein Files Transparency Act II](https://www.indexdata.org/h-r-185-eh-epstein-files-transparency-act-ii/)** — `2026-12-01` | `20 Pages`
 - `[`US-BILLS-119hr1669eh`]` **[H.R. 1669 (EH) - An Act To amend the Public Health Service Act to reauthorize the Stop, Observe, Ask, and Respond to Health and Wellness Training Program.](https://www.indexdata.org/h-r-1669-eh-an-act-to-amend-the-public-health-service-act-to-reauthorize-the-stop-observe-ask-and-respond-to-health-and-wellness-training-program/)** — `2026-12-01` | `4 Pages`
+- `[`US-BILLS-119hr11183ih`]` **[H.R. 11183 (IH) - Defense Innovation Act of 2026](https://www.indexdata.org/h-r-11183-ih-defense-innovation-act-of-2026/)** — `2026-12-01` | `2 Pages`
+- `[`US-BILLS-119hr11179ih`]` **[H.R. 11179 (IH) - Affordable Energy Now Act](https://www.indexdata.org/h-r-11179-ih-affordable-energy-now-act/)** — `2026-12-01` | `12 Pages`
+- `[`US-BILLS-119hr11173ih`]` **[H.R. 11173 (IH) - Apollo Space Era Memorial Authorization Act](https://www.indexdata.org/h-r-11173-ih-apollo-space-era-memorial-authorization-act/)** — `2026-12-01` | `3 Pages`
+- `[`US-BILLS-119hr11171ih`]` **[H.R. 11171 (IH) - John Wayne Airport Preservation Act](https://www.indexdata.org/h-r-11171-ih-john-wayne-airport-preservation-act/)** — `2026-12-01` | `5 Pages`
 - `[`US-BILLS-119hr11170ih`]` **[H.R. 11170 (IH) - Protect College Sports Act of 2026](https://www.indexdata.org/h-r-11170-ih-protect-college-sports-act-of-2026/)** — `2026-12-01` | `179 Pages`
 - `[`US-BILLS-119hr11167ih`]` **[H.R. 11167 (IH) - Stamp Out Lung Cancer Act](https://www.indexdata.org/h-r-11167-ih-stamp-out-lung-cancer-act/)** — `2026-12-01` | `3 Pages`
 - `[`US-BILLS-119hr11153ih`]` **[H.R. 11153 (IH) - Protecting Americans from All-Hazards Preparedness Act](https://www.indexdata.org/h-r-11153-ih-protecting-americans-from-all-hazards-preparedness-act/)** — `2026-12-01` | `64 Pages`
@@ -612,10 +616,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-
 - `[`US-CHRG-119hhrg64154`]` **[Serial No. 119-69 - SAFEGUARDING MAIN STREET: COMBATING FRAUD AND EXPLOITATION IN OUR CAPITAL MARKETS](https://www.indexdata.org/serial-no-119-69-safeguarding-main-street-combating-fraud-and-exploitation-in-our-capital-markets/)** — `2026-10-19` | `118 Pages`
 - `[`US-CHRG-119hhrg65550`]` **[Serial No. 119-21 - AGRICULTURAL PERSPECTIVES ON THE FUTURE OF THE USMCA](https://www.indexdata.org/serial-no-119-21-agricultural-perspectives-on-the-future-of-the-usmca/)** — `2026-10-16` | `132 Pages`
 - `[`US-CRPT-119hrpt841`]` **[H. Rept. 119-841](https://www.indexdata.org/h-rept-119-841/)** — `2026-10-15` | `10 Pages`
-- `[`US-CRPT-119hrpt840`]` **[H. Rept. 119-840](https://www.indexdata.org/h-rept-119-840/)** — `2026-10-15` | `13 Pages`
-- `[`US-CRPT-119hrpt834`]` **[H. Rept. 119-834](https://www.indexdata.org/h-rept-119-834/)** — `2026-10-15` | `14 Pages`
-- `[`US-CRPT-119hrpt1`]` **[H. Rept. 119-1](https://www.indexdata.org/h-rept-119-1/)** — `2026-10-15` | `4 Pages`
-- `[`US-CHRG-119hhrg64650`]` **[Serial No. 119-19 - HEARING FOR THE PURPOSE OF RECEIVING TESTIMONY FROM THE HONORABLE MICHAEL S. SELIG, CHAIRMAN, U.S. COMMODITY FUTURES TRADING COMMISSION](https://www.indexdata.org/serial-no-119-19-hearing-for-the-purpose-of-receiving-testimony-from-the-honorable-michael-s-selig-chairman-u-s-commodity-futures-trading-commission/)** — `2026-10-15` | `161 Pages`
 
 ### [United States Senate](https://www.indexdata.org/united-states/united-states-senate/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/united-states-senate/](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
