@@ -4,15 +4,15 @@
 **Canonical Jurisdiction Archive Hub:** [https://www.indexdata.org/international/](https://www.indexdata.org/international/)  
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/international/feed/](https://www.indexdata.org/international/feed/)  
 **Governing Open-Government Framework:** *WB OA Policy / CC BY 3.0 IGO & CC BY 4.0*  
-**Total Indexed Dossiers in International:** `1,472` across `29` issuing authorities  
-**Last Automated Sync:** `2026-12-03 22:05 UTC`
+**Total Indexed Dossiers in International:** `1,473` across `29` issuing authorities  
+**Last Automated Sync:** `2026-12-03 22:58 UTC`
 
 ---
 
 ## Issuing Authorities in International (29 Authorities)
 
 - **[European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)** (`290` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/) | [Wikidata `Q1377617`](https://www.wikidata.org/wiki/Q1377617)
-- **[World Bank](https://www.indexdata.org/international/world-bank/)** (`246` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/) | [Wikidata `Q7164`](https://www.wikidata.org/wiki/Q7164)
+- **[World Bank](https://www.indexdata.org/international/world-bank/)** (`247` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/) | [Wikidata `Q7164`](https://www.wikidata.org/wiki/Q7164)
 - **[Food and Agriculture Organization (FAO)](https://www.indexdata.org/international/food-and-agriculture-organization-fao/)** (`232` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao/feed/) | [Wikidata `Q82151`](https://www.wikidata.org/wiki/Q82151)
 - **[European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/)** (`123` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/feed/) | [Wikidata `Q806640`](https://www.wikidata.org/wiki/Q806640)
 - **[European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)** (`120` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/) | [Wikidata `Q899683`](https://www.wikidata.org/wiki/Q899683)
@@ -43,7 +43,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,472 of 1,472)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,473 of 1,473)
 
 ### [European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-securities-and-markets-authority-esma/](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/)
@@ -342,6 +342,7 @@ Canonical Authority Archive: [https://www.indexdata.org/international/european-s
 ### [World Bank](https://www.indexdata.org/international/world-bank/)
 Canonical Authority Archive: [https://www.indexdata.org/international/world-bank/](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/)
 
+- `[`WB-WPS-11511`]` **[Trapped in Inequality: Structural Transformation, Distribution and Redistribution in Sub-Saharan Africa](https://www.indexdata.org/trapped-in-inequality-structural-transformation-distribution-and-redistribution-in-sub-saharan-africa/)** — `2026-12-03` | `37 Pages`
 - `[`WB-WDS-40142720`]` **[Labor Management Plan NORTHEASTERN ROAD-CORRIDOR ASSET MANAGEMENT PROJECT 2 (P514937)](https://www.indexdata.org/labor-management-plan-northeastern-road-corridor-asset-management-project-2-p514937/)** — `2026-12-03` | `48 Pages`
 - `[`WB-WDS-217914`]` **[Adaptable Policies in a Demographically Dynamic World Note 05](https://www.indexdata.org/adaptable-policies-in-a-demographically-dynamic-world-note-05/)** — `2026-12-03` | `15 Pages`
 - `[`WB-WDS-217913`]` **[Financing Old Age – Who Picks Up the Bill? Note 04](https://www.indexdata.org/financing-old-age-who-picks-up-the-bill-note-04/)** — `2026-12-03` | `22 Pages`

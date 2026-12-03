@@ -5,14 +5,14 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/france/feed/](https://www.indexdata.org/france/feed/)  
 **Wikidata Sovereign Entity:** [`Q142`](https://www.wikidata.org/wiki/Q142)  
 **Governing Open-Government Framework:** *CRPA Art. L321-1 to L323-7 / Loi n° 2016-1321*  
-**Total Indexed Dossiers in France:** `827` across `20` issuing authorities  
-**Last Automated Sync:** `2026-12-03 22:05 UTC`
+**Total Indexed Dossiers in France:** `831` across `20` issuing authorities  
+**Last Automated Sync:** `2026-12-03 22:58 UTC`
 
 ---
 
 ## Issuing Authorities in France (20 Authorities)
 
-- **[Financial Markets Authority (Autorité des marchés financiers - AMF)](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/)** (`518` dossiers) — [Authority Archive](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/) | [RSS Feed](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/feed/)
+- **[Financial Markets Authority (Autorité des marchés financiers - AMF)](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/)** (`522` dossiers) — [Authority Archive](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/) | [RSS Feed](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/feed/)
 - **[French Agricultural Research Centre for International Development (CIRAD)](https://www.indexdata.org/france/french-agricultural-research-centre-for-international-development-cirad/)** (`57` dossiers) — [Authority Archive](https://www.indexdata.org/france/french-agricultural-research-centre-for-international-development-cirad/) | [RSS Feed](https://www.indexdata.org/france/french-agricultural-research-centre-for-international-development-cirad/feed/)
 - **[Banque de France](https://www.indexdata.org/france/banque-de-france/)** (`35` dossiers) — [Authority Archive](https://www.indexdata.org/france/banque-de-france/) | [RSS Feed](https://www.indexdata.org/france/banque-de-france/feed/)
 - **[National Institute of Statistics and Economic Studies (INSEE)](https://www.indexdata.org/france/national-institute-of-statistics-and-economic-studies-insee/)** (`34` dossiers) — [Authority Archive](https://www.indexdata.org/france/national-institute-of-statistics-and-economic-studies-insee/) | [RSS Feed](https://www.indexdata.org/france/national-institute-of-statistics-and-economic-studies-insee/feed/)
@@ -35,7 +35,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–827 of 827)
+## Indexed Statutory & Regulatory Dossiers (Records 1–831 of 831)
 
 ### [Financial Markets Authority (Autorité des marchés financiers - AMF)](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/)
 Canonical Authority Archive: [https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/) | [RSS Feed](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/feed/)
@@ -45,8 +45,10 @@ Canonical Authority Archive: [https://www.indexdata.org/france/financial-markets
 - `[`FR-INFOFI-170455_20261203`]` **[Inside Information / Other news releases](https://www.indexdata.org/inside-information-other-news-releases-78/)** — `2026-12-03` | `2 Pages`
 - `[`FR-INFOFI-170445_20261203`]` **[Inside Information / Other news releases](https://www.indexdata.org/inside-information-other-news-releases-79/)** — `2026-12-03` | `3 Pages`
 - `[`FR-INFOFI-170441_20261203`]` **[Inside Information / Other news releases](https://www.indexdata.org/inside-information-other-news-releases-77/)** — `2026-12-03` | `3 Pages`
+- `[`FR-INFOFI-170423_20261203`]` **[Inside Information / Other news releases](https://www.indexdata.org/inside-information-other-news-releases-80/)** — `2026-12-03` | `3 Pages`
 - `[`FR-INFOFI-116800_20261203`]` **[Plesio communication — Inside Information](https://www.indexdata.org/plesio-communication-inside-information/)** — `2026-12-03` | `2 Pages`
 - `[`FR-INFOFI-116795_20261203`]` **[Tonner Drones Completes Acquisition of Azur Drones — Inside Information](https://www.indexdata.org/tonner-drones-completes-acquisition-of-azur-drones-inside-information/)** — `2026-12-03` | `2 Pages`
+- `[`FR-INFOFI-116776_20261203`]` **[EQUASENS ANNOUNCES ITS 2027 FINANCIAL CALENDAR — Inside Information](https://www.indexdata.org/equasens-announces-its-2027-financial-calendar-inside-information/)** — `2026-12-03` | `2 Pages`
 - `[`FR-INFOFI-116763_20261203`]` **[Renewal of Benjamin Smith's Term as Group Chief Executive Officer — Inside Information](https://www.indexdata.org/renewal-of-benjamin-smiths-term-as-group-chief-executive-officer-inside-information/)** — `2026-12-03` | `2 Pages`
 - `[`FR-INFOFI-116762_20261203`]` **[HighCo: SHAREHOLDING — Total number of voting rights and capital](https://www.indexdata.org/highco-shareholding-total-number-of-voting-rights-and-capital-2/)** — `2026-12-03` | `2 Pages`
 - `[`FR-INFOFI-116654_20261203`]` **[STMicroelectronics to expand silicon-photonics design and development capabilities with the acquisition of PICadvanced — Inside Information](https://www.indexdata.org/stmicroelectronics-to-expand-silicon-photonics-design-and-development-capabilities-with-the-acquisition-of-picadvanced-inside-information/)** — `2026-12-03` | `2 Pages`
@@ -57,6 +59,8 @@ Canonical Authority Archive: [https://www.indexdata.org/france/financial-markets
 - `[`FR-INFOFI-083897_20261203`]` **[AMA unveils XpertEye Monitoring Station, bringing artificial intelligence to industrial performance — Inside Information](https://www.indexdata.org/ama-unveils-xperteye-monitoring-station-bringing-artificial-intelligence-to-industrial-performance-inside-information/)** — `2026-12-03` | `2 Pages`
 - `[`FR-INFOFI-083894_20261203`]` **[Saint-Gobain reinforces its leadership in India with major manufacturing investments — Inside Information](https://www.indexdata.org/saint-gobain-reinforces-its-leadership-in-india-with-major-manufacturing-investments-inside-information/)** — `2026-12-03` | `2 Pages`
 - `[`FR-INFOFI-083891_20261203`]` **[Safran to acquire 70.1% stake in THEON, with intention to acquire full ownership — Inside Information](https://www.indexdata.org/safran-to-acquire-70-1-stake-in-theon-with-intention-to-acquire-full-ownership-inside-information/)** — `2026-12-03` | `8 Pages`
+- `[`FR-INFOFI-082549_20261203`]` **[Prodways Group completes the sale of its Materials business to Pac-Dent — Inside Information](https://www.indexdata.org/prodways-group-completes-the-sale-of-its-materials-business-to-pac-dent-inside-information/)** — `2026-12-03` | `2 Pages`
+- `[`FR-INFOFI-082548_20261203`]` **[2026-2027 FIRST-HALF RESULTS: RECURRING OPERATING MARGIN OF 11.6%, IN LINE WITH EXPECTATIONS - ROBUST FINANCIAL STRUCTURE — Inside Information](https://www.indexdata.org/2026-2027-first-half-results-recurring-operating-margin-of-11-6-in-line-with-expectations-robust-financial-structure-inside-information/)** — `2026-12-03` | `7 Pages`
 - `[`FR-INFOFI-008981_20261203`]` **[Carvolix Secures Nearly €2 Million in Government funding for ARTEDRONE, Its AI-Driven Magnetic Mini-Robot for stroke treatment, Under the France 2030 Plan — Inside Information](https://www.indexdata.org/carvolix-secures-nearly-e2-million-in-government-funding-for-artedrone-its-ai-driven-magnetic-mini-robot-for-stroke-treatment-under-the-france-2030-plan-inside-information/)** — `2026-12-03` | `3 Pages`
 - `[`FR-INFOFI-008978_20261203`]` **[Carvolix Successfully Raises €20 Million in Private Placement, Backed by Its Strategic Shareholders and New Institutional Investors — Inside Information](https://www.indexdata.org/carvolix-successfully-raises-e20-million-in-private-placement-backed-by-its-strategic-shareholders-and-new-institutional-investors-inside-information/)** — `2026-12-03` | `7 Pages`
 - `[`FR-INFOFI-170439_20261202`]` **[Inside Information / Operations of the issuer (acquisitions, sales...)](https://www.indexdata.org/inside-information-operations-of-the-issuer-acquisitions-sales-5/)** — `2026-12-02` | `6 Pages`
@@ -919,7 +923,7 @@ Canonical Authority Archive: [https://www.indexdata.org/france/french-research-i
 ### [Directorate of Legal and Administrative Information (Direction de l'information légale et administrative - DILA)](https://www.indexdata.org/france/directorate-of-legal-and-administrative-information-direction-de-l-information-l-gale-et-administrative-dila/)
 Canonical Authority Archive: [https://www.indexdata.org/france/directorate-of-legal-and-administrative-information-direction-de-l-information-l-gale-et-administrative-dila/](https://www.indexdata.org/france/directorate-of-legal-and-administrative-information-direction-de-l-information-l-gale-et-administrative-dila/) | [RSS Feed](https://www.indexdata.org/france/directorate-of-legal-and-administrative-information-direction-de-l-information-l-gale-et-administrative-dila/feed/)
 
-- `[`FR-DILA-ANN-api-lannuaire-administration-locale-competence-geographique-documentation_technique_api_annuaire_administration_competence_geographique_pdf`]` **[api-lannuaire-administration-locale-competence-geographique — Documentation-technique-API-Annuaire-administration-competence-geographique](https://www.indexdata.org/api-lannuaire-administration-locale-competence-geographique-documentation-technique-api-annuaire-administration-competence-geographique-518/)** — `2024-03-26` | `7 Pages`
+- `[`FR-DILA-ANN-api-lannuaire-administration-locale-competence-geographique-documentation_technique_api_annuaire_administration_competence_geographique_pdf`]` **[api-lannuaire-administration-locale-competence-geographique — Documentation-technique-API-Annuaire-administration-competence-geographique](https://www.indexdata.org/api-lannuaire-administration-locale-competence-geographique-documentation-technique-api-annuaire-administration-competence-geographique-519/)** — `2024-03-26` | `7 Pages`
 - `[`FR-DILA-ANN-api-lannuaire-administration-documentation_technique_api_annuaire_de_l_administration_pdf`]` **[api-lannuaire-administration — Documentation-technique-API-Annuaire-de-l-administration](https://www.indexdata.org/api-lannuaire-administration-documentation-technique-api-annuaire-de-l-administration/)** — `2023-12-11` | `9 Pages`
 
 ### [French Agency for Ecological Transition (Agence de la transition écologique - ADEME)](https://www.indexdata.org/france/french-agency-for-ecological-transition-agence-de-la-transition-cologique-ademe/)
