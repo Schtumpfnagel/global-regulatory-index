@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `3,653` across `109` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `3,654` across `109` issuing authorities  
 **Catalog Volumes:** [Part 1](united-kingdom.md) | **[Part 2 (Current)]** | [Part 3](united-kingdom-part-3.md)  
-**Last Automated Sync:** `2026-12-03 00:31 UTC`
+**Last Automated Sync:** `2026-12-03 01:42 UTC`
 
 ---
 
@@ -31,7 +31,7 @@
 - **[Ministry of Defence](https://www.indexdata.org/united-kingdom/ministry-of-defence/)** (`87` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ministry-of-defence/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-defence/feed/)
 - **[Department for Work and Pensions](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/)** (`80` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/feed/)
 - **[HM Government](https://www.indexdata.org/united-kingdom/hm-government/)** (`67` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government/feed/)
-- **[Department for Environment, Food & Rural Affairs](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/)** (`49` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/feed/)
+- **[Department for Environment, Food & Rural Affairs](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/)** (`50` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/feed/)
 - **[Animal and Plant Health Agency](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/)** (`48` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/feed/)
 - **[Marine Management Organisation](https://www.indexdata.org/united-kingdom/marine-management-organisation/)** (`35` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/marine-management-organisation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/marine-management-organisation/feed/)
 - **[Foreign, Commonwealth & Development Office](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/)** (`34` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/feed/)
@@ -125,7 +125,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 3,653)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 3,654)
 
 ### [HM Government Legislation](https://www.indexdata.org/united-kingdom/hm-government-legislation/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-government-legislation/](https://www.indexdata.org/united-kingdom/hm-government-legislation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government-legislation/feed/)
@@ -482,7 +482,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-govern
 - `[`UKSI-2025-8`]` **[The Council Tax (Demand Notices and Prescribed Classes of Dwellings) (England) (Amendment) Regulations 2025](https://www.indexdata.org/the-council-tax-demand-notices-and-prescribed-classes-of-dwellings-england-amendment-regulations-2025/)** — `2025-01-07` | `4 Pages`
 - `[`UKSI-2025-11`]` **[The Public Lending Right Scheme 1982 (Commencement of Variation) Order 2025](https://www.indexdata.org/the-public-lending-right-scheme-1982-commencement-of-variation-order-2025/)** — `2025-01-07` | `2 Pages`
 - `[`UKSI-2024-1384`]` **[The Net Zero Teesside (Correction) Order 2024](https://www.indexdata.org/the-net-zero-teesside-correction-order-2024/)** — `2024-12-20` | `8 Pages`
-- `[`UKSI-2024-1391`]` **[The Rivenhall Generating Station Extension Order 2024](https://www.indexdata.org/the-rivenhall-generating-station-extension-order-2024/)** — `2024-12-19` | `8 Pages`
 
 ### [HM Treasury](https://www.indexdata.org/united-kingdom/hm-treasury/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-treasury/](https://www.indexdata.org/united-kingdom/hm-treasury/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-treasury/feed/)
@@ -1597,6 +1596,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/courts-an
 ### [Animal and Plant Health Agency](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/feed/)
 
+- `[`UK-DGOV-e769d17f-71f-fa80ac4c-1f4`]` **[List of Type 2 (Long Journey) Authorised Transporters — Authorised Transporters March 2025](https://www.indexdata.org/list-of-type-2-long-journey-authorised-transporters-authorised-transporters-march-2025/)** — `2026-11-04` | `44 Pages`
 - `[`UK-DGOV-e769d17f-71f-f109179d-ed0`]` **[List of Type 2 (Long Journey) Authorised Transporters — Authorised Transporters April 2025](https://www.indexdata.org/list-of-type-2-long-journey-authorised-transporters-authorised-transporters-april-2025/)** — `2026-11-04` | `45 Pages`
 - `[`UK-DGOV-e769d17f-71f-ec741305-425`]` **[List of Type 2 (Long Journey) Authorised Transporters — Authorised Transporters January 2024](https://www.indexdata.org/list-of-type-2-long-journey-authorised-transporters-authorised-transporters-january-2024/)** — `2026-11-04` | `43 Pages`
 - `[`UK-DGOV-e769d17f-71f-ea33aae8-465`]` **[List of Type 2 (Long Journey) Authorised Transporters — Authorised Transporters October 2022](https://www.indexdata.org/list-of-type-2-long-journey-authorised-transporters-authorised-transporters-october-2022/)** — `2026-11-04` | `42 Pages`
