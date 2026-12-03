@@ -5,14 +5,14 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/austria/feed/](https://www.indexdata.org/austria/feed/)  
 **Wikidata Sovereign Entity:** [`Q40`](https://www.wikidata.org/wiki/Q40)  
 **Governing Open-Government Framework:** *UrhG § 7 / IWG 2022 / CC BY 4.0*  
-**Total Indexed Dossiers in Austria:** `215` across `27` issuing authorities  
-**Last Automated Sync:** `2026-12-03 18:26 UTC`
+**Total Indexed Dossiers in Austria:** `217` across `27` issuing authorities  
+**Last Automated Sync:** `2026-12-03 19:08 UTC`
 
 ---
 
 ## Issuing Authorities in Austria (27 Authorities)
 
-- **[Austrian Academy of Sciences (Österreichische Akademie der Wissenschaften - ÖAW)](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/)** (`68` dossiers) — [Authority Archive](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/) | [RSS Feed](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/feed/)
+- **[Austrian Academy of Sciences (Österreichische Akademie der Wissenschaften - ÖAW)](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/)** (`70` dossiers) — [Authority Archive](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/) | [RSS Feed](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/feed/)
 - **[Federal Chancellery of Austria (Bundeskanzleramt)](https://www.indexdata.org/austria/federal-chancellery-of-austria-bundeskanzleramt/)** (`48` dossiers) — [Authority Archive](https://www.indexdata.org/austria/federal-chancellery-of-austria-bundeskanzleramt/) | [RSS Feed](https://www.indexdata.org/austria/federal-chancellery-of-austria-bundeskanzleramt/feed/)
 - **[Austrian National Public Health Institute (Gesundheit Österreich GmbH - GÖG)](https://www.indexdata.org/austria/austrian-national-public-health-institute-gesundheit-sterreich-gmbh-g-g/)** (`32` dossiers) — [Authority Archive](https://www.indexdata.org/austria/austrian-national-public-health-institute-gesundheit-sterreich-gmbh-g-g/) | [RSS Feed](https://www.indexdata.org/austria/austrian-national-public-health-institute-gesundheit-sterreich-gmbh-g-g/feed/)
 - **[Oesterreichische Nationalbank (OeNB)](https://www.indexdata.org/austria/oesterreichische-nationalbank-oenb/)** (`23` dossiers) — [Authority Archive](https://www.indexdata.org/austria/oesterreichische-nationalbank-oenb/) | [RSS Feed](https://www.indexdata.org/austria/oesterreichische-nationalbank-oenb/feed/)
@@ -42,13 +42,14 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–215 of 215)
+## Indexed Statutory & Regulatory Dossiers (Records 1–217 of 217)
 
 ### [Austrian Academy of Sciences (Österreichische Akademie der Wissenschaften - ÖAW)](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/)
 Canonical Authority Archive: [https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/) | [RSS Feed](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/feed/)
 
 - `[`AT-STAT-OEAW-W7222436159`]` **[Autophagy-Related Genetic Variants Are Associated with Prostate Cancer Susceptibility and Immune and Inflammatory Phenotypes](https://www.indexdata.org/autophagy-related-genetic-variants-are-associated-with-prostate-cancer-susceptibility-and-immune-and-inflammatory-phenotypes/)** — `2026-12-02` | `23 Pages`
 - `[`AT-STAT-OEAW-W7166691243`]` **[Photonic violation of Wigner’s inequality](https://www.indexdata.org/photonic-violation-of-wigners-inequality/)** — `2026-12-02` | `10 Pages`
+- `[`AT-STAT-OEAW-W7241959658`]` **[From gray platelet syndrome to CTLA-4 immune-dysregulation: first experience with abatacept in NBEAL2 deficiency](https://www.indexdata.org/from-gray-platelet-syndrome-to-ctla-4-immune-dysregulation-first-experience-with-abatacept-in-nbeal2-deficiency/)** — `2026-12-01` | `15 Pages`
 - `[`AT-STAT-OEAW-W7163877609`]` **[Spatial and hierarchical strain partitioning across the mouse Achilles tendon enthesis](https://www.indexdata.org/spatial-and-hierarchical-strain-partitioning-across-the-mouse-achilles-tendon-enthesis/)** — `2026-12-01` | `37 Pages`
 - `[`AT-STAT-OEAW-W7241984012`]` **[Between Semantic Vision and Archaeological Practice: Institutional Conditions for Sustainable Semantic Integration – Evidence from the Austrian Archaeological Institute](https://www.indexdata.org/between-semantic-vision-and-archaeological-practice-institutional-conditions-for-sustainable-semantic-integration-evidence-from-the-austrian-archaeological-institute/)** — `2026-11-30` | `15 Pages`
 - `[`AT-STAT-OEAW-W7165667758`]` **[Collective Enhancement in Sideband Cooling of Ion Crystals](https://www.indexdata.org/collective-enhancement-in-sideband-cooling-of-ion-crystals/)** — `2026-11-30` | `12 Pages`
@@ -66,6 +67,7 @@ Canonical Authority Archive: [https://www.indexdata.org/austria/austrian-academy
 - `[`AT-STAT-OEAW-W7237000003`]` **[Full Rank and Stable Sampling of $\tanh$ Networks](https://www.indexdata.org/full-rank-and-stable-sampling-of-tanh-networks/)** — `2026-11-19` | `32 Pages`
 - `[`AT-STAT-OEAW-W7236685336`]` **[Mitigating brittleness in ceramics via transformation- and twinning-induced plasticity](https://www.indexdata.org/mitigating-brittleness-in-ceramics-via-transformation-and-twinning-induced-plasticity/)** — `2026-11-19` | `14 Pages`
 - `[`AT-STAT-OEAW-W7236778432`]` **[Qubit-qumode simulation of molecular torsion in photoisomerization](https://www.indexdata.org/qubit-qumode-simulation-of-molecular-torsion-in-photoisomerization/)** — `2026-11-17` | `24 Pages`
+- `[`AT-STAT-OEAW-W7234851986`]` **[Ideology, Liminality, and the Perils and Pleasures of Researching Zaydis: A View from Yemen](https://www.indexdata.org/ideology-liminality-and-the-perils-and-pleasures-of-researching-zaydis-a-view-from-yemen/)** — `2026-11-17` | `12 Pages`
 - `[`AT-STAT-OEAW-W7235678847`]` **[Sumsets modulo ideals: Baire category and descriptive complexity](https://www.indexdata.org/sumsets-modulo-ideals-baire-category-and-descriptive-complexity/)** — `2026-11-16` | `15 Pages`
 - `[`AT-STAT-OEAW-W7234048296`]` **[Wastewater sequence data reveal national and cross-border virus transmission dynamics](https://www.indexdata.org/wastewater-sequence-data-reveal-national-and-cross-border-virus-transmission-dynamics/)** — `2026-11-16` | `19 Pages`
 - `[`AT-STAT-OEAW-W7233822514`]` **[Trapping more seeing more, benchmarking a new trap column for low-input proteomics](https://www.indexdata.org/trapping-more-seeing-more-benchmarking-a-new-trap-column-for-low-input-proteomics/)** — `2026-11-16` | `26 Pages`

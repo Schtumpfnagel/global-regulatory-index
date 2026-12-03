@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `3,684` across `110` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `3,685` across `110` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-kingdom-part-2.md) | [Part 3](united-kingdom-part-3.md)  
-**Last Automated Sync:** `2026-12-03 18:26 UTC`
+**Last Automated Sync:** `2026-12-03 19:08 UTC`
 
 ---
 
@@ -24,7 +24,7 @@
 - **[Department for Environment, Food and Rural Affairs](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/)** (`146` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/feed/)
 - **[Department for Energy Security and Net Zero](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/)** (`133` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/feed/)
 - **[Department for Business and Trade](https://www.indexdata.org/united-kingdom/department-for-business-and-trade/)** (`119` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-business-and-trade/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-business-and-trade/feed/)
-- **[Department of Health and Social Care](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/)** (`102` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/feed/)
+- **[Department of Health and Social Care](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/)** (`103` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/feed/)
 - **[Traffic Commissioners for Great Britain](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/)** (`97` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/) | [RSS Feed](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/feed/)
 - **[Environment Agency](https://www.indexdata.org/united-kingdom/environment-agency/)** (`92` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/environment-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/environment-agency/feed/)
 - **[Ministry of Justice](https://www.indexdata.org/united-kingdom/ministry-of-justice/)** (`89` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ministry-of-justice/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-justice/feed/)
@@ -126,7 +126,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 3,684)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 3,685)
 
 ### [HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
@@ -1515,6 +1515,21 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/veterinar
 - `[`UK-GOV-89bf753b-f286-4b5f-90ee-08e8b46dc2ad-2`]` **[VMD Published Standards 2026 to 2027: Monitoring performance — Performance Report Summary - September 2026](https://www.indexdata.org/vmd-published-standards-2026-to-2027-monitoring-performance-performance-report-summary-september-2026/)** — `2026-11-09` | `4 Pages`
 - `[`UK-GOV-89bf753b-f286-4b5f-90ee-08e8b46dc2ad-1`]` **[VMD Published Standards 2026 to 2027: Monitoring performance — Performance Report Summary - October 2026](https://www.indexdata.org/vmd-published-standards-2026-to-2027-monitoring-performance-performance-report-summary-october-2026/)** — `2026-11-09` | `4 Pages`
 
+### [Department of Health and Social Care](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/feed/)
+
+- `[`UKSI-2026-1268`]` **[The Care and Support (Charging and Assessment of Resources) (Amendment) (No. 3) Regulations 2026](https://www.indexdata.org/the-care-and-support-charging-and-assessment-of-resources-amendment-no-3-regulations-2026/)** — `2026-12-03` | `2 Pages`
+- `[`UKSI-2026-1247`]` **[The Sandwell and West Birmingham Hospitals National Health Service Trust (Establishment) and the City Hospital National Health Service Trust and Sandwell Healthcare National Health Service Trust (Dissolution) (Amendment) Order 2026](https://www.indexdata.org/the-sandwell-and-west-birmingham-hospitals-national-health-service-trust-establishment-and-the-city-hospital-national-health-service-trust-and-sandwell-healthcare-national-health-service-trust-diss/)** — `2026-11-23` | `4 Pages`
+- `[`UK-GOV-8b9ebcf2-78a8-415a-9f0f-d0ea14318435-1`]` **[DHSC annual report and accounts: 2025 to 2026 — DHSC annual report and accounts: 2025 to 2026 (print ready)](https://www.indexdata.org/dhsc-annual-report-and-accounts-2025-to-2026-dhsc-annual-report-and-accounts-2025-to-2026-print-ready/)** — `2026-11-17` | `361 Pages`
+- `[`UK-GOV-5f54e968-7631-11e4-a3cb-005056011aef-6`]` **[Working for DHSC — Working group members candidate information pack](https://www.indexdata.org/working-for-dhsc-working-group-members-candidate-information-pack/)** — `2026-11-17` | `16 Pages`
+- `[`UK-GOV-5f54e968-7631-11e4-a3cb-005056011aef-5`]` **[Working for DHSC — Chair of the IAPs for Part IX of the Drug Tariff candidate information pack](https://www.indexdata.org/working-for-dhsc-chair-of-the-iaps-for-part-ix-of-the-drug-tariff-candidate-information-pack/)** — `2026-11-17` | `14 Pages`
+- `[`UK-GOV-5f54e968-7631-11e4-a3cb-005056011aef-4`]` **[Working for DHSC — COMEAP members candidate information pack](https://www.indexdata.org/working-for-dhsc-comeap-members-candidate-information-pack/)** — `2026-11-17` | `17 Pages`
+- `[`UK-GOV-5f54e968-7631-11e4-a3cb-005056011aef-3`]` **[Working for DHSC — UKAP layperson candidate information pack](https://www.indexdata.org/working-for-dhsc-ukap-layperson-candidate-information-pack/)** — `2026-11-17` | `16 Pages`
+- `[`UK-GOV-5f54e968-7631-11e4-a3cb-005056011aef-2`]` **[Working for DHSC — Monitoring form](https://www.indexdata.org/working-for-dhsc-monitoring-form/)** — `2026-11-17` | `16 Pages`
+- `[`UK-GOV-5f54e968-7631-11e4-a3cb-005056011aef-1`]` **[Working for DHSC — APRHAI members candidate information pack](https://www.indexdata.org/working-for-dhsc-aprhai-members-candidate-information-pack/)** — `2026-11-17` | `17 Pages`
+- `[`UKSI-2026-1184`]` **[The National Health Service (Pharmaceutical and Local Pharmaceutical Services) (Amendment) (No. 3) Regulations 2026](https://www.indexdata.org/the-national-health-service-pharmaceutical-and-local-pharmaceutical-services-amendment-no-3-regulations-2026/)** — `2026-11-11` | `8 Pages`
+- `[`UK-GOV-c1dcb42a-b78b-44da-a00b-cafbf6d11044-1`]` **[Free sugars in processed fruit and vegetables: SACN statement — Free sugars in processed fruit and vegetables: SACN statement - full report](https://www.indexdata.org/free-sugars-in-processed-fruit-and-vegetables-sacn-statement-free-sugars-in-processed-fruit-and-vegetables-sacn-statement-full-report/)** — `2026-11-10` | `63 Pages`
+
 ### [Driver and Vehicle Standards Agency](https://www.indexdata.org/united-kingdom/driver-and-vehicle-standards-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/driver-and-vehicle-standards-agency/](https://www.indexdata.org/united-kingdom/driver-and-vehicle-standards-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/driver-and-vehicle-standards-agency/feed/)
 
@@ -1573,20 +1588,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 - `[`UK-GOV-05d317a6-56f3-47cf-9a1f-7f2660ecd9fe-3`]` **[Voluntary carbon and nature markets: raising integrity — Voluntary carbon and nature markets: raising integrity - summary of responses](https://www.indexdata.org/voluntary-carbon-and-nature-markets-raising-integrity-voluntary-carbon-and-nature-markets-raising-integrity-summary-of-responses/)** — `2026-11-12` | `64 Pages`
 - `[`UK-GOV-05d317a6-56f3-47cf-9a1f-7f2660ecd9fe-2`]` **[Voluntary carbon and nature markets: raising integrity — Voluntary carbon and nature markets: raising integrity - government response](https://www.indexdata.org/voluntary-carbon-and-nature-markets-raising-integrity-voluntary-carbon-and-nature-markets-raising-integrity-government-response/)** — `2026-11-12` | `35 Pages`
 - `[`UK-GOV-05d317a6-56f3-47cf-9a1f-7f2660ecd9fe-1`]` **[Voluntary carbon and nature markets: raising integrity — Voluntary carbon and nature markets: raising integrity - consultation document](https://www.indexdata.org/voluntary-carbon-and-nature-markets-raising-integrity-voluntary-carbon-and-nature-markets-raising-integrity-consultation-document/)** — `2026-11-12` | `73 Pages`
-
-### [Department of Health and Social Care](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/)
-Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/feed/)
-
-- `[`UKSI-2026-1247`]` **[The Sandwell and West Birmingham Hospitals National Health Service Trust (Establishment) and the City Hospital National Health Service Trust and Sandwell Healthcare National Health Service Trust (Dissolution) (Amendment) Order 2026](https://www.indexdata.org/the-sandwell-and-west-birmingham-hospitals-national-health-service-trust-establishment-and-the-city-hospital-national-health-service-trust-and-sandwell-healthcare-national-health-service-trust-diss/)** — `2026-11-23` | `4 Pages`
-- `[`UK-GOV-8b9ebcf2-78a8-415a-9f0f-d0ea14318435-1`]` **[DHSC annual report and accounts: 2025 to 2026 — DHSC annual report and accounts: 2025 to 2026 (print ready)](https://www.indexdata.org/dhsc-annual-report-and-accounts-2025-to-2026-dhsc-annual-report-and-accounts-2025-to-2026-print-ready/)** — `2026-11-17` | `361 Pages`
-- `[`UK-GOV-5f54e968-7631-11e4-a3cb-005056011aef-6`]` **[Working for DHSC — Working group members candidate information pack](https://www.indexdata.org/working-for-dhsc-working-group-members-candidate-information-pack/)** — `2026-11-17` | `16 Pages`
-- `[`UK-GOV-5f54e968-7631-11e4-a3cb-005056011aef-5`]` **[Working for DHSC — Chair of the IAPs for Part IX of the Drug Tariff candidate information pack](https://www.indexdata.org/working-for-dhsc-chair-of-the-iaps-for-part-ix-of-the-drug-tariff-candidate-information-pack/)** — `2026-11-17` | `14 Pages`
-- `[`UK-GOV-5f54e968-7631-11e4-a3cb-005056011aef-4`]` **[Working for DHSC — COMEAP members candidate information pack](https://www.indexdata.org/working-for-dhsc-comeap-members-candidate-information-pack/)** — `2026-11-17` | `17 Pages`
-- `[`UK-GOV-5f54e968-7631-11e4-a3cb-005056011aef-3`]` **[Working for DHSC — UKAP layperson candidate information pack](https://www.indexdata.org/working-for-dhsc-ukap-layperson-candidate-information-pack/)** — `2026-11-17` | `16 Pages`
-- `[`UK-GOV-5f54e968-7631-11e4-a3cb-005056011aef-2`]` **[Working for DHSC — Monitoring form](https://www.indexdata.org/working-for-dhsc-monitoring-form/)** — `2026-11-17` | `16 Pages`
-- `[`UK-GOV-5f54e968-7631-11e4-a3cb-005056011aef-1`]` **[Working for DHSC — APRHAI members candidate information pack](https://www.indexdata.org/working-for-dhsc-aprhai-members-candidate-information-pack/)** — `2026-11-17` | `17 Pages`
-- `[`UKSI-2026-1184`]` **[The National Health Service (Pharmaceutical and Local Pharmaceutical Services) (Amendment) (No. 3) Regulations 2026](https://www.indexdata.org/the-national-health-service-pharmaceutical-and-local-pharmaceutical-services-amendment-no-3-regulations-2026/)** — `2026-11-11` | `8 Pages`
-- `[`UK-GOV-c1dcb42a-b78b-44da-a00b-cafbf6d11044-1`]` **[Free sugars in processed fruit and vegetables: SACN statement — Free sugars in processed fruit and vegetables: SACN statement - full report](https://www.indexdata.org/free-sugars-in-processed-fruit-and-vegetables-sacn-statement-free-sugars-in-processed-fruit-and-vegetables-sacn-statement-full-report/)** — `2026-11-10` | `63 Pages`
 
 ### [Maritime and Coastguard Agency](https://www.indexdata.org/united-kingdom/maritime-and-coastguard-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/maritime-and-coastguard-agency/](https://www.indexdata.org/united-kingdom/maritime-and-coastguard-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/maritime-and-coastguard-agency/feed/)
@@ -1734,15 +1735,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/regulator
 - `[`UK-GOV-61d59761-5baf-46be-b4d9-9b2f12076911-7`]` **[RSH Board minutes 2026 — RSH Board minutes - 17 March 2026 (PDF)](https://www.indexdata.org/rsh-board-minutes-2026-rsh-board-minutes-17-march-2026-pdf/)** — `2026-11-06` | `4 Pages`
 - `[`UK-GOV-61d59761-5baf-46be-b4d9-9b2f12076911-6`]` **[RSH Board minutes 2026 — RSH Board minutes - 21 April 2026 (PDF)](https://www.indexdata.org/rsh-board-minutes-2026-rsh-board-minutes-21-april-2026-pdf/)** — `2026-11-06` | `4 Pages`
 
-### [Rochdale Borough Council](https://www.indexdata.org/united-kingdom/rochdale-borough-council/)
-Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/rochdale-borough-council/](https://www.indexdata.org/united-kingdom/rochdale-borough-council/) | [RSS Feed](https://www.indexdata.org/united-kingdom/rochdale-borough-council/feed/)
-
-- `[`UK-DGOV-d7acc439-f74-81cc7537-b23`]` **[Contract Register — STAR council contracts registers data fields explained (pdf)](https://www.indexdata.org/contract-register-star-council-contracts-registers-data-fields-explained-pdf/)** — `2026-11-05` | `3 Pages`
-- `[`UK-DGOV-1ed5d69d-324-f69b6337-910`]` **[Invitation to tender — Apr-Jun 2016 Invitation to Tender (pdf)](https://www.indexdata.org/invitation-to-tender-apr-jun-2016-invitation-to-tender-pdf/)** — `2026-11-05` | `4 Pages`
-- `[`UK-DGOV-1ed5d69d-324-e513e6ec-4d3`]` **[Invitation to tender — Oct-Dec 2022 Invitation to Tender (pdf)](https://www.indexdata.org/invitation-to-tender-oct-dec-2022-invitation-to-tender-pdf/)** — `2026-11-05` | `2 Pages`
-- `[`UK-DGOV-1ed5d69d-324-bae69797-068`]` **[Invitation to tender — Oct-Dec 2015 Invitation to Tender (pdf)](https://www.indexdata.org/invitation-to-tender-oct-dec-2015-invitation-to-tender-pdf/)** — `2026-11-05` | `4 Pages`
-- `[`UK-DGOV-1ed5d69d-324-ba27cfae-347`]` **[Invitation to tender — Oct-Dec 2016 Invitation to Tender (pdf)](https://www.indexdata.org/invitation-to-tender-oct-dec-2016-invitation-to-tender-pdf/)** — `2026-11-05` | `4 Pages`
-
 ### [Serious Fraud Office](https://www.indexdata.org/united-kingdom/serious-fraud-office/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/serious-fraud-office/](https://www.indexdata.org/united-kingdom/serious-fraud-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/serious-fraud-office/feed/)
 
@@ -1776,6 +1768,14 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/northern-
 - `[`UK-GOV-763cf23c-2034-4a98-ba12-e5ac549f1889-1`]` **[Letter from the Secretary of State for Northern Ireland regarding Stormont Brake decision 2026 — Secretary of State Correspondence to Northern Ireland Assembly Speaker](https://www.indexdata.org/letter-from-the-secretary-of-state-for-northern-ireland-regarding-stormont-brake-decision-2026-secretary-of-state-correspondence-to-northern-ireland-assembly-speaker/)** — `2026-11-18` | `8 Pages`
 - `[`UK-GOV-93825179-2b29-42c4-9804-a28f68589d9f-1`]` **[Section 75 Equality Screening Form for Northern Ireland Office Consultation: Non-jury trial Provisions under the Justice and Security (Northern Ireland) Act 2007 — Section 75 Equality Screening Form: Non-Jury Trial Provisions under the Justice and Security (Northern Ireland) Act 2007](https://www.indexdata.org/section-75-equality-screening-form-for-northern-ireland-office-consultation-non-jury-trial-provisions-under-the-justice-and-security-northern-ireland-act-2007-section-75-equality-screenin/)** — `2026-11-16` | `23 Pages`
 - `[`UK-GOV-8110b05d-a585-40a1-b0fb-af932175067d-1`]` **[NIO launches consultation on the use of non-jury trials in Northern Ireland — Consultation: Non-Jury Trials Justice and Security (Northern Ireland) Act 2007](https://www.indexdata.org/nio-launches-consultation-on-the-use-of-non-jury-trials-in-northern-ireland-consultation-non-jury-trials-justice-and-security-northern-ireland-act-2007/)** — `2026-11-16` | `29 Pages`
+
+### [Rochdale Borough Council](https://www.indexdata.org/united-kingdom/rochdale-borough-council/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/rochdale-borough-council/](https://www.indexdata.org/united-kingdom/rochdale-borough-council/) | [RSS Feed](https://www.indexdata.org/united-kingdom/rochdale-borough-council/feed/)
+
+- `[`UK-DGOV-d7acc439-f74-81cc7537-b23`]` **[Contract Register — STAR council contracts registers data fields explained (pdf)](https://www.indexdata.org/contract-register-star-council-contracts-registers-data-fields-explained-pdf/)** — `2026-11-05` | `3 Pages`
+- `[`UK-DGOV-1ed5d69d-324-f69b6337-910`]` **[Invitation to tender — Apr-Jun 2016 Invitation to Tender (pdf)](https://www.indexdata.org/invitation-to-tender-apr-jun-2016-invitation-to-tender-pdf/)** — `2026-11-05` | `4 Pages`
+- `[`UK-DGOV-1ed5d69d-324-e513e6ec-4d3`]` **[Invitation to tender — Oct-Dec 2022 Invitation to Tender (pdf)](https://www.indexdata.org/invitation-to-tender-oct-dec-2022-invitation-to-tender-pdf/)** — `2026-11-05` | `2 Pages`
+- `[`UK-DGOV-1ed5d69d-324-bae69797-068`]` **[Invitation to tender — Oct-Dec 2015 Invitation to Tender (pdf)](https://www.indexdata.org/invitation-to-tender-oct-dec-2015-invitation-to-tender-pdf/)** — `2026-11-05` | `4 Pages`
 
 ### [Teaching Regulation Agency](https://www.indexdata.org/united-kingdom/teaching-regulation-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/teaching-regulation-agency/](https://www.indexdata.org/united-kingdom/teaching-regulation-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/teaching-regulation-agency/feed/)
