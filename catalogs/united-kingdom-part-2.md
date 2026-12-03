@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `3,654` across `109` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `3,655` across `109` issuing authorities  
 **Catalog Volumes:** [Part 1](united-kingdom.md) | **[Part 2 (Current)]** | [Part 3](united-kingdom-part-3.md)  
-**Last Automated Sync:** `2026-12-03 02:51 UTC`
+**Last Automated Sync:** `2026-12-03 03:59 UTC`
 
 ---
 
@@ -17,7 +17,7 @@
 - **[HM Treasury](https://www.indexdata.org/united-kingdom/hm-treasury/)** (`306` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-treasury/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-treasury/feed/)
 - **[HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)** (`302` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
 - **[Ministry of Housing, Communities and Local Government](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/)** (`212` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/feed/)
-- **[Department for Transport](https://www.indexdata.org/united-kingdom/department-for-transport/)** (`199` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-transport/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-transport/feed/)
+- **[Department for Transport](https://www.indexdata.org/united-kingdom/department-for-transport/)** (`200` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-transport/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-transport/feed/)
 - **[Department for Education](https://www.indexdata.org/united-kingdom/department-for-education/)** (`164` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-education/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-education/feed/)
 - **[Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)** (`155` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
 - **[Home Office](https://www.indexdata.org/united-kingdom/home-office/)** (`152` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/home-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/home-office/feed/)
@@ -125,7 +125,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 3,654)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 3,655)
 
 ### [HM Government Legislation](https://www.indexdata.org/united-kingdom/hm-government-legislation/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-government-legislation/](https://www.indexdata.org/united-kingdom/hm-government-legislation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government-legislation/feed/)
@@ -793,7 +793,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/ministry-
 - `[`UKSI-2025-34`]` **[The Gloucestershire (Electoral Changes) Order 2025](https://www.indexdata.org/the-gloucestershire-electoral-changes-order-2025/)** — `2025-01-10` | `8 Pages`
 - `[`UKSI-2025-33`]` **[The Oxfordshire (Electoral Changes) Order 2025](https://www.indexdata.org/the-oxfordshire-electoral-changes-order-2025/)** — `2025-01-10` | `12 Pages`
 - `[`UKSI-2025-5`]` **[The Rent Officers (Housing Benefit and Universal Credit Functions) (Modification) Order 2025](https://www.indexdata.org/the-rent-officers-housing-benefit-and-universal-credit-functions-modification-order-2025/)** — `2025-01-06` | `2 Pages`
-- `[`UKSI-2024-1380`]` **[The Wiltshire (Electoral Changes) (No. 2) Order 2024](https://www.indexdata.org/the-wiltshire-electoral-changes-no-2-order-2024/)** — `2024-12-20` | `4 Pages`
 
 ### [Department for Transport](https://www.indexdata.org/united-kingdom/department-for-transport/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-transport/](https://www.indexdata.org/united-kingdom/department-for-transport/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-transport/feed/)
@@ -1596,6 +1595,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/courts-an
 ### [Animal and Plant Health Agency](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/feed/)
 
+- `[`UK-DGOV-e769d17f-71f-fea866bd-179`]` **[List of Type 2 (Long Journey) Authorised Transporters — Authorised Transporters May 2025](https://www.indexdata.org/list-of-type-2-long-journey-authorised-transporters-authorised-transporters-may-2025/)** — `2026-11-04` | `45 Pages`
 - `[`UK-DGOV-e769d17f-71f-fa80ac4c-1f4`]` **[List of Type 2 (Long Journey) Authorised Transporters — Authorised Transporters March 2025](https://www.indexdata.org/list-of-type-2-long-journey-authorised-transporters-authorised-transporters-march-2025/)** — `2026-11-04` | `44 Pages`
 - `[`UK-DGOV-e769d17f-71f-f109179d-ed0`]` **[List of Type 2 (Long Journey) Authorised Transporters — Authorised Transporters April 2025](https://www.indexdata.org/list-of-type-2-long-journey-authorised-transporters-authorised-transporters-april-2025/)** — `2026-11-04` | `45 Pages`
 - `[`UK-DGOV-e769d17f-71f-ec741305-425`]` **[List of Type 2 (Long Journey) Authorised Transporters — Authorised Transporters January 2024](https://www.indexdata.org/list-of-type-2-long-journey-authorised-transporters-authorised-transporters-january-2024/)** — `2026-11-04` | `43 Pages`
