@@ -4,17 +4,17 @@
 **Canonical Jurisdiction Archive Hub:** [https://www.indexdata.org/international/](https://www.indexdata.org/international/)  
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/international/feed/](https://www.indexdata.org/international/feed/)  
 **Governing Open-Government Framework:** *WB OA Policy / CC BY 3.0 IGO & CC BY 4.0*  
-**Total Indexed Dossiers in International:** `1,506` across `29` issuing authorities  
+**Total Indexed Dossiers in International:** `1,509` across `29` issuing authorities  
 **Catalog Volumes:** [Part 1](international.md) | **[Part 2 (Current)]**  
-**Last Automated Sync:** `2026-12-04 17:59 UTC`
+**Last Automated Sync:** `2026-12-04 19:52 UTC`
 
 ---
 
 ## Issuing Authorities in International (29 Authorities)
 
 - **[European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)** (`293` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/) | [Wikidata `Q1377617`](https://www.wikidata.org/wiki/Q1377617)
+- **[World Bank](https://www.indexdata.org/international/world-bank/)** (`252` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/) | [Wikidata `Q7164`](https://www.wikidata.org/wiki/Q7164)
 - **[Food and Agriculture Organization (FAO)](https://www.indexdata.org/international/food-and-agriculture-organization-fao/)** (`250` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao/feed/) | [Wikidata `Q82151`](https://www.wikidata.org/wiki/Q82151)
-- **[World Bank](https://www.indexdata.org/international/world-bank/)** (`249` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/) | [Wikidata `Q7164`](https://www.wikidata.org/wiki/Q7164)
 - **[European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)** (`127` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/) | [Wikidata `Q899683`](https://www.wikidata.org/wiki/Q899683)
 - **[European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/)** (`123` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/feed/) | [Wikidata `Q806640`](https://www.wikidata.org/wiki/Q806640)
 - **[Organisation for Economic Co-operation and Development (OECD)](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/)** (`112` dossiers) — [Authority Archive](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/) | [RSS Feed](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/feed/) | [Wikidata `Q41550`](https://www.wikidata.org/wiki/Q41550)
@@ -44,7 +44,16 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–1,506 of 1,506)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–1,509 of 1,509)
+
+### [European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)
+Canonical Authority Archive: [https://www.indexdata.org/international/european-food-safety-authority-efsa/](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/)
+
+- `[`EFSA-KJ-1187070`]` **[Annex A – PROMETHEUS Protocol: supporting the pest risk assessment of Eotetranychus lewisi for the EU territory](https://www.indexdata.org/annex-a-prometheus-protocol-supporting-the-pest-risk-assessment-of-eotetranychus-lewisi-for-the-eu-territory/)** — `2018-03-02` | `44 Pages`
+- `[`EFSA-KJ-1248590`]` **[Report of the Scientific Committee of the Spanish Agency for Consumer Affairs, Food Safety and Nutrition (AECOSAN) in relation to the risk of the presence of sulphonamide residues in eggs resulting from cross-contamination in feed production](https://www.indexdata.org/report-of-the-scientific-committee-of-the-spanish-agency-for-consumer-affairs-food-safety-and-nutrition-aecosan-in-relation-to-the-risk-of-the-presence-of-sulphonamide-residues-in-eggs-resulting-fr/)** — `2017-05-24` | `15 Pages`
+- `[`EFSA-KJ-4024234`]` **[Final health and environmental risk assessment of genetically modified cotton 281-24-236 x 3006-210-23 (MXB-13). Scientific opinion on insect resistant and glufosinate-tolerant genetically modified cotton MXB-13 from Dow AgroSciences for food and feed uses, import and processing under Regulation (EC) No 1829/2003 (Application EFSA/GMO/NL/2005/16). Opinion of the Panel on Genetically Modified Organisms of the Norwegian Scientific Committee for Food Safety.](https://www.indexdata.org/final-health-and-environmental-risk-assessment-of-genetically-modified-cotton-281-24-236-x-3006-210-23-mxb-13-scientific-opinion-on-insect-resistant-and-glufosinate-tolerant-genetically-modified-co/)** — `2016-03-14` | `111 Pages`
+- `[`EFSA-KJ-1248467`]` **[Report of the Scientific Committee of the Spanish Agency for Consumer Affairs, Food Safety and Nutrition (AECOSAN) on the conditions of use of certain substances to be used in food supplements-4](https://www.indexdata.org/report-of-the-scientific-committee-of-the-spanish-agency-for-consumer-affairs-food-safety-and-nutrition-aecosan-on-the-conditions-of-use-of-certain-substances-to-be-used-in-food-supplements-4/)** — `2015-11-18` | `50 Pages`
+- `[`EFSA-KJ-2643339`]` **[Trends and Sources of Zoonoses and Zoonotic Agents in Humans, Foodstuffs, Animals and Feedingstuffs Report 2008](https://www.indexdata.org/trends-and-sources-of-zoonoses-and-zoonotic-agents-in-humans-foodstuffs-animals-and-feedingstuffs-report-2008/)** — `2009-07-05` | `215 Pages`
 
 ### [International Labour Organization (ILO)](https://www.indexdata.org/international/international-labour-organization-ilo/)
 Canonical Authority Archive: [https://www.indexdata.org/international/international-labour-organization-ilo/](https://www.indexdata.org/international/international-labour-organization-ilo/) | [RSS Feed](https://www.indexdata.org/international/international-labour-organization-ilo/feed/)
@@ -53,12 +62,6 @@ Canonical Authority Archive: [https://www.indexdata.org/international/internatio
 - `[`ILO-OAIRE-dedup_wf_002-665724152ee7e1e96f19a2e0542e8e80`]` **[Evaluating the Effects of the Structural Labour Market Reforms on Collective Bargaining in Greece](https://www.indexdata.org/evaluating-the-effects-of-the-structural-labour-market-reforms-on-collective-bargaining-in-greece/)** — `2016-01-01` | `153 Pages`
 - `[`ILO-OAIRE-dedup_wf_002-038de15a24359b4aff5d08ce7b9c7a20`]` **[The Motherhood Pay Gap: A Review of the Issues, Theory and International Evidence](https://www.indexdata.org/the-motherhood-pay-gap-a-review-of-the-issues-theory-and-international-evidence/)** — `2015-01-01` | `82 Pages`
 - `[`ILO-OAIRE-dedup_wf_002-618a8c7d97a0077ffc7b1b521bcec069`]` **[Social Dialogue during the Financial and Economic Crisis: Results from the ILO/World Bank Inventory Using a Boolean Analysis on 44 Countries](https://www.indexdata.org/social-dialogue-during-the-financial-and-economic-crisis-results-from-the-ilo-world-bank-inventory-using-a-boolean-analysis-on-44-countries/)** — `2011-01-01` | `46 Pages`
-
-### [European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)
-Canonical Authority Archive: [https://www.indexdata.org/international/european-food-safety-authority-efsa/](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/)
-
-- `[`EFSA-KJ-1248467`]` **[Report of the Scientific Committee of the Spanish Agency for Consumer Affairs, Food Safety and Nutrition (AECOSAN) on the conditions of use of certain substances to be used in food supplements-4](https://www.indexdata.org/report-of-the-scientific-committee-of-the-spanish-agency-for-consumer-affairs-food-safety-and-nutrition-aecosan-on-the-conditions-of-use-of-certain-substances-to-be-used-in-food-supplements-4/)** — `2015-11-18` | `50 Pages`
-- `[`EFSA-KJ-2643339`]` **[Trends and Sources of Zoonoses and Zoonotic Agents in Humans, Foodstuffs, Animals and Feedingstuffs Report 2008](https://www.indexdata.org/trends-and-sources-of-zoonoses-and-zoonotic-agents-in-humans-foodstuffs-animals-and-feedingstuffs-report-2008/)** — `2009-07-05` | `215 Pages`
 
 ---
 
