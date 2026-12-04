@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `3,726` across `111` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `3,731` across `111` issuing authorities  
 **Catalog Volumes:** [Part 1](united-kingdom.md) | **[Part 2 (Current)]** | [Part 3](united-kingdom-part-3.md)  
-**Last Automated Sync:** `2026-12-04 13:49 UTC`
+**Last Automated Sync:** `2026-12-04 15:28 UTC`
 
 ---
 
@@ -18,7 +18,7 @@
 - **[HM Treasury](https://www.indexdata.org/united-kingdom/hm-treasury/)** (`306` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-treasury/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-treasury/feed/)
 - **[Ministry of Housing, Communities and Local Government](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/)** (`212` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/feed/)
 - **[Department for Transport](https://www.indexdata.org/united-kingdom/department-for-transport/)** (`200` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-transport/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-transport/feed/)
-- **[Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)** (`171` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
+- **[Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)** (`175` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
 - **[Department for Education](https://www.indexdata.org/united-kingdom/department-for-education/)** (`166` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-education/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-education/feed/)
 - **[Home Office](https://www.indexdata.org/united-kingdom/home-office/)** (`152` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/home-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/home-office/feed/)
 - **[Department for Environment, Food and Rural Affairs](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/)** (`147` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/feed/)
@@ -53,8 +53,8 @@
 - **[Driver and Vehicle Standards Agency](https://www.indexdata.org/united-kingdom/driver-and-vehicle-standards-agency/)** (`11` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/driver-and-vehicle-standards-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/driver-and-vehicle-standards-agency/feed/)
 - **[HM Passport Office](https://www.indexdata.org/united-kingdom/hm-passport-office/)** (`11` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-passport-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-passport-office/feed/)
 - **[Intellectual Property Office](https://www.indexdata.org/united-kingdom/intellectual-property-office/)** (`11` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/intellectual-property-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/intellectual-property-office/feed/)
+- **[Department for Digital, Culture, Media and Sport](https://www.indexdata.org/united-kingdom/department-for-digital-culture-media-and-sport/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-digital-culture-media-and-sport/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-digital-culture-media-and-sport/feed/)
 - **[NHS England](https://www.indexdata.org/united-kingdom/nhs-england/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/nhs-england/) | [RSS Feed](https://www.indexdata.org/united-kingdom/nhs-england/feed/)
-- **[Department for Digital, Culture, Media and Sport](https://www.indexdata.org/united-kingdom/department-for-digital-culture-media-and-sport/)** (`9` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-digital-culture-media-and-sport/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-digital-culture-media-and-sport/feed/)
 - **[Rochdale Borough Council](https://www.indexdata.org/united-kingdom/rochdale-borough-council/)** (`9` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/rochdale-borough-council/) | [RSS Feed](https://www.indexdata.org/united-kingdom/rochdale-borough-council/feed/)
 - **[HM Revenue & Customs](https://www.indexdata.org/united-kingdom/hm-revenue-customs/)** (`8` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-revenue-customs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-revenue-customs/feed/)
 - **[Planning Inspectorate](https://www.indexdata.org/united-kingdom/planning-inspectorate/)** (`8` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/planning-inspectorate/) | [RSS Feed](https://www.indexdata.org/united-kingdom/planning-inspectorate/feed/)
@@ -127,7 +127,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 3,726)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 3,731)
 
 ### [HM Government Legislation](https://www.indexdata.org/united-kingdom/hm-government-legislation/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-government-legislation/](https://www.indexdata.org/united-kingdom/hm-government-legislation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government-legislation/feed/)
@@ -877,8 +877,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 - `[`UKSI-2025-356`]` **[The Motor Vehicles (Driving Licences) (Amendment) (No. 3) Regulations 2025](https://www.indexdata.org/the-motor-vehicles-driving-licences-amendment-no-3-regulations-2025/)** — `2025-03-17` | `4 Pages`
 - `[`UKSI-2025-332`]` **[Transport And Works, England](https://www.indexdata.org/transport-and-works-england/)** — `2025-03-12` | `8 Pages`
 - `[`UKSI-2025-158`]` **[The Airports Slot Allocation (Alleviation of Usage Requirements etc.) Regulations 2025](https://www.indexdata.org/the-airports-slot-allocation-alleviation-of-usage-requirements-etc-regulations-2025/)** — `2025-02-12` | `4 Pages`
-- `[`UKSI-2025-143`]` **[The Associated British Ports (Immingham Eastern Ro-Ro Terminal) Development Consent (Correction) Order 2025](https://www.indexdata.org/the-associated-british-ports-immingham-eastern-ro-ro-terminal-development-consent-correction-order-2025/)** — `2025-02-10` | `8 Pages`
-- `[`UKSI-2025-138`]` **[The Motor Vehicles (Driving Licences) (Amendment) Regulations 2025](https://www.indexdata.org/the-motor-vehicles-driving-licences-amendment-regulations-2025/)** — `2025-02-10` | `8 Pages`
 
 ### [Department for Education](https://www.indexdata.org/united-kingdom/department-for-education/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-education/](https://www.indexdata.org/united-kingdom/department-for-education/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-education/feed/)
@@ -1156,8 +1154,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 - `[`UKSI-2025-447`]` **[The Environment Act 2021 (Commencement No. 10) Regulations 2025](https://www.indexdata.org/the-environment-act-2021-commencement-no-10-regulations-2025/)** — `2025-04-03` | `8 Pages`
 - `[`UKSI-2025-452`]` **[The Cambridge Waste Water Treatment Plant Relocation Order 2025](https://www.indexdata.org/the-cambridge-waste-water-treatment-plant-relocation-order-2025/)** — `2025-04-02` | `188 Pages`
 - `[`UKSI-2025-367`]` **[The New Heavy-Duty Vehicles (Carbon Dioxide Emission Performance Standards) (Miscellaneous Amendments) Regulations 2025](https://www.indexdata.org/the-new-heavy-duty-vehicles-carbon-dioxide-emission-performance-standards-miscellaneous-amendments-regulations-2025/)** — `2025-03-19` | `8 Pages`
-- `[`UKSI-2025-154`]` **[The Environmental Permitting (Electricity Generating Stations) (Amendment) Regulations 2025](https://www.indexdata.org/the-environmental-permitting-electricity-generating-stations-amendment-regulations-2025/)** — `2025-02-10` | `12 Pages`
-- `[`UKSI-2025-140`]` **[The Separation of Waste (England) Regulations 2025](https://www.indexdata.org/the-separation-of-waste-england-regulations-2025/)** — `2025-02-10` | `4 Pages`
 
 ### [Department for Business and Trade](https://www.indexdata.org/united-kingdom/department-for-business-and-trade/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-business-and-trade/](https://www.indexdata.org/united-kingdom/department-for-business-and-trade/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-business-and-trade/feed/)
@@ -1434,7 +1430,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 - `[`UKSI-2025-321`]` **[The Social Security (Contributions) (Amendment No. 2) Regulations 2025](https://www.indexdata.org/the-social-security-contributions-amendment-no-2-regulations-2025/)** — `2025-03-10` | `2 Pages`
 - `[`UKSI-2025-318`]` **[The Social Security (Contributions) (Re-rating) Consequential Amendment Regulations 2025](https://www.indexdata.org/the-social-security-contributions-re-rating-consequential-amendment-regulations-2025/)** — `2025-03-10` | `4 Pages`
 - `[`UKSI-2025-328`]` **[The Social Security (Contributions) (Amendment No. 4) Regulations 2025](https://www.indexdata.org/the-social-security-contributions-amendment-no-4-regulations-2025/)** — `2025-03-03` | `4 Pages`
-- `[`UKSI-2025-144`]` **[The Social Security (Contributions) (Amendment) Regulations 2025](https://www.indexdata.org/the-social-security-contributions-amendment-regulations-2025/)** — `2025-02-10` | `2 Pages`
 
 ### [Ministry of Justice](https://www.indexdata.org/united-kingdom/ministry-of-justice/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/ministry-of-justice/](https://www.indexdata.org/united-kingdom/ministry-of-justice/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-justice/feed/)
@@ -1482,6 +1477,8 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/ministry-
 ### [HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
 
+- `[`UK-GOV-96be1ac0-b398-4665-867c-0c15e90c9ea8-1`]` **[Flat B, 114 Maygrove Road, London, NW6 2ED: LON/00AG/MRA/2026/0222 — NW6 2ED_LON/00AG/MRA/2026/0222_Decision](https://www.indexdata.org/flat-b-114-maygrove-road-london-nw6-2ed-lon-00ag-mra-2026-0222-nw6-2ed_lon-00ag-mra-2026-0222_decision/)** — `2026-11-05` | `7 Pages`
+- `[`UK-GOV-8ec49f27-f890-4931-8fa2-26cebeb50dfc-1`]` **[Ms J A Summers v BRJ Support Services: 2601005/2025 — Ms J A Summers v BRJ Support Services: 2601005/2025 - Judgment](https://www.indexdata.org/ms-j-a-summers-v-brj-support-services-2601005-2025-ms-j-a-summers-v-brj-support-services-2601005-2025-judgment/)** — `2026-11-05` | `2 Pages`
 - `[`UK-GOV-8e085bb5-15f6-479d-8dac-b901c78e3cd7-1`]` **[Ms A Fitzgerald v Carpenters Insurance Services Ltd: 6005357/2025 — Ms A Fitzgerald v Carpenters Insurance Services Ltd: 6005357/2025 - Judgment](https://www.indexdata.org/ms-a-fitzgerald-v-carpenters-insurance-services-ltd-6005357-2025-ms-a-fitzgerald-v-carpenters-insurance-services-ltd-6005357-2025-judgment/)** — `2026-11-05` | `2 Pages`
 - `[`UK-GOV-81224fc2-c9d2-4f81-ae1b-2df1fe2c5439-1`]` **[Mr J Knowles and Mr O Woodburn v United Utilities Water Ltd: 2404361/2025 and Others — Mr J Knowles and Mr O Woodburn v United Utilities Water Ltd: 2404361/2025 and Others - Strike Out](https://www.indexdata.org/mr-j-knowles-and-mr-o-woodburn-v-united-utilities-water-ltd-2404361-2025-and-others-mr-j-knowles-and-mr-o-woodburn-v-united-utilities-water-ltd-2404361-2025-and-others-strike-out/)** — `2026-11-05` | `2 Pages`
 - `[`UK-GOV-7816f38b-1ffe-42e3-a788-aa963a1d3161-1`]` **[Apartment 101 Burford Wharf, 3 Cam Road, Stratford, London, E15 2SL: LON/00BB/MRA/2026/0242 — E15 2SL_LON/00BB/MRA/2026/0242_Decision](https://www.indexdata.org/apartment-101-burford-wharf-3-cam-road-stratford-london-e15-2sl-lon-00bb-mra-2026-0242-e15-2sl_lon-00bb-mra-2026-0242_decision/)** — `2026-11-05` | `5 Pages`
@@ -1512,6 +1509,9 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts
 ### [HM Government](https://www.indexdata.org/united-kingdom/hm-government/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-government/](https://www.indexdata.org/united-kingdom/hm-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government/feed/)
 
+- `[`UK-GOV-adf5836d-ea6b-4c14-92e2-bfaecc036e6c-3`]` **[Fishing and Coastal Growth Fund: expert advisory group — 10 August 2026 minutes](https://www.indexdata.org/fishing-and-coastal-growth-fund-expert-advisory-group-10-august-2026-minutes/)** — `2026-11-05` | `5 Pages`
+- `[`UK-GOV-adf5836d-ea6b-4c14-92e2-bfaecc036e6c-2`]` **[Fishing and Coastal Growth Fund: expert advisory group — Fishing and Coastal Growth Fund advisory group: terms of reference](https://www.indexdata.org/fishing-and-coastal-growth-fund-expert-advisory-group-fishing-and-coastal-growth-fund-advisory-group-terms-of-reference/)** — `2026-11-05` | `2 Pages`
+- `[`UK-GOV-adf5836d-ea6b-4c14-92e2-bfaecc036e6c-1`]` **[Fishing and Coastal Growth Fund: expert advisory group — 26 March 2026 minutes](https://www.indexdata.org/fishing-and-coastal-growth-fund-expert-advisory-group-26-march-2026-minutes/)** — `2026-11-05` | `3 Pages`
 - `[`UK-GOV-44a6ef55-e643-49c3-b191-b0ac8f9eee88-9`]` **[Higher education mental health implementation taskforce — 1 November 2023 meeting notes](https://www.indexdata.org/higher-education-mental-health-implementation-taskforce-1-november-2023-meeting-notes/)** — `2026-11-05` | `10 Pages`
 - `[`UK-GOV-44a6ef55-e643-49c3-b191-b0ac8f9eee88-8`]` **[Higher education mental health implementation taskforce — 22 September 2023 meeting notes](https://www.indexdata.org/higher-education-mental-health-implementation-taskforce-22-september-2023-meeting-notes/)** — `2026-11-05` | `7 Pages`
 - `[`UK-GOV-44a6ef55-e643-49c3-b191-b0ac8f9eee88-7`]` **[Higher education mental health implementation taskforce — Supporting adoption of good practice](https://www.indexdata.org/higher-education-mental-health-implementation-taskforce-supporting-adoption-of-good-practice/)** — `2026-11-05` | `2 Pages`
