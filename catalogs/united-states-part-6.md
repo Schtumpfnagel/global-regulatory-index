@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `15,972` across `254` issuing authorities  
+**Total Indexed Dossiers in United States:** `15,973` across `254` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | **[Part 6 (Current)]** | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-04 17:01 UTC`
+**Last Automated Sync:** `2026-12-04 17:59 UTC`
 
 ---
 
@@ -72,7 +72,7 @@
 - **[Alcohol, Tobacco, Firearms, and Explosives Bureau](https://www.indexdata.org/united-states/alcohol-tobacco-firearms-and-explosives-bureau/)** (`48` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/alcohol-tobacco-firearms-and-explosives-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/alcohol-tobacco-firearms-and-explosives-bureau/feed/)
 - **[Postal Regulatory Commission](https://www.indexdata.org/united-states/postal-regulatory-commission/)** (`47` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/postal-regulatory-commission/) | [RSS Feed](https://www.indexdata.org/united-states/postal-regulatory-commission/feed/)
 - **[Federal Deposit Insurance Corporation](https://www.indexdata.org/united-states/federal-deposit-insurance-corporation/)** (`44` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-deposit-insurance-corporation/) | [RSS Feed](https://www.indexdata.org/united-states/federal-deposit-insurance-corporation/feed/)
-- **[National Aeronautics and Space Administration (NASA)](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/)** (`43` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/) | [RSS Feed](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/feed/)
+- **[National Aeronautics and Space Administration (NASA)](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/)** (`44` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/) | [RSS Feed](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/feed/)
 - **[Alcohol and Tobacco Tax and Trade Bureau](https://www.indexdata.org/united-states/alcohol-and-tobacco-tax-and-trade-bureau/)** (`42` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/alcohol-and-tobacco-tax-and-trade-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/alcohol-and-tobacco-tax-and-trade-bureau/feed/)
 - **[Forest Service](https://www.indexdata.org/united-states/forest-service/)** (`41` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/forest-service/) | [RSS Feed](https://www.indexdata.org/united-states/forest-service/feed/)
 - **[Rural Housing Service](https://www.indexdata.org/united-states/rural-housing-service/)** (`41` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/rural-housing-service/) | [RSS Feed](https://www.indexdata.org/united-states/rural-housing-service/feed/)
@@ -270,7 +270,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 7,501–9,000 of 15,972)
+## Indexed Statutory & Regulatory Dossiers (Records 7,501–9,000 of 15,973)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
@@ -1079,6 +1079,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/national-o
 ### [Energy Department](https://www.indexdata.org/united-states/energy-department/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/energy-department/](https://www.indexdata.org/united-states/energy-department/) | [RSS Feed](https://www.indexdata.org/united-states/energy-department/feed/)
 
+- `[`2025-09029`]` **[Energy Conservation Program: Energy Conservation Standards for Walk-In Coolers and Walk-In Freezers](https://www.indexdata.org/energy-conservation-program-energy-conservation-standards-for-walk-in-coolers-and-walk-in-freezers/)** — `2025-05-20` | `2 Pages`
 - `[`2025-08623`]` **[Energy Conservation Program: Energy Conservation Standards for Conventional Ovens](https://www.indexdata.org/energy-conservation-program-energy-conservation-standards-for-conventional-ovens/)** — `2025-05-16` | `6 Pages`
 - `[`2025-08599`]` **[Energy Conservation Program: Rescinding the Amended Water Conservation Standards for Commercial Clothes Washers](https://www.indexdata.org/energy-conservation-program-rescinding-the-amended-water-conservation-standards-for-commercial-clothes-washers/)** — `2025-05-16` | `6 Pages`
 - `[`2025-08598`]` **[Energy Conservation Program: Rescinding the Efficiency Standards for Battery Chargers](https://www.indexdata.org/energy-conservation-program-rescinding-the-efficiency-standards-for-battery-chargers/)** — `2025-05-16` | `6 Pages`
@@ -1212,7 +1213,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-co
 - `[`2024-30244`]` **[Wireless Telecommunications Bureau Seeks Comment on Mechanism and Criteria for Selecting Space Launch Frequency Coordinator](https://www.indexdata.org/wireless-telecommunications-bureau-seeks-comment-on-mechanism-and-criteria-for-selecting-space-launch-frequency-coordinator/)** — `2024-12-23` | `4 Pages`
 - `[`2024-29833`]` **[Wireless Telecommunications Bureau Seeks Comment on Licensing and Coordination Procedures for the Space Launch Service](https://www.indexdata.org/wireless-telecommunications-bureau-seeks-comment-on-licensing-and-coordination-procedures-for-the-space-launch-service/)** — `2024-12-23` | `7 Pages`
 - `[`2024-29434`]` **[Radio Broadcasting Services; Ethete, Wyoming](https://www.indexdata.org/radio-broadcasting-services-ethete-wyoming-2/)** — `2024-12-16` | `2 Pages`
-- `[`2024-29154`]` **[Disruptions to Communications; Improving 911 Reliability; Ensuring the Reliability and Resiliency of the 988 Suicide & Crisis Lifeline; Rules Concerning Disruptions to Communications; Implementation of the National Suicide Hotline Improvement Act of 2018](https://www.indexdata.org/disruptions-to-communications-improving-911-reliability-ensuring-the-reliability-and-resiliency-of-the-988-suicide-rules-concerning-disruptions-to-communications-implementation-o-2/)** — `2024-12-16` | `2 Pages`
 
 ### [Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/fish-and-wildlife-service/](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)

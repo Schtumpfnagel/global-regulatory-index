@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `15,972` across `254` issuing authorities  
+**Total Indexed Dossiers in United States:** `15,973` across `254` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | **[Part 8 (Current)]** | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-04 17:01 UTC`
+**Last Automated Sync:** `2026-12-04 17:59 UTC`
 
 ---
 
@@ -72,7 +72,7 @@
 - **[Alcohol, Tobacco, Firearms, and Explosives Bureau](https://www.indexdata.org/united-states/alcohol-tobacco-firearms-and-explosives-bureau/)** (`48` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/alcohol-tobacco-firearms-and-explosives-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/alcohol-tobacco-firearms-and-explosives-bureau/feed/)
 - **[Postal Regulatory Commission](https://www.indexdata.org/united-states/postal-regulatory-commission/)** (`47` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/postal-regulatory-commission/) | [RSS Feed](https://www.indexdata.org/united-states/postal-regulatory-commission/feed/)
 - **[Federal Deposit Insurance Corporation](https://www.indexdata.org/united-states/federal-deposit-insurance-corporation/)** (`44` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-deposit-insurance-corporation/) | [RSS Feed](https://www.indexdata.org/united-states/federal-deposit-insurance-corporation/feed/)
-- **[National Aeronautics and Space Administration (NASA)](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/)** (`43` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/) | [RSS Feed](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/feed/)
+- **[National Aeronautics and Space Administration (NASA)](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/)** (`44` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/) | [RSS Feed](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/feed/)
 - **[Alcohol and Tobacco Tax and Trade Bureau](https://www.indexdata.org/united-states/alcohol-and-tobacco-tax-and-trade-bureau/)** (`42` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/alcohol-and-tobacco-tax-and-trade-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/alcohol-and-tobacco-tax-and-trade-bureau/feed/)
 - **[Forest Service](https://www.indexdata.org/united-states/forest-service/)** (`41` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/forest-service/) | [RSS Feed](https://www.indexdata.org/united-states/forest-service/feed/)
 - **[Rural Housing Service](https://www.indexdata.org/united-states/rural-housing-service/)** (`41` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/rural-housing-service/) | [RSS Feed](https://www.indexdata.org/united-states/rural-housing-service/feed/)
@@ -270,7 +270,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 10,501–12,000 of 15,972)
+## Indexed Statutory & Regulatory Dossiers (Records 10,501–12,000 of 15,973)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
@@ -1422,27 +1422,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/defense-ac
 - `[`2024-08436`]` **[Defense Federal Acquisition Regulation Supplement: Preference for United States Vessels in Transporting Supplies by Sea (DFARS Case 2021-D020)](https://www.indexdata.org/defense-federal-acquisition-regulation-supplement-preference-for-united-states-vessels-in-transporting-supplies-by-sea-dfars-case-2021-d020-2/)** — `2024-04-25` | `6 Pages`
 - `[`2024-08435`]` **[Defense Federal Acquisition Regulation Supplement: Use of Fixed-Price Contracts for Certain Major Defense Acquisition Programs (DFARS Case 2023-D009)](https://www.indexdata.org/defense-federal-acquisition-regulation-supplement-use-of-fixed-price-contracts-for-certain-major-defense-acquisition-programs-dfars-case-2023-d009/)** — `2024-04-25` | `2 Pages`
 
-### [Education Department](https://www.indexdata.org/united-states/education-department/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/education-department/](https://www.indexdata.org/united-states/education-department/) | [RSS Feed](https://www.indexdata.org/united-states/education-department/feed/)
-
-- `[`2024-17709`]` **[Postsecondary Student Success Grant](https://www.indexdata.org/postsecondary-student-success-grant/)** — `2024-08-15` | `8 Pages`
-- `[`2024-17560`]` **[Proposed Waiver and Extension of the Project Period for the Postsecondary Programs for Students With Intellectual Disabilities-National Technical Assistance and Dissemination Center (PPSID-NTAD) Program](https://www.indexdata.org/proposed-waiver-and-extension-of-the-project-period-for-the-postsecondary-programs-for-students-with-intellectual-disabilities-national-technical-assistance-and-dissemination-center-ppsid-ntad-progr/)** — `2024-08-07` | `2 Pages`
-- `[`2024-16834`]` **[Transitioning Gang-Involved Youth to Higher Education Program](https://www.indexdata.org/transitioning-gang-involved-youth-to-higher-education-program/)** — `2024-08-01` | `4 Pages`
-- `[`2024-16206`]` **[Indian Education Discretionary Grant Programs; Professional Development Program](https://www.indexdata.org/indian-education-discretionary-grant-programs-professional-development-program-2/)** — `2024-07-29` | `10 Pages`
-- `[`2024-16102`]` **[Program Integrity and Institutional Quality: Distance Education, Return of Title IV, HEA Funds, and Federal TRIO Programs](https://www.indexdata.org/program-integrity-and-institutional-quality-distance-education-return-of-title-iv-hea-funds-and-federal-trio-programs/)** — `2024-07-24` | `31 Pages`
-- `[`2024-16115`]` **[Technical Assistance on State Data Collection-National Technical Assistance Center To Improve State Capacity To Collect, Report, Analyze, and Use Accurate Early Childhood IDEA Data](https://www.indexdata.org/technical-assistance-on-state-data-collection-national-technical-assistance-center-to-improve-state-capacity-to-collect-report-analyze-and-use-accurate-early-childhood-idea-data/)** — `2024-07-22` | `9 Pages`
-- `[`2024-15537`]` **[Research and Development Infrastructure Grant](https://www.indexdata.org/research-and-development-infrastructure-grant/)** — `2024-07-18` | `5 Pages`
-- `[`2024-15051`]` **[Technical Assistance on State Data Collection-National Technical Assistance Center To Improve State Capacity To Collect, Report, Analyze, and Use Accurate IDEA Part B Data](https://www.indexdata.org/technical-assistance-on-state-data-collection-national-technical-assistance-center-to-improve-state-capacity-to-collect-report-analyze-and-use-accurate-idea-part-b-data/)** — `2024-07-09` | `6 Pages`
-- `[`2024-15047`]` **[State Personnel Development Grants](https://www.indexdata.org/state-personnel-development-grants/)** — `2024-07-09` | `6 Pages`
-- `[`2024-12502`]` **[Postsecondary Student Success Grant](https://www.indexdata.org/postsecondary-student-success-grant-2/)** — `2024-06-07` | `7 Pages`
-- `[`2024-12445`]` **[Transitioning Gang-Involved Youth to Higher Education Program](https://www.indexdata.org/transitioning-gang-involved-youth-to-higher-education-program-2/)** — `2024-06-06` | `4 Pages`
-- `[`2024-11300`]` **[Improving Income Driven Repayment for the William D. Ford Federal Direct Loan Program and the Federal Family Education Loan (FFEL) Program; Correction](https://www.indexdata.org/improving-income-driven-repayment-for-the-william-d-ford-federal-direct-loan-program-and-the-federal-family-education-loan-ffel-program-correction-2/)** — `2024-05-29` | `2 Pages`
-- `[`2024-10870`]` **[Research and Development Infrastructure Grant](https://www.indexdata.org/research-and-development-infrastructure-grant-2/)** — `2024-05-17` | `6 Pages`
-- `[`2024-10733`]` **[Final Waiver and Extension of the Project Period for the Tribally Controlled Postsecondary Career and Technical Institutions Program](https://www.indexdata.org/final-waiver-and-extension-of-the-project-period-for-the-tribally-controlled-postsecondary-career-and-technical-institutions-program/)** — `2024-05-16` | `3 Pages`
-- `[`2024-09877`]` **[Comprehensive Centers Program](https://www.indexdata.org/comprehensive-centers-program/)** — `2024-05-13` | `23 Pages`
-- `[`2024-07915`]` **[Nondiscrimination on the Basis of Sex in Education Programs or Activities Receiving Federal Financial Assistance](https://www.indexdata.org/nondiscrimination-on-the-basis-of-sex-in-education-programs-or-activities-receiving-federal-financial-assistance/)** — `2024-04-29` | `423 Pages`
-- `[`2024-07726`]` **[Student Debt Relief for the William D. Ford Federal Direct Loan Program (Direct Loans), the Federal Family Education Loan (FFEL) Program, the Federal Perkins Loan (Perkins) Program, and the Health Education Assistance Loan (HEAL) Program](https://www.indexdata.org/student-debt-relief-for-the-william-d-ford-federal-direct-loan-program-direct-loans-the-federal-family-education-loan-ffel-program-the-federal-perkins-loan-perkins-program-and-the-health-edu-2/)** — `2024-04-17` | `54 Pages`
-
 ### [Veterans Affairs Department](https://www.indexdata.org/united-states/veterans-affairs-department/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/veterans-affairs-department/](https://www.indexdata.org/united-states/veterans-affairs-department/) | [RSS Feed](https://www.indexdata.org/united-states/veterans-affairs-department/feed/)
 
@@ -1463,6 +1442,26 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/veterans-a
 - `[`2024-09072`]` **[CHAMPVA Coverage of Audio-Only Telehealth, Mental Health Services, and Cost Sharing for Certain Contraceptive Services and Contraceptive Products Approved, Cleared, or Granted by FDA](https://www.indexdata.org/champva-coverage-of-audio-only-telehealth-mental-health-services-and-cost-sharing-for-certain-contraceptive-services-and-contraceptive-products-approved-cleared-or-granted-by-fda/)** — `2024-04-30` | `5 Pages`
 - `[`2024-09012`]` **[Update and Clarify Regulatory Bars to Benefits Based on Character of Discharge](https://www.indexdata.org/update-and-clarify-regulatory-bars-to-benefits-based-on-character-of-discharge/)** — `2024-04-26` | `13 Pages`
 - `[`2024-08023`]` **[Expansion of Prohibition of Interment or Memorialization of Persons Who Committed Certain Crimes](https://www.indexdata.org/expansion-of-prohibition-of-interment-or-memorialization-of-persons-who-committed-certain-crimes/)** — `2024-04-25` | `4 Pages`
+
+### [Education Department](https://www.indexdata.org/united-states/education-department/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/education-department/](https://www.indexdata.org/united-states/education-department/) | [RSS Feed](https://www.indexdata.org/united-states/education-department/feed/)
+
+- `[`2024-17709`]` **[Postsecondary Student Success Grant](https://www.indexdata.org/postsecondary-student-success-grant/)** — `2024-08-15` | `8 Pages`
+- `[`2024-17560`]` **[Proposed Waiver and Extension of the Project Period for the Postsecondary Programs for Students With Intellectual Disabilities-National Technical Assistance and Dissemination Center (PPSID-NTAD) Program](https://www.indexdata.org/proposed-waiver-and-extension-of-the-project-period-for-the-postsecondary-programs-for-students-with-intellectual-disabilities-national-technical-assistance-and-dissemination-center-ppsid-ntad-progr/)** — `2024-08-07` | `2 Pages`
+- `[`2024-16834`]` **[Transitioning Gang-Involved Youth to Higher Education Program](https://www.indexdata.org/transitioning-gang-involved-youth-to-higher-education-program/)** — `2024-08-01` | `4 Pages`
+- `[`2024-16206`]` **[Indian Education Discretionary Grant Programs; Professional Development Program](https://www.indexdata.org/indian-education-discretionary-grant-programs-professional-development-program-2/)** — `2024-07-29` | `10 Pages`
+- `[`2024-16102`]` **[Program Integrity and Institutional Quality: Distance Education, Return of Title IV, HEA Funds, and Federal TRIO Programs](https://www.indexdata.org/program-integrity-and-institutional-quality-distance-education-return-of-title-iv-hea-funds-and-federal-trio-programs/)** — `2024-07-24` | `31 Pages`
+- `[`2024-16115`]` **[Technical Assistance on State Data Collection-National Technical Assistance Center To Improve State Capacity To Collect, Report, Analyze, and Use Accurate Early Childhood IDEA Data](https://www.indexdata.org/technical-assistance-on-state-data-collection-national-technical-assistance-center-to-improve-state-capacity-to-collect-report-analyze-and-use-accurate-early-childhood-idea-data/)** — `2024-07-22` | `9 Pages`
+- `[`2024-15537`]` **[Research and Development Infrastructure Grant](https://www.indexdata.org/research-and-development-infrastructure-grant/)** — `2024-07-18` | `5 Pages`
+- `[`2024-15051`]` **[Technical Assistance on State Data Collection-National Technical Assistance Center To Improve State Capacity To Collect, Report, Analyze, and Use Accurate IDEA Part B Data](https://www.indexdata.org/technical-assistance-on-state-data-collection-national-technical-assistance-center-to-improve-state-capacity-to-collect-report-analyze-and-use-accurate-idea-part-b-data/)** — `2024-07-09` | `6 Pages`
+- `[`2024-15047`]` **[State Personnel Development Grants](https://www.indexdata.org/state-personnel-development-grants/)** — `2024-07-09` | `6 Pages`
+- `[`2024-12502`]` **[Postsecondary Student Success Grant](https://www.indexdata.org/postsecondary-student-success-grant-2/)** — `2024-06-07` | `7 Pages`
+- `[`2024-12445`]` **[Transitioning Gang-Involved Youth to Higher Education Program](https://www.indexdata.org/transitioning-gang-involved-youth-to-higher-education-program-2/)** — `2024-06-06` | `4 Pages`
+- `[`2024-11300`]` **[Improving Income Driven Repayment for the William D. Ford Federal Direct Loan Program and the Federal Family Education Loan (FFEL) Program; Correction](https://www.indexdata.org/improving-income-driven-repayment-for-the-william-d-ford-federal-direct-loan-program-and-the-federal-family-education-loan-ffel-program-correction-2/)** — `2024-05-29` | `2 Pages`
+- `[`2024-10870`]` **[Research and Development Infrastructure Grant](https://www.indexdata.org/research-and-development-infrastructure-grant-2/)** — `2024-05-17` | `6 Pages`
+- `[`2024-10733`]` **[Final Waiver and Extension of the Project Period for the Tribally Controlled Postsecondary Career and Technical Institutions Program](https://www.indexdata.org/final-waiver-and-extension-of-the-project-period-for-the-tribally-controlled-postsecondary-career-and-technical-institutions-program/)** — `2024-05-16` | `3 Pages`
+- `[`2024-09877`]` **[Comprehensive Centers Program](https://www.indexdata.org/comprehensive-centers-program/)** — `2024-05-13` | `23 Pages`
+- `[`2024-07915`]` **[Nondiscrimination on the Basis of Sex in Education Programs or Activities Receiving Federal Financial Assistance](https://www.indexdata.org/nondiscrimination-on-the-basis-of-sex-in-education-programs-or-activities-receiving-federal-financial-assistance/)** — `2024-04-29` | `423 Pages`
 
 ### [Foreign Assets Control Office](https://www.indexdata.org/united-states/foreign-assets-control-office/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/foreign-assets-control-office/](https://www.indexdata.org/united-states/foreign-assets-control-office/) | [RSS Feed](https://www.indexdata.org/united-states/foreign-assets-control-office/feed/)
@@ -2075,6 +2074,12 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/transporta
 - `[`2024-18282`]` **[Air Cargo Security Threat Assessments; Technical Amendment](https://www.indexdata.org/air-cargo-security-threat-assessments-technical-amendment/)** — `2024-08-15` | `3 Pages`
 - `[`2024-08800`]` **[Flight Training Security Program](https://www.indexdata.org/flight-training-security-program/)** — `2024-05-01` | `52 Pages`
 
+### [Treasury Department](https://www.indexdata.org/united-states/treasury-department/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/treasury-department/](https://www.indexdata.org/united-states/treasury-department/) | [RSS Feed](https://www.indexdata.org/united-states/treasury-department/feed/)
+
+- `[`2024-16461`]` **[Semiannual Agenda](https://www.indexdata.org/semiannual-agenda/)** — `2024-08-16` | `7 Pages`
+- `[`2024-09696`]` **[Privacy Act of 1974; Exempting a System of Records From Certain Requirements](https://www.indexdata.org/privacy-act-of-1974-exempting-a-system-of-records-from-certain-requirements-2/)** — `2024-05-14` | `3 Pages`
+
 ### [Agriculture Department](https://www.indexdata.org/united-states/agriculture-department/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/agriculture-department/](https://www.indexdata.org/united-states/agriculture-department/) | [RSS Feed](https://www.indexdata.org/united-states/agriculture-department/feed/)
 
@@ -2209,11 +2214,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/selective-
 Canonical Authority Archive: [https://www.indexdata.org/united-states/surface-transportation-board/](https://www.indexdata.org/united-states/surface-transportation-board/) | [RSS Feed](https://www.indexdata.org/united-states/surface-transportation-board/feed/)
 
 - `[`2024-09483`]` **[Reciprocal Switching for Inadequate Service](https://www.indexdata.org/reciprocal-switching-for-inadequate-service/)** — `2024-05-07` | `65 Pages`
-
-### [Treasury Department](https://www.indexdata.org/united-states/treasury-department/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/treasury-department/](https://www.indexdata.org/united-states/treasury-department/) | [RSS Feed](https://www.indexdata.org/united-states/treasury-department/feed/)
-
-- `[`2024-09696`]` **[Privacy Act of 1974; Exempting a System of Records From Certain Requirements](https://www.indexdata.org/privacy-act-of-1974-exempting-a-system-of-records-from-certain-requirements-2/)** — `2024-05-14` | `3 Pages`
 
 ### [U.S. Citizenship and Immigration Services](https://www.indexdata.org/united-states/u-s-citizenship-and-immigration-services/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-citizenship-and-immigration-services/](https://www.indexdata.org/united-states/u-s-citizenship-and-immigration-services/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-citizenship-and-immigration-services/feed/)
