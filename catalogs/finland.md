@@ -5,8 +5,8 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/finland/feed/](https://www.indexdata.org/finland/feed/)  
 **Wikidata Sovereign Entity:** [`Q33`](https://www.wikidata.org/wiki/Q33)  
 **Governing Open-Government Framework:** *Copyright Act (404/1961) § 9 & Act on the Openness of Government Activities (621/1999) / CC BY 4.0*  
-**Total Indexed Dossiers in Finland:** `79` across `13` issuing authorities  
-**Last Automated Sync:** `2026-12-04 02:58 UTC`
+**Total Indexed Dossiers in Finland:** `80` across `13` issuing authorities  
+**Last Automated Sync:** `2026-12-04 03:59 UTC`
 
 ---
 
@@ -16,8 +16,8 @@
 - **[Natural Resources Institute Finland (Luke)](https://www.indexdata.org/finland/natural-resources-institute-finland-luke/)** (`12` dossiers) — [Authority Archive](https://www.indexdata.org/finland/natural-resources-institute-finland-luke/) | [RSS Feed](https://www.indexdata.org/finland/natural-resources-institute-finland-luke/feed/)
 - **[Sitra (The Finnish Innovation Fund)](https://www.indexdata.org/finland/sitra-the-finnish-innovation-fund/)** (`9` dossiers) — [Authority Archive](https://www.indexdata.org/finland/sitra-the-finnish-innovation-fund/) | [RSS Feed](https://www.indexdata.org/finland/sitra-the-finnish-innovation-fund/feed/)
 - **[Finnish Environment Institute (SYKE)](https://www.indexdata.org/finland/finnish-environment-institute-syke/)** (`6` dossiers) — [Authority Archive](https://www.indexdata.org/finland/finnish-environment-institute-syke/) | [RSS Feed](https://www.indexdata.org/finland/finnish-environment-institute-syke/feed/)
+- **[Finnish Government (Valtioneuvosto)](https://www.indexdata.org/finland/finnish-government-valtioneuvosto/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/finland/finnish-government-valtioneuvosto/) | [RSS Feed](https://www.indexdata.org/finland/finnish-government-valtioneuvosto/feed/)
 - **[Ministry of Education and Culture of Finland (Opetus- ja kulttuuriministeriö)](https://www.indexdata.org/finland/ministry-of-education-and-culture-of-finland-opetus-ja-kulttuuriministeri/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/finland/ministry-of-education-and-culture-of-finland-opetus-ja-kulttuuriministeri/) | [RSS Feed](https://www.indexdata.org/finland/ministry-of-education-and-culture-of-finland-opetus-ja-kulttuuriministeri/feed/)
-- **[Finnish Government (Valtioneuvosto)](https://www.indexdata.org/finland/finnish-government-valtioneuvosto/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/finland/finnish-government-valtioneuvosto/) | [RSS Feed](https://www.indexdata.org/finland/finnish-government-valtioneuvosto/feed/)
 - **[Ministry of the Environment of Finland (Ympäristöministeriö)](https://www.indexdata.org/finland/ministry-of-the-environment-of-finland-ymp-rist-ministeri/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/finland/ministry-of-the-environment-of-finland-ymp-rist-ministeri/) | [RSS Feed](https://www.indexdata.org/finland/ministry-of-the-environment-of-finland-ymp-rist-ministeri/feed/)
 - **[Supreme Court of Finland (Korkein oikeus)](https://www.indexdata.org/finland/supreme-court-of-finland-korkein-oikeus/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/finland/supreme-court-of-finland-korkein-oikeus/) | [RSS Feed](https://www.indexdata.org/finland/supreme-court-of-finland-korkein-oikeus/feed/)
 - **[Digital and Population Data Services Agency (DVV)](https://www.indexdata.org/finland/digital-and-population-data-services-agency-dvv/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/finland/digital-and-population-data-services-agency-dvv/) | [RSS Feed](https://www.indexdata.org/finland/digital-and-population-data-services-agency-dvv/feed/)
@@ -28,7 +28,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–79 of 79)
+## Indexed Statutory & Regulatory Dossiers (Records 1–80 of 80)
 
 ### [National Audit Office of Finland (VTV)](https://www.indexdata.org/finland/national-audit-office-of-finland-vtv/)
 Canonical Authority Archive: [https://www.indexdata.org/finland/national-audit-office-of-finland-vtv/](https://www.indexdata.org/finland/national-audit-office-of-finland-vtv/) | [RSS Feed](https://www.indexdata.org/finland/national-audit-office-of-finland-vtv/feed/)
@@ -109,6 +109,14 @@ Canonical Authority Archive: [https://www.indexdata.org/finland/finnish-environm
 - `[`FI-SYKE-025a75fb-aa2`]` **[FI IIR 2026 Part 1B General](https://www.indexdata.org/fi-iir-2026-part-1b-general/)** — `2026-03-18` | `108 Pages`
 - `[`FI-SYKE-00ac17cc-727`]` **[FI IIR 2026 Part 1A General](https://www.indexdata.org/fi-iir-2026-part-1a-general/)** — `2026-03-18` | `104 Pages`
 
+### [Finnish Government (Valtioneuvosto)](https://www.indexdata.org/finland/finnish-government-valtioneuvosto/)
+Canonical Authority Archive: [https://www.indexdata.org/finland/finnish-government-valtioneuvosto/](https://www.indexdata.org/finland/finnish-government-valtioneuvosto/) | [RSS Feed](https://www.indexdata.org/finland/finnish-government-valtioneuvosto/feed/)
+
+- `[`FI-VALTO-14089`]` **[Government report on the Administration of Justice](https://www.indexdata.org/government-report-on-the-administration-of-justice/)** — `2026-12-03` | `81 Pages`
+- `[`FI-VALTO-13986`]` **[Government report on application of language legislation 2025](https://www.indexdata.org/government-report-on-application-of-language-legislation-2025/)** — `2026-10-02` | `223 Pages`
+- `[`FI-VALTO-13906`]` **[National Security Concept 2026–2035](https://www.indexdata.org/national-security-concept-2026-2035/)** — `2026-08-21` | `33 Pages`
+- `[`FI-VALTO-13725`]` **[Government Report on Rural Policy : Based on cross-administrative preparation and an inclusive process](https://www.indexdata.org/government-report-on-rural-policy-based-on-cross-administrative-preparation-and-an-inclusive-process/)** — `2026-07-01` | `174 Pages`
+
 ### [Ministry of Education and Culture of Finland (Opetus- ja kulttuuriministeriö)](https://www.indexdata.org/finland/ministry-of-education-and-culture-of-finland-opetus-ja-kulttuuriministeri/)
 Canonical Authority Archive: [https://www.indexdata.org/finland/ministry-of-education-and-culture-of-finland-opetus-ja-kulttuuriministeri/](https://www.indexdata.org/finland/ministry-of-education-and-culture-of-finland-opetus-ja-kulttuuriministeri/) | [RSS Feed](https://www.indexdata.org/finland/ministry-of-education-and-culture-of-finland-opetus-ja-kulttuuriministeri/feed/)
 
@@ -116,13 +124,6 @@ Canonical Authority Archive: [https://www.indexdata.org/finland/ministry-of-educ
 - `[`FI-VALTO-13937`]` **[PISA 2025 At a Glance](https://www.indexdata.org/pisa-2025-at-a-glance/)** — `2026-09-08` | `12 Pages`
 - `[`FI-VALTO-13933`]` **[Evaluation of Legislation Governing the Finnish Model for Leisure Activities](https://www.indexdata.org/evaluation-of-legislation-governing-the-finnish-model-for-leisure-activities/)** — `2026-09-08` | `112 Pages`
 - `[`FI-VALTO-13731`]` **[The Copyright Infrastructure Task Force (CITF) – Status Quo and Way Forward](https://www.indexdata.org/the-copyright-infrastructure-task-force-citf-status-quo-and-way-forward/)** — `2026-07-06` | `117 Pages`
-
-### [Finnish Government (Valtioneuvosto)](https://www.indexdata.org/finland/finnish-government-valtioneuvosto/)
-Canonical Authority Archive: [https://www.indexdata.org/finland/finnish-government-valtioneuvosto/](https://www.indexdata.org/finland/finnish-government-valtioneuvosto/) | [RSS Feed](https://www.indexdata.org/finland/finnish-government-valtioneuvosto/feed/)
-
-- `[`FI-VALTO-13986`]` **[Government report on application of language legislation 2025](https://www.indexdata.org/government-report-on-application-of-language-legislation-2025/)** — `2026-10-02` | `223 Pages`
-- `[`FI-VALTO-13906`]` **[National Security Concept 2026–2035](https://www.indexdata.org/national-security-concept-2026-2035/)** — `2026-08-21` | `33 Pages`
-- `[`FI-VALTO-13725`]` **[Government Report on Rural Policy : Based on cross-administrative preparation and an inclusive process](https://www.indexdata.org/government-report-on-rural-policy-based-on-cross-administrative-preparation-and-an-inclusive-process/)** — `2026-07-01` | `174 Pages`
 
 ### [Ministry of the Environment of Finland (Ympäristöministeriö)](https://www.indexdata.org/finland/ministry-of-the-environment-of-finland-ymp-rist-ministeri/)
 Canonical Authority Archive: [https://www.indexdata.org/finland/ministry-of-the-environment-of-finland-ymp-rist-ministeri/](https://www.indexdata.org/finland/ministry-of-the-environment-of-finland-ymp-rist-ministeri/) | [RSS Feed](https://www.indexdata.org/finland/ministry-of-the-environment-of-finland-ymp-rist-ministeri/feed/)

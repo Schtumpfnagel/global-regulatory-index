@@ -4,15 +4,15 @@
 **Canonical Jurisdiction Archive Hub:** [https://www.indexdata.org/international/](https://www.indexdata.org/international/)  
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/international/feed/](https://www.indexdata.org/international/feed/)  
 **Governing Open-Government Framework:** *WB OA Policy / CC BY 3.0 IGO & CC BY 4.0*  
-**Total Indexed Dossiers in International:** `1,502` across `29` issuing authorities  
+**Total Indexed Dossiers in International:** `1,505` across `29` issuing authorities  
 **Catalog Volumes:** [Part 1](international.md) | **[Part 2 (Current)]**  
-**Last Automated Sync:** `2026-12-04 02:58 UTC`
+**Last Automated Sync:** `2026-12-04 03:59 UTC`
 
 ---
 
 ## Issuing Authorities in International (29 Authorities)
 
-- **[European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)** (`290` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/) | [Wikidata `Q1377617`](https://www.wikidata.org/wiki/Q1377617)
+- **[European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)** (`293` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/) | [Wikidata `Q1377617`](https://www.wikidata.org/wiki/Q1377617)
 - **[Food and Agriculture Organization (FAO)](https://www.indexdata.org/international/food-and-agriculture-organization-fao/)** (`250` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao/feed/) | [Wikidata `Q82151`](https://www.wikidata.org/wiki/Q82151)
 - **[World Bank](https://www.indexdata.org/international/world-bank/)** (`249` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/) | [Wikidata `Q7164`](https://www.wikidata.org/wiki/Q7164)
 - **[European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)** (`127` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/) | [Wikidata `Q899683`](https://www.wikidata.org/wiki/Q899683)
@@ -44,17 +44,20 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–1,502 of 1,502)
-
-### [European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)
-Canonical Authority Archive: [https://www.indexdata.org/international/european-food-safety-authority-efsa/](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/)
-
-- `[`EFSA-KJ-2643339`]` **[Trends and Sources of Zoonoses and Zoonotic Agents in Humans, Foodstuffs, Animals and Feedingstuffs Report 2008](https://www.indexdata.org/trends-and-sources-of-zoonoses-and-zoonotic-agents-in-humans-foodstuffs-animals-and-feedingstuffs-report-2008/)** — `2009-07-05` | `215 Pages`
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–1,505 of 1,505)
 
 ### [International Labour Organization (ILO)](https://www.indexdata.org/international/international-labour-organization-ilo/)
 Canonical Authority Archive: [https://www.indexdata.org/international/international-labour-organization-ilo/](https://www.indexdata.org/international/international-labour-organization-ilo/) | [RSS Feed](https://www.indexdata.org/international/international-labour-organization-ilo/feed/)
 
+- `[`ILO-OAIRE-dedup_wf_002-665724152ee7e1e96f19a2e0542e8e80`]` **[Evaluating the Effects of the Structural Labour Market Reforms on Collective Bargaining in Greece](https://www.indexdata.org/evaluating-the-effects-of-the-structural-labour-market-reforms-on-collective-bargaining-in-greece/)** — `2016-01-01` | `153 Pages`
+- `[`ILO-OAIRE-dedup_wf_002-038de15a24359b4aff5d08ce7b9c7a20`]` **[The Motherhood Pay Gap: A Review of the Issues, Theory and International Evidence](https://www.indexdata.org/the-motherhood-pay-gap-a-review-of-the-issues-theory-and-international-evidence/)** — `2015-01-01` | `82 Pages`
 - `[`ILO-OAIRE-dedup_wf_002-618a8c7d97a0077ffc7b1b521bcec069`]` **[Social Dialogue during the Financial and Economic Crisis: Results from the ILO/World Bank Inventory Using a Boolean Analysis on 44 Countries](https://www.indexdata.org/social-dialogue-during-the-financial-and-economic-crisis-results-from-the-ilo-world-bank-inventory-using-a-boolean-analysis-on-44-countries/)** — `2011-01-01` | `46 Pages`
+
+### [European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)
+Canonical Authority Archive: [https://www.indexdata.org/international/european-food-safety-authority-efsa/](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/)
+
+- `[`EFSA-KJ-1248467`]` **[Report of the Scientific Committee of the Spanish Agency for Consumer Affairs, Food Safety and Nutrition (AECOSAN) on the conditions of use of certain substances to be used in food supplements-4](https://www.indexdata.org/report-of-the-scientific-committee-of-the-spanish-agency-for-consumer-affairs-food-safety-and-nutrition-aecosan-on-the-conditions-of-use-of-certain-substances-to-be-used-in-food-supplements-4/)** — `2015-11-18` | `50 Pages`
+- `[`EFSA-KJ-2643339`]` **[Trends and Sources of Zoonoses and Zoonotic Agents in Humans, Foodstuffs, Animals and Feedingstuffs Report 2008](https://www.indexdata.org/trends-and-sources-of-zoonoses-and-zoonotic-agents-in-humans-foodstuffs-animals-and-feedingstuffs-report-2008/)** — `2009-07-05` | `215 Pages`
 
 ---
 

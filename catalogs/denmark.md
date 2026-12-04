@@ -5,14 +5,14 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/denmark/feed/](https://www.indexdata.org/denmark/feed/)  
 **Wikidata Sovereign Entity:** [`Q35`](https://www.wikidata.org/wiki/Q35)  
 **Governing Open-Government Framework:** *Ophavsretsloven § 9 (LBK nr 1144 af 23/10/2014) / PSI-loven (CC BY 4.0)*  
-**Total Indexed Dossiers in Denmark:** `48` across `9` issuing authorities  
-**Last Automated Sync:** `2026-12-04 02:58 UTC`
+**Total Indexed Dossiers in Denmark:** `49` across `9` issuing authorities  
+**Last Automated Sync:** `2026-12-04 03:59 UTC`
 
 ---
 
 ## Issuing Authorities in Denmark (9 Authorities)
 
-- **[Geological Survey of Denmark and Greenland (GEUS)](https://www.indexdata.org/denmark/geological-survey-of-denmark-and-greenland-geus/)** (`20` dossiers) — [Authority Archive](https://www.indexdata.org/denmark/geological-survey-of-denmark-and-greenland-geus/) | [RSS Feed](https://www.indexdata.org/denmark/geological-survey-of-denmark-and-greenland-geus/feed/)
+- **[Geological Survey of Denmark and Greenland (GEUS)](https://www.indexdata.org/denmark/geological-survey-of-denmark-and-greenland-geus/)** (`21` dossiers) — [Authority Archive](https://www.indexdata.org/denmark/geological-survey-of-denmark-and-greenland-geus/) | [RSS Feed](https://www.indexdata.org/denmark/geological-survey-of-denmark-and-greenland-geus/feed/)
 - **[Rigsrevisionen (National Audit Office of Denmark)](https://www.indexdata.org/denmark/rigsrevisionen-national-audit-office-of-denmark/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/denmark/rigsrevisionen-national-audit-office-of-denmark/) | [RSS Feed](https://www.indexdata.org/denmark/rigsrevisionen-national-audit-office-of-denmark/feed/)
 - **[Ministry of Climate, Energy and Utilities (Klima-, Energi- og Forsyningsministeriet)](https://www.indexdata.org/denmark/ministry-of-climate-energy-and-utilities-klima-energi-og-forsyningsministeriet/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/denmark/ministry-of-climate-energy-and-utilities-klima-energi-og-forsyningsministeriet/) | [RSS Feed](https://www.indexdata.org/denmark/ministry-of-climate-energy-and-utilities-klima-energi-og-forsyningsministeriet/feed/)
 - **[Ministry of Justice (Justitsministeriet)](https://www.indexdata.org/denmark/ministry-of-justice-justitsministeriet/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/denmark/ministry-of-justice-justitsministeriet/) | [RSS Feed](https://www.indexdata.org/denmark/ministry-of-justice-justitsministeriet/feed/)
@@ -24,11 +24,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–48 of 48)
+## Indexed Statutory & Regulatory Dossiers (Records 1–49 of 49)
 
 ### [Geological Survey of Denmark and Greenland (GEUS)](https://www.indexdata.org/denmark/geological-survey-of-denmark-and-greenland-geus/)
 Canonical Authority Archive: [https://www.indexdata.org/denmark/geological-survey-of-denmark-and-greenland-geus/](https://www.indexdata.org/denmark/geological-survey-of-denmark-and-greenland-geus/) | [RSS Feed](https://www.indexdata.org/denmark/geological-survey-of-denmark-and-greenland-geus/feed/)
 
+- `[`DK-GEUS-121664`]` **[Nitrate vulnerability of Danish carbonate aquifers: well-screen data, maps and code — README](https://www.indexdata.org/nitrate-vulnerability-of-danish-carbonate-aquifers-well-screen-data-maps-and-code-readme/)** — `2026-12-01` | `4 Pages`
 - `[`DK-GEUS-120134`]` **[PROMICE and GC-Net automated weather station data in Greenland — AWS data readme](https://www.indexdata.org/promice-and-gc-net-automated-weather-station-data-in-greenland-aws-data-readme/)** — `2026-11-01` | `12 Pages`
 - `[`DK-GEUS-92147`]` **[Magnetic and FTG airborne survey at Jameson Land, Central East Greenland — Greenland Lidar Processing Report](https://www.indexdata.org/magnetic-and-ftg-airborne-survey-at-jameson-land-central-east-greenland-greenland-lidar-processing-report/)** — `2025-08-20` | `8 Pages`
 - `[`DK-GEUS-92144`]` **[Magnetic and FTG airborne survey at Jameson Land, Central East Greenland — Greenland FTG and GMA Processing Report v2 2018](https://www.indexdata.org/magnetic-and-ftg-airborne-survey-at-jameson-land-central-east-greenland-greenland-ftg-and-gma-processing-report-v2-2018/)** — `2025-08-20` | `21 Pages`
