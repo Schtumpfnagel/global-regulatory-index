@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `15,939` across `254` issuing authorities  
+**Total Indexed Dossiers in United States:** `15,941` across `254` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-04 04:56 UTC`
+**Last Automated Sync:** `2026-12-04 05:58 UTC`
 
 ---
 
@@ -18,7 +18,7 @@
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,192` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`917` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`535` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`420` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`422` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`312` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
 - **[Energy Department](https://www.indexdata.org/united-states/energy-department/)** (`261` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/energy-department/) | [RSS Feed](https://www.indexdata.org/united-states/energy-department/feed/)
@@ -270,7 +270,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 15,939)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 15,941)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -283,6 +283,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-
 - `[`US-CDOC-119hdoc212`]` **[H. Doc. 119-212 - CONTINUATION OF THE NATIONAL EMERGENCY WITH RESPECT TO GLOBAL ILLICIT DRUG TRAFFICKING](https://www.indexdata.org/h-doc-119-212-continuation-of-the-national-emergency-with-respect-to-global-illicit-drug-trafficking/)** — `2026-12-01` | `5 Pages`
 - `[`US-BILLS-119hres1682ih`]` **[H. Res. 1682 (IH) - Commemorating the 85th anniversary of the Civil Air Patrol.](https://www.indexdata.org/h-res-1682-ih-commemorating-the-85th-anniversary-of-the-civil-air-patrol/)** — `2026-12-01` | `4 Pages`
 - `[`US-BILLS-119hres1681ih`]` **[H. Res. 1681 (IH) - Commemorating and supporting the goals of World AIDS Day.](https://www.indexdata.org/h-res-1681-ih-commemorating-and-supporting-the-goals-of-world-aids-day/)** — `2026-12-01` | `9 Pages`
+- `[`US-BILLS-119hres1679eh`]` **[H. Res. 1679 (EH) - Providing for consideration of the bill (H.R. 11142) to amend chapter 131 of title 5 to require certain restrictions on stocks for Members of Congress and their spouses and dependents, and for other purposes; providing for consideration of the bill (H.R. 3495) to amend the Fair Labor Standards Act of 1938 to clarify the definition of employee as it relates to direct sellers and real estate agents, and for other purposes; providing for consideration of the bill (H.R. 5267) to preserve the franchise business model; and for other purposes.](https://www.indexdata.org/h-res-1679-eh-providing-for-consideration-of-the-bill-h-r-11142-to-amend-chapter-131-of-title-5-to-require-certain-restrictions-on-stocks-for-members-of-congress-and-their-spouses-and-depende/)** — `2026-12-01` | `3 Pages`
 - `[`US-BILLS-119hres1677ih`]` **[H. Res. 1677 (IH) - Supporting the goals and ideals of "Eye Donation Month".](https://www.indexdata.org/h-res-1677-ih-supporting-the-goals-and-ideals-of-eye-donation-month/)** — `2026-12-01` | `3 Pages`
 - `[`US-BILLS-119hres1676ih`]` **[H. Res. 1676 (IH) - Supporting the designation of November 2026 as "National Homeless Children and Youth Awareness Month".](https://www.indexdata.org/h-res-1676-ih-supporting-the-designation-of-november-2026-as-national-homeless-children-and-youth-awareness-month/)** — `2026-12-01` | `4 Pages`
 - `[`US-BILLS-119hr8495rh`]` **[H.R. 8495 (RH) - Financial Services and General Government Appropriations Act, 2027](https://www.indexdata.org/h-r-8495-rh-financial-services-and-general-government-appropriations-act-2027/)** — `2026-12-01` | `200 Pages`
@@ -292,6 +293,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-
 - `[`US-BILLS-119hr3514eh`]` **[H.R. 3514 (EH) - Improving Seniors’ Timely Access to Care Act of 2026](https://www.indexdata.org/h-r-3514-eh-improving-seniors-timely-access-to-care-act-of-2026/)** — `2026-12-01` | `18 Pages`
 - `[`US-BILLS-119hr185eh`]` **[H.R. 185 (EH) - Epstein Files Transparency Act II](https://www.indexdata.org/h-r-185-eh-epstein-files-transparency-act-ii/)** — `2026-12-01` | `20 Pages`
 - `[`US-BILLS-119hr1669eh`]` **[H.R. 1669 (EH) - An Act To amend the Public Health Service Act to reauthorize the Stop, Observe, Ask, and Respond to Health and Wellness Training Program.](https://www.indexdata.org/h-r-1669-eh-an-act-to-amend-the-public-health-service-act-to-reauthorize-the-stop-observe-ask-and-respond-to-health-and-wellness-training-program/)** — `2026-12-01` | `4 Pages`
+- `[`US-BILLS-119hr11203ih`]` **[H.R. 11203 (IH) - Baby Essentials Cost Relief Act](https://www.indexdata.org/h-r-11203-ih-baby-essentials-cost-relief-act/)** — `2026-12-01` | `6 Pages`
 - `[`US-BILLS-119hr11183ih`]` **[H.R. 11183 (IH) - Defense Innovation Act of 2026](https://www.indexdata.org/h-r-11183-ih-defense-innovation-act-of-2026/)** — `2026-12-01` | `2 Pages`
 - `[`US-BILLS-119hr11179ih`]` **[H.R. 11179 (IH) - Affordable Energy Now Act](https://www.indexdata.org/h-r-11179-ih-affordable-energy-now-act/)** — `2026-12-01` | `12 Pages`
 - `[`US-BILLS-119hr11173ih`]` **[H.R. 11173 (IH) - Apollo Space Era Memorial Authorization Act](https://www.indexdata.org/h-r-11173-ih-apollo-space-era-memorial-authorization-act/)** — `2026-12-01` | `3 Pages`
@@ -1661,18 +1663,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-custom
 - `[`2026-22089`]` **[Pleasure Vessels of Malta Entitled To Cruising Licenses](https://www.indexdata.org/pleasure-vessels-of-malta-entitled-to-cruising-licenses/)** — `2026-10-29` | `3 Pages`
 - `[`2026-21600`]` **[Indefinite Suspension of the De Minimis Exemption for Mail Shipments and New Postal Informal Entry Process; Delayed Compliance Extension](https://www.indexdata.org/indefinite-suspension-of-the-de-minimis-exemption-for-mail-shipments-and-new-postal-informal-entry-process-delayed-compliance-extension/)** — `2026-10-22` | `3 Pages`
 
-### [U.S. Government Accountability Office (GAO)](https://www.indexdata.org/united-states/u-s-government-accountability-office-gao/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-government-accountability-office-gao/](https://www.indexdata.org/united-states/u-s-government-accountability-office-gao/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-government-accountability-office-gao/feed/)
-
-- `[`US-FRPI-2026-23866`]` **[Personnel Appeals Board; Procedural Rules](https://www.indexdata.org/personnel-appeals-board-procedural-rules-4/)** — `2026-11-23` | `24 Pages`
-- `[`US-GAO-gao-27-109299`]` **[Immigration Detention: Changes In Inspections of ICE Facilities Raise Questions About Oversight](https://www.indexdata.org/immigration-detention-changes-in-inspections-of-ice-facilities-raise-questions-about-oversight/)** — `2026-11-05` | `20 Pages`
-- `[`US-GAO-gao-27-109048`]` **[District of Columbia Charter Schools: Key Changes Made to Academic Accountability System](https://www.indexdata.org/district-of-columbia-charter-schools-key-changes-made-to-academic-accountability-system/)** — `2026-11-05` | `10 Pages`
-- `[`US-GAO-gao-27-108491`]` **[U.S. Patent and Trademark Office: Patent Backlog Reduction Efforts Pose Risks to Examiner Retention and Examination Quality](https://www.indexdata.org/u-s-patent-and-trademark-office-patent-backlog-reduction-efforts-pose-risks-to-examiner-retention-and-examination-quality/)** — `2026-11-05` | `44 Pages`
-- `[`US-GAO-gao-27-108190`]` **[International Collaboration: Federal Banking Agencies Actively Participated in Standard-Setting Bodies](https://www.indexdata.org/international-collaboration-federal-banking-agencies-actively-participated-in-standard-setting-bodies/)** — `2026-11-05` | `45 Pages`
-- `[`US-GAO-gao-27-107925`]` **[Superfund: EPA Should Collect and Use Information on the Effectiveness of Its Recovery of Cleanup Costs](https://www.indexdata.org/superfund-epa-should-collect-and-use-information-on-the-effectiveness-of-its-recovery-of-cleanup-costs/)** — `2026-11-05` | `71 Pages`
-- `[`US-GAO-gao-27-900655`]` **[2027-2032 Strategic Plan: Serving Congress and the Nation](https://www.indexdata.org/2027-2032-strategic-plan-serving-congress-and-the-nation/)** — `2026-10-16` | `18 Pages`
-- `[`US-GAO-gao-27-109127`]` **[National Nuclear Security Administration: Reductions to Federal Workforce](https://www.indexdata.org/national-nuclear-security-administration-reductions-to-federal-workforce/)** — `2026-10-16` | `13 Pages`
-
 ### [Federal Communications Commission (FCC)](https://www.indexdata.org/united-states/federal-communications-commission-fcc/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-communications-commission-fcc/](https://www.indexdata.org/united-states/federal-communications-commission-fcc/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission-fcc/feed/)
 
@@ -1742,6 +1732,16 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-food-a
 - `[`US-FRPI-2026-24479`]` **[Request for Information: Section 505(b)(2) Applications Proposing Nonprescription Use](https://www.indexdata.org/request-for-information-section-505b2-applications-proposing-nonprescription-use/)** — `2026-12-02` | `11 Pages`
 - `[`US-FRPI-2026-24478`]` **[Guidance: E6(R3) Good Clinical Practice: Annex 2; International Council for Harmonisation](https://www.indexdata.org/guidance-e6r3-good-clinical-practice-annex-2-international-council-for-harmonisation/)** — `2026-12-02` | `7 Pages`
 - `[`US-FRPI-2026-23112`]` **[Revocation of the Color Additive Listing for Use of Orange B on Casings or Surfaces of Frankfurters and Sausages; Confirmation of Effective Date](https://www.indexdata.org/revocation-of-the-color-additive-listing-for-use-of-orange-b-on-casings-or-surfaces-of-frankfurters-and-sausages-confirmation-of-effective-date/)** — `2026-11-12` | `3 Pages`
+
+### [U.S. Government Accountability Office (GAO)](https://www.indexdata.org/united-states/u-s-government-accountability-office-gao/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-government-accountability-office-gao/](https://www.indexdata.org/united-states/u-s-government-accountability-office-gao/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-government-accountability-office-gao/feed/)
+
+- `[`US-FRPI-2026-23866`]` **[Personnel Appeals Board; Procedural Rules](https://www.indexdata.org/personnel-appeals-board-procedural-rules-4/)** — `2026-11-23` | `24 Pages`
+- `[`US-GAO-gao-27-109299`]` **[Immigration Detention: Changes In Inspections of ICE Facilities Raise Questions About Oversight](https://www.indexdata.org/immigration-detention-changes-in-inspections-of-ice-facilities-raise-questions-about-oversight/)** — `2026-11-05` | `20 Pages`
+- `[`US-GAO-gao-27-109048`]` **[District of Columbia Charter Schools: Key Changes Made to Academic Accountability System](https://www.indexdata.org/district-of-columbia-charter-schools-key-changes-made-to-academic-accountability-system/)** — `2026-11-05` | `10 Pages`
+- `[`US-GAO-gao-27-108491`]` **[U.S. Patent and Trademark Office: Patent Backlog Reduction Efforts Pose Risks to Examiner Retention and Examination Quality](https://www.indexdata.org/u-s-patent-and-trademark-office-patent-backlog-reduction-efforts-pose-risks-to-examiner-retention-and-examination-quality/)** — `2026-11-05` | `44 Pages`
+- `[`US-GAO-gao-27-108190`]` **[International Collaboration: Federal Banking Agencies Actively Participated in Standard-Setting Bodies](https://www.indexdata.org/international-collaboration-federal-banking-agencies-actively-participated-in-standard-setting-bodies/)** — `2026-11-05` | `45 Pages`
+- `[`US-GAO-gao-27-107925`]` **[Superfund: EPA Should Collect and Use Information on the Effectiveness of Its Recovery of Cleanup Costs](https://www.indexdata.org/superfund-epa-should-collect-and-use-information-on-the-effectiveness-of-its-recovery-of-cleanup-costs/)** — `2026-11-05` | `71 Pages`
 
 ### [Comptroller of the Currency](https://www.indexdata.org/united-states/comptroller-of-the-currency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/comptroller-of-the-currency/](https://www.indexdata.org/united-states/comptroller-of-the-currency/) | [RSS Feed](https://www.indexdata.org/united-states/comptroller-of-the-currency/feed/)
