@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `3,748` across `111` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `3,751` across `111` issuing authorities  
 **Catalog Volumes:** [Part 1](united-kingdom.md) | [Part 2](united-kingdom-part-2.md) | **[Part 3 (Current)]**  
-**Last Automated Sync:** `2026-12-04 19:52 UTC`
+**Last Automated Sync:** `2026-12-04 20:01 UTC`
 
 ---
 
@@ -26,7 +26,7 @@
 - **[Department for Business and Trade](https://www.indexdata.org/united-kingdom/department-for-business-and-trade/)** (`119` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-business-and-trade/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-business-and-trade/feed/)
 - **[Department of Health and Social Care](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/)** (`103` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/feed/)
 - **[Traffic Commissioners for Great Britain](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/)** (`97` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/) | [RSS Feed](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/feed/)
-- **[Environment Agency](https://www.indexdata.org/united-kingdom/environment-agency/)** (`93` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/environment-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/environment-agency/feed/)
+- **[Environment Agency](https://www.indexdata.org/united-kingdom/environment-agency/)** (`94` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/environment-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/environment-agency/feed/)
 - **[Ministry of Justice](https://www.indexdata.org/united-kingdom/ministry-of-justice/)** (`89` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ministry-of-justice/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-justice/feed/)
 - **[Ministry of Defence](https://www.indexdata.org/united-kingdom/ministry-of-defence/)** (`87` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ministry-of-defence/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-defence/feed/)
 - **[Department for Work and Pensions](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/)** (`80` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/feed/)
@@ -36,7 +36,7 @@
 - **[Marine Management Organisation](https://www.indexdata.org/united-kingdom/marine-management-organisation/)** (`35` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/marine-management-organisation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/marine-management-organisation/feed/)
 - **[Foreign, Commonwealth & Development Office](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/)** (`34` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/feed/)
 - **[Offshore Petroleum Regulator for Environment and Decommissioning](https://www.indexdata.org/united-kingdom/offshore-petroleum-regulator-for-environment-and-decommissioning/)** (`33` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/offshore-petroleum-regulator-for-environment-and-decommissioning/) | [RSS Feed](https://www.indexdata.org/united-kingdom/offshore-petroleum-regulator-for-environment-and-decommissioning/feed/)
-- **[British Geological Survey](https://www.indexdata.org/united-kingdom/british-geological-survey/)** (`28` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/british-geological-survey/) | [RSS Feed](https://www.indexdata.org/united-kingdom/british-geological-survey/feed/)
+- **[British Geological Survey](https://www.indexdata.org/united-kingdom/british-geological-survey/)** (`30` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/british-geological-survey/) | [RSS Feed](https://www.indexdata.org/united-kingdom/british-geological-survey/feed/)
 - **[HM Land Registry](https://www.indexdata.org/united-kingdom/hm-land-registry/)** (`24` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-land-registry/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-land-registry/feed/)
 - **[Natural History Museum](https://www.indexdata.org/united-kingdom/natural-history-museum/)** (`24` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/natural-history-museum/) | [RSS Feed](https://www.indexdata.org/united-kingdom/natural-history-museum/feed/)
 - **[Competition and Markets Authority](https://www.indexdata.org/united-kingdom/competition-and-markets-authority/)** (`19` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/competition-and-markets-authority/) | [RSS Feed](https://www.indexdata.org/united-kingdom/competition-and-markets-authority/feed/)
@@ -127,11 +127,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 3,001–3,748 of 3,748)
+## Indexed Statutory & Regulatory Dossiers (Records 3,001–3,751 of 3,751)
 
 ### [HM Government Legislation](https://www.indexdata.org/united-kingdom/hm-government-legislation/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-government-legislation/](https://www.indexdata.org/united-kingdom/hm-government-legislation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government-legislation/feed/)
 
+- `[`UKPGA-2025-7`]` **[Crown Estate Act 2025](https://www.indexdata.org/crown-estate-act-2025/)** — `2025-03-11` | `9 Pages`
 - `[`UKSI-2025-319`]` **[The Domestic Abuse Act 2021 (Commencement No. 8 and Saving Provisions) Regulations 2025](https://www.indexdata.org/the-domestic-abuse-act-2021-commencement-no-8-and-saving-provisions-regulations-2025/)** — `2025-03-10` | `4 Pages`
 - `[`UKSI-2025-372`]` **[The Legal Officers (Annual Fees) Order 2025 (revoked)](https://www.indexdata.org/the-legal-officers-annual-fees-order-2025-revoked/)** — `2025-02-12` | `12 Pages`
 - `[`UKSI-2025-163`]` **[The Procurement Act 2023 (Consequential and Other Amendments) Regulations 2025](https://www.indexdata.org/the-procurement-act-2023-consequential-and-other-amendments-regulations-2025/)** — `2025-02-12` | `48 Pages`
@@ -303,6 +304,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-govern
 ### [HM Treasury](https://www.indexdata.org/united-kingdom/hm-treasury/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-treasury/](https://www.indexdata.org/united-kingdom/hm-treasury/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-treasury/feed/)
 
+- `[`UKSI-2025-316`]` **[The National Health Service Pension Schemes (Amendment) Regulations 2025](https://www.indexdata.org/the-national-health-service-pension-schemes-amendment-regulations-2025/)** — `2025-03-11` | `24 Pages`
 - `[`UKSI-2025-326`]` **[The Statutory Neonatal Care Pay (Miscellaneous Amendments) Regulations 2025](https://www.indexdata.org/the-statutory-neonatal-care-pay-miscellaneous-amendments-regulations-2025/)** — `2025-03-03` | `4 Pages`
 - `[`UKSI-2025-128`]` **[The Naval, Military and Air Forces Etc. (Disablement and Death) Service Pensions (Amendment) Order 2025](https://www.indexdata.org/the-naval-military-and-air-forces-etc-disablement-and-death-service-pensions-amendment-order-2025/)** — `2025-02-05` | `16 Pages`
 - `[`UKSI-2025-127`]` **[The Excise Duties (Miscellaneous Amendments and Revocations) (Amendment) Regulations 2025](https://www.indexdata.org/the-excise-duties-miscellaneous-amendments-and-revocations-amendment-regulations-2025/)** — `2025-02-05` | `2 Pages`
@@ -817,6 +819,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 ### [Department of Health and Social Care](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/feed/)
 
+- `[`UKSI-2025-317`]` **[The Medicines (Products for Human Use) (Fees) (Amendment) Regulations 2025](https://www.indexdata.org/the-medicines-products-for-human-use-fees-amendment-regulations-2025/)** — `2025-03-11` | `16 Pages`
 - `[`UKSI-2025-102`]` **[The Official Controls (Amendment) Regulations 2025](https://www.indexdata.org/the-official-controls-amendment-regulations-2025/)** — `2025-01-30` | `24 Pages`
 - `[`UKSI-2025-18`]` **[The Common Organisation of the Markets in Agricultural Products (Marketing Standards and Organic Products) (Transitional Provisions) (Amendment) Regulations 2025](https://www.indexdata.org/the-common-organisation-of-the-markets-in-agricultural-products-marketing-standards-and-organic-products-transitional-provisions-amendment-regulations-2025/)** — `2025-01-08` | `8 Pages`
 - `[`UKSI-2024-1368`]` **[The Medical Devices (Post-market Surveillance Requirements) (Amendment) (Great Britain) Regulations 2024](https://www.indexdata.org/the-medical-devices-post-market-surveillance-requirements-amendment-great-britain-regulations-2024/)** — `2024-12-16` | `16 Pages`

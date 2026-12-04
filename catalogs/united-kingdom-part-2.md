@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `3,748` across `111` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `3,751` across `111` issuing authorities  
 **Catalog Volumes:** [Part 1](united-kingdom.md) | **[Part 2 (Current)]** | [Part 3](united-kingdom-part-3.md)  
-**Last Automated Sync:** `2026-12-04 19:52 UTC`
+**Last Automated Sync:** `2026-12-04 20:01 UTC`
 
 ---
 
@@ -26,7 +26,7 @@
 - **[Department for Business and Trade](https://www.indexdata.org/united-kingdom/department-for-business-and-trade/)** (`119` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-business-and-trade/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-business-and-trade/feed/)
 - **[Department of Health and Social Care](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/)** (`103` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/feed/)
 - **[Traffic Commissioners for Great Britain](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/)** (`97` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/) | [RSS Feed](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/feed/)
-- **[Environment Agency](https://www.indexdata.org/united-kingdom/environment-agency/)** (`93` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/environment-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/environment-agency/feed/)
+- **[Environment Agency](https://www.indexdata.org/united-kingdom/environment-agency/)** (`94` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/environment-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/environment-agency/feed/)
 - **[Ministry of Justice](https://www.indexdata.org/united-kingdom/ministry-of-justice/)** (`89` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ministry-of-justice/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-justice/feed/)
 - **[Ministry of Defence](https://www.indexdata.org/united-kingdom/ministry-of-defence/)** (`87` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ministry-of-defence/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-defence/feed/)
 - **[Department for Work and Pensions](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/)** (`80` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/feed/)
@@ -36,7 +36,7 @@
 - **[Marine Management Organisation](https://www.indexdata.org/united-kingdom/marine-management-organisation/)** (`35` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/marine-management-organisation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/marine-management-organisation/feed/)
 - **[Foreign, Commonwealth & Development Office](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/)** (`34` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/feed/)
 - **[Offshore Petroleum Regulator for Environment and Decommissioning](https://www.indexdata.org/united-kingdom/offshore-petroleum-regulator-for-environment-and-decommissioning/)** (`33` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/offshore-petroleum-regulator-for-environment-and-decommissioning/) | [RSS Feed](https://www.indexdata.org/united-kingdom/offshore-petroleum-regulator-for-environment-and-decommissioning/feed/)
-- **[British Geological Survey](https://www.indexdata.org/united-kingdom/british-geological-survey/)** (`28` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/british-geological-survey/) | [RSS Feed](https://www.indexdata.org/united-kingdom/british-geological-survey/feed/)
+- **[British Geological Survey](https://www.indexdata.org/united-kingdom/british-geological-survey/)** (`30` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/british-geological-survey/) | [RSS Feed](https://www.indexdata.org/united-kingdom/british-geological-survey/feed/)
 - **[HM Land Registry](https://www.indexdata.org/united-kingdom/hm-land-registry/)** (`24` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-land-registry/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-land-registry/feed/)
 - **[Natural History Museum](https://www.indexdata.org/united-kingdom/natural-history-museum/)** (`24` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/natural-history-museum/) | [RSS Feed](https://www.indexdata.org/united-kingdom/natural-history-museum/feed/)
 - **[Competition and Markets Authority](https://www.indexdata.org/united-kingdom/competition-and-markets-authority/)** (`19` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/competition-and-markets-authority/) | [RSS Feed](https://www.indexdata.org/united-kingdom/competition-and-markets-authority/feed/)
@@ -127,7 +127,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 3,748)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 3,751)
 
 ### [HM Government Legislation](https://www.indexdata.org/united-kingdom/hm-government-legislation/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-government-legislation/](https://www.indexdata.org/united-kingdom/hm-government-legislation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government-legislation/feed/)
@@ -465,7 +465,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-govern
 - `[`UKSI-2025-360`]` **[The Grants to the Churches Conservation Trust Order 2025 (revoked)](https://www.indexdata.org/the-grants-to-the-churches-conservation-trust-order-2025-revoked/)** — `2025-03-18` | `2 Pages`
 - `[`UKSI-2025-335`]` **[The Access to the Countryside (Coastal Margin) (Humber Bridge to Easington) Order 2025](https://www.indexdata.org/the-access-to-the-countryside-coastal-margin-humber-bridge-to-easington-order-2025/)** — `2025-03-12` | `4 Pages`
 - `[`UKSI-2025-327`]` **[The Help-to-Save Accounts Regulations 2025](https://www.indexdata.org/the-help-to-save-accounts-regulations-2025/)** — `2025-03-11` | `2 Pages`
-- `[`UKPGA-2025-7`]` **[Crown Estate Act 2025](https://www.indexdata.org/crown-estate-act-2025/)** — `2025-03-11` | `9 Pages`
 
 ### [HM Treasury](https://www.indexdata.org/united-kingdom/hm-treasury/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-treasury/](https://www.indexdata.org/united-kingdom/hm-treasury/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-treasury/feed/)
@@ -633,7 +632,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-treasu
 - `[`UKSI-2025-343`]` **[The Pensions Increase (Review) Order 2025](https://www.indexdata.org/the-pensions-increase-review-order-2025/)** — `2025-03-13` | `8 Pages`
 - `[`UKSI-2025-345`]` **[The Double Taxation Relief and International Tax Enforcement (Belarus) (Revocation) Order 2025](https://www.indexdata.org/the-double-taxation-relief-and-international-tax-enforcement-belarus-revocation-order-2025/)** — `2025-03-12` | `2 Pages`
 - `[`UKSI-2025-344`]` **[The Double Taxation Relief (Russian Federation) (Revocation) Order 2025](https://www.indexdata.org/the-double-taxation-relief-russian-federation-revocation-order-2025/)** — `2025-03-12` | `4 Pages`
-- `[`UKSI-2025-316`]` **[The National Health Service Pension Schemes (Amendment) Regulations 2025](https://www.indexdata.org/the-national-health-service-pension-schemes-amendment-regulations-2025/)** — `2025-03-11` | `24 Pages`
 
 ### [Ministry of Housing, Communities and Local Government](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/feed/)
@@ -1361,7 +1359,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 - `[`UKSI-2025-526`]` **[The Official Controls (Extension of Transitional Periods) (Amendment) Regulations 2025](https://www.indexdata.org/the-official-controls-extension-of-transitional-periods-amendment-regulations-2025/)** — `2025-04-28` | `4 Pages`
 - `[`UKSI-2025-392`]` **[The East and North Hertfordshire National Health Service Trust (Establishment) (Amendment) Order 2025](https://www.indexdata.org/the-east-and-north-hertfordshire-national-health-service-trust-establishment-amendment-order-2025/)** — `2025-03-25` | `4 Pages`
 - `[`UKSI-2025-361`]` **[The Food and Feed (Regulated Products) (Amendment, Revocation, Consequential and Transitional Provision) Regulations 2025](https://www.indexdata.org/the-food-and-feed-regulated-products-amendment-revocation-consequential-and-transitional-provision-regulations-2025/)** — `2025-03-17` | `108 Pages`
-- `[`UKSI-2025-317`]` **[The Medicines (Products for Human Use) (Fees) (Amendment) Regulations 2025](https://www.indexdata.org/the-medicines-products-for-human-use-fees-amendment-regulations-2025/)** — `2025-03-11` | `16 Pages`
 
 ### [Department for Work and Pensions](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/feed/)
@@ -1533,6 +1530,8 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-govern
 ### [Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
 
+- `[`UK-JUD-132775`]` **[Courts and Tribunals Judiciary: R-v-Digwa 2026 EWCA Crim 1429 Final for hand-down](https://www.indexdata.org/courts-and-tribunals-judiciary-r-v-digwa-2026-ewca-crim-1429-final-for-hand-down/)** — `2026-11-05` | `12 Pages`
+- `[`UK-JUD-132761`]` **[Courts and Tribunals Judiciary: Urban Splash Decision – Final](https://www.indexdata.org/courts-and-tribunals-judiciary-urban-splash-decision-final/)** — `2026-11-05` | `260 Pages`
 - `[`UK-JUD-132740`]` **[Courts and Tribunals Judiciary: PPT-v-ITN & Guardian &#91;2026&#93; EWHC 2818 (KB) Judgment Summary (revised)](https://www.indexdata.org/courts-and-tribunals-judiciary-ppt-v-itn-guardian-2026-ewhc-2818-kb-judgment-summary-revised/)** — `2026-11-04` | `5 Pages`
 - `[`UK-JUD-132711`]` **[Courts and Tribunals Judiciary: Adroddiad Blynyddol yr Arglwyddes Brif Ustus 2026 (Gymraeg)](https://www.indexdata.org/courts-and-tribunals-judiciary-adroddiad-blynyddol-yr-arglwyddes-brif-ustus-2026-gymraeg/)** — `2026-11-04` | `78 Pages`
 - `[`UK-JUD-132699`]` **[Courts and Tribunals Judiciary: Lady Chief Justice’s Annual Report 2026 (English)](https://www.indexdata.org/courts-and-tribunals-judiciary-lady-chief-justices-annual-report-2026-english/)** — `2026-11-04` | `72 Pages`
@@ -1649,6 +1648,17 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/rochdale-
 - `[`UK-DGOV-1ed5d69d-324-78d5f123-700`]` **[Invitation to tender — Jan-Mar 2019 Invitation to Tender (pdf)](https://www.indexdata.org/invitation-to-tender-jan-mar-2019-invitation-to-tender-pdf/)** — `2026-11-05` | `2 Pages`
 - `[`UK-DGOV-1ed5d69d-324-645c7115-d65`]` **[Invitation to tender — Apr-Jun 2019 Invitation to Tender (pdf)](https://www.indexdata.org/invitation-to-tender-apr-jun-2019-invitation-to-tender-pdf/)** — `2026-11-05` | `2 Pages`
 
+### [Marine Management Organisation](https://www.indexdata.org/united-kingdom/marine-management-organisation/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/marine-management-organisation/](https://www.indexdata.org/united-kingdom/marine-management-organisation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/marine-management-organisation/feed/)
+
+- `[`UK-GOV-ff657fab-7ecc-42e2-b646-c7802f50dc80-99`]` **[United Kingdom Single Issuing Authority (UKSIA) — UK Foreign Vessel Licence (FRO Vessels) Variation 2 Conditions 30 September 2024](https://www.indexdata.org/united-kingdom-single-issuing-authority-uksia-uk-foreign-vessel-licence-fro-vessels-variation-2-conditions-30-september-2024/)** — `2026-11-05` | `21 Pages`
+- `[`UK-GOV-ff657fab-7ecc-42e2-b646-c7802f50dc80-98`]` **[United Kingdom Single Issuing Authority (UKSIA) — UK Foreign Vessel Licence (EU Vessels) Variation 7 Conditions 30 September 2024](https://www.indexdata.org/united-kingdom-single-issuing-authority-uksia-uk-foreign-vessel-licence-eu-vessels-variation-7-conditions-30-september-2024/)** — `2026-11-05` | `21 Pages`
+- `[`UK-GOV-ff657fab-7ecc-42e2-b646-c7802f50dc80-97`]` **[United Kingdom Single Issuing Authority (UKSIA) — UK Foreign Vessel Licence (NOR Vessels) Variation 4 Conditions 30 September 2024](https://www.indexdata.org/united-kingdom-single-issuing-authority-uksia-uk-foreign-vessel-licence-nor-vessels-variation-4-conditions-30-september-2024/)** — `2026-11-05` | `21 Pages`
+- `[`UK-GOV-ff657fab-7ecc-42e2-b646-c7802f50dc80-96`]` **[United Kingdom Single Issuing Authority (UKSIA) — UK Vessel Licence (NEAFC BASE) Variation 2 Conditions 18 September 2024](https://www.indexdata.org/united-kingdom-single-issuing-authority-uksia-uk-vessel-licence-neafc-base-variation-2-conditions-18-september-2024/)** — `2026-11-05` | `14 Pages`
+- `[`UK-GOV-ff657fab-7ecc-42e2-b646-c7802f50dc80-95`]` **[United Kingdom Single Issuing Authority (UKSIA) — UK Foreign Vessel Licence (FRO Vessels) Variation 1 Conditions 23 September 2024](https://www.indexdata.org/united-kingdom-single-issuing-authority-uksia-uk-foreign-vessel-licence-fro-vessels-variation-1-conditions-23-september-2024/)** — `2026-11-05` | `21 Pages`
+- `[`UK-GOV-ff657fab-7ecc-42e2-b646-c7802f50dc80-94`]` **[United Kingdom Single Issuing Authority (UKSIA) — UK Foreign Vessel Licence (EU Vessels) Variation 6 Conditions 23 September 2024](https://www.indexdata.org/united-kingdom-single-issuing-authority-uksia-uk-foreign-vessel-licence-eu-vessels-variation-6-conditions-23-september-2024/)** — `2026-11-05` | `21 Pages`
+- `[`UK-GOV-ff657fab-7ecc-42e2-b646-c7802f50dc80-93`]` **[United Kingdom Single Issuing Authority (UKSIA) — UK Foreign Vessel Licence (NOR Vessels) Variation 3 Conditions 23 September 2024](https://www.indexdata.org/united-kingdom-single-issuing-authority-uksia-uk-foreign-vessel-licence-nor-vessels-variation-3-conditions-23-september-2024/)** — `2026-11-05` | `21 Pages`
+
 ### [British Geological Survey](https://www.indexdata.org/united-kingdom/british-geological-survey/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/british-geological-survey/](https://www.indexdata.org/united-kingdom/british-geological-survey/) | [RSS Feed](https://www.indexdata.org/united-kingdom/british-geological-survey/feed/)
 
@@ -1658,16 +1668,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/british-g
 - `[`UK-DGOV-70b78c87-05e-d0142457-6c4`]` **[Photos, XRF elements, total N and C, and isotopic data (d18O, d13C) from Deep Sea Drilling Project Site 225 cores, central Red Sea — Deep Sea Drilling project Report](https://www.indexdata.org/photos-xrf-elements-total-n-and-c-and-isotopic-data-d18o-d13c-from-deep-sea-drilling-project-site-225-cores-central-red-sea-deep-sea-drilling-project-report/)** — `2026-10-30` | `56 Pages`
 - `[`UK-DGOV-5b97702b-c55-aabf183b-2c3`]` **[EU Project Report: SiteChar - Characterisation of European CO2 storage, Final Report — Resource locator](https://www.indexdata.org/eu-project-report-sitechar-characterisation-of-european-co2-storage-final-report-resource-locator/)** — `2026-10-30` | `31 Pages`
 - `[`UK-DGOV-091eaae6-318-d8707634-386`]` **[EU Project Report: The RISCS Guide - A guide to potential impacts of leakage from CO2 storage — Resource locator](https://www.indexdata.org/eu-project-report-the-riscs-guide-a-guide-to-potential-impacts-of-leakage-from-co2-storage-resource-locator/)** — `2026-10-30` | `70 Pages`
-
-### [Marine Management Organisation](https://www.indexdata.org/united-kingdom/marine-management-organisation/)
-Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/marine-management-organisation/](https://www.indexdata.org/united-kingdom/marine-management-organisation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/marine-management-organisation/feed/)
-
-- `[`UK-GOV-ff657fab-7ecc-42e2-b646-c7802f50dc80-98`]` **[United Kingdom Single Issuing Authority (UKSIA) — UK Foreign Vessel Licence (EU Vessels) Variation 7 Conditions 30 September 2024](https://www.indexdata.org/united-kingdom-single-issuing-authority-uksia-uk-foreign-vessel-licence-eu-vessels-variation-7-conditions-30-september-2024/)** — `2026-11-05` | `21 Pages`
-- `[`UK-GOV-ff657fab-7ecc-42e2-b646-c7802f50dc80-97`]` **[United Kingdom Single Issuing Authority (UKSIA) — UK Foreign Vessel Licence (NOR Vessels) Variation 4 Conditions 30 September 2024](https://www.indexdata.org/united-kingdom-single-issuing-authority-uksia-uk-foreign-vessel-licence-nor-vessels-variation-4-conditions-30-september-2024/)** — `2026-11-05` | `21 Pages`
-- `[`UK-GOV-ff657fab-7ecc-42e2-b646-c7802f50dc80-96`]` **[United Kingdom Single Issuing Authority (UKSIA) — UK Vessel Licence (NEAFC BASE) Variation 2 Conditions 18 September 2024](https://www.indexdata.org/united-kingdom-single-issuing-authority-uksia-uk-vessel-licence-neafc-base-variation-2-conditions-18-september-2024/)** — `2026-11-05` | `14 Pages`
-- `[`UK-GOV-ff657fab-7ecc-42e2-b646-c7802f50dc80-95`]` **[United Kingdom Single Issuing Authority (UKSIA) — UK Foreign Vessel Licence (FRO Vessels) Variation 1 Conditions 23 September 2024](https://www.indexdata.org/united-kingdom-single-issuing-authority-uksia-uk-foreign-vessel-licence-fro-vessels-variation-1-conditions-23-september-2024/)** — `2026-11-05` | `21 Pages`
-- `[`UK-GOV-ff657fab-7ecc-42e2-b646-c7802f50dc80-94`]` **[United Kingdom Single Issuing Authority (UKSIA) — UK Foreign Vessel Licence (EU Vessels) Variation 6 Conditions 23 September 2024](https://www.indexdata.org/united-kingdom-single-issuing-authority-uksia-uk-foreign-vessel-licence-eu-vessels-variation-6-conditions-23-september-2024/)** — `2026-11-05` | `21 Pages`
-- `[`UK-GOV-ff657fab-7ecc-42e2-b646-c7802f50dc80-93`]` **[United Kingdom Single Issuing Authority (UKSIA) — UK Foreign Vessel Licence (NOR Vessels) Variation 3 Conditions 23 September 2024](https://www.indexdata.org/united-kingdom-single-issuing-authority-uksia-uk-foreign-vessel-licence-nor-vessels-variation-3-conditions-23-september-2024/)** — `2026-11-05` | `21 Pages`
 
 ### [Department for Business, Innovation, Science and Trade](https://www.indexdata.org/united-kingdom/department-for-business-innovation-science-and-trade/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-business-innovation-science-and-trade/](https://www.indexdata.org/united-kingdom/department-for-business-innovation-science-and-trade/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-business-innovation-science-and-trade/feed/)
