@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `15,935` across `254` issuing authorities  
+**Total Indexed Dossiers in United States:** `15,936` across `254` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-04 00:01 UTC`
+**Last Automated Sync:** `2026-12-04 01:10 UTC`
 
 ---
 
@@ -72,8 +72,8 @@
 - **[Alcohol, Tobacco, Firearms, and Explosives Bureau](https://www.indexdata.org/united-states/alcohol-tobacco-firearms-and-explosives-bureau/)** (`48` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/alcohol-tobacco-firearms-and-explosives-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/alcohol-tobacco-firearms-and-explosives-bureau/feed/)
 - **[Postal Regulatory Commission](https://www.indexdata.org/united-states/postal-regulatory-commission/)** (`47` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/postal-regulatory-commission/) | [RSS Feed](https://www.indexdata.org/united-states/postal-regulatory-commission/feed/)
 - **[Federal Deposit Insurance Corporation](https://www.indexdata.org/united-states/federal-deposit-insurance-corporation/)** (`44` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-deposit-insurance-corporation/) | [RSS Feed](https://www.indexdata.org/united-states/federal-deposit-insurance-corporation/feed/)
+- **[National Aeronautics and Space Administration (NASA)](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/)** (`43` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/) | [RSS Feed](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/feed/)
 - **[Alcohol and Tobacco Tax and Trade Bureau](https://www.indexdata.org/united-states/alcohol-and-tobacco-tax-and-trade-bureau/)** (`42` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/alcohol-and-tobacco-tax-and-trade-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/alcohol-and-tobacco-tax-and-trade-bureau/feed/)
-- **[National Aeronautics and Space Administration (NASA)](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/)** (`42` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/) | [RSS Feed](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/feed/)
 - **[Forest Service](https://www.indexdata.org/united-states/forest-service/)** (`41` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/forest-service/) | [RSS Feed](https://www.indexdata.org/united-states/forest-service/feed/)
 - **[Rural Housing Service](https://www.indexdata.org/united-states/rural-housing-service/)** (`41` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/rural-housing-service/) | [RSS Feed](https://www.indexdata.org/united-states/rural-housing-service/feed/)
 - **[Animal and Plant Health Inspection Service](https://www.indexdata.org/united-states/animal-and-plant-health-inspection-service/)** (`40` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/animal-and-plant-health-inspection-service/) | [RSS Feed](https://www.indexdata.org/united-states/animal-and-plant-health-inspection-service/feed/)
@@ -270,7 +270,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 15,935)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 15,936)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -1035,6 +1035,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/congressio
 ### [National Aeronautics and Space Administration (NASA)](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/) | [RSS Feed](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/feed/)
 
+- `[`US-NASA-NTRS-20260011227`]` **[Cryo-Characterization and Mechanical Results of Yarn Candidates for Spacesuits and Softgoods in the Lunar Environment](https://www.indexdata.org/cryo-characterization-and-mechanical-results-of-yarn-candidates-for-spacesuits-and-softgoods-in-the-lunar-environment/)** — `2026-12-04` | `11 Pages`
 - `[`US-NASA-SCI-1530798`]` **[Resource: PDF Document, PDF (4.38 MB)](https://www.indexdata.org/resource-pdf-document-pdf-4-38-mb/)** — `2026-12-01` | `14 Pages`
 - `[`US-NASA-SCI-1530046`]` **[Science Paper: Example PDF Document, PDF (4.38 MB)](https://www.indexdata.org/science-paper-example-pdf-document-pdf-4-38-mb/)** — `2026-12-01` | `14 Pages`
 - `[`US-NASA-NTRS-20260011595`]` **[PDC7 Hypothetical Exercise Asteroid Impact Risk for Disaster Response](https://www.indexdata.org/pdc7-hypothetical-exercise-asteroid-impact-risk-for-disaster-response/)** — `2026-12-01` | `24 Pages`
@@ -1566,22 +1567,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/personnel-
 - `[`2026-21320`]` **[Administrative Leave for Workforce Realignment and Other Purposes](https://www.indexdata.org/administrative-leave-for-workforce-realignment-and-other-purposes/)** — `2026-10-19` | `17 Pages`
 - `[`2026-21319`]` **[Elimination of Time-in-Grade](https://www.indexdata.org/elimination-of-time-in-grade/)** — `2026-10-19` | `18 Pages`
 
-### [U.S. Government Accountability Office (GAO)](https://www.indexdata.org/united-states/u-s-government-accountability-office-gao/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-government-accountability-office-gao/](https://www.indexdata.org/united-states/u-s-government-accountability-office-gao/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-government-accountability-office-gao/feed/)
-
-- `[`US-FRPI-2026-23866`]` **[Personnel Appeals Board; Procedural Rules](https://www.indexdata.org/personnel-appeals-board-procedural-rules-4/)** — `2026-11-23` | `24 Pages`
-- `[`US-GAO-gao-27-109299`]` **[Immigration Detention: Changes In Inspections of ICE Facilities Raise Questions About Oversight](https://www.indexdata.org/immigration-detention-changes-in-inspections-of-ice-facilities-raise-questions-about-oversight/)** — `2026-11-05` | `20 Pages`
-- `[`US-GAO-gao-27-109048`]` **[District of Columbia Charter Schools: Key Changes Made to Academic Accountability System](https://www.indexdata.org/district-of-columbia-charter-schools-key-changes-made-to-academic-accountability-system/)** — `2026-11-05` | `10 Pages`
-- `[`US-GAO-gao-27-108491`]` **[U.S. Patent and Trademark Office: Patent Backlog Reduction Efforts Pose Risks to Examiner Retention and Examination Quality](https://www.indexdata.org/u-s-patent-and-trademark-office-patent-backlog-reduction-efforts-pose-risks-to-examiner-retention-and-examination-quality/)** — `2026-11-05` | `44 Pages`
-- `[`US-GAO-gao-27-108190`]` **[International Collaboration: Federal Banking Agencies Actively Participated in Standard-Setting Bodies](https://www.indexdata.org/international-collaboration-federal-banking-agencies-actively-participated-in-standard-setting-bodies/)** — `2026-11-05` | `45 Pages`
-- `[`US-GAO-gao-27-107925`]` **[Superfund: EPA Should Collect and Use Information on the Effectiveness of Its Recovery of Cleanup Costs](https://www.indexdata.org/superfund-epa-should-collect-and-use-information-on-the-effectiveness-of-its-recovery-of-cleanup-costs/)** — `2026-11-05` | `71 Pages`
-- `[`US-GAO-gao-27-900655`]` **[2027-2032 Strategic Plan: Serving Congress and the Nation](https://www.indexdata.org/2027-2032-strategic-plan-serving-congress-and-the-nation/)** — `2026-10-16` | `18 Pages`
-- `[`US-GAO-gao-27-109127`]` **[National Nuclear Security Administration: Reductions to Federal Workforce](https://www.indexdata.org/national-nuclear-security-administration-reductions-to-federal-workforce/)** — `2026-10-16` | `13 Pages`
-- `[`US-GAO-gao-27-109057`]` **[National Security: FBI Should Strengthen Partnerships to Combat Non-Traditional Intelligence Collectors](https://www.indexdata.org/national-security-fbi-should-strengthen-partnerships-to-combat-non-traditional-intelligence-collectors/)** — `2026-10-16` | `12 Pages`
-- `[`US-GAO-gao-27-108927`]` **[Private Health Insurance: Market Concentration in 2024 Was Generally Higher Than in 2011](https://www.indexdata.org/private-health-insurance-market-concentration-in-2024-was-generally-higher-than-in-2011/)** — `2026-10-16` | `16 Pages`
-- `[`US-GAO-gao-27-108503`]` **[Federal Real Property: New Occupancy Data Help Agencies Shed Unneeded Office Space But Gaps Limit the Full Picture](https://www.indexdata.org/federal-real-property-new-occupancy-data-help-agencies-shed-unneeded-office-space-but-gaps-limit-the-full-picture/)** — `2026-10-16` | `69 Pages`
-- `[`US-GAO-gao-27-108196`]` **[Critical Minerals: BLM Should Ensure Individuals and Businesses Meet Citizenship Requirements for Hardrock Mining Claims](https://www.indexdata.org/critical-minerals-blm-should-ensure-individuals-and-businesses-meet-citizenship-requirements-for-hardrock-mining-claims/)** — `2026-10-16` | `31 Pages`
-
 ### [National Highway Traffic Safety Administration (NHTSA)](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration-nhtsa/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-highway-traffic-safety-administration-nhtsa/](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration-nhtsa/) | [RSS Feed](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration-nhtsa/feed/)
 
@@ -1596,6 +1581,21 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/national-h
 - `[`US-DOT-ROSAP-94262`]` **[Examination of State Legislation Related To Novice Drivers (2017-2021) &#91;Traffic Tech&#93;](https://www.indexdata.org/examination-of-state-legislation-related-to-novice-drivers-2017-2021-traffic-tech/)** — `2026-11-03` | `3 Pages`
 - `[`US-DOT-ROSAP-94167`]` **[Evaluation of the FMVSS No. 111 Rearview Image Requirements in Mitigating Backover Crashes](https://www.indexdata.org/evaluation-of-the-fmvss-no-111-rearview-image-requirements-in-mitigating-backover-crashes/)** — `2026-10-27` | `47 Pages`
 - `[`US-DOT-ROSAP-94165`]` **[Test Track Evaluation of FCW and BSW Installed on Motorcycles](https://www.indexdata.org/test-track-evaluation-of-fcw-and-bsw-installed-on-motorcycles/)** — `2026-10-26` | `63 Pages`
+
+### [U.S. Government Accountability Office (GAO)](https://www.indexdata.org/united-states/u-s-government-accountability-office-gao/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-government-accountability-office-gao/](https://www.indexdata.org/united-states/u-s-government-accountability-office-gao/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-government-accountability-office-gao/feed/)
+
+- `[`US-FRPI-2026-23866`]` **[Personnel Appeals Board; Procedural Rules](https://www.indexdata.org/personnel-appeals-board-procedural-rules-4/)** — `2026-11-23` | `24 Pages`
+- `[`US-GAO-gao-27-109299`]` **[Immigration Detention: Changes In Inspections of ICE Facilities Raise Questions About Oversight](https://www.indexdata.org/immigration-detention-changes-in-inspections-of-ice-facilities-raise-questions-about-oversight/)** — `2026-11-05` | `20 Pages`
+- `[`US-GAO-gao-27-109048`]` **[District of Columbia Charter Schools: Key Changes Made to Academic Accountability System](https://www.indexdata.org/district-of-columbia-charter-schools-key-changes-made-to-academic-accountability-system/)** — `2026-11-05` | `10 Pages`
+- `[`US-GAO-gao-27-108491`]` **[U.S. Patent and Trademark Office: Patent Backlog Reduction Efforts Pose Risks to Examiner Retention and Examination Quality](https://www.indexdata.org/u-s-patent-and-trademark-office-patent-backlog-reduction-efforts-pose-risks-to-examiner-retention-and-examination-quality/)** — `2026-11-05` | `44 Pages`
+- `[`US-GAO-gao-27-108190`]` **[International Collaboration: Federal Banking Agencies Actively Participated in Standard-Setting Bodies](https://www.indexdata.org/international-collaboration-federal-banking-agencies-actively-participated-in-standard-setting-bodies/)** — `2026-11-05` | `45 Pages`
+- `[`US-GAO-gao-27-107925`]` **[Superfund: EPA Should Collect and Use Information on the Effectiveness of Its Recovery of Cleanup Costs](https://www.indexdata.org/superfund-epa-should-collect-and-use-information-on-the-effectiveness-of-its-recovery-of-cleanup-costs/)** — `2026-11-05` | `71 Pages`
+- `[`US-GAO-gao-27-900655`]` **[2027-2032 Strategic Plan: Serving Congress and the Nation](https://www.indexdata.org/2027-2032-strategic-plan-serving-congress-and-the-nation/)** — `2026-10-16` | `18 Pages`
+- `[`US-GAO-gao-27-109127`]` **[National Nuclear Security Administration: Reductions to Federal Workforce](https://www.indexdata.org/national-nuclear-security-administration-reductions-to-federal-workforce/)** — `2026-10-16` | `13 Pages`
+- `[`US-GAO-gao-27-109057`]` **[National Security: FBI Should Strengthen Partnerships to Combat Non-Traditional Intelligence Collectors](https://www.indexdata.org/national-security-fbi-should-strengthen-partnerships-to-combat-non-traditional-intelligence-collectors/)** — `2026-10-16` | `12 Pages`
+- `[`US-GAO-gao-27-108927`]` **[Private Health Insurance: Market Concentration in 2024 Was Generally Higher Than in 2011](https://www.indexdata.org/private-health-insurance-market-concentration-in-2024-was-generally-higher-than-in-2011/)** — `2026-10-16` | `16 Pages`
+- `[`US-GAO-gao-27-108503`]` **[Federal Real Property: New Occupancy Data Help Agencies Shed Unneeded Office Space But Gaps Limit the Full Picture](https://www.indexdata.org/federal-real-property-new-occupancy-data-help-agencies-shed-unneeded-office-space-but-gaps-limit-the-full-picture/)** — `2026-10-16` | `69 Pages`
 
 ### [Centers for Medicare & Medicaid Services (CMS)](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services-cms/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services-cms/](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services-cms/) | [RSS Feed](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services-cms/feed/)
