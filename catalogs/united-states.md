@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `15,978` across `254` issuing authorities  
+**Total Indexed Dossiers in United States:** `15,979` across `254` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-04 20:01 UTC`
+**Last Automated Sync:** `2026-12-04 20:09 UTC`
 
 ---
 
@@ -71,7 +71,7 @@
 - **[Justice Department](https://www.indexdata.org/united-states/justice-department/)** (`50` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/justice-department/) | [RSS Feed](https://www.indexdata.org/united-states/justice-department/feed/)
 - **[Alcohol, Tobacco, Firearms, and Explosives Bureau](https://www.indexdata.org/united-states/alcohol-tobacco-firearms-and-explosives-bureau/)** (`48` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/alcohol-tobacco-firearms-and-explosives-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/alcohol-tobacco-firearms-and-explosives-bureau/feed/)
 - **[Postal Regulatory Commission](https://www.indexdata.org/united-states/postal-regulatory-commission/)** (`47` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/postal-regulatory-commission/) | [RSS Feed](https://www.indexdata.org/united-states/postal-regulatory-commission/feed/)
-- **[State of Hawaii — Department of Land and Natural Resources](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/)** (`45` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/) | [RSS Feed](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/feed/)
+- **[State of Hawaii — Department of Land and Natural Resources](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/)** (`46` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/) | [RSS Feed](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/feed/)
 - **[Federal Deposit Insurance Corporation](https://www.indexdata.org/united-states/federal-deposit-insurance-corporation/)** (`44` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-deposit-insurance-corporation/) | [RSS Feed](https://www.indexdata.org/united-states/federal-deposit-insurance-corporation/feed/)
 - **[National Aeronautics and Space Administration (NASA)](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/)** (`44` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/) | [RSS Feed](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/feed/)
 - **[Alcohol and Tobacco Tax and Trade Bureau](https://www.indexdata.org/united-states/alcohol-and-tobacco-tax-and-trade-bureau/)** (`42` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/alcohol-and-tobacco-tax-and-trade-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/alcohol-and-tobacco-tax-and-trade-bureau/feed/)
@@ -270,7 +270,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 15,978)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 15,979)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -991,6 +991,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-av
 ### [State of Hawaii — Department of Land and Natural Resources](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/) | [RSS Feed](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/feed/)
 
+- `[`US-HI-DLNR-40897`]` **[Agenda-261210](https://www.indexdata.org/agenda-261210/)** — `2026-12-01` | `4 Pages`
 - `[`US-HI-DLNR-40894`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — Item-VIII-A](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-item-viii-a/)** — `2026-12-01` | `43 Pages`
 - `[`US-HI-DLNR-40893`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — Item-VI-A-7](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-item-vi-a-7/)** — `2026-12-01` | `2 Pages`
 - `[`US-HI-DLNR-40892`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — Item-V-A](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-item-v-a/)** — `2026-12-01` | `9 Pages`
@@ -1036,54 +1037,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/state-of-h
 - `[`US-HI-DLNR-40519`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — K-1](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-k-1/)** — `2026-11-01` | `28 Pages`
 - `[`US-HI-DLNR-40518`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — K-3](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-k-3/)** — `2026-11-01` | `41 Pages`
 - `[`US-HI-DLNR-40517`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — J-2](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-j-2/)** — `2026-11-01` | `6 Pages`
-
-### [Congressional Research Service (CRS)](https://www.indexdata.org/united-states/congressional-research-service-crs/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/congressional-research-service-crs/](https://www.indexdata.org/united-states/congressional-research-service-crs/) | [RSS Feed](https://www.indexdata.org/united-states/congressional-research-service-crs/feed/)
-
-- `[`US-CRS-R49508`]` **[The Higher Blends Infrastructure Incentive Program (HBIIP): An Overview](https://www.indexdata.org/the-higher-blends-infrastructure-incentive-program-hbiip-an-overview/)** — `2026-11-05` | `17 Pages`
-- `[`US-CRS-R49507`]` **[Federal Statistical Research Data Centers: An Overview](https://www.indexdata.org/federal-statistical-research-data-centers-an-overview/)** — `2026-11-05` | `26 Pages`
-- `[`US-CRS-R49506`]` **[Bipartisan American Affordability and Jobs Act (BAAJA) of 2026: Summary of All Sections](https://www.indexdata.org/bipartisan-american-affordability-and-jobs-act-baaja-of-2026-summary-of-all-sections/)** — `2026-11-05` | `38 Pages`
-- `[`US-CRS-R49505`]` **[Connecting Constituents to Federal Assistance for Law Enforcement](https://www.indexdata.org/connecting-constituents-to-federal-assistance-for-law-enforcement/)** — `2026-11-05` | `9 Pages`
-- `[`US-CRS-R49504`]` **[Bipartisan American Affordability and Jobs Act of 2026 (BAAJA): Analysis of Endangered Species Act Provisions](https://www.indexdata.org/bipartisan-american-affordability-and-jobs-act-of-2026-baaja-analysis-of-endangered-species-act-provisions/)** — `2026-11-05` | `18 Pages`
-- `[`US-CRS-IF13343`]` **[The Hatch Act: Special Considerations for High-Level Administration Officials](https://www.indexdata.org/the-hatch-act-special-considerations-for-high-level-administration-officials/)** — `2026-11-05` | `3 Pages`
-- `[`US-CRS-R49503`]` **[Appropriations for Rural Development Programs: Proposals for FY2027](https://www.indexdata.org/appropriations-for-rural-development-programs-proposals-for-fy2027/)** — `2026-11-04` | `15 Pages`
-- `[`US-CRS-IF13342`]` **[Types of Coins Produced by the U.S. Mint](https://www.indexdata.org/types-of-coins-produced-by-the-u-s-mint/)** — `2026-11-04` | `3 Pages`
-- `[`US-CRS-IN12754`]` **[Surplus Lines Insurance: An Introduction](https://www.indexdata.org/surplus-lines-insurance-an-introduction/)** — `2026-11-03` | `5 Pages`
-- `[`US-CRS-IN12753`]` **[FY2027 Internal Revenue Service Budget Request](https://www.indexdata.org/fy2027-internal-revenue-service-budget-request/)** — `2026-11-03` | `4 Pages`
-- `[`US-CRS-R49500`]` **[Social Security: Trust Funds, Financing, and the Projected Shortfall](https://www.indexdata.org/social-security-trust-funds-financing-and-the-projected-shortfall/)** — `2026-11-02` | `40 Pages`
-- `[`US-CRS-IN12752`]` **[Congressional Considerations for Financial Institution Transaction Holds](https://www.indexdata.org/congressional-considerations-for-financial-institution-transaction-holds/)** — `2026-11-02` | `3 Pages`
-- `[`US-CRS-R49499`]` **[The International Monetary Fund (IMF)](https://www.indexdata.org/the-international-monetary-fund-imf/)** — `2026-10-30` | `21 Pages`
-- `[`US-CRS-R49498`]` **[Bipartisan American Affordability and Jobs Act (BAAJA) of 2026: Analysis of National Historic Preservation Act Provisions](https://www.indexdata.org/bipartisan-american-affordability-and-jobs-act-baaja-of-2026-analysis-of-national-historic-preservation-act-provisions/)** — `2026-10-30` | `33 Pages`
-- `[`US-CRS-R49497`]` **[FY2026 District of Columbia Budget and Appropriations](https://www.indexdata.org/fy2026-district-of-columbia-budget-and-appropriations/)** — `2026-10-30` | `19 Pages`
-- `[`US-CRS-R49496`]` **[U.S. Aluminum Manufacturing: Industry Trends and Policy Options](https://www.indexdata.org/u-s-aluminum-manufacturing-industry-trends-and-policy-options/)** — `2026-10-30` | `22 Pages`
-- `[`US-CRS-IN12751`]` **[Israel: 2026 Elections and Government Formation](https://www.indexdata.org/israel-2026-elections-and-government-formation/)** — `2026-10-30` | `4 Pages`
-- `[`US-CRS-IN12750`]` **[A Slowdown in U.S. Labor Supply Growth](https://www.indexdata.org/a-slowdown-in-u-s-labor-supply-growth/)** — `2026-10-30` | `4 Pages`
-- `[`US-CRS-IF13341`]` **[The U.S. Sentencing Commission Approves Drone Sentencing Enhancement](https://www.indexdata.org/the-u-s-sentencing-commission-approves-drone-sentencing-enhancement/)** — `2026-10-30` | `3 Pages`
-- `[`US-CRS-IF13340`]` **[MSPB Moves Away from Douglas Factors in Misconduct Cases](https://www.indexdata.org/mspb-moves-away-from-douglas-factors-in-misconduct-cases/)** — `2026-10-30` | `3 Pages`
-- `[`US-CRS-R49495`]` **[Decommissioning Offshore Oil and Gas Infrastructure: Issues for Congress](https://www.indexdata.org/decommissioning-offshore-oil-and-gas-infrastructure-issues-for-congress/)** — `2026-10-29` | `26 Pages`
-- `[`US-CRS-LSB11497`]` **[Equity and Good Conscience Debt Waiver Statutes](https://www.indexdata.org/equity-and-good-conscience-debt-waiver-statutes/)** — `2026-10-29` | `6 Pages`
-- `[`US-CRS-R49494`]` **[The Federal Fleet of Oceanographic Research Vessels: Issues for Congress](https://www.indexdata.org/the-federal-fleet-of-oceanographic-research-vessels-issues-for-congress/)** — `2026-10-28` | `23 Pages`
-- `[`US-CRS-LSB11496`]` **[Delay in Changes to Hemp Definition: Cannabinoids Not Capable of Being Naturally Produced by the Cannabis Plant](https://www.indexdata.org/delay-in-changes-to-hemp-definition-cannabinoids-not-capable-of-being-naturally-produced-by-the-cannabis-plant/)** — `2026-10-28` | `5 Pages`
-- `[`US-CRS-IF13339`]` **[Time Capsules for the Semiquincentennial of the Signing of the Declaration of Independence](https://www.indexdata.org/time-capsules-for-the-semiquincentennial-of-the-signing-of-the-declaration-of-independence/)** — `2026-10-28` | `3 Pages`
-- `[`US-CRS-LSB11495`]` **[Congressional Court Watcher: Circuit Splits from August 2026](https://www.indexdata.org/congressional-court-watcher-circuit-splits-from-august-2026/)** — `2026-10-27` | `8 Pages`
-- `[`US-CRS-IF13338`]` **[Social Security Coverage for Members of the Clergy](https://www.indexdata.org/social-security-coverage-for-members-of-the-clergy/)** — `2026-10-27` | `3 Pages`
-- `[`US-CRS-R49493`]` **[Crime by the Numbers: Hate Crime, 2015-2024](https://www.indexdata.org/crime-by-the-numbers-hate-crime-2015-2024/)** — `2026-10-26` | `46 Pages`
-- `[`US-CRS-R49492`]` **[Bipartisan American Affordability and Jobs Act (BAAJA) of 2026: Analysis of Clean Water Act Provisions](https://www.indexdata.org/bipartisan-american-affordability-and-jobs-act-baaja-of-2026-analysis-of-clean-water-act-provisions/)** — `2026-10-26` | `36 Pages`
-- `[`US-CRS-LSB11494`]` **[Recent Changes to DOJ’s Interpretation of Olmstead v. L.C. ex rel. Zimring](https://www.indexdata.org/recent-changes-to-dojs-interpretation-of-olmstead-v-l-c-ex-rel-zimring/)** — `2026-10-26` | `7 Pages`
-- `[`US-CRS-IN12749`]` **[Confirmation of U.S. Circuit and District Court Nominations During Lame Duck Sessions of Congress (1946-2024)](https://www.indexdata.org/confirmation-of-u-s-circuit-and-district-court-nominations-during-lame-duck-sessions-of-congress-1946-2024/)** — `2026-10-26` | `4 Pages`
-- `[`US-CRS-IF13337`]` **[Proposed Rule Affecting Noncitizen Eligibility for Refundable Tax Credits](https://www.indexdata.org/proposed-rule-affecting-noncitizen-eligibility-for-refundable-tax-credits/)** — `2026-10-26` | `3 Pages`
-- `[`US-CRS-IF13336`]` **[Removing PRC Artificial Intelligence Models from Federal Agencies](https://www.indexdata.org/removing-prc-artificial-intelligence-models-from-federal-agencies/)** — `2026-10-23` | `3 Pages`
-- `[`US-CRS-IF13335`]` **[Student Loans: Late Payment Trends, Servicing Practices, and Credit Reporting Issues](https://www.indexdata.org/student-loans-late-payment-trends-servicing-practices-and-credit-reporting-issues/)** — `2026-10-23` | `3 Pages`
-- `[`US-CRS-R49491`]` **[Federal Government Shutdowns and the Impact on Civil Aviation](https://www.indexdata.org/federal-government-shutdowns-and-the-impact-on-civil-aviation/)** — `2026-10-22` | `24 Pages`
-- `[`US-CRS-LSB11493`]` **[The Airline Deregulation Act of 1978: Preemption of State Law](https://www.indexdata.org/the-airline-deregulation-act-of-1978-preemption-of-state-law/)** — `2026-10-21` | `6 Pages`
-- `[`US-CRS-IF13334`]` **[ANC, Tribal, NHO, and CDC Participation in the 8(a) Business Development Program](https://www.indexdata.org/anc-tribal-nho-and-cdc-participation-in-the-8a-business-development-program/)** — `2026-10-21` | `3 Pages`
-- `[`US-CRS-IF13333`]` **[Fair Labor Standards Act Overtime Pay Requirements](https://www.indexdata.org/fair-labor-standards-act-overtime-pay-requirements/)** — `2026-10-21` | `3 Pages`
-- `[`US-CRS-IF13332`]` **[Opportunities for Tribal Engagement in National Environmental Policy Act (NEPA) Reviews](https://www.indexdata.org/opportunities-for-tribal-engagement-in-national-environmental-policy-act-nepa-reviews/)** — `2026-10-21` | `3 Pages`
-- `[`US-CRS-R49490`]` **[Algorithmic Discrimination: Legal Principles](https://www.indexdata.org/algorithmic-discrimination-legal-principles/)** — `2026-10-20` | `44 Pages`
-- `[`US-CRS-R49489`]` **[Puerto Rico Electric Power Authority (PREPA): History and Finances](https://www.indexdata.org/puerto-rico-electric-power-authority-prepa-history-and-finances/)** — `2026-10-20` | `49 Pages`
-- `[`US-CRS-LSB11492`]` **[The Fourth Amendment and the Speech or Debate Clause](https://www.indexdata.org/the-fourth-amendment-and-the-speech-or-debate-clause/)** — `2026-10-20` | `6 Pages`
-- `[`US-CRS-IF13331`]` **[Geothermal Resources for Energy Development in the United States](https://www.indexdata.org/geothermal-resources-for-energy-development-in-the-united-states/)** — `2026-10-20` | `3 Pages`
-- `[`US-CRS-LSB11491`]` **[IRS Proposed Regulations on Racial Nondiscrimination in Private Schools](https://www.indexdata.org/irs-proposed-regulations-on-racial-nondiscrimination-in-private-schools/)** — `2026-10-19` | `5 Pages`
 
 ### [National Aeronautics and Space Administration (NASA)](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/) | [RSS Feed](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/feed/)
@@ -1132,6 +1085,53 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/national-a
 - `[`US-NASA-NTRS-20250006532`]` **[Experimental Protocol for Phase 1 of the APARC QUOCA (QUasibiennial oscillation and Ozone Chemistry interactions in the Atmosphere) Working Group](https://www.indexdata.org/experimental-protocol-for-phase-1-of-the-aparc-quoca-quasibiennial-oscillation-and-ozone-chemistry-interactions-in-the-atmosphere-working-group/)** — `2026-11-01` | `36 Pages`
 - `[`US-NASA-NTRS-20250006500`]` **[The Tipping Points Modelling Intercomparison Project (TIPMIP): Assessing Tipping Point Risks in the Earth System](https://www.indexdata.org/the-tipping-points-modelling-intercomparison-project-tipmip-assessing-tipping-point-risks-in-the-earth-system/)** — `2026-11-01` | `52 Pages`
 - `[`US-NASA-NTRS-20250006457`]` **[A Fire-Driven Shift in Canadian Air Quality Concerns Mirrors Trends in the US](https://www.indexdata.org/a-fire-driven-shift-in-canadian-air-quality-concerns-mirrors-trends-in-the-us/)** — `2026-11-01` | `29 Pages`
+
+### [Congressional Research Service (CRS)](https://www.indexdata.org/united-states/congressional-research-service-crs/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/congressional-research-service-crs/](https://www.indexdata.org/united-states/congressional-research-service-crs/) | [RSS Feed](https://www.indexdata.org/united-states/congressional-research-service-crs/feed/)
+
+- `[`US-CRS-R49508`]` **[The Higher Blends Infrastructure Incentive Program (HBIIP): An Overview](https://www.indexdata.org/the-higher-blends-infrastructure-incentive-program-hbiip-an-overview/)** — `2026-11-05` | `17 Pages`
+- `[`US-CRS-R49507`]` **[Federal Statistical Research Data Centers: An Overview](https://www.indexdata.org/federal-statistical-research-data-centers-an-overview/)** — `2026-11-05` | `26 Pages`
+- `[`US-CRS-R49506`]` **[Bipartisan American Affordability and Jobs Act (BAAJA) of 2026: Summary of All Sections](https://www.indexdata.org/bipartisan-american-affordability-and-jobs-act-baaja-of-2026-summary-of-all-sections/)** — `2026-11-05` | `38 Pages`
+- `[`US-CRS-R49505`]` **[Connecting Constituents to Federal Assistance for Law Enforcement](https://www.indexdata.org/connecting-constituents-to-federal-assistance-for-law-enforcement/)** — `2026-11-05` | `9 Pages`
+- `[`US-CRS-R49504`]` **[Bipartisan American Affordability and Jobs Act of 2026 (BAAJA): Analysis of Endangered Species Act Provisions](https://www.indexdata.org/bipartisan-american-affordability-and-jobs-act-of-2026-baaja-analysis-of-endangered-species-act-provisions/)** — `2026-11-05` | `18 Pages`
+- `[`US-CRS-IF13343`]` **[The Hatch Act: Special Considerations for High-Level Administration Officials](https://www.indexdata.org/the-hatch-act-special-considerations-for-high-level-administration-officials/)** — `2026-11-05` | `3 Pages`
+- `[`US-CRS-R49503`]` **[Appropriations for Rural Development Programs: Proposals for FY2027](https://www.indexdata.org/appropriations-for-rural-development-programs-proposals-for-fy2027/)** — `2026-11-04` | `15 Pages`
+- `[`US-CRS-IF13342`]` **[Types of Coins Produced by the U.S. Mint](https://www.indexdata.org/types-of-coins-produced-by-the-u-s-mint/)** — `2026-11-04` | `3 Pages`
+- `[`US-CRS-IN12754`]` **[Surplus Lines Insurance: An Introduction](https://www.indexdata.org/surplus-lines-insurance-an-introduction/)** — `2026-11-03` | `5 Pages`
+- `[`US-CRS-IN12753`]` **[FY2027 Internal Revenue Service Budget Request](https://www.indexdata.org/fy2027-internal-revenue-service-budget-request/)** — `2026-11-03` | `4 Pages`
+- `[`US-CRS-R49500`]` **[Social Security: Trust Funds, Financing, and the Projected Shortfall](https://www.indexdata.org/social-security-trust-funds-financing-and-the-projected-shortfall/)** — `2026-11-02` | `40 Pages`
+- `[`US-CRS-IN12752`]` **[Congressional Considerations for Financial Institution Transaction Holds](https://www.indexdata.org/congressional-considerations-for-financial-institution-transaction-holds/)** — `2026-11-02` | `3 Pages`
+- `[`US-CRS-R49499`]` **[The International Monetary Fund (IMF)](https://www.indexdata.org/the-international-monetary-fund-imf/)** — `2026-10-30` | `21 Pages`
+- `[`US-CRS-R49498`]` **[Bipartisan American Affordability and Jobs Act (BAAJA) of 2026: Analysis of National Historic Preservation Act Provisions](https://www.indexdata.org/bipartisan-american-affordability-and-jobs-act-baaja-of-2026-analysis-of-national-historic-preservation-act-provisions/)** — `2026-10-30` | `33 Pages`
+- `[`US-CRS-R49497`]` **[FY2026 District of Columbia Budget and Appropriations](https://www.indexdata.org/fy2026-district-of-columbia-budget-and-appropriations/)** — `2026-10-30` | `19 Pages`
+- `[`US-CRS-R49496`]` **[U.S. Aluminum Manufacturing: Industry Trends and Policy Options](https://www.indexdata.org/u-s-aluminum-manufacturing-industry-trends-and-policy-options/)** — `2026-10-30` | `22 Pages`
+- `[`US-CRS-IN12751`]` **[Israel: 2026 Elections and Government Formation](https://www.indexdata.org/israel-2026-elections-and-government-formation/)** — `2026-10-30` | `4 Pages`
+- `[`US-CRS-IN12750`]` **[A Slowdown in U.S. Labor Supply Growth](https://www.indexdata.org/a-slowdown-in-u-s-labor-supply-growth/)** — `2026-10-30` | `4 Pages`
+- `[`US-CRS-IF13341`]` **[The U.S. Sentencing Commission Approves Drone Sentencing Enhancement](https://www.indexdata.org/the-u-s-sentencing-commission-approves-drone-sentencing-enhancement/)** — `2026-10-30` | `3 Pages`
+- `[`US-CRS-IF13340`]` **[MSPB Moves Away from Douglas Factors in Misconduct Cases](https://www.indexdata.org/mspb-moves-away-from-douglas-factors-in-misconduct-cases/)** — `2026-10-30` | `3 Pages`
+- `[`US-CRS-R49495`]` **[Decommissioning Offshore Oil and Gas Infrastructure: Issues for Congress](https://www.indexdata.org/decommissioning-offshore-oil-and-gas-infrastructure-issues-for-congress/)** — `2026-10-29` | `26 Pages`
+- `[`US-CRS-LSB11497`]` **[Equity and Good Conscience Debt Waiver Statutes](https://www.indexdata.org/equity-and-good-conscience-debt-waiver-statutes/)** — `2026-10-29` | `6 Pages`
+- `[`US-CRS-R49494`]` **[The Federal Fleet of Oceanographic Research Vessels: Issues for Congress](https://www.indexdata.org/the-federal-fleet-of-oceanographic-research-vessels-issues-for-congress/)** — `2026-10-28` | `23 Pages`
+- `[`US-CRS-LSB11496`]` **[Delay in Changes to Hemp Definition: Cannabinoids Not Capable of Being Naturally Produced by the Cannabis Plant](https://www.indexdata.org/delay-in-changes-to-hemp-definition-cannabinoids-not-capable-of-being-naturally-produced-by-the-cannabis-plant/)** — `2026-10-28` | `5 Pages`
+- `[`US-CRS-IF13339`]` **[Time Capsules for the Semiquincentennial of the Signing of the Declaration of Independence](https://www.indexdata.org/time-capsules-for-the-semiquincentennial-of-the-signing-of-the-declaration-of-independence/)** — `2026-10-28` | `3 Pages`
+- `[`US-CRS-LSB11495`]` **[Congressional Court Watcher: Circuit Splits from August 2026](https://www.indexdata.org/congressional-court-watcher-circuit-splits-from-august-2026/)** — `2026-10-27` | `8 Pages`
+- `[`US-CRS-IF13338`]` **[Social Security Coverage for Members of the Clergy](https://www.indexdata.org/social-security-coverage-for-members-of-the-clergy/)** — `2026-10-27` | `3 Pages`
+- `[`US-CRS-R49493`]` **[Crime by the Numbers: Hate Crime, 2015-2024](https://www.indexdata.org/crime-by-the-numbers-hate-crime-2015-2024/)** — `2026-10-26` | `46 Pages`
+- `[`US-CRS-R49492`]` **[Bipartisan American Affordability and Jobs Act (BAAJA) of 2026: Analysis of Clean Water Act Provisions](https://www.indexdata.org/bipartisan-american-affordability-and-jobs-act-baaja-of-2026-analysis-of-clean-water-act-provisions/)** — `2026-10-26` | `36 Pages`
+- `[`US-CRS-LSB11494`]` **[Recent Changes to DOJ’s Interpretation of Olmstead v. L.C. ex rel. Zimring](https://www.indexdata.org/recent-changes-to-dojs-interpretation-of-olmstead-v-l-c-ex-rel-zimring/)** — `2026-10-26` | `7 Pages`
+- `[`US-CRS-IN12749`]` **[Confirmation of U.S. Circuit and District Court Nominations During Lame Duck Sessions of Congress (1946-2024)](https://www.indexdata.org/confirmation-of-u-s-circuit-and-district-court-nominations-during-lame-duck-sessions-of-congress-1946-2024/)** — `2026-10-26` | `4 Pages`
+- `[`US-CRS-IF13337`]` **[Proposed Rule Affecting Noncitizen Eligibility for Refundable Tax Credits](https://www.indexdata.org/proposed-rule-affecting-noncitizen-eligibility-for-refundable-tax-credits/)** — `2026-10-26` | `3 Pages`
+- `[`US-CRS-IF13336`]` **[Removing PRC Artificial Intelligence Models from Federal Agencies](https://www.indexdata.org/removing-prc-artificial-intelligence-models-from-federal-agencies/)** — `2026-10-23` | `3 Pages`
+- `[`US-CRS-IF13335`]` **[Student Loans: Late Payment Trends, Servicing Practices, and Credit Reporting Issues](https://www.indexdata.org/student-loans-late-payment-trends-servicing-practices-and-credit-reporting-issues/)** — `2026-10-23` | `3 Pages`
+- `[`US-CRS-R49491`]` **[Federal Government Shutdowns and the Impact on Civil Aviation](https://www.indexdata.org/federal-government-shutdowns-and-the-impact-on-civil-aviation/)** — `2026-10-22` | `24 Pages`
+- `[`US-CRS-LSB11493`]` **[The Airline Deregulation Act of 1978: Preemption of State Law](https://www.indexdata.org/the-airline-deregulation-act-of-1978-preemption-of-state-law/)** — `2026-10-21` | `6 Pages`
+- `[`US-CRS-IF13334`]` **[ANC, Tribal, NHO, and CDC Participation in the 8(a) Business Development Program](https://www.indexdata.org/anc-tribal-nho-and-cdc-participation-in-the-8a-business-development-program/)** — `2026-10-21` | `3 Pages`
+- `[`US-CRS-IF13333`]` **[Fair Labor Standards Act Overtime Pay Requirements](https://www.indexdata.org/fair-labor-standards-act-overtime-pay-requirements/)** — `2026-10-21` | `3 Pages`
+- `[`US-CRS-IF13332`]` **[Opportunities for Tribal Engagement in National Environmental Policy Act (NEPA) Reviews](https://www.indexdata.org/opportunities-for-tribal-engagement-in-national-environmental-policy-act-nepa-reviews/)** — `2026-10-21` | `3 Pages`
+- `[`US-CRS-R49490`]` **[Algorithmic Discrimination: Legal Principles](https://www.indexdata.org/algorithmic-discrimination-legal-principles/)** — `2026-10-20` | `44 Pages`
+- `[`US-CRS-R49489`]` **[Puerto Rico Electric Power Authority (PREPA): History and Finances](https://www.indexdata.org/puerto-rico-electric-power-authority-prepa-history-and-finances/)** — `2026-10-20` | `49 Pages`
+- `[`US-CRS-LSB11492`]` **[The Fourth Amendment and the Speech or Debate Clause](https://www.indexdata.org/the-fourth-amendment-and-the-speech-or-debate-clause/)** — `2026-10-20` | `6 Pages`
+- `[`US-CRS-IF13331`]` **[Geothermal Resources for Energy Development in the United States](https://www.indexdata.org/geothermal-resources-for-energy-development-in-the-united-states/)** — `2026-10-20` | `3 Pages`
 
 ### [National Oceanic and Atmospheric Administration (NOAA)](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration-noaa/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration-noaa/](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration-noaa/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration-noaa/feed/)

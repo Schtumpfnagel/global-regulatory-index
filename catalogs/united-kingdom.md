@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `3,751` across `111` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `3,753` across `111` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-kingdom-part-2.md) | [Part 3](united-kingdom-part-3.md)  
-**Last Automated Sync:** `2026-12-04 20:01 UTC`
+**Last Automated Sync:** `2026-12-04 20:09 UTC`
 
 ---
 
@@ -36,7 +36,7 @@
 - **[Marine Management Organisation](https://www.indexdata.org/united-kingdom/marine-management-organisation/)** (`35` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/marine-management-organisation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/marine-management-organisation/feed/)
 - **[Foreign, Commonwealth & Development Office](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/)** (`34` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/feed/)
 - **[Offshore Petroleum Regulator for Environment and Decommissioning](https://www.indexdata.org/united-kingdom/offshore-petroleum-regulator-for-environment-and-decommissioning/)** (`33` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/offshore-petroleum-regulator-for-environment-and-decommissioning/) | [RSS Feed](https://www.indexdata.org/united-kingdom/offshore-petroleum-regulator-for-environment-and-decommissioning/feed/)
-- **[British Geological Survey](https://www.indexdata.org/united-kingdom/british-geological-survey/)** (`30` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/british-geological-survey/) | [RSS Feed](https://www.indexdata.org/united-kingdom/british-geological-survey/feed/)
+- **[British Geological Survey](https://www.indexdata.org/united-kingdom/british-geological-survey/)** (`31` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/british-geological-survey/) | [RSS Feed](https://www.indexdata.org/united-kingdom/british-geological-survey/feed/)
 - **[HM Land Registry](https://www.indexdata.org/united-kingdom/hm-land-registry/)** (`24` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-land-registry/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-land-registry/feed/)
 - **[Natural History Museum](https://www.indexdata.org/united-kingdom/natural-history-museum/)** (`24` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/natural-history-museum/) | [RSS Feed](https://www.indexdata.org/united-kingdom/natural-history-museum/feed/)
 - **[Competition and Markets Authority](https://www.indexdata.org/united-kingdom/competition-and-markets-authority/)** (`19` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/competition-and-markets-authority/) | [RSS Feed](https://www.indexdata.org/united-kingdom/competition-and-markets-authority/feed/)
@@ -87,6 +87,7 @@
 - **[Companies House](https://www.indexdata.org/united-kingdom/companies-house/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/companies-house/) | [RSS Feed](https://www.indexdata.org/united-kingdom/companies-house/feed/)
 - **[Education and Skills Funding Agency](https://www.indexdata.org/united-kingdom/education-and-skills-funding-agency/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/education-and-skills-funding-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/education-and-skills-funding-agency/feed/)
 - **[Independent Chief Inspector of Borders and Immigration](https://www.indexdata.org/united-kingdom/independent-chief-inspector-of-borders-and-immigration/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/independent-chief-inspector-of-borders-and-immigration/) | [RSS Feed](https://www.indexdata.org/united-kingdom/independent-chief-inspector-of-borders-and-immigration/feed/)
+- **[OpenDataNI](https://www.indexdata.org/united-kingdom/opendatani/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/opendatani/) | [RSS Feed](https://www.indexdata.org/united-kingdom/opendatani/feed/)
 - **[UK Defence Innovation](https://www.indexdata.org/united-kingdom/uk-defence-innovation/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/uk-defence-innovation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/uk-defence-innovation/feed/)
 - **[Youth Justice Board for England and Wales](https://www.indexdata.org/united-kingdom/youth-justice-board-for-england-and-wales/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/youth-justice-board-for-england-and-wales/) | [RSS Feed](https://www.indexdata.org/united-kingdom/youth-justice-board-for-england-and-wales/feed/)
 - **[Building Safety Regulator](https://www.indexdata.org/united-kingdom/building-safety-regulator/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/building-safety-regulator/) | [RSS Feed](https://www.indexdata.org/united-kingdom/building-safety-regulator/feed/)
@@ -110,7 +111,6 @@
 - **[Office of Communications (Ofcom)](https://www.indexdata.org/united-kingdom/office-of-communications-ofcom/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/office-of-communications-ofcom/) | [RSS Feed](https://www.indexdata.org/united-kingdom/office-of-communications-ofcom/feed/)
 - **[Office of the Public Guardian](https://www.indexdata.org/united-kingdom/office-of-the-public-guardian/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/office-of-the-public-guardian/) | [RSS Feed](https://www.indexdata.org/united-kingdom/office-of-the-public-guardian/feed/)
 - **[Ofqual](https://www.indexdata.org/united-kingdom/ofqual/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ofqual/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ofqual/feed/)
-- **[OpenDataNI](https://www.indexdata.org/united-kingdom/opendatani/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/opendatani/) | [RSS Feed](https://www.indexdata.org/united-kingdom/opendatani/feed/)
 - **[Prime Minister's Office, No 10](https://www.indexdata.org/united-kingdom/prime-minister-s-office-no-10/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/prime-minister-s-office-no-10/) | [RSS Feed](https://www.indexdata.org/united-kingdom/prime-minister-s-office-no-10/feed/)
 - **[Privy Council](https://www.indexdata.org/united-kingdom/privy-council/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/privy-council/) | [RSS Feed](https://www.indexdata.org/united-kingdom/privy-council/feed/)
 - **[Registrar General for England and Wales](https://www.indexdata.org/united-kingdom/registrar-general-for-england-and-wales/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/registrar-general-for-england-and-wales/) | [RSS Feed](https://www.indexdata.org/united-kingdom/registrar-general-for-england-and-wales/feed/)
@@ -127,7 +127,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 3,751)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 3,753)
 
 ### [HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
@@ -580,8 +580,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/courts-an
 - `[`UK-JUD-132789`]` **[Courts and Tribunals Judiciary: PIFSS Judgment Summary Final](https://www.indexdata.org/courts-and-tribunals-judiciary-pifss-judgment-summary-final/)** — `2026-11-05` | `4 Pages`
 - `[`UK-JUD-132788`]` **[Courts and Tribunals Judiciary: &#91;2026&#93; EWHC 2847 (Comm)](https://www.indexdata.org/courts-and-tribunals-judiciary-2026-ewhc-2847-comm/)** — `2026-11-05` | `799 Pages`
 - `[`UK-JUD-132785`]` **[Courts and Tribunals Judiciary: Approved Judgment_Re X (Inherent Jurisdiction Vulnerable Adult)_FD26P00746](https://www.indexdata.org/courts-and-tribunals-judiciary-approved-judgment_re-x-inherent-jurisdiction-vulnerable-adult_fd26p00746/)** — `2026-11-05` | `15 Pages`
-- `[`UK-JUD-132780`]` **[Courts and Tribunals Judiciary: R-v-Digwa &#91;2026&#93; EWCA Crim 1429 Final for hand-down](https://www.indexdata.org/courts-and-tribunals-judiciary-r-v-digwa-2026-ewca-crim-1429-final-for-hand-down-2/)** — `2026-11-05` | `12 Pages`
-- `[`UK-JUD-132776`]` **[Courts and Tribunals Judiciary: R-v-Digwa 2026 EWCA Crim 1429 Media Summary](https://www.indexdata.org/courts-and-tribunals-judiciary-r-v-digwa-2026-ewca-crim-1429-media-summary/)** — `2026-11-05` | `2 Pages`
 
 ### [Traffic Commissioners for Great Britain](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/) | [RSS Feed](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/feed/)
@@ -1172,6 +1170,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/british-g
 - `[`UK-DGOV-9da9a6f0-023-2fe01ce7-2f5`]` **[Local and moment magnitudes of Preston New Road seismicity, 2018-2019 (NERC Grant NE/R018006/1) — Published Paper](https://www.indexdata.org/local-and-moment-magnitudes-of-preston-new-road-seismicity-2018-2019-nerc-grant-ne-r018006-1-published-paper-5/)** — `2026-12-04` | `32 Pages`
 - `[`UK-DGOV-70b78c87-05e-62e97d83-c31`]` **[Photos, XRF elements, total N and C, and isotopic data (d18O, d13C) from Deep Sea Drilling Project Site 225 cores, central Red Sea — Deep Sea Drilling project Report](https://www.indexdata.org/photos-xrf-elements-total-n-and-c-and-isotopic-data-d18o-d13c-from-deep-sea-drilling-project-site-225-cores-central-red-sea-deep-sea-drilling-project-report-5/)** — `2026-12-04` | `56 Pages`
 - `[`UK-DGOV-5b97702b-c55-73014373-77b`]` **[EU Project Report: SiteChar - Characterisation of European CO2 storage, Final Report — Resource locator](https://www.indexdata.org/eu-project-report-sitechar-characterisation-of-european-co2-storage-final-report-resource-locator-5/)** — `2026-12-04` | `31 Pages`
+- `[`UK-DGOV-091eaae6-318-5b45734d-e3d`]` **[EU Project Report: The RISCS Guide - A guide to potential impacts of leakage from CO2 storage — Resource locator](https://www.indexdata.org/eu-project-report-the-riscs-guide-a-guide-to-potential-impacts-of-leakage-from-co2-storage-resource-locator-4/)** — `2026-12-04` | `70 Pages`
 - `[`UK-DGOV-fd4d6d4d-4c5-47edf79e-371`]` **[Airborne geophysical data from HiRES1 project — IR/03/112 - The High Resolution Airborne Resource and Environmental Survey- (Phase 1) (HiRES-1): background, data processing and dissemination and future prospects - Report](https://www.indexdata.org/airborne-geophysical-data-from-hires1-project-ir-03-112-the-high-resolution-airborne-resource-and-environmental-survey-phase-1-hires-1-background-data-processing-and-dissemination-a-5/)** — `2026-11-27` | `36 Pages`
 - `[`UK-DGOV-c043db10-4db-9104ec3c-95c`]` **[EU Project Report: RISC - Research into Impacts and Safety in CO2 Storage, Final Report — Resource locator](https://www.indexdata.org/eu-project-report-risc-research-into-impacts-and-safety-in-co2-storage-final-report-resource-locator-5/)** — `2026-11-27` | `42 Pages`
 - `[`UK-DGOV-9da9a6f0-023-6ffb53ee-6fc`]` **[Local and moment magnitudes of Preston New Road seismicity, 2018-2019 (NERC Grant NE/R018006/1) — Published Paper](https://www.indexdata.org/local-and-moment-magnitudes-of-preston-new-road-seismicity-2018-2019-nerc-grant-ne-r018006-1-published-paper-4/)** — `2026-11-27` | `32 Pages`
@@ -1863,6 +1862,12 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/independe
 - `[`UK-GOV-5d4db9b6-9b14-49eb-a7d2-99a1edfc78f7-2`]` **[An inspection of the UK-France Agreement on the Prevention of Dangerous Journeys (Operation Hillmore) (March – June 2026) — An inspection of the UK-France Agreement on the Prevention of Dangerous Journeys (Operation Hillmore) (March – June 2026) &#91;Large print&#93;](https://www.indexdata.org/an-inspection-of-the-uk-france-agreement-on-the-prevention-of-dangerous-journeys-operation-hillmore-march-june-2026-an-inspection-of-the-uk-france-agreement-on-the-prevention-o/)** — `2026-11-10` | `68 Pages`
 - `[`UK-GOV-5d4db9b6-9b14-49eb-a7d2-99a1edfc78f7-1`]` **[An inspection of the UK-France Agreement on the Prevention of Dangerous Journeys (Operation Hillmore) (March – June 2026)](https://www.indexdata.org/an-inspection-of-the-uk-france-agreement-on-the-prevention-of-dangerous-journeys-operation-hillmore-march-june-2026/)** — `2026-11-10` | `40 Pages`
 
+### [OpenDataNI](https://www.indexdata.org/united-kingdom/opendatani/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/opendatani/](https://www.indexdata.org/united-kingdom/opendatani/) | [RSS Feed](https://www.indexdata.org/united-kingdom/opendatani/feed/)
+
+- `[`UK-DGOV-0985ff02-3bd-097de738-d21`]` **[Northern Ireland Local Authority Collected Municipal Waste Management Statistics — Metadata for time series csv file](https://www.indexdata.org/northern-ireland-local-authority-collected-municipal-waste-management-statistics-metadata-for-time-series-csv-file/)** — `2026-12-04` | `9 Pages`
+- `[`UK-DGOV-c1acee5b-a40-6fba35d3-b59`]` **[Ulsterbus and Goldliner Timetable Data — bus ATCO-cif specification](https://www.indexdata.org/ulsterbus-and-goldliner-timetable-data-bus-atco-cif-specification/)** — `2026-11-20` | `9 Pages`
+
 ### [UK Defence Innovation](https://www.indexdata.org/united-kingdom/uk-defence-innovation/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/uk-defence-innovation/](https://www.indexdata.org/united-kingdom/uk-defence-innovation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/uk-defence-innovation/feed/)
 
@@ -1969,11 +1974,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/office-of
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/ofqual/](https://www.indexdata.org/united-kingdom/ofqual/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ofqual/feed/)
 
 - `[`UK-GOV-601f3305-7631-11e4-a3cb-005056011aef-4`]` **[Complaints procedure - Ofqual — Complaints about Ofqual](https://www.indexdata.org/complaints-procedure-ofqual-complaints-about-ofqual/)** — `2026-11-13` | `9 Pages`
-
-### [OpenDataNI](https://www.indexdata.org/united-kingdom/opendatani/)
-Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/opendatani/](https://www.indexdata.org/united-kingdom/opendatani/) | [RSS Feed](https://www.indexdata.org/united-kingdom/opendatani/feed/)
-
-- `[`UK-DGOV-c1acee5b-a40-6fba35d3-b59`]` **[Ulsterbus and Goldliner Timetable Data — bus ATCO-cif specification](https://www.indexdata.org/ulsterbus-and-goldliner-timetable-data-bus-atco-cif-specification/)** — `2026-11-20` | `9 Pages`
 
 ### [Prime Minister's Office, No 10](https://www.indexdata.org/united-kingdom/prime-minister-s-office-no-10/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/prime-minister-s-office-no-10/](https://www.indexdata.org/united-kingdom/prime-minister-s-office-no-10/) | [RSS Feed](https://www.indexdata.org/united-kingdom/prime-minister-s-office-no-10/feed/)
