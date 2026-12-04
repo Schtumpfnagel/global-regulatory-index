@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `15,941` across `254` issuing authorities  
+**Total Indexed Dossiers in United States:** `15,946` across `254` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | **[Part 3 (Current)]** | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-04 05:58 UTC`
+**Last Automated Sync:** `2026-12-04 06:59 UTC`
 
 ---
 
@@ -18,7 +18,7 @@
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,192` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`917` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`535` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`422` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`425` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`312` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
 - **[Energy Department](https://www.indexdata.org/united-states/energy-department/)** (`261` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/energy-department/) | [RSS Feed](https://www.indexdata.org/united-states/energy-department/feed/)
@@ -39,7 +39,7 @@
 - **[Postal Service](https://www.indexdata.org/united-states/postal-service/)** (`106` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/postal-service/) | [RSS Feed](https://www.indexdata.org/united-states/postal-service/feed/)
 - **[Federal Railroad Administration](https://www.indexdata.org/united-states/federal-railroad-administration/)** (`104` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-railroad-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-railroad-administration/feed/)
 - **[Homeland Security Department](https://www.indexdata.org/united-states/homeland-security-department/)** (`102` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/homeland-security-department/) | [RSS Feed](https://www.indexdata.org/united-states/homeland-security-department/feed/)
-- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`100` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
+- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`102` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
 - **[Consumer Financial Protection Bureau](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/)** (`97` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/feed/)
 - **[Surface Mining Reclamation and Enforcement Office](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/)** (`90` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/) | [RSS Feed](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/feed/)
 - **[Federal Energy Regulatory Commission](https://www.indexdata.org/united-states/federal-energy-regulatory-commission/)** (`88` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-energy-regulatory-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-energy-regulatory-commission/feed/)
@@ -270,11 +270,14 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 15,941)
+## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 15,946)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
 
+- `[`2026-13132`]` **[Airworthiness Directives; Dassault Aviation Airplanes](https://www.indexdata.org/airworthiness-directives-dassault-aviation-airplanes-2/)** — `2026-06-30` | `4 Pages`
+- `[`2026-13130`]` **[Airworthiness Directives; Dassault Aviation Airplanes](https://www.indexdata.org/airworthiness-directives-dassault-aviation-airplanes-3/)** — `2026-06-30` | `5 Pages`
+- `[`2026-13129`]` **[Airworthiness Directives; The Boeing Company Airplanes](https://www.indexdata.org/airworthiness-directives-the-boeing-company-airplanes-12/)** — `2026-06-30` | `3 Pages`
 - `[`2026-13126`]` **[Designation-Restrict the Operation of Unmanned Aircraft in Close Proximity to a Fixed Site Facility; Extension of Comment Period](https://www.indexdata.org/designation-restrict-the-operation-of-unmanned-aircraft-in-close-proximity-to-a-fixed-site-facility-extension-of-comment-period/)** — `2026-06-30` | `2 Pages`
 - `[`2026-13064`]` **[Airworthiness Directives; Airbus Helicopters](https://www.indexdata.org/airworthiness-directives-airbus-helicopters-6/)** — `2026-06-29` | `4 Pages`
 - `[`2026-13063`]` **[Airworthiness Directives; Airbus Helicopters](https://www.indexdata.org/airworthiness-directives-airbus-helicopters-5/)** — `2026-06-29` | `3 Pages`
@@ -592,7 +595,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-av
 - `[`2026-04451`]` **[Airworthiness Directives; Airbus Helicopters](https://www.indexdata.org/airworthiness-directives-airbus-helicopters-51/)** — `2026-03-06` | `4 Pages`
 - `[`2026-04448`]` **[Airworthiness Directives; Rolls-Royce Deutschland Ltd & Co KG Engines](https://www.indexdata.org/airworthiness-directives-rolls-royce-deutschland-ltd-co-kg-engines-20/)** — `2026-03-06` | `3 Pages`
 - `[`2026-04442`]` **[Amendment of Domestic Very High Frequency Omnidirectional Range (VOR) Federal Airways V-16, V-35, V-37, V-53, V-133, V-136, V-143, V-259, V-310, V-364, V-409, V-415, V-454, and V-605; Eastern United States](https://www.indexdata.org/amendment-of-domestic-very-high-frequency-omnidirectional-range-vor-federal-airways-v-16-v-35-v-37-v-53-v-133-v-136-v-143-v-259-v-310-v-364-v-409-v-415-v-454-and-v-605-eastern-united-s-3/)** — `2026-03-06` | `5 Pages`
-- `[`2026-04348`]` **[Airworthiness Directives; Schempp-Hirth Flugzeugbau GmbH Gliders](https://www.indexdata.org/airworthiness-directives-schempp-hirth-flugzeugbau-gmbh-gliders/)** — `2026-03-05` | `3 Pages`
 
 ### [Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/environmental-protection-agency/](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
@@ -775,11 +777,11 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/environmen
 - `[`2026-04649`]` **[Air Plan Approval; North Dakota; Approval of Air Quality Implementation Plans; Regional Haze State Implementation Plan; Regional Haze Five Year Progress Report and Nitrogen Oxides Best Available Retrofit Technology Determination for Coal Creek Station for the First Implementation Period](https://www.indexdata.org/air-plan-approval-north-dakota-approval-of-air-quality-implementation-plans-regional-haze-state-implementation-plan-regional-haze-five-year-progress-report-and-nitrogen-oxides-best-available-retro/)** — `2026-03-10` | `4 Pages`
 - `[`2026-04646`]` **[Standards of Performance for New Stationary Sources and Emission Guidelines for Existing Sources: Large Municipal Waste Combustors Voluntary Remand Response and Five-Year Review](https://www.indexdata.org/standards-of-performance-for-new-stationary-sources-and-emission-guidelines-for-existing-sources-large-municipal-waste-combustors-voluntary-remand-response-and-five-year-review/)** — `2026-03-10` | `86 Pages`
 - `[`2026-04388`]` **[Clean Water Act Hazardous Substance Facility Response Plans: Compliance Date Delay and Changes To Reflect Administration Policy](https://www.indexdata.org/clean-water-act-hazardous-substance-facility-response-plans-compliance-date-delay-and-changes-to-reflect-administration-policy-2/)** — `2026-03-05` | `6 Pages`
-- `[`2026-04366`]` **[Paper Manifest Sunset Rule; Modification of the Hazardous Waste Manifest Regulations](https://www.indexdata.org/paper-manifest-sunset-rule-modification-of-the-hazardous-waste-manifest-regulations/)** — `2026-03-05` | `40 Pages`
 
 ### [Coast Guard](https://www.indexdata.org/united-states/coast-guard/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guard/](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 
+- `[`2026-13136`]` **[Safety Zone; Aerial Drone Displays, Upper Bay, New York, NY](https://www.indexdata.org/safety-zone-aerial-drone-displays-upper-bay-new-york-ny/)** — `2026-06-30` | `2 Pages`
 - `[`2026-13045`]` **[Special Local Regulation; Manistee River, Manistee, MI](https://www.indexdata.org/special-local-regulation-manistee-river-manistee-mi/)** — `2026-06-29` | `2 Pages`
 - `[`2026-13033`]` **[Safety Zones; Potomac River, Woodbridge VA to District of Columbia](https://www.indexdata.org/safety-zones-potomac-river-woodbridge-va-to-district-of-columbia/)** — `2026-06-29` | `2 Pages`
 - `[`2026-13032`]` **[Security Zone; Potomac River, Tidal Basin and Adjacent Waters; Washington, DC](https://www.indexdata.org/security-zone-potomac-river-tidal-basin-and-adjacent-waters-washington-dc/)** — `2026-06-29` | `2 Pages`
@@ -1371,26 +1373,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/drug-enfor
 - `[`2026-05064`]` **[Schedules of Controlled Substances: Temporary Placement of Bromazolam in Schedule I](https://www.indexdata.org/schedules-of-controlled-substances-temporary-placement-of-bromazolam-in-schedule-i/)** — `2026-03-16` | `6 Pages`
 - `[`2026-04657`]` **[Designation of Propionyl Chloride as a List I Chemical](https://www.indexdata.org/designation-of-propionyl-chloride-as-a-list-i-chemical/)** — `2026-03-10` | `7 Pages`
 
-### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
-
-- `[`US-CPRT-119HPRT63946`]` **[House Committee Print 119-31 - RULES COMMITTEE PRINT 119-31 TEXT OF H.R. 7892, THE NO AID FOR GHOST STUDENTS ACT OF 2026](https://www.indexdata.org/house-committee-print-119-31-rules-committee-print-119-31-text-of-h-r-7892-the-no-aid-for-ghost-students-act-of-2026/)** — `2026-06-16` | `7 Pages`
-- `[`US-CPRT-119HPRT63941`]` **[House Committee Print 119-26 - RULES COMMITTEE PRINT 119-26 TEXT OF H.R. 2616, THE STOPPING INDOCTRINATION AND PROTECTING KIDS ACT](https://www.indexdata.org/house-committee-print-119-26-rules-committee-print-119-26-text-of-h-r-2616-the-stopping-indoctrination-and-protecting-kids-act/)** — `2026-06-16` | `2 Pages`
-- `[`US-CPRT-119HPRT63937`]` **[House Committee Print 119-22 - RULES COMMITTEE PRINT 119-22 TEXT OF H.R. 7567, THE FARM, FOOD, AND NATIONAL SECURITY ACT OF 2026](https://www.indexdata.org/house-committee-print-119-22-rules-committee-print-119-22-text-of-h-r-7567-the-farm-food-and-national-security-act-of-2026/)** — `2026-06-16` | `865 Pages`
-- `[`US-CPRT-119HPRT63947`]` **[House Committee Print 119-32 - RULES COMMITTEE PRINT 119-32](https://www.indexdata.org/house-committee-print-119-32-rules-committee-print-119-32/)** — `2026-06-15` | `13 Pages`
-- `[`US-CPRT-119HPRT63945`]` **[House Committee Print 119-30 - RULES COMMITTEE PRINT 119-30](https://www.indexdata.org/house-committee-print-119-30-rules-committee-print-119-30/)** — `2026-06-15` | `12 Pages`
-- `[`US-CPRT-119HPRT63944`]` **[House Committee Print 119-29 - RULES COMMITTEE PRINT 119-29 TEXT OF H.R. 4312, THE SCORE ACT](https://www.indexdata.org/house-committee-print-119-29-rules-committee-print-119-29-text-of-h-r-4312-the-score-act/)** — `2026-06-15` | `57 Pages`
-- `[`US-CPRT-119HPRT63943`]` **[House Committee Print 119-28 - RULES COMMITTEE PRINT 119-28](https://www.indexdata.org/house-committee-print-119-28-rules-committee-print-119-28/)** — `2026-06-15` | `17 Pages`
-- `[`US-CPRT-119HPRT63942`]` **[House Committee Print 119-27 - RULES COMMITTEE PRINT 119-27 TEXT OF HOUSE AMENDMENT TO S. 1318](https://www.indexdata.org/house-committee-print-119-27-rules-committee-print-119-27-text-of-house-amendment-to-s-1318/)** — `2026-06-15` | `9 Pages`
-- `[`US-CPRT-119HPRT63939`]` **[House Committee Print 119-24 - RULES COMMITTEE PRINT 119-24 TEXT OF H.R. 2289, THE AMERICAN BROADBAND DEPLOYMENT ACT OF 2026](https://www.indexdata.org/house-committee-print-119-24-rules-committee-print-119-24-text-of-h-r-2289-the-american-broadband-deployment-act-of-2026/)** — `2026-06-15` | `101 Pages`
-- `[`US-CPRT-119HPRT63938`]` **[House Committee Print 119-23 - RULES COMMITTEE PRINT 119-23 TEXT OF H.R. 1897, THE ESA AMENDMENTS ACT OF 2025](https://www.indexdata.org/house-committee-print-119-23-rules-committee-print-119-23-text-of-h-r-1897-the-esa-amendments-act-of-2025/)** — `2026-06-15` | `67 Pages`
-- `[`US-CPRT-119HPRT63936`]` **[House Committee Print 119-21 - RULES COMMITTEE PRINT 119-21 TEXT OF THE HOUSE AMENDMENT TO THE SENATE AMENDMENT TO H.R. 7147](https://www.indexdata.org/house-committee-print-119-21-rules-committee-print-119-21-text-of-the-house-amendment-to-the-senate-amendment-to-h-r-7147/)** — `2026-06-15` | `2 Pages`
-- `[`US-CPRT-119HPRT63935`]` **[House Committee Print 119-20 - RULES COMMITTEE PRINT 119-20 TEXT OF H.R. 4626, HOME APPLIANCE PROTECTION AND AFFORDABILITY ACT](https://www.indexdata.org/house-committee-print-119-20-rules-committee-print-119-20-text-of-h-r-4626-home-appliance-protection-and-affordability-act/)** — `2026-06-15` | `22 Pages`
-- `[`US-CPRT-119HPRT62789`]` **[CP-11 - FULL COMMITTEE BUSINESS MEETING MARK-UP OF SEVERAL BILLS for the COMMITTEE ON OVERSIGHT AND GOVERNMENT REFORM U.S. HOUSE OF REPRESENTATIVES ONE HUNDRED NINETEENTH CONGRESS SECOND SESSION](https://www.indexdata.org/cp-11-full-committee-business-meeting-mark-up-of-several-bills-for-the-committee-on-oversight-and-government-reform-u-s-house-of-representatives-one-hundred-nineteenth-congress-second-session/)** — `2026-06-11` | `38 Pages`
-- `[`US-CPRT-119HPRT62609`]` **[CP-10 - FULL COMMITTEE BUSINESS MEETING MARK-UP OF SEVERAL RESOLUTIONS for the COMMITTEE ON OVERSIGHT AND GOVERNMENT REFORM U.S. HOUSE OF REPRESENTATIVES ONE HUNDRED NINETEENTH CONGRESS SECOND SESSION](https://www.indexdata.org/cp-10-full-committee-business-meeting-mark-up-of-several-resolutions-for-the-committee-on-oversight-and-government-reform-u-s-house-of-representatives-one-hundred-nineteenth-congress-second-session/)** — `2026-06-11` | `76 Pages`
-- `[`US-CPRT-119HPRT62826`]` **[House Committee Print 119-17 - TEXT OF H.R. 6945, THE SUPPORTING PREGNANT AND PARENTING WOMEN AND FAMILIES ACT](https://www.indexdata.org/house-committee-print-119-17-text-of-h-r-6945-the-supporting-pregnant-and-parenting-women-and-families-act/)** — `2026-03-09` | `2 Pages`
-- `[`US-CPRT-119HPRT62381`]` **[HOUSE COMMITTEE PRINT 119TH CONGRESSJOURNAL AND HISTORY OF LEGISLATION](https://www.indexdata.org/house-committee-print-119th-congressjournal-and-history-of-legislation/)** — `2026-03-04` | `83 Pages`
-
 ### [Children and Families Administration](https://www.indexdata.org/united-states/children-and-families-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/children-and-families-administration/](https://www.indexdata.org/united-states/children-and-families-administration/) | [RSS Feed](https://www.indexdata.org/united-states/children-and-families-administration/feed/)
 
@@ -1409,6 +1391,25 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/children-a
 - `[`2026-06027`]` **[Reducing Bureaucracy and Burden for Refugee Resettlement Programs](https://www.indexdata.org/reducing-bureaucracy-and-burden-for-refugee-resettlement-programs/)** — `2026-03-27` | `3 Pages`
 - `[`2026-05997`]` **[Reducing Bureaucracy and Burden for Human Services and Emergency Response Programs-Repatriation Program](https://www.indexdata.org/reducing-bureaucracy-and-burden-for-human-services-and-emergency-response-programs-repatriation-program-2/)** — `2026-03-27` | `4 Pages`
 - `[`2026-05994`]` **[Reducing Bureaucracy and Burden for Native American Programs](https://www.indexdata.org/reducing-bureaucracy-and-burden-for-native-american-programs-2/)** — `2026-03-27` | `4 Pages`
+
+### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+
+- `[`US-CPRT-119HPRT63946`]` **[House Committee Print 119-31 - RULES COMMITTEE PRINT 119-31 TEXT OF H.R. 7892, THE NO AID FOR GHOST STUDENTS ACT OF 2026](https://www.indexdata.org/house-committee-print-119-31-rules-committee-print-119-31-text-of-h-r-7892-the-no-aid-for-ghost-students-act-of-2026/)** — `2026-06-16` | `7 Pages`
+- `[`US-CPRT-119HPRT63941`]` **[House Committee Print 119-26 - RULES COMMITTEE PRINT 119-26 TEXT OF H.R. 2616, THE STOPPING INDOCTRINATION AND PROTECTING KIDS ACT](https://www.indexdata.org/house-committee-print-119-26-rules-committee-print-119-26-text-of-h-r-2616-the-stopping-indoctrination-and-protecting-kids-act/)** — `2026-06-16` | `2 Pages`
+- `[`US-CPRT-119HPRT63937`]` **[House Committee Print 119-22 - RULES COMMITTEE PRINT 119-22 TEXT OF H.R. 7567, THE FARM, FOOD, AND NATIONAL SECURITY ACT OF 2026](https://www.indexdata.org/house-committee-print-119-22-rules-committee-print-119-22-text-of-h-r-7567-the-farm-food-and-national-security-act-of-2026/)** — `2026-06-16` | `865 Pages`
+- `[`US-CPRT-119HPRT63947`]` **[House Committee Print 119-32 - RULES COMMITTEE PRINT 119-32](https://www.indexdata.org/house-committee-print-119-32-rules-committee-print-119-32/)** — `2026-06-15` | `13 Pages`
+- `[`US-CPRT-119HPRT63945`]` **[House Committee Print 119-30 - RULES COMMITTEE PRINT 119-30](https://www.indexdata.org/house-committee-print-119-30-rules-committee-print-119-30/)** — `2026-06-15` | `12 Pages`
+- `[`US-CPRT-119HPRT63944`]` **[House Committee Print 119-29 - RULES COMMITTEE PRINT 119-29 TEXT OF H.R. 4312, THE SCORE ACT](https://www.indexdata.org/house-committee-print-119-29-rules-committee-print-119-29-text-of-h-r-4312-the-score-act/)** — `2026-06-15` | `57 Pages`
+- `[`US-CPRT-119HPRT63943`]` **[House Committee Print 119-28 - RULES COMMITTEE PRINT 119-28](https://www.indexdata.org/house-committee-print-119-28-rules-committee-print-119-28/)** — `2026-06-15` | `17 Pages`
+- `[`US-CPRT-119HPRT63942`]` **[House Committee Print 119-27 - RULES COMMITTEE PRINT 119-27 TEXT OF HOUSE AMENDMENT TO S. 1318](https://www.indexdata.org/house-committee-print-119-27-rules-committee-print-119-27-text-of-house-amendment-to-s-1318/)** — `2026-06-15` | `9 Pages`
+- `[`US-CPRT-119HPRT63939`]` **[House Committee Print 119-24 - RULES COMMITTEE PRINT 119-24 TEXT OF H.R. 2289, THE AMERICAN BROADBAND DEPLOYMENT ACT OF 2026](https://www.indexdata.org/house-committee-print-119-24-rules-committee-print-119-24-text-of-h-r-2289-the-american-broadband-deployment-act-of-2026/)** — `2026-06-15` | `101 Pages`
+- `[`US-CPRT-119HPRT63938`]` **[House Committee Print 119-23 - RULES COMMITTEE PRINT 119-23 TEXT OF H.R. 1897, THE ESA AMENDMENTS ACT OF 2025](https://www.indexdata.org/house-committee-print-119-23-rules-committee-print-119-23-text-of-h-r-1897-the-esa-amendments-act-of-2025/)** — `2026-06-15` | `67 Pages`
+- `[`US-CPRT-119HPRT63936`]` **[House Committee Print 119-21 - RULES COMMITTEE PRINT 119-21 TEXT OF THE HOUSE AMENDMENT TO THE SENATE AMENDMENT TO H.R. 7147](https://www.indexdata.org/house-committee-print-119-21-rules-committee-print-119-21-text-of-the-house-amendment-to-the-senate-amendment-to-h-r-7147/)** — `2026-06-15` | `2 Pages`
+- `[`US-CPRT-119HPRT63935`]` **[House Committee Print 119-20 - RULES COMMITTEE PRINT 119-20 TEXT OF H.R. 4626, HOME APPLIANCE PROTECTION AND AFFORDABILITY ACT](https://www.indexdata.org/house-committee-print-119-20-rules-committee-print-119-20-text-of-h-r-4626-home-appliance-protection-and-affordability-act/)** — `2026-06-15` | `22 Pages`
+- `[`US-CPRT-119HPRT62789`]` **[CP-11 - FULL COMMITTEE BUSINESS MEETING MARK-UP OF SEVERAL BILLS for the COMMITTEE ON OVERSIGHT AND GOVERNMENT REFORM U.S. HOUSE OF REPRESENTATIVES ONE HUNDRED NINETEENTH CONGRESS SECOND SESSION](https://www.indexdata.org/cp-11-full-committee-business-meeting-mark-up-of-several-bills-for-the-committee-on-oversight-and-government-reform-u-s-house-of-representatives-one-hundred-nineteenth-congress-second-session/)** — `2026-06-11` | `38 Pages`
+- `[`US-CPRT-119HPRT62609`]` **[CP-10 - FULL COMMITTEE BUSINESS MEETING MARK-UP OF SEVERAL RESOLUTIONS for the COMMITTEE ON OVERSIGHT AND GOVERNMENT REFORM U.S. HOUSE OF REPRESENTATIVES ONE HUNDRED NINETEENTH CONGRESS SECOND SESSION](https://www.indexdata.org/cp-10-full-committee-business-meeting-mark-up-of-several-resolutions-for-the-committee-on-oversight-and-government-reform-u-s-house-of-representatives-one-hundred-nineteenth-congress-second-session/)** — `2026-06-11` | `76 Pages`
+- `[`US-CPRT-119HPRT62826`]` **[House Committee Print 119-17 - TEXT OF H.R. 6945, THE SUPPORTING PREGNANT AND PARENTING WOMEN AND FAMILIES ACT](https://www.indexdata.org/house-committee-print-119-17-text-of-h-r-6945-the-supporting-pregnant-and-parenting-women-and-families-act/)** — `2026-03-09` | `2 Pages`
 
 ### [Centers for Medicare & Medicaid Services](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/) | [RSS Feed](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/feed/)
@@ -1610,18 +1611,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/housing-an
 - `[`2026-04990`]` **[Revocation of the 30-Day Notification Requirement Prior to Termination of Lease for Nonpayment of Rent; Indefinite Delay of Effective Date](https://www.indexdata.org/revocation-of-the-30-day-notification-requirement-prior-to-termination-of-lease-for-nonpayment-of-rent-indefinite-delay-of-effective-date/)** — `2026-03-13` | `2 Pages`
 - `[`2026-04447`]` **[Removal of Regulations for Renewal Communities Designations](https://www.indexdata.org/removal-of-regulations-for-renewal-communities-designations/)** — `2026-03-06` | `2 Pages`
 
-### [Commerce Department](https://www.indexdata.org/united-states/commerce-department/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/commerce-department/](https://www.indexdata.org/united-states/commerce-department/) | [RSS Feed](https://www.indexdata.org/united-states/commerce-department/feed/)
-
-- `[`2026-11772`]` **[Eliminating Regulations Regarding the Operation of Vending Stands](https://www.indexdata.org/eliminating-regulations-regarding-the-operation-of-vending-stands/)** — `2026-06-11` | `2 Pages`
-- `[`2026-08622`]` **[Amending the Department of Commerce's Regulations Implementing the HAVANA Act](https://www.indexdata.org/amending-the-department-of-commerces-regulations-implementing-the-havana-act/)** — `2026-05-04` | `3 Pages`
-- `[`2026-07535`]` **[Eliminating Outdated Regulation Related to Reports on Exports of Technology](https://www.indexdata.org/eliminating-outdated-regulation-related-to-reports-on-exports-of-technology/)** — `2026-04-17` | `2 Pages`
-- `[`2026-07477`]` **[Rescinding Portions of Department of Commerce Title VI Regulations To Conform More Closely With the Statutory Text and To Implement Executive Order 14281](https://www.indexdata.org/rescinding-portions-of-department-of-commerce-title-vi-regulations-to-conform-more-closely-with-the-statutory-text-and-to-implement-executive-order-14281/)** — `2026-04-16` | `8 Pages`
-- `[`2026-07431`]` **[Removing Redundant, Obsolete, and Inefficient Provisions From the Regulations Governing Restrictions on Lobbying](https://www.indexdata.org/removing-redundant-obsolete-and-inefficient-provisions-from-the-regulations-governing-restrictions-on-lobbying/)** — `2026-04-16` | `2 Pages`
-- `[`2026-07427`]` **[Removing Outdated Language From Regulatory Definitions of “United States”](https://www.indexdata.org/removing-outdated-language-from-regulatory-definitions-of-united-states/)** — `2026-04-16` | `2 Pages`
-- `[`2026-06382`]` **[Commerce Acquisition Regulation; Minor Amendments](https://www.indexdata.org/commerce-acquisition-regulation-minor-amendments/)** — `2026-04-02` | `3 Pages`
-- `[`2026-04352`]` **[Updating and Streamlining the Department of Commerce's Privacy Act Regulations; Correction](https://www.indexdata.org/updating-and-streamlining-the-department-of-commerces-privacy-act-regulations-correction/)** — `2026-03-05` | `2 Pages`
-
 ### [Federal Energy Regulatory Commission](https://www.indexdata.org/united-states/federal-energy-regulatory-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-energy-regulatory-commission/](https://www.indexdata.org/united-states/federal-energy-regulatory-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-energy-regulatory-commission/feed/)
 
@@ -1645,6 +1634,17 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-mo
 - `[`2026-08438`]` **[Removal of Obsolete References to “Water Carriers”; Correction](https://www.indexdata.org/removal-of-obsolete-references-to-water-carriers-correction/)** — `2026-04-30` | `2 Pages`
 - `[`2026-06726`]` **[Fees for the Unified Carrier Registration Plan and Agreement](https://www.indexdata.org/fees-for-the-unified-carrier-registration-plan-and-agreement-3/)** — `2026-04-07` | `8 Pages`
 - `[`2026-06013`]` **[Railroad Grade Crossings; Stopping Required: Exception for Railroad Grade Crossing Equipped With Active Warning Device Not in Activated State](https://www.indexdata.org/railroad-grade-crossings-stopping-required-exception-for-railroad-grade-crossing-equipped-with-active-warning-device-not-in-activated-state/)** — `2026-03-27` | `2 Pages`
+
+### [Commerce Department](https://www.indexdata.org/united-states/commerce-department/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/commerce-department/](https://www.indexdata.org/united-states/commerce-department/) | [RSS Feed](https://www.indexdata.org/united-states/commerce-department/feed/)
+
+- `[`2026-11772`]` **[Eliminating Regulations Regarding the Operation of Vending Stands](https://www.indexdata.org/eliminating-regulations-regarding-the-operation-of-vending-stands/)** — `2026-06-11` | `2 Pages`
+- `[`2026-08622`]` **[Amending the Department of Commerce's Regulations Implementing the HAVANA Act](https://www.indexdata.org/amending-the-department-of-commerces-regulations-implementing-the-havana-act/)** — `2026-05-04` | `3 Pages`
+- `[`2026-07535`]` **[Eliminating Outdated Regulation Related to Reports on Exports of Technology](https://www.indexdata.org/eliminating-outdated-regulation-related-to-reports-on-exports-of-technology/)** — `2026-04-17` | `2 Pages`
+- `[`2026-07477`]` **[Rescinding Portions of Department of Commerce Title VI Regulations To Conform More Closely With the Statutory Text and To Implement Executive Order 14281](https://www.indexdata.org/rescinding-portions-of-department-of-commerce-title-vi-regulations-to-conform-more-closely-with-the-statutory-text-and-to-implement-executive-order-14281/)** — `2026-04-16` | `8 Pages`
+- `[`2026-07431`]` **[Removing Redundant, Obsolete, and Inefficient Provisions From the Regulations Governing Restrictions on Lobbying](https://www.indexdata.org/removing-redundant-obsolete-and-inefficient-provisions-from-the-regulations-governing-restrictions-on-lobbying/)** — `2026-04-16` | `2 Pages`
+- `[`2026-07427`]` **[Removing Outdated Language From Regulatory Definitions of “United States”](https://www.indexdata.org/removing-outdated-language-from-regulatory-definitions-of-united-states/)** — `2026-04-16` | `2 Pages`
+- `[`2026-06382`]` **[Commerce Acquisition Regulation; Minor Amendments](https://www.indexdata.org/commerce-acquisition-regulation-minor-amendments/)** — `2026-04-02` | `3 Pages`
 
 ### [Consumer Product Safety Commission](https://www.indexdata.org/united-states/consumer-product-safety-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/consumer-product-safety-commission/](https://www.indexdata.org/united-states/consumer-product-safety-commission/) | [RSS Feed](https://www.indexdata.org/united-states/consumer-product-safety-commission/feed/)
@@ -2028,12 +2028,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/employee-b
 - `[`2026-06178`]` **[Fiduciary Duties in Selecting Designated Investment Alternatives](https://www.indexdata.org/fiduciary-duties-in-selecting-designated-investment-alternatives/)** — `2026-03-31` | `57 Pages`
 - `[`2026-05492`]` **[Retirement Security Rule: Definition of an Investment Advice Fiduciary: Notice of Court Vacatur](https://www.indexdata.org/retirement-security-rule-definition-of-an-investment-advice-fiduciary-notice-of-court-vacatur/)** — `2026-03-20` | `8 Pages`
 
-### [Federal Highway Administration](https://www.indexdata.org/united-states/federal-highway-administration/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-highway-administration/](https://www.indexdata.org/united-states/federal-highway-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-highway-administration/feed/)
-
-- `[`2026-09276`]` **[Rescinding Requirements Regarding Required Contract Provisions for Federal-Aid Construction Contracts (Other Than Appalachian Contracts)](https://www.indexdata.org/rescinding-requirements-regarding-required-contract-provisions-for-federal-aid-construction-contracts-other-than-appalachian-contracts/)** — `2026-05-11` | `2 Pages`
-- `[`2026-04365`]` **[National Standards for Traffic Control Devices; the Manual on Uniform Traffic Control Devices for Streets and Highways; Revision](https://www.indexdata.org/national-standards-for-traffic-control-devices-the-manual-on-uniform-traffic-control-devices-for-streets-and-highways-revision/)** — `2026-03-05` | `3 Pages`
-
 ### [Federal Housing Finance Agency](https://www.indexdata.org/united-states/federal-housing-finance-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-housing-finance-agency/](https://www.indexdata.org/united-states/federal-housing-finance-agency/) | [RSS Feed](https://www.indexdata.org/united-states/federal-housing-finance-agency/feed/)
 
@@ -2167,6 +2161,11 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-em
 
 - `[`2026-12399`]` **[Rescinding Portions of DHS Title VI Regulations To Conform More Closely With the Statutory Text and To Implement Executive Order 14281](https://www.indexdata.org/rescinding-portions-of-dhs-title-vi-regulations-to-conform-more-closely-with-the-statutory-text-and-to-implement-executive-order-14281/)** — `2026-06-22` | `8 Pages`
 
+### [Federal Highway Administration](https://www.indexdata.org/united-states/federal-highway-administration/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-highway-administration/](https://www.indexdata.org/united-states/federal-highway-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-highway-administration/feed/)
+
+- `[`2026-09276`]` **[Rescinding Requirements Regarding Required Contract Provisions for Federal-Aid Construction Contracts (Other Than Appalachian Contracts)](https://www.indexdata.org/rescinding-requirements-regarding-required-contract-provisions-for-federal-aid-construction-contracts-other-than-appalachian-contracts/)** — `2026-05-11` | `2 Pages`
+
 ### [Financial Stability Oversight Council](https://www.indexdata.org/united-states/financial-stability-oversight-council/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/financial-stability-oversight-council/](https://www.indexdata.org/united-states/financial-stability-oversight-council/) | [RSS Feed](https://www.indexdata.org/united-states/financial-stability-oversight-council/feed/)
 
@@ -2211,6 +2210,11 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/library-of
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-institute-of-standards-and-technology/](https://www.indexdata.org/united-states/national-institute-of-standards-and-technology/) | [RSS Feed](https://www.indexdata.org/united-states/national-institute-of-standards-and-technology/feed/)
 
 - `[`2026-08018`]` **[Eliminating Regulations Establishing Fellowships in Laboratory Standardization and Testing for Foreign Citizens](https://www.indexdata.org/eliminating-regulations-establishing-fellowships-in-laboratory-standardization-and-testing-for-foreign-citizens/)** — `2026-04-24` | `2 Pages`
+
+### [Natural Resources Revenue Office](https://www.indexdata.org/united-states/natural-resources-revenue-office/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/natural-resources-revenue-office/](https://www.indexdata.org/united-states/natural-resources-revenue-office/) | [RSS Feed](https://www.indexdata.org/united-states/natural-resources-revenue-office/feed/)
+
+- `[`2026-13133`]` **[Federal Oil, Gas, and Coal Amendments](https://www.indexdata.org/federal-oil-gas-and-coal-amendments/)** — `2026-06-30` | `39 Pages`
 
 ### [Office of Inspector General](https://www.indexdata.org/united-states/office-of-inspector-general/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/office-of-inspector-general/](https://www.indexdata.org/united-states/office-of-inspector-general/) | [RSS Feed](https://www.indexdata.org/united-states/office-of-inspector-general/feed/)

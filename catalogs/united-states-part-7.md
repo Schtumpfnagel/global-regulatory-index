@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `15,941` across `254` issuing authorities  
+**Total Indexed Dossiers in United States:** `15,946` across `254` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | **[Part 7 (Current)]** | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-04 05:58 UTC`
+**Last Automated Sync:** `2026-12-04 06:59 UTC`
 
 ---
 
@@ -18,7 +18,7 @@
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,192` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`917` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`535` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`422` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`425` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`312` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
 - **[Energy Department](https://www.indexdata.org/united-states/energy-department/)** (`261` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/energy-department/) | [RSS Feed](https://www.indexdata.org/united-states/energy-department/feed/)
@@ -39,7 +39,7 @@
 - **[Postal Service](https://www.indexdata.org/united-states/postal-service/)** (`106` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/postal-service/) | [RSS Feed](https://www.indexdata.org/united-states/postal-service/feed/)
 - **[Federal Railroad Administration](https://www.indexdata.org/united-states/federal-railroad-administration/)** (`104` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-railroad-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-railroad-administration/feed/)
 - **[Homeland Security Department](https://www.indexdata.org/united-states/homeland-security-department/)** (`102` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/homeland-security-department/) | [RSS Feed](https://www.indexdata.org/united-states/homeland-security-department/feed/)
-- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`100` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
+- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`102` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
 - **[Consumer Financial Protection Bureau](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/)** (`97` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/feed/)
 - **[Surface Mining Reclamation and Enforcement Office](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/)** (`90` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/) | [RSS Feed](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/feed/)
 - **[Federal Energy Regulatory Commission](https://www.indexdata.org/united-states/federal-energy-regulatory-commission/)** (`88` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-energy-regulatory-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-energy-regulatory-commission/feed/)
@@ -270,7 +270,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 9,001–10,500 of 15,941)
+## Indexed Statutory & Regulatory Dossiers (Records 9,001–10,500 of 15,946)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
@@ -629,14 +629,11 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-av
 - `[`2024-18298`]` **[Amendment of Class D Airspace; Fort Liberty, NC; Correction](https://www.indexdata.org/amendment-of-class-d-airspace-fort-liberty-nc-correction/)** — `2024-08-16` | `2 Pages`
 - `[`2024-18046`]` **[Airworthiness Directives; Embraer S.A. Airplanes](https://www.indexdata.org/airworthiness-directives-embraer-s-a-airplanes-15/)** — `2024-08-16` | `4 Pages`
 - `[`2024-17908`]` **[Amendment of Class E Airspace; Reidsville, NC](https://www.indexdata.org/amendment-of-class-e-airspace-reidsville-nc/)** — `2024-08-15` | `2 Pages`
-- `[`2024-17896`]` **[Establishment of Class E Airspace; Rose Hill, KS](https://www.indexdata.org/establishment-of-class-e-airspace-rose-hill-ks-3/)** — `2024-08-15` | `2 Pages`
-- `[`2024-17867`]` **[Establishment and Amendment of Multiple United States Area Navigation (RNAV) Routes; and Revocation of RNAV Route T-204; Eastern United States](https://www.indexdata.org/establishment-and-amendment-of-multiple-united-states-area-navigation-rnav-routes-and-revocation-of-rnav-route-t-204-eastern-united-states/)** — `2024-08-15` | `4 Pages`
-- `[`2024-17722`]` **[Establishment of United States Area Navigation (RNAV) Route Q-108 and Revocation of RNAV Route Q-104; Eastern United States](https://www.indexdata.org/establishment-of-united-states-area-navigation-rnav-route-q-108-and-revocation-of-rnav-route-q-104-eastern-united-states/)** — `2024-08-15` | `3 Pages`
-- `[`2024-17721`]` **[Amendment of United States Area Navigation (RNAV) Route Q-109; Eastern United States](https://www.indexdata.org/amendment-of-united-states-area-navigation-rnav-route-q-109-eastern-united-states/)** — `2024-08-15` | `2 Pages`
 
 ### [Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/environmental-protection-agency/](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
 
+- `[`2024-29132`]` **[Bacillus Thuringiensis Cry1Da2 Protein; Exemption From the Requirement of a Tolerance](https://www.indexdata.org/bacillus-thuringiensis-cry1da2-protein-exemption-from-the-requirement-of-a-tolerance/)** — `2024-12-13` | `4 Pages`
 - `[`2024-29006`]` **[National Priorities List](https://www.indexdata.org/national-priorities-list-3/)** — `2024-12-13` | `6 Pages`
 - `[`2024-28867`]` **[Modification to 2022 National Pollutant Discharge Elimination System (NPDES) Construction General Permit (CGP) for Stormwater Discharges From Construction Activities](https://www.indexdata.org/modification-to-2022-national-pollutant-discharge-elimination-system-npdes-construction-general-permit-cgp-for-stormwater-discharges-from-construction-activities-2/)** — `2024-12-13` | `6 Pages`
 - `[`2024-27872`]` **[Review of New Source Performance Standards for Stationary Combustion Turbines and Stationary Gas Turbines](https://www.indexdata.org/review-of-new-source-performance-standards-for-stationary-combustion-turbines-and-stationary-gas-turbines/)** — `2024-12-13` | `51 Pages`
@@ -863,6 +860,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/environmen
 ### [Coast Guard](https://www.indexdata.org/united-states/coast-guard/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guard/](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 
+- `[`2024-29128`]` **[Great Lakes Pilotage Rates-2025 Annual Review](https://www.indexdata.org/great-lakes-pilotage-rates-2025-annual-review/)** — `2024-12-13` | `29 Pages`
 - `[`2024-29089`]` **[Safety Zone, Lower Mississippi River, Natchez, MS](https://www.indexdata.org/safety-zone-lower-mississippi-river-natchez-ms/)** — `2024-12-12` | `3 Pages`
 - `[`2024-28756`]` **[Safety Zone; Queensway Bay, Long Beach, CA](https://www.indexdata.org/safety-zone-queensway-bay-long-beach-ca/)** — `2024-12-09` | `3 Pages`
 - `[`2024-28752`]` **[Safety Zone; Santa Barbara Harbor, Santa Barbara, CA](https://www.indexdata.org/safety-zone-santa-barbara-harbor-santa-barbara-ca-2/)** — `2024-12-09` | `3 Pages`
@@ -1065,6 +1063,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/national-o
 ### [Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-communications-commission/](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
 
+- `[`2024-29290`]` **[Program Originating FM Broadcast Booster Stations](https://www.indexdata.org/program-originating-fm-broadcast-booster-stations-2/)** — `2024-12-13` | `11 Pages`
 - `[`2024-28980`]` **[Use of the 5.850-5.925 GHz Band](https://www.indexdata.org/use-of-the-5-850-5-925-ghz-band/)** — `2024-12-13` | `19 Pages`
 - `[`2024-27479`]` **[Access to Video Conferencing](https://www.indexdata.org/access-to-video-conferencing-2/)** — `2024-12-13` | `21 Pages`
 - `[`2024-23404`]` **[Establishing a 5G Fund for Rural America](https://www.indexdata.org/establishing-a-5g-fund-for-rural-america-2/)** — `2024-12-13` | `43 Pages`
@@ -1271,6 +1270,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/industry-a
 ### [Office of the Secretary](https://www.indexdata.org/united-states/office-of-the-secretary/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/office-of-the-secretary/](https://www.indexdata.org/united-states/office-of-the-secretary/) | [RSS Feed](https://www.indexdata.org/united-states/office-of-the-secretary/feed/)
 
+- `[`2024-29138`]` **[Administrative Simplification: Modifications of Health Insurance Portability and Accountability Act of 1996 (HIPAA) National Council for Prescription Drug Programs (NCPDP) Retail Pharmacy Standards; and Modification of the Medicaid Pharmacy Subrogation Standard](https://www.indexdata.org/administrative-simplification-modifications-of-health-insurance-portability-and-accountability-act-of-1996-hipaa-national-council-for-prescription-drug-programs-ncpdp-retail-pharmacy-standards-a-2/)** — `2024-12-13` | `27 Pages`
 - `[`2024-28930`]` **[Airline Passenger Rights](https://www.indexdata.org/airline-passenger-rights/)** — `2024-12-11` | `23 Pages`
 - `[`2024-28561`]` **[Procedures for Transportation Workplace Drug and Alcohol Testing Programs](https://www.indexdata.org/procedures-for-transportation-workplace-drug-and-alcohol-testing-programs-3/)** — `2024-12-09` | `3 Pages`
 - `[`2024-27268`]` **[DoD Discharge Appeal Review Board](https://www.indexdata.org/dod-discharge-appeal-review-board/)** — `2024-11-29` | `11 Pages`
@@ -1460,6 +1460,25 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/agricultur
 - `[`2024-18709`]` **[Onions Grown in South Texas; Increased Assessment Rate](https://www.indexdata.org/onions-grown-in-south-texas-increased-assessment-rate/)** — `2024-08-21` | `3 Pages`
 - `[`2024-18287`]` **[Walnuts Grown in California; Increased Assessment Rate](https://www.indexdata.org/walnuts-grown-in-california-increased-assessment-rate-2/)** — `2024-08-16` | `3 Pages`
 
+### [Consumer Financial Protection Bureau](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/consumer-financial-protection-bureau/](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/feed/)
+
+- `[`2024-29292`]` **[Fair Credit Reporting Act (Regulation V); Identity Theft and Coerced Debt](https://www.indexdata.org/fair-credit-reporting-act-regulation-v-identity-theft-and-coerced-debt/)** — `2024-12-13` | `2 Pages`
+- `[`2024-28690`]` **[Protecting Americans From Harmful Data Broker Practices (Regulation V)](https://www.indexdata.org/protecting-americans-from-harmful-data-broker-practices-regulation-v/)** — `2024-12-13` | `61 Pages`
+- `[`2024-27836`]` **[Defining Larger Participants of a Market for General-Use Digital Consumer Payment Applications](https://www.indexdata.org/defining-larger-participants-of-a-market-for-general-use-digital-consumer-payment-applications/)** — `2024-12-10` | `73 Pages`
+- `[`2024-27553`]` **[Truth in Lending (Regulation Z) Annual Threshold Adjustments (Credit Cards, HOEPA, and Qualified Mortgages)](https://www.indexdata.org/truth-in-lending-regulation-z-annual-threshold-adjustments-credit-cards-hoepa-and-qualified-mortgages-2/)** — `2024-12-02` | `7 Pages`
+- `[`2024-27978`]` **[Updates to Supervision and Enforcement Procedures](https://www.indexdata.org/updates-to-supervision-and-enforcement-procedures/)** — `2024-11-29` | `2 Pages`
+- `[`2024-27695`]` **[Fair Credit Reporting Act Disclosures](https://www.indexdata.org/fair-credit-reporting-act-disclosures-2/)** — `2024-11-29` | `2 Pages`
+- `[`2024-25079`]` **[Required Rulemaking on Personal Financial Data Rights](https://www.indexdata.org/required-rulemaking-on-personal-financial-data-rights/)** — `2024-11-18` | `161 Pages`
+- `[`2024-26099`]` **[Consumer Financial Protection Circular 2024-06: Background Dossiers and Algorithmic Scores for Hiring, Promotion, and Other Employment Decisions](https://www.indexdata.org/consumer-financial-protection-circular-2024-06-background-dossiers-and-algorithmic-scores-for-hiring-promotion-and-other-employment-decisions/)** — `2024-11-12` | `3 Pages`
+- `[`2024-23276`]` **[Consumer Leasing (Regulation M)](https://www.indexdata.org/consumer-leasing-regulation-m-2/)** — `2024-10-15` | `5 Pages`
+- `[`2024-23275`]` **[Truth in Lending (Regulation Z)](https://www.indexdata.org/truth-in-lending-regulation-z-2/)** — `2024-10-15` | `7 Pages`
+- `[`2024-22962`]` **[Debt Collection Practices (Regulation F); Deceptive and Unfair Collection of Medical Debt](https://www.indexdata.org/debt-collection-practices-regulation-f-deceptive-and-unfair-collection-of-medical-debt/)** — `2024-10-04` | `10 Pages`
+- `[`2024-22551`]` **[Consumer Financial Protection Circular 2024-05: Improper Overdraft Opt-In Practices](https://www.indexdata.org/consumer-financial-protection-circular-2024-05-improper-overdraft-opt-in-practices/)** — `2024-10-02` | `3 Pages`
+- `[`2024-22004`]` **[Remittance Transfers Under the Electronic Fund Transfer Act (Regulation E)](https://www.indexdata.org/remittance-transfers-under-the-electronic-fund-transfer-act-regulation-e/)** — `2024-09-30` | `19 Pages`
+- `[`2024-18620`]` **[Truth in Lending (Regulation Z); Consumer Protections for Home Sales Financed Under Contracts for Deed](https://www.indexdata.org/truth-in-lending-regulation-z-consumer-protections-for-home-sales-financed-under-contracts-for-deed/)** — `2024-08-23` | `5 Pages`
+- `[`2024-16447`]` **[Semiannual Regulatory Agenda](https://www.indexdata.org/semiannual-regulatory-agenda-6/)** — `2024-08-16` | `2 Pages`
+
 ### [Consumer Product Safety Commission](https://www.indexdata.org/united-states/consumer-product-safety-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/consumer-product-safety-commission/](https://www.indexdata.org/united-states/consumer-product-safety-commission/) | [RSS Feed](https://www.indexdata.org/united-states/consumer-product-safety-commission/feed/)
 
@@ -1478,24 +1497,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/consumer-p
 - `[`2024-19286`]` **[Safety Standard for Toys: Requirements for Water Beads](https://www.indexdata.org/safety-standard-for-toys-requirements-for-water-beads-2/)** — `2024-09-09` | `27 Pages`
 - `[`2024-18133`]` **[Safety Standard for Infant and Infant/Toddler Rockers; Supplemental Information; Notice of Availability and Request for Comment](https://www.indexdata.org/safety-standard-for-infant-and-infant-toddler-rockers-supplemental-information-notice-of-availability-and-request-for-comment/)** — `2024-08-22` | `3 Pages`
 - `[`2024-16466`]` **[Semiannual Regulatory Agenda](https://www.indexdata.org/semiannual-regulatory-agenda-2/)** — `2024-08-16` | `7 Pages`
-
-### [Consumer Financial Protection Bureau](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/consumer-financial-protection-bureau/](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/feed/)
-
-- `[`2024-28690`]` **[Protecting Americans From Harmful Data Broker Practices (Regulation V)](https://www.indexdata.org/protecting-americans-from-harmful-data-broker-practices-regulation-v/)** — `2024-12-13` | `61 Pages`
-- `[`2024-27836`]` **[Defining Larger Participants of a Market for General-Use Digital Consumer Payment Applications](https://www.indexdata.org/defining-larger-participants-of-a-market-for-general-use-digital-consumer-payment-applications/)** — `2024-12-10` | `73 Pages`
-- `[`2024-27553`]` **[Truth in Lending (Regulation Z) Annual Threshold Adjustments (Credit Cards, HOEPA, and Qualified Mortgages)](https://www.indexdata.org/truth-in-lending-regulation-z-annual-threshold-adjustments-credit-cards-hoepa-and-qualified-mortgages-2/)** — `2024-12-02` | `7 Pages`
-- `[`2024-27978`]` **[Updates to Supervision and Enforcement Procedures](https://www.indexdata.org/updates-to-supervision-and-enforcement-procedures/)** — `2024-11-29` | `2 Pages`
-- `[`2024-27695`]` **[Fair Credit Reporting Act Disclosures](https://www.indexdata.org/fair-credit-reporting-act-disclosures-2/)** — `2024-11-29` | `2 Pages`
-- `[`2024-25079`]` **[Required Rulemaking on Personal Financial Data Rights](https://www.indexdata.org/required-rulemaking-on-personal-financial-data-rights/)** — `2024-11-18` | `161 Pages`
-- `[`2024-26099`]` **[Consumer Financial Protection Circular 2024-06: Background Dossiers and Algorithmic Scores for Hiring, Promotion, and Other Employment Decisions](https://www.indexdata.org/consumer-financial-protection-circular-2024-06-background-dossiers-and-algorithmic-scores-for-hiring-promotion-and-other-employment-decisions/)** — `2024-11-12` | `3 Pages`
-- `[`2024-23276`]` **[Consumer Leasing (Regulation M)](https://www.indexdata.org/consumer-leasing-regulation-m-2/)** — `2024-10-15` | `5 Pages`
-- `[`2024-23275`]` **[Truth in Lending (Regulation Z)](https://www.indexdata.org/truth-in-lending-regulation-z-2/)** — `2024-10-15` | `7 Pages`
-- `[`2024-22962`]` **[Debt Collection Practices (Regulation F); Deceptive and Unfair Collection of Medical Debt](https://www.indexdata.org/debt-collection-practices-regulation-f-deceptive-and-unfair-collection-of-medical-debt/)** — `2024-10-04` | `10 Pages`
-- `[`2024-22551`]` **[Consumer Financial Protection Circular 2024-05: Improper Overdraft Opt-In Practices](https://www.indexdata.org/consumer-financial-protection-circular-2024-05-improper-overdraft-opt-in-practices/)** — `2024-10-02` | `3 Pages`
-- `[`2024-22004`]` **[Remittance Transfers Under the Electronic Fund Transfer Act (Regulation E)](https://www.indexdata.org/remittance-transfers-under-the-electronic-fund-transfer-act-regulation-e/)** — `2024-09-30` | `19 Pages`
-- `[`2024-18620`]` **[Truth in Lending (Regulation Z); Consumer Protections for Home Sales Financed Under Contracts for Deed](https://www.indexdata.org/truth-in-lending-regulation-z-consumer-protections-for-home-sales-financed-under-contracts-for-deed/)** — `2024-08-23` | `5 Pages`
-- `[`2024-16447`]` **[Semiannual Regulatory Agenda](https://www.indexdata.org/semiannual-regulatory-agenda-6/)** — `2024-08-16` | `2 Pages`
 
 ### [Health and Human Services Department](https://www.indexdata.org/united-states/health-and-human-services-department/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/health-and-human-services-department/](https://www.indexdata.org/united-states/health-and-human-services-department/) | [RSS Feed](https://www.indexdata.org/united-states/health-and-human-services-department/feed/)
@@ -1708,16 +1709,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/surface-mi
 - `[`2024-18040`]` **[Kentucky Regulatory Program](https://www.indexdata.org/kentucky-regulatory-program-3/)** — `2024-08-15` | `5 Pages`
 - `[`2024-18039`]` **[Utah Regulatory Program](https://www.indexdata.org/utah-regulatory-program-2/)** — `2024-08-15` | `6 Pages`
 
-### [Commodity Futures Trading Commission](https://www.indexdata.org/united-states/commodity-futures-trading-commission/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/commodity-futures-trading-commission/](https://www.indexdata.org/united-states/commodity-futures-trading-commission/) | [RSS Feed](https://www.indexdata.org/united-states/commodity-futures-trading-commission/feed/)
-
-- `[`2024-28742`]` **[Provisions Common to Registered Entities; Correction](https://www.indexdata.org/provisions-common-to-registered-entities-correction/)** — `2024-12-06` | `2 Pages`
-- `[`2024-24388`]` **[Provisions Common to Registered Entities](https://www.indexdata.org/provisions-common-to-registered-entities/)** — `2024-11-07` | `36 Pages`
-- `[`2024-23105`]` **[Commission Guidance Regarding the Listing of Voluntary Carbon Credit Derivative Contracts](https://www.indexdata.org/commission-guidance-regarding-the-listing-of-voluntary-carbon-credit-derivative-contracts/)** — `2024-10-15` | `30 Pages`
-- `[`2024-21682`]` **[Commodity Pool Operators, Commodity Trading Advisors, and Commodity Pools Operated: Updating the `Qualified Eligible Person' Definition; Adding Minimum Disclosure Requirements for Pools and Trading Programs; Permitting Monthly Account Statements for Funds of Funds; Technical Amendments](https://www.indexdata.org/commodity-pool-operators-commodity-trading-advisors-and-commodity-pools-operated-updating-the-qualified-eligible-person-definition-adding-minimum-disclosure-requirements-for-pools-and-trading-p/)** — `2024-09-26` | `23 Pages`
-- `[`2024-18445`]` **[Incorporation of Changes in the Commission's Administrative Structure, Remove Superfluous Verbiage, and Correct Inaccurate Text](https://www.indexdata.org/incorporation-of-changes-in-the-commissions-administrative-structure-remove-superfluous-verbiage-and-correct-inaccurate-text/)** — `2024-09-04` | `19 Pages`
-- `[`2024-17828`]` **[Foreign Boards of Trade](https://www.indexdata.org/foreign-boards-of-trade/)** — `2024-08-15` | `10 Pages`
-
 ### [Drug Enforcement Administration](https://www.indexdata.org/united-states/drug-enforcement-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/drug-enforcement-administration/](https://www.indexdata.org/united-states/drug-enforcement-administration/) | [RSS Feed](https://www.indexdata.org/united-states/drug-enforcement-administration/feed/)
 
@@ -1787,6 +1778,15 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/postal-ser
 - `[`2024-22086`]` **[Address Correction Notices IMpb](https://www.indexdata.org/address-correction-notices-impb/)** — `2024-09-30` | `3 Pages`
 - `[`2024-18848`]` **[Removal of International Money Transfer Service-Outbound and International Money Transfer Service-Inbound](https://www.indexdata.org/removal-of-international-money-transfer-service-outbound-and-international-money-transfer-service-inbound/)** — `2024-08-23` | `3 Pages`
 - `[`2024-18276`]` **[Parcel Processing Categories Simplification](https://www.indexdata.org/parcel-processing-categories-simplification/)** — `2024-08-16` | `20 Pages`
+
+### [Commodity Futures Trading Commission](https://www.indexdata.org/united-states/commodity-futures-trading-commission/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/commodity-futures-trading-commission/](https://www.indexdata.org/united-states/commodity-futures-trading-commission/) | [RSS Feed](https://www.indexdata.org/united-states/commodity-futures-trading-commission/feed/)
+
+- `[`2024-28742`]` **[Provisions Common to Registered Entities; Correction](https://www.indexdata.org/provisions-common-to-registered-entities-correction/)** — `2024-12-06` | `2 Pages`
+- `[`2024-24388`]` **[Provisions Common to Registered Entities](https://www.indexdata.org/provisions-common-to-registered-entities/)** — `2024-11-07` | `36 Pages`
+- `[`2024-23105`]` **[Commission Guidance Regarding the Listing of Voluntary Carbon Credit Derivative Contracts](https://www.indexdata.org/commission-guidance-regarding-the-listing-of-voluntary-carbon-credit-derivative-contracts/)** — `2024-10-15` | `30 Pages`
+- `[`2024-21682`]` **[Commodity Pool Operators, Commodity Trading Advisors, and Commodity Pools Operated: Updating the `Qualified Eligible Person' Definition; Adding Minimum Disclosure Requirements for Pools and Trading Programs; Permitting Monthly Account Statements for Funds of Funds; Technical Amendments](https://www.indexdata.org/commodity-pool-operators-commodity-trading-advisors-and-commodity-pools-operated-updating-the-qualified-eligible-person-definition-adding-minimum-disclosure-requirements-for-pools-and-trading-p/)** — `2024-09-26` | `23 Pages`
+- `[`2024-18445`]` **[Incorporation of Changes in the Commission's Administrative Structure, Remove Superfluous Verbiage, and Correct Inaccurate Text](https://www.indexdata.org/incorporation-of-changes-in-the-commissions-administrative-structure-remove-superfluous-verbiage-and-correct-inaccurate-text/)** — `2024-09-04` | `19 Pages`
 
 ### [Copyright Office, Library of Congress](https://www.indexdata.org/united-states/copyright-office-library-of-congress/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/copyright-office-library-of-congress/](https://www.indexdata.org/united-states/copyright-office-library-of-congress/) | [RSS Feed](https://www.indexdata.org/united-states/copyright-office-library-of-congress/feed/)
