@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `3,731` across `111` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `3,735` across `111` issuing authorities  
 **Catalog Volumes:** [Part 1](united-kingdom.md) | **[Part 2 (Current)]** | [Part 3](united-kingdom-part-3.md)  
-**Last Automated Sync:** `2026-12-04 15:28 UTC`
+**Last Automated Sync:** `2026-12-04 16:04 UTC`
 
 ---
 
@@ -18,10 +18,10 @@
 - **[HM Treasury](https://www.indexdata.org/united-kingdom/hm-treasury/)** (`306` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-treasury/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-treasury/feed/)
 - **[Ministry of Housing, Communities and Local Government](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/)** (`212` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/feed/)
 - **[Department for Transport](https://www.indexdata.org/united-kingdom/department-for-transport/)** (`200` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-transport/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-transport/feed/)
-- **[Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)** (`175` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
+- **[Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)** (`178` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
 - **[Department for Education](https://www.indexdata.org/united-kingdom/department-for-education/)** (`166` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-education/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-education/feed/)
 - **[Home Office](https://www.indexdata.org/united-kingdom/home-office/)** (`152` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/home-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/home-office/feed/)
-- **[Department for Environment, Food and Rural Affairs](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/)** (`147` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/feed/)
+- **[Department for Environment, Food and Rural Affairs](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/)** (`148` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/feed/)
 - **[Department for Energy Security and Net Zero](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/)** (`133` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/feed/)
 - **[Department for Business and Trade](https://www.indexdata.org/united-kingdom/department-for-business-and-trade/)** (`119` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-business-and-trade/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-business-and-trade/feed/)
 - **[Department of Health and Social Care](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/)** (`103` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/feed/)
@@ -127,7 +127,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 3,731)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 3,735)
 
 ### [HM Government Legislation](https://www.indexdata.org/united-kingdom/hm-government-legislation/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-government-legislation/](https://www.indexdata.org/united-kingdom/hm-government-legislation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government-legislation/feed/)
@@ -470,8 +470,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-govern
 - `[`UKSI-2025-372`]` **[The Legal Officers (Annual Fees) Order 2025 (revoked)](https://www.indexdata.org/the-legal-officers-annual-fees-order-2025-revoked/)** — `2025-02-12` | `12 Pages`
 - `[`UKSI-2025-163`]` **[The Procurement Act 2023 (Consequential and Other Amendments) Regulations 2025](https://www.indexdata.org/the-procurement-act-2023-consequential-and-other-amendments-regulations-2025/)** — `2025-02-12` | `48 Pages`
 - `[`UKSI-2025-159`]` **[The Elections (Policy Development Grants Scheme) Order 2025](https://www.indexdata.org/the-elections-policy-development-grants-scheme-order-2025/)** — `2025-02-12` | `8 Pages`
-- `[`UKSI-2025-171`]` **[The Media Act 2024 (Commencement No. 2 and Transitional and Saving Provisions) (Amendment) Regulations 2025](https://www.indexdata.org/the-media-act-2024-commencement-no-2-and-transitional-and-saving-provisions-amendment-regulations-2025/)** — `2025-02-11` | `2 Pages`
-- `[`UKSI-2025-160`]` **[The Community Radio Order 2025](https://www.indexdata.org/the-community-radio-order-2025/)** — `2025-02-11` | `16 Pages`
 
 ### [HM Treasury](https://www.indexdata.org/united-kingdom/hm-treasury/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-treasury/](https://www.indexdata.org/united-kingdom/hm-treasury/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-treasury/feed/)
@@ -759,8 +757,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/ministry-
 - `[`UKSI-2025-445`]` **[The Maidstone (Electoral Changes) (Amendment) Order 2025](https://www.indexdata.org/the-maidstone-electoral-changes-amendment-order-2025/)** — `2025-04-01` | `4 Pages`
 - `[`UKSI-2025-342`]` **[The Town and Country Planning (Fees for Applications, Deemed Applications, Requests and Site Visits) (England) (Amendment and Transitional Provision) Regulations 2025](https://www.indexdata.org/the-town-and-country-planning-fees-for-applications-deemed-applications-requests-and-site-visits-england-amendment-and-transitional-provision-regulations-2025/)** — `2025-03-12` | `4 Pages`
 - `[`UKSI-2025-322`]` **[The Non-Domestic Rating (Levy and Safety Net) (Amendment) Regulations 2025](https://www.indexdata.org/the-non-domestic-rating-levy-and-safety-net-amendment-regulations-2025/)** — `2025-03-10` | `4 Pages`
-- `[`UKSI-2025-148`]` **[The Maidstone (Electoral Changes) Order 2025](https://www.indexdata.org/the-maidstone-electoral-changes-order-2025/)** — `2025-02-11` | `4 Pages`
-- `[`UKSI-2025-146`]` **[The Shropshire (Electoral Changes) Order 2025](https://www.indexdata.org/the-shropshire-electoral-changes-order-2025/)** — `2025-02-11` | `4 Pages`
 
 ### [Department for Transport](https://www.indexdata.org/united-kingdom/department-for-transport/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-transport/](https://www.indexdata.org/united-kingdom/department-for-transport/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-transport/feed/)
@@ -881,6 +877,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 ### [Department for Education](https://www.indexdata.org/united-kingdom/department-for-education/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-education/](https://www.indexdata.org/united-kingdom/department-for-education/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-education/feed/)
 
+- `[`UK-GOV-c3fa56c2-8b9d-42b2-b3af-fcae686583ec-1`]` **[Investigation outcome report: London Academy for Applied Technology](https://www.indexdata.org/investigation-outcome-report-london-academy-for-applied-technology/)** — `2026-11-05` | `2 Pages`
 - `[`UKSI-2026-1165`]` **[The Children’s Wellbeing and Schools Act 2026 (Commencement No. 1) Regulations 2026](https://www.indexdata.org/the-childrens-wellbeing-and-schools-act-2026-commencement-no-1-regulations-2026/)** — `2026-11-04` | `8 Pages`
 - `[`UK-GOV-e347528e-5ecc-4c59-b82b-8d75ef01f12b-1`]` **[The Terrorism (Protection of Premises) Act 2025: in education — The Terrorism (Protection of Premises) Act 2025: Martyn’s Law](https://www.indexdata.org/the-terrorism-protection-of-premises-act-2025-in-education-the-terrorism-protection-of-premises-act-2025-martyns-law/)** — `2026-11-03` | `33 Pages`
 - `[`UK-GOV-b7041601-62b5-4851-8514-bdde5ca29486-4`]` **[Sustainability leadership and climate action plans in education — sustainability progress](https://www.indexdata.org/sustainability-leadership-and-climate-action-plans-in-education-sustainability-progress/)** — `2026-11-03` | `3 Pages`
@@ -1477,6 +1474,9 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/ministry-
 ### [HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
 
+- `[`UK-GOV-c2e1532c-3b42-49ea-8790-31593b4f2fd1-1`]` **[Dr A Ahmed v University Hospitals Sussex NHS Foundation Trust: 6011494/2024 — Dr A Ahmed v University Hospitals Sussex NHS Foundation Trust: 6011494/2024 - Judgment](https://www.indexdata.org/dr-a-ahmed-v-university-hospitals-sussex-nhs-foundation-trust-6011494-2024-dr-a-ahmed-v-university-hospitals-sussex-nhs-foundation-trust-6011494-2024-judgment/)** — `2026-11-05` | `2 Pages`
+- `[`UK-GOV-b997d416-da65-4361-8c6d-7abb083b1228-1`]` **[6 Clinton Street, Derby, DE21 6DH: BIR/00FK/MRA/2026/0048 — DE21 6DH_BIR/00FK/MRA/2026/0048_Decision](https://www.indexdata.org/6-clinton-street-derby-de21-6dh-bir-00fk-mra-2026-0048-de21-6dh_bir-00fk-mra-2026-0048_decision/)** — `2026-11-05` | `9 Pages`
+- `[`UK-GOV-b1ccffbb-377c-4985-945a-f8592ec3a7bd-1`]` **[Ms L Fish v Circle Health Group Ltd: 6006284/2024 — Ms L Fish v Circle Health Group Ltd: 6006284/2024 - Judgment on Liability](https://www.indexdata.org/ms-l-fish-v-circle-health-group-ltd-6006284-2024-ms-l-fish-v-circle-health-group-ltd-6006284-2024-judgment-on-liability/)** — `2026-11-05` | `66 Pages`
 - `[`UK-GOV-96be1ac0-b398-4665-867c-0c15e90c9ea8-1`]` **[Flat B, 114 Maygrove Road, London, NW6 2ED: LON/00AG/MRA/2026/0222 — NW6 2ED_LON/00AG/MRA/2026/0222_Decision](https://www.indexdata.org/flat-b-114-maygrove-road-london-nw6-2ed-lon-00ag-mra-2026-0222-nw6-2ed_lon-00ag-mra-2026-0222_decision/)** — `2026-11-05` | `7 Pages`
 - `[`UK-GOV-8ec49f27-f890-4931-8fa2-26cebeb50dfc-1`]` **[Ms J A Summers v BRJ Support Services: 2601005/2025 — Ms J A Summers v BRJ Support Services: 2601005/2025 - Judgment](https://www.indexdata.org/ms-j-a-summers-v-brj-support-services-2601005-2025-ms-j-a-summers-v-brj-support-services-2601005-2025-judgment/)** — `2026-11-05` | `2 Pages`
 - `[`UK-GOV-8e085bb5-15f6-479d-8dac-b901c78e3cd7-1`]` **[Ms A Fitzgerald v Carpenters Insurance Services Ltd: 6005357/2025 — Ms A Fitzgerald v Carpenters Insurance Services Ltd: 6005357/2025 - Judgment](https://www.indexdata.org/ms-a-fitzgerald-v-carpenters-insurance-services-ltd-6005357-2025-ms-a-fitzgerald-v-carpenters-insurance-services-ltd-6005357-2025-judgment/)** — `2026-11-05` | `2 Pages`
