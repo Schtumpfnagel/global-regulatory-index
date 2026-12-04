@@ -5,25 +5,26 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/poland/feed/](https://www.indexdata.org/poland/feed/)  
 **Wikidata Sovereign Entity:** [`Q36`](https://www.wikidata.org/wiki/Q36)  
 **Governing Open-Government Framework:** *Polish Copyright Act (Dz.U. 1994 nr 24 poz. 83, Art. 4) & Open Data Act (Dz.U. 2021 poz. 1641)*  
-**Total Indexed Dossiers in Poland:** `46` across `4` issuing authorities  
-**Last Automated Sync:** `2026-12-04 06:59 UTC`
+**Total Indexed Dossiers in Poland:** `47` across `4` issuing authorities  
+**Last Automated Sync:** `2026-12-04 07:58 UTC`
 
 ---
 
 ## Issuing Authorities in Poland (4 Authorities)
 
-- **[Polish Investment and Trade Agency (PAIH)](https://www.indexdata.org/poland/polish-investment-and-trade-agency-paih/)** (`40` dossiers) — [Authority Archive](https://www.indexdata.org/poland/polish-investment-and-trade-agency-paih/) | [RSS Feed](https://www.indexdata.org/poland/polish-investment-and-trade-agency-paih/feed/)
+- **[Polish Investment and Trade Agency (PAIH)](https://www.indexdata.org/poland/polish-investment-and-trade-agency-paih/)** (`41` dossiers) — [Authority Archive](https://www.indexdata.org/poland/polish-investment-and-trade-agency-paih/) | [RSS Feed](https://www.indexdata.org/poland/polish-investment-and-trade-agency-paih/feed/)
 - **[Chancellery of the Prime Minister of Poland](https://www.indexdata.org/poland/chancellery-of-the-prime-minister-of-poland/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/poland/chancellery-of-the-prime-minister-of-poland/) | [RSS Feed](https://www.indexdata.org/poland/chancellery-of-the-prime-minister-of-poland/feed/)
 - **[Ministry of Science and Higher Education (POL-on)](https://www.indexdata.org/poland/ministry-of-science-and-higher-education-pol-on/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/poland/ministry-of-science-and-higher-education-pol-on/) | [RSS Feed](https://www.indexdata.org/poland/ministry-of-science-and-higher-education-pol-on/feed/)
 - **[Polish National Energy Conservation Agency](https://www.indexdata.org/poland/polish-national-energy-conservation-agency/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/poland/polish-national-energy-conservation-agency/) | [RSS Feed](https://www.indexdata.org/poland/polish-national-energy-conservation-agency/feed/)
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–46 of 46)
+## Indexed Statutory & Regulatory Dossiers (Records 1–47 of 47)
 
 ### [Polish Investment and Trade Agency (PAIH)](https://www.indexdata.org/poland/polish-investment-and-trade-agency-paih/)
 Canonical Authority Archive: [https://www.indexdata.org/poland/polish-investment-and-trade-agency-paih/](https://www.indexdata.org/poland/polish-investment-and-trade-agency-paih/) | [RSS Feed](https://www.indexdata.org/poland/polish-investment-and-trade-agency-paih/feed/)
 
+- `[`PL-PAIH-207331`]` **[Macroeconomic Review no. 233, 2026](https://www.indexdata.org/macroeconomic-review-no-233-2026/)** — `2026-12-04` | `18 Pages`
 - `[`PL-PAIH-207270`]` **[Macroeconomic Review no. 232, 2026](https://www.indexdata.org/macroeconomic-review-no-232-2026/)** — `2026-11-06` | `18 Pages`
 - `[`PL-PAIH-205192`]` **[Polish Cities – unlocking the potential – Łódź, 2025](https://www.indexdata.org/polish-cities-unlocking-the-potential-lodz-2025/)** — `2026-10-20` | `17 Pages`
 - `[`PL-PAIH-204207`]` **[Polish Cities – unlocking the potential – Poznań, 2024](https://www.indexdata.org/polish-cities-unlocking-the-potential-poznan-2024/)** — `2026-10-20` | `14 Pages`
