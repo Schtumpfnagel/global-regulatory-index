@@ -4,8 +4,8 @@
 **Canonical Jurisdiction Archive Hub:** [https://www.indexdata.org/international/](https://www.indexdata.org/international/)  
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/international/feed/](https://www.indexdata.org/international/feed/)  
 **Governing Open-Government Framework:** *WB OA Policy / CC BY 3.0 IGO & CC BY 4.0*  
-**Total Indexed Dossiers in International:** `1,489` across `29` issuing authorities  
-**Last Automated Sync:** `2026-12-04 01:10 UTC`
+**Total Indexed Dossiers in International:** `1,498` across `29` issuing authorities  
+**Last Automated Sync:** `2026-12-04 02:05 UTC`
 
 ---
 
@@ -13,7 +13,7 @@
 
 - **[European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)** (`290` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/) | [Wikidata `Q1377617`](https://www.wikidata.org/wiki/Q1377617)
 - **[World Bank](https://www.indexdata.org/international/world-bank/)** (`249` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/) | [Wikidata `Q7164`](https://www.wikidata.org/wiki/Q7164)
-- **[Food and Agriculture Organization (FAO)](https://www.indexdata.org/international/food-and-agriculture-organization-fao/)** (`237` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao/feed/) | [Wikidata `Q82151`](https://www.wikidata.org/wiki/Q82151)
+- **[Food and Agriculture Organization (FAO)](https://www.indexdata.org/international/food-and-agriculture-organization-fao/)** (`246` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao/feed/) | [Wikidata `Q82151`](https://www.wikidata.org/wiki/Q82151)
 - **[European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)** (`127` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/) | [Wikidata `Q899683`](https://www.wikidata.org/wiki/Q899683)
 - **[European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/)** (`123` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/feed/) | [Wikidata `Q806640`](https://www.wikidata.org/wiki/Q806640)
 - **[Organisation for Economic Co-operation and Development (OECD)](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/)** (`112` dossiers) — [Authority Archive](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/) | [RSS Feed](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/feed/) | [Wikidata `Q41550`](https://www.wikidata.org/wiki/Q41550)
@@ -43,7 +43,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,489 of 1,489)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,498 of 1,498)
 
 ### [European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-securities-and-markets-authority-esma/](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/)
@@ -595,6 +595,15 @@ Canonical Authority Archive: [https://www.indexdata.org/international/world-bank
 ### [Food and Agriculture Organization (FAO)](https://www.indexdata.org/international/food-and-agriculture-organization-fao/)
 Canonical Authority Archive: [https://www.indexdata.org/international/food-and-agriculture-organization-fao/](https://www.indexdata.org/international/food-and-agriculture-organization-fao/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao/feed/)
 
+- `[`FAO-CE2825EN`]` **[European Fish Price Report - November 2026](https://www.indexdata.org/european-fish-price-report-november-2026/)** — `2026-12-03` | `29 Pages`
+- `[`FAO-CE2810EN`]` **[GLOBEFISH Quarterly Cephalopods Analysis - October 2026](https://www.indexdata.org/globefish-quarterly-cephalopods-analysis-october-2026/)** — `2026-12-03` | `8 Pages`
+- `[`FAO-CE2804EN`]` **[GLOBEFISH Quarterly Groundfish Analysis - October 2026](https://www.indexdata.org/globefish-quarterly-groundfish-analysis-october-2026/)** — `2026-12-03` | `7 Pages`
+- `[`FAO-CE2753EN`]` **[Grant and loan mechanisms for micro-, small- and medium-sized enterprises in Kiribati](https://www.indexdata.org/grant-and-loan-mechanisms-for-micro-small-and-medium-sized-enterprises-in-kiribati/)** — `2026-12-03` | `14 Pages`
+- `[`FAO-CE2384EN`]` **[Financing pathways to locally led adaptation in agrifood systems](https://www.indexdata.org/financing-pathways-to-locally-led-adaptation-in-agrifood-systems/)** — `2026-12-03` | `32 Pages`
+- `[`FAO-CE1678EN`]` **[Report of the National Stakeholder Meeting on Financing and Insuring Fisheries in Saint Lucia: Solutions to Remove Barriers](https://www.indexdata.org/report-of-the-national-stakeholder-meeting-on-financing-and-insuring-fisheries-in-saint-lucia-solutions-to-remove-barriers/)** — `2026-12-03` | `46 Pages`
+- `[`FAO-CE1468EN`]` **[Assessing dairy’s role in women’s empowerment](https://www.indexdata.org/assessing-dairys-role-in-womens-empowerment/)** — `2026-12-03` | `64 Pages`
+- `[`FAO-CD9901EN`]` **[Agrifood systems’ sustainability: Impacts, drivers and the role of sustainability standards – A policy-oriented overview](https://www.indexdata.org/agrifood-systems-sustainability-impacts-drivers-and-the-role-of-sustainability-standards-a-policy-oriented-overview/)** — `2026-12-03` | `39 Pages`
+- `[`FAO-CD9881EN`]` **[The evolution of sustainability standards: Their rationales and visions of sustainability](https://www.indexdata.org/the-evolution-of-sustainability-standards-their-rationales-and-visions-of-sustainability/)** — `2026-12-03` | `44 Pages`
 - `[`FAO-CE2603EN`]` **[Extraordinary Session of the AFWC/EFC/NEFRC Committee on Mediterranean Forestry Questions – Silva Mediterranea](https://www.indexdata.org/extraordinary-session-of-the-afwc-efc-nefrc-committee-on-mediterranean-forestry-questions-silva-mediterranea/)** — `2026-12-02` | `17 Pages`
 - `[`FAO-CE2842EN`]` **[Team of Technical and Legal Experts on Access and Benefit-sharing: Additional elements for consideration in the review of the Commission’s Strategic Plan and Multi-Year Programme of Work](https://www.indexdata.org/team-of-technical-and-legal-experts-on-access-and-benefit-sharing-additional-elements-for-consideration-in-the-review-of-the-commissions-strategic-plan-and-multi-year-programme-of-work/)** — `2026-12-01` | `6 Pages`
 - `[`FAO-CE2593EN`]` **[Status of the national agrifood system in India](https://www.indexdata.org/status-of-the-national-agrifood-system-in-india/)** — `2026-12-01` | `94 Pages`
