@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `15,960` across `254` issuing authorities  
+**Total Indexed Dossiers in United States:** `15,962` across `254` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | **[Part 2 (Current)]** | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-04 07:58 UTC`
+**Last Automated Sync:** `2026-12-04 08:57 UTC`
 
 ---
 
@@ -18,7 +18,7 @@
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,192` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`917` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`535` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`426` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`428` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`313` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
 - **[Energy Department](https://www.indexdata.org/united-states/energy-department/)** (`261` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/energy-department/) | [RSS Feed](https://www.indexdata.org/united-states/energy-department/feed/)
@@ -270,7 +270,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 15,960)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 15,962)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
@@ -578,7 +578,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-av
 - `[`2026-13208`]` **[Airworthiness Directives; The Boeing Company Airplanes](https://www.indexdata.org/airworthiness-directives-the-boeing-company-airplanes-10/)** — `2026-06-30` | `14 Pages`
 - `[`2026-13207`]` **[Airworthiness Directives; The Boeing Company Airplanes](https://www.indexdata.org/airworthiness-directives-the-boeing-company-airplanes-8/)** — `2026-06-30` | `8 Pages`
 - `[`2026-13206`]` **[Airworthiness Directives; The Boeing Company Airplanes](https://www.indexdata.org/airworthiness-directives-the-boeing-company-airplanes-9/)** — `2026-06-30` | `8 Pages`
-- `[`2026-13205`]` **[Airworthiness Directives; The Boeing Company Airplanes](https://www.indexdata.org/airworthiness-directives-the-boeing-company-airplanes-11/)** — `2026-06-30` | `22 Pages`
 
 ### [Coast Guard](https://www.indexdata.org/united-states/coast-guard/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guard/](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
@@ -869,7 +868,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/environmen
 - `[`2026-13398`]` **[Air Plan Approval; Oklahoma; Updates to the State Implementation Plan for New Source Review Permitting and General SIP Provisions](https://www.indexdata.org/air-plan-approval-oklahoma-updates-to-the-state-implementation-plan-for-new-source-review-permitting-and-general-sip-provisions/)** — `2026-07-02` | `18 Pages`
 - `[`2026-13396`]` **[Air Plan Approval; Delaware; 2006 24-Hour Fine Particulate Matter Limited Maintenance Plan for the Philadelphia Nonattainment Area](https://www.indexdata.org/air-plan-approval-delaware-2006-24-hour-fine-particulate-matter-limited-maintenance-plan-for-the-philadelphia-nonattainment-area/)** — `2026-07-02` | `4 Pages`
 - `[`2026-13263`]` **[Revisions To Establish the Sixth Unregulated Contaminant Monitoring Rule (UCMR 6) for Public Water Systems](https://www.indexdata.org/revisions-to-establish-the-sixth-unregulated-contaminant-monitoring-rule-ucmr-6-for-public-water-systems/)** — `2026-07-01` | `22 Pages`
-- `[`2026-13198`]` **[Fluoxapiprolin; Pesticide Tolerances](https://www.indexdata.org/fluoxapiprolin-pesticide-tolerances/)** — `2026-06-30` | `7 Pages`
 
 ### [National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
@@ -1015,6 +1013,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-
 ### [Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-communications-commission/](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
 
+- `[`2026-21324`]` **[Upper C-Band (3.98-4.2 GHz); Expanding Flexible Use of the 3.7 to 4.2 GHz Band](https://www.indexdata.org/upper-c-band-3-98-4-2-ghz-expanding-flexible-use-of-the-3-7-to-4-2-ghz-band/)** — `2026-10-19` | `2 Pages`
 - `[`2026-21260`]` **[Television Broadcasting Services Des Moines, Iowa](https://www.indexdata.org/television-broadcasting-services-des-moines-iowa/)** — `2026-10-19` | `2 Pages`
 - `[`2026-20464`]` **[Radio Broadcasting Services; Selmer, Tennessee](https://www.indexdata.org/radio-broadcasting-services-selmer-tennessee/)** — `2026-10-06` | `2 Pages`
 - `[`2026-20362`]` **[Wireline Competition Bureau and Office of Economics and Analytics Adopt 2026 Mandatory Data Collection for Incarcerated People's Communications Services](https://www.indexdata.org/wireline-competition-bureau-and-office-of-economics-and-analytics-adopt-2026-mandatory-data-collection-for-incarcerated-peoples-communications-services/)** — `2026-10-05` | `8 Pages`
@@ -1201,6 +1200,35 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-govern
 - `[`US-GAO-gao-27-108692`]` **[Concrete Masonry Promotion Program: Commerce Could Enhance Its Oversight Controls](https://www.indexdata.org/concrete-masonry-promotion-program-commerce-could-enhance-its-oversight-controls/)** — `2026-10-05` | `31 Pages`
 - `[`US-GAO-gao-27-109056`]` **[Innovation in Action: Getting You Up to Speed on Manufacturing](https://www.indexdata.org/innovation-in-action-getting-you-up-to-speed-on-manufacturing/)** — `2026-10-02` | `2 Pages`
 
+### [Personnel Management Office](https://www.indexdata.org/united-states/personnel-management-office/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/personnel-management-office/](https://www.indexdata.org/united-states/personnel-management-office/) | [RSS Feed](https://www.indexdata.org/united-states/personnel-management-office/feed/)
+
+- `[`2026-21320`]` **[Administrative Leave for Workforce Realignment and Other Purposes](https://www.indexdata.org/administrative-leave-for-workforce-realignment-and-other-purposes/)** — `2026-10-19` | `17 Pages`
+- `[`2026-21319`]` **[Elimination of Time-in-Grade](https://www.indexdata.org/elimination-of-time-in-grade/)** — `2026-10-19` | `18 Pages`
+- `[`2026-21104`]` **[Family and Medical Leave Act](https://www.indexdata.org/family-and-medical-leave-act/)** — `2026-10-15` | `5 Pages`
+- `[`2026-19222`]` **[Employment in the Excepted Service](https://www.indexdata.org/employment-in-the-excepted-service/)** — `2026-09-18` | `23 Pages`
+- `[`2026-18944`]` **[Federal Employees Health Benefits Program: Optimizing FEHB Plan Offerings](https://www.indexdata.org/federal-employees-health-benefits-program-optimizing-fehb-plan-offerings/)** — `2026-09-15` | `3 Pages`
+- `[`2026-18943`]` **[Promoting Employee Accountability](https://www.indexdata.org/promoting-employee-accountability/)** — `2026-09-15` | `2 Pages`
+- `[`2026-18828`]` **[Shared Certificates and Pooled Hiring Actions](https://www.indexdata.org/shared-certificates-and-pooled-hiring-actions/)** — `2026-09-15` | `17 Pages`
+- `[`2026-18800`]` **[Reduction in Force; Correction](https://www.indexdata.org/reduction-in-force-correction/)** — `2026-09-15` | `2 Pages`
+- `[`2026-17442`]` **[Critical Position Pay Authority](https://www.indexdata.org/critical-position-pay-authority/)** — `2026-08-26` | `5 Pages`
+- `[`2026-17336`]` **[Streamlining Probationary and Trial Period Appeals; Correction and Technical Amendment](https://www.indexdata.org/streamlining-probationary-and-trial-period-appeals-correction-and-technical-amendment/)** — `2026-08-25` | `2 Pages`
+- `[`2026-17335`]` **[Reduction in Force; Correction](https://www.indexdata.org/reduction-in-force-correction-2/)** — `2026-08-25` | `3 Pages`
+- `[`2026-17334`]` **[Improving Performance, Accountability and Responsiveness in the Civil Service, and Recruitment and Relocation Incentive Waivers; Correcting Amendments](https://www.indexdata.org/improving-performance-accountability-and-responsiveness-in-the-civil-service-and-recruitment-and-relocation-incentive-waivers-correcting-amendments/)** — `2026-08-25` | `2 Pages`
+- `[`2026-16687`]` **[Differential Pay for Prescribed Wildland Fire Activities](https://www.indexdata.org/differential-pay-for-prescribed-wildland-fire-activities/)** — `2026-08-14` | `6 Pages`
+- `[`2026-16630`]` **[Updates and Amendments to the Civil Service Rules](https://www.indexdata.org/updates-and-amendments-to-the-civil-service-rules/)** — `2026-08-14` | `5 Pages`
+- `[`2026-15666`]` **[Reduction in Force Appeals](https://www.indexdata.org/reduction-in-force-appeals/)** — `2026-08-03` | `38 Pages`
+- `[`2026-15665`]` **[Reduction in Force](https://www.indexdata.org/reduction-in-force/)** — `2026-08-03` | `50 Pages`
+- `[`2026-15654`]` **[Streamlining Probationary and Trial Period Appeals](https://www.indexdata.org/streamlining-probationary-and-trial-period-appeals/)** — `2026-08-03` | `44 Pages`
+- `[`2026-15650`]` **[Suitability Action Appeals](https://www.indexdata.org/suitability-action-appeals/)** — `2026-08-03` | `36 Pages`
+- `[`2026-15597`]` **[FLSA Claims and Compliance](https://www.indexdata.org/flsa-claims-and-compliance/)** — `2026-07-31` | `4 Pages`
+- `[`2026-15589`]` **[Procedures for Settling Claims](https://www.indexdata.org/procedures-for-settling-claims/)** — `2026-07-31` | `4 Pages`
+- `[`2026-15586`]` **[Removal of References to the Uniform Guidelines on Employee Selection Procedures in Federal Personnel Regulations](https://www.indexdata.org/removal-of-references-to-the-uniform-guidelines-on-employee-selection-procedures-in-federal-personnel-regulations/)** — `2026-07-31` | `3 Pages`
+- `[`2026-14753`]` **[Updates to Agents Designated To Accept Legal Process](https://www.indexdata.org/updates-to-agents-designated-to-accept-legal-process/)** — `2026-07-22` | `2 Pages`
+- `[`2026-14751`]` **[First Responder Fair RETIRE Act](https://www.indexdata.org/first-responder-fair-retire-act/)** — `2026-07-22` | `12 Pages`
+- `[`2026-13715`]` **[Performance Appraisal for General Schedule, Prevailing Rate, and Certain Other Employees](https://www.indexdata.org/performance-appraisal-for-general-schedule-prevailing-rate-and-certain-other-employees/)** — `2026-07-07` | `19 Pages`
+- `[`2026-13441`]` **[Personnel Management in Agencies: Strategic Human Capital Management](https://www.indexdata.org/personnel-management-in-agencies-strategic-human-capital-management/)** — `2026-07-02` | `10 Pages`
+
 ### [Pipeline and Hazardous Materials Safety Administration](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/) | [RSS Feed](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/feed/)
 
@@ -1257,34 +1285,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/nuclear-re
 - `[`2026-13302`]` **[Integrated Low-Level Radioactive Waste Disposal](https://www.indexdata.org/integrated-low-level-radioactive-waste-disposal/)** — `2026-07-01` | `59 Pages`
 - `[`2026-13261`]` **[List of Approved Spent Fuel Storage Casks: NAC International, Inc., MAGNASTOR® Storage System, Certificate of Compliance No. 1031, Amendment Nos. 16 and 17 and Revisions to Amendment Nos. 0 Through 16](https://www.indexdata.org/list-of-approved-spent-fuel-storage-casks-nac-international-inc-magnastor-storage-system-certificate-of-compliance-no-1031-amendment-nos-16-and-17-and-revisions-to-amendment-nos-0-throu/)** — `2026-07-01` | `4 Pages`
 - `[`2026-13260`]` **[List of Approved Spent Fuel Storage Casks: NAC International, Inc., MAGNASTOR® Storage System, Certificate of Compliance No. 1031, Amendment Nos. 16 and 17 and Revisions to Amendment Nos. 0 Through 16](https://www.indexdata.org/list-of-approved-spent-fuel-storage-casks-nac-international-inc-magnastor-storage-system-certificate-of-compliance-no-1031-amendment-nos-16-and-17-and-revisions-to-amendment-nos-0-throu-2/)** — `2026-07-01` | `8 Pages`
-
-### [Personnel Management Office](https://www.indexdata.org/united-states/personnel-management-office/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/personnel-management-office/](https://www.indexdata.org/united-states/personnel-management-office/) | [RSS Feed](https://www.indexdata.org/united-states/personnel-management-office/feed/)
-
-- `[`2026-21319`]` **[Elimination of Time-in-Grade](https://www.indexdata.org/elimination-of-time-in-grade/)** — `2026-10-19` | `18 Pages`
-- `[`2026-21104`]` **[Family and Medical Leave Act](https://www.indexdata.org/family-and-medical-leave-act/)** — `2026-10-15` | `5 Pages`
-- `[`2026-19222`]` **[Employment in the Excepted Service](https://www.indexdata.org/employment-in-the-excepted-service/)** — `2026-09-18` | `23 Pages`
-- `[`2026-18944`]` **[Federal Employees Health Benefits Program: Optimizing FEHB Plan Offerings](https://www.indexdata.org/federal-employees-health-benefits-program-optimizing-fehb-plan-offerings/)** — `2026-09-15` | `3 Pages`
-- `[`2026-18943`]` **[Promoting Employee Accountability](https://www.indexdata.org/promoting-employee-accountability/)** — `2026-09-15` | `2 Pages`
-- `[`2026-18828`]` **[Shared Certificates and Pooled Hiring Actions](https://www.indexdata.org/shared-certificates-and-pooled-hiring-actions/)** — `2026-09-15` | `17 Pages`
-- `[`2026-18800`]` **[Reduction in Force; Correction](https://www.indexdata.org/reduction-in-force-correction/)** — `2026-09-15` | `2 Pages`
-- `[`2026-17442`]` **[Critical Position Pay Authority](https://www.indexdata.org/critical-position-pay-authority/)** — `2026-08-26` | `5 Pages`
-- `[`2026-17336`]` **[Streamlining Probationary and Trial Period Appeals; Correction and Technical Amendment](https://www.indexdata.org/streamlining-probationary-and-trial-period-appeals-correction-and-technical-amendment/)** — `2026-08-25` | `2 Pages`
-- `[`2026-17335`]` **[Reduction in Force; Correction](https://www.indexdata.org/reduction-in-force-correction-2/)** — `2026-08-25` | `3 Pages`
-- `[`2026-17334`]` **[Improving Performance, Accountability and Responsiveness in the Civil Service, and Recruitment and Relocation Incentive Waivers; Correcting Amendments](https://www.indexdata.org/improving-performance-accountability-and-responsiveness-in-the-civil-service-and-recruitment-and-relocation-incentive-waivers-correcting-amendments/)** — `2026-08-25` | `2 Pages`
-- `[`2026-16687`]` **[Differential Pay for Prescribed Wildland Fire Activities](https://www.indexdata.org/differential-pay-for-prescribed-wildland-fire-activities/)** — `2026-08-14` | `6 Pages`
-- `[`2026-16630`]` **[Updates and Amendments to the Civil Service Rules](https://www.indexdata.org/updates-and-amendments-to-the-civil-service-rules/)** — `2026-08-14` | `5 Pages`
-- `[`2026-15666`]` **[Reduction in Force Appeals](https://www.indexdata.org/reduction-in-force-appeals/)** — `2026-08-03` | `38 Pages`
-- `[`2026-15665`]` **[Reduction in Force](https://www.indexdata.org/reduction-in-force/)** — `2026-08-03` | `50 Pages`
-- `[`2026-15654`]` **[Streamlining Probationary and Trial Period Appeals](https://www.indexdata.org/streamlining-probationary-and-trial-period-appeals/)** — `2026-08-03` | `44 Pages`
-- `[`2026-15650`]` **[Suitability Action Appeals](https://www.indexdata.org/suitability-action-appeals/)** — `2026-08-03` | `36 Pages`
-- `[`2026-15597`]` **[FLSA Claims and Compliance](https://www.indexdata.org/flsa-claims-and-compliance/)** — `2026-07-31` | `4 Pages`
-- `[`2026-15589`]` **[Procedures for Settling Claims](https://www.indexdata.org/procedures-for-settling-claims/)** — `2026-07-31` | `4 Pages`
-- `[`2026-15586`]` **[Removal of References to the Uniform Guidelines on Employee Selection Procedures in Federal Personnel Regulations](https://www.indexdata.org/removal-of-references-to-the-uniform-guidelines-on-employee-selection-procedures-in-federal-personnel-regulations/)** — `2026-07-31` | `3 Pages`
-- `[`2026-14753`]` **[Updates to Agents Designated To Accept Legal Process](https://www.indexdata.org/updates-to-agents-designated-to-accept-legal-process/)** — `2026-07-22` | `2 Pages`
-- `[`2026-14751`]` **[First Responder Fair RETIRE Act](https://www.indexdata.org/first-responder-fair-retire-act/)** — `2026-07-22` | `12 Pages`
-- `[`2026-13715`]` **[Performance Appraisal for General Schedule, Prevailing Rate, and Certain Other Employees](https://www.indexdata.org/performance-appraisal-for-general-schedule-prevailing-rate-and-certain-other-employees/)** — `2026-07-07` | `19 Pages`
-- `[`2026-13441`]` **[Personnel Management in Agencies: Strategic Human Capital Management](https://www.indexdata.org/personnel-management-in-agencies-strategic-human-capital-management/)** — `2026-07-02` | `10 Pages`
 
 ### [Homeland Security Department](https://www.indexdata.org/united-states/homeland-security-department/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/homeland-security-department/](https://www.indexdata.org/united-states/homeland-security-department/) | [RSS Feed](https://www.indexdata.org/united-states/homeland-security-department/feed/)

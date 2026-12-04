@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `3,692` across `111` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `3,693` across `111` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-kingdom-part-2.md) | [Part 3](united-kingdom-part-3.md)  
-**Last Automated Sync:** `2026-12-04 07:58 UTC`
+**Last Automated Sync:** `2026-12-04 08:57 UTC`
 
 ---
 
@@ -46,8 +46,8 @@
 - **[UK Visas and Immigration](https://www.indexdata.org/united-kingdom/uk-visas-and-immigration/)** (`16` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/uk-visas-and-immigration/) | [RSS Feed](https://www.indexdata.org/united-kingdom/uk-visas-and-immigration/feed/)
 - **[Maritime and Coastguard Agency](https://www.indexdata.org/united-kingdom/maritime-and-coastguard-agency/)** (`15` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/maritime-and-coastguard-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/maritime-and-coastguard-agency/feed/)
 - **[Medicines and Healthcare products Regulatory Agency](https://www.indexdata.org/united-kingdom/medicines-and-healthcare-products-regulatory-agency/)** (`15` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/medicines-and-healthcare-products-regulatory-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/medicines-and-healthcare-products-regulatory-agency/feed/)
+- **[Natural England](https://www.indexdata.org/united-kingdom/natural-england/)** (`14` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/natural-england/) | [RSS Feed](https://www.indexdata.org/united-kingdom/natural-england/feed/)
 - **[HM Prison and Probation Service](https://www.indexdata.org/united-kingdom/hm-prison-and-probation-service/)** (`13` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-prison-and-probation-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-prison-and-probation-service/feed/)
-- **[Natural England](https://www.indexdata.org/united-kingdom/natural-england/)** (`13` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/natural-england/) | [RSS Feed](https://www.indexdata.org/united-kingdom/natural-england/feed/)
 - **[Office for Product Safety and Standards](https://www.indexdata.org/united-kingdom/office-for-product-safety-and-standards/)** (`13` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/office-for-product-safety-and-standards/) | [RSS Feed](https://www.indexdata.org/united-kingdom/office-for-product-safety-and-standards/feed/)
 - **[Veterinary Medicines Directorate](https://www.indexdata.org/united-kingdom/veterinary-medicines-directorate/)** (`12` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/veterinary-medicines-directorate/) | [RSS Feed](https://www.indexdata.org/united-kingdom/veterinary-medicines-directorate/feed/)
 - **[Driver and Vehicle Standards Agency](https://www.indexdata.org/united-kingdom/driver-and-vehicle-standards-agency/)** (`11` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/driver-and-vehicle-standards-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/driver-and-vehicle-standards-agency/feed/)
@@ -127,7 +127,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 3,692)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 3,693)
 
 ### [HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
@@ -874,7 +874,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-govern
 - `[`UK-GOV-44a6ef55-e643-49c3-b191-b0ac8f9eee88-23`]` **[Higher education mental health implementation taskforce — Student Analytics Update](https://www.indexdata.org/higher-education-mental-health-implementation-taskforce-student-analytics-update/)** — `2026-11-05` | `3 Pages`
 - `[`UK-GOV-44a6ef55-e643-49c3-b191-b0ac8f9eee88-22`]` **[Higher education mental health implementation taskforce — HE-NHS Partnerships Update](https://www.indexdata.org/higher-education-mental-health-implementation-taskforce-he-nhs-partnerships-update/)** — `2026-11-05` | `2 Pages`
 - `[`UK-GOV-44a6ef55-e643-49c3-b191-b0ac8f9eee88-21`]` **[Higher education mental health implementation taskforce — HE-NHS Partnerships](https://www.indexdata.org/higher-education-mental-health-implementation-taskforce-he-nhs-partnerships/)** — `2026-11-05` | `5 Pages`
-- `[`UK-GOV-44a6ef55-e643-49c3-b191-b0ac8f9eee88-20`]` **[Higher education mental health implementation taskforce — UCAS Applications](https://www.indexdata.org/higher-education-mental-health-implementation-taskforce-ucas-applications/)** — `2026-11-05` | `3 Pages`
 
 ### [Department for Environment, Food & Rural Affairs](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/feed/)
@@ -1416,6 +1415,24 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/home-offi
 - `[`UK-GOV-67afd60f-6e39-4a75-bce7-35de8e7cb041-1`]` **[Live facial recognition: equality impact assessment (EIA)](https://www.indexdata.org/live-facial-recognition-equality-impact-assessment-eia/)** — `2026-11-17` | `17 Pages`
 - `[`UKSI-2026-1194`]` **[The Border Security, Asylum and Immigration Act 2025 (Specified Purposes Related to Policing) Regulations 2026](https://www.indexdata.org/the-border-security-asylum-and-immigration-act-2025-specified-purposes-related-to-policing-regulations-2026/)** — `2026-11-10` | `2 Pages`
 
+### [Natural England](https://www.indexdata.org/united-kingdom/natural-england/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/natural-england/](https://www.indexdata.org/united-kingdom/natural-england/) | [RSS Feed](https://www.indexdata.org/united-kingdom/natural-england/feed/)
+
+- `[`UK-DGOV-8f709382-e4b-0d8d206a-91a`]` **[King Charles III England Coast Path Coastal Margin — King_Charles_III_England_Coast_Path_Margin_Spatial_Metadata.pdf](https://www.indexdata.org/king-charles-iii-england-coast-path-coastal-margin-king_charles_iii_england_coast_path_margin_spatial_metadata-pdf/)** — `2026-12-03` | `5 Pages`
+- `[`UK-DGOV-9461f463-c36-1ae012b9-4bc`]` **[Ancient Woodland (England) — Ancient_Woodland_England-Spatial_Metadata.pdf](https://www.indexdata.org/ancient-woodland-england-ancient_woodland_england-spatial_metadata-pdf/)** — `2026-11-26` | `3 Pages`
+- `[`UK-DGOV-8f709382-e4b-837d1696-5b2`]` **[King Charles III England Coast Path Coastal Margin — Dataset_Metadata_King_Charles_III_England_Coast_Path_Coastal_Margin.pdf](https://www.indexdata.org/king-charles-iii-england-coast-path-coastal-margin-dataset_metadata_king_charles_iii_england_coast_path_coastal_margin-pdf/)** — `2026-11-26` | `3 Pages`
+- `[`UK-DGOV-8e8071fd-46c-d505f0c2-65e`]` **[Habitat Networks (Individual) (England) — Habitat_Network_Mapping_Guidance.pdf](https://www.indexdata.org/habitat-networks-individual-england-habitat_network_mapping_guidance-pdf/)** — `2026-11-26` | `30 Pages`
+- `[`UK-DGOV-8e8071fd-46c-d021f933-f11`]` **[Habitat Networks (Individual) (England) — Habitat_Network_Individual_England_NE_Attribute_Metadata_2025.pdf](https://www.indexdata.org/habitat-networks-individual-england-habitat_network_individual_england_ne_attribute_metadata_2025-pdf/)** — `2026-11-26` | `2 Pages`
+- `[`UK-DGOV-8e8071fd-46c-70468d18-4d4`]` **[Habitat Networks (Individual) (England) — Updates and Improvements National Habitat Networks.pdf](https://www.indexdata.org/habitat-networks-individual-england-updates-and-improvements-national-habitat-networks-pdf/)** — `2026-11-26` | `4 Pages`
+- `[`UK-DGOV-5ae2af0c-136-d5b9710a-77c`]` **[SSSI Impact Risk Zones (England) — SSSI IRZ User Guidance v5.4](https://www.indexdata.org/sssi-impact-risk-zones-england-sssi-irz-user-guidance-v5-4/)** — `2026-11-26` | `10 Pages`
+- `[`UK-DGOV-5ae2af0c-136-71f6062d-70c`]` **[SSSI Impact Risk Zones (England) — SSSI_IRZs_Summary_External_Download_Spatial_Metadata.pdf](https://www.indexdata.org/sssi-impact-risk-zones-england-sssi_irzs_summary_external_download_spatial_metadata-pdf/)** — `2026-11-26` | `4 Pages`
+- `[`UK-DGOV-5ae2af0c-136-63511b79-d96`]` **[SSSI Impact Risk Zones (England) — SSSI IRZ User Guidance v5.4 02Apr25.pdf](https://www.indexdata.org/sssi-impact-risk-zones-england-sssi-irz-user-guidance-v5-4-02apr25-pdf/)** — `2026-11-26` | `10 Pages`
+- `[`UK-DGOV-4b6ddab7-6c0-7e516053-4dc`]` **[Priority Habitats Inventory (England) — Priority_Habitats_Inventory_Spatial_Metadata.pdf](https://www.indexdata.org/priority-habitats-inventory-england-priority_habitats_inventory_spatial_metadata-pdf/)** — `2026-11-26` | `3 Pages`
+- `[`UK-DGOV-2cc04258-a5d-aef2adf3-649`]` **[King Charles III England Coast Path Route — Dataset_Metadata_King_Charles_III_England_Coast_Path_Coastal_Margin.pdf](https://www.indexdata.org/king-charles-iii-england-coast-path-route-dataset_metadata_king_charles_iii_england_coast_path_coastal_margin-pdf/)** — `2026-11-26` | `3 Pages`
+- `[`UK-DGOV-12b72196-1f2-747fc3c5-0fd`]` **[Ancient Woodland - Revised (England) - Completed Counties — Revised Ancient Woodland England - Spatial Metadata.pdf](https://www.indexdata.org/ancient-woodland-revised-england-completed-counties-revised-ancient-woodland-england-spatial-metadata-pdf/)** — `2026-11-26` | `3 Pages`
+- `[`UK-DGOV-12b72196-1f2-013a06a6-041`]` **[Ancient Woodland - Revised (England) - Completed Counties — Readme Supporting Document-Revised AWI.pdf](https://www.indexdata.org/ancient-woodland-revised-england-completed-counties-readme-supporting-document-revised-awi-pdf/)** — `2026-11-26` | `10 Pages`
+- `[`UK-GOV-db6d6399-49b9-403d-8032-a278629285fd-1`]` **[King Charles III England Coast Path at Ferry Road, Isle of Sheppey: comment on proposals to change the approved route — Ferry Road, Isle of Sheppey variation report (VR39)](https://www.indexdata.org/king-charles-iii-england-coast-path-at-ferry-road-isle-of-sheppey-comment-on-proposals-to-change-the-approved-route-ferry-road-isle-of-sheppey-variation-report-vr39/)** — `2026-11-10` | `10 Pages`
+
 ### [HM Prison and Probation Service](https://www.indexdata.org/united-kingdom/hm-prison-and-probation-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-prison-and-probation-service/](https://www.indexdata.org/united-kingdom/hm-prison-and-probation-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-prison-and-probation-service/feed/)
 
@@ -1449,23 +1466,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-treasu
 - `[`UKSI-2026-1183`]` **[The Collective Investment Schemes (Amendment etc.) (EU Exit) (Amendment) Regulations 2026](https://www.indexdata.org/the-collective-investment-schemes-amendment-etc-eu-exit-amendment-regulations-2026/)** — `2026-11-10` | `2 Pages`
 - `[`UK-GOV-908aba65-a6f6-4251-b428-c9ca8f2824ab-2`]` **[OSCAR guidance for Budgeting (Plans and Outturn) — Outturn recording guidance for OSCAR](https://www.indexdata.org/oscar-guidance-for-budgeting-plans-and-outturn-outturn-recording-guidance-for-oscar/)** — `2026-11-10` | `102 Pages`
 - `[`UK-GOV-908aba65-a6f6-4251-b428-c9ca8f2824ab-1`]` **[OSCAR guidance for Budgeting (Plans and Outturn) — Plans recording guidance for OSCAR](https://www.indexdata.org/oscar-guidance-for-budgeting-plans-and-outturn-plans-recording-guidance-for-oscar/)** — `2026-11-10` | `97 Pages`
-
-### [Natural England](https://www.indexdata.org/united-kingdom/natural-england/)
-Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/natural-england/](https://www.indexdata.org/united-kingdom/natural-england/) | [RSS Feed](https://www.indexdata.org/united-kingdom/natural-england/feed/)
-
-- `[`UK-DGOV-9461f463-c36-1ae012b9-4bc`]` **[Ancient Woodland (England) — Ancient_Woodland_England-Spatial_Metadata.pdf](https://www.indexdata.org/ancient-woodland-england-ancient_woodland_england-spatial_metadata-pdf/)** — `2026-11-26` | `3 Pages`
-- `[`UK-DGOV-8f709382-e4b-837d1696-5b2`]` **[King Charles III England Coast Path Coastal Margin — Dataset_Metadata_King_Charles_III_England_Coast_Path_Coastal_Margin.pdf](https://www.indexdata.org/king-charles-iii-england-coast-path-coastal-margin-dataset_metadata_king_charles_iii_england_coast_path_coastal_margin-pdf/)** — `2026-11-26` | `3 Pages`
-- `[`UK-DGOV-8e8071fd-46c-d505f0c2-65e`]` **[Habitat Networks (Individual) (England) — Habitat_Network_Mapping_Guidance.pdf](https://www.indexdata.org/habitat-networks-individual-england-habitat_network_mapping_guidance-pdf/)** — `2026-11-26` | `30 Pages`
-- `[`UK-DGOV-8e8071fd-46c-d021f933-f11`]` **[Habitat Networks (Individual) (England) — Habitat_Network_Individual_England_NE_Attribute_Metadata_2025.pdf](https://www.indexdata.org/habitat-networks-individual-england-habitat_network_individual_england_ne_attribute_metadata_2025-pdf/)** — `2026-11-26` | `2 Pages`
-- `[`UK-DGOV-8e8071fd-46c-70468d18-4d4`]` **[Habitat Networks (Individual) (England) — Updates and Improvements National Habitat Networks.pdf](https://www.indexdata.org/habitat-networks-individual-england-updates-and-improvements-national-habitat-networks-pdf/)** — `2026-11-26` | `4 Pages`
-- `[`UK-DGOV-5ae2af0c-136-d5b9710a-77c`]` **[SSSI Impact Risk Zones (England) — SSSI IRZ User Guidance v5.4](https://www.indexdata.org/sssi-impact-risk-zones-england-sssi-irz-user-guidance-v5-4/)** — `2026-11-26` | `10 Pages`
-- `[`UK-DGOV-5ae2af0c-136-71f6062d-70c`]` **[SSSI Impact Risk Zones (England) — SSSI_IRZs_Summary_External_Download_Spatial_Metadata.pdf](https://www.indexdata.org/sssi-impact-risk-zones-england-sssi_irzs_summary_external_download_spatial_metadata-pdf/)** — `2026-11-26` | `4 Pages`
-- `[`UK-DGOV-5ae2af0c-136-63511b79-d96`]` **[SSSI Impact Risk Zones (England) — SSSI IRZ User Guidance v5.4 02Apr25.pdf](https://www.indexdata.org/sssi-impact-risk-zones-england-sssi-irz-user-guidance-v5-4-02apr25-pdf/)** — `2026-11-26` | `10 Pages`
-- `[`UK-DGOV-4b6ddab7-6c0-7e516053-4dc`]` **[Priority Habitats Inventory (England) — Priority_Habitats_Inventory_Spatial_Metadata.pdf](https://www.indexdata.org/priority-habitats-inventory-england-priority_habitats_inventory_spatial_metadata-pdf/)** — `2026-11-26` | `3 Pages`
-- `[`UK-DGOV-2cc04258-a5d-aef2adf3-649`]` **[King Charles III England Coast Path Route — Dataset_Metadata_King_Charles_III_England_Coast_Path_Coastal_Margin.pdf](https://www.indexdata.org/king-charles-iii-england-coast-path-route-dataset_metadata_king_charles_iii_england_coast_path_coastal_margin-pdf/)** — `2026-11-26` | `3 Pages`
-- `[`UK-DGOV-12b72196-1f2-747fc3c5-0fd`]` **[Ancient Woodland - Revised (England) - Completed Counties — Revised Ancient Woodland England - Spatial Metadata.pdf](https://www.indexdata.org/ancient-woodland-revised-england-completed-counties-revised-ancient-woodland-england-spatial-metadata-pdf/)** — `2026-11-26` | `3 Pages`
-- `[`UK-DGOV-12b72196-1f2-013a06a6-041`]` **[Ancient Woodland - Revised (England) - Completed Counties — Readme Supporting Document-Revised AWI.pdf](https://www.indexdata.org/ancient-woodland-revised-england-completed-counties-readme-supporting-document-revised-awi-pdf/)** — `2026-11-26` | `10 Pages`
-- `[`UK-GOV-db6d6399-49b9-403d-8032-a278629285fd-1`]` **[King Charles III England Coast Path at Ferry Road, Isle of Sheppey: comment on proposals to change the approved route — Ferry Road, Isle of Sheppey variation report (VR39)](https://www.indexdata.org/king-charles-iii-england-coast-path-at-ferry-road-isle-of-sheppey-comment-on-proposals-to-change-the-approved-route-ferry-road-isle-of-sheppey-variation-report-vr39/)** — `2026-11-10` | `10 Pages`
 
 ### [Office for Product Safety and Standards](https://www.indexdata.org/united-kingdom/office-for-product-safety-and-standards/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/office-for-product-safety-and-standards/](https://www.indexdata.org/united-kingdom/office-for-product-safety-and-standards/) | [RSS Feed](https://www.indexdata.org/united-kingdom/office-for-product-safety-and-standards/feed/)
