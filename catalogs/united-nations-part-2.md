@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,071` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,078` across `171` issuing authorities  
 **Catalog Volumes:** [Part 1](united-nations.md) | **[Part 2 (Current)]** | [Part 3](united-nations-part-3.md) | [Part 4](united-nations-part-4.md) | [Part 5](united-nations-part-5.md)  
-**Last Automated Sync:** `2026-12-04 12:37 UTC`
+**Last Automated Sync:** `2026-12-04 13:49 UTC`
 
 ---
 
@@ -21,8 +21,8 @@
 - **[UN Security Council (UNSC)](https://www.indexdata.org/united-nations/un-security-council-unsc/)** (`348` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-security-council-unsc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-security-council-unsc/feed/)
 - **[UN Human Rights Council & Treaty Bodies](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/)** (`270` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/feed/)
 - **[UN Development Programme (UNDP)](https://www.indexdata.org/united-nations/un-development-programme-undp/)** (`250` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-development-programme-undp/) | [RSS Feed](https://www.indexdata.org/united-nations/un-development-programme-undp/feed/) | [Wikidata `Q161718`](https://www.wikidata.org/wiki/Q161718)
+- **[UN High Commissioner for Refugees (UNHCR)](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/)** (`203` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/) | [RSS Feed](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/feed/) | [Wikidata `Q132551`](https://www.wikidata.org/wiki/Q132551)
 - **[United Nations Secretariat](https://www.indexdata.org/united-nations/united-nations-secretariat/)** (`197` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/united-nations-secretariat/) | [RSS Feed](https://www.indexdata.org/united-nations/united-nations-secretariat/feed/)
-- **[UN High Commissioner for Refugees (UNHCR)](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/)** (`196` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/) | [RSS Feed](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/feed/) | [Wikidata `Q132551`](https://www.wikidata.org/wiki/Q132551)
 - **[UN Economic and Social Council (ECOSOC)](https://www.indexdata.org/united-nations/un-economic-and-social-council-ecosoc/)** (`100` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-economic-and-social-council-ecosoc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-economic-and-social-council-ecosoc/feed/)
 - **[UN Trade and Development (UNCTAD)](https://www.indexdata.org/united-nations/un-trade-and-development-unctad/)** (`96` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-trade-and-development-unctad/) | [RSS Feed](https://www.indexdata.org/united-nations/un-trade-and-development-unctad/feed/) | [Wikidata `Q182000`](https://www.wikidata.org/wiki/Q182000)
 - **[Programmes and Funds](https://www.indexdata.org/united-nations/programmes-and-funds/)** (`82` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/programmes-and-funds/) | [RSS Feed](https://www.indexdata.org/united-nations/programmes-and-funds/feed/)
@@ -187,7 +187,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 7,071)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 7,078)
 
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
@@ -996,7 +996,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/human-rig
 - `[`UN-CCPR-C-SR.4288`]` **[Summary record (partial) of the 4288th meeting, held at the Palais Wilson, Geneva, on Thursday, 19 March 2026 — Human Rights Committee, 145th session](https://www.indexdata.org/ccpr-c-sr-4288-summary-record-partial-of-the-4288th-meeting-held-at-the-palais-wilson-geneva-on-thursday-19-march-2026-human-rights-committee-145th-session/)** — `2026-04-23` | `3 Pages`
 - `[`UN-CED-C-IRQ-OAI-2`]` **[Concluding observations on the additional information submitted by Iraq under article 29 (4) of the Convention — Committee on Enforced Disappearances](https://www.indexdata.org/ced-c-irq-oai-2-concluding-observations-on-the-additional-information-submitted-by-iraq-under-article-29-4-of-the-convention-committee-on-enforced-disappearances/)** — `2026-04-22` | `15 Pages`
 - `[`UN-CCPR-SP-101`]` **[Election of nine members of the Human Rights Committee to replace those whose terms are due to expire on 31 December 2026 — note](https://www.indexdata.org/ccpr-sp-101-election-of-nine-members-of-the-human-rights-committee-to-replace-those-whose-terms-are-due-to-expire-on-31-december-2026-note/)** — `2026-04-22` | `27 Pages`
-- `[`UN-CCPR-C-SEN-QPR-6`]` **[List of issues prior to submission of the 6th periodic report of Senegal — Human Rights Committee](https://www.indexdata.org/ccpr-c-sen-qpr-6-list-of-issues-prior-to-submission-of-the-6th-periodic-report-of-senegal-human-rights-committee/)** — `2026-04-22` | `7 Pages`
 
 ### [Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/economic-and-social-council/](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
@@ -1674,6 +1673,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-high-c
 
 - `[`UNHCR-NADA-1463`]` **[Jordan — Vulnerability Assessment Framework Population Survey for Refugees, 2026](https://www.indexdata.org/jordan-vulnerability-assessment-framework-population-survey-for-refugees-2026/)** — `2026-06-03` | `103 Pages`
 - `[`UNHCR-HDX-922`]` **[Kazakhstan - Results Monitoring Survey, 2023](https://www.indexdata.org/kazakhstan-results-monitoring-survey-2023/)** — `2026-06-02` | `9 Pages`
+- `[`UNHCR-HDX-1102`]` **[Nepal - Results Monitoring Survey and Socio-Economic Assessment - 2024](https://www.indexdata.org/nepal-results-monitoring-survey-and-socio-economic-assessment-2024/)** — `2026-06-02` | `5 Pages`
 - `[`UNHCR-HDX-1062`]` **[Mozambique - Results Monitoring Survey (RMS) - 2023](https://www.indexdata.org/mozambique-results-monitoring-survey-rms-2023/)** — `2026-06-02` | `66 Pages`
 - `[`UNHCR-NADA-1467`]` **[Cameroon — Socio-Economic Profiling Survey - 2025](https://www.indexdata.org/cameroon-socio-economic-profiling-survey-2025/)** — `2026-05-29` | `15 Pages`
 - `[`UNHCR-HDX-1191`]` **[South Sudan - Results Monitoring Survey (RMS) - 2023](https://www.indexdata.org/south-sudan-results-monitoring-survey-rms-2023/)** — `2026-05-28` | `86 Pages`
