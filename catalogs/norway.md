@@ -5,8 +5,8 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/norway/feed/](https://www.indexdata.org/norway/feed/)  
 **Wikidata Sovereign Entity:** [`Q20`](https://www.wikidata.org/wiki/Q20)  
 **Governing Open-Government Framework:** *Åndsverkloven § 14 / NLOD 2.0*  
-**Total Indexed Dossiers in Norway:** `83` across `11` issuing authorities  
-**Last Automated Sync:** `2026-12-04 09:58 UTC`
+**Total Indexed Dossiers in Norway:** `84` across `11` issuing authorities  
+**Last Automated Sync:** `2026-12-04 11:00 UTC`
 
 ---
 
@@ -15,7 +15,7 @@
 - **[Geological Survey of Norway (Norges geologiske undersøkelse - NGU)](https://www.indexdata.org/norway/geological-survey-of-norway-norges-geologiske-unders-kelse-ngu/)** (`15` dossiers) — [Authority Archive](https://www.indexdata.org/norway/geological-survey-of-norway-norges-geologiske-unders-kelse-ngu/) | [RSS Feed](https://www.indexdata.org/norway/geological-survey-of-norway-norges-geologiske-unders-kelse-ngu/feed/)
 - **[National Institute of Occupational Health (STAMI)](https://www.indexdata.org/norway/national-institute-of-occupational-health-stami/)** (`14` dossiers) — [Authority Archive](https://www.indexdata.org/norway/national-institute-of-occupational-health-stami/) | [RSS Feed](https://www.indexdata.org/norway/national-institute-of-occupational-health-stami/feed/)
 - **[Norwegian Defence Research Establishment (FFI)](https://www.indexdata.org/norway/norwegian-defence-research-establishment-ffi/)** (`13` dossiers) — [Authority Archive](https://www.indexdata.org/norway/norwegian-defence-research-establishment-ffi/) | [RSS Feed](https://www.indexdata.org/norway/norwegian-defence-research-establishment-ffi/feed/)
-- **[Norwegian Communications Authority (Nasjonal kommunikasjonsmyndighet - Nkom)](https://www.indexdata.org/norway/norwegian-communications-authority-nasjonal-kommunikasjonsmyndighet-nkom/)** (`8` dossiers) — [Authority Archive](https://www.indexdata.org/norway/norwegian-communications-authority-nasjonal-kommunikasjonsmyndighet-nkom/) | [RSS Feed](https://www.indexdata.org/norway/norwegian-communications-authority-nasjonal-kommunikasjonsmyndighet-nkom/feed/)
+- **[Norwegian Communications Authority (Nasjonal kommunikasjonsmyndighet - Nkom)](https://www.indexdata.org/norway/norwegian-communications-authority-nasjonal-kommunikasjonsmyndighet-nkom/)** (`9` dossiers) — [Authority Archive](https://www.indexdata.org/norway/norwegian-communications-authority-nasjonal-kommunikasjonsmyndighet-nkom/) | [RSS Feed](https://www.indexdata.org/norway/norwegian-communications-authority-nasjonal-kommunikasjonsmyndighet-nkom/feed/)
 - **[Statistics Norway (Statistisk sentralbyrå - SSB)](https://www.indexdata.org/norway/statistics-norway-statistisk-sentralbyr-ssb/)** (`8` dossiers) — [Authority Archive](https://www.indexdata.org/norway/statistics-norway-statistisk-sentralbyr-ssb/) | [RSS Feed](https://www.indexdata.org/norway/statistics-norway-statistisk-sentralbyr-ssb/feed/)
 - **[Norwegian Consumer Council (Forbrukerrådet)](https://www.indexdata.org/norway/norwegian-consumer-council-forbrukerr-det/)** (`7` dossiers) — [Authority Archive](https://www.indexdata.org/norway/norwegian-consumer-council-forbrukerr-det/) | [RSS Feed](https://www.indexdata.org/norway/norwegian-consumer-council-forbrukerr-det/feed/)
 - **[Parliamentary Ombud (Sivilombudet)](https://www.indexdata.org/norway/parliamentary-ombud-sivilombudet/)** (`7` dossiers) — [Authority Archive](https://www.indexdata.org/norway/parliamentary-ombud-sivilombudet/) | [RSS Feed](https://www.indexdata.org/norway/parliamentary-ombud-sivilombudet/feed/)
@@ -26,7 +26,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–83 of 83)
+## Indexed Statutory & Regulatory Dossiers (Records 1–84 of 84)
 
 ### [Geological Survey of Norway (Norges geologiske undersøkelse - NGU)](https://www.indexdata.org/norway/geological-survey-of-norway-norges-geologiske-unders-kelse-ngu/)
 Canonical Authority Archive: [https://www.indexdata.org/norway/geological-survey-of-norway-norges-geologiske-unders-kelse-ngu/](https://www.indexdata.org/norway/geological-survey-of-norway-norges-geologiske-unders-kelse-ngu/) | [RSS Feed](https://www.indexdata.org/norway/geological-survey-of-norway-norges-geologiske-unders-kelse-ngu/feed/)
@@ -87,6 +87,7 @@ Canonical Authority Archive: [https://www.indexdata.org/norway/norwegian-communi
 
 - `[`NO-OA-W7225872126`]` **[Summary of SUPPORT-SYSTEMS workshop at "Action for Equitable Health Systems – Advancing universal comprehensive primary health care in pandemic times" – International People's Health University (IPHU) course](https://www.indexdata.org/summary-of-support-systems-workshop-at-action-for-equitable-health-systems-advancing-universal-comprehensive-primary-health-care-in-pandemic-times-international-peoples-healt/)** — `2026-11-13` | `4 Pages`
 - `[`NO-OA-W7225862976`]` **[Meeting report: Dialogue on strengthening the use of civil society evidence in health sector decision making](https://www.indexdata.org/meeting-report-dialogue-on-strengthening-the-use-of-civil-society-evidence-in-health-sector-decision-making/)** — `2026-11-11` | `4 Pages`
+- `[`NO-OA-W7140419667`]` **[Statistical analysis plan v. 1.0 to 1.4: Classroom air purifiers for reducing school absence: protocol for a pragmatic cluster-randomized, parallel, two-arm, group sequential superiority trial](https://www.indexdata.org/statistical-analysis-plan-v-1-0-to-1-4-classroom-air-purifiers-for-reducing-school-absence-protocol-for-a-pragmatic-cluster-randomized-parallel-two-arm-group-sequential-superiority-trial/)** — `2026-03-26` | `37 Pages`
 - `[`NO-OA-W4367794832`]` **[Prioritizing public health and social epidemic intervention research: A protocol](https://www.indexdata.org/prioritizing-public-health-and-social-epidemic-intervention-research-a-protocol/)** — `2023-05-03` | `6 Pages`
 - `[`NO-OA-W4293154845`]` **[The effect of working at home versus at the office on risk of transmission of SARS-CoV-2 and other respiratory agents – Statistical analysis plan](https://www.indexdata.org/the-effect-of-working-at-home-versus-at-the-office-on-risk-of-transmission-of-sars-cov-2-and-other-respiratory-agents-statistical-analysis-plan/)** — `2022-08-26` | `8 Pages`
 - `[`NO-OA-W4301511907`]` **[Assessing potential "far transfer" of learning: protocol for development and evaluation of questionnaire items &#91;Version 1, awaiting peer review&#93;](https://www.indexdata.org/assessing-potential-far-transfer-of-learning-protocol-for-development-and-evaluation-of-questionnaire-items-version-1-awaiting-peer-review/)** — `2022-08-09` | `29 Pages`
