@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `15,936` across `254` issuing authorities  
+**Total Indexed Dossiers in United States:** `15,939` across `254` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | **[Part 7 (Current)]** | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-04 03:59 UTC`
+**Last Automated Sync:** `2026-12-04 04:56 UTC`
 
 ---
 
@@ -18,7 +18,7 @@
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,192` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`917` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`535` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`417` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`420` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`312` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
 - **[Energy Department](https://www.indexdata.org/united-states/energy-department/)** (`261` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/energy-department/) | [RSS Feed](https://www.indexdata.org/united-states/energy-department/feed/)
@@ -270,7 +270,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 9,001–10,500 of 15,936)
+## Indexed Statutory & Regulatory Dossiers (Records 9,001–10,500 of 15,939)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
@@ -637,6 +637,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-av
 ### [Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/environmental-protection-agency/](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
 
+- `[`2024-28867`]` **[Modification to 2022 National Pollutant Discharge Elimination System (NPDES) Construction General Permit (CGP) for Stormwater Discharges From Construction Activities](https://www.indexdata.org/modification-to-2022-national-pollutant-discharge-elimination-system-npdes-construction-general-permit-cgp-for-stormwater-discharges-from-construction-activities-2/)** — `2024-12-13` | `6 Pages`
 - `[`2024-27872`]` **[Review of New Source Performance Standards for Stationary Combustion Turbines and Stationary Gas Turbines](https://www.indexdata.org/review-of-new-source-performance-standards-for-stationary-combustion-turbines-and-stationary-gas-turbines/)** — `2024-12-13` | `51 Pages`
 - `[`2024-29276`]` **[Significant New Use Rules on Certain Chemical Substances (22-4.5e)](https://www.indexdata.org/significant-new-use-rules-on-certain-chemical-substances-22-4-5e/)** — `2024-12-12` | `17 Pages`
 - `[`2024-29243`]` **[Phasedown of Hydrofluorocarbons: Restrictions on the Use of HFCs Under the AIM Act in Variable Refrigerant Flow Air Conditioning Subsector](https://www.indexdata.org/phasedown-of-hydrofluorocarbons-restrictions-on-the-use-of-hfcs-under-the-aim-act-in-variable-refrigerant-flow-air-conditioning-subsector/)** — `2024-12-12` | `12 Pages`
@@ -858,7 +859,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/environmen
 - `[`2024-18173`]` **[Air Plan Approval; Delaware; Motor Vehicle Inspection and Maintenance Program](https://www.indexdata.org/air-plan-approval-delaware-motor-vehicle-inspection-and-maintenance-program-2/)** — `2024-08-15` | `11 Pages`
 - `[`2024-18064`]` **[Approval and Promulgation of Air Quality Implementation Plans; New York; Regional Haze State Implementation Plan for the Second Implementation Period](https://www.indexdata.org/approval-and-promulgation-of-air-quality-implementation-plans-new-york-regional-haze-state-implementation-plan-for-the-second-implementation-period/)** — `2024-08-15` | `7 Pages`
 - `[`2024-17578`]` **[Air Plan Approval; California; Ventura County Air Pollution Control District](https://www.indexdata.org/air-plan-approval-california-ventura-county-air-pollution-control-district/)** — `2024-08-15` | `3 Pages`
-- `[`2024-17573`]` **[Finding of Failure To Attain the 1997 8-Hour Ozone Standards; California; Los Angeles-South Coast Air Basin](https://www.indexdata.org/finding-of-failure-to-attain-the-1997-8-hour-ozone-standards-california-los-angeles-south-coast-air-basin/)** — `2024-08-15` | `5 Pages`
 
 ### [Coast Guard](https://www.indexdata.org/united-states/coast-guard/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guard/](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
@@ -1065,6 +1065,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/national-o
 ### [Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-communications-commission/](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
 
+- `[`2024-28980`]` **[Use of the 5.850-5.925 GHz Band](https://www.indexdata.org/use-of-the-5-850-5-925-ghz-band/)** — `2024-12-13` | `19 Pages`
 - `[`2024-27479`]` **[Access to Video Conferencing](https://www.indexdata.org/access-to-video-conferencing-2/)** — `2024-12-13` | `21 Pages`
 - `[`2024-23404`]` **[Establishing a 5G Fund for Rural America](https://www.indexdata.org/establishing-a-5g-fund-for-rural-america-2/)** — `2024-12-13` | `43 Pages`
 - `[`2024-29049`]` **[Television Broadcasting Services Lubbock, Texas.](https://www.indexdata.org/television-broadcasting-services-lubbock-texas/)** — `2024-12-12` | `2 Pages`
@@ -1115,8 +1116,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-co
 - `[`2024-18122`]` **[Addressing the Homework Gap Through the E-Rate Program](https://www.indexdata.org/addressing-the-homework-gap-through-the-e-rate-program/)** — `2024-08-20` | `24 Pages`
 - `[`2024-17205`]` **[Amendments to Rules for Direct Broadcast Satellite, Satellite Services, and 17 GHz; Updates to Forms 312 and 312-R for the International Communications Filing System; Corrections to 17 GHz Report and Order; Correction](https://www.indexdata.org/amendments-to-rules-for-direct-broadcast-satellite-satellite-services-and-17-ghz-updates-to-forms-312-and-312-r-for-the-international-communications-filing-system-corrections-to-17-ghz-report-and/)** — `2024-08-16` | `2 Pages`
 - `[`2024-16467`]` **[Unified Agenda of Federal Regulatory and Deregulatory Actions-Spring 2024](https://www.indexdata.org/unified-agenda-of-federal-regulatory-and-deregulatory-actions-spring-2024/)** — `2024-08-16` | `49 Pages`
-- `[`2024-17479`]` **[Accessibility of User Interfaces, and Video Programming Guides and Menus](https://www.indexdata.org/accessibility-of-user-interfaces-and-video-programming-guides-and-menus-2/)** — `2024-08-15` | `16 Pages`
-- `[`2024-16989`]` **[Establishing the Digital Opportunity Data Collection; Modernizing the FCC Form 477 Data Program](https://www.indexdata.org/establishing-the-digital-opportunity-data-collection-modernizing-the-fcc-form-477-data-program-2/)** — `2024-08-15` | `23 Pages`
 
 ### [Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/food-and-drug-administration/](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
@@ -1949,6 +1948,13 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/investment
 - `[`2024-25422`]` **[Provisions Pertaining to U.S. Investments in Certain National Security Technologies and Products in Countries of Concern](https://www.indexdata.org/provisions-pertaining-to-u-s-investments-in-certain-national-security-technologies-and-products-in-countries-of-concern/)** — `2024-11-15` | `76 Pages`
 - `[`2024-25773`]` **[Definition of Military Installation and the List of Military Installations in the Regulations Pertaining to Certain Transactions by Foreign Persons Involving Real Estate in the United States](https://www.indexdata.org/definition-of-military-installation-and-the-list-of-military-installations-in-the-regulations-pertaining-to-certain-transactions-by-foreign-persons-involving-real-estate-in-the-united-states/)** — `2024-11-07` | `9 Pages`
 
+### [Issuing Authority](https://www.indexdata.org/united-states/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/](https://www.indexdata.org/united-states/) | [RSS Feed](https://www.indexdata.org/united-states/feed/)
+
+- `[`2024-28993`]` **[Spectrum Sharing Rules for NGSO Fixed-Satellite Service Systems](https://www.indexdata.org/spectrum-sharing-rules-for-ngso-fixed-satellite-service-systems/)** — `2024-12-13` | `2 Pages`
+- `[`GDI-419534`]` **[Airworthiness Directives; Rolls-Royce Deutschland Ltd & Co KG Engines](https://www.indexdata.org/airworthiness-directives-rolls-royce-deutschland-ltd-co-kg-engines-33/)** — `2024-12-02` | `2 Pages`
+- `[`GDI-419529`]` **[Airworthiness Directives; Airbus Canada Limited Partnership (Type Certificate Previously Held by C Series Aircraft Limited Partnership (CSALP)) Airplanes](https://www.indexdata.org/airworthiness-directives-airbus-canada-limited-partnership-type-certificate-previously-held-by-c-series-aircraft-limited-partnership-csalp-airplanes/)** — `2024-12-02` | `2 Pages`
+
 ### [Land Management Bureau](https://www.indexdata.org/united-states/land-management-bureau/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/land-management-bureau/](https://www.indexdata.org/united-states/land-management-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/land-management-bureau/feed/)
 
@@ -2021,12 +2027,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-tr
 
 - `[`2024-25042`]` **[Rail Transit Roadway Worker Protection](https://www.indexdata.org/rail-transit-roadway-worker-protection-3/)** — `2024-10-31` | `60 Pages`
 - `[`2024-23866`]` **[State Safety Oversight](https://www.indexdata.org/state-safety-oversight/)** — `2024-10-18` | `32 Pages`
-
-### [Issuing Authority](https://www.indexdata.org/united-states/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/](https://www.indexdata.org/united-states/) | [RSS Feed](https://www.indexdata.org/united-states/feed/)
-
-- `[`GDI-419534`]` **[Airworthiness Directives; Rolls-Royce Deutschland Ltd & Co KG Engines](https://www.indexdata.org/airworthiness-directives-rolls-royce-deutschland-ltd-co-kg-engines-33/)** — `2024-12-02` | `2 Pages`
-- `[`GDI-419529`]` **[Airworthiness Directives; Airbus Canada Limited Partnership (Type Certificate Previously Held by C Series Aircraft Limited Partnership (CSALP)) Airplanes](https://www.indexdata.org/airworthiness-directives-airbus-canada-limited-partnership-type-certificate-previously-held-by-c-series-aircraft-limited-partnership-csalp-airplanes/)** — `2024-12-02` | `2 Pages`
 
 ### [Management and Budget Office](https://www.indexdata.org/united-states/management-and-budget-office/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/management-and-budget-office/](https://www.indexdata.org/united-states/management-and-budget-office/) | [RSS Feed](https://www.indexdata.org/united-states/management-and-budget-office/feed/)

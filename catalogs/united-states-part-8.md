@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `15,936` across `254` issuing authorities  
+**Total Indexed Dossiers in United States:** `15,939` across `254` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | **[Part 8 (Current)]** | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-04 03:59 UTC`
+**Last Automated Sync:** `2026-12-04 04:56 UTC`
 
 ---
 
@@ -18,7 +18,7 @@
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,192` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`917` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`535` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`417` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`420` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`312` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
 - **[Energy Department](https://www.indexdata.org/united-states/energy-department/)** (`261` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/energy-department/) | [RSS Feed](https://www.indexdata.org/united-states/energy-department/feed/)
@@ -270,7 +270,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 10,501–12,000 of 15,936)
+## Indexed Statutory & Regulatory Dossiers (Records 10,501–12,000 of 15,939)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
@@ -590,6 +590,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-av
 ### [Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/environmental-protection-agency/](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
 
+- `[`2024-17573`]` **[Finding of Failure To Attain the 1997 8-Hour Ozone Standards; California; Los Angeles-South Coast Air Basin](https://www.indexdata.org/finding-of-failure-to-attain-the-1997-8-hour-ozone-standards-california-los-angeles-south-coast-air-basin/)** — `2024-08-15` | `5 Pages`
 - `[`2024-17471`]` **[Air Plan Approval; North Dakota; Approval of Air Quality Implementation Plans; Regional Haze State Implementation Plan; Regional Haze Five Year Progress Report and Nitrogen Oxides Best Available Retrofit Technology Determination for Coal Creek Station for the First Implementation Period](https://www.indexdata.org/air-plan-approval-north-dakota-approval-of-air-quality-implementation-plans-regional-haze-state-implementation-plan-regional-haze-five-year-progress-report-and-nitrogen-oxides-best-available-retro-2/)** — `2024-08-14` | `15 Pages`
 - `[`2024-17861`]` **[Bacillus Subtilis Strain CH4000; Exemption From the Requirement of a Tolerance](https://www.indexdata.org/bacillus-subtilis-strain-ch4000-exemption-from-the-requirement-of-a-tolerance/)** — `2024-08-12` | `3 Pages`
 - `[`2024-17860`]` **[Bacillus Paralicheniformis Strain CH0273; Exemption From the Requirement of a Tolerance](https://www.indexdata.org/bacillus-paralicheniformis-strain-ch0273-exemption-from-the-requirement-of-a-tolerance/)** — `2024-08-12` | `4 Pages`
@@ -1076,11 +1077,12 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/national-o
 - `[`2024-08367`]` **[Fisheries of the Northeastern United States; 2024-2026 Specifications for the Atlantic Mackerel, Squid, and Butterfish Fishery Management Plan](https://www.indexdata.org/fisheries-of-the-northeastern-united-states-2024-2026-specifications-for-the-atlantic-mackerel-squid-and-butterfish-fishery-management-plan/)** — `2024-04-19` | `3 Pages`
 - `[`2024-08342`]` **[Fisheries Off West Coast States; Coastal Pelagic Species Fisheries; Harvest Specifications for the Central Subpopulation of Northern Anchovy](https://www.indexdata.org/fisheries-off-west-coast-states-coastal-pelagic-species-fisheries-harvest-specifications-for-the-central-subpopulation-of-northern-anchovy/)** — `2024-04-19` | `3 Pages`
 - `[`2024-08340`]` **[Endangered and Threatened Wildlife; 90-Day Finding on a Petition To List the Whitespotted Eagle Ray as Threatened or Endangered Under the Endangered Species Act](https://www.indexdata.org/endangered-and-threatened-wildlife-90-day-finding-on-a-petition-to-list-the-whitespotted-eagle-ray-as-threatened-or-endangered-under-the-endangered-species-act/)** — `2024-04-19` | `7 Pages`
-- `[`2024-07763`]` **[Fisheries of the Exclusive Economic Zone off Alaska; Cook Inlet; Proposed 2024 Harvest Specifications for Salmon](https://www.indexdata.org/fisheries-of-the-exclusive-economic-zone-off-alaska-cook-inlet-proposed-2024-harvest-specifications-for-salmon/)** — `2024-04-12` | `5 Pages`
 
 ### [Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-communications-commission/](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
 
+- `[`2024-17479`]` **[Accessibility of User Interfaces, and Video Programming Guides and Menus](https://www.indexdata.org/accessibility-of-user-interfaces-and-video-programming-guides-and-menus-2/)** — `2024-08-15` | `16 Pages`
+- `[`2024-16989`]` **[Establishing the Digital Opportunity Data Collection; Modernizing the FCC Form 477 Data Program](https://www.indexdata.org/establishing-the-digital-opportunity-data-collection-modernizing-the-fcc-form-477-data-program-2/)** — `2024-08-15` | `23 Pages`
 - `[`2024-16935`]` **[Establishing the Digital Opportunity Data Collection; Modernizing the FCC Form 477 Data Program](https://www.indexdata.org/establishing-the-digital-opportunity-data-collection-modernizing-the-fcc-form-477-data-program-3/)** — `2024-08-15` | `15 Pages`
 - `[`2024-17757`]` **[Radio Broadcasting Services; Canadian, Texas](https://www.indexdata.org/radio-broadcasting-services-canadian-texas/)** — `2024-08-09` | `2 Pages`
 - `[`2024-17093`]` **[Space Innovation; Mitigation of Orbital Debris in the New Space Age](https://www.indexdata.org/space-innovation-mitigation-of-orbital-debris-in-the-new-space-age/)** — `2024-08-09` | `7 Pages`
@@ -1914,13 +1916,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/investment
 - `[`2024-13923`]` **[Provisions Pertaining to U.S. Investments in Certain National Security Technologies and Products in Countries of Concern](https://www.indexdata.org/provisions-pertaining-to-u-s-investments-in-certain-national-security-technologies-and-products-in-countries-of-concern-2/)** — `2024-07-05` | `36 Pages`
 - `[`2024-07693`]` **[Amendments to Penalty Provisions, Provision of Information, Negotiation of Mitigation Agreements, and Other Procedures Pertaining to Certain Investments in the United States by Foreign Persons and Certain Transactions by Foreign Persons Involving Real Estate in the United States](https://www.indexdata.org/amendments-to-penalty-provisions-provision-of-information-negotiation-of-mitigation-agreements-and-other-procedures-pertaining-to-certain-investments-in-the-united-states-by-foreign-persons-and-cer/)** — `2024-04-15` | `8 Pages`
 
-### [Legal Services Corporation](https://www.indexdata.org/united-states/legal-services-corporation/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/legal-services-corporation/](https://www.indexdata.org/united-states/legal-services-corporation/) | [RSS Feed](https://www.indexdata.org/united-states/legal-services-corporation/feed/)
-
-- `[`2024-17729`]` **[Governing Bodies](https://www.indexdata.org/governing-bodies/)** — `2024-08-12` | `3 Pages`
-- `[`2024-07762`]` **[Governing Bodies](https://www.indexdata.org/governing-bodies-2/)** — `2024-04-12` | `2 Pages`
-- `[`2024-07761`]` **[Restriction on Solicitation](https://www.indexdata.org/restriction-on-solicitation/)** — `2024-04-12` | `4 Pages`
-
 ### [National Archives and Records Administration](https://www.indexdata.org/united-states/national-archives-and-records-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-archives-and-records-administration/](https://www.indexdata.org/united-states/national-archives-and-records-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-archives-and-records-administration/feed/)
 
@@ -2156,6 +2151,11 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/government
 Canonical Authority Archive: [https://www.indexdata.org/united-states/indian-health-service/](https://www.indexdata.org/united-states/indian-health-service/) | [RSS Feed](https://www.indexdata.org/united-states/indian-health-service/feed/)
 
 - `[`2024-09152`]` **[Removal of Outdated Regulations](https://www.indexdata.org/removal-of-outdated-regulations/)** — `2024-04-30` | `5 Pages`
+
+### [Legal Services Corporation](https://www.indexdata.org/united-states/legal-services-corporation/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/legal-services-corporation/](https://www.indexdata.org/united-states/legal-services-corporation/) | [RSS Feed](https://www.indexdata.org/united-states/legal-services-corporation/feed/)
+
+- `[`2024-17729`]` **[Governing Bodies](https://www.indexdata.org/governing-bodies/)** — `2024-08-12` | `3 Pages`
 
 ### [Mine Safety and Health Administration](https://www.indexdata.org/united-states/mine-safety-and-health-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/mine-safety-and-health-administration/](https://www.indexdata.org/united-states/mine-safety-and-health-administration/) | [RSS Feed](https://www.indexdata.org/united-states/mine-safety-and-health-administration/feed/)
