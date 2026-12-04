@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `15,962` across `254` issuing authorities  
+**Total Indexed Dossiers in United States:** `15,964` across `254` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | **[Part 5 (Current)]** | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-04 08:57 UTC`
+**Last Automated Sync:** `2026-12-04 09:58 UTC`
 
 ---
 
@@ -18,7 +18,7 @@
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,192` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`917` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`535` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`428` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`430` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`313` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
 - **[Energy Department](https://www.indexdata.org/united-states/energy-department/)** (`261` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/energy-department/) | [RSS Feed](https://www.indexdata.org/united-states/energy-department/feed/)
@@ -270,11 +270,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 6,001–7,500 of 15,962)
+## Indexed Statutory & Regulatory Dossiers (Records 6,001–7,500 of 15,964)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
 
+- `[`2025-18466`]` **[Airworthiness Directives; ATR-GIE Avions de Transport Régional Airplanes](https://www.indexdata.org/airworthiness-directives-atr-gie-avions-de-transport-regional-airplanes-17/)** — `2025-09-24` | `3 Pages`
 - `[`2025-18463`]` **[Airworthiness Directives; Airbus SAS Airplanes](https://www.indexdata.org/airworthiness-directives-airbus-sas-airplanes-104/)** — `2025-09-24` | `5 Pages`
 - `[`2025-18370`]` **[Establishment of Class E Airspace; Manila Airport, Manila, UT](https://www.indexdata.org/establishment-of-class-e-airspace-manila-airport-manila-ut-2/)** — `2025-09-23` | `2 Pages`
 - `[`2025-18359`]` **[Special Conditions: H4 Aerospace (UK) Ltd, The Boeing Company Model 757-200 Series Airplane; Seats With Non-Traditional, Large, Non-Metallic Panels](https://www.indexdata.org/special-conditions-h4-aerospace-uk-ltd-the-boeing-company-model-757-200-series-airplane-seats-with-non-traditional-large-non-metallic-panels/)** — `2025-09-23` | `3 Pages`
@@ -810,11 +811,11 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/environmen
 - `[`2025-09293`]` **[Air Plan Approval; Texas and Oklahoma; Texas Regional Haze Plans for the First and Second Implementation Periods and Five-Year Progress Report; Oklahoma Regional Haze Plan for the First Implementation Period](https://www.indexdata.org/air-plan-approval-texas-and-oklahoma-texas-regional-haze-plans-for-the-first-and-second-implementation-periods-and-five-year-progress-report-oklahoma-regional-haze-plan-for-the-first-implementation-3/)** — `2025-05-23` | `33 Pages`
 - `[`2025-09274`]` **[Air Plan Approval; Vermont; Regional Haze State Implementation Plan for the Second Implementation Period](https://www.indexdata.org/air-plan-approval-vermont-regional-haze-state-implementation-plan-for-the-second-implementation-period-2/)** — `2025-05-23` | `19 Pages`
 - `[`2025-09108`]` **[Pesticide Tolerances; Implementing Registration Review Decisions for Certain Pesticides; Diphenylamine, et al](https://www.indexdata.org/pesticide-tolerances-implementing-registration-review-decisions-for-certain-pesticides-diphenylamine-et-al-2/)** — `2025-05-22` | `8 Pages`
-- `[`2025-08964`]` **[Emissions Budget and Allowance Allocations for Indiana Under the Revised Cross-State Air Pollution Rule Update](https://www.indexdata.org/emissions-budget-and-allowance-allocations-for-indiana-under-the-revised-cross-state-air-pollution-rule-update/)** — `2025-05-20` | `12 Pages`
 
 ### [Coast Guard](https://www.indexdata.org/united-states/coast-guard/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guard/](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 
+- `[`2025-18467`]` **[Safety Zone; Port Miami Main Shipping Channel, Miami, FL](https://www.indexdata.org/safety-zone-port-miami-main-shipping-channel-miami-fl/)** — `2025-09-24` | `3 Pages`
 - `[`2025-18378`]` **[Special Local Regulations; Marine Events Within the USCG East District (Formerly the Fifth Coast Guard District)-Manasquan, NJ](https://www.indexdata.org/special-local-regulations-marine-events-within-the-uscg-east-district-formerly-the-fifth-coast-guard-district-manasquan-nj/)** — `2025-09-23` | `2 Pages`
 - `[`2025-18272`]` **[Safety Zone; Atlantic Ocean, Wrightsville Beach, NC](https://www.indexdata.org/safety-zone-atlantic-ocean-wrightsville-beach-nc/)** — `2025-09-22` | `2 Pages`
 - `[`2025-18261`]` **[Safety Zone; Ohio River, Pittsburgh, PA](https://www.indexdata.org/safety-zone-ohio-river-pittsburgh-pa/)** — `2025-09-22` | `3 Pages`
@@ -1514,7 +1515,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/education-
 - `[`2025-11117`]` **[Final Priorities and Requirements-Rehabilitation Long-Term Training Program](https://www.indexdata.org/final-priorities-and-requirements-rehabilitation-long-term-training-program/)** — `2025-06-17` | `6 Pages`
 - `[`2025-11103`]` **[National Vocational Rehabilitation Technical Assistance Center](https://www.indexdata.org/national-vocational-rehabilitation-technical-assistance-center/)** — `2025-06-17` | `8 Pages`
 - `[`2025-09093`]` **[Proposed Priorities and Definitions-Secretary's Supplemental Priorities and Definitions on Evidence-Based Literacy, Education Choice, and Returning Education to the States](https://www.indexdata.org/proposed-priorities-and-definitions-secretarys-supplemental-priorities-and-definitions-on-evidence-based-literacy-education-choice-and-returning-education-to-the-states/)** — `2025-05-21` | `6 Pages`
-- `[`2025-08969`]` **[Proposed Waiver and Extension of the Project Period With Funding for Arts in Education National Program](https://www.indexdata.org/proposed-waiver-and-extension-of-the-project-period-with-funding-for-arts-in-education-national-program-2/)** — `2025-05-20` | `2 Pages`
 
 ### [Nuclear Regulatory Commission](https://www.indexdata.org/united-states/nuclear-regulatory-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/nuclear-regulatory-commission/](https://www.indexdata.org/united-states/nuclear-regulatory-commission/) | [RSS Feed](https://www.indexdata.org/united-states/nuclear-regulatory-commission/feed/)

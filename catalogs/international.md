@@ -4,9 +4,9 @@
 **Canonical Jurisdiction Archive Hub:** [https://www.indexdata.org/international/](https://www.indexdata.org/international/)  
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/international/feed/](https://www.indexdata.org/international/feed/)  
 **Governing Open-Government Framework:** *WB OA Policy / CC BY 3.0 IGO & CC BY 4.0*  
-**Total Indexed Dossiers in International:** `1,505` across `29` issuing authorities  
+**Total Indexed Dossiers in International:** `1,506` across `29` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](international-part-2.md)  
-**Last Automated Sync:** `2026-12-04 08:57 UTC`
+**Last Automated Sync:** `2026-12-04 09:58 UTC`
 
 ---
 
@@ -18,7 +18,7 @@
 - **[European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)** (`127` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/) | [Wikidata `Q899683`](https://www.wikidata.org/wiki/Q899683)
 - **[European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/)** (`123` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/feed/) | [Wikidata `Q806640`](https://www.wikidata.org/wiki/Q806640)
 - **[Organisation for Economic Co-operation and Development (OECD)](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/)** (`112` dossiers) — [Authority Archive](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/) | [RSS Feed](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/feed/) | [Wikidata `Q41550`](https://www.wikidata.org/wiki/Q41550)
-- **[European Court of Auditors (ECA)](https://www.indexdata.org/international/european-court-of-auditors-eca/)** (`85` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-court-of-auditors-eca/) | [RSS Feed](https://www.indexdata.org/international/european-court-of-auditors-eca/feed/) | [Wikidata `Q8919`](https://www.wikidata.org/wiki/Q8919)
+- **[European Court of Auditors (ECA)](https://www.indexdata.org/international/european-court-of-auditors-eca/)** (`86` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-court-of-auditors-eca/) | [RSS Feed](https://www.indexdata.org/international/european-court-of-auditors-eca/feed/) | [Wikidata `Q8919`](https://www.wikidata.org/wiki/Q8919)
 - **[European Insurance and Occupational Pensions Authority (EIOPA)](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/)** (`80` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/) | [RSS Feed](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/feed/) | [Wikidata `Q1377613`](https://www.wikidata.org/wiki/Q1377613)
 - **[European Banking Authority (EBA)](https://www.indexdata.org/international/european-banking-authority-eba/)** (`51` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-banking-authority-eba/) | [RSS Feed](https://www.indexdata.org/international/european-banking-authority-eba/feed/) | [Wikidata `Q1377610`](https://www.wikidata.org/wiki/Q1377610)
 - **[European Central Bank (ECB)](https://www.indexdata.org/international/european-central-bank-ecb/)** (`44` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-central-bank-ecb/) | [RSS Feed](https://www.indexdata.org/international/european-central-bank-ecb/feed/) | [Wikidata `Q8901`](https://www.wikidata.org/wiki/Q8901)
@@ -44,7 +44,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 1,505)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 1,506)
 
 ### [European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-securities-and-markets-authority-esma/](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/)
@@ -1225,6 +1225,7 @@ Canonical Authority Archive: [https://www.indexdata.org/international/organisati
 ### [European Court of Auditors (ECA)](https://www.indexdata.org/international/european-court-of-auditors-eca/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-court-of-auditors-eca/](https://www.indexdata.org/international/european-court-of-auditors-eca/) | [RSS Feed](https://www.indexdata.org/international/european-court-of-auditors-eca/feed/)
 
+- `[`ECA-SP-1122E1B1-1183`]` **[ECA Content Pages Documents — 2025 Ethics annual report](https://www.indexdata.org/eca-content-pages-documents-2025-ethics-annual-report/)** — `2026-12-04` | `8 Pages`
 - `[`ECA-CELLAR-0F39EBE1-EEC8-11F1-A9C0-01AA75ED71A1`]` **[EU budget decommitments : well-established procedures affected by inconsistent practices, delays and reporting weaknesses. Special report 32/2026](https://www.indexdata.org/eu-budget-decommitments-well-established-procedures-affected-by-inconsistent-practices-delays-and-reporting-weaknesses-special-report-32-2026/)** — `2026-12-02` | `60 Pages`
 - `[`ECA-CELLAR-4667469C-EE00-11F1-A9C0-01AA75ED71A1`]` **[2027+ work programme](https://www.indexdata.org/2027-work-programme/)** — `2026-12-01` | `22 Pages`
 - `[`ECA-CELLAR-3FA385AB-EAD9-11F1-B745-01AA75ED71A1`]` **[NGEU green bonds : aligned with market principles but controls of green expenditure not always sufficient. Special report 28/2026](https://www.indexdata.org/ngeu-green-bonds-aligned-with-market-principles-but-controls-of-green-expenditure-not-always-sufficient-special-report-28-2026/)** — `2026-11-27` | `55 Pages`
@@ -1570,14 +1571,6 @@ Canonical Authority Archive: [https://www.indexdata.org/international/food-and-a
 - `[`FAO-CE2574EN`]` **[CECAF - 24th Session of the Fishery Committee for the Eastern Central Atlantic - Proposed fisheries management advice sheets](https://www.indexdata.org/cecaf-24th-session-of-the-fishery-committee-for-the-eastern-central-atlantic-proposed-fisheries-management-advice-sheets/)** — `2026-11-17` | `21 Pages`
 - `[`FAO-CE2573EN`]` **[CECAF - 24th Session of the Fishery Committee for the Eastern Central Atlantic - Outcomes of the 10th Scientific Sub-Committee](https://www.indexdata.org/cecaf-24th-session-of-the-fishery-committee-for-the-eastern-central-atlantic-outcomes-of-the-10th-scientific-sub-committee/)** — `2026-11-16` | `29 Pages`
 
-### [International Labour Organization (ILO)](https://www.indexdata.org/international/international-labour-organization-ilo/)
-Canonical Authority Archive: [https://www.indexdata.org/international/international-labour-organization-ilo/](https://www.indexdata.org/international/international-labour-organization-ilo/) | [RSS Feed](https://www.indexdata.org/international/international-labour-organization-ilo/feed/)
-
-- `[`ILO-OA-10.4160-cip.2023.08.003`]` **[Validation Study for the Development of Vendor Business Schools in the Philippines](https://www.indexdata.org/validation-study-for-the-development-of-vendor-business-schools-in-the-philippines/)** — `2023-08-01` | `63 Pages`
-- `[`ILO-OAIRE-dedup_wf_002-cd092d07fb9fe2345784dac2e6a76861`]` **[Financial mechanisms for innovative social and solidarity economy ecosystems:The case of Quebec](https://www.indexdata.org/financial-mechanisms-for-innovative-social-and-solidarity-economy-ecosystemsthe-case-of-quebec/)** — `2021-11-25` | `50 Pages`
-- `[`ILO-OAIRE-dedup_wf_002-084dccc4a7aea97ee817d00ee640e415`]` **[The migrant pay gap::Understanding wage differences between migrants and nationals](https://www.indexdata.org/the-migrant-pay-gapunderstanding-wage-differences-between-migrants-and-nationals/)** — `2020-12-14` | `192 Pages`
-- `[`ILO-OAIRE-dedup_wf_002-e7123f0adc2228fd2a4f133081887f7b`]` **[The right to social security in the Constitution of the Republic of Poland](https://www.indexdata.org/the-right-to-social-security-in-the-constitution-of-the-republic-of-poland/)** — `2016-01-01` | `339 Pages`
-
 ### [Food and Agriculture Organization (FAO) — Codex Alimentarius Commission (CAC)](https://www.indexdata.org/international/food-and-agriculture-organization-fao-codex-alimentarius-commission-cac/)
 Canonical Authority Archive: [https://www.indexdata.org/international/food-and-agriculture-organization-fao-codex-alimentarius-commission-cac/](https://www.indexdata.org/international/food-and-agriculture-organization-fao-codex-alimentarius-commission-cac/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao-codex-alimentarius-commission-cac/feed/)
 
@@ -1605,6 +1598,13 @@ Canonical Authority Archive: [https://www.indexdata.org/international/food-and-a
 - `[`FAO-CE2676EN`]` **[SWIOFC circular 2026-01 - SWIOFC meeting calendar for the 2026–27 intersessional period](https://www.indexdata.org/swiofc-circular-2026-01-swiofc-meeting-calendar-for-the-2026-27-intersessional-period/)** — `2026-11-20` | `2 Pages`
 - `[`FAO-CE2346EN`]` **[SWIOFC - South West Indian Ocean Fisheries Commission - 14th session - Update on the recent activities and achievements of the EAF-Nansen Programme](https://www.indexdata.org/swiofc-south-west-indian-ocean-fisheries-commission-14th-session-update-on-the-recent-activities-and-achievements-of-the-eaf-nansen-programme/)** — `2026-11-05` | `13 Pages`
 - `[`FAO-CE2366EN`]` **[SWIOFC - South West Indian Ocean Fisheries Commission - 14th session - Proposal on a Survey on Fisheries Management Cycles of SWIOFC](https://www.indexdata.org/swiofc-south-west-indian-ocean-fisheries-commission-14th-session-proposal-on-a-survey-on-fisheries-management-cycles-of-swiofc/)** — `2026-11-03` | `7 Pages`
+
+### [International Labour Organization (ILO)](https://www.indexdata.org/international/international-labour-organization-ilo/)
+Canonical Authority Archive: [https://www.indexdata.org/international/international-labour-organization-ilo/](https://www.indexdata.org/international/international-labour-organization-ilo/) | [RSS Feed](https://www.indexdata.org/international/international-labour-organization-ilo/feed/)
+
+- `[`ILO-OA-10.4160-cip.2023.08.003`]` **[Validation Study for the Development of Vendor Business Schools in the Philippines](https://www.indexdata.org/validation-study-for-the-development-of-vendor-business-schools-in-the-philippines/)** — `2023-08-01` | `63 Pages`
+- `[`ILO-OAIRE-dedup_wf_002-cd092d07fb9fe2345784dac2e6a76861`]` **[Financial mechanisms for innovative social and solidarity economy ecosystems:The case of Quebec](https://www.indexdata.org/financial-mechanisms-for-innovative-social-and-solidarity-economy-ecosystemsthe-case-of-quebec/)** — `2021-11-25` | `50 Pages`
+- `[`ILO-OAIRE-dedup_wf_002-084dccc4a7aea97ee817d00ee640e415`]` **[The migrant pay gap::Understanding wage differences between migrants and nationals](https://www.indexdata.org/the-migrant-pay-gapunderstanding-wage-differences-between-migrants-and-nationals/)** — `2020-12-14` | `192 Pages`
 
 ### [World Bank — International Bank for Reconstruction and Development (IBRD)](https://www.indexdata.org/international/world-bank-international-bank-for-reconstruction-and-development-ibrd/)
 Canonical Authority Archive: [https://www.indexdata.org/international/world-bank-international-bank-for-reconstruction-and-development-ibrd/](https://www.indexdata.org/international/world-bank-international-bank-for-reconstruction-and-development-ibrd/) | [RSS Feed](https://www.indexdata.org/international/world-bank-international-bank-for-reconstruction-and-development-ibrd/feed/)

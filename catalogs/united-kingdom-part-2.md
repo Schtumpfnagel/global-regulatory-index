@@ -5,16 +5,16 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `3,693` across `111` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `3,698` across `111` issuing authorities  
 **Catalog Volumes:** [Part 1](united-kingdom.md) | **[Part 2 (Current)]** | [Part 3](united-kingdom-part-3.md)  
-**Last Automated Sync:** `2026-12-04 08:57 UTC`
+**Last Automated Sync:** `2026-12-04 09:58 UTC`
 
 ---
 
 ## Issuing Authorities in United Kingdom (111 Authorities)
 
 - **[HM Government Legislation](https://www.indexdata.org/united-kingdom/hm-government-legislation/)** (`501` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-government-legislation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government-legislation/feed/)
-- **[HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)** (`313` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
+- **[HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)** (`317` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
 - **[HM Treasury](https://www.indexdata.org/united-kingdom/hm-treasury/)** (`306` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-treasury/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-treasury/feed/)
 - **[Ministry of Housing, Communities and Local Government](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/)** (`212` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/feed/)
 - **[Department for Transport](https://www.indexdata.org/united-kingdom/department-for-transport/)** (`200` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-transport/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-transport/feed/)
@@ -47,8 +47,8 @@
 - **[Maritime and Coastguard Agency](https://www.indexdata.org/united-kingdom/maritime-and-coastguard-agency/)** (`15` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/maritime-and-coastguard-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/maritime-and-coastguard-agency/feed/)
 - **[Medicines and Healthcare products Regulatory Agency](https://www.indexdata.org/united-kingdom/medicines-and-healthcare-products-regulatory-agency/)** (`15` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/medicines-and-healthcare-products-regulatory-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/medicines-and-healthcare-products-regulatory-agency/feed/)
 - **[Natural England](https://www.indexdata.org/united-kingdom/natural-england/)** (`14` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/natural-england/) | [RSS Feed](https://www.indexdata.org/united-kingdom/natural-england/feed/)
+- **[Office for Product Safety and Standards](https://www.indexdata.org/united-kingdom/office-for-product-safety-and-standards/)** (`14` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/office-for-product-safety-and-standards/) | [RSS Feed](https://www.indexdata.org/united-kingdom/office-for-product-safety-and-standards/feed/)
 - **[HM Prison and Probation Service](https://www.indexdata.org/united-kingdom/hm-prison-and-probation-service/)** (`13` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-prison-and-probation-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-prison-and-probation-service/feed/)
-- **[Office for Product Safety and Standards](https://www.indexdata.org/united-kingdom/office-for-product-safety-and-standards/)** (`13` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/office-for-product-safety-and-standards/) | [RSS Feed](https://www.indexdata.org/united-kingdom/office-for-product-safety-and-standards/feed/)
 - **[Veterinary Medicines Directorate](https://www.indexdata.org/united-kingdom/veterinary-medicines-directorate/)** (`12` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/veterinary-medicines-directorate/) | [RSS Feed](https://www.indexdata.org/united-kingdom/veterinary-medicines-directorate/feed/)
 - **[Driver and Vehicle Standards Agency](https://www.indexdata.org/united-kingdom/driver-and-vehicle-standards-agency/)** (`11` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/driver-and-vehicle-standards-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/driver-and-vehicle-standards-agency/feed/)
 - **[HM Passport Office](https://www.indexdata.org/united-kingdom/hm-passport-office/)** (`11` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-passport-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-passport-office/feed/)
@@ -127,7 +127,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 3,693)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 3,698)
 
 ### [HM Government Legislation](https://www.indexdata.org/united-kingdom/hm-government-legislation/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-government-legislation/](https://www.indexdata.org/united-kingdom/hm-government-legislation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government-legislation/feed/)
@@ -648,9 +648,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-treasu
 - `[`UKSI-2025-128`]` **[The Naval, Military and Air Forces Etc. (Disablement and Death) Service Pensions (Amendment) Order 2025](https://www.indexdata.org/the-naval-military-and-air-forces-etc-disablement-and-death-service-pensions-amendment-order-2025/)** — `2025-02-05` | `16 Pages`
 - `[`UKSI-2025-127`]` **[The Excise Duties (Miscellaneous Amendments and Revocations) (Amendment) Regulations 2025](https://www.indexdata.org/the-excise-duties-miscellaneous-amendments-and-revocations-amendment-regulations-2025/)** — `2025-02-05` | `2 Pages`
 - `[`UKSI-2025-111`]` **[The Designation of Special Tax Sites (East Midlands Investment Zone) Regulations 2025](https://www.indexdata.org/the-designation-of-special-tax-sites-east-midlands-investment-zone-regulations-2025/)** — `2025-02-04` | `4 Pages`
-- `[`UKSI-2025-110`]` **[The Payment and Electronic Money Institution Insolvency (Scotland) (Amendment) Rules 2025](https://www.indexdata.org/the-payment-and-electronic-money-institution-insolvency-scotland-amendment-rules-2025/)** — `2025-02-03` | `4 Pages`
-- `[`UKSI-2025-103`]` **[The Pension Protection Fund and Occupational Pension Schemes (Levy Ceiling) Order 2025 (revoked)](https://www.indexdata.org/the-pension-protection-fund-and-occupational-pension-schemes-levy-ceiling-order-2025-revoked/)** — `2025-01-30` | `4 Pages`
-- `[`UKSI-2025-96`]` **[The Finance (No. 2) Act 2023, Part 2 (Alcohol Duty) (Appointed Day, Consequential Amendments and Modifications, Revocations, Savings and Transitional Arrangements) Regulations 2025](https://www.indexdata.org/the-finance-no-2-act-2023-part-2-alcohol-duty-appointed-day-consequential-amendments-and-modifications-revocations-savings-and-transitional-arrangements-regulations-2025/)** — `2025-01-29` | `16 Pages`
 
 ### [Department for Transport](https://www.indexdata.org/united-kingdom/department-for-transport/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-transport/](https://www.indexdata.org/united-kingdom/department-for-transport/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-transport/feed/)
@@ -1409,7 +1406,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 - `[`UKSI-2025-392`]` **[The East and North Hertfordshire National Health Service Trust (Establishment) (Amendment) Order 2025](https://www.indexdata.org/the-east-and-north-hertfordshire-national-health-service-trust-establishment-amendment-order-2025/)** — `2025-03-25` | `4 Pages`
 - `[`UKSI-2025-361`]` **[The Food and Feed (Regulated Products) (Amendment, Revocation, Consequential and Transitional Provision) Regulations 2025](https://www.indexdata.org/the-food-and-feed-regulated-products-amendment-revocation-consequential-and-transitional-provision-regulations-2025/)** — `2025-03-17` | `108 Pages`
 - `[`UKSI-2025-317`]` **[The Medicines (Products for Human Use) (Fees) (Amendment) Regulations 2025](https://www.indexdata.org/the-medicines-products-for-human-use-fees-amendment-regulations-2025/)** — `2025-03-11` | `16 Pages`
-- `[`UKSI-2025-102`]` **[The Official Controls (Amendment) Regulations 2025](https://www.indexdata.org/the-official-controls-amendment-regulations-2025/)** — `2025-01-30` | `24 Pages`
 
 ### [Department for Work and Pensions](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/feed/)
@@ -1510,7 +1506,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/ministry-
 - `[`UKSI-2025-466`]` **[The Civil Proceedings and Magistrates' Courts Fees (Amendment) Order 2025](https://www.indexdata.org/the-civil-proceedings-and-magistrates-courts-fees-amendment-order-2025/)** — `2025-04-07` | `4 Pages`
 - `[`UKSI-2025-351`]` **[The Court and Tribunal Fees (Miscellaneous Amendments) Order 2025](https://www.indexdata.org/the-court-and-tribunal-fees-miscellaneous-amendments-order-2025/)** — `2025-03-13` | `28 Pages`
 - `[`UKSI-2025-112`]` **[The Valuation Tribunal for England (Membership and Transitional Provisions) (Amendment) Regulations 2025](https://www.indexdata.org/the-valuation-tribunal-for-england-membership-and-transitional-provisions-amendment-regulations-2025/)** — `2025-02-04` | `2 Pages`
-- `[`UKSI-2025-106`]` **[The Civil Procedure (Amendment) Rules 2025](https://www.indexdata.org/the-civil-procedure-amendment-rules-2025/)** — `2025-01-30` | `16 Pages`
 
 ### [Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
@@ -1612,6 +1607,22 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/animal-an
 - `[`UK-DGOV-e769d17f-71f-b307f3b6-809`]` **[List of Type 2 (Long Journey) Authorised Transporters — Authorised Transporters April 2026](https://www.indexdata.org/list-of-type-2-long-journey-authorised-transporters-authorised-transporters-april-2026/)** — `2026-11-04` | `44 Pages`
 - `[`UK-DGOV-e769d17f-71f-a96a8b1e-ab3`]` **[List of Type 2 (Long Journey) Authorised Transporters — Authorised Transporters October 2023](https://www.indexdata.org/list-of-type-2-long-journey-authorised-transporters-authorised-transporters-october-2023/)** — `2026-11-04` | `40 Pages`
 
+### [HM Government](https://www.indexdata.org/united-kingdom/hm-government/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-government/](https://www.indexdata.org/united-kingdom/hm-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government/feed/)
+
+- `[`UK-GOV-44a6ef55-e643-49c3-b191-b0ac8f9eee88-25`]` **[Higher education mental health implementation taskforce — L&D for non-specialist staff](https://www.indexdata.org/higher-education-mental-health-implementation-taskforce-ld-for-non-specialist-staff/)** — `2026-11-05` | `2 Pages`
+- `[`UK-GOV-44a6ef55-e643-49c3-b191-b0ac8f9eee88-24`]` **[Higher education mental health implementation taskforce — Information Sharing](https://www.indexdata.org/higher-education-mental-health-implementation-taskforce-information-sharing/)** — `2026-11-05` | `7 Pages`
+- `[`UK-GOV-44a6ef55-e643-49c3-b191-b0ac8f9eee88-23`]` **[Higher education mental health implementation taskforce — Student Analytics Update](https://www.indexdata.org/higher-education-mental-health-implementation-taskforce-student-analytics-update/)** — `2026-11-05` | `3 Pages`
+- `[`UK-GOV-44a6ef55-e643-49c3-b191-b0ac8f9eee88-22`]` **[Higher education mental health implementation taskforce — HE-NHS Partnerships Update](https://www.indexdata.org/higher-education-mental-health-implementation-taskforce-he-nhs-partnerships-update/)** — `2026-11-05` | `2 Pages`
+- `[`UK-GOV-44a6ef55-e643-49c3-b191-b0ac8f9eee88-21`]` **[Higher education mental health implementation taskforce — HE-NHS Partnerships](https://www.indexdata.org/higher-education-mental-health-implementation-taskforce-he-nhs-partnerships/)** — `2026-11-05` | `5 Pages`
+- `[`UK-GOV-44a6ef55-e643-49c3-b191-b0ac8f9eee88-20`]` **[Higher education mental health implementation taskforce — UCAS Applications](https://www.indexdata.org/higher-education-mental-health-implementation-taskforce-ucas-applications/)** — `2026-11-05` | `3 Pages`
+- `[`UK-GOV-44a6ef55-e643-49c3-b191-b0ac8f9eee88-2`]` **[Higher education mental health implementation taskforce — 18 July 2023 meeting notes](https://www.indexdata.org/higher-education-mental-health-implementation-taskforce-18-july-2023-meeting-notes/)** — `2026-11-05` | `4 Pages`
+- `[`UK-GOV-99208b90-aada-43fa-b185-e10b66bfb79b-4`]` **[Animal Sentience Committee — Government response to the Animal Sentience Committee's Animals (Low Welfare Activities Abroad) Act report](https://www.indexdata.org/animal-sentience-committee-government-response-to-the-animal-sentience-committees-animals-low-welfare-activities-abroad-act-report/)** — `2026-11-03` | `5 Pages`
+- `[`UK-GOV-99208b90-aada-43fa-b185-e10b66bfb79b-3`]` **[Animal Sentience Committee — Government response to the Animal Sentience Committee's assessment of the Veterinary Medicines Regulations (2013) revisions](https://www.indexdata.org/animal-sentience-committee-government-response-to-the-animal-sentience-committees-assessment-of-the-veterinary-medicines-regulations-2013-revisions/)** — `2026-11-03` | `5 Pages`
+- `[`UK-GOV-99208b90-aada-43fa-b185-e10b66bfb79b-2`]` **[Animal Sentience Committee — register of members’ interests](https://www.indexdata.org/animal-sentience-committee-register-of-members-interests/)** — `2026-11-03` | `5 Pages`
+- `[`UK-GOV-99208b90-aada-43fa-b185-e10b66bfb79b-1`]` **[Animal Sentience Committee — Animal Sentience Committee’s terms of reference](https://www.indexdata.org/animal-sentience-committee-animal-sentience-committees-terms-of-reference/)** — `2026-11-03` | `24 Pages`
+- `[`UK-GOV-0690cc11-3ca3-481e-81e7-8d4df51fa6dd-5`]` **[National Maternity and Neonatal Taskforce — National Maternity and Neonatal Taskforce: September 2026 meeting note](https://www.indexdata.org/national-maternity-and-neonatal-taskforce-national-maternity-and-neonatal-taskforce-september-2026-meeting-note/)** — `2026-11-03` | `5 Pages`
+
 ### [Ministry of Defence](https://www.indexdata.org/united-kingdom/ministry-of-defence/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/ministry-of-defence/](https://www.indexdata.org/united-kingdom/ministry-of-defence/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-defence/feed/)
 
@@ -1653,17 +1664,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/rochdale-
 - `[`UK-DGOV-1ed5d69d-324-8b0ee362-0a1`]` **[Invitation to tender — Jan-Mar 2022 Invitation to Tender (pdf)](https://www.indexdata.org/invitation-to-tender-jan-mar-2022-invitation-to-tender-pdf/)** — `2026-11-05` | `2 Pages`
 - `[`UK-DGOV-1ed5d69d-324-78d5f123-700`]` **[Invitation to tender — Jan-Mar 2019 Invitation to Tender (pdf)](https://www.indexdata.org/invitation-to-tender-jan-mar-2019-invitation-to-tender-pdf/)** — `2026-11-05` | `2 Pages`
 - `[`UK-DGOV-1ed5d69d-324-645c7115-d65`]` **[Invitation to tender — Apr-Jun 2019 Invitation to Tender (pdf)](https://www.indexdata.org/invitation-to-tender-apr-jun-2019-invitation-to-tender-pdf/)** — `2026-11-05` | `2 Pages`
-
-### [HM Government](https://www.indexdata.org/united-kingdom/hm-government/)
-Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-government/](https://www.indexdata.org/united-kingdom/hm-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government/feed/)
-
-- `[`UK-GOV-44a6ef55-e643-49c3-b191-b0ac8f9eee88-20`]` **[Higher education mental health implementation taskforce — UCAS Applications](https://www.indexdata.org/higher-education-mental-health-implementation-taskforce-ucas-applications/)** — `2026-11-05` | `3 Pages`
-- `[`UK-GOV-44a6ef55-e643-49c3-b191-b0ac8f9eee88-2`]` **[Higher education mental health implementation taskforce — 18 July 2023 meeting notes](https://www.indexdata.org/higher-education-mental-health-implementation-taskforce-18-july-2023-meeting-notes/)** — `2026-11-05` | `4 Pages`
-- `[`UK-GOV-99208b90-aada-43fa-b185-e10b66bfb79b-4`]` **[Animal Sentience Committee — Government response to the Animal Sentience Committee's Animals (Low Welfare Activities Abroad) Act report](https://www.indexdata.org/animal-sentience-committee-government-response-to-the-animal-sentience-committees-animals-low-welfare-activities-abroad-act-report/)** — `2026-11-03` | `5 Pages`
-- `[`UK-GOV-99208b90-aada-43fa-b185-e10b66bfb79b-3`]` **[Animal Sentience Committee — Government response to the Animal Sentience Committee's assessment of the Veterinary Medicines Regulations (2013) revisions](https://www.indexdata.org/animal-sentience-committee-government-response-to-the-animal-sentience-committees-assessment-of-the-veterinary-medicines-regulations-2013-revisions/)** — `2026-11-03` | `5 Pages`
-- `[`UK-GOV-99208b90-aada-43fa-b185-e10b66bfb79b-2`]` **[Animal Sentience Committee — register of members’ interests](https://www.indexdata.org/animal-sentience-committee-register-of-members-interests/)** — `2026-11-03` | `5 Pages`
-- `[`UK-GOV-99208b90-aada-43fa-b185-e10b66bfb79b-1`]` **[Animal Sentience Committee — Animal Sentience Committee’s terms of reference](https://www.indexdata.org/animal-sentience-committee-animal-sentience-committees-terms-of-reference/)** — `2026-11-03` | `24 Pages`
-- `[`UK-GOV-0690cc11-3ca3-481e-81e7-8d4df51fa6dd-5`]` **[National Maternity and Neonatal Taskforce — National Maternity and Neonatal Taskforce: September 2026 meeting note](https://www.indexdata.org/national-maternity-and-neonatal-taskforce-national-maternity-and-neonatal-taskforce-september-2026-meeting-note/)** — `2026-11-03` | `5 Pages`
 
 ### [British Geological Survey](https://www.indexdata.org/united-kingdom/british-geological-survey/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/british-geological-survey/](https://www.indexdata.org/united-kingdom/british-geological-survey/) | [RSS Feed](https://www.indexdata.org/united-kingdom/british-geological-survey/feed/)
