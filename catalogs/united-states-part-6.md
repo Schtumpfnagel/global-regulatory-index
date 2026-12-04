@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `15,965` across `254` issuing authorities  
+**Total Indexed Dossiers in United States:** `15,966` across `254` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | **[Part 6 (Current)]** | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-04 11:26 UTC`
+**Last Automated Sync:** `2026-12-04 12:37 UTC`
 
 ---
 
@@ -38,7 +38,7 @@
 - **[Personnel Management Office](https://www.indexdata.org/united-states/personnel-management-office/)** (`114` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/personnel-management-office/) | [RSS Feed](https://www.indexdata.org/united-states/personnel-management-office/feed/)
 - **[Postal Service](https://www.indexdata.org/united-states/postal-service/)** (`106` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/postal-service/) | [RSS Feed](https://www.indexdata.org/united-states/postal-service/feed/)
 - **[Federal Railroad Administration](https://www.indexdata.org/united-states/federal-railroad-administration/)** (`104` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-railroad-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-railroad-administration/feed/)
-- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`103` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
+- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`104` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
 - **[Homeland Security Department](https://www.indexdata.org/united-states/homeland-security-department/)** (`102` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/homeland-security-department/) | [RSS Feed](https://www.indexdata.org/united-states/homeland-security-department/feed/)
 - **[Consumer Financial Protection Bureau](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/)** (`97` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/feed/)
 - **[Surface Mining Reclamation and Enforcement Office](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/)** (`90` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/) | [RSS Feed](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/feed/)
@@ -270,11 +270,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 7,501–9,000 of 15,965)
+## Indexed Statutory & Regulatory Dossiers (Records 7,501–9,000 of 15,966)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
 
+- `[`2025-08985`]` **[Accepted Means of Compliance (MOC); Airworthiness Standards: Normal Category Airplanes](https://www.indexdata.org/accepted-means-of-compliance-moc-airworthiness-standards-normal-category-airplanes/)** — `2025-05-20` | `11 Pages`
 - `[`2025-08973`]` **[Amendment of Domestic Very High Frequency Omnidirectional Range (VOR) Federal Airways V-7, V-35, V-157, V-159, and V-198; Eastern United States](https://www.indexdata.org/amendment-of-domestic-very-high-frequency-omnidirectional-range-vor-federal-airways-v-7-v-35-v-157-v-159-and-v-198-eastern-united-states/)** — `2025-05-20` | `3 Pages`
 - `[`2025-08934`]` **[Airworthiness Directives; Bombardier, Inc., Airplanes](https://www.indexdata.org/airworthiness-directives-bombardier-inc-airplanes-35/)** — `2025-05-20` | `3 Pages`
 - `[`2025-08796`]` **[Amendment of VOR Federal Airways V-161, V-163, and V-568; and Establishment of United States RNAV Route T-545 in the Vicinity of Three Rivers, TX](https://www.indexdata.org/amendment-of-vor-federal-airways-v-161-v-163-and-v-568-and-establishment-of-united-states-rnav-route-t-545-in-the-vicinity-of-three-rivers-tx/)** — `2025-05-19` | `3 Pages`
@@ -1630,18 +1631,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/drug-enfor
 - `[`2024-30798`]` **[Schedules of Controlled Substances: Placement of Seven Specific Fentanyl-Related Substances in Schedule I](https://www.indexdata.org/schedules-of-controlled-substances-placement-of-seven-specific-fentanyl-related-substances-in-schedule-i-2/)** — `2024-12-30` | `10 Pages`
 - `[`2024-30359`]` **[Schedules of Controlled Substances: Placement of 4-Chloromethcathinone in Schedule I](https://www.indexdata.org/schedules-of-controlled-substances-placement-of-4-chloromethcathinone-in-schedule-i-2/)** — `2024-12-30` | `9 Pages`
 
-### [Issuing Authority](https://www.indexdata.org/united-states/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/](https://www.indexdata.org/united-states/) | [RSS Feed](https://www.indexdata.org/united-states/feed/)
-
-- `[`GDI-419029`]` **[Endangered and Threatened Wildlife and Plants: Reclassification of Pillar Coral (Dendrogyra cylindrus) From Threatened to Endangered](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-reclassification-of-pillar-coral-dendrogyra-cylindrus-from-threatened-to-endangered-2/)** — `2024-12-17` | `2 Pages`
-- `[`GDI-419073`]` **[Removal of Racial and Ethnic Presumptions in Response to Court Ruling](https://www.indexdata.org/removal-of-racial-and-ethnic-presumptions-in-response-to-court-ruling/)** — `2024-12-16` | `2 Pages`
-- `[`GDI-419068`]` **[Disruptions to Communications; Improving 911 Reliability; Ensuring the Reliability and Resiliency of the 988 Suicide & Crisis Lifeline; Rules Concerning Disruptions to Communications; Implementation of the National Suicide Hotline Improvement Act of 2018](https://www.indexdata.org/disruptions-to-communications-improving-911-reliability-ensuring-the-reliability-and-resiliency-of-the-988-suicide-rules-concerning-disruptions-to-communications-implementation-o/)** — `2024-12-16` | `2 Pages`
-- `[`GDI-419063`]` **[Denial of Request for Attainment Date Extension, Finding of Failure To Attain, and Reclassification of an Area in Utah as Moderate for the 2015 Ozone National Ambient Air Quality Standards](https://www.indexdata.org/denial-of-request-for-attainment-date-extension-finding-of-failure-to-attain-and-reclassification-of-an-area-in-utah-as-moderate-for-the-2015-ozone-national-ambient-air-quality-standards/)** — `2024-12-16` | `2 Pages`
-- `[`GDI-419062`]` **[Commission's Organization and Program Management Regulations](https://www.indexdata.org/commissions-organization-and-program-management-regulations/)** — `2024-12-16` | `2 Pages`
-- `[`GDI-419148`]` **[Endangered and Threatened Wildlife and Plants; Designation of Critical Habitat for the Rayed Bean, Sheepnose, Snuffbox, and Spectaclecase Mussels](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-designation-of-critical-habitat-for-the-rayed-bean-sheepnose-snuffbox-and-spectaclecase-mussels-2/)** — `2024-12-13` | `2 Pages`
-- `[`GDI-419140`]` **[Establishing a 5G Fund for Rural America](https://www.indexdata.org/establishing-a-5g-fund-for-rural-america/)** — `2024-12-13` | `2 Pages`
-- `[`GDI-419136`]` **[30-Day Notification Requirement Prior To Termination of Lease for Nonpayment of Rent](https://www.indexdata.org/30-day-notification-requirement-prior-to-termination-of-lease-for-nonpayment-of-rent/)** — `2024-12-13` | `2 Pages`
-
 ### [Personnel Management Office](https://www.indexdata.org/united-states/personnel-management-office/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/personnel-management-office/](https://www.indexdata.org/united-states/personnel-management-office/) | [RSS Feed](https://www.indexdata.org/united-states/personnel-management-office/feed/)
 
@@ -1686,6 +1675,17 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/health-and
 - `[`2024-30568`]` **[Select Agent: Modified Junín Virus Vaccine Strain](https://www.indexdata.org/select-agent-modified-junin-virus-vaccine-strain/)** — `2024-12-26` | `2 Pages`
 - `[`2024-30311`]` **[Privacy Act; Implementation](https://www.indexdata.org/privacy-act-implementation-3/)** — `2024-12-23` | `4 Pages`
 - `[`2024-29583`]` **[Possession, Use, and Transfer of Select Agents and Toxins; Biennial Review of the List of Select Agents and Toxins](https://www.indexdata.org/possession-use-and-transfer-of-select-agents-and-toxins-biennial-review-of-the-list-of-select-agents-and-toxins/)** — `2024-12-17` | `12 Pages`
+
+### [Issuing Authority](https://www.indexdata.org/united-states/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/](https://www.indexdata.org/united-states/) | [RSS Feed](https://www.indexdata.org/united-states/feed/)
+
+- `[`GDI-419029`]` **[Endangered and Threatened Wildlife and Plants: Reclassification of Pillar Coral (Dendrogyra cylindrus) From Threatened to Endangered](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-reclassification-of-pillar-coral-dendrogyra-cylindrus-from-threatened-to-endangered-2/)** — `2024-12-17` | `2 Pages`
+- `[`GDI-419073`]` **[Removal of Racial and Ethnic Presumptions in Response to Court Ruling](https://www.indexdata.org/removal-of-racial-and-ethnic-presumptions-in-response-to-court-ruling/)** — `2024-12-16` | `2 Pages`
+- `[`GDI-419068`]` **[Disruptions to Communications; Improving 911 Reliability; Ensuring the Reliability and Resiliency of the 988 Suicide & Crisis Lifeline; Rules Concerning Disruptions to Communications; Implementation of the National Suicide Hotline Improvement Act of 2018](https://www.indexdata.org/disruptions-to-communications-improving-911-reliability-ensuring-the-reliability-and-resiliency-of-the-988-suicide-rules-concerning-disruptions-to-communications-implementation-o/)** — `2024-12-16` | `2 Pages`
+- `[`GDI-419063`]` **[Denial of Request for Attainment Date Extension, Finding of Failure To Attain, and Reclassification of an Area in Utah as Moderate for the 2015 Ozone National Ambient Air Quality Standards](https://www.indexdata.org/denial-of-request-for-attainment-date-extension-finding-of-failure-to-attain-and-reclassification-of-an-area-in-utah-as-moderate-for-the-2015-ozone-national-ambient-air-quality-standards/)** — `2024-12-16` | `2 Pages`
+- `[`GDI-419062`]` **[Commission's Organization and Program Management Regulations](https://www.indexdata.org/commissions-organization-and-program-management-regulations/)** — `2024-12-16` | `2 Pages`
+- `[`GDI-419148`]` **[Endangered and Threatened Wildlife and Plants; Designation of Critical Habitat for the Rayed Bean, Sheepnose, Snuffbox, and Spectaclecase Mussels](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-designation-of-critical-habitat-for-the-rayed-bean-sheepnose-snuffbox-and-spectaclecase-mussels-2/)** — `2024-12-13` | `2 Pages`
+- `[`GDI-419140`]` **[Establishing a 5G Fund for Rural America](https://www.indexdata.org/establishing-a-5g-fund-for-rural-america/)** — `2024-12-13` | `2 Pages`
 
 ### [Justice Department](https://www.indexdata.org/united-states/justice-department/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/justice-department/](https://www.indexdata.org/united-states/justice-department/) | [RSS Feed](https://www.indexdata.org/united-states/justice-department/feed/)

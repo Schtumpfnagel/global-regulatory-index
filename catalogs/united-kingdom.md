@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `3,712` across `111` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `3,720` across `111` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-kingdom-part-2.md) | [Part 3](united-kingdom-part-3.md)  
-**Last Automated Sync:** `2026-12-04 11:26 UTC`
+**Last Automated Sync:** `2026-12-04 12:37 UTC`
 
 ---
 
@@ -18,10 +18,10 @@
 - **[HM Treasury](https://www.indexdata.org/united-kingdom/hm-treasury/)** (`306` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-treasury/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-treasury/feed/)
 - **[Ministry of Housing, Communities and Local Government](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/)** (`212` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/feed/)
 - **[Department for Transport](https://www.indexdata.org/united-kingdom/department-for-transport/)** (`200` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-transport/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-transport/feed/)
+- **[Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)** (`166` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
 - **[Department for Education](https://www.indexdata.org/united-kingdom/department-for-education/)** (`166` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-education/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-education/feed/)
-- **[Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)** (`159` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
 - **[Home Office](https://www.indexdata.org/united-kingdom/home-office/)** (`152` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/home-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/home-office/feed/)
-- **[Department for Environment, Food and Rural Affairs](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/)** (`146` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/feed/)
+- **[Department for Environment, Food and Rural Affairs](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/)** (`147` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/feed/)
 - **[Department for Energy Security and Net Zero](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/)** (`133` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/feed/)
 - **[Department for Business and Trade](https://www.indexdata.org/united-kingdom/department-for-business-and-trade/)** (`119` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-business-and-trade/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-business-and-trade/feed/)
 - **[Department of Health and Social Care](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/)** (`103` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/feed/)
@@ -127,7 +127,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 3,712)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 3,720)
 
 ### [HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
@@ -433,13 +433,17 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts
 - `[`UK-GOV-8ec49f27-f890-4931-8fa2-26cebeb50dfc-1`]` **[Ms J A Summers v BRJ Support Services: 2601005/2025 — Ms J A Summers v BRJ Support Services: 2601005/2025 - Judgment](https://www.indexdata.org/ms-j-a-summers-v-brj-support-services-2601005-2025-ms-j-a-summers-v-brj-support-services-2601005-2025-judgment/)** — `2026-11-05` | `2 Pages`
 - `[`UK-GOV-8e085bb5-15f6-479d-8dac-b901c78e3cd7-1`]` **[Ms A Fitzgerald v Carpenters Insurance Services Ltd: 6005357/2025 — Ms A Fitzgerald v Carpenters Insurance Services Ltd: 6005357/2025 - Judgment](https://www.indexdata.org/ms-a-fitzgerald-v-carpenters-insurance-services-ltd-6005357-2025-ms-a-fitzgerald-v-carpenters-insurance-services-ltd-6005357-2025-judgment/)** — `2026-11-05` | `2 Pages`
 - `[`UK-GOV-81224fc2-c9d2-4f81-ae1b-2df1fe2c5439-1`]` **[Mr J Knowles and Mr O Woodburn v United Utilities Water Ltd: 2404361/2025 and Others — Mr J Knowles and Mr O Woodburn v United Utilities Water Ltd: 2404361/2025 and Others - Strike Out](https://www.indexdata.org/mr-j-knowles-and-mr-o-woodburn-v-united-utilities-water-ltd-2404361-2025-and-others-mr-j-knowles-and-mr-o-woodburn-v-united-utilities-water-ltd-2404361-2025-and-others-strike-out/)** — `2026-11-05` | `2 Pages`
-- `[`UK-GOV-7816f38b-1ffe-42e3-a788-aa963a1d3161-1`]` **[Apartment 101 Burford Wharf, 3 Cam Road, Stratford, London, E15 2SL: LON/00BB/MRA/2026/0242 — E15 2SL_LON/00BB/MRA/2026/0242_Decision](https://www.indexdata.org/apartment-101-burford-wharf-3-cam-road-stratford-london-e15-2sl-lon-00bb-mra-2026-0242-e15-2sl_lon-00bb-mra-2026-0242_decision/)** — `2026-11-05` | `5 Pages`
-- `[`UK-GOV-7607c0d4-25ad-4f10-a2f7-9a5fb257a2b9-2`]` **[Mrs S Dickinson v Sally Salon Services Ltd: 8003047/2025 — Mrs S Dickinson v Sally Salon Services Ltd: 8003047/2025 - Reconsideration](https://www.indexdata.org/mrs-s-dickinson-v-sally-salon-services-ltd-8003047-2025-mrs-s-dickinson-v-sally-salon-services-ltd-8003047-2025-reconsideration/)** — `2026-11-05` | `5 Pages`
-- `[`UK-GOV-7607c0d4-25ad-4f10-a2f7-9a5fb257a2b9-1`]` **[Mrs S Dickinson v Sally Salon Services Ltd: 8003047/2025 — Mrs S Dickinson v Sally Salon Services Ltd: 8003047/2025 - Preliminary](https://www.indexdata.org/mrs-s-dickinson-v-sally-salon-services-ltd-8003047-2025-mrs-s-dickinson-v-sally-salon-services-ltd-8003047-2025-preliminary/)** — `2026-11-05` | `9 Pages`
 
 ### [Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
 
+- `[`UK-JUD-134150`]` **[Courts and Tribunals Judiciary: GB News v OFCOM – Press Summary](https://www.indexdata.org/courts-and-tribunals-judiciary-gb-news-v-ofcom-press-summary/)** — `2026-12-04` | `2 Pages`
+- `[`UK-JUD-134148`]` **[Courts and Tribunals Judiciary: GB News v OFCOM](https://www.indexdata.org/courts-and-tribunals-judiciary-gb-news-v-ofcom/)** — `2026-12-04` | `34 Pages`
+- `[`UK-JUD-134137`]` **[Courts and Tribunals Judiciary: Nicole Sinnott- Prevention of Future Deaths Report- 2026-0484](https://www.indexdata.org/courts-and-tribunals-judiciary-nicole-sinnott-prevention-of-future-deaths-report-2026-0484/)** — `2026-12-04` | `5 Pages`
+- `[`UK-JUD-134136`]` **[Courts and Tribunals Judiciary: 2026-0484- Response from NHS England](https://www.indexdata.org/courts-and-tribunals-judiciary-2026-0484-response-from-nhs-england/)** — `2026-12-04` | `2 Pages`
+- `[`UK-JUD-134135`]` **[Courts and Tribunals Judiciary: 2026-0484- Response from Department of Health & Social Care](https://www.indexdata.org/courts-and-tribunals-judiciary-2026-0484-response-from-department-of-health-social-care/)** — `2026-12-04` | `3 Pages`
+- `[`UK-JUD-134134`]` **[Courts and Tribunals Judiciary: Neil Pentland – Prevention of future death report- 2026-0503](https://www.indexdata.org/courts-and-tribunals-judiciary-neil-pentland-prevention-of-future-death-report-2026-0503/)** — `2026-12-04` | `4 Pages`
+- `[`UK-JUD-134131`]` **[Courts and Tribunals Judiciary: National Crime Agency -v- Abdukadyr Khabibula and others – Order](https://www.indexdata.org/courts-and-tribunals-judiciary-national-crime-agency-v-abdukadyr-khabibula-and-others-order/)** — `2026-12-04` | `17 Pages`
 - `[`UK-JUD-134118`]` **[Courts and Tribunals Judiciary: Crowborough Shield Community Interest Company -v- Secretary of State for the Home – Press Summary](https://www.indexdata.org/courts-and-tribunals-judiciary-crowborough-shield-community-interest-company-v-secretary-of-state-for-the-home-press-summary/)** — `2026-12-04` | `2 Pages`
 - `[`UK-JUD-134117`]` **[Courts and Tribunals Judiciary: Crowborough Shield Community Interest Company -v- Secretary of State for the Home](https://www.indexdata.org/courts-and-tribunals-judiciary-crowborough-shield-community-interest-company-v-secretary-of-state-for-the-home/)** — `2026-12-04` | `58 Pages`
 - `[`UK-JUD-134096`]` **[Courts and Tribunals Judiciary: Shell v PUS 3](https://www.indexdata.org/courts-and-tribunals-judiciary-shell-v-pus-3/)** — `2026-12-03` | `13 Pages`
@@ -675,8 +679,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/traffic-c
 - `[`UK-GOV-5e323d3e-7631-11e4-a3cb-005056011aef-7`]` **[Goods vehicle applications and decisions for the West Midlands — AD - 3191 16 February 2026 (objection deadline 09 March 2026)](https://www.indexdata.org/goods-vehicle-applications-and-decisions-for-the-west-midlands-ad-3191-16-february-2026-objection-deadline-09-march-2026/)** — `2026-11-09` | `30 Pages`
 - `[`UK-GOV-5e323d3e-7631-11e4-a3cb-005056011aef-6`]` **[Goods vehicle applications and decisions for the West Midlands — AD - 3190 09 February 2026 (objection deadline 02 March 2026)](https://www.indexdata.org/goods-vehicle-applications-and-decisions-for-the-west-midlands-ad-3190-09-february-2026-objection-deadline-02-march-2026/)** — `2026-11-09` | `24 Pages`
 - `[`UK-GOV-5e323d3e-7631-11e4-a3cb-005056011aef-5`]` **[Goods vehicle applications and decisions for the West Midlands — AD - 3189 02 February 2026 (objection deadline 23 February 2026)](https://www.indexdata.org/goods-vehicle-applications-and-decisions-for-the-west-midlands-ad-3189-02-february-2026-objection-deadline-23-february-2026/)** — `2026-11-09` | `22 Pages`
-- `[`UK-GOV-5e324822-7631-11e4-a3cb-005056011aef-9`]` **[PSV notices and proceedings for the west of England — NP - 3053 26 February 2026 (objection deadline 19 March 2026)](https://www.indexdata.org/psv-notices-and-proceedings-for-the-west-of-england-np-3053-26-february-2026-objection-deadline-19-march-2026/)** — `2026-11-05` | `16 Pages`
-- `[`UK-GOV-5e324822-7631-11e4-a3cb-005056011aef-8`]` **[PSV notices and proceedings for the west of England — NP - 3052 19 February 2026 (objection deadline 12 March 2026)](https://www.indexdata.org/psv-notices-and-proceedings-for-the-west-of-england-np-3052-19-february-2026-objection-deadline-12-march-2026/)** — `2026-11-05` | `17 Pages`
 
 ### [Environment Agency](https://www.indexdata.org/united-kingdom/environment-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/environment-agency/](https://www.indexdata.org/united-kingdom/environment-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/environment-agency/feed/)
@@ -913,7 +915,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 - `[`UK-GOV-d0256735-ad1f-4804-8b28-96e8cbd532f4-1`]` **[Bird flu: near Dersingham, King’s Lynn and West Norfolk, Norfolk (AIV 2026/26) — Download the declaration of an avian influenza protection zone and surveillance zone (PDF)](https://www.indexdata.org/bird-flu-near-dersingham-kings-lynn-and-west-norfolk-norfolk-aiv-2026-26-download-the-declaration-of-an-avian-influenza-protection-zone-and-surveillance-zone-pdf/)** — `2026-11-09` | `16 Pages`
 - `[`UK-GOV-60e72778-b172-43c2-b873-429e3f8c28de-1`]` **[Bird flu: near Garstang, Wyre, Lancashire (AIV 2026/24) — Download the declaration of an avian influenza protection zone and surveillance zone (PDF)](https://www.indexdata.org/bird-flu-near-garstang-wyre-lancashire-aiv-2026-24-download-the-declaration-of-an-avian-influenza-protection-zone-and-surveillance-zone-pdf/)** — `2026-11-07` | `16 Pages`
 - `[`UK-GOV-53fcc963-e8b6-4828-a645-d8929938c877-1`]` **[Bird flu: near Pocklington, East Riding of Yorkshire, East Riding of Yorkshire (AIV 2026/25) — Download the declaration of an avian influenza protection zone and surveillance zone (PDF)](https://www.indexdata.org/bird-flu-near-pocklington-east-riding-of-yorkshire-east-riding-of-yorkshire-aiv-2026-25-download-the-declaration-of-an-avian-influenza-protection-zone-and-surveillance-zone-pdf/)** — `2026-11-07` | `16 Pages`
-- `[`UK-GOV-581ddc88-0573-486e-813d-723fbf9f743c-1`]` **[Bovine TB control strategy for England](https://www.indexdata.org/bovine-tb-control-strategy-for-england/)** — `2026-11-05` | `55 Pages`
 
 ### [Marine Management Organisation](https://www.indexdata.org/united-kingdom/marine-management-organisation/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/marine-management-organisation/](https://www.indexdata.org/united-kingdom/marine-management-organisation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/marine-management-organisation/feed/)
@@ -1223,6 +1224,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/natural-h
 ### [Department for Environment, Food and Rural Affairs](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/feed/)
 
+- `[`UKSI-2026-1270`]` **[The Marine Licensing (Notices Appeals) (Amendment) Regulations 2026](https://www.indexdata.org/the-marine-licensing-notices-appeals-amendment-regulations-2026/)** — `2026-12-02` | `2 Pages`
 - `[`UKSI-2026-1267`]` **[The Common Organisation of the Markets in Agricultural Products (Marketing Standards and Organic Products) (Transitional Provisions) (Amendment) Regulations 2026](https://www.indexdata.org/the-common-organisation-of-the-markets-in-agricultural-products-marketing-standards-and-organic-products-transitional-provisions-amendment-regulations-2026/)** — `2026-12-02` | `8 Pages`
 - `[`UKSI-2026-1259`]` **[The Official Controls (Extension of Transitional Periods) (Amendment) Regulations 2026](https://www.indexdata.org/the-official-controls-extension-of-transitional-periods-amendment-regulations-2026/)** — `2026-11-30` | `4 Pages`
 - `[`UKSI-2026-1257`]` **[The Persistent Organic Pollutants (Amendment) Regulations 2026](https://www.indexdata.org/the-persistent-organic-pollutants-amendment-regulations-2026/)** — `2026-11-27` | `9 Pages`
@@ -1561,21 +1563,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-passpo
 - `[`UK-GOV-5e16d17e-7631-11e4-a3cb-005056011aef-1`]` **[Application form to correct details on a death registration](https://www.indexdata.org/application-form-to-correct-details-on-a-death-registration/)** — `2026-11-09` | `4 Pages`
 - `[`UK-GOV-5e16d134-7631-11e4-a3cb-005056011aef-1`]` **[Application form to remove the wrong father's details from a birth registration](https://www.indexdata.org/application-form-to-remove-the-wrong-fathers-details-from-a-birth-registration/)** — `2026-11-09` | `4 Pages`
 
-### [Intellectual Property Office](https://www.indexdata.org/united-kingdom/intellectual-property-office/)
-Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/intellectual-property-office/](https://www.indexdata.org/united-kingdom/intellectual-property-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/intellectual-property-office/feed/)
-
-- `[`UK-GOV-a97b6cb7-f92e-4036-b56d-e8c67ed6dd0b-8`]` **[Requests for opinions: 2026 — Opinion 08/26](https://www.indexdata.org/requests-for-opinions-2026-opinion-08-26/)** — `2026-12-01` | `9 Pages`
-- `[`UK-GOV-a97b6cb7-f92e-4036-b56d-e8c67ed6dd0b-7`]` **[Requests for opinions: 2026 — Opinion 07/26](https://www.indexdata.org/requests-for-opinions-2026-opinion-07-26/)** — `2026-12-01` | `20 Pages`
-- `[`UK-GOV-a97b6cb7-f92e-4036-b56d-e8c67ed6dd0b-6`]` **[Requests for opinions: 2026 — Opinion 06/26](https://www.indexdata.org/requests-for-opinions-2026-opinion-06-26/)** — `2026-12-01` | `11 Pages`
-- `[`UK-GOV-a97b6cb7-f92e-4036-b56d-e8c67ed6dd0b-5`]` **[Requests for opinions: 2026 — Opinion 05/26](https://www.indexdata.org/requests-for-opinions-2026-opinion-05-26/)** — `2026-12-01` | `11 Pages`
-- `[`UK-GOV-a97b6cb7-f92e-4036-b56d-e8c67ed6dd0b-9`]` **[Requests for opinions: 2026 — Opinion 09/26](https://www.indexdata.org/requests-for-opinions-2026-opinion-09-26/)** — `2026-11-18` | `8 Pages`
-- `[`UK-GOV-8c09ce97-46db-4590-a1e1-3c0ccc5075be-1`]` **[Trade marks: standard opposition — Statement of use](https://www.indexdata.org/trade-marks-standard-opposition-statement-of-use/)** — `2026-11-18` | `3 Pages`
-- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-99`]` **[Requests to amend a patent after grant — GB2513461](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-gb2513461/)** — `2026-11-16` | `4 Pages`
-- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-96`]` **[Requests to amend a patent after grant — EP1422218](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-ep1422218/)** — `2026-11-16` | `3 Pages`
-- `[`UK-GOV-b3cb0f77-91ef-4879-aa5d-e968be5abb9b-1`]` **[Design hearing decision: O/0992/26](https://www.indexdata.org/design-hearing-decision-o-0992-26/)** — `2026-11-11` | `35 Pages`
-- `[`UK-GOV-5f503267-7631-11e4-a3cb-005056011aef-1`]` **[Renewal of design registration — Renewal of design registration (Designs Form DF9A)](https://www.indexdata.org/renewal-of-design-registration-renewal-of-design-registration-designs-form-df9a/)** — `2026-11-05` | `4 Pages`
-- `[`UK-GOV-5f4f1e44-7631-11e4-a3cb-005056011aef-1`]` **[Renewal of trade mark registration — Renewal of trade mark registration (Form TM11)](https://www.indexdata.org/renewal-of-trade-mark-registration-renewal-of-trade-mark-registration-form-tm11/)** — `2026-11-05` | `4 Pages`
-
 ### [Department for Energy Security and Net Zero](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/feed/)
 
@@ -1617,6 +1604,19 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/nhs-engla
 - `[`UK-GOV-fa0d7da0-d7b6-460b-814b-5d0fd314dcd6-2`]` **[Cervical screening: colposcopy — Cervical screening: having a colposcopy (Arabic)](https://www.indexdata.org/cervical-screening-colposcopy-cervical-screening-having-a-colposcopy-arabic/)** — `2026-11-13` | `12 Pages`
 - `[`UK-GOV-fa0d7da0-d7b6-460b-814b-5d0fd314dcd6-11`]` **[Cervical screening: colposcopy — Cervical screening: having a colposcopy (Urdu)](https://www.indexdata.org/cervical-screening-colposcopy-cervical-screening-having-a-colposcopy-urdu/)** — `2026-11-13` | `12 Pages`
 - `[`UK-GOV-fa0d7da0-d7b6-460b-814b-5d0fd314dcd6-10`]` **[Cervical screening: colposcopy — Cervical screening: having a colposcopy (Punjabi)](https://www.indexdata.org/cervical-screening-colposcopy-cervical-screening-having-a-colposcopy-punjabi/)** — `2026-11-13` | `12 Pages`
+
+### [Intellectual Property Office](https://www.indexdata.org/united-kingdom/intellectual-property-office/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/intellectual-property-office/](https://www.indexdata.org/united-kingdom/intellectual-property-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/intellectual-property-office/feed/)
+
+- `[`UK-GOV-a97b6cb7-f92e-4036-b56d-e8c67ed6dd0b-8`]` **[Requests for opinions: 2026 — Opinion 08/26](https://www.indexdata.org/requests-for-opinions-2026-opinion-08-26/)** — `2026-12-01` | `9 Pages`
+- `[`UK-GOV-a97b6cb7-f92e-4036-b56d-e8c67ed6dd0b-7`]` **[Requests for opinions: 2026 — Opinion 07/26](https://www.indexdata.org/requests-for-opinions-2026-opinion-07-26/)** — `2026-12-01` | `20 Pages`
+- `[`UK-GOV-a97b6cb7-f92e-4036-b56d-e8c67ed6dd0b-6`]` **[Requests for opinions: 2026 — Opinion 06/26](https://www.indexdata.org/requests-for-opinions-2026-opinion-06-26/)** — `2026-12-01` | `11 Pages`
+- `[`UK-GOV-a97b6cb7-f92e-4036-b56d-e8c67ed6dd0b-5`]` **[Requests for opinions: 2026 — Opinion 05/26](https://www.indexdata.org/requests-for-opinions-2026-opinion-05-26/)** — `2026-12-01` | `11 Pages`
+- `[`UK-GOV-a97b6cb7-f92e-4036-b56d-e8c67ed6dd0b-9`]` **[Requests for opinions: 2026 — Opinion 09/26](https://www.indexdata.org/requests-for-opinions-2026-opinion-09-26/)** — `2026-11-18` | `8 Pages`
+- `[`UK-GOV-8c09ce97-46db-4590-a1e1-3c0ccc5075be-1`]` **[Trade marks: standard opposition — Statement of use](https://www.indexdata.org/trade-marks-standard-opposition-statement-of-use/)** — `2026-11-18` | `3 Pages`
+- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-99`]` **[Requests to amend a patent after grant — GB2513461](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-gb2513461/)** — `2026-11-16` | `4 Pages`
+- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-96`]` **[Requests to amend a patent after grant — EP1422218](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-ep1422218/)** — `2026-11-16` | `3 Pages`
+- `[`UK-GOV-b3cb0f77-91ef-4879-aa5d-e968be5abb9b-1`]` **[Design hearing decision: O/0992/26](https://www.indexdata.org/design-hearing-decision-o-0992-26/)** — `2026-11-11` | `35 Pages`
 
 ### [Planning Inspectorate](https://www.indexdata.org/united-kingdom/planning-inspectorate/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/planning-inspectorate/](https://www.indexdata.org/united-kingdom/planning-inspectorate/) | [RSS Feed](https://www.indexdata.org/united-kingdom/planning-inspectorate/feed/)
