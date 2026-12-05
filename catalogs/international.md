@@ -4,9 +4,9 @@
 **Canonical Jurisdiction Archive Hub:** [https://www.indexdata.org/international/](https://www.indexdata.org/international/)  
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/international/feed/](https://www.indexdata.org/international/feed/)  
 **Governing Open-Government Framework:** *WB OA Policy / CC BY 3.0 IGO & CC BY 4.0*  
-**Total Indexed Dossiers in International:** `1,532` across `29` issuing authorities  
+**Total Indexed Dossiers in International:** `1,535` across `29` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](international-part-2.md)  
-**Last Automated Sync:** `2026-12-05 16:01 UTC`
+**Last Automated Sync:** `2026-12-05 17:02 UTC`
 
 ---
 
@@ -15,8 +15,8 @@
 - **[European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)** (`293` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/) | [Wikidata `Q1377617`](https://www.wikidata.org/wiki/Q1377617)
 - **[Food and Agriculture Organization (FAO)](https://www.indexdata.org/international/food-and-agriculture-organization-fao/)** (`256` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao/feed/) | [Wikidata `Q82151`](https://www.wikidata.org/wiki/Q82151)
 - **[World Bank](https://www.indexdata.org/international/world-bank/)** (`255` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/) | [Wikidata `Q7164`](https://www.wikidata.org/wiki/Q7164)
-- **[European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)** (`133` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/) | [Wikidata `Q899683`](https://www.wikidata.org/wiki/Q899683)
-- **[European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/)** (`123` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/feed/) | [Wikidata `Q806640`](https://www.wikidata.org/wiki/Q806640)
+- **[European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)** (`134` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/) | [Wikidata `Q899683`](https://www.wikidata.org/wiki/Q899683)
+- **[European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/)** (`125` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/feed/) | [Wikidata `Q806640`](https://www.wikidata.org/wiki/Q806640)
 - **[Organisation for Economic Co-operation and Development (OECD)](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/)** (`112` dossiers) — [Authority Archive](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/) | [RSS Feed](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/feed/) | [Wikidata `Q41550`](https://www.wikidata.org/wiki/Q41550)
 - **[European Court of Auditors (ECA)](https://www.indexdata.org/international/european-court-of-auditors-eca/)** (`86` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-court-of-auditors-eca/) | [RSS Feed](https://www.indexdata.org/international/european-court-of-auditors-eca/feed/) | [Wikidata `Q8919`](https://www.wikidata.org/wiki/Q8919)
 - **[European Insurance and Occupational Pensions Authority (EIOPA)](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/)** (`85` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/) | [RSS Feed](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/feed/) | [Wikidata `Q1377613`](https://www.wikidata.org/wiki/Q1377613)
@@ -44,7 +44,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 1,532)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 1,535)
 
 ### [European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-securities-and-markets-authority-esma/](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/)
@@ -860,11 +860,12 @@ Canonical Authority Archive: [https://www.indexdata.org/international/world-bank
 - `[`WB-OA-W4285406529`]` **[Informal Microenterprises in Senegal: Performance Outcomes and Possible Avenues to Boost Productivity and Jobs](https://www.indexdata.org/informal-microenterprises-in-senegal-performance-outcomes-and-possible-avenues-to-boost-productivity-and-jobs/)** — `2022-06-29` | `41 Pages`
 - `[`WB-OA-W4285407383`]` **[Corporate Debt and Stock Returns: Evidence from U.S. Firms during the 2020 Oil Crash](https://www.indexdata.org/corporate-debt-and-stock-returns-evidence-from-u-s-firms-during-the-2020-oil-crash/)** — `2022-06-13` | `24 Pages`
 - `[`WB-OKR-10986-38557`]` **[FY 2021 Paraguay Country Opinion Survey Report](https://www.indexdata.org/fy-2021-paraguay-country-opinion-survey-report/)** — `2022-04-01` | `88 Pages`
-- `[`WB-OA-W3198388132`]` **[Spatial Heterogeneity of COVID-19 Impacts on Urban Household Incomes: Between- and Within-City Evidence from Two African Countries](https://www.indexdata.org/spatial-heterogeneity-of-covid-19-impacts-on-urban-household-incomes-between-and-within-city-evidence-from-two-african-countries/)** — `2021-08-01` | `36 Pages`
 
 ### [European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/feed/)
 
+- `[`ECDC-OA-W7242628320`]` **[Investigation of a tularaemia outbreak linked to environmental exposure during an outdoor sports event in Ås, Norway, September 2025](https://www.indexdata.org/investigation-of-a-tularaemia-outbreak-linked-to-environmental-exposure-during-an-outdoor-sports-event-in-as-norway-september-2025/)** — `2026-12-03` | `13 Pages`
+- `[`ECDC-OA-W7242433790`]` **[Generative AI for structured epidemiological information extraction: Comparing in-context learning and fine-tuning approaches](https://www.indexdata.org/generative-ai-for-structured-epidemiological-information-extraction-comparing-in-context-learning-and-fine-tuning-approaches/)** — `2026-12-03` | `29 Pages`
 - `[`ECDC-OA-W7242333495`]` **[Diverging trends in cervical and thoracolumbar spinal cord injuries in Germany: projections to 2050](https://www.indexdata.org/diverging-trends-in-cervical-and-thoracolumbar-spinal-cord-injuries-in-germany-projections-to-2050/)** — `2026-12-02` | `9 Pages`
 - `[`ECDC-DOC-HEPATITIS-B-ANNUAL-EPIDEMIOLOGICAL-REPORT-2025`]` **[Hepatitis B - Annual Epidemiological Report for 2025](https://www.indexdata.org/hepatitis-b-annual-epidemiological-report-for-2025/)** — `2026-12-02` | `10 Pages`
 - `[`ECDC-DOC-GUIDELINES-PREVENTION-TREPONEMA-PALLIDUM-TRANSMI`]` **[Guidelines on the prevention of Treponema pallidum transmission through substances of human origin](https://www.indexdata.org/guidelines-on-the-prevention-of-treponema-pallidum-transmission-through-substances-of-human-origin/)** — `2026-12-01` | `54 Pages`
@@ -1392,7 +1393,6 @@ Canonical Authority Archive: [https://www.indexdata.org/international/european-i
 - `[`EIOPA-CELLAR-F256730D-20D4-11EC-BD8E-01AA75ED71A1`]` **[The benefits of the legal entity identifier for monitoring systemic risk.](https://www.indexdata.org/the-benefits-of-the-legal-entity-identifier-for-monitoring-systemic-risk/)** — `2021-09-28` | `39 Pages`
 - `[`EIOPA-CELLAR-72DF2502-19BE-11EC-B4FE-01AA75ED71A1`]` **[Criteria for the independence of supervisory authorities.](https://www.indexdata.org/criteria-for-the-independence-of-supervisory-authorities/)** — `2021-09-17` | `16 Pages`
 - `[`EIOPA-CELLAR-DEE29F5E-00E4-11EC-8F47-01AA75ED71A1`]` **[Follow-up report on peer review of key functions : supervisory practices and application in assessing key functions.](https://www.indexdata.org/follow-up-report-on-peer-review-of-key-functions-supervisory-practices-and-application-in-assessing-key-functions/)** — `2021-08-16` | `48 Pages`
-- `[`EIOPA-CELLAR-691963A5-E2BD-11EB-895A-01AA75ED71A1`]` **[Financial stability report. June 2021.](https://www.indexdata.org/financial-stability-report-june-2021/)** — `2021-07-09` | `126 Pages`
 
 ### [European Banking Authority (EBA)](https://www.indexdata.org/international/european-banking-authority-eba/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-banking-authority-eba/](https://www.indexdata.org/international/european-banking-authority-eba/) | [RSS Feed](https://www.indexdata.org/international/european-banking-authority-eba/feed/)

@@ -4,9 +4,9 @@
 **Canonical Jurisdiction Archive Hub:** [https://www.indexdata.org/international/](https://www.indexdata.org/international/)  
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/international/feed/](https://www.indexdata.org/international/feed/)  
 **Governing Open-Government Framework:** *WB OA Policy / CC BY 3.0 IGO & CC BY 4.0*  
-**Total Indexed Dossiers in International:** `1,532` across `29` issuing authorities  
+**Total Indexed Dossiers in International:** `1,535` across `29` issuing authorities  
 **Catalog Volumes:** [Part 1](international.md) | **[Part 2 (Current)]**  
-**Last Automated Sync:** `2026-12-05 16:01 UTC`
+**Last Automated Sync:** `2026-12-05 17:02 UTC`
 
 ---
 
@@ -15,8 +15,8 @@
 - **[European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)** (`293` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/) | [Wikidata `Q1377617`](https://www.wikidata.org/wiki/Q1377617)
 - **[Food and Agriculture Organization (FAO)](https://www.indexdata.org/international/food-and-agriculture-organization-fao/)** (`256` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao/feed/) | [Wikidata `Q82151`](https://www.wikidata.org/wiki/Q82151)
 - **[World Bank](https://www.indexdata.org/international/world-bank/)** (`255` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/) | [Wikidata `Q7164`](https://www.wikidata.org/wiki/Q7164)
-- **[European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)** (`133` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/) | [Wikidata `Q899683`](https://www.wikidata.org/wiki/Q899683)
-- **[European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/)** (`123` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/feed/) | [Wikidata `Q806640`](https://www.wikidata.org/wiki/Q806640)
+- **[European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)** (`134` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/) | [Wikidata `Q899683`](https://www.wikidata.org/wiki/Q899683)
+- **[European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/)** (`125` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/feed/) | [Wikidata `Q806640`](https://www.wikidata.org/wiki/Q806640)
 - **[Organisation for Economic Co-operation and Development (OECD)](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/)** (`112` dossiers) — [Authority Archive](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/) | [RSS Feed](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/feed/) | [Wikidata `Q41550`](https://www.wikidata.org/wiki/Q41550)
 - **[European Court of Auditors (ECA)](https://www.indexdata.org/international/european-court-of-auditors-eca/)** (`86` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-court-of-auditors-eca/) | [RSS Feed](https://www.indexdata.org/international/european-court-of-auditors-eca/feed/) | [Wikidata `Q8919`](https://www.wikidata.org/wiki/Q8919)
 - **[European Insurance and Occupational Pensions Authority (EIOPA)](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/)** (`85` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/) | [RSS Feed](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/feed/) | [Wikidata `Q1377613`](https://www.wikidata.org/wiki/Q1377613)
@@ -44,7 +44,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–1,532 of 1,532)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–1,535 of 1,535)
 
 ### [European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-food-safety-authority-efsa/](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/)
@@ -59,6 +59,7 @@ Canonical Authority Archive: [https://www.indexdata.org/international/european-f
 - `[`EFSA-KJ-4680138`]` **[Genetic diversity and Wolbachia infection of Italian populations of Philaenus spumarius, the main vector of Xylella fastidiosa in southern Europe](https://www.indexdata.org/genetic-diversity-and-wolbachia-infection-of-italian-populations-of-philaenus-spumarius-the-main-vector-of-xylella-fastidiosa-in-southern-europe/)** — `2021-04-19` | `5 Pages`
 - `[`EFSA-KJ-4679792`]` **[Vibrational communication of Philaenus spumarius and insights for vibrational pest control](https://www.indexdata.org/vibrational-communication-of-philaenus-spumarius-and-insights-for-vibrational-pest-control/)** — `2021-04-19` | `4 Pages`
 - `[`EFSA-KJ-4674318`]` **[Genetic characterization of different Vitis species using SSR markers associated with the resistance gene PdR1](https://www.indexdata.org/genetic-characterization-of-different-vitis-species-using-ssr-markers-associated-with-the-resistance-gene-pdr1/)** — `2021-04-19` | `5 Pages`
+- `[`EFSA-KJ-4671436`]` **[Population dynamics of Xylella fastidiosa subsp. pauca indicate that coffee strains are the founding populations for the olive-Xylella infections in Brazil](https://www.indexdata.org/population-dynamics-of-xylella-fastidiosa-subsp-pauca-indicate-that-coffee-strains-are-the-founding-populations-for-the-olive-xylella-infections-in-brazil/)** — `2021-04-19` | `5 Pages`
 - `[`EFSA-KJ-4560240`]` **[Toolkit for plant pest surveillance - COPHs 19 October 2020](https://www.indexdata.org/toolkit-for-plant-pest-surveillance-cophs-19-october-2020/)** — `2021-02-24` | `13 Pages`
 - `[`EFSA-KJ-4025330`]` **[Comments submitted by Mamme No PFAS for the Public consultation on the draft risk assessment of perfluoroalkyl substances in food](https://www.indexdata.org/comments-submitted-by-mamme-no-pfas-for-the-public-consultation-on-the-draft-risk-assessment-of-perfluoroalkyl-substances-in-food/)** — `2020-09-17` | `9 Pages`
 - `[`EFSA-KJ-6323312`]` **[Report of the Scientific Committee of the Spanish Agency for Food Safety and Nutrition (AESAN) on the representative sample size for post-mortem inspection of poultry and farmed lagomorphs](https://www.indexdata.org/report-of-the-scientific-committee-of-the-spanish-agency-for-food-safety-and-nutrition-aesan-on-the-representative-sample-size-for-post-mortem-inspection-of-poultry-and-farmed-lagomorphs/)** — `2020-06-17` | `25 Pages`
@@ -74,6 +75,7 @@ Canonical Authority Archive: [https://www.indexdata.org/international/european-f
 ### [European Insurance and Occupational Pensions Authority (EIOPA)](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/) | [RSS Feed](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/feed/)
 
+- `[`EIOPA-CELLAR-691963A5-E2BD-11EB-895A-01AA75ED71A1`]` **[Financial stability report. June 2021.](https://www.indexdata.org/financial-stability-report-june-2021/)** — `2021-07-09` | `126 Pages`
 - `[`EIOPA-CELLAR-173DCBB4-DD2B-11EB-895A-01AA75ED71A1`]` **[Statement of revenue and expenditure of the European Insurance and Occupational Pensions Authority (EIOPA) for the financial year 2021 – amending budget No 1 2021/C 264/03](https://www.indexdata.org/statement-of-revenue-and-expenditure-of-the-european-insurance-and-occupational-pensions-authority-eiopa-for-the-financial-year-2021-amending-budget-no-1-2021-c-264-03/)** — `2021-07-05` | `6 Pages`
 - `[`EIOPA-CELLAR-C0C23CDD-D953-11EB-895A-01AA75ED71A1`]` **[Annual report 2020.](https://www.indexdata.org/annual-report-2020/)** — `2021-06-29` | `76 Pages`
 - `[`EIOPA-CELLAR-47AE57AF-D304-11EB-AC72-01AA75ED71A1`]` **[Artificial Intelligence governance principles, towards ethical and trustworthy Artificial Intelligence in the European insurance sector : a report from EIOPA´s Consultative Expert Group on Digital Ethics in insurance.](https://www.indexdata.org/artificial-intelligence-governance-principles-towards-ethical-and-trustworthy-artificial-intelligence-in-the-european-insurance-sector-a-report-from-eiopas-consultative-expert-group-on-digita/)** — `2021-06-21` | `92 Pages`
@@ -89,6 +91,11 @@ Canonical Authority Archive: [https://www.indexdata.org/international/internatio
 - `[`ILO-OAIRE-dedup_wf_002-665724152ee7e1e96f19a2e0542e8e80`]` **[Evaluating the Effects of the Structural Labour Market Reforms on Collective Bargaining in Greece](https://www.indexdata.org/evaluating-the-effects-of-the-structural-labour-market-reforms-on-collective-bargaining-in-greece/)** — `2016-01-01` | `153 Pages`
 - `[`ILO-OAIRE-dedup_wf_002-038de15a24359b4aff5d08ce7b9c7a20`]` **[The Motherhood Pay Gap: A Review of the Issues, Theory and International Evidence](https://www.indexdata.org/the-motherhood-pay-gap-a-review-of-the-issues-theory-and-international-evidence/)** — `2015-01-01` | `82 Pages`
 - `[`ILO-OAIRE-dedup_wf_002-618a8c7d97a0077ffc7b1b521bcec069`]` **[Social Dialogue during the Financial and Economic Crisis: Results from the ILO/World Bank Inventory Using a Boolean Analysis on 44 Countries](https://www.indexdata.org/social-dialogue-during-the-financial-and-economic-crisis-results-from-the-ilo-world-bank-inventory-using-a-boolean-analysis-on-44-countries/)** — `2011-01-01` | `46 Pages`
+
+### [World Bank](https://www.indexdata.org/international/world-bank/)
+Canonical Authority Archive: [https://www.indexdata.org/international/world-bank/](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/)
+
+- `[`WB-OA-W3198388132`]` **[Spatial Heterogeneity of COVID-19 Impacts on Urban Household Incomes: Between- and Within-City Evidence from Two African Countries](https://www.indexdata.org/spatial-heterogeneity-of-covid-19-impacts-on-urban-household-incomes-between-and-within-city-evidence-from-two-african-countries/)** — `2021-08-01` | `36 Pages`
 
 ---
 
