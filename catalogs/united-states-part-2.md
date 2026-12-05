@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `15,983` across `254` issuing authorities  
+**Total Indexed Dossiers in United States:** `15,987` across `254` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | **[Part 2 (Current)]** | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-04 23:05 UTC`
+**Last Automated Sync:** `2026-12-05 00:01 UTC`
 
 ---
 
@@ -30,7 +30,7 @@
 - **[Pipeline and Hazardous Materials Safety Administration](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/)** (`164` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/) | [RSS Feed](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/feed/)
 - **[Education Department](https://www.indexdata.org/united-states/education-department/)** (`133` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/education-department/) | [RSS Feed](https://www.indexdata.org/united-states/education-department/feed/)
 - **[Foreign Assets Control Office](https://www.indexdata.org/united-states/foreign-assets-control-office/)** (`131` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/foreign-assets-control-office/) | [RSS Feed](https://www.indexdata.org/united-states/foreign-assets-control-office/feed/)
-- **[Drug Enforcement Administration](https://www.indexdata.org/united-states/drug-enforcement-administration/)** (`120` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/drug-enforcement-administration/) | [RSS Feed](https://www.indexdata.org/united-states/drug-enforcement-administration/feed/)
+- **[Drug Enforcement Administration](https://www.indexdata.org/united-states/drug-enforcement-administration/)** (`124` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/drug-enforcement-administration/) | [RSS Feed](https://www.indexdata.org/united-states/drug-enforcement-administration/feed/)
 - **[Industry and Security Bureau](https://www.indexdata.org/united-states/industry-and-security-bureau/)** (`120` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/industry-and-security-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/industry-and-security-bureau/feed/)
 - **[Securities and Exchange Commission](https://www.indexdata.org/united-states/securities-and-exchange-commission/)** (`119` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/securities-and-exchange-commission/) | [RSS Feed](https://www.indexdata.org/united-states/securities-and-exchange-commission/feed/)
 - **[Veterans Affairs Department](https://www.indexdata.org/united-states/veterans-affairs-department/)** (`116` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/veterans-affairs-department/) | [RSS Feed](https://www.indexdata.org/united-states/veterans-affairs-department/feed/)
@@ -270,7 +270,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 15,983)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 15,987)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
@@ -576,7 +576,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-av
 - `[`2026-13440`]` **[Enabling Supersonic Overland Flight](https://www.indexdata.org/enabling-supersonic-overland-flight/)** — `2026-07-02` | `17 Pages`
 - `[`2026-13368`]` **[Airworthiness Directives; Airbus Helicopters](https://www.indexdata.org/airworthiness-directives-airbus-helicopters-4/)** — `2026-07-02` | `4 Pages`
 - `[`2026-13365`]` **[Airworthiness Directives; MD Helicopters, LLC Helicopters](https://www.indexdata.org/airworthiness-directives-md-helicopters-llc-helicopters-2/)** — `2026-07-01` | `4 Pages`
-- `[`2026-13300`]` **[Proposed Amendment of Class C Airspace at Ontario International Airport, CA; Public Meeting](https://www.indexdata.org/proposed-amendment-of-class-c-airspace-at-ontario-international-airport-ca-public-meeting/)** — `2026-07-01` | `2 Pages`
 
 ### [Coast Guard](https://www.indexdata.org/united-states/coast-guard/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guard/](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
@@ -723,7 +722,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guar
 - `[`2026-13381`]` **[Safety Zone; Western Lake Erie, Huron, OH](https://www.indexdata.org/safety-zone-western-lake-erie-huron-oh/)** — `2026-07-02` | `2 Pages`
 - `[`2026-13380`]` **[Special Local Regulations; Annual Bayview Mackinac Race](https://www.indexdata.org/special-local-regulations-annual-bayview-mackinac-race/)** — `2026-07-02` | `2 Pages`
 - `[`2026-13379`]` **[Safety Zone; Fireworks Display, Monongahela River MM 127-127.5, Fairmont, WV](https://www.indexdata.org/safety-zone-fireworks-display-monongahela-river-mm-127-127-5-fairmont-wv/)** — `2026-07-02` | `2 Pages`
-- `[`2026-13301`]` **[Safety Zone; Grand Traverse Bay, Traverse City, MI](https://www.indexdata.org/safety-zone-grand-traverse-bay-traverse-city-mi/)** — `2026-07-01` | `2 Pages`
 
 ### [Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/environmental-protection-agency/](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
@@ -870,6 +868,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/environmen
 ### [National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
 
+- `[`2026-21450`]` **[Atlantic Highly Migratory Species; Atlantic Bluefin Tuna Fisheries; Closure of the General Category October Through November Fishery for 2026](https://www.indexdata.org/atlantic-highly-migratory-species-atlantic-bluefin-tuna-fisheries-closure-of-the-general-category-october-through-november-fishery-for-2026/)** — `2026-10-20` | `3 Pages`
 - `[`2026-21239`]` **[Fisheries of the Exclusive Economic Zone Off Alaska; Reallocation of Atka Mackerel in the Bering Sea and Aleutian Islands Management Area](https://www.indexdata.org/fisheries-of-the-exclusive-economic-zone-off-alaska-reallocation-of-atka-mackerel-in-the-bering-sea-and-aleutian-islands-management-area/)** — `2026-10-16` | `3 Pages`
 - `[`2026-21205`]` **[Fishery Management Plans of St. Croix and St. Thomas and St. John; Spiny Lobster Management Measures](https://www.indexdata.org/fishery-management-plans-of-st-croix-and-st-thomas-and-st-john-spiny-lobster-management-measures/)** — `2026-10-16` | `3 Pages`
 - `[`2026-21080`]` **[Atlantic Highly Migratory Species; Atlantic Bluefin Tuna Fisheries; Angling Category Quota Transfer](https://www.indexdata.org/atlantic-highly-migratory-species-atlantic-bluefin-tuna-fisheries-angling-category-quota-transfer/)** — `2026-10-15` | `3 Pages`
@@ -1285,32 +1284,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/homeland-s
 - `[`2026-14439`]` **[Establishing a Fixed Time Period of Admission and an Extension of Stay Procedure for Nonimmigrant Academic Students, Exchange Visitors, and Representatives of Foreign Information Media](https://www.indexdata.org/establishing-a-fixed-time-period-of-admission-and-an-extension-of-stay-procedure-for-nonimmigrant-academic-students-exchange-visitors-and-representatives-of-foreign-information-media/)** — `2026-07-17` | `156 Pages`
 - `[`2026-13392`]` **[EB-5 Reform and Integrity Act of 2022; Ensuring the Integrity of the EB-5 Program; Automatic Revocation of Petitions for Immigrant Classification](https://www.indexdata.org/eb-5-reform-and-integrity-act-of-2022-ensuring-the-integrity-of-the-eb-5-program-automatic-revocation-of-petitions-for-immigrant-classification/)** — `2026-07-02` | `127 Pages`
 
-### [Nuclear Regulatory Commission](https://www.indexdata.org/united-states/nuclear-regulatory-commission/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/nuclear-regulatory-commission/](https://www.indexdata.org/united-states/nuclear-regulatory-commission/) | [RSS Feed](https://www.indexdata.org/united-states/nuclear-regulatory-commission/feed/)
-
-- `[`2026-21031`]` **[AP1000 Design Certification Renewal](https://www.indexdata.org/ap1000-design-certification-renewal/)** — `2026-10-14` | `5 Pages`
-- `[`2026-21030`]` **[AP1000 Design Certification Renewal](https://www.indexdata.org/ap1000-design-certification-renewal-2/)** — `2026-10-14` | `10 Pages`
-- `[`2026-20336`]` **[Exemptions From Materials Licensing](https://www.indexdata.org/exemptions-from-materials-licensing/)** — `2026-10-05` | `14 Pages`
-- `[`2026-20335`]` **[Exemptions From Materials Licensing](https://www.indexdata.org/exemptions-from-materials-licensing-2/)** — `2026-10-05` | `3 Pages`
-- `[`2026-20276`]` **[State of Indiana: Discontinuance of Certain Commission Regulatory Authority Within the State, Notice of Agreement Between the Nuclear Regulatory Commission and the State of Indiana](https://www.indexdata.org/state-of-indiana-discontinuance-of-certain-commission-regulatory-authority-within-the-state-notice-of-agreement-between-the-nuclear-regulatory-commission-and-the-state-of-indiana/)** — `2026-10-02` | `2 Pages`
-- `[`2026-19963`]` **[NRC Modernization: Rulemaking Procedure, Federal Advisory Committee Act Alignment, Access, and Security; Correction and Confirmation of Effective Date](https://www.indexdata.org/nrc-modernization-rulemaking-procedure-federal-advisory-committee-act-alignment-access-and-security-correction-and-confirmation-of-effective-date/)** — `2026-09-30` | `2 Pages`
-- `[`2026-19568`]` **[Regulatory Enhancements for Reactor Licensing, Decommissioning, and Operational Oversight](https://www.indexdata.org/regulatory-enhancements-for-reactor-licensing-decommissioning-and-operational-oversight/)** — `2026-09-24` | `89 Pages`
-- `[`2026-18504`]` **[In Situ Recovery Monitoring and Decommissioning Timeliness](https://www.indexdata.org/in-situ-recovery-monitoring-and-decommissioning-timeliness/)** — `2026-09-10` | `30 Pages`
-- `[`2026-18107`]` **[List of Approved Spent Fuel Storage Casks: Holtec International HI-STORM Flood/Wind System, Certificate of Compliance No. 1032, Amendment No. 10](https://www.indexdata.org/list-of-approved-spent-fuel-storage-casks-holtec-international-hi-storm-flood-wind-system-certificate-of-compliance-no-1032-amendment-no-10/)** — `2026-09-03` | `2 Pages`
-- `[`2026-17446`]` **[List of Approved Spent Fuel Storage Casks: TN Americas, LLC Standardized NUHOMS® Horizontal Modular Storage System for Irradiated Nuclear Fuel, Certificate of Compliance No. 1004, Renewed Amendment No. 19](https://www.indexdata.org/list-of-approved-spent-fuel-storage-casks-tn-americas-llc-standardized-nuhoms-horizontal-modular-storage-system-for-irradiated-nuclear-fuel-certificate-of-compliance-no-1004-renewed-amendme/)** — `2026-08-26` | `3 Pages`
-- `[`2026-17445`]` **[List of Approved Spent Fuel Storage Casks: TN Americas, LLC Standardized NUHOMS® Horizontal Modular Storage System for Irradiated Nuclear Fuel, Certificate of Compliance No. 1004, Renewed Amendment No. 19](https://www.indexdata.org/list-of-approved-spent-fuel-storage-casks-tn-americas-llc-standardized-nuhoms-horizontal-modular-storage-system-for-irradiated-nuclear-fuel-certificate-of-compliance-no-1004-renewed-amendme-2/)** — `2026-08-26` | `6 Pages`
-- `[`2026-16374`]` **[NRC Modernization: Rulemaking Procedure, Federal Advisory Committee Act Alignment, Access, and Security](https://www.indexdata.org/nrc-modernization-rulemaking-procedure-federal-advisory-committee-act-alignment-access-and-security/)** — `2026-08-11` | `14 Pages`
-- `[`2026-16373`]` **[NRC Modernization: Rulemaking Procedure, Federal Advisory Committee Act Alignment, Access, and Security](https://www.indexdata.org/nrc-modernization-rulemaking-procedure-federal-advisory-committee-act-alignment-access-and-security-2/)** — `2026-08-11` | `3 Pages`
-- `[`2026-15213`]` **[Risk-Informed, Technology-Inclusive Regulatory Framework for Advanced Reactors; Correction](https://www.indexdata.org/risk-informed-technology-inclusive-regulatory-framework-for-advanced-reactors-correction/)** — `2026-07-28` | `2 Pages`
-- `[`2026-15117`]` **[Modernizing Package Certification Requirements](https://www.indexdata.org/modernizing-package-certification-requirements/)** — `2026-07-27` | `13 Pages`
-- `[`2026-15080`]` **[Reducing Barriers to Medical Use Licensing](https://www.indexdata.org/reducing-barriers-to-medical-use-licensing/)** — `2026-07-27` | `59 Pages`
-- `[`2026-14879`]` **[List of Approved Spent Fuel Storage Casks: Holtec International HI-STORM Flood/Wind System, Certificate of Compliance No. 1032, Amendment No. 10](https://www.indexdata.org/list-of-approved-spent-fuel-storage-casks-holtec-international-hi-storm-flood-wind-system-certificate-of-compliance-no-1032-amendment-no-10-3/)** — `2026-07-23` | `3 Pages`
-- `[`2026-14876`]` **[List of Approved Spent Fuel Storage Casks: Holtec International HI-STORM Flood/Wind System, Certificate of Compliance No. 1032, Amendment No. 10](https://www.indexdata.org/list-of-approved-spent-fuel-storage-casks-holtec-international-hi-storm-flood-wind-system-certificate-of-compliance-no-1032-amendment-no-10-2/)** — `2026-07-23` | `6 Pages`
-- `[`2026-14341`]` **[Modernizing Reactor Licensing, Safety Oversight, and Siting Practices](https://www.indexdata.org/modernizing-reactor-licensing-safety-oversight-and-siting-practices/)** — `2026-07-16` | `157 Pages`
-- `[`2026-14208`]` **[Reforming and Modernizing the NRC's Radiation Protection Framework](https://www.indexdata.org/reforming-and-modernizing-the-nrcs-radiation-protection-framework/)** — `2026-07-15` | `49 Pages`
-- `[`2026-13687`]` **[Implementation of the National Environmental Policy Act](https://www.indexdata.org/implementation-of-the-national-environmental-policy-act/)** — `2026-07-07` | `48 Pages`
-- `[`2026-13302`]` **[Integrated Low-Level Radioactive Waste Disposal](https://www.indexdata.org/integrated-low-level-radioactive-waste-disposal/)** — `2026-07-01` | `59 Pages`
-
 ### [Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/fish-and-wildlife-service/](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
 
@@ -1360,6 +1333,31 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/foreign-as
 - `[`2026-17487`]` **[Publication of a Determination Issued Pursuant to Executive Order 13902.](https://www.indexdata.org/publication-of-a-determination-issued-pursuant-to-executive-order-13902/)** — `2026-08-27` | `2 Pages`
 - `[`2026-17426`]` **[Iranian Transactions and Sanctions Regulations](https://www.indexdata.org/iranian-transactions-and-sanctions-regulations-3/)** — `2026-08-26` | `2 Pages`
 - `[`2026-15112`]` **[Updating Website and Contact Information, and Authorizations for Payments for Legal Services](https://www.indexdata.org/updating-website-and-contact-information-and-authorizations-for-payments-for-legal-services/)** — `2026-07-27` | `9 Pages`
+
+### [Nuclear Regulatory Commission](https://www.indexdata.org/united-states/nuclear-regulatory-commission/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/nuclear-regulatory-commission/](https://www.indexdata.org/united-states/nuclear-regulatory-commission/) | [RSS Feed](https://www.indexdata.org/united-states/nuclear-regulatory-commission/feed/)
+
+- `[`2026-21031`]` **[AP1000 Design Certification Renewal](https://www.indexdata.org/ap1000-design-certification-renewal/)** — `2026-10-14` | `5 Pages`
+- `[`2026-21030`]` **[AP1000 Design Certification Renewal](https://www.indexdata.org/ap1000-design-certification-renewal-2/)** — `2026-10-14` | `10 Pages`
+- `[`2026-20336`]` **[Exemptions From Materials Licensing](https://www.indexdata.org/exemptions-from-materials-licensing/)** — `2026-10-05` | `14 Pages`
+- `[`2026-20335`]` **[Exemptions From Materials Licensing](https://www.indexdata.org/exemptions-from-materials-licensing-2/)** — `2026-10-05` | `3 Pages`
+- `[`2026-20276`]` **[State of Indiana: Discontinuance of Certain Commission Regulatory Authority Within the State, Notice of Agreement Between the Nuclear Regulatory Commission and the State of Indiana](https://www.indexdata.org/state-of-indiana-discontinuance-of-certain-commission-regulatory-authority-within-the-state-notice-of-agreement-between-the-nuclear-regulatory-commission-and-the-state-of-indiana/)** — `2026-10-02` | `2 Pages`
+- `[`2026-19963`]` **[NRC Modernization: Rulemaking Procedure, Federal Advisory Committee Act Alignment, Access, and Security; Correction and Confirmation of Effective Date](https://www.indexdata.org/nrc-modernization-rulemaking-procedure-federal-advisory-committee-act-alignment-access-and-security-correction-and-confirmation-of-effective-date/)** — `2026-09-30` | `2 Pages`
+- `[`2026-19568`]` **[Regulatory Enhancements for Reactor Licensing, Decommissioning, and Operational Oversight](https://www.indexdata.org/regulatory-enhancements-for-reactor-licensing-decommissioning-and-operational-oversight/)** — `2026-09-24` | `89 Pages`
+- `[`2026-18504`]` **[In Situ Recovery Monitoring and Decommissioning Timeliness](https://www.indexdata.org/in-situ-recovery-monitoring-and-decommissioning-timeliness/)** — `2026-09-10` | `30 Pages`
+- `[`2026-18107`]` **[List of Approved Spent Fuel Storage Casks: Holtec International HI-STORM Flood/Wind System, Certificate of Compliance No. 1032, Amendment No. 10](https://www.indexdata.org/list-of-approved-spent-fuel-storage-casks-holtec-international-hi-storm-flood-wind-system-certificate-of-compliance-no-1032-amendment-no-10/)** — `2026-09-03` | `2 Pages`
+- `[`2026-17446`]` **[List of Approved Spent Fuel Storage Casks: TN Americas, LLC Standardized NUHOMS® Horizontal Modular Storage System for Irradiated Nuclear Fuel, Certificate of Compliance No. 1004, Renewed Amendment No. 19](https://www.indexdata.org/list-of-approved-spent-fuel-storage-casks-tn-americas-llc-standardized-nuhoms-horizontal-modular-storage-system-for-irradiated-nuclear-fuel-certificate-of-compliance-no-1004-renewed-amendme/)** — `2026-08-26` | `3 Pages`
+- `[`2026-17445`]` **[List of Approved Spent Fuel Storage Casks: TN Americas, LLC Standardized NUHOMS® Horizontal Modular Storage System for Irradiated Nuclear Fuel, Certificate of Compliance No. 1004, Renewed Amendment No. 19](https://www.indexdata.org/list-of-approved-spent-fuel-storage-casks-tn-americas-llc-standardized-nuhoms-horizontal-modular-storage-system-for-irradiated-nuclear-fuel-certificate-of-compliance-no-1004-renewed-amendme-2/)** — `2026-08-26` | `6 Pages`
+- `[`2026-16374`]` **[NRC Modernization: Rulemaking Procedure, Federal Advisory Committee Act Alignment, Access, and Security](https://www.indexdata.org/nrc-modernization-rulemaking-procedure-federal-advisory-committee-act-alignment-access-and-security/)** — `2026-08-11` | `14 Pages`
+- `[`2026-16373`]` **[NRC Modernization: Rulemaking Procedure, Federal Advisory Committee Act Alignment, Access, and Security](https://www.indexdata.org/nrc-modernization-rulemaking-procedure-federal-advisory-committee-act-alignment-access-and-security-2/)** — `2026-08-11` | `3 Pages`
+- `[`2026-15213`]` **[Risk-Informed, Technology-Inclusive Regulatory Framework for Advanced Reactors; Correction](https://www.indexdata.org/risk-informed-technology-inclusive-regulatory-framework-for-advanced-reactors-correction/)** — `2026-07-28` | `2 Pages`
+- `[`2026-15117`]` **[Modernizing Package Certification Requirements](https://www.indexdata.org/modernizing-package-certification-requirements/)** — `2026-07-27` | `13 Pages`
+- `[`2026-15080`]` **[Reducing Barriers to Medical Use Licensing](https://www.indexdata.org/reducing-barriers-to-medical-use-licensing/)** — `2026-07-27` | `59 Pages`
+- `[`2026-14879`]` **[List of Approved Spent Fuel Storage Casks: Holtec International HI-STORM Flood/Wind System, Certificate of Compliance No. 1032, Amendment No. 10](https://www.indexdata.org/list-of-approved-spent-fuel-storage-casks-holtec-international-hi-storm-flood-wind-system-certificate-of-compliance-no-1032-amendment-no-10-3/)** — `2026-07-23` | `3 Pages`
+- `[`2026-14876`]` **[List of Approved Spent Fuel Storage Casks: Holtec International HI-STORM Flood/Wind System, Certificate of Compliance No. 1032, Amendment No. 10](https://www.indexdata.org/list-of-approved-spent-fuel-storage-casks-holtec-international-hi-storm-flood-wind-system-certificate-of-compliance-no-1032-amendment-no-10-2/)** — `2026-07-23` | `6 Pages`
+- `[`2026-14341`]` **[Modernizing Reactor Licensing, Safety Oversight, and Siting Practices](https://www.indexdata.org/modernizing-reactor-licensing-safety-oversight-and-siting-practices/)** — `2026-07-16` | `157 Pages`
+- `[`2026-14208`]` **[Reforming and Modernizing the NRC's Radiation Protection Framework](https://www.indexdata.org/reforming-and-modernizing-the-nrcs-radiation-protection-framework/)** — `2026-07-15` | `49 Pages`
+- `[`2026-13687`]` **[Implementation of the National Environmental Policy Act](https://www.indexdata.org/implementation-of-the-national-environmental-policy-act/)** — `2026-07-07` | `48 Pages`
 
 ### [Centers for Medicare & Medicaid Services](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/) | [RSS Feed](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/feed/)
@@ -1424,7 +1422,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/energy-dep
 - `[`2026-13674`]` **[Energy Conservation Program: Procedures, Interpretations, and Policies for Consideration of New or Revised Energy Conservation Standards and Test Procedures for Consumer Products and Certain Commercial/Industrial Equipment](https://www.indexdata.org/energy-conservation-program-procedures-interpretations-and-policies-for-consideration-of-new-or-revised-energy-conservation-standards-and-test-procedures-for-consumer-products-and-certain-commercia-2/)** — `2026-07-07` | `50 Pages`
 - `[`2026-13673`]` **[Energy Conservation Program: Review of DOE's Analytic Methods for Setting Energy Conservation Standards](https://www.indexdata.org/energy-conservation-program-review-of-does-analytic-methods-for-setting-energy-conservation-standards/)** — `2026-07-07` | `14 Pages`
 - `[`2026-13347`]` **[Rescinding New Construction Requirements Related to Nondiscrimination in Federally Assisted Programs or Activities](https://www.indexdata.org/rescinding-new-construction-requirements-related-to-nondiscrimination-in-federally-assisted-programs-or-activities/)** — `2026-07-01` | `2 Pages`
-- `[`2026-13304`]` **[Rescinding Regulations Related to Nondiscrimination on the Basis of Sex in Education Programs or Activities Receiving Federal Financial Assistance](https://www.indexdata.org/rescinding-regulations-related-to-nondiscrimination-on-the-basis-of-sex-in-education-programs-or-activities-receiving-federal-financial-assistance/)** — `2026-07-01` | `2 Pages`
 
 ### [National Credit Union Administration](https://www.indexdata.org/united-states/national-credit-union-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-credit-union-administration/](https://www.indexdata.org/united-states/national-credit-union-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-credit-union-administration/feed/)
@@ -1775,6 +1772,15 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/alcohol-an
 - `[`2026-16669`]` **[Proposed Establishment of the Mill Creek-Walla Walla Valley Viticultural Area](https://www.indexdata.org/proposed-establishment-of-the-mill-creek-walla-walla-valley-viticultural-area/)** — `2026-08-14` | `7 Pages`
 - `[`2026-16668`]` **[Proposed Establishment of the Kaw Valley Viticultural Area](https://www.indexdata.org/proposed-establishment-of-the-kaw-valley-viticultural-area/)** — `2026-08-14` | `5 Pages`
 
+### [Animal and Plant Health Inspection Service](https://www.indexdata.org/united-states/animal-and-plant-health-inspection-service/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/animal-and-plant-health-inspection-service/](https://www.indexdata.org/united-states/animal-and-plant-health-inspection-service/) | [RSS Feed](https://www.indexdata.org/united-states/animal-and-plant-health-inspection-service/feed/)
+
+- `[`2026-21433`]` **[Minimum Maturation Temperature for Beef and Ovine Meat From Regions Affected With Foot-and-Mouth Disease](https://www.indexdata.org/minimum-maturation-temperature-for-beef-and-ovine-meat-from-regions-affected-with-foot-and-mouth-disease/)** — `2026-10-20` | `3 Pages`
+- `[`2026-20630`]` **[Cut Flowers Regulations; Removal of Chrysanthemum White Rust-Related Provisions](https://www.indexdata.org/cut-flowers-regulations-removal-of-chrysanthemum-white-rust-related-provisions/)** — `2026-10-08` | `4 Pages`
+- `[`2026-19532`]` **[Amendments To Import Requirements for Highly Pathogenic Avian Influenza](https://www.indexdata.org/amendments-to-import-requirements-for-highly-pathogenic-avian-influenza/)** — `2026-09-24` | `4 Pages`
+- `[`2026-15857`]` **[Importation of Coffee Into Hawaii and Puerto Rico](https://www.indexdata.org/importation-of-coffee-into-hawaii-and-puerto-rico/)** — `2026-08-05` | `4 Pages`
+- `[`2026-15845`]` **[National Poultry Improvement Plan and Auxiliary Provisions](https://www.indexdata.org/national-poultry-improvement-plan-and-auxiliary-provisions/)** — `2026-08-05` | `9 Pages`
+
 ### [Comptroller of the Currency](https://www.indexdata.org/united-states/comptroller-of-the-currency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/comptroller-of-the-currency/](https://www.indexdata.org/united-states/comptroller-of-the-currency/) | [RSS Feed](https://www.indexdata.org/united-states/comptroller-of-the-currency/feed/)
 
@@ -1855,14 +1861,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-custom
 - `[`2026-17926`]` **[Heightened Import Disclosures for Supply Chain Visibility](https://www.indexdata.org/heightened-import-disclosures-for-supply-chain-visibility/)** — `2026-09-02` | `7 Pages`
 - `[`2026-17390`]` **[Automated Commercial Environment (ACE) Electronic Export Manifest for Rail Cargo](https://www.indexdata.org/automated-commercial-environment-ace-electronic-export-manifest-for-rail-cargo/)** — `2026-08-26` | `58 Pages`
 - `[`2026-16432`]` **[Imposition of Import Restrictions on Categories of Archaeological and Ethnological Material of Nepal](https://www.indexdata.org/imposition-of-import-restrictions-on-categories-of-archaeological-and-ethnological-material-of-nepal/)** — `2026-08-12` | `7 Pages`
-
-### [Animal and Plant Health Inspection Service](https://www.indexdata.org/united-states/animal-and-plant-health-inspection-service/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/animal-and-plant-health-inspection-service/](https://www.indexdata.org/united-states/animal-and-plant-health-inspection-service/) | [RSS Feed](https://www.indexdata.org/united-states/animal-and-plant-health-inspection-service/feed/)
-
-- `[`2026-20630`]` **[Cut Flowers Regulations; Removal of Chrysanthemum White Rust-Related Provisions](https://www.indexdata.org/cut-flowers-regulations-removal-of-chrysanthemum-white-rust-related-provisions/)** — `2026-10-08` | `4 Pages`
-- `[`2026-19532`]` **[Amendments To Import Requirements for Highly Pathogenic Avian Influenza](https://www.indexdata.org/amendments-to-import-requirements-for-highly-pathogenic-avian-influenza/)** — `2026-09-24` | `4 Pages`
-- `[`2026-15857`]` **[Importation of Coffee Into Hawaii and Puerto Rico](https://www.indexdata.org/importation-of-coffee-into-hawaii-and-puerto-rico/)** — `2026-08-05` | `4 Pages`
-- `[`2026-15845`]` **[National Poultry Improvement Plan and Auxiliary Provisions](https://www.indexdata.org/national-poultry-improvement-plan-and-auxiliary-provisions/)** — `2026-08-05` | `9 Pages`
 
 ### [Federal Contract Compliance Programs Office](https://www.indexdata.org/united-states/federal-contract-compliance-programs-office/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-contract-compliance-programs-office/](https://www.indexdata.org/united-states/federal-contract-compliance-programs-office/) | [RSS Feed](https://www.indexdata.org/united-states/federal-contract-compliance-programs-office/feed/)
@@ -2014,6 +2012,12 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/commodity-
 - `[`2026-13878`]` **[Supplemental Disaster Assistance Programs, Marketing Assistance Loans, and Sugar Provisions](https://www.indexdata.org/supplemental-disaster-assistance-programs-marketing-assistance-loans-and-sugar-provisions/)** — `2026-07-09` | `23 Pages`
 - `[`2026-13571`]` **[Organic Certification Cost Share Program (OCCSP)](https://www.indexdata.org/organic-certification-cost-share-program-occsp/)** — `2026-07-06` | `7 Pages`
 
+### [Federal Energy Regulatory Commission](https://www.indexdata.org/united-states/federal-energy-regulatory-commission/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-energy-regulatory-commission/](https://www.indexdata.org/united-states/federal-energy-regulatory-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-energy-regulatory-commission/feed/)
+
+- `[`2026-21443`]` **[Authorizations for Certain Activities at Liquefied Natural Gas Plants](https://www.indexdata.org/authorizations-for-certain-activities-at-liquefied-natural-gas-plants-2/)** — `2026-10-20` | `37 Pages`
+- `[`2026-14878`]` **[Categorical Exclusion Under the National Environmental Policy Act for Certain Terminations or Revocations of Water Power Licenses or Exemptions](https://www.indexdata.org/categorical-exclusion-under-the-national-environmental-policy-act-for-certain-terminations-or-revocations-of-water-power-licenses-or-exemptions/)** — `2026-07-23` | `10 Pages`
+
 ### [Federal Highway Administration](https://www.indexdata.org/united-states/federal-highway-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-highway-administration/](https://www.indexdata.org/united-states/federal-highway-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-highway-administration/feed/)
 
@@ -2152,11 +2156,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/farm-servi
 
 - `[`2026-18164`]` **[Driving Efficiency in Farm Loan Delivery](https://www.indexdata.org/driving-efficiency-in-farm-loan-delivery/)** — `2026-09-04` | `35 Pages`
 
-### [Federal Energy Regulatory Commission](https://www.indexdata.org/united-states/federal-energy-regulatory-commission/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-energy-regulatory-commission/](https://www.indexdata.org/united-states/federal-energy-regulatory-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-energy-regulatory-commission/feed/)
-
-- `[`2026-14878`]` **[Categorical Exclusion Under the National Environmental Policy Act for Certain Terminations or Revocations of Water Power Licenses or Exemptions](https://www.indexdata.org/categorical-exclusion-under-the-national-environmental-policy-act-for-certain-terminations-or-revocations-of-water-power-licenses-or-exemptions/)** — `2026-07-23` | `10 Pages`
-
 ### [Fiscal Service](https://www.indexdata.org/united-states/fiscal-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/fiscal-service/](https://www.indexdata.org/united-states/fiscal-service/) | [RSS Feed](https://www.indexdata.org/united-states/fiscal-service/feed/)
 
@@ -2171,6 +2170,11 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/food-and-n
 Canonical Authority Archive: [https://www.indexdata.org/united-states/government-accountability-office/](https://www.indexdata.org/united-states/government-accountability-office/) | [RSS Feed](https://www.indexdata.org/united-states/government-accountability-office/feed/)
 
 - `[`2026-16108`]` **[Personnel Appeals Board; Procedural Rules](https://www.indexdata.org/personnel-appeals-board-procedural-rules/)** — `2026-08-07` | `5 Pages`
+
+### [Indian Affairs Bureau](https://www.indexdata.org/united-states/indian-affairs-bureau/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/indian-affairs-bureau/](https://www.indexdata.org/united-states/indian-affairs-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/indian-affairs-bureau/feed/)
+
+- `[`2026-21474`]` **[Civil Penalties Inflation Adjustments; Annual Adjustments](https://www.indexdata.org/civil-penalties-inflation-adjustments-annual-adjustments/)** — `2026-10-20` | `3 Pages`
 
 ### [Indian Health Service](https://www.indexdata.org/united-states/indian-health-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/indian-health-service/](https://www.indexdata.org/united-states/indian-health-service/) | [RSS Feed](https://www.indexdata.org/united-states/indian-health-service/feed/)
