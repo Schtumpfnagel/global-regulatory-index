@@ -6,7 +6,7 @@
 **Wikidata Sovereign Entity:** [`Q334`](https://www.wikidata.org/wiki/Q334)  
 **Governing Open-Government Framework:** *SG Open Data Licence v1.0 / Copyright Act 2021*  
 **Total Indexed Dossiers in Singapore:** `85` across `10` issuing authorities  
-**Last Automated Sync:** `2026-12-05 06:54 UTC`
+**Last Automated Sync:** `2026-12-05 07:59 UTC`
 
 ---
 

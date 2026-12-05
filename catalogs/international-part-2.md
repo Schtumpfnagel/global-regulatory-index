@@ -4,9 +4,9 @@
 **Canonical Jurisdiction Archive Hub:** [https://www.indexdata.org/international/](https://www.indexdata.org/international/)  
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/international/feed/](https://www.indexdata.org/international/feed/)  
 **Governing Open-Government Framework:** *WB OA Policy / CC BY 3.0 IGO & CC BY 4.0*  
-**Total Indexed Dossiers in International:** `1,528` across `29` issuing authorities  
+**Total Indexed Dossiers in International:** `1,531` across `29` issuing authorities  
 **Catalog Volumes:** [Part 1](international.md) | **[Part 2 (Current)]**  
-**Last Automated Sync:** `2026-12-05 06:54 UTC`
+**Last Automated Sync:** `2026-12-05 07:59 UTC`
 
 ---
 
@@ -15,11 +15,11 @@
 - **[European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)** (`293` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/) | [Wikidata `Q1377617`](https://www.wikidata.org/wiki/Q1377617)
 - **[Food and Agriculture Organization (FAO)](https://www.indexdata.org/international/food-and-agriculture-organization-fao/)** (`256` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao/feed/) | [Wikidata `Q82151`](https://www.wikidata.org/wiki/Q82151)
 - **[World Bank](https://www.indexdata.org/international/world-bank/)** (`255` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/) | [Wikidata `Q7164`](https://www.wikidata.org/wiki/Q7164)
-- **[European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)** (`130` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/) | [Wikidata `Q899683`](https://www.wikidata.org/wiki/Q899683)
+- **[European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)** (`132` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/) | [Wikidata `Q899683`](https://www.wikidata.org/wiki/Q899683)
 - **[European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/)** (`123` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/feed/) | [Wikidata `Q806640`](https://www.wikidata.org/wiki/Q806640)
 - **[Organisation for Economic Co-operation and Development (OECD)](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/)** (`112` dossiers) — [Authority Archive](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/) | [RSS Feed](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/feed/) | [Wikidata `Q41550`](https://www.wikidata.org/wiki/Q41550)
 - **[European Court of Auditors (ECA)](https://www.indexdata.org/international/european-court-of-auditors-eca/)** (`86` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-court-of-auditors-eca/) | [RSS Feed](https://www.indexdata.org/international/european-court-of-auditors-eca/feed/) | [Wikidata `Q8919`](https://www.wikidata.org/wiki/Q8919)
-- **[European Insurance and Occupational Pensions Authority (EIOPA)](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/)** (`84` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/) | [RSS Feed](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/feed/) | [Wikidata `Q1377613`](https://www.wikidata.org/wiki/Q1377613)
+- **[European Insurance and Occupational Pensions Authority (EIOPA)](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/)** (`85` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/) | [RSS Feed](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/feed/) | [Wikidata `Q1377613`](https://www.wikidata.org/wiki/Q1377613)
 - **[European Banking Authority (EBA)](https://www.indexdata.org/international/european-banking-authority-eba/)** (`51` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-banking-authority-eba/) | [RSS Feed](https://www.indexdata.org/international/european-banking-authority-eba/feed/) | [Wikidata `Q1377610`](https://www.wikidata.org/wiki/Q1377610)
 - **[European Central Bank (ECB)](https://www.indexdata.org/international/european-central-bank-ecb/)** (`44` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-central-bank-ecb/) | [RSS Feed](https://www.indexdata.org/international/european-central-bank-ecb/feed/) | [Wikidata `Q8901`](https://www.wikidata.org/wiki/Q8901)
 - **[Food and Agriculture Organization (FAO) — FAO Council](https://www.indexdata.org/international/food-and-agriculture-organization-fao-fao-council/)** (`23` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao-fao-council/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao-fao-council/feed/)
@@ -44,12 +44,14 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–1,528 of 1,528)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–1,531 of 1,531)
 
 ### [European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-food-safety-authority-efsa/](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/)
 
+- `[`EFSA-KJ-5552665`]` **[Advisory Report on the implementation of Regulations (EU) 2019/4 and (EU) 2019/6 in relation to antibiotic resistance](https://www.indexdata.org/advisory-report-on-the-implementation-of-regulations-eu-2019-4-and-eu-2019-6-in-relation-to-antibiotic-resistance/)** — `2021-06-25` | `35 Pages`
 - `[`EFSA-KJ-4683574`]` **[The role of citizen scientists in preparing for a national response to the invasive insect-transmitted plant pathogen Xylella fastidiosa](https://www.indexdata.org/the-role-of-citizen-scientists-in-preparing-for-a-national-response-to-the-invasive-insect-transmitted-plant-pathogen-xylella-fastidiosa/)** — `2021-04-19` | `5 Pages`
+- `[`EFSA-KJ-4683351`]` **[In vitro and in vivo effects of ammonium chloride on Xylella fastidiosa subsp. pauca infecting olives](https://www.indexdata.org/in-vitro-and-in-vivo-effects-of-ammonium-chloride-on-xylella-fastidiosa-subsp-pauca-infecting-olives/)** — `2021-04-19` | `5 Pages`
 - `[`EFSA-KJ-4682970`]` **[Xylella fastidiosa field detection combining Loop-Mediated Isothermal Amplification (LAMP) with Long-read Nanopore sequencing](https://www.indexdata.org/xylella-fastidiosa-field-detection-combining-loop-mediated-isothermal-amplification-lamp-with-long-read-nanopore-sequencing/)** — `2021-04-19` | `5 Pages`
 - `[`EFSA-KJ-4682803`]` **[Xylella fastidiosa is not detected yet in Jordan: survey results](https://www.indexdata.org/xylella-fastidiosa-is-not-detected-yet-in-jordan-survey-results/)** — `2021-04-19` | `5 Pages`
 - `[`EFSA-KJ-4682103`]` **[An improved delimiting survey approach for Xylella fastidiosa](https://www.indexdata.org/an-improved-delimiting-survey-approach-for-xylella-fastidiosa/)** — `2021-04-19` | `5 Pages`
@@ -69,6 +71,15 @@ Canonical Authority Archive: [https://www.indexdata.org/international/european-f
 - `[`EFSA-KJ-1261829`]` **[PCDD/F, PCB, PBDE and PAH in Digestates from three Biogas Plants in Finland](https://www.indexdata.org/pcdd-f-pcb-pbde-and-pah-in-digestates-from-three-biogas-plants-in-finland/)** — `2011-08-21` | `4 Pages`
 - `[`EFSA-KJ-2643339`]` **[Trends and Sources of Zoonoses and Zoonotic Agents in Humans, Foodstuffs, Animals and Feedingstuffs Report 2008](https://www.indexdata.org/trends-and-sources-of-zoonoses-and-zoonotic-agents-in-humans-foodstuffs-animals-and-feedingstuffs-report-2008/)** — `2009-07-05` | `215 Pages`
 
+### [European Insurance and Occupational Pensions Authority (EIOPA)](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/)
+Canonical Authority Archive: [https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/) | [RSS Feed](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/feed/)
+
+- `[`EIOPA-CELLAR-C0C23CDD-D953-11EB-895A-01AA75ED71A1`]` **[Annual report 2020.](https://www.indexdata.org/annual-report-2020/)** — `2021-06-29` | `76 Pages`
+- `[`EIOPA-CELLAR-47AE57AF-D304-11EB-AC72-01AA75ED71A1`]` **[Artificial Intelligence governance principles, towards ethical and trustworthy Artificial Intelligence in the European insurance sector : a report from EIOPA´s Consultative Expert Group on Digital Ethics in insurance.](https://www.indexdata.org/artificial-intelligence-governance-principles-towards-ethical-and-trustworthy-artificial-intelligence-in-the-european-insurance-sector-a-report-from-eiopas-consultative-expert-group-on-digita/)** — `2021-06-21` | `92 Pages`
+- `[`EIOPA-CELLAR-C148410B-C995-11EB-84CE-01AA75ED71A1`]` **[Discussion paper on blockchain and smart contracts in insurance.](https://www.indexdata.org/discussion-paper-on-blockchain-and-smart-contracts-in-insurance/)** — `2021-06-09` | `38 Pages`
+- `[`EIOPA-CELLAR-D960DF3F-C34B-11EB-A925-01AA75ED71A1`]` **[YE2019 comparative study on market and credit risk modelling.](https://www.indexdata.org/ye2019-comparative-study-on-market-and-credit-risk-modelling/)** — `2021-06-01` | `2 Pages`
+- `[`EIOPA-CELLAR-20E40FE2-C34C-11EB-A925-01AA75ED71A1`]` **[2021 Cost and past performance report.](https://www.indexdata.org/2021-cost-and-past-performance-report/)** — `2021-06-01` | `68 Pages`
+
 ### [International Labour Organization (ILO)](https://www.indexdata.org/international/international-labour-organization-ilo/)
 Canonical Authority Archive: [https://www.indexdata.org/international/international-labour-organization-ilo/](https://www.indexdata.org/international/international-labour-organization-ilo/) | [RSS Feed](https://www.indexdata.org/international/international-labour-organization-ilo/feed/)
 
@@ -77,14 +88,6 @@ Canonical Authority Archive: [https://www.indexdata.org/international/internatio
 - `[`ILO-OAIRE-dedup_wf_002-665724152ee7e1e96f19a2e0542e8e80`]` **[Evaluating the Effects of the Structural Labour Market Reforms on Collective Bargaining in Greece](https://www.indexdata.org/evaluating-the-effects-of-the-structural-labour-market-reforms-on-collective-bargaining-in-greece/)** — `2016-01-01` | `153 Pages`
 - `[`ILO-OAIRE-dedup_wf_002-038de15a24359b4aff5d08ce7b9c7a20`]` **[The Motherhood Pay Gap: A Review of the Issues, Theory and International Evidence](https://www.indexdata.org/the-motherhood-pay-gap-a-review-of-the-issues-theory-and-international-evidence/)** — `2015-01-01` | `82 Pages`
 - `[`ILO-OAIRE-dedup_wf_002-618a8c7d97a0077ffc7b1b521bcec069`]` **[Social Dialogue during the Financial and Economic Crisis: Results from the ILO/World Bank Inventory Using a Boolean Analysis on 44 Countries](https://www.indexdata.org/social-dialogue-during-the-financial-and-economic-crisis-results-from-the-ilo-world-bank-inventory-using-a-boolean-analysis-on-44-countries/)** — `2011-01-01` | `46 Pages`
-
-### [European Insurance and Occupational Pensions Authority (EIOPA)](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/)
-Canonical Authority Archive: [https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/) | [RSS Feed](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/feed/)
-
-- `[`EIOPA-CELLAR-47AE57AF-D304-11EB-AC72-01AA75ED71A1`]` **[Artificial Intelligence governance principles, towards ethical and trustworthy Artificial Intelligence in the European insurance sector : a report from EIOPA´s Consultative Expert Group on Digital Ethics in insurance.](https://www.indexdata.org/artificial-intelligence-governance-principles-towards-ethical-and-trustworthy-artificial-intelligence-in-the-european-insurance-sector-a-report-from-eiopas-consultative-expert-group-on-digita/)** — `2021-06-21` | `92 Pages`
-- `[`EIOPA-CELLAR-C148410B-C995-11EB-84CE-01AA75ED71A1`]` **[Discussion paper on blockchain and smart contracts in insurance.](https://www.indexdata.org/discussion-paper-on-blockchain-and-smart-contracts-in-insurance/)** — `2021-06-09` | `38 Pages`
-- `[`EIOPA-CELLAR-D960DF3F-C34B-11EB-A925-01AA75ED71A1`]` **[YE2019 comparative study on market and credit risk modelling.](https://www.indexdata.org/ye2019-comparative-study-on-market-and-credit-risk-modelling/)** — `2021-06-01` | `2 Pages`
-- `[`EIOPA-CELLAR-20E40FE2-C34C-11EB-A925-01AA75ED71A1`]` **[2021 Cost and past performance report.](https://www.indexdata.org/2021-cost-and-past-performance-report/)** — `2021-06-01` | `68 Pages`
 
 ---
 
