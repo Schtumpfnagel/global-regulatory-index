@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `15,987` across `254` issuing authorities  
+**Total Indexed Dossiers in United States:** `15,989` across `254` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | **[Part 10 (Current)]** | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-05 00:01 UTC`
+**Last Automated Sync:** `2026-12-05 00:57 UTC`
 
 ---
 
@@ -70,8 +70,8 @@
 - **[Financial Crimes Enforcement Network](https://www.indexdata.org/united-states/financial-crimes-enforcement-network/)** (`50` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/financial-crimes-enforcement-network/) | [RSS Feed](https://www.indexdata.org/united-states/financial-crimes-enforcement-network/feed/)
 - **[Justice Department](https://www.indexdata.org/united-states/justice-department/)** (`50` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/justice-department/) | [RSS Feed](https://www.indexdata.org/united-states/justice-department/feed/)
 - **[Alcohol, Tobacco, Firearms, and Explosives Bureau](https://www.indexdata.org/united-states/alcohol-tobacco-firearms-and-explosives-bureau/)** (`48` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/alcohol-tobacco-firearms-and-explosives-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/alcohol-tobacco-firearms-and-explosives-bureau/feed/)
+- **[State of Hawaii — Department of Land and Natural Resources](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/)** (`48` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/) | [RSS Feed](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/feed/)
 - **[Postal Regulatory Commission](https://www.indexdata.org/united-states/postal-regulatory-commission/)** (`47` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/postal-regulatory-commission/) | [RSS Feed](https://www.indexdata.org/united-states/postal-regulatory-commission/feed/)
-- **[State of Hawaii — Department of Land and Natural Resources](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/)** (`46` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/) | [RSS Feed](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/feed/)
 - **[National Aeronautics and Space Administration (NASA)](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/)** (`45` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/) | [RSS Feed](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/feed/)
 - **[Federal Deposit Insurance Corporation](https://www.indexdata.org/united-states/federal-deposit-insurance-corporation/)** (`44` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-deposit-insurance-corporation/) | [RSS Feed](https://www.indexdata.org/united-states/federal-deposit-insurance-corporation/feed/)
 - **[Alcohol and Tobacco Tax and Trade Bureau](https://www.indexdata.org/united-states/alcohol-and-tobacco-tax-and-trade-bureau/)** (`42` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/alcohol-and-tobacco-tax-and-trade-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/alcohol-and-tobacco-tax-and-trade-bureau/feed/)
@@ -270,11 +270,13 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 13,501–15,000 of 15,987)
+## Indexed Statutory & Regulatory Dossiers (Records 13,501–15,000 of 15,989)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
 
+- `[`2023-27429`]` **[Airworthiness Directives; Hélicoptères Guimbal Helicopters](https://www.indexdata.org/airworthiness-directives-helicopteres-guimbal-helicopters-7/)** — `2023-12-13` | `4 Pages`
+- `[`2023-27396`]` **[Special Conditions: Aerocon Engineering Company, Airbus Model A330-300 Series Airplane; Lower Deck Crew Rest Compartment Installation](https://www.indexdata.org/special-conditions-aerocon-engineering-company-airbus-model-a330-300-series-airplane-lower-deck-crew-rest-compartment-installation-2/)** — `2023-12-13` | `5 Pages`
 - `[`2023-27257`]` **[Airworthiness Directives; Safran Helicopter Engines, S.A. (Type Certificate Previously Held by Turbomeca S.A.) Engines](https://www.indexdata.org/airworthiness-directives-safran-helicopter-engines-s-a-type-certificate-previously-held-by-turbomeca-s-a-engines-10/)** — `2023-12-13` | `4 Pages`
 - `[`2023-27195`]` **[Amendment of Class D and Class E Airspace; Ozark, AL and Columbus, GA](https://www.indexdata.org/amendment-of-class-d-and-class-e-airspace-ozark-al-and-columbus-ga/)** — `2023-12-12` | `2 Pages`
 - `[`2023-27120`]` **[Airworthiness Directives; Deutsche Aircraft GmbH (Type Certificate Previously Held by 328 Support Services GmbH; AvCraft Aerospace GmbH; Fairchild Dornier GmbH; Dornier Luftfahrt GmbH) Airplanes](https://www.indexdata.org/airworthiness-directives-deutsche-aircraft-gmbh-type-certificate-previously-held-by-328-support-services-gmbh-avcraft-aerospace-gmbh-fairchild-dornier-gmbh-dornier-luftfahrt-gmbh-airplanes-7/)** — `2023-12-12` | `3 Pages`
@@ -794,7 +796,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/environmen
 - `[`2023-16409`]` **[Air Plan Approval; WA; Smoke Management Plan Update](https://www.indexdata.org/air-plan-approval-wa-smoke-management-plan-update/)** — `2023-08-10` | `5 Pages`
 - `[`2023-17019`]` **[Flg22-Bt Peptide; Exemption From the Requirement of a Tolerance](https://www.indexdata.org/flg22-bt-peptide-exemption-from-the-requirement-of-a-tolerance/)** — `2023-08-09` | `4 Pages`
 - `[`2023-16796`]` **[Air Plan Approval; AK; Revisions to Ice Fog and Sulfur Dioxide Regulations](https://www.indexdata.org/air-plan-approval-ak-revisions-to-ice-fog-and-sulfur-dioxide-regulations/)** — `2023-08-09` | `3 Pages`
-- `[`2023-16734`]` **[Air Plan Approval; Pennsylvania; Revisions To Plan Approval and Operating Permit Fees Rule and Title V Operating Permit Program](https://www.indexdata.org/air-plan-approval-pennsylvania-revisions-to-plan-approval-and-operating-permit-fees-rule-and-title-v-operating-permit-program/)** — `2023-08-09` | `5 Pages`
 
 ### [Coast Guard](https://www.indexdata.org/united-states/coast-guard/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guard/](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
@@ -1929,13 +1930,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-ra
 - `[`2023-21291`]` **[Locomotive Image and Audio Recording Devices for Passenger Trains](https://www.indexdata.org/locomotive-image-and-audio-recording-devices-for-passenger-trains/)** — `2023-10-12` | `45 Pages`
 - `[`2023-18033`]` **[Certification of Dispatchers](https://www.indexdata.org/certification-of-dispatchers-2/)** — `2023-08-22` | `2 Pages`
 
-### [Indian Affairs Bureau](https://www.indexdata.org/united-states/indian-affairs-bureau/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/indian-affairs-bureau/](https://www.indexdata.org/united-states/indian-affairs-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/indian-affairs-bureau/feed/)
-
-- `[`2023-27077`]` **[Land Acquisitions](https://www.indexdata.org/land-acquisitions/)** — `2023-12-12` | `34 Pages`
-- `[`2023-26124`]` **[Self-Governance PROGRESS Act Negotiated Rulemaking Committee; Notice of Meetings](https://www.indexdata.org/self-governance-progress-act-negotiated-rulemaking-committee-notice-of-meetings/)** — `2023-11-28` | `2 Pages`
-- `[`2023-16733`]` **[Appeals From Administrative Actions](https://www.indexdata.org/appeals-from-administrative-actions/)** — `2023-08-09` | `17 Pages`
-
 ### [Management and Budget Office](https://www.indexdata.org/united-states/management-and-budget-office/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/management-and-budget-office/](https://www.indexdata.org/united-states/management-and-budget-office/) | [RSS Feed](https://www.indexdata.org/united-states/management-and-budget-office/feed/)
 
@@ -2036,6 +2030,12 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-tr
 
 - `[`2023-23916`]` **[Transit Worker Hours of Service and Fatigue Risk Management](https://www.indexdata.org/transit-worker-hours-of-service-and-fatigue-risk-management-2/)** — `2023-10-30` | `7 Pages`
 - `[`2023-23515`]` **[Public Transportation Safety Certification Training Program](https://www.indexdata.org/public-transportation-safety-certification-training-program-4/)** — `2023-10-26` | `10 Pages`
+
+### [Indian Affairs Bureau](https://www.indexdata.org/united-states/indian-affairs-bureau/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/indian-affairs-bureau/](https://www.indexdata.org/united-states/indian-affairs-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/indian-affairs-bureau/feed/)
+
+- `[`2023-27077`]` **[Land Acquisitions](https://www.indexdata.org/land-acquisitions/)** — `2023-12-12` | `34 Pages`
+- `[`2023-26124`]` **[Self-Governance PROGRESS Act Negotiated Rulemaking Committee; Notice of Meetings](https://www.indexdata.org/self-governance-progress-act-negotiated-rulemaking-committee-notice-of-meetings/)** — `2023-11-28` | `2 Pages`
 
 ### [Investment Security Office](https://www.indexdata.org/united-states/investment-security-office/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/investment-security-office/](https://www.indexdata.org/united-states/investment-security-office/) | [RSS Feed](https://www.indexdata.org/united-states/investment-security-office/feed/)

@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `15,987` across `254` issuing authorities  
+**Total Indexed Dossiers in United States:** `15,989` across `254` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | **[Part 7 (Current)]** | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-05 00:01 UTC`
+**Last Automated Sync:** `2026-12-05 00:57 UTC`
 
 ---
 
@@ -70,8 +70,8 @@
 - **[Financial Crimes Enforcement Network](https://www.indexdata.org/united-states/financial-crimes-enforcement-network/)** (`50` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/financial-crimes-enforcement-network/) | [RSS Feed](https://www.indexdata.org/united-states/financial-crimes-enforcement-network/feed/)
 - **[Justice Department](https://www.indexdata.org/united-states/justice-department/)** (`50` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/justice-department/) | [RSS Feed](https://www.indexdata.org/united-states/justice-department/feed/)
 - **[Alcohol, Tobacco, Firearms, and Explosives Bureau](https://www.indexdata.org/united-states/alcohol-tobacco-firearms-and-explosives-bureau/)** (`48` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/alcohol-tobacco-firearms-and-explosives-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/alcohol-tobacco-firearms-and-explosives-bureau/feed/)
+- **[State of Hawaii — Department of Land and Natural Resources](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/)** (`48` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/) | [RSS Feed](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/feed/)
 - **[Postal Regulatory Commission](https://www.indexdata.org/united-states/postal-regulatory-commission/)** (`47` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/postal-regulatory-commission/) | [RSS Feed](https://www.indexdata.org/united-states/postal-regulatory-commission/feed/)
-- **[State of Hawaii — Department of Land and Natural Resources](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/)** (`46` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/) | [RSS Feed](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/feed/)
 - **[National Aeronautics and Space Administration (NASA)](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/)** (`45` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/) | [RSS Feed](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/feed/)
 - **[Federal Deposit Insurance Corporation](https://www.indexdata.org/united-states/federal-deposit-insurance-corporation/)** (`44` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-deposit-insurance-corporation/) | [RSS Feed](https://www.indexdata.org/united-states/federal-deposit-insurance-corporation/feed/)
 - **[Alcohol and Tobacco Tax and Trade Bureau](https://www.indexdata.org/united-states/alcohol-and-tobacco-tax-and-trade-bureau/)** (`42` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/alcohol-and-tobacco-tax-and-trade-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/alcohol-and-tobacco-tax-and-trade-bureau/feed/)
@@ -270,11 +270,13 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 9,001–10,500 of 15,987)
+## Indexed Statutory & Regulatory Dossiers (Records 9,001–10,500 of 15,989)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
 
+- `[`2024-29518`]` **[Standard Instrument Approach Procedures, and Takeoff Minimums and Obstacle Departure Procedures; Miscellaneous Amendments](https://www.indexdata.org/standard-instrument-approach-procedures-and-takeoff-minimums-and-obstacle-departure-procedures-miscellaneous-amendments-89/)** — `2024-12-16` | `2 Pages`
+- `[`2024-29514`]` **[Amendment of VOR Federal Airways V-161, V-163, and V-568; and Establishment of United States RNAV Route T-545 in the Vicinity of Three Rivers, TX](https://www.indexdata.org/amendment-of-vor-federal-airways-v-161-v-163-and-v-568-and-establishment-of-united-states-rnav-route-t-545-in-the-vicinity-of-three-rivers-tx-2/)** — `2024-12-16` | `3 Pages`
 - `[`2024-29539`]` **[Airworthiness Directives; Airbus SAS Airplanes](https://www.indexdata.org/airworthiness-directives-airbus-sas-airplanes-196/)** — `2024-12-13` | `4 Pages`
 - `[`2024-29442`]` **[Special Conditions: Airbus Models A321 neo ACF and A321 neo XLR; Single-Occupant Oblique Seats With Pretensioner Restraint Systems](https://www.indexdata.org/special-conditions-airbus-models-a321-neo-acf-and-a321-neo-xlr-single-occupant-oblique-seats-with-pretensioner-restraint-systems/)** — `2024-12-13` | `4 Pages`
 - `[`2024-29432`]` **[Special Conditions: Aerocon Engineering Company, Airbus Model A350-941 Airplane; Forward Lower Lobe Crew Rest Compartment Installation](https://www.indexdata.org/special-conditions-aerocon-engineering-company-airbus-model-a350-941-airplane-forward-lower-lobe-crew-rest-compartment-installation/)** — `2024-12-13` | `5 Pages`
@@ -863,8 +865,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/environmen
 - `[`2024-18160`]` **[Air Plan Approval; Delaware; 2022 Amendments to the Delaware's Ambient Air Quality Standards](https://www.indexdata.org/air-plan-approval-delaware-2022-amendments-to-the-delawares-ambient-air-quality-standards/)** — `2024-08-16` | `3 Pages`
 - `[`2024-17991`]` **[Air Plan Approval; Indiana; Ozone SIP Modifications Due to the Municipal Solid Waste Landfill Update](https://www.indexdata.org/air-plan-approval-indiana-ozone-sip-modifications-due-to-the-municipal-solid-waste-landfill-update/)** — `2024-08-16` | `3 Pages`
 - `[`2024-17934`]` **[Proposed Deletion From the National Priorities List](https://www.indexdata.org/proposed-deletion-from-the-national-priorities-list-4/)** — `2024-08-16` | `3 Pages`
-- `[`2024-17933`]` **[Deletion From the National Priorities List](https://www.indexdata.org/deletion-from-the-national-priorities-list-4/)** — `2024-08-16` | `3 Pages`
-- `[`2024-17913`]` **[Air Plan Approval; Indiana; Update to CFR References](https://www.indexdata.org/air-plan-approval-indiana-update-to-cfr-references-2/)** — `2024-08-16` | `2 Pages`
 
 ### [Coast Guard](https://www.indexdata.org/united-states/coast-guard/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guard/](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
