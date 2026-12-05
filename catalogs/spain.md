@@ -5,14 +5,14 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/spain/feed/](https://www.indexdata.org/spain/feed/)  
 **Wikidata Sovereign Entity:** [`Q29`](https://www.wikidata.org/wiki/Q29)  
 **Governing Open-Government Framework:** *Art. 13 TRLPI (RDL 1/1996) & Law 37/2007 on Re-use of Public Sector Information (RD 1495/2011)*  
-**Total Indexed Dossiers in Spain:** `48` across `10` issuing authorities  
-**Last Automated Sync:** `2026-12-05 20:49 UTC`
+**Total Indexed Dossiers in Spain:** `49` across `10` issuing authorities  
+**Last Automated Sync:** `2026-12-05 21:56 UTC`
 
 ---
 
 ## Issuing Authorities in Spain (10 Authorities)
 
-- **[Center for Energy, Environmental and Technological Research (CIEMAT)](https://www.indexdata.org/spain/center-for-energy-environmental-and-technological-research-ciemat/)** (`9` dossiers) — [Authority Archive](https://www.indexdata.org/spain/center-for-energy-environmental-and-technological-research-ciemat/) | [RSS Feed](https://www.indexdata.org/spain/center-for-energy-environmental-and-technological-research-ciemat/feed/)
+- **[Center for Energy, Environmental and Technological Research (CIEMAT)](https://www.indexdata.org/spain/center-for-energy-environmental-and-technological-research-ciemat/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/spain/center-for-energy-environmental-and-technological-research-ciemat/) | [RSS Feed](https://www.indexdata.org/spain/center-for-energy-environmental-and-technological-research-ciemat/feed/)
 - **[Government of Spain (Datos.gob.es)](https://www.indexdata.org/spain/government-of-spain-datos-gob-es/)** (`8` dossiers) — [Authority Archive](https://www.indexdata.org/spain/government-of-spain-datos-gob-es/) | [RSS Feed](https://www.indexdata.org/spain/government-of-spain-datos-gob-es/feed/)
 - **[National Institute of Aerospace Technology (Instituto Nacional de Técnica Aeroespacial - INTA)](https://www.indexdata.org/spain/national-institute-of-aerospace-technology-instituto-nacional-de-t-cnica-aeroespacial-inta/)** (`8` dossiers) — [Authority Archive](https://www.indexdata.org/spain/national-institute-of-aerospace-technology-instituto-nacional-de-t-cnica-aeroespacial-inta/) | [RSS Feed](https://www.indexdata.org/spain/national-institute-of-aerospace-technology-instituto-nacional-de-t-cnica-aeroespacial-inta/feed/)
 - **[Ombudsman of Spain (Defensor del Pueblo)](https://www.indexdata.org/spain/ombudsman-of-spain-defensor-del-pueblo/)** (`8` dossiers) — [Authority Archive](https://www.indexdata.org/spain/ombudsman-of-spain-defensor-del-pueblo/) | [RSS Feed](https://www.indexdata.org/spain/ombudsman-of-spain-defensor-del-pueblo/feed/)
@@ -25,11 +25,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–48 of 48)
+## Indexed Statutory & Regulatory Dossiers (Records 1–49 of 49)
 
 ### [Center for Energy, Environmental and Technological Research (CIEMAT)](https://www.indexdata.org/spain/center-for-energy-environmental-and-technological-research-ciemat/)
 Canonical Authority Archive: [https://www.indexdata.org/spain/center-for-energy-environmental-and-technological-research-ciemat/](https://www.indexdata.org/spain/center-for-energy-environmental-and-technological-research-ciemat/) | [RSS Feed](https://www.indexdata.org/spain/center-for-energy-environmental-and-technological-research-ciemat/feed/)
 
+- `[`ES-CIEMAT-20.500.14855-5906`]` **[A sustainable solution for texturizing monocrystalline silicon wafers for solar cells using lignosulfonates](https://www.indexdata.org/a-sustainable-solution-for-texturizing-monocrystalline-silicon-wafers-for-solar-cells-using-lignosulfonates/)** — `2026-10-06` | `10 Pages`
 - `[`ES-CIEMAT-20.500.14855-5873`]` **[A suspect and non-target approach to unveil the chemical fingerprint of a multi-environment indoor dust](https://www.indexdata.org/a-suspect-and-non-target-approach-to-unveil-the-chemical-fingerprint-of-a-multi-environment-indoor-dust/)** — `2026-10-01` | `12 Pages`
 - `[`ES-CIEMAT-20.500.14855-5871`]` **[A Snapshot of Pesticide Residues in Human, Animal, and Environmental Samples Across 10 European Countries](https://www.indexdata.org/a-snapshot-of-pesticide-residues-in-human-animal-and-environmental-samples-across-10-european-countries/)** — `2026-09-30` | `28 Pages`
 - `[`ES-CIEMAT-20.500.14855-5905`]` **[Desert dust and sea salt contributions to PM10 and PM2.5 and air quality standards compliance in SW Europe](https://www.indexdata.org/desert-dust-and-sea-salt-contributions-to-pm10-and-pm2-5-and-air-quality-standards-compliance-in-sw-europe/)** — `2026-09-15` | `16 Pages`
