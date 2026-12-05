@@ -4,9 +4,9 @@
 **Canonical Jurisdiction Archive Hub:** [https://www.indexdata.org/international/](https://www.indexdata.org/international/)  
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/international/feed/](https://www.indexdata.org/international/feed/)  
 **Governing Open-Government Framework:** *WB OA Policy / CC BY 3.0 IGO & CC BY 4.0*  
-**Total Indexed Dossiers in International:** `1,535` across `29` issuing authorities  
+**Total Indexed Dossiers in International:** `1,536` across `29` issuing authorities  
 **Catalog Volumes:** [Part 1](international.md) | **[Part 2 (Current)]**  
-**Last Automated Sync:** `2026-12-05 17:02 UTC`
+**Last Automated Sync:** `2026-12-05 17:57 UTC`
 
 ---
 
@@ -15,7 +15,7 @@
 - **[European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)** (`293` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/) | [Wikidata `Q1377617`](https://www.wikidata.org/wiki/Q1377617)
 - **[Food and Agriculture Organization (FAO)](https://www.indexdata.org/international/food-and-agriculture-organization-fao/)** (`256` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao/feed/) | [Wikidata `Q82151`](https://www.wikidata.org/wiki/Q82151)
 - **[World Bank](https://www.indexdata.org/international/world-bank/)** (`255` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/) | [Wikidata `Q7164`](https://www.wikidata.org/wiki/Q7164)
-- **[European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)** (`134` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/) | [Wikidata `Q899683`](https://www.wikidata.org/wiki/Q899683)
+- **[European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)** (`135` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/) | [Wikidata `Q899683`](https://www.wikidata.org/wiki/Q899683)
 - **[European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/)** (`125` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/feed/) | [Wikidata `Q806640`](https://www.wikidata.org/wiki/Q806640)
 - **[Organisation for Economic Co-operation and Development (OECD)](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/)** (`112` dossiers) — [Authority Archive](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/) | [RSS Feed](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/feed/) | [Wikidata `Q41550`](https://www.wikidata.org/wiki/Q41550)
 - **[European Court of Auditors (ECA)](https://www.indexdata.org/international/european-court-of-auditors-eca/)** (`86` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-court-of-auditors-eca/) | [RSS Feed](https://www.indexdata.org/international/european-court-of-auditors-eca/feed/) | [Wikidata `Q8919`](https://www.wikidata.org/wiki/Q8919)
@@ -44,7 +44,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–1,535 of 1,535)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–1,536 of 1,536)
 
 ### [European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-food-safety-authority-efsa/](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/)
@@ -61,6 +61,7 @@ Canonical Authority Archive: [https://www.indexdata.org/international/european-f
 - `[`EFSA-KJ-4674318`]` **[Genetic characterization of different Vitis species using SSR markers associated with the resistance gene PdR1](https://www.indexdata.org/genetic-characterization-of-different-vitis-species-using-ssr-markers-associated-with-the-resistance-gene-pdr1/)** — `2021-04-19` | `5 Pages`
 - `[`EFSA-KJ-4671436`]` **[Population dynamics of Xylella fastidiosa subsp. pauca indicate that coffee strains are the founding populations for the olive-Xylella infections in Brazil](https://www.indexdata.org/population-dynamics-of-xylella-fastidiosa-subsp-pauca-indicate-that-coffee-strains-are-the-founding-populations-for-the-olive-xylella-infections-in-brazil/)** — `2021-04-19` | `5 Pages`
 - `[`EFSA-KJ-4560240`]` **[Toolkit for plant pest surveillance - COPHs 19 October 2020](https://www.indexdata.org/toolkit-for-plant-pest-surveillance-cophs-19-october-2020/)** — `2021-02-24` | `13 Pages`
+- `[`EFSA-KJ-4081886`]` **[NIPERA Comments submitted to the public consultation on the draft update of the risk assessment of nickel in food and drinking water](https://www.indexdata.org/nipera-comments-submitted-to-the-public-consultation-on-the-draft-update-of-the-risk-assessment-of-nickel-in-food-and-drinking-water/)** — `2020-11-05` | `20 Pages`
 - `[`EFSA-KJ-4025330`]` **[Comments submitted by Mamme No PFAS for the Public consultation on the draft risk assessment of perfluoroalkyl substances in food](https://www.indexdata.org/comments-submitted-by-mamme-no-pfas-for-the-public-consultation-on-the-draft-risk-assessment-of-perfluoroalkyl-substances-in-food/)** — `2020-09-17` | `9 Pages`
 - `[`EFSA-KJ-6323312`]` **[Report of the Scientific Committee of the Spanish Agency for Food Safety and Nutrition (AESAN) on the representative sample size for post-mortem inspection of poultry and farmed lagomorphs](https://www.indexdata.org/report-of-the-scientific-committee-of-the-spanish-agency-for-food-safety-and-nutrition-aesan-on-the-representative-sample-size-for-post-mortem-inspection-of-poultry-and-farmed-lagomorphs/)** — `2020-06-17` | `25 Pages`
 - `[`EFSA-KJ-4121028`]` **[Advice on PFOA and GenX in food](https://www.indexdata.org/advice-on-pfoa-and-genx-in-food/)** — `2020-04-16` | `62 Pages`
