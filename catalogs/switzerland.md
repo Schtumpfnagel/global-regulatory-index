@@ -5,8 +5,8 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/switzerland/feed/](https://www.indexdata.org/switzerland/feed/)  
 **Wikidata Sovereign Entity:** [`Q39`](https://www.wikidata.org/wiki/Q39)  
 **Governing Open-Government Framework:** *Swiss Federal Copyright Act (CopA, SR 231.1), Art. 5 & Federal Act on OGD (EMBAG, Art. 10)*  
-**Total Indexed Dossiers in Switzerland:** `205` across `8` issuing authorities  
-**Last Automated Sync:** `2026-12-05 00:57 UTC`
+**Total Indexed Dossiers in Switzerland:** `209` across `8` issuing authorities  
+**Last Automated Sync:** `2026-12-05 01:59 UTC`
 
 ---
 
@@ -14,7 +14,7 @@
 
 - **[Federal Statistical Office (FSO)](https://www.indexdata.org/switzerland/federal-statistical-office-fso/)** (`128` dossiers) — [Authority Archive](https://www.indexdata.org/switzerland/federal-statistical-office-fso/) | [RSS Feed](https://www.indexdata.org/switzerland/federal-statistical-office-fso/feed/)
 - **[Federal Department of Justice and Police (FDJP)](https://www.indexdata.org/switzerland/federal-department-of-justice-and-police-fdjp/)** (`42` dossiers) — [Authority Archive](https://www.indexdata.org/switzerland/federal-department-of-justice-and-police-fdjp/) | [RSS Feed](https://www.indexdata.org/switzerland/federal-department-of-justice-and-police-fdjp/feed/)
-- **[EnviDat: the Environmental Data Portal](https://www.indexdata.org/switzerland/envidat-the-environmental-data-portal/)** (`22` dossiers) — [Authority Archive](https://www.indexdata.org/switzerland/envidat-the-environmental-data-portal/) | [RSS Feed](https://www.indexdata.org/switzerland/envidat-the-environmental-data-portal/feed/)
+- **[EnviDat: the Environmental Data Portal](https://www.indexdata.org/switzerland/envidat-the-environmental-data-portal/)** (`26` dossiers) — [Authority Archive](https://www.indexdata.org/switzerland/envidat-the-environmental-data-portal/) | [RSS Feed](https://www.indexdata.org/switzerland/envidat-the-environmental-data-portal/feed/)
 - **[Federal Department of Economic Affairs, Education and Research (EAER)](https://www.indexdata.org/switzerland/federal-department-of-economic-affairs-education-and-research-eaer/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/switzerland/federal-department-of-economic-affairs-education-and-research-eaer/) | [RSS Feed](https://www.indexdata.org/switzerland/federal-department-of-economic-affairs-education-and-research-eaer/feed/)
 - **[Federal Department of Home Affairs (FDHA)](https://www.indexdata.org/switzerland/federal-department-of-home-affairs-fdha/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/switzerland/federal-department-of-home-affairs-fdha/) | [RSS Feed](https://www.indexdata.org/switzerland/federal-department-of-home-affairs-fdha/feed/)
 - **[Swiss Federal Audit Office (SFAO)](https://www.indexdata.org/switzerland/swiss-federal-audit-office-sfao/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/switzerland/swiss-federal-audit-office-sfao/) | [RSS Feed](https://www.indexdata.org/switzerland/swiss-federal-audit-office-sfao/feed/)
@@ -23,7 +23,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–205 of 205)
+## Indexed Statutory & Regulatory Dossiers (Records 1–209 of 209)
 
 ### [Federal Statistical Office (FSO)](https://www.indexdata.org/switzerland/federal-statistical-office-fso/)
 Canonical Authority Archive: [https://www.indexdata.org/switzerland/federal-statistical-office-fso/](https://www.indexdata.org/switzerland/federal-statistical-office-fso/) | [RSS Feed](https://www.indexdata.org/switzerland/federal-statistical-office-fso/feed/)
@@ -206,6 +206,10 @@ Canonical Authority Archive: [https://www.indexdata.org/switzerland/federal-depa
 ### [EnviDat: the Environmental Data Portal](https://www.indexdata.org/switzerland/envidat-the-environmental-data-portal/)
 Canonical Authority Archive: [https://www.indexdata.org/switzerland/envidat-the-environmental-data-portal/](https://www.indexdata.org/switzerland/envidat-the-environmental-data-portal/) | [RSS Feed](https://www.indexdata.org/switzerland/envidat-the-environmental-data-portal/feed/)
 
+- `[`CH-OGD-b6b6ee59-a3a0-48`]` **[CHELSA-TraCE21k: Downscaled transient temperature and precipitation data since the last glacial maximum](https://www.indexdata.org/chelsa-trace21k-downscaled-transient-temperature-and-precipitation-data-since-the-last-glacial-maximum/)** — `2026-11-12` | `21 Pages`
+- `[`CH-OGD-a4454c21-d0ac-49`]` **[Snow stability data: field measurements and numerical model evaluation](https://www.indexdata.org/snow-stability-data-field-measurements-and-numerical-model-evaluation/)** — `2026-11-12` | `3 Pages`
+- `[`CH-OGD-70cddcce-42a8-48`]` **[CHELSA-EQTM-Armenia-daily climate data at high resolution](https://www.indexdata.org/chelsa-eqtm-armenia-daily-climate-data-at-high-resolution/)** — `2026-11-12` | `15 Pages`
+- `[`CH-OGD-1c65dc18-a1c6-4c`]` **[CHELSA-BIOCLIM+ A novel set of global climate-related predictors at kilometre-resolution](https://www.indexdata.org/chelsa-bioclim-a-novel-set-of-global-climate-related-predictors-at-kilometre-resolution/)** — `2026-11-12` | `24 Pages`
 - `[`CH-OGD-fcda65dc-75ec-43`]` **[FACE: Stillberg CO2 enrichment and soil warming study](https://www.indexdata.org/face-stillberg-co2-enrichment-and-soil-warming-study/)** — `2026-06-09` | `2 Pages`
 - `[`CH-OGD-fc3951d4-39ca-41`]` **[Climatologies at high resolution for the earth’s land surface areas](https://www.indexdata.org/climatologies-at-high-resolution-for-the-earths-land-surface-areas/)** — `2026-06-09` | `16 Pages`
 - `[`CH-OGD-fb1b6b74-bd03-4e`]` **[CH-POA300 -- Hourly Plane-of-Array Solar Irradiance at High Resolution for Switzerland](https://www.indexdata.org/ch-poa300-hourly-plane-of-array-solar-irradiance-at-high-resolution-for-switzerland/)** — `2026-06-09` | `10 Pages`
