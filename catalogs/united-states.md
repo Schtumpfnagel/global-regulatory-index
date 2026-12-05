@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,018` across `254` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,022` across `254` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-05 12:30 UTC`
+**Last Automated Sync:** `2026-12-05 13:43 UTC`
 
 ---
 
@@ -18,7 +18,7 @@
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,192` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`918` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`535` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`430` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`432` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`313` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
 - **[Energy Department](https://www.indexdata.org/united-states/energy-department/)** (`261` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/energy-department/) | [RSS Feed](https://www.indexdata.org/united-states/energy-department/feed/)
@@ -36,7 +36,7 @@
 - **[Veterans Affairs Department](https://www.indexdata.org/united-states/veterans-affairs-department/)** (`116` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/veterans-affairs-department/) | [RSS Feed](https://www.indexdata.org/united-states/veterans-affairs-department/feed/)
 - **[National Highway Traffic Safety Administration](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration/)** (`114` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration/feed/)
 - **[Personnel Management Office](https://www.indexdata.org/united-states/personnel-management-office/)** (`114` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/personnel-management-office/) | [RSS Feed](https://www.indexdata.org/united-states/personnel-management-office/feed/)
-- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`110` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
+- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`112` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
 - **[Postal Service](https://www.indexdata.org/united-states/postal-service/)** (`106` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/postal-service/) | [RSS Feed](https://www.indexdata.org/united-states/postal-service/feed/)
 - **[Federal Railroad Administration](https://www.indexdata.org/united-states/federal-railroad-administration/)** (`104` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-railroad-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-railroad-administration/feed/)
 - **[Homeland Security Department](https://www.indexdata.org/united-states/homeland-security-department/)** (`103` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/homeland-security-department/) | [RSS Feed](https://www.indexdata.org/united-states/homeland-security-department/feed/)
@@ -270,14 +270,16 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,018)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,022)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 
 - `[`US-CRPT-119hrpt901`]` **[H. Rept. 119-901](https://www.indexdata.org/h-rept-119-901/)** — `2026-12-01` | `4 Pages`
 - `[`US-CRPT-119hrpt900`]` **[H. Rept. 119-900](https://www.indexdata.org/h-rept-119-900/)** — `2026-12-01` | `3 Pages`
+- `[`US-CRPT-119hrpt897`]` **[H. Rept. 119-897](https://www.indexdata.org/h-rept-119-897/)** — `2026-12-01` | `52 Pages`
 - `[`US-CRPT-119hrpt895`]` **[H. Rept. 119-895](https://www.indexdata.org/h-rept-119-895/)** — `2026-12-01` | `12 Pages`
+- `[`US-CRPT-119hrpt894`]` **[H. Rept. 119-894](https://www.indexdata.org/h-rept-119-894/)** — `2026-12-01` | `24 Pages`
 - `[`US-CRPT-119hrpt891`]` **[H. Rept. 119-891](https://www.indexdata.org/h-rept-119-891/)** — `2026-12-01` | `8 Pages`
 - `[`US-CRPT-119hrpt887`]` **[H. Rept. 119-887](https://www.indexdata.org/h-rept-119-887/)** — `2026-12-01` | `16 Pages`
 - `[`US-CRPT-119hrpt885`]` **[H. Rept. 119-885](https://www.indexdata.org/h-rept-119-885/)** — `2026-12-01` | `27 Pages`
@@ -620,8 +622,10 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-
 ### [United States Senate](https://www.indexdata.org/united-states/united-states-senate/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/united-states-senate/](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
 
+- `[`US-CRPT-119srpt177`]` **[S. Rept. 119-177](https://www.indexdata.org/s-rept-119-177/)** — `2026-12-01` | `12 Pages`
 - `[`US-CRPT-119srpt166`]` **[S. Rept. 119-166](https://www.indexdata.org/s-rept-119-166/)** — `2026-12-01` | `9 Pages`
 - `[`US-CRPT-119srpt161`]` **[S. Rept. 119-161](https://www.indexdata.org/s-rept-119-161/)** — `2026-12-01` | `7 Pages`
+- `[`US-CHRG-119shrg65876`]` **[S. Hrg. 119-556 - HEARING ON THE NOMINATION OF JUSTIN SCHWAB TO BE ASSISTANT ADMINISTRATOR FOR THE OFFICE OF AIR AND RADIATION OF THE ENVIRONMENTAL PROTECTION AGENCY](https://www.indexdata.org/s-hrg-119-556-hearing-on-the-nomination-of-justin-schwab-to-be-assistant-administrator-for-the-office-of-air-and-radiation-of-the-environmental-protection-agency/)** — `2026-12-01` | `44 Pages`
 - `[`US-CHRG-119shrg65553`]` **[S. Hrg. 119-546 - LEVELING THE PLAYING FIELD: RESTORING AMERICA'S EDGE IN GENERIC DRUG MANUFACTURING](https://www.indexdata.org/s-hrg-119-546-leveling-the-playing-field-restoring-americas-edge-in-generic-drug-manufacturing/)** — `2026-12-01` | `97 Pages`
 - `[`US-BILLS-119sres979pcs`]` **[S. Res. 979 (PCS) - Authorizing the en bloc consideration in Executive Session of certain nominations on the Executive Calendar.](https://www.indexdata.org/s-res-979-pcs-authorizing-the-en-bloc-consideration-in-executive-session-of-certain-nominations-on-the-executive-calendar/)** — `2026-12-01` | `20 Pages`
 - `[`US-BILLS-119sres716is`]` **[S. Res. 716 (IS) - Expressing the sense of the Senate regarding critical elements of the United States policy towards the People's Republic of China.](https://www.indexdata.org/s-res-716-is-expressing-the-sense-of-the-senate-regarding-critical-elements-of-the-united-states-policy-towards-the-peoples-republic-of-china/)** — `2026-12-01` | `8 Pages`
@@ -1329,30 +1333,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-depart
 - `[`US-DOT-ROSAP-93588`]` **[Mitigation of Differential Settlement at Highway Bridge Approaches: Lightweight Cellular Concrete Technology](https://www.indexdata.org/mitigation-of-differential-settlement-at-highway-bridge-approaches-lightweight-cellular-concrete-technology/)** — `2026-11-03` | `129 Pages`
 - `[`US-DOT-ROSAP-93266`]` **[The Effects of Autonomous Vehicles on Safety and Safety Culture in Freight Operations](https://www.indexdata.org/the-effects-of-autonomous-vehicles-on-safety-and-safety-culture-in-freight-operations/)** — `2026-11-03` | `54 Pages`
 
-### [Coast Guard](https://www.indexdata.org/united-states/coast-guard/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guard/](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
-
-- `[`2026-24486`]` **[Safety Zone; Missouri River, Mile Marker 377.5-378, Parkville, MO](https://www.indexdata.org/safety-zone-missouri-river-mile-marker-377-5-378-parkville-mo/)** — `2026-12-03` | `3 Pages`
-- `[`2026-24354`]` **[Safety Zone; Charleston Captain of the Port Zone, Charleston, SC](https://www.indexdata.org/safety-zone-charleston-captain-of-the-port-zone-charleston-sc/)** — `2026-12-01` | `3 Pages`
-- `[`2026-24144`]` **[Special Local Regulation; Savannah River, Savannah, GA](https://www.indexdata.org/special-local-regulation-savannah-river-savannah-ga/)** — `2026-11-26` | `2 Pages`
-- `[`2026-24010`]` **[Safety Zone; Brownsville Ship Channel, Brownsville, TX](https://www.indexdata.org/safety-zone-brownsville-ship-channel-brownsville-tx-2/)** — `2026-11-25` | `2 Pages`
-- `[`2026-23953`]` **[Safety Zone; Pasquotank River Harbor, Elizabeth City, NC](https://www.indexdata.org/safety-zone-pasquotank-river-harbor-elizabeth-city-nc-2/)** — `2026-11-24` | `2 Pages`
-- `[`2026-23405`]` **[Safety Zone; Monongahela River, Pittsburgh, PA](https://www.indexdata.org/safety-zone-monongahela-river-pittsburgh-pa-2/)** — `2026-11-17` | `2 Pages`
-- `[`2026-23304`]` **[Safety Zone; Huron River, Huron, OH](https://www.indexdata.org/safety-zone-huron-river-huron-oh/)** — `2026-11-14` | `2 Pages`
-- `[`2026-23148`]` **[Safety Zone; Massachusetts Bay, Boston, MA](https://www.indexdata.org/safety-zone-massachusetts-bay-boston-ma-2/)** — `2026-11-13` | `4 Pages`
-- `[`2026-22734`]` **[Drawbridge Operation Regulation; Harlem River, Between the Boroughs of Manhattan and the Bronx, New York City, New York](https://www.indexdata.org/drawbridge-operation-regulation-harlem-river-between-the-boroughs-of-manhattan-and-the-bronx-new-york-city-new-york/)** — `2026-11-06` | `3 Pages`
-- `[`2026-22677`]` **[Drawbridge Operation Regulation; Wishkah River, Aberdeen, WA](https://www.indexdata.org/drawbridge-operation-regulation-wishkah-river-aberdeen-wa-3/)** — `2026-11-06` | `3 Pages`
-- `[`2026-22269`]` **[Safety Zone; M/T KALAHARI, Gulf of America, Pascagoula, MS](https://www.indexdata.org/safety-zone-m-t-kalahari-gulf-of-america-pascagoula-ms/)** — `2026-10-30` | `3 Pages`
-- `[`2026-22249`]` **[Safety Zone; S.S. UNITED STATES Dead Ship Tow, Sector Mobile Captain of the Port Zone, Mobile, AL](https://www.indexdata.org/safety-zone-s-s-united-states-dead-ship-tow-sector-mobile-captain-of-the-port-zone-mobile-al/)** — `2026-10-30` | `2 Pages`
-- `[`2026-22078`]` **[Safety Zone; Firework Display; Cumberland River, Hendersonville, TN](https://www.indexdata.org/safety-zone-firework-display-cumberland-river-hendersonville-tn/)** — `2026-10-29` | `3 Pages`
-- `[`2026-21949`]` **[Special Local Regulation; Port Miami Main Shipping Channel, Miami FL](https://www.indexdata.org/special-local-regulation-port-miami-main-shipping-channel-miami-fl/)** — `2026-10-28` | `3 Pages`
-- `[`2026-21918`]` **[Safety Zone; Southern California Annual Firework Events for the Los Angeles-Long Beach Captain of the Port Zone](https://www.indexdata.org/safety-zone-southern-california-annual-firework-events-for-the-los-angeles-long-beach-captain-of-the-port-zone/)** — `2026-10-27` | `5 Pages`
-- `[`2026-21636`]` **[Safety Zone; Brownsville Ship Channel, Brownsville, TX](https://www.indexdata.org/safety-zone-brownsville-ship-channel-brownsville-tx/)** — `2026-10-22` | `2 Pages`
-- `[`2026-21608`]` **[Drawbridge Operation Regulation; Manitowoc River, Manitowoc, WI](https://www.indexdata.org/drawbridge-operation-regulation-manitowoc-river-manitowoc-wi-2/)** — `2026-10-22` | `2 Pages`
-- `[`2026-21593`]` **[RIN 1625-AA00](https://www.indexdata.org/rin-1625-aa00/)** — `2026-10-22` | `3 Pages`
-- `[`2026-21498`]` **[Safety Zone; T/V DENISE FOSS (O.N. 1254223), Honolulu, HI](https://www.indexdata.org/safety-zone-t-v-denise-foss-o-n-1254223-honolulu-hi-3/)** — `2026-10-21` | `2 Pages`
-- `[`2026-21478`]` **[Security Zones; Protection of Military Cargo, Captain of the Port Zone Puget Sound, WA](https://www.indexdata.org/security-zones-protection-of-military-cargo-captain-of-the-port-zone-puget-sound-wa/)** — `2026-10-21` | `2 Pages`
-
 ### [Executive Office of the President (The White House)](https://www.indexdata.org/united-states/executive-office-of-the-president-the-white-house/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/executive-office-of-the-president-the-white-house/](https://www.indexdata.org/united-states/executive-office-of-the-president-the-white-house/) | [RSS Feed](https://www.indexdata.org/united-states/executive-office-of-the-president-the-white-house/feed/)
 
@@ -1423,28 +1403,27 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/national-o
 - `[`2026-21607`]` **[Fisheries Off West Coast States; Modification of the West Coast Salmon Fisheries; Inseason Action #1-#11](https://www.indexdata.org/fisheries-off-west-coast-states-modification-of-the-west-coast-salmon-fisheries-inseason-action-1-11/)** — `2026-10-22` | `5 Pages`
 - `[`2026-21507`]` **[Fisheries of the Exclusive Economic Zone Off Alaska; Modify Groundfish Season Timing in the Bering Sea and Aleutian Islands and Gulf of Alaska Groundfish Fisheries](https://www.indexdata.org/fisheries-of-the-exclusive-economic-zone-off-alaska-modify-groundfish-season-timing-in-the-bering-sea-and-aleutian-islands-and-gulf-of-alaska-groundfish-fisheries/)** — `2026-10-21` | `4 Pages`
 
-### [United States Congress](https://www.indexdata.org/united-states/united-states-congress/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/united-states-congress/](https://www.indexdata.org/united-states/united-states-congress/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-congress/feed/)
+### [Coast Guard](https://www.indexdata.org/united-states/coast-guard/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guard/](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 
-- `[`US-PLAW-119publ143`]` **[Public Law 119 - 143 - Common Cents Act](https://www.indexdata.org/public-law-119-143-common-cents-act/)** — `2026-12-01` | `6 Pages`
-- `[`US-CHRG-119jhrg63983`]` **[S. Hrg. 119-438 - KEEPING OUR PROMISES: LABOR INFLOWS,MAINTAINING COMPETITIVENESS, AND SUPPORTING AN AGING POPULATION](https://www.indexdata.org/s-hrg-119-438-keeping-our-promises-labor-inflowsmaintaining-competitiveness-and-supporting-an-aging-population/)** — `2026-11-01` | `68 Pages`
-- `[`US-PLAW-119publ105`]` **[Public Law 119 - 105 - An act to remove restrictions from a parcel of land in Paducah, Kentucky.](https://www.indexdata.org/public-law-119-105-an-act-to-remove-restrictions-from-a-parcel-of-land-in-paducah-kentucky/)** — `2026-10-30` | `2 Pages`
-- `[`US-CHRG-119jhrg64578`]` **[Joint Hearing, 119th Congress - A SON AND DAUGHTER'S APPEAL TO XI JINPING TO RELEASE THEIR FATHER, JIMMY LAI](https://www.indexdata.org/joint-hearing-119th-congress-a-son-and-daughters-appeal-to-xi-jinping-to-release-their-father-jimmy-lai/)** — `2026-10-30` | `59 Pages`
-- `[`US-PLAW-119publ136`]` **[Public Law 119 - 136 - Mystic Alerts Act](https://www.indexdata.org/public-law-119-136-mystic-alerts-act/)** — `2026-10-29` | `4 Pages`
-- `[`US-PLAW-119publ135`]` **[Public Law 119 - 135 - Reversionary Interest Conveyance Act](https://www.indexdata.org/public-law-119-135-reversionary-interest-conveyance-act/)** — `2026-10-29` | `2 Pages`
-- `[`US-PLAW-119publ133`]` **[Public Law 119 - 133 - Chiricahua National Park Act](https://www.indexdata.org/public-law-119-133-chiricahua-national-park-act/)** — `2026-10-28` | `2 Pages`
-- `[`US-PLAW-119publ130`]` **[Public Law 119 - 130 - Southcentral Foundation Land Transfer Act of 2025](https://www.indexdata.org/public-law-119-130-southcentral-foundation-land-transfer-act-of-2025/)** — `2026-10-28` | `2 Pages`
-- `[`US-PLAW-119publ128`]` **[Public Law 119 - 128 - Lower Elwha Klallam Tribe Project Lands Restoration Act](https://www.indexdata.org/public-law-119-128-lower-elwha-klallam-tribe-project-lands-restoration-act/)** — `2026-10-28` | `2 Pages`
-- `[`US-PLAW-119publ132`]` **[Public Law 119 - 132 - Vicksburg National Military Park Boundary Modification Act](https://www.indexdata.org/public-law-119-132-vicksburg-national-military-park-boundary-modification-act/)** — `2026-10-27` | `2 Pages`
-- `[`US-PLAW-119publ131`]` **[Public Law 119 - 131 - Enhancing Detection of Human Trafficking Act](https://www.indexdata.org/public-law-119-131-enhancing-detection-of-human-trafficking-act/)** — `2026-10-27` | `2 Pages`
-- `[`US-PLAW-119publ129`]` **[Public Law 119 - 129 - Romance Scam Prevention Act](https://www.indexdata.org/public-law-119-129-romance-scam-prevention-act/)** — `2026-10-27` | `6 Pages`
-- `[`US-PLAW-119publ127`]` **[Public Law 119 - 127 - Critical Infrastructure Manufacturing Feasibility Act](https://www.indexdata.org/public-law-119-127-critical-infrastructure-manufacturing-feasibility-act/)** — `2026-10-27` | `2 Pages`
-- `[`US-PLAW-119publ126`]` **[Public Law 119 - 126 - An act to require the Secretary of Agriculture to convey the Pleasant Valley Ranger District Administrative Site to Gila County, Arizona.](https://www.indexdata.org/public-law-119-126-an-act-to-require-the-secretary-of-agriculture-to-convey-the-pleasant-valley-ranger-district-administrative-site-to-gila-county-arizona/)** — `2026-10-27` | `2 Pages`
-- `[`US-PLAW-119publ125`]` **[Public Law 119 - 125 - Clergy Act](https://www.indexdata.org/public-law-119-125-clergy-act/)** — `2026-10-27` | `2 Pages`
-- `[`US-PLAW-136`]` **[Mystic Alerts Act](https://www.indexdata.org/mystic-alerts-act/)** — `2026-10-22` | `4 Pages`
-- `[`US-PLAW-135`]` **[Reversionary Interest Conveyance Act](https://www.indexdata.org/reversionary-interest-conveyance-act/)** — `2026-10-22` | `2 Pages`
-- `[`US-PLAW-119publ122`]` **[Public Law 119 - 122 - Crow Tribe Water Rights Settlement Amendments Act of 2025](https://www.indexdata.org/public-law-119-122-crow-tribe-water-rights-settlement-amendments-act-of-2025/)** — `2026-10-22` | `3 Pages`
-- `[`US-PLAW-133`]` **[Chiricahua National Park Act](https://www.indexdata.org/chiricahua-national-park-act/)** — `2026-10-20` | `2 Pages`
+- `[`2026-24486`]` **[Safety Zone; Missouri River, Mile Marker 377.5-378, Parkville, MO](https://www.indexdata.org/safety-zone-missouri-river-mile-marker-377-5-378-parkville-mo/)** — `2026-12-03` | `3 Pages`
+- `[`2026-24354`]` **[Safety Zone; Charleston Captain of the Port Zone, Charleston, SC](https://www.indexdata.org/safety-zone-charleston-captain-of-the-port-zone-charleston-sc/)** — `2026-12-01` | `3 Pages`
+- `[`2026-24144`]` **[Special Local Regulation; Savannah River, Savannah, GA](https://www.indexdata.org/special-local-regulation-savannah-river-savannah-ga/)** — `2026-11-26` | `2 Pages`
+- `[`2026-24010`]` **[Safety Zone; Brownsville Ship Channel, Brownsville, TX](https://www.indexdata.org/safety-zone-brownsville-ship-channel-brownsville-tx-2/)** — `2026-11-25` | `2 Pages`
+- `[`2026-23953`]` **[Safety Zone; Pasquotank River Harbor, Elizabeth City, NC](https://www.indexdata.org/safety-zone-pasquotank-river-harbor-elizabeth-city-nc-2/)** — `2026-11-24` | `2 Pages`
+- `[`2026-23405`]` **[Safety Zone; Monongahela River, Pittsburgh, PA](https://www.indexdata.org/safety-zone-monongahela-river-pittsburgh-pa-2/)** — `2026-11-17` | `2 Pages`
+- `[`2026-23304`]` **[Safety Zone; Huron River, Huron, OH](https://www.indexdata.org/safety-zone-huron-river-huron-oh/)** — `2026-11-14` | `2 Pages`
+- `[`2026-23148`]` **[Safety Zone; Massachusetts Bay, Boston, MA](https://www.indexdata.org/safety-zone-massachusetts-bay-boston-ma-2/)** — `2026-11-13` | `4 Pages`
+- `[`2026-22734`]` **[Drawbridge Operation Regulation; Harlem River, Between the Boroughs of Manhattan and the Bronx, New York City, New York](https://www.indexdata.org/drawbridge-operation-regulation-harlem-river-between-the-boroughs-of-manhattan-and-the-bronx-new-york-city-new-york/)** — `2026-11-06` | `3 Pages`
+- `[`2026-22677`]` **[Drawbridge Operation Regulation; Wishkah River, Aberdeen, WA](https://www.indexdata.org/drawbridge-operation-regulation-wishkah-river-aberdeen-wa-3/)** — `2026-11-06` | `3 Pages`
+- `[`2026-22269`]` **[Safety Zone; M/T KALAHARI, Gulf of America, Pascagoula, MS](https://www.indexdata.org/safety-zone-m-t-kalahari-gulf-of-america-pascagoula-ms/)** — `2026-10-30` | `3 Pages`
+- `[`2026-22249`]` **[Safety Zone; S.S. UNITED STATES Dead Ship Tow, Sector Mobile Captain of the Port Zone, Mobile, AL](https://www.indexdata.org/safety-zone-s-s-united-states-dead-ship-tow-sector-mobile-captain-of-the-port-zone-mobile-al/)** — `2026-10-30` | `2 Pages`
+- `[`2026-22078`]` **[Safety Zone; Firework Display; Cumberland River, Hendersonville, TN](https://www.indexdata.org/safety-zone-firework-display-cumberland-river-hendersonville-tn/)** — `2026-10-29` | `3 Pages`
+- `[`2026-21949`]` **[Special Local Regulation; Port Miami Main Shipping Channel, Miami FL](https://www.indexdata.org/special-local-regulation-port-miami-main-shipping-channel-miami-fl/)** — `2026-10-28` | `3 Pages`
+- `[`2026-21918`]` **[Safety Zone; Southern California Annual Firework Events for the Los Angeles-Long Beach Captain of the Port Zone](https://www.indexdata.org/safety-zone-southern-california-annual-firework-events-for-the-los-angeles-long-beach-captain-of-the-port-zone/)** — `2026-10-27` | `5 Pages`
+- `[`2026-21636`]` **[Safety Zone; Brownsville Ship Channel, Brownsville, TX](https://www.indexdata.org/safety-zone-brownsville-ship-channel-brownsville-tx/)** — `2026-10-22` | `2 Pages`
+- `[`2026-21608`]` **[Drawbridge Operation Regulation; Manitowoc River, Manitowoc, WI](https://www.indexdata.org/drawbridge-operation-regulation-manitowoc-river-manitowoc-wi-2/)** — `2026-10-22` | `2 Pages`
+- `[`2026-21593`]` **[RIN 1625-AA00](https://www.indexdata.org/rin-1625-aa00/)** — `2026-10-22` | `3 Pages`
 
 ### [Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-communications-commission/](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
@@ -1489,6 +1468,28 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-securi
 - `[`US-FRPI-2026-23339`]` **[Self-Regulatory Organizations; Proposed Rule Changes: Financial Industry Regulatory Authority, Inc.](https://www.indexdata.org/self-regulatory-organizations-proposed-rule-changes-financial-industry-regulatory-authority-inc/)** — `2026-11-16` | `9 Pages`
 - `[`US-FRPI-2026-23338`]` **[Self-Regulatory Organizations; Proposed Rule Changes: 24X National Exchange LLC](https://www.indexdata.org/self-regulatory-organizations-proposed-rule-changes-24x-national-exchange-llc/)** — `2026-11-16` | `9 Pages`
 - `[`US-FR-2026-22741`]` **[Amendments to the “Small Business” and “Small Organization” Definitions for Investment Companies and Investment Advisers for Purposes of the Regulatory Flexibility Act](https://www.indexdata.org/amendments-to-the-small-business-and-small-organization-definitions-for-investment-companies-and-investment-advisers-for-purposes-of-the-regulatory-flexibility-act-2/)** — `2026-11-06` | `23 Pages`
+
+### [United States Congress](https://www.indexdata.org/united-states/united-states-congress/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/united-states-congress/](https://www.indexdata.org/united-states/united-states-congress/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-congress/feed/)
+
+- `[`US-PLAW-119publ143`]` **[Public Law 119 - 143 - Common Cents Act](https://www.indexdata.org/public-law-119-143-common-cents-act/)** — `2026-12-01` | `6 Pages`
+- `[`US-CHRG-119jhrg63983`]` **[S. Hrg. 119-438 - KEEPING OUR PROMISES: LABOR INFLOWS,MAINTAINING COMPETITIVENESS, AND SUPPORTING AN AGING POPULATION](https://www.indexdata.org/s-hrg-119-438-keeping-our-promises-labor-inflowsmaintaining-competitiveness-and-supporting-an-aging-population/)** — `2026-11-01` | `68 Pages`
+- `[`US-PLAW-119publ105`]` **[Public Law 119 - 105 - An act to remove restrictions from a parcel of land in Paducah, Kentucky.](https://www.indexdata.org/public-law-119-105-an-act-to-remove-restrictions-from-a-parcel-of-land-in-paducah-kentucky/)** — `2026-10-30` | `2 Pages`
+- `[`US-CHRG-119jhrg64578`]` **[Joint Hearing, 119th Congress - A SON AND DAUGHTER'S APPEAL TO XI JINPING TO RELEASE THEIR FATHER, JIMMY LAI](https://www.indexdata.org/joint-hearing-119th-congress-a-son-and-daughters-appeal-to-xi-jinping-to-release-their-father-jimmy-lai/)** — `2026-10-30` | `59 Pages`
+- `[`US-PLAW-119publ136`]` **[Public Law 119 - 136 - Mystic Alerts Act](https://www.indexdata.org/public-law-119-136-mystic-alerts-act/)** — `2026-10-29` | `4 Pages`
+- `[`US-PLAW-119publ135`]` **[Public Law 119 - 135 - Reversionary Interest Conveyance Act](https://www.indexdata.org/public-law-119-135-reversionary-interest-conveyance-act/)** — `2026-10-29` | `2 Pages`
+- `[`US-PLAW-119publ133`]` **[Public Law 119 - 133 - Chiricahua National Park Act](https://www.indexdata.org/public-law-119-133-chiricahua-national-park-act/)** — `2026-10-28` | `2 Pages`
+- `[`US-PLAW-119publ130`]` **[Public Law 119 - 130 - Southcentral Foundation Land Transfer Act of 2025](https://www.indexdata.org/public-law-119-130-southcentral-foundation-land-transfer-act-of-2025/)** — `2026-10-28` | `2 Pages`
+- `[`US-PLAW-119publ128`]` **[Public Law 119 - 128 - Lower Elwha Klallam Tribe Project Lands Restoration Act](https://www.indexdata.org/public-law-119-128-lower-elwha-klallam-tribe-project-lands-restoration-act/)** — `2026-10-28` | `2 Pages`
+- `[`US-PLAW-119publ132`]` **[Public Law 119 - 132 - Vicksburg National Military Park Boundary Modification Act](https://www.indexdata.org/public-law-119-132-vicksburg-national-military-park-boundary-modification-act/)** — `2026-10-27` | `2 Pages`
+- `[`US-PLAW-119publ131`]` **[Public Law 119 - 131 - Enhancing Detection of Human Trafficking Act](https://www.indexdata.org/public-law-119-131-enhancing-detection-of-human-trafficking-act/)** — `2026-10-27` | `2 Pages`
+- `[`US-PLAW-119publ129`]` **[Public Law 119 - 129 - Romance Scam Prevention Act](https://www.indexdata.org/public-law-119-129-romance-scam-prevention-act/)** — `2026-10-27` | `6 Pages`
+- `[`US-PLAW-119publ127`]` **[Public Law 119 - 127 - Critical Infrastructure Manufacturing Feasibility Act](https://www.indexdata.org/public-law-119-127-critical-infrastructure-manufacturing-feasibility-act/)** — `2026-10-27` | `2 Pages`
+- `[`US-PLAW-119publ126`]` **[Public Law 119 - 126 - An act to require the Secretary of Agriculture to convey the Pleasant Valley Ranger District Administrative Site to Gila County, Arizona.](https://www.indexdata.org/public-law-119-126-an-act-to-require-the-secretary-of-agriculture-to-convey-the-pleasant-valley-ranger-district-administrative-site-to-gila-county-arizona/)** — `2026-10-27` | `2 Pages`
+- `[`US-PLAW-119publ125`]` **[Public Law 119 - 125 - Clergy Act](https://www.indexdata.org/public-law-119-125-clergy-act/)** — `2026-10-27` | `2 Pages`
+- `[`US-PLAW-136`]` **[Mystic Alerts Act](https://www.indexdata.org/mystic-alerts-act/)** — `2026-10-22` | `4 Pages`
+- `[`US-PLAW-135`]` **[Reversionary Interest Conveyance Act](https://www.indexdata.org/reversionary-interest-conveyance-act/)** — `2026-10-22` | `2 Pages`
+- `[`US-PLAW-119publ122`]` **[Public Law 119 - 122 - Crow Tribe Water Rights Settlement Amendments Act of 2025](https://www.indexdata.org/public-law-119-122-crow-tribe-water-rights-settlement-amendments-act-of-2025/)** — `2026-10-22` | `3 Pages`
 
 ### [U.S. Nuclear Regulatory Commission (NRC)](https://www.indexdata.org/united-states/u-s-nuclear-regulatory-commission-nrc/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-nuclear-regulatory-commission-nrc/](https://www.indexdata.org/united-states/u-s-nuclear-regulatory-commission-nrc/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-nuclear-regulatory-commission-nrc/feed/)
@@ -2131,11 +2132,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/committee-
 Canonical Authority Archive: [https://www.indexdata.org/united-states/commodity-credit-corporation/](https://www.indexdata.org/united-states/commodity-credit-corporation/) | [RSS Feed](https://www.indexdata.org/united-states/commodity-credit-corporation/feed/)
 
 - `[`US-FRPI-2026-24365`]` **[Harvest Fuel Relief Program, Payment Rates for Title I Commodities](https://www.indexdata.org/harvest-fuel-relief-program-payment-rates-for-title-i-commodities/)** — `2026-11-30` | `3 Pages`
-
-### [Commodity Futures Trading Commission](https://www.indexdata.org/united-states/commodity-futures-trading-commission/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/commodity-futures-trading-commission/](https://www.indexdata.org/united-states/commodity-futures-trading-commission/) | [RSS Feed](https://www.indexdata.org/united-states/commodity-futures-trading-commission/feed/)
-
-- `[`2026-21377`]` **[Further Definition of “Swap”-Inclusions](https://www.indexdata.org/further-definition-of-swap-inclusions/)** — `2026-10-21` | `12 Pages`
 
 ### [Consumer Product Safety Commission](https://www.indexdata.org/united-states/consumer-product-safety-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/consumer-product-safety-commission/](https://www.indexdata.org/united-states/consumer-product-safety-commission/) | [RSS Feed](https://www.indexdata.org/united-states/consumer-product-safety-commission/feed/)

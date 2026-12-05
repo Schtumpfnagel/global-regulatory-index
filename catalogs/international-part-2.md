@@ -4,9 +4,9 @@
 **Canonical Jurisdiction Archive Hub:** [https://www.indexdata.org/international/](https://www.indexdata.org/international/)  
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/international/feed/](https://www.indexdata.org/international/feed/)  
 **Governing Open-Government Framework:** *WB OA Policy / CC BY 3.0 IGO & CC BY 4.0*  
-**Total Indexed Dossiers in International:** `1,531` across `29` issuing authorities  
+**Total Indexed Dossiers in International:** `1,532` across `29` issuing authorities  
 **Catalog Volumes:** [Part 1](international.md) | **[Part 2 (Current)]**  
-**Last Automated Sync:** `2026-12-05 12:30 UTC`
+**Last Automated Sync:** `2026-12-05 13:43 UTC`
 
 ---
 
@@ -15,7 +15,7 @@
 - **[European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)** (`293` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/) | [Wikidata `Q1377617`](https://www.wikidata.org/wiki/Q1377617)
 - **[Food and Agriculture Organization (FAO)](https://www.indexdata.org/international/food-and-agriculture-organization-fao/)** (`256` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao/feed/) | [Wikidata `Q82151`](https://www.wikidata.org/wiki/Q82151)
 - **[World Bank](https://www.indexdata.org/international/world-bank/)** (`255` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/) | [Wikidata `Q7164`](https://www.wikidata.org/wiki/Q7164)
-- **[European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)** (`132` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/) | [Wikidata `Q899683`](https://www.wikidata.org/wiki/Q899683)
+- **[European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)** (`133` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/) | [Wikidata `Q899683`](https://www.wikidata.org/wiki/Q899683)
 - **[European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/)** (`123` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/feed/) | [Wikidata `Q806640`](https://www.wikidata.org/wiki/Q806640)
 - **[Organisation for Economic Co-operation and Development (OECD)](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/)** (`112` dossiers) — [Authority Archive](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/) | [RSS Feed](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/feed/) | [Wikidata `Q41550`](https://www.wikidata.org/wiki/Q41550)
 - **[European Court of Auditors (ECA)](https://www.indexdata.org/international/european-court-of-auditors-eca/)** (`86` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-court-of-auditors-eca/) | [RSS Feed](https://www.indexdata.org/international/european-court-of-auditors-eca/feed/) | [Wikidata `Q8919`](https://www.wikidata.org/wiki/Q8919)
@@ -44,7 +44,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–1,531 of 1,531)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–1,532 of 1,532)
 
 ### [European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-food-safety-authority-efsa/](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/)
@@ -74,6 +74,7 @@ Canonical Authority Archive: [https://www.indexdata.org/international/european-f
 ### [European Insurance and Occupational Pensions Authority (EIOPA)](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/) | [RSS Feed](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/feed/)
 
+- `[`EIOPA-CELLAR-173DCBB4-DD2B-11EB-895A-01AA75ED71A1`]` **[Statement of revenue and expenditure of the European Insurance and Occupational Pensions Authority (EIOPA) for the financial year 2021 – amending budget No 1 2021/C 264/03](https://www.indexdata.org/statement-of-revenue-and-expenditure-of-the-european-insurance-and-occupational-pensions-authority-eiopa-for-the-financial-year-2021-amending-budget-no-1-2021-c-264-03/)** — `2021-07-05` | `6 Pages`
 - `[`EIOPA-CELLAR-C0C23CDD-D953-11EB-895A-01AA75ED71A1`]` **[Annual report 2020.](https://www.indexdata.org/annual-report-2020/)** — `2021-06-29` | `76 Pages`
 - `[`EIOPA-CELLAR-47AE57AF-D304-11EB-AC72-01AA75ED71A1`]` **[Artificial Intelligence governance principles, towards ethical and trustworthy Artificial Intelligence in the European insurance sector : a report from EIOPA´s Consultative Expert Group on Digital Ethics in insurance.](https://www.indexdata.org/artificial-intelligence-governance-principles-towards-ethical-and-trustworthy-artificial-intelligence-in-the-european-insurance-sector-a-report-from-eiopas-consultative-expert-group-on-digita/)** — `2021-06-21` | `92 Pages`
 - `[`EIOPA-CELLAR-C148410B-C995-11EB-84CE-01AA75ED71A1`]` **[Discussion paper on blockchain and smart contracts in insurance.](https://www.indexdata.org/discussion-paper-on-blockchain-and-smart-contracts-in-insurance/)** — `2021-06-09` | `38 Pages`
