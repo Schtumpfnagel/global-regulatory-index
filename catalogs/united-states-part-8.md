@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `15,995` across `254` issuing authorities  
+**Total Indexed Dossiers in United States:** `15,999` across `254` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | **[Part 8 (Current)]** | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-05 05:46 UTC`
+**Last Automated Sync:** `2026-12-05 06:54 UTC`
 
 ---
 
@@ -36,9 +36,9 @@
 - **[Veterans Affairs Department](https://www.indexdata.org/united-states/veterans-affairs-department/)** (`116` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/veterans-affairs-department/) | [RSS Feed](https://www.indexdata.org/united-states/veterans-affairs-department/feed/)
 - **[National Highway Traffic Safety Administration](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration/)** (`114` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration/feed/)
 - **[Personnel Management Office](https://www.indexdata.org/united-states/personnel-management-office/)** (`114` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/personnel-management-office/) | [RSS Feed](https://www.indexdata.org/united-states/personnel-management-office/feed/)
+- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`108` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
 - **[Postal Service](https://www.indexdata.org/united-states/postal-service/)** (`106` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/postal-service/) | [RSS Feed](https://www.indexdata.org/united-states/postal-service/feed/)
 - **[Federal Railroad Administration](https://www.indexdata.org/united-states/federal-railroad-administration/)** (`104` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-railroad-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-railroad-administration/feed/)
-- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`104` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
 - **[Homeland Security Department](https://www.indexdata.org/united-states/homeland-security-department/)** (`102` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/homeland-security-department/) | [RSS Feed](https://www.indexdata.org/united-states/homeland-security-department/feed/)
 - **[Consumer Financial Protection Bureau](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/)** (`97` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/feed/)
 - **[Surface Mining Reclamation and Enforcement Office](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/)** (`90` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/) | [RSS Feed](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/feed/)
@@ -270,7 +270,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 10,501–12,000 of 15,995)
+## Indexed Statutory & Regulatory Dossiers (Records 10,501–12,000 of 15,999)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
@@ -577,13 +577,13 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-av
 - `[`2024-08432`]` **[Amendment of Alaskan Very High Frequency Omnidirectional Range Federal Airway V-506 in the Vicinity of Kodiak, AK](https://www.indexdata.org/amendment-of-alaskan-very-high-frequency-omnidirectional-range-federal-airway-v-506-in-the-vicinity-of-kodiak-ak/)** — `2024-04-22` | `2 Pages`
 - `[`2024-08392`]` **[Airworthiness Directives; The Boeing Company Airplanes](https://www.indexdata.org/airworthiness-directives-the-boeing-company-airplanes-228/)** — `2024-04-22` | `4 Pages`
 - `[`2024-08167`]` **[Amendment of VOR Federal Airways V-78 and V-171; Darwin, MN](https://www.indexdata.org/amendment-of-vor-federal-airways-v-78-and-v-171-darwin-mn/)** — `2024-04-18` | `2 Pages`
-- `[`2024-08166`]` **[Modification of Class D Airspace and Establishment of Class E Airspace; Sacramento Mather Airport, Sacramento, CA](https://www.indexdata.org/modification-of-class-d-airspace-and-establishment-of-class-e-airspace-sacramento-mather-airport-sacramento-ca-2/)** — `2024-04-18` | `3 Pages`
-- `[`2024-08159`]` **[Amendment of Class C Airspace; Fort Lauderdale-Hollywood International Airport, FL](https://www.indexdata.org/amendment-of-class-c-airspace-fort-lauderdale-hollywood-international-airport-fl-2/)** — `2024-04-18` | `5 Pages`
-- `[`2024-08153`]` **[Airworthiness Directives; Saab AB, Support and Services (Formerly Known as Saab AB, Saab Aeronautics) Airplanes](https://www.indexdata.org/airworthiness-directives-saab-ab-support-and-services-formerly-known-as-saab-ab-saab-aeronautics-airplanes/)** — `2024-04-18` | `2 Pages`
 
 ### [Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/environmental-protection-agency/](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
 
+- `[`2024-18162`]` **[Air Plan Approval and Disapproval; Pennsylvania; Reasonably Available Control Technology (RACT) for Volatile Organic Compounds (VOC) Under the 2008 Ozone National Ambient Air Quality Standards (NAAQS)](https://www.indexdata.org/air-plan-approval-and-disapproval-pennsylvania-reasonably-available-control-technology-ract-for-volatile-organic-compounds-voc-under-the-2008-ozone-national-ambient-air-quality-standards-naaqs/)** — `2024-08-16` | `5 Pages`
+- `[`2024-18161`]` **[Air Plan Approval; West Virginia; Revision to the State Operating Permits Program Under Title V of the Clean Air Act To Revise 45 Code of State Rules 33; Acid Rain Provisions and Permits](https://www.indexdata.org/air-plan-approval-west-virginia-revision-to-the-state-operating-permits-program-under-title-v-of-the-clean-air-act-to-revise-45-code-of-state-rules-33-acid-rain-provisions-and-permits-2/)** — `2024-08-16` | `4 Pages`
+- `[`2024-18160`]` **[Air Plan Approval; Delaware; 2022 Amendments to the Delaware's Ambient Air Quality Standards](https://www.indexdata.org/air-plan-approval-delaware-2022-amendments-to-the-delawares-ambient-air-quality-standards/)** — `2024-08-16` | `3 Pages`
 - `[`2024-17991`]` **[Air Plan Approval; Indiana; Ozone SIP Modifications Due to the Municipal Solid Waste Landfill Update](https://www.indexdata.org/air-plan-approval-indiana-ozone-sip-modifications-due-to-the-municipal-solid-waste-landfill-update/)** — `2024-08-16` | `3 Pages`
 - `[`2024-17934`]` **[Proposed Deletion From the National Priorities List](https://www.indexdata.org/proposed-deletion-from-the-national-priorities-list-4/)** — `2024-08-16` | `3 Pages`
 - `[`2024-17933`]` **[Deletion From the National Priorities List](https://www.indexdata.org/deletion-from-the-national-priorities-list-4/)** — `2024-08-16` | `3 Pages`
@@ -1972,6 +1972,12 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/copyright-
 - `[`2024-15880`]` **[Group Registration of Updates to a News Website](https://www.indexdata.org/group-registration-of-updates-to-a-news-website-2/)** — `2024-07-22` | `10 Pages`
 - `[`2024-14609`]` **[Termination Rights, Royalty Distributions, Ownership Transfers, Disputes, and the Music Modernization Act](https://www.indexdata.org/termination-rights-royalty-distributions-ownership-transfers-disputes-and-the-music-modernization-act-2/)** — `2024-07-09` | `32 Pages`
 
+### [Corporation for National and Community Service](https://www.indexdata.org/united-states/corporation-for-national-and-community-service/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/corporation-for-national-and-community-service/](https://www.indexdata.org/united-states/corporation-for-national-and-community-service/) | [RSS Feed](https://www.indexdata.org/united-states/corporation-for-national-and-community-service/feed/)
+
+- `[`2024-18125`]` **[AmeriCorps State and National Updates; Correction](https://www.indexdata.org/americorps-state-and-national-updates-correction/)** — `2024-08-16` | `2 Pages`
+- `[`2024-10030`]` **[AmeriCorps State and National Updates](https://www.indexdata.org/americorps-state-and-national-updates-3/)** — `2024-05-28` | `12 Pages`
+
 ### [Delaware River Basin Commission](https://www.indexdata.org/united-states/delaware-river-basin-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/delaware-river-basin-commission/](https://www.indexdata.org/united-states/delaware-river-basin-commission/) | [RSS Feed](https://www.indexdata.org/united-states/delaware-river-basin-commission/feed/)
 
@@ -2062,12 +2068,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/national-l
 - `[`2024-16535`]` **[Representation-Case Procedures: Election Bars; Proof of Majority Support in Construction Industry Collective-Bargaining Relationships](https://www.indexdata.org/representation-case-procedures-election-bars-proof-of-majority-support-in-construction-industry-collective-bargaining-relationships/)** — `2024-08-01` | `76 Pages`
 - `[`2024-13004`]` **[Rules and Regulations](https://www.indexdata.org/rules-and-regulations/)** — `2024-06-13` | `2 Pages`
 
-### [Social Security Administration](https://www.indexdata.org/united-states/social-security-administration/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/social-security-administration/](https://www.indexdata.org/united-states/social-security-administration/) | [RSS Feed](https://www.indexdata.org/united-states/social-security-administration/feed/)
-
-- `[`2024-08364`]` **[Expand the Definition of a Public Assistance Household](https://www.indexdata.org/expand-the-definition-of-a-public-assistance-household/)** — `2024-04-19` | `15 Pages`
-- `[`2024-08150`]` **[Intermediate Improvement to the Disability Adjudication Process, Including How We Consider Past Work](https://www.indexdata.org/intermediate-improvement-to-the-disability-adjudication-process-including-how-we-consider-past-work/)** — `2024-04-18` | `16 Pages`
-
 ### [Transportation Security Administration](https://www.indexdata.org/united-states/transportation-security-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/transportation-security-administration/](https://www.indexdata.org/united-states/transportation-security-administration/) | [RSS Feed](https://www.indexdata.org/united-states/transportation-security-administration/feed/)
 
@@ -2099,11 +2099,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/community-
 Canonical Authority Archive: [https://www.indexdata.org/united-states/community-living-administration/](https://www.indexdata.org/united-states/community-living-administration/) | [RSS Feed](https://www.indexdata.org/united-states/community-living-administration/feed/)
 
 - `[`2024-07654`]` **[Adult Protective Services Functions and Grants Programs](https://www.indexdata.org/adult-protective-services-functions-and-grants-programs/)** — `2024-05-08` | `43 Pages`
-
-### [Corporation for National and Community Service](https://www.indexdata.org/united-states/corporation-for-national-and-community-service/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/corporation-for-national-and-community-service/](https://www.indexdata.org/united-states/corporation-for-national-and-community-service/) | [RSS Feed](https://www.indexdata.org/united-states/corporation-for-national-and-community-service/feed/)
-
-- `[`2024-10030`]` **[AmeriCorps State and National Updates](https://www.indexdata.org/americorps-state-and-national-updates-3/)** — `2024-05-28` | `12 Pages`
 
 ### [Council on Environmental Quality](https://www.indexdata.org/united-states/council-on-environmental-quality/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/council-on-environmental-quality/](https://www.indexdata.org/united-states/council-on-environmental-quality/) | [RSS Feed](https://www.indexdata.org/united-states/council-on-environmental-quality/feed/)
@@ -2209,6 +2204,11 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/rural-util
 Canonical Authority Archive: [https://www.indexdata.org/united-states/selective-service-system/](https://www.indexdata.org/united-states/selective-service-system/) | [RSS Feed](https://www.indexdata.org/united-states/selective-service-system/feed/)
 
 - `[`2024-09361`]` **[Privacy Act Procedures](https://www.indexdata.org/privacy-act-procedures/)** — `2024-05-01` | `3 Pages`
+
+### [Social Security Administration](https://www.indexdata.org/united-states/social-security-administration/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/social-security-administration/](https://www.indexdata.org/united-states/social-security-administration/) | [RSS Feed](https://www.indexdata.org/united-states/social-security-administration/feed/)
+
+- `[`2024-08364`]` **[Expand the Definition of a Public Assistance Household](https://www.indexdata.org/expand-the-definition-of-a-public-assistance-household/)** — `2024-04-19` | `15 Pages`
 
 ### [Surface Transportation Board](https://www.indexdata.org/united-states/surface-transportation-board/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/surface-transportation-board/](https://www.indexdata.org/united-states/surface-transportation-board/) | [RSS Feed](https://www.indexdata.org/united-states/surface-transportation-board/feed/)

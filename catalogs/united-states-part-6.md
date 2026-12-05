@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `15,995` across `254` issuing authorities  
+**Total Indexed Dossiers in United States:** `15,999` across `254` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | **[Part 6 (Current)]** | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-05 05:46 UTC`
+**Last Automated Sync:** `2026-12-05 06:54 UTC`
 
 ---
 
@@ -36,9 +36,9 @@
 - **[Veterans Affairs Department](https://www.indexdata.org/united-states/veterans-affairs-department/)** (`116` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/veterans-affairs-department/) | [RSS Feed](https://www.indexdata.org/united-states/veterans-affairs-department/feed/)
 - **[National Highway Traffic Safety Administration](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration/)** (`114` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration/feed/)
 - **[Personnel Management Office](https://www.indexdata.org/united-states/personnel-management-office/)** (`114` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/personnel-management-office/) | [RSS Feed](https://www.indexdata.org/united-states/personnel-management-office/feed/)
+- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`108` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
 - **[Postal Service](https://www.indexdata.org/united-states/postal-service/)** (`106` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/postal-service/) | [RSS Feed](https://www.indexdata.org/united-states/postal-service/feed/)
 - **[Federal Railroad Administration](https://www.indexdata.org/united-states/federal-railroad-administration/)** (`104` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-railroad-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-railroad-administration/feed/)
-- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`104` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
 - **[Homeland Security Department](https://www.indexdata.org/united-states/homeland-security-department/)** (`102` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/homeland-security-department/) | [RSS Feed](https://www.indexdata.org/united-states/homeland-security-department/feed/)
 - **[Consumer Financial Protection Bureau](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/)** (`97` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/feed/)
 - **[Surface Mining Reclamation and Enforcement Office](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/)** (`90` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/) | [RSS Feed](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/feed/)
@@ -270,11 +270,15 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 7,501–9,000 of 15,995)
+## Indexed Statutory & Regulatory Dossiers (Records 7,501–9,000 of 15,999)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
 
+- `[`2025-09222`]` **[Airworthiness Directives; Airbus SAS Airplanes](https://www.indexdata.org/airworthiness-directives-airbus-sas-airplanes-142/)** — `2025-05-22` | `5 Pages`
+- `[`2025-09221`]` **[Airworthiness Directives; ATR-GIE Avions de Transport Régional Airplanes](https://www.indexdata.org/airworthiness-directives-atr-gie-avions-de-transport-regional-airplanes-26/)** — `2025-05-22` | `3 Pages`
+- `[`2025-09219`]` **[Airworthiness Directives; Embraer S.A. (Type Certificate Previously Held by Yaborã Indústria Aeronáutica S.A.; Embraer S.A.; Empresa Brasileira de Aeronáutica S.A. (EMBRAER)) Airplanes](https://www.indexdata.org/airworthiness-directives-embraer-s-a-type-certificate-previously-held-by-yabora-industria-aeronautica-s-a-embraer-s-a-empresa-brasileira-de-aeronautica-s-a-embraer-airplanes/)** — `2025-05-22` | `4 Pages`
+- `[`2025-09210`]` **[Amendment of Class D and E Airspace Over Hickory and Morganton, NC](https://www.indexdata.org/amendment-of-class-d-and-e-airspace-over-hickory-and-morganton-nc-3/)** — `2025-05-22` | `3 Pages`
 - `[`2025-09205`]` **[Airworthiness Directives; General Electric Company Engines](https://www.indexdata.org/airworthiness-directives-general-electric-company-engines-12/)** — `2025-05-22` | `3 Pages`
 - `[`2025-09161`]` **[Amendment of United States Area Navigation (RNAV) Routes Q-64, T-414, and T-705; and Establishment of United States RNAV Routes T-461 and T-463; Eastern United States](https://www.indexdata.org/amendment-of-united-states-area-navigation-rnav-routes-q-64-t-414-and-t-705-and-establishment-of-united-states-rnav-routes-t-461-and-t-463-eastern-united-states-2/)** — `2025-05-22` | `3 Pages`
 - `[`2025-09109`]` **[IFR Altitudes; Miscellaneous Amendments](https://www.indexdata.org/ifr-altitudes-miscellaneous-amendments-9/)** — `2025-05-22` | `12 Pages`
@@ -994,88 +998,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/national-o
 - `[`2024-29238`]` **[Seafood Import Procedures and Certification of Admissibility](https://www.indexdata.org/seafood-import-procedures-and-certification-of-admissibility/)** — `2024-12-17` | `10 Pages`
 - `[`2024-29082`]` **[Endangered and Threatened Wildlife and Plants: Reclassification of Pillar Coral (Dendrogyra cylindrus) From Threatened to Endangered](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-reclassification-of-pillar-coral-dendrogyra-cylindrus-from-threatened-to-endangered-3/)** — `2024-12-17` | `8 Pages`
 
-### [Coast Guard](https://www.indexdata.org/united-states/coast-guard/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guard/](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
-
-- `[`2025-09149`]` **[Special Local Regulation; Duluth Harbor, Duluth, MN](https://www.indexdata.org/special-local-regulation-duluth-harbor-duluth-mn-2/)** — `2025-05-21` | `4 Pages`
-- `[`2025-09136`]` **[Drawbridge Operation Regulation; Manitowoc River, Manitowoc, WI](https://www.indexdata.org/drawbridge-operation-regulation-manitowoc-river-manitowoc-wi/)** — `2025-05-21` | `4 Pages`
-- `[`2025-09092`]` **[Safety Zone; Kaneohe Bay, Oahu, HI](https://www.indexdata.org/safety-zone-kaneohe-bay-oahu-hi-2/)** — `2025-05-21` | `3 Pages`
-- `[`2025-09016`]` **[Safety Zone; Graduation Fireworks, San Francisco Bay, San Francisco, CA](https://www.indexdata.org/safety-zone-graduation-fireworks-san-francisco-bay-san-francisco-ca/)** — `2025-05-20` | `3 Pages`
-- `[`2025-08990`]` **[Drawbridge Operation Regulation; Atlantic Intracoastal Waterway, Beaufort, SC](https://www.indexdata.org/drawbridge-operation-regulation-atlantic-intracoastal-waterway-beaufort-sc/)** — `2025-05-20` | `3 Pages`
-- `[`2025-08888`]` **[Drawbridge Operation Regulation; Okeechobee Waterway, Stuart, FL; Extension of Deviation](https://www.indexdata.org/drawbridge-operation-regulation-okeechobee-waterway-stuart-fl-extension-of-deviation/)** — `2025-05-19` | `3 Pages`
-- `[`2025-08865`]` **[Special Local Regulation; York River, Yorktown, VA](https://www.indexdata.org/special-local-regulation-york-river-yorktown-va/)** — `2025-05-19` | `3 Pages`
-- `[`2025-08858`]` **[Special Local Regulation; Elizabeth River, Western Branch, Portsmouth, VA](https://www.indexdata.org/special-local-regulation-elizabeth-river-western-branch-portsmouth-va-3/)** — `2025-05-19` | `3 Pages`
-- `[`2025-08764`]` **[Special Local Regulation, East River, Mathews, Virginia](https://www.indexdata.org/special-local-regulation-east-river-mathews-virginia/)** — `2025-05-16` | `3 Pages`
-- `[`2025-08686`]` **[Safety Zones; Rocket Launches in the Gulf of America and South Bay, Boca Chica Beach, TX](https://www.indexdata.org/safety-zones-rocket-launches-in-the-gulf-of-america-and-south-bay-boca-chica-beach-tx-2/)** — `2025-05-15` | `4 Pages`
-- `[`2025-08366`]` **[Drawbridge Operation Regulation; Atlantic Intracoastal Waterway, North Myrtle Beach, SC](https://www.indexdata.org/drawbridge-operation-regulation-atlantic-intracoastal-waterway-north-myrtle-beach-sc-3/)** — `2025-05-13` | `2 Pages`
-- `[`2025-08288`]` **[Safety Zone; Atlantic Ocean, Cocoa Beach, FL](https://www.indexdata.org/safety-zone-atlantic-ocean-cocoa-beach-fl/)** — `2025-05-12` | `3 Pages`
-- `[`2025-08193`]` **[Special Local Regulation; Allegheny River Mile Marker 20.5-21.5, Creighton, PA](https://www.indexdata.org/special-local-regulation-allegheny-river-mile-marker-20-5-21-5-creighton-pa-2/)** — `2025-05-12` | `3 Pages`
-- `[`2025-08200`]` **[Special Local Regulation; Ohio River, Cincinnati, OH](https://www.indexdata.org/special-local-regulation-ohio-river-cincinnati-oh-2/)** — `2025-05-09` | `3 Pages`
-- `[`2025-08194`]` **[Security Zone; Upper Mississippi River, Saint Louis, MO](https://www.indexdata.org/security-zone-upper-mississippi-river-saint-louis-mo/)** — `2025-05-09` | `3 Pages`
-- `[`2025-08170`]` **[Safety Zone; Key West Paddle Classic, Key West, FL](https://www.indexdata.org/safety-zone-key-west-paddle-classic-key-west-fl-2/)** — `2025-05-09` | `3 Pages`
-- `[`2025-08169`]` **[Safety Zone; Fireworks Displays Within the Fifth Coast Guard District; The Wharf, Washington, DC](https://www.indexdata.org/safety-zone-fireworks-displays-within-the-fifth-coast-guard-district-the-wharf-washington-dc/)** — `2025-05-09` | `2 Pages`
-- `[`2025-07959`]` **[Safety Zone; Gulf of America, Pass A Loutre State Wildlife Management Area](https://www.indexdata.org/safety-zone-gulf-of-america-pass-a-loutre-state-wildlife-management-area-2/)** — `2025-05-06` | `2 Pages`
-- `[`2025-07879`]` **[Safety Zones; Annual Events in the Captain of the Port Detroit Zone](https://www.indexdata.org/safety-zones-annual-events-in-the-captain-of-the-port-detroit-zone-6/)** — `2025-05-06` | `2 Pages`
-- `[`2025-07733`]` **[Special Local Regulations; Marine Events in the Coast Guard Sector Detroit Captain of the Port Zone-July to August 2025](https://www.indexdata.org/special-local-regulations-marine-events-in-the-coast-guard-sector-detroit-captain-of-the-port-zone-july-to-august-2025/)** — `2025-05-05` | `2 Pages`
-- `[`2025-07680`]` **[Special Local Regulation; St. Mary's River, St. George's Creek, Piney Point, MD](https://www.indexdata.org/special-local-regulation-st-marys-river-st-georges-creek-piney-point-md-2/)** — `2025-05-05` | `3 Pages`
-- `[`2025-07531`]` **[Safety Zone; Straits of Mackinac, Mackinaw City, MI](https://www.indexdata.org/safety-zone-straits-of-mackinac-mackinaw-city-mi-3/)** — `2025-05-01` | `3 Pages`
-- `[`2025-07530`]` **[Safety Zones; Erie, PA; Detroit, MI; Duluth, MN](https://www.indexdata.org/safety-zones-erie-pa-detroit-mi-duluth-mn-2/)** — `2025-05-01` | `3 Pages`
-- `[`2025-07100`]` **[Safety Zone; Recurring Events in Captain of the Port Duluth Zone-Pointe to La Pointe Swim](https://www.indexdata.org/safety-zone-recurring-events-in-captain-of-the-port-duluth-zone-pointe-to-la-pointe-swim/)** — `2025-04-30` | `2 Pages`
-- `[`2025-07333`]` **[Safety Zone; Underwater Lake Bed HAUX/ROV Survey; Straits of Mackinac, MI](https://www.indexdata.org/safety-zone-underwater-lake-bed-haux-rov-survey-straits-of-mackinac-mi/)** — `2025-04-29` | `2 Pages`
-- `[`2025-07067`]` **[Security Zone; Electric Boat Shipyard, Narragansett Bay, Quonset Point, North Kingstown, RI](https://www.indexdata.org/security-zone-electric-boat-shipyard-narragansett-bay-quonset-point-north-kingstown-ri-2/)** — `2025-04-25` | `4 Pages`
-- `[`2025-07058`]` **[Drawbridge Operation Regulation; Atlantic Intracoastal Waterway; West Palm Beach, FL](https://www.indexdata.org/drawbridge-operation-regulation-atlantic-intracoastal-waterway-west-palm-beach-fl/)** — `2025-04-24` | `4 Pages`
-- `[`2025-06947`]` **[Safety Zone; Matagorda Ship Channel, Port Lavaca, TX](https://www.indexdata.org/safety-zone-matagorda-ship-channel-port-lavaca-tx/)** — `2025-04-23` | `3 Pages`
-- `[`2025-06946`]` **[Special Local Regulations & Safety Zones; USCG Sector Eastern Great Lakes](https://www.indexdata.org/special-local-regulations-uscg-sector-eastern-great-lakes/)** — `2025-04-23` | `6 Pages`
-- `[`2025-06945`]` **[Special Local Regulation; York River, Yorktown, VA](https://www.indexdata.org/special-local-regulation-york-river-yorktown-va-2/)** — `2025-04-23` | `4 Pages`
-- `[`2025-06868`]` **[Regulated Navigation Area; Ludington Harbor Channel and Pere Marquette Lake, Ludington, MI](https://www.indexdata.org/regulated-navigation-area-ludington-harbor-channel-and-pere-marquette-lake-ludington-mi-2/)** — `2025-04-22` | `3 Pages`
-- `[`2025-06681`]` **[Safety Zone; Cable Laying Corridor, Atlantic Ocean, Virginia Beach, Virginia](https://www.indexdata.org/safety-zone-cable-laying-corridor-atlantic-ocean-virginia-beach-virginia/)** — `2025-04-21` | `4 Pages`
-- `[`2025-06394`]` **[Drawbridge Operation Regulation; Passaic River, Harrison, New Jersey](https://www.indexdata.org/drawbridge-operation-regulation-passaic-river-harrison-new-jersey/)** — `2025-04-17` | `2 Pages`
-- `[`2025-06374`]` **[Special Local Regulation; Bush River and Otter Point Creek; Between Perryman, MD and Edgewood, MD](https://www.indexdata.org/special-local-regulation-bush-river-and-otter-point-creek-between-perryman-md-and-edgewood-md-2/)** — `2025-04-15` | `4 Pages`
-- `[`2025-06370`]` **[Special Local Regulation; Neuse and Trent Rivers, New Bern, NC](https://www.indexdata.org/special-local-regulation-neuse-and-trent-rivers-new-bern-nc-2/)** — `2025-04-15` | `3 Pages`
-- `[`2025-06238`]` **[Security Zone; Intracoastal Waterway, Palm Beach, FL](https://www.indexdata.org/security-zone-intracoastal-waterway-palm-beach-fl-4/)** — `2025-04-11` | `3 Pages`
-- `[`2025-06188`]` **[Safety Zone; Empire Wind 1 Wind Farm Project Area, Outer Continental Shelf, Lease OCS-A 0512, Offshore New York and New Jersey, Atlantic Ocean](https://www.indexdata.org/safety-zone-empire-wind-1-wind-farm-project-area-outer-continental-shelf-lease-ocs-a-0512-offshore-new-york-and-new-jersey-atlantic-ocean/)** — `2025-04-11` | `9 Pages`
-- `[`2025-05993`]` **[Safety Zone; Milwaukee Air and Water Show, Milwaukee, WI](https://www.indexdata.org/safety-zone-milwaukee-air-and-water-show-milwaukee-wi-2/)** — `2025-04-08` | `3 Pages`
-- `[`2025-05907`]` **[Special Local Regulation, East River, Mathews, Virginia](https://www.indexdata.org/special-local-regulation-east-river-mathews-virginia-2/)** — `2025-04-07` | `3 Pages`
-- `[`2025-05875`]` **[Drawbridge Operation Regulation; Honker Cut, Between Empire Tract and King Island at Stockton, San Joaquin County, CA](https://www.indexdata.org/drawbridge-operation-regulation-honker-cut-between-empire-tract-and-king-island-at-stockton-san-joaquin-county-ca/)** — `2025-04-07` | `3 Pages`
-- `[`2025-05865`]` **[Special Local Regulation; San Diego and Mission Bay, San Diego, CA](https://www.indexdata.org/special-local-regulation-san-diego-and-mission-bay-san-diego-ca-2/)** — `2025-04-04` | `3 Pages`
-- `[`2025-05778`]` **[Drawbridge Operation Regulation; Gulf Intracoastal Waterway, Osprey, FL](https://www.indexdata.org/drawbridge-operation-regulation-gulf-intracoastal-waterway-osprey-fl/)** — `2025-04-04` | `3 Pages`
-- `[`2025-05748`]` **[Drawbridge Operation Regulation; Miami River, North Fork, Miami, FL](https://www.indexdata.org/drawbridge-operation-regulation-miami-river-north-fork-miami-fl/)** — `2025-04-04` | `3 Pages`
-- `[`2025-05712`]` **[Security Zone; Cooper River, Charleston, SC](https://www.indexdata.org/security-zone-cooper-river-charleston-sc/)** — `2025-04-03` | `3 Pages`
-- `[`2025-05387`]` **[Safety Zone; Pier 15 Fireworks; San Francisco Bay, San Francisco, CA](https://www.indexdata.org/safety-zone-pier-15-fireworks-san-francisco-bay-san-francisco-ca/)** — `2025-03-28` | `3 Pages`
-- `[`2025-05095`]` **[Special Local Regulations: Back River, Baltimore County, MD](https://www.indexdata.org/special-local-regulations-back-river-baltimore-county-md/)** — `2025-03-26` | `3 Pages`
-- `[`2025-05091`]` **[Drawbridge Operation Regulation; Hackensack River, Little Snake Hill, NJ](https://www.indexdata.org/drawbridge-operation-regulation-hackensack-river-little-snake-hill-nj/)** — `2025-03-26` | `4 Pages`
-- `[`2025-04918`]` **[Drawbridge Operation Regulation; Okeechobee Waterway, Stuart, FL](https://www.indexdata.org/drawbridge-operation-regulation-okeechobee-waterway-stuart-fl-2/)** — `2025-03-25` | `4 Pages`
-- `[`2025-04917`]` **[Drawbridge Operation Regulation; Sandusky Bay, Sandusky, OH](https://www.indexdata.org/drawbridge-operation-regulation-sandusky-bay-sandusky-oh/)** — `2025-03-24` | `3 Pages`
-- `[`2025-04857`]` **[Special Local Regulation; Marine Events Within the Eleventh Coast Guard District-San Diego Crew Classic](https://www.indexdata.org/special-local-regulation-marine-events-within-the-eleventh-coast-guard-district-san-diego-crew-classic/)** — `2025-03-21` | `2 Pages`
-- `[`2025-04018`]` **[Gulf of America Renaming](https://www.indexdata.org/gulf-of-america-renaming/)** — `2025-03-17` | `4 Pages`
-- `[`2025-04096`]` **[Security Zones; Tampa Bay: Big Bend, Boca Grande, Crystal River, East Bay, Hillsborough Bay, MacDill Air Force Base, Manbirtee Key, Old Port Tampa, Port Manatee, Port Tampa, Port St. Petersburg, Port Sutton, Rattlesnake, and Weedon Island, FL](https://www.indexdata.org/security-zones-tampa-bay-big-bend-boca-grande-crystal-river-east-bay-hillsborough-bay-macdill-air-force-base-manbirtee-key-old-port-tampa-port-manatee-port-tampa-port-st-petersburg-port-3/)** — `2025-03-14` | `4 Pages`
-- `[`2025-03021`]` **[Regulated Navigation Area; Cuyahoga River, Cleveland, OH](https://www.indexdata.org/regulated-navigation-area-cuyahoga-river-cleveland-oh-2/)** — `2025-02-25` | `4 Pages`
-- `[`2025-02578`]` **[Safety Zone; Potomac River, District of Columbia](https://www.indexdata.org/safety-zone-potomac-river-district-of-columbia/)** — `2025-02-13` | `3 Pages`
-- `[`2025-02368`]` **[Drawbridge Operation Regulation; Okeechobee Waterway, Stuart, FL](https://www.indexdata.org/drawbridge-operation-regulation-okeechobee-waterway-stuart-fl-3/)** — `2025-02-07` | `3 Pages`
-- `[`2025-00693`]` **[Special Local Regulations & Safety Zones; USCG Sector Eastern Great Lakes](https://www.indexdata.org/special-local-regulations-uscg-sector-eastern-great-lakes-2/)** — `2025-01-21` | `8 Pages`
-- `[`2025-00708`]` **[Cybersecurity in the Marine Transportation System](https://www.indexdata.org/cybersecurity-in-the-marine-transportation-system/)** — `2025-01-17` | `156 Pages`
-- `[`2025-00573`]` **[Drawbridge Operation Regulation; Umpqua River, Reedsport, OR](https://www.indexdata.org/drawbridge-operation-regulation-umpqua-river-reedsport-or/)** — `2025-01-17` | `3 Pages`
-- `[`2025-00398`]` **[Safety Zone; San Pedro Bay, Los Angeles and Long Beach, CA](https://www.indexdata.org/safety-zone-san-pedro-bay-los-angeles-and-long-beach-ca/)** — `2025-01-16` | `3 Pages`
-- `[`2024-31420`]` **[Safety Zone; Cable Laying Corridor, Atlantic Ocean, Virginia Beach, Virginia](https://www.indexdata.org/safety-zone-cable-laying-corridor-atlantic-ocean-virginia-beach-virginia-2/)** — `2025-01-15` | `3 Pages`
-- `[`2025-00185`]` **[2021 4th Quarter Listings; Safety Zones, Security Zones, and Special Local Regulations](https://www.indexdata.org/2021-4th-quarter-listings-safety-zones-security-zones-and-special-local-regulations/)** — `2025-01-10` | `2 Pages`
-- `[`2024-31328`]` **[Drawbridge Operation Regulation; Gulf Intracoastal Waterway, Osprey, FL](https://www.indexdata.org/drawbridge-operation-regulation-gulf-intracoastal-waterway-osprey-fl-2/)** — `2025-01-08` | `3 Pages`
-- `[`2025-00013`]` **[Security Zone; Potomac River and Anacostia River, and Adjacent Waters; Washington, DC](https://www.indexdata.org/security-zone-potomac-river-and-anacostia-river-and-adjacent-waters-washington-dc-4/)** — `2025-01-07` | `2 Pages`
-- `[`2024-31671`]` **[Safety Zone; Cypress Passage Overhead Powerline Demolition and Removal, Atchafalaya River, LA](https://www.indexdata.org/safety-zone-cypress-passage-overhead-powerline-demolition-and-removal-atchafalaya-river-la/)** — `2025-01-07` | `3 Pages`
-- `[`2024-31658`]` **[2021 3rd Quarter Listings; Safety Zones, Security Zones, and Special Local Regulations](https://www.indexdata.org/2021-3rd-quarter-listings-safety-zones-security-zones-and-special-local-regulations/)** — `2025-01-07` | `2 Pages`
-- `[`2024-31636`]` **[Security Zone; Potomac River and Anacostia River, and Adjacent Waters, Washington, DC](https://www.indexdata.org/security-zone-potomac-river-and-anacostia-river-and-adjacent-waters-washington-dc-5/)** — `2025-01-06` | `2 Pages`
-- `[`2024-31392`]` **[Safety Zone; San Francisco New Year's Eve Fireworks; San Francisco Bay, San Francisco, CA](https://www.indexdata.org/safety-zone-san-francisco-new-years-eve-fireworks-san-francisco-bay-san-francisco-ca/)** — `2024-12-31` | `2 Pages`
-- `[`2024-31311`]` **[Safety Zone; Kernwood Avenue Bridge Repairs-Danvers River, Salem, MA, and Beverly, MA](https://www.indexdata.org/safety-zone-kernwood-avenue-bridge-repairs-danvers-river-salem-ma-and-beverly-ma/)** — `2024-12-30` | `4 Pages`
-- `[`2024-31274`]` **[Safety Zone; Annual Fireworks Displays and Other Events in the Eighth Coast Guard District Requiring Safety Zones](https://www.indexdata.org/safety-zone-annual-fireworks-displays-and-other-events-in-the-eighth-coast-guard-district-requiring-safety-zones/)** — `2024-12-30` | `2 Pages`
-- `[`2024-31268`]` **[Regulated Navigation Area; Port of Miami, Miami, FL](https://www.indexdata.org/regulated-navigation-area-port-of-miami-miami-fl/)** — `2024-12-30` | `3 Pages`
-- `[`2024-31127`]` **[Safety Zone; Taylor Bayou Turning Basin, Port Arthur, TX](https://www.indexdata.org/safety-zone-taylor-bayou-turning-basin-port-arthur-tx/)** — `2024-12-30` | `3 Pages`
-- `[`2024-30980`]` **[Safety Zone; Beaufort River, Beaufort, SC](https://www.indexdata.org/safety-zone-beaufort-river-beaufort-sc/)** — `2024-12-27` | `2 Pages`
-- `[`2024-30753`]` **[Safety Zone; Erie Canal, North Tonawanda, NY](https://www.indexdata.org/safety-zone-erie-canal-north-tonawanda-ny-2/)** — `2024-12-27` | `2 Pages`
-- `[`2024-30598`]` **[Security Zone, Port of Miami, Florida](https://www.indexdata.org/security-zone-port-of-miami-florida/)** — `2024-12-27` | `3 Pages`
-- `[`2024-30547`]` **[Security Zone; Corpus Christi Ship Channel, Corpus Christi, TX](https://www.indexdata.org/security-zone-corpus-christi-ship-channel-corpus-christi-tx/)** — `2024-12-26` | `3 Pages`
-- `[`2024-29803`]` **[Safety and Security Zones: Pilgrim Nuclear Power Plant, Plymouth Massachusetts](https://www.indexdata.org/safety-and-security-zones-pilgrim-nuclear-power-plant-plymouth-massachusetts/)** — `2024-12-17` | `2 Pages`
-- `[`2024-29802`]` **[Safety Zone; West Passage Narragansett Bay, Jamestown, RI](https://www.indexdata.org/safety-zone-west-passage-narragansett-bay-jamestown-ri/)** — `2024-12-17` | `4 Pages`
-- `[`2024-27026`]` **[Mariner Credentialing Program Transformation](https://www.indexdata.org/mariner-credentialing-program-transformation/)** — `2024-12-17` | `43 Pages`
-
 ### [Energy Department](https://www.indexdata.org/united-states/energy-department/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/energy-department/](https://www.indexdata.org/united-states/energy-department/) | [RSS Feed](https://www.indexdata.org/united-states/energy-department/feed/)
 
@@ -1157,6 +1079,87 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/energy-dep
 - `[`2024-28474`]` **[Energy Conservation Program: Energy Conservation Standards for Walk-In Coolers and Walk-In Freezers](https://www.indexdata.org/energy-conservation-program-energy-conservation-standards-for-walk-in-coolers-and-walk-in-freezers-4/)** — `2024-12-23` | `240 Pages`
 - `[`2024-29666`]` **[Privacy Act of 1974: Implementation of Exemptions](https://www.indexdata.org/privacy-act-of-1974-implementation-of-exemptions/)** — `2024-12-17` | `5 Pages`
 - `[`2024-29664`]` **[Privacy Act of 1974: Implementation of Exemptions](https://www.indexdata.org/privacy-act-of-1974-implementation-of-exemptions-2/)** — `2024-12-17` | `5 Pages`
+
+### [Coast Guard](https://www.indexdata.org/united-states/coast-guard/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guard/](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
+
+- `[`2025-09149`]` **[Special Local Regulation; Duluth Harbor, Duluth, MN](https://www.indexdata.org/special-local-regulation-duluth-harbor-duluth-mn-2/)** — `2025-05-21` | `4 Pages`
+- `[`2025-09136`]` **[Drawbridge Operation Regulation; Manitowoc River, Manitowoc, WI](https://www.indexdata.org/drawbridge-operation-regulation-manitowoc-river-manitowoc-wi/)** — `2025-05-21` | `4 Pages`
+- `[`2025-09092`]` **[Safety Zone; Kaneohe Bay, Oahu, HI](https://www.indexdata.org/safety-zone-kaneohe-bay-oahu-hi-2/)** — `2025-05-21` | `3 Pages`
+- `[`2025-09016`]` **[Safety Zone; Graduation Fireworks, San Francisco Bay, San Francisco, CA](https://www.indexdata.org/safety-zone-graduation-fireworks-san-francisco-bay-san-francisco-ca/)** — `2025-05-20` | `3 Pages`
+- `[`2025-08990`]` **[Drawbridge Operation Regulation; Atlantic Intracoastal Waterway, Beaufort, SC](https://www.indexdata.org/drawbridge-operation-regulation-atlantic-intracoastal-waterway-beaufort-sc/)** — `2025-05-20` | `3 Pages`
+- `[`2025-08888`]` **[Drawbridge Operation Regulation; Okeechobee Waterway, Stuart, FL; Extension of Deviation](https://www.indexdata.org/drawbridge-operation-regulation-okeechobee-waterway-stuart-fl-extension-of-deviation/)** — `2025-05-19` | `3 Pages`
+- `[`2025-08865`]` **[Special Local Regulation; York River, Yorktown, VA](https://www.indexdata.org/special-local-regulation-york-river-yorktown-va/)** — `2025-05-19` | `3 Pages`
+- `[`2025-08858`]` **[Special Local Regulation; Elizabeth River, Western Branch, Portsmouth, VA](https://www.indexdata.org/special-local-regulation-elizabeth-river-western-branch-portsmouth-va-3/)** — `2025-05-19` | `3 Pages`
+- `[`2025-08764`]` **[Special Local Regulation, East River, Mathews, Virginia](https://www.indexdata.org/special-local-regulation-east-river-mathews-virginia/)** — `2025-05-16` | `3 Pages`
+- `[`2025-08686`]` **[Safety Zones; Rocket Launches in the Gulf of America and South Bay, Boca Chica Beach, TX](https://www.indexdata.org/safety-zones-rocket-launches-in-the-gulf-of-america-and-south-bay-boca-chica-beach-tx-2/)** — `2025-05-15` | `4 Pages`
+- `[`2025-08366`]` **[Drawbridge Operation Regulation; Atlantic Intracoastal Waterway, North Myrtle Beach, SC](https://www.indexdata.org/drawbridge-operation-regulation-atlantic-intracoastal-waterway-north-myrtle-beach-sc-3/)** — `2025-05-13` | `2 Pages`
+- `[`2025-08288`]` **[Safety Zone; Atlantic Ocean, Cocoa Beach, FL](https://www.indexdata.org/safety-zone-atlantic-ocean-cocoa-beach-fl/)** — `2025-05-12` | `3 Pages`
+- `[`2025-08193`]` **[Special Local Regulation; Allegheny River Mile Marker 20.5-21.5, Creighton, PA](https://www.indexdata.org/special-local-regulation-allegheny-river-mile-marker-20-5-21-5-creighton-pa-2/)** — `2025-05-12` | `3 Pages`
+- `[`2025-08200`]` **[Special Local Regulation; Ohio River, Cincinnati, OH](https://www.indexdata.org/special-local-regulation-ohio-river-cincinnati-oh-2/)** — `2025-05-09` | `3 Pages`
+- `[`2025-08194`]` **[Security Zone; Upper Mississippi River, Saint Louis, MO](https://www.indexdata.org/security-zone-upper-mississippi-river-saint-louis-mo/)** — `2025-05-09` | `3 Pages`
+- `[`2025-08170`]` **[Safety Zone; Key West Paddle Classic, Key West, FL](https://www.indexdata.org/safety-zone-key-west-paddle-classic-key-west-fl-2/)** — `2025-05-09` | `3 Pages`
+- `[`2025-08169`]` **[Safety Zone; Fireworks Displays Within the Fifth Coast Guard District; The Wharf, Washington, DC](https://www.indexdata.org/safety-zone-fireworks-displays-within-the-fifth-coast-guard-district-the-wharf-washington-dc/)** — `2025-05-09` | `2 Pages`
+- `[`2025-07959`]` **[Safety Zone; Gulf of America, Pass A Loutre State Wildlife Management Area](https://www.indexdata.org/safety-zone-gulf-of-america-pass-a-loutre-state-wildlife-management-area-2/)** — `2025-05-06` | `2 Pages`
+- `[`2025-07879`]` **[Safety Zones; Annual Events in the Captain of the Port Detroit Zone](https://www.indexdata.org/safety-zones-annual-events-in-the-captain-of-the-port-detroit-zone-6/)** — `2025-05-06` | `2 Pages`
+- `[`2025-07733`]` **[Special Local Regulations; Marine Events in the Coast Guard Sector Detroit Captain of the Port Zone-July to August 2025](https://www.indexdata.org/special-local-regulations-marine-events-in-the-coast-guard-sector-detroit-captain-of-the-port-zone-july-to-august-2025/)** — `2025-05-05` | `2 Pages`
+- `[`2025-07680`]` **[Special Local Regulation; St. Mary's River, St. George's Creek, Piney Point, MD](https://www.indexdata.org/special-local-regulation-st-marys-river-st-georges-creek-piney-point-md-2/)** — `2025-05-05` | `3 Pages`
+- `[`2025-07531`]` **[Safety Zone; Straits of Mackinac, Mackinaw City, MI](https://www.indexdata.org/safety-zone-straits-of-mackinac-mackinaw-city-mi-3/)** — `2025-05-01` | `3 Pages`
+- `[`2025-07530`]` **[Safety Zones; Erie, PA; Detroit, MI; Duluth, MN](https://www.indexdata.org/safety-zones-erie-pa-detroit-mi-duluth-mn-2/)** — `2025-05-01` | `3 Pages`
+- `[`2025-07100`]` **[Safety Zone; Recurring Events in Captain of the Port Duluth Zone-Pointe to La Pointe Swim](https://www.indexdata.org/safety-zone-recurring-events-in-captain-of-the-port-duluth-zone-pointe-to-la-pointe-swim/)** — `2025-04-30` | `2 Pages`
+- `[`2025-07333`]` **[Safety Zone; Underwater Lake Bed HAUX/ROV Survey; Straits of Mackinac, MI](https://www.indexdata.org/safety-zone-underwater-lake-bed-haux-rov-survey-straits-of-mackinac-mi/)** — `2025-04-29` | `2 Pages`
+- `[`2025-07067`]` **[Security Zone; Electric Boat Shipyard, Narragansett Bay, Quonset Point, North Kingstown, RI](https://www.indexdata.org/security-zone-electric-boat-shipyard-narragansett-bay-quonset-point-north-kingstown-ri-2/)** — `2025-04-25` | `4 Pages`
+- `[`2025-07058`]` **[Drawbridge Operation Regulation; Atlantic Intracoastal Waterway; West Palm Beach, FL](https://www.indexdata.org/drawbridge-operation-regulation-atlantic-intracoastal-waterway-west-palm-beach-fl/)** — `2025-04-24` | `4 Pages`
+- `[`2025-06947`]` **[Safety Zone; Matagorda Ship Channel, Port Lavaca, TX](https://www.indexdata.org/safety-zone-matagorda-ship-channel-port-lavaca-tx/)** — `2025-04-23` | `3 Pages`
+- `[`2025-06946`]` **[Special Local Regulations & Safety Zones; USCG Sector Eastern Great Lakes](https://www.indexdata.org/special-local-regulations-uscg-sector-eastern-great-lakes/)** — `2025-04-23` | `6 Pages`
+- `[`2025-06945`]` **[Special Local Regulation; York River, Yorktown, VA](https://www.indexdata.org/special-local-regulation-york-river-yorktown-va-2/)** — `2025-04-23` | `4 Pages`
+- `[`2025-06868`]` **[Regulated Navigation Area; Ludington Harbor Channel and Pere Marquette Lake, Ludington, MI](https://www.indexdata.org/regulated-navigation-area-ludington-harbor-channel-and-pere-marquette-lake-ludington-mi-2/)** — `2025-04-22` | `3 Pages`
+- `[`2025-06681`]` **[Safety Zone; Cable Laying Corridor, Atlantic Ocean, Virginia Beach, Virginia](https://www.indexdata.org/safety-zone-cable-laying-corridor-atlantic-ocean-virginia-beach-virginia/)** — `2025-04-21` | `4 Pages`
+- `[`2025-06394`]` **[Drawbridge Operation Regulation; Passaic River, Harrison, New Jersey](https://www.indexdata.org/drawbridge-operation-regulation-passaic-river-harrison-new-jersey/)** — `2025-04-17` | `2 Pages`
+- `[`2025-06374`]` **[Special Local Regulation; Bush River and Otter Point Creek; Between Perryman, MD and Edgewood, MD](https://www.indexdata.org/special-local-regulation-bush-river-and-otter-point-creek-between-perryman-md-and-edgewood-md-2/)** — `2025-04-15` | `4 Pages`
+- `[`2025-06370`]` **[Special Local Regulation; Neuse and Trent Rivers, New Bern, NC](https://www.indexdata.org/special-local-regulation-neuse-and-trent-rivers-new-bern-nc-2/)** — `2025-04-15` | `3 Pages`
+- `[`2025-06238`]` **[Security Zone; Intracoastal Waterway, Palm Beach, FL](https://www.indexdata.org/security-zone-intracoastal-waterway-palm-beach-fl-4/)** — `2025-04-11` | `3 Pages`
+- `[`2025-06188`]` **[Safety Zone; Empire Wind 1 Wind Farm Project Area, Outer Continental Shelf, Lease OCS-A 0512, Offshore New York and New Jersey, Atlantic Ocean](https://www.indexdata.org/safety-zone-empire-wind-1-wind-farm-project-area-outer-continental-shelf-lease-ocs-a-0512-offshore-new-york-and-new-jersey-atlantic-ocean/)** — `2025-04-11` | `9 Pages`
+- `[`2025-05993`]` **[Safety Zone; Milwaukee Air and Water Show, Milwaukee, WI](https://www.indexdata.org/safety-zone-milwaukee-air-and-water-show-milwaukee-wi-2/)** — `2025-04-08` | `3 Pages`
+- `[`2025-05907`]` **[Special Local Regulation, East River, Mathews, Virginia](https://www.indexdata.org/special-local-regulation-east-river-mathews-virginia-2/)** — `2025-04-07` | `3 Pages`
+- `[`2025-05875`]` **[Drawbridge Operation Regulation; Honker Cut, Between Empire Tract and King Island at Stockton, San Joaquin County, CA](https://www.indexdata.org/drawbridge-operation-regulation-honker-cut-between-empire-tract-and-king-island-at-stockton-san-joaquin-county-ca/)** — `2025-04-07` | `3 Pages`
+- `[`2025-05865`]` **[Special Local Regulation; San Diego and Mission Bay, San Diego, CA](https://www.indexdata.org/special-local-regulation-san-diego-and-mission-bay-san-diego-ca-2/)** — `2025-04-04` | `3 Pages`
+- `[`2025-05778`]` **[Drawbridge Operation Regulation; Gulf Intracoastal Waterway, Osprey, FL](https://www.indexdata.org/drawbridge-operation-regulation-gulf-intracoastal-waterway-osprey-fl/)** — `2025-04-04` | `3 Pages`
+- `[`2025-05748`]` **[Drawbridge Operation Regulation; Miami River, North Fork, Miami, FL](https://www.indexdata.org/drawbridge-operation-regulation-miami-river-north-fork-miami-fl/)** — `2025-04-04` | `3 Pages`
+- `[`2025-05712`]` **[Security Zone; Cooper River, Charleston, SC](https://www.indexdata.org/security-zone-cooper-river-charleston-sc/)** — `2025-04-03` | `3 Pages`
+- `[`2025-05387`]` **[Safety Zone; Pier 15 Fireworks; San Francisco Bay, San Francisco, CA](https://www.indexdata.org/safety-zone-pier-15-fireworks-san-francisco-bay-san-francisco-ca/)** — `2025-03-28` | `3 Pages`
+- `[`2025-05095`]` **[Special Local Regulations: Back River, Baltimore County, MD](https://www.indexdata.org/special-local-regulations-back-river-baltimore-county-md/)** — `2025-03-26` | `3 Pages`
+- `[`2025-05091`]` **[Drawbridge Operation Regulation; Hackensack River, Little Snake Hill, NJ](https://www.indexdata.org/drawbridge-operation-regulation-hackensack-river-little-snake-hill-nj/)** — `2025-03-26` | `4 Pages`
+- `[`2025-04918`]` **[Drawbridge Operation Regulation; Okeechobee Waterway, Stuart, FL](https://www.indexdata.org/drawbridge-operation-regulation-okeechobee-waterway-stuart-fl-2/)** — `2025-03-25` | `4 Pages`
+- `[`2025-04917`]` **[Drawbridge Operation Regulation; Sandusky Bay, Sandusky, OH](https://www.indexdata.org/drawbridge-operation-regulation-sandusky-bay-sandusky-oh/)** — `2025-03-24` | `3 Pages`
+- `[`2025-04857`]` **[Special Local Regulation; Marine Events Within the Eleventh Coast Guard District-San Diego Crew Classic](https://www.indexdata.org/special-local-regulation-marine-events-within-the-eleventh-coast-guard-district-san-diego-crew-classic/)** — `2025-03-21` | `2 Pages`
+- `[`2025-04018`]` **[Gulf of America Renaming](https://www.indexdata.org/gulf-of-america-renaming/)** — `2025-03-17` | `4 Pages`
+- `[`2025-04096`]` **[Security Zones; Tampa Bay: Big Bend, Boca Grande, Crystal River, East Bay, Hillsborough Bay, MacDill Air Force Base, Manbirtee Key, Old Port Tampa, Port Manatee, Port Tampa, Port St. Petersburg, Port Sutton, Rattlesnake, and Weedon Island, FL](https://www.indexdata.org/security-zones-tampa-bay-big-bend-boca-grande-crystal-river-east-bay-hillsborough-bay-macdill-air-force-base-manbirtee-key-old-port-tampa-port-manatee-port-tampa-port-st-petersburg-port-3/)** — `2025-03-14` | `4 Pages`
+- `[`2025-03021`]` **[Regulated Navigation Area; Cuyahoga River, Cleveland, OH](https://www.indexdata.org/regulated-navigation-area-cuyahoga-river-cleveland-oh-2/)** — `2025-02-25` | `4 Pages`
+- `[`2025-02578`]` **[Safety Zone; Potomac River, District of Columbia](https://www.indexdata.org/safety-zone-potomac-river-district-of-columbia/)** — `2025-02-13` | `3 Pages`
+- `[`2025-02368`]` **[Drawbridge Operation Regulation; Okeechobee Waterway, Stuart, FL](https://www.indexdata.org/drawbridge-operation-regulation-okeechobee-waterway-stuart-fl-3/)** — `2025-02-07` | `3 Pages`
+- `[`2025-00693`]` **[Special Local Regulations & Safety Zones; USCG Sector Eastern Great Lakes](https://www.indexdata.org/special-local-regulations-uscg-sector-eastern-great-lakes-2/)** — `2025-01-21` | `8 Pages`
+- `[`2025-00708`]` **[Cybersecurity in the Marine Transportation System](https://www.indexdata.org/cybersecurity-in-the-marine-transportation-system/)** — `2025-01-17` | `156 Pages`
+- `[`2025-00573`]` **[Drawbridge Operation Regulation; Umpqua River, Reedsport, OR](https://www.indexdata.org/drawbridge-operation-regulation-umpqua-river-reedsport-or/)** — `2025-01-17` | `3 Pages`
+- `[`2025-00398`]` **[Safety Zone; San Pedro Bay, Los Angeles and Long Beach, CA](https://www.indexdata.org/safety-zone-san-pedro-bay-los-angeles-and-long-beach-ca/)** — `2025-01-16` | `3 Pages`
+- `[`2024-31420`]` **[Safety Zone; Cable Laying Corridor, Atlantic Ocean, Virginia Beach, Virginia](https://www.indexdata.org/safety-zone-cable-laying-corridor-atlantic-ocean-virginia-beach-virginia-2/)** — `2025-01-15` | `3 Pages`
+- `[`2025-00185`]` **[2021 4th Quarter Listings; Safety Zones, Security Zones, and Special Local Regulations](https://www.indexdata.org/2021-4th-quarter-listings-safety-zones-security-zones-and-special-local-regulations/)** — `2025-01-10` | `2 Pages`
+- `[`2024-31328`]` **[Drawbridge Operation Regulation; Gulf Intracoastal Waterway, Osprey, FL](https://www.indexdata.org/drawbridge-operation-regulation-gulf-intracoastal-waterway-osprey-fl-2/)** — `2025-01-08` | `3 Pages`
+- `[`2025-00013`]` **[Security Zone; Potomac River and Anacostia River, and Adjacent Waters; Washington, DC](https://www.indexdata.org/security-zone-potomac-river-and-anacostia-river-and-adjacent-waters-washington-dc-4/)** — `2025-01-07` | `2 Pages`
+- `[`2024-31671`]` **[Safety Zone; Cypress Passage Overhead Powerline Demolition and Removal, Atchafalaya River, LA](https://www.indexdata.org/safety-zone-cypress-passage-overhead-powerline-demolition-and-removal-atchafalaya-river-la/)** — `2025-01-07` | `3 Pages`
+- `[`2024-31658`]` **[2021 3rd Quarter Listings; Safety Zones, Security Zones, and Special Local Regulations](https://www.indexdata.org/2021-3rd-quarter-listings-safety-zones-security-zones-and-special-local-regulations/)** — `2025-01-07` | `2 Pages`
+- `[`2024-31636`]` **[Security Zone; Potomac River and Anacostia River, and Adjacent Waters, Washington, DC](https://www.indexdata.org/security-zone-potomac-river-and-anacostia-river-and-adjacent-waters-washington-dc-5/)** — `2025-01-06` | `2 Pages`
+- `[`2024-31392`]` **[Safety Zone; San Francisco New Year's Eve Fireworks; San Francisco Bay, San Francisco, CA](https://www.indexdata.org/safety-zone-san-francisco-new-years-eve-fireworks-san-francisco-bay-san-francisco-ca/)** — `2024-12-31` | `2 Pages`
+- `[`2024-31311`]` **[Safety Zone; Kernwood Avenue Bridge Repairs-Danvers River, Salem, MA, and Beverly, MA](https://www.indexdata.org/safety-zone-kernwood-avenue-bridge-repairs-danvers-river-salem-ma-and-beverly-ma/)** — `2024-12-30` | `4 Pages`
+- `[`2024-31274`]` **[Safety Zone; Annual Fireworks Displays and Other Events in the Eighth Coast Guard District Requiring Safety Zones](https://www.indexdata.org/safety-zone-annual-fireworks-displays-and-other-events-in-the-eighth-coast-guard-district-requiring-safety-zones/)** — `2024-12-30` | `2 Pages`
+- `[`2024-31268`]` **[Regulated Navigation Area; Port of Miami, Miami, FL](https://www.indexdata.org/regulated-navigation-area-port-of-miami-miami-fl/)** — `2024-12-30` | `3 Pages`
+- `[`2024-31127`]` **[Safety Zone; Taylor Bayou Turning Basin, Port Arthur, TX](https://www.indexdata.org/safety-zone-taylor-bayou-turning-basin-port-arthur-tx/)** — `2024-12-30` | `3 Pages`
+- `[`2024-30980`]` **[Safety Zone; Beaufort River, Beaufort, SC](https://www.indexdata.org/safety-zone-beaufort-river-beaufort-sc/)** — `2024-12-27` | `2 Pages`
+- `[`2024-30753`]` **[Safety Zone; Erie Canal, North Tonawanda, NY](https://www.indexdata.org/safety-zone-erie-canal-north-tonawanda-ny-2/)** — `2024-12-27` | `2 Pages`
+- `[`2024-30598`]` **[Security Zone, Port of Miami, Florida](https://www.indexdata.org/security-zone-port-of-miami-florida/)** — `2024-12-27` | `3 Pages`
+- `[`2024-30547`]` **[Security Zone; Corpus Christi Ship Channel, Corpus Christi, TX](https://www.indexdata.org/security-zone-corpus-christi-ship-channel-corpus-christi-tx/)** — `2024-12-26` | `3 Pages`
+- `[`2024-29803`]` **[Safety and Security Zones: Pilgrim Nuclear Power Plant, Plymouth Massachusetts](https://www.indexdata.org/safety-and-security-zones-pilgrim-nuclear-power-plant-plymouth-massachusetts/)** — `2024-12-17` | `2 Pages`
+- `[`2024-29802`]` **[Safety Zone; West Passage Narragansett Bay, Jamestown, RI](https://www.indexdata.org/safety-zone-west-passage-narragansett-bay-jamestown-ri/)** — `2024-12-17` | `4 Pages`
 
 ### [Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-communications-commission/](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
@@ -1250,7 +1253,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/fish-and-w
 - `[`2024-30368`]` **[Endangered and Threatened Wildlife and Plants; Technical Corrections for 62 Wildlife and Plant Species on the Lists of Endangered and Threatened Wildlife and Plants; Hawaiian Hoary Bat; Correction](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-technical-corrections-for-62-wildlife-and-plant-species-on-the-lists-of-endangered-and-threatened-wildlife-and-plants-hawaiian-hoary-bat-correction/)** — `2024-12-23` | `2 Pages`
 - `[`2024-29236`]` **[National Wildlife Refuge System; Biological Integrity, Diversity, and Environmental Health](https://www.indexdata.org/national-wildlife-refuge-system-biological-integrity-diversity-and-environmental-health/)** — `2024-12-19` | `3 Pages`
 - `[`2024-29125`]` **[Endangered and Threatened Wildlife and Plants; Endangered Species Status for Puerto Rican Skink, Lesser Virgin Islands Skink, and Virgin Islands Bronze Skink and Designation of Critical Habitat; Threatened Species Status With Section 4(d) Rule for Culebra Skink and Designation of Critical Habitat; Not Warranted Species Status for Mona Skink, Greater Virgin Islands Skink, Greater Saint Croix Skink, and Lesser Saint Croix Skink](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-endangered-species-status-for-puerto-rican-skink-lesser-virgin-islands-skink-and-virgin-islands-bronze-skink-and-designation-of-critical-habitat-threa/)** — `2024-12-19` | `52 Pages`
-- `[`2024-28729`]` **[Endangered and Threatened Wildlife and Plants; Endangered Species Status for Suckley's Cuckoo Bumble Bee](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-endangered-species-status-for-suckleys-cuckoo-bumble-bee/)** — `2024-12-17` | `18 Pages`
 
 ### [Internal Revenue Service](https://www.indexdata.org/united-states/internal-revenue-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/internal-revenue-service/](https://www.indexdata.org/united-states/internal-revenue-service/) | [RSS Feed](https://www.indexdata.org/united-states/internal-revenue-service/feed/)
@@ -1690,17 +1692,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/justice-de
 - `[`2024-31486`]` **[Preventing Access to U.S. Sensitive Personal Data and Government-Related Data by Countries of Concern or Covered Persons](https://www.indexdata.org/preventing-access-to-u-s-sensitive-personal-data-and-government-related-data-by-countries-of-concern-or-covered-persons/)** — `2025-01-08` | `117 Pages`
 - `[`2024-30871`]` **[Amending and Clarifying Foreign Agents Registration Act Regulations](https://www.indexdata.org/amending-and-clarifying-foreign-agents-registration-act-regulations/)** — `2025-01-02` | `20 Pages`
 
-### [Veterans Affairs Department](https://www.indexdata.org/united-states/veterans-affairs-department/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/veterans-affairs-department/](https://www.indexdata.org/united-states/veterans-affairs-department/) | [RSS Feed](https://www.indexdata.org/united-states/veterans-affairs-department/feed/)
-
-- `[`2024-29907`]` **[Post-9/11 Improvements, Fry Scholarship, and Interval Payments Amendments](https://www.indexdata.org/post-9-11-improvements-fry-scholarship-and-interval-payments-amendments/)** — `2025-01-16` | `35 Pages`
-- `[`2025-00094`]` **[Federal Civil Penalties Inflation Adjustment Act Amendments](https://www.indexdata.org/federal-civil-penalties-inflation-adjustment-act-amendments/)** — `2025-01-10` | `2 Pages`
-- `[`2024-31776`]` **[Presumptive Service Connection for Leukemias, Multiple Myelomas, Myelodysplastic Syndromes, and Myelofibrosis Due to Exposure to Fine Particulate Matter](https://www.indexdata.org/presumptive-service-connection-for-leukemias-multiple-myelomas-myelodysplastic-syndromes-and-myelofibrosis-due-to-exposure-to-fine-particulate-matter/)** — `2025-01-10` | `8 Pages`
-- `[`2024-31494`]` **[Exempting Whole Health Well-Being Services From Copayment](https://www.indexdata.org/exempting-whole-health-well-being-services-from-copayment-2/)** — `2025-01-03` | `4 Pages`
-- `[`2024-31220`]` **[Presumptive Service Connection for Bladder, Ureter, and Related Genitourinary Cancers Due to Exposure to Fine Particulate Matter](https://www.indexdata.org/presumptive-service-connection-for-bladder-ureter-and-related-genitourinary-cancers-due-to-exposure-to-fine-particulate-matter/)** — `2025-01-02` | `8 Pages`
-- `[`2024-31230`]` **[Veterans Legacy Grants Program Improvements](https://www.indexdata.org/veterans-legacy-grants-program-improvements/)** — `2024-12-31` | `3 Pages`
-- `[`2024-28999`]` **[Updates to Waiver of Charges for Copayments](https://www.indexdata.org/updates-to-waiver-of-charges-for-copayments-2/)** — `2024-12-17` | `4 Pages`
-
 ### [Alcohol and Tobacco Tax and Trade Bureau](https://www.indexdata.org/united-states/alcohol-and-tobacco-tax-and-trade-bureau/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/alcohol-and-tobacco-tax-and-trade-bureau/](https://www.indexdata.org/united-states/alcohol-and-tobacco-tax-and-trade-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/alcohol-and-tobacco-tax-and-trade-bureau/feed/)
 
@@ -1750,6 +1741,16 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/employment
 - `[`2025-00525`]` **[Temporary Agricultural Employment of H-2A Aliens in the United States; Ratification of Department's Actions](https://www.indexdata.org/temporary-agricultural-employment-of-h-2a-aliens-in-the-united-states-ratification-of-departments-actions/)** — `2025-01-13` | `2 Pages`
 - `[`2024-31602`]` **[Federal Civil Penalties Inflation Adjustment Act Annual Adjustments for 2025](https://www.indexdata.org/federal-civil-penalties-inflation-adjustment-act-annual-adjustments-for-2025/)** — `2025-01-10` | `13 Pages`
 - `[`2024-31078`]` **[National Apprenticeship System Enhancements; Withdrawal](https://www.indexdata.org/national-apprenticeship-system-enhancements-withdrawal/)** — `2024-12-27` | `2 Pages`
+
+### [Veterans Affairs Department](https://www.indexdata.org/united-states/veterans-affairs-department/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/veterans-affairs-department/](https://www.indexdata.org/united-states/veterans-affairs-department/) | [RSS Feed](https://www.indexdata.org/united-states/veterans-affairs-department/feed/)
+
+- `[`2024-29907`]` **[Post-9/11 Improvements, Fry Scholarship, and Interval Payments Amendments](https://www.indexdata.org/post-9-11-improvements-fry-scholarship-and-interval-payments-amendments/)** — `2025-01-16` | `35 Pages`
+- `[`2025-00094`]` **[Federal Civil Penalties Inflation Adjustment Act Amendments](https://www.indexdata.org/federal-civil-penalties-inflation-adjustment-act-amendments/)** — `2025-01-10` | `2 Pages`
+- `[`2024-31776`]` **[Presumptive Service Connection for Leukemias, Multiple Myelomas, Myelodysplastic Syndromes, and Myelofibrosis Due to Exposure to Fine Particulate Matter](https://www.indexdata.org/presumptive-service-connection-for-leukemias-multiple-myelomas-myelodysplastic-syndromes-and-myelofibrosis-due-to-exposure-to-fine-particulate-matter/)** — `2025-01-10` | `8 Pages`
+- `[`2024-31494`]` **[Exempting Whole Health Well-Being Services From Copayment](https://www.indexdata.org/exempting-whole-health-well-being-services-from-copayment-2/)** — `2025-01-03` | `4 Pages`
+- `[`2024-31220`]` **[Presumptive Service Connection for Bladder, Ureter, and Related Genitourinary Cancers Due to Exposure to Fine Particulate Matter](https://www.indexdata.org/presumptive-service-connection-for-bladder-ureter-and-related-genitourinary-cancers-due-to-exposure-to-fine-particulate-matter/)** — `2025-01-02` | `8 Pages`
+- `[`2024-31230`]` **[Veterans Legacy Grants Program Improvements](https://www.indexdata.org/veterans-legacy-grants-program-improvements/)** — `2024-12-31` | `3 Pages`
 
 ### [Children and Families Administration](https://www.indexdata.org/united-states/children-and-families-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/children-and-families-administration/](https://www.indexdata.org/united-states/children-and-families-administration/) | [RSS Feed](https://www.indexdata.org/united-states/children-and-families-administration/feed/)
@@ -2028,12 +2029,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/indian-aff
 - `[`2025-02558`]` **[Federal Acknowledgment of American Indian Tribes](https://www.indexdata.org/federal-acknowledgment-of-american-indian-tribes/)** — `2025-02-13` | `2 Pages`
 - `[`2025-00709`]` **[Federal Acknowledgment of American Indian Tribes](https://www.indexdata.org/federal-acknowledgment-of-american-indian-tribes-2/)** — `2025-01-15` | `19 Pages`
 
-### [Issuing Authority](https://www.indexdata.org/united-states/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/](https://www.indexdata.org/united-states/) | [RSS Feed](https://www.indexdata.org/united-states/feed/)
-
-- `[`GDI-419029`]` **[Endangered and Threatened Wildlife and Plants: Reclassification of Pillar Coral (Dendrogyra cylindrus) From Threatened to Endangered](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-reclassification-of-pillar-coral-dendrogyra-cylindrus-from-threatened-to-endangered-2/)** — `2024-12-17` | `2 Pages`
-- `[`GDI-419073`]` **[Removal of Racial and Ethnic Presumptions in Response to Court Ruling](https://www.indexdata.org/removal-of-racial-and-ethnic-presumptions-in-response-to-court-ruling/)** — `2024-12-16` | `2 Pages`
-
 ### [National Credit Union Administration](https://www.indexdata.org/united-states/national-credit-union-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-credit-union-administration/](https://www.indexdata.org/united-states/national-credit-union-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-credit-union-administration/feed/)
 
@@ -2150,6 +2145,11 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/industry-a
 Canonical Authority Archive: [https://www.indexdata.org/united-states/international-trade-commission/](https://www.indexdata.org/united-states/international-trade-commission/) | [RSS Feed](https://www.indexdata.org/united-states/international-trade-commission/feed/)
 
 - `[`2024-31242`]` **[Practice and Procedure: Rules of General Application, Safeguards, Antidumping and Countervailing Duty Investigations, and Section 337 Adjudication and Enforcement](https://www.indexdata.org/practice-and-procedure-rules-of-general-application-safeguards-antidumping-and-countervailing-duty-investigations-and-section-337-adjudication-and-enforcement/)** — `2025-01-03` | `24 Pages`
+
+### [Issuing Authority](https://www.indexdata.org/united-states/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/](https://www.indexdata.org/united-states/) | [RSS Feed](https://www.indexdata.org/united-states/feed/)
+
+- `[`GDI-419029`]` **[Endangered and Threatened Wildlife and Plants: Reclassification of Pillar Coral (Dendrogyra cylindrus) From Threatened to Endangered](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-reclassification-of-pillar-coral-dendrogyra-cylindrus-from-threatened-to-endangered-2/)** — `2024-12-17` | `2 Pages`
 
 ### [Justice Programs Office](https://www.indexdata.org/united-states/justice-programs-office/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/justice-programs-office/](https://www.indexdata.org/united-states/justice-programs-office/) | [RSS Feed](https://www.indexdata.org/united-states/justice-programs-office/feed/)

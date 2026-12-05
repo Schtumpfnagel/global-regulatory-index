@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `15,995` across `254` issuing authorities  
+**Total Indexed Dossiers in United States:** `15,999` across `254` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | **[Part 11 (Current)]**  
-**Last Automated Sync:** `2026-12-05 05:46 UTC`
+**Last Automated Sync:** `2026-12-05 06:54 UTC`
 
 ---
 
@@ -36,9 +36,9 @@
 - **[Veterans Affairs Department](https://www.indexdata.org/united-states/veterans-affairs-department/)** (`116` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/veterans-affairs-department/) | [RSS Feed](https://www.indexdata.org/united-states/veterans-affairs-department/feed/)
 - **[National Highway Traffic Safety Administration](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration/)** (`114` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration/feed/)
 - **[Personnel Management Office](https://www.indexdata.org/united-states/personnel-management-office/)** (`114` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/personnel-management-office/) | [RSS Feed](https://www.indexdata.org/united-states/personnel-management-office/feed/)
+- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`108` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
 - **[Postal Service](https://www.indexdata.org/united-states/postal-service/)** (`106` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/postal-service/) | [RSS Feed](https://www.indexdata.org/united-states/postal-service/feed/)
 - **[Federal Railroad Administration](https://www.indexdata.org/united-states/federal-railroad-administration/)** (`104` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-railroad-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-railroad-administration/feed/)
-- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`104` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
 - **[Homeland Security Department](https://www.indexdata.org/united-states/homeland-security-department/)** (`102` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/homeland-security-department/) | [RSS Feed](https://www.indexdata.org/united-states/homeland-security-department/feed/)
 - **[Consumer Financial Protection Bureau](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/)** (`97` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/feed/)
 - **[Surface Mining Reclamation and Enforcement Office](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/)** (`90` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/) | [RSS Feed](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/feed/)
@@ -270,7 +270,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 15,001–15,995 of 15,995)
+## Indexed Statutory & Regulatory Dossiers (Records 15,001–15,999 of 15,999)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
@@ -558,6 +558,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-av
 ### [Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/environmental-protection-agency/](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
 
+- `[`2023-17019`]` **[Flg22-Bt Peptide; Exemption From the Requirement of a Tolerance](https://www.indexdata.org/flg22-bt-peptide-exemption-from-the-requirement-of-a-tolerance/)** — `2023-08-09` | `4 Pages`
 - `[`2023-16796`]` **[Air Plan Approval; AK; Revisions to Ice Fog and Sulfur Dioxide Regulations](https://www.indexdata.org/air-plan-approval-ak-revisions-to-ice-fog-and-sulfur-dioxide-regulations/)** — `2023-08-09` | `3 Pages`
 - `[`2023-16734`]` **[Air Plan Approval; Pennsylvania; Revisions To Plan Approval and Operating Permit Fees Rule and Title V Operating Permit Program](https://www.indexdata.org/air-plan-approval-pennsylvania-revisions-to-plan-approval-and-operating-permit-fees-rule-and-title-v-operating-permit-program/)** — `2023-08-09` | `5 Pages`
 - `[`2023-16603`]` **[Air Plan Approval; North Carolina; Air Quality Control, Revisions to Particulates From Fugitive Dust Emissions Sources Rule](https://www.indexdata.org/air-plan-approval-north-carolina-air-quality-control-revisions-to-particulates-from-fugitive-dust-emissions-sources-rule/)** — `2023-08-09` | `3 Pages`
@@ -785,6 +786,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guar
 ### [National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
 
+- `[`2023-17051`]` **[Fisheries Off West Coast States; Modification of the West Coast Salmon Fisheries; Inseason Action #17](https://www.indexdata.org/fisheries-off-west-coast-states-modification-of-the-west-coast-salmon-fisheries-inseason-action-17/)** — `2023-08-09` | `2 Pages`
 - `[`2023-16993`]` **[Atlantic Highly Migratory Species; Atlantic Bluefin Tuna Fisheries; Closure of the Angling Category Gulf of Maine Area Trophy Fishery for 2023](https://www.indexdata.org/atlantic-highly-migratory-species-atlantic-bluefin-tuna-fisheries-closure-of-the-angling-category-gulf-of-maine-area-trophy-fishery-for-2023/)** — `2023-08-09` | `2 Pages`
 - `[`2023-16556`]` **[Endangered and Threatened Species; Critical Habitat for the Threatened Caribbean Corals](https://www.indexdata.org/endangered-and-threatened-species-critical-habitat-for-the-threatened-caribbean-corals/)** — `2023-08-09` | `58 Pages`
 - `[`2023-16526`]` **[Fisheries of the Exclusive Economic Zone Off Alaska; Amendment 122 to the Fishery Management Plan for Groundfish of the Bering Sea and Aleutian Islands Management Area; Pacific Cod Trawl Cooperative Program](https://www.indexdata.org/fisheries-of-the-exclusive-economic-zone-off-alaska-amendment-122-to-the-fishery-management-plan-for-groundfish-of-the-bering-sea-and-aleutian-islands-management-area-pacific-cod-trawl-cooperative-p-3/)** — `2023-08-08` | `42 Pages`
@@ -855,6 +857,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/national-o
 ### [Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-communications-commission/](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
 
+- `[`2023-17076`]` **[Wireline Competition Bureau and the Consumer and Governmental Affairs Bureau Seek Comment on Revisions to Providers' Annual Reporting and Certification Requirements](https://www.indexdata.org/wireline-competition-bureau-and-the-consumer-and-governmental-affairs-bureau-seek-comment-on-revisions-to-providers-annual-reporting-and-certification-requirements/)** — `2023-08-09` | `6 Pages`
 - `[`2023-16985`]` **[Schools and Libraries Universal Service Support Mechanism, Federal-State Joint Board on Universal Service, and Changes to the Board of Directors of the National Exchange Carrier Association, Inc.](https://www.indexdata.org/schools-and-libraries-universal-service-support-mechanism-federal-state-joint-board-on-universal-service-and-changes-to-the-board-of-directors-of-the-national-exchange-carrier-association-inc-3/)** — `2023-08-09` | `14 Pages`
 - `[`2023-16672`]` **[Access to Video Conferencing](https://www.indexdata.org/access-to-video-conferencing-3/)** — `2023-08-07` | `15 Pages`
 - `[`2023-16449`]` **[Empowering Broadband Consumers Through Transparency](https://www.indexdata.org/empowering-broadband-consumers-through-transparency-4/)** — `2023-08-07` | `4 Pages`
@@ -1472,6 +1475,12 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/national-t
 - `[`2023-14209`]` **[Official Seal Description](https://www.indexdata.org/official-seal-description-2/)** — `2023-07-06` | `3 Pages`
 - `[`2023-11962`]` **[Internal Personnel Rules and Practices of the NTSB](https://www.indexdata.org/internal-personnel-rules-and-practices-of-the-ntsb/)** — `2023-06-06` | `2 Pages`
 
+### [Natural Resources Revenue Office](https://www.indexdata.org/united-states/natural-resources-revenue-office/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/natural-resources-revenue-office/](https://www.indexdata.org/united-states/natural-resources-revenue-office/) | [RSS Feed](https://www.indexdata.org/united-states/natural-resources-revenue-office/feed/)
+
+- `[`2023-17059`]` **[Electronic Provision of Records During an Audit](https://www.indexdata.org/electronic-provision-of-records-during-an-audit/)** — `2023-08-09` | `4 Pages`
+- `[`2023-15310`]` **[Partial Repeal of Consolidated Federal Oil & Gas and Federal & Indian Coal Reform](https://www.indexdata.org/partial-repeal-of-consolidated-federal-oil-gas-and-federal-indian-coal-reform/)** — `2023-07-21` | `18 Pages`
+
 ### [Occupational Safety and Health Administration](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/occupational-safety-and-health-administration/](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/) | [RSS Feed](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/feed/)
 
@@ -1624,11 +1633,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/national-i
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-science-foundation/](https://www.indexdata.org/united-states/national-science-foundation/) | [RSS Feed](https://www.indexdata.org/united-states/national-science-foundation/feed/)
 
 - `[`2023-16009`]` **[NSF Federal Cyber Scholarship-for-Service Program (CyberCorps® SFS)](https://www.indexdata.org/nsf-federal-cyber-scholarship-for-service-program-cybercorps-sfs/)** — `2023-08-01` | `10 Pages`
-
-### [Natural Resources Revenue Office](https://www.indexdata.org/united-states/natural-resources-revenue-office/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/natural-resources-revenue-office/](https://www.indexdata.org/united-states/natural-resources-revenue-office/) | [RSS Feed](https://www.indexdata.org/united-states/natural-resources-revenue-office/feed/)
-
-- `[`2023-15310`]` **[Partial Repeal of Consolidated Federal Oil & Gas and Federal & Indian Coal Reform](https://www.indexdata.org/partial-repeal-of-consolidated-federal-oil-gas-and-federal-indian-coal-reform/)** — `2023-07-21` | `18 Pages`
 
 ### [Ocean Energy Management Bureau](https://www.indexdata.org/united-states/ocean-energy-management-bureau/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/ocean-energy-management-bureau/](https://www.indexdata.org/united-states/ocean-energy-management-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/ocean-energy-management-bureau/feed/)

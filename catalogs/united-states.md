@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `15,995` across `254` issuing authorities  
+**Total Indexed Dossiers in United States:** `15,999` across `254` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-05 05:46 UTC`
+**Last Automated Sync:** `2026-12-05 06:54 UTC`
 
 ---
 
@@ -36,9 +36,9 @@
 - **[Veterans Affairs Department](https://www.indexdata.org/united-states/veterans-affairs-department/)** (`116` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/veterans-affairs-department/) | [RSS Feed](https://www.indexdata.org/united-states/veterans-affairs-department/feed/)
 - **[National Highway Traffic Safety Administration](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration/)** (`114` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration/feed/)
 - **[Personnel Management Office](https://www.indexdata.org/united-states/personnel-management-office/)** (`114` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/personnel-management-office/) | [RSS Feed](https://www.indexdata.org/united-states/personnel-management-office/feed/)
+- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`108` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
 - **[Postal Service](https://www.indexdata.org/united-states/postal-service/)** (`106` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/postal-service/) | [RSS Feed](https://www.indexdata.org/united-states/postal-service/feed/)
 - **[Federal Railroad Administration](https://www.indexdata.org/united-states/federal-railroad-administration/)** (`104` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-railroad-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-railroad-administration/feed/)
-- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`104` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
 - **[Homeland Security Department](https://www.indexdata.org/united-states/homeland-security-department/)** (`102` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/homeland-security-department/) | [RSS Feed](https://www.indexdata.org/united-states/homeland-security-department/feed/)
 - **[Consumer Financial Protection Bureau](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/)** (`97` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/feed/)
 - **[Surface Mining Reclamation and Enforcement Office](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/)** (`90` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/) | [RSS Feed](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/feed/)
@@ -270,7 +270,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 15,995)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 15,999)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -620,10 +620,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-
 - `[`US-CRPT-119hrpt849`]` **[H. Rept. 119-849](https://www.indexdata.org/h-rept-119-849/)** — `2026-10-20` | `38 Pages`
 - `[`US-CRPT-119hrpt848`]` **[H. Rept. 119-848](https://www.indexdata.org/h-rept-119-848/)** — `2026-10-20` | `109 Pages`
 - `[`US-CRPT-119hrpt847`]` **[H. Rept. 119-847](https://www.indexdata.org/h-rept-119-847/)** — `2026-10-20` | `6 Pages`
-- `[`US-CRPT-119hrpt846`]` **[H. Rept. 119-846](https://www.indexdata.org/h-rept-119-846/)** — `2026-10-20` | `6 Pages`
-- `[`US-CRPT-119hrpt845`]` **[H. Rept. 119-845](https://www.indexdata.org/h-rept-119-845/)** — `2026-10-20` | `11 Pages`
-- `[`US-CRPT-119hrpt844`]` **[H. Rept. 119-844](https://www.indexdata.org/h-rept-119-844/)** — `2026-10-20` | `8 Pages`
-- `[`US-CRPT-119hrpt843`]` **[H. Rept. 119-843](https://www.indexdata.org/h-rept-119-843/)** — `2026-10-20` | `9 Pages`
 
 ### [United States Senate](https://www.indexdata.org/united-states/united-states-senate/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/united-states-senate/](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
@@ -633,13 +629,17 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/united-sta
 - `[`US-CHRG-119shrg65553`]` **[S. Hrg. 119-546 - LEVELING THE PLAYING FIELD: RESTORING AMERICA'S EDGE IN GENERIC DRUG MANUFACTURING](https://www.indexdata.org/s-hrg-119-546-leveling-the-playing-field-restoring-americas-edge-in-generic-drug-manufacturing/)** — `2026-12-01` | `97 Pages`
 - `[`US-BILLS-119sres979pcs`]` **[S. Res. 979 (PCS) - Authorizing the en bloc consideration in Executive Session of certain nominations on the Executive Calendar.](https://www.indexdata.org/s-res-979-pcs-authorizing-the-en-bloc-consideration-in-executive-session-of-certain-nominations-on-the-executive-calendar/)** — `2026-12-01` | `20 Pages`
 - `[`US-BILLS-119sres716is`]` **[S. Res. 716 (IS) - Expressing the sense of the Senate regarding critical elements of the United States policy towards the People's Republic of China.](https://www.indexdata.org/s-res-716-is-expressing-the-sense-of-the-senate-regarding-critical-elements-of-the-united-states-policy-towards-the-peoples-republic-of-china/)** — `2026-12-01` | `8 Pages`
+- `[`US-BILLS-119sjres210pcs`]` **[S.J. Res. 210 (PCS) - Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to "California State Nonroad Engine Pollution Control Standards; Commercial Harbor Craft Regulations; Notice of Decision".](https://www.indexdata.org/s-j-res-210-pcs-providing-for-congressional-disapproval-under-chapter-8-of-title-5-united-states-code-of-the-rule-submitted-by-the-environmental-protection-agency-relating-to-california-stat/)** — `2026-12-01` | `4 Pages`
 - `[`US-BILLS-119sjres209pcs`]` **[S.J. Res. 209 (PCS) - Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to "California State Nonroad Engine Pollution Control Standards; Ocean-Going Vessels At-Berth; Notice of Decision".](https://www.indexdata.org/s-j-res-209-pcs-providing-for-congressional-disapproval-under-chapter-8-of-title-5-united-states-code-of-the-rule-submitted-by-the-environmental-protection-agency-relating-to-california-stat/)** — `2026-12-01` | `4 Pages`
 - `[`US-BILLS-119s921eah`]` **[S. 921 (EAH) - Tyler’s Law](https://www.indexdata.org/s-921-eah-tylers-law/)** — `2026-12-01` | `6 Pages`
 - `[`US-BILLS-119s900es`]` **[S. 900 (ES) - Make American Flags in America Act of 2025](https://www.indexdata.org/s-900-es-make-american-flags-in-america-act-of-2025/)** — `2026-12-01` | `6 Pages`
+- `[`US-BILLS-119s791rs`]` **[S. 791 (RS) - Justice Thurgood Marshall School Affiliated Area Establishment Act of 2026](https://www.indexdata.org/s-791-rs-justice-thurgood-marshall-school-affiliated-area-establishment-act-of-2026/)** — `2026-12-01` | `10 Pages`
 - `[`US-BILLS-119s5848es`]` **[S. 5848 (ES) - An Act To make technical changes to the Bipartisan American Affordability and Jobs Act of 2026 and the amendments made by that Act, and for other purposes.](https://www.indexdata.org/s-5848-es-an-act-to-make-technical-changes-to-the-bipartisan-american-affordability-and-jobs-act-of-2026-and-the-amendments-made-by-that-act-and-for-other-purposes/)** — `2026-12-01` | `14 Pages`
+- `[`US-BILLS-119s5831is`]` **[S. 5831 (IS) - Mental Health Workforce and Language Access Act of 2026](https://www.indexdata.org/s-5831-is-mental-health-workforce-and-language-access-act-of-2026/)** — `2026-12-01` | `6 Pages`
 - `[`US-BILLS-119s5789is`]` **[S. 5789 (IS) - Sunlight on SuperPACs Act of 2026](https://www.indexdata.org/s-5789-is-sunlight-on-superpacs-act-of-2026/)** — `2026-12-01` | `6 Pages`
 - `[`US-BILLS-119s5782is`]` **[S. 5782 (IS) - Provide Rigorous Oversight To Optimize Connectivity and Offset Latency Act](https://www.indexdata.org/s-5782-is-provide-rigorous-oversight-to-optimize-connectivity-and-offset-latency-act/)** — `2026-12-01` | `19 Pages`
 - `[`US-BILLS-119s4600es`]` **[S. 4600 (ES) - South China Sea Strategy Act of 2026](https://www.indexdata.org/s-4600-es-south-china-sea-strategy-act-of-2026/)** — `2026-12-01` | `8 Pages`
+- `[`US-BILLS-119s4595rs`]` **[S. 4595 (RS) - Mullica River Watershed Wild and Scenic River Study Act of 2026](https://www.indexdata.org/s-4595-rs-mullica-river-watershed-wild-and-scenic-river-study-act-of-2026/)** — `2026-12-01` | `6 Pages`
 - `[`US-BILLS-119s388es`]` **[S. 388 (ES) - Promoting Resilient Buildings Act](https://www.indexdata.org/s-388-es-promoting-resilient-buildings-act/)** — `2026-12-01` | `4 Pages`
 - `[`US-BILLS-119s2807rs`]` **[S. 2807 (RS) - Restoring the Sanctity of Public Entombments, Cemeteries, and Tributes Act of 2026](https://www.indexdata.org/s-2807-rs-restoring-the-sanctity-of-public-entombments-cemeteries-and-tributes-act-of-2026/)** — `2026-12-01` | `6 Pages`
 - `[`US-CHRG-119shrg65604`]` **[S. Hrg. 119-550 - THE DEPARTMENT'S CYBER FORCE GENERATION PLAN AND THE ASSOCIATED IMPLEMENTATION PLAN](https://www.indexdata.org/s-hrg-119-550-the-departments-cyber-force-generation-plan-and-the-associated-implementation-plan/)** — `2026-11-05` | `42 Pages`
