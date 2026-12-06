@@ -4,15 +4,15 @@
 **Canonical Jurisdiction Archive Hub:** [https://www.indexdata.org/international/](https://www.indexdata.org/international/)  
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/international/feed/](https://www.indexdata.org/international/feed/)  
 **Governing Open-Government Framework:** *WB OA Policy / CC BY 3.0 IGO & CC BY 4.0*  
-**Total Indexed Dossiers in International:** `1,540` across `29` issuing authorities  
+**Total Indexed Dossiers in International:** `1,550` across `29` issuing authorities  
 **Catalog Volumes:** [Part 1](international.md) | **[Part 2 (Current)]**  
-**Last Automated Sync:** `2026-12-06 03:46 UTC`
+**Last Automated Sync:** `2026-12-06 04:54 UTC`
 
 ---
 
 ## Issuing Authorities in International (29 Authorities)
 
-- **[European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)** (`293` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/) | [Wikidata `Q1377617`](https://www.wikidata.org/wiki/Q1377617)
+- **[European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)** (`303` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/) | [Wikidata `Q1377617`](https://www.wikidata.org/wiki/Q1377617)
 - **[Food and Agriculture Organization (FAO)](https://www.indexdata.org/international/food-and-agriculture-organization-fao/)** (`256` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao/feed/) | [Wikidata `Q82151`](https://www.wikidata.org/wiki/Q82151)
 - **[World Bank](https://www.indexdata.org/international/world-bank/)** (`255` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/) | [Wikidata `Q7164`](https://www.wikidata.org/wiki/Q7164)
 - **[European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)** (`138` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/) | [Wikidata `Q899683`](https://www.wikidata.org/wiki/Q899683)
@@ -44,11 +44,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–1,540 of 1,540)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–1,550 of 1,550)
 
 ### [European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-food-safety-authority-efsa/](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/)
 
+- `[`EFSA-KJ-6586301`]` **[Report of the Scientific Committee of the Spanish Agency for Food Safety and Nutrition (AESAN) on the equivalence between the disinfection of tools in slaughterhouses and cutting rooms with hot water supplied at a temperature not less than 82 ºC, and various alternative systems of disinfection](https://www.indexdata.org/report-of-the-scientific-committee-of-the-spanish-agency-for-food-safety-and-nutrition-aesan-on-the-equivalence-between-the-disinfection-of-tools-in-slaughterhouses-and-cutting-rooms-with-hot-water/)** — `2021-11-24` | `16 Pages`
 - `[`EFSA-KJ-5172131`]` **[IUCLID Basic Substance Application Manual](https://www.indexdata.org/iuclid-basic-substance-application-manual/)** — `2021-08-09` | `39 Pages`
 - `[`EFSA-KJ-6320515`]` **[Report of the Scientific Committee of the Spanish Agency for Food Safety and Nutrition (AESAN) on the safety of foods air-dried outdoors that are produced by traditional methods and which require an adjustment of the hygiene requirements that must be fulfilled](https://www.indexdata.org/report-of-the-scientific-committee-of-the-spanish-agency-for-food-safety-and-nutrition-aesan-on-the-safety-of-foods-air-dried-outdoors-that-are-produced-by-traditional-methods-and-which-require-an-a/)** — `2021-07-28` | `15 Pages`
 - `[`EFSA-KJ-5552665`]` **[Advisory Report on the implementation of Regulations (EU) 2019/4 and (EU) 2019/6 in relation to antibiotic resistance](https://www.indexdata.org/advisory-report-on-the-implementation-of-regulations-eu-2019-4-and-eu-2019-6-in-relation-to-antibiotic-resistance/)** — `2021-06-25` | `35 Pages`
@@ -80,6 +81,14 @@ Canonical Authority Archive: [https://www.indexdata.org/international/european-f
 ### [European Insurance and Occupational Pensions Authority (EIOPA)](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/) | [RSS Feed](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/feed/)
 
+- `[`EIOPA-CELLAR-F1320934-8316-11EC-8C40-01AA75ED71A1`]` **[2021 consumer trends report.](https://www.indexdata.org/2021-consumer-trends-report/)** — `2022-01-31` | `58 Pages`
+- `[`EIOPA-CELLAR-0F4D2397-8318-11EC-8C40-01AA75ED71A1`]` **[Summary presentation of the key findings form the 2021 Consumer trends report : risk heat-map.](https://www.indexdata.org/summary-presentation-of-the-key-findings-form-the-2021-consumer-trends-report-risk-heat-map/)** — `2022-01-31` | `2 Pages`
+- `[`EIOPA-CELLAR-3E5C5DD2-7CB8-11EC-8C40-01AA75ED71A1`]` **[Statement of revenue and expenditure of the European Insurance and Occupational Pensions Authority (EIOPA) for the financial year 2021 – amending budget No 2 2022/C 36/04](https://www.indexdata.org/statement-of-revenue-and-expenditure-of-the-european-insurance-and-occupational-pensions-authority-eiopa-for-the-financial-year-2021-amending-budget-no-2-2022-c-36-04/)** — `2022-01-24` | `7 Pages`
+- `[`EIOPA-CELLAR-7E75E19D-8311-11EC-8C40-01AA75ED71A1`]` **[2021 insurance stress test : report.](https://www.indexdata.org/2021-insurance-stress-test-report/)** — `2021-12-30` | `59 Pages`
+- `[`EIOPA-CELLAR-87E8BB93-4E66-11EC-91AC-01AA75ED71A1`]` **[2018 annual report : in brief.](https://www.indexdata.org/2018-annual-report-in-brief/)** — `2021-11-25` | `2 Pages`
+- `[`EIOPA-CELLAR-F256730D-20D4-11EC-BD8E-01AA75ED71A1`]` **[The benefits of the legal entity identifier for monitoring systemic risk.](https://www.indexdata.org/the-benefits-of-the-legal-entity-identifier-for-monitoring-systemic-risk/)** — `2021-09-28` | `39 Pages`
+- `[`EIOPA-CELLAR-72DF2502-19BE-11EC-B4FE-01AA75ED71A1`]` **[Criteria for the independence of supervisory authorities.](https://www.indexdata.org/criteria-for-the-independence-of-supervisory-authorities/)** — `2021-09-17` | `16 Pages`
+- `[`EIOPA-CELLAR-DEE29F5E-00E4-11EC-8F47-01AA75ED71A1`]` **[Follow-up report on peer review of key functions : supervisory practices and application in assessing key functions.](https://www.indexdata.org/follow-up-report-on-peer-review-of-key-functions-supervisory-practices-and-application-in-assessing-key-functions/)** — `2021-08-16` | `48 Pages`
 - `[`EIOPA-CELLAR-691963A5-E2BD-11EB-895A-01AA75ED71A1`]` **[Financial stability report. June 2021.](https://www.indexdata.org/financial-stability-report-june-2021/)** — `2021-07-09` | `126 Pages`
 - `[`EIOPA-CELLAR-173DCBB4-DD2B-11EB-895A-01AA75ED71A1`]` **[Statement of revenue and expenditure of the European Insurance and Occupational Pensions Authority (EIOPA) for the financial year 2021 – amending budget No 1 2021/C 264/03](https://www.indexdata.org/statement-of-revenue-and-expenditure-of-the-european-insurance-and-occupational-pensions-authority-eiopa-for-the-financial-year-2021-amending-budget-no-1-2021-c-264-03/)** — `2021-07-05` | `6 Pages`
 - `[`EIOPA-CELLAR-C0C23CDD-D953-11EB-895A-01AA75ED71A1`]` **[Annual report 2020.](https://www.indexdata.org/annual-report-2020/)** — `2021-06-29` | `76 Pages`
@@ -91,6 +100,7 @@ Canonical Authority Archive: [https://www.indexdata.org/international/european-i
 ### [International Labour Organization (ILO)](https://www.indexdata.org/international/international-labour-organization-ilo/)
 Canonical Authority Archive: [https://www.indexdata.org/international/international-labour-organization-ilo/](https://www.indexdata.org/international/international-labour-organization-ilo/) | [RSS Feed](https://www.indexdata.org/international/international-labour-organization-ilo/feed/)
 
+- `[`ILO-OAIRE-dedup_wf_002-cd092d07fb9fe2345784dac2e6a76861`]` **[Financial mechanisms for innovative social and solidarity economy ecosystems:The case of Quebec](https://www.indexdata.org/financial-mechanisms-for-innovative-social-and-solidarity-economy-ecosystemsthe-case-of-quebec/)** — `2021-11-25` | `50 Pages`
 - `[`ILO-OAIRE-dedup_wf_002-084dccc4a7aea97ee817d00ee640e415`]` **[The migrant pay gap::Understanding wage differences between migrants and nationals](https://www.indexdata.org/the-migrant-pay-gapunderstanding-wage-differences-between-migrants-and-nationals/)** — `2020-12-14` | `192 Pages`
 - `[`ILO-OAIRE-dedup_wf_002-e7123f0adc2228fd2a4f133081887f7b`]` **[The right to social security in the Constitution of the Republic of Poland](https://www.indexdata.org/the-right-to-social-security-in-the-constitution-of-the-republic-of-poland/)** — `2016-01-01` | `339 Pages`
 - `[`ILO-OAIRE-dedup_wf_002-665724152ee7e1e96f19a2e0542e8e80`]` **[Evaluating the Effects of the Structural Labour Market Reforms on Collective Bargaining in Greece](https://www.indexdata.org/evaluating-the-effects-of-the-structural-labour-market-reforms-on-collective-bargaining-in-greece/)** — `2016-01-01` | `153 Pages`
