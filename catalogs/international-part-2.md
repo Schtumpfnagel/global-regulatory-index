@@ -4,15 +4,15 @@
 **Canonical Jurisdiction Archive Hub:** [https://www.indexdata.org/international/](https://www.indexdata.org/international/)  
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/international/feed/](https://www.indexdata.org/international/feed/)  
 **Governing Open-Government Framework:** *WB OA Policy / CC BY 3.0 IGO & CC BY 4.0*  
-**Total Indexed Dossiers in International:** `1,550` across `29` issuing authorities  
+**Total Indexed Dossiers in International:** `1,559` across `29` issuing authorities  
 **Catalog Volumes:** [Part 1](international.md) | **[Part 2 (Current)]**  
-**Last Automated Sync:** `2026-12-06 04:54 UTC`
+**Last Automated Sync:** `2026-12-06 06:00 UTC`
 
 ---
 
 ## Issuing Authorities in International (29 Authorities)
 
-- **[European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)** (`303` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/) | [Wikidata `Q1377617`](https://www.wikidata.org/wiki/Q1377617)
+- **[European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)** (`312` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/) | [Wikidata `Q1377617`](https://www.wikidata.org/wiki/Q1377617)
 - **[Food and Agriculture Organization (FAO)](https://www.indexdata.org/international/food-and-agriculture-organization-fao/)** (`256` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao/feed/) | [Wikidata `Q82151`](https://www.wikidata.org/wiki/Q82151)
 - **[World Bank](https://www.indexdata.org/international/world-bank/)** (`255` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/) | [Wikidata `Q7164`](https://www.wikidata.org/wiki/Q7164)
 - **[European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)** (`138` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/) | [Wikidata `Q899683`](https://www.wikidata.org/wiki/Q899683)
@@ -44,11 +44,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–1,550 of 1,550)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–1,559 of 1,559)
 
 ### [European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-food-safety-authority-efsa/](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/)
 
+- `[`EFSA-KJ-6418582`]` **[IUCLID Basic Substance Application Manual](https://www.indexdata.org/iuclid-basic-substance-application-manual-2/)** — `2022-04-06` | `56 Pages`
 - `[`EFSA-KJ-6586301`]` **[Report of the Scientific Committee of the Spanish Agency for Food Safety and Nutrition (AESAN) on the equivalence between the disinfection of tools in slaughterhouses and cutting rooms with hot water supplied at a temperature not less than 82 ºC, and various alternative systems of disinfection](https://www.indexdata.org/report-of-the-scientific-committee-of-the-spanish-agency-for-food-safety-and-nutrition-aesan-on-the-equivalence-between-the-disinfection-of-tools-in-slaughterhouses-and-cutting-rooms-with-hot-water/)** — `2021-11-24` | `16 Pages`
 - `[`EFSA-KJ-5172131`]` **[IUCLID Basic Substance Application Manual](https://www.indexdata.org/iuclid-basic-substance-application-manual/)** — `2021-08-09` | `39 Pages`
 - `[`EFSA-KJ-6320515`]` **[Report of the Scientific Committee of the Spanish Agency for Food Safety and Nutrition (AESAN) on the safety of foods air-dried outdoors that are produced by traditional methods and which require an adjustment of the hygiene requirements that must be fulfilled](https://www.indexdata.org/report-of-the-scientific-committee-of-the-spanish-agency-for-food-safety-and-nutrition-aesan-on-the-safety-of-foods-air-dried-outdoors-that-are-produced-by-traditional-methods-and-which-require-an-a/)** — `2021-07-28` | `15 Pages`
@@ -81,6 +82,8 @@ Canonical Authority Archive: [https://www.indexdata.org/international/european-f
 ### [European Insurance and Occupational Pensions Authority (EIOPA)](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/) | [RSS Feed](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/feed/)
 
+- `[`EIOPA-CELLAR-AAEC7F3B-AEFC-11EC-83E1-01AA75ED71A1`]` **[Statement of revenue and expenditure of the European Insurance and Occupational Pensions Authority (EIOPA) for the financial year 2022 2022/C 141/25](https://www.indexdata.org/statement-of-revenue-and-expenditure-of-the-european-insurance-and-occupational-pensions-authority-eiopa-for-the-financial-year-2022-2022-c-141-25/)** — `2022-03-29` | `6 Pages`
+- `[`EIOPA-CELLAR-052D8DC7-8572-11EC-8C40-01AA75ED71A1`]` **[Annual report summary.](https://www.indexdata.org/annual-report-summary/)** — `2022-02-03` | `11 Pages`
 - `[`EIOPA-CELLAR-F1320934-8316-11EC-8C40-01AA75ED71A1`]` **[2021 consumer trends report.](https://www.indexdata.org/2021-consumer-trends-report/)** — `2022-01-31` | `58 Pages`
 - `[`EIOPA-CELLAR-0F4D2397-8318-11EC-8C40-01AA75ED71A1`]` **[Summary presentation of the key findings form the 2021 Consumer trends report : risk heat-map.](https://www.indexdata.org/summary-presentation-of-the-key-findings-form-the-2021-consumer-trends-report-risk-heat-map/)** — `2022-01-31` | `2 Pages`
 - `[`EIOPA-CELLAR-3E5C5DD2-7CB8-11EC-8C40-01AA75ED71A1`]` **[Statement of revenue and expenditure of the European Insurance and Occupational Pensions Authority (EIOPA) for the financial year 2021 – amending budget No 2 2022/C 36/04](https://www.indexdata.org/statement-of-revenue-and-expenditure-of-the-european-insurance-and-occupational-pensions-authority-eiopa-for-the-financial-year-2021-amending-budget-no-2-2022-c-36-04/)** — `2022-01-24` | `7 Pages`
@@ -107,9 +110,19 @@ Canonical Authority Archive: [https://www.indexdata.org/international/internatio
 - `[`ILO-OAIRE-dedup_wf_002-038de15a24359b4aff5d08ce7b9c7a20`]` **[The Motherhood Pay Gap: A Review of the Issues, Theory and International Evidence](https://www.indexdata.org/the-motherhood-pay-gap-a-review-of-the-issues-theory-and-international-evidence/)** — `2015-01-01` | `82 Pages`
 - `[`ILO-OAIRE-dedup_wf_002-618a8c7d97a0077ffc7b1b521bcec069`]` **[Social Dialogue during the Financial and Economic Crisis: Results from the ILO/World Bank Inventory Using a Boolean Analysis on 44 Countries](https://www.indexdata.org/social-dialogue-during-the-financial-and-economic-crisis-results-from-the-ilo-world-bank-inventory-using-a-boolean-analysis-on-44-countries/)** — `2011-01-01` | `46 Pages`
 
+### [European Banking Authority (EBA)](https://www.indexdata.org/international/european-banking-authority-eba/)
+Canonical Authority Archive: [https://www.indexdata.org/international/european-banking-authority-eba/](https://www.indexdata.org/international/european-banking-authority-eba/) | [RSS Feed](https://www.indexdata.org/international/european-banking-authority-eba/feed/)
+
+- `[`EBA-CELLAR-E2392F4A-D71B-11EC-A95F-01AA75ED71A1`]` **[The role of environmental risks in the prudential framework : discussion paper.](https://www.indexdata.org/the-role-of-environmental-risks-in-the-prudential-framework-discussion-paper/)** — `2022-05-18` | `80 Pages`
+- `[`EBA-CELLAR-75B068D5-AE43-11EC-83E1-01AA75ED71A1`]` **[Joint ESAs advice to the Commission on digital finance..](https://www.indexdata.org/joint-esas-advice-to-the-commission-on-digital-finance/)** — `2022-03-25` | `2 Pages`
+- `[`EBA-CELLAR-CA876258-9E82-11EC-83E1-01AA75ED71A1`]` **[Statement of revenue and expenditure of the European Banking Authority (EBA) for the financial year 2021 – amending budget No 1 2022/C 112/06](https://www.indexdata.org/statement-of-revenue-and-expenditure-of-the-european-banking-authority-eba-for-the-financial-year-2021-amending-budget-no-1-2022-c-112-06/)** — `2022-03-08` | `5 Pages`
+- `[`EBA-CELLAR-BED64B4B-9B70-11EC-83E1-01AA75ED71A1`]` **[IFRS 9 implementation by EU institutions : monitoring report.](https://www.indexdata.org/ifrs-9-implementation-by-eu-institutions-monitoring-report/)** — `2022-03-03` | `2 Pages`
+
 ### [World Bank](https://www.indexdata.org/international/world-bank/)
 Canonical Authority Archive: [https://www.indexdata.org/international/world-bank/](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/)
 
+- `[`WB-OA-W4285407383`]` **[Corporate Debt and Stock Returns: Evidence from U.S. Firms during the 2020 Oil Crash](https://www.indexdata.org/corporate-debt-and-stock-returns-evidence-from-u-s-firms-during-the-2020-oil-crash/)** — `2022-06-13` | `24 Pages`
+- `[`WB-OKR-10986-38557`]` **[FY 2021 Paraguay Country Opinion Survey Report](https://www.indexdata.org/fy-2021-paraguay-country-opinion-survey-report/)** — `2022-04-01` | `88 Pages`
 - `[`WB-OA-W3198388132`]` **[Spatial Heterogeneity of COVID-19 Impacts on Urban Household Incomes: Between- and Within-City Evidence from Two African Countries](https://www.indexdata.org/spatial-heterogeneity-of-covid-19-impacts-on-urban-household-incomes-between-and-within-city-evidence-from-two-african-countries/)** — `2021-08-01` | `36 Pages`
 
 ---
