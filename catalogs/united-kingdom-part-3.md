@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `3,753` across `111` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `3,761` across `111` issuing authorities  
 **Catalog Volumes:** [Part 1](united-kingdom.md) | [Part 2](united-kingdom-part-2.md) | **[Part 3 (Current)]**  
-**Last Automated Sync:** `2026-12-06 18:27 UTC`
+**Last Automated Sync:** `2026-12-06 19:36 UTC`
 
 ---
 
@@ -25,9 +25,9 @@
 - **[Department for Energy Security and Net Zero](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/)** (`133` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/feed/)
 - **[Department for Business and Trade](https://www.indexdata.org/united-kingdom/department-for-business-and-trade/)** (`119` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-business-and-trade/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-business-and-trade/feed/)
 - **[Department of Health and Social Care](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/)** (`103` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/feed/)
+- **[Ministry of Justice](https://www.indexdata.org/united-kingdom/ministry-of-justice/)** (`97` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ministry-of-justice/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-justice/feed/)
 - **[Traffic Commissioners for Great Britain](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/)** (`97` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/) | [RSS Feed](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/feed/)
 - **[Environment Agency](https://www.indexdata.org/united-kingdom/environment-agency/)** (`94` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/environment-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/environment-agency/feed/)
-- **[Ministry of Justice](https://www.indexdata.org/united-kingdom/ministry-of-justice/)** (`89` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ministry-of-justice/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-justice/feed/)
 - **[Ministry of Defence](https://www.indexdata.org/united-kingdom/ministry-of-defence/)** (`87` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ministry-of-defence/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-defence/feed/)
 - **[Department for Work and Pensions](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/)** (`80` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/feed/)
 - **[HM Government](https://www.indexdata.org/united-kingdom/hm-government/)** (`67` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government/feed/)
@@ -127,11 +127,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 3,001–3,753 of 3,753)
+## Indexed Statutory & Regulatory Dossiers (Records 3,001–3,761 of 3,761)
 
 ### [HM Government Legislation](https://www.indexdata.org/united-kingdom/hm-government-legislation/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-government-legislation/](https://www.indexdata.org/united-kingdom/hm-government-legislation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government-legislation/feed/)
 
+- `[`UKSI-2025-335`]` **[The Access to the Countryside (Coastal Margin) (Humber Bridge to Easington) Order 2025](https://www.indexdata.org/the-access-to-the-countryside-coastal-margin-humber-bridge-to-easington-order-2025/)** — `2025-03-12` | `4 Pages`
 - `[`UKSI-2025-327`]` **[The Help-to-Save Accounts Regulations 2025](https://www.indexdata.org/the-help-to-save-accounts-regulations-2025/)** — `2025-03-11` | `2 Pages`
 - `[`UKPGA-2025-7`]` **[Crown Estate Act 2025](https://www.indexdata.org/crown-estate-act-2025/)** — `2025-03-11` | `9 Pages`
 - `[`UKSI-2025-319`]` **[The Domestic Abuse Act 2021 (Commencement No. 8 and Saving Provisions) Regulations 2025](https://www.indexdata.org/the-domestic-abuse-act-2021-commencement-no-8-and-saving-provisions-regulations-2025/)** — `2025-03-10` | `4 Pages`
@@ -305,6 +306,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-govern
 ### [HM Treasury](https://www.indexdata.org/united-kingdom/hm-treasury/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-treasury/](https://www.indexdata.org/united-kingdom/hm-treasury/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-treasury/feed/)
 
+- `[`UKSI-2025-344`]` **[The Double Taxation Relief (Russian Federation) (Revocation) Order 2025](https://www.indexdata.org/the-double-taxation-relief-russian-federation-revocation-order-2025/)** — `2025-03-12` | `4 Pages`
 - `[`UKSI-2025-316`]` **[The National Health Service Pension Schemes (Amendment) Regulations 2025](https://www.indexdata.org/the-national-health-service-pension-schemes-amendment-regulations-2025/)** — `2025-03-11` | `24 Pages`
 - `[`UKSI-2025-326`]` **[The Statutory Neonatal Care Pay (Miscellaneous Amendments) Regulations 2025](https://www.indexdata.org/the-statutory-neonatal-care-pay-miscellaneous-amendments-regulations-2025/)** — `2025-03-03` | `4 Pages`
 - `[`UKSI-2025-128`]` **[The Naval, Military and Air Forces Etc. (Disablement and Death) Service Pensions (Amendment) Order 2025](https://www.indexdata.org/the-naval-military-and-air-forces-etc-disablement-and-death-service-pensions-amendment-order-2025/)** — `2025-02-05` | `16 Pages`
@@ -439,6 +441,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-treasu
 ### [Ministry of Housing, Communities and Local Government](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/feed/)
 
+- `[`UKSI-2025-342`]` **[The Town and Country Planning (Fees for Applications, Deemed Applications, Requests and Site Visits) (England) (Amendment and Transitional Provision) Regulations 2025](https://www.indexdata.org/the-town-and-country-planning-fees-for-applications-deemed-applications-requests-and-site-visits-england-amendment-and-transitional-provision-regulations-2025/)** — `2025-03-12` | `4 Pages`
 - `[`UKSI-2025-322`]` **[The Non-Domestic Rating (Levy and Safety Net) (Amendment) Regulations 2025](https://www.indexdata.org/the-non-domestic-rating-levy-and-safety-net-amendment-regulations-2025/)** — `2025-03-10` | `4 Pages`
 - `[`UKSI-2025-148`]` **[The Maidstone (Electoral Changes) Order 2025](https://www.indexdata.org/the-maidstone-electoral-changes-order-2025/)** — `2025-02-11` | `4 Pages`
 - `[`UKSI-2025-146`]` **[The Shropshire (Electoral Changes) Order 2025](https://www.indexdata.org/the-shropshire-electoral-changes-order-2025/)** — `2025-02-11` | `4 Pages`
@@ -513,6 +516,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/ministry-
 ### [Department for Transport](https://www.indexdata.org/united-kingdom/department-for-transport/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-transport/](https://www.indexdata.org/united-kingdom/department-for-transport/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-transport/feed/)
 
+- `[`UKSI-2025-332`]` **[Transport And Works, England](https://www.indexdata.org/transport-and-works-england/)** — `2025-03-12` | `8 Pages`
 - `[`UKSI-2025-158`]` **[The Airports Slot Allocation (Alleviation of Usage Requirements etc.) Regulations 2025](https://www.indexdata.org/the-airports-slot-allocation-alleviation-of-usage-requirements-etc-regulations-2025/)** — `2025-02-12` | `4 Pages`
 - `[`UKSI-2025-143`]` **[The Associated British Ports (Immingham Eastern Ro-Ro Terminal) Development Consent (Correction) Order 2025](https://www.indexdata.org/the-associated-british-ports-immingham-eastern-ro-ro-terminal-development-consent-correction-order-2025/)** — `2025-02-10` | `8 Pages`
 - `[`UKSI-2025-138`]` **[The Motor Vehicles (Driving Licences) (Amendment) Regulations 2025](https://www.indexdata.org/the-motor-vehicles-driving-licences-amendment-regulations-2025/)** — `2025-02-10` | `8 Pages`
@@ -628,6 +632,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/home-offi
 ### [Department for Education](https://www.indexdata.org/united-kingdom/department-for-education/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-education/](https://www.indexdata.org/united-kingdom/department-for-education/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-education/feed/)
 
+- `[`UKSI-2025-336`]` **[The Inspectors of Education, Children’s Services and Skills Order 2025](https://www.indexdata.org/the-inspectors-of-education-childrens-services-and-skills-order-2025/)** — `2025-03-12` | `2 Pages`
 - `[`UKSI-2025-162`]` **[The Education (Student Fees, Awards and Support) (Amendment) Regulations 2025](https://www.indexdata.org/the-education-student-fees-awards-and-support-amendment-regulations-2025/)** — `2025-02-12` | `36 Pages`
 - `[`UKSI-2025-157`]` **[The Power to Award Degrees etc. (BIMM University Limited) Order 2025](https://www.indexdata.org/the-power-to-award-degrees-etc-bimm-university-limited-order-2025/)** — `2025-02-06` | `2 Pages`
 - `[`UKSI-2025-132`]` **[The Early Years Foundation Stage (Welfare Requirements) (Amendment) Regulations 2025](https://www.indexdata.org/the-early-years-foundation-stage-welfare-requirements-amendment-regulations-2025/)** — `2025-02-06` | `2 Pages`
@@ -775,6 +780,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 ### [Department for Business and Trade](https://www.indexdata.org/united-kingdom/department-for-business-and-trade/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-business-and-trade/](https://www.indexdata.org/united-kingdom/department-for-business-and-trade/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-business-and-trade/feed/)
 
+- `[`UKSI-2025-330`]` **[The Statutory Maternity Pay (Compensation of Employers) (Amendment) Regulations 2025](https://www.indexdata.org/the-statutory-maternity-pay-compensation-of-employers-amendment-regulations-2025/)** — `2025-03-11` | `4 Pages`
 - `[`UKSI-2025-130`]` **[The RTM Companies (Model Articles) (England) (Amendment) Regulations 2025](https://www.indexdata.org/the-rtm-companies-model-articles-england-amendment-regulations-2025/)** — `2025-02-06` | `4 Pages`
 - `[`UKSI-2025-50`]` **[The Registrar (Identity Verification and Authorised Corporate Service Providers) Regulations 2025](https://www.indexdata.org/the-registrar-identity-verification-and-authorised-corporate-service-providers-regulations-2025/)** — `2025-01-20` | `16 Pages`
 - `[`UKSI-2025-49`]` **[The Unique Identifiers (Application of Company Law) Regulations 2025](https://www.indexdata.org/the-unique-identifiers-application-of-company-law-regulations-2025/)** — `2025-01-20` | `8 Pages`
@@ -859,6 +865,39 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 - `[`UKSI-2024-15`]` **[The National Health Service (Notifiable Reconfigurations and Transitional Provision) Regulations 2024](https://www.indexdata.org/the-national-health-service-notifiable-reconfigurations-and-transitional-provision-regulations-2024/)** — `2024-01-08` | `2 Pages`
 - `[`UKSI-2024-14`]` **[The Northampton General Hospital National Health Service Trust (Establishment) (Amendment) Order 2024](https://www.indexdata.org/the-northampton-general-hospital-national-health-service-trust-establishment-amendment-order-2024/)** — `2024-01-08` | `2 Pages`
 
+### [Department for Work and Pensions](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/feed/)
+
+- `[`UKSI-2025-341`]` **[The Mesothelioma Lump Sum Payments (Conditions and Amounts) (Amendment) Regulations 2025](https://www.indexdata.org/the-mesothelioma-lump-sum-payments-conditions-and-amounts-amendment-regulations-2025/)** — `2025-03-12` | `8 Pages`
+- `[`UKSI-2025-337`]` **[The Guardian’s Allowance Up-rating Regulations 2025](https://www.indexdata.org/the-guardians-allowance-up-rating-regulations-2025/)** — `2025-03-11` | `4 Pages`
+- `[`UKSI-2025-325`]` **[The Social Security (Contributions) (Amendment No. 3) Regulations 2025](https://www.indexdata.org/the-social-security-contributions-amendment-no-3-regulations-2025/)** — `2025-03-11` | `4 Pages`
+- `[`UKSI-2025-321`]` **[The Social Security (Contributions) (Amendment No. 2) Regulations 2025](https://www.indexdata.org/the-social-security-contributions-amendment-no-2-regulations-2025/)** — `2025-03-10` | `2 Pages`
+- `[`UKSI-2025-318`]` **[The Social Security (Contributions) (Re-rating) Consequential Amendment Regulations 2025](https://www.indexdata.org/the-social-security-contributions-re-rating-consequential-amendment-regulations-2025/)** — `2025-03-10` | `4 Pages`
+- `[`UKSI-2025-328`]` **[The Social Security (Contributions) (Amendment No. 4) Regulations 2025](https://www.indexdata.org/the-social-security-contributions-amendment-no-4-regulations-2025/)** — `2025-03-03` | `4 Pages`
+- `[`UKSI-2025-144`]` **[The Social Security (Contributions) (Amendment) Regulations 2025](https://www.indexdata.org/the-social-security-contributions-amendment-regulations-2025/)** — `2025-02-10` | `2 Pages`
+- `[`UKSI-2025-44`]` **[The Social Security (Income and Capital Disregards) (Amendment) Regulations 2025](https://www.indexdata.org/the-social-security-income-and-capital-disregards-amendment-regulations-2025/)** — `2025-01-17` | `8 Pages`
+- `[`UKSI-2025-3`]` **[The Social Security (Miscellaneous Amendments) Regulations 2025](https://www.indexdata.org/the-social-security-miscellaneous-amendments-regulations-2025/)** — `2025-01-03` | `8 Pages`
+- `[`UKSI-2024-1208`]` **[The State Pension Debits and Credits (Revaluation) Order 2024](https://www.indexdata.org/the-state-pension-debits-and-credits-revaluation-order-2024/)** — `2024-11-21` | `4 Pages`
+- `[`UKSI-2024-1092`]` **[The Income-related Benefits (Subsidy to Authorities) Amendment Order 2024](https://www.indexdata.org/the-income-related-benefits-subsidy-to-authorities-amendment-order-2024/)** — `2024-11-04` | `20 Pages`
+- `[`UKSI-2024-1048`]` **[The Social Security (Scotland) Act 2018 (Disability Assistance) (Consequential Modifications) Order 2024](https://www.indexdata.org/the-social-security-scotland-act-2018-disability-assistance-consequential-modifications-order-2024/)** — `2024-10-18` | `8 Pages`
+- `[`UKSI-2024-989`]` **[The Scotland Act 1998 (Agency Arrangements) (Specification) Order 2024](https://www.indexdata.org/the-scotland-act-1998-agency-arrangements-specification-order-2024/)** — `2024-10-02` | `4 Pages`
+- `[`UKSI-2024-964`]` **[The Social Security (Infected Blood Capital Disregard) (Amendment) Regulations 2024](https://www.indexdata.org/the-social-security-infected-blood-capital-disregard-amendment-regulations-2024/)** — `2024-09-18` | `4 Pages`
+- `[`UKSI-2024-936`]` **[The Social Security (Genuine and Sufficient Link to the United Kingdom) (Amendment) Regulations 2024](https://www.indexdata.org/the-social-security-genuine-and-sufficient-link-to-the-united-kingdom-amendment-regulations-2024/)** — `2024-09-10` | `4 Pages`
+- `[`UKSI-2024-919`]` **[The Social Security (Scotland) Act 2018 (Disability Assistance) (Consequential Amendments) Order 2024](https://www.indexdata.org/the-social-security-scotland-act-2018-disability-assistance-consequential-amendments-order-2024/)** — `2024-09-09` | `28 Pages`
+- `[`UKSI-2024-898`]` **[The Social Fund Winter Fuel Payment (Amendment) Regulations 2024](https://www.indexdata.org/the-social-fund-winter-fuel-payment-amendment-regulations-2024/)** — `2024-09-03` | `2 Pages`
+- `[`UKSI-2024-896`]` **[The Ionising Radiation (Medical Exposure) (Amendment) Regulations 2024](https://www.indexdata.org/the-ionising-radiation-medical-exposure-amendment-regulations-2024/)** — `2024-09-02` | `16 Pages`
+- `[`UKSI-2024-869`]` **[The Social Fund Winter Fuel Payment Regulations 2024 (revoked)](https://www.indexdata.org/the-social-fund-winter-fuel-payment-regulations-2024-revoked/)** — `2024-08-22` | `12 Pages`
+- `[`UKSI-2024-822`]` **[The Social Security (Contributions) (Amendment No. 4) Regulations 2024](https://www.indexdata.org/the-social-security-contributions-amendment-no-4-regulations-2024/)** — `2024-07-25` | `4 Pages`
+- `[`UKSI-2024-611`]` **[The Social Security (State Pension Age Claimants: Closure of Tax Credits) (Amendment) Regulations 2024](https://www.indexdata.org/the-social-security-state-pension-age-claimants-closure-of-tax-credits-amendment-regulations-2024/)** — `2024-05-07` | `16 Pages`
+- `[`UKSI-2024-604`]` **[The Welfare Reform Act 2012 (Commencement No. 31 and Savings and Transitional Provisions) (Amendment) Order 2024](https://www.indexdata.org/the-welfare-reform-act-2012-commencement-no-31-and-savings-and-transitional-provisions-amendment-order-2024/)** — `2024-05-07` | `2 Pages`
+- `[`UKSI-2024-536`]` **[The Universal Credit (Administrative Earnings Threshold) (Amendment) (No. 2) Regulations 2024](https://www.indexdata.org/the-universal-credit-administrative-earnings-threshold-amendment-no-2-regulations-2024/)** — `2024-04-19` | `2 Pages`
+- `[`UKSI-2024-529`]` **[The Universal Credit (Administrative Earnings Threshold) (Amendment) Regulations 2024 (revoked)](https://www.indexdata.org/the-universal-credit-administrative-earnings-threshold-amendment-regulations-2024-revoked/)** — `2024-04-12` | `2 Pages`
+- `[`UKSI-2024-386`]` **[The Social Security Benefits Up-rating Regulations 2024 (revoked)](https://www.indexdata.org/the-social-security-benefits-up-rating-regulations-2024-revoked/)** — `2024-03-15` | `4 Pages`
+- `[`UKSI-2024-377`]` **[The Social Security (Class 2 National Insurance Contributions) (Consequential Amendments and Savings) Regulations 2024](https://www.indexdata.org/the-social-security-class-2-national-insurance-contributions-consequential-amendments-and-savings-regulations-2024/)** — `2024-03-14` | `12 Pages`
+- `[`UKSI-2024-149`]` **[The Social Security (Gibraltar) Order 2024](https://www.indexdata.org/the-social-security-gibraltar-order-2024/)** — `2024-02-21` | `48 Pages`
+- `[`UKSI-2024-159`]` **[The Universal Credit (Work-Related Requirements) In Work Pilot Scheme (Extension) Order 2024](https://www.indexdata.org/the-universal-credit-work-related-requirements-in-work-pilot-scheme-extension-order-2024/)** — `2024-02-15` | `2 Pages`
+- `[`UKSI-2024-22`]` **[The Justification Decision (Scientific Age Imaging) Regulations 2024](https://www.indexdata.org/the-justification-decision-scientific-age-imaging-regulations-2024/)** — `2024-01-08` | `4 Pages`
+
 ### [Ministry of Justice](https://www.indexdata.org/united-kingdom/ministry-of-justice/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/ministry-of-justice/](https://www.indexdata.org/united-kingdom/ministry-of-justice/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-justice/feed/)
 
@@ -891,37 +930,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/ministry-
 - `[`UKSI-2024-106`]` **[The Civil Procedure (Amendment) Rules 2024](https://www.indexdata.org/the-civil-procedure-amendment-rules-2024/)** — `2024-01-30` | `8 Pages`
 - `[`UKSI-2024-62`]` **[The Criminal Procedure (Amendment) Rules 2024](https://www.indexdata.org/the-criminal-procedure-amendment-rules-2024/)** — `2024-01-18` | `36 Pages`
 - `[`UKSI-2024-58`]` **[The Criminal Legal Aid (General) (Amendment) Regulations 2024](https://www.indexdata.org/the-criminal-legal-aid-general-amendment-regulations-2024/)** — `2024-01-16` | `2 Pages`
-
-### [Department for Work and Pensions](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/)
-Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/feed/)
-
-- `[`UKSI-2025-325`]` **[The Social Security (Contributions) (Amendment No. 3) Regulations 2025](https://www.indexdata.org/the-social-security-contributions-amendment-no-3-regulations-2025/)** — `2025-03-11` | `4 Pages`
-- `[`UKSI-2025-321`]` **[The Social Security (Contributions) (Amendment No. 2) Regulations 2025](https://www.indexdata.org/the-social-security-contributions-amendment-no-2-regulations-2025/)** — `2025-03-10` | `2 Pages`
-- `[`UKSI-2025-318`]` **[The Social Security (Contributions) (Re-rating) Consequential Amendment Regulations 2025](https://www.indexdata.org/the-social-security-contributions-re-rating-consequential-amendment-regulations-2025/)** — `2025-03-10` | `4 Pages`
-- `[`UKSI-2025-328`]` **[The Social Security (Contributions) (Amendment No. 4) Regulations 2025](https://www.indexdata.org/the-social-security-contributions-amendment-no-4-regulations-2025/)** — `2025-03-03` | `4 Pages`
-- `[`UKSI-2025-144`]` **[The Social Security (Contributions) (Amendment) Regulations 2025](https://www.indexdata.org/the-social-security-contributions-amendment-regulations-2025/)** — `2025-02-10` | `2 Pages`
-- `[`UKSI-2025-44`]` **[The Social Security (Income and Capital Disregards) (Amendment) Regulations 2025](https://www.indexdata.org/the-social-security-income-and-capital-disregards-amendment-regulations-2025/)** — `2025-01-17` | `8 Pages`
-- `[`UKSI-2025-3`]` **[The Social Security (Miscellaneous Amendments) Regulations 2025](https://www.indexdata.org/the-social-security-miscellaneous-amendments-regulations-2025/)** — `2025-01-03` | `8 Pages`
-- `[`UKSI-2024-1208`]` **[The State Pension Debits and Credits (Revaluation) Order 2024](https://www.indexdata.org/the-state-pension-debits-and-credits-revaluation-order-2024/)** — `2024-11-21` | `4 Pages`
-- `[`UKSI-2024-1092`]` **[The Income-related Benefits (Subsidy to Authorities) Amendment Order 2024](https://www.indexdata.org/the-income-related-benefits-subsidy-to-authorities-amendment-order-2024/)** — `2024-11-04` | `20 Pages`
-- `[`UKSI-2024-1048`]` **[The Social Security (Scotland) Act 2018 (Disability Assistance) (Consequential Modifications) Order 2024](https://www.indexdata.org/the-social-security-scotland-act-2018-disability-assistance-consequential-modifications-order-2024/)** — `2024-10-18` | `8 Pages`
-- `[`UKSI-2024-989`]` **[The Scotland Act 1998 (Agency Arrangements) (Specification) Order 2024](https://www.indexdata.org/the-scotland-act-1998-agency-arrangements-specification-order-2024/)** — `2024-10-02` | `4 Pages`
-- `[`UKSI-2024-964`]` **[The Social Security (Infected Blood Capital Disregard) (Amendment) Regulations 2024](https://www.indexdata.org/the-social-security-infected-blood-capital-disregard-amendment-regulations-2024/)** — `2024-09-18` | `4 Pages`
-- `[`UKSI-2024-936`]` **[The Social Security (Genuine and Sufficient Link to the United Kingdom) (Amendment) Regulations 2024](https://www.indexdata.org/the-social-security-genuine-and-sufficient-link-to-the-united-kingdom-amendment-regulations-2024/)** — `2024-09-10` | `4 Pages`
-- `[`UKSI-2024-919`]` **[The Social Security (Scotland) Act 2018 (Disability Assistance) (Consequential Amendments) Order 2024](https://www.indexdata.org/the-social-security-scotland-act-2018-disability-assistance-consequential-amendments-order-2024/)** — `2024-09-09` | `28 Pages`
-- `[`UKSI-2024-898`]` **[The Social Fund Winter Fuel Payment (Amendment) Regulations 2024](https://www.indexdata.org/the-social-fund-winter-fuel-payment-amendment-regulations-2024/)** — `2024-09-03` | `2 Pages`
-- `[`UKSI-2024-896`]` **[The Ionising Radiation (Medical Exposure) (Amendment) Regulations 2024](https://www.indexdata.org/the-ionising-radiation-medical-exposure-amendment-regulations-2024/)** — `2024-09-02` | `16 Pages`
-- `[`UKSI-2024-869`]` **[The Social Fund Winter Fuel Payment Regulations 2024 (revoked)](https://www.indexdata.org/the-social-fund-winter-fuel-payment-regulations-2024-revoked/)** — `2024-08-22` | `12 Pages`
-- `[`UKSI-2024-822`]` **[The Social Security (Contributions) (Amendment No. 4) Regulations 2024](https://www.indexdata.org/the-social-security-contributions-amendment-no-4-regulations-2024/)** — `2024-07-25` | `4 Pages`
-- `[`UKSI-2024-611`]` **[The Social Security (State Pension Age Claimants: Closure of Tax Credits) (Amendment) Regulations 2024](https://www.indexdata.org/the-social-security-state-pension-age-claimants-closure-of-tax-credits-amendment-regulations-2024/)** — `2024-05-07` | `16 Pages`
-- `[`UKSI-2024-604`]` **[The Welfare Reform Act 2012 (Commencement No. 31 and Savings and Transitional Provisions) (Amendment) Order 2024](https://www.indexdata.org/the-welfare-reform-act-2012-commencement-no-31-and-savings-and-transitional-provisions-amendment-order-2024/)** — `2024-05-07` | `2 Pages`
-- `[`UKSI-2024-536`]` **[The Universal Credit (Administrative Earnings Threshold) (Amendment) (No. 2) Regulations 2024](https://www.indexdata.org/the-universal-credit-administrative-earnings-threshold-amendment-no-2-regulations-2024/)** — `2024-04-19` | `2 Pages`
-- `[`UKSI-2024-529`]` **[The Universal Credit (Administrative Earnings Threshold) (Amendment) Regulations 2024 (revoked)](https://www.indexdata.org/the-universal-credit-administrative-earnings-threshold-amendment-regulations-2024-revoked/)** — `2024-04-12` | `2 Pages`
-- `[`UKSI-2024-386`]` **[The Social Security Benefits Up-rating Regulations 2024 (revoked)](https://www.indexdata.org/the-social-security-benefits-up-rating-regulations-2024-revoked/)** — `2024-03-15` | `4 Pages`
-- `[`UKSI-2024-377`]` **[The Social Security (Class 2 National Insurance Contributions) (Consequential Amendments and Savings) Regulations 2024](https://www.indexdata.org/the-social-security-class-2-national-insurance-contributions-consequential-amendments-and-savings-regulations-2024/)** — `2024-03-14` | `12 Pages`
-- `[`UKSI-2024-149`]` **[The Social Security (Gibraltar) Order 2024](https://www.indexdata.org/the-social-security-gibraltar-order-2024/)** — `2024-02-21` | `48 Pages`
-- `[`UKSI-2024-159`]` **[The Universal Credit (Work-Related Requirements) In Work Pilot Scheme (Extension) Order 2024](https://www.indexdata.org/the-universal-credit-work-related-requirements-in-work-pilot-scheme-extension-order-2024/)** — `2024-02-15` | `2 Pages`
-- `[`UKSI-2024-22`]` **[The Justification Decision (Scientific Age Imaging) Regulations 2024](https://www.indexdata.org/the-justification-decision-scientific-age-imaging-regulations-2024/)** — `2024-01-08` | `4 Pages`
 
 ### [Ministry of Defence](https://www.indexdata.org/united-kingdom/ministry-of-defence/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/ministry-of-defence/](https://www.indexdata.org/united-kingdom/ministry-of-defence/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-defence/feed/)
