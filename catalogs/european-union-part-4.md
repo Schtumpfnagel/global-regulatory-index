@@ -7,7 +7,7 @@
 **Governing Open-Government Framework:** *Commission Decision 2011/833/EU*  
 **Total Indexed Dossiers in European Union:** `5,555` across `29` issuing authorities  
 **Catalog Volumes:** [Part 1](european-union.md) | [Part 2](european-union-part-2.md) | [Part 3](european-union-part-3.md) | **[Part 4 (Current)]**  
-**Last Automated Sync:** `2026-12-07 17:16 UTC`
+**Last Automated Sync:** `2026-12-07 18:59 UTC`
 
 ---
 
@@ -1070,7 +1070,7 @@ Canonical Authority Archive: [https://www.indexdata.org/european-union/european-
 - `[`EIF-REC-EIF_Statutes_Annexes`]` **[EIF Statutes Annexes](https://www.indexdata.org/eif-statutes-annexes/)** — `2024-10-01` | `4 Pages`
 - `[`EIF-REC-Corporate_Operational_Plan_2008_2010`]` **[EIF Corporate Record: Corporate Operational Plan 2008 2010](https://www.indexdata.org/eif-corporate-record-corporate-operational-plan-2008-2010/)** — `2024-10-01` | `23 Pages`
 - `[`EIF-REC-Call_for_expression_of_interest`]` **[EIF Corporate Record: Call for Expression of Interest](https://www.indexdata.org/eif-corporate-record-call-for-expression-of-interest-2/)** — `2024-10-01` | `5 Pages`
-- `[`EIF-REC-Call_for_Expression_of_Interest`]` **[EIF Corporate Record: Call for Expression of Interest](https://www.indexdata.org/eif-corporate-record-call-for-expression-of-interest-4/)** — `2024-10-01` | `16 Pages`
+- `[`EIF-REC-Call_for_Expression_of_Interest`]` **[EIF Corporate Record: Call for Expression of Interest](https://www.indexdata.org/eif-corporate-record-call-for-expression-of-interest-808/)** — `2024-10-01` | `16 Pages`
 - `[`EIF-REC-Annex_III_Investment_guidelines_for_the_Early_Stage_window`]` **[EIF Corporate Record: Annex iii Investment Guidelines for the Early Stage Window](https://www.indexdata.org/eif-corporate-record-annex-iii-investment-guidelines-for-the-early-stage-window/)** — `2024-10-01` | `16 Pages`
 - `[`EIF-REC-Annex_II`]` **[EIF Corporate Record — Annex ii](https://www.indexdata.org/eif-corporate-record-annex-ii/)** — `2024-10-01` | `25 Pages`
 - `[`EIF-REC-Annex_I-Expression_of_interest_with_representations`]` **[EIF Corporate Record: Annex i Expression of Interest With Representations](https://www.indexdata.org/eif-corporate-record-annex-i-expression-of-interest-with-representations/)** — `2024-10-01` | `5 Pages`

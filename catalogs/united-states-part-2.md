@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,027` across `254` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,031` across `254` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | **[Part 2 (Current)]** | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-07 17:16 UTC`
+**Last Automated Sync:** `2026-12-07 18:59 UTC`
 
 ---
 
@@ -34,9 +34,9 @@
 - **[Industry and Security Bureau](https://www.indexdata.org/united-states/industry-and-security-bureau/)** (`120` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/industry-and-security-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/industry-and-security-bureau/feed/)
 - **[Securities and Exchange Commission](https://www.indexdata.org/united-states/securities-and-exchange-commission/)** (`119` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/securities-and-exchange-commission/) | [RSS Feed](https://www.indexdata.org/united-states/securities-and-exchange-commission/feed/)
 - **[Veterans Affairs Department](https://www.indexdata.org/united-states/veterans-affairs-department/)** (`116` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/veterans-affairs-department/) | [RSS Feed](https://www.indexdata.org/united-states/veterans-affairs-department/feed/)
+- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`115` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
 - **[National Highway Traffic Safety Administration](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration/)** (`114` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration/feed/)
 - **[Personnel Management Office](https://www.indexdata.org/united-states/personnel-management-office/)** (`114` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/personnel-management-office/) | [RSS Feed](https://www.indexdata.org/united-states/personnel-management-office/feed/)
-- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`112` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
 - **[Postal Service](https://www.indexdata.org/united-states/postal-service/)** (`106` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/postal-service/) | [RSS Feed](https://www.indexdata.org/united-states/postal-service/feed/)
 - **[Federal Railroad Administration](https://www.indexdata.org/united-states/federal-railroad-administration/)** (`104` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-railroad-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-railroad-administration/feed/)
 - **[Homeland Security Department](https://www.indexdata.org/united-states/homeland-security-department/)** (`103` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/homeland-security-department/) | [RSS Feed](https://www.indexdata.org/united-states/homeland-security-department/feed/)
@@ -107,8 +107,8 @@
 - **[Federal Labor Relations Authority](https://www.indexdata.org/united-states/federal-labor-relations-authority/)** (`19` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-labor-relations-authority/) | [RSS Feed](https://www.indexdata.org/united-states/federal-labor-relations-authority/feed/)
 - **[Federal Railroad Administration (FRA)](https://www.indexdata.org/united-states/federal-railroad-administration-fra/)** (`19` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-railroad-administration-fra/) | [RSS Feed](https://www.indexdata.org/united-states/federal-railroad-administration-fra/feed/)
 - **[Food Safety and Inspection Service](https://www.indexdata.org/united-states/food-safety-and-inspection-service/)** (`19` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-safety-and-inspection-service/) | [RSS Feed](https://www.indexdata.org/united-states/food-safety-and-inspection-service/feed/)
+- **[U.S. Nuclear Regulatory Commission (NRC)](https://www.indexdata.org/united-states/u-s-nuclear-regulatory-commission-nrc/)** (`19` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-nuclear-regulatory-commission-nrc/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-nuclear-regulatory-commission-nrc/feed/)
 - **[Treasury Department](https://www.indexdata.org/united-states/treasury-department/)** (`18` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/treasury-department/) | [RSS Feed](https://www.indexdata.org/united-states/treasury-department/feed/)
-- **[U.S. Nuclear Regulatory Commission (NRC)](https://www.indexdata.org/united-states/u-s-nuclear-regulatory-commission-nrc/)** (`18` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-nuclear-regulatory-commission-nrc/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-nuclear-regulatory-commission-nrc/feed/)
 - **[U.S. Securities and Exchange Commission (SEC)](https://www.indexdata.org/united-states/u-s-securities-and-exchange-commission-sec/)** (`18` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-securities-and-exchange-commission-sec/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-securities-and-exchange-commission-sec/feed/)
 - **[Census Bureau](https://www.indexdata.org/united-states/census-bureau/)** (`17` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/census-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/census-bureau/feed/)
 - **[Federal Maritime Commission](https://www.indexdata.org/united-states/federal-maritime-commission/)** (`17` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-maritime-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-maritime-commission/feed/)
@@ -270,7 +270,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 16,027)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 16,031)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
@@ -567,7 +567,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-av
 - `[`2026-13546`]` **[Ensuring Passenger Safety by Preempting Duty and Rest Requirements](https://www.indexdata.org/ensuring-passenger-safety-by-preempting-duty-and-rest-requirements/)** — `2026-07-06` | `8 Pages`
 - `[`2026-13541`]` **[Airworthiness Directives; Rolls-Royce Deutschland Ltd & Co KG Engines](https://www.indexdata.org/airworthiness-directives-rolls-royce-deutschland-ltd-co-kg-engines-4/)** — `2026-07-06` | `3 Pages`
 - `[`2026-13540`]` **[Airworthiness Directives; Airbus Helicopters](https://www.indexdata.org/airworthiness-directives-airbus-helicopters-2/)** — `2026-07-06` | `3 Pages`
-- `[`2026-13538`]` **[Airworthiness Directives; Airbus Helicopters](https://www.indexdata.org/airworthiness-directives-airbus-helicopters-3/)** — `2026-07-06` | `4 Pages`
 
 ### [Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/environmental-protection-agency/](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
@@ -706,7 +705,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/environmen
 - `[`2026-13667`]` **[Minor New Source Review Program Air Permitting Public Participation Requirements for State Implementation Plans](https://www.indexdata.org/minor-new-source-review-program-air-permitting-public-participation-requirements-for-state-implementation-plans/)** — `2026-07-07` | `14 Pages`
 - `[`2026-13557`]` **[Receipt of Pesticide Petitions Filed for Residues of Pesticide Chemicals in or on Various Commodities-April 2026](https://www.indexdata.org/receipt-of-pesticide-petitions-filed-for-residues-of-pesticide-chemicals-in-or-on-various-commodities-april-2026/)** — `2026-07-06` | `3 Pages`
 - `[`2026-13550`]` **[National Emission Standards for Hazardous Air Pollutants: Plywood and Composite Wood Products](https://www.indexdata.org/national-emission-standards-for-hazardous-air-pollutants-plywood-and-composite-wood-products/)** — `2026-07-06` | `55 Pages`
-- `[`2026-13485`]` **[Federal Plan Requirements for Other Solid Waste Incineration Units That Commenced Construction on or Before August 31, 2020, and Have Not Been Modified or Reconstructed After August 29, 2025](https://www.indexdata.org/federal-plan-requirements-for-other-solid-waste-incineration-units-that-commenced-construction-on-or-before-august-31-2020-and-have-not-been-modified-or-reconstructed-after-august-29-2025/)** — `2026-07-02` | `15 Pages`
 
 ### [Coast Guard](https://www.indexdata.org/united-states/coast-guard/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guard/](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
@@ -836,8 +834,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guar
 - `[`2026-13556`]` **[Special Local Regulation; Marine Events Within the USCG East District](https://www.indexdata.org/special-local-regulation-marine-events-within-the-uscg-east-district/)** — `2026-07-06` | `3 Pages`
 - `[`2026-13555`]` **[Safety Zone; Fireworks Displays Within the USCG East District](https://www.indexdata.org/safety-zone-fireworks-displays-within-the-uscg-east-district/)** — `2026-07-06` | `3 Pages`
 - `[`2026-13551`]` **[Safety Zone; America 250 Fireworks 2026, San Francisco, CA](https://www.indexdata.org/safety-zone-america-250-fireworks-2026-san-francisco-ca/)** — `2026-07-06` | `3 Pages`
-- `[`2026-13491`]` **[Safety Zones; Northern California and Lake Tahoe Area Annual Fireworks Events](https://www.indexdata.org/safety-zones-northern-california-and-lake-tahoe-area-annual-fireworks-events/)** — `2026-07-02` | `4 Pages`
-- `[`2026-13487`]` **[Safety Zone; San Pedro Channel, Newport Beach, CA](https://www.indexdata.org/safety-zone-san-pedro-channel-newport-beach-ca/)** — `2026-07-02` | `2 Pages`
 
 ### [National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
@@ -929,6 +925,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/national-o
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 
+- `[`US-CRPT-119hrpt842`]` **[H. Rept. 119-842](https://www.indexdata.org/h-rept-119-842/)** — `2026-10-21` | `28 Pages`
 - `[`US-CRPT-119hrpt851`]` **[H. Rept. 119-851](https://www.indexdata.org/h-rept-119-851/)** — `2026-10-20` | `9 Pages`
 - `[`US-CRPT-119hrpt849`]` **[H. Rept. 119-849](https://www.indexdata.org/h-rept-119-849/)** — `2026-10-20` | `38 Pages`
 - `[`US-CRPT-119hrpt848`]` **[H. Rept. 119-848](https://www.indexdata.org/h-rept-119-848/)** — `2026-10-20` | `109 Pages`
@@ -1135,6 +1132,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/food-and-d
 ### [Internal Revenue Service](https://www.indexdata.org/united-states/internal-revenue-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/internal-revenue-service/](https://www.indexdata.org/united-states/internal-revenue-service/) | [RSS Feed](https://www.indexdata.org/united-states/internal-revenue-service/feed/)
 
+- `[`2026-21568`]` **[Guidance Under Section 355 Concerning Device and Active Trade or Business; Partial Withdrawal](https://www.indexdata.org/guidance-under-section-355-concerning-device-and-active-trade-or-business-partial-withdrawal/)** — `2026-10-21` | `2 Pages`
 - `[`2026-21267`]` **[Regulations Regarding Payment of Tax by Commercially Acceptable Means](https://www.indexdata.org/regulations-regarding-payment-of-tax-by-commercially-acceptable-means/)** — `2026-10-19` | `3 Pages`
 - `[`2026-21253`]` **[Non-Applicability of Section 357(c) to Consolidated Groups](https://www.indexdata.org/non-applicability-of-section-357c-to-consolidated-groups/)** — `2026-10-16` | `3 Pages`
 - `[`2026-21056`]` **[Premium Tax Credit](https://www.indexdata.org/premium-tax-credit/)** — `2026-10-15` | `17 Pages`
@@ -1446,6 +1444,8 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/national-c
 ### [United States Senate](https://www.indexdata.org/united-states/united-states-senate/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/united-states-senate/](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
 
+- `[`US-CHRG-119shrg63970`]` **[S. Hrg. 119-431 - AMERICA 250: INDUSTRIALIZATION AND THE RISE OF SMALL MANUFACTURERS](https://www.indexdata.org/s-hrg-119-431-america-250-industrialization-and-the-rise-of-small-manufacturers/)** — `2026-10-21` | `57 Pages`
+- `[`US-CHRG-119shrg63733`]` **[S. Hrg. 119-406 - A LEGISLATIVE HEARING TO EXAMINE A DISCUSSION DRAFT, S.__, THE TOXIC SUBSTANCES CONTROL ACT FEE REAUTHORIZATION AND IMPROVEMENT ACT OF 2026](https://www.indexdata.org/s-hrg-119-406-a-legislative-hearing-to-examine-a-discussion-draft-s-__-the-toxic-substances-control-act-fee-reauthorization-and-improvement-act-of-2026/)** — `2026-10-21` | `152 Pages`
 - `[`US-CHRG-119shrg62859`]` **[S. Hrg. 119-292 - BUILDING A 21ST CENTURY VA HEALTH CARE SYSTEM: ASSESSING THE NEXT GENERATION OF VA'S COMMUNITY CARE NETWORK](https://www.indexdata.org/s-hrg-119-292-building-a-21st-century-va-health-care-system-assessing-the-next-generation-of-vas-community-care-network/)** — `2026-10-20` | `78 Pages`
 - `[`US-CRPT-119srpt151`]` **[S. Rept. 119-151](https://www.indexdata.org/s-rept-119-151/)** — `2026-10-16` | `30 Pages`
 - `[`US-CHRG-119shrg63971`]` **[S. Hrg. 119-432 - BLOWING THE WHISTLE: INSIDE THE GRIFT THAT KEEPS GIVING](https://www.indexdata.org/s-hrg-119-432-blowing-the-whistle-inside-the-grift-that-keeps-giving/)** — `2026-10-16` | `66 Pages`

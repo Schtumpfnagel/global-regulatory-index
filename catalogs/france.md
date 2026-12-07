@@ -5,15 +5,15 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/france/feed/](https://www.indexdata.org/france/feed/)  
 **Wikidata Sovereign Entity:** [`Q142`](https://www.wikidata.org/wiki/Q142)  
 **Governing Open-Government Framework:** *CRPA Art. L321-1 to L323-7 / Loi n° 2016-1321*  
-**Total Indexed Dossiers in France:** `872` across `21` issuing authorities  
-**Last Automated Sync:** `2026-12-07 17:16 UTC`
+**Total Indexed Dossiers in France:** `875` across `21` issuing authorities  
+**Last Automated Sync:** `2026-12-07 18:59 UTC`
 
 ---
 
 ## Issuing Authorities in France (21 Authorities)
 
-- **[Financial Markets Authority (Autorité des marchés financiers - AMF)](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/)** (`542` dossiers) — [Authority Archive](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/) | [RSS Feed](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/feed/)
-- **[French Agricultural Research Centre for International Development (CIRAD)](https://www.indexdata.org/france/french-agricultural-research-centre-for-international-development-cirad/)** (`69` dossiers) — [Authority Archive](https://www.indexdata.org/france/french-agricultural-research-centre-for-international-development-cirad/) | [RSS Feed](https://www.indexdata.org/france/french-agricultural-research-centre-for-international-development-cirad/feed/)
+- **[Financial Markets Authority (Autorité des marchés financiers - AMF)](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/)** (`543` dossiers) — [Authority Archive](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/) | [RSS Feed](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/feed/)
+- **[French Agricultural Research Centre for International Development (CIRAD)](https://www.indexdata.org/france/french-agricultural-research-centre-for-international-development-cirad/)** (`71` dossiers) — [Authority Archive](https://www.indexdata.org/france/french-agricultural-research-centre-for-international-development-cirad/) | [RSS Feed](https://www.indexdata.org/france/french-agricultural-research-centre-for-international-development-cirad/feed/)
 - **[Banque de France](https://www.indexdata.org/france/banque-de-france/)** (`35` dossiers) — [Authority Archive](https://www.indexdata.org/france/banque-de-france/) | [RSS Feed](https://www.indexdata.org/france/banque-de-france/feed/)
 - **[National Institute of Statistics and Economic Studies (INSEE)](https://www.indexdata.org/france/national-institute-of-statistics-and-economic-studies-insee/)** (`34` dossiers) — [Authority Archive](https://www.indexdata.org/france/national-institute-of-statistics-and-economic-studies-insee/) | [RSS Feed](https://www.indexdata.org/france/national-institute-of-statistics-and-economic-studies-insee/feed/)
 - **[Bretagne Développement Innovation (BDI)](https://www.indexdata.org/france/bretagne-d-veloppement-innovation-bdi/)** (`29` dossiers) — [Authority Archive](https://www.indexdata.org/france/bretagne-d-veloppement-innovation-bdi/) | [RSS Feed](https://www.indexdata.org/france/bretagne-d-veloppement-innovation-bdi/feed/)
@@ -36,7 +36,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–872 of 872)
+## Indexed Statutory & Regulatory Dossiers (Records 1–875 of 875)
 
 ### [Financial Markets Authority (Autorité des marchés financiers - AMF)](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/)
 Canonical Authority Archive: [https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/) | [RSS Feed](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/feed/)
@@ -45,6 +45,7 @@ Canonical Authority Archive: [https://www.indexdata.org/france/financial-markets
 - `[`FR-INFOFI-170499_20261207`]` **[Inside Information / Other news releases](https://www.indexdata.org/inside-information-other-news-releases-83/)** — `2026-12-07` | `9 Pages`
 - `[`FR-INFOFI-170485_20261207`]` **[Inside Information / Other news releases](https://www.indexdata.org/inside-information-other-news-releases-82/)** — `2026-12-07` | `3 Pages`
 - `[`FR-INFOFI-116949_20261207`]` **[Solutions30 provides clarification following the AMF press release of 4 December 2026 — Inside Information](https://www.indexdata.org/solutions30-provides-clarification-following-the-amf-press-release-of-4-december-2026-inside-information/)** — `2026-12-07` | `2 Pages`
+- `[`FR-INFOFI-083938_20261207`]` **[Disclosure of trading in own shares from November 30th, 2026, to December 4th, 2026. Detailed information per transaction. — Acquisition or disposal of the issuer's own shares](https://www.indexdata.org/disclosure-of-trading-in-own-shares-from-november-30th-2026-to-december-4th-2026-detailed-information-per-transaction-acquisition-or-disposal-of-the-issuers-own-shares/)** — `2026-12-07` | `6 Pages`
 - `[`FR-INFOFI-082576_20261207`]` **[ODIOT S.A. launches a EUR 2.67 million capital increase open to retail investors — Inside Information](https://www.indexdata.org/odiot-s-a-launches-a-eur-2-67-million-capital-increase-open-to-retail-investors-inside-information/)** — `2026-12-07` | `6 Pages`
 - `[`FR-INFOFI-008987_20261207`]` **[ARVERNE GROUP: Lithium de France stands out among the world's most competitive lithium projects — Inside Information](https://www.indexdata.org/arverne-group-lithium-de-france-stands-out-among-the-worlds-most-competitive-lithium-projects-inside-information/)** — `2026-12-07` | `10 Pages`
 - `[`FR-INFOFI-667761_20261204`]` **[TotalEnergies SE – Q3-26 Limited audit Review — Quarterly financial reporting](https://www.indexdata.org/totalenergies-se-q3-26-limited-audit-review-quarterly-financial-reporting/)** — `2026-12-04` | `24 Pages`
@@ -589,6 +590,8 @@ Canonical Authority Archive: [https://www.indexdata.org/france/french-agricultur
 
 - `[`FR-CIRAD-620378`]` **[Toward consistent canopy characterization from low-cost UAV imagery](https://www.indexdata.org/toward-consistent-canopy-characterization-from-low-cost-uav-imagery/)** — `2026-12-07` | `19 Pages`
 - `[`FR-CIRAD-620376`]` **[nirs4all: Canonical, content-addressed workflows for reproducible near-infrared calibration](https://www.indexdata.org/nirs4all-canonical-content-addressed-workflows-for-reproducible-near-infrared-calibration/)** — `2026-12-07` | `12 Pages`
+- `[`FR-CIRAD-620374`]` **[Integrating agrarian differentiation and labor mobility into TAPE-based assessments of agroecology. A methodological exploration in the Cambodian rice sector](https://www.indexdata.org/integrating-agrarian-differentiation-and-labor-mobility-into-tape-based-assessments-of-agroecology-a-methodological-exploration-in-the-cambodian-rice-sector/)** — `2026-12-07` | `18 Pages`
+- `[`FR-CIRAD-620373`]` **[Multidecadal landscape evolution and natural recovery of mangroves beyond protected areas](https://www.indexdata.org/multidecadal-landscape-evolution-and-natural-recovery-of-mangroves-beyond-protected-areas/)** — `2026-12-07` | `16 Pages`
 - `[`FR-CIRAD-620368`]` **[Tropical forest succession in eucalypt plantations](https://www.indexdata.org/tropical-forest-succession-in-eucalypt-plantations/)** — `2026-12-07` | `14 Pages`
 - `[`FR-CIRAD-620367`]` **[Much more than an alternative source of income: Participation in women's producer groups in rural Tunisia](https://www.indexdata.org/much-more-than-an-alternative-source-of-income-participation-in-womens-producer-groups-in-rural-tunisia/)** — `2026-12-07` | `17 Pages`
 - `[`FR-CIRAD-620354`]` **[A multi-site, multi-year labeled polygon dataset for agricultural land use and land cover mapping in central and northern Benin](https://www.indexdata.org/a-multi-site-multi-year-labeled-polygon-dataset-for-agricultural-land-use-and-land-cover-mapping-in-central-and-northern-benin/)** — `2026-12-07` | `16 Pages`
@@ -964,7 +967,7 @@ Canonical Authority Archive: [https://www.indexdata.org/france/french-research-i
 ### [Directorate of Legal and Administrative Information (Direction de l'information légale et administrative - DILA)](https://www.indexdata.org/france/directorate-of-legal-and-administrative-information-direction-de-l-information-l-gale-et-administrative-dila/)
 Canonical Authority Archive: [https://www.indexdata.org/france/directorate-of-legal-and-administrative-information-direction-de-l-information-l-gale-et-administrative-dila/](https://www.indexdata.org/france/directorate-of-legal-and-administrative-information-direction-de-l-information-l-gale-et-administrative-dila/) | [RSS Feed](https://www.indexdata.org/france/directorate-of-legal-and-administrative-information-direction-de-l-information-l-gale-et-administrative-dila/feed/)
 
-- `[`FR-DILA-ANN-api-lannuaire-administration-locale-competence-geographique-documentation_technique_api_annuaire_administration_competence_geographique_pdf`]` **[api-lannuaire-administration-locale-competence-geographique — Documentation-technique-API-Annuaire-administration-competence-geographique](https://www.indexdata.org/api-lannuaire-administration-locale-competence-geographique-documentation-technique-api-annuaire-administration-competence-geographique-607/)** — `2024-03-26` | `7 Pages`
+- `[`FR-DILA-ANN-api-lannuaire-administration-locale-competence-geographique-documentation_technique_api_annuaire_administration_competence_geographique_pdf`]` **[api-lannuaire-administration-locale-competence-geographique — Documentation-technique-API-Annuaire-administration-competence-geographique](https://www.indexdata.org/api-lannuaire-administration-locale-competence-geographique-documentation-technique-api-annuaire-administration-competence-geographique-609/)** — `2024-03-26` | `7 Pages`
 - `[`FR-DILA-ANN-api-lannuaire-administration-documentation_technique_api_annuaire_de_l_administration_pdf`]` **[api-lannuaire-administration — Documentation-technique-API-Annuaire-de-l-administration](https://www.indexdata.org/api-lannuaire-administration-documentation-technique-api-annuaire-de-l-administration/)** — `2023-12-11` | `9 Pages`
 
 ### [French Agency for Ecological Transition (Agence de la transition écologique - ADEME)](https://www.indexdata.org/france/french-agency-for-ecological-transition-agence-de-la-transition-cologique-ademe/)

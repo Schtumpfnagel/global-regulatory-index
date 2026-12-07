@@ -4,9 +4,9 @@
 **Canonical Jurisdiction Archive Hub:** [https://www.indexdata.org/international/](https://www.indexdata.org/international/)  
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/international/feed/](https://www.indexdata.org/international/feed/)  
 **Governing Open-Government Framework:** *WB OA Policy / CC BY 3.0 IGO & CC BY 4.0*  
-**Total Indexed Dossiers in International:** `1,562` across `29` issuing authorities  
+**Total Indexed Dossiers in International:** `1,569` across `29` issuing authorities  
 **Catalog Volumes:** [Part 1](international.md) | **[Part 2 (Current)]**  
-**Last Automated Sync:** `2026-12-07 17:16 UTC`
+**Last Automated Sync:** `2026-12-07 18:59 UTC`
 
 ---
 
@@ -15,7 +15,7 @@
 - **[European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)** (`312` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/) | [Wikidata `Q1377617`](https://www.wikidata.org/wiki/Q1377617)
 - **[Food and Agriculture Organization (FAO)](https://www.indexdata.org/international/food-and-agriculture-organization-fao/)** (`256` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao/feed/) | [Wikidata `Q82151`](https://www.wikidata.org/wiki/Q82151)
 - **[World Bank](https://www.indexdata.org/international/world-bank/)** (`256` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/) | [Wikidata `Q7164`](https://www.wikidata.org/wiki/Q7164)
-- **[European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)** (`139` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/) | [Wikidata `Q899683`](https://www.wikidata.org/wiki/Q899683)
+- **[European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)** (`146` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/) | [Wikidata `Q899683`](https://www.wikidata.org/wiki/Q899683)
 - **[European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/)** (`126` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/feed/) | [Wikidata `Q806640`](https://www.wikidata.org/wiki/Q806640)
 - **[Organisation for Economic Co-operation and Development (OECD)](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/)** (`112` dossiers) — [Authority Archive](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/) | [RSS Feed](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/feed/) | [Wikidata `Q41550`](https://www.wikidata.org/wiki/Q41550)
 - **[European Court of Auditors (ECA)](https://www.indexdata.org/international/european-court-of-auditors-eca/)** (`86` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-court-of-auditors-eca/) | [RSS Feed](https://www.indexdata.org/international/european-court-of-auditors-eca/feed/) | [Wikidata `Q8919`](https://www.wikidata.org/wiki/Q8919)
@@ -44,7 +44,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–1,562 of 1,562)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–1,569 of 1,569)
 
 ### [European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-food-safety-authority-efsa/](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/)
@@ -83,6 +83,7 @@ Canonical Authority Archive: [https://www.indexdata.org/international/european-f
 ### [European Insurance and Occupational Pensions Authority (EIOPA)](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/) | [RSS Feed](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/feed/)
 
+- `[`EIOPA-CELLAR-5379EE5C-241B-11ED-8FA0-01AA75ED71A1`]` **[2021 consumer trends report : executive summary.](https://www.indexdata.org/2021-consumer-trends-report-executive-summary/)** — `2022-08-24` | `6 Pages`
 - `[`EIOPA-CELLAR-0A90B01D-EDE9-11EC-A534-01AA75ED71A1`]` **[Annual report 2021.](https://www.indexdata.org/annual-report-2021/)** — `2022-06-16` | `76 Pages`
 - `[`EIOPA-CELLAR-AAEC7F3B-AEFC-11EC-83E1-01AA75ED71A1`]` **[Statement of revenue and expenditure of the European Insurance and Occupational Pensions Authority (EIOPA) for the financial year 2022 2022/C 141/25](https://www.indexdata.org/statement-of-revenue-and-expenditure-of-the-european-insurance-and-occupational-pensions-authority-eiopa-for-the-financial-year-2022-2022-c-141-25/)** — `2022-03-29` | `6 Pages`
 - `[`EIOPA-CELLAR-052D8DC7-8572-11EC-8C40-01AA75ED71A1`]` **[Annual report summary.](https://www.indexdata.org/annual-report-summary/)** — `2022-02-03` | `11 Pages`
@@ -102,6 +103,27 @@ Canonical Authority Archive: [https://www.indexdata.org/international/european-i
 - `[`EIOPA-CELLAR-D960DF3F-C34B-11EB-A925-01AA75ED71A1`]` **[YE2019 comparative study on market and credit risk modelling.](https://www.indexdata.org/ye2019-comparative-study-on-market-and-credit-risk-modelling/)** — `2021-06-01` | `2 Pages`
 - `[`EIOPA-CELLAR-20E40FE2-C34C-11EB-A925-01AA75ED71A1`]` **[2021 Cost and past performance report.](https://www.indexdata.org/2021-cost-and-past-performance-report/)** — `2021-06-01` | `68 Pages`
 
+### [World Bank](https://www.indexdata.org/international/world-bank/)
+Canonical Authority Archive: [https://www.indexdata.org/international/world-bank/](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/)
+
+- `[`WB-OA-W4297811331`]` **[Can Information and Alternatives to Irregular Migration Reduce “Backway” Migration from the Gambia?](https://www.indexdata.org/can-information-and-alternatives-to-irregular-migration-reduce-backway-migration-from-the-gambia/)** — `2022-08-01` | `67 Pages`
+- `[`WB-OA-W4291010477`]` **[Putting a Price on Safety — a Hedonic Price Approach to Flood Risk in African Cities](https://www.indexdata.org/putting-a-price-on-safety-a-hedonic-price-approach-to-flood-risk-in-african-cities/)** — `2022-07-21` | `50 Pages`
+- `[`WB-OKR-10986-37775`]` **[Labor Informality and Market Segmentation in Senegal](https://www.indexdata.org/labor-informality-and-market-segmentation-in-senegal/)** — `2022-07-01` | `30 Pages`
+- `[`WB-OA-W4285406529`]` **[Informal Microenterprises in Senegal: Performance Outcomes and Possible Avenues to Boost Productivity and Jobs](https://www.indexdata.org/informal-microenterprises-in-senegal-performance-outcomes-and-possible-avenues-to-boost-productivity-and-jobs/)** — `2022-06-29` | `41 Pages`
+- `[`WB-OA-W4285407383`]` **[Corporate Debt and Stock Returns: Evidence from U.S. Firms during the 2020 Oil Crash](https://www.indexdata.org/corporate-debt-and-stock-returns-evidence-from-u-s-firms-during-the-2020-oil-crash/)** — `2022-06-13` | `24 Pages`
+- `[`WB-OKR-10986-38557`]` **[FY 2021 Paraguay Country Opinion Survey Report](https://www.indexdata.org/fy-2021-paraguay-country-opinion-survey-report/)** — `2022-04-01` | `88 Pages`
+- `[`WB-OA-W3198388132`]` **[Spatial Heterogeneity of COVID-19 Impacts on Urban Household Incomes: Between- and Within-City Evidence from Two African Countries](https://www.indexdata.org/spatial-heterogeneity-of-covid-19-impacts-on-urban-household-incomes-between-and-within-city-evidence-from-two-african-countries/)** — `2021-08-01` | `36 Pages`
+
+### [European Banking Authority (EBA)](https://www.indexdata.org/international/european-banking-authority-eba/)
+Canonical Authority Archive: [https://www.indexdata.org/international/european-banking-authority-eba/](https://www.indexdata.org/international/european-banking-authority-eba/) | [RSS Feed](https://www.indexdata.org/international/european-banking-authority-eba/feed/)
+
+- `[`EBA-CELLAR-407D61FD-F03E-11EC-A534-01AA75ED71A1`]` **[Consolidated annual activity report of the European Banking Authority, year 2021 : in pursuance of FR 2018/1046, FFR No 2019/715.](https://www.indexdata.org/consolidated-annual-activity-report-of-the-european-banking-authority-year-2021-in-pursuance-of-fr-2018-1046-ffr-no-2019-715/)** — `2022-06-17` | `60 Pages`
+- `[`EBA-CELLAR-BBA7D3EC-EDE3-11EC-A534-01AA75ED71A1`]` **[Annual report 2021.](https://www.indexdata.org/annual-report-2021-2/)** — `2022-06-16` | `134 Pages`
+- `[`EBA-CELLAR-E2392F4A-D71B-11EC-A95F-01AA75ED71A1`]` **[The role of environmental risks in the prudential framework : discussion paper.](https://www.indexdata.org/the-role-of-environmental-risks-in-the-prudential-framework-discussion-paper/)** — `2022-05-18` | `80 Pages`
+- `[`EBA-CELLAR-75B068D5-AE43-11EC-83E1-01AA75ED71A1`]` **[Joint ESAs advice to the Commission on digital finance..](https://www.indexdata.org/joint-esas-advice-to-the-commission-on-digital-finance/)** — `2022-03-25` | `2 Pages`
+- `[`EBA-CELLAR-CA876258-9E82-11EC-83E1-01AA75ED71A1`]` **[Statement of revenue and expenditure of the European Banking Authority (EBA) for the financial year 2021 – amending budget No 1 2022/C 112/06](https://www.indexdata.org/statement-of-revenue-and-expenditure-of-the-european-banking-authority-eba-for-the-financial-year-2021-amending-budget-no-1-2022-c-112-06/)** — `2022-03-08` | `5 Pages`
+- `[`EBA-CELLAR-BED64B4B-9B70-11EC-83E1-01AA75ED71A1`]` **[IFRS 9 implementation by EU institutions : monitoring report.](https://www.indexdata.org/ifrs-9-implementation-by-eu-institutions-monitoring-report/)** — `2022-03-03` | `2 Pages`
+
 ### [International Labour Organization (ILO)](https://www.indexdata.org/international/international-labour-organization-ilo/)
 Canonical Authority Archive: [https://www.indexdata.org/international/international-labour-organization-ilo/](https://www.indexdata.org/international/international-labour-organization-ilo/) | [RSS Feed](https://www.indexdata.org/international/international-labour-organization-ilo/feed/)
 
@@ -112,21 +134,10 @@ Canonical Authority Archive: [https://www.indexdata.org/international/internatio
 - `[`ILO-OAIRE-dedup_wf_002-038de15a24359b4aff5d08ce7b9c7a20`]` **[The Motherhood Pay Gap: A Review of the Issues, Theory and International Evidence](https://www.indexdata.org/the-motherhood-pay-gap-a-review-of-the-issues-theory-and-international-evidence/)** — `2015-01-01` | `82 Pages`
 - `[`ILO-OAIRE-dedup_wf_002-618a8c7d97a0077ffc7b1b521bcec069`]` **[Social Dialogue during the Financial and Economic Crisis: Results from the ILO/World Bank Inventory Using a Boolean Analysis on 44 Countries](https://www.indexdata.org/social-dialogue-during-the-financial-and-economic-crisis-results-from-the-ilo-world-bank-inventory-using-a-boolean-analysis-on-44-countries/)** — `2011-01-01` | `46 Pages`
 
-### [European Banking Authority (EBA)](https://www.indexdata.org/international/european-banking-authority-eba/)
-Canonical Authority Archive: [https://www.indexdata.org/international/european-banking-authority-eba/](https://www.indexdata.org/international/european-banking-authority-eba/) | [RSS Feed](https://www.indexdata.org/international/european-banking-authority-eba/feed/)
+### [World Bank — International Bank for Reconstruction and Development (IBRD)](https://www.indexdata.org/international/world-bank-international-bank-for-reconstruction-and-development-ibrd/)
+Canonical Authority Archive: [https://www.indexdata.org/international/world-bank-international-bank-for-reconstruction-and-development-ibrd/](https://www.indexdata.org/international/world-bank-international-bank-for-reconstruction-and-development-ibrd/) | [RSS Feed](https://www.indexdata.org/international/world-bank-international-bank-for-reconstruction-and-development-ibrd/feed/)
 
-- `[`EBA-CELLAR-BBA7D3EC-EDE3-11EC-A534-01AA75ED71A1`]` **[Annual report 2021.](https://www.indexdata.org/annual-report-2021-2/)** — `2022-06-16` | `134 Pages`
-- `[`EBA-CELLAR-E2392F4A-D71B-11EC-A95F-01AA75ED71A1`]` **[The role of environmental risks in the prudential framework : discussion paper.](https://www.indexdata.org/the-role-of-environmental-risks-in-the-prudential-framework-discussion-paper/)** — `2022-05-18` | `80 Pages`
-- `[`EBA-CELLAR-75B068D5-AE43-11EC-83E1-01AA75ED71A1`]` **[Joint ESAs advice to the Commission on digital finance..](https://www.indexdata.org/joint-esas-advice-to-the-commission-on-digital-finance/)** — `2022-03-25` | `2 Pages`
-- `[`EBA-CELLAR-CA876258-9E82-11EC-83E1-01AA75ED71A1`]` **[Statement of revenue and expenditure of the European Banking Authority (EBA) for the financial year 2021 – amending budget No 1 2022/C 112/06](https://www.indexdata.org/statement-of-revenue-and-expenditure-of-the-european-banking-authority-eba-for-the-financial-year-2021-amending-budget-no-1-2022-c-112-06/)** — `2022-03-08` | `5 Pages`
-- `[`EBA-CELLAR-BED64B4B-9B70-11EC-83E1-01AA75ED71A1`]` **[IFRS 9 implementation by EU institutions : monitoring report.](https://www.indexdata.org/ifrs-9-implementation-by-eu-institutions-monitoring-report/)** — `2022-03-03` | `2 Pages`
-
-### [World Bank](https://www.indexdata.org/international/world-bank/)
-Canonical Authority Archive: [https://www.indexdata.org/international/world-bank/](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/)
-
-- `[`WB-OA-W4285407383`]` **[Corporate Debt and Stock Returns: Evidence from U.S. Firms during the 2020 Oil Crash](https://www.indexdata.org/corporate-debt-and-stock-returns-evidence-from-u-s-firms-during-the-2020-oil-crash/)** — `2022-06-13` | `24 Pages`
-- `[`WB-OKR-10986-38557`]` **[FY 2021 Paraguay Country Opinion Survey Report](https://www.indexdata.org/fy-2021-paraguay-country-opinion-survey-report/)** — `2022-04-01` | `88 Pages`
-- `[`WB-OA-W3198388132`]` **[Spatial Heterogeneity of COVID-19 Impacts on Urban Household Incomes: Between- and Within-City Evidence from Two African Countries](https://www.indexdata.org/spatial-heterogeneity-of-covid-19-impacts-on-urban-household-incomes-between-and-within-city-evidence-from-two-african-countries/)** — `2021-08-01` | `36 Pages`
+- `[`WB-OA-W4295885868`]` **[Turning COVID-19 Vaccines into Vaccinations: New Evidence from Sub-Saharan Africa](https://www.indexdata.org/turning-covid-19-vaccines-into-vaccinations-new-evidence-from-sub-saharan-africa/)** — `2022-08-01` | `30 Pages`
 
 ---
 
