@@ -5,16 +5,16 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `3,807` across `111` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `3,808` across `111` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-kingdom-part-2.md) | [Part 3](united-kingdom-part-3.md)  
-**Last Automated Sync:** `2026-12-07 08:03 UTC`
+**Last Automated Sync:** `2026-12-07 09:00 UTC`
 
 ---
 
 ## Issuing Authorities in United Kingdom (111 Authorities)
 
 - **[HM Government Legislation](https://www.indexdata.org/united-kingdom/hm-government-legislation/)** (`501` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-government-legislation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government-legislation/feed/)
-- **[HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)** (`328` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
+- **[HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)** (`329` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
 - **[HM Treasury](https://www.indexdata.org/united-kingdom/hm-treasury/)** (`306` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-treasury/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-treasury/feed/)
 - **[Ministry of Housing, Communities and Local Government](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/)** (`212` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/feed/)
 - **[Department for Transport](https://www.indexdata.org/united-kingdom/department-for-transport/)** (`201` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-transport/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-transport/feed/)
@@ -127,11 +127,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 3,807)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 3,808)
 
 ### [HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
 
+- `[`UK-GOV-3f11cd9b-9983-4e9d-a93d-40e05054b7b4-1`]` **[Paul Henley v THE COMMISSIONERS FOR HIS MAJESTY’S REVENUE AND CUSTOMS &#91;2026&#93; UKUT 00485 (TCC)](https://www.indexdata.org/paul-henley-v-the-commissioners-for-his-majestys-revenue-and-customs-2026-ukut-00485-tcc/)** — `2026-12-07` | `9 Pages`
 - `[`UK-GOV-ed04cc10-7208-4746-92b9-0eea12a91183-1`]` **[P Fernandez v Pinnacle Housing Ltd: 1400163/2026 — P Fernandez v Pinnacle Housing Ltd: 1400163/2026 - Dismissal](https://www.indexdata.org/p-fernandez-v-pinnacle-housing-ltd-1400163-2026-p-fernandez-v-pinnacle-housing-ltd-1400163-2026-dismissal/)** — `2026-12-04` | `2 Pages`
 - `[`UK-GOV-e3876451-262d-43a3-9d74-ba5f28006a29-1`]` **[Mr D Atkins v OceanWise Ltd: 6028498/2025 — Mr D Atkins v OceanWise Ltd: 6028498/2025 - Preliminary](https://www.indexdata.org/mr-d-atkins-v-oceanwise-ltd-6028498-2025-mr-d-atkins-v-oceanwise-ltd-6028498-2025-preliminary/)** — `2026-12-04` | `2 Pages`
 - `[`UK-GOV-dcc3ab82-7266-4a85-8e97-50114b533fc8-3`]` **[S Leighton-Dean v Kent County Council and Ms S Hill: 6027383/2025 and 6028246/2025 — S Leighton-Dean v Kent County Council and Ms S Hill: 6027383/2025 and 6028246/2025 - Reconsideration](https://www.indexdata.org/s-leighton-dean-v-kent-county-council-and-ms-s-hill-6027383-2025-and-6028246-2025-s-leighton-dean-v-kent-county-council-and-ms-s-hill-6027383-2025-and-6028246-2025-reconsideration/)** — `2026-12-04` | `2 Pages`
@@ -407,7 +408,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts
 - `[`UK-GOV-eafe43c2-8d19-460b-a95d-fdecc2c832cb-1`]` **[Mr B Iype v Primary Medical Solutions Ltd: 6024003/2025 — Mr B Iype v Primary Medical Solutions Ltd: 6024003/2025 - Judgment](https://www.indexdata.org/mr-b-iype-v-primary-medical-solutions-ltd-6024003-2025-mr-b-iype-v-primary-medical-solutions-ltd-6024003-2025-judgment/)** — `2026-11-06` | `2 Pages`
 - `[`UK-GOV-e3ed9db5-c470-4223-8d29-007f6124b53c-1`]` **[Mr D Forster v Lake District Hotels Ltd: 6001384/2025 — Mr D Forster v Lake District Hotels Ltd: 6001384/2025 - Reserved Judgment](https://www.indexdata.org/mr-d-forster-v-lake-district-hotels-ltd-6001384-2025-mr-d-forster-v-lake-district-hotels-ltd-6001384-2025-reserved-judgment/)** — `2026-11-06` | `63 Pages`
 - `[`UK-GOV-dc1c600e-2e93-43d9-a198-c84b50ce795b-1`]` **[126 Larkshall Road, Chingford, E4 6NH: LON/00BH/MNR/2026/0488 — E4 6NH_LON/00BH/MNR/2026/0488_Decision](https://www.indexdata.org/126-larkshall-road-chingford-e4-6nh-lon-00bh-mnr-2026-0488-e4-6nh_lon-00bh-mnr-2026-0488_decision/)** — `2026-11-06` | `7 Pages`
-- `[`UK-GOV-d00f258e-46ae-4426-a0a1-e4cbf18d1e3c-1`]` **[63 Warwick Avenue, Quorn, Loughborough, Leicestershire, LE12 8HE:BIR/31UC/MRA/2026/0074 — LE12 8HE_BIR/31UC/MRA/2026/0074_Decision](https://www.indexdata.org/63-warwick-avenue-quorn-loughborough-leicestershire-le12-8hebir-31uc-mra-2026-0074-le12-8he_bir-31uc-mra-2026-0074_decision/)** — `2026-11-06` | `6 Pages`
 
 ### [Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
