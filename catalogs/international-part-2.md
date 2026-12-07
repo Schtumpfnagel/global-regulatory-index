@@ -4,9 +4,9 @@
 **Canonical Jurisdiction Archive Hub:** [https://www.indexdata.org/international/](https://www.indexdata.org/international/)  
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/international/feed/](https://www.indexdata.org/international/feed/)  
 **Governing Open-Government Framework:** *WB OA Policy / CC BY 3.0 IGO & CC BY 4.0*  
-**Total Indexed Dossiers in International:** `1,561` across `29` issuing authorities  
+**Total Indexed Dossiers in International:** `1,562` across `29` issuing authorities  
 **Catalog Volumes:** [Part 1](international.md) | **[Part 2 (Current)]**  
-**Last Automated Sync:** `2026-12-07 09:00 UTC`
+**Last Automated Sync:** `2026-12-07 09:11 UTC`
 
 ---
 
@@ -21,7 +21,7 @@
 - **[European Court of Auditors (ECA)](https://www.indexdata.org/international/european-court-of-auditors-eca/)** (`86` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-court-of-auditors-eca/) | [RSS Feed](https://www.indexdata.org/international/european-court-of-auditors-eca/feed/) | [Wikidata `Q8919`](https://www.wikidata.org/wiki/Q8919)
 - **[European Insurance and Occupational Pensions Authority (EIOPA)](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/)** (`85` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/) | [RSS Feed](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/feed/) | [Wikidata `Q1377613`](https://www.wikidata.org/wiki/Q1377613)
 - **[European Banking Authority (EBA)](https://www.indexdata.org/international/european-banking-authority-eba/)** (`51` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-banking-authority-eba/) | [RSS Feed](https://www.indexdata.org/international/european-banking-authority-eba/feed/) | [Wikidata `Q1377610`](https://www.wikidata.org/wiki/Q1377610)
-- **[European Central Bank (ECB)](https://www.indexdata.org/international/european-central-bank-ecb/)** (`44` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-central-bank-ecb/) | [RSS Feed](https://www.indexdata.org/international/european-central-bank-ecb/feed/) | [Wikidata `Q8901`](https://www.wikidata.org/wiki/Q8901)
+- **[European Central Bank (ECB)](https://www.indexdata.org/international/european-central-bank-ecb/)** (`45` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-central-bank-ecb/) | [RSS Feed](https://www.indexdata.org/international/european-central-bank-ecb/feed/) | [Wikidata `Q8901`](https://www.wikidata.org/wiki/Q8901)
 - **[Food and Agriculture Organization (FAO) — FAO Council](https://www.indexdata.org/international/food-and-agriculture-organization-fao-fao-council/)** (`23` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao-fao-council/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao-fao-council/feed/)
 - **[World Intellectual Property Organization (WIPO)](https://www.indexdata.org/international/world-intellectual-property-organization-wipo/)** (`22` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-intellectual-property-organization-wipo/) | [RSS Feed](https://www.indexdata.org/international/world-intellectual-property-organization-wipo/feed/) | [Wikidata `Q177773`](https://www.wikidata.org/wiki/Q177773)
 - **[World Bank — Energy Sector Management Assistance Program (ESMAP)](https://www.indexdata.org/international/world-bank-energy-sector-management-assistance-program-esmap/)** (`9` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank-energy-sector-management-assistance-program-esmap/) | [RSS Feed](https://www.indexdata.org/international/world-bank-energy-sector-management-assistance-program-esmap/feed/)
@@ -44,7 +44,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–1,561 of 1,561)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–1,562 of 1,562)
 
 ### [European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-food-safety-authority-efsa/](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/)
@@ -83,6 +83,7 @@ Canonical Authority Archive: [https://www.indexdata.org/international/european-f
 ### [European Insurance and Occupational Pensions Authority (EIOPA)](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/) | [RSS Feed](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/feed/)
 
+- `[`EIOPA-CELLAR-0A90B01D-EDE9-11EC-A534-01AA75ED71A1`]` **[Annual report 2021.](https://www.indexdata.org/annual-report-2021/)** — `2022-06-16` | `76 Pages`
 - `[`EIOPA-CELLAR-AAEC7F3B-AEFC-11EC-83E1-01AA75ED71A1`]` **[Statement of revenue and expenditure of the European Insurance and Occupational Pensions Authority (EIOPA) for the financial year 2022 2022/C 141/25](https://www.indexdata.org/statement-of-revenue-and-expenditure-of-the-european-insurance-and-occupational-pensions-authority-eiopa-for-the-financial-year-2022-2022-c-141-25/)** — `2022-03-29` | `6 Pages`
 - `[`EIOPA-CELLAR-052D8DC7-8572-11EC-8C40-01AA75ED71A1`]` **[Annual report summary.](https://www.indexdata.org/annual-report-summary/)** — `2022-02-03` | `11 Pages`
 - `[`EIOPA-CELLAR-F1320934-8316-11EC-8C40-01AA75ED71A1`]` **[2021 consumer trends report.](https://www.indexdata.org/2021-consumer-trends-report/)** — `2022-01-31` | `58 Pages`

@@ -5,16 +5,16 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `3,808` across `111` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `3,810` across `111` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-kingdom-part-2.md) | [Part 3](united-kingdom-part-3.md)  
-**Last Automated Sync:** `2026-12-07 09:00 UTC`
+**Last Automated Sync:** `2026-12-07 09:11 UTC`
 
 ---
 
 ## Issuing Authorities in United Kingdom (111 Authorities)
 
 - **[HM Government Legislation](https://www.indexdata.org/united-kingdom/hm-government-legislation/)** (`501` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-government-legislation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government-legislation/feed/)
-- **[HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)** (`329` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
+- **[HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)** (`330` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
 - **[HM Treasury](https://www.indexdata.org/united-kingdom/hm-treasury/)** (`306` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-treasury/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-treasury/feed/)
 - **[Ministry of Housing, Communities and Local Government](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/)** (`212` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/feed/)
 - **[Department for Transport](https://www.indexdata.org/united-kingdom/department-for-transport/)** (`201` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-transport/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-transport/feed/)
@@ -29,7 +29,7 @@
 - **[Traffic Commissioners for Great Britain](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/)** (`97` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/) | [RSS Feed](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/feed/)
 - **[Environment Agency](https://www.indexdata.org/united-kingdom/environment-agency/)** (`94` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/environment-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/environment-agency/feed/)
 - **[Ministry of Defence](https://www.indexdata.org/united-kingdom/ministry-of-defence/)** (`87` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ministry-of-defence/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-defence/feed/)
-- **[Department for Work and Pensions](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/)** (`80` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/feed/)
+- **[Department for Work and Pensions](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/)** (`81` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/feed/)
 - **[HM Government](https://www.indexdata.org/united-kingdom/hm-government/)** (`67` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government/feed/)
 - **[Animal and Plant Health Agency](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/)** (`53` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/feed/)
 - **[Department for Environment, Food & Rural Affairs](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/)** (`51` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/feed/)
@@ -127,11 +127,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 3,808)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 3,810)
 
 ### [HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
 
+- `[`UK-GOV-c868994e-8913-47e4-90b2-bb0d90425323-1`]` **[KINROSS ESTATE COMPANY v THE COMMISSIONERS FOR HIS MAJESTY’S REVENUE AND CUSTOMS &#91;2026&#93; UKUT 00486 (TCC)](https://www.indexdata.org/kinross-estate-company-v-the-commissioners-for-his-majestys-revenue-and-customs-2026-ukut-00486-tcc/)** — `2026-12-07` | `26 Pages`
 - `[`UK-GOV-3f11cd9b-9983-4e9d-a93d-40e05054b7b4-1`]` **[Paul Henley v THE COMMISSIONERS FOR HIS MAJESTY’S REVENUE AND CUSTOMS &#91;2026&#93; UKUT 00485 (TCC)](https://www.indexdata.org/paul-henley-v-the-commissioners-for-his-majestys-revenue-and-customs-2026-ukut-00485-tcc/)** — `2026-12-07` | `9 Pages`
 - `[`UK-GOV-ed04cc10-7208-4746-92b9-0eea12a91183-1`]` **[P Fernandez v Pinnacle Housing Ltd: 1400163/2026 — P Fernandez v Pinnacle Housing Ltd: 1400163/2026 - Dismissal](https://www.indexdata.org/p-fernandez-v-pinnacle-housing-ltd-1400163-2026-p-fernandez-v-pinnacle-housing-ltd-1400163-2026-dismissal/)** — `2026-12-04` | `2 Pages`
 - `[`UK-GOV-e3876451-262d-43a3-9d74-ba5f28006a29-1`]` **[Mr D Atkins v OceanWise Ltd: 6028498/2025 — Mr D Atkins v OceanWise Ltd: 6028498/2025 - Preliminary](https://www.indexdata.org/mr-d-atkins-v-oceanwise-ltd-6028498-2025-mr-d-atkins-v-oceanwise-ltd-6028498-2025-preliminary/)** — `2026-12-04` | `2 Pages`
@@ -1187,34 +1188,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/marine-ma
 - `[`UK-GOV-ff657fab-7ecc-42e2-b646-c7802f50dc80-89`]` **[United Kingdom Single Issuing Authority (UKSIA) — UK Vessel Licence - External Waters (NEAFC Base) Variation 1 Conditions 15 July 2024](https://www.indexdata.org/united-kingdom-single-issuing-authority-uksia-uk-vessel-licence-external-waters-neafc-base-variation-1-conditions-15-july-2024/)** — `2026-11-09` | `14 Pages`
 - `[`UK-GOV-ff657fab-7ecc-42e2-b646-c7802f50dc80-88`]` **[United Kingdom Single Issuing Authority (UKSIA) — UK Vessel Licence - External Waters (EU) Variation 2 Conditions 15 July 2024](https://www.indexdata.org/united-kingdom-single-issuing-authority-uksia-uk-vessel-licence-external-waters-eu-variation-2-conditions-15-july-2024/)** — `2026-11-09` | `6 Pages`
 
-### [HM Land Registry](https://www.indexdata.org/united-kingdom/hm-land-registry/)
-Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-land-registry/](https://www.indexdata.org/united-kingdom/hm-land-registry/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-land-registry/feed/)
-
-- `[`UK-GOV-5fa93596-7631-11e4-a3cb-005056011aef-1`]` **[Proprietors' names: search of the index (PN1)](https://www.indexdata.org/proprietors-names-search-of-the-index-pn1/)** — `2026-11-30` | `2 Pages`
-- `[`UK-GOV-5fa9412c-7631-11e4-a3cb-005056011aef-1`]` **[Existing unilateral notice: register as a beneficiary (UN3)](https://www.indexdata.org/existing-unilateral-notice-register-as-a-beneficiary-un3/)** — `2026-11-23` | `3 Pages`
-- `[`UK-GOV-5fa94038-7631-11e4-a3cb-005056011aef-1`]` **[Unilateral notice: application to enter (UN1)](https://www.indexdata.org/unilateral-notice-application-to-enter-un1/)** — `2026-11-23` | `4 Pages`
-- `[`UK-GOV-5fa93e15-7631-11e4-a3cb-005056011aef-1`]` **[Charge or portfolio of charges: transfer (TR4)](https://www.indexdata.org/charge-or-portfolio-of-charges-transfer-tr4/)** — `2026-11-23` | `3 Pages`
-- `[`UK-GOV-5fa93d7b-7631-11e4-a3cb-005056011aef-1`]` **[Portfolio of titles (whole or part): transfer (TR5)](https://www.indexdata.org/portfolio-of-titles-whole-or-part-transfer-tr5/)** — `2026-11-23` | `5 Pages`
-- `[`UK-GOV-5fa93ce0-7631-11e4-a3cb-005056011aef-1`]` **[Registered title(s) under power of sale: whole transfer (TR2)](https://www.indexdata.org/registered-titles-under-power-of-sale-whole-transfer-tr2/)** — `2026-11-23` | `4 Pages`
-- `[`UK-GOV-5fa93c49-7631-11e4-a3cb-005056011aef-1`]` **[Registered title(s): whole transfer (TR1)](https://www.indexdata.org/registered-titles-whole-transfer-tr1/)** — `2026-11-23` | `4 Pages`
-- `[`UK-GOV-5fa92309-7631-11e4-a3cb-005056011aef-1`]` **[Charge (mortgage): assent (AS2)](https://www.indexdata.org/charge-mortgage-assent-as2/)** — `2026-11-23` | `2 Pages`
-- `[`UK-GOV-5fa922bc-7631-11e4-a3cb-005056011aef-1`]` **[Change the register (AP1)](https://www.indexdata.org/change-the-register-ap1/)** — `2026-11-23` | `7 Pages`
-- `[`UK-GOV-5fa92136-7631-11e4-a3cb-005056011aef-1`]` **[Whole of registered title: assent (AS1)](https://www.indexdata.org/whole-of-registered-title-assent-as1/)** — `2026-11-23` | `4 Pages`
-- `[`UK-GOV-b8865285-012f-4ac8-a334-0532e1d02dc5-9`]` **[HM Land Registry: local land charges search results — City of Lincoln Council](https://www.indexdata.org/hm-land-registry-local-land-charges-search-results-city-of-lincoln-council/)** — `2026-11-12` | `2 Pages`
-- `[`UK-GOV-b8865285-012f-4ac8-a334-0532e1d02dc5-89`]` **[HM Land Registry: local land charges search results — Medway Council](https://www.indexdata.org/hm-land-registry-local-land-charges-search-results-medway-council/)** — `2026-11-12` | `3 Pages`
-- `[`UK-GOV-b8865285-012f-4ac8-a334-0532e1d02dc5-86`]` **[HM Land Registry: local land charges search results — South Gloucestershire Council](https://www.indexdata.org/hm-land-registry-local-land-charges-search-results-south-gloucestershire-council/)** — `2026-11-12` | `2 Pages`
-- `[`UK-GOV-b8865285-012f-4ac8-a334-0532e1d02dc5-85`]` **[HM Land Registry: local land charges search results — North Lincolnshire Council](https://www.indexdata.org/hm-land-registry-local-land-charges-search-results-north-lincolnshire-council/)** — `2026-11-12` | `3 Pages`
-- `[`UK-GOV-b8865285-012f-4ac8-a334-0532e1d02dc5-99`]` **[HM Land Registry: local land charges search results — Thurrock Council](https://www.indexdata.org/hm-land-registry-local-land-charges-search-results-thurrock-council/)** — `2026-11-10` | `4 Pages`
-- `[`UK-GOV-b8865285-012f-4ac8-a334-0532e1d02dc5-98`]` **[HM Land Registry: local land charges search results — Torridge District Council](https://www.indexdata.org/hm-land-registry-local-land-charges-search-results-torridge-district-council/)** — `2026-11-10` | `2 Pages`
-- `[`UK-GOV-b8865285-012f-4ac8-a334-0532e1d02dc5-96`]` **[HM Land Registry: local land charges search results — Bridgend County Borough Council](https://www.indexdata.org/hm-land-registry-local-land-charges-search-results-bridgend-county-borough-council/)** — `2026-11-10` | `2 Pages`
-- `[`UK-GOV-b8865285-012f-4ac8-a334-0532e1d02dc5-95`]` **[HM Land Registry: local land charges search results — Worcester City Council](https://www.indexdata.org/hm-land-registry-local-land-charges-search-results-worcester-city-council/)** — `2026-11-10` | `4 Pages`
-- `[`UK-GOV-b8865285-012f-4ac8-a334-0532e1d02dc5-94`]` **[HM Land Registry: local land charges search results — Runnymede Borough Council](https://www.indexdata.org/hm-land-registry-local-land-charges-search-results-runnymede-borough-council/)** — `2026-11-10` | `5 Pages`
-- `[`UK-GOV-b8865285-012f-4ac8-a334-0532e1d02dc5-93`]` **[HM Land Registry: local land charges search results — London Borough of Harrow](https://www.indexdata.org/hm-land-registry-local-land-charges-search-results-london-borough-of-harrow/)** — `2026-11-10` | `2 Pages`
-- `[`UK-GOV-b8865285-012f-4ac8-a334-0532e1d02dc5-92`]` **[HM Land Registry: local land charges search results — Maldon District Council](https://www.indexdata.org/hm-land-registry-local-land-charges-search-results-maldon-district-council/)** — `2026-11-10` | `2 Pages`
-- `[`UK-GOV-b8865285-012f-4ac8-a334-0532e1d02dc5-91`]` **[HM Land Registry: local land charges search results — Calderdale Metropolitan Borough Council](https://www.indexdata.org/hm-land-registry-local-land-charges-search-results-calderdale-metropolitan-borough-council/)** — `2026-11-10` | `3 Pages`
-- `[`UK-GOV-b8865285-012f-4ac8-a334-0532e1d02dc5-90`]` **[HM Land Registry: local land charges search results — Rugby Borough Council](https://www.indexdata.org/hm-land-registry-local-land-charges-search-results-rugby-borough-council/)** — `2026-11-10` | `3 Pages`
-- `[`UK-GOV-d90e663f-98ca-4e97-bfb8-80d4a8864e5f-1`]` **[HM Land Registry: Local Land Charges Programme — Joint listed building data specification](https://www.indexdata.org/hm-land-registry-local-land-charges-programme-joint-listed-building-data-specification/)** — `2026-11-06` | `2 Pages`
-
 ### [Natural History Museum](https://www.indexdata.org/united-kingdom/natural-history-museum/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/natural-history-museum/](https://www.indexdata.org/united-kingdom/natural-history-museum/) | [RSS Feed](https://www.indexdata.org/united-kingdom/natural-history-museum/feed/)
 
@@ -1269,6 +1242,33 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 - `[`UK-GOV-f7ad708d-d323-40be-86fe-4987ac06521d-1`]` **[School preference data collections guide — School preference data collections 2027: guide](https://www.indexdata.org/school-preference-data-collections-guide-school-preference-data-collections-2027-guide/)** — `2026-11-12` | `24 Pages`
 - `[`UK-GOV-6ce19573-5a60-4cc7-a619-edd4f329f0c1-1`]` **[School preference data collections: technical specification — School preference (child level) data collection 2027: business and technical specification](https://www.indexdata.org/school-preference-data-collections-technical-specification-school-preference-child-level-data-collection-2027-business-and-technical-specification/)** — `2026-11-12` | `41 Pages`
 - `[`UK-GOV-c05cca78-bef4-4262-a420-1f0ce17724bc-1`]` **[Parent, pupil and learner voice: omnibus surveys for 2025 to 2026 — Parent, pupil and learner voice technical report: 2025 to 2026 academic year](https://www.indexdata.org/parent-pupil-and-learner-voice-omnibus-surveys-for-2025-to-2026-parent-pupil-and-learner-voice-technical-report-2025-to-2026-academic-year/)** — `2026-11-10` | `92 Pages`
+
+### [HM Land Registry](https://www.indexdata.org/united-kingdom/hm-land-registry/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-land-registry/](https://www.indexdata.org/united-kingdom/hm-land-registry/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-land-registry/feed/)
+
+- `[`UK-GOV-5fa93596-7631-11e4-a3cb-005056011aef-1`]` **[Proprietors' names: search of the index (PN1)](https://www.indexdata.org/proprietors-names-search-of-the-index-pn1/)** — `2026-11-30` | `2 Pages`
+- `[`UK-GOV-5fa9412c-7631-11e4-a3cb-005056011aef-1`]` **[Existing unilateral notice: register as a beneficiary (UN3)](https://www.indexdata.org/existing-unilateral-notice-register-as-a-beneficiary-un3/)** — `2026-11-23` | `3 Pages`
+- `[`UK-GOV-5fa94038-7631-11e4-a3cb-005056011aef-1`]` **[Unilateral notice: application to enter (UN1)](https://www.indexdata.org/unilateral-notice-application-to-enter-un1/)** — `2026-11-23` | `4 Pages`
+- `[`UK-GOV-5fa93e15-7631-11e4-a3cb-005056011aef-1`]` **[Charge or portfolio of charges: transfer (TR4)](https://www.indexdata.org/charge-or-portfolio-of-charges-transfer-tr4/)** — `2026-11-23` | `3 Pages`
+- `[`UK-GOV-5fa93d7b-7631-11e4-a3cb-005056011aef-1`]` **[Portfolio of titles (whole or part): transfer (TR5)](https://www.indexdata.org/portfolio-of-titles-whole-or-part-transfer-tr5/)** — `2026-11-23` | `5 Pages`
+- `[`UK-GOV-5fa93ce0-7631-11e4-a3cb-005056011aef-1`]` **[Registered title(s) under power of sale: whole transfer (TR2)](https://www.indexdata.org/registered-titles-under-power-of-sale-whole-transfer-tr2/)** — `2026-11-23` | `4 Pages`
+- `[`UK-GOV-5fa93c49-7631-11e4-a3cb-005056011aef-1`]` **[Registered title(s): whole transfer (TR1)](https://www.indexdata.org/registered-titles-whole-transfer-tr1/)** — `2026-11-23` | `4 Pages`
+- `[`UK-GOV-5fa92309-7631-11e4-a3cb-005056011aef-1`]` **[Charge (mortgage): assent (AS2)](https://www.indexdata.org/charge-mortgage-assent-as2/)** — `2026-11-23` | `2 Pages`
+- `[`UK-GOV-5fa922bc-7631-11e4-a3cb-005056011aef-1`]` **[Change the register (AP1)](https://www.indexdata.org/change-the-register-ap1/)** — `2026-11-23` | `7 Pages`
+- `[`UK-GOV-5fa92136-7631-11e4-a3cb-005056011aef-1`]` **[Whole of registered title: assent (AS1)](https://www.indexdata.org/whole-of-registered-title-assent-as1/)** — `2026-11-23` | `4 Pages`
+- `[`UK-GOV-b8865285-012f-4ac8-a334-0532e1d02dc5-9`]` **[HM Land Registry: local land charges search results — City of Lincoln Council](https://www.indexdata.org/hm-land-registry-local-land-charges-search-results-city-of-lincoln-council/)** — `2026-11-12` | `2 Pages`
+- `[`UK-GOV-b8865285-012f-4ac8-a334-0532e1d02dc5-89`]` **[HM Land Registry: local land charges search results — Medway Council](https://www.indexdata.org/hm-land-registry-local-land-charges-search-results-medway-council/)** — `2026-11-12` | `3 Pages`
+- `[`UK-GOV-b8865285-012f-4ac8-a334-0532e1d02dc5-86`]` **[HM Land Registry: local land charges search results — South Gloucestershire Council](https://www.indexdata.org/hm-land-registry-local-land-charges-search-results-south-gloucestershire-council/)** — `2026-11-12` | `2 Pages`
+- `[`UK-GOV-b8865285-012f-4ac8-a334-0532e1d02dc5-85`]` **[HM Land Registry: local land charges search results — North Lincolnshire Council](https://www.indexdata.org/hm-land-registry-local-land-charges-search-results-north-lincolnshire-council/)** — `2026-11-12` | `3 Pages`
+- `[`UK-GOV-b8865285-012f-4ac8-a334-0532e1d02dc5-99`]` **[HM Land Registry: local land charges search results — Thurrock Council](https://www.indexdata.org/hm-land-registry-local-land-charges-search-results-thurrock-council/)** — `2026-11-10` | `4 Pages`
+- `[`UK-GOV-b8865285-012f-4ac8-a334-0532e1d02dc5-98`]` **[HM Land Registry: local land charges search results — Torridge District Council](https://www.indexdata.org/hm-land-registry-local-land-charges-search-results-torridge-district-council/)** — `2026-11-10` | `2 Pages`
+- `[`UK-GOV-b8865285-012f-4ac8-a334-0532e1d02dc5-96`]` **[HM Land Registry: local land charges search results — Bridgend County Borough Council](https://www.indexdata.org/hm-land-registry-local-land-charges-search-results-bridgend-county-borough-council/)** — `2026-11-10` | `2 Pages`
+- `[`UK-GOV-b8865285-012f-4ac8-a334-0532e1d02dc5-95`]` **[HM Land Registry: local land charges search results — Worcester City Council](https://www.indexdata.org/hm-land-registry-local-land-charges-search-results-worcester-city-council/)** — `2026-11-10` | `4 Pages`
+- `[`UK-GOV-b8865285-012f-4ac8-a334-0532e1d02dc5-94`]` **[HM Land Registry: local land charges search results — Runnymede Borough Council](https://www.indexdata.org/hm-land-registry-local-land-charges-search-results-runnymede-borough-council/)** — `2026-11-10` | `5 Pages`
+- `[`UK-GOV-b8865285-012f-4ac8-a334-0532e1d02dc5-93`]` **[HM Land Registry: local land charges search results — London Borough of Harrow](https://www.indexdata.org/hm-land-registry-local-land-charges-search-results-london-borough-of-harrow/)** — `2026-11-10` | `2 Pages`
+- `[`UK-GOV-b8865285-012f-4ac8-a334-0532e1d02dc5-92`]` **[HM Land Registry: local land charges search results — Maldon District Council](https://www.indexdata.org/hm-land-registry-local-land-charges-search-results-maldon-district-council/)** — `2026-11-10` | `2 Pages`
+- `[`UK-GOV-b8865285-012f-4ac8-a334-0532e1d02dc5-91`]` **[HM Land Registry: local land charges search results — Calderdale Metropolitan Borough Council](https://www.indexdata.org/hm-land-registry-local-land-charges-search-results-calderdale-metropolitan-borough-council/)** — `2026-11-10` | `3 Pages`
+- `[`UK-GOV-b8865285-012f-4ac8-a334-0532e1d02dc5-90`]` **[HM Land Registry: local land charges search results — Rugby Borough Council](https://www.indexdata.org/hm-land-registry-local-land-charges-search-results-rugby-borough-council/)** — `2026-11-10` | `3 Pages`
 
 ### [British Geological Survey](https://www.indexdata.org/united-kingdom/british-geological-survey/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/british-geological-survey/](https://www.indexdata.org/united-kingdom/british-geological-survey/) | [RSS Feed](https://www.indexdata.org/united-kingdom/british-geological-survey/feed/)
@@ -1650,6 +1650,17 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/uk-parlia
 - `[`UK-GOV-f2daaf38-b41e-4bd4-a9b5-54c47f388c83-53`]` **[Committee on Fuel Poverty: meeting minutes — Minutes of CFP Meeting June 2016](https://www.indexdata.org/committee-on-fuel-poverty-meeting-minutes-minutes-of-cfp-meeting-june-2016/)** — `2026-11-26` | `3 Pages`
 - `[`UK-GOV-f2daaf38-b41e-4bd4-a9b5-54c47f388c83-52`]` **[Committee on Fuel Poverty: meeting minutes — Minutes of CFP Meeting July 2016](https://www.indexdata.org/committee-on-fuel-poverty-meeting-minutes-minutes-of-cfp-meeting-july-2016/)** — `2026-11-26` | `4 Pages`
 
+### [Department for Work and Pensions](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/feed/)
+
+- `[`UKSI-2026-1274`]` **[The Social Security (Persons Detained in Hospital) (Amendment) Regulations 2026](https://www.indexdata.org/the-social-security-persons-detained-in-hospital-amendment-regulations-2026/)** — `2026-12-02` | `16 Pages`
+- `[`UKSI-2026-1243`]` **[The Occupational Pensions (Revaluation) Order 2026](https://www.indexdata.org/the-occupational-pensions-revaluation-order-2026/)** — `2026-11-24` | `4 Pages`
+- `[`UKSI-2026-1238`]` **[The Pension Protection Fund (Pension Compensation) (Amendment) Regulations 2026](https://www.indexdata.org/the-pension-protection-fund-pension-compensation-amendment-regulations-2026/)** — `2026-11-24` | `8 Pages`
+- `[`UKSI-2026-1226`]` **[The State Pension Debits and Credits (Revaluation) Order 2026](https://www.indexdata.org/the-state-pension-debits-and-credits-revaluation-order-2026/)** — `2026-11-23` | `4 Pages`
+- `[`UKSI-2026-1225`]` **[The State Pension Revaluation for Transitional Pensions Order 2026](https://www.indexdata.org/the-state-pension-revaluation-for-transitional-pensions-order-2026/)** — `2026-11-23` | `4 Pages`
+- `[`UKSI-2026-1207`]` **[The Social Security (Non-Benefit Payments) Regulations 2026](https://www.indexdata.org/the-social-security-non-benefit-payments-regulations-2026/)** — `2026-11-16` | `2 Pages`
+- `[`UK-GOV-3c340256-cf14-4096-a468-77a079c338f7-1`]` **[Benefit and pension rates: 2027 to 2028 — Proposed benefit and pension rates 2027 to 2028](https://www.indexdata.org/benefit-and-pension-rates-2027-to-2028-proposed-benefit-and-pension-rates-2027-to-2028/)** — `2026-11-11` | `14 Pages`
+
 ### [HM Revenue & Customs](https://www.indexdata.org/united-kingdom/hm-revenue-customs/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-revenue-customs/](https://www.indexdata.org/united-kingdom/hm-revenue-customs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-revenue-customs/feed/)
 
@@ -1680,16 +1691,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 - `[`UKSI-2026-1201`]` **[The Online Safety Act 2023 (Commencement No. 8) Regulations 2026](https://www.indexdata.org/the-online-safety-act-2023-commencement-no-8-regulations-2026/)** — `2026-11-11` | `4 Pages`
 - `[`UKSI-2026-1179`]` **[The Radio Selection Services (Designation) Regulations 2026](https://www.indexdata.org/the-radio-selection-services-designation-regulations-2026/)** — `2026-11-10` | `4 Pages`
 - `[`UK-GOV-03a4663f-565d-45c7-983f-ca6b2dbeb4df-1`]` **[2026 Remembrance Sunday commemorations: order of service](https://www.indexdata.org/2026-remembrance-sunday-commemorations-order-of-service/)** — `2026-11-08` | `4 Pages`
-
-### [Department for Work and Pensions](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/)
-Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/feed/)
-
-- `[`UKSI-2026-1243`]` **[The Occupational Pensions (Revaluation) Order 2026](https://www.indexdata.org/the-occupational-pensions-revaluation-order-2026/)** — `2026-11-24` | `4 Pages`
-- `[`UKSI-2026-1238`]` **[The Pension Protection Fund (Pension Compensation) (Amendment) Regulations 2026](https://www.indexdata.org/the-pension-protection-fund-pension-compensation-amendment-regulations-2026/)** — `2026-11-24` | `8 Pages`
-- `[`UKSI-2026-1226`]` **[The State Pension Debits and Credits (Revaluation) Order 2026](https://www.indexdata.org/the-state-pension-debits-and-credits-revaluation-order-2026/)** — `2026-11-23` | `4 Pages`
-- `[`UKSI-2026-1225`]` **[The State Pension Revaluation for Transitional Pensions Order 2026](https://www.indexdata.org/the-state-pension-revaluation-for-transitional-pensions-order-2026/)** — `2026-11-23` | `4 Pages`
-- `[`UKSI-2026-1207`]` **[The Social Security (Non-Benefit Payments) Regulations 2026](https://www.indexdata.org/the-social-security-non-benefit-payments-regulations-2026/)** — `2026-11-16` | `2 Pages`
-- `[`UK-GOV-3c340256-cf14-4096-a468-77a079c338f7-1`]` **[Benefit and pension rates: 2027 to 2028 — Proposed benefit and pension rates 2027 to 2028](https://www.indexdata.org/benefit-and-pension-rates-2027-to-2028-proposed-benefit-and-pension-rates-2027-to-2028/)** — `2026-11-11` | `14 Pages`
 
 ### [Civil Nuclear Police Authority](https://www.indexdata.org/united-kingdom/civil-nuclear-police-authority/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/civil-nuclear-police-authority/](https://www.indexdata.org/united-kingdom/civil-nuclear-police-authority/) | [RSS Feed](https://www.indexdata.org/united-kingdom/civil-nuclear-police-authority/feed/)
@@ -1792,13 +1793,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/border-fo
 - `[`UK-GOV-5dc53c03-7631-11e4-a3cb-005056011aef-2`]` **[Providing information about international general aviation flights — Authority to carry scheme](https://www.indexdata.org/providing-information-about-international-general-aviation-flights-authority-to-carry-scheme/)** — `2026-11-19` | `26 Pages`
 - `[`UK-GOV-5dc53c03-7631-11e4-a3cb-005056011aef-1`]` **[Providing information about international general aviation flights — General aviation guidance](https://www.indexdata.org/providing-information-about-international-general-aviation-flights-general-aviation-guidance/)** — `2026-11-19` | `26 Pages`
 
-### [Government Commercial Function](https://www.indexdata.org/united-kingdom/government-commercial-function/)
-Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/government-commercial-function/](https://www.indexdata.org/united-kingdom/government-commercial-function/) | [RSS Feed](https://www.indexdata.org/united-kingdom/government-commercial-function/feed/)
-
-- `[`UK-GOV-db90d9d3-a1ae-45c4-a4f0-129df2e1b916-3`]` **[The Consultancy Playbook — Annex 1 - Definitions of Extended Workforce Services (PDF)](https://www.indexdata.org/the-consultancy-playbook-annex-1-definitions-of-extended-workforce-services-pdf/)** — `2026-11-06` | `11 Pages`
-- `[`UK-GOV-db90d9d3-a1ae-45c4-a4f0-129df2e1b916-2`]` **[The Consultancy Playbook — Knowledge and Skills: Generation, Transfer and Sharing - Guidance Note (PDF)](https://www.indexdata.org/the-consultancy-playbook-knowledge-and-skills-generation-transfer-and-sharing-guidance-note-pdf/)** — `2026-11-06` | `22 Pages`
-- `[`UK-GOV-db90d9d3-a1ae-45c4-a4f0-129df2e1b916-1`]` **[The Consultancy Playbook — The Consultancy Playbook (PDF)](https://www.indexdata.org/the-consultancy-playbook-the-consultancy-playbook-pdf/)** — `2026-11-06` | `56 Pages`
-
 ### [Homes England](https://www.indexdata.org/united-kingdom/homes-england/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/homes-england/](https://www.indexdata.org/united-kingdom/homes-england/) | [RSS Feed](https://www.indexdata.org/united-kingdom/homes-england/feed/)
 
@@ -1845,6 +1839,12 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/education
 
 - `[`UK-DGOV-6f979630-d80-df99a605-c41`]` **[Learning Aim Reference Service — LARS table and field definitions: version 010 (applicable from August 2024)](https://www.indexdata.org/learning-aim-reference-service-lars-table-and-field-definitions-version-010-applicable-from-august-2024/)** — `2026-11-12` | `33 Pages`
 - `[`UK-DGOV-6f979630-d80-189407ef-5e2`]` **[Learning Aim Reference Service — LARS table and field definitions version 011 applicable from August 2025](https://www.indexdata.org/learning-aim-reference-service-lars-table-and-field-definitions-version-011-applicable-from-august-2025/)** — `2026-11-12` | `48 Pages`
+
+### [Government Commercial Function](https://www.indexdata.org/united-kingdom/government-commercial-function/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/government-commercial-function/](https://www.indexdata.org/united-kingdom/government-commercial-function/) | [RSS Feed](https://www.indexdata.org/united-kingdom/government-commercial-function/feed/)
+
+- `[`UK-GOV-db90d9d3-a1ae-45c4-a4f0-129df2e1b916-3`]` **[The Consultancy Playbook — Annex 1 - Definitions of Extended Workforce Services (PDF)](https://www.indexdata.org/the-consultancy-playbook-annex-1-definitions-of-extended-workforce-services-pdf/)** — `2026-11-06` | `11 Pages`
+- `[`UK-GOV-db90d9d3-a1ae-45c4-a4f0-129df2e1b916-2`]` **[The Consultancy Playbook — Knowledge and Skills: Generation, Transfer and Sharing - Guidance Note (PDF)](https://www.indexdata.org/the-consultancy-playbook-knowledge-and-skills-generation-transfer-and-sharing-guidance-note-pdf/)** — `2026-11-06` | `22 Pages`
 
 ### [Independent Chief Inspector of Borders and Immigration](https://www.indexdata.org/united-kingdom/independent-chief-inspector-of-borders-and-immigration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/independent-chief-inspector-of-borders-and-immigration/](https://www.indexdata.org/united-kingdom/independent-chief-inspector-of-borders-and-immigration/) | [RSS Feed](https://www.indexdata.org/united-kingdom/independent-chief-inspector-of-borders-and-immigration/feed/)
