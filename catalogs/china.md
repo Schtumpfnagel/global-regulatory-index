@@ -5,8 +5,8 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/china/feed/](https://www.indexdata.org/china/feed/)  
 **Wikidata Sovereign Entity:** [`Q148`](https://www.wikidata.org/wiki/Q148)  
 **Governing Open-Government Framework:** *Copyright Law of the PRC, Art. 5(1)*  
-**Total Indexed Dossiers in China:** `62` across `25` issuing authorities  
-**Last Automated Sync:** `2026-12-07 18:59 UTC`
+**Total Indexed Dossiers in China:** `63` across `25` issuing authorities  
+**Last Automated Sync:** `2026-12-07 20:11 UTC`
 
 ---
 
@@ -17,9 +17,9 @@
 - **[Government of the Hong Kong SAR — Department of Justice](https://www.indexdata.org/china/government-of-the-hong-kong-sar-department-of-justice/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/china/government-of-the-hong-kong-sar-department-of-justice/) | [RSS Feed](https://www.indexdata.org/china/government-of-the-hong-kong-sar-department-of-justice/feed/)
 - **[Hong Kong Housing Authority](https://www.indexdata.org/china/hong-kong-housing-authority/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/china/hong-kong-housing-authority/) | [RSS Feed](https://www.indexdata.org/china/hong-kong-housing-authority/feed/)
 - **[Government of the Hong Kong SAR — Civil Engineering and Development Department](https://www.indexdata.org/china/government-of-the-hong-kong-sar-civil-engineering-and-development-department/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/china/government-of-the-hong-kong-sar-civil-engineering-and-development-department/) | [RSS Feed](https://www.indexdata.org/china/government-of-the-hong-kong-sar-civil-engineering-and-development-department/feed/)
+- **[Government of the Hong Kong SAR — Education Bureau](https://www.indexdata.org/china/government-of-the-hong-kong-sar-education-bureau/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/china/government-of-the-hong-kong-sar-education-bureau/) | [RSS Feed](https://www.indexdata.org/china/government-of-the-hong-kong-sar-education-bureau/feed/)
 - **[Government of the Hong Kong SAR — Security Bureau](https://www.indexdata.org/china/government-of-the-hong-kong-sar-security-bureau/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/china/government-of-the-hong-kong-sar-security-bureau/) | [RSS Feed](https://www.indexdata.org/china/government-of-the-hong-kong-sar-security-bureau/feed/)
 - **[Government of the Hong Kong SAR — Consumer Council](https://www.indexdata.org/china/government-of-the-hong-kong-sar-consumer-council/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/china/government-of-the-hong-kong-sar-consumer-council/) | [RSS Feed](https://www.indexdata.org/china/government-of-the-hong-kong-sar-consumer-council/feed/)
-- **[Government of the Hong Kong SAR — Education Bureau](https://www.indexdata.org/china/government-of-the-hong-kong-sar-education-bureau/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/china/government-of-the-hong-kong-sar-education-bureau/) | [RSS Feed](https://www.indexdata.org/china/government-of-the-hong-kong-sar-education-bureau/feed/)
 - **[Government of the Hong Kong SAR — Planning Department](https://www.indexdata.org/china/government-of-the-hong-kong-sar-planning-department/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/china/government-of-the-hong-kong-sar-planning-department/) | [RSS Feed](https://www.indexdata.org/china/government-of-the-hong-kong-sar-planning-department/feed/)
 - **[Government of the Hong Kong SAR — Rating and Valuation Department](https://www.indexdata.org/china/government-of-the-hong-kong-sar-rating-and-valuation-department/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/china/government-of-the-hong-kong-sar-rating-and-valuation-department/) | [RSS Feed](https://www.indexdata.org/china/government-of-the-hong-kong-sar-rating-and-valuation-department/feed/)
 - **[Government of the Hong Kong SAR — Working Family and Student Financial Assistance Agency](https://www.indexdata.org/china/government-of-the-hong-kong-sar-working-family-and-student-financial-assistance-agency/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/china/government-of-the-hong-kong-sar-working-family-and-student-financial-assistance-agency/) | [RSS Feed](https://www.indexdata.org/china/government-of-the-hong-kong-sar-working-family-and-student-financial-assistance-agency/feed/)
@@ -40,7 +40,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–62 of 62)
+## Indexed Statutory & Regulatory Dossiers (Records 1–63 of 63)
 
 ### [Government of the Hong Kong SAR — Census and Statistics Department](https://www.indexdata.org/china/government-of-the-hong-kong-sar-census-and-statistics-department/)
 Canonical Authority Archive: [https://www.indexdata.org/china/government-of-the-hong-kong-sar-census-and-statistics-department/](https://www.indexdata.org/china/government-of-the-hong-kong-sar-census-and-statistics-department/) | [RSS Feed](https://www.indexdata.org/china/government-of-the-hong-kong-sar-census-and-statistics-department/feed/)
@@ -97,6 +97,13 @@ Canonical Authority Archive: [https://www.indexdata.org/china/government-of-the-
 - `[`CN-HK-DATAGOV-55349e60-a70f-45a1-93ee-758a8089b968-spec`]` **[Departmental Expenditure of Head 33 – Civil Engineering and Development Department under the General Revenue Account for financial year 2024-25 — Official Data Specification (Civil Engineering and Development Department)](https://www.indexdata.org/departmental-expenditure-of-head-33-civil-engineering-and-development-department-under-the-general-revenue-account-for-financial-year-2024-25-official-data-specification-civil-eng/)** — `2026-11-17` | `2 Pages`
 - `[`CN-HK-DATAGOV-3b84078a-812a-4aa9-8dc1-786230705198-spec`]` **[Departmental Expenditure of Head 33 – Civil Engineering and Development Department under the General Revenue Account for financial year 2025-26 — Official Data Specification (Civil Engineering and Development Department)](https://www.indexdata.org/departmental-expenditure-of-head-33-civil-engineering-and-development-department-under-the-general-revenue-account-for-financial-year-2025-26-official-data-specification-civil-eng/)** — `2026-11-17` | `2 Pages`
 
+### [Government of the Hong Kong SAR — Education Bureau](https://www.indexdata.org/china/government-of-the-hong-kong-sar-education-bureau/)
+Canonical Authority Archive: [https://www.indexdata.org/china/government-of-the-hong-kong-sar-education-bureau/](https://www.indexdata.org/china/government-of-the-hong-kong-sar-education-bureau/) | [RSS Feed](https://www.indexdata.org/china/government-of-the-hong-kong-sar-education-bureau/feed/)
+
+- `[`CN-HK-DATAGOV-341416a8-b637-4eb9-80fb-e3ebe136500a-spec`]` **[School Location and Information — Official Data Specification (Education Bureau)](https://www.indexdata.org/school-location-and-information-official-data-specification-education-bureau/)** — `2026-11-30` | `7 Pages`
+- `[`CN-HK-DATAGOV-7007beed-3199-4a01-a456-0fe4e45e1908-spec`]` **[Profile of Kindergartens and Kindergarten-cum-Child Care Centres — Official Data Specification (Education Bureau)](https://www.indexdata.org/profile-of-kindergartens-and-kindergarten-cum-child-care-centres-official-data-specification-education-bureau/)** — `2026-11-23` | `11 Pages`
+- `[`CN-HK-DATAGOV-8196b6b9-496c-4bf1-8c1d-9efedc0d14a5-spec`]` **[Information on Schools under the Direct Subsidy Scheme (DSS) — Official Data Specification (Education Bureau)](https://www.indexdata.org/information-on-schools-under-the-direct-subsidy-scheme-dss-official-data-specification-education-bureau/)** — `2026-10-27` | `2 Pages`
+
 ### [Government of the Hong Kong SAR — Security Bureau](https://www.indexdata.org/china/government-of-the-hong-kong-sar-security-bureau/)
 Canonical Authority Archive: [https://www.indexdata.org/china/government-of-the-hong-kong-sar-security-bureau/](https://www.indexdata.org/china/government-of-the-hong-kong-sar-security-bureau/) | [RSS Feed](https://www.indexdata.org/china/government-of-the-hong-kong-sar-security-bureau/feed/)
 
@@ -109,12 +116,6 @@ Canonical Authority Archive: [https://www.indexdata.org/china/government-of-the-
 
 - `[`CN-HK-DATAGOV-67d74edc-ef3b-4dca-a001-0c88ceb4a73a-supp-1`]` **[Complaints Statistics — Official Technical & Legislative Documentation (Consumer Council)](https://www.indexdata.org/complaints-statistics-official-technical-legislative-documentation-consumer-council/)** — `2026-10-28` | `5 Pages`
 - `[`CN-HK-DATAGOV-ceefa465-35fd-4c1d-9c3b-71864e53ab47-spec`]` **[Online Price Watch — Official Data Specification (Consumer Council)](https://www.indexdata.org/online-price-watch-official-data-specification-consumer-council/)** — `2026-08-24` | `9 Pages`
-
-### [Government of the Hong Kong SAR — Education Bureau](https://www.indexdata.org/china/government-of-the-hong-kong-sar-education-bureau/)
-Canonical Authority Archive: [https://www.indexdata.org/china/government-of-the-hong-kong-sar-education-bureau/](https://www.indexdata.org/china/government-of-the-hong-kong-sar-education-bureau/) | [RSS Feed](https://www.indexdata.org/china/government-of-the-hong-kong-sar-education-bureau/feed/)
-
-- `[`CN-HK-DATAGOV-7007beed-3199-4a01-a456-0fe4e45e1908-spec`]` **[Profile of Kindergartens and Kindergarten-cum-Child Care Centres — Official Data Specification (Education Bureau)](https://www.indexdata.org/profile-of-kindergartens-and-kindergarten-cum-child-care-centres-official-data-specification-education-bureau/)** — `2026-11-23` | `11 Pages`
-- `[`CN-HK-DATAGOV-8196b6b9-496c-4bf1-8c1d-9efedc0d14a5-spec`]` **[Information on Schools under the Direct Subsidy Scheme (DSS) — Official Data Specification (Education Bureau)](https://www.indexdata.org/information-on-schools-under-the-direct-subsidy-scheme-dss-official-data-specification-education-bureau/)** — `2026-10-27` | `2 Pages`
 
 ### [Government of the Hong Kong SAR — Planning Department](https://www.indexdata.org/china/government-of-the-hong-kong-sar-planning-department/)
 Canonical Authority Archive: [https://www.indexdata.org/china/government-of-the-hong-kong-sar-planning-department/](https://www.indexdata.org/china/government-of-the-hong-kong-sar-planning-department/) | [RSS Feed](https://www.indexdata.org/china/government-of-the-hong-kong-sar-planning-department/feed/)
