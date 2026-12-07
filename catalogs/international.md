@@ -4,16 +4,16 @@
 **Canonical Jurisdiction Archive Hub:** [https://www.indexdata.org/international/](https://www.indexdata.org/international/)  
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/international/feed/](https://www.indexdata.org/international/feed/)  
 **Governing Open-Government Framework:** *WB OA Policy / CC BY 3.0 IGO & CC BY 4.0*  
-**Total Indexed Dossiers in International:** `1,573` across `29` issuing authorities  
+**Total Indexed Dossiers in International:** `1,575` across `29` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](international-part-2.md)  
-**Last Automated Sync:** `2026-12-07 21:58 UTC`
+**Last Automated Sync:** `2026-12-07 23:00 UTC`
 
 ---
 
 ## Issuing Authorities in International (29 Authorities)
 
 - **[European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)** (`312` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/) | [Wikidata `Q1377617`](https://www.wikidata.org/wiki/Q1377617)
-- **[World Bank](https://www.indexdata.org/international/world-bank/)** (`258` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/) | [Wikidata `Q7164`](https://www.wikidata.org/wiki/Q7164)
+- **[World Bank](https://www.indexdata.org/international/world-bank/)** (`260` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/) | [Wikidata `Q7164`](https://www.wikidata.org/wiki/Q7164)
 - **[Food and Agriculture Organization (FAO)](https://www.indexdata.org/international/food-and-agriculture-organization-fao/)** (`256` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao/feed/) | [Wikidata `Q82151`](https://www.wikidata.org/wiki/Q82151)
 - **[European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)** (`148` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/) | [Wikidata `Q899683`](https://www.wikidata.org/wiki/Q899683)
 - **[European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/)** (`126` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/feed/) | [Wikidata `Q806640`](https://www.wikidata.org/wiki/Q806640)
@@ -44,7 +44,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 1,573)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 1,575)
 
 ### [European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-securities-and-markets-authority-esma/](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/)
@@ -626,6 +626,8 @@ Canonical Authority Archive: [https://www.indexdata.org/international/food-and-a
 Canonical Authority Archive: [https://www.indexdata.org/international/world-bank/](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/)
 
 - `[`WB-WPS-11515`]` **[Cash Transfers in Developing Countries : Local Multipliers, Aggregate Effects, and External Adjustment](https://www.indexdata.org/cash-transfers-in-developing-countries-local-multipliers-aggregate-effects-and-external-adjustment/)** — `2026-12-07` | `43 Pages`
+- `[`WB-WDS-218004`]` **[Prospek Ekonomi Indonesia : Pertumbuhan Lebih Optimal: Membentuk Sistem Pangan Indonesia untuk Mendorong Pertumbuhan Berbasis Produktivitas dan Penciptaan Lapangan Kerja (Ringkasan Eksekutif)](https://www.indexdata.org/prospek-ekonomi-indonesia-pertumbuhan-lebih-optimal-membentuk-sistem-pangan-indonesia-untuk-mendorong-pertumbuhan-berbasis-produktivitas-dan-penciptaan-lapangan-kerja-ringkasan-eksekutif/)** — `2026-12-07` | `8 Pages`
+- `[`WB-WDS-218000`]` **[Satellite for Resilience and Inclusion : Report on Leveraging Satellite Communications to Drive Resilience and Inclusion.](https://www.indexdata.org/satellite-for-resilience-and-inclusion-report-on-leveraging-satellite-communications-to-drive-resilience-and-inclusion/)** — `2026-12-07` | `71 Pages`
 - `[`WB-WDS-217998`]` **[Defining and Measuring Pension Adequacy](https://www.indexdata.org/defining-and-measuring-pension-adequacy/)** — `2026-12-07` | `57 Pages`
 - `[`WB-WDS-217965`]` **[Announcement of World Bank Group and BBVA Spark Partner to Expand Financing for Innovative Companies in Colombia on December 3, 2026](https://www.indexdata.org/announcement-of-world-bank-group-and-bbva-spark-partner-to-expand-financing-for-innovative-companies-in-colombia-on-december-3-2026/)** — `2026-12-07` | `4 Pages`
 - `[`WB-WPS-11514`]` **[Forcibly Displaced Populations: Lessons from the Experimental and Quasi-Experimental Research, 2010–2026](https://www.indexdata.org/forcibly-displaced-populations-lessons-from-the-experimental-and-quasi-experimental-research-2010-2026/)** — `2026-12-04` | `49 Pages`
@@ -874,8 +876,6 @@ Canonical Authority Archive: [https://www.indexdata.org/international/world-bank
 - `[`WB-OA-W4313212429`]` **[Did the 2018 Trade War Improve Job Opportunities for US Workers?](https://www.indexdata.org/did-the-2018-trade-war-improve-job-opportunities-for-us-workers/)** — `2022-12-01` | `48 Pages`
 - `[`WB-OA-W4313213574`]` **[Pollution and Labor Productivity: Evidence from Chilean Cities](https://www.indexdata.org/pollution-and-labor-productivity-evidence-from-chilean-cities/)** — `2022-11-01` | `24 Pages`
 - `[`WB-OA-W4309378320`]` **[A Model of Amazon Deforestation, Trade and Labor Market Dynamics](https://www.indexdata.org/a-model-of-amazon-deforestation-trade-and-labor-market-dynamics/)** — `2022-11-01` | `29 Pages`
-- `[`WB-OA-W4309378712`]` **[Understanding Informality: Comprehensive Business-Level Data and Descriptive Findings](https://www.indexdata.org/understanding-informality-comprehensive-business-level-data-and-descriptive-findings/)** — `2022-10-01` | `55 Pages`
-- `[`WB-OA-W4309378533`]` **[Higher Levels of No-Till Agriculture Associated with Lower PM2.5 in the Corn Belt](https://www.indexdata.org/higher-levels-of-no-till-agriculture-associated-with-lower-pm2-5-in-the-corn-belt/)** — `2022-10-01` | `19 Pages`
 
 ### [European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/feed/)

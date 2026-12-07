@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `3,867` across `115` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `3,868` across `115` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-kingdom-part-2.md) | [Part 3](united-kingdom-part-3.md)  
-**Last Automated Sync:** `2026-12-07 21:58 UTC`
+**Last Automated Sync:** `2026-12-07 23:00 UTC`
 
 ---
 
@@ -31,7 +31,7 @@
 - **[Ministry of Defence](https://www.indexdata.org/united-kingdom/ministry-of-defence/)** (`88` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ministry-of-defence/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-defence/feed/)
 - **[Department for Work and Pensions](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/)** (`81` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/feed/)
 - **[HM Government](https://www.indexdata.org/united-kingdom/hm-government/)** (`68` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government/feed/)
-- **[Animal and Plant Health Agency](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/)** (`58` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/feed/)
+- **[Animal and Plant Health Agency](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/)** (`59` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/feed/)
 - **[Department for Environment, Food & Rural Affairs](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/)** (`52` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/feed/)
 - **[Foreign, Commonwealth & Development Office](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/)** (`36` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/feed/)
 - **[Marine Management Organisation](https://www.indexdata.org/united-kingdom/marine-management-organisation/)** (`35` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/marine-management-organisation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/marine-management-organisation/feed/)
@@ -131,7 +131,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 3,867)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 3,868)
 
 ### [HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
@@ -657,7 +657,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/traffic-c
 - `[`UK-GOV-5e323d3e-7631-11e4-a3cb-005056011aef-8`]` **[Goods vehicle applications and decisions for the West Midlands — AD - 3192 23 February 2026 (objection deadline 16 March 2026)](https://www.indexdata.org/goods-vehicle-applications-and-decisions-for-the-west-midlands-ad-3192-23-february-2026-objection-deadline-16-march-2026/)** — `2026-11-09` | `27 Pages`
 - `[`UK-GOV-5e323d3e-7631-11e4-a3cb-005056011aef-7`]` **[Goods vehicle applications and decisions for the West Midlands — AD - 3191 16 February 2026 (objection deadline 09 March 2026)](https://www.indexdata.org/goods-vehicle-applications-and-decisions-for-the-west-midlands-ad-3191-16-february-2026-objection-deadline-09-march-2026/)** — `2026-11-09` | `30 Pages`
 - `[`UK-GOV-5e323d3e-7631-11e4-a3cb-005056011aef-6`]` **[Goods vehicle applications and decisions for the West Midlands — AD - 3190 09 February 2026 (objection deadline 02 March 2026)](https://www.indexdata.org/goods-vehicle-applications-and-decisions-for-the-west-midlands-ad-3190-09-february-2026-objection-deadline-02-march-2026/)** — `2026-11-09` | `24 Pages`
-- `[`UK-GOV-5e323d3e-7631-11e4-a3cb-005056011aef-5`]` **[Goods vehicle applications and decisions for the West Midlands — AD - 3189 02 February 2026 (objection deadline 23 February 2026)](https://www.indexdata.org/goods-vehicle-applications-and-decisions-for-the-west-midlands-ad-3189-02-february-2026-objection-deadline-23-february-2026/)** — `2026-11-09` | `22 Pages`
 
 ### [Ministry of Justice](https://www.indexdata.org/united-kingdom/ministry-of-justice/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/ministry-of-justice/](https://www.indexdata.org/united-kingdom/ministry-of-justice/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-justice/feed/)
@@ -978,6 +977,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/animal-an
 - `[`UK-GOV-ff693057-2f3c-48e3-b8a4-01424bfde535-3`]` **[Equine animals not intended for slaughter to the European Union and Northern Ireland: certificate 8431 — guidance notes](https://www.indexdata.org/equine-animals-not-intended-for-slaughter-to-the-european-union-and-northern-ireland-certificate-8431-guidance-notes/)** — `2026-12-07` | `21 Pages`
 - `[`UK-GOV-ff693057-2f3c-48e3-b8a4-01424bfde535-2`]` **[Equine animals not intended for slaughter to the European Union and Northern Ireland: certificate 8431 — specimen certificate](https://www.indexdata.org/equine-animals-not-intended-for-slaughter-to-the-european-union-and-northern-ireland-certificate-8431-specimen-certificate/)** — `2026-12-07` | `10 Pages`
 - `[`UK-GOV-ff693057-2f3c-48e3-b8a4-01424bfde535-1`]` **[Equine animals not intended for slaughter to the European Union and Northern Ireland: certificate 8431 — OV supportive declaration for export of equine animal to the EU](https://www.indexdata.org/equine-animals-not-intended-for-slaughter-to-the-european-union-and-northern-ireland-certificate-8431-ov-supportive-declaration-for-export-of-equine-animal-to-the-eu/)** — `2026-12-07` | `3 Pages`
+- `[`UK-DGOV-e769d17f-71f-d17fc6bf-27b`]` **[List of Type 2 (Long Journey) Authorised Transporters — Authorised Transporters December 2026](https://www.indexdata.org/list-of-type-2-long-journey-authorised-transporters-authorised-transporters-december-2026/)** — `2026-12-07` | `44 Pages`
 - `[`UK-DGOV-e769d17f-71f-a48174d2-96e`]` **[List of Type 2 (Long Journey) Authorised Transporters — Authorised Transporters March 2023](https://www.indexdata.org/list-of-type-2-long-journey-authorised-transporters-authorised-transporters-march-2023/)** — `2026-12-07` | `42 Pages`
 - `[`UK-DGOV-e769d17f-71f-a0e534de-a78`]` **[List of Type 2 (Long Journey) Authorised Transporters — Authorised Transporters June 2022](https://www.indexdata.org/list-of-type-2-long-journey-authorised-transporters-authorised-transporters-june-2022/)** — `2026-12-07` | `15 Pages`
 - `[`UK-GOV-a0a87363-5511-4388-810b-150d687fb618-3`]` **[Export qualifying equines from the United Kingdom to the USA: certificate 8959 — guidance notes](https://www.indexdata.org/export-qualifying-equines-from-the-united-kingdom-to-the-usa-certificate-8959-guidance-notes/)** — `2026-12-04` | `7 Pages`
