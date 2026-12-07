@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `3,833` across `115` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `3,836` across `115` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-kingdom-part-2.md) | [Part 3](united-kingdom-part-3.md)  
-**Last Automated Sync:** `2026-12-07 12:37 UTC`
+**Last Automated Sync:** `2026-12-07 13:14 UTC`
 
 ---
 
@@ -22,7 +22,7 @@
 - **[Department for Education](https://www.indexdata.org/united-kingdom/department-for-education/)** (`167` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-education/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-education/feed/)
 - **[Home Office](https://www.indexdata.org/united-kingdom/home-office/)** (`152` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/home-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/home-office/feed/)
 - **[Department for Environment, Food and Rural Affairs](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/)** (`148` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/feed/)
-- **[Ministry of Justice](https://www.indexdata.org/united-kingdom/ministry-of-justice/)** (`143` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ministry-of-justice/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-justice/feed/)
+- **[Ministry of Justice](https://www.indexdata.org/united-kingdom/ministry-of-justice/)** (`145` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ministry-of-justice/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-justice/feed/)
 - **[Department for Energy Security and Net Zero](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/)** (`133` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/feed/)
 - **[Department for Business and Trade](https://www.indexdata.org/united-kingdom/department-for-business-and-trade/)** (`119` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-business-and-trade/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-business-and-trade/feed/)
 - **[Department of Health and Social Care](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/)** (`103` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/feed/)
@@ -30,7 +30,7 @@
 - **[Environment Agency](https://www.indexdata.org/united-kingdom/environment-agency/)** (`96` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/environment-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/environment-agency/feed/)
 - **[Ministry of Defence](https://www.indexdata.org/united-kingdom/ministry-of-defence/)** (`88` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ministry-of-defence/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-defence/feed/)
 - **[Department for Work and Pensions](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/)** (`81` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/feed/)
-- **[HM Government](https://www.indexdata.org/united-kingdom/hm-government/)** (`67` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government/feed/)
+- **[HM Government](https://www.indexdata.org/united-kingdom/hm-government/)** (`68` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government/feed/)
 - **[Animal and Plant Health Agency](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/)** (`56` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/feed/)
 - **[Department for Environment, Food & Rural Affairs](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/)** (`51` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/feed/)
 - **[Foreign, Commonwealth & Development Office](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/)** (`36` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/feed/)
@@ -131,7 +131,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 3,833)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 3,836)
 
 ### [HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
@@ -399,9 +399,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts
 - `[`UK-GOV-6dcb0e13-6900-4d34-b183-fa2596ad23c4-2`]` **[3 Ridgeway Gardens, London N6 5XR: LON/00AP/MNR/2025/0972](https://www.indexdata.org/3-ridgeway-gardens-london-n6-5xr-lon-00ap-mnr-2025-0972/)** — `2026-11-07` | `6 Pages`
 - `[`UK-GOV-4b6b4096-b899-4b2a-9747-7250a303d5cc-2`]` **[20 Woodlands, London, NW11 9QL: LON/00AC/MDR/2025/0018](https://www.indexdata.org/20-woodlands-london-nw11-9ql-lon-00ac-mdr-2025-0018/)** — `2026-11-07` | `7 Pages`
 - `[`UK-GOV-4474425d-4631-4a73-bd81-c7e478e8d839-2`]` **[24 Forest Lodge, Dartmouth Road, London, SE23 3HY: LON/00AZ/MNR/2025/0683](https://www.indexdata.org/24-forest-lodge-dartmouth-road-london-se23-3hy-lon-00az-mnr-2025-0683/)** — `2026-11-07` | `9 Pages`
-- `[`UK-GOV-437e2535-34bf-41c7-a93e-ee81040f3920-2`]` **[Basement Flat, 96 Harley Street, W1G 7HY: LON/00BK/MDR/2025/0019](https://www.indexdata.org/basement-flat-96-harley-street-w1g-7hy-lon-00bk-mdr-2025-0019/)** — `2026-11-07` | `5 Pages`
-- `[`UK-GOV-41fcee15-a240-47a6-8356-2b311b8326b3-2`]` **[14 Buxhall Crescent, Hackney, London, E9 5JU: LON/00AM/MNR/2025/1003](https://www.indexdata.org/14-buxhall-crescent-hackney-london-e9-5ju-lon-00am-mnr-2025-1003/)** — `2026-11-07` | `6 Pages`
-- `[`UK-GOV-3ae46160-3f62-43f8-bfaf-f7c7286df438-2`]` **[Flat 3, 56 Grafton Road, London W3 6PD: LON/00AJ/F77/2026/0003](https://www.indexdata.org/flat-3-56-grafton-road-london-w3-6pd-lon-00aj-f77-2026-0003-2/)** — `2026-11-07` | `3 Pages`
 
 ### [Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
@@ -659,6 +656,8 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/traffic-c
 ### [Ministry of Justice](https://www.indexdata.org/united-kingdom/ministry-of-justice/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/ministry-of-justice/](https://www.indexdata.org/united-kingdom/ministry-of-justice/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-justice/feed/)
 
+- `[`UK-GOV-d6204ab9-99fd-4265-a081-5e4c6fdfe11d-2`]` **[Apply for help with court and tribunal fees: Form EX160 — Application form: EX160 (large print)](https://www.indexdata.org/apply-for-help-with-court-and-tribunal-fees-form-ex160-application-form-ex160-large-print/)** — `2026-12-07` | `18 Pages`
+- `[`UK-GOV-d6204ab9-99fd-4265-a081-5e4c6fdfe11d-1`]` **[Apply for help with court and tribunal fees: Form EX160 — Application form: EX160](https://www.indexdata.org/apply-for-help-with-court-and-tribunal-fees-form-ex160-application-form-ex160/)** — `2026-12-07` | `8 Pages`
 - `[`UK-GOV-2b4acf11-eacd-44a6-a9cb-14e00fba481d-8`]` **[MOJ major projects: appointment letters and addendums for Senior Responsible Owners — Integrated Delivery Programme SRO appointment letter addendum](https://www.indexdata.org/moj-major-projects-appointment-letters-and-addendums-for-senior-responsible-owners-integrated-delivery-programme-sro-appointment-letter-addendum/)** — `2026-12-06` | `2 Pages`
 - `[`UK-GOV-2b4acf11-eacd-44a6-a9cb-14e00fba481d-72`]` **[MOJ major projects: appointment letters and addendums for Senior Responsible Owners — SRO appointment letter: Community Support Programme, DMP, MOJ, December 2026](https://www.indexdata.org/moj-major-projects-appointment-letters-and-addendums-for-senior-responsible-owners-sro-appointment-letter-community-support-programme-dmp-moj-december-2026/)** — `2026-12-06` | `6 Pages`
 - `[`UK-GOV-2b4acf11-eacd-44a6-a9cb-14e00fba481d-71`]` **[MOJ major projects: appointment letters and addendums for Senior Responsible Owners — Four New Prisons Programme: SRO appointment letter](https://www.indexdata.org/moj-major-projects-appointment-letters-and-addendums-for-senior-responsible-owners-four-new-prisons-programme-sro-appointment-letter/)** — `2026-12-06` | `7 Pages`
@@ -926,6 +925,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 ### [HM Government](https://www.indexdata.org/united-kingdom/hm-government/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-government/](https://www.indexdata.org/united-kingdom/hm-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government/feed/)
 
+- `[`UK-GOV-d1451e38-0f16-4146-ad12-be15de658b68-4`]` **[Food Preparedness Group — Local and Household Food Preparedness Group (LHFPG) meeting summary, 25 November 2026](https://www.indexdata.org/food-preparedness-group-local-and-household-food-preparedness-group-lhfpg-meeting-summary-25-november-2026/)** — `2026-12-07` | `2 Pages`
 - `[`UK-GOV-ef956fc7-682c-45ac-9cdb-c0e71a59382f-9`]` **[The Review Panel (MHRA) — RP26-3 Advert - Clinical Pharmacologist to the Review Panel](https://www.indexdata.org/the-review-panel-mhra-rp26-3-advert-clinical-pharmacologist-to-the-review-panel/)** — `2026-11-26` | `3 Pages`
 - `[`UK-GOV-ef956fc7-682c-45ac-9cdb-c0e71a59382f-8`]` **[The Review Panel (MHRA) — The Review Panel Annual Report 2021](https://www.indexdata.org/the-review-panel-mhra-the-review-panel-annual-report-2021/)** — `2026-11-26` | `11 Pages`
 - `[`UK-GOV-ef956fc7-682c-45ac-9cdb-c0e71a59382f-7`]` **[The Review Panel (MHRA) — RP23-2 Advert - Members of the Review Panel](https://www.indexdata.org/the-review-panel-mhra-rp23-2-advert-members-of-the-review-panel/)** — `2026-11-26` | `3 Pages`
