@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,039` across `254` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,041` across `254` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | **[Part 6 (Current)]** | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-07 20:58 UTC`
+**Last Automated Sync:** `2026-12-07 21:58 UTC`
 
 ---
 
@@ -33,7 +33,7 @@
 - **[Drug Enforcement Administration](https://www.indexdata.org/united-states/drug-enforcement-administration/)** (`124` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/drug-enforcement-administration/) | [RSS Feed](https://www.indexdata.org/united-states/drug-enforcement-administration/feed/)
 - **[Industry and Security Bureau](https://www.indexdata.org/united-states/industry-and-security-bureau/)** (`120` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/industry-and-security-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/industry-and-security-bureau/feed/)
 - **[Securities and Exchange Commission](https://www.indexdata.org/united-states/securities-and-exchange-commission/)** (`119` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/securities-and-exchange-commission/) | [RSS Feed](https://www.indexdata.org/united-states/securities-and-exchange-commission/feed/)
-- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`117` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
+- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`119` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
 - **[Veterans Affairs Department](https://www.indexdata.org/united-states/veterans-affairs-department/)** (`116` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/veterans-affairs-department/) | [RSS Feed](https://www.indexdata.org/united-states/veterans-affairs-department/feed/)
 - **[National Highway Traffic Safety Administration](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration/)** (`114` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration/feed/)
 - **[Personnel Management Office](https://www.indexdata.org/united-states/personnel-management-office/)** (`114` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/personnel-management-office/) | [RSS Feed](https://www.indexdata.org/united-states/personnel-management-office/feed/)
@@ -270,7 +270,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 7,501–9,000 of 16,039)
+## Indexed Statutory & Regulatory Dossiers (Records 7,501–9,000 of 16,041)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
@@ -924,7 +924,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/environmen
 - `[`2024-29517`]` **[Carbon Tetrachloride (CTC); Regulation Under the Toxic Substances Control Act (TSCA)](https://www.indexdata.org/carbon-tetrachloride-ctc-regulation-under-the-toxic-substances-control-act-tsca/)** — `2024-12-18` | `47 Pages`
 - `[`2024-29508`]` **[Partial Approval and Disapproval of Air Quality Implementation Plans; Arizona; Regional Haze State Implementation Plan for the Second Implementation Period and Prong 4 (Visibility) for the 2015 Ozone and 2012 Particulate Matter Standards](https://www.indexdata.org/partial-approval-and-disapproval-of-air-quality-implementation-plans-arizona-regional-haze-state-implementation-plan-for-the-second-implementation-period-and-prong-4-visibility-for-the-2015-ozone/)** — `2024-12-18` | `30 Pages`
 - `[`2024-29484`]` **[Clean Water Act Section 404 Tribal and State Assumption Program](https://www.indexdata.org/clean-water-act-section-404-tribal-and-state-assumption-program/)** — `2024-12-18` | `56 Pages`
-- `[`2024-29454`]` **[Approval and Promulgation of State Air Quality Plans for Designated Facilities and Pollutants; Oklahoma; Control of Emissions From Existing Municipal Solid Waste Landfills](https://www.indexdata.org/approval-and-promulgation-of-state-air-quality-plans-for-designated-facilities-and-pollutants-oklahoma-control-of-emissions-from-existing-municipal-solid-waste-landfills-2/)** — `2024-12-18` | `5 Pages`
 
 ### [Coast Guard](https://www.indexdata.org/united-states/coast-guard/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guard/](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
@@ -1014,6 +1013,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guar
 ### [Energy Department](https://www.indexdata.org/united-states/energy-department/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/energy-department/](https://www.indexdata.org/united-states/energy-department/) | [RSS Feed](https://www.indexdata.org/united-states/energy-department/feed/)
 
+- `[`2025-09591`]` **[Energy Conservation Program: Test Procedure for Central Air Conditioners and Heat Pumps](https://www.indexdata.org/energy-conservation-program-test-procedure-for-central-air-conditioners-and-heat-pumps-2/)** — `2025-05-29` | `5 Pages`
 - `[`2025-09064`]` **[Energy Conservation Program: Test Procedures for Central Air Conditioners and Heat Pumps](https://www.indexdata.org/energy-conservation-program-test-procedures-for-central-air-conditioners-and-heat-pumps/)** — `2025-05-20` | `2 Pages`
 - `[`2025-09030`]` **[Energy Conservation Program: Energy Conservation Standards for Consumer Gas-Fired Instantaneous Water Heaters](https://www.indexdata.org/energy-conservation-program-energy-conservation-standards-for-consumer-gas-fired-instantaneous-water-heaters/)** — `2025-05-20` | `2 Pages`
 - `[`2025-09029`]` **[Energy Conservation Program: Energy Conservation Standards for Walk-In Coolers and Walk-In Freezers](https://www.indexdata.org/energy-conservation-program-energy-conservation-standards-for-walk-in-coolers-and-walk-in-freezers/)** — `2025-05-20` | `2 Pages`
@@ -1367,6 +1367,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/nuclear-re
 ### [Office of the Secretary](https://www.indexdata.org/united-states/office-of-the-secretary/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/office-of-the-secretary/](https://www.indexdata.org/united-states/office-of-the-secretary/) | [RSS Feed](https://www.indexdata.org/united-states/office-of-the-secretary/feed/)
 
+- `[`2025-09614`]` **[Civil Monetary Penalty Inflation Adjustments for 2025](https://www.indexdata.org/civil-monetary-penalty-inflation-adjustments-for-2025/)** — `2025-05-29` | `5 Pages`
 - `[`2025-08760`]` **[Joint Policies of the Departments of the Interior and of the Army Relative to Reservoir Project Lands; Delay of Effective Date](https://www.indexdata.org/joint-policies-of-the-departments-of-the-interior-and-of-the-army-relative-to-reservoir-project-lands-delay-of-effective-date/)** — `2025-05-16` | `2 Pages`
 - `[`2025-08724`]` **[Administrative Rulemaking, Guidance, and Enforcement Procedures](https://www.indexdata.org/administrative-rulemaking-guidance-and-enforcement-procedures-2/)** — `2025-05-16` | `21 Pages`
 - `[`2025-08393`]` **[Notification of HHS Documents Identified for Rescission](https://www.indexdata.org/notification-of-hhs-documents-identified-for-rescission/)** — `2025-05-14` | `2 Pages`
@@ -1578,20 +1579,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/general-se
 - `[`2024-29377`]` **[Federal Management Regulation; Real Property Disposition Policies and Procedures](https://www.indexdata.org/federal-management-regulation-real-property-disposition-policies-and-procedures/)** — `2024-12-23` | `7 Pages`
 - `[`2024-30242`]` **[Civil Monetary Penalties Inflation Adjustment](https://www.indexdata.org/civil-monetary-penalties-inflation-adjustment/)** — `2024-12-19` | `2 Pages`
 
-### [Homeland Security Department](https://www.indexdata.org/united-states/homeland-security-department/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/homeland-security-department/](https://www.indexdata.org/united-states/homeland-security-department/) | [RSS Feed](https://www.indexdata.org/united-states/homeland-security-department/feed/)
-
-- `[`2025-03944`]` **[Alien Registration Form and Evidence of Registration](https://www.indexdata.org/alien-registration-form-and-evidence-of-registration-2/)** — `2025-03-12` | `8 Pages`
-- `[`2025-01422`]` **[Ratification of Security Directives](https://www.indexdata.org/ratification-of-security-directives/)** — `2025-01-21` | `3 Pages`
-- `[`2025-01243`]` **[Ratification of Security Directives](https://www.indexdata.org/ratification-of-security-directives-2/)** — `2025-01-17` | `3 Pages`
-- `[`2025-01031`]` **[Eligibility of Arriving Aliens in Removal Proceedings To Apply for Adjustment of Status and Jurisdiction To Adjudicate Applications for Adjustment of Status; Correction](https://www.indexdata.org/eligibility-of-arriving-aliens-in-removal-proceedings-to-apply-for-adjustment-of-status-and-jurisdiction-to-adjudicate-applications-for-adjustment-of-status-correction/)** — `2025-01-16` | `3 Pages`
-- `[`2024-31206`]` **[Protection of Federal Property](https://www.indexdata.org/protection-of-federal-property-2/)** — `2025-01-15` | `24 Pages`
-- `[`2025-00553`]` **[Classification for Victims of Severe Forms of Trafficking in Persons; Eligibility for “T” Nonimmigrant Status; Correction](https://www.indexdata.org/classification-for-victims-of-severe-forms-of-trafficking-in-persons-eligibility-for-t-nonimmigrant-status-correction/)** — `2025-01-14` | `2 Pages`
-- `[`2024-31358`]` **[Immigration Bond Notifications](https://www.indexdata.org/immigration-bond-notifications/)** — `2025-01-06` | `23 Pages`
-- `[`2024-31210`]` **[Update to Procedures for Listing Designated Countries and Location of List](https://www.indexdata.org/update-to-procedures-for-listing-designated-countries-and-location-of-list/)** — `2024-12-27` | `2 Pages`
-- `[`2024-29617`]` **[Application of Certain Mandatory Bars in Fear Screenings](https://www.indexdata.org/application-of-certain-mandatory-bars-in-fear-screenings/)** — `2024-12-18` | `45 Pages`
-- `[`2024-29354`]` **[Modernizing H-1B Requirements, Providing Flexibility in the F-1 Program, and Program Improvements Affecting Other Nonimmigrant Workers](https://www.indexdata.org/modernizing-h-1b-requirements-providing-flexibility-in-the-f-1-program-and-program-improvements-affecting-other-nonimmigrant-workers/)** — `2024-12-18` | `147 Pages`
-
 ### [Housing and Urban Development Department](https://www.indexdata.org/united-states/housing-and-urban-development-department/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/housing-and-urban-development-department/](https://www.indexdata.org/united-states/housing-and-urban-development-department/) | [RSS Feed](https://www.indexdata.org/united-states/housing-and-urban-development-department/feed/)
 
@@ -1619,6 +1606,19 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-custom
 - `[`2025-00551`]` **[Entry of Low-Value Shipments](https://www.indexdata.org/entry-of-low-value-shipments/)** — `2025-01-14` | `28 Pages`
 - `[`2024-31331`]` **[Automated Commercial Environment (ACE) Electronic Export Manifest for Rail Cargo](https://www.indexdata.org/automated-commercial-environment-ace-electronic-export-manifest-for-rail-cargo-2/)** — `2025-01-13` | `46 Pages`
 - `[`2024-31204`]` **[Civil Monetary Penalty Adjustments for Inflation](https://www.indexdata.org/civil-monetary-penalty-adjustments-for-inflation-2/)** — `2025-01-02` | `14 Pages`
+
+### [Homeland Security Department](https://www.indexdata.org/united-states/homeland-security-department/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/homeland-security-department/](https://www.indexdata.org/united-states/homeland-security-department/) | [RSS Feed](https://www.indexdata.org/united-states/homeland-security-department/feed/)
+
+- `[`2025-03944`]` **[Alien Registration Form and Evidence of Registration](https://www.indexdata.org/alien-registration-form-and-evidence-of-registration-2/)** — `2025-03-12` | `8 Pages`
+- `[`2025-01422`]` **[Ratification of Security Directives](https://www.indexdata.org/ratification-of-security-directives/)** — `2025-01-21` | `3 Pages`
+- `[`2025-01243`]` **[Ratification of Security Directives](https://www.indexdata.org/ratification-of-security-directives-2/)** — `2025-01-17` | `3 Pages`
+- `[`2025-01031`]` **[Eligibility of Arriving Aliens in Removal Proceedings To Apply for Adjustment of Status and Jurisdiction To Adjudicate Applications for Adjustment of Status; Correction](https://www.indexdata.org/eligibility-of-arriving-aliens-in-removal-proceedings-to-apply-for-adjustment-of-status-and-jurisdiction-to-adjudicate-applications-for-adjustment-of-status-correction/)** — `2025-01-16` | `3 Pages`
+- `[`2024-31206`]` **[Protection of Federal Property](https://www.indexdata.org/protection-of-federal-property-2/)** — `2025-01-15` | `24 Pages`
+- `[`2025-00553`]` **[Classification for Victims of Severe Forms of Trafficking in Persons; Eligibility for “T” Nonimmigrant Status; Correction](https://www.indexdata.org/classification-for-victims-of-severe-forms-of-trafficking-in-persons-eligibility-for-t-nonimmigrant-status-correction/)** — `2025-01-14` | `2 Pages`
+- `[`2024-31358`]` **[Immigration Bond Notifications](https://www.indexdata.org/immigration-bond-notifications/)** — `2025-01-06` | `23 Pages`
+- `[`2024-31210`]` **[Update to Procedures for Listing Designated Countries and Location of List](https://www.indexdata.org/update-to-procedures-for-listing-designated-countries-and-location-of-list/)** — `2024-12-27` | `2 Pages`
+- `[`2024-29617`]` **[Application of Certain Mandatory Bars in Fear Screenings](https://www.indexdata.org/application-of-certain-mandatory-bars-in-fear-screenings/)** — `2024-12-18` | `45 Pages`
 
 ### [National Park Service](https://www.indexdata.org/united-states/national-park-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-park-service/](https://www.indexdata.org/united-states/national-park-service/) | [RSS Feed](https://www.indexdata.org/united-states/national-park-service/feed/)

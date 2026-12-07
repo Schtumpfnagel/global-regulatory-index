@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,039` across `254` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,041` across `254` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | **[Part 2 (Current)]** | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-07 20:58 UTC`
+**Last Automated Sync:** `2026-12-07 21:58 UTC`
 
 ---
 
@@ -33,7 +33,7 @@
 - **[Drug Enforcement Administration](https://www.indexdata.org/united-states/drug-enforcement-administration/)** (`124` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/drug-enforcement-administration/) | [RSS Feed](https://www.indexdata.org/united-states/drug-enforcement-administration/feed/)
 - **[Industry and Security Bureau](https://www.indexdata.org/united-states/industry-and-security-bureau/)** (`120` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/industry-and-security-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/industry-and-security-bureau/feed/)
 - **[Securities and Exchange Commission](https://www.indexdata.org/united-states/securities-and-exchange-commission/)** (`119` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/securities-and-exchange-commission/) | [RSS Feed](https://www.indexdata.org/united-states/securities-and-exchange-commission/feed/)
-- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`117` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
+- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`119` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
 - **[Veterans Affairs Department](https://www.indexdata.org/united-states/veterans-affairs-department/)** (`116` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/veterans-affairs-department/) | [RSS Feed](https://www.indexdata.org/united-states/veterans-affairs-department/feed/)
 - **[National Highway Traffic Safety Administration](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration/)** (`114` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration/feed/)
 - **[Personnel Management Office](https://www.indexdata.org/united-states/personnel-management-office/)** (`114` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/personnel-management-office/) | [RSS Feed](https://www.indexdata.org/united-states/personnel-management-office/feed/)
@@ -270,11 +270,13 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 16,039)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 16,041)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
 
+- `[`2026-21590`]` **[Airworthiness Directives; General Electric Company Engines](https://www.indexdata.org/airworthiness-directives-general-electric-company-engines-26/)** — `2026-10-22` | `5 Pages`
+- `[`2026-21565`]` **[Establishment of Class E Airspace; Havana, IL](https://www.indexdata.org/establishment-of-class-e-airspace-havana-il-3/)** — `2026-10-22` | `2 Pages`
 - `[`2026-21564`]` **[Revocation of Class E Airspace; Santa Elena, TX](https://www.indexdata.org/revocation-of-class-e-airspace-santa-elena-tx-2/)** — `2026-10-22` | `2 Pages`
 - `[`2026-21563`]` **[Establishment of Class E Airspace; DeKalb, IL](https://www.indexdata.org/establishment-of-class-e-airspace-dekalb-il-2/)** — `2026-10-22` | `2 Pages`
 - `[`2026-21422`]` **[Airspace Designations; Incorporation by Reference Amendment of FAA Order JO 7400.11M](https://www.indexdata.org/airspace-designations-incorporation-by-reference-amendment-of-faa-order-jo-7400-11m/)** — `2026-10-20` | `4 Pages`
@@ -826,8 +828,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guar
 - `[`2026-13681`]` **[Safety Zone; Corpus Christi Ship Channel, Corpus Christi, TX](https://www.indexdata.org/safety-zone-corpus-christi-ship-channel-corpus-christi-tx/)** — `2026-07-07` | `3 Pages`
 - `[`2026-13619`]` **[Safety Zone; Lake Michigan, Chicago, IL](https://www.indexdata.org/safety-zone-lake-michigan-chicago-il-3/)** — `2026-07-06` | `2 Pages`
 - `[`2026-13614`]` **[Safety Zone; Savannah River, Savannah, GA](https://www.indexdata.org/safety-zone-savannah-river-savannah-ga/)** — `2026-07-06` | `2 Pages`
-- `[`2026-13568`]` **[Regulated Navigation Area; Hudson River, Albany, NY](https://www.indexdata.org/regulated-navigation-area-hudson-river-albany-ny/)** — `2026-07-06` | `5 Pages`
-- `[`2026-13562`]` **[Safety Zones; Fireworks Displays in the USCG East District, Ocean City, NJ](https://www.indexdata.org/safety-zones-fireworks-displays-in-the-uscg-east-district-ocean-city-nj/)** — `2026-07-06` | `2 Pages`
 
 ### [National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)

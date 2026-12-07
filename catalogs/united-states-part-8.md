@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,039` across `254` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,041` across `254` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | **[Part 8 (Current)]** | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-07 20:58 UTC`
+**Last Automated Sync:** `2026-12-07 21:58 UTC`
 
 ---
 
@@ -33,7 +33,7 @@
 - **[Drug Enforcement Administration](https://www.indexdata.org/united-states/drug-enforcement-administration/)** (`124` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/drug-enforcement-administration/) | [RSS Feed](https://www.indexdata.org/united-states/drug-enforcement-administration/feed/)
 - **[Industry and Security Bureau](https://www.indexdata.org/united-states/industry-and-security-bureau/)** (`120` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/industry-and-security-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/industry-and-security-bureau/feed/)
 - **[Securities and Exchange Commission](https://www.indexdata.org/united-states/securities-and-exchange-commission/)** (`119` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/securities-and-exchange-commission/) | [RSS Feed](https://www.indexdata.org/united-states/securities-and-exchange-commission/feed/)
-- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`117` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
+- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`119` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
 - **[Veterans Affairs Department](https://www.indexdata.org/united-states/veterans-affairs-department/)** (`116` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/veterans-affairs-department/) | [RSS Feed](https://www.indexdata.org/united-states/veterans-affairs-department/feed/)
 - **[National Highway Traffic Safety Administration](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration/)** (`114` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration/feed/)
 - **[Personnel Management Office](https://www.indexdata.org/united-states/personnel-management-office/)** (`114` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/personnel-management-office/) | [RSS Feed](https://www.indexdata.org/united-states/personnel-management-office/feed/)
@@ -270,11 +270,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 10,501–12,000 of 16,039)
+## Indexed Statutory & Regulatory Dossiers (Records 10,501–12,000 of 16,041)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
 
+- `[`2024-18580`]` **[Airworthiness Directives; Bell Textron Inc. (Type Certificate Previously Held by Bell Helicopter Textron, Inc.), Helicopters](https://www.indexdata.org/airworthiness-directives-bell-textron-inc-type-certificate-previously-held-by-bell-helicopter-textron-inc-helicopters/)** — `2024-08-20` | `5 Pages`
 - `[`2024-18482`]` **[Airworthiness Directives; ATR-GIE Avions de Transport Régional Airplanes](https://www.indexdata.org/airworthiness-directives-atr-gie-avions-de-transport-regional-airplanes-45/)** — `2024-08-20` | `4 Pages`
 - `[`2024-18479`]` **[Airworthiness Directives; Airbus Defense and Space S.A. (Formerly Known as Construcciones Aeronauticas, S.A.) Airplanes](https://www.indexdata.org/airworthiness-directives-airbus-defense-and-space-s-a-formerly-known-as-construcciones-aeronauticas-s-a-airplanes-4/)** — `2024-08-20` | `4 Pages`
 - `[`2024-18435`]` **[Revocation of Class E Airspace; Manchester, NH](https://www.indexdata.org/revocation-of-class-e-airspace-manchester-nh/)** — `2024-08-19` | `2 Pages`
@@ -791,8 +792,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/environmen
 - `[`2024-07413`]` **[Revisions and Confidentiality Determinations for Data Elements Under the Greenhouse Gas Reporting Rule](https://www.indexdata.org/revisions-and-confidentiality-determinations-for-data-elements-under-the-greenhouse-gas-reporting-rule/)** — `2024-04-25` | `158 Pages`
 - `[`2024-08022`]` **[Cyclaniliprole; Pesticide Tolerance](https://www.indexdata.org/cyclaniliprole-pesticide-tolerance/)** — `2024-04-23` | `4 Pages`
 - `[`2024-08511`]` **[Air Plan Approval; California; Feather River Air Quality Management District; Nonattainment New Source Review; 2015 Ozone Standard](https://www.indexdata.org/air-plan-approval-california-feather-river-air-quality-management-district-nonattainment-new-source-review-2015-ozone-standard/)** — `2024-04-22` | `3 Pages`
-- `[`2024-08442`]` **[Air Plan Approval; California; Antelope Valley Air Quality Management District and Mojave Desert Air Quality Management District](https://www.indexdata.org/air-plan-approval-california-antelope-valley-air-quality-management-district-and-mojave-desert-air-quality-management-district/)** — `2024-04-22` | `5 Pages`
-- `[`2024-08441`]` **[Determination To Defer Sanctions; California; Antelope Valley Air Quality Management District and Mojave Desert Air Quality Management District](https://www.indexdata.org/determination-to-defer-sanctions-california-antelope-valley-air-quality-management-district-and-mojave-desert-air-quality-management-district/)** — `2024-04-22` | `2 Pages`
 
 ### [Coast Guard](https://www.indexdata.org/united-states/coast-guard/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guard/](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
@@ -960,6 +959,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guar
 ### [National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
 
+- `[`2024-18567`]` **[Fisheries of the Exclusive Economic Zone Off Alaska; Reallocation of Pacific Cod in the Bering Sea and Aleutian Islands Management Area](https://www.indexdata.org/fisheries-of-the-exclusive-economic-zone-off-alaska-reallocation-of-pacific-cod-in-the-bering-sea-and-aleutian-islands-management-area-10/)** — `2024-08-20` | `2 Pages`
 - `[`2024-18500`]` **[Pacific Island Fisheries; Amendment 7 to the Fishery Ecosystem Plan for the American Samoa Archipelago; Discontinue Rebuilding Plan for American Samoa Bottomfish and Implement Annual Catch Limits and Accountability Measures for Fishing Years 2024-2026](https://www.indexdata.org/pacific-island-fisheries-amendment-7-to-the-fishery-ecosystem-plan-for-the-american-samoa-archipelago-discontinue-rebuilding-plan-for-american-samoa-bottomfish-and-implement-annual-catch-limits-and/)** — `2024-08-20` | `5 Pages`
 - `[`2024-18053`]` **[Fisheries of the Exclusive Economic Zone Off Alaska; Amendment 113 to the Fishery Management Plan for the Groundfish of the Gulf of Alaska; Central Gulf of Alaska Rockfish Program Adjustments](https://www.indexdata.org/fisheries-of-the-exclusive-economic-zone-off-alaska-amendment-113-to-the-fishery-management-plan-for-the-groundfish-of-the-gulf-of-alaska-central-gulf-of-alaska-rockfish-program-adjustments/)** — `2024-08-16` | `6 Pages`
 - `[`2024-17992`]` **[Fisheries off West Coast States; West Coast Salmon Fisheries; Measures to Keep Fishery Impacts Within the Conservation Objective for the California Coastal Chinook Salmon](https://www.indexdata.org/fisheries-off-west-coast-states-west-coast-salmon-fisheries-measures-to-keep-fishery-impacts-within-the-conservation-objective-for-the-california-coastal-chinook-salmon/)** — `2024-08-14` | `4 Pages`

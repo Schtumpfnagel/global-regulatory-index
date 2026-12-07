@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,039` across `254` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,041` across `254` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-07 20:58 UTC`
+**Last Automated Sync:** `2026-12-07 21:58 UTC`
 
 ---
 
@@ -33,7 +33,7 @@
 - **[Drug Enforcement Administration](https://www.indexdata.org/united-states/drug-enforcement-administration/)** (`124` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/drug-enforcement-administration/) | [RSS Feed](https://www.indexdata.org/united-states/drug-enforcement-administration/feed/)
 - **[Industry and Security Bureau](https://www.indexdata.org/united-states/industry-and-security-bureau/)** (`120` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/industry-and-security-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/industry-and-security-bureau/feed/)
 - **[Securities and Exchange Commission](https://www.indexdata.org/united-states/securities-and-exchange-commission/)** (`119` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/securities-and-exchange-commission/) | [RSS Feed](https://www.indexdata.org/united-states/securities-and-exchange-commission/feed/)
-- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`117` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
+- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`119` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
 - **[Veterans Affairs Department](https://www.indexdata.org/united-states/veterans-affairs-department/)** (`116` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/veterans-affairs-department/) | [RSS Feed](https://www.indexdata.org/united-states/veterans-affairs-department/feed/)
 - **[National Highway Traffic Safety Administration](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration/)** (`114` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration/feed/)
 - **[Personnel Management Office](https://www.indexdata.org/united-states/personnel-management-office/)** (`114` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/personnel-management-office/) | [RSS Feed](https://www.indexdata.org/united-states/personnel-management-office/feed/)
@@ -270,7 +270,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,039)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,041)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -626,6 +626,8 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/united-sta
 - `[`US-CRPT-119srpt176`]` **[S. Rept. 119-176](https://www.indexdata.org/s-rept-119-176/)** — `2026-12-01` | `12 Pages`
 - `[`US-CRPT-119srpt175`]` **[S. Rept. 119-175](https://www.indexdata.org/s-rept-119-175/)** — `2026-12-01` | `4 Pages`
 - `[`US-CRPT-119srpt174`]` **[S. Rept. 119-174](https://www.indexdata.org/s-rept-119-174/)** — `2026-12-01` | `5 Pages`
+- `[`US-CRPT-119srpt173`]` **[S. Rept. 119-173](https://www.indexdata.org/s-rept-119-173/)** — `2026-12-01` | `6 Pages`
+- `[`US-CRPT-119srpt172`]` **[S. Rept. 119-172](https://www.indexdata.org/s-rept-119-172/)** — `2026-12-01` | `6 Pages`
 - `[`US-CRPT-119srpt171`]` **[United States Senate Committee Report 119-171](https://www.indexdata.org/united-states-senate-committee-report-119-171/)** — `2026-12-01` | `13 Pages`
 - `[`US-CRPT-119srpt170`]` **[S. Rept. 119-170](https://www.indexdata.org/s-rept-119-170/)** — `2026-12-01` | `7 Pages`
 - `[`US-CRPT-119srpt166`]` **[S. Rept. 119-166](https://www.indexdata.org/s-rept-119-166/)** — `2026-12-01` | `9 Pages`
@@ -793,8 +795,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-av
 - `[`2026-21817`]` **[Establishment of Class E Airspace; Canton, IL](https://www.indexdata.org/establishment-of-class-e-airspace-canton-il-2/)** — `2026-10-24` | `2 Pages`
 - `[`2026-21686`]` **[Airworthiness Directives; The Boeing Company Airplanes; Correction](https://www.indexdata.org/airworthiness-directives-the-boeing-company-airplanes-correction/)** — `2026-10-23` | `7 Pages`
 - `[`2026-21664`]` **[Airworthiness Directives; MD Helicopters, LLC Helicopters](https://www.indexdata.org/airworthiness-directives-md-helicopters-llc-helicopters-6/)** — `2026-10-23` | `3 Pages`
-- `[`2026-21590`]` **[Airworthiness Directives; General Electric Company Engines](https://www.indexdata.org/airworthiness-directives-general-electric-company-engines-26/)** — `2026-10-22` | `5 Pages`
-- `[`2026-21565`]` **[Establishment of Class E Airspace; Havana, IL](https://www.indexdata.org/establishment-of-class-e-airspace-havana-il-3/)** — `2026-10-22` | `2 Pages`
 
 ### [U.S. Department of Energy (DOE)](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-department-of-energy-doe/](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/feed/)
