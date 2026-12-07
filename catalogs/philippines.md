@@ -5,15 +5,15 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/philippines/feed/](https://www.indexdata.org/philippines/feed/)  
 **Wikidata Sovereign Entity:** [`Q928`](https://www.wikidata.org/wiki/Q928)  
 **Governing Open-Government Framework:** *R.A. 8293 § 176.1 & Open Data Philippines Policy*  
-**Total Indexed Dossiers in Philippines:** `743` across `13` issuing authorities  
-**Last Automated Sync:** `2026-12-07 01:58 UTC`
+**Total Indexed Dossiers in Philippines:** `745` across `13` issuing authorities  
+**Last Automated Sync:** `2026-12-07 02:57 UTC`
 
 ---
 
 ## Issuing Authorities in Philippines (13 Authorities)
 
 - **[Department of Agriculture](https://www.indexdata.org/philippines/department-of-agriculture/)** (`267` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/department-of-agriculture/) | [RSS Feed](https://www.indexdata.org/philippines/department-of-agriculture/feed/)
-- **[Food and Drug Administration](https://www.indexdata.org/philippines/food-and-drug-administration/)** (`119` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/philippines/food-and-drug-administration/feed/)
+- **[Food and Drug Administration](https://www.indexdata.org/philippines/food-and-drug-administration/)** (`121` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/philippines/food-and-drug-administration/feed/)
 - **[National Privacy Commission](https://www.indexdata.org/philippines/national-privacy-commission/)** (`86` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/national-privacy-commission/) | [RSS Feed](https://www.indexdata.org/philippines/national-privacy-commission/feed/)
 - **[Maritime Industry Authority](https://www.indexdata.org/philippines/maritime-industry-authority/)** (`81` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/maritime-industry-authority/) | [RSS Feed](https://www.indexdata.org/philippines/maritime-industry-authority/feed/)
 - **[Board of Investments](https://www.indexdata.org/philippines/board-of-investments/)** (`53` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/board-of-investments/) | [RSS Feed](https://www.indexdata.org/philippines/board-of-investments/feed/)
@@ -28,7 +28,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–743 of 743)
+## Indexed Statutory & Regulatory Dossiers (Records 1–745 of 745)
 
 ### [Department of Agriculture](https://www.indexdata.org/philippines/department-of-agriculture/)
 Canonical Authority Archive: [https://www.indexdata.org/philippines/department-of-agriculture/](https://www.indexdata.org/philippines/department-of-agriculture/) | [RSS Feed](https://www.indexdata.org/philippines/department-of-agriculture/feed/)
@@ -304,6 +304,8 @@ Canonical Authority Archive: [https://www.indexdata.org/philippines/department-o
 ### [Food and Drug Administration](https://www.indexdata.org/philippines/food-and-drug-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/philippines/food-and-drug-administration/](https://www.indexdata.org/philippines/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/philippines/food-and-drug-administration/feed/)
 
+- `[`PH-FDA-124624`]` **[PPO-IO2-PPAD](https://www.indexdata.org/ppo-io2-ppad/)** — `2026-12-07` | `3 Pages`
+- `[`PH-FDA-124623`]` **[ODG-IO II](https://www.indexdata.org/odg-io-ii-2/)** — `2026-12-07` | `3 Pages`
 - `[`PH-FDA-124487`]` **[FOR NOTICE OF VACANCY – FDRO III (PRSDD NEW)](https://www.indexdata.org/for-notice-of-vacancy-fdro-iii-prsdd-new/)** — `2026-12-02` | `4 Pages`
 - `[`PH-FDA-124486`]` **[FOR NOTICE OF VACANCY – FDRO II (PRSDD NEW)](https://www.indexdata.org/for-notice-of-vacancy-fdro-ii-prsdd-new-2/)** — `2026-12-02` | `4 Pages`
 - `[`PH-FDA-124485`]` **[FOR NOTICE OF VACANCY – FDRO II (PRSDD-NEW)](https://www.indexdata.org/for-notice-of-vacancy-fdro-ii-prsdd-new-3/)** — `2026-12-02` | `4 Pages`
