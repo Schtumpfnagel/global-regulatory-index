@@ -5,15 +5,15 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/france/feed/](https://www.indexdata.org/france/feed/)  
 **Wikidata Sovereign Entity:** [`Q142`](https://www.wikidata.org/wiki/Q142)  
 **Governing Open-Government Framework:** *CRPA Art. L321-1 to L323-7 / Loi n° 2016-1321*  
-**Total Indexed Dossiers in France:** `868` across `21` issuing authorities  
-**Last Automated Sync:** `2026-12-07 13:14 UTC`
+**Total Indexed Dossiers in France:** `871` across `21` issuing authorities  
+**Last Automated Sync:** `2026-12-07 14:22 UTC`
 
 ---
 
 ## Issuing Authorities in France (21 Authorities)
 
 - **[Financial Markets Authority (Autorité des marchés financiers - AMF)](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/)** (`542` dossiers) — [Authority Archive](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/) | [RSS Feed](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/feed/)
-- **[French Agricultural Research Centre for International Development (CIRAD)](https://www.indexdata.org/france/french-agricultural-research-centre-for-international-development-cirad/)** (`65` dossiers) — [Authority Archive](https://www.indexdata.org/france/french-agricultural-research-centre-for-international-development-cirad/) | [RSS Feed](https://www.indexdata.org/france/french-agricultural-research-centre-for-international-development-cirad/feed/)
+- **[French Agricultural Research Centre for International Development (CIRAD)](https://www.indexdata.org/france/french-agricultural-research-centre-for-international-development-cirad/)** (`68` dossiers) — [Authority Archive](https://www.indexdata.org/france/french-agricultural-research-centre-for-international-development-cirad/) | [RSS Feed](https://www.indexdata.org/france/french-agricultural-research-centre-for-international-development-cirad/feed/)
 - **[Banque de France](https://www.indexdata.org/france/banque-de-france/)** (`35` dossiers) — [Authority Archive](https://www.indexdata.org/france/banque-de-france/) | [RSS Feed](https://www.indexdata.org/france/banque-de-france/feed/)
 - **[National Institute of Statistics and Economic Studies (INSEE)](https://www.indexdata.org/france/national-institute-of-statistics-and-economic-studies-insee/)** (`34` dossiers) — [Authority Archive](https://www.indexdata.org/france/national-institute-of-statistics-and-economic-studies-insee/) | [RSS Feed](https://www.indexdata.org/france/national-institute-of-statistics-and-economic-studies-insee/feed/)
 - **[Bretagne Développement Innovation (BDI)](https://www.indexdata.org/france/bretagne-d-veloppement-innovation-bdi/)** (`29` dossiers) — [Authority Archive](https://www.indexdata.org/france/bretagne-d-veloppement-innovation-bdi/) | [RSS Feed](https://www.indexdata.org/france/bretagne-d-veloppement-innovation-bdi/feed/)
@@ -36,7 +36,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–868 of 868)
+## Indexed Statutory & Regulatory Dossiers (Records 1–871 of 871)
 
 ### [Financial Markets Authority (Autorité des marchés financiers - AMF)](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/)
 Canonical Authority Archive: [https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/) | [RSS Feed](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/feed/)
@@ -587,6 +587,9 @@ Canonical Authority Archive: [https://www.indexdata.org/france/financial-markets
 ### [French Agricultural Research Centre for International Development (CIRAD)](https://www.indexdata.org/france/french-agricultural-research-centre-for-international-development-cirad/)
 Canonical Authority Archive: [https://www.indexdata.org/france/french-agricultural-research-centre-for-international-development-cirad/](https://www.indexdata.org/france/french-agricultural-research-centre-for-international-development-cirad/) | [RSS Feed](https://www.indexdata.org/france/french-agricultural-research-centre-for-international-development-cirad/feed/)
 
+- `[`FR-CIRAD-620378`]` **[Toward consistent canopy characterization from low-cost UAV imagery](https://www.indexdata.org/toward-consistent-canopy-characterization-from-low-cost-uav-imagery/)** — `2026-12-07` | `19 Pages`
+- `[`FR-CIRAD-620376`]` **[nirs4all: Canonical, content-addressed workflows for reproducible near-infrared calibration](https://www.indexdata.org/nirs4all-canonical-content-addressed-workflows-for-reproducible-near-infrared-calibration/)** — `2026-12-07` | `12 Pages`
+- `[`FR-CIRAD-620368`]` **[Tropical forest succession in eucalypt plantations](https://www.indexdata.org/tropical-forest-succession-in-eucalypt-plantations/)** — `2026-12-07` | `14 Pages`
 - `[`FR-CIRAD-620354`]` **[A multi-site, multi-year labeled polygon dataset for agricultural land use and land cover mapping in central and northern Benin](https://www.indexdata.org/a-multi-site-multi-year-labeled-polygon-dataset-for-agricultural-land-use-and-land-cover-mapping-in-central-and-northern-benin/)** — `2026-12-07` | `16 Pages`
 - `[`FR-CIRAD-620352`]` **[Unravelling the link between tree architecture and production potential in #Theobroma cacao#: Implications for pruning strategies](https://www.indexdata.org/unravelling-the-link-between-tree-architecture-and-production-potential-in-theobroma-cacao-implications-for-pruning-strategies/)** — `2026-12-07` | `17 Pages`
 - `[`FR-CIRAD-620351`]` **[Rice leaf structural adjustment to sustain photosynthetic traits under drought and produce more grain: Evidence from field studies of the 3K indica panel](https://www.indexdata.org/rice-leaf-structural-adjustment-to-sustain-photosynthetic-traits-under-drought-and-produce-more-grain-evidence-from-field-studies-of-the-3k-indica-panel/)** — `2026-12-07` | `21 Pages`
