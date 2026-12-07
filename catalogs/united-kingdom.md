@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `3,841` across `115` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `3,842` across `115` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-kingdom-part-2.md) | [Part 3](united-kingdom-part-3.md)  
-**Last Automated Sync:** `2026-12-07 14:22 UTC`
+**Last Automated Sync:** `2026-12-07 15:23 UTC`
 
 ---
 
@@ -18,7 +18,7 @@
 - **[HM Treasury](https://www.indexdata.org/united-kingdom/hm-treasury/)** (`308` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-treasury/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-treasury/feed/)
 - **[Ministry of Housing, Communities and Local Government](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/)** (`212` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/feed/)
 - **[Department for Transport](https://www.indexdata.org/united-kingdom/department-for-transport/)** (`202` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-transport/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-transport/feed/)
-- **[Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)** (`185` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
+- **[Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)** (`186` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
 - **[Department for Education](https://www.indexdata.org/united-kingdom/department-for-education/)** (`167` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-education/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-education/feed/)
 - **[Home Office](https://www.indexdata.org/united-kingdom/home-office/)** (`152` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/home-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/home-office/feed/)
 - **[Department for Environment, Food and Rural Affairs](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/)** (`148` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/feed/)
@@ -131,7 +131,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 3,841)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 3,842)
 
 ### [HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
@@ -396,11 +396,11 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts
 - `[`UK-GOV-8038a6b6-928e-4aeb-83af-d11fc50af702-1`]` **[83D Cromwell Road, London, SW7 5BW: LON/00AW/F77/2025/0320 — Rent Notice - 83D Cromwell Rd SW7 5BW](https://www.indexdata.org/83d-cromwell-road-london-sw7-5bw-lon-00aw-f77-2025-0320-rent-notice-83d-cromwell-rd-sw7-5bw/)** — `2026-11-07` | `2 Pages`
 - `[`UK-GOV-7d46d075-1ba0-4870-ac8b-86ec511228a6-2`]` **[First Floor Flat, 32 Windmill Street, London, W1T 2JW : LON/00AG/F77/2025/0254](https://www.indexdata.org/first-floor-flat-32-windmill-street-london-w1t-2jw-lon-00ag-f77-2025-0254-2/)** — `2026-11-07` | `2 Pages`
 - `[`UK-GOV-7d46d075-1ba0-4870-ac8b-86ec511228a6-1`]` **[First Floor Flat, 32 Windmill Street, London, W1T 2JW : LON/00AG/F77/2025/0254](https://www.indexdata.org/first-floor-flat-32-windmill-street-london-w1t-2jw-lon-00ag-f77-2025-0254/)** — `2026-11-07` | `2 Pages`
-- `[`UK-GOV-76e2e80c-56c7-4eb3-a118-184d5c0a1e2b-1`]` **[1d Kneller Road, London SE4 2AR : LON/00AZ/HMF/2025/0710 — DECISION_1d Kneller Road, London SE4 2AR_LON-00AZ-HMF-2025-0710](https://www.indexdata.org/1d-kneller-road-london-se4-2ar-lon-00az-hmf-2025-0710-decision_1d-kneller-road-london-se4-2ar_lon-00az-hmf-2025-0710/)** — `2026-11-07` | `9 Pages`
 
 ### [Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
 
+- `[`UK-JUD-134208`]` **[Courts and Tribunals Judiciary: Rachel Mason- Prevention of Future Deaths Report- 2026-0476](https://www.indexdata.org/courts-and-tribunals-judiciary-rachel-mason-prevention-of-future-deaths-report-2026-0476/)** — `2026-12-07` | `5 Pages`
 - `[`UK-JUD-134202`]` **[Courts and Tribunals Judiciary: 2026-0478 – Response from Department of Health and Social Care](https://www.indexdata.org/courts-and-tribunals-judiciary-2026-0478-response-from-department-of-health-and-social-care/)** — `2026-12-07` | `4 Pages`
 - `[`UK-JUD-134201`]` **[Courts and Tribunals Judiciary: 2026-0478 – Response from NHS England](https://www.indexdata.org/courts-and-tribunals-judiciary-2026-0478-response-from-nhs-england/)** — `2026-12-07` | `5 Pages`
 - `[`UK-JUD-134192`]` **[Courts and Tribunals Judiciary: 2026-0485- Response from North East Ambulance Service](https://www.indexdata.org/courts-and-tribunals-judiciary-2026-0485-response-from-north-east-ambulance-service/)** — `2026-12-07` | `12 Pages`

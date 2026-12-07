@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `3,841` across `115` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `3,842` across `115` issuing authorities  
 **Catalog Volumes:** [Part 1](united-kingdom.md) | **[Part 2 (Current)]** | [Part 3](united-kingdom-part-3.md)  
-**Last Automated Sync:** `2026-12-07 14:22 UTC`
+**Last Automated Sync:** `2026-12-07 15:23 UTC`
 
 ---
 
@@ -18,7 +18,7 @@
 - **[HM Treasury](https://www.indexdata.org/united-kingdom/hm-treasury/)** (`308` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-treasury/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-treasury/feed/)
 - **[Ministry of Housing, Communities and Local Government](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/)** (`212` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/feed/)
 - **[Department for Transport](https://www.indexdata.org/united-kingdom/department-for-transport/)** (`202` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-transport/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-transport/feed/)
-- **[Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)** (`185` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
+- **[Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)** (`186` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
 - **[Department for Education](https://www.indexdata.org/united-kingdom/department-for-education/)** (`167` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-education/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-education/feed/)
 - **[Home Office](https://www.indexdata.org/united-kingdom/home-office/)** (`152` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/home-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/home-office/feed/)
 - **[Department for Environment, Food and Rural Affairs](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/)** (`148` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/feed/)
@@ -131,7 +131,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 3,841)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 3,842)
 
 ### [HM Government Legislation](https://www.indexdata.org/united-kingdom/hm-government-legislation/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-government-legislation/](https://www.indexdata.org/united-kingdom/hm-government-legislation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government-legislation/feed/)
@@ -1103,6 +1103,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/home-offi
 ### [HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
 
+- `[`UK-GOV-76e2e80c-56c7-4eb3-a118-184d5c0a1e2b-1`]` **[1d Kneller Road, London SE4 2AR : LON/00AZ/HMF/2025/0710 — DECISION_1d Kneller Road, London SE4 2AR_LON-00AZ-HMF-2025-0710](https://www.indexdata.org/1d-kneller-road-london-se4-2ar-lon-00az-hmf-2025-0710-decision_1d-kneller-road-london-se4-2ar_lon-00az-hmf-2025-0710/)** — `2026-11-07` | `9 Pages`
 - `[`UK-GOV-6dcb0e13-6900-4d34-b183-fa2596ad23c4-2`]` **[3 Ridgeway Gardens, London N6 5XR: LON/00AP/MNR/2025/0972](https://www.indexdata.org/3-ridgeway-gardens-london-n6-5xr-lon-00ap-mnr-2025-0972/)** — `2026-11-07` | `6 Pages`
 - `[`UK-GOV-4b6b4096-b899-4b2a-9747-7250a303d5cc-2`]` **[20 Woodlands, London, NW11 9QL: LON/00AC/MDR/2025/0018](https://www.indexdata.org/20-woodlands-london-nw11-9ql-lon-00ac-mdr-2025-0018/)** — `2026-11-07` | `7 Pages`
 - `[`UK-GOV-4474425d-4631-4a73-bd81-c7e478e8d839-2`]` **[24 Forest Lodge, Dartmouth Road, London, SE23 3HY: LON/00AZ/MNR/2025/0683](https://www.indexdata.org/24-forest-lodge-dartmouth-road-london-se23-3hy-lon-00az-mnr-2025-0683/)** — `2026-11-07` | `9 Pages`
@@ -1246,7 +1247,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 - `[`UKSI-2025-604`]` **[The Public Interest Disclosure (Prescribed Persons) (Amendment) Order 2025](https://www.indexdata.org/the-public-interest-disclosure-prescribed-persons-amendment-order-2025/)** — `2025-05-16` | `4 Pages`
 - `[`UKSI-2025-573`]` **[The Companies and Limited Liability Partnerships (Annotation) Regulations 2025](https://www.indexdata.org/the-companies-and-limited-liability-partnerships-annotation-regulations-2025/)** — `2025-05-12` | `4 Pages`
 - `[`UKSI-2025-531`]` **[The Furniture and Furnishings (Fire) (Safety) (Amendment) Regulations 2025](https://www.indexdata.org/the-furniture-and-furnishings-fire-safety-amendment-regulations-2025/)** — `2025-04-28` | `4 Pages`
-- `[`UKSI-2025-525`]` **[The Industrial Training Levy (Construction Industry Training Board) Order 2025](https://www.indexdata.org/the-industrial-training-levy-construction-industry-training-board-order-2025/)** — `2025-04-28` | `12 Pages`
 
 ### [Department for Energy Security and Net Zero](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/feed/)
