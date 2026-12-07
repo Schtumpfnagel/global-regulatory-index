@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `3,798` across `111` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `3,807` across `111` issuing authorities  
 **Catalog Volumes:** [Part 1](united-kingdom.md) | **[Part 2 (Current)]** | [Part 3](united-kingdom-part-3.md)  
-**Last Automated Sync:** `2026-12-06 23:59 UTC`
+**Last Automated Sync:** `2026-12-07 00:48 UTC`
 
 ---
 
@@ -22,7 +22,7 @@
 - **[Department for Education](https://www.indexdata.org/united-kingdom/department-for-education/)** (`167` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-education/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-education/feed/)
 - **[Home Office](https://www.indexdata.org/united-kingdom/home-office/)** (`152` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/home-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/home-office/feed/)
 - **[Department for Environment, Food and Rural Affairs](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/)** (`148` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/feed/)
-- **[Ministry of Justice](https://www.indexdata.org/united-kingdom/ministry-of-justice/)** (`134` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ministry-of-justice/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-justice/feed/)
+- **[Ministry of Justice](https://www.indexdata.org/united-kingdom/ministry-of-justice/)** (`143` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ministry-of-justice/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-justice/feed/)
 - **[Department for Energy Security and Net Zero](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/)** (`133` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/feed/)
 - **[Department for Business and Trade](https://www.indexdata.org/united-kingdom/department-for-business-and-trade/)** (`119` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-business-and-trade/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-business-and-trade/feed/)
 - **[Department of Health and Social Care](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/)** (`103` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/feed/)
@@ -127,7 +127,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 3,798)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 3,807)
 
 ### [HM Government Legislation](https://www.indexdata.org/united-kingdom/hm-government-legislation/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-government-legislation/](https://www.indexdata.org/united-kingdom/hm-government-legislation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government-legislation/feed/)
@@ -451,9 +451,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-govern
 - `[`UKSI-2025-533`]` **[The Rivenhall Generating Station Extension (Correction) Order 2025](https://www.indexdata.org/the-rivenhall-generating-station-extension-correction-order-2025/)** — `2025-04-08` | `2 Pages`
 - `[`UKSI-2025-475`]` **[The National Grid (Bramford to Twinstead Reinforcement) (Correction) Order 2025](https://www.indexdata.org/the-national-grid-bramford-to-twinstead-reinforcement-correction-order-2025/)** — `2025-04-08` | `8 Pages`
 - `[`UKSI-2025-463`]` **[The London Luton Airport Expansion Development Consent Order 2025](https://www.indexdata.org/the-london-luton-airport-expansion-development-consent-order-2025/)** — `2025-04-03` | `148 Pages`
-- `[`UKPGA-2025-9`]` **[Church of Scotland (Lord High Commissioner) Act 2025](https://www.indexdata.org/church-of-scotland-lord-high-commissioner-act-2025/)** — `2025-04-03` | `6 Pages`
-- `[`UKPGA-2025-11`]` **[National Insurance Contributions (Secondary Class 1 Contributions) Act 2025](https://www.indexdata.org/national-insurance-contributions-secondary-class-1-contributions-act-2025/)** — `2025-04-03` | `7 Pages`
-- `[`UKPGA-2025-10`]` **[Terrorism (Protection of Premises) Act 2025](https://www.indexdata.org/terrorism-protection-of-premises-act-2025/)** — `2025-04-03` | `57 Pages`
 
 ### [HM Treasury](https://www.indexdata.org/united-kingdom/hm-treasury/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-treasury/](https://www.indexdata.org/united-kingdom/hm-treasury/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-treasury/feed/)
@@ -941,8 +938,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 - `[`UKSI-2025-528`]` **[The Higher Education (Freedom of Speech) Act 2023 (Commencement No. 3) Regulations 2025](https://www.indexdata.org/the-higher-education-freedom-of-speech-act-2023-commencement-no-3-regulations-2025/)** — `2025-04-28` | `4 Pages`
 - `[`UKSI-2025-494`]` **[The Power to Award Degrees etc. (National Film and Television School (The)) (Amendment) Order 2025](https://www.indexdata.org/the-power-to-award-degrees-etc-national-film-and-television-school-the-amendment-order-2025/)** — `2025-04-14` | `2 Pages`
 - `[`UKSI-2025-477`]` **[The Power to Award Degrees etc. (ICMP Management Limited) (Amendment) Order 2025](https://www.indexdata.org/the-power-to-award-degrees-etc-icmp-management-limited-amendment-order-2025/)** — `2025-04-04` | `2 Pages`
-- `[`UKPGA-2025-12`]` **[Non-Domestic Rating (Multipliers and Private Schools) Act 2025](https://www.indexdata.org/non-domestic-rating-multipliers-and-private-schools-act-2025/)** — `2025-04-03` | `11 Pages`
-- `[`UKSI-2025-465`]` **[The Power to Award Degrees etc. (Architectural Association School of Architecture) Order of Council 2019 (Amendment) Order 2025](https://www.indexdata.org/the-power-to-award-degrees-etc-architectural-association-school-of-architecture-order-of-council-2019-amendment-order-2025/)** — `2025-04-02` | `2 Pages`
 
 ### [Department for Environment, Food and Rural Affairs](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/feed/)
@@ -1041,7 +1036,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 - `[`UKSI-2025-559`]` **[The Phytosanitary Conditions (Amendment) Regulations 2025](https://www.indexdata.org/the-phytosanitary-conditions-amendment-regulations-2025/)** — `2025-05-07` | `12 Pages`
 - `[`UKSI-2025-510`]` **[The Ivory Prohibitions (Exemptions) (Process and Procedure) (Amendment) Regulations 2025](https://www.indexdata.org/the-ivory-prohibitions-exemptions-process-and-procedure-amendment-regulations-2025/)** — `2025-04-23` | `2 Pages`
 - `[`UKSI-2025-447`]` **[The Environment Act 2021 (Commencement No. 10) Regulations 2025](https://www.indexdata.org/the-environment-act-2021-commencement-no-10-regulations-2025/)** — `2025-04-03` | `8 Pages`
-- `[`UKSI-2025-452`]` **[The Cambridge Waste Water Treatment Plant Relocation Order 2025](https://www.indexdata.org/the-cambridge-waste-water-treatment-plant-relocation-order-2025/)** — `2025-04-02` | `188 Pages`
 
 ### [Home Office](https://www.indexdata.org/united-kingdom/home-office/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/home-office/](https://www.indexdata.org/united-kingdom/home-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/home-office/feed/)
@@ -1128,7 +1122,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/home-offi
 - `[`UKSI-2025-639`]` **[The Immigration (Citizens’ Rights Appeals) (EU Exit) (Amendment) Regulations 2025](https://www.indexdata.org/the-immigration-citizens-rights-appeals-eu-exit-amendment-regulations-2025/)** — `2025-06-02` | `2 Pages`
 - `[`UKSI-2025-558`]` **[The Police (Conduct, Performance and Complaints and Misconduct) (Amendment) Regulations 2025](https://www.indexdata.org/the-police-conduct-performance-and-complaints-and-misconduct-amendment-regulations-2025/)** — `2025-05-06` | `32 Pages`
 - `[`UKSI-2025-502`]` **[The Police (Vetting) Regulations 2025](https://www.indexdata.org/the-police-vetting-regulations-2025/)** — `2025-04-22` | `20 Pages`
-- `[`UKSI-2025-455`]` **[The Victim Support (Specified Roles) Regulations 2025](https://www.indexdata.org/the-victim-support-specified-roles-regulations-2025/)** — `2025-04-02` | `4 Pages`
 
 ### [Department for Energy Security and Net Zero](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/feed/)
@@ -1207,7 +1200,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 - `[`UKSI-2025-485`]` **[The Hornsea Four Offshore Wind Farm (Amendment) Order 2025](https://www.indexdata.org/the-hornsea-four-offshore-wind-farm-amendment-order-2025/)** — `2025-04-11` | `4 Pages`
 - `[`UKSI-2025-509`]` **[The Viking CCS Carbon Dioxide Pipeline Order 2025](https://www.indexdata.org/the-viking-ccs-carbon-dioxide-pipeline-order-2025/)** — `2025-04-09` | `192 Pages`
 - `[`UKSI-2025-468`]` **[The Rampion 2 Offshore Wind Farm Order 2025](https://www.indexdata.org/the-rampion-2-offshore-wind-farm-order-2025/)** — `2025-04-04` | `232 Pages`
-- `[`UKSI-2025-446`]` **[The Electricity (Early-Model Competitive Tenders for Onshore Transmission Licences) Regulations 2025](https://www.indexdata.org/the-electricity-early-model-competitive-tenders-for-onshore-transmission-licences-regulations-2025/)** — `2025-04-03` | `28 Pages`
 
 ### [Department for Business and Trade](https://www.indexdata.org/united-kingdom/department-for-business-and-trade/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-business-and-trade/](https://www.indexdata.org/united-kingdom/department-for-business-and-trade/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-business-and-trade/feed/)
@@ -1281,7 +1273,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 - `[`UKSI-2025-573`]` **[The Companies and Limited Liability Partnerships (Annotation) Regulations 2025](https://www.indexdata.org/the-companies-and-limited-liability-partnerships-annotation-regulations-2025/)** — `2025-05-12` | `4 Pages`
 - `[`UKSI-2025-531`]` **[The Furniture and Furnishings (Fire) (Safety) (Amendment) Regulations 2025](https://www.indexdata.org/the-furniture-and-furnishings-fire-safety-amendment-regulations-2025/)** — `2025-04-28` | `4 Pages`
 - `[`UKSI-2025-525`]` **[The Industrial Training Levy (Construction Industry Training Board) Order 2025](https://www.indexdata.org/the-industrial-training-levy-construction-industry-training-board-order-2025/)** — `2025-04-28` | `12 Pages`
-- `[`UKSI-2025-444`]` **[The Companies Act 2006 (Recognition of Third Country Qualifications and Practical Training) (Amendment) Regulations 2025](https://www.indexdata.org/the-companies-act-2006-recognition-of-third-country-qualifications-and-practical-training-amendment-regulations-2025/)** — `2025-04-03` | `8 Pages`
 
 ### [Department of Health and Social Care](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/feed/)
@@ -1342,6 +1333,12 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 ### [HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
 
+- `[`UK-GOV-c8ffd4d2-ff35-4037-9e6f-778e89089466-1`]` **[226 Settle Street, Bolton, BL3 3EB:MAN/00BL/MRA/2026/0124 — BL3 3EB_MAN/00BL/MRA/2026/0124_Decision](https://www.indexdata.org/226-settle-street-bolton-bl3-3ebman-00bl-mra-2026-0124-bl3-3eb_man-00bl-mra-2026-0124_decision/)** — `2026-11-06` | `8 Pages`
+- `[`UK-GOV-c74b1a62-d951-4ca5-81b5-50d91c997c77-1`]` **[Mr N Marsh v Sainsbury’s Supermarkets Ltd: 6013867/2024 — Mr N Marsh v Sainsbury’s Supermarkets Ltd: 6013867/2024 - Judgment](https://www.indexdata.org/mr-n-marsh-v-sainsburys-supermarkets-ltd-6013867-2024-mr-n-marsh-v-sainsburys-supermarkets-ltd-6013867-2024-judgment/)** — `2026-11-06` | `2 Pages`
+- `[`UK-GOV-b2273ca9-c94b-4595-a800-4ef20fb762fa-1`]` **[C K Liu v Team Continuity Solutions Ltd (In Creditors Voluntary Liquidation): 6024197/2026 — C K Liu v Team Continuity Solutions Ltd (In Creditors Voluntary Liquidation): 6024197/2026 - Rule 22](https://www.indexdata.org/c-k-liu-v-team-continuity-solutions-ltd-in-creditors-voluntary-liquidation-6024197-2026-c-k-liu-v-team-continuity-solutions-ltd-in-creditors-voluntary-liquidation-6024197-2026-rule-2/)** — `2026-11-06` | `2 Pages`
+- `[`UK-GOV-b04d49e3-f103-4139-bcdf-bebe21622f50-1`]` **[144 Collingwood Drive, Birmingham, B43 7JJ: BIR/00CU/MRA/2026/0047 — B43 7JJ_BIR/00CU/MRA/2026/0047_Decision](https://www.indexdata.org/144-collingwood-drive-birmingham-b43-7jj-bir-00cu-mra-2026-0047-b43-7jj_bir-00cu-mra-2026-0047_decision/)** — `2026-11-06` | `7 Pages`
+- `[`UK-GOV-ac6593af-ecaf-4fcb-8106-7e4c20c028f0-1`]` **[Flat 2, 1 Dorset St, London, W1U 4EE: LON/00BK/MRA/2026/0411 — W1U 4EE_LON/00BK/MRA/2026/0411_Decision](https://www.indexdata.org/flat-2-1-dorset-st-london-w1u-4ee-lon-00bk-mra-2026-0411-w1u-4ee_lon-00bk-mra-2026-0411_decision/)** — `2026-11-06` | `5 Pages`
+- `[`UK-GOV-a626ef6e-bf8b-4494-aea1-da7198cea67c-1`]` **[Flat 66, Vida House, 50 Trundleys Road, London, SE8 5EJ: LON/00AZ/MRA/2026/0144 — SE8 5EJ_LON/00AZ/MRA/2026/0144_Decision](https://www.indexdata.org/flat-66-vida-house-50-trundleys-road-london-se8-5ej-lon-00az-mra-2026-0144-se8-5ej_lon-00az-mra-2026-0144_decision/)** — `2026-11-06` | `4 Pages`
 - `[`UK-GOV-9e5a626b-9087-4fcb-a72f-fc7e94bcee97-1`]` **[D Whetter v Elite Bar and Pubs Ltd: 6044170/2025 — D Whetter v Elite Bar and Pubs Ltd: 6044170/2025 - Rule 22](https://www.indexdata.org/d-whetter-v-elite-bar-and-pubs-ltd-6044170-2025-d-whetter-v-elite-bar-and-pubs-ltd-6044170-2025-rule-22/)** — `2026-11-06` | `3 Pages`
 - `[`UK-GOV-927644e1-91b8-400a-b51d-0720988068c1-1`]` **[51 Westward Road, London, E4 8LZ: LON/00BH/MNR/2026/0166 — E4 8LZ_LON/00BH/MNR/2026/0166_Decision](https://www.indexdata.org/51-westward-road-london-e4-8lz-lon-00bh-mnr-2026-0166-e4-8lz_lon-00bh-mnr-2026-0166_decision/)** — `2026-11-06` | `9 Pages`
 - `[`UK-GOV-920a0f64-172e-4810-ae44-4f71d8a68f59-1`]` **[40 Clifford Road, Ham Richmond TW10 7EA: LON/00BD/MRA/2026/0069 — TW10 7EA_LON/00BD/MRA/2026/0069_Decision](https://www.indexdata.org/40-clifford-road-ham-richmond-tw10-7ea-lon-00bd-mra-2026-0069-tw10-7ea_lon-00bd-mra-2026-0069_decision/)** — `2026-11-06` | `5 Pages`
@@ -1726,6 +1723,12 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/intellect
 - `[`UK-GOV-5f503267-7631-11e4-a3cb-005056011aef-1`]` **[Renewal of design registration — Renewal of design registration (Designs Form DF9A)](https://www.indexdata.org/renewal-of-design-registration-renewal-of-design-registration-designs-form-df9a/)** — `2026-11-05` | `4 Pages`
 - `[`UK-GOV-5f4f1e44-7631-11e4-a3cb-005056011aef-1`]` **[Renewal of trade mark registration — Renewal of trade mark registration (Form TM11)](https://www.indexdata.org/renewal-of-trade-mark-registration-renewal-of-trade-mark-registration-form-tm11/)** — `2026-11-05` | `4 Pages`
 
+### [Medicines and Healthcare products Regulatory Agency](https://www.indexdata.org/united-kingdom/medicines-and-healthcare-products-regulatory-agency/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/medicines-and-healthcare-products-regulatory-agency/](https://www.indexdata.org/united-kingdom/medicines-and-healthcare-products-regulatory-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/medicines-and-healthcare-products-regulatory-agency/feed/)
+
+- `[`UK-GOV-c12c0d86-9e33-4d6e-9eda-b7ba91b7a787-2`]` **[International Recognition Procedure — Validation checklist form](https://www.indexdata.org/international-recognition-procedure-validation-checklist-form/)** — `2026-11-06` | `2 Pages`
+- `[`UK-GOV-c12c0d86-9e33-4d6e-9eda-b7ba91b7a787-1`]` **[International Recognition Procedure — IRP initial validation checklist](https://www.indexdata.org/international-recognition-procedure-irp-initial-validation-checklist/)** — `2026-11-06` | `2 Pages`
+
 ### [Office of Communications (OFCOM)](https://www.indexdata.org/united-kingdom/office-of-communications-ofcom/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/office-of-communications-ofcom/](https://www.indexdata.org/united-kingdom/office-of-communications-ofcom/) | [RSS Feed](https://www.indexdata.org/united-kingdom/office-of-communications-ofcom/feed/)
 
@@ -1818,6 +1821,11 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/teaching-
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/transport-for-london/](https://www.indexdata.org/united-kingdom/transport-for-london/) | [RSS Feed](https://www.indexdata.org/united-kingdom/transport-for-london/feed/)
 
 - `[`UKSI-2026-1122`]` **[The Pedicabs (London) (Amendment) Regulations 2026](https://www.indexdata.org/the-pedicabs-london-amendment-regulations-2026/)** — `2026-10-27` | `7 Pages`
+
+### [UK Defence Innovation](https://www.indexdata.org/united-kingdom/uk-defence-innovation/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/uk-defence-innovation/](https://www.indexdata.org/united-kingdom/uk-defence-innovation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/uk-defence-innovation/feed/)
+
+- `[`UK-GOV-c7b6600e-b70a-4a6c-b770-aaee76aaa395-1`]` **[Space to Innovate: Delta Drop — Space to Innovate Delta Drop: Terms and Conditions](https://www.indexdata.org/space-to-innovate-delta-drop-space-to-innovate-delta-drop-terms-and-conditions/)** — `2026-11-06` | `32 Pages`
 
 ### [UK Health Security Agency](https://www.indexdata.org/united-kingdom/uk-health-security-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/uk-health-security-agency/](https://www.indexdata.org/united-kingdom/uk-health-security-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/uk-health-security-agency/feed/)
