@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/canada/feed/](https://www.indexdata.org/canada/feed/)  
 **Wikidata Sovereign Entity:** [`Q16`](https://www.wikidata.org/wiki/Q16)  
 **Governing Open-Government Framework:** *Reproduction of Federal Law Order (SI/97-5)*  
-**Total Indexed Dossiers in Canada:** `5,407` across `35` issuing authorities  
+**Total Indexed Dossiers in Canada:** `5,409` across `35` issuing authorities  
 **Catalog Volumes:** [Part 1](canada.md) | **[Part 2 (Current)]** | [Part 3](canada-part-3.md) | [Part 4](canada-part-4.md)  
-**Last Automated Sync:** `2026-12-07 05:00 UTC`
+**Last Automated Sync:** `2026-12-07 05:57 UTC`
 
 ---
 
@@ -30,7 +30,7 @@
 - **[Fisheries and Oceans Canada](https://www.indexdata.org/canada/fisheries-and-oceans-canada/)** (`31` dossiers) — [Authority Archive](https://www.indexdata.org/canada/fisheries-and-oceans-canada/) | [RSS Feed](https://www.indexdata.org/canada/fisheries-and-oceans-canada/feed/)
 - **[Governor General in Council](https://www.indexdata.org/canada/governor-general-in-council/)** (`31` dossiers) — [Authority Archive](https://www.indexdata.org/canada/governor-general-in-council/) | [RSS Feed](https://www.indexdata.org/canada/governor-general-in-council/feed/)
 - **[Government of Yukon](https://www.indexdata.org/canada/government-of-yukon/)** (`30` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-yukon/) | [RSS Feed](https://www.indexdata.org/canada/government-of-yukon/feed/)
-- **[International Development Research Centre](https://www.indexdata.org/canada/international-development-research-centre/)** (`21` dossiers) — [Authority Archive](https://www.indexdata.org/canada/international-development-research-centre/) | [RSS Feed](https://www.indexdata.org/canada/international-development-research-centre/feed/)
+- **[International Development Research Centre](https://www.indexdata.org/canada/international-development-research-centre/)** (`23` dossiers) — [Authority Archive](https://www.indexdata.org/canada/international-development-research-centre/) | [RSS Feed](https://www.indexdata.org/canada/international-development-research-centre/feed/)
 - **[Department of National Defence](https://www.indexdata.org/canada/department-of-national-defence/)** (`17` dossiers) — [Authority Archive](https://www.indexdata.org/canada/department-of-national-defence/) | [RSS Feed](https://www.indexdata.org/canada/department-of-national-defence/feed/)
 - **[Government of Northwest Territories](https://www.indexdata.org/canada/government-of-northwest-territories/)** (`11` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-northwest-territories/) | [RSS Feed](https://www.indexdata.org/canada/government-of-northwest-territories/feed/)
 - **[Governor in Council](https://www.indexdata.org/canada/governor-in-council/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/canada/governor-in-council/) | [RSS Feed](https://www.indexdata.org/canada/governor-in-council/feed/)
@@ -51,11 +51,13 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 5,407)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 5,409)
 
 ### [Department of Justice Canada](https://www.indexdata.org/canada/department-of-justice-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-justice-canada/](https://www.indexdata.org/canada/department-of-justice-canada/) | [RSS Feed](https://www.indexdata.org/canada/department-of-justice-canada/feed/)
 
+- `[`SOR-78-443`]` **[Newfoundland and Labrador Fishery Regulations](https://www.indexdata.org/newfoundland-and-labrador-fishery-regulations/)** — `2026-09-30` | `69 Pages`
+- `[`SOR-78-442`]` **[Prairie Farm Rehabilitation Administration Employees Regulations](https://www.indexdata.org/prairie-farm-rehabilitation-administration-employees-regulations/)** — `2026-09-30` | `5 Pages`
 - `[`SOR-78-415`]` **[Canada Cycle and Motor Company Limited Enterprise Development Regulations](https://www.indexdata.org/canada-cycle-and-motor-company-limited-enterprise-development-regulations/)** — `2026-09-30` | `5 Pages`
 - `[`SOR-78-286`]` **[Railway Passenger Services Contract Regulations](https://www.indexdata.org/railway-passenger-services-contract-regulations/)** — `2026-09-30` | `8 Pages`
 - `[`SOR-78-22`]` **[Indian Economic Development Direct Loan Order](https://www.indexdata.org/indian-economic-development-direct-loan-order/)** — `2026-09-30` | `10 Pages`
@@ -1036,8 +1038,6 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-jus
 - `[`SOR-2002-148`]` **[Regulations Designating Persons and Categories of Persons — Other Than Travellers Destined for the United States — Who May Enter a Preclearance Area](https://www.indexdata.org/regulations-designating-persons-and-categories-of-persons-other-than-travellers-destined-for-the-united-states-who-may-enter-a-preclearance-area/)** — `2026-09-30` | `3 Pages`
 - `[`SOR-2002-147`]` **[Passenger Information Regulations (Preclearance Act)](https://www.indexdata.org/passenger-information-regulations-preclearance-act/)** — `2026-09-30` | `3 Pages`
 - `[`SOR-2002-146`]` **[Regulations Excluding Certain Things from the Definition of “Goods” under the Preclearance Act](https://www.indexdata.org/regulations-excluding-certain-things-from-the-definition-of-goods-under-the-preclearance-act/)** — `2026-09-30` | `3 Pages`
-- `[`SOR-2002-145`]` **[Manner of Disposal of Detained, Seized or Forfeited Goods Regulations (Preclearance Act)](https://www.indexdata.org/manner-of-disposal-of-detained-seized-or-forfeited-goods-regulations-preclearance-act/)** — `2026-09-30` | `3 Pages`
-- `[`SOR-2002-142`]` **[Canada Turkey Marketing Producers Levy Order](https://www.indexdata.org/canada-turkey-marketing-producers-levy-order/)** — `2026-09-30` | `3 Pages`
 
 ### [Transport Canada](https://www.indexdata.org/canada/transport-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/transport-canada/](https://www.indexdata.org/canada/transport-canada/) | [RSS Feed](https://www.indexdata.org/canada/transport-canada/feed/)
