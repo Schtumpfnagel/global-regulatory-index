@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,097` across `256` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,098` across `256` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-08 19:09 UTC`
+**Last Automated Sync:** `2026-12-08 20:07 UTC`
 
 ---
 
@@ -32,7 +32,7 @@
 - **[Foreign Assets Control Office](https://www.indexdata.org/united-states/foreign-assets-control-office/)** (`131` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/foreign-assets-control-office/) | [RSS Feed](https://www.indexdata.org/united-states/foreign-assets-control-office/feed/)
 - **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`128` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
 - **[Drug Enforcement Administration](https://www.indexdata.org/united-states/drug-enforcement-administration/)** (`124` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/drug-enforcement-administration/) | [RSS Feed](https://www.indexdata.org/united-states/drug-enforcement-administration/feed/)
-- **[Industry and Security Bureau](https://www.indexdata.org/united-states/industry-and-security-bureau/)** (`120` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/industry-and-security-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/industry-and-security-bureau/feed/)
+- **[Industry and Security Bureau](https://www.indexdata.org/united-states/industry-and-security-bureau/)** (`121` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/industry-and-security-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/industry-and-security-bureau/feed/)
 - **[Securities and Exchange Commission](https://www.indexdata.org/united-states/securities-and-exchange-commission/)** (`119` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/securities-and-exchange-commission/) | [RSS Feed](https://www.indexdata.org/united-states/securities-and-exchange-commission/feed/)
 - **[Veterans Affairs Department](https://www.indexdata.org/united-states/veterans-affairs-department/)** (`116` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/veterans-affairs-department/) | [RSS Feed](https://www.indexdata.org/united-states/veterans-affairs-department/feed/)
 - **[Personnel Management Office](https://www.indexdata.org/united-states/personnel-management-office/)** (`115` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/personnel-management-office/) | [RSS Feed](https://www.indexdata.org/united-states/personnel-management-office/feed/)
@@ -272,7 +272,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,097)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,098)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -1055,7 +1055,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-av
 - `[`US-DOT-ROSAP-58420`]` **[Field Evaluation of Whole Airliner Decontamination Technologies - Wide-Body Aircraft with Dual-Use Application for Railcars](https://www.indexdata.org/field-evaluation-of-whole-airliner-decontamination-technologies-wide-body-aircraft-with-dual-use-application-for-railcars/)** — `2026-10-29` | `20 Pages`
 - `[`US-DOT-ROSAP-58419`]` **[Field Evaluation of Whole Airliner Decontamination Technologies for Narrow-Body Aircraft](https://www.indexdata.org/field-evaluation-of-whole-airliner-decontamination-technologies-for-narrow-body-aircraft/)** — `2026-10-29` | `16 Pages`
 - `[`US-DOT-ROSAP-94166`]` **[Analysis of Kiosk-Based Remote Exams for Aeromedical Certification: Proof of Concept and Preliminary Diagnostic Performance Studies](https://www.indexdata.org/analysis-of-kiosk-based-remote-exams-for-aeromedical-certification-proof-of-concept-and-preliminary-diagnostic-performance-studies/)** — `2026-10-26` | `49 Pages`
-- `[`US-DOT-ROSAP-94160`]` **[ATC Data Link Testbed External Interface Definitions](https://www.indexdata.org/atc-data-link-testbed-external-interface-definitions/)** — `2026-10-26` | `67 Pages`
 
 ### [National Aeronautics and Space Administration (NASA)](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/) | [RSS Feed](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/feed/)
@@ -1658,6 +1657,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/food-and-d
 ### [Industry and Security Bureau](https://www.indexdata.org/united-states/industry-and-security-bureau/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/industry-and-security-bureau/](https://www.indexdata.org/united-states/industry-and-security-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/industry-and-security-bureau/feed/)
 
+- `[`US-FRPI-2026-25027`]` **[Syria's Country Group Status under the Export Administration Regulations](https://www.indexdata.org/syrias-country-group-status-under-the-export-administration-regulations/)** — `2026-12-08` | `50 Pages`
 - `[`US-FRPI-2026-24863`]` **[Procedures to Apply for Company-Specific Onshoring Agreements to Obtain Tariff Adjustments for Polysilicon and Polysilicon Derivatives under Proclamation 11052](https://www.indexdata.org/procedures-to-apply-for-company-specific-onshoring-agreements-to-obtain-tariff-adjustments-for-polysilicon-and-polysilicon-derivatives-under-proclamation-11052/)** — `2026-12-04` | `9 Pages`
 - `[`US-FRPI-2026-24712`]` **[Clarifications to the Harmonized Tariff Schedule of the United States for Duties Imposed by Presidential Proclamation 11052](https://www.indexdata.org/clarifications-to-the-harmonized-tariff-schedule-of-the-united-states-for-duties-imposed-by-presidential-proclamation-11052/)** — `2026-12-02` | `10 Pages`
 - `[`US-FR-2026-24367`]` **[Notice of Final Determination: Case No. ICTS-2025-006, RETN US LLC](https://www.indexdata.org/notice-of-final-determination-case-no-icts-2025-006-retn-us-llc/)** — `2026-12-01` | `2 Pages`

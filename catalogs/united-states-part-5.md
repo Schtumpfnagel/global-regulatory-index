@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,097` across `256` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,098` across `256` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | **[Part 5 (Current)]** | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-08 19:09 UTC`
+**Last Automated Sync:** `2026-12-08 20:07 UTC`
 
 ---
 
@@ -32,7 +32,7 @@
 - **[Foreign Assets Control Office](https://www.indexdata.org/united-states/foreign-assets-control-office/)** (`131` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/foreign-assets-control-office/) | [RSS Feed](https://www.indexdata.org/united-states/foreign-assets-control-office/feed/)
 - **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`128` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
 - **[Drug Enforcement Administration](https://www.indexdata.org/united-states/drug-enforcement-administration/)** (`124` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/drug-enforcement-administration/) | [RSS Feed](https://www.indexdata.org/united-states/drug-enforcement-administration/feed/)
-- **[Industry and Security Bureau](https://www.indexdata.org/united-states/industry-and-security-bureau/)** (`120` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/industry-and-security-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/industry-and-security-bureau/feed/)
+- **[Industry and Security Bureau](https://www.indexdata.org/united-states/industry-and-security-bureau/)** (`121` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/industry-and-security-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/industry-and-security-bureau/feed/)
 - **[Securities and Exchange Commission](https://www.indexdata.org/united-states/securities-and-exchange-commission/)** (`119` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/securities-and-exchange-commission/) | [RSS Feed](https://www.indexdata.org/united-states/securities-and-exchange-commission/feed/)
 - **[Veterans Affairs Department](https://www.indexdata.org/united-states/veterans-affairs-department/)** (`116` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/veterans-affairs-department/) | [RSS Feed](https://www.indexdata.org/united-states/veterans-affairs-department/feed/)
 - **[Personnel Management Office](https://www.indexdata.org/united-states/personnel-management-office/)** (`115` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/personnel-management-office/) | [RSS Feed](https://www.indexdata.org/united-states/personnel-management-office/feed/)
@@ -272,7 +272,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 6,001–7,500 of 16,097)
+## Indexed Statutory & Regulatory Dossiers (Records 6,001–7,500 of 16,098)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
@@ -1467,6 +1467,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/energy-dep
 ### [Drug Enforcement Administration](https://www.indexdata.org/united-states/drug-enforcement-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/drug-enforcement-administration/](https://www.indexdata.org/united-states/drug-enforcement-administration/) | [RSS Feed](https://www.indexdata.org/united-states/drug-enforcement-administration/feed/)
 
+- `[`2025-19349`]` **[Specific Listing for 1-boc-4-piperidone, a Currently Controlled List I Chemical](https://www.indexdata.org/specific-listing-for-1-boc-4-piperidone-a-currently-controlled-list-i-chemical/)** — `2025-10-02` | `4 Pages`
 - `[`2025-19348`]` **[Schedules of Controlled Substances: Placement of MDMB-4en-PINACA in Schedule I](https://www.indexdata.org/schedules-of-controlled-substances-placement-of-mdmb-4en-pinaca-in-schedule-i-2/)** — `2025-10-02` | `7 Pages`
 - `[`2025-19325`]` **[Controlled Substances Ordering System (CSOS) Modernization](https://www.indexdata.org/controlled-substances-ordering-system-csos-modernization/)** — `2025-10-02` | `16 Pages`
 - `[`2025-19292`]` **[Requiring Online Submission of Applications for and Renewals of DEA Registration: Technical Correction](https://www.indexdata.org/requiring-online-submission-of-applications-for-and-renewals-of-dea-registration-technical-correction/)** — `2025-10-02` | `3 Pages`
@@ -1596,21 +1597,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/foreign-as
 - `[`2025-12760`]` **[Publication of Global Terrorism Sanctions Regulations and Foreign Terrorist Organizations Sanctions Regulations Web General Licenses 22A, 23A, 24A, 25A, 26A, and 28A](https://www.indexdata.org/publication-of-global-terrorism-sanctions-regulations-and-foreign-terrorist-organizations-sanctions-regulations-web-general-licenses-22a-23a-24a-25a-26a-and-28a/)** — `2025-07-09` | `4 Pages`
 - `[`2025-12036`]` **[International Criminal Court-Related Sanctions Regulations](https://www.indexdata.org/international-criminal-court-related-sanctions-regulations/)** — `2025-07-01` | `10 Pages`
 
-### [National Highway Traffic Safety Administration](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/national-highway-traffic-safety-administration/](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration/feed/)
-
-- `[`2025-18182`]` **[Uniform Procedures for State Highway Safety Grant Programs](https://www.indexdata.org/uniform-procedures-for-state-highway-safety-grant-programs-2/)** — `2025-09-19` | `6 Pages`
-- `[`2025-13244`]` **[Technical Amendment to the Uniform Procedures for State Highway Safety Grant Programs](https://www.indexdata.org/technical-amendment-to-the-uniform-procedures-for-state-highway-safety-grant-programs/)** — `2025-07-15` | `4 Pages`
-- `[`2025-12363`]` **[Recission of NHTSA's 1975 Procedures for Considering Environmental Impacts](https://www.indexdata.org/recission-of-nhtsas-1975-procedures-for-considering-environmental-impacts/)** — `2025-07-03` | `5 Pages`
-- `[`2025-12311`]` **[Federal Motor Vehicle Safety Standard No. 213a; Child Restraint Systems-Side Impact Protection; Federal Motor Vehicle Safety Standard No. 213; Child Restraint Systems, Federal Motor Vehicle Safety Standard No. 213b; Child Restraint Systems](https://www.indexdata.org/federal-motor-vehicle-safety-standard-no-213a-child-restraint-systems-side-impact-protection-federal-motor-vehicle-safety-standard-no-213-child-restraint-systems-federal-motor-vehicle-safety-sta-2/)** — `2025-07-02` | `2 Pages`
-- `[`2025-10586`]` **[Resetting the Corporate Average Fuel Economy Program](https://www.indexdata.org/resetting-the-corporate-average-fuel-economy-program/)** — `2025-06-11` | `10 Pages`
-- `[`2025-09752`]` **[Removing Obsolete Procedures From the Consumer Assistance to Recycle and Save Act of 2009](https://www.indexdata.org/removing-obsolete-procedures-from-the-consumer-assistance-to-recycle-and-save-act-of-2009-2/)** — `2025-05-30` | `4 Pages`
-- `[`2025-09751`]` **[Removing Obsolete Directives From Phase-In Reporting Requirements](https://www.indexdata.org/removing-obsolete-directives-from-phase-in-reporting-requirements-2/)** — `2025-05-30` | `5 Pages`
-- `[`2025-09750`]` **[Federal Motor Vehicle Safety Standard No. 213a; Child Restraint Systems-Side Impact Protection; Federal Motor Vehicle Safety Standard No. 213; Child Restraint Systems, Federal Motor Vehicle Safety Standard No. 213b; Child Restraint Systems](https://www.indexdata.org/federal-motor-vehicle-safety-standard-no-213a-child-restraint-systems-side-impact-protection-federal-motor-vehicle-safety-standard-no-213-child-restraint-systems-federal-motor-vehicle-safety-sta-3/)** — `2025-05-30` | `10 Pages`
-- `[`2025-09749`]` **[Federal Motor Vehicle Safety Standards No. 304, Compressed Natural Gas Fuel Container Integrity](https://www.indexdata.org/federal-motor-vehicle-safety-standards-no-304-compressed-natural-gas-fuel-container-integrity-2/)** — `2025-05-30` | `4 Pages`
-- `[`2025-09748`]` **[Federal Motor Vehicle Safety Standards No. 303, Fuel System Integrity of Compressed Natural Gas Vehicles](https://www.indexdata.org/federal-motor-vehicle-safety-standards-no-303-fuel-system-integrity-of-compressed-natural-gas-vehicles-2/)** — `2025-05-30` | `5 Pages`
-- `[`2025-09747`]` **[Federal Motor Vehicle Safety Standards No. 301, Fuel System Integrity](https://www.indexdata.org/federal-motor-vehicle-safety-standards-no-301-fuel-system-integrity-2/)** — `2025-05-30` | `4 Pages`
-
 ### [Surface Mining Reclamation and Enforcement Office](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/) | [RSS Feed](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/feed/)
 
@@ -1639,6 +1625,20 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/consumer-f
 - `[`2025-11248`]` **[Consumer Financial Civil Penalty Fund Rule Amendment](https://www.indexdata.org/consumer-financial-civil-penalty-fund-rule-amendment/)** — `2025-06-18` | `3 Pages`
 - `[`2025-11244`]` **[Small Business Lending Under the Equal Credit Opportunity Act (Regulation B); Extension of Compliance Dates](https://www.indexdata.org/small-business-lending-under-the-equal-credit-opportunity-act-regulation-b-extension-of-compliance-dates-2/)** — `2025-06-18` | `10 Pages`
 - `[`2025-11241`]` **[Procedure Relating to Rulemaking; Rescission](https://www.indexdata.org/procedure-relating-to-rulemaking-rescission/)** — `2025-06-18` | `2 Pages`
+
+### [National Highway Traffic Safety Administration](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/national-highway-traffic-safety-administration/](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration/feed/)
+
+- `[`2025-18182`]` **[Uniform Procedures for State Highway Safety Grant Programs](https://www.indexdata.org/uniform-procedures-for-state-highway-safety-grant-programs-2/)** — `2025-09-19` | `6 Pages`
+- `[`2025-13244`]` **[Technical Amendment to the Uniform Procedures for State Highway Safety Grant Programs](https://www.indexdata.org/technical-amendment-to-the-uniform-procedures-for-state-highway-safety-grant-programs/)** — `2025-07-15` | `4 Pages`
+- `[`2025-12363`]` **[Recission of NHTSA's 1975 Procedures for Considering Environmental Impacts](https://www.indexdata.org/recission-of-nhtsas-1975-procedures-for-considering-environmental-impacts/)** — `2025-07-03` | `5 Pages`
+- `[`2025-12311`]` **[Federal Motor Vehicle Safety Standard No. 213a; Child Restraint Systems-Side Impact Protection; Federal Motor Vehicle Safety Standard No. 213; Child Restraint Systems, Federal Motor Vehicle Safety Standard No. 213b; Child Restraint Systems](https://www.indexdata.org/federal-motor-vehicle-safety-standard-no-213a-child-restraint-systems-side-impact-protection-federal-motor-vehicle-safety-standard-no-213-child-restraint-systems-federal-motor-vehicle-safety-sta-2/)** — `2025-07-02` | `2 Pages`
+- `[`2025-10586`]` **[Resetting the Corporate Average Fuel Economy Program](https://www.indexdata.org/resetting-the-corporate-average-fuel-economy-program/)** — `2025-06-11` | `10 Pages`
+- `[`2025-09752`]` **[Removing Obsolete Procedures From the Consumer Assistance to Recycle and Save Act of 2009](https://www.indexdata.org/removing-obsolete-procedures-from-the-consumer-assistance-to-recycle-and-save-act-of-2009-2/)** — `2025-05-30` | `4 Pages`
+- `[`2025-09751`]` **[Removing Obsolete Directives From Phase-In Reporting Requirements](https://www.indexdata.org/removing-obsolete-directives-from-phase-in-reporting-requirements-2/)** — `2025-05-30` | `5 Pages`
+- `[`2025-09750`]` **[Federal Motor Vehicle Safety Standard No. 213a; Child Restraint Systems-Side Impact Protection; Federal Motor Vehicle Safety Standard No. 213; Child Restraint Systems, Federal Motor Vehicle Safety Standard No. 213b; Child Restraint Systems](https://www.indexdata.org/federal-motor-vehicle-safety-standard-no-213a-child-restraint-systems-side-impact-protection-federal-motor-vehicle-safety-standard-no-213-child-restraint-systems-federal-motor-vehicle-safety-sta-3/)** — `2025-05-30` | `10 Pages`
+- `[`2025-09749`]` **[Federal Motor Vehicle Safety Standards No. 304, Compressed Natural Gas Fuel Container Integrity](https://www.indexdata.org/federal-motor-vehicle-safety-standards-no-304-compressed-natural-gas-fuel-container-integrity-2/)** — `2025-05-30` | `4 Pages`
+- `[`2025-09748`]` **[Federal Motor Vehicle Safety Standards No. 303, Fuel System Integrity of Compressed Natural Gas Vehicles](https://www.indexdata.org/federal-motor-vehicle-safety-standards-no-303-fuel-system-integrity-of-compressed-natural-gas-vehicles-2/)** — `2025-05-30` | `5 Pages`
 
 ### [Personnel Management Office](https://www.indexdata.org/united-states/personnel-management-office/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/personnel-management-office/](https://www.indexdata.org/united-states/personnel-management-office/) | [RSS Feed](https://www.indexdata.org/united-states/personnel-management-office/feed/)
