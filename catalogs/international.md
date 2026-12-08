@@ -4,15 +4,15 @@
 **Canonical Jurisdiction Archive Hub:** [https://www.indexdata.org/international/](https://www.indexdata.org/international/)  
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/international/feed/](https://www.indexdata.org/international/feed/)  
 **Governing Open-Government Framework:** *WB OA Policy / CC BY 3.0 IGO & CC BY 4.0*  
-**Total Indexed Dossiers in International:** `1,577` across `29` issuing authorities  
+**Total Indexed Dossiers in International:** `1,578` across `29` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](international-part-2.md)  
-**Last Automated Sync:** `2026-12-08 05:10 UTC`
+**Last Automated Sync:** `2026-12-08 06:04 UTC`
 
 ---
 
 ## Issuing Authorities in International (29 Authorities)
 
-- **[European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)** (`312` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/) | [Wikidata `Q1377617`](https://www.wikidata.org/wiki/Q1377617)
+- **[European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)** (`313` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/) | [Wikidata `Q1377617`](https://www.wikidata.org/wiki/Q1377617)
 - **[World Bank](https://www.indexdata.org/international/world-bank/)** (`260` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/) | [Wikidata `Q7164`](https://www.wikidata.org/wiki/Q7164)
 - **[Food and Agriculture Organization (FAO)](https://www.indexdata.org/international/food-and-agriculture-organization-fao/)** (`258` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao/feed/) | [Wikidata `Q82151`](https://www.wikidata.org/wiki/Q82151)
 - **[European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)** (`148` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/) | [Wikidata `Q899683`](https://www.wikidata.org/wiki/Q899683)
@@ -44,11 +44,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 1,577)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 1,578)
 
 ### [European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-securities-and-markets-authority-esma/](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/)
 
+- `[`ESMA-PRIII-49029358`]` **[ESMA Prospectus Register: TREASURY CORPORATION OF VICTORIA - 549300ZJM7BQW1P9UV75 — Standalone prospectus &#91;ISIN XS3576804176 &#124; Ref. C-033482 &#124; Luxembourg&#93;](https://www.indexdata.org/esma-prospectus-register-treasury-corporation-of-victoria-549300zjm7bqw1p9uv75-standalone-prospectus-isin-xs3576804176-ref-c-033482-luxembourg/)** — `2026-12-07` | `66 Pages`
 - `[`ESMA-PRIII-48994658`]` **[ESMA Prospectus Register: Opal Financial Products Public Limited Company - 549300DZYOCXYFDKE004 — Base prospectus without Final terms &#91;Ref. DOC01045128 &#124; Ireland&#93;](https://www.indexdata.org/esma-prospectus-register-opal-financial-products-public-limited-company-549300dzyocxyfdke004-base-prospectus-without-final-terms-ref-doc01045128-ireland/)** — `2026-12-04` | `141 Pages`
 - `[`ESMA-PRIII-48994656`]` **[ESMA Prospectus Register: Profile Finance Public Limited Company - 549300EZPH14E3LH3L42 — Base prospectus without Final terms &#91;Ref. DOC01045137 &#124; Ireland&#93;](https://www.indexdata.org/esma-prospectus-register-profile-finance-public-limited-company-549300ezph14e3lh3l42-base-prospectus-without-final-terms-ref-doc01045137-ireland/)** — `2026-12-04` | `141 Pages`
 - `[`ESMA-PRIII-48994651`]` **[ESMA Prospectus Register: Recolte Securities Public Limited Company - 5493006RX0VRWR2WSV40 — Base prospectus without Final terms &#91;Ref. DOC01045146 &#124; Ireland&#93;](https://www.indexdata.org/esma-prospectus-register-recolte-securities-public-limited-company-5493006rx0vrwr2wsv40-base-prospectus-without-final-terms-ref-doc01045146-ireland/)** — `2026-12-04` | `141 Pages`
@@ -877,7 +878,6 @@ Canonical Authority Archive: [https://www.indexdata.org/international/world-bank
 - `[`WB-OKR-10986-40216`]` **[Missing SDG Gender Indicators](https://www.indexdata.org/missing-sdg-gender-indicators/)** — `2023-08-15` | `37 Pages`
 - `[`WB-OA-W4313212429`]` **[Did the 2018 Trade War Improve Job Opportunities for US Workers?](https://www.indexdata.org/did-the-2018-trade-war-improve-job-opportunities-for-us-workers/)** — `2022-12-01` | `48 Pages`
 - `[`WB-OA-W4313213574`]` **[Pollution and Labor Productivity: Evidence from Chilean Cities](https://www.indexdata.org/pollution-and-labor-productivity-evidence-from-chilean-cities/)** — `2022-11-01` | `24 Pages`
-- `[`WB-OA-W4309378320`]` **[A Model of Amazon Deforestation, Trade and Labor Market Dynamics](https://www.indexdata.org/a-model-of-amazon-deforestation-trade-and-labor-market-dynamics/)** — `2022-11-01` | `29 Pages`
 
 ### [European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/feed/)

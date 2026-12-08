@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,047` across `254` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,051` across `254` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | **[Part 5 (Current)]** | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-08 05:10 UTC`
+**Last Automated Sync:** `2026-12-08 06:04 UTC`
 
 ---
 
@@ -18,7 +18,7 @@
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,192` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`918` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`535` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`436` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`439` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`313` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
 - **[Energy Department](https://www.indexdata.org/united-states/energy-department/)** (`261` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/energy-department/) | [RSS Feed](https://www.indexdata.org/united-states/energy-department/feed/)
@@ -32,8 +32,8 @@
 - **[Foreign Assets Control Office](https://www.indexdata.org/united-states/foreign-assets-control-office/)** (`131` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/foreign-assets-control-office/) | [RSS Feed](https://www.indexdata.org/united-states/foreign-assets-control-office/feed/)
 - **[Drug Enforcement Administration](https://www.indexdata.org/united-states/drug-enforcement-administration/)** (`124` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/drug-enforcement-administration/) | [RSS Feed](https://www.indexdata.org/united-states/drug-enforcement-administration/feed/)
 - **[Industry and Security Bureau](https://www.indexdata.org/united-states/industry-and-security-bureau/)** (`120` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/industry-and-security-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/industry-and-security-bureau/feed/)
+- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`120` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
 - **[Securities and Exchange Commission](https://www.indexdata.org/united-states/securities-and-exchange-commission/)** (`119` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/securities-and-exchange-commission/) | [RSS Feed](https://www.indexdata.org/united-states/securities-and-exchange-commission/feed/)
-- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`119` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
 - **[Veterans Affairs Department](https://www.indexdata.org/united-states/veterans-affairs-department/)** (`116` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/veterans-affairs-department/) | [RSS Feed](https://www.indexdata.org/united-states/veterans-affairs-department/feed/)
 - **[National Highway Traffic Safety Administration](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration/)** (`114` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration/feed/)
 - **[Personnel Management Office](https://www.indexdata.org/united-states/personnel-management-office/)** (`114` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/personnel-management-office/) | [RSS Feed](https://www.indexdata.org/united-states/personnel-management-office/feed/)
@@ -270,11 +270,14 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 6,001–7,500 of 16,047)
+## Indexed Statutory & Regulatory Dossiers (Records 6,001–7,500 of 16,051)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
 
+- `[`2025-19083`]` **[Airworthiness Directives; Airbus Helicopters](https://www.indexdata.org/airworthiness-directives-airbus-helicopters-88/)** — `2025-09-30` | `4 Pages`
+- `[`2025-19082`]` **[Airworthiness Directives; Leonardo S.p.A. Helicopters](https://www.indexdata.org/airworthiness-directives-leonardo-s-p-a-helicopters-25/)** — `2025-09-30` | `4 Pages`
+- `[`2025-19079`]` **[Airworthiness Directives; Airbus Helicopters](https://www.indexdata.org/airworthiness-directives-airbus-helicopters-89/)** — `2025-09-30` | `3 Pages`
 - `[`2025-19055`]` **[Airworthiness Directives; The Boeing Company Airplanes](https://www.indexdata.org/airworthiness-directives-the-boeing-company-airplanes-98/)** — `2025-09-30` | `3 Pages`
 - `[`2025-18989`]` **[Modification of Class E Airspace; Battle Mountain Airport, Battle Mountain, NV](https://www.indexdata.org/modification-of-class-e-airspace-battle-mountain-airport-battle-mountain-nv/)** — `2025-09-30` | `2 Pages`
 - `[`2025-18873`]` **[Normalizing Unmanned Aircraft Systems Beyond Visual Line of Sight Operations; Denial of Extension of Comment Period](https://www.indexdata.org/normalizing-unmanned-aircraft-systems-beyond-visual-line-of-sight-operations-denial-of-extension-of-comment-period/)** — `2025-09-29` | `2 Pages`
@@ -801,7 +804,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/environmen
 - `[`2025-09999`]` **[Determination of Attainment by the Attainment Date; California; Mariposa County; 2015 8-Hour Ozone National Ambient Air Quality Standards](https://www.indexdata.org/determination-of-attainment-by-the-attainment-date-california-mariposa-county-2015-8-hour-ozone-national-ambient-air-quality-standards-2/)** — `2025-06-03` | `5 Pages`
 - `[`2025-09997`]` **[Clean Data Determination and Approval of Base Year Emissions Inventory; California; Los Angeles-South Coast Air Basin; 189(d) Plan for the 2006 24-Hour PM2.5 NAAQS](https://www.indexdata.org/clean-data-determination-and-approval-of-base-year-emissions-inventory-california-los-angeles-south-coast-air-basin-189d-plan-for-the-2006-24-hour-pm2-5-naaqs/)** — `2025-06-03` | `3 Pages`
 - `[`2025-09996`]` **[Air Plan Approval; New Jersey; Memorandum of Agreement To Address NOX SIP Call Requirements](https://www.indexdata.org/air-plan-approval-new-jersey-memorandum-of-agreement-to-address-nox-sip-call-requirements-2/)** — `2025-06-03` | `5 Pages`
-- `[`2025-09679`]` **[Florylpicoxamid; Pesticide Tolerances](https://www.indexdata.org/florylpicoxamid-pesticide-tolerances/)** — `2025-05-29` | `8 Pages`
 
 ### [Coast Guard](https://www.indexdata.org/united-states/coast-guard/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guard/](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
@@ -918,8 +920,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guar
 - `[`2025-10124`]` **[Safety Zone; La Pointe Fireworks, La Pointe, WI](https://www.indexdata.org/safety-zone-la-pointe-fireworks-la-pointe-wi/)** — `2025-06-04` | `2 Pages`
 - `[`2025-09928`]` **[Safety Zone; Gulf of America, Pass A Loutre State Wildlife Management Area](https://www.indexdata.org/safety-zone-gulf-of-america-pass-a-loutre-state-wildlife-management-area/)** — `2025-06-02` | `3 Pages`
 - `[`2025-09878`]` **[Safety Zone; City of Duluth Fourth Fest, Duluth, MN](https://www.indexdata.org/safety-zone-city-of-duluth-fourth-fest-duluth-mn/)** — `2025-06-02` | `2 Pages`
-- `[`2025-09677`]` **[Safety Zone; USS Lexington, Corpus Christi, TX](https://www.indexdata.org/safety-zone-uss-lexington-corpus-christi-tx/)** — `2025-05-29` | `2 Pages`
-- `[`2025-09663`]` **[Safety Zone; Ohio River MM 469.5-470.5 and Licking River MM 0.0 to 0.3, Cincinnati, OH](https://www.indexdata.org/safety-zone-ohio-river-mm-469-5-470-5-and-licking-river-mm-0-0-to-0-3-cincinnati-oh/)** — `2025-05-29` | `3 Pages`
 
 ### [National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
@@ -1218,7 +1218,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/food-and-d
 - `[`2025-09883`]` **[Medical Devices; Immunology and Microbiology Devices; Classification of the Device To Detect Bacterial Protease Activity in Chronic Wound Fluid](https://www.indexdata.org/medical-devices-immunology-and-microbiology-devices-classification-of-the-device-to-detect-bacterial-protease-activity-in-chronic-wound-fluid/)** — `2025-06-02` | `3 Pages`
 - `[`2025-09837`]` **[Medical Devices; Radiology Devices; Classification of the Radiological Acquisition and/or Optimization Guidance System](https://www.indexdata.org/medical-devices-radiology-devices-classification-of-the-radiological-acquisition-and-or-optimization-guidance-system/)** — `2025-06-02` | `3 Pages`
 - `[`2025-09776`]` **[Medical Devices; Clinical Chemistry and Clinical Toxicology Devices; Classification of the Anti-Mullerian Hormone Test System](https://www.indexdata.org/medical-devices-clinical-chemistry-and-clinical-toxicology-devices-classification-of-the-anti-mullerian-hormone-test-system/)** — `2025-05-30` | `3 Pages`
-- `[`2025-09653`]` **[Establishing Sanitation Programs for Low-Moisture Ready-to-Eat Human Foods and Taking Corrective Actions Following a Pathogen Contamination Event: Draft Guidance for Industry; Reopening of Comment Period](https://www.indexdata.org/establishing-sanitation-programs-for-low-moisture-ready-to-eat-human-foods-and-taking-corrective-actions-following-a-pathogen-contamination-event-draft-guidance-for-industry-reopening-of-comment-per/)** — `2025-05-29` | `2 Pages`
 
 ### [Occupational Safety and Health Administration](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/occupational-safety-and-health-administration/](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/) | [RSS Feed](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/feed/)
@@ -2050,6 +2049,12 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/labor-mana
 - `[`2025-12273`]` **[Filing Thresholds for Forms LM-2, LM-3, and LM-4 Labor Organization Annual Reports](https://www.indexdata.org/filing-thresholds-for-forms-lm-2-lm-3-and-lm-4-labor-organization-annual-reports/)** — `2025-07-01` | `5 Pages`
 - `[`2025-11849`]` **[Minor Child Definition for Form LM-30 Labor Organization Officer and Employee Report](https://www.indexdata.org/minor-child-definition-for-form-lm-30-labor-organization-officer-and-employee-report-2/)** — `2025-07-01` | `3 Pages`
 
+### [National Indian Gaming Commission](https://www.indexdata.org/united-states/national-indian-gaming-commission/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/national-indian-gaming-commission/](https://www.indexdata.org/united-states/national-indian-gaming-commission/) | [RSS Feed](https://www.indexdata.org/united-states/national-indian-gaming-commission/feed/)
+
+- `[`2025-19063`]` **[Submission of Gaming Ordinance or Resolution](https://www.indexdata.org/submission-of-gaming-ordinance-or-resolution/)** — `2025-09-30` | `3 Pages`
+- `[`2025-18911`]` **[Facility License Notifications](https://www.indexdata.org/facility-license-notifications/)** — `2025-09-29` | `2 Pages`
+
 ### [Rural Housing Service](https://www.indexdata.org/united-states/rural-housing-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/rural-housing-service/](https://www.indexdata.org/united-states/rural-housing-service/) | [RSS Feed](https://www.indexdata.org/united-states/rural-housing-service/feed/)
 
@@ -2140,11 +2145,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/joint-boar
 Canonical Authority Archive: [https://www.indexdata.org/united-states/merit-systems-protection-board/](https://www.indexdata.org/united-states/merit-systems-protection-board/) | [RSS Feed](https://www.indexdata.org/united-states/merit-systems-protection-board/feed/)
 
 - `[`2025-13707`]` **[Civil Monetary Penalty Inflation Adjustment](https://www.indexdata.org/civil-monetary-penalty-inflation-adjustment-2/)** — `2025-07-22` | `2 Pages`
-
-### [National Indian Gaming Commission](https://www.indexdata.org/united-states/national-indian-gaming-commission/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/national-indian-gaming-commission/](https://www.indexdata.org/united-states/national-indian-gaming-commission/) | [RSS Feed](https://www.indexdata.org/united-states/national-indian-gaming-commission/feed/)
-
-- `[`2025-18911`]` **[Facility License Notifications](https://www.indexdata.org/facility-license-notifications/)** — `2025-09-29` | `2 Pages`
 
 ### [National Park Service](https://www.indexdata.org/united-states/national-park-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-park-service/](https://www.indexdata.org/united-states/national-park-service/) | [RSS Feed](https://www.indexdata.org/united-states/national-park-service/feed/)
