@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,068` across `256` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,070` across `256` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | **[Part 4 (Current)]** | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-08 09:58 UTC`
+**Last Automated Sync:** `2026-12-08 11:00 UTC`
 
 ---
 
@@ -30,8 +30,8 @@
 - **[Pipeline and Hazardous Materials Safety Administration](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/)** (`164` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/) | [RSS Feed](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/feed/)
 - **[Education Department](https://www.indexdata.org/united-states/education-department/)** (`134` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/education-department/) | [RSS Feed](https://www.indexdata.org/united-states/education-department/feed/)
 - **[Foreign Assets Control Office](https://www.indexdata.org/united-states/foreign-assets-control-office/)** (`131` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/foreign-assets-control-office/) | [RSS Feed](https://www.indexdata.org/united-states/foreign-assets-control-office/feed/)
+- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`125` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
 - **[Drug Enforcement Administration](https://www.indexdata.org/united-states/drug-enforcement-administration/)** (`124` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/drug-enforcement-administration/) | [RSS Feed](https://www.indexdata.org/united-states/drug-enforcement-administration/feed/)
-- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`123` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
 - **[Industry and Security Bureau](https://www.indexdata.org/united-states/industry-and-security-bureau/)** (`120` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/industry-and-security-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/industry-and-security-bureau/feed/)
 - **[Securities and Exchange Commission](https://www.indexdata.org/united-states/securities-and-exchange-commission/)** (`119` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/securities-and-exchange-commission/) | [RSS Feed](https://www.indexdata.org/united-states/securities-and-exchange-commission/feed/)
 - **[Veterans Affairs Department](https://www.indexdata.org/united-states/veterans-affairs-department/)** (`116` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/veterans-affairs-department/) | [RSS Feed](https://www.indexdata.org/united-states/veterans-affairs-department/feed/)
@@ -272,7 +272,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 4,501–6,000 of 16,068)
+## Indexed Statutory & Regulatory Dossiers (Records 4,501–6,000 of 16,070)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
@@ -657,6 +657,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-av
 ### [Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/environmental-protection-agency/](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
 
+- `[`2026-05261`]` **[National Emission Standards for Hazardous Air Pollutants: Polyether Polyols Production Industry Review](https://www.indexdata.org/national-emission-standards-for-hazardous-air-pollutants-polyether-polyols-production-industry-review/)** — `2026-03-18` | `80 Pages`
 - `[`2026-05167`]` **[National Emission Standards for Hazardous Air Pollutants: Ethylene Oxide Emissions Standards for Sterilization Facilities Residual Risk and Technology Review Reconsideration](https://www.indexdata.org/national-emission-standards-for-hazardous-air-pollutants-ethylene-oxide-emissions-standards-for-sterilization-facilities-residual-risk-and-technology-review-reconsideration/)** — `2026-03-17` | `37 Pages`
 - `[`2026-04991`]` **[Air Plan Approval; Connecticut; Revision to the State Implementation Plan for Inclusion of Consent Order No. 8383-Algonquin Gas Transmission, LLC and Negative Declaration for Rubber Tire Manufacturing Sources](https://www.indexdata.org/air-plan-approval-connecticut-revision-to-the-state-implementation-plan-for-inclusion-of-consent-order-no-8383-algonquin-gas-transmission-llc-and-negative-declaration-for-rubber-tire-manufacturing/)** — `2026-03-13` | `6 Pages`
 - `[`2026-04904`]` **[National Priorities List](https://www.indexdata.org/national-priorities-list/)** — `2026-03-13` | `5 Pages`
@@ -888,11 +889,11 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/environmen
 - `[`2025-19269`]` **[Effluent Limitations Guidelines and Standards for the Steam Electric Power Generating Point Source Category-Initial Notification Date Extension](https://www.indexdata.org/effluent-limitations-guidelines-and-standards-for-the-steam-electric-power-generating-point-source-category-initial-notification-date-extension/)** — `2025-10-02` | `3 Pages`
 - `[`2025-19268`]` **[Effluent Limitations Guidelines and Standards for the Steam Electric Power Generating Point Source Category-Deadline Extensions](https://www.indexdata.org/effluent-limitations-guidelines-and-standards-for-the-steam-electric-power-generating-point-source-category-deadline-extensions-2/)** — `2025-10-02` | `21 Pages`
 - `[`2025-19238`]` **[Approval and Promulgation of Air Quality Implementation Plans; West Virginia; Revisions to Regulation for Control of Ozone Season Nitrogen Oxide Emissions](https://www.indexdata.org/approval-and-promulgation-of-air-quality-implementation-plans-west-virginia-revisions-to-regulation-for-control-of-ozone-season-nitrogen-oxide-emissions/)** — `2025-10-02` | `4 Pages`
-- `[`2025-19228`]` **[Air Plan Approval; GA; Removal of Emissions Statements Requirement and Updates To Permit by Rule](https://www.indexdata.org/air-plan-approval-ga-removal-of-emissions-statements-requirement-and-updates-to-permit-by-rule/)** — `2025-10-02` | `3 Pages`
 
 ### [National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
 
+- `[`2026-05263`]` **[Takes of Marine Mammals Incidental to Specified Activities; Taking Marine Mammals Incidental to Texas Parks and Wildlife Department Fisheries Research](https://www.indexdata.org/takes-of-marine-mammals-incidental-to-specified-activities-taking-marine-mammals-incidental-to-texas-parks-and-wildlife-department-fisheries-research-2/)** — `2026-03-18` | `18 Pages`
 - `[`2026-05252`]` **[Fisheries Off West Coast States; Coastal Pelagic Species Fisheries; Biennial Specifications; 2025-2026 and 2026-2027 Specifications for Pacific Mackerel](https://www.indexdata.org/fisheries-off-west-coast-states-coastal-pelagic-species-fisheries-biennial-specifications-2025-2026-and-2026-2027-specifications-for-pacific-mackerel/)** — `2026-03-18` | `2 Pages`
 - `[`2026-05251`]` **[Fisheries of the Caribbean, Gulf of America, and South Atlantic; Fishery Management Plans of St. Croix and St. Thomas and St. John; Queen Triggerfish Management Measures](https://www.indexdata.org/fisheries-of-the-caribbean-gulf-of-america-and-south-atlantic-fishery-management-plans-of-st-croix-and-st-thomas-and-st-john-queen-triggerfish-management-measures/)** — `2026-03-18` | `4 Pages`
 - `[`2026-05250`]` **[Magnuson-Stevens Fishery Conservation and Management Act Provisions; Fisheries of the Northeastern United States; Northeast Multispecies Fishery; Amendment 25 (Revised)](https://www.indexdata.org/magnuson-stevens-fishery-conservation-and-management-act-provisions-fisheries-of-the-northeastern-united-states-northeast-multispecies-fishery-amendment-25-revised-2/)** — `2026-03-18` | `15 Pages`
@@ -1365,7 +1366,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-mo
 - `[`2026-00269`]` **[Transportation of Fuel for Agricultural Aircraft Operations](https://www.indexdata.org/transportation-of-fuel-for-agricultural-aircraft-operations/)** — `2026-01-09` | `11 Pages`
 - `[`2026-00268`]` **[Clarification to the Applicability of Emergency Exemptions; Response to Petitions for Reconsideration](https://www.indexdata.org/clarification-to-the-applicability-of-emergency-exemptions-response-to-petitions-for-reconsideration-2/)** — `2026-01-09` | `6 Pages`
 - `[`2025-20282`]` **[Incorporation by Reference; North American Standard Out-of-Service Criteria; Hazardous Materials Safety Permits (2025)](https://www.indexdata.org/incorporation-by-reference-north-american-standard-out-of-service-criteria-hazardous-materials-safety-permits-2025/)** — `2025-11-19` | `7 Pages`
-- `[`2025-19230`]` **[Restoring Integrity to the Issuance of Non-Domiciled Commercial Drivers Licenses (CDL); Correction](https://www.indexdata.org/restoring-integrity-to-the-issuance-of-non-domiciled-commercial-drivers-licenses-cdl-correction/)** — `2025-10-02` | `2 Pages`
 
 ### [Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/food-and-drug-administration/](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)

@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,068` across `256` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,070` across `256` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-08 09:58 UTC`
+**Last Automated Sync:** `2026-12-08 11:00 UTC`
 
 ---
 
@@ -30,8 +30,8 @@
 - **[Pipeline and Hazardous Materials Safety Administration](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/)** (`164` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/) | [RSS Feed](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/feed/)
 - **[Education Department](https://www.indexdata.org/united-states/education-department/)** (`134` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/education-department/) | [RSS Feed](https://www.indexdata.org/united-states/education-department/feed/)
 - **[Foreign Assets Control Office](https://www.indexdata.org/united-states/foreign-assets-control-office/)** (`131` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/foreign-assets-control-office/) | [RSS Feed](https://www.indexdata.org/united-states/foreign-assets-control-office/feed/)
+- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`125` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
 - **[Drug Enforcement Administration](https://www.indexdata.org/united-states/drug-enforcement-administration/)** (`124` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/drug-enforcement-administration/) | [RSS Feed](https://www.indexdata.org/united-states/drug-enforcement-administration/feed/)
-- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`123` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
 - **[Industry and Security Bureau](https://www.indexdata.org/united-states/industry-and-security-bureau/)** (`120` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/industry-and-security-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/industry-and-security-bureau/feed/)
 - **[Securities and Exchange Commission](https://www.indexdata.org/united-states/securities-and-exchange-commission/)** (`119` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/securities-and-exchange-commission/) | [RSS Feed](https://www.indexdata.org/united-states/securities-and-exchange-commission/feed/)
 - **[Veterans Affairs Department](https://www.indexdata.org/united-states/veterans-affairs-department/)** (`116` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/veterans-affairs-department/) | [RSS Feed](https://www.indexdata.org/united-states/veterans-affairs-department/feed/)
@@ -272,7 +272,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,068)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,070)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -624,12 +624,11 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-
 - `[`US-BILLS-119hr10874ih`]` **[H.R. 10874 (IH) - Medicare Low Income Subsidy Equality Act of 2026](https://www.indexdata.org/h-r-10874-ih-medicare-low-income-subsidy-equality-act-of-2026/)** — `2026-10-23` | `8 Pages`
 - `[`US-BILLS-119hr10873ih`]` **[H.R. 10873 (IH) - AI Cyber Defense Act](https://www.indexdata.org/h-r-10873-ih-ai-cyber-defense-act/)** — `2026-10-23` | `5 Pages`
 - `[`US-BILLS-119hr10872ih`]` **[H.R. 10872 (IH) - Combatting Auto Robbery at the Source Act of 2026](https://www.indexdata.org/h-r-10872-ih-combatting-auto-robbery-at-the-source-act-of-2026/)** — `2026-10-23` | `2 Pages`
-- `[`US-BILLS-119hr10871ih`]` **[H.R. 10871 (IH) - Military Family Relocation Support Act](https://www.indexdata.org/h-r-10871-ih-military-family-relocation-support-act/)** — `2026-10-23` | `3 Pages`
-- `[`US-BILLS-119hr10870ih`]` **[H.R. 10870 (IH) - Military Domestic Violence Survivors Support Act](https://www.indexdata.org/h-r-10870-ih-military-domestic-violence-survivors-support-act/)** — `2026-10-23` | `3 Pages`
 
 ### [United States Senate](https://www.indexdata.org/united-states/united-states-senate/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/united-states-senate/](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
 
+- `[`US-CRPT-119srpt180`]` **[S. Rept. 119-180](https://www.indexdata.org/s-rept-119-180/)** — `2026-12-01` | `12 Pages`
 - `[`US-CRPT-119srpt177`]` **[S. Rept. 119-177](https://www.indexdata.org/s-rept-119-177/)** — `2026-12-01` | `12 Pages`
 - `[`US-CRPT-119srpt176`]` **[S. Rept. 119-176](https://www.indexdata.org/s-rept-119-176/)** — `2026-12-01` | `12 Pages`
 - `[`US-CRPT-119srpt175`]` **[S. Rept. 119-175](https://www.indexdata.org/s-rept-119-175/)** — `2026-12-01` | `4 Pages`
@@ -638,6 +637,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/united-sta
 - `[`US-CRPT-119srpt172`]` **[S. Rept. 119-172](https://www.indexdata.org/s-rept-119-172/)** — `2026-12-01` | `6 Pages`
 - `[`US-CRPT-119srpt171`]` **[United States Senate Committee Report 119-171](https://www.indexdata.org/united-states-senate-committee-report-119-171/)** — `2026-12-01` | `13 Pages`
 - `[`US-CRPT-119srpt170`]` **[S. Rept. 119-170](https://www.indexdata.org/s-rept-119-170/)** — `2026-12-01` | `7 Pages`
+- `[`US-CRPT-119srpt169`]` **[S. Rept. 119-169](https://www.indexdata.org/s-rept-119-169/)** — `2026-12-01` | `7 Pages`
 - `[`US-CRPT-119srpt166`]` **[S. Rept. 119-166](https://www.indexdata.org/s-rept-119-166/)** — `2026-12-01` | `9 Pages`
 - `[`US-CRPT-119srpt161`]` **[S. Rept. 119-161](https://www.indexdata.org/s-rept-119-161/)** — `2026-12-01` | `7 Pages`
 - `[`US-CHRG-119shrg65876`]` **[S. Hrg. 119-556 - HEARING ON THE NOMINATION OF JUSTIN SCHWAB TO BE ASSISTANT ADMINISTRATOR FOR THE OFFICE OF AIR AND RADIATION OF THE ENVIRONMENTAL PROTECTION AGENCY](https://www.indexdata.org/s-hrg-119-556-hearing-on-the-nomination-of-justin-schwab-to-be-assistant-administrator-for-the-office-of-air-and-radiation-of-the-environmental-protection-agency/)** — `2026-12-01` | `44 Pages`
