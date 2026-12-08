@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,081` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,083` across `171` issuing authorities  
 **Catalog Volumes:** [Part 1](united-nations.md) | [Part 2](united-nations-part-2.md) | [Part 3](united-nations-part-3.md) | **[Part 4 (Current)]** | [Part 5](united-nations-part-5.md)  
-**Last Automated Sync:** `2026-12-08 15:25 UTC`
+**Last Automated Sync:** `2026-12-08 16:24 UTC`
 
 ---
 
@@ -21,7 +21,7 @@
 - **[UN Security Council (UNSC)](https://www.indexdata.org/united-nations/un-security-council-unsc/)** (`348` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-security-council-unsc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-security-council-unsc/feed/)
 - **[UN Human Rights Council & Treaty Bodies](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/)** (`270` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/feed/)
 - **[UN Development Programme (UNDP)](https://www.indexdata.org/united-nations/un-development-programme-undp/)** (`252` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-development-programme-undp/) | [RSS Feed](https://www.indexdata.org/united-nations/un-development-programme-undp/feed/) | [Wikidata `Q161718`](https://www.wikidata.org/wiki/Q161718)
-- **[UN High Commissioner for Refugees (UNHCR)](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/)** (`204` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/) | [RSS Feed](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/feed/) | [Wikidata `Q132551`](https://www.wikidata.org/wiki/Q132551)
+- **[UN High Commissioner for Refugees (UNHCR)](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/)** (`206` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/) | [RSS Feed](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/feed/) | [Wikidata `Q132551`](https://www.wikidata.org/wiki/Q132551)
 - **[United Nations Secretariat](https://www.indexdata.org/united-nations/united-nations-secretariat/)** (`197` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/united-nations-secretariat/) | [RSS Feed](https://www.indexdata.org/united-nations/united-nations-secretariat/feed/)
 - **[UN Economic and Social Council (ECOSOC)](https://www.indexdata.org/united-nations/un-economic-and-social-council-ecosoc/)** (`100` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-economic-and-social-council-ecosoc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-economic-and-social-council-ecosoc/feed/)
 - **[UN Trade and Development (UNCTAD)](https://www.indexdata.org/united-nations/un-trade-and-development-unctad/)** (`96` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-trade-and-development-unctad/) | [RSS Feed](https://www.indexdata.org/united-nations/un-trade-and-development-unctad/feed/) | [Wikidata `Q182000`](https://www.wikidata.org/wiki/Q182000)
@@ -187,7 +187,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 4,501–6,000 of 7,081)
+## Indexed Statutory & Regulatory Dossiers (Records 4,501–6,000 of 7,083)
 
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
@@ -1240,12 +1240,11 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-human-
 - `[`UN-CERD-C-BFA-20-24`]` **[Combined 20th to 24th periodic reports submitted by Burkina Faso under article 9 of the Convention, due in 2017 — International Convention on the Elimination of All Forms of Racial Discrimination](https://www.indexdata.org/cerd-c-bfa-20-24-combined-20th-to-24th-periodic-reports-submitted-by-burkina-faso-under-article-9-of-the-convention-due-in-2017-international-convention-on-the-elimination-of-all-forms-of/)** — `2024-12-30` | `32 Pages`
 - `[`UN-A-HRC-58-6`]` **[Report of the Working Group on the Universal Periodic Review — Democratic Republic of the Congo](https://www.indexdata.org/a-hrc-58-6-report-of-the-working-group-on-the-universal-periodic-review-democratic-republic-of-the-congo/)** — `2024-12-30` | `28 Pages`
 - `[`UN-A-HRC-58-59-Add.1`]` **[Visit to Maldives — Report of the Special Rapporteur on the Human Right to a Clean, Healthy and Sustainable Environment, David R. Boyd](https://www.indexdata.org/a-hrc-58-59-add-1-visit-to-maldives-report-of-the-special-rapporteur-on-the-human-right-to-a-clean-healthy-and-sustainable-environment-david-r-boyd/)** — `2024-12-30` | `20 Pages`
-- `[`UN-A-HRC-58-44`]` **[Panel discussion on the implementation of States' obligations under relevant provisions of international human rights law on the role of the family in supporting the protection and promotion of human rights of its members — Report of the Office of the United Nations High Commissioner for Human Rights](https://www.indexdata.org/a-hrc-58-44-panel-discussion-on-the-implementation-of-states-obligations-under-relevant-provisions-of-international-human-rights-law-on-the-role-of-the-family-in-supporting-the-protection-and-prom/)** — `2024-12-30` | `10 Pages`
-- `[`UN-A-HRC-58-42`]` **[Expert seminar on the promotion and protection of economic, social and cultural rights in anti-corruption efforts in the context of recovery from the coronavirus (COVID-19) pandemic — Report of the Office of the United Nations High Commissioner for Human Rights](https://www.indexdata.org/a-hrc-58-42-expert-seminar-on-the-promotion-and-protection-of-economic-social-and-cultural-rights-in-anti-corruption-efforts-in-the-context-of-recovery-from-the-coronavirus-covid-19-pandemic/)** — `2024-12-30` | `14 Pages`
 
 ### [Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/economic-and-social-council/](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
 
+- `[`UN-E-CN.6-2026-6`]` **[Women, the girl child and HIV and AIDS — report of the Secretary-General](https://www.indexdata.org/e-cn-6-2026-6-women-the-girl-child-and-hiv-and-aids-report-of-the-secretary-general/)** — `2026-01-21` | `14 Pages`
 - `[`UN-E-2026-9-Add.11`]` **[Election of 2 members of the International Narcotics Control Board from among candidates nominated by the World Health Organization — note](https://www.indexdata.org/e-2026-9-add-11-election-of-2-members-of-the-international-narcotics-control-board-from-among-candidates-nominated-by-the-world-health-organization-note/)** — `2026-01-20` | `12 Pages`
 - `[`UN-E-2026-49`]` **[Letter dated 13 January 2026 from the Permanent Representative of Türkiye to the United Nations addressed to the Secretary-General](https://www.indexdata.org/e-2026-49-letter-dated-13-january-2026-from-the-permanent-representative-of-turkiye-to-the-united-nations-addressed-to-the-secretary-general/)** — `2026-01-20` | `4 Pages`
 - `[`UN-E-2026-100-Add.1`]` **[Annotated agenda of the 2026 session of the Economic and Social Council — addendum](https://www.indexdata.org/e-2026-100-add-1-annotated-agenda-of-the-2026-session-of-the-economic-and-social-council-addendum/)** — `2026-01-20` | `5 Pages`
@@ -1533,6 +1532,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/united-na
 ### [Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/human-rights-bodies/](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
 
+- `[`UN-CMW-C-HND-CO-2`]` **[Concluding observations on the 2nd periodic report of Honduras — Committee on the Protection of the Rights of All Migrant Workers and Members of Their Families](https://www.indexdata.org/cmw-c-hnd-co-2-concluding-observations-on-the-2nd-periodic-report-of-honduras-committee-on-the-protection-of-the-rights-of-all-migrant-workers-and-members-of-their-families/)** — `2026-01-21` | `18 Pages`
 - `[`UN-CEDAW-C-SVK-FCO-7`]` **[Information received from Slovakia on follow-up to the concluding observations on its 10th periodic report — Committee on the Elimination of Discrimination against Women](https://www.indexdata.org/cedaw-c-svk-fco-7-information-received-from-slovakia-on-follow-up-to-the-concluding-observations-on-its-10th-periodic-report-committee-on-the-elimination-of-discrimination-against-women/)** — `2026-01-21` | `5 Pages`
 - `[`UN-CED-C-COL-OVR-1`]` **[Comments submitted by Colombia on the Committee's report on its visit under article 33 of the Convention — Committee on Enforced Disappearances](https://www.indexdata.org/ced-c-col-ovr-1-comments-submitted-by-colombia-on-the-committees-report-on-its-visit-under-article-33-of-the-convention-committee-on-enforced-disappearances/)** — `2026-01-19` | `35 Pages`
 - `[`UN-CAT-C-83-D-1146-2022`]` **[Decision adopted by the Committee under article 22 of the Convention, concerning communication No. 1146/2022 — Committee against Torture](https://www.indexdata.org/cat-c-83-d-1146-2022-decision-adopted-by-the-committee-under-article-22-of-the-convention-concerning-communication-no-1146-2022-committee-against-torture/)** — `2026-01-19` | `10 Pages`

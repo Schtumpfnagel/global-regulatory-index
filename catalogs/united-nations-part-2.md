@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,081` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,083` across `171` issuing authorities  
 **Catalog Volumes:** [Part 1](united-nations.md) | **[Part 2 (Current)]** | [Part 3](united-nations-part-3.md) | [Part 4](united-nations-part-4.md) | [Part 5](united-nations-part-5.md)  
-**Last Automated Sync:** `2026-12-08 15:25 UTC`
+**Last Automated Sync:** `2026-12-08 16:24 UTC`
 
 ---
 
@@ -21,7 +21,7 @@
 - **[UN Security Council (UNSC)](https://www.indexdata.org/united-nations/un-security-council-unsc/)** (`348` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-security-council-unsc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-security-council-unsc/feed/)
 - **[UN Human Rights Council & Treaty Bodies](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/)** (`270` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/feed/)
 - **[UN Development Programme (UNDP)](https://www.indexdata.org/united-nations/un-development-programme-undp/)** (`252` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-development-programme-undp/) | [RSS Feed](https://www.indexdata.org/united-nations/un-development-programme-undp/feed/) | [Wikidata `Q161718`](https://www.wikidata.org/wiki/Q161718)
-- **[UN High Commissioner for Refugees (UNHCR)](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/)** (`204` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/) | [RSS Feed](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/feed/) | [Wikidata `Q132551`](https://www.wikidata.org/wiki/Q132551)
+- **[UN High Commissioner for Refugees (UNHCR)](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/)** (`206` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/) | [RSS Feed](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/feed/) | [Wikidata `Q132551`](https://www.wikidata.org/wiki/Q132551)
 - **[United Nations Secretariat](https://www.indexdata.org/united-nations/united-nations-secretariat/)** (`197` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/united-nations-secretariat/) | [RSS Feed](https://www.indexdata.org/united-nations/united-nations-secretariat/feed/)
 - **[UN Economic and Social Council (ECOSOC)](https://www.indexdata.org/united-nations/un-economic-and-social-council-ecosoc/)** (`100` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-economic-and-social-council-ecosoc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-economic-and-social-council-ecosoc/feed/)
 - **[UN Trade and Development (UNCTAD)](https://www.indexdata.org/united-nations/un-trade-and-development-unctad/)** (`96` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-trade-and-development-unctad/) | [RSS Feed](https://www.indexdata.org/united-nations/un-trade-and-development-unctad/feed/) | [Wikidata `Q182000`](https://www.wikidata.org/wiki/Q182000)
@@ -187,7 +187,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 7,081)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 7,083)
 
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
@@ -994,7 +994,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/human-rig
 - `[`UN-CED-C-SR.575`]` **[Summary record (partial) of the 575th meeting, held at the Palais Wilson, Geneva, on Thursday, 19 March 2026 — Committee on Enforced Disappearances, 30th session](https://www.indexdata.org/ced-c-sr-575-summary-record-partial-of-the-575th-meeting-held-at-the-palais-wilson-geneva-on-thursday-19-march-2026-committee-on-enforced-disappearances-30th-session/)** — `2026-04-23` | `3 Pages`
 - `[`UN-CED-C-SR.558`]` **[Summary record (partial) of the 558th meeting, held at the Palais Wilson, Geneva, on Monday, 9 March 2026 — Committee on Enforced Disappearances, 30th session](https://www.indexdata.org/ced-c-sr-558-summary-record-partial-of-the-558th-meeting-held-at-the-palais-wilson-geneva-on-monday-9-march-2026-committee-on-enforced-disappearances-30th-session/)** — `2026-04-23` | `5 Pages`
 - `[`UN-CCPR-C-SR.4288`]` **[Summary record (partial) of the 4288th meeting, held at the Palais Wilson, Geneva, on Thursday, 19 March 2026 — Human Rights Committee, 145th session](https://www.indexdata.org/ccpr-c-sr-4288-summary-record-partial-of-the-4288th-meeting-held-at-the-palais-wilson-geneva-on-thursday-19-march-2026-human-rights-committee-145th-session/)** — `2026-04-23` | `3 Pages`
-- `[`UN-CED-C-IRQ-OAI-2`]` **[Concluding observations on the additional information submitted by Iraq under article 29 (4) of the Convention — Committee on Enforced Disappearances](https://www.indexdata.org/ced-c-irq-oai-2-concluding-observations-on-the-additional-information-submitted-by-iraq-under-article-29-4-of-the-convention-committee-on-enforced-disappearances/)** — `2026-04-22` | `15 Pages`
 
 ### [Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/economic-and-social-council/](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
@@ -1148,6 +1147,8 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/economic-
 ### [Security Council](https://www.indexdata.org/united-nations/security-council/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/security-council/](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
 
+- `[`UN-S-2026-554`]` **[Letter dated 2 July 2026 from the Secretary-General addressed to the President of the Security Council](https://www.indexdata.org/s-2026-554-letter-dated-2-july-2026-from-the-secretary-general-addressed-to-the-president-of-the-security-council/)** — `2026-07-06` | `7 Pages`
+- `[`UN-S-2026-553`]` **[Letter dated 1 July 2026 from the Permanent Representative of the Democratic Republic of the Congo to the United Nations addressed to the Secretary-General](https://www.indexdata.org/s-2026-553-letter-dated-1-july-2026-from-the-permanent-representative-of-the-democratic-republic-of-the-congo-to-the-united-nations-addressed-to-the-secretary-general/)** — `2026-07-06` | `4 Pages`
 - `[`UN-S-2026-552`]` **[Letter dated 1 July 2026 from the Permanent Representative of the Democratic Republic of the Congo to the United Nations addressed to the Secretary-General](https://www.indexdata.org/s-2026-552-letter-dated-1-july-2026-from-the-permanent-representative-of-the-democratic-republic-of-the-congo-to-the-united-nations-addressed-to-the-secretary-general/)** — `2026-07-06` | `3 Pages`
 - `[`UN-S-2026-551`]` **[Report of the Secretary-General on his mission of good offices in Cyprus](https://www.indexdata.org/s-2026-551-report-of-the-secretary-general-on-his-mission-of-good-offices-in-cyprus/)** — `2026-07-06` | `23 Pages`
 - `[`UN-S-2026-550`]` **[United Nations operation in Cyprus — report of the Secretary-General](https://www.indexdata.org/s-2026-550-united-nations-operation-in-cyprus-report-of-the-secretary-general/)** — `2026-07-06` | `14 Pages`
@@ -1795,11 +1796,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/french-re
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/government-of-italy/](https://www.indexdata.org/united-nations/government-of-italy/) | [RSS Feed](https://www.indexdata.org/united-nations/government-of-italy/feed/)
 
 - `[`UN-NPT-CONF.2026-38`]` **[Implementation of the action plan of the 2010 Review Conference of the Parties to the Treaty on the Non-Proliferation of Nuclear Weapons and previous Review Conference outcomes — report](https://www.indexdata.org/npt-conf-2026-38-implementation-of-the-action-plan-of-the-2010-review-conference-of-the-parties-to-the-treaty-on-the-non-proliferation-of-nuclear-weapons-and-previous-review-conference-outcomes/)** — `2026-04-23` | `8 Pages`
-
-### [Government of Mexico](https://www.indexdata.org/united-nations/government-of-mexico/)
-Canonical Authority Archive: [https://www.indexdata.org/united-nations/government-of-mexico/](https://www.indexdata.org/united-nations/government-of-mexico/) | [RSS Feed](https://www.indexdata.org/united-nations/government-of-mexico/feed/)
-
-- `[`UN-NPT-CONF.2026-36`]` **[National measures taken in its capacity as a non-nuclear-weapon State, pursuant to action 20 of the action plan in the Final Document of the 2010 Review Conference of the Parties to the Treaty on the Non-Proliferation of Nuclear Weapons — report](https://www.indexdata.org/npt-conf-2026-36-national-measures-taken-in-its-capacity-as-a-non-nuclear-weapon-state-pursuant-to-action-20-of-the-action-plan-in-the-final-document-of-the-2010-review-conference-of-the-parties-to/)** — `2026-04-22` | `19 Pages`
 
 ### [International Committee of the Red Cross](https://www.indexdata.org/united-nations/international-committee-of-the-red-cross/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/international-committee-of-the-red-cross/](https://www.indexdata.org/united-nations/international-committee-of-the-red-cross/) | [RSS Feed](https://www.indexdata.org/united-nations/international-committee-of-the-red-cross/feed/)

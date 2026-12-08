@@ -5,8 +5,8 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/ireland/feed/](https://www.indexdata.org/ireland/feed/)  
 **Wikidata Sovereign Entity:** [`Q27`](https://www.wikidata.org/wiki/Q27)  
 **Governing Open-Government Framework:** *PSI License / CC BY 4.0 / Oireachtas Open Data PSI Licence (S.I. No. 279/2005, S.I. No. 525/2015 & S.I. No. 376/2021)*  
-**Total Indexed Dossiers in Ireland:** `248` across `41` issuing authorities  
-**Last Automated Sync:** `2026-12-08 15:25 UTC`
+**Total Indexed Dossiers in Ireland:** `251` across `41` issuing authorities  
+**Last Automated Sync:** `2026-12-08 16:24 UTC`
 
 ---
 
@@ -15,7 +15,7 @@
 - **[Dáil Éireann](https://www.indexdata.org/ireland/d-il-ireann/)** (`32` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/d-il-ireann/) | [RSS Feed](https://www.indexdata.org/ireland/d-il-ireann/feed/)
 - **[The Arts Council](https://www.indexdata.org/ireland/the-arts-council/)** (`19` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/the-arts-council/) | [RSS Feed](https://www.indexdata.org/ireland/the-arts-council/feed/)
 - **[Economic and Social Research Institute (ESRI)](https://www.indexdata.org/ireland/economic-and-social-research-institute-esri/)** (`17` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/economic-and-social-research-institute-esri/) | [RSS Feed](https://www.indexdata.org/ireland/economic-and-social-research-institute-esri/feed/)
-- **[Health Research Board (HRB)](https://www.indexdata.org/ireland/health-research-board-hrb/)** (`14` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/health-research-board-hrb/) | [RSS Feed](https://www.indexdata.org/ireland/health-research-board-hrb/feed/)
+- **[Health Research Board (HRB)](https://www.indexdata.org/ireland/health-research-board-hrb/)** (`17` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/health-research-board-hrb/) | [RSS Feed](https://www.indexdata.org/ireland/health-research-board-hrb/feed/)
 - **[Revenue Commissioners](https://www.indexdata.org/ireland/revenue-commissioners/)** (`13` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/revenue-commissioners/) | [RSS Feed](https://www.indexdata.org/ireland/revenue-commissioners/feed/)
 - **[Irish Fiscal Advisory Council](https://www.indexdata.org/ireland/irish-fiscal-advisory-council/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/irish-fiscal-advisory-council/) | [RSS Feed](https://www.indexdata.org/ireland/irish-fiscal-advisory-council/feed/)
 - **[Marine Institute](https://www.indexdata.org/ireland/marine-institute/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/marine-institute/) | [RSS Feed](https://www.indexdata.org/ireland/marine-institute/feed/)
@@ -56,7 +56,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–248 of 248)
+## Indexed Statutory & Regulatory Dossiers (Records 1–251 of 251)
 
 ### [Dáil Éireann](https://www.indexdata.org/ireland/d-il-ireann/)
 Canonical Authority Archive: [https://www.indexdata.org/ireland/d-il-ireann/](https://www.indexdata.org/ireland/d-il-ireann/) | [RSS Feed](https://www.indexdata.org/ireland/d-il-ireann/feed/)
@@ -141,6 +141,9 @@ Canonical Authority Archive: [https://www.indexdata.org/ireland/economic-and-soc
 ### [Health Research Board (HRB)](https://www.indexdata.org/ireland/health-research-board-hrb/)
 Canonical Authority Archive: [https://www.indexdata.org/ireland/health-research-board-hrb/](https://www.indexdata.org/ireland/health-research-board-hrb/) | [RSS Feed](https://www.indexdata.org/ireland/health-research-board-hrb/feed/)
 
+- `[`IE-HRB-33837`]` **[HRB Board Minutes May 22 2026.docx](https://www.indexdata.org/hrb-board-minutes-may-22-2026-docx/)** — `2026-12-08` | `5 Pages`
+- `[`IE-HRB-33836`]` **[HRB Board Minutes June 19 2026.docx](https://www.indexdata.org/hrb-board-minutes-june-19-2026-docx/)** — `2026-12-08` | `7 Pages`
+- `[`IE-HRB-33835`]` **[HRB Board Minutes April 17 2026.docx](https://www.indexdata.org/hrb-board-minutes-april-17-2026-docx/)** — `2026-12-08` | `6 Pages`
 - `[`IE-HRB-33741`]` **[HRB Evidence Review 10](https://www.indexdata.org/hrb-evidence-review-10-2/)** — `2026-12-02` | `162 Pages`
 - `[`IE-HRB-33736`]` **[HRB JTC2027 Budget Guidance](https://www.indexdata.org/hrb-jtc2027-budget-guidance/)** — `2026-12-02` | `7 Pages`
 - `[`IE-HRB-33735`]` **[HRB FAQs ERDERA JTC 2027](https://www.indexdata.org/hrb-faqs-erdera-jtc-2027/)** — `2026-12-02` | `5 Pages`

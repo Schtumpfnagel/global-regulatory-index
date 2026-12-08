@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,081` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,083` across `171` issuing authorities  
 **Catalog Volumes:** [Part 1](united-nations.md) | [Part 2](united-nations-part-2.md) | **[Part 3 (Current)]** | [Part 4](united-nations-part-4.md) | [Part 5](united-nations-part-5.md)  
-**Last Automated Sync:** `2026-12-08 15:25 UTC`
+**Last Automated Sync:** `2026-12-08 16:24 UTC`
 
 ---
 
@@ -21,7 +21,7 @@
 - **[UN Security Council (UNSC)](https://www.indexdata.org/united-nations/un-security-council-unsc/)** (`348` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-security-council-unsc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-security-council-unsc/feed/)
 - **[UN Human Rights Council & Treaty Bodies](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/)** (`270` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/feed/)
 - **[UN Development Programme (UNDP)](https://www.indexdata.org/united-nations/un-development-programme-undp/)** (`252` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-development-programme-undp/) | [RSS Feed](https://www.indexdata.org/united-nations/un-development-programme-undp/feed/) | [Wikidata `Q161718`](https://www.wikidata.org/wiki/Q161718)
-- **[UN High Commissioner for Refugees (UNHCR)](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/)** (`204` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/) | [RSS Feed](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/feed/) | [Wikidata `Q132551`](https://www.wikidata.org/wiki/Q132551)
+- **[UN High Commissioner for Refugees (UNHCR)](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/)** (`206` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/) | [RSS Feed](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/feed/) | [Wikidata `Q132551`](https://www.wikidata.org/wiki/Q132551)
 - **[United Nations Secretariat](https://www.indexdata.org/united-nations/united-nations-secretariat/)** (`197` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/united-nations-secretariat/) | [RSS Feed](https://www.indexdata.org/united-nations/united-nations-secretariat/feed/)
 - **[UN Economic and Social Council (ECOSOC)](https://www.indexdata.org/united-nations/un-economic-and-social-council-ecosoc/)** (`100` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-economic-and-social-council-ecosoc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-economic-and-social-council-ecosoc/feed/)
 - **[UN Trade and Development (UNCTAD)](https://www.indexdata.org/united-nations/un-trade-and-development-unctad/)** (`96` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-trade-and-development-unctad/) | [RSS Feed](https://www.indexdata.org/united-nations/un-trade-and-development-unctad/feed/) | [Wikidata `Q182000`](https://www.wikidata.org/wiki/Q182000)
@@ -187,7 +187,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 7,081)
+## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 7,083)
 
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
@@ -1250,6 +1250,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/security-
 ### [Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/human-rights-bodies/](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
 
+- `[`UN-CED-C-IRQ-OAI-2`]` **[Concluding observations on the additional information submitted by Iraq under article 29 (4) of the Convention — Committee on Enforced Disappearances](https://www.indexdata.org/ced-c-irq-oai-2-concluding-observations-on-the-additional-information-submitted-by-iraq-under-article-29-4-of-the-convention-committee-on-enforced-disappearances/)** — `2026-04-22` | `15 Pages`
 - `[`UN-CCPR-SP-101`]` **[Election of nine members of the Human Rights Committee to replace those whose terms are due to expire on 31 December 2026 — note](https://www.indexdata.org/ccpr-sp-101-election-of-nine-members-of-the-human-rights-committee-to-replace-those-whose-terms-are-due-to-expire-on-31-december-2026-note/)** — `2026-04-22` | `27 Pages`
 - `[`UN-CCPR-C-SEN-QPR-6`]` **[List of issues prior to submission of the 6th periodic report of Senegal — Human Rights Committee](https://www.indexdata.org/ccpr-c-sen-qpr-6-list-of-issues-prior-to-submission-of-the-6th-periodic-report-of-senegal-human-rights-committee/)** — `2026-04-22` | `7 Pages`
 - `[`UN-CCPR-C-HUN-QPR-7`]` **[List of issues prior to submission of the 7th periodic report of Hungary — Human Rights Committee](https://www.indexdata.org/ccpr-c-hun-qpr-7-list-of-issues-prior-to-submission-of-the-7th-periodic-report-of-hungary-human-rights-committee/)** — `2026-04-22` | `7 Pages`
@@ -1406,7 +1407,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/human-rig
 - `[`UN-CEDAW-C-ISL-RQ-9`]` **[Replies of Iraq to the list of issues and questions in relation to its 8th periodic report — Committee on the Elimination of Discrimination against Women](https://www.indexdata.org/cedaw-c-isl-rq-9-replies-of-iraq-to-the-list-of-issues-and-questions-in-relation-to-its-8th-periodic-report-committee-on-the-elimination-of-discrimination-against-women/)** — `2026-01-28` | `18 Pages`
 - `[`UN-CRC-C-OPSC-UAE-1`]` **[Report submitted by the United Arab Emirates under article 12 (1) of the Optional Protocol to the Convention on the Rights of the Child on the Sale of Children, Child Prostitution and Child Pornography, due in 2018](https://www.indexdata.org/crc-c-opsc-uae-1-report-submitted-by-the-united-arab-emirates-under-article-12-1-of-the-optional-protocol-to-the-convention-on-the-rights-of-the-child-on-the-sale-of-children-child-prostitution-a/)** — `2026-01-27` | `18 Pages`
 - `[`UN-CAT-C-83-D-1079-2021`]` **[Decision adopted by the Committee under article 22 of the Convention, concerning communication No. 1079/2021 — Committee against Torture](https://www.indexdata.org/cat-c-83-d-1079-2021-decision-adopted-by-the-committee-under-article-22-of-the-convention-concerning-communication-no-1079-2021-committee-against-torture/)** — `2026-01-23` | `15 Pages`
-- `[`UN-CMW-C-HND-CO-2`]` **[Concluding observations on the 2nd periodic report of Honduras — Committee on the Protection of the Rights of All Migrant Workers and Members of Their Families](https://www.indexdata.org/cmw-c-hnd-co-2-concluding-observations-on-the-2nd-periodic-report-of-honduras-committee-on-the-protection-of-the-rights-of-all-migrant-workers-and-members-of-their-families/)** — `2026-01-21` | `18 Pages`
 
 ### [Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/economic-and-social-council/](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
@@ -1541,7 +1541,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/economic-
 - `[`UN-E-CN.9-2026-NGO-2`]` **[Statement — submitted by Priests for Life](https://www.indexdata.org/e-cn-9-2026-ngo-2-statement-submitted-by-priests-for-life/)** — `2026-01-21` | `4 Pages`
 - `[`UN-E-CN.9-2026-NGO-19`]` **[Statement](https://www.indexdata.org/e-cn-9-2026-ngo-19-statement/)** — `2026-01-21` | `5 Pages`
 - `[`UN-E-CN.9-2026-3`]` **[Programmes and interventions on population, technology and research in the context of sustainable development — report of the Secretary-General](https://www.indexdata.org/e-cn-9-2026-3-programmes-and-interventions-on-population-technology-and-research-in-the-context-of-sustainable-development-report-of-the-secretary-general/)** — `2026-01-21` | `17 Pages`
-- `[`UN-E-CN.6-2026-6`]` **[Women, the girl child and HIV and AIDS — report of the Secretary-General](https://www.indexdata.org/e-cn-6-2026-6-women-the-girl-child-and-hiv-and-aids-report-of-the-secretary-general/)** — `2026-01-21` | `14 Pages`
 
 ### [Programmes and Funds](https://www.indexdata.org/united-nations/programmes-and-funds/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/programmes-and-funds/](https://www.indexdata.org/united-nations/programmes-and-funds/) | [RSS Feed](https://www.indexdata.org/united-nations/programmes-and-funds/feed/)
@@ -1792,6 +1791,11 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/governmen
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/government-of-japan/](https://www.indexdata.org/united-nations/government-of-japan/) | [RSS Feed](https://www.indexdata.org/united-nations/government-of-japan/feed/)
 
 - `[`UN-NPT-CONF.2026-WP.15`]` **[Disarmament and non-proliferation education — working paper](https://www.indexdata.org/npt-conf-2026-wp-15-disarmament-and-non-proliferation-education-working-paper/)** — `2026-03-10` | `6 Pages`
+
+### [Government of Mexico](https://www.indexdata.org/united-nations/government-of-mexico/)
+Canonical Authority Archive: [https://www.indexdata.org/united-nations/government-of-mexico/](https://www.indexdata.org/united-nations/government-of-mexico/) | [RSS Feed](https://www.indexdata.org/united-nations/government-of-mexico/feed/)
+
+- `[`UN-NPT-CONF.2026-36`]` **[National measures taken in its capacity as a non-nuclear-weapon State, pursuant to action 20 of the action plan in the Final Document of the 2010 Review Conference of the Parties to the Treaty on the Non-Proliferation of Nuclear Weapons — report](https://www.indexdata.org/npt-conf-2026-36-national-measures-taken-in-its-capacity-as-a-non-nuclear-weapon-state-pursuant-to-action-20-of-the-action-plan-in-the-final-document-of-the-2010-review-conference-of-the-parties-to/)** — `2026-04-22` | `19 Pages`
 
 ### [Government of Mongolia](https://www.indexdata.org/united-nations/government-of-mongolia/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/government-of-mongolia/](https://www.indexdata.org/united-nations/government-of-mongolia/) | [RSS Feed](https://www.indexdata.org/united-nations/government-of-mongolia/feed/)

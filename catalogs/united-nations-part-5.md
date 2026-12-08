@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,081` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,083` across `171` issuing authorities  
 **Catalog Volumes:** [Part 1](united-nations.md) | [Part 2](united-nations-part-2.md) | [Part 3](united-nations-part-3.md) | [Part 4](united-nations-part-4.md) | **[Part 5 (Current)]**  
-**Last Automated Sync:** `2026-12-08 15:25 UTC`
+**Last Automated Sync:** `2026-12-08 16:24 UTC`
 
 ---
 
@@ -21,7 +21,7 @@
 - **[UN Security Council (UNSC)](https://www.indexdata.org/united-nations/un-security-council-unsc/)** (`348` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-security-council-unsc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-security-council-unsc/feed/)
 - **[UN Human Rights Council & Treaty Bodies](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/)** (`270` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/feed/)
 - **[UN Development Programme (UNDP)](https://www.indexdata.org/united-nations/un-development-programme-undp/)** (`252` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-development-programme-undp/) | [RSS Feed](https://www.indexdata.org/united-nations/un-development-programme-undp/feed/) | [Wikidata `Q161718`](https://www.wikidata.org/wiki/Q161718)
-- **[UN High Commissioner for Refugees (UNHCR)](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/)** (`204` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/) | [RSS Feed](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/feed/) | [Wikidata `Q132551`](https://www.wikidata.org/wiki/Q132551)
+- **[UN High Commissioner for Refugees (UNHCR)](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/)** (`206` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/) | [RSS Feed](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/feed/) | [Wikidata `Q132551`](https://www.wikidata.org/wiki/Q132551)
 - **[United Nations Secretariat](https://www.indexdata.org/united-nations/united-nations-secretariat/)** (`197` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/united-nations-secretariat/) | [RSS Feed](https://www.indexdata.org/united-nations/united-nations-secretariat/feed/)
 - **[UN Economic and Social Council (ECOSOC)](https://www.indexdata.org/united-nations/un-economic-and-social-council-ecosoc/)** (`100` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-economic-and-social-council-ecosoc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-economic-and-social-council-ecosoc/feed/)
 - **[UN Trade and Development (UNCTAD)](https://www.indexdata.org/united-nations/un-trade-and-development-unctad/)** (`96` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-trade-and-development-unctad/) | [RSS Feed](https://www.indexdata.org/united-nations/un-trade-and-development-unctad/feed/) | [Wikidata `Q182000`](https://www.wikidata.org/wiki/Q182000)
@@ -187,7 +187,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 6,001–7,081 of 7,081)
+## Indexed Statutory & Regulatory Dossiers (Records 6,001–7,083 of 7,083)
 
 ### [UN Development Programme (UNDP)](https://www.indexdata.org/united-nations/un-development-programme-undp/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-development-programme-undp/](https://www.indexdata.org/united-nations/un-development-programme-undp/) | [RSS Feed](https://www.indexdata.org/united-nations/un-development-programme-undp/feed/)
@@ -1100,6 +1100,8 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/secretari
 ### [UN Human Rights Council & Treaty Bodies](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/feed/)
 
+- `[`UN-A-HRC-58-44`]` **[Panel discussion on the implementation of States' obligations under relevant provisions of international human rights law on the role of the family in supporting the protection and promotion of human rights of its members — Report of the Office of the United Nations High Commissioner for Human Rights](https://www.indexdata.org/a-hrc-58-44-panel-discussion-on-the-implementation-of-states-obligations-under-relevant-provisions-of-international-human-rights-law-on-the-role-of-the-family-in-supporting-the-protection-and-prom/)** — `2024-12-30` | `10 Pages`
+- `[`UN-A-HRC-58-42`]` **[Expert seminar on the promotion and protection of economic, social and cultural rights in anti-corruption efforts in the context of recovery from the coronavirus (COVID-19) pandemic — Report of the Office of the United Nations High Commissioner for Human Rights](https://www.indexdata.org/a-hrc-58-42-expert-seminar-on-the-promotion-and-protection-of-economic-social-and-cultural-rights-in-anti-corruption-efforts-in-the-context-of-recovery-from-the-coronavirus-covid-19-pandemic/)** — `2024-12-30` | `14 Pages`
 - `[`UN-A-HRC-58-31`]` **[United Nations Voluntary Fund for Victims of Torture — Report of the Secretary-General](https://www.indexdata.org/a-hrc-58-31-united-nations-voluntary-fund-for-victims-of-torture-report-of-the-secretary-general/)** — `2024-12-30` | `8 Pages`
 - `[`UN-CERD-C-DEU-FCO-23-26`]` **[Information received from Germany on follow-up to the concluding observations on its 23rd to 26th periodic reports — Committee on the Elimination of Racial Discrimination](https://www.indexdata.org/cerd-c-deu-fco-23-26-information-received-from-germany-on-follow-up-to-the-concluding-observations-on-its-23rd-to-26th-periodic-reports-committee-on-the-elimination-of-racial-discriminatio/)** — `2024-12-11` | `5 Pages`
 - `[`UN-CCPR-SP-99`]` **[Election of one member of the Human Rights Committee to fill the vacancy created by the resignation of Farid Ahmadov (Azerbaijan), whose term was due to expire on 31 December 2026](https://www.indexdata.org/ccpr-sp-99-election-of-one-member-of-the-human-rights-committee-to-fill-the-vacancy-created-by-the-resignation-of-farid-ahmadov-azerbaijan-whose-term-was-due-to-expire-on-31-december-2026/)** — `2024-12-11` | `14 Pages`
