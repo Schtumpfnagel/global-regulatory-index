@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,096` across `256` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,097` across `256` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | **[Part 9 (Current)]** | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-08 17:23 UTC`
+**Last Automated Sync:** `2026-12-08 18:15 UTC`
 
 ---
 
@@ -82,8 +82,8 @@
 - **[Patent and Trademark Office](https://www.indexdata.org/united-states/patent-and-trademark-office/)** (`39` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/patent-and-trademark-office/) | [RSS Feed](https://www.indexdata.org/united-states/patent-and-trademark-office/feed/)
 - **[National Park Service](https://www.indexdata.org/united-states/national-park-service/)** (`38` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-park-service/) | [RSS Feed](https://www.indexdata.org/united-states/national-park-service/feed/)
 - **[Mine Safety and Health Administration](https://www.indexdata.org/united-states/mine-safety-and-health-administration/)** (`37` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/mine-safety-and-health-administration/) | [RSS Feed](https://www.indexdata.org/united-states/mine-safety-and-health-administration/feed/)
+- **[National Marine Fisheries Service (NOAA Fisheries)](https://www.indexdata.org/united-states/national-marine-fisheries-service-noaa-fisheries/)** (`37` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-marine-fisheries-service-noaa-fisheries/) | [RSS Feed](https://www.indexdata.org/united-states/national-marine-fisheries-service-noaa-fisheries/feed/)
 - **[Employment and Training Administration](https://www.indexdata.org/united-states/employment-and-training-administration/)** (`36` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/employment-and-training-administration/) | [RSS Feed](https://www.indexdata.org/united-states/employment-and-training-administration/feed/)
-- **[National Marine Fisheries Service (NOAA Fisheries)](https://www.indexdata.org/united-states/national-marine-fisheries-service-noaa-fisheries/)** (`36` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-marine-fisheries-service-noaa-fisheries/) | [RSS Feed](https://www.indexdata.org/united-states/national-marine-fisheries-service-noaa-fisheries/feed/)
 - **[U.S. Government Accountability Office (GAO)](https://www.indexdata.org/united-states/u-s-government-accountability-office-gao/)** (`35` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-government-accountability-office-gao/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-government-accountability-office-gao/feed/)
 - **[Pension Benefit Guaranty Corporation](https://www.indexdata.org/united-states/pension-benefit-guaranty-corporation/)** (`34` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/pension-benefit-guaranty-corporation/) | [RSS Feed](https://www.indexdata.org/united-states/pension-benefit-guaranty-corporation/feed/)
 - **[U.S. Geological Survey (USGS)](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/)** (`33` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/feed/)
@@ -272,7 +272,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 12,001–13,500 of 16,096)
+## Indexed Statutory & Regulatory Dossiers (Records 12,001–13,500 of 16,097)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
@@ -798,7 +798,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/environmen
 - `[`2023-28500`]` **[Phasedown of Hydrofluorocarbons: Technology Transitions Program Residential and Light Commercial Air Conditioning and Heat Pump Subsector](https://www.indexdata.org/phasedown-of-hydrofluorocarbons-technology-transitions-program-residential-and-light-commercial-air-conditioning-and-heat-pump-subsector/)** — `2023-12-26` | `8 Pages`
 - `[`2023-28252`]` **[National Emission Standards for Hazardous Air Pollutants: Rubber Tire Manufacturing Amendments: Extension of Comment Period](https://www.indexdata.org/national-emission-standards-for-hazardous-air-pollutants-rubber-tire-manufacturing-amendments-extension-of-comment-period/)** — `2023-12-22` | `2 Pages`
 - `[`2023-28105`]` **[Air Plan Approval; Georgia; Vehicle Inspection and Maintenance Program](https://www.indexdata.org/air-plan-approval-georgia-vehicle-inspection-and-maintenance-program-2/)** — `2023-12-21` | `6 Pages`
-- `[`2023-28085`]` **[Air Plan Approval; GA; Miscellaneous Rule Revision](https://www.indexdata.org/air-plan-approval-ga-miscellaneous-rule-revision-2/)** — `2023-12-21` | `3 Pages`
 
 ### [Coast Guard](https://www.indexdata.org/united-states/coast-guard/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guard/](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
@@ -910,6 +909,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guar
 ### [National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
 
+- `[`2024-08676`]` **[Inspection and Certification of Establishments, Fishery Products, and Other Marine Ingredients](https://www.indexdata.org/inspection-and-certification-of-establishments-fishery-products-and-other-marine-ingredients-3/)** — `2024-04-25` | `19 Pages`
 - `[`2024-08257`]` **[Taking and Importing Marine Mammals; Taking Marine Mammals Incidental to Geophysical Surveys in the Gulf of Mexico](https://www.indexdata.org/taking-and-importing-marine-mammals-taking-marine-mammals-incidental-to-geophysical-surveys-in-the-gulf-of-mexico/)** — `2024-04-24` | `54 Pages`
 - `[`2024-08629`]` **[Fisheries of the Exclusive Economic Zone Off Alaska; Essential Fish Habitat Amendments](https://www.indexdata.org/fisheries-of-the-exclusive-economic-zone-off-alaska-essential-fish-habitat-amendments-2/)** — `2024-04-23` | `2 Pages`
 - `[`2024-08368`]` **[Fisheries Off West Coast States; West Coast Salmon Fisheries; Measures To Keep Fishery Impacts Within the Conservation Objective for the California Coastal Chinook Salmon](https://www.indexdata.org/fisheries-off-west-coast-states-west-coast-salmon-fisheries-measures-to-keep-fishery-impacts-within-the-conservation-objective-for-the-california-coastal-chinook-salmon-2/)** — `2024-04-23` | `5 Pages`

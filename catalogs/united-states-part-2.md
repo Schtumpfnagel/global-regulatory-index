@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,096` across `256` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,097` across `256` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | **[Part 2 (Current)]** | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-08 17:23 UTC`
+**Last Automated Sync:** `2026-12-08 18:15 UTC`
 
 ---
 
@@ -82,8 +82,8 @@
 - **[Patent and Trademark Office](https://www.indexdata.org/united-states/patent-and-trademark-office/)** (`39` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/patent-and-trademark-office/) | [RSS Feed](https://www.indexdata.org/united-states/patent-and-trademark-office/feed/)
 - **[National Park Service](https://www.indexdata.org/united-states/national-park-service/)** (`38` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-park-service/) | [RSS Feed](https://www.indexdata.org/united-states/national-park-service/feed/)
 - **[Mine Safety and Health Administration](https://www.indexdata.org/united-states/mine-safety-and-health-administration/)** (`37` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/mine-safety-and-health-administration/) | [RSS Feed](https://www.indexdata.org/united-states/mine-safety-and-health-administration/feed/)
+- **[National Marine Fisheries Service (NOAA Fisheries)](https://www.indexdata.org/united-states/national-marine-fisheries-service-noaa-fisheries/)** (`37` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-marine-fisheries-service-noaa-fisheries/) | [RSS Feed](https://www.indexdata.org/united-states/national-marine-fisheries-service-noaa-fisheries/feed/)
 - **[Employment and Training Administration](https://www.indexdata.org/united-states/employment-and-training-administration/)** (`36` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/employment-and-training-administration/) | [RSS Feed](https://www.indexdata.org/united-states/employment-and-training-administration/feed/)
-- **[National Marine Fisheries Service (NOAA Fisheries)](https://www.indexdata.org/united-states/national-marine-fisheries-service-noaa-fisheries/)** (`36` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-marine-fisheries-service-noaa-fisheries/) | [RSS Feed](https://www.indexdata.org/united-states/national-marine-fisheries-service-noaa-fisheries/feed/)
 - **[U.S. Government Accountability Office (GAO)](https://www.indexdata.org/united-states/u-s-government-accountability-office-gao/)** (`35` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-government-accountability-office-gao/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-government-accountability-office-gao/feed/)
 - **[Pension Benefit Guaranty Corporation](https://www.indexdata.org/united-states/pension-benefit-guaranty-corporation/)** (`34` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/pension-benefit-guaranty-corporation/) | [RSS Feed](https://www.indexdata.org/united-states/pension-benefit-guaranty-corporation/feed/)
 - **[U.S. Geological Survey (USGS)](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/)** (`33` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/feed/)
@@ -272,7 +272,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 16,096)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 16,097)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
@@ -1132,6 +1132,39 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/food-and-d
 - `[`2026-14573`]` **[Food Standards of Identity Modernization; Pasteurized Orange Juice](https://www.indexdata.org/food-standards-of-identity-modernization-pasteurized-orange-juice/)** — `2026-07-20` | `10 Pages`
 - `[`2026-14073`]` **[Drug Establishment Registration and Drug Listing Requirements for Establishments Engaged in Distributed Manufacturing and Certain Foreign Establishments](https://www.indexdata.org/drug-establishment-registration-and-drug-listing-requirements-for-establishments-engaged-in-distributed-manufacturing-and-certain-foreign-establishments/)** — `2026-07-13` | `19 Pages`
 
+### [Congressional Research Service (CRS)](https://www.indexdata.org/united-states/congressional-research-service-crs/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/congressional-research-service-crs/](https://www.indexdata.org/united-states/congressional-research-service-crs/) | [RSS Feed](https://www.indexdata.org/united-states/congressional-research-service-crs/feed/)
+
+- `[`US-CRS-R49493`]` **[Crime by the Numbers: Hate Crime, 2015-2024](https://www.indexdata.org/crime-by-the-numbers-hate-crime-2015-2024/)** — `2026-10-26` | `46 Pages`
+- `[`US-CRS-R49492`]` **[Bipartisan American Affordability and Jobs Act (BAAJA) of 2026: Analysis of Clean Water Act Provisions](https://www.indexdata.org/bipartisan-american-affordability-and-jobs-act-baaja-of-2026-analysis-of-clean-water-act-provisions/)** — `2026-10-26` | `36 Pages`
+- `[`US-CRS-LSB11494`]` **[Recent Changes to DOJ’s Interpretation of Olmstead v. L.C. ex rel. Zimring](https://www.indexdata.org/recent-changes-to-dojs-interpretation-of-olmstead-v-l-c-ex-rel-zimring/)** — `2026-10-26` | `7 Pages`
+- `[`US-CRS-IN12749`]` **[Confirmation of U.S. Circuit and District Court Nominations During Lame Duck Sessions of Congress (1946-2024)](https://www.indexdata.org/confirmation-of-u-s-circuit-and-district-court-nominations-during-lame-duck-sessions-of-congress-1946-2024/)** — `2026-10-26` | `4 Pages`
+- `[`US-CRS-IF13337`]` **[Proposed Rule Affecting Noncitizen Eligibility for Refundable Tax Credits](https://www.indexdata.org/proposed-rule-affecting-noncitizen-eligibility-for-refundable-tax-credits/)** — `2026-10-26` | `3 Pages`
+- `[`US-CRS-IF13336`]` **[Removing PRC Artificial Intelligence Models from Federal Agencies](https://www.indexdata.org/removing-prc-artificial-intelligence-models-from-federal-agencies/)** — `2026-10-23` | `3 Pages`
+- `[`US-CRS-IF13335`]` **[Student Loans: Late Payment Trends, Servicing Practices, and Credit Reporting Issues](https://www.indexdata.org/student-loans-late-payment-trends-servicing-practices-and-credit-reporting-issues/)** — `2026-10-23` | `3 Pages`
+- `[`US-CRS-R49491`]` **[Federal Government Shutdowns and the Impact on Civil Aviation](https://www.indexdata.org/federal-government-shutdowns-and-the-impact-on-civil-aviation/)** — `2026-10-22` | `24 Pages`
+- `[`US-CRS-LSB11493`]` **[The Airline Deregulation Act of 1978: Preemption of State Law](https://www.indexdata.org/the-airline-deregulation-act-of-1978-preemption-of-state-law/)** — `2026-10-21` | `6 Pages`
+- `[`US-CRS-IF13334`]` **[ANC, Tribal, NHO, and CDC Participation in the 8(a) Business Development Program](https://www.indexdata.org/anc-tribal-nho-and-cdc-participation-in-the-8a-business-development-program/)** — `2026-10-21` | `3 Pages`
+- `[`US-CRS-IF13333`]` **[Fair Labor Standards Act Overtime Pay Requirements](https://www.indexdata.org/fair-labor-standards-act-overtime-pay-requirements/)** — `2026-10-21` | `3 Pages`
+- `[`US-CRS-IF13332`]` **[Opportunities for Tribal Engagement in National Environmental Policy Act (NEPA) Reviews](https://www.indexdata.org/opportunities-for-tribal-engagement-in-national-environmental-policy-act-nepa-reviews/)** — `2026-10-21` | `3 Pages`
+- `[`US-CRS-R49490`]` **[Algorithmic Discrimination: Legal Principles](https://www.indexdata.org/algorithmic-discrimination-legal-principles/)** — `2026-10-20` | `44 Pages`
+- `[`US-CRS-R49489`]` **[Puerto Rico Electric Power Authority (PREPA): History and Finances](https://www.indexdata.org/puerto-rico-electric-power-authority-prepa-history-and-finances/)** — `2026-10-20` | `49 Pages`
+- `[`US-CRS-LSB11492`]` **[The Fourth Amendment and the Speech or Debate Clause](https://www.indexdata.org/the-fourth-amendment-and-the-speech-or-debate-clause/)** — `2026-10-20` | `6 Pages`
+- `[`US-CRS-IF13331`]` **[Geothermal Resources for Energy Development in the United States](https://www.indexdata.org/geothermal-resources-for-energy-development-in-the-united-states/)** — `2026-10-20` | `3 Pages`
+- `[`US-CRS-LSB11491`]` **[IRS Proposed Regulations on Racial Nondiscrimination in Private Schools](https://www.indexdata.org/irs-proposed-regulations-on-racial-nondiscrimination-in-private-schools/)** — `2026-10-19` | `5 Pages`
+- `[`US-CRS-IG10102`]` **[State Proposals to Change Daylight Saving Time Observance](https://www.indexdata.org/state-proposals-to-change-daylight-saving-time-observance/)** — `2026-10-19` | `2 Pages`
+- `[`US-CRS-IF13330`]` **[The IRS Free File Program: An Overview](https://www.indexdata.org/the-irs-free-file-program-an-overview/)** — `2026-10-19` | `3 Pages`
+- `[`US-CRS-LSB11490`]` **[The Commerce Clause and Federal Firearms Prohibitions](https://www.indexdata.org/the-commerce-clause-and-federal-firearms-prohibitions/)** — `2026-10-16` | `6 Pages`
+- `[`US-CRS-IF13329`]` **[When a Case Can Be Filed: Statutes of Limitations and Statutes of Repose](https://www.indexdata.org/when-a-case-can-be-filed-statutes-of-limitations-and-statutes-of-repose/)** — `2026-10-16` | `3 Pages`
+- `[`US-CRS-R49488`]` **[The Unemployment Trust Fund: FY2026 Income, Outlays, and End-of-Year Balances](https://www.indexdata.org/the-unemployment-trust-fund-fy2026-income-outlays-and-end-of-year-balances/)** — `2026-10-15` | `17 Pages`
+- `[`US-CRS-IN12748`]` **[Department of Transportation’s “Family Friendly” Policy and Public Transit Project Funding](https://www.indexdata.org/department-of-transportations-family-friendly-policy-and-public-transit-project-funding/)** — `2026-10-15` | `3 Pages`
+- `[`US-CRS-R49487`]` **[Russia’s Arctic Military Posture: Considerations for Congress](https://www.indexdata.org/russias-arctic-military-posture-considerations-for-congress/)** — `2026-10-14` | `12 Pages`
+- `[`US-CRS-R49486`]` **[Clean Water Act Permitting: Overview and Policy Issues](https://www.indexdata.org/clean-water-act-permitting-overview-and-policy-issues/)** — `2026-10-14` | `45 Pages`
+- `[`US-CRS-LSB11489`]` **[SEC Proposes Rescission of the Shareholder Proposal Rule](https://www.indexdata.org/sec-proposes-rescission-of-the-shareholder-proposal-rule/)** — `2026-10-14` | `6 Pages`
+- `[`US-CRS-IN12747`]` **[H-1B Executive Actions in 2026](https://www.indexdata.org/h-1b-executive-actions-in-2026/)** — `2026-10-14` | `3 Pages`
+- `[`US-CRS-IN12746`]` **[The Bipartisan American Affordability and Jobs Act of 2026 and the Federal Energy Regulatory Commission’s Backstop Siting Authority](https://www.indexdata.org/the-bipartisan-american-affordability-and-jobs-act-of-2026-and-the-federal-energy-regulatory-commissions-backstop-siting-authority/)** — `2026-10-14` | `3 Pages`
+- `[`US-CRS-IN12745`]` **[Hurricane Isaias: Brief Overview of FEMA Programs, Resources, and Selected Issues](https://www.indexdata.org/hurricane-isaias-brief-overview-of-fema-programs-resources-and-selected-issues/)** — `2026-10-13` | `4 Pages`
+
 ### [Internal Revenue Service](https://www.indexdata.org/united-states/internal-revenue-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/internal-revenue-service/](https://www.indexdata.org/united-states/internal-revenue-service/) | [RSS Feed](https://www.indexdata.org/united-states/internal-revenue-service/feed/)
 
@@ -1197,38 +1230,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-govern
 - `[`US-GAO-gao-26-107393`]` **[Medicare Part D: Payments and Contracts Between Pharmacies and Plan Sponsors That Are Vertically Integrated &#91;Reissued with revisions on Oct. 6, 2026&#93;](https://www.indexdata.org/medicare-part-d-payments-and-contracts-between-pharmacies-and-plan-sponsors-that-are-vertically-integrated-reissued-with-revisions-on-oct-6-2026/)** — `2026-10-06` | `46 Pages`
 - `[`US-GAO-gao-27-108692`]` **[Concrete Masonry Promotion Program: Commerce Could Enhance Its Oversight Controls](https://www.indexdata.org/concrete-masonry-promotion-program-commerce-could-enhance-its-oversight-controls/)** — `2026-10-05` | `31 Pages`
 - `[`US-GAO-gao-27-109056`]` **[Innovation in Action: Getting You Up to Speed on Manufacturing](https://www.indexdata.org/innovation-in-action-getting-you-up-to-speed-on-manufacturing/)** — `2026-10-02` | `2 Pages`
-
-### [Congressional Research Service (CRS)](https://www.indexdata.org/united-states/congressional-research-service-crs/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/congressional-research-service-crs/](https://www.indexdata.org/united-states/congressional-research-service-crs/) | [RSS Feed](https://www.indexdata.org/united-states/congressional-research-service-crs/feed/)
-
-- `[`US-CRS-R49492`]` **[Bipartisan American Affordability and Jobs Act (BAAJA) of 2026: Analysis of Clean Water Act Provisions](https://www.indexdata.org/bipartisan-american-affordability-and-jobs-act-baaja-of-2026-analysis-of-clean-water-act-provisions/)** — `2026-10-26` | `36 Pages`
-- `[`US-CRS-LSB11494`]` **[Recent Changes to DOJ’s Interpretation of Olmstead v. L.C. ex rel. Zimring](https://www.indexdata.org/recent-changes-to-dojs-interpretation-of-olmstead-v-l-c-ex-rel-zimring/)** — `2026-10-26` | `7 Pages`
-- `[`US-CRS-IN12749`]` **[Confirmation of U.S. Circuit and District Court Nominations During Lame Duck Sessions of Congress (1946-2024)](https://www.indexdata.org/confirmation-of-u-s-circuit-and-district-court-nominations-during-lame-duck-sessions-of-congress-1946-2024/)** — `2026-10-26` | `4 Pages`
-- `[`US-CRS-IF13337`]` **[Proposed Rule Affecting Noncitizen Eligibility for Refundable Tax Credits](https://www.indexdata.org/proposed-rule-affecting-noncitizen-eligibility-for-refundable-tax-credits/)** — `2026-10-26` | `3 Pages`
-- `[`US-CRS-IF13336`]` **[Removing PRC Artificial Intelligence Models from Federal Agencies](https://www.indexdata.org/removing-prc-artificial-intelligence-models-from-federal-agencies/)** — `2026-10-23` | `3 Pages`
-- `[`US-CRS-IF13335`]` **[Student Loans: Late Payment Trends, Servicing Practices, and Credit Reporting Issues](https://www.indexdata.org/student-loans-late-payment-trends-servicing-practices-and-credit-reporting-issues/)** — `2026-10-23` | `3 Pages`
-- `[`US-CRS-R49491`]` **[Federal Government Shutdowns and the Impact on Civil Aviation](https://www.indexdata.org/federal-government-shutdowns-and-the-impact-on-civil-aviation/)** — `2026-10-22` | `24 Pages`
-- `[`US-CRS-LSB11493`]` **[The Airline Deregulation Act of 1978: Preemption of State Law](https://www.indexdata.org/the-airline-deregulation-act-of-1978-preemption-of-state-law/)** — `2026-10-21` | `6 Pages`
-- `[`US-CRS-IF13334`]` **[ANC, Tribal, NHO, and CDC Participation in the 8(a) Business Development Program](https://www.indexdata.org/anc-tribal-nho-and-cdc-participation-in-the-8a-business-development-program/)** — `2026-10-21` | `3 Pages`
-- `[`US-CRS-IF13333`]` **[Fair Labor Standards Act Overtime Pay Requirements](https://www.indexdata.org/fair-labor-standards-act-overtime-pay-requirements/)** — `2026-10-21` | `3 Pages`
-- `[`US-CRS-IF13332`]` **[Opportunities for Tribal Engagement in National Environmental Policy Act (NEPA) Reviews](https://www.indexdata.org/opportunities-for-tribal-engagement-in-national-environmental-policy-act-nepa-reviews/)** — `2026-10-21` | `3 Pages`
-- `[`US-CRS-R49490`]` **[Algorithmic Discrimination: Legal Principles](https://www.indexdata.org/algorithmic-discrimination-legal-principles/)** — `2026-10-20` | `44 Pages`
-- `[`US-CRS-R49489`]` **[Puerto Rico Electric Power Authority (PREPA): History and Finances](https://www.indexdata.org/puerto-rico-electric-power-authority-prepa-history-and-finances/)** — `2026-10-20` | `49 Pages`
-- `[`US-CRS-LSB11492`]` **[The Fourth Amendment and the Speech or Debate Clause](https://www.indexdata.org/the-fourth-amendment-and-the-speech-or-debate-clause/)** — `2026-10-20` | `6 Pages`
-- `[`US-CRS-IF13331`]` **[Geothermal Resources for Energy Development in the United States](https://www.indexdata.org/geothermal-resources-for-energy-development-in-the-united-states/)** — `2026-10-20` | `3 Pages`
-- `[`US-CRS-LSB11491`]` **[IRS Proposed Regulations on Racial Nondiscrimination in Private Schools](https://www.indexdata.org/irs-proposed-regulations-on-racial-nondiscrimination-in-private-schools/)** — `2026-10-19` | `5 Pages`
-- `[`US-CRS-IG10102`]` **[State Proposals to Change Daylight Saving Time Observance](https://www.indexdata.org/state-proposals-to-change-daylight-saving-time-observance/)** — `2026-10-19` | `2 Pages`
-- `[`US-CRS-IF13330`]` **[The IRS Free File Program: An Overview](https://www.indexdata.org/the-irs-free-file-program-an-overview/)** — `2026-10-19` | `3 Pages`
-- `[`US-CRS-LSB11490`]` **[The Commerce Clause and Federal Firearms Prohibitions](https://www.indexdata.org/the-commerce-clause-and-federal-firearms-prohibitions/)** — `2026-10-16` | `6 Pages`
-- `[`US-CRS-IF13329`]` **[When a Case Can Be Filed: Statutes of Limitations and Statutes of Repose](https://www.indexdata.org/when-a-case-can-be-filed-statutes-of-limitations-and-statutes-of-repose/)** — `2026-10-16` | `3 Pages`
-- `[`US-CRS-R49488`]` **[The Unemployment Trust Fund: FY2026 Income, Outlays, and End-of-Year Balances](https://www.indexdata.org/the-unemployment-trust-fund-fy2026-income-outlays-and-end-of-year-balances/)** — `2026-10-15` | `17 Pages`
-- `[`US-CRS-IN12748`]` **[Department of Transportation’s “Family Friendly” Policy and Public Transit Project Funding](https://www.indexdata.org/department-of-transportations-family-friendly-policy-and-public-transit-project-funding/)** — `2026-10-15` | `3 Pages`
-- `[`US-CRS-R49487`]` **[Russia’s Arctic Military Posture: Considerations for Congress](https://www.indexdata.org/russias-arctic-military-posture-considerations-for-congress/)** — `2026-10-14` | `12 Pages`
-- `[`US-CRS-R49486`]` **[Clean Water Act Permitting: Overview and Policy Issues](https://www.indexdata.org/clean-water-act-permitting-overview-and-policy-issues/)** — `2026-10-14` | `45 Pages`
-- `[`US-CRS-LSB11489`]` **[SEC Proposes Rescission of the Shareholder Proposal Rule](https://www.indexdata.org/sec-proposes-rescission-of-the-shareholder-proposal-rule/)** — `2026-10-14` | `6 Pages`
-- `[`US-CRS-IN12747`]` **[H-1B Executive Actions in 2026](https://www.indexdata.org/h-1b-executive-actions-in-2026/)** — `2026-10-14` | `3 Pages`
-- `[`US-CRS-IN12746`]` **[The Bipartisan American Affordability and Jobs Act of 2026 and the Federal Energy Regulatory Commission’s Backstop Siting Authority](https://www.indexdata.org/the-bipartisan-american-affordability-and-jobs-act-of-2026-and-the-federal-energy-regulatory-commissions-backstop-siting-authority/)** — `2026-10-14` | `3 Pages`
-- `[`US-CRS-IN12745`]` **[Hurricane Isaias: Brief Overview of FEMA Programs, Resources, and Selected Issues](https://www.indexdata.org/hurricane-isaias-brief-overview-of-fema-programs-resources-and-selected-issues/)** — `2026-10-13` | `4 Pages`
 
 ### [Pipeline and Hazardous Materials Safety Administration](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/) | [RSS Feed](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/feed/)
@@ -1626,19 +1627,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/occupation
 - `[`2026-14842`]` **[Cadmium](https://www.indexdata.org/cadmium/)** — `2026-07-22` | `2 Pages`
 - `[`2026-14840`]` **[Asbestos](https://www.indexdata.org/asbestos/)** — `2026-07-22` | `2 Pages`
 
-### [Federal Reserve System](https://www.indexdata.org/united-states/federal-reserve-system/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-reserve-system/](https://www.indexdata.org/united-states/federal-reserve-system/) | [RSS Feed](https://www.indexdata.org/united-states/federal-reserve-system/feed/)
-
-- `[`2026-20247`]` **[Enhanced Transparency and Public Accountability of the Supervisory Stress Test Models and Scenarios; Modifications to the Capital Planning and Stress Capital Buffer Requirement Rule, Enhanced Prudential Standards Rule, and Regulation LL](https://www.indexdata.org/enhanced-transparency-and-public-accountability-of-the-supervisory-stress-test-models-and-scenarios-modifications-to-the-capital-planning-and-stress-capital-buffer-requirement-rule-enhanced-prudenti/)** — `2026-10-02` | `64 Pages`
-- `[`2026-20246`]` **[Modifications to the Capital Plan Rule and Stress Capital Buffer Requirement](https://www.indexdata.org/modifications-to-the-capital-plan-rule-and-stress-capital-buffer-requirement/)** — `2026-10-02` | `19 Pages`
-- `[`2026-20037`]` **[Regulation D: Reserve Requirements of Depository Institutions](https://www.indexdata.org/regulation-d-reserve-requirements-of-depository-institutions/)** — `2026-09-30` | `2 Pages`
-- `[`2026-20036`]` **[Regulation A: Extensions of Credit by Federal Reserve Banks](https://www.indexdata.org/regulation-a-extensions-of-credit-by-federal-reserve-banks/)** — `2026-09-30` | `2 Pages`
-- `[`2026-19899`]` **[Application Procedures for Board-Supervised Insured Depository Institutions Seeking Approval for a Subsidiary To Issue Payment Stablecoins](https://www.indexdata.org/application-procedures-for-board-supervised-insured-depository-institutions-seeking-approval-for-a-subsidiary-to-issue-payment-stablecoins/)** — `2026-09-29` | `16 Pages`
-- `[`2026-19860`]` **[Implementing the Federal Reserve Board's Responsibilities Under the GENIUS Act](https://www.indexdata.org/implementing-the-federal-reserve-boards-responsibilities-under-the-genius-act/)** — `2026-09-29` | `104 Pages`
-- `[`2026-15777`]` **[Loans to Executive Officers, Directors, and Principal Shareholders of Member Banks; Bank Holding Companies](https://www.indexdata.org/loans-to-executive-officers-directors-and-principal-shareholders-of-member-banks-bank-holding-companies/)** — `2026-08-04` | `43 Pages`
-- `[`2026-15774`]` **[Regulatory Modernization and Relief for Mutual Holding Companies](https://www.indexdata.org/regulatory-modernization-and-relief-for-mutual-holding-companies/)** — `2026-08-04` | `35 Pages`
-- `[`2026-13919`]` **[Anti-Money Laundering and Countering the Financing of Terrorism Programs](https://www.indexdata.org/anti-money-laundering-and-countering-the-financing-of-terrorism-programs/)** — `2026-07-09` | `20 Pages`
-
 ### [Postal Service](https://www.indexdata.org/united-states/postal-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/postal-service/](https://www.indexdata.org/united-states/postal-service/) | [RSS Feed](https://www.indexdata.org/united-states/postal-service/feed/)
 
@@ -1676,6 +1664,18 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/children-a
 - `[`2026-15681`]` **[Reducing Bureaucracy and Burden in Family Violence and Prevention Services](https://www.indexdata.org/reducing-bureaucracy-and-burden-in-family-violence-and-prevention-services/)** — `2026-08-03` | `10 Pages`
 - `[`2026-15567`]` **[Reducing Bureaucracy and Burden for Family Assistance Programs](https://www.indexdata.org/reducing-bureaucracy-and-burden-for-family-assistance-programs/)** — `2026-07-31` | `22 Pages`
 - `[`2026-14131`]` **[Designated Placement Requirements Under Titles IV-E and IV-B for LGBTQI+ Children; Rescission](https://www.indexdata.org/designated-placement-requirements-under-titles-iv-e-and-iv-b-for-lgbtqi-children-rescission/)** — `2026-07-14` | `4 Pages`
+
+### [Federal Reserve System](https://www.indexdata.org/united-states/federal-reserve-system/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-reserve-system/](https://www.indexdata.org/united-states/federal-reserve-system/) | [RSS Feed](https://www.indexdata.org/united-states/federal-reserve-system/feed/)
+
+- `[`2026-20247`]` **[Enhanced Transparency and Public Accountability of the Supervisory Stress Test Models and Scenarios; Modifications to the Capital Planning and Stress Capital Buffer Requirement Rule, Enhanced Prudential Standards Rule, and Regulation LL](https://www.indexdata.org/enhanced-transparency-and-public-accountability-of-the-supervisory-stress-test-models-and-scenarios-modifications-to-the-capital-planning-and-stress-capital-buffer-requirement-rule-enhanced-prudenti/)** — `2026-10-02` | `64 Pages`
+- `[`2026-20246`]` **[Modifications to the Capital Plan Rule and Stress Capital Buffer Requirement](https://www.indexdata.org/modifications-to-the-capital-plan-rule-and-stress-capital-buffer-requirement/)** — `2026-10-02` | `19 Pages`
+- `[`2026-20037`]` **[Regulation D: Reserve Requirements of Depository Institutions](https://www.indexdata.org/regulation-d-reserve-requirements-of-depository-institutions/)** — `2026-09-30` | `2 Pages`
+- `[`2026-20036`]` **[Regulation A: Extensions of Credit by Federal Reserve Banks](https://www.indexdata.org/regulation-a-extensions-of-credit-by-federal-reserve-banks/)** — `2026-09-30` | `2 Pages`
+- `[`2026-19899`]` **[Application Procedures for Board-Supervised Insured Depository Institutions Seeking Approval for a Subsidiary To Issue Payment Stablecoins](https://www.indexdata.org/application-procedures-for-board-supervised-insured-depository-institutions-seeking-approval-for-a-subsidiary-to-issue-payment-stablecoins/)** — `2026-09-29` | `16 Pages`
+- `[`2026-19860`]` **[Implementing the Federal Reserve Board's Responsibilities Under the GENIUS Act](https://www.indexdata.org/implementing-the-federal-reserve-boards-responsibilities-under-the-genius-act/)** — `2026-09-29` | `104 Pages`
+- `[`2026-15777`]` **[Loans to Executive Officers, Directors, and Principal Shareholders of Member Banks; Bank Holding Companies](https://www.indexdata.org/loans-to-executive-officers-directors-and-principal-shareholders-of-member-banks-bank-holding-companies/)** — `2026-08-04` | `43 Pages`
+- `[`2026-15774`]` **[Regulatory Modernization and Relief for Mutual Holding Companies](https://www.indexdata.org/regulatory-modernization-and-relief-for-mutual-holding-companies/)** — `2026-08-04` | `35 Pages`
 
 ### [Justice Department](https://www.indexdata.org/united-states/justice-department/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/justice-department/](https://www.indexdata.org/united-states/justice-department/) | [RSS Feed](https://www.indexdata.org/united-states/justice-department/feed/)
