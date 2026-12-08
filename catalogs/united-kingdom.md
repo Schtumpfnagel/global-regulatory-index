@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `3,871` across `115` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `3,872` across `115` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-kingdom-part-2.md) | [Part 3](united-kingdom-part-3.md)  
-**Last Automated Sync:** `2026-12-08 08:47 UTC`
+**Last Automated Sync:** `2026-12-08 09:58 UTC`
 
 ---
 
@@ -39,8 +39,8 @@
 - **[British Geological Survey](https://www.indexdata.org/united-kingdom/british-geological-survey/)** (`31` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/british-geological-survey/) | [RSS Feed](https://www.indexdata.org/united-kingdom/british-geological-survey/feed/)
 - **[HM Land Registry](https://www.indexdata.org/united-kingdom/hm-land-registry/)** (`24` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-land-registry/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-land-registry/feed/)
 - **[Natural History Museum](https://www.indexdata.org/united-kingdom/natural-history-museum/)** (`24` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/natural-history-museum/) | [RSS Feed](https://www.indexdata.org/united-kingdom/natural-history-museum/feed/)
+- **[National Audit Office](https://www.indexdata.org/united-kingdom/national-audit-office/)** (`20` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/national-audit-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/national-audit-office/feed/)
 - **[Competition and Markets Authority](https://www.indexdata.org/united-kingdom/competition-and-markets-authority/)** (`19` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/competition-and-markets-authority/) | [RSS Feed](https://www.indexdata.org/united-kingdom/competition-and-markets-authority/feed/)
-- **[National Audit Office](https://www.indexdata.org/united-kingdom/national-audit-office/)** (`19` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/national-audit-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/national-audit-office/feed/)
 - **[Department for Business, Innovation, Science and Trade](https://www.indexdata.org/united-kingdom/department-for-business-innovation-science-and-trade/)** (`17` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-business-innovation-science-and-trade/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-business-innovation-science-and-trade/feed/)
 - **[Government Legal Department](https://www.indexdata.org/united-kingdom/government-legal-department/)** (`17` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/government-legal-department/) | [RSS Feed](https://www.indexdata.org/united-kingdom/government-legal-department/feed/)
 - **[UK Visas and Immigration](https://www.indexdata.org/united-kingdom/uk-visas-and-immigration/)** (`16` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/uk-visas-and-immigration/) | [RSS Feed](https://www.indexdata.org/united-kingdom/uk-visas-and-immigration/feed/)
@@ -131,7 +131,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 3,871)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 3,872)
 
 ### [HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
@@ -653,7 +653,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/traffic-c
 - `[`UK-GOV-5e3246f8-7631-11e4-a3cb-005056011aef-36`]` **[PSV notices and proceedings for London and the south east of England — NP - 2879 07 September 2026 (objection deadline 28 September 2026)](https://www.indexdata.org/psv-notices-and-proceedings-for-london-and-the-south-east-of-england-np-2879-07-september-2026-objection-deadline-28-september-2026/)** — `2026-11-09` | `14 Pages`
 - `[`UK-GOV-5e3246f8-7631-11e4-a3cb-005056011aef-35`]` **[PSV notices and proceedings for London and the south east of England — NP - 2878 31 August 2026 (objection deadline 21 September 2026)](https://www.indexdata.org/psv-notices-and-proceedings-for-london-and-the-south-east-of-england-np-2878-31-august-2026-objection-deadline-21-september-2026/)** — `2026-11-09` | `15 Pages`
 - `[`UK-GOV-5e3246f8-7631-11e4-a3cb-005056011aef-34`]` **[PSV notices and proceedings for London and the south east of England — NP - 2877 24 August 2026 (objection deadline 14 September 2026)](https://www.indexdata.org/psv-notices-and-proceedings-for-london-and-the-south-east-of-england-np-2877-24-august-2026-objection-deadline-14-september-2026/)** — `2026-11-09` | `16 Pages`
-- `[`UK-GOV-5e323d3e-7631-11e4-a3cb-005056011aef-9`]` **[Goods vehicle applications and decisions for the West Midlands — AD - 3193 02 March 2026 (objection deadline 23 March 2026)](https://www.indexdata.org/goods-vehicle-applications-and-decisions-for-the-west-midlands-ad-3193-02-march-2026-objection-deadline-23-march-2026/)** — `2026-11-09` | `31 Pages`
 
 ### [Ministry of Justice](https://www.indexdata.org/united-kingdom/ministry-of-justice/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/ministry-of-justice/](https://www.indexdata.org/united-kingdom/ministry-of-justice/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-justice/feed/)
@@ -1340,6 +1339,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/governmen
 ### [National Audit Office](https://www.indexdata.org/united-kingdom/national-audit-office/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/national-audit-office/](https://www.indexdata.org/united-kingdom/national-audit-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/national-audit-office/feed/)
 
+- `[`UK-NAO-64825`]` **[National Audit Office: cabinet office do 2025 26](https://www.indexdata.org/national-audit-office-cabinet-office-do-2025-26/)** — `2026-12-07` | `28 Pages`
 - `[`UK-NAO-64816`]` **[National Audit Office: sgn 06](https://www.indexdata.org/national-audit-office-sgn-06/)** — `2026-12-04` | `8 Pages`
 - `[`UK-NAO-64812`]` **[National Audit Office: moj do 2025 26](https://www.indexdata.org/national-audit-office-moj-do-2025-26/)** — `2026-12-03` | `20 Pages`
 - `[`UK-NAO-64786`]` **[National Audit Office: future of public service pensions summary](https://www.indexdata.org/national-audit-office-future-of-public-service-pensions-summary/)** — `2026-12-01` | `12 Pages`

@@ -4,9 +4,9 @@
 **Canonical Jurisdiction Archive Hub:** [https://www.indexdata.org/international/](https://www.indexdata.org/international/)  
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/international/feed/](https://www.indexdata.org/international/feed/)  
 **Governing Open-Government Framework:** *WB OA Policy / CC BY 3.0 IGO & CC BY 4.0*  
-**Total Indexed Dossiers in International:** `1,578` across `29` issuing authorities  
+**Total Indexed Dossiers in International:** `1,579` across `29` issuing authorities  
 **Catalog Volumes:** [Part 1](international.md) | **[Part 2 (Current)]**  
-**Last Automated Sync:** `2026-12-08 08:47 UTC`
+**Last Automated Sync:** `2026-12-08 09:58 UTC`
 
 ---
 
@@ -15,7 +15,7 @@
 - **[European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)** (`313` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/) | [Wikidata `Q1377617`](https://www.wikidata.org/wiki/Q1377617)
 - **[World Bank](https://www.indexdata.org/international/world-bank/)** (`260` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/) | [Wikidata `Q7164`](https://www.wikidata.org/wiki/Q7164)
 - **[Food and Agriculture Organization (FAO)](https://www.indexdata.org/international/food-and-agriculture-organization-fao/)** (`258` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao/feed/) | [Wikidata `Q82151`](https://www.wikidata.org/wiki/Q82151)
-- **[European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)** (`148` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/) | [Wikidata `Q899683`](https://www.wikidata.org/wiki/Q899683)
+- **[European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)** (`149` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/) | [Wikidata `Q899683`](https://www.wikidata.org/wiki/Q899683)
 - **[European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/)** (`126` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/feed/) | [Wikidata `Q806640`](https://www.wikidata.org/wiki/Q806640)
 - **[Organisation for Economic Co-operation and Development (OECD)](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/)** (`112` dossiers) — [Authority Archive](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/) | [RSS Feed](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/feed/) | [Wikidata `Q41550`](https://www.wikidata.org/wiki/Q41550)
 - **[European Court of Auditors (ECA)](https://www.indexdata.org/international/european-court-of-auditors-eca/)** (`86` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-court-of-auditors-eca/) | [RSS Feed](https://www.indexdata.org/international/european-court-of-auditors-eca/feed/) | [Wikidata `Q8919`](https://www.wikidata.org/wiki/Q8919)
@@ -44,7 +44,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–1,578 of 1,578)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–1,579 of 1,579)
 
 ### [European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-food-safety-authority-efsa/](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/)
@@ -146,6 +146,7 @@ Canonical Authority Archive: [https://www.indexdata.org/international/internatio
 ### [World Bank — International Bank for Reconstruction and Development (IBRD)](https://www.indexdata.org/international/world-bank-international-bank-for-reconstruction-and-development-ibrd/)
 Canonical Authority Archive: [https://www.indexdata.org/international/world-bank-international-bank-for-reconstruction-and-development-ibrd/](https://www.indexdata.org/international/world-bank-international-bank-for-reconstruction-and-development-ibrd/) | [RSS Feed](https://www.indexdata.org/international/world-bank-international-bank-for-reconstruction-and-development-ibrd/feed/)
 
+- `[`WB-OA-W4313212742`]` **[Revisiting Entrepreneurial Ecosystems](https://www.indexdata.org/revisiting-entrepreneurial-ecosystems/)** — `2022-11-01` | `28 Pages`
 - `[`WB-OA-W4295885868`]` **[Turning COVID-19 Vaccines into Vaccinations: New Evidence from Sub-Saharan Africa](https://www.indexdata.org/turning-covid-19-vaccines-into-vaccinations-new-evidence-from-sub-saharan-africa/)** — `2022-08-01` | `30 Pages`
 
 ---
