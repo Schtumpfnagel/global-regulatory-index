@@ -5,8 +5,8 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/japan/feed/](https://www.indexdata.org/japan/feed/)  
 **Wikidata Sovereign Entity:** [`Q17`](https://www.wikidata.org/wiki/Q17)  
 **Governing Open-Government Framework:** *Copyright Act, Act No. 48 of 1970, Article 13*  
-**Total Indexed Dossiers in Japan:** `120` across `13` issuing authorities  
-**Last Automated Sync:** `2026-12-08 12:11 UTC`
+**Total Indexed Dossiers in Japan:** `121` across `13` issuing authorities  
+**Last Automated Sync:** `2026-12-08 14:16 UTC`
 
 ---
 
@@ -14,7 +14,7 @@
 
 - **[Fukuoka City](https://www.indexdata.org/japan/fukuoka-city/)** (`40` dossiers) — [Authority Archive](https://www.indexdata.org/japan/fukuoka-city/) | [RSS Feed](https://www.indexdata.org/japan/fukuoka-city/feed/)
 - **[National Agriculture and Food Research Organization (NARO)](https://www.indexdata.org/japan/national-agriculture-and-food-research-organization-naro/)** (`24` dossiers) — [Authority Archive](https://www.indexdata.org/japan/national-agriculture-and-food-research-organization-naro/) | [RSS Feed](https://www.indexdata.org/japan/national-agriculture-and-food-research-organization-naro/feed/)
-- **[Ministry of Justice of Japan (MOJ)](https://www.indexdata.org/japan/ministry-of-justice-of-japan-moj/)** (`11` dossiers) — [Authority Archive](https://www.indexdata.org/japan/ministry-of-justice-of-japan-moj/) | [RSS Feed](https://www.indexdata.org/japan/ministry-of-justice-of-japan-moj/feed/)
+- **[Ministry of Justice of Japan (MOJ)](https://www.indexdata.org/japan/ministry-of-justice-of-japan-moj/)** (`12` dossiers) — [Authority Archive](https://www.indexdata.org/japan/ministry-of-justice-of-japan-moj/) | [RSS Feed](https://www.indexdata.org/japan/ministry-of-justice-of-japan-moj/feed/)
 - **[Ministry of Health, Labour and Welfare of Japan (MHLW)](https://www.indexdata.org/japan/ministry-of-health-labour-and-welfare-of-japan-mhlw/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/japan/ministry-of-health-labour-and-welfare-of-japan-mhlw/) | [RSS Feed](https://www.indexdata.org/japan/ministry-of-health-labour-and-welfare-of-japan-mhlw/feed/)
 - **[Personal Information Protection Commission of Japan (PPC)](https://www.indexdata.org/japan/personal-information-protection-commission-of-japan-ppc/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/japan/personal-information-protection-commission-of-japan-ppc/) | [RSS Feed](https://www.indexdata.org/japan/personal-information-protection-commission-of-japan-ppc/feed/)
 - **[Forestry and Forest Products Research Institute (FFPRI)](https://www.indexdata.org/japan/forestry-and-forest-products-research-institute-ffpri/)** (`8` dossiers) — [Authority Archive](https://www.indexdata.org/japan/forestry-and-forest-products-research-institute-ffpri/) | [RSS Feed](https://www.indexdata.org/japan/forestry-and-forest-products-research-institute-ffpri/feed/)
@@ -28,7 +28,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–120 of 120)
+## Indexed Statutory & Regulatory Dossiers (Records 1–121 of 121)
 
 ### [Fukuoka City](https://www.indexdata.org/japan/fukuoka-city/)
 Canonical Authority Archive: [https://www.indexdata.org/japan/fukuoka-city/](https://www.indexdata.org/japan/fukuoka-city/) | [RSS Feed](https://www.indexdata.org/japan/fukuoka-city/feed/)
@@ -105,6 +105,7 @@ Canonical Authority Archive: [https://www.indexdata.org/japan/national-agricultu
 ### [Ministry of Justice of Japan (MOJ)](https://www.indexdata.org/japan/ministry-of-justice-of-japan-moj/)
 Canonical Authority Archive: [https://www.indexdata.org/japan/ministry-of-justice-of-japan-moj/](https://www.indexdata.org/japan/ministry-of-justice-of-japan-moj/) | [RSS Feed](https://www.indexdata.org/japan/ministry-of-justice-of-japan-moj/feed/)
 
+- `[`JP-EGOV-301B3696`]` **[Ministry of Justice of Japan (MOJ) — Official Regulatory Document (2021-11-04)](https://www.indexdata.org/ministry-of-justice-of-japan-moj-official-regulatory-document-2021-11-04/)** — `2021-12-01` | `514 Pages`
 - `[`JP-EGOV-74999722`]` **[Summary of the White Paper on Crime 2020](https://www.indexdata.org/summary-of-the-white-paper-on-crime-2020/)** — `2020-11-24` | `12 Pages`
 - `[`JP-EGOV-97BBD7F4`]` **[Research on Drug Offenders 2020 (Outline)](https://www.indexdata.org/research-on-drug-offenders-2020-outline/)** — `2020-03-30` | `4 Pages`
 - `[`JP-EGOV-83140284`]` **[The Fifth National Crime Victimization Survey in Japan 2020 (Abstract)](https://www.indexdata.org/the-fifth-national-crime-victimization-survey-in-japan-2020-abstract/)** — `2020-03-30` | `6 Pages`
