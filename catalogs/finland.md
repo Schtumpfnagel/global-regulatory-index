@@ -5,12 +5,12 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/finland/feed/](https://www.indexdata.org/finland/feed/)  
 **Wikidata Sovereign Entity:** [`Q33`](https://www.wikidata.org/wiki/Q33)  
 **Governing Open-Government Framework:** *Copyright Act (404/1961) § 9 & Act on the Openness of Government Activities (621/1999) / CC BY 4.0*  
-**Total Indexed Dossiers in Finland:** `80` across `13` issuing authorities  
-**Last Automated Sync:** `2026-12-08 03:10 UTC`
+**Total Indexed Dossiers in Finland:** `81` across `14` issuing authorities  
+**Last Automated Sync:** `2026-12-08 04:12 UTC`
 
 ---
 
-## Issuing Authorities in Finland (13 Authorities)
+## Issuing Authorities in Finland (14 Authorities)
 
 - **[National Audit Office of Finland (VTV)](https://www.indexdata.org/finland/national-audit-office-of-finland-vtv/)** (`36` dossiers) — [Authority Archive](https://www.indexdata.org/finland/national-audit-office-of-finland-vtv/) | [RSS Feed](https://www.indexdata.org/finland/national-audit-office-of-finland-vtv/feed/)
 - **[Natural Resources Institute Finland (Luke)](https://www.indexdata.org/finland/natural-resources-institute-finland-luke/)** (`12` dossiers) — [Authority Archive](https://www.indexdata.org/finland/natural-resources-institute-finland-luke/) | [RSS Feed](https://www.indexdata.org/finland/natural-resources-institute-finland-luke/feed/)
@@ -23,12 +23,13 @@
 - **[Digital and Population Data Services Agency (DVV)](https://www.indexdata.org/finland/digital-and-population-data-services-agency-dvv/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/finland/digital-and-population-data-services-agency-dvv/) | [RSS Feed](https://www.indexdata.org/finland/digital-and-population-data-services-agency-dvv/feed/)
 - **[Ministry for Foreign Affairs of Finland (Ulkoministeriö)](https://www.indexdata.org/finland/ministry-for-foreign-affairs-of-finland-ulkoministeri/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/finland/ministry-for-foreign-affairs-of-finland-ulkoministeri/) | [RSS Feed](https://www.indexdata.org/finland/ministry-for-foreign-affairs-of-finland-ulkoministeri/feed/)
 - **[Ministry of Finance of Finland (Valtiovarainministeriö)](https://www.indexdata.org/finland/ministry-of-finance-of-finland-valtiovarainministeri/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/finland/ministry-of-finance-of-finland-valtiovarainministeri/) | [RSS Feed](https://www.indexdata.org/finland/ministry-of-finance-of-finland-valtiovarainministeri/feed/)
+- **[Ministry of the Interior of Finland (Sisäministeriö)](https://www.indexdata.org/finland/ministry-of-the-interior-of-finland-sis-ministeri/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/finland/ministry-of-the-interior-of-finland-sis-ministeri/) | [RSS Feed](https://www.indexdata.org/finland/ministry-of-the-interior-of-finland-sis-ministeri/feed/)
 - **[Nordic Welfare Centre](https://www.indexdata.org/finland/nordic-welfare-centre/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/finland/nordic-welfare-centre/) | [RSS Feed](https://www.indexdata.org/finland/nordic-welfare-centre/feed/)
 - **[Prime Minister's Office of Finland (Valtioneuvoston kanslia)](https://www.indexdata.org/finland/prime-minister-s-office-of-finland-valtioneuvoston-kanslia/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/finland/prime-minister-s-office-of-finland-valtioneuvoston-kanslia/) | [RSS Feed](https://www.indexdata.org/finland/prime-minister-s-office-of-finland-valtioneuvoston-kanslia/feed/)
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–80 of 80)
+## Indexed Statutory & Regulatory Dossiers (Records 1–81 of 81)
 
 ### [National Audit Office of Finland (VTV)](https://www.indexdata.org/finland/national-audit-office-of-finland-vtv/)
 Canonical Authority Archive: [https://www.indexdata.org/finland/national-audit-office-of-finland-vtv/](https://www.indexdata.org/finland/national-audit-office-of-finland-vtv/) | [RSS Feed](https://www.indexdata.org/finland/national-audit-office-of-finland-vtv/feed/)
@@ -151,6 +152,11 @@ Canonical Authority Archive: [https://www.indexdata.org/finland/ministry-for-for
 Canonical Authority Archive: [https://www.indexdata.org/finland/ministry-of-finance-of-finland-valtiovarainministeri/](https://www.indexdata.org/finland/ministry-of-finance-of-finland-valtiovarainministeri/) | [RSS Feed](https://www.indexdata.org/finland/ministry-of-finance-of-finland-valtiovarainministeri/feed/)
 
 - `[`FI-VALTO-14009`]` **[2027 Draft Budgetary Plan](https://www.indexdata.org/2027-draft-budgetary-plan/)** — `2026-10-15` | `33 Pages`
+
+### [Ministry of the Interior of Finland (Sisäministeriö)](https://www.indexdata.org/finland/ministry-of-the-interior-of-finland-sis-ministeri/)
+Canonical Authority Archive: [https://www.indexdata.org/finland/ministry-of-the-interior-of-finland-sis-ministeri/](https://www.indexdata.org/finland/ministry-of-the-interior-of-finland-sis-ministeri/) | [RSS Feed](https://www.indexdata.org/finland/ministry-of-the-interior-of-finland-sis-ministeri/feed/)
+
+- `[`FI-VALTO-14099`]` **[Preparing for Crises and Emergencies](https://www.indexdata.org/preparing-for-crises-and-emergencies/)** — `2026-12-07` | `15 Pages`
 
 ### [Nordic Welfare Centre](https://www.indexdata.org/finland/nordic-welfare-centre/)
 Canonical Authority Archive: [https://www.indexdata.org/finland/nordic-welfare-centre/](https://www.indexdata.org/finland/nordic-welfare-centre/) | [RSS Feed](https://www.indexdata.org/finland/nordic-welfare-centre/feed/)
