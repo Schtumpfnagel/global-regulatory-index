@@ -5,14 +5,14 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/france/feed/](https://www.indexdata.org/france/feed/)  
 **Wikidata Sovereign Entity:** [`Q142`](https://www.wikidata.org/wiki/Q142)  
 **Governing Open-Government Framework:** *CRPA Art. L321-1 to L323-7 / Loi n° 2016-1321*  
-**Total Indexed Dossiers in France:** `923` across `21` issuing authorities  
-**Last Automated Sync:** `2026-12-08 21:07 UTC`
+**Total Indexed Dossiers in France:** `924` across `21` issuing authorities  
+**Last Automated Sync:** `2026-12-08 21:17 UTC`
 
 ---
 
 ## Issuing Authorities in France (21 Authorities)
 
-- **[Financial Markets Authority (Autorité des marchés financiers - AMF)](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/)** (`579` dossiers) — [Authority Archive](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/) | [RSS Feed](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/feed/)
+- **[Financial Markets Authority (Autorité des marchés financiers - AMF)](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/)** (`580` dossiers) — [Authority Archive](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/) | [RSS Feed](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/feed/)
 - **[French Agricultural Research Centre for International Development (CIRAD)](https://www.indexdata.org/france/french-agricultural-research-centre-for-international-development-cirad/)** (`79` dossiers) — [Authority Archive](https://www.indexdata.org/france/french-agricultural-research-centre-for-international-development-cirad/) | [RSS Feed](https://www.indexdata.org/france/french-agricultural-research-centre-for-international-development-cirad/feed/)
 - **[Banque de France](https://www.indexdata.org/france/banque-de-france/)** (`35` dossiers) — [Authority Archive](https://www.indexdata.org/france/banque-de-france/) | [RSS Feed](https://www.indexdata.org/france/banque-de-france/feed/)
 - **[National Institute of Statistics and Economic Studies (INSEE)](https://www.indexdata.org/france/national-institute-of-statistics-and-economic-studies-insee/)** (`34` dossiers) — [Authority Archive](https://www.indexdata.org/france/national-institute-of-statistics-and-economic-studies-insee/) | [RSS Feed](https://www.indexdata.org/france/national-institute-of-statistics-and-economic-studies-insee/feed/)
@@ -36,7 +36,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–923 of 923)
+## Indexed Statutory & Regulatory Dossiers (Records 1–924 of 924)
 
 ### [Financial Markets Authority (Autorité des marchés financiers - AMF)](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/)
 Canonical Authority Archive: [https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/) | [RSS Feed](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/feed/)
@@ -55,6 +55,7 @@ Canonical Authority Archive: [https://www.indexdata.org/france/financial-markets
 - `[`FR-INFOFI-117139_20261208`]` **[TME Pharma Engages with Destum Partners for NOX-E36 — Inside Information](https://www.indexdata.org/tme-pharma-engages-with-destum-partners-for-nox-e36-inside-information/)** — `2026-12-08` | `3 Pages`
 - `[`FR-INFOFI-117081_20261208`]` **[Planisware receives MSCI’s highest ESG Rating of AAA — Inside Information](https://www.indexdata.org/planisware-receives-mscis-highest-esg-rating-of-aaa-inside-information/)** — `2026-12-08` | `2 Pages`
 - `[`FR-INFOFI-083964_20261208`]` **[Edenred earns an “A” Rating from CDP for the Second Consecutive Year and Reaffirms Its Climate Goals for 2030 and 2050 — Inside Information](https://www.indexdata.org/edenred-earns-an-a-rating-from-cdp-for-the-second-consecutive-year-and-reaffirms-its-climate-goals-for-2030-and-2050-inside-information/)** — `2026-12-08` | `2 Pages`
+- `[`FR-INFOFI-083960_20261208`]` **[OPmobility receives CDP “A” rating for its climate action for the fourth consecutive year — Inside Information](https://www.indexdata.org/opmobility-receives-cdp-a-rating-for-its-climate-action-for-the-fourth-consecutive-year-inside-information/)** — `2026-12-08` | `2 Pages`
 - `[`FR-INFOFI-083954_20261208`]` **[Schneider Electric announces opening of acceptance period for €70.00 per share cash offer for Shelly Group — Inside Information](https://www.indexdata.org/schneider-electric-announces-opening-of-acceptance-period-for-e70-00-per-share-cash-offer-for-shelly-group-inside-information/)** — `2026-12-08` | `3 Pages`
 - `[`FR-INFOFI-083952_20261208`]` **[GENEVA MIDCAP EVENT AND J.P. MORGAN WEEK : BIOPHYTIS STEPS UP ENGAGEMENT WITH INVESTORS AND PHARMACEUTICAL PARTNERS — Inside Information](https://www.indexdata.org/geneva-midcap-event-and-j-p-morgan-week-biophytis-steps-up-engagement-with-investors-and-pharmaceutical-partners-inside-information/)** — `2026-12-08` | `2 Pages`
 - `[`FR-INFOFI-082607_20261208`]` **[Half-year financial report 2026/27 — Half yearly financial reports and audit reports/limited reviews](https://www.indexdata.org/half-year-financial-report-2026-27-half-yearly-financial-reports-and-audit-reports-limited-reviews/)** — `2026-12-08` | `39 Pages`
@@ -1020,7 +1021,7 @@ Canonical Authority Archive: [https://www.indexdata.org/france/international-cen
 ### [Directorate of Legal and Administrative Information (Direction de l'information légale et administrative - DILA)](https://www.indexdata.org/france/directorate-of-legal-and-administrative-information-direction-de-l-information-l-gale-et-administrative-dila/)
 Canonical Authority Archive: [https://www.indexdata.org/france/directorate-of-legal-and-administrative-information-direction-de-l-information-l-gale-et-administrative-dila/](https://www.indexdata.org/france/directorate-of-legal-and-administrative-information-direction-de-l-information-l-gale-et-administrative-dila/) | [RSS Feed](https://www.indexdata.org/france/directorate-of-legal-and-administrative-information-direction-de-l-information-l-gale-et-administrative-dila/feed/)
 
-- `[`FR-DILA-ANN-api-lannuaire-administration-locale-competence-geographique-documentation_technique_api_annuaire_administration_competence_geographique_pdf`]` **[api-lannuaire-administration-locale-competence-geographique — Documentation-technique-API-Annuaire-administration-competence-geographique](https://www.indexdata.org/api-lannuaire-administration-locale-competence-geographique-documentation-technique-api-annuaire-administration-competence-geographique-635/)** — `2024-03-26` | `7 Pages`
+- `[`FR-DILA-ANN-api-lannuaire-administration-locale-competence-geographique-documentation_technique_api_annuaire_administration_competence_geographique_pdf`]` **[api-lannuaire-administration-locale-competence-geographique — Documentation-technique-API-Annuaire-administration-competence-geographique](https://www.indexdata.org/api-lannuaire-administration-locale-competence-geographique-documentation-technique-api-annuaire-administration-competence-geographique-636/)** — `2024-03-26` | `7 Pages`
 - `[`FR-DILA-ANN-api-lannuaire-administration-documentation_technique_api_annuaire_de_l_administration_pdf`]` **[api-lannuaire-administration — Documentation-technique-API-Annuaire-de-l-administration](https://www.indexdata.org/api-lannuaire-administration-documentation-technique-api-annuaire-de-l-administration/)** — `2023-12-11` | `9 Pages`
 
 ### [French Agency for Ecological Transition (Agence de la transition écologique - ADEME)](https://www.indexdata.org/france/french-agency-for-ecological-transition-agence-de-la-transition-cologique-ademe/)
