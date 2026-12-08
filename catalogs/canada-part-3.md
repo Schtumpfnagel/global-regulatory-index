@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/canada/feed/](https://www.indexdata.org/canada/feed/)  
 **Wikidata Sovereign Entity:** [`Q16`](https://www.wikidata.org/wiki/Q16)  
 **Governing Open-Government Framework:** *Reproduction of Federal Law Order (SI/97-5)*  
-**Total Indexed Dossiers in Canada:** `5,414` across `35` issuing authorities  
+**Total Indexed Dossiers in Canada:** `5,415` across `35` issuing authorities  
 **Catalog Volumes:** [Part 1](canada.md) | [Part 2](canada-part-2.md) | **[Part 3 (Current)]** | [Part 4](canada-part-4.md)  
-**Last Automated Sync:** `2026-12-08 16:24 UTC`
+**Last Automated Sync:** `2026-12-08 17:23 UTC`
 
 ---
 
@@ -30,7 +30,7 @@
 - **[Fisheries and Oceans Canada](https://www.indexdata.org/canada/fisheries-and-oceans-canada/)** (`31` dossiers) — [Authority Archive](https://www.indexdata.org/canada/fisheries-and-oceans-canada/) | [RSS Feed](https://www.indexdata.org/canada/fisheries-and-oceans-canada/feed/)
 - **[Governor General in Council](https://www.indexdata.org/canada/governor-general-in-council/)** (`31` dossiers) — [Authority Archive](https://www.indexdata.org/canada/governor-general-in-council/) | [RSS Feed](https://www.indexdata.org/canada/governor-general-in-council/feed/)
 - **[Government of Yukon](https://www.indexdata.org/canada/government-of-yukon/)** (`30` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-yukon/) | [RSS Feed](https://www.indexdata.org/canada/government-of-yukon/feed/)
-- **[International Development Research Centre](https://www.indexdata.org/canada/international-development-research-centre/)** (`27` dossiers) — [Authority Archive](https://www.indexdata.org/canada/international-development-research-centre/) | [RSS Feed](https://www.indexdata.org/canada/international-development-research-centre/feed/)
+- **[International Development Research Centre](https://www.indexdata.org/canada/international-development-research-centre/)** (`28` dossiers) — [Authority Archive](https://www.indexdata.org/canada/international-development-research-centre/) | [RSS Feed](https://www.indexdata.org/canada/international-development-research-centre/feed/)
 - **[Department of National Defence](https://www.indexdata.org/canada/department-of-national-defence/)** (`17` dossiers) — [Authority Archive](https://www.indexdata.org/canada/department-of-national-defence/) | [RSS Feed](https://www.indexdata.org/canada/department-of-national-defence/feed/)
 - **[Government of Northwest Territories](https://www.indexdata.org/canada/government-of-northwest-territories/)** (`11` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-northwest-territories/) | [RSS Feed](https://www.indexdata.org/canada/government-of-northwest-territories/feed/)
 - **[Governor in Council](https://www.indexdata.org/canada/governor-in-council/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/canada/governor-in-council/) | [RSS Feed](https://www.indexdata.org/canada/governor-in-council/feed/)
@@ -51,7 +51,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 5,414)
+## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 5,415)
 
 ### [Department of Justice Canada](https://www.indexdata.org/canada/department-of-justice-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-justice-canada/](https://www.indexdata.org/canada/department-of-justice-canada/) | [RSS Feed](https://www.indexdata.org/canada/department-of-justice-canada/feed/)
@@ -1048,7 +1048,6 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-jus
 - `[`S-10.1`]` **[Sikh Heritage Month Act](https://www.indexdata.org/sikh-heritage-month-act/)** — `2026-09-30` | `5 Pages`
 - `[`S-10.01`]` **[Shipping Conferences Exemption Act, 1987](https://www.indexdata.org/shipping-conferences-exemption-act-1987/)** — `2026-09-30` | `19 Pages`
 - `[`S-1.5`]` **[Sahtu Dene and Metis Land Claim Settlement Act](https://www.indexdata.org/sahtu-dene-and-metis-land-claim-settlement-act/)** — `2026-09-30` | `8 Pages`
-- `[`S-1`]` **[Safe Containers Convention Act](https://www.indexdata.org/safe-containers-convention-act/)** — `2026-09-30` | `37 Pages`
 
 ### [Transport Canada](https://www.indexdata.org/canada/transport-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/transport-canada/](https://www.indexdata.org/canada/transport-canada/) | [RSS Feed](https://www.indexdata.org/canada/transport-canada/feed/)
@@ -1227,6 +1226,7 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/transport-canada/
 ### [Department of Finance Canada](https://www.indexdata.org/canada/department-of-finance-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-finance-canada/](https://www.indexdata.org/canada/department-of-finance-canada/) | [RSS Feed](https://www.indexdata.org/canada/department-of-finance-canada/feed/)
 
+- `[`SOR-2002-162`]` **[Guidelines Respecting Control in Fact for the Purpose of Subsection 407.2(1) of the Insurance Companies Act](https://www.indexdata.org/guidelines-respecting-control-in-fact-for-the-purpose-of-subsection-407-21-of-the-insurance-companies-act/)** — `2026-09-30` | `8 Pages`
 - `[`SOR-2002-133`]` **[Public Accountability Statements (Insurance Companies and Trust and Loan Companies) Regulations](https://www.indexdata.org/public-accountability-statements-insurance-companies-and-trust-and-loan-companies-regulations/)** — `2026-09-30` | `9 Pages`
 - `[`SOR-2002-106`]` **[Notice of Branch Closure (Trust and Loan Companies) Regulations](https://www.indexdata.org/notice-of-branch-closure-trust-and-loan-companies-regulations/)** — `2026-09-30` | `13 Pages`
 - `[`SOR-2002-101`]` **[Financial Consumer Agency of Canada Designated Violations Regulations](https://www.indexdata.org/financial-consumer-agency-of-canada-designated-violations-regulations/)** — `2026-09-30` | `5 Pages`
