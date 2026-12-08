@@ -4,9 +4,9 @@
 **Canonical Jurisdiction Archive Hub:** [https://www.indexdata.org/international/](https://www.indexdata.org/international/)  
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/international/feed/](https://www.indexdata.org/international/feed/)  
 **Governing Open-Government Framework:** *WB OA Policy / CC BY 3.0 IGO & CC BY 4.0*  
-**Total Indexed Dossiers in International:** `1,575` across `29` issuing authorities  
+**Total Indexed Dossiers in International:** `1,577` across `29` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](international-part-2.md)  
-**Last Automated Sync:** `2026-12-08 01:47 UTC`
+**Last Automated Sync:** `2026-12-08 03:10 UTC`
 
 ---
 
@@ -14,7 +14,7 @@
 
 - **[European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)** (`312` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/) | [Wikidata `Q1377617`](https://www.wikidata.org/wiki/Q1377617)
 - **[World Bank](https://www.indexdata.org/international/world-bank/)** (`260` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/) | [Wikidata `Q7164`](https://www.wikidata.org/wiki/Q7164)
-- **[Food and Agriculture Organization (FAO)](https://www.indexdata.org/international/food-and-agriculture-organization-fao/)** (`256` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao/feed/) | [Wikidata `Q82151`](https://www.wikidata.org/wiki/Q82151)
+- **[Food and Agriculture Organization (FAO)](https://www.indexdata.org/international/food-and-agriculture-organization-fao/)** (`258` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao/feed/) | [Wikidata `Q82151`](https://www.wikidata.org/wiki/Q82151)
 - **[European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)** (`148` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/) | [Wikidata `Q899683`](https://www.wikidata.org/wiki/Q899683)
 - **[European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/)** (`126` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/feed/) | [Wikidata `Q806640`](https://www.wikidata.org/wiki/Q806640)
 - **[Organisation for Economic Co-operation and Development (OECD)](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/)** (`112` dossiers) — [Authority Archive](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/) | [RSS Feed](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/feed/) | [Wikidata `Q41550`](https://www.wikidata.org/wiki/Q41550)
@@ -44,7 +44,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 1,575)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 1,577)
 
 ### [European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-securities-and-markets-authority-esma/](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/)
@@ -365,6 +365,8 @@ Canonical Authority Archive: [https://www.indexdata.org/international/european-s
 ### [Food and Agriculture Organization (FAO)](https://www.indexdata.org/international/food-and-agriculture-organization-fao/)
 Canonical Authority Archive: [https://www.indexdata.org/international/food-and-agriculture-organization-fao/](https://www.indexdata.org/international/food-and-agriculture-organization-fao/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao/feed/)
 
+- `[`FAO-CE2306EN`]` **[Guinea: 2027 emergency and resilience requirements](https://www.indexdata.org/guinea-2027-emergency-and-resilience-requirements/)** — `2026-12-07` | `4 Pages`
+- `[`FAO-CE1650EN`]` **[IMP-ACT: Supporting climate-resilient, inclusive and low-emission agrifood systems](https://www.indexdata.org/imp-act-supporting-climate-resilient-inclusive-and-low-emission-agrifood-systems/)** — `2026-12-07` | `2 Pages`
 - `[`FAO-CE2897EN`]` **[Financing Models for Conservation and Sustainable Use of Plant Genetic Resources for Food and Agriculture](https://www.indexdata.org/financing-models-for-conservation-and-sustainable-use-of-plant-genetic-resources-for-food-and-agriculture/)** — `2026-12-04` | `9 Pages`
 - `[`FAO-CE2889EN`]` **[The Application of the Biodiversity Finance Initiative (BIOFIN) Methodology to Financing the Conservation and Sustainable Use of PGRFA in Tanzania](https://www.indexdata.org/the-application-of-the-biodiversity-finance-initiative-biofin-methodology-to-financing-the-conservation-and-sustainable-use-of-pgrfa-in-tanzania/)** — `2026-12-04` | `6 Pages`
 - `[`FAO-CE2848EN`]` **[Evaluation of the FAO Technical Cooperation Programme](https://www.indexdata.org/evaluation-of-the-fao-technical-cooperation-programme/)** — `2026-12-04` | `2 Pages`
@@ -1399,8 +1401,6 @@ Canonical Authority Archive: [https://www.indexdata.org/international/european-i
 - `[`EIOPA-CELLAR-417EEA97-CF60-11ED-A05C-01AA75ED71A1`]` **[Statement of revenue and expenditure for the 2023 financial year – European Insurance and Occupational Pensions Authority (EIOPA) – amending budget No 1 2023/C 119/07](https://www.indexdata.org/statement-of-revenue-and-expenditure-for-the-2023-financial-year-european-insurance-and-occupational-pensions-authority-eiopa-amending-budget-no-1-2023-c-119-07/)** — `2023-03-31` | `6 Pages`
 - `[`EIOPA-CELLAR-6179034A-A111-11ED-B508-01AA75ED71A1`]` **[Statement of revenue and expenditure of the European Insurance and Occupational Pensions Authority for the financial year 2022 – amending budget No 2 2023/C 38/31](https://www.indexdata.org/statement-of-revenue-and-expenditure-of-the-european-insurance-and-occupational-pensions-authority-for-the-financial-year-2022-amending-budget-no-2-2023-c-38-31/)** — `2023-01-31` | `6 Pages`
 - `[`EIOPA-CELLAR-1D7FA790-A10F-11ED-B508-01AA75ED71A1`]` **[Statement of revenue and expenditure for the 2023 financial year – European Insurance and Occupational Pensions Authority (EIOPA) 2023/C 38/14](https://www.indexdata.org/statement-of-revenue-and-expenditure-for-the-2023-financial-year-european-insurance-and-occupational-pensions-authority-eiopa-2023-c-38-14/)** — `2023-01-31` | `6 Pages`
-- `[`EIOPA-CELLAR-EA644DC2-565E-11ED-92ED-01AA75ED71A1`]` **[Statement of revenue and expenditure of the European Insurance and Occupational Pensions Authority for the financial year 2022 – amending budget No 1 2022/C 415/04](https://www.indexdata.org/statement-of-revenue-and-expenditure-of-the-european-insurance-and-occupational-pensions-authority-for-the-financial-year-2022-amending-budget-no-1-2022-c-415-04/)** — `2022-10-28` | `6 Pages`
-- `[`EIOPA-CELLAR-34A28DC7-3FA7-11ED-92ED-01AA75ED71A1`]` **[Credit protection insurance (CPI) sold via banks.](https://www.indexdata.org/credit-protection-insurance-cpi-sold-via-banks/)** — `2022-10-07` | `120 Pages`
 
 ### [European Central Bank (ECB)](https://www.indexdata.org/international/european-central-bank-ecb/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-central-bank-ecb/](https://www.indexdata.org/international/european-central-bank-ecb/) | [RSS Feed](https://www.indexdata.org/international/european-central-bank-ecb/feed/)

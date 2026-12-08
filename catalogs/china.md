@@ -5,14 +5,14 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/china/feed/](https://www.indexdata.org/china/feed/)  
 **Wikidata Sovereign Entity:** [`Q148`](https://www.wikidata.org/wiki/Q148)  
 **Governing Open-Government Framework:** *Copyright Law of the PRC, Art. 5(1)*  
-**Total Indexed Dossiers in China:** `63` across `25` issuing authorities  
-**Last Automated Sync:** `2026-12-08 01:47 UTC`
+**Total Indexed Dossiers in China:** `64` across `25` issuing authorities  
+**Last Automated Sync:** `2026-12-08 03:10 UTC`
 
 ---
 
 ## Issuing Authorities in China (25 Authorities)
 
-- **[Government of the Hong Kong SAR — Census and Statistics Department](https://www.indexdata.org/china/government-of-the-hong-kong-sar-census-and-statistics-department/)** (`18` dossiers) — [Authority Archive](https://www.indexdata.org/china/government-of-the-hong-kong-sar-census-and-statistics-department/) | [RSS Feed](https://www.indexdata.org/china/government-of-the-hong-kong-sar-census-and-statistics-department/feed/)
+- **[Government of the Hong Kong SAR — Census and Statistics Department](https://www.indexdata.org/china/government-of-the-hong-kong-sar-census-and-statistics-department/)** (`19` dossiers) — [Authority Archive](https://www.indexdata.org/china/government-of-the-hong-kong-sar-census-and-statistics-department/) | [RSS Feed](https://www.indexdata.org/china/government-of-the-hong-kong-sar-census-and-statistics-department/feed/)
 - **[Government of the Hong Kong SAR — Intellectual Property Department](https://www.indexdata.org/china/government-of-the-hong-kong-sar-intellectual-property-department/)** (`6` dossiers) — [Authority Archive](https://www.indexdata.org/china/government-of-the-hong-kong-sar-intellectual-property-department/) | [RSS Feed](https://www.indexdata.org/china/government-of-the-hong-kong-sar-intellectual-property-department/feed/)
 - **[Government of the Hong Kong SAR — Department of Justice](https://www.indexdata.org/china/government-of-the-hong-kong-sar-department-of-justice/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/china/government-of-the-hong-kong-sar-department-of-justice/) | [RSS Feed](https://www.indexdata.org/china/government-of-the-hong-kong-sar-department-of-justice/feed/)
 - **[Hong Kong Housing Authority](https://www.indexdata.org/china/hong-kong-housing-authority/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/china/hong-kong-housing-authority/) | [RSS Feed](https://www.indexdata.org/china/hong-kong-housing-authority/feed/)
@@ -40,12 +40,13 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–63 of 63)
+## Indexed Statutory & Regulatory Dossiers (Records 1–64 of 64)
 
 ### [Government of the Hong Kong SAR — Census and Statistics Department](https://www.indexdata.org/china/government-of-the-hong-kong-sar-census-and-statistics-department/)
 Canonical Authority Archive: [https://www.indexdata.org/china/government-of-the-hong-kong-sar-census-and-statistics-department/](https://www.indexdata.org/china/government-of-the-hong-kong-sar-census-and-statistics-department/) | [RSS Feed](https://www.indexdata.org/china/government-of-the-hong-kong-sar-census-and-statistics-department/feed/)
 
 - `[`CN-HK-DATAGOV-bb7ce47a-6bed-424b-baff-a03eb9c8ead7-spec`]` **[Effective Exchange Rate Indices for Hong Kong Dollar - Table 340-46002 : Effective exchange rate indices for the Hong Kong dollar(January 2020 = 100) — Official Data Specification (Census and Statistics Department)](https://www.indexdata.org/effective-exchange-rate-indices-for-hong-kong-dollar-table-340-46002-effective-exchange-rate-indices-for-the-hong-kong-dollarjanuary-2020-100-official-data-specification-census-and/)** — `2026-12-01` | `4 Pages`
+- `[`CN-HK-DATAGOV-e958b78f-56d5-4f48-b336-18ed7f39d350-spec`]` **[Education - Table 925-92024 : Teachers in selected types of educational institution by sex — Official Data Specification (Census and Statistics Department)](https://www.indexdata.org/education-table-925-92024-teachers-in-selected-types-of-educational-institution-by-sex-official-data-specification-census-and-statistics-department/)** — `2026-11-30` | `4 Pages`
 - `[`CN-HK-DATAGOV-34b5c305-8a3e-4ee3-ab07-e1facc078ef0-spec`]` **[Key Statistics on Business Performance and Operating Characteristics of the Manufacturing, Energy Supply and Waste Management Sectors - Table 610-72004 : Principal statistics for all companies in the manufacturing sector by total receipts — Official Data Specification (Census and Statistics Department)](https://www.indexdata.org/key-statistics-on-business-performance-and-operating-characteristics-of-the-manufacturing-energy-supply-and-waste-management-sectors-table-610-72004-principal-statistics-for-all-companies-in-the/)** — `2026-11-27` | `4 Pages`
 - `[`CN-HK-DATAGOV-4efa2ee5-c584-4231-83eb-95f28b67fb8f-spec`]` **[Environment, Climate and Geography - Table 950-92062 : Air pollutant emissions — Official Data Specification (Census and Statistics Department)](https://www.indexdata.org/environment-climate-and-geography-table-950-92062-air-pollutant-emissions-official-data-specification-census-and-statistics-department/)** — `2026-11-25` | `4 Pages`
 - `[`CN-HK-DATAGOV-ee8df2e4-b904-4674-813e-3084c8f4dfe2-spec`]` **[Statistics on Labour Force, Unemployment and Underemployment - Table 210-06101 : Statistics on labour force, employment, unemployment and underemployment — Official Data Specification (Census and Statistics Department)](https://www.indexdata.org/statistics-on-labour-force-unemployment-and-underemployment-table-210-06101-statistics-on-labour-force-employment-unemployment-and-underemployment-official-data-specification-census/)** — `2026-11-17` | `4 Pages`
