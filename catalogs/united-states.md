@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,077` across `256` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,080` across `256` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-08 14:16 UTC`
+**Last Automated Sync:** `2026-12-08 15:25 UTC`
 
 ---
 
@@ -30,7 +30,7 @@
 - **[Pipeline and Hazardous Materials Safety Administration](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/)** (`164` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/) | [RSS Feed](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/feed/)
 - **[Education Department](https://www.indexdata.org/united-states/education-department/)** (`134` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/education-department/) | [RSS Feed](https://www.indexdata.org/united-states/education-department/feed/)
 - **[Foreign Assets Control Office](https://www.indexdata.org/united-states/foreign-assets-control-office/)** (`131` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/foreign-assets-control-office/) | [RSS Feed](https://www.indexdata.org/united-states/foreign-assets-control-office/feed/)
-- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`125` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
+- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`127` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
 - **[Drug Enforcement Administration](https://www.indexdata.org/united-states/drug-enforcement-administration/)** (`124` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/drug-enforcement-administration/) | [RSS Feed](https://www.indexdata.org/united-states/drug-enforcement-administration/feed/)
 - **[Industry and Security Bureau](https://www.indexdata.org/united-states/industry-and-security-bureau/)** (`120` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/industry-and-security-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/industry-and-security-bureau/feed/)
 - **[Securities and Exchange Commission](https://www.indexdata.org/united-states/securities-and-exchange-commission/)** (`119` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/securities-and-exchange-commission/) | [RSS Feed](https://www.indexdata.org/united-states/securities-and-exchange-commission/feed/)
@@ -56,8 +56,8 @@
 - **[Occupational Safety and Health Administration](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/)** (`66` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/) | [RSS Feed](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/feed/)
 - **[United States Congress](https://www.indexdata.org/united-states/united-states-congress/)** (`65` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-congress/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-congress/feed/)
 - **[Small Business Administration](https://www.indexdata.org/united-states/small-business-administration/)** (`64` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/small-business-administration/) | [RSS Feed](https://www.indexdata.org/united-states/small-business-administration/feed/)
+- **[U.S. Department of Energy (DOE)](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/)** (`64` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/feed/)
 - **[Health and Human Services Department](https://www.indexdata.org/united-states/health-and-human-services-department/)** (`63` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/health-and-human-services-department/) | [RSS Feed](https://www.indexdata.org/united-states/health-and-human-services-department/feed/)
-- **[U.S. Department of Energy (DOE)](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/)** (`63` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/feed/)
 - **[Centers for Disease Control and Prevention (CDC)](https://www.indexdata.org/united-states/centers-for-disease-control-and-prevention-cdc/)** (`62` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/centers-for-disease-control-and-prevention-cdc/) | [RSS Feed](https://www.indexdata.org/united-states/centers-for-disease-control-and-prevention-cdc/feed/)
 - **[General Services Administration](https://www.indexdata.org/united-states/general-services-administration/)** (`62` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/general-services-administration/) | [RSS Feed](https://www.indexdata.org/united-states/general-services-administration/feed/)
 - **[State of Hawaii — Department of Land and Natural Resources](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/)** (`59` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/) | [RSS Feed](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/feed/)
@@ -272,7 +272,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,077)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,080)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -627,6 +627,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-
 Canonical Authority Archive: [https://www.indexdata.org/united-states/united-states-senate/](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
 
 - `[`US-CRPT-119srpt180`]` **[S. Rept. 119-180](https://www.indexdata.org/s-rept-119-180/)** — `2026-12-01` | `12 Pages`
+- `[`US-CRPT-119srpt178`]` **[S. Rept. 119-178](https://www.indexdata.org/s-rept-119-178/)** — `2026-12-01` | `10 Pages`
 - `[`US-CRPT-119srpt177`]` **[S. Rept. 119-177](https://www.indexdata.org/s-rept-119-177/)** — `2026-12-01` | `12 Pages`
 - `[`US-CRPT-119srpt176`]` **[S. Rept. 119-176](https://www.indexdata.org/s-rept-119-176/)** — `2026-12-01` | `12 Pages`
 - `[`US-CRPT-119srpt175`]` **[S. Rept. 119-175](https://www.indexdata.org/s-rept-119-175/)** — `2026-12-01` | `4 Pages`
@@ -636,6 +637,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/united-sta
 - `[`US-CRPT-119srpt171`]` **[United States Senate Committee Report 119-171](https://www.indexdata.org/united-states-senate-committee-report-119-171/)** — `2026-12-01` | `13 Pages`
 - `[`US-CRPT-119srpt170`]` **[S. Rept. 119-170](https://www.indexdata.org/s-rept-119-170/)** — `2026-12-01` | `7 Pages`
 - `[`US-CRPT-119srpt169`]` **[S. Rept. 119-169](https://www.indexdata.org/s-rept-119-169/)** — `2026-12-01` | `7 Pages`
+- `[`US-CRPT-119srpt168`]` **[S. Rept. 119-168](https://www.indexdata.org/s-rept-119-168/)** — `2026-12-01` | `27 Pages`
 - `[`US-CRPT-119srpt166`]` **[S. Rept. 119-166](https://www.indexdata.org/s-rept-119-166/)** — `2026-12-01` | `9 Pages`
 - `[`US-CRPT-119srpt161`]` **[S. Rept. 119-161](https://www.indexdata.org/s-rept-119-161/)** — `2026-12-01` | `7 Pages`
 - `[`US-CHRG-119shrg65876`]` **[S. Hrg. 119-556 - HEARING ON THE NOMINATION OF JUSTIN SCHWAB TO BE ASSISTANT ADMINISTRATOR FOR THE OFFICE OF AIR AND RADIATION OF THE ENVIRONMENTAL PROTECTION AGENCY](https://www.indexdata.org/s-hrg-119-556-hearing-on-the-nomination-of-justin-schwab-to-be-assistant-administrator-for-the-office-of-air-and-radiation-of-the-environmental-protection-agency/)** — `2026-12-01` | `44 Pages`
@@ -808,6 +810,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-av
 ### [U.S. Department of Energy (DOE)](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-department-of-energy-doe/](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/feed/)
 
+- `[`US-DOE-OSTI-17431500`]` **[Control-mode-dependent phase evolution during reactive flash sintering: YAG formation without detectable intermediate phases](https://www.indexdata.org/control-mode-dependent-phase-evolution-during-reactive-flash-sintering-yag-formation-without-detectable-intermediate-phases/)** — `2026-12-08` | `22 Pages`
 - `[`US-DOE-OSTI-17431157`]` **[Evaluating Costs and Timelines for Radioisotope Power Systems Missions](https://www.indexdata.org/evaluating-costs-and-timelines-for-radioisotope-power-systems-missions/)** — `2026-12-03` | `9 Pages`
 - `[`US-DOE-OSTI-3917652`]` **[Electric field enables second-scale reconstructive phase transformation in TiO 2](https://www.indexdata.org/electric-field-enables-second-scale-reconstructive-phase-transformation-in-tio-2/)** — `2026-12-02` | `16 Pages`
 - `[`US-DOE-OSTI-17430958`]` **[Development and optimization of contact pastes for solid oxide electrolysis cells](https://www.indexdata.org/development-and-optimization-of-contact-pastes-for-solid-oxide-electrolysis-cells/)** — `2026-12-02` | `29 Pages`
@@ -1955,20 +1958,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/land-manag
 - `[`US-FR-2026-23399`]` **[Draft Environmental Assessment, Public Hearing, and Request for Comment on the Maximum Economic Recovery and Fair Market Value for the Falkirk Mining Company Proposed Federal Coal Lease-By-Application and Mining Plan for NDMT106782389, McLean County, ND](https://www.indexdata.org/draft-environmental-assessment-public-hearing-and-request-for-comment-on-the-maximum-economic-recovery-and-fair-market-value-for-the-falkirk-mining-company-proposed-federal-coal-lease-by-application/)** — `2026-11-17` | `2 Pages`
 - `[`US-FR-2026-23080`]` **[Direct Sale of Public Land for Affordable Housing Purposes in Clark County, Nevada](https://www.indexdata.org/direct-sale-of-public-land-for-affordable-housing-purposes-in-clark-county-nevada/)** — `2026-11-11` | `4 Pages`
 
-### [National Highway Traffic Safety Administration](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/national-highway-traffic-safety-administration/](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration/feed/)
-
-- `[`2026-24140`]` **[Federal Motor Vehicle Safety Standards: Automatic Emergency Braking Systems for Light Vehicles](https://www.indexdata.org/federal-motor-vehicle-safety-standards-automatic-emergency-braking-systems-for-light-vehicles-4/)** — `2026-11-26` | `34 Pages`
-- `[`2026-23239`]` **[Federal Motor Vehicle Safety Standards; Modernization of FMVSS No. 108 To Accommodate ADS-Equipped Vehicles](https://www.indexdata.org/federal-motor-vehicle-safety-standards-modernization-of-fmvss-no-108-to-accommodate-ads-equipped-vehicles-2/)** — `2026-11-14` | `2 Pages`
-- `[`2026-21794`]` **[Federal Motor Vehicle Safety Standards; Modernization of FMVSS No. 108 To Accommodate ADS-Equipped Vehicles](https://www.indexdata.org/federal-motor-vehicle-safety-standards-modernization-of-fmvss-no-108-to-accommodate-ads-equipped-vehicles/)** — `2026-10-24` | `19 Pages`
-
-### [Nuclear Regulatory Commission](https://www.indexdata.org/united-states/nuclear-regulatory-commission/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/nuclear-regulatory-commission/](https://www.indexdata.org/united-states/nuclear-regulatory-commission/) | [RSS Feed](https://www.indexdata.org/united-states/nuclear-regulatory-commission/feed/)
-
-- `[`2026-22443`]` **[Streamlining Contested Adjudications in Licensing Proceedings](https://www.indexdata.org/streamlining-contested-adjudications-in-licensing-proceedings-2/)** — `2026-11-03` | `45 Pages`
-- `[`2026-22293`]` **[Alternatives to the Use of Credit Ratings](https://www.indexdata.org/alternatives-to-the-use-of-credit-ratings/)** — `2026-10-31` | `2 Pages`
-- `[`2026-21801`]` **[NRC Reviews of Reactor Designs Previously Authorized by U.S. Department of Energy or Department of War](https://www.indexdata.org/nrc-reviews-of-reactor-designs-previously-authorized-by-u-s-department-of-energy-or-department-of-war-2/)** — `2026-10-24` | `6 Pages`
-
 ### [Securities and Exchange Commission](https://www.indexdata.org/united-states/securities-and-exchange-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/securities-and-exchange-commission/](https://www.indexdata.org/united-states/securities-and-exchange-commission/) | [RSS Feed](https://www.indexdata.org/united-states/securities-and-exchange-commission/feed/)
 
@@ -2050,6 +2039,12 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/mine-safet
 - `[`2026-23053`]` **[Mining of Pillars](https://www.indexdata.org/mining-of-pillars-2/)** — `2026-11-11` | `4 Pages`
 - `[`2026-23052`]` **[Electrical Equipment for Coal Seams Above the Water Table](https://www.indexdata.org/electrical-equipment-for-coal-seams-above-the-water-table-2/)** — `2026-11-11` | `4 Pages`
 
+### [National Highway Traffic Safety Administration](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/national-highway-traffic-safety-administration/](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration/feed/)
+
+- `[`2026-24140`]` **[Federal Motor Vehicle Safety Standards: Automatic Emergency Braking Systems for Light Vehicles](https://www.indexdata.org/federal-motor-vehicle-safety-standards-automatic-emergency-braking-systems-for-light-vehicles-4/)** — `2026-11-26` | `34 Pages`
+- `[`2026-23239`]` **[Federal Motor Vehicle Safety Standards; Modernization of FMVSS No. 108 To Accommodate ADS-Equipped Vehicles](https://www.indexdata.org/federal-motor-vehicle-safety-standards-modernization-of-fmvss-no-108-to-accommodate-ads-equipped-vehicles-2/)** — `2026-11-14` | `2 Pages`
+
 ### [National Institutes of Health (NIH)](https://www.indexdata.org/united-states/national-institutes-of-health-nih/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-institutes-of-health-nih/](https://www.indexdata.org/united-states/national-institutes-of-health-nih/) | [RSS Feed](https://www.indexdata.org/united-states/national-institutes-of-health-nih/feed/)
 
@@ -2061,6 +2056,12 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/national-o
 
 - `[`US-DOC-NOAA-66887`]` **[Downscaling gridded extreme water level estimates at short-term tide gauge locations](https://www.indexdata.org/downscaling-gridded-extreme-water-level-estimates-at-short-term-tide-gauge-locations/)** — `2026-12-04` | `62 Pages`
 - `[`US-DOC-NOAA-77697`]` **[NOAA's Southeast Coastal Operational Forecast System (SECOFS) : Model development and hindcast skill assessment](https://www.indexdata.org/noaas-southeast-coastal-operational-forecast-system-secofs-model-development-and-hindcast-skill-assessment/)** — `2026-11-17` | `106 Pages`
+
+### [Nuclear Regulatory Commission](https://www.indexdata.org/united-states/nuclear-regulatory-commission/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/nuclear-regulatory-commission/](https://www.indexdata.org/united-states/nuclear-regulatory-commission/) | [RSS Feed](https://www.indexdata.org/united-states/nuclear-regulatory-commission/feed/)
+
+- `[`2026-22443`]` **[Streamlining Contested Adjudications in Licensing Proceedings](https://www.indexdata.org/streamlining-contested-adjudications-in-licensing-proceedings-2/)** — `2026-11-03` | `45 Pages`
+- `[`2026-22293`]` **[Alternatives to the Use of Credit Ratings](https://www.indexdata.org/alternatives-to-the-use-of-credit-ratings/)** — `2026-10-31` | `2 Pages`
 
 ### [Office of the Secretary](https://www.indexdata.org/united-states/office-of-the-secretary/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/office-of-the-secretary/](https://www.indexdata.org/united-states/office-of-the-secretary/) | [RSS Feed](https://www.indexdata.org/united-states/office-of-the-secretary/feed/)
@@ -2198,11 +2199,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/great-lake
 Canonical Authority Archive: [https://www.indexdata.org/united-states/institute-of-museum-and-library-services/](https://www.indexdata.org/united-states/institute-of-museum-and-library-services/) | [RSS Feed](https://www.indexdata.org/united-states/institute-of-museum-and-library-services/feed/)
 
 - `[`US-FR-2026-24163`]` **[Notice of Proposed Information Collection Requests: IMLS Grants to States Five-Year State Plan Guidelines for State Library Administrative Agencies for Fiscal Years 2028-2032](https://www.indexdata.org/notice-of-proposed-information-collection-requests-imls-grants-to-states-five-year-state-plan-guidelines-for-state-library-administrative-agencies-for-fiscal-years-2028-2032/)** — `2026-11-26` | `2 Pages`
-
-### [Investment Security Office](https://www.indexdata.org/united-states/investment-security-office/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/investment-security-office/](https://www.indexdata.org/united-states/investment-security-office/) | [RSS Feed](https://www.indexdata.org/united-states/investment-security-office/feed/)
-
-- `[`2026-21786`]` **[Outbound Investment Security Program Regulations](https://www.indexdata.org/outbound-investment-security-program-regulations/)** — `2026-10-24` | `38 Pages`
 
 ### [Maritime Administration](https://www.indexdata.org/united-states/maritime-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/maritime-administration/](https://www.indexdata.org/united-states/maritime-administration/) | [RSS Feed](https://www.indexdata.org/united-states/maritime-administration/feed/)

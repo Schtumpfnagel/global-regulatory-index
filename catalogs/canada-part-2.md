@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/canada/feed/](https://www.indexdata.org/canada/feed/)  
 **Wikidata Sovereign Entity:** [`Q16`](https://www.wikidata.org/wiki/Q16)  
 **Governing Open-Government Framework:** *Reproduction of Federal Law Order (SI/97-5)*  
-**Total Indexed Dossiers in Canada:** `5,412` across `35` issuing authorities  
+**Total Indexed Dossiers in Canada:** `5,413` across `35` issuing authorities  
 **Catalog Volumes:** [Part 1](canada.md) | **[Part 2 (Current)]** | [Part 3](canada-part-3.md) | [Part 4](canada-part-4.md)  
-**Last Automated Sync:** `2026-12-08 14:16 UTC`
+**Last Automated Sync:** `2026-12-08 15:25 UTC`
 
 ---
 
@@ -30,7 +30,7 @@
 - **[Fisheries and Oceans Canada](https://www.indexdata.org/canada/fisheries-and-oceans-canada/)** (`31` dossiers) — [Authority Archive](https://www.indexdata.org/canada/fisheries-and-oceans-canada/) | [RSS Feed](https://www.indexdata.org/canada/fisheries-and-oceans-canada/feed/)
 - **[Governor General in Council](https://www.indexdata.org/canada/governor-general-in-council/)** (`31` dossiers) — [Authority Archive](https://www.indexdata.org/canada/governor-general-in-council/) | [RSS Feed](https://www.indexdata.org/canada/governor-general-in-council/feed/)
 - **[Government of Yukon](https://www.indexdata.org/canada/government-of-yukon/)** (`30` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-yukon/) | [RSS Feed](https://www.indexdata.org/canada/government-of-yukon/feed/)
-- **[International Development Research Centre](https://www.indexdata.org/canada/international-development-research-centre/)** (`25` dossiers) — [Authority Archive](https://www.indexdata.org/canada/international-development-research-centre/) | [RSS Feed](https://www.indexdata.org/canada/international-development-research-centre/feed/)
+- **[International Development Research Centre](https://www.indexdata.org/canada/international-development-research-centre/)** (`26` dossiers) — [Authority Archive](https://www.indexdata.org/canada/international-development-research-centre/) | [RSS Feed](https://www.indexdata.org/canada/international-development-research-centre/feed/)
 - **[Department of National Defence](https://www.indexdata.org/canada/department-of-national-defence/)** (`17` dossiers) — [Authority Archive](https://www.indexdata.org/canada/department-of-national-defence/) | [RSS Feed](https://www.indexdata.org/canada/department-of-national-defence/feed/)
 - **[Government of Northwest Territories](https://www.indexdata.org/canada/government-of-northwest-territories/)** (`11` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-northwest-territories/) | [RSS Feed](https://www.indexdata.org/canada/government-of-northwest-territories/feed/)
 - **[Governor in Council](https://www.indexdata.org/canada/governor-in-council/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/canada/governor-in-council/) | [RSS Feed](https://www.indexdata.org/canada/governor-in-council/feed/)
@@ -51,11 +51,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 5,412)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 5,413)
 
 ### [Department of Justice Canada](https://www.indexdata.org/canada/department-of-justice-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-justice-canada/](https://www.indexdata.org/canada/department-of-justice-canada/) | [RSS Feed](https://www.indexdata.org/canada/department-of-justice-canada/feed/)
 
+- `[`SOR-78-587`]` **[Federal-Provincial Fiscal Arrangements and Established Programs Financing Regulations, 1977](https://www.indexdata.org/federal-provincial-fiscal-arrangements-and-established-programs-financing-regulations-1977/)** — `2026-09-30` | `3 Pages`
 - `[`SOR-78-509`]` **[Industrial Milk and Cream Stabilization 1978-79 Regulations](https://www.indexdata.org/industrial-milk-and-cream-stabilization-1978-79-regulations/)** — `2026-09-30` | `3 Pages`
 - `[`SOR-78-445`]` **[Potato Stabilization Regulations, 1977](https://www.indexdata.org/potato-stabilization-regulations-1977/)** — `2026-09-30` | `3 Pages`
 - `[`SOR-78-444`]` **[British Columbia Mushroom Order](https://www.indexdata.org/british-columbia-mushroom-order/)** — `2026-09-30` | `6 Pages`
@@ -1037,7 +1038,6 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-jus
 - `[`SOR-2002-180`]` **[CATSA Aerodrome Designation Regulations](https://www.indexdata.org/catsa-aerodrome-designation-regulations/)** — `2026-09-30` | `8 Pages`
 - `[`SOR-2002-172`]` **[Vessels Registry Fees Tariff](https://www.indexdata.org/vessels-registry-fees-tariff/)** — `2026-09-30` | `3 Pages`
 - `[`SOR-2002-164`]` **[National Capital Commission Animal Regulations](https://www.indexdata.org/national-capital-commission-animal-regulations/)** — `2026-09-30` | `30 Pages`
-- `[`SOR-2002-156`]` **[Rules of the Supreme Court of Canada](https://www.indexdata.org/rules-of-the-supreme-court-of-canada/)** — `2026-09-30` | `127 Pages`
 
 ### [Transport Canada](https://www.indexdata.org/canada/transport-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/transport-canada/](https://www.indexdata.org/canada/transport-canada/) | [RSS Feed](https://www.indexdata.org/canada/transport-canada/feed/)

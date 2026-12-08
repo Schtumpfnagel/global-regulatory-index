@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,077` across `256` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,080` across `256` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | **[Part 5 (Current)]** | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-08 14:16 UTC`
+**Last Automated Sync:** `2026-12-08 15:25 UTC`
 
 ---
 
@@ -30,7 +30,7 @@
 - **[Pipeline and Hazardous Materials Safety Administration](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/)** (`164` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/) | [RSS Feed](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/feed/)
 - **[Education Department](https://www.indexdata.org/united-states/education-department/)** (`134` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/education-department/) | [RSS Feed](https://www.indexdata.org/united-states/education-department/feed/)
 - **[Foreign Assets Control Office](https://www.indexdata.org/united-states/foreign-assets-control-office/)** (`131` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/foreign-assets-control-office/) | [RSS Feed](https://www.indexdata.org/united-states/foreign-assets-control-office/feed/)
-- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`125` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
+- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`127` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
 - **[Drug Enforcement Administration](https://www.indexdata.org/united-states/drug-enforcement-administration/)** (`124` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/drug-enforcement-administration/) | [RSS Feed](https://www.indexdata.org/united-states/drug-enforcement-administration/feed/)
 - **[Industry and Security Bureau](https://www.indexdata.org/united-states/industry-and-security-bureau/)** (`120` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/industry-and-security-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/industry-and-security-bureau/feed/)
 - **[Securities and Exchange Commission](https://www.indexdata.org/united-states/securities-and-exchange-commission/)** (`119` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/securities-and-exchange-commission/) | [RSS Feed](https://www.indexdata.org/united-states/securities-and-exchange-commission/feed/)
@@ -56,8 +56,8 @@
 - **[Occupational Safety and Health Administration](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/)** (`66` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/) | [RSS Feed](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/feed/)
 - **[United States Congress](https://www.indexdata.org/united-states/united-states-congress/)** (`65` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-congress/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-congress/feed/)
 - **[Small Business Administration](https://www.indexdata.org/united-states/small-business-administration/)** (`64` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/small-business-administration/) | [RSS Feed](https://www.indexdata.org/united-states/small-business-administration/feed/)
+- **[U.S. Department of Energy (DOE)](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/)** (`64` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/feed/)
 - **[Health and Human Services Department](https://www.indexdata.org/united-states/health-and-human-services-department/)** (`63` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/health-and-human-services-department/) | [RSS Feed](https://www.indexdata.org/united-states/health-and-human-services-department/feed/)
-- **[U.S. Department of Energy (DOE)](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/)** (`63` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/feed/)
 - **[Centers for Disease Control and Prevention (CDC)](https://www.indexdata.org/united-states/centers-for-disease-control-and-prevention-cdc/)** (`62` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/centers-for-disease-control-and-prevention-cdc/) | [RSS Feed](https://www.indexdata.org/united-states/centers-for-disease-control-and-prevention-cdc/feed/)
 - **[General Services Administration](https://www.indexdata.org/united-states/general-services-administration/)** (`62` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/general-services-administration/) | [RSS Feed](https://www.indexdata.org/united-states/general-services-administration/feed/)
 - **[State of Hawaii — Department of Land and Natural Resources](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/)** (`59` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/) | [RSS Feed](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/feed/)
@@ -272,7 +272,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 6,001–7,500 of 16,077)
+## Indexed Statutory & Regulatory Dossiers (Records 6,001–7,500 of 16,080)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
@@ -585,6 +585,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-av
 ### [Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/environmental-protection-agency/](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
 
+- `[`2025-19280`]` **[Visibility Protection: Regional Haze State Plan Requirements Rule Revision](https://www.indexdata.org/visibility-protection-regional-haze-state-plan-requirements-rule-revision/)** — `2025-10-02` | `10 Pages`
 - `[`2025-19278`]` **[Air Plan Approval; Ohio; Muskingum River 2010 Sulfur Dioxide Redesignation and Maintenance Plan](https://www.indexdata.org/air-plan-approval-ohio-muskingum-river-2010-sulfur-dioxide-redesignation-and-maintenance-plan-2/)** — `2025-10-02` | `8 Pages`
 - `[`2025-19269`]` **[Effluent Limitations Guidelines and Standards for the Steam Electric Power Generating Point Source Category-Initial Notification Date Extension](https://www.indexdata.org/effluent-limitations-guidelines-and-standards-for-the-steam-electric-power-generating-point-source-category-initial-notification-date-extension/)** — `2025-10-02` | `3 Pages`
 - `[`2025-19268`]` **[Effluent Limitations Guidelines and Standards for the Steam Electric Power Generating Point Source Category-Deadline Extensions](https://www.indexdata.org/effluent-limitations-guidelines-and-standards-for-the-steam-electric-power-generating-point-source-category-deadline-extensions-2/)** — `2025-10-02` | `21 Pages`
@@ -821,6 +822,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/environmen
 ### [Coast Guard](https://www.indexdata.org/united-states/coast-guard/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guard/](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 
+- `[`2025-19282`]` **[Renaming of U.S. Coast Guard Districts](https://www.indexdata.org/renaming-of-u-s-coast-guard-districts/)** — `2025-10-02` | `6 Pages`
 - `[`2025-19115`]` **[Security Zone; Lower Mississippi River, Mile Marker 96.8 to 97.5 Above Head of Passes, New Orleans, LA-Gretna Heritage Festival](https://www.indexdata.org/security-zone-lower-mississippi-river-mile-marker-96-8-to-97-5-above-head-of-passes-new-orleans-la-gretna-heritage-festival/)** — `2025-10-01` | `2 Pages`
 - `[`2025-19114`]` **[Drawbridge Operation Regulation; Canaveral Barge Canal, Port Canaveral, FL](https://www.indexdata.org/drawbridge-operation-regulation-canaveral-barge-canal-port-canaveral-fl/)** — `2025-10-01` | `3 Pages`
 - `[`2025-18700`]` **[Safety Zone; Bridgeport Harbor, Bridgeport, CT](https://www.indexdata.org/safety-zone-bridgeport-harbor-bridgeport-ct/)** — `2025-09-26` | `2 Pages`
@@ -1477,26 +1479,10 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/energy-dep
 - `[`2025-12383`]` **[Revision of National Environmental Policy Act Implementing Procedures](https://www.indexdata.org/revision-of-national-environmental-policy-act-implementing-procedures/)** — `2025-07-03` | `40 Pages`
 - `[`2025-12328`]` **[Energy Conservation Standards for Manufactured Housing](https://www.indexdata.org/energy-conservation-standards-for-manufactured-housing/)** — `2025-07-02` | `6 Pages`
 
-### [Federal Highway Administration](https://www.indexdata.org/united-states/federal-highway-administration/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-highway-administration/](https://www.indexdata.org/united-states/federal-highway-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-highway-administration/feed/)
-
-- `[`2025-18194`]` **[Rescinding Regulations Regarding Management Systems Pertaining to the Fish and Wildlife Service and the Refuge Roads Program](https://www.indexdata.org/rescinding-regulations-regarding-management-systems-pertaining-to-the-fish-and-wildlife-service-and-the-refuge-roads-program/)** — `2025-09-19` | `3 Pages`
-- `[`2025-16008`]` **[Rescinding Regulations on Procedures for Advance Construction of Federal-Aid Projects](https://www.indexdata.org/rescinding-regulations-on-procedures-for-advance-construction-of-federal-aid-projects/)** — `2025-08-21` | `2 Pages`
-- `[`2025-12364`]` **[Revision of National Environmental Policy Act Regulations](https://www.indexdata.org/revision-of-national-environmental-policy-act-regulations/)** — `2025-07-03` | `20 Pages`
-- `[`2025-09888`]` **[Incorporating Safety Into Federal-Aid Programs and Projects](https://www.indexdata.org/incorporating-safety-into-federal-aid-programs-and-projects/)** — `2025-06-03` | `2 Pages`
-- `[`2025-09887`]` **[Update of 23 CFR Part 630, Subparts A and G](https://www.indexdata.org/update-of-23-cfr-part-630-subparts-a-and-g/)** — `2025-06-03` | `2 Pages`
-- `[`2025-09886`]` **[Statewide and Nonmetropolitan Planning; Metropolitan Transportation Planning](https://www.indexdata.org/statewide-and-nonmetropolitan-planning-metropolitan-transportation-planning-2/)** — `2025-06-03` | `2 Pages`
-- `[`2025-09754`]` **[Rescinding Requirements Regarding Geodetic Markers](https://www.indexdata.org/rescinding-requirements-regarding-geodetic-markers/)** — `2025-05-30` | `3 Pages`
-- `[`2025-09753`]` **[State Highway Agency Equal Employment Opportunity Programs](https://www.indexdata.org/state-highway-agency-equal-employment-opportunity-programs/)** — `2025-05-30` | `3 Pages`
-- `[`2025-09737`]` **[Rescinding Regulations on Procedures for Advance Construction of Federal-aid Projects](https://www.indexdata.org/rescinding-regulations-on-procedures-for-advance-construction-of-federal-aid-projects-2/)** — `2025-05-30` | `2 Pages`
-- `[`2025-09736`]` **[Rescinding Preliminary Engineering Project 10-Year Repayment Provision](https://www.indexdata.org/rescinding-preliminary-engineering-project-10-year-repayment-provision/)** — `2025-05-30` | `3 Pages`
-- `[`2025-09735`]` **[Rescinding Regulations Regarding Management Systems Pertaining to the Forest Service and the Forest Highway Program](https://www.indexdata.org/rescinding-regulations-regarding-management-systems-pertaining-to-the-forest-service-and-the-forest-highway-program-2/)** — `2025-05-30` | `3 Pages`
-- `[`2025-09729`]` **[Rescinding Regulations Regarding Management Systems Pertaining to the National Park Service and the Park Roads and Parkways Program](https://www.indexdata.org/rescinding-regulations-regarding-management-systems-pertaining-to-the-national-park-service-and-the-park-roads-and-parkways-program-2/)** — `2025-05-30` | `3 Pages`
-- `[`2025-09728`]` **[Rescinding Requirements Regarding Required Contract Provisions for Federal-Aid Construction Contracts (Other Than Appalachian Contracts)](https://www.indexdata.org/rescinding-requirements-regarding-required-contract-provisions-for-federal-aid-construction-contracts-other-than-appalachian-contracts-2/)** — `2025-05-30` | `3 Pages`
-
 ### [Internal Revenue Service](https://www.indexdata.org/united-states/internal-revenue-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/internal-revenue-service/](https://www.indexdata.org/united-states/internal-revenue-service/) | [RSS Feed](https://www.indexdata.org/united-states/internal-revenue-service/feed/)
 
+- `[`2025-19279`]` **[Interest Capitalization Requirements for Improvements That Constitute Designated Property](https://www.indexdata.org/interest-capitalization-requirements-for-improvements-that-constitute-designated-property/)** — `2025-10-02` | `3 Pages`
 - `[`2025-19037`]` **[Preparer Tax Identification Number (PTIN) User Fee Update](https://www.indexdata.org/preparer-tax-identification-number-ptin-user-fee-update/)** — `2025-09-30` | `2 Pages`
 - `[`2025-19036`]` **[Preparer Tax Identification Number (PTIN) User Fee Update](https://www.indexdata.org/preparer-tax-identification-number-ptin-user-fee-update-2/)** — `2025-09-30` | `4 Pages`
 - `[`2025-19018`]` **[Guidance Regarding Certain Matters Relating to Nonrecognition of Gain or Loss in Corporate Separations, Incorporations, and Reorganizations; Multi-Year Reporting Requirements for Corporate Separations and Related Transactions; Withdrawal](https://www.indexdata.org/guidance-regarding-certain-matters-relating-to-nonrecognition-of-gain-or-loss-in-corporate-separations-incorporations-and-reorganizations-multi-year-reporting-requirements-for-corporate-separations/)** — `2025-09-30` | `2 Pages`
@@ -1575,20 +1561,20 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/drug-enfor
 - `[`2025-09988`]` **[Schedules of Controlled Substances: Placement of 4-Fluoroamphetamine in Schedule I](https://www.indexdata.org/schedules-of-controlled-substances-placement-of-4-fluoroamphetamine-in-schedule-i-2/)** — `2025-06-03` | `7 Pages`
 - `[`2025-09983`]` **[Designation of Propionyl Chloride as a List I Chemical](https://www.indexdata.org/designation-of-propionyl-chloride-as-a-list-i-chemical-2/)** — `2025-06-03` | `7 Pages`
 
-### [Federal Motor Carrier Safety Administration](https://www.indexdata.org/united-states/federal-motor-carrier-safety-administration/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-motor-carrier-safety-administration/](https://www.indexdata.org/united-states/federal-motor-carrier-safety-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-motor-carrier-safety-administration/feed/)
+### [Federal Highway Administration](https://www.indexdata.org/united-states/federal-highway-administration/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-highway-administration/](https://www.indexdata.org/united-states/federal-highway-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-highway-administration/feed/)
 
-- `[`2025-19230`]` **[Restoring Integrity to the Issuance of Non-Domiciled Commercial Drivers Licenses (CDL); Correction](https://www.indexdata.org/restoring-integrity-to-the-issuance-of-non-domiciled-commercial-drivers-licenses-cdl-correction/)** — `2025-10-02` | `2 Pages`
-- `[`2025-18869`]` **[Restoring Integrity to the Issuance of Non-Domiciled Commercial Drivers Licenses (CDL)](https://www.indexdata.org/restoring-integrity-to-the-issuance-of-non-domiciled-commercial-drivers-licenses-cdl-2/)** — `2025-09-29` | `18 Pages`
-- `[`2025-17939`]` **[Hours of Service of Drivers; Pilot Program To Allow Commercial Drivers To Split Sleeper Berth Time](https://www.indexdata.org/hours-of-service-of-drivers-pilot-program-to-allow-commercial-drivers-to-split-sleeper-berth-time/)** — `2025-09-17` | `9 Pages`
-- `[`2025-13928`]` **[Federal Motor Vehicle Safety Standards; Federal Motor Carrier Safety Regulations; Parts and Accessories Necessary for Safe Operation; Speed Limiting Devices; Withdrawal](https://www.indexdata.org/federal-motor-vehicle-safety-standards-federal-motor-carrier-safety-regulations-parts-and-accessories-necessary-for-safe-operation-speed-limiting-devices-withdrawal/)** — `2025-07-24` | `5 Pages`
-- `[`2025-10244`]` **[Parts and Accessories Necessary for Safe Operation; Liquid-Burning Flares; Correction](https://www.indexdata.org/parts-and-accessories-necessary-for-safe-operation-liquid-burning-flares-correction/)** — `2025-06-05` | `2 Pages`
-- `[`2025-09734`]` **[Parts and Accessories Necessary for Safe Operation; Tire Load Markings](https://www.indexdata.org/parts-and-accessories-necessary-for-safe-operation-tire-load-markings-2/)** — `2025-05-30` | `5 Pages`
-- `[`2025-09733`]` **[Parts and Accessories Necessary for Safe Operation; License Plate Lamps](https://www.indexdata.org/parts-and-accessories-necessary-for-safe-operation-license-plate-lamps-2/)** — `2025-05-30` | `5 Pages`
-- `[`2025-09732`]` **[Accident Reporting: Modification to the Definition of the Term “Medical Treatment”](https://www.indexdata.org/accident-reporting-modification-to-the-definition-of-the-term-medical-treatment/)** — `2025-05-30` | `5 Pages`
-- `[`2025-09731`]` **[Parts and Accessories Necessary for Safe Operation; Auxiliary Fuel Tanks](https://www.indexdata.org/parts-and-accessories-necessary-for-safe-operation-auxiliary-fuel-tanks-2/)** — `2025-05-30` | `5 Pages`
-- `[`2025-09730`]` **[Parts and Accessories Necessary for Safe Operation; Brakes on Portable Conveyors](https://www.indexdata.org/parts-and-accessories-necessary-for-safe-operation-brakes-on-portable-conveyors-2/)** — `2025-05-30` | `5 Pages`
-- `[`2025-09727`]` **[Removal of Obsolete References to “Water Carriers”](https://www.indexdata.org/removal-of-obsolete-references-to-water-carriers-2/)** — `2025-05-30` | `5 Pages`
+- `[`2025-18194`]` **[Rescinding Regulations Regarding Management Systems Pertaining to the Fish and Wildlife Service and the Refuge Roads Program](https://www.indexdata.org/rescinding-regulations-regarding-management-systems-pertaining-to-the-fish-and-wildlife-service-and-the-refuge-roads-program/)** — `2025-09-19` | `3 Pages`
+- `[`2025-16008`]` **[Rescinding Regulations on Procedures for Advance Construction of Federal-Aid Projects](https://www.indexdata.org/rescinding-regulations-on-procedures-for-advance-construction-of-federal-aid-projects/)** — `2025-08-21` | `2 Pages`
+- `[`2025-12364`]` **[Revision of National Environmental Policy Act Regulations](https://www.indexdata.org/revision-of-national-environmental-policy-act-regulations/)** — `2025-07-03` | `20 Pages`
+- `[`2025-09888`]` **[Incorporating Safety Into Federal-Aid Programs and Projects](https://www.indexdata.org/incorporating-safety-into-federal-aid-programs-and-projects/)** — `2025-06-03` | `2 Pages`
+- `[`2025-09887`]` **[Update of 23 CFR Part 630, Subparts A and G](https://www.indexdata.org/update-of-23-cfr-part-630-subparts-a-and-g/)** — `2025-06-03` | `2 Pages`
+- `[`2025-09886`]` **[Statewide and Nonmetropolitan Planning; Metropolitan Transportation Planning](https://www.indexdata.org/statewide-and-nonmetropolitan-planning-metropolitan-transportation-planning-2/)** — `2025-06-03` | `2 Pages`
+- `[`2025-09754`]` **[Rescinding Requirements Regarding Geodetic Markers](https://www.indexdata.org/rescinding-requirements-regarding-geodetic-markers/)** — `2025-05-30` | `3 Pages`
+- `[`2025-09753`]` **[State Highway Agency Equal Employment Opportunity Programs](https://www.indexdata.org/state-highway-agency-equal-employment-opportunity-programs/)** — `2025-05-30` | `3 Pages`
+- `[`2025-09737`]` **[Rescinding Regulations on Procedures for Advance Construction of Federal-aid Projects](https://www.indexdata.org/rescinding-regulations-on-procedures-for-advance-construction-of-federal-aid-projects-2/)** — `2025-05-30` | `2 Pages`
+- `[`2025-09736`]` **[Rescinding Preliminary Engineering Project 10-Year Repayment Provision](https://www.indexdata.org/rescinding-preliminary-engineering-project-10-year-repayment-provision/)** — `2025-05-30` | `3 Pages`
+- `[`2025-09735`]` **[Rescinding Regulations Regarding Management Systems Pertaining to the Forest Service and the Forest Highway Program](https://www.indexdata.org/rescinding-regulations-regarding-management-systems-pertaining-to-the-forest-service-and-the-forest-highway-program-2/)** — `2025-05-30` | `3 Pages`
 
 ### [Foreign Assets Control Office](https://www.indexdata.org/united-states/foreign-assets-control-office/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/foreign-assets-control-office/](https://www.indexdata.org/united-states/foreign-assets-control-office/) | [RSS Feed](https://www.indexdata.org/united-states/foreign-assets-control-office/feed/)
@@ -1663,6 +1649,20 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/consumer-f
 - `[`2025-11248`]` **[Consumer Financial Civil Penalty Fund Rule Amendment](https://www.indexdata.org/consumer-financial-civil-penalty-fund-rule-amendment/)** — `2025-06-18` | `3 Pages`
 - `[`2025-11244`]` **[Small Business Lending Under the Equal Credit Opportunity Act (Regulation B); Extension of Compliance Dates](https://www.indexdata.org/small-business-lending-under-the-equal-credit-opportunity-act-regulation-b-extension-of-compliance-dates-2/)** — `2025-06-18` | `10 Pages`
 - `[`2025-11241`]` **[Procedure Relating to Rulemaking; Rescission](https://www.indexdata.org/procedure-relating-to-rulemaking-rescission/)** — `2025-06-18` | `2 Pages`
+
+### [Federal Motor Carrier Safety Administration](https://www.indexdata.org/united-states/federal-motor-carrier-safety-administration/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-motor-carrier-safety-administration/](https://www.indexdata.org/united-states/federal-motor-carrier-safety-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-motor-carrier-safety-administration/feed/)
+
+- `[`2025-19230`]` **[Restoring Integrity to the Issuance of Non-Domiciled Commercial Drivers Licenses (CDL); Correction](https://www.indexdata.org/restoring-integrity-to-the-issuance-of-non-domiciled-commercial-drivers-licenses-cdl-correction/)** — `2025-10-02` | `2 Pages`
+- `[`2025-18869`]` **[Restoring Integrity to the Issuance of Non-Domiciled Commercial Drivers Licenses (CDL)](https://www.indexdata.org/restoring-integrity-to-the-issuance-of-non-domiciled-commercial-drivers-licenses-cdl-2/)** — `2025-09-29` | `18 Pages`
+- `[`2025-17939`]` **[Hours of Service of Drivers; Pilot Program To Allow Commercial Drivers To Split Sleeper Berth Time](https://www.indexdata.org/hours-of-service-of-drivers-pilot-program-to-allow-commercial-drivers-to-split-sleeper-berth-time/)** — `2025-09-17` | `9 Pages`
+- `[`2025-13928`]` **[Federal Motor Vehicle Safety Standards; Federal Motor Carrier Safety Regulations; Parts and Accessories Necessary for Safe Operation; Speed Limiting Devices; Withdrawal](https://www.indexdata.org/federal-motor-vehicle-safety-standards-federal-motor-carrier-safety-regulations-parts-and-accessories-necessary-for-safe-operation-speed-limiting-devices-withdrawal/)** — `2025-07-24` | `5 Pages`
+- `[`2025-10244`]` **[Parts and Accessories Necessary for Safe Operation; Liquid-Burning Flares; Correction](https://www.indexdata.org/parts-and-accessories-necessary-for-safe-operation-liquid-burning-flares-correction/)** — `2025-06-05` | `2 Pages`
+- `[`2025-09734`]` **[Parts and Accessories Necessary for Safe Operation; Tire Load Markings](https://www.indexdata.org/parts-and-accessories-necessary-for-safe-operation-tire-load-markings-2/)** — `2025-05-30` | `5 Pages`
+- `[`2025-09733`]` **[Parts and Accessories Necessary for Safe Operation; License Plate Lamps](https://www.indexdata.org/parts-and-accessories-necessary-for-safe-operation-license-plate-lamps-2/)** — `2025-05-30` | `5 Pages`
+- `[`2025-09732`]` **[Accident Reporting: Modification to the Definition of the Term “Medical Treatment”](https://www.indexdata.org/accident-reporting-modification-to-the-definition-of-the-term-medical-treatment/)** — `2025-05-30` | `5 Pages`
+- `[`2025-09731`]` **[Parts and Accessories Necessary for Safe Operation; Auxiliary Fuel Tanks](https://www.indexdata.org/parts-and-accessories-necessary-for-safe-operation-auxiliary-fuel-tanks-2/)** — `2025-05-30` | `5 Pages`
+- `[`2025-09730`]` **[Parts and Accessories Necessary for Safe Operation; Brakes on Portable Conveyors](https://www.indexdata.org/parts-and-accessories-necessary-for-safe-operation-brakes-on-portable-conveyors-2/)** — `2025-05-30` | `5 Pages`
 
 ### [Personnel Management Office](https://www.indexdata.org/united-states/personnel-management-office/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/personnel-management-office/](https://www.indexdata.org/united-states/personnel-management-office/) | [RSS Feed](https://www.indexdata.org/united-states/personnel-management-office/feed/)

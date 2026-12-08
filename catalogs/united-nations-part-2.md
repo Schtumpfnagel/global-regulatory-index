@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,079` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,081` across `171` issuing authorities  
 **Catalog Volumes:** [Part 1](united-nations.md) | **[Part 2 (Current)]** | [Part 3](united-nations-part-3.md) | [Part 4](united-nations-part-4.md) | [Part 5](united-nations-part-5.md)  
-**Last Automated Sync:** `2026-12-08 14:16 UTC`
+**Last Automated Sync:** `2026-12-08 15:25 UTC`
 
 ---
 
@@ -20,7 +20,7 @@
 - **[UN General Assembly (UNGA)](https://www.indexdata.org/united-nations/un-general-assembly-unga/)** (`462` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-general-assembly-unga/) | [RSS Feed](https://www.indexdata.org/united-nations/un-general-assembly-unga/feed/)
 - **[UN Security Council (UNSC)](https://www.indexdata.org/united-nations/un-security-council-unsc/)** (`348` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-security-council-unsc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-security-council-unsc/feed/)
 - **[UN Human Rights Council & Treaty Bodies](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/)** (`270` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/feed/)
-- **[UN Development Programme (UNDP)](https://www.indexdata.org/united-nations/un-development-programme-undp/)** (`250` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-development-programme-undp/) | [RSS Feed](https://www.indexdata.org/united-nations/un-development-programme-undp/feed/) | [Wikidata `Q161718`](https://www.wikidata.org/wiki/Q161718)
+- **[UN Development Programme (UNDP)](https://www.indexdata.org/united-nations/un-development-programme-undp/)** (`252` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-development-programme-undp/) | [RSS Feed](https://www.indexdata.org/united-nations/un-development-programme-undp/feed/) | [Wikidata `Q161718`](https://www.wikidata.org/wiki/Q161718)
 - **[UN High Commissioner for Refugees (UNHCR)](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/)** (`204` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/) | [RSS Feed](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/feed/) | [Wikidata `Q132551`](https://www.wikidata.org/wiki/Q132551)
 - **[United Nations Secretariat](https://www.indexdata.org/united-nations/united-nations-secretariat/)** (`197` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/united-nations-secretariat/) | [RSS Feed](https://www.indexdata.org/united-nations/united-nations-secretariat/feed/)
 - **[UN Economic and Social Council (ECOSOC)](https://www.indexdata.org/united-nations/un-economic-and-social-council-ecosoc/)** (`100` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-economic-and-social-council-ecosoc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-economic-and-social-council-ecosoc/feed/)
@@ -187,7 +187,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 7,079)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 7,081)
 
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
@@ -995,7 +995,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/human-rig
 - `[`UN-CED-C-SR.558`]` **[Summary record (partial) of the 558th meeting, held at the Palais Wilson, Geneva, on Monday, 9 March 2026 — Committee on Enforced Disappearances, 30th session](https://www.indexdata.org/ced-c-sr-558-summary-record-partial-of-the-558th-meeting-held-at-the-palais-wilson-geneva-on-monday-9-march-2026-committee-on-enforced-disappearances-30th-session/)** — `2026-04-23` | `5 Pages`
 - `[`UN-CCPR-C-SR.4288`]` **[Summary record (partial) of the 4288th meeting, held at the Palais Wilson, Geneva, on Thursday, 19 March 2026 — Human Rights Committee, 145th session](https://www.indexdata.org/ccpr-c-sr-4288-summary-record-partial-of-the-4288th-meeting-held-at-the-palais-wilson-geneva-on-thursday-19-march-2026-human-rights-committee-145th-session/)** — `2026-04-23` | `3 Pages`
 - `[`UN-CED-C-IRQ-OAI-2`]` **[Concluding observations on the additional information submitted by Iraq under article 29 (4) of the Convention — Committee on Enforced Disappearances](https://www.indexdata.org/ced-c-irq-oai-2-concluding-observations-on-the-additional-information-submitted-by-iraq-under-article-29-4-of-the-convention-committee-on-enforced-disappearances/)** — `2026-04-22` | `15 Pages`
-- `[`UN-CCPR-SP-101`]` **[Election of nine members of the Human Rights Committee to replace those whose terms are due to expire on 31 December 2026 — note](https://www.indexdata.org/ccpr-sp-101-election-of-nine-members-of-the-human-rights-committee-to-replace-those-whose-terms-are-due-to-expire-on-31-december-2026-note/)** — `2026-04-22` | `27 Pages`
 
 ### [Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/economic-and-social-council/](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
@@ -1149,6 +1148,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/economic-
 ### [Security Council](https://www.indexdata.org/united-nations/security-council/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/security-council/](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
 
+- `[`UN-S-2026-552`]` **[Letter dated 1 July 2026 from the Permanent Representative of the Democratic Republic of the Congo to the United Nations addressed to the Secretary-General](https://www.indexdata.org/s-2026-552-letter-dated-1-july-2026-from-the-permanent-representative-of-the-democratic-republic-of-the-congo-to-the-united-nations-addressed-to-the-secretary-general/)** — `2026-07-06` | `3 Pages`
 - `[`UN-S-2026-551`]` **[Report of the Secretary-General on his mission of good offices in Cyprus](https://www.indexdata.org/s-2026-551-report-of-the-secretary-general-on-his-mission-of-good-offices-in-cyprus/)** — `2026-07-06` | `23 Pages`
 - `[`UN-S-2026-550`]` **[United Nations operation in Cyprus — report of the Secretary-General](https://www.indexdata.org/s-2026-550-united-nations-operation-in-cyprus-report-of-the-secretary-general/)** — `2026-07-06` | `14 Pages`
 - `[`UN-S-2026-549`]` **[Letter dated 2 July 2026 from the Secretary-General addressed to the President of the Security Council](https://www.indexdata.org/s-2026-549-letter-dated-2-july-2026-from-the-secretary-general-addressed-to-the-president-of-the-security-council/)** — `2026-07-06` | `10 Pages`

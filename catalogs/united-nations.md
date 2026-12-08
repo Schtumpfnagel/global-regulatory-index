@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,079` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,081` across `171` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-nations-part-2.md) | [Part 3](united-nations-part-3.md) | [Part 4](united-nations-part-4.md) | [Part 5](united-nations-part-5.md)  
-**Last Automated Sync:** `2026-12-08 14:16 UTC`
+**Last Automated Sync:** `2026-12-08 15:25 UTC`
 
 ---
 
@@ -20,7 +20,7 @@
 - **[UN General Assembly (UNGA)](https://www.indexdata.org/united-nations/un-general-assembly-unga/)** (`462` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-general-assembly-unga/) | [RSS Feed](https://www.indexdata.org/united-nations/un-general-assembly-unga/feed/)
 - **[UN Security Council (UNSC)](https://www.indexdata.org/united-nations/un-security-council-unsc/)** (`348` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-security-council-unsc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-security-council-unsc/feed/)
 - **[UN Human Rights Council & Treaty Bodies](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/)** (`270` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/feed/)
-- **[UN Development Programme (UNDP)](https://www.indexdata.org/united-nations/un-development-programme-undp/)** (`250` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-development-programme-undp/) | [RSS Feed](https://www.indexdata.org/united-nations/un-development-programme-undp/feed/) | [Wikidata `Q161718`](https://www.wikidata.org/wiki/Q161718)
+- **[UN Development Programme (UNDP)](https://www.indexdata.org/united-nations/un-development-programme-undp/)** (`252` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-development-programme-undp/) | [RSS Feed](https://www.indexdata.org/united-nations/un-development-programme-undp/feed/) | [Wikidata `Q161718`](https://www.wikidata.org/wiki/Q161718)
 - **[UN High Commissioner for Refugees (UNHCR)](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/)** (`204` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/) | [RSS Feed](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/feed/) | [Wikidata `Q132551`](https://www.wikidata.org/wiki/Q132551)
 - **[United Nations Secretariat](https://www.indexdata.org/united-nations/united-nations-secretariat/)** (`197` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/united-nations-secretariat/) | [RSS Feed](https://www.indexdata.org/united-nations/united-nations-secretariat/feed/)
 - **[UN Economic and Social Council (ECOSOC)](https://www.indexdata.org/united-nations/un-economic-and-social-council-ecosoc/)** (`100` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-economic-and-social-council-ecosoc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-economic-and-social-council-ecosoc/feed/)
@@ -187,7 +187,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 7,079)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 7,081)
 
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
@@ -1331,7 +1331,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/security-
 - `[`UN-S-2026-555`]` **[Letter dated 6 July 2026 from the Permanent Representative of the Islamic Republic of Iran to the United Nations addressed to the Secretary-General](https://www.indexdata.org/s-2026-555-letter-dated-6-july-2026-from-the-permanent-representative-of-the-islamic-republic-of-iran-to-the-united-nations-addressed-to-the-secretary-general/)** — `2026-07-06` | `2 Pages`
 - `[`UN-S-2026-554`]` **[Letter dated 2 July 2026 from the Secretary-General addressed to the President of the Security Council](https://www.indexdata.org/s-2026-554-letter-dated-2-july-2026-from-the-secretary-general-addressed-to-the-president-of-the-security-council/)** — `2026-07-06` | `7 Pages`
 - `[`UN-S-2026-553`]` **[Letter dated 1 July 2026 from the Permanent Representative of the Democratic Republic of the Congo to the United Nations addressed to the Secretary-General](https://www.indexdata.org/s-2026-553-letter-dated-1-july-2026-from-the-permanent-representative-of-the-democratic-republic-of-the-congo-to-the-united-nations-addressed-to-the-secretary-general/)** — `2026-07-06` | `4 Pages`
-- `[`UN-S-2026-552`]` **[Letter dated 1 July 2026 from the Permanent Representative of the Democratic Republic of the Congo to the United Nations addressed to the Secretary-General](https://www.indexdata.org/s-2026-552-letter-dated-1-july-2026-from-the-permanent-representative-of-the-democratic-republic-of-the-congo-to-the-united-nations-addressed-to-the-secretary-general/)** — `2026-07-06` | `3 Pages`
 
 ### [Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/human-rights-bodies/](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
@@ -1692,6 +1691,15 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-securi
 - `[`UN-S-2025-830`]` **[Regulatory Overview of the Sudan Sanctions Regime](https://www.indexdata.org/s-2025-830-regulatory-overview-of-the-sudan-sanctions-regime-un-s-2025-830/)** — `2026-09-12` | `5 Pages`
 - `[`UN-S-2026-726`]` **[Letter dated 9 September 2026 from the Chargé d’affaires a.i. of the Permanent Mission of the Islamic Republic of Iran to the United Nations addressed to the Secretary-General and the President of the Security Council](https://www.indexdata.org/letter-dated-9-september-2026-from-the-charge-daffaires-a-i-of-the-permanent-mission-of-the-islamic-republic-of-iran-to-the-united-nations-addressed-to-the-secretary-general-and-the-presiden/)** — `2026-09-10` | `2 Pages`
 
+### [UN Development Programme (UNDP)](https://www.indexdata.org/united-nations/un-development-programme-undp/)
+Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-development-programme-undp/](https://www.indexdata.org/united-nations/un-development-programme-undp/) | [RSS Feed](https://www.indexdata.org/united-nations/un-development-programme-undp/feed/)
+
+- `[`UNDP-UNDL-4135117`]` **[&#91;DP/2027/4&#93; UNCDF: Report on the implementation of the recommendations of the United Nations Board of Auditors, 2025](https://www.indexdata.org/dp-2027-4-uncdf-report-on-the-implementation-of-the-recommendations-of-the-united-nations-board-of-auditors-2025/)** — `2026-11-11` | `7 Pages`
+- `[`UNDP-UNDL-4131203`]` **[&#91;DP/2027/1&#93; Report of the 2nd regular session 2026 (24 to 27 August 2026, New York) : Executive Board of the United Nations Development Programme, the United Nations Population Fund and the United Nations Office for Project Services](https://www.indexdata.org/dp-2027-1-report-of-the-2nd-regular-session-2026-24-to-27-august-2026-new-york-executive-board-of-the-united-nations-development-programme-the-united-nations-population-fund-and-the-united-nat/)** — `2026-10-01` | `16 Pages`
+- `[`UNDP-UNDL-4129940`]` **[&#91;DP/2027/2&#93; Decisions adopted by the Executive Board in 2026 : Executive Board of the United Nations Development Programme, the United Nations Population Fund and the United Nations Office for Project Services](https://www.indexdata.org/dp-2027-2-decisions-adopted-by-the-executive-board-in-2026-executive-board-of-the-united-nations-development-programme-the-united-nations-population-fund-and-the-united-nations-office-for-project/)** — `2026-09-14` | `32 Pages`
+- `[`UNDP-UNDL-4124218`]` **[&#91;A/81/242&#93; Oil slick on Lebanese shores : report of the Secretary-General](https://www.indexdata.org/a-81-242-oil-slick-on-lebanese-shores-report-of-the-secretary-general-2/)** — `2026-07-20` | `4 Pages`
+- `[`UNDP-UNDL-4123679`]` **[&#91;DP/2026/24&#93; Report of the annual session 2026 (8 to 12 June 2026, New York) : Executive Board of the United Nations Development Programme, the United Nations Population Fund and the United Nations Office for Project Services](https://www.indexdata.org/dp-2026-24-report-of-the-annual-session-2026-8-to-12-june-2026-new-york-executive-board-of-the-united-nations-development-programme-the-united-nations-population-fund-and-the-united-nations-of/)** — `2026-07-09` | `16 Pages`
+
 ### [UN User](https://www.indexdata.org/united-nations/un-user/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-user/](https://www.indexdata.org/united-nations/un-user/) | [RSS Feed](https://www.indexdata.org/united-nations/un-user/feed/)
 
@@ -1700,14 +1708,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-user/]
 - `[`UN-NV-2026-64`]` **[Diplomatic relations between Uruguay and Malawi as of 25 September 2026](https://www.indexdata.org/nv-2026-64-diplomatic-relations-between-uruguay-and-malawi-as-of-25-september-2026/)** — `2026-09-25` | `5 Pages`
 - `[`UN-NV-2026-72`]` **[Diplomatic relations between Lithuania and Democratic Republic of the Congo as of 24 September 2026](https://www.indexdata.org/nv-2026-72-diplomatic-relations-between-lithuania-and-democratic-republic-of-the-congo-as-of-24-september-2026/)** — `2026-09-24` | `8 Pages`
 - `[`UN-NV-2026-69`]` **[Diplomatic relations between Mauritania and Guatemala as of 24 September 2026](https://www.indexdata.org/nv-2026-69-diplomatic-relations-between-mauritania-and-guatemala-as-of-24-september-2026/)** — `2026-09-24` | `5 Pages`
-
-### [UN Development Programme (UNDP)](https://www.indexdata.org/united-nations/un-development-programme-undp/)
-Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-development-programme-undp/](https://www.indexdata.org/united-nations/un-development-programme-undp/) | [RSS Feed](https://www.indexdata.org/united-nations/un-development-programme-undp/feed/)
-
-- `[`UNDP-UNDL-4131203`]` **[&#91;DP/2027/1&#93; Report of the 2nd regular session 2026 (24 to 27 August 2026, New York) : Executive Board of the United Nations Development Programme, the United Nations Population Fund and the United Nations Office for Project Services](https://www.indexdata.org/dp-2027-1-report-of-the-2nd-regular-session-2026-24-to-27-august-2026-new-york-executive-board-of-the-united-nations-development-programme-the-united-nations-population-fund-and-the-united-nat/)** — `2026-10-01` | `16 Pages`
-- `[`UNDP-UNDL-4129940`]` **[&#91;DP/2027/2&#93; Decisions adopted by the Executive Board in 2026 : Executive Board of the United Nations Development Programme, the United Nations Population Fund and the United Nations Office for Project Services](https://www.indexdata.org/dp-2027-2-decisions-adopted-by-the-executive-board-in-2026-executive-board-of-the-united-nations-development-programme-the-united-nations-population-fund-and-the-united-nations-office-for-project/)** — `2026-09-14` | `32 Pages`
-- `[`UNDP-UNDL-4124218`]` **[&#91;A/81/242&#93; Oil slick on Lebanese shores : report of the Secretary-General](https://www.indexdata.org/a-81-242-oil-slick-on-lebanese-shores-report-of-the-secretary-general-2/)** — `2026-07-20` | `4 Pages`
-- `[`UNDP-UNDL-4123679`]` **[&#91;DP/2026/24&#93; Report of the annual session 2026 (8 to 12 June 2026, New York) : Executive Board of the United Nations Development Programme, the United Nations Population Fund and the United Nations Office for Project Services](https://www.indexdata.org/dp-2026-24-report-of-the-annual-session-2026-8-to-12-june-2026-new-york-executive-board-of-the-united-nations-development-programme-the-united-nations-population-fund-and-the-united-nations-of/)** — `2026-07-09` | `16 Pages`
 
 ### [United Nations Office for Disarmament Affairs](https://www.indexdata.org/united-nations/united-nations-office-for-disarmament-affairs/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/united-nations-office-for-disarmament-affairs/](https://www.indexdata.org/united-nations/united-nations-office-for-disarmament-affairs/) | [RSS Feed](https://www.indexdata.org/united-nations/united-nations-office-for-disarmament-affairs/feed/)

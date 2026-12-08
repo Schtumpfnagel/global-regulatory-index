@@ -4,20 +4,20 @@
 **Canonical Jurisdiction Archive Hub:** [https://www.indexdata.org/international/](https://www.indexdata.org/international/)  
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/international/feed/](https://www.indexdata.org/international/feed/)  
 **Governing Open-Government Framework:** *WB OA Policy / CC BY 3.0 IGO & CC BY 4.0*  
-**Total Indexed Dossiers in International:** `1,579` across `29` issuing authorities  
+**Total Indexed Dossiers in International:** `1,581` across `29` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](international-part-2.md)  
-**Last Automated Sync:** `2026-12-08 14:16 UTC`
+**Last Automated Sync:** `2026-12-08 15:25 UTC`
 
 ---
 
 ## Issuing Authorities in International (29 Authorities)
 
 - **[European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)** (`313` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/) | [Wikidata `Q1377617`](https://www.wikidata.org/wiki/Q1377617)
-- **[World Bank](https://www.indexdata.org/international/world-bank/)** (`260` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/) | [Wikidata `Q7164`](https://www.wikidata.org/wiki/Q7164)
+- **[World Bank](https://www.indexdata.org/international/world-bank/)** (`261` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/) | [Wikidata `Q7164`](https://www.wikidata.org/wiki/Q7164)
 - **[Food and Agriculture Organization (FAO)](https://www.indexdata.org/international/food-and-agriculture-organization-fao/)** (`258` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao/feed/) | [Wikidata `Q82151`](https://www.wikidata.org/wiki/Q82151)
 - **[European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)** (`149` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/) | [Wikidata `Q899683`](https://www.wikidata.org/wiki/Q899683)
 - **[European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/)** (`126` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/feed/) | [Wikidata `Q806640`](https://www.wikidata.org/wiki/Q806640)
-- **[Organisation for Economic Co-operation and Development (OECD)](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/)** (`112` dossiers) — [Authority Archive](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/) | [RSS Feed](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/feed/) | [Wikidata `Q41550`](https://www.wikidata.org/wiki/Q41550)
+- **[Organisation for Economic Co-operation and Development (OECD)](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/)** (`113` dossiers) — [Authority Archive](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/) | [RSS Feed](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/feed/) | [Wikidata `Q41550`](https://www.wikidata.org/wiki/Q41550)
 - **[European Court of Auditors (ECA)](https://www.indexdata.org/international/european-court-of-auditors-eca/)** (`86` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-court-of-auditors-eca/) | [RSS Feed](https://www.indexdata.org/international/european-court-of-auditors-eca/feed/) | [Wikidata `Q8919`](https://www.wikidata.org/wiki/Q8919)
 - **[European Insurance and Occupational Pensions Authority (EIOPA)](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/)** (`85` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/) | [RSS Feed](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/feed/) | [Wikidata `Q1377613`](https://www.wikidata.org/wiki/Q1377613)
 - **[European Banking Authority (EBA)](https://www.indexdata.org/international/european-banking-authority-eba/)** (`51` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-banking-authority-eba/) | [RSS Feed](https://www.indexdata.org/international/european-banking-authority-eba/feed/) | [Wikidata `Q1377610`](https://www.wikidata.org/wiki/Q1377610)
@@ -44,7 +44,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 1,579)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 1,581)
 
 ### [European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-securities-and-markets-authority-esma/](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/)
@@ -874,10 +874,10 @@ Canonical Authority Archive: [https://www.indexdata.org/international/world-bank
 - `[`WB-34442277`]` **[Amendment No. 1 to the GRPBA Grant Agreement for Grant TF0B3026](https://www.indexdata.org/amendment-no-1-to-the-grpba-grant-agreement-for-grant-tf0b3026/)** — `2025-01-01` | `20 Pages`
 - `[`WB-34442276`]` **[Disbursement and Financial Information Letter for Additional Financing for TF0C6881 and TF0C6868](https://www.indexdata.org/disbursement-and-financial-information-letter-for-additional-financing-for-tf0c6881-and-tf0c6868/)** — `2025-01-01` | `10 Pages`
 - `[`WB-OKR-10986-42002`]` **[South Asia Development Update, October 2024: Women, Jobs, and Growth](https://www.indexdata.org/south-asia-development-update-october-2024-women-jobs-and-growth/)** — `2024-10-10` | `162 Pages`
+- `[`WB-OA-W4389067433`]` **[Migration, families, and counterfactual families](https://www.indexdata.org/migration-families-and-counterfactual-families/)** — `2023-12-07` | `53 Pages`
 - `[`WB-OKR-10986-40373`]` **[Decarbonizing Urban Transport for Development](https://www.indexdata.org/decarbonizing-urban-transport-for-development/)** — `2023-09-20` | `101 Pages`
 - `[`WB-OKR-10986-40216`]` **[Missing SDG Gender Indicators](https://www.indexdata.org/missing-sdg-gender-indicators/)** — `2023-08-15` | `37 Pages`
 - `[`WB-OA-W4313212429`]` **[Did the 2018 Trade War Improve Job Opportunities for US Workers?](https://www.indexdata.org/did-the-2018-trade-war-improve-job-opportunities-for-us-workers/)** — `2022-12-01` | `48 Pages`
-- `[`WB-OA-W4313213574`]` **[Pollution and Labor Productivity: Evidence from Chilean Cities](https://www.indexdata.org/pollution-and-labor-productivity-evidence-from-chilean-cities/)** — `2022-11-01` | `24 Pages`
 
 ### [European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/feed/)
@@ -1130,11 +1130,11 @@ Canonical Authority Archive: [https://www.indexdata.org/international/european-f
 - `[`EFSA-CELLAR-D2EA234A-A10D-11ED-B508-01AA75ED71A1`]` **[Statement of revenue and expenditure for the 2023 financial year – European Food Safety Authority (EFSA) 2023/C 38/08](https://www.indexdata.org/statement-of-revenue-and-expenditure-for-the-2023-financial-year-european-food-safety-authority-efsa-2023-c-38-08/)** — `2023-01-31` | `6 Pages`
 - `[`EFSA-KJ-7322634`]` **[EFSA Climate Suitability Analysis of Xanthomonas citri pv. viticola](https://www.indexdata.org/efsa-climate-suitability-analysis-of-xanthomonas-citri-pv-viticola/)** — `2022-12-02` | `13 Pages`
 - `[`EFSA-KJ-7313310`]` **[Modified Mycotoxins, a Still Unresolved Issue](https://www.indexdata.org/modified-mycotoxins-a-still-unresolved-issue/)** — `2022-11-09` | `17 Pages`
-- `[`EFSA-KJ-6696522`]` **[EFSA Climate Suitability Analysis of Amyelois transitella](https://www.indexdata.org/efsa-climate-suitability-analysis-of-amyelois-transitella/)** — `2022-11-04` | `12 Pages`
 
 ### [Organisation for Economic Co-operation and Development (OECD)](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/)
 Canonical Authority Archive: [https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/) | [RSS Feed](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/feed/)
 
+- `[`OECD-PUB-7D1B78B8-EN`]` **[OECD Economic Outlook, Volume 2026 Issue 2](https://www.indexdata.org/oecd-economic-outlook-volume-2026-issue-2/)** — `2026-12-04` | `296 Pages`
 - `[`OECD-PUB-CE9B3AD9-EN`]` **[Approaches to Measuring the Impact of Artificial Intelligence in Government](https://www.indexdata.org/approaches-to-measuring-the-impact-of-artificial-intelligence-in-government/)** — `2026-11-30` | `160 Pages`
 - `[`OECD-PUB-B9941194-EN`]` **[Annual survey of financial incentives for retirement savings 2026: Country profiles](https://www.indexdata.org/annual-survey-of-financial-incentives-for-retirement-savings-2026-country-profiles/)** — `2026-11-30` | `142 Pages`
 - `[`OECD-PUB-6D9FD0B9-EN`]` **[The Case for Measuring the Impact of Artificial Intelligence in Government](https://www.indexdata.org/the-case-for-measuring-the-impact-of-artificial-intelligence-in-government/)** — `2026-11-30` | `58 Pages`

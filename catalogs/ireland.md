@@ -5,8 +5,8 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/ireland/feed/](https://www.indexdata.org/ireland/feed/)  
 **Wikidata Sovereign Entity:** [`Q27`](https://www.wikidata.org/wiki/Q27)  
 **Governing Open-Government Framework:** *PSI License / CC BY 4.0 / Oireachtas Open Data PSI Licence (S.I. No. 279/2005, S.I. No. 525/2015 & S.I. No. 376/2021)*  
-**Total Indexed Dossiers in Ireland:** `247` across `41` issuing authorities  
-**Last Automated Sync:** `2026-12-08 14:16 UTC`
+**Total Indexed Dossiers in Ireland:** `248` across `41` issuing authorities  
+**Last Automated Sync:** `2026-12-08 15:25 UTC`
 
 ---
 
@@ -14,7 +14,7 @@
 
 - **[Dáil Éireann](https://www.indexdata.org/ireland/d-il-ireann/)** (`32` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/d-il-ireann/) | [RSS Feed](https://www.indexdata.org/ireland/d-il-ireann/feed/)
 - **[The Arts Council](https://www.indexdata.org/ireland/the-arts-council/)** (`19` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/the-arts-council/) | [RSS Feed](https://www.indexdata.org/ireland/the-arts-council/feed/)
-- **[Economic and Social Research Institute (ESRI)](https://www.indexdata.org/ireland/economic-and-social-research-institute-esri/)** (`16` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/economic-and-social-research-institute-esri/) | [RSS Feed](https://www.indexdata.org/ireland/economic-and-social-research-institute-esri/feed/)
+- **[Economic and Social Research Institute (ESRI)](https://www.indexdata.org/ireland/economic-and-social-research-institute-esri/)** (`17` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/economic-and-social-research-institute-esri/) | [RSS Feed](https://www.indexdata.org/ireland/economic-and-social-research-institute-esri/feed/)
 - **[Health Research Board (HRB)](https://www.indexdata.org/ireland/health-research-board-hrb/)** (`14` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/health-research-board-hrb/) | [RSS Feed](https://www.indexdata.org/ireland/health-research-board-hrb/feed/)
 - **[Revenue Commissioners](https://www.indexdata.org/ireland/revenue-commissioners/)** (`13` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/revenue-commissioners/) | [RSS Feed](https://www.indexdata.org/ireland/revenue-commissioners/feed/)
 - **[Irish Fiscal Advisory Council](https://www.indexdata.org/ireland/irish-fiscal-advisory-council/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/irish-fiscal-advisory-council/) | [RSS Feed](https://www.indexdata.org/ireland/irish-fiscal-advisory-council/feed/)
@@ -56,7 +56,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–247 of 247)
+## Indexed Statutory & Regulatory Dossiers (Records 1–248 of 248)
 
 ### [Dáil Éireann](https://www.indexdata.org/ireland/d-il-ireann/)
 Canonical Authority Archive: [https://www.indexdata.org/ireland/d-il-ireann/](https://www.indexdata.org/ireland/d-il-ireann/) | [RSS Feed](https://www.indexdata.org/ireland/d-il-ireann/feed/)
@@ -120,6 +120,7 @@ Canonical Authority Archive: [https://www.indexdata.org/ireland/the-arts-council
 ### [Economic and Social Research Institute (ESRI)](https://www.indexdata.org/ireland/economic-and-social-research-institute-esri/)
 Canonical Authority Archive: [https://www.indexdata.org/ireland/economic-and-social-research-institute-esri/](https://www.indexdata.org/ireland/economic-and-social-research-institute-esri/) | [RSS Feed](https://www.indexdata.org/ireland/economic-and-social-research-institute-esri/feed/)
 
+- `[`IE-OA-W7241982017`]` **[Projections of demand and bed capacity requirements for public adult critical care services in Ireland, 2023–2040: Based on the Hippocrates model](https://www.indexdata.org/projections-of-demand-and-bed-capacity-requirements-for-public-adult-critical-care-services-in-ireland-2023-2040-based-on-the-hippocrates-model/)** — `2026-12-02` | `59 Pages`
 - `[`IE-OA-W7238846761`]` **[Projections of demand and bed capacity requirements for public psychiatric inpatient services in Ireland, 2023–2040: Based on the Hippocrates model](https://www.indexdata.org/projections-of-demand-and-bed-capacity-requirements-for-public-psychiatric-inpatient-services-in-ireland-2023-2040-based-on-the-hippocrates-model/)** — `2026-11-24` | `81 Pages`
 - `[`IE-OA-W7234587531`]` **[Chronic absence in Irish schools, 2022/23 and 2023/24: Prevalence, intensity and reasons](https://www.indexdata.org/chronic-absence-in-irish-schools-2022-23-and-2023-24-prevalence-intensity-and-reasons/)** — `2026-11-16` | `120 Pages`
 - `[`IE-OA-W7134237866`]` **[A review of residential heat decarbonisation in Ireland](https://www.indexdata.org/a-review-of-residential-heat-decarbonisation-in-ireland/)** — `2026-03-09` | `27 Pages`
