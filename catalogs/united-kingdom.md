@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `3,879` across `116` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `3,881` across `116` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-kingdom-part-2.md) | [Part 3](united-kingdom-part-3.md)  
-**Last Automated Sync:** `2026-12-08 11:00 UTC`
+**Last Automated Sync:** `2026-12-08 12:11 UTC`
 
 ---
 
@@ -28,7 +28,7 @@
 - **[Department of Health and Social Care](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/)** (`105` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/feed/)
 - **[Environment Agency](https://www.indexdata.org/united-kingdom/environment-agency/)** (`100` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/environment-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/environment-agency/feed/)
 - **[Traffic Commissioners for Great Britain](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/)** (`97` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/) | [RSS Feed](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/feed/)
-- **[Ministry of Defence](https://www.indexdata.org/united-kingdom/ministry-of-defence/)** (`88` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ministry-of-defence/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-defence/feed/)
+- **[Ministry of Defence](https://www.indexdata.org/united-kingdom/ministry-of-defence/)** (`89` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ministry-of-defence/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-defence/feed/)
 - **[Department for Work and Pensions](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/)** (`81` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/feed/)
 - **[HM Government](https://www.indexdata.org/united-kingdom/hm-government/)** (`68` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government/feed/)
 - **[Animal and Plant Health Agency](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/)** (`59` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/feed/)
@@ -77,6 +77,7 @@
 - **[UK Parliament — Regulatory Policy Committee](https://www.indexdata.org/united-kingdom/uk-parliament-regulatory-policy-committee/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/uk-parliament-regulatory-policy-committee/) | [RSS Feed](https://www.indexdata.org/united-kingdom/uk-parliament-regulatory-policy-committee/feed/)
 - **[Advisory Council on the Misuse of Drugs](https://www.indexdata.org/united-kingdom/advisory-council-on-the-misuse-of-drugs/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/advisory-council-on-the-misuse-of-drugs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/advisory-council-on-the-misuse-of-drugs/feed/)
 - **[Border Force](https://www.indexdata.org/united-kingdom/border-force/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/border-force/) | [RSS Feed](https://www.indexdata.org/united-kingdom/border-force/feed/)
+- **[Building Safety Regulator](https://www.indexdata.org/united-kingdom/building-safety-regulator/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/building-safety-regulator/) | [RSS Feed](https://www.indexdata.org/united-kingdom/building-safety-regulator/feed/)
 - **[Government Commercial Function](https://www.indexdata.org/united-kingdom/government-commercial-function/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/government-commercial-function/) | [RSS Feed](https://www.indexdata.org/united-kingdom/government-commercial-function/feed/)
 - **[Homes England](https://www.indexdata.org/united-kingdom/homes-england/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/homes-england/) | [RSS Feed](https://www.indexdata.org/united-kingdom/homes-england/feed/)
 - **[Marine Accident Investigation Branch](https://www.indexdata.org/united-kingdom/marine-accident-investigation-branch/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/marine-accident-investigation-branch/) | [RSS Feed](https://www.indexdata.org/united-kingdom/marine-accident-investigation-branch/feed/)
@@ -84,7 +85,6 @@
 - **[Secretary of State](https://www.indexdata.org/united-kingdom/secretary-of-state/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/secretary-of-state/) | [RSS Feed](https://www.indexdata.org/united-kingdom/secretary-of-state/feed/)
 - **[Secretary of State for Transport](https://www.indexdata.org/united-kingdom/secretary-of-state-for-transport/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/secretary-of-state-for-transport/) | [RSS Feed](https://www.indexdata.org/united-kingdom/secretary-of-state-for-transport/feed/)
 - **[Transport for Greater Manchester](https://www.indexdata.org/united-kingdom/transport-for-greater-manchester/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/transport-for-greater-manchester/) | [RSS Feed](https://www.indexdata.org/united-kingdom/transport-for-greater-manchester/feed/)
-- **[Building Safety Regulator](https://www.indexdata.org/united-kingdom/building-safety-regulator/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/building-safety-regulator/) | [RSS Feed](https://www.indexdata.org/united-kingdom/building-safety-regulator/feed/)
 - **[Companies House](https://www.indexdata.org/united-kingdom/companies-house/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/companies-house/) | [RSS Feed](https://www.indexdata.org/united-kingdom/companies-house/feed/)
 - **[Education and Skills Funding Agency](https://www.indexdata.org/united-kingdom/education-and-skills-funding-agency/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/education-and-skills-funding-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/education-and-skills-funding-agency/feed/)
 - **[Independent Chief Inspector of Borders and Immigration](https://www.indexdata.org/united-kingdom/independent-chief-inspector-of-borders-and-immigration/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/independent-chief-inspector-of-borders-and-immigration/) | [RSS Feed](https://www.indexdata.org/united-kingdom/independent-chief-inspector-of-borders-and-immigration/feed/)
@@ -132,7 +132,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 3,879)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 3,881)
 
 ### [HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
@@ -646,8 +646,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/traffic-c
 - `[`UK-GOV-5e3246f8-7631-11e4-a3cb-005056011aef-44`]` **[PSV notices and proceedings for London and the south east of England — NP - 2887 02 November 2026 (objection deadline 23 November 2026)](https://www.indexdata.org/psv-notices-and-proceedings-for-london-and-the-south-east-of-england-np-2887-02-november-2026-objection-deadline-23-november-2026/)** — `2026-11-09` | `15 Pages`
 - `[`UK-GOV-5e3246f8-7631-11e4-a3cb-005056011aef-43`]` **[PSV notices and proceedings for London and the south east of England — NP - 2886 26 October 2026 (objection deadline 16 November 2026)](https://www.indexdata.org/psv-notices-and-proceedings-for-london-and-the-south-east-of-england-np-2886-26-october-2026-objection-deadline-16-november-2026/)** — `2026-11-09` | `15 Pages`
 - `[`UK-GOV-5e3246f8-7631-11e4-a3cb-005056011aef-42`]` **[PSV notices and proceedings for London and the south east of England — NP - 2885 19 October 2026 (objection deadline 9 November 2026)](https://www.indexdata.org/psv-notices-and-proceedings-for-london-and-the-south-east-of-england-np-2885-19-october-2026-objection-deadline-9-november-2026/)** — `2026-11-09` | `15 Pages`
-- `[`UK-GOV-5e3246f8-7631-11e4-a3cb-005056011aef-41`]` **[PSV notices and proceedings for London and the south east of England — NP - 2884 12 October 2026 (objection deadline 02 November 2026)](https://www.indexdata.org/psv-notices-and-proceedings-for-london-and-the-south-east-of-england-np-2884-12-october-2026-objection-deadline-02-november-2026/)** — `2026-11-09` | `15 Pages`
-- `[`UK-GOV-5e3246f8-7631-11e4-a3cb-005056011aef-40`]` **[PSV notices and proceedings for London and the south east of England — NP - 2883 05 October 2026 (objection deadline 26 October 2026)](https://www.indexdata.org/psv-notices-and-proceedings-for-london-and-the-south-east-of-england-np-2883-05-october-2026-objection-deadline-26-october-2026/)** — `2026-11-09` | `16 Pages`
 
 ### [Environment Agency](https://www.indexdata.org/united-kingdom/environment-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/environment-agency/](https://www.indexdata.org/united-kingdom/environment-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/environment-agency/feed/)
@@ -814,6 +812,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/ministry-
 ### [Ministry of Defence](https://www.indexdata.org/united-kingdom/ministry-of-defence/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/ministry-of-defence/](https://www.indexdata.org/united-kingdom/ministry-of-defence/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-defence/feed/)
 
+- `[`UK-GOV-eadbdc66-6e36-4e35-83c9-0a87df6cacc8-43`]` **[Military Court Service sentencing remarks 2026 — Rex v Lieutenant Commander Martyn Mayger](https://www.indexdata.org/military-court-service-sentencing-remarks-2026-rex-v-lieutenant-commander-martyn-mayger/)** — `2026-12-08` | `6 Pages`
 - `[`UK-GOV-5fe53a1d-7631-11e4-a3cb-005056011aef-9`]` **[MAA regulatory notices (RN) — MAA/RN/2025/02: Impact of the Space Industry Act on Military Activities](https://www.indexdata.org/maa-regulatory-notices-rn-maa-rn-2025-02-impact-of-the-space-industry-act-on-military-activities/)** — `2026-12-07` | `3 Pages`
 - `[`UK-GOV-d4fd6262-8869-42db-bda0-5c1e8da7a74e-3`]` **[Manual of Airworthiness Maintenance – Processes (MAM-P) — Narrative to accompany CAE 4000 Series and MAP-01 Review Presentation Slides](https://www.indexdata.org/manual-of-airworthiness-maintenance-processes-mam-p-narrative-to-accompany-cae-4000-series-and-map-01-review-presentation-slides/)** — `2026-12-02` | `10 Pages`
 - `[`UK-GOV-d4fd6262-8869-42db-bda0-5c1e8da7a74e-2`]` **[Manual of Airworthiness Maintenance – Processes (MAM-P) — Continuing Airworthiness Engineering (CAE) 4000 Series and Manual of Maintenance and Airworthiness Processes –01 (MAP-01) Review Presentation Slides](https://www.indexdata.org/manual-of-airworthiness-maintenance-processes-mam-p-continuing-airworthiness-engineering-cae-4000-series-and-manual-of-maintenance-and-airworthiness-processes-01-map/)** — `2026-12-02` | `25 Pages`
@@ -1800,6 +1799,13 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/border-fo
 - `[`UK-GOV-5dc53c03-7631-11e4-a3cb-005056011aef-2`]` **[Providing information about international general aviation flights — Authority to carry scheme](https://www.indexdata.org/providing-information-about-international-general-aviation-flights-authority-to-carry-scheme/)** — `2026-11-19` | `26 Pages`
 - `[`UK-GOV-5dc53c03-7631-11e4-a3cb-005056011aef-1`]` **[Providing information about international general aviation flights — General aviation guidance](https://www.indexdata.org/providing-information-about-international-general-aviation-flights-general-aviation-guidance/)** — `2026-11-19` | `26 Pages`
 
+### [Building Safety Regulator](https://www.indexdata.org/united-kingdom/building-safety-regulator/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/building-safety-regulator/](https://www.indexdata.org/united-kingdom/building-safety-regulator/) | [RSS Feed](https://www.indexdata.org/united-kingdom/building-safety-regulator/feed/)
+
+- `[`UK-GOV-fa55d031-ca9e-47e8-8f40-993c4ae40d16-1`]` **[Approved Documents insight research — Approved Document insight research June 2026](https://www.indexdata.org/approved-documents-insight-research-approved-document-insight-research-june-2026/)** — `2026-12-08` | `36 Pages`
+- `[`UK-GOV-94110042-d20d-41a9-a294-8422290ed69c-1`]` **[Building Safety Regulator Building control approval application data: September to December 2026 — Building Safety Regulator building control approval application data September to December 2026](https://www.indexdata.org/building-safety-regulator-building-control-approval-application-data-september-to-december-2026-building-safety-regulator-building-control-approval-application-data-september-to-december-20/)** — `2026-12-08` | `30 Pages`
+- `[`UK-GOV-fca48bbd-e981-4fdb-8b0f-7fadf0579b2e-1`]` **[Building Safety Regulator building control approval application data August to October 2026](https://www.indexdata.org/building-safety-regulator-building-control-approval-application-data-august-to-october-2026/)** — `2026-11-11` | `28 Pages`
+
 ### [Homes England](https://www.indexdata.org/united-kingdom/homes-england/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/homes-england/](https://www.indexdata.org/united-kingdom/homes-england/) | [RSS Feed](https://www.indexdata.org/united-kingdom/homes-england/feed/)
 
@@ -1827,12 +1833,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/uk-health
 - `[`UK-GOV-5f54c4a2-7631-11e4-a3cb-005056011aef-1`]` **[Complete routine immunisation schedule — Complete routine immunisation schedule from 1 September 2026 (print version)](https://www.indexdata.org/complete-routine-immunisation-schedule-complete-routine-immunisation-schedule-from-1-september-2026-print-version/)** — `2026-11-30` | `2 Pages`
 - `[`UK-GOV-d446c753-58da-49a4-bdfc-4dfc01d72d12-1`]` **[Vaccinations for older adults — Guide to vaccinations for adults over 65](https://www.indexdata.org/vaccinations-for-older-adults-guide-to-vaccinations-for-adults-over-65/)** — `2026-11-19` | `20 Pages`
 - `[`UK-GOV-d91e113f-f694-476e-9aab-6b5222169394-1`]` **[UK Field Epidemiology Training Programme (UKFETP) — UK Field Epidemiology Training Programme Prospectus 2027](https://www.indexdata.org/uk-field-epidemiology-training-programme-ukfetp-uk-field-epidemiology-training-programme-prospectus-2027/)** — `2026-11-17` | `24 Pages`
-
-### [Building Safety Regulator](https://www.indexdata.org/united-kingdom/building-safety-regulator/)
-Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/building-safety-regulator/](https://www.indexdata.org/united-kingdom/building-safety-regulator/) | [RSS Feed](https://www.indexdata.org/united-kingdom/building-safety-regulator/feed/)
-
-- `[`UK-GOV-94110042-d20d-41a9-a294-8422290ed69c-1`]` **[Building Safety Regulator Building control approval application data: September to December 2026 — Building Safety Regulator building control approval application data September to December 2026](https://www.indexdata.org/building-safety-regulator-building-control-approval-application-data-september-to-december-2026-building-safety-regulator-building-control-approval-application-data-september-to-december-20/)** — `2026-12-08` | `30 Pages`
-- `[`UK-GOV-fca48bbd-e981-4fdb-8b0f-7fadf0579b2e-1`]` **[Building Safety Regulator building control approval application data August to October 2026](https://www.indexdata.org/building-safety-regulator-building-control-approval-application-data-august-to-october-2026/)** — `2026-11-11` | `28 Pages`
 
 ### [Companies House](https://www.indexdata.org/united-kingdom/companies-house/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/companies-house/](https://www.indexdata.org/united-kingdom/companies-house/) | [RSS Feed](https://www.indexdata.org/united-kingdom/companies-house/feed/)
