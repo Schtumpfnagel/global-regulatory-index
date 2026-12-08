@@ -32,8 +32,8 @@ identifiers:
 repository-code: "https://github.com/Schtumpfnagel/global-regulatory-index"
 url: "https://www.indexdata.org/"
 license: CC-BY-4.0
-version: "2026.12.07"
-date-released: "2026-12-07"
+version: "2026.12.08"
+date-released: "2026-12-08"
 keywords:
   - "legal"
   - "regulation"
