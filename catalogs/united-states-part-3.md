@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,157` across `258` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,158` across `258` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | **[Part 3 (Current)]** | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-09 21:01 UTC`
+**Last Automated Sync:** `2026-12-09 21:54 UTC`
 
 ---
 
@@ -99,7 +99,7 @@
 - **[U.S. Department of Transportation (USDOT)](https://www.indexdata.org/united-states/u-s-department-of-transportation-usdot/)** (`27` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-department-of-transportation-usdot/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-department-of-transportation-usdot/feed/)
 - **[Equal Employment Opportunity Commission](https://www.indexdata.org/united-states/equal-employment-opportunity-commission/)** (`25` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/equal-employment-opportunity-commission/) | [RSS Feed](https://www.indexdata.org/united-states/equal-employment-opportunity-commission/feed/)
 - **[Surface Transportation Board](https://www.indexdata.org/united-states/surface-transportation-board/)** (`24` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/surface-transportation-board/) | [RSS Feed](https://www.indexdata.org/united-states/surface-transportation-board/feed/)
-- **[U.S. Nuclear Regulatory Commission (NRC)](https://www.indexdata.org/united-states/u-s-nuclear-regulatory-commission-nrc/)** (`23` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-nuclear-regulatory-commission-nrc/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-nuclear-regulatory-commission-nrc/feed/)
+- **[U.S. Nuclear Regulatory Commission (NRC)](https://www.indexdata.org/united-states/u-s-nuclear-regulatory-commission-nrc/)** (`24` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-nuclear-regulatory-commission-nrc/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-nuclear-regulatory-commission-nrc/feed/)
 - **[Federal Housing Finance Agency](https://www.indexdata.org/united-states/federal-housing-finance-agency/)** (`22` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-housing-finance-agency/) | [RSS Feed](https://www.indexdata.org/united-states/federal-housing-finance-agency/feed/)
 - **[Federal Election Commission](https://www.indexdata.org/united-states/federal-election-commission/)** (`21` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-election-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-election-commission/feed/)
 - **[Social Security Administration](https://www.indexdata.org/united-states/social-security-administration/)** (`21` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/social-security-administration/) | [RSS Feed](https://www.indexdata.org/united-states/social-security-administration/feed/)
@@ -274,7 +274,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 16,157)
+## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 16,158)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
@@ -791,6 +791,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guar
 ### [Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/environmental-protection-agency/](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
 
+- `[`2026-14260`]` **[Air Plan Approval; Missouri; Control of NOX Emissions From Large Stationary Internal Combustion Engines](https://www.indexdata.org/air-plan-approval-missouri-control-of-nox-emissions-from-large-stationary-internal-combustion-engines-2/)** — `2026-07-15` | `4 Pages`
 - `[`2026-14118`]` **[Alabama: Approval of State Coal Combustion Residuals Permit Program](https://www.indexdata.org/alabama-approval-of-state-coal-combustion-residuals-permit-program/)** — `2026-07-14` | `13 Pages`
 - `[`2026-14115`]` **[Hazardous and Solid Waste Management System: Disposal of Coal Combustion Residuals From Electric Utilities; Federal CCR Permit Program; General Permit Provisions](https://www.indexdata.org/hazardous-and-solid-waste-management-system-disposal-of-coal-combustion-residuals-from-electric-utilities-federal-ccr-permit-program-general-permit-provisions/)** — `2026-07-14` | `4 Pages`
 - `[`2026-14114`]` **[Bacteriophage Active Against Xanthomonas campestris pv. vesicatoria_EcoPhage and Bacteriophage Active Against Pseudomonas syringae pv. tomato_EcoPhage; Exemptions from the Requirement of a Pesticide Tolerance](https://www.indexdata.org/bacteriophage-active-against-xanthomonas-campestris-pv-vesicatoria_ecophage-and-bacteriophage-active-against-pseudomonas-syringae-pv-tomato_ecophage-exemptions-from-the-requirement-of-a-pesticide-t/)** — `2026-07-14` | `4 Pages`
@@ -1047,7 +1048,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/national-o
 - `[`2026-05873`]` **[Snapper-Grouper Fishery of the South Atlantic; 2026 Recreational Season Announcement and Closure Date for Golden Tilefish in the South Atlantic](https://www.indexdata.org/snapper-grouper-fishery-of-the-south-atlantic-2026-recreational-season-announcement-and-closure-date-for-golden-tilefish-in-the-south-atlantic/)** — `2026-03-26` | `2 Pages`
 - `[`2026-05860`]` **[Fisheries of the Northeastern United States; Northeast Skate Complex; 2026-2028 Specifications](https://www.indexdata.org/fisheries-of-the-northeastern-united-states-northeast-skate-complex-2026-2028-specifications/)** — `2026-03-26` | `4 Pages`
 - `[`2026-05858`]` **[Fisheries of the Exclusive Economic Zone Off Alaska; Sablefish Managed Under the Individual Fishing Quota Program](https://www.indexdata.org/fisheries-of-the-exclusive-economic-zone-off-alaska-sablefish-managed-under-the-individual-fishing-quota-program/)** — `2026-03-26` | `2 Pages`
-- `[`2026-05813`]` **[Fisheries of the Caribbean, Gulf of America, and South Atlantic; Reporting for Federally Permitted Charter Vessels and Headboats in Gulf of America Fisheries; Court Decision](https://www.indexdata.org/fisheries-of-the-caribbean-gulf-of-america-and-south-atlantic-reporting-for-federally-permitted-charter-vessels-and-headboats-in-gulf-of-america-fisheries-court-decision/)** — `2026-03-25` | `4 Pages`
 
 ### [Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/food-and-drug-administration/](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)

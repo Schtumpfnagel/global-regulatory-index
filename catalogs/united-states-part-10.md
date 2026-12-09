@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,157` across `258` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,158` across `258` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | **[Part 10 (Current)]** | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-09 21:01 UTC`
+**Last Automated Sync:** `2026-12-09 21:54 UTC`
 
 ---
 
@@ -99,7 +99,7 @@
 - **[U.S. Department of Transportation (USDOT)](https://www.indexdata.org/united-states/u-s-department-of-transportation-usdot/)** (`27` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-department-of-transportation-usdot/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-department-of-transportation-usdot/feed/)
 - **[Equal Employment Opportunity Commission](https://www.indexdata.org/united-states/equal-employment-opportunity-commission/)** (`25` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/equal-employment-opportunity-commission/) | [RSS Feed](https://www.indexdata.org/united-states/equal-employment-opportunity-commission/feed/)
 - **[Surface Transportation Board](https://www.indexdata.org/united-states/surface-transportation-board/)** (`24` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/surface-transportation-board/) | [RSS Feed](https://www.indexdata.org/united-states/surface-transportation-board/feed/)
-- **[U.S. Nuclear Regulatory Commission (NRC)](https://www.indexdata.org/united-states/u-s-nuclear-regulatory-commission-nrc/)** (`23` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-nuclear-regulatory-commission-nrc/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-nuclear-regulatory-commission-nrc/feed/)
+- **[U.S. Nuclear Regulatory Commission (NRC)](https://www.indexdata.org/united-states/u-s-nuclear-regulatory-commission-nrc/)** (`24` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-nuclear-regulatory-commission-nrc/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-nuclear-regulatory-commission-nrc/feed/)
 - **[Federal Housing Finance Agency](https://www.indexdata.org/united-states/federal-housing-finance-agency/)** (`22` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-housing-finance-agency/) | [RSS Feed](https://www.indexdata.org/united-states/federal-housing-finance-agency/feed/)
 - **[Federal Election Commission](https://www.indexdata.org/united-states/federal-election-commission/)** (`21` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-election-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-election-commission/feed/)
 - **[Social Security Administration](https://www.indexdata.org/united-states/social-security-administration/)** (`21` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/social-security-administration/) | [RSS Feed](https://www.indexdata.org/united-states/social-security-administration/feed/)
@@ -274,7 +274,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 13,501–15,000 of 16,157)
+## Indexed Statutory & Regulatory Dossiers (Records 13,501–15,000 of 16,158)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
@@ -644,6 +644,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-av
 ### [Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/environmental-protection-agency/](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
 
+- `[`2023-28525`]` **[Air Plan Approval; California; Yolo-Solano Air Quality Management District](https://www.indexdata.org/air-plan-approval-california-yolo-solano-air-quality-management-district/)** — `2023-12-27` | `5 Pages`
 - `[`2023-28495`]` **[Air Plan Approval; Arizona; Maricopa County Air Quality Department](https://www.indexdata.org/air-plan-approval-arizona-maricopa-county-air-quality-department-3/)** — `2023-12-27` | `3 Pages`
 - `[`2023-28500`]` **[Phasedown of Hydrofluorocarbons: Technology Transitions Program Residential and Light Commercial Air Conditioning and Heat Pump Subsector](https://www.indexdata.org/phasedown-of-hydrofluorocarbons-technology-transitions-program-residential-and-light-commercial-air-conditioning-and-heat-pump-subsector/)** — `2023-12-26` | `8 Pages`
 - `[`2023-28252`]` **[National Emission Standards for Hazardous Air Pollutants: Rubber Tire Manufacturing Amendments: Extension of Comment Period](https://www.indexdata.org/national-emission-standards-for-hazardous-air-pollutants-rubber-tire-manufacturing-amendments-extension-of-comment-period/)** — `2023-12-22` | `2 Pages`
@@ -1159,7 +1160,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/fish-and-w
 - `[`2023-17675`]` **[Endangered and Threatened Wildlife and Plants; Foothill Yellow-Legged Frog; Threatened Status With Section 4(d) Rule for Two Distinct Population Segments and Endangered Status for Two Distinct Population Segments](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-foothill-yellow-legged-frog-threatened-status-with-section-4d-rule-for-two-distinct-population-segments-and-endangered-status-for-two-distinct-populat/)** — `2023-08-29` | `30 Pages`
 - `[`2023-18260`]` **[Endangered and Threatened Wildlife and Plants; Nine Species Not Warranted for Listing as Endangered or Threatened Species](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-nine-species-not-warranted-for-listing-as-endangered-or-threatened-species-2/)** — `2023-08-23` | `13 Pages`
 - `[`2023-17844`]` **[Endangered and Threatened Wildlife and Plants; Endangered Species Status for Tennessee Clubshell, Tennessee Pigtoe, and Cumberland Moccasinshell](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-endangered-species-status-for-tennessee-clubshell-tennessee-pigtoe-and-cumberland-moccasinshell/)** — `2023-08-22` | `18 Pages`
-- `[`2023-17669`]` **[Endangered and Threatened Wildlife and Plants; Threatened Species Status With Section 4(d) Rule for Sand Dune Phacelia and Designation of Critical Habitat](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-threatened-species-status-with-section-4d-rule-for-sand-dune-phacelia-and-designation-of-critical-habitat/)** — `2023-08-22` | `43 Pages`
 
 ### [Agricultural Marketing Service](https://www.indexdata.org/united-states/agricultural-marketing-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/agricultural-marketing-service/](https://www.indexdata.org/united-states/agricultural-marketing-service/) | [RSS Feed](https://www.indexdata.org/united-states/agricultural-marketing-service/feed/)

@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,157` across `258` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,158` across `258` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-09 21:01 UTC`
+**Last Automated Sync:** `2026-12-09 21:54 UTC`
 
 ---
 
@@ -99,7 +99,7 @@
 - **[U.S. Department of Transportation (USDOT)](https://www.indexdata.org/united-states/u-s-department-of-transportation-usdot/)** (`27` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-department-of-transportation-usdot/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-department-of-transportation-usdot/feed/)
 - **[Equal Employment Opportunity Commission](https://www.indexdata.org/united-states/equal-employment-opportunity-commission/)** (`25` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/equal-employment-opportunity-commission/) | [RSS Feed](https://www.indexdata.org/united-states/equal-employment-opportunity-commission/feed/)
 - **[Surface Transportation Board](https://www.indexdata.org/united-states/surface-transportation-board/)** (`24` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/surface-transportation-board/) | [RSS Feed](https://www.indexdata.org/united-states/surface-transportation-board/feed/)
-- **[U.S. Nuclear Regulatory Commission (NRC)](https://www.indexdata.org/united-states/u-s-nuclear-regulatory-commission-nrc/)** (`23` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-nuclear-regulatory-commission-nrc/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-nuclear-regulatory-commission-nrc/feed/)
+- **[U.S. Nuclear Regulatory Commission (NRC)](https://www.indexdata.org/united-states/u-s-nuclear-regulatory-commission-nrc/)** (`24` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-nuclear-regulatory-commission-nrc/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-nuclear-regulatory-commission-nrc/feed/)
 - **[Federal Housing Finance Agency](https://www.indexdata.org/united-states/federal-housing-finance-agency/)** (`22` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-housing-finance-agency/) | [RSS Feed](https://www.indexdata.org/united-states/federal-housing-finance-agency/feed/)
 - **[Federal Election Commission](https://www.indexdata.org/united-states/federal-election-commission/)** (`21` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-election-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-election-commission/feed/)
 - **[Social Security Administration](https://www.indexdata.org/united-states/social-security-administration/)** (`21` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/social-security-administration/) | [RSS Feed](https://www.indexdata.org/united-states/social-security-administration/feed/)
@@ -274,7 +274,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,157)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,158)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -1340,6 +1340,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-hi
 ### [U.S. Nuclear Regulatory Commission (NRC)](https://www.indexdata.org/united-states/u-s-nuclear-regulatory-commission-nrc/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-nuclear-regulatory-commission-nrc/](https://www.indexdata.org/united-states/u-s-nuclear-regulatory-commission-nrc/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-nuclear-regulatory-commission-nrc/feed/)
 
+- `[`US-FRPI-2026-25258`]` **[Meetings; Sunshine Act](https://www.indexdata.org/meetings-sunshine-act-26/)** — `2026-12-09` | `2 Pages`
 - `[`US-FR-2026-25010`]` **[Regulatory Guide: Application and Testing of Onsite Emergency Alternating Current Power Sources in Production and Utilization Facilities](https://www.indexdata.org/regulatory-guide-application-and-testing-of-onsite-emergency-alternating-current-power-sources-in-production-and-utilization-facilities/)** — `2026-12-09` | `2 Pages`
 - `[`US-FR-2026-25005`]` **[Information Collection: Licenses, Certifications, and Approvals for Nuclear Power Plants](https://www.indexdata.org/information-collection-licenses-certifications-and-approvals-for-nuclear-power-plants/)** — `2026-12-09` | `3 Pages`
 - `[`US-FR-2026-25004`]` **[Information Collection: Reporting of Defects and Noncompliance](https://www.indexdata.org/information-collection-reporting-of-defects-and-noncompliance/)** — `2026-12-09` | `2 Pages`
@@ -2073,12 +2074,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/nuclear-re
 - `[`2026-22443`]` **[Streamlining Contested Adjudications in Licensing Proceedings](https://www.indexdata.org/streamlining-contested-adjudications-in-licensing-proceedings-2/)** — `2026-11-03` | `45 Pages`
 - `[`2026-22293`]` **[Alternatives to the Use of Credit Ratings](https://www.indexdata.org/alternatives-to-the-use-of-credit-ratings/)** — `2026-10-31` | `2 Pages`
 
-### [Office of the Secretary](https://www.indexdata.org/united-states/office-of-the-secretary/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/office-of-the-secretary/](https://www.indexdata.org/united-states/office-of-the-secretary/) | [RSS Feed](https://www.indexdata.org/united-states/office-of-the-secretary/feed/)
-
-- `[`2026-22165`]` **[Electronic Payments for FOIA Requests](https://www.indexdata.org/electronic-payments-for-foia-requests/)** — `2026-10-30` | `2 Pages`
-- `[`2026-21943`]` **[Health Data, Technology, and Interoperability: ONC Deregulatory Actions To Unleash Prosperity](https://www.indexdata.org/health-data-technology-and-interoperability-onc-deregulatory-actions-to-unleash-prosperity/)** — `2026-10-28` | `83 Pages`
-
 ### [Pension Benefit Guaranty Corporation](https://www.indexdata.org/united-states/pension-benefit-guaranty-corporation/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/pension-benefit-guaranty-corporation/](https://www.indexdata.org/united-states/pension-benefit-guaranty-corporation/) | [RSS Feed](https://www.indexdata.org/united-states/pension-benefit-guaranty-corporation/feed/)
 
@@ -2234,6 +2229,11 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/national-p
 Canonical Authority Archive: [https://www.indexdata.org/united-states/occupational-safety-and-health-review-commission/](https://www.indexdata.org/united-states/occupational-safety-and-health-review-commission/) | [RSS Feed](https://www.indexdata.org/united-states/occupational-safety-and-health-review-commission/feed/)
 
 - `[`2026-23762`]` **[Regulations Implementing the Privacy Act](https://www.indexdata.org/regulations-implementing-the-privacy-act/)** — `2026-11-21` | `2 Pages`
+
+### [Office of the Secretary](https://www.indexdata.org/united-states/office-of-the-secretary/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/office-of-the-secretary/](https://www.indexdata.org/united-states/office-of-the-secretary/) | [RSS Feed](https://www.indexdata.org/united-states/office-of-the-secretary/feed/)
+
+- `[`2026-22165`]` **[Electronic Payments for FOIA Requests](https://www.indexdata.org/electronic-payments-for-foia-requests/)** — `2026-10-30` | `2 Pages`
 
 ### [Pipeline and Hazardous Materials Safety Administration](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/) | [RSS Feed](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/feed/)
