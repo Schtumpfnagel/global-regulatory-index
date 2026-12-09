@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/canada/feed/](https://www.indexdata.org/canada/feed/)  
 **Wikidata Sovereign Entity:** [`Q16`](https://www.wikidata.org/wiki/Q16)  
 **Governing Open-Government Framework:** *Reproduction of Federal Law Order (SI/97-5)*  
-**Total Indexed Dossiers in Canada:** `5,415` across `35` issuing authorities  
+**Total Indexed Dossiers in Canada:** `5,416` across `35` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](canada-part-2.md) | [Part 3](canada-part-3.md) | [Part 4](canada-part-4.md)  
-**Last Automated Sync:** `2026-12-09 03:03 UTC`
+**Last Automated Sync:** `2026-12-09 04:00 UTC`
 
 ---
 
@@ -17,7 +17,7 @@
 - **[Transport Canada](https://www.indexdata.org/canada/transport-canada/)** (`639` dossiers) — [Authority Archive](https://www.indexdata.org/canada/transport-canada/) | [RSS Feed](https://www.indexdata.org/canada/transport-canada/feed/)
 - **[Department of Finance Canada](https://www.indexdata.org/canada/department-of-finance-canada/)** (`360` dossiers) — [Authority Archive](https://www.indexdata.org/canada/department-of-finance-canada/) | [RSS Feed](https://www.indexdata.org/canada/department-of-finance-canada/feed/)
 - **[Crown-Indigenous Relations and Northern Affairs Canada](https://www.indexdata.org/canada/crown-indigenous-relations-and-northern-affairs-canada/)** (`156` dossiers) — [Authority Archive](https://www.indexdata.org/canada/crown-indigenous-relations-and-northern-affairs-canada/) | [RSS Feed](https://www.indexdata.org/canada/crown-indigenous-relations-and-northern-affairs-canada/feed/)
-- **[Natural Resources Canada](https://www.indexdata.org/canada/natural-resources-canada/)** (`142` dossiers) — [Authority Archive](https://www.indexdata.org/canada/natural-resources-canada/) | [RSS Feed](https://www.indexdata.org/canada/natural-resources-canada/feed/)
+- **[Natural Resources Canada](https://www.indexdata.org/canada/natural-resources-canada/)** (`143` dossiers) — [Authority Archive](https://www.indexdata.org/canada/natural-resources-canada/) | [RSS Feed](https://www.indexdata.org/canada/natural-resources-canada/feed/)
 - **[Health Canada](https://www.indexdata.org/canada/health-canada/)** (`84` dossiers) — [Authority Archive](https://www.indexdata.org/canada/health-canada/) | [RSS Feed](https://www.indexdata.org/canada/health-canada/feed/)
 - **[Innovation, Science and Economic Development Canada](https://www.indexdata.org/canada/innovation-science-and-economic-development-canada/)** (`81` dossiers) — [Authority Archive](https://www.indexdata.org/canada/innovation-science-and-economic-development-canada/) | [RSS Feed](https://www.indexdata.org/canada/innovation-science-and-economic-development-canada/feed/)
 - **[Environment and Climate Change Canada](https://www.indexdata.org/canada/environment-and-climate-change-canada/)** (`72` dossiers) — [Authority Archive](https://www.indexdata.org/canada/environment-and-climate-change-canada/) | [RSS Feed](https://www.indexdata.org/canada/environment-and-climate-change-canada/feed/)
@@ -51,7 +51,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 5,415)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 5,416)
 
 ### [Department of Justice Canada](https://www.indexdata.org/canada/department-of-justice-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-justice-canada/](https://www.indexdata.org/canada/department-of-justice-canada/) | [RSS Feed](https://www.indexdata.org/canada/department-of-justice-canada/feed/)
@@ -1213,7 +1213,6 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/transport-canada/
 - `[`SOR-79-373`]` **[Government Airport Concession Operations Regulations](https://www.indexdata.org/government-airport-concession-operations-regulations/)** — `2026-09-30` | `15 Pages`
 - `[`SOR-79-154`]` **[Port Wardens Tariff](https://www.indexdata.org/port-wardens-tariff/)** — `2026-09-30` | `3 Pages`
 - `[`SOR-78-771`]` **[Charlo Airport Zoning Regulations](https://www.indexdata.org/charlo-airport-zoning-regulations/)** — `2026-09-30` | `8 Pages`
-- `[`SOR-78-73`]` **[Canada Shipping Act Gold Franc Conversion Regulations](https://www.indexdata.org/canada-shipping-act-gold-franc-conversion-regulations/)** — `2026-09-30` | `5 Pages`
 
 ### [Department of Finance Canada](https://www.indexdata.org/canada/department-of-finance-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-finance-canada/](https://www.indexdata.org/canada/department-of-finance-canada/) | [RSS Feed](https://www.indexdata.org/canada/department-of-finance-canada/feed/)
@@ -1309,6 +1308,7 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-fin
 ### [Natural Resources Canada](https://www.indexdata.org/canada/natural-resources-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/natural-resources-canada/](https://www.indexdata.org/canada/natural-resources-canada/) | [RSS Feed](https://www.indexdata.org/canada/natural-resources-canada/feed/)
 
+- `[`CA-FOSRC-1845-352236`]` **[Three-dimensional data management current practices, data risk assessment, and recommendations for geoscience data management](https://www.indexdata.org/three-dimensional-data-management-current-practices-data-risk-assessment-and-recommendations-for-geoscience-data-management/)** — `2026-12-08` | `67 Pages`
 - `[`CA-FOSRC-1845-352208`]` **[Results of a Participatory Workshop on Social Science Research Needs Related to Wildfires in Eastern Canada](https://www.indexdata.org/results-of-a-participatory-workshop-on-social-science-research-needs-related-to-wildfires-in-eastern-canada/)** — `2026-12-08` | `58 Pages`
 - `[`CA-FOSRC-1845-352125`]` **[Quantitative hydrocarbon resource estimation in Canadian frontier basins: probabilistic methods using world analogues, applied to Baffin Fan Play, Nunavut](https://www.indexdata.org/quantitative-hydrocarbon-resource-estimation-in-canadian-frontier-basins-probabilistic-methods-using-world-analogues-applied-to-baffin-fan-play-nunavut/)** — `2026-11-26` | `55 Pages`
 - `[`CA-FOSRC-1845-352106`]` **[Investigation into the source of sulphate for H2S in shallow groundwater in the western part of the Niagara Peninsula, southern Ontario](https://www.indexdata.org/investigation-into-the-source-of-sulphate-for-h2s-in-shallow-groundwater-in-the-western-part-of-the-niagara-peninsula-southern-ontario/)** — `2026-11-25` | `53 Pages`

@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `3,920` across `117` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `3,923` across `117` issuing authorities  
 **Catalog Volumes:** [Part 1](united-kingdom.md) | **[Part 2 (Current)]** | [Part 3](united-kingdom-part-3.md)  
-**Last Automated Sync:** `2026-12-09 03:03 UTC`
+**Last Automated Sync:** `2026-12-09 04:00 UTC`
 
 ---
 
@@ -20,7 +20,7 @@
 - **[Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)** (`208` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
 - **[Department for Transport](https://www.indexdata.org/united-kingdom/department-for-transport/)** (`202` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-transport/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-transport/feed/)
 - **[Department for Education](https://www.indexdata.org/united-kingdom/department-for-education/)** (`171` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-education/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-education/feed/)
-- **[Home Office](https://www.indexdata.org/united-kingdom/home-office/)** (`152` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/home-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/home-office/feed/)
+- **[Home Office](https://www.indexdata.org/united-kingdom/home-office/)** (`153` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/home-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/home-office/feed/)
 - **[Department for Environment, Food and Rural Affairs](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/)** (`148` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/feed/)
 - **[Ministry of Justice](https://www.indexdata.org/united-kingdom/ministry-of-justice/)** (`147` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ministry-of-justice/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-justice/feed/)
 - **[Department for Energy Security and Net Zero](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/)** (`133` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/feed/)
@@ -67,6 +67,7 @@
 - **[Forestry Commission](https://www.indexdata.org/united-kingdom/forestry-commission/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/forestry-commission/) | [RSS Feed](https://www.indexdata.org/united-kingdom/forestry-commission/feed/)
 - **[Northern Ireland Office](https://www.indexdata.org/united-kingdom/northern-ireland-office/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/northern-ireland-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/northern-ireland-office/feed/)
 - **[Office for Veterans' Affairs](https://www.indexdata.org/united-kingdom/office-for-veterans-affairs/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/office-for-veterans-affairs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/office-for-veterans-affairs/feed/)
+- **[Office of Communications (OFCOM)](https://www.indexdata.org/united-kingdom/office-of-communications-ofcom/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/office-of-communications-ofcom/) | [RSS Feed](https://www.indexdata.org/united-kingdom/office-of-communications-ofcom/feed/)
 - **[Regulator of Social Housing](https://www.indexdata.org/united-kingdom/regulator-of-social-housing/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/regulator-of-social-housing/) | [RSS Feed](https://www.indexdata.org/united-kingdom/regulator-of-social-housing/feed/)
 - **[Serious Fraud Office](https://www.indexdata.org/united-kingdom/serious-fraud-office/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/serious-fraud-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/serious-fraud-office/feed/)
 - **[Teaching Regulation Agency](https://www.indexdata.org/united-kingdom/teaching-regulation-agency/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/teaching-regulation-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/teaching-regulation-agency/feed/)
@@ -82,7 +83,6 @@
 - **[Government Commercial Function](https://www.indexdata.org/united-kingdom/government-commercial-function/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/government-commercial-function/) | [RSS Feed](https://www.indexdata.org/united-kingdom/government-commercial-function/feed/)
 - **[Homes England](https://www.indexdata.org/united-kingdom/homes-england/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/homes-england/) | [RSS Feed](https://www.indexdata.org/united-kingdom/homes-england/feed/)
 - **[Marine Accident Investigation Branch](https://www.indexdata.org/united-kingdom/marine-accident-investigation-branch/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/marine-accident-investigation-branch/) | [RSS Feed](https://www.indexdata.org/united-kingdom/marine-accident-investigation-branch/feed/)
-- **[Office of Communications (OFCOM)](https://www.indexdata.org/united-kingdom/office-of-communications-ofcom/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/office-of-communications-ofcom/) | [RSS Feed](https://www.indexdata.org/united-kingdom/office-of-communications-ofcom/feed/)
 - **[Secretary of State](https://www.indexdata.org/united-kingdom/secretary-of-state/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/secretary-of-state/) | [RSS Feed](https://www.indexdata.org/united-kingdom/secretary-of-state/feed/)
 - **[Secretary of State for Transport](https://www.indexdata.org/united-kingdom/secretary-of-state-for-transport/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/secretary-of-state-for-transport/) | [RSS Feed](https://www.indexdata.org/united-kingdom/secretary-of-state-for-transport/feed/)
 - **[Transport for Greater Manchester](https://www.indexdata.org/united-kingdom/transport-for-greater-manchester/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/transport-for-greater-manchester/) | [RSS Feed](https://www.indexdata.org/united-kingdom/transport-for-greater-manchester/feed/)
@@ -133,7 +133,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 3,920)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 3,923)
 
 ### [HM Government Legislation](https://www.indexdata.org/united-kingdom/hm-government-legislation/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-government-legislation/](https://www.indexdata.org/united-kingdom/hm-government-legislation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government-legislation/feed/)
@@ -574,7 +574,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-treasu
 - `[`UKSI-2025-688`]` **[The Payment Services and Payment Accounts (Contract Termination) (Amendment) Regulations 2025](https://www.indexdata.org/the-payment-services-and-payment-accounts-contract-termination-amendment-regulations-2025/)** — `2025-06-12` | `8 Pages`
 - `[`UKSI-2025-670`]` **[The Pension Fund Clearing Obligation Exemption (Amendment) Regulations 2025](https://www.indexdata.org/the-pension-fund-clearing-obligation-exemption-amendment-regulations-2025/)** — `2025-06-10` | `2 Pages`
 - `[`UKSI-2025-666`]` **[The Private Intermittent Securities and Capital Exchange System (Exemption from Stamp Duties) Regulations 2025](https://www.indexdata.org/the-private-intermittent-securities-and-capital-exchange-system-exemption-from-stamp-duties-regulations-2025/)** — `2025-06-10` | `2 Pages`
-- `[`UKSI-2025-653`]` **[The Capital Buffers and Macro-prudential Measures Regulations 2025](https://www.indexdata.org/the-capital-buffers-and-macro-prudential-measures-regulations-2025/)** — `2025-06-04` | `12 Pages`
 
 ### [Ministry of Housing, Communities and Local Government](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/feed/)
@@ -679,7 +678,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/ministry-
 - `[`UKSI-2025-988`]` **[The Housing Benefit (Habitual Residence) (Amendment) Regulations 2025](https://www.indexdata.org/the-housing-benefit-habitual-residence-amendment-regulations-2025/)** — `2025-09-01` | `2 Pages`
 - `[`UKSI-2025-879`]` **[The Combined Authorities (Adult Education Functions) (Amendment) Order 2025 (revoked)](https://www.indexdata.org/the-combined-authorities-adult-education-functions-amendment-order-2025-revoked/)** — `2025-07-16` | `12 Pages`
 - `[`UKSI-2025-868`]` **[The Solihull (Electoral Changes) Order 2025](https://www.indexdata.org/the-solihull-electoral-changes-order-2025/)** — `2025-07-15` | `8 Pages`
-- `[`UKSI-2025-652`]` **[The Local Audit (Modification of Financial Reporting Requirements) Regulations 2025](https://www.indexdata.org/the-local-audit-modification-of-financial-reporting-requirements-regulations-2025/)** — `2025-06-04` | `2 Pages`
 
 ### [Department for Transport](https://www.indexdata.org/united-kingdom/department-for-transport/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-transport/](https://www.indexdata.org/united-kingdom/department-for-transport/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-transport/feed/)
@@ -1052,7 +1050,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 - `[`UKSI-2025-676`]` **[The National Security Act 2023 (Foreign Activities and Foreign Influence Registration Scheme: Exemptions for Certain Foreign Power Investment Funds, Education, Government Administration and Public Bodies) Regulations 2025](https://www.indexdata.org/the-national-security-act-2023-foreign-activities-and-foreign-influence-registration-scheme-exemptions-for-certain-foreign-power-investment-funds-education-government-administration-and-public-bod/)** — `2025-06-10` | `8 Pages`
 - `[`UKSI-2025-665`]` **[The Diocese of Chelmsford (Educational Endowments) (Takeley Church of England School) Order 2025](https://www.indexdata.org/the-diocese-of-chelmsford-educational-endowments-takeley-church-of-england-school-order-2025/)** — `2025-06-10` | `5 Pages`
 - `[`UKSI-2025-660`]` **[The Institute for Apprenticeships and Technical Education (Transfer of Functions etc) Act 2025 (Consequential Amendments) Regulations 2025](https://www.indexdata.org/the-institute-for-apprenticeships-and-technical-education-transfer-of-functions-etc-act-2025-consequential-amendments-regulations-2025/)** — `2025-06-09` | `4 Pages`
-- `[`UKSI-2025-648`]` **[The Diocese of Canterbury (Educational Endowments) (Sturry Church of England Primary School) Order 2025](https://www.indexdata.org/the-diocese-of-canterbury-educational-endowments-sturry-church-of-england-primary-school-order-2025/)** — `2025-06-04` | `5 Pages`
 
 ### [Home Office](https://www.indexdata.org/united-kingdom/home-office/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/home-office/](https://www.indexdata.org/united-kingdom/home-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/home-office/feed/)
@@ -1413,6 +1410,48 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 - `[`UKSI-2025-884`]` **[The Social Security (Habitual Residence, Past Presence and Temporary Absence) (Amendment) Regulations 2025](https://www.indexdata.org/the-social-security-habitual-residence-past-presence-and-temporary-absence-amendment-regulations-2025/)** — `2025-07-17` | `20 Pages`
 - `[`UKSI-2025-865`]` **[The Social Security (Contributions) (Amendment No. 6) Regulations 2025](https://www.indexdata.org/the-social-security-contributions-amendment-no-6-regulations-2025/)** — `2025-07-15` | `4 Pages`
 
+### [Ministry of Justice](https://www.indexdata.org/united-kingdom/ministry-of-justice/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/ministry-of-justice/](https://www.indexdata.org/united-kingdom/ministry-of-justice/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-justice/feed/)
+
+- `[`UK-GOV-9ff40cbc-6c71-478e-ad42-fb45a978b515-3`]` **[Courts and Tribunals Bill — Courts and Tribunals Bill: (IRCC) Impact Assessment (February 2026)](https://www.indexdata.org/courts-and-tribunals-bill-courts-and-tribunals-bill-ircc-impact-assessment-february-2026/)** — `2026-11-09` | `40 Pages`
+- `[`UK-GOV-9ff40cbc-6c71-478e-ad42-fb45a978b515-2`]` **[Courts and Tribunals Bill — Courts and Tribunals Bill: Equalities Statement (February 2026)](https://www.indexdata.org/courts-and-tribunals-bill-courts-and-tribunals-bill-equalities-statement-february-2026/)** — `2026-11-09` | `60 Pages`
+- `[`UK-GOV-9ff40cbc-6c71-478e-ad42-fb45a978b515-1`]` **[Courts and Tribunals Bill — Criminal court reform: Impacts factsheet (February 2026)](https://www.indexdata.org/courts-and-tribunals-bill-criminal-court-reform-impacts-factsheet-february-2026/)** — `2026-11-09` | `14 Pages`
+- `[`UK-GOV-ec94a3c5-9bfe-4fe6-9c4b-98a3612092d1-1`]` **[Physical education and activity in custody policy framework](https://www.indexdata.org/physical-education-and-activity-in-custody-policy-framework/)** — `2026-11-05` | `12 Pages`
+- `[`UKSI-2026-1161`]` **[The Spatial Development Strategy (Examination Procedure) Rules 2026](https://www.indexdata.org/the-spatial-development-strategy-examination-procedure-rules-2026/)** — `2026-11-02` | `8 Pages`
+- `[`UKSI-2026-1126`]` **[The Victims and Prisoners Act 2024 (Commencement No. 12 and Transitional Provision) Regulations 2026](https://www.indexdata.org/the-victims-and-prisoners-act-2024-commencement-no-12-and-transitional-provision-regulations-2026/)** — `2026-10-22` | `4 Pages`
+- `[`UKSI-2026-1084`]` **[The Tribunal Procedure (Upper Tribunal) (Amendment) Rules 2026](https://www.indexdata.org/the-tribunal-procedure-upper-tribunal-amendment-rules-2026/)** — `2026-10-12` | `4 Pages`
+- `[`UKSI-2026-1083`]` **[The First-tier Tribunal and Upper Tribunal (Chambers) (Amendment No. 2) Order 2026](https://www.indexdata.org/the-first-tier-tribunal-and-upper-tribunal-chambers-amendment-no-2-order-2026/)** — `2026-10-12` | `2 Pages`
+- `[`UKSI-2026-955`]` **[The Criminal Legal Aid (General) (Amendment) Regulations 2026](https://www.indexdata.org/the-criminal-legal-aid-general-amendment-regulations-2026/)** — `2026-09-01` | `4 Pages`
+- `[`UKSI-2026-861`]` **[The Legal Aid, Sentencing and Punishment of Offenders Act 2012 (Legal Aid: Anti-social Behaviour and Prevention and Investigation Measures) (Miscellaneous Amendments) Order 2026](https://www.indexdata.org/the-legal-aid-sentencing-and-punishment-of-offenders-act-2012-legal-aid-anti-social-behaviour-and-prevention-and-investigation-measures-miscellaneous-amendments-order-2026/)** — `2026-07-21` | `4 Pages`
+- `[`UKSI-2026-817`]` **[The Civil Procedure (Amendment No. 2) Rules 2026](https://www.indexdata.org/the-civil-procedure-amendment-no-2-rules-2026/)** — `2026-07-09` | `20 Pages`
+- `[`UKSI-2026-723`]` **[The Senior Courts (Transfer, Amendment and Consequential Provision) Order 2026](https://www.indexdata.org/the-senior-courts-transfer-amendment-and-consequential-provision-order-2026/)** — `2026-07-08` | `16 Pages`
+- `[`UKSI-2026-771`]` **[The First-tier Tribunal and Upper Tribunal (Chambers) (Amendment) Order 2026](https://www.indexdata.org/the-first-tier-tribunal-and-upper-tribunal-chambers-amendment-order-2026/)** — `2026-07-07` | `4 Pages`
+- `[`UKSI-2026-770`]` **[The Tribunal Procedure (First-tier Tribunal) (Property Chamber) (Amendment No. 2) Rules 2026](https://www.indexdata.org/the-tribunal-procedure-first-tier-tribunal-property-chamber-amendment-no-2-rules-2026/)** — `2026-07-07` | `4 Pages`
+- `[`UKSI-2026-744`]` **[The Criminal Legal Aid (Remuneration) (Amendment) (No. 2) Regulations 2026](https://www.indexdata.org/the-criminal-legal-aid-remuneration-amendment-no-2-regulations-2026/)** — `2026-07-01` | `2 Pages`
+- `[`UKSI-2026-721`]` **[The Criminal Procedure (Amendment) (No. 2) Rules 2026](https://www.indexdata.org/the-criminal-procedure-amendment-no-2-rules-2026/)** — `2026-06-29` | `20 Pages`
+- `[`UKSI-2026-699`]` **[The Family Procedure (Amendment) Rules 2026](https://www.indexdata.org/the-family-procedure-amendment-rules-2026/)** — `2026-06-25` | `4 Pages`
+- `[`UKSI-2026-697`]` **[The Register of Judgments, Orders and Fines (Amendment and Transitional Provision) Regulations 2026](https://www.indexdata.org/the-register-of-judgments-orders-and-fines-amendment-and-transitional-provision-regulations-2026/)** — `2026-06-23` | `4 Pages`
+- `[`UKSI-2026-665`]` **[The Court and Tribunal Fees (Miscellaneous Amendments) (Change of coming into force) Order 2026](https://www.indexdata.org/the-court-and-tribunal-fees-miscellaneous-amendments-change-of-coming-into-force-order-2026/)** — `2026-06-18` | `4 Pages`
+- `[`UKSI-2026-664`]` **[The Prison (Governor’s and Adjudicators’ Punishments) (Amendment) Rules 2026](https://www.indexdata.org/the-prison-governors-and-adjudicators-punishments-amendment-rules-2026/)** — `2026-06-17` | `4 Pages`
+- `[`UKSI-2026-642`]` **[The Court and Tribunal Fees (Miscellaneous Amendments) Order 2026](https://www.indexdata.org/the-court-and-tribunal-fees-miscellaneous-amendments-order-2026/)** — `2026-06-11` | `28 Pages`
+- `[`UKSI-2026-593`]` **[The Court Funds (Amendment) Rules 2026](https://www.indexdata.org/the-court-funds-amendment-rules-2026/)** — `2026-06-03` | `4 Pages`
+- `[`UKSI-2026-573`]` **[The Civil Legal Aid (Procedure) (Amendment) Regulations 2026](https://www.indexdata.org/the-civil-legal-aid-procedure-amendment-regulations-2026/)** — `2026-06-01` | `4 Pages`
+- `[`UKSI-2026-485`]` **[The First-tier Tribunal (Property Chamber) Fees (Amendment) Order 2026](https://www.indexdata.org/the-first-tier-tribunal-property-chamber-fees-amendment-order-2026/)** — `2026-04-30` | `8 Pages`
+- `[`UKSI-2026-204`]` **[The Parole Board (Amendment) (No. 2) Rules 2026](https://www.indexdata.org/the-parole-board-amendment-no-2-rules-2026/)** — `2026-03-03` | `2 Pages`
+- `[`UKSI-2026-129`]` **[The Parole Board (Amendment) Rules 2026 (revoked)](https://www.indexdata.org/the-parole-board-amendment-rules-2026-revoked/)** — `2026-02-11` | `2 Pages`
+- `[`UKSI-2026-106`]` **[The Criminal Legal Aid (Remuneration) (Amendment) Regulations 2026](https://www.indexdata.org/the-criminal-legal-aid-remuneration-amendment-regulations-2026/)** — `2026-02-05` | `16 Pages`
+- `[`UKSI-2026-97`]` **[The Civil Procedure (Amendment) Rules 2026](https://www.indexdata.org/the-civil-procedure-amendment-rules-2026/)** — `2026-02-02` | `8 Pages`
+- `[`UKSI-2026-47`]` **[The Criminal Procedure (Amendment) Rules 2026](https://www.indexdata.org/the-criminal-procedure-amendment-rules-2026/)** — `2026-01-19` | `12 Pages`
+- `[`UKSI-2025-1251`]` **[The Criminal Legal Aid (General and Remuneration) (Amendment) Regulations 2025](https://www.indexdata.org/the-criminal-legal-aid-general-and-remuneration-amendment-regulations-2025/)** — `2025-11-27` | `12 Pages`
+- `[`UKSI-2025-1248`]` **[The Civil Legal Aid (Procedure and Remuneration) (Amendment) Regulations 2025](https://www.indexdata.org/the-civil-legal-aid-procedure-and-remuneration-amendment-regulations-2025/)** — `2025-11-27` | `8 Pages`
+- `[`UKSI-2025-1231`]` **[The Parole Board (Amendment) Rules 2025](https://www.indexdata.org/the-parole-board-amendment-rules-2025/)** — `2025-11-24` | `12 Pages`
+- `[`UKSI-2025-1229`]` **[The Civil Procedure (Amendment No. 3) Rules 2025](https://www.indexdata.org/the-civil-procedure-amendment-no-3-rules-2025/)** — `2025-11-24` | `12 Pages`
+- `[`UKSI-2025-1242`]` **[The Family Procedure (Amendment) Rules 2025](https://www.indexdata.org/the-family-procedure-amendment-rules-2025/)** — `2025-11-20` | `4 Pages`
+- `[`UKSI-2025-1126`]` **[The Court and Public Guardian Fees (Miscellaneous Amendments) Order 2025](https://www.indexdata.org/the-court-and-public-guardian-fees-miscellaneous-amendments-order-2025/)** — `2025-10-27` | `8 Pages`
+- `[`UKSI-2025-1187`]` **[The Criminal Justice Act 2003 (Removal of Prisoners for Deportation) Order 2025](https://www.indexdata.org/the-criminal-justice-act-2003-removal-of-prisoners-for-deportation-order-2025/)** — `2025-09-16` | `2 Pages`
+- `[`UKSI-2025-1009`]` **[The Criminal Legal Aid (Standard Crime Contract) (Amendment) Regulations 2025](https://www.indexdata.org/the-criminal-legal-aid-standard-crime-contract-amendment-regulations-2025/)** — `2025-09-10` | `4 Pages`
+- `[`UKSI-2025-1004`]` **[The Non-Contentious Probate (Amendment) Rules 2025](https://www.indexdata.org/the-non-contentious-probate-amendment-rules-2025/)** — `2025-09-05` | `8 Pages`
+
 ### [Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
 
@@ -1453,45 +1492,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/courts-an
 - `[`UK-JUD-132548`]` **[Courts and Tribunals Judiciary: Hugh Burgess – Prevention of future deaths report – 2026-0413_Published](https://www.indexdata.org/courts-and-tribunals-judiciary-hugh-burgess-prevention-of-future-deaths-report-2026-0413_published/)** — `2026-10-30` | `3 Pages`
 - `[`UK-JUD-132545`]` **[Courts and Tribunals Judiciary: Alexander Mulroney – Prevention of future deaths report – 2026-0396_published](https://www.indexdata.org/courts-and-tribunals-judiciary-alexander-mulroney-prevention-of-future-deaths-report-2026-0396_published/)** — `2026-10-30` | `3 Pages`
 - `[`UK-JUD-132541`]` **[Courts and Tribunals Judiciary: Use of AI for the Preparation of Court Document](https://www.indexdata.org/courts-and-tribunals-judiciary-use-of-ai-for-the-preparation-of-court-document/)** — `2026-10-30` | `50 Pages`
-
-### [Ministry of Justice](https://www.indexdata.org/united-kingdom/ministry-of-justice/)
-Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/ministry-of-justice/](https://www.indexdata.org/united-kingdom/ministry-of-justice/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-justice/feed/)
-
-- `[`UK-GOV-ec94a3c5-9bfe-4fe6-9c4b-98a3612092d1-1`]` **[Physical education and activity in custody policy framework](https://www.indexdata.org/physical-education-and-activity-in-custody-policy-framework/)** — `2026-11-05` | `12 Pages`
-- `[`UKSI-2026-1161`]` **[The Spatial Development Strategy (Examination Procedure) Rules 2026](https://www.indexdata.org/the-spatial-development-strategy-examination-procedure-rules-2026/)** — `2026-11-02` | `8 Pages`
-- `[`UKSI-2026-1126`]` **[The Victims and Prisoners Act 2024 (Commencement No. 12 and Transitional Provision) Regulations 2026](https://www.indexdata.org/the-victims-and-prisoners-act-2024-commencement-no-12-and-transitional-provision-regulations-2026/)** — `2026-10-22` | `4 Pages`
-- `[`UKSI-2026-1084`]` **[The Tribunal Procedure (Upper Tribunal) (Amendment) Rules 2026](https://www.indexdata.org/the-tribunal-procedure-upper-tribunal-amendment-rules-2026/)** — `2026-10-12` | `4 Pages`
-- `[`UKSI-2026-1083`]` **[The First-tier Tribunal and Upper Tribunal (Chambers) (Amendment No. 2) Order 2026](https://www.indexdata.org/the-first-tier-tribunal-and-upper-tribunal-chambers-amendment-no-2-order-2026/)** — `2026-10-12` | `2 Pages`
-- `[`UKSI-2026-955`]` **[The Criminal Legal Aid (General) (Amendment) Regulations 2026](https://www.indexdata.org/the-criminal-legal-aid-general-amendment-regulations-2026/)** — `2026-09-01` | `4 Pages`
-- `[`UKSI-2026-861`]` **[The Legal Aid, Sentencing and Punishment of Offenders Act 2012 (Legal Aid: Anti-social Behaviour and Prevention and Investigation Measures) (Miscellaneous Amendments) Order 2026](https://www.indexdata.org/the-legal-aid-sentencing-and-punishment-of-offenders-act-2012-legal-aid-anti-social-behaviour-and-prevention-and-investigation-measures-miscellaneous-amendments-order-2026/)** — `2026-07-21` | `4 Pages`
-- `[`UKSI-2026-817`]` **[The Civil Procedure (Amendment No. 2) Rules 2026](https://www.indexdata.org/the-civil-procedure-amendment-no-2-rules-2026/)** — `2026-07-09` | `20 Pages`
-- `[`UKSI-2026-723`]` **[The Senior Courts (Transfer, Amendment and Consequential Provision) Order 2026](https://www.indexdata.org/the-senior-courts-transfer-amendment-and-consequential-provision-order-2026/)** — `2026-07-08` | `16 Pages`
-- `[`UKSI-2026-771`]` **[The First-tier Tribunal and Upper Tribunal (Chambers) (Amendment) Order 2026](https://www.indexdata.org/the-first-tier-tribunal-and-upper-tribunal-chambers-amendment-order-2026/)** — `2026-07-07` | `4 Pages`
-- `[`UKSI-2026-770`]` **[The Tribunal Procedure (First-tier Tribunal) (Property Chamber) (Amendment No. 2) Rules 2026](https://www.indexdata.org/the-tribunal-procedure-first-tier-tribunal-property-chamber-amendment-no-2-rules-2026/)** — `2026-07-07` | `4 Pages`
-- `[`UKSI-2026-744`]` **[The Criminal Legal Aid (Remuneration) (Amendment) (No. 2) Regulations 2026](https://www.indexdata.org/the-criminal-legal-aid-remuneration-amendment-no-2-regulations-2026/)** — `2026-07-01` | `2 Pages`
-- `[`UKSI-2026-721`]` **[The Criminal Procedure (Amendment) (No. 2) Rules 2026](https://www.indexdata.org/the-criminal-procedure-amendment-no-2-rules-2026/)** — `2026-06-29` | `20 Pages`
-- `[`UKSI-2026-699`]` **[The Family Procedure (Amendment) Rules 2026](https://www.indexdata.org/the-family-procedure-amendment-rules-2026/)** — `2026-06-25` | `4 Pages`
-- `[`UKSI-2026-697`]` **[The Register of Judgments, Orders and Fines (Amendment and Transitional Provision) Regulations 2026](https://www.indexdata.org/the-register-of-judgments-orders-and-fines-amendment-and-transitional-provision-regulations-2026/)** — `2026-06-23` | `4 Pages`
-- `[`UKSI-2026-665`]` **[The Court and Tribunal Fees (Miscellaneous Amendments) (Change of coming into force) Order 2026](https://www.indexdata.org/the-court-and-tribunal-fees-miscellaneous-amendments-change-of-coming-into-force-order-2026/)** — `2026-06-18` | `4 Pages`
-- `[`UKSI-2026-664`]` **[The Prison (Governor’s and Adjudicators’ Punishments) (Amendment) Rules 2026](https://www.indexdata.org/the-prison-governors-and-adjudicators-punishments-amendment-rules-2026/)** — `2026-06-17` | `4 Pages`
-- `[`UKSI-2026-642`]` **[The Court and Tribunal Fees (Miscellaneous Amendments) Order 2026](https://www.indexdata.org/the-court-and-tribunal-fees-miscellaneous-amendments-order-2026/)** — `2026-06-11` | `28 Pages`
-- `[`UKSI-2026-593`]` **[The Court Funds (Amendment) Rules 2026](https://www.indexdata.org/the-court-funds-amendment-rules-2026/)** — `2026-06-03` | `4 Pages`
-- `[`UKSI-2026-573`]` **[The Civil Legal Aid (Procedure) (Amendment) Regulations 2026](https://www.indexdata.org/the-civil-legal-aid-procedure-amendment-regulations-2026/)** — `2026-06-01` | `4 Pages`
-- `[`UKSI-2026-485`]` **[The First-tier Tribunal (Property Chamber) Fees (Amendment) Order 2026](https://www.indexdata.org/the-first-tier-tribunal-property-chamber-fees-amendment-order-2026/)** — `2026-04-30` | `8 Pages`
-- `[`UKSI-2026-204`]` **[The Parole Board (Amendment) (No. 2) Rules 2026](https://www.indexdata.org/the-parole-board-amendment-no-2-rules-2026/)** — `2026-03-03` | `2 Pages`
-- `[`UKSI-2026-129`]` **[The Parole Board (Amendment) Rules 2026 (revoked)](https://www.indexdata.org/the-parole-board-amendment-rules-2026-revoked/)** — `2026-02-11` | `2 Pages`
-- `[`UKSI-2026-106`]` **[The Criminal Legal Aid (Remuneration) (Amendment) Regulations 2026](https://www.indexdata.org/the-criminal-legal-aid-remuneration-amendment-regulations-2026/)** — `2026-02-05` | `16 Pages`
-- `[`UKSI-2026-97`]` **[The Civil Procedure (Amendment) Rules 2026](https://www.indexdata.org/the-civil-procedure-amendment-rules-2026/)** — `2026-02-02` | `8 Pages`
-- `[`UKSI-2026-47`]` **[The Criminal Procedure (Amendment) Rules 2026](https://www.indexdata.org/the-criminal-procedure-amendment-rules-2026/)** — `2026-01-19` | `12 Pages`
-- `[`UKSI-2025-1251`]` **[The Criminal Legal Aid (General and Remuneration) (Amendment) Regulations 2025](https://www.indexdata.org/the-criminal-legal-aid-general-and-remuneration-amendment-regulations-2025/)** — `2025-11-27` | `12 Pages`
-- `[`UKSI-2025-1248`]` **[The Civil Legal Aid (Procedure and Remuneration) (Amendment) Regulations 2025](https://www.indexdata.org/the-civil-legal-aid-procedure-and-remuneration-amendment-regulations-2025/)** — `2025-11-27` | `8 Pages`
-- `[`UKSI-2025-1231`]` **[The Parole Board (Amendment) Rules 2025](https://www.indexdata.org/the-parole-board-amendment-rules-2025/)** — `2025-11-24` | `12 Pages`
-- `[`UKSI-2025-1229`]` **[The Civil Procedure (Amendment No. 3) Rules 2025](https://www.indexdata.org/the-civil-procedure-amendment-no-3-rules-2025/)** — `2025-11-24` | `12 Pages`
-- `[`UKSI-2025-1242`]` **[The Family Procedure (Amendment) Rules 2025](https://www.indexdata.org/the-family-procedure-amendment-rules-2025/)** — `2025-11-20` | `4 Pages`
-- `[`UKSI-2025-1126`]` **[The Court and Public Guardian Fees (Miscellaneous Amendments) Order 2025](https://www.indexdata.org/the-court-and-public-guardian-fees-miscellaneous-amendments-order-2025/)** — `2025-10-27` | `8 Pages`
-- `[`UKSI-2025-1187`]` **[The Criminal Justice Act 2003 (Removal of Prisoners for Deportation) Order 2025](https://www.indexdata.org/the-criminal-justice-act-2003-removal-of-prisoners-for-deportation-order-2025/)** — `2025-09-16` | `2 Pages`
-- `[`UKSI-2025-1009`]` **[The Criminal Legal Aid (Standard Crime Contract) (Amendment) Regulations 2025](https://www.indexdata.org/the-criminal-legal-aid-standard-crime-contract-amendment-regulations-2025/)** — `2025-09-10` | `4 Pages`
-- `[`UKSI-2025-1004`]` **[The Non-Contentious Probate (Amendment) Rules 2025](https://www.indexdata.org/the-non-contentious-probate-amendment-rules-2025/)** — `2025-09-05` | `8 Pages`
 
 ### [HM Government](https://www.indexdata.org/united-kingdom/hm-government/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-government/](https://www.indexdata.org/united-kingdom/hm-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government/feed/)

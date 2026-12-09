@@ -5,8 +5,8 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/japan/feed/](https://www.indexdata.org/japan/feed/)  
 **Wikidata Sovereign Entity:** [`Q17`](https://www.wikidata.org/wiki/Q17)  
 **Governing Open-Government Framework:** *Copyright Act, Act No. 48 of 1970, Article 13*  
-**Total Indexed Dossiers in Japan:** `121` across `13` issuing authorities  
-**Last Automated Sync:** `2026-12-09 03:03 UTC`
+**Total Indexed Dossiers in Japan:** `123` across `13` issuing authorities  
+**Last Automated Sync:** `2026-12-09 04:00 UTC`
 
 ---
 
@@ -15,9 +15,9 @@
 - **[Fukuoka City](https://www.indexdata.org/japan/fukuoka-city/)** (`40` dossiers) — [Authority Archive](https://www.indexdata.org/japan/fukuoka-city/) | [RSS Feed](https://www.indexdata.org/japan/fukuoka-city/feed/)
 - **[National Agriculture and Food Research Organization (NARO)](https://www.indexdata.org/japan/national-agriculture-and-food-research-organization-naro/)** (`24` dossiers) — [Authority Archive](https://www.indexdata.org/japan/national-agriculture-and-food-research-organization-naro/) | [RSS Feed](https://www.indexdata.org/japan/national-agriculture-and-food-research-organization-naro/feed/)
 - **[Ministry of Justice of Japan (MOJ)](https://www.indexdata.org/japan/ministry-of-justice-of-japan-moj/)** (`12` dossiers) — [Authority Archive](https://www.indexdata.org/japan/ministry-of-justice-of-japan-moj/) | [RSS Feed](https://www.indexdata.org/japan/ministry-of-justice-of-japan-moj/feed/)
+- **[Forestry and Forest Products Research Institute (FFPRI)](https://www.indexdata.org/japan/forestry-and-forest-products-research-institute-ffpri/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/japan/forestry-and-forest-products-research-institute-ffpri/) | [RSS Feed](https://www.indexdata.org/japan/forestry-and-forest-products-research-institute-ffpri/feed/)
 - **[Ministry of Health, Labour and Welfare of Japan (MHLW)](https://www.indexdata.org/japan/ministry-of-health-labour-and-welfare-of-japan-mhlw/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/japan/ministry-of-health-labour-and-welfare-of-japan-mhlw/) | [RSS Feed](https://www.indexdata.org/japan/ministry-of-health-labour-and-welfare-of-japan-mhlw/feed/)
 - **[Personal Information Protection Commission of Japan (PPC)](https://www.indexdata.org/japan/personal-information-protection-commission-of-japan-ppc/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/japan/personal-information-protection-commission-of-japan-ppc/) | [RSS Feed](https://www.indexdata.org/japan/personal-information-protection-commission-of-japan-ppc/feed/)
-- **[Forestry and Forest Products Research Institute (FFPRI)](https://www.indexdata.org/japan/forestry-and-forest-products-research-institute-ffpri/)** (`8` dossiers) — [Authority Archive](https://www.indexdata.org/japan/forestry-and-forest-products-research-institute-ffpri/) | [RSS Feed](https://www.indexdata.org/japan/forestry-and-forest-products-research-institute-ffpri/feed/)
 - **[Ministry of Land, Infrastructure, Transport and Tourism of Japan (MLIT)](https://www.indexdata.org/japan/ministry-of-land-infrastructure-transport-and-tourism-of-japan-mlit/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/japan/ministry-of-land-infrastructure-transport-and-tourism-of-japan-mlit/) | [RSS Feed](https://www.indexdata.org/japan/ministry-of-land-infrastructure-transport-and-tourism-of-japan-mlit/feed/)
 - **[Ministry of the Environment of Japan (MOE)](https://www.indexdata.org/japan/ministry-of-the-environment-of-japan-moe/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/japan/ministry-of-the-environment-of-japan-moe/) | [RSS Feed](https://www.indexdata.org/japan/ministry-of-the-environment-of-japan-moe/feed/)
 - **[Shizuoka City](https://www.indexdata.org/japan/shizuoka-city/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/japan/shizuoka-city/) | [RSS Feed](https://www.indexdata.org/japan/shizuoka-city/feed/)
@@ -28,7 +28,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–121 of 121)
+## Indexed Statutory & Regulatory Dossiers (Records 1–123 of 123)
 
 ### [Fukuoka City](https://www.indexdata.org/japan/fukuoka-city/)
 Canonical Authority Archive: [https://www.indexdata.org/japan/fukuoka-city/](https://www.indexdata.org/japan/fukuoka-city/) | [RSS Feed](https://www.indexdata.org/japan/fukuoka-city/feed/)
@@ -118,6 +118,20 @@ Canonical Authority Archive: [https://www.indexdata.org/japan/ministry-of-justic
 - `[`JP-EGOV-61E4481A`]` **[Research on Crimes Committed by Elderly or Mentally Disordered Persons and Their Treatment 2017 (Outline)](https://www.indexdata.org/research-on-crimes-committed-by-elderly-or-mentally-disordered-persons-and-their-treatment-2017-outline/)** — `2018-03-23` | `6 Pages`
 - `[`JP-EGOV-5CEC2DE6`]` **[Summary of the white paper on crime 2017](https://www.indexdata.org/summary-of-the-white-paper-on-crime-2017/)** — `2017-11-17` | `6 Pages`
 
+### [Forestry and Forest Products Research Institute (FFPRI)](https://www.indexdata.org/japan/forestry-and-forest-products-research-institute-ffpri/)
+Canonical Authority Archive: [https://www.indexdata.org/japan/forestry-and-forest-products-research-institute-ffpri/](https://www.indexdata.org/japan/forestry-and-forest-products-research-institute-ffpri/) | [RSS Feed](https://www.indexdata.org/japan/forestry-and-forest-products-research-institute-ffpri/feed/)
+
+- `[`JP-FFPRI-2006909`]` **[Geomorphic Imprints of Coseismic Uplift: Knickpoints and Landslides on the Noto Peninsula, Japan](https://www.indexdata.org/geomorphic-imprints-of-coseismic-uplift-knickpoints-and-landslides-on-the-noto-peninsula-japan/)** — `2026-12-04` | `17 Pages`
+- `[`JP-FFPRI-2006908`]` **[Mortality responses to climatic shifts during early establishment in Cryptomeria japonica: Divergent high-temperature sensitivity in a provenance trial](https://www.indexdata.org/mortality-responses-to-climatic-shifts-during-early-establishment-in-cryptomeria-japonica-divergent-high-temperature-sensitivity-in-a-provenance-trial/)** — `2026-12-04` | `10 Pages`
+- `[`JP-FFPRI-2006890`]` **[Broad-scale shift in dominance of arbuscular mycorrhizal trees along the Japanese archipelago associated with tree diseases and climate warming](https://www.indexdata.org/broad-scale-shift-in-dominance-of-arbuscular-mycorrhizal-trees-along-the-japanese-archipelago-associated-with-tree-diseases-and-climate-warming/)** — `2026-10-08` | `12 Pages`
+- `[`JP-FFPRI-2006881`]` **[Direct evidence for water-filled yet hydraulically isolated xylem vessels in two temperate tree species](https://www.indexdata.org/direct-evidence-for-water-filled-yet-hydraulically-isolated-xylem-vessels-in-two-temperate-tree-species/)** — `2026-10-06` | `14 Pages`
+- `[`JP-FFPRI-2006873`]` **[Fungi associated with decay and the decay cavity ratio of cut-down Yoshino cherry trees in the second arboretum of FFPRI](https://www.indexdata.org/fungi-associated-with-decay-and-the-decay-cavity-ratio-of-cut-down-yoshino-cherry-trees-in-the-second-arboretum-of-ffpri/)** — `2026-09-29` | `7 Pages`
+- `[`JP-FFPRI-2006872`]` **[Construction of a displaying tool for the national forest compartment boundary using open-source GIS corresponding to breeding region.](https://www.indexdata.org/construction-of-a-displaying-tool-for-the-national-forest-compartment-boundary-using-open-source-gis-corresponding-to-breeding-region/)** — `2026-09-29` | `9 Pages`
+- `[`JP-FFPRI-2006871`]` **[Twenty-six years of vegetation succession in a secondary Macaranga forest following forest fires in East Kalimantan, Indonesia](https://www.indexdata.org/twenty-six-years-of-vegetation-succession-in-a-secondary-macaranga-forest-following-forest-fires-in-east-kalimantan-indonesia/)** — `2026-09-29` | `17 Pages`
+- `[`JP-FFPRI-2006870`]` **[Beetles collected in the Tama Forest Science Garden of Forestry and Forest Products Research Institute (II)](https://www.indexdata.org/beetles-collected-in-the-tama-forest-science-garden-of-forestry-and-forest-products-research-institute-ii/)** — `2026-09-29` | `15 Pages`
+- `[`JP-FFPRI-2006869`]` **[Phytophthora cinnamomi causes root rot of Larix kaempferi seedlings](https://www.indexdata.org/phytophthora-cinnamomi-causes-root-rot-of-larix-kaempferi-seedlings/)** — `2026-09-29` | `5 Pages`
+- `[`JP-FFPRI-2006867`]` **[Glowing cradles: Hatching larvae of the longhorn beetle Schwarzerium quadricolle remain in fluorescent eggshells](https://www.indexdata.org/glowing-cradles-hatching-larvae-of-the-longhorn-beetle-schwarzerium-quadricolle-remain-in-fluorescent-eggshells/)** — `2026-09-28` | `5 Pages`
+
 ### [Ministry of Health, Labour and Welfare of Japan (MHLW)](https://www.indexdata.org/japan/ministry-of-health-labour-and-welfare-of-japan-mhlw/)
 Canonical Authority Archive: [https://www.indexdata.org/japan/ministry-of-health-labour-and-welfare-of-japan-mhlw/](https://www.indexdata.org/japan/ministry-of-health-labour-and-welfare-of-japan-mhlw/) | [RSS Feed](https://www.indexdata.org/japan/ministry-of-health-labour-and-welfare-of-japan-mhlw/feed/)
 
@@ -145,18 +159,6 @@ Canonical Authority Archive: [https://www.indexdata.org/japan/personal-informati
 - `[`JP-EGOV-17F215E6`]` **[Personal Information Protection Commission of Japan (PPC) — 260916 Shiryou 1 (2026-09-17)](https://www.indexdata.org/personal-information-protection-commission-of-japan-ppc-260916-shiryou-1-2026-09-17/)** — `2026-09-17` | `39 Pages`
 - `[`JP-EGOV-33950364`]` **[Personal Information Protection Commission of Japan (PPC) — 260909 Shiryou 1 (2026-09-10)](https://www.indexdata.org/personal-information-protection-commission-of-japan-ppc-260909-shiryou-1-2026-09-10/)** — `2026-09-10` | `4 Pages`
 - `[`JP-EGOV-89531551`]` **[Personal Information Protection Commission of Japan (PPC) — 260902 Shiryou 1 (2026-09-03)](https://www.indexdata.org/personal-information-protection-commission-of-japan-ppc-260902-shiryou-1-2026-09-03/)** — `2026-09-03` | `6 Pages`
-
-### [Forestry and Forest Products Research Institute (FFPRI)](https://www.indexdata.org/japan/forestry-and-forest-products-research-institute-ffpri/)
-Canonical Authority Archive: [https://www.indexdata.org/japan/forestry-and-forest-products-research-institute-ffpri/](https://www.indexdata.org/japan/forestry-and-forest-products-research-institute-ffpri/) | [RSS Feed](https://www.indexdata.org/japan/forestry-and-forest-products-research-institute-ffpri/feed/)
-
-- `[`JP-FFPRI-2006890`]` **[Broad-scale shift in dominance of arbuscular mycorrhizal trees along the Japanese archipelago associated with tree diseases and climate warming](https://www.indexdata.org/broad-scale-shift-in-dominance-of-arbuscular-mycorrhizal-trees-along-the-japanese-archipelago-associated-with-tree-diseases-and-climate-warming/)** — `2026-10-08` | `12 Pages`
-- `[`JP-FFPRI-2006881`]` **[Direct evidence for water-filled yet hydraulically isolated xylem vessels in two temperate tree species](https://www.indexdata.org/direct-evidence-for-water-filled-yet-hydraulically-isolated-xylem-vessels-in-two-temperate-tree-species/)** — `2026-10-06` | `14 Pages`
-- `[`JP-FFPRI-2006873`]` **[Fungi associated with decay and the decay cavity ratio of cut-down Yoshino cherry trees in the second arboretum of FFPRI](https://www.indexdata.org/fungi-associated-with-decay-and-the-decay-cavity-ratio-of-cut-down-yoshino-cherry-trees-in-the-second-arboretum-of-ffpri/)** — `2026-09-29` | `7 Pages`
-- `[`JP-FFPRI-2006872`]` **[Construction of a displaying tool for the national forest compartment boundary using open-source GIS corresponding to breeding region.](https://www.indexdata.org/construction-of-a-displaying-tool-for-the-national-forest-compartment-boundary-using-open-source-gis-corresponding-to-breeding-region/)** — `2026-09-29` | `9 Pages`
-- `[`JP-FFPRI-2006871`]` **[Twenty-six years of vegetation succession in a secondary Macaranga forest following forest fires in East Kalimantan, Indonesia](https://www.indexdata.org/twenty-six-years-of-vegetation-succession-in-a-secondary-macaranga-forest-following-forest-fires-in-east-kalimantan-indonesia/)** — `2026-09-29` | `17 Pages`
-- `[`JP-FFPRI-2006870`]` **[Beetles collected in the Tama Forest Science Garden of Forestry and Forest Products Research Institute (II)](https://www.indexdata.org/beetles-collected-in-the-tama-forest-science-garden-of-forestry-and-forest-products-research-institute-ii/)** — `2026-09-29` | `15 Pages`
-- `[`JP-FFPRI-2006869`]` **[Phytophthora cinnamomi causes root rot of Larix kaempferi seedlings](https://www.indexdata.org/phytophthora-cinnamomi-causes-root-rot-of-larix-kaempferi-seedlings/)** — `2026-09-29` | `5 Pages`
-- `[`JP-FFPRI-2006867`]` **[Glowing cradles: Hatching larvae of the longhorn beetle Schwarzerium quadricolle remain in fluorescent eggshells](https://www.indexdata.org/glowing-cradles-hatching-larvae-of-the-longhorn-beetle-schwarzerium-quadricolle-remain-in-fluorescent-eggshells/)** — `2026-09-28` | `5 Pages`
 
 ### [Ministry of Land, Infrastructure, Transport and Tourism of Japan (MLIT)](https://www.indexdata.org/japan/ministry-of-land-infrastructure-transport-and-tourism-of-japan-mlit/)
 Canonical Authority Archive: [https://www.indexdata.org/japan/ministry-of-land-infrastructure-transport-and-tourism-of-japan-mlit/](https://www.indexdata.org/japan/ministry-of-land-infrastructure-transport-and-tourism-of-japan-mlit/) | [RSS Feed](https://www.indexdata.org/japan/ministry-of-land-infrastructure-transport-and-tourism-of-japan-mlit/feed/)

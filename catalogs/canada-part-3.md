@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/canada/feed/](https://www.indexdata.org/canada/feed/)  
 **Wikidata Sovereign Entity:** [`Q16`](https://www.wikidata.org/wiki/Q16)  
 **Governing Open-Government Framework:** *Reproduction of Federal Law Order (SI/97-5)*  
-**Total Indexed Dossiers in Canada:** `5,415` across `35` issuing authorities  
+**Total Indexed Dossiers in Canada:** `5,416` across `35` issuing authorities  
 **Catalog Volumes:** [Part 1](canada.md) | [Part 2](canada-part-2.md) | **[Part 3 (Current)]** | [Part 4](canada-part-4.md)  
-**Last Automated Sync:** `2026-12-09 03:03 UTC`
+**Last Automated Sync:** `2026-12-09 04:00 UTC`
 
 ---
 
@@ -17,7 +17,7 @@
 - **[Transport Canada](https://www.indexdata.org/canada/transport-canada/)** (`639` dossiers) — [Authority Archive](https://www.indexdata.org/canada/transport-canada/) | [RSS Feed](https://www.indexdata.org/canada/transport-canada/feed/)
 - **[Department of Finance Canada](https://www.indexdata.org/canada/department-of-finance-canada/)** (`360` dossiers) — [Authority Archive](https://www.indexdata.org/canada/department-of-finance-canada/) | [RSS Feed](https://www.indexdata.org/canada/department-of-finance-canada/feed/)
 - **[Crown-Indigenous Relations and Northern Affairs Canada](https://www.indexdata.org/canada/crown-indigenous-relations-and-northern-affairs-canada/)** (`156` dossiers) — [Authority Archive](https://www.indexdata.org/canada/crown-indigenous-relations-and-northern-affairs-canada/) | [RSS Feed](https://www.indexdata.org/canada/crown-indigenous-relations-and-northern-affairs-canada/feed/)
-- **[Natural Resources Canada](https://www.indexdata.org/canada/natural-resources-canada/)** (`142` dossiers) — [Authority Archive](https://www.indexdata.org/canada/natural-resources-canada/) | [RSS Feed](https://www.indexdata.org/canada/natural-resources-canada/feed/)
+- **[Natural Resources Canada](https://www.indexdata.org/canada/natural-resources-canada/)** (`143` dossiers) — [Authority Archive](https://www.indexdata.org/canada/natural-resources-canada/) | [RSS Feed](https://www.indexdata.org/canada/natural-resources-canada/feed/)
 - **[Health Canada](https://www.indexdata.org/canada/health-canada/)** (`84` dossiers) — [Authority Archive](https://www.indexdata.org/canada/health-canada/) | [RSS Feed](https://www.indexdata.org/canada/health-canada/feed/)
 - **[Innovation, Science and Economic Development Canada](https://www.indexdata.org/canada/innovation-science-and-economic-development-canada/)** (`81` dossiers) — [Authority Archive](https://www.indexdata.org/canada/innovation-science-and-economic-development-canada/) | [RSS Feed](https://www.indexdata.org/canada/innovation-science-and-economic-development-canada/feed/)
 - **[Environment and Climate Change Canada](https://www.indexdata.org/canada/environment-and-climate-change-canada/)** (`72` dossiers) — [Authority Archive](https://www.indexdata.org/canada/environment-and-climate-change-canada/) | [RSS Feed](https://www.indexdata.org/canada/environment-and-climate-change-canada/feed/)
@@ -51,7 +51,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 5,415)
+## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 5,416)
 
 ### [Department of Justice Canada](https://www.indexdata.org/canada/department-of-justice-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-justice-canada/](https://www.indexdata.org/canada/department-of-justice-canada/) | [RSS Feed](https://www.indexdata.org/canada/department-of-justice-canada/feed/)
@@ -1226,6 +1226,7 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/transport-canada/
 ### [Department of Finance Canada](https://www.indexdata.org/canada/department-of-finance-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-finance-canada/](https://www.indexdata.org/canada/department-of-finance-canada/) | [RSS Feed](https://www.indexdata.org/canada/department-of-finance-canada/feed/)
 
+- `[`SOR-2002-163`]` **[Guidelines Respecting Control in Fact for the Purpose of Subsection 377(1) of the Bank Act](https://www.indexdata.org/guidelines-respecting-control-in-fact-for-the-purpose-of-subsection-3771-of-the-bank-act/)** — `2026-09-30` | `8 Pages`
 - `[`SOR-2002-162`]` **[Guidelines Respecting Control in Fact for the Purpose of Subsection 407.2(1) of the Insurance Companies Act](https://www.indexdata.org/guidelines-respecting-control-in-fact-for-the-purpose-of-subsection-407-21-of-the-insurance-companies-act/)** — `2026-09-30` | `8 Pages`
 - `[`SOR-2002-133`]` **[Public Accountability Statements (Insurance Companies and Trust and Loan Companies) Regulations](https://www.indexdata.org/public-accountability-statements-insurance-companies-and-trust-and-loan-companies-regulations/)** — `2026-09-30` | `9 Pages`
 - `[`SOR-2002-106`]` **[Notice of Branch Closure (Trust and Loan Companies) Regulations](https://www.indexdata.org/notice-of-branch-closure-trust-and-loan-companies-regulations/)** — `2026-09-30` | `13 Pages`
@@ -1405,7 +1406,6 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/crown-indigenous-
 - `[`SI-2002-123`]` **[Order Respecting the Withdrawal from Disposal of Certain Lands in the Northwest Territories (Salt River First Nation, N.W.T.)](https://www.indexdata.org/order-respecting-the-withdrawal-from-disposal-of-certain-lands-in-the-northwest-territories-salt-river-first-nation-n-w-t-2/)** — `2026-09-30` | `3 Pages`
 - `[`S-7.2`]` **[Security Screening Services Commercialization Act](https://www.indexdata.org/security-screening-services-commercialization-act/)** — `2026-09-30` | `28 Pages`
 - `[`S-15.7`]` **[Split Lake Cree First Nation Flooded Land Act](https://www.indexdata.org/split-lake-cree-first-nation-flooded-land-act/)** — `2026-09-30` | `6 Pages`
-- `[`S-1.04`]` **[Safe Drinking Water for First Nations Act](https://www.indexdata.org/safe-drinking-water-for-first-nations-act/)** — `2026-09-30` | `3 Pages`
 
 ### [Governor General in Council](https://www.indexdata.org/canada/governor-general-in-council/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/governor-general-in-council/](https://www.indexdata.org/canada/governor-general-in-council/) | [RSS Feed](https://www.indexdata.org/canada/governor-general-in-council/feed/)
