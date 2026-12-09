@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,127` across `257` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,129` across `257` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | **[Part 10 (Current)]** | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-09 11:00 UTC`
+**Last Automated Sync:** `2026-12-09 12:12 UTC`
 
 ---
 
@@ -18,7 +18,7 @@
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,192` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`920` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`535` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`451` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`453` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`319` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
 - **[Energy Department](https://www.indexdata.org/united-states/energy-department/)** (`261` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/energy-department/) | [RSS Feed](https://www.indexdata.org/united-states/energy-department/feed/)
@@ -273,11 +273,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 13,501–15,000 of 16,127)
+## Indexed Statutory & Regulatory Dossiers (Records 13,501–15,000 of 16,129)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
 
+- `[`2023-28308`]` **[Amendment of Class D and Class E Airspace; Huntington, WV](https://www.indexdata.org/amendment-of-class-d-and-class-e-airspace-huntington-wv-2/)** — `2023-12-26` | `3 Pages`
 - `[`2023-28238`]` **[Establishment of Class E Airspace; Desmet, SD](https://www.indexdata.org/establishment-of-class-e-airspace-desmet-sd-2/)** — `2023-12-22` | `2 Pages`
 - `[`2023-28237`]` **[Amendment of Class D and Class E Airspace and Revocation of Class E Airspace; Clarksburg, WV](https://www.indexdata.org/amendment-of-class-d-and-class-e-airspace-and-revocation-of-class-e-airspace-clarksburg-wv-2/)** — `2023-12-22` | `3 Pages`
 - `[`2023-28228`]` **[Modification of Class E Airspace; Minden-Tahoe Airport, Minden, NV](https://www.indexdata.org/modification-of-class-e-airspace-minden-tahoe-airport-minden-nv/)** — `2023-12-22` | `2 Pages`
@@ -935,6 +936,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guar
 ### [National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
 
+- `[`2023-28267`]` **[Fraser River Pink Salmon Fisheries; Inseason Orders](https://www.indexdata.org/fraser-river-pink-salmon-fisheries-inseason-orders/)** — `2023-12-26` | `3 Pages`
 - `[`2023-28221`]` **[Pacific Island Fisheries; 5-Year Extension of Moratorium on Harvest of Gold Corals](https://www.indexdata.org/pacific-island-fisheries-5-year-extension-of-moratorium-on-harvest-of-gold-corals/)** — `2023-12-26` | `2 Pages`
 - `[`2023-28091`]` **[Approach Regulations for Humpback Whales in Waters Surrounding the Hawaiian Islands Under the Marine Mammal Protection Act](https://www.indexdata.org/approach-regulations-for-humpback-whales-in-waters-surrounding-the-hawaiian-islands-under-the-marine-mammal-protection-act/)** — `2023-12-21` | `4 Pages`
 - `[`2023-28090`]` **[Fisheries of the Northeastern United States; 2024 and Projected 2025 Specifications for the Summer Flounder and Scup Fisheries, and 2024 Specifications for the Black Sea Bass Fishery](https://www.indexdata.org/fisheries-of-the-northeastern-united-states-2024-and-projected-2025-specifications-for-the-summer-flounder-and-scup-fisheries-and-2024-specifications-for-the-black-sea-bass-fishery/)** — `2023-12-21` | `5 Pages`
@@ -1161,8 +1163,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/fish-and-w
 - `[`2023-17668`]` **[Endangered and Threatened Wildlife and Plants; Endangered Species Status for Salamander Mussel and Designation of Critical Habitat](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-endangered-species-status-for-salamander-mussel-and-designation-of-critical-habitat/)** — `2023-08-22` | `67 Pages`
 - `[`2023-17667`]` **[Endangered and Threatened Wildlife and Plants; Endangered Species Status for Toothless Blindcat and Widemouth Blindcat](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-endangered-species-status-for-toothless-blindcat-and-widemouth-blindcat/)** — `2023-08-22` | `15 Pages`
 - `[`2023-17666`]` **[Endangered and Threatened Wildlife and Plants; Threatened Species Status With Section 4(d) Rule for Brawleys Fork Crayfish and Designation of Critical Habitat](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-threatened-species-status-with-section-4d-rule-for-brawleys-fork-crayfish-and-designation-of-critical-habitat-2/)** — `2023-08-22` | `36 Pages`
-- `[`2023-17684`]` **[Migratory Bird Hunting; 2023-2024 Seasons for Certain Migratory Game Birds](https://www.indexdata.org/migratory-bird-hunting-2023-2024-seasons-for-certain-migratory-game-birds/)** — `2023-08-18` | `38 Pages`
-- `[`2023-17670`]` **[Endangered and Threatened Wildlife and Plants; Endangered Species Status for Magnificent Ramshorn and Designation of Critical Habitat](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-endangered-species-status-for-magnificent-ramshorn-and-designation-of-critical-habitat/)** — `2023-08-18` | `19 Pages`
 
 ### [Energy Department](https://www.indexdata.org/united-states/energy-department/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/energy-department/](https://www.indexdata.org/united-states/energy-department/) | [RSS Feed](https://www.indexdata.org/united-states/energy-department/feed/)

@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,127` across `257` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,129` across `257` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | **[Part 2 (Current)]** | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-09 11:00 UTC`
+**Last Automated Sync:** `2026-12-09 12:12 UTC`
 
 ---
 
@@ -18,7 +18,7 @@
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,192` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`920` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`535` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`451` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`453` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`319` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
 - **[Energy Department](https://www.indexdata.org/united-states/energy-department/)** (`261` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/energy-department/) | [RSS Feed](https://www.indexdata.org/united-states/energy-department/feed/)
@@ -273,7 +273,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 16,127)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 16,129)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
@@ -825,6 +825,8 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guar
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 
+- `[`US-BILLS-119hr10895ih`]` **[H.R. 10895 (IH) - Teaching Engaged Citizenship Act of 2026](https://www.indexdata.org/h-r-10895-ih-teaching-engaged-citizenship-act-of-2026/)** — `2026-10-27` | `22 Pages`
+- `[`US-BILLS-119hr10892ih`]` **[H.R. 10892 (IH) - Performance Life Disclosure Act of 2026](https://www.indexdata.org/h-r-10892-ih-performance-life-disclosure-act-of-2026/)** — `2026-10-27` | `7 Pages`
 - `[`US-BILLS-119hr10891ih`]` **[H.R. 10891 (IH) - Scams Tax Relief Act](https://www.indexdata.org/h-r-10891-ih-scams-tax-relief-act/)** — `2026-10-27` | `3 Pages`
 - `[`US-BILLS-119hr10889ih`]` **[H.R. 10889 (IH) - Giving Americans Savings Act of 2026](https://www.indexdata.org/h-r-10889-ih-giving-americans-savings-act-of-2026/)** — `2026-10-27` | `3 Pages`
 - `[`US-BILLS-119hr10888ih`]` **[H.R. 10888 (IH) - Coastal Ocean Research for Management Act of 2026](https://www.indexdata.org/h-r-10888-ih-coastal-ocean-research-for-management-act-of-2026/)** — `2026-10-27` | `6 Pages`
@@ -1126,7 +1128,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/food-and-d
 - `[`2026-14910`]` **[Revocation of the Color Additive Listing for Use of Orange B on Casings or Surfaces of Frankfurters and Sausages](https://www.indexdata.org/revocation-of-the-color-additive-listing-for-use-of-orange-b-on-casings-or-surfaces-of-frankfurters-and-sausages/)** — `2026-07-23` | `4 Pages`
 - `[`2026-14909`]` **[Proposal To Revoke the Color Additive Listing for Use of Citrus Red No. 2 on the Skins of Mature Oranges](https://www.indexdata.org/proposal-to-revoke-the-color-additive-listing-for-use-of-citrus-red-no-2-on-the-skins-of-mature-oranges/)** — `2026-07-23` | `3 Pages`
 - `[`2026-14573`]` **[Food Standards of Identity Modernization; Pasteurized Orange Juice](https://www.indexdata.org/food-standards-of-identity-modernization-pasteurized-orange-juice/)** — `2026-07-20` | `10 Pages`
-- `[`2026-14073`]` **[Drug Establishment Registration and Drug Listing Requirements for Establishments Engaged in Distributed Manufacturing and Certain Foreign Establishments](https://www.indexdata.org/drug-establishment-registration-and-drug-listing-requirements-for-establishments-engaged-in-distributed-manufacturing-and-certain-foreign-establishments/)** — `2026-07-13` | `19 Pages`
 
 ### [Congressional Research Service (CRS)](https://www.indexdata.org/united-states/congressional-research-service-crs/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/congressional-research-service-crs/](https://www.indexdata.org/united-states/congressional-research-service-crs/) | [RSS Feed](https://www.indexdata.org/united-states/congressional-research-service-crs/feed/)
@@ -2171,11 +2172,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/indian-aff
 Canonical Authority Archive: [https://www.indexdata.org/united-states/indian-health-service/](https://www.indexdata.org/united-states/indian-health-service/) | [RSS Feed](https://www.indexdata.org/united-states/indian-health-service/feed/)
 
 - `[`2026-20685`]` **[Removal of Obsolete Portion of Regulation Relating to Care and Treatment of Ineligible Individuals](https://www.indexdata.org/removal-of-obsolete-portion-of-regulation-relating-to-care-and-treatment-of-ineligible-individuals/)** — `2026-10-08` | `2 Pages`
-
-### [Interior Department](https://www.indexdata.org/united-states/interior-department/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/interior-department/](https://www.indexdata.org/united-states/interior-department/) | [RSS Feed](https://www.indexdata.org/united-states/interior-department/feed/)
-
-- `[`2026-14052`]` **[Natural Resource Damages for Hazardous Substances](https://www.indexdata.org/natural-resource-damages-for-hazardous-substances/)** — `2026-07-13` | `12 Pages`
 
 ### [Investment Security Office](https://www.indexdata.org/united-states/investment-security-office/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/investment-security-office/](https://www.indexdata.org/united-states/investment-security-office/) | [RSS Feed](https://www.indexdata.org/united-states/investment-security-office/feed/)

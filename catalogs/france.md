@@ -5,14 +5,14 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/france/feed/](https://www.indexdata.org/france/feed/)  
 **Wikidata Sovereign Entity:** [`Q142`](https://www.wikidata.org/wiki/Q142)  
 **Governing Open-Government Framework:** *CRPA Art. L321-1 to L323-7 / Loi n° 2016-1321*  
-**Total Indexed Dossiers in France:** `932` across `21` issuing authorities  
-**Last Automated Sync:** `2026-12-09 11:00 UTC`
+**Total Indexed Dossiers in France:** `937` across `21` issuing authorities  
+**Last Automated Sync:** `2026-12-09 12:12 UTC`
 
 ---
 
 ## Issuing Authorities in France (21 Authorities)
 
-- **[Financial Markets Authority (Autorité des marchés financiers - AMF)](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/)** (`587` dossiers) — [Authority Archive](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/) | [RSS Feed](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/feed/)
+- **[Financial Markets Authority (Autorité des marchés financiers - AMF)](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/)** (`591` dossiers) — [Authority Archive](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/) | [RSS Feed](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/feed/)
 - **[French Agricultural Research Centre for International Development (CIRAD)](https://www.indexdata.org/france/french-agricultural-research-centre-for-international-development-cirad/)** (`79` dossiers) — [Authority Archive](https://www.indexdata.org/france/french-agricultural-research-centre-for-international-development-cirad/) | [RSS Feed](https://www.indexdata.org/france/french-agricultural-research-centre-for-international-development-cirad/feed/)
 - **[Banque de France](https://www.indexdata.org/france/banque-de-france/)** (`35` dossiers) — [Authority Archive](https://www.indexdata.org/france/banque-de-france/) | [RSS Feed](https://www.indexdata.org/france/banque-de-france/feed/)
 - **[National Institute of Statistics and Economic Studies (INSEE)](https://www.indexdata.org/france/national-institute-of-statistics-and-economic-studies-insee/)** (`34` dossiers) — [Authority Archive](https://www.indexdata.org/france/national-institute-of-statistics-and-economic-studies-insee/) | [RSS Feed](https://www.indexdata.org/france/national-institute-of-statistics-and-economic-studies-insee/feed/)
@@ -30,20 +30,24 @@
 - **[International Centre for Advanced Mediterranean Agronomic Studies (CIHEAM)](https://www.indexdata.org/france/international-centre-for-advanced-mediterranean-agronomic-studies-ciheam/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/france/international-centre-for-advanced-mediterranean-agronomic-studies-ciheam/) | [RSS Feed](https://www.indexdata.org/france/international-centre-for-advanced-mediterranean-agronomic-studies-ciheam/feed/)
 - **[Directorate of Legal and Administrative Information (Direction de l'information légale et administrative - DILA)](https://www.indexdata.org/france/directorate-of-legal-and-administrative-information-direction-de-l-information-l-gale-et-administrative-dila/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/france/directorate-of-legal-and-administrative-information-direction-de-l-information-l-gale-et-administrative-dila/) | [RSS Feed](https://www.indexdata.org/france/directorate-of-legal-and-administrative-information-direction-de-l-information-l-gale-et-administrative-dila/feed/)
 - **[French Agency for Ecological Transition (Agence de la transition écologique - ADEME)](https://www.indexdata.org/france/french-agency-for-ecological-transition-agence-de-la-transition-cologique-ademe/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/france/french-agency-for-ecological-transition-agence-de-la-transition-cologique-ademe/) | [RSS Feed](https://www.indexdata.org/france/french-agency-for-ecological-transition-agence-de-la-transition-cologique-ademe/feed/)
+- **[French Anti-Doping Agency (Agence française de lutte contre le dopage - AFLD)](https://www.indexdata.org/france/french-anti-doping-agency-agence-fran-aise-de-lutte-contre-le-dopage-afld/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/france/french-anti-doping-agency-agence-fran-aise-de-lutte-contre-le-dopage-afld/) | [RSS Feed](https://www.indexdata.org/france/french-anti-doping-agency-agence-fran-aise-de-lutte-contre-le-dopage-afld/feed/)
 - **[National Commission on Informatics and Liberty (Commission nationale de l'informatique et des libertés - CNIL)](https://www.indexdata.org/france/national-commission-on-informatics-and-liberty-commission-nationale-de-l-informatique-et-des-libert-s-cnil/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/france/national-commission-on-informatics-and-liberty-commission-nationale-de-l-informatique-et-des-libert-s-cnil/) | [RSS Feed](https://www.indexdata.org/france/national-commission-on-informatics-and-liberty-commission-nationale-de-l-informatique-et-des-libert-s-cnil/feed/)
 - **[French Aerospace Lab (ONERA)](https://www.indexdata.org/france/french-aerospace-lab-onera/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/france/french-aerospace-lab-onera/) | [RSS Feed](https://www.indexdata.org/france/french-aerospace-lab-onera/feed/)
-- **[French Anti-Doping Agency (Agence française de lutte contre le dopage - AFLD)](https://www.indexdata.org/france/french-anti-doping-agency-agence-fran-aise-de-lutte-contre-le-dopage-afld/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/france/french-anti-doping-agency-agence-fran-aise-de-lutte-contre-le-dopage-afld/) | [RSS Feed](https://www.indexdata.org/france/french-anti-doping-agency-agence-fran-aise-de-lutte-contre-le-dopage-afld/feed/)
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–932 of 932)
+## Indexed Statutory & Regulatory Dossiers (Records 1–937 of 937)
 
 ### [Financial Markets Authority (Autorité des marchés financiers - AMF)](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/)
 Canonical Authority Archive: [https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/) | [RSS Feed](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/feed/)
 
+- `[`FR-INFOFI-170541_20261209`]` **[Inside Information / News release on accounts, results](https://www.indexdata.org/inside-information-news-release-on-accounts-results-16/)** — `2026-12-09` | `10 Pages`
 - `[`FR-INFOFI-117331_20261209`]` **[Nexans to Acquire Viakable, Powering Up Its Electrification Pure Play Strategy in North America — Inside Information](https://www.indexdata.org/nexans-to-acquire-viakable-powering-up-its-electrification-pure-play-strategy-in-north-america-inside-information/)** — `2026-12-09` | `10 Pages`
 - `[`FR-INFOFI-117328_20261209`]` **[Ramsay Santé enters a new phase of its development, with a broader shareholder base and a renewed governance structure — Inside Information](https://www.indexdata.org/ramsay-sante-enters-a-new-phase-of-its-development-with-a-broader-shareholder-base-and-a-renewed-governance-structure-inside-information/)** — `2026-12-09` | `2 Pages`
 - `[`FR-INFOFI-117293_20261209`]` **[Transfer of the listing of Vantiva shares to Euronext Growth Paris on December 11, 2026 — Inside Information](https://www.indexdata.org/transfer-of-the-listing-of-vantiva-shares-to-euronext-growth-paris-on-december-11-2026-inside-information/)** — `2026-12-09` | `2 Pages`
+- `[`FR-INFOFI-117289_20261209`]` **[TMS Co., Ltd. establishes Glorna Therapeutics as next step towards NOX-A12 restart — Inside Information](https://www.indexdata.org/tms-co-ltd-establishes-glorna-therapeutics-as-next-step-towards-nox-a12-restart-inside-information/)** — `2026-12-09` | `2 Pages`
+- `[`FR-INFOFI-117257_20261209`]` **[Transgene is Conducting the Preliminary Immunogenicity Analysis from the Randomized Phase 2 Trial of TG4050 for Presentation in H1 2027 — Inside Information](https://www.indexdata.org/transgene-is-conducting-the-preliminary-immunogenicity-analysis-from-the-randomized-phase-2-trial-of-tg4050-for-presentation-in-h1-2027-inside-information/)** — `2026-12-09` | `2 Pages`
+- `[`FR-INFOFI-083968_20261209`]` **[Launch of a €250 million tranche of its share buyback program — Inside Information](https://www.indexdata.org/launch-of-a-e250-million-tranche-of-its-share-buyback-program-inside-information/)** — `2026-12-09` | `2 Pages`
 - `[`FR-INFOFI-082619_20261209`]` **[Artprice by Artmarket.com launches Artprice Visual Search: the proprietary AI freeing collectors from the keyword barrier across 24 centuries of art history — Inside Information](https://www.indexdata.org/artprice-by-artmarket-com-launches-artprice-visual-search-the-proprietary-ai-freeing-collectors-from-the-keyword-barrier-across-24-centuries-of-art-history-inside-information/)** — `2026-12-09` | `5 Pages`
 - `[`FR-INFOFI-170545_20261208`]` **[Total number of voting rights and capital / Information on the total number of voting rights and the number of shares making up the capital](https://www.indexdata.org/total-number-of-voting-rights-and-capital-information-on-the-total-number-of-voting-rights-and-the-number-of-shares-making-up-the-capital-8/)** — `2026-12-08` | `2 Pages`
 - `[`FR-INFOFI-170533_20261208`]` **[Inside Information / Other news releases](https://www.indexdata.org/inside-information-other-news-releases-90/)** — `2026-12-08` | `2 Pages`
@@ -1029,7 +1033,7 @@ Canonical Authority Archive: [https://www.indexdata.org/france/international-cen
 ### [Directorate of Legal and Administrative Information (Direction de l'information légale et administrative - DILA)](https://www.indexdata.org/france/directorate-of-legal-and-administrative-information-direction-de-l-information-l-gale-et-administrative-dila/)
 Canonical Authority Archive: [https://www.indexdata.org/france/directorate-of-legal-and-administrative-information-direction-de-l-information-l-gale-et-administrative-dila/](https://www.indexdata.org/france/directorate-of-legal-and-administrative-information-direction-de-l-information-l-gale-et-administrative-dila/) | [RSS Feed](https://www.indexdata.org/france/directorate-of-legal-and-administrative-information-direction-de-l-information-l-gale-et-administrative-dila/feed/)
 
-- `[`FR-DILA-ANN-api-lannuaire-administration-locale-competence-geographique-documentation_technique_api_annuaire_administration_competence_geographique_pdf`]` **[api-lannuaire-administration-locale-competence-geographique — Documentation-technique-API-Annuaire-administration-competence-geographique](https://www.indexdata.org/api-lannuaire-administration-locale-competence-geographique-documentation-technique-api-annuaire-administration-competence-geographique-649/)** — `2024-03-26` | `7 Pages`
+- `[`FR-DILA-ANN-api-lannuaire-administration-locale-competence-geographique-documentation_technique_api_annuaire_administration_competence_geographique_pdf`]` **[api-lannuaire-administration-locale-competence-geographique — Documentation-technique-API-Annuaire-administration-competence-geographique](https://www.indexdata.org/api-lannuaire-administration-locale-competence-geographique-documentation-technique-api-annuaire-administration-competence-geographique-650/)** — `2024-03-26` | `7 Pages`
 - `[`FR-DILA-ANN-api-lannuaire-administration-documentation_technique_api_annuaire_de_l_administration_pdf`]` **[api-lannuaire-administration — Documentation-technique-API-Annuaire-de-l-administration](https://www.indexdata.org/api-lannuaire-administration-documentation-technique-api-annuaire-de-l-administration/)** — `2023-12-11` | `9 Pages`
 
 ### [French Agency for Ecological Transition (Agence de la transition écologique - ADEME)](https://www.indexdata.org/france/french-agency-for-ecological-transition-agence-de-la-transition-cologique-ademe/)
@@ -1037,6 +1041,12 @@ Canonical Authority Archive: [https://www.indexdata.org/france/french-agency-for
 
 - `[`FR-ADEME-ijlrmjilpskos3crnpj41tdv-2`]` **[Baromètre - Les français et les énergies — Questionnaire](https://www.indexdata.org/barometre-les-francais-et-les-energies-questionnaire/)** — `2026-12-03` | `17 Pages`
 - `[`FR-ADEME-96k-i72nkrmi2uhbixrq0bl5-2`]` **[Baromètre - Sobriétés et modes de vie — Baromètre - Dictionnaire de données](https://www.indexdata.org/barometre-sobrietes-et-modes-de-vie-barometre-dictionnaire-de-donnees/)** — `2026-12-03` | `706 Pages`
+
+### [French Anti-Doping Agency (Agence française de lutte contre le dopage - AFLD)](https://www.indexdata.org/france/french-anti-doping-agency-agence-fran-aise-de-lutte-contre-le-dopage-afld/)
+Canonical Authority Archive: [https://www.indexdata.org/france/french-anti-doping-agency-agence-fran-aise-de-lutte-contre-le-dopage-afld/](https://www.indexdata.org/france/french-anti-doping-agency-agence-fran-aise-de-lutte-contre-le-dopage-afld/) | [RSS Feed](https://www.indexdata.org/france/french-anti-doping-agency-agence-fran-aise-de-lutte-contre-le-dopage-afld/feed/)
+
+- `[`FR-AFLD-19068`]` **[2026.12.09 – Résumé de la décision 507473](https://www.indexdata.org/2026-12-09-resume-de-la-decision-507473/)** — `2026-12-09` | `10 Pages`
+- `[`FR-AFLD-18985`]` **[Liste RTP 5.10.2026](https://www.indexdata.org/liste-rtp-5-10-2026/)** — `2026-10-19` | `3 Pages`
 
 ### [National Commission on Informatics and Liberty (Commission nationale de l'informatique et des libertés - CNIL)](https://www.indexdata.org/france/national-commission-on-informatics-and-liberty-commission-nationale-de-l-informatique-et-des-libert-s-cnil/)
 Canonical Authority Archive: [https://www.indexdata.org/france/national-commission-on-informatics-and-liberty-commission-nationale-de-l-informatique-et-des-libert-s-cnil/](https://www.indexdata.org/france/national-commission-on-informatics-and-liberty-commission-nationale-de-l-informatique-et-des-libert-s-cnil/) | [RSS Feed](https://www.indexdata.org/france/national-commission-on-informatics-and-liberty-commission-nationale-de-l-informatique-et-des-libert-s-cnil/feed/)
@@ -1048,11 +1058,6 @@ Canonical Authority Archive: [https://www.indexdata.org/france/national-commissi
 Canonical Authority Archive: [https://www.indexdata.org/france/french-aerospace-lab-onera/](https://www.indexdata.org/france/french-aerospace-lab-onera/) | [RSS Feed](https://www.indexdata.org/france/french-aerospace-lab-onera/feed/)
 
 - `[`FR-OA-W7160410817`]` **[CO-CONSTRUCTION WORKSHOP REPORT - One Forest Vision Initiative (OFVi) - Democratic Republic of the Congo](https://www.indexdata.org/co-construction-workshop-report-one-forest-vision-initiative-ofvi-democratic-republic-of-the-congo/)** — `2026-05-06` | `31 Pages`
-
-### [French Anti-Doping Agency (Agence française de lutte contre le dopage - AFLD)](https://www.indexdata.org/france/french-anti-doping-agency-agence-fran-aise-de-lutte-contre-le-dopage-afld/)
-Canonical Authority Archive: [https://www.indexdata.org/france/french-anti-doping-agency-agence-fran-aise-de-lutte-contre-le-dopage-afld/](https://www.indexdata.org/france/french-anti-doping-agency-agence-fran-aise-de-lutte-contre-le-dopage-afld/) | [RSS Feed](https://www.indexdata.org/france/french-anti-doping-agency-agence-fran-aise-de-lutte-contre-le-dopage-afld/feed/)
-
-- `[`FR-AFLD-18985`]` **[Liste RTP 5.10.2026](https://www.indexdata.org/liste-rtp-5-10-2026/)** — `2026-10-19` | `3 Pages`
 
 ---
 

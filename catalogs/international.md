@@ -4,9 +4,9 @@
 **Canonical Jurisdiction Archive Hub:** [https://www.indexdata.org/international/](https://www.indexdata.org/international/)  
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/international/feed/](https://www.indexdata.org/international/feed/)  
 **Governing Open-Government Framework:** *WB OA Policy / CC BY 3.0 IGO & CC BY 4.0*  
-**Total Indexed Dossiers in International:** `1,594` across `29` issuing authorities  
+**Total Indexed Dossiers in International:** `1,596` across `29` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](international-part-2.md)  
-**Last Automated Sync:** `2026-12-09 11:00 UTC`
+**Last Automated Sync:** `2026-12-09 12:12 UTC`
 
 ---
 
@@ -21,7 +21,7 @@
 - **[European Court of Auditors (ECA)](https://www.indexdata.org/international/european-court-of-auditors-eca/)** (`86` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-court-of-auditors-eca/) | [RSS Feed](https://www.indexdata.org/international/european-court-of-auditors-eca/feed/) | [Wikidata `Q8919`](https://www.wikidata.org/wiki/Q8919)
 - **[European Insurance and Occupational Pensions Authority (EIOPA)](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/)** (`86` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/) | [RSS Feed](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/feed/) | [Wikidata `Q1377613`](https://www.wikidata.org/wiki/Q1377613)
 - **[European Banking Authority (EBA)](https://www.indexdata.org/international/european-banking-authority-eba/)** (`51` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-banking-authority-eba/) | [RSS Feed](https://www.indexdata.org/international/european-banking-authority-eba/feed/) | [Wikidata `Q1377610`](https://www.wikidata.org/wiki/Q1377610)
-- **[European Central Bank (ECB)](https://www.indexdata.org/international/european-central-bank-ecb/)** (`45` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-central-bank-ecb/) | [RSS Feed](https://www.indexdata.org/international/european-central-bank-ecb/feed/) | [Wikidata `Q8901`](https://www.wikidata.org/wiki/Q8901)
+- **[European Central Bank (ECB)](https://www.indexdata.org/international/european-central-bank-ecb/)** (`47` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-central-bank-ecb/) | [RSS Feed](https://www.indexdata.org/international/european-central-bank-ecb/feed/) | [Wikidata `Q8901`](https://www.wikidata.org/wiki/Q8901)
 - **[Food and Agriculture Organization (FAO) — FAO Council](https://www.indexdata.org/international/food-and-agriculture-organization-fao-fao-council/)** (`23` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao-fao-council/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao-fao-council/feed/)
 - **[World Intellectual Property Organization (WIPO)](https://www.indexdata.org/international/world-intellectual-property-organization-wipo/)** (`22` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-intellectual-property-organization-wipo/) | [RSS Feed](https://www.indexdata.org/international/world-intellectual-property-organization-wipo/feed/) | [Wikidata `Q177773`](https://www.wikidata.org/wiki/Q177773)
 - **[World Bank — Energy Sector Management Assistance Program (ESMAP)](https://www.indexdata.org/international/world-bank-energy-sector-management-assistance-program-esmap/)** (`9` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank-energy-sector-management-assistance-program-esmap/) | [RSS Feed](https://www.indexdata.org/international/world-bank-energy-sector-management-assistance-program-esmap/feed/)
@@ -44,7 +44,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 1,594)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 1,596)
 
 ### [European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-securities-and-markets-authority-esma/](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/)
@@ -625,8 +625,6 @@ Canonical Authority Archive: [https://www.indexdata.org/international/food-and-a
 - `[`FAO-CA0307EN`]` **[Achieving Social and Economic Development in Africa through Ecological and Organic Agricultural Alternatives](https://www.indexdata.org/achieving-social-and-economic-development-in-africa-through-ecological-and-organic-agricultural-alternatives/)** — `2024-03-16` | `124 Pages`
 - `[`FAO-BB879E`]` **[Ministry of Agriculture, Nature and Food Quality of the Netherlands](https://www.indexdata.org/ministry-of-agriculture-nature-and-food-quality-of-the-netherlands/)** — `2024-03-15` | `2 Pages`
 - `[`FAO-BM985E`]` **[An Extension Service in the West Australian Crayfishery](https://www.indexdata.org/an-extension-service-in-the-west-australian-crayfishery/)** — `2023-05-09` | `10 Pages`
-- `[`FAO-L7327E`]` **[Land system classification. A case history: Jordan](https://www.indexdata.org/land-system-classification-a-case-history-jordan/)** — `2023-05-05` | `132 Pages`
-- `[`FAO-AS652E`]` **[FAO Viet Nam Newsletter : August - November 2013](https://www.indexdata.org/fao-viet-nam-newsletter-august-november-2013/)** — `2023-05-05` | `4 Pages`
 
 ### [World Bank](https://www.indexdata.org/international/world-bank/)
 Canonical Authority Archive: [https://www.indexdata.org/international/world-bank/](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/)
@@ -1409,6 +1407,8 @@ Canonical Authority Archive: [https://www.indexdata.org/international/european-i
 ### [European Central Bank (ECB)](https://www.indexdata.org/international/european-central-bank-ecb/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-central-bank-ecb/](https://www.indexdata.org/international/european-central-bank-ecb/) | [RSS Feed](https://www.indexdata.org/international/european-central-bank-ecb/feed/)
 
+- `[`ECB-52026AB0040`]` **[Opinion of the European Central Bank of 8 December 2026 on the circulation of securities (CON/2026/40)](https://www.indexdata.org/opinion-of-the-european-central-bank-of-8-december-2026-on-the-circulation-of-securities-con-2026-40/)** — `2026-12-08` | `8 Pages`
+- `[`ECB-0b3eeace-f3c7-11f1-a9c0-01aa75ed71a1`]` **[Letter from Frank Elderson, Member of the Executive Board of the European Central Bank (ECB), to Dr Anže Logar, Deputy Prime Minister, Slovenian Minister for the Economy, Labour and Sport, regarding a request for an ECB opinion on an Act on consumer credit amending the currently applicable law on consumer credit](https://www.indexdata.org/letter-from-frank-elderson-member-of-the-executive-board-of-the-european-central-bank-ecb-to-dr-anze-logar-deputy-prime-minister-slovenian-minister-for-the-economy-labour-and-sport-regarding-a/)** — `2026-12-08` | `2 Pages`
 - `[`ECB-52026AB0039`]` **[Opinion of the European Central Bank of 4 December 2026 on fit and proper assessments, administrative fines and miscellaneous provisions related to the Nationale Bank van België/Banque nationale de Belgique (CON/2026/39)](https://www.indexdata.org/opinion-of-the-european-central-bank-of-4-december-2026-on-fit-and-proper-assessments-administrative-fines-and-miscellaneous-provisions-related-to-the-nationale-bank-van-belgie-banque-nationale-de-be/)** — `2026-12-04` | `6 Pages`
 - `[`ECB-f1b91aca-edf0-11f1-a9c0-01aa75ed71a1`]` **[Decision (EU) 2026/2659 of the European Central Bank of 24 November 2026 on the approval of the volume of coin issuance in 2027 (ECB/2026/31)](https://www.indexdata.org/decision-eu-2026-2659-of-the-european-central-bank-of-24-november-2026-on-the-approval-of-the-volume-of-coin-issuance-in-2027-ecb-2026-31/)** — `2026-12-02` | `3 Pages`
 - `[`ECB-ebdcb535-edf0-11f1-a9c0-01aa75ed71a1`]` **[Decision (EU) 2026/2660 of the European Central Bank of 24 November 2026 amending Decision (EU) 2025/2419 on the approval of the volume of coin issuance in 2026 (ECB/2025/37) (ECB/2026/32)](https://www.indexdata.org/decision-eu-2026-2660-of-the-european-central-bank-of-24-november-2026-amending-decision-eu-2025-2419-on-the-approval-of-the-volume-of-coin-issuance-in-2026-ecb-2025-37-ecb-2026-32/)** — `2026-12-02` | `2 Pages`

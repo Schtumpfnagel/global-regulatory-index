@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,127` across `257` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,129` across `257` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-09 11:00 UTC`
+**Last Automated Sync:** `2026-12-09 12:12 UTC`
 
 ---
 
@@ -18,7 +18,7 @@
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,192` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`920` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`535` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`451` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`453` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`319` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
 - **[Energy Department](https://www.indexdata.org/united-states/energy-department/)** (`261` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/energy-department/) | [RSS Feed](https://www.indexdata.org/united-states/energy-department/feed/)
@@ -273,7 +273,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,127)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,129)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -297,6 +297,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-
 - `[`US-CHRG-119hhrg63763`]` **[Serial No. 119-87 - OVERSIGHT HEARING ON EXAMINING THE PRESIDENT'S FISCAL YEAR 2027 BUDGET REQUEST FOR THE DEPARTMENT OF THE INTERIOR](https://www.indexdata.org/serial-no-119-87-oversight-hearing-on-examining-the-presidents-fiscal-year-2027-budget-request-for-the-department-of-the-interior/)** — `2026-12-01` | `152 Pages`
 - `[`US-CDOC-119hdoc213`]` **[H. Doc. 119-213 - CONTINUATION OF THE NATIONAL EMERGENCY WITH RESPECT TO HUMAN RIGHTS ABUSE](https://www.indexdata.org/h-doc-119-213-continuation-of-the-national-emergency-with-respect-to-human-rights-abuse/)** — `2026-12-01` | `5 Pages`
 - `[`US-CDOC-119hdoc212`]` **[H. Doc. 119-212 - CONTINUATION OF THE NATIONAL EMERGENCY WITH RESPECT TO GLOBAL ILLICIT DRUG TRAFFICKING](https://www.indexdata.org/h-doc-119-212-continuation-of-the-national-emergency-with-respect-to-global-illicit-drug-trafficking/)** — `2026-12-01` | `5 Pages`
+- `[`US-BILLS-119hres1688ih`]` **[H. Res. 1688 (IH) - Honoring the life and legacy of John Wayne, recognizing his enduring contributions to the cultural heritage of the United States, and expressing disappointment in the decision to remove his name from the Orange County, California, airport.](https://www.indexdata.org/h-res-1688-ih-honoring-the-life-and-legacy-of-john-wayne-recognizing-his-enduring-contributions-to-the-cultural-heritage-of-the-united-states-and-expressing-disappointment-in-the-decision-to-r/)** — `2026-12-01` | `4 Pages`
 - `[`US-BILLS-119hres1682ih`]` **[H. Res. 1682 (IH) - Commemorating the 85th anniversary of the Civil Air Patrol.](https://www.indexdata.org/h-res-1682-ih-commemorating-the-85th-anniversary-of-the-civil-air-patrol/)** — `2026-12-01` | `4 Pages`
 - `[`US-BILLS-119hres1681ih`]` **[H. Res. 1681 (IH) - Commemorating and supporting the goals of World AIDS Day.](https://www.indexdata.org/h-res-1681-ih-commemorating-and-supporting-the-goals-of-world-aids-day/)** — `2026-12-01` | `9 Pages`
 - `[`US-BILLS-119hres1679eh`]` **[H. Res. 1679 (EH) - Providing for consideration of the bill (H.R. 11142) to amend chapter 131 of title 5 to require certain restrictions on stocks for Members of Congress and their spouses and dependents, and for other purposes; providing for consideration of the bill (H.R. 3495) to amend the Fair Labor Standards Act of 1938 to clarify the definition of employee as it relates to direct sellers and real estate agents, and for other purposes; providing for consideration of the bill (H.R. 5267) to preserve the franchise business model; and for other purposes.](https://www.indexdata.org/h-res-1679-eh-providing-for-consideration-of-the-bill-h-r-11142-to-amend-chapter-131-of-title-5-to-require-certain-restrictions-on-stocks-for-members-of-congress-and-their-spouses-and-depende/)** — `2026-12-01` | `3 Pages`
@@ -315,6 +316,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-
 - `[`US-BILLS-119hr1493eas`]` **[H.R. 1493 (EAS) - Dennis John Benigno Traumatic Brain Injury Program Reauthorization Act of 2026](https://www.indexdata.org/h-r-1493-eas-dennis-john-benigno-traumatic-brain-injury-program-reauthorization-act-of-2026/)** — `2026-12-01` | `12 Pages`
 - `[`US-BILLS-119hr11259ih`]` **[H.R. 11259 (IH) - Ratepayer Right to Know Act](https://www.indexdata.org/h-r-11259-ih-ratepayer-right-to-know-act/)** — `2026-12-01` | `7 Pages`
 - `[`US-BILLS-119hr11257ih`]` **[H.R. 11257 (IH) - Community Voting Navigator Program Act](https://www.indexdata.org/h-r-11257-ih-community-voting-navigator-program-act/)** — `2026-12-01` | `5 Pages`
+- `[`US-BILLS-119hr11255ih`]` **[H.R. 11255 (IH) - To amend the National Defense Authorization Act for Fiscal Year 2022 to modify required investments in improving military unaccompanied housing, and for other purposes.](https://www.indexdata.org/h-r-11255-ih-to-amend-the-national-defense-authorization-act-for-fiscal-year-2022-to-modify-required-investments-in-improving-military-unaccompanied-housing-and-for-other-purposes/)** — `2026-12-01` | `2 Pages`
 - `[`US-BILLS-119hr11254ih`]` **[H.R. 11254 (IH) - To amend title 10, United States Code, to require landlords of certain privatized military housing to notify tenants of a complaint database under certain circumstances.](https://www.indexdata.org/h-r-11254-ih-to-amend-title-10-united-states-code-to-require-landlords-of-certain-privatized-military-housing-to-notify-tenants-of-a-complaint-database-under-certain-circumstances/)** — `2026-12-01` | `2 Pages`
 - `[`US-BILLS-119hr11244ih`]` **[H.R. 11244 (IH) - Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027](https://www.indexdata.org/h-r-11244-ih-michael-d-rogers-national-defense-authorization-act-for-fiscal-year-2027/)** — `2026-12-01` | `4110 Pages`
 - `[`US-BILLS-119hr11240ih`]` **[H.R. 11240 (IH) - Hemp Guardrails Act](https://www.indexdata.org/h-r-11240-ih-hemp-guardrails-act/)** — `2026-12-01` | `28 Pages`
@@ -620,8 +622,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-
 - `[`US-BILLS-119hr10898ih`]` **[H.R. 10898 (IH) - Locality Pay Adjustment Act](https://www.indexdata.org/h-r-10898-ih-locality-pay-adjustment-act/)** — `2026-10-27` | `2 Pages`
 - `[`US-BILLS-119hr10897ih`]` **[H.R. 10897 (IH) - Sami’s Law](https://www.indexdata.org/h-r-10897-ih-samis-law/)** — `2026-10-27` | `14 Pages`
 - `[`US-BILLS-119hr10896ih`]` **[H.R. 10896 (IH) - To terminate the diversity immigrant visa program.](https://www.indexdata.org/h-r-10896-ih-to-terminate-the-diversity-immigrant-visa-program/)** — `2026-10-27` | `3 Pages`
-- `[`US-BILLS-119hr10895ih`]` **[H.R. 10895 (IH) - Teaching Engaged Citizenship Act of 2026](https://www.indexdata.org/h-r-10895-ih-teaching-engaged-citizenship-act-of-2026/)** — `2026-10-27` | `22 Pages`
-- `[`US-BILLS-119hr10892ih`]` **[H.R. 10892 (IH) - Performance Life Disclosure Act of 2026](https://www.indexdata.org/h-r-10892-ih-performance-life-disclosure-act-of-2026/)** — `2026-10-27` | `7 Pages`
 
 ### [United States Senate](https://www.indexdata.org/united-states/united-states-senate/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/united-states-senate/](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
