@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `3,952` across `117` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `3,955` across `117` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-kingdom-part-2.md) | [Part 3](united-kingdom-part-3.md)  
-**Last Automated Sync:** `2026-12-09 07:32 UTC`
+**Last Automated Sync:** `2026-12-09 08:44 UTC`
 
 ---
 
@@ -33,8 +33,8 @@
 - **[HM Government](https://www.indexdata.org/united-kingdom/hm-government/)** (`76` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government/feed/)
 - **[Animal and Plant Health Agency](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/)** (`59` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/feed/)
 - **[Department for Environment, Food & Rural Affairs](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/)** (`54` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/feed/)
+- **[Intellectual Property Office](https://www.indexdata.org/united-kingdom/intellectual-property-office/)** (`43` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/intellectual-property-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/intellectual-property-office/feed/)
 - **[Marine Management Organisation](https://www.indexdata.org/united-kingdom/marine-management-organisation/)** (`41` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/marine-management-organisation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/marine-management-organisation/feed/)
-- **[Intellectual Property Office](https://www.indexdata.org/united-kingdom/intellectual-property-office/)** (`40` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/intellectual-property-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/intellectual-property-office/feed/)
 - **[Foreign, Commonwealth & Development Office](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/)** (`36` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/feed/)
 - **[Offshore Petroleum Regulator for Environment and Decommissioning](https://www.indexdata.org/united-kingdom/offshore-petroleum-regulator-for-environment-and-decommissioning/)** (`33` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/offshore-petroleum-regulator-for-environment-and-decommissioning/) | [RSS Feed](https://www.indexdata.org/united-kingdom/offshore-petroleum-regulator-for-environment-and-decommissioning/feed/)
 - **[British Geological Survey](https://www.indexdata.org/united-kingdom/british-geological-survey/)** (`31` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/british-geological-survey/) | [RSS Feed](https://www.indexdata.org/united-kingdom/british-geological-survey/feed/)
@@ -133,7 +133,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 3,952)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 3,955)
 
 ### [HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
@@ -381,7 +381,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts
 - `[`UK-GOV-64e434d4-17d9-4d38-a5e7-900266b6d2b0-1`]` **[N Tracey v Dover Christ Church Academy: 2306934/2020 — N Tracey v Dover Christ Church Academy: 2306934/2020 - Strike Out](https://www.indexdata.org/n-tracey-v-dover-christ-church-academy-2306934-2020-n-tracey-v-dover-christ-church-academy-2306934-2020-strike-out/)** — `2026-11-10` | `2 Pages`
 - `[`UK-GOV-60856f7b-24f6-4c74-9878-7a6fd11677fb-1`]` **[Mr D Thomson and Mrs J Thomson v Builders Merchant Company Ltd (in Creditors’ Voluntary Liquidation) and Secretary of State for Business and Trade: 2601902/2024 and others — Mr D Thomson and Mrs J Thomson v Builders Merchant Company Ltd (in Creditors’ Voluntary Liquidation) and Secretary of State for Business and Trade: 2601902/2024 and others - Judgment](https://www.indexdata.org/mr-d-thomson-and-mrs-j-thomson-v-builders-merchant-company-ltd-in-creditors-voluntary-liquidation-and-secretary-of-state-for-business-and-trade-2601902-2024-and-others-mr-d-thoms/)** — `2026-11-10` | `3 Pages`
 - `[`UK-GOV-2b4d2c0c-43a9-43eb-8a57-f3d3bf816186-2`]` **[Mrs S Elahi-Alvi v Little Jannah Daycare Nursery: 2301796/2024 — Mrs S Elahi-Alvi v Little Jannah Daycare Nursery: 2301796/2024 - Reasons](https://www.indexdata.org/mrs-s-elahi-alvi-v-little-jannah-daycare-nursery-2301796-2024-mrs-s-elahi-alvi-v-little-jannah-daycare-nursery-2301796-2024-reasons/)** — `2026-11-10` | `46 Pages`
-- `[`UK-GOV-f7910aa8-4f26-4513-9979-dd7b9ab1c3d6-1`]` **[Flat 1, 1 Bridport Terrace, London SW8 2AY:LON/00AY/MRA/2026/0278 — SW8 2AY_LON/00AY/MRA/2026/0278_Decision](https://www.indexdata.org/flat-1-1-bridport-terrace-london-sw8-2aylon-00ay-mra-2026-0278-sw8-2ay_lon-00ay-mra-2026-0278_decision/)** — `2026-11-09` | `5 Pages`
 
 ### [Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
@@ -639,7 +638,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/environme
 - `[`UK-GOV-110e3d55-140b-496f-adbd-0895d679c147-1`]` **[Review of approaches for determining PFAS thresholds in water — Review of approaches for determining PFAS thresholds in water: report](https://www.indexdata.org/review-of-approaches-for-determining-pfas-thresholds-in-water-review-of-approaches-for-determining-pfas-thresholds-in-water-report/)** — `2026-11-12` | `53 Pages`
 - `[`UK-GOV-f9d792ce-c433-4a0a-aa4b-58f0dde331b5-3`]` **[Modelling the impact of nature-based solutions on catchment water quality — Catchment models for nature-based solutions: quick scoping review: report](https://www.indexdata.org/modelling-the-impact-of-nature-based-solutions-on-catchment-water-quality-catchment-models-for-nature-based-solutions-quick-scoping-review-report/)** — `2026-11-09` | `53 Pages`
 - `[`UK-GOV-f9d792ce-c433-4a0a-aa4b-58f0dde331b5-2`]` **[Modelling the impact of nature-based solutions on catchment water quality — Modelling the impact of nature-based solutions on catchment water quality: appendices](https://www.indexdata.org/modelling-the-impact-of-nature-based-solutions-on-catchment-water-quality-modelling-the-impact-of-nature-based-solutions-on-catchment-water-quality-appendices/)** — `2026-11-09` | `45 Pages`
-- `[`UK-GOV-f9d792ce-c433-4a0a-aa4b-58f0dde331b5-1`]` **[Modelling the impact of nature-based solutions on catchment water quality — Modelling the impact of nature-based solutions on catchment water quality: report](https://www.indexdata.org/modelling-the-impact-of-nature-based-solutions-on-catchment-water-quality-modelling-the-impact-of-nature-based-solutions-on-catchment-water-quality-report/)** — `2026-11-09` | `77 Pages`
 
 ### [Ministry of Justice](https://www.indexdata.org/united-kingdom/ministry-of-justice/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/ministry-of-justice/](https://www.indexdata.org/united-kingdom/ministry-of-justice/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-justice/feed/)
@@ -972,6 +970,9 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/intellect
 - `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-62`]` **[Requests to amend a patent after grant — EP2119287](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-ep2119287/)** — `2026-12-09` | `2 Pages`
 - `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-61`]` **[Requests to amend a patent after grant — EP2485514](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-ep2485514/)** — `2026-12-09` | `2 Pages`
 - `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-6`]` **[Requests to amend a patent after grant — EP0800407](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-ep0800407/)** — `2026-12-09` | `3 Pages`
+- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-55`]` **[Requests to amend a patent after grant — GB2361976](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-gb2361976/)** — `2026-12-09` | `7 Pages`
+- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-52`]` **[Requests to amend a patent after grant — EP1667590](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-ep1667590/)** — `2026-12-09` | `4 Pages`
+- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-50`]` **[Requests to amend a patent after grant — GB2429159](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-gb2429159/)** — `2026-12-09` | `6 Pages`
 - `[`UK-GOV-a97b6cb7-f92e-4036-b56d-e8c67ed6dd0b-8`]` **[Requests for opinions: 2026 — Opinion 08/26](https://www.indexdata.org/requests-for-opinions-2026-opinion-08-26/)** — `2026-12-01` | `9 Pages`
 - `[`UK-GOV-a97b6cb7-f92e-4036-b56d-e8c67ed6dd0b-7`]` **[Requests for opinions: 2026 — Opinion 07/26](https://www.indexdata.org/requests-for-opinions-2026-opinion-07-26/)** — `2026-12-01` | `20 Pages`
 - `[`UK-GOV-a97b6cb7-f92e-4036-b56d-e8c67ed6dd0b-6`]` **[Requests for opinions: 2026 — Opinion 06/26](https://www.indexdata.org/requests-for-opinions-2026-opinion-06-26/)** — `2026-12-01` | `11 Pages`
@@ -1917,11 +1918,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/foreign-c
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/government-actuary-s-department/](https://www.indexdata.org/united-kingdom/government-actuary-s-department/) | [RSS Feed](https://www.indexdata.org/united-kingdom/government-actuary-s-department/feed/)
 
 - `[`UK-GOV-ded11c18-67fe-4cf6-b9f8-027e1d5c2a72-1`]` **[Government Actuary's Department annual report and accounts 2025 to 2026 — Government Actuary's Department Annual Report and Accounts 2025-26 (web accessible version)](https://www.indexdata.org/government-actuarys-department-annual-report-and-accounts-2025-to-2026-government-actuarys-department-annual-report-and-accounts-2025-26-web-accessible-version/)** — `2026-12-07` | `132 Pages`
-
-### [Government Chemist](https://www.indexdata.org/united-kingdom/government-chemist/)
-Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/government-chemist/](https://www.indexdata.org/united-kingdom/government-chemist/) | [RSS Feed](https://www.indexdata.org/united-kingdom/government-chemist/feed/)
-
-- `[`UK-GOV-f8f34c78-2095-482d-8b43-16abfba4d3d6-1`]` **[Food and feed law: legislation update September 2026](https://www.indexdata.org/food-and-feed-law-legislation-update-september-2026/)** — `2026-11-09` | `7 Pages`
 
 ### [Government Internal Audit Agency](https://www.indexdata.org/united-kingdom/government-internal-audit-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/government-internal-audit-agency/](https://www.indexdata.org/united-kingdom/government-internal-audit-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/government-internal-audit-agency/feed/)

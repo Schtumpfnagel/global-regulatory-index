@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,102` across `257` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,106` across `257` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-09 07:32 UTC`
+**Last Automated Sync:** `2026-12-09 08:44 UTC`
 
 ---
 
@@ -29,8 +29,8 @@
 - **[Office of the Secretary](https://www.indexdata.org/united-states/office-of-the-secretary/)** (`174` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/office-of-the-secretary/) | [RSS Feed](https://www.indexdata.org/united-states/office-of-the-secretary/feed/)
 - **[Pipeline and Hazardous Materials Safety Administration](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/)** (`164` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/) | [RSS Feed](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/feed/)
 - **[Education Department](https://www.indexdata.org/united-states/education-department/)** (`134` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/education-department/) | [RSS Feed](https://www.indexdata.org/united-states/education-department/feed/)
+- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`132` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
 - **[Foreign Assets Control Office](https://www.indexdata.org/united-states/foreign-assets-control-office/)** (`131` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/foreign-assets-control-office/) | [RSS Feed](https://www.indexdata.org/united-states/foreign-assets-control-office/feed/)
-- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`128` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
 - **[Drug Enforcement Administration](https://www.indexdata.org/united-states/drug-enforcement-administration/)** (`124` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/drug-enforcement-administration/) | [RSS Feed](https://www.indexdata.org/united-states/drug-enforcement-administration/feed/)
 - **[Industry and Security Bureau](https://www.indexdata.org/united-states/industry-and-security-bureau/)** (`121` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/industry-and-security-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/industry-and-security-bureau/feed/)
 - **[Securities and Exchange Commission](https://www.indexdata.org/united-states/securities-and-exchange-commission/)** (`119` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/securities-and-exchange-commission/) | [RSS Feed](https://www.indexdata.org/united-states/securities-and-exchange-commission/feed/)
@@ -273,7 +273,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,102)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,106)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -658,11 +658,15 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/united-sta
 - `[`US-BILLS-119s5782is`]` **[S. 5782 (IS) - Provide Rigorous Oversight To Optimize Connectivity and Offset Latency Act](https://www.indexdata.org/s-5782-is-provide-rigorous-oversight-to-optimize-connectivity-and-offset-latency-act/)** — `2026-12-01` | `19 Pages`
 - `[`US-BILLS-119s572es`]` **[S. 572 (ES) - Shadow Wolves Improvement Act](https://www.indexdata.org/s-572-es-shadow-wolves-improvement-act/)** — `2026-12-01` | `8 Pages`
 - `[`US-BILLS-119s5224rs`]` **[S. 5224 (RS) - Runway Surface Awareness and Focused, Effective Training and Technology Act](https://www.indexdata.org/s-5224-rs-runway-surface-awareness-and-focused-effective-training-and-technology-act/)** — `2026-12-01` | `20 Pages`
+- `[`US-BILLS-119s494enr`]` **[S. 494 (ENR) - National Plan for Epilepsy Act](https://www.indexdata.org/s-494-enr-national-plan-for-epilepsy-act/)** — `2026-12-01` | `2 Pages`
+- `[`US-BILLS-119s4830es`]` **[S. 4830 (ES) - An Act To designate the facility of the United States Postal Service located at 86–014 Farrington Highway in Waianae, Hawaii, as the "United States Representative Colleen Hanabusa Post Office Building".](https://www.indexdata.org/s-4830-es-an-act-to-designate-the-facility-of-the-united-states-postal-service-located-at-86-014-farrington-highway-in-waianae-hawaii-as-the-united-states-representative-colleen-hanab/)** — `2026-12-01` | `4 Pages`
 - `[`US-BILLS-119s4767rs`]` **[S. 4767 (RS) - Renewing the African American Civil Rights Network Act](https://www.indexdata.org/s-4767-rs-renewing-the-african-american-civil-rights-network-act/)** — `2026-12-01` | `4 Pages`
 - `[`US-BILLS-119s4600es`]` **[S. 4600 (ES) - South China Sea Strategy Act of 2026](https://www.indexdata.org/s-4600-es-south-china-sea-strategy-act-of-2026/)** — `2026-12-01` | `8 Pages`
 - `[`US-BILLS-119s4595rs`]` **[S. 4595 (RS) - Mullica River Watershed Wild and Scenic River Study Act of 2026](https://www.indexdata.org/s-4595-rs-mullica-river-watershed-wild-and-scenic-river-study-act-of-2026/)** — `2026-12-01` | `6 Pages`
 - `[`US-BILLS-119s388es`]` **[S. 388 (ES) - Promoting Resilient Buildings Act](https://www.indexdata.org/s-388-es-promoting-resilient-buildings-act/)** — `2026-12-01` | `4 Pages`
 - `[`US-BILLS-119s3885es`]` **[S. 3885 (ES) - Aviation Innovation and Global Competitiveness Act](https://www.indexdata.org/s-3885-es-aviation-innovation-and-global-competitiveness-act/)** — `2026-12-01` | `12 Pages`
+- `[`US-BILLS-119s3878es`]` **[S. 3878 (ES) - An Act To establish the Grand Village of the Natchez Indians and Jefferson College as affiliated areas of the National Park System, and for other purposes.](https://www.indexdata.org/s-3878-es-an-act-to-establish-the-grand-village-of-the-natchez-indians-and-jefferson-college-as-affiliated-areas-of-the-national-park-system-and-for-other-purposes/)** — `2026-12-01` | `6 Pages`
+- `[`US-BILLS-119s3373es`]` **[S. 3373 (ES) - An Act To designate the facility of the United States Postal Service located at 14855 South Van Dyke Road in Plainfield, Illinois, as the "Staff Sergeant Jose Dueñez Jr. Post Office Building".](https://www.indexdata.org/s-3373-es-an-act-to-designate-the-facility-of-the-united-states-postal-service-located-at-14855-south-van-dyke-road-in-plainfield-illinois-as-the-staff-sergeant-jose-duenez-jr-post-office-bu/)** — `2026-12-01` | `4 Pages`
 - `[`US-BILLS-119s3175es`]` **[S. 3175 (ES) - Community Involvement and Partnership in Zone Improvement Plans Act of 2025](https://www.indexdata.org/s-3175-es-community-involvement-and-partnership-in-zone-improvement-plans-act-of-2025/)** — `2026-12-01` | `10 Pages`
 - `[`US-BILLS-119s2807rs`]` **[S. 2807 (RS) - Restoring the Sanctity of Public Entombments, Cemeteries, and Tributes Act of 2026](https://www.indexdata.org/s-2807-rs-restoring-the-sanctity-of-public-entombments-cemeteries-and-tributes-act-of-2026/)** — `2026-12-01` | `6 Pages`
 - `[`US-CHRG-119shrg65604`]` **[S. Hrg. 119-550 - THE DEPARTMENT'S CYBER FORCE GENERATION PLAN AND THE ASSOCIATED IMPLEMENTATION PLAN](https://www.indexdata.org/s-hrg-119-550-the-departments-cyber-force-generation-plan-and-the-associated-implementation-plan/)** — `2026-11-05` | `42 Pages`
@@ -1057,7 +1061,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-av
 - `[`US-DOT-ROSAP-94168`]` **[Bleed Air Contaminant Particulate Measurements &#91;Presentation&#93;](https://www.indexdata.org/bleed-air-contaminant-particulate-measurements-presentation/)** — `2026-10-29` | `17 Pages`
 - `[`US-DOT-ROSAP-58420`]` **[Field Evaluation of Whole Airliner Decontamination Technologies - Wide-Body Aircraft with Dual-Use Application for Railcars](https://www.indexdata.org/field-evaluation-of-whole-airliner-decontamination-technologies-wide-body-aircraft-with-dual-use-application-for-railcars/)** — `2026-10-29` | `20 Pages`
 - `[`US-DOT-ROSAP-58419`]` **[Field Evaluation of Whole Airliner Decontamination Technologies for Narrow-Body Aircraft](https://www.indexdata.org/field-evaluation-of-whole-airliner-decontamination-technologies-for-narrow-body-aircraft/)** — `2026-10-29` | `16 Pages`
-- `[`US-DOT-ROSAP-94166`]` **[Analysis of Kiosk-Based Remote Exams for Aeromedical Certification: Proof of Concept and Preliminary Diagnostic Performance Studies](https://www.indexdata.org/analysis-of-kiosk-based-remote-exams-for-aeromedical-certification-proof-of-concept-and-preliminary-diagnostic-performance-studies/)** — `2026-10-26` | `49 Pages`
 
 ### [National Aeronautics and Space Administration (NASA)](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/) | [RSS Feed](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/feed/)
@@ -1585,21 +1588,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/national-c
 - `[`2026-22537`]` **[Member Business Loans; Commercial Lending](https://www.indexdata.org/member-business-loans-commercial-lending/)** — `2026-11-04` | `4 Pages`
 - `[`2026-22536`]` **[Statutory Lien](https://www.indexdata.org/statutory-lien/)** — `2026-11-04` | `2 Pages`
 
-### [National Highway Traffic Safety Administration (NHTSA)](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration-nhtsa/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/national-highway-traffic-safety-administration-nhtsa/](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration-nhtsa/) | [RSS Feed](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration-nhtsa/feed/)
-
-- `[`US-FRPI-2026-23239`]` **[Federal Motor Vehicle Safety Standard: Modernization of FMVSS No. 108 to Accommodate Automated Driving Systems-Equipped Vehicles](https://www.indexdata.org/federal-motor-vehicle-safety-standard-modernization-of-fmvss-no-108-to-accommodate-automated-driving-systems-equipped-vehicles/)** — `2026-11-13` | `4 Pages`
-- `[`US-FRPI-2026-23238`]` **[Agency Information Collection Activities; Proposals, Submissions, and Approvals: Temporary Exemption from Motor Vehicle Safety and Bumper Standards](https://www.indexdata.org/agency-information-collection-activities-proposals-submissions-and-approvals-temporary-exemption-from-motor-vehicle-safety-and-bumper-standards/)** — `2026-11-13` | `11 Pages`
-- `[`US-DOT-ROSAP-94375`]` **[Characterization Testing of Crash Imminent Braking in Rear-End and Oncoming Crash Scenarios](https://www.indexdata.org/characterization-testing-of-crash-imminent-braking-in-rear-end-and-oncoming-crash-scenarios/)** — `2026-11-13` | `63 Pages`
-- `[`US-DOT-ROSAP-94374`]` **[Early Estimates of Motor Vehicle Traffic Fatalities and Fatality Rate for the First Half (January-June) of 2026 &#91;Traffic Safety Facts&#93;](https://www.indexdata.org/early-estimates-of-motor-vehicle-traffic-fatalities-and-fatality-rate-for-the-first-half-january-june-of-2026-traffic-safety-facts/)** — `2026-11-10` | `6 Pages`
-- `[`US-DOT-ROSAP-94268`]` **[Consumer Guide to Uniform Tire Quality Grading &#91;2026&#93;](https://www.indexdata.org/consumer-guide-to-uniform-tire-quality-grading-2026/)** — `2026-11-04` | `292 Pages`
-- `[`US-DOT-ROSAP-94265`]` **[Effects of an Ignition Interlock Device Data-Enhanced Counseling Program on DUI Recidivism &#91;Traffic Tech&#93;](https://www.indexdata.org/effects-of-an-ignition-interlock-device-data-enhanced-counseling-program-on-dui-recidivism-traffic-tech/)** — `2026-11-03` | `3 Pages`
-- `[`US-DOT-ROSAP-94264`]` **[Effects of an Ignition Interlock Device Data-Enhanced Counseling Program on DUI Recidivism](https://www.indexdata.org/effects-of-an-ignition-interlock-device-data-enhanced-counseling-program-on-dui-recidivism/)** — `2026-11-03` | `27 Pages`
-- `[`US-DOT-ROSAP-94263`]` **[Examination of State Legislation Related to Novice Drivers (2017-2021)](https://www.indexdata.org/examination-of-state-legislation-related-to-novice-drivers-2017-2021/)** — `2026-11-03` | `73 Pages`
-- `[`US-DOT-ROSAP-94262`]` **[Examination of State Legislation Related To Novice Drivers (2017-2021) &#91;Traffic Tech&#93;](https://www.indexdata.org/examination-of-state-legislation-related-to-novice-drivers-2017-2021-traffic-tech/)** — `2026-11-03` | `3 Pages`
-- `[`US-DOT-ROSAP-94167`]` **[Evaluation of the FMVSS No. 111 Rearview Image Requirements in Mitigating Backover Crashes](https://www.indexdata.org/evaluation-of-the-fmvss-no-111-rearview-image-requirements-in-mitigating-backover-crashes/)** — `2026-10-27` | `47 Pages`
-- `[`US-DOT-ROSAP-94165`]` **[Test Track Evaluation of FCW and BSW Installed on Motorcycles](https://www.indexdata.org/test-track-evaluation-of-fcw-and-bsw-installed-on-motorcycles/)** — `2026-10-26` | `63 Pages`
-
 ### [Personnel Management Office](https://www.indexdata.org/united-states/personnel-management-office/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/personnel-management-office/](https://www.indexdata.org/united-states/personnel-management-office/) | [RSS Feed](https://www.indexdata.org/united-states/personnel-management-office/feed/)
 
@@ -1614,6 +1602,20 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/personnel-
 - `[`2026-23729`]` **[Federal Employees' Retirement System; Present Value Conversion Factors for Spouses of Deceased Separated Employees](https://www.indexdata.org/federal-employees-retirement-system-present-value-conversion-factors-for-spouses-of-deceased-separated-employees-4/)** — `2026-11-20` | `2 Pages`
 - `[`US-FR-2026-22837`]` **[Privacy Act of 1974; System of Records](https://www.indexdata.org/privacy-act-of-1974-system-of-records-2/)** — `2026-11-08` | `4 Pages`
 - `[`2026-22093`]` **[Personnel Management in Agencies: Strategic Human Capital Management](https://www.indexdata.org/personnel-management-in-agencies-strategic-human-capital-management-2/)** — `2026-10-29` | `13 Pages`
+
+### [National Highway Traffic Safety Administration (NHTSA)](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration-nhtsa/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/national-highway-traffic-safety-administration-nhtsa/](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration-nhtsa/) | [RSS Feed](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration-nhtsa/feed/)
+
+- `[`US-FRPI-2026-23239`]` **[Federal Motor Vehicle Safety Standard: Modernization of FMVSS No. 108 to Accommodate Automated Driving Systems-Equipped Vehicles](https://www.indexdata.org/federal-motor-vehicle-safety-standard-modernization-of-fmvss-no-108-to-accommodate-automated-driving-systems-equipped-vehicles/)** — `2026-11-13` | `4 Pages`
+- `[`US-FRPI-2026-23238`]` **[Agency Information Collection Activities; Proposals, Submissions, and Approvals: Temporary Exemption from Motor Vehicle Safety and Bumper Standards](https://www.indexdata.org/agency-information-collection-activities-proposals-submissions-and-approvals-temporary-exemption-from-motor-vehicle-safety-and-bumper-standards/)** — `2026-11-13` | `11 Pages`
+- `[`US-DOT-ROSAP-94375`]` **[Characterization Testing of Crash Imminent Braking in Rear-End and Oncoming Crash Scenarios](https://www.indexdata.org/characterization-testing-of-crash-imminent-braking-in-rear-end-and-oncoming-crash-scenarios/)** — `2026-11-13` | `63 Pages`
+- `[`US-DOT-ROSAP-94374`]` **[Early Estimates of Motor Vehicle Traffic Fatalities and Fatality Rate for the First Half (January-June) of 2026 &#91;Traffic Safety Facts&#93;](https://www.indexdata.org/early-estimates-of-motor-vehicle-traffic-fatalities-and-fatality-rate-for-the-first-half-january-june-of-2026-traffic-safety-facts/)** — `2026-11-10` | `6 Pages`
+- `[`US-DOT-ROSAP-94268`]` **[Consumer Guide to Uniform Tire Quality Grading &#91;2026&#93;](https://www.indexdata.org/consumer-guide-to-uniform-tire-quality-grading-2026/)** — `2026-11-04` | `292 Pages`
+- `[`US-DOT-ROSAP-94265`]` **[Effects of an Ignition Interlock Device Data-Enhanced Counseling Program on DUI Recidivism &#91;Traffic Tech&#93;](https://www.indexdata.org/effects-of-an-ignition-interlock-device-data-enhanced-counseling-program-on-dui-recidivism-traffic-tech/)** — `2026-11-03` | `3 Pages`
+- `[`US-DOT-ROSAP-94264`]` **[Effects of an Ignition Interlock Device Data-Enhanced Counseling Program on DUI Recidivism](https://www.indexdata.org/effects-of-an-ignition-interlock-device-data-enhanced-counseling-program-on-dui-recidivism/)** — `2026-11-03` | `27 Pages`
+- `[`US-DOT-ROSAP-94263`]` **[Examination of State Legislation Related to Novice Drivers (2017-2021)](https://www.indexdata.org/examination-of-state-legislation-related-to-novice-drivers-2017-2021/)** — `2026-11-03` | `73 Pages`
+- `[`US-DOT-ROSAP-94262`]` **[Examination of State Legislation Related To Novice Drivers (2017-2021) &#91;Traffic Tech&#93;](https://www.indexdata.org/examination-of-state-legislation-related-to-novice-drivers-2017-2021-traffic-tech/)** — `2026-11-03` | `3 Pages`
+- `[`US-DOT-ROSAP-94167`]` **[Evaluation of the FMVSS No. 111 Rearview Image Requirements in Mitigating Backover Crashes](https://www.indexdata.org/evaluation-of-the-fmvss-no-111-rearview-image-requirements-in-mitigating-backover-crashes/)** — `2026-10-27` | `47 Pages`
 
 ### [Centers for Medicare & Medicaid Services (CMS)](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services-cms/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services-cms/](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services-cms/) | [RSS Feed](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services-cms/feed/)
@@ -1924,13 +1926,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/defense-de
 - `[`US-FRPI-2026-23655`]` **[Arms Sales](https://www.indexdata.org/arms-sales-2/)** — `2026-11-19` | `6 Pages`
 - `[`US-FRPI-2026-23654`]` **[Arms Sales](https://www.indexdata.org/arms-sales-3/)** — `2026-11-19` | `4 Pages`
 
-### [Forest Service](https://www.indexdata.org/united-states/forest-service/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/forest-service/](https://www.indexdata.org/united-states/forest-service/) | [RSS Feed](https://www.indexdata.org/united-states/forest-service/feed/)
-
-- `[`2026-24129`]` **[Locatable Minerals](https://www.indexdata.org/locatable-minerals-2/)** — `2026-11-26` | `2 Pages`
-- `[`2026-22296`]` **[Administrative Site Leases](https://www.indexdata.org/administrative-site-leases-2/)** — `2026-10-31` | `4 Pages`
-- `[`2026-21849`]` **[Subsistence Management Regulations for Public Lands in Alaska-2026-27 and 2027-28 Subsistence Taking of Wildlife Regulations](https://www.indexdata.org/subsistence-management-regulations-for-public-lands-in-alaska-2026-27-and-2027-28-subsistence-taking-of-wildlife-regulations-2/)** — `2026-10-27` | `47 Pages`
-
 ### [Homeland Security Department](https://www.indexdata.org/united-states/homeland-security-department/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/homeland-security-department/](https://www.indexdata.org/united-states/homeland-security-department/) | [RSS Feed](https://www.indexdata.org/united-states/homeland-security-department/feed/)
 
@@ -2021,6 +2016,12 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-me
 
 - `[`2026-24660`]` **[Federal Sector Labor Arbitration](https://www.indexdata.org/federal-sector-labor-arbitration/)** — `2026-12-04` | `32 Pages`
 - `[`2026-22083`]` **[Requests for Arbitration Panels](https://www.indexdata.org/requests-for-arbitration-panels-3/)** — `2026-10-29` | `14 Pages`
+
+### [Forest Service](https://www.indexdata.org/united-states/forest-service/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/forest-service/](https://www.indexdata.org/united-states/forest-service/) | [RSS Feed](https://www.indexdata.org/united-states/forest-service/feed/)
+
+- `[`2026-24129`]` **[Locatable Minerals](https://www.indexdata.org/locatable-minerals-2/)** — `2026-11-26` | `2 Pages`
+- `[`2026-22296`]` **[Administrative Site Leases](https://www.indexdata.org/administrative-site-leases-2/)** — `2026-10-31` | `4 Pages`
 
 ### [Internal Revenue Service (IRS)](https://www.indexdata.org/united-states/internal-revenue-service-irs/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/internal-revenue-service-irs/](https://www.indexdata.org/united-states/internal-revenue-service-irs/) | [RSS Feed](https://www.indexdata.org/united-states/internal-revenue-service-irs/feed/)
@@ -2220,11 +2221,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/national-e
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-institute-of-standards-and-technology-nist/](https://www.indexdata.org/united-states/national-institute-of-standards-and-technology-nist/) | [RSS Feed](https://www.indexdata.org/united-states/national-institute-of-standards-and-technology-nist/feed/)
 
 - `[`US-NIST-nist.hb.133-2026`]` **[NIST handbook 133 — checking the net contents of packaged goods (2026 Ed.)](https://www.indexdata.org/nist-handbook-133-checking-the-net-contents-of-packaged-goods-2026-ed/)** — `2026-11-07` | `298 Pages`
-
-### [National Mediation Board](https://www.indexdata.org/united-states/national-mediation-board/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/national-mediation-board/](https://www.indexdata.org/united-states/national-mediation-board/) | [RSS Feed](https://www.indexdata.org/united-states/national-mediation-board/feed/)
-
-- `[`2026-21851`]` **[Change of Address; Technical Amendment](https://www.indexdata.org/change-of-address-technical-amendment-2/)** — `2026-10-27` | `3 Pages`
 
 ### [National Park Service](https://www.indexdata.org/united-states/national-park-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-park-service/](https://www.indexdata.org/united-states/national-park-service/) | [RSS Feed](https://www.indexdata.org/united-states/national-park-service/feed/)

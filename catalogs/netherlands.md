@@ -5,22 +5,22 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/netherlands/feed/](https://www.indexdata.org/netherlands/feed/)  
 **Wikidata Sovereign Entity:** [`Q55`](https://www.wikidata.org/wiki/Q55)  
 **Governing Open-Government Framework:** *Auteurswet Art. 11 & Art. 15b / Who / CC0 1.0 / CC BY 4.0*  
-**Total Indexed Dossiers in Netherlands:** `44` across `5` issuing authorities  
-**Last Automated Sync:** `2026-12-09 07:32 UTC`
+**Total Indexed Dossiers in Netherlands:** `46` across `5` issuing authorities  
+**Last Automated Sync:** `2026-12-09 08:44 UTC`
 
 ---
 
 ## Issuing Authorities in Netherlands (5 Authorities)
 
 - **[Royal Netherlands Aerospace Centre (NLR)](https://www.indexdata.org/netherlands/royal-netherlands-aerospace-centre-nlr/)** (`17` dossiers) — [Authority Archive](https://www.indexdata.org/netherlands/royal-netherlands-aerospace-centre-nlr/) | [RSS Feed](https://www.indexdata.org/netherlands/royal-netherlands-aerospace-centre-nlr/feed/)
-- **[Centrum Wiskunde & Informatica (CWI)](https://www.indexdata.org/netherlands/centrum-wiskunde-informatica-cwi/)** (`14` dossiers) — [Authority Archive](https://www.indexdata.org/netherlands/centrum-wiskunde-informatica-cwi/) | [RSS Feed](https://www.indexdata.org/netherlands/centrum-wiskunde-informatica-cwi/feed/)
-- **[Research and Data Centre - Ministry of Justice and Security (WODC)](https://www.indexdata.org/netherlands/research-and-data-centre-ministry-of-justice-and-security-wodc/)** (`11` dossiers) — [Authority Archive](https://www.indexdata.org/netherlands/research-and-data-centre-ministry-of-justice-and-security-wodc/) | [RSS Feed](https://www.indexdata.org/netherlands/research-and-data-centre-ministry-of-justice-and-security-wodc/feed/)
+- **[Centrum Wiskunde & Informatica (CWI)](https://www.indexdata.org/netherlands/centrum-wiskunde-informatica-cwi/)** (`15` dossiers) — [Authority Archive](https://www.indexdata.org/netherlands/centrum-wiskunde-informatica-cwi/) | [RSS Feed](https://www.indexdata.org/netherlands/centrum-wiskunde-informatica-cwi/feed/)
+- **[Research and Data Centre - Ministry of Justice and Security (WODC)](https://www.indexdata.org/netherlands/research-and-data-centre-ministry-of-justice-and-security-wodc/)** (`12` dossiers) — [Authority Archive](https://www.indexdata.org/netherlands/research-and-data-centre-ministry-of-justice-and-security-wodc/) | [RSS Feed](https://www.indexdata.org/netherlands/research-and-data-centre-ministry-of-justice-and-security-wodc/feed/)
 - **[House of Representatives of the Netherlands (Tweede Kamer)](https://www.indexdata.org/netherlands/house-of-representatives-of-the-netherlands-tweede-kamer/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/netherlands/house-of-representatives-of-the-netherlands-tweede-kamer/) | [RSS Feed](https://www.indexdata.org/netherlands/house-of-representatives-of-the-netherlands-tweede-kamer/feed/)
 - **[Netherlands Controlling Authority for Milk and Milk Products (COKZ)](https://www.indexdata.org/netherlands/netherlands-controlling-authority-for-milk-and-milk-products-cokz/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/netherlands/netherlands-controlling-authority-for-milk-and-milk-products-cokz/) | [RSS Feed](https://www.indexdata.org/netherlands/netherlands-controlling-authority-for-milk-and-milk-products-cokz/feed/)
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–44 of 44)
+## Indexed Statutory & Regulatory Dossiers (Records 1–46 of 46)
 
 ### [Royal Netherlands Aerospace Centre (NLR)](https://www.indexdata.org/netherlands/royal-netherlands-aerospace-centre-nlr/)
 Canonical Authority Archive: [https://www.indexdata.org/netherlands/royal-netherlands-aerospace-centre-nlr/](https://www.indexdata.org/netherlands/royal-netherlands-aerospace-centre-nlr/) | [RSS Feed](https://www.indexdata.org/netherlands/royal-netherlands-aerospace-centre-nlr/feed/)
@@ -55,6 +55,7 @@ Canonical Authority Archive: [https://www.indexdata.org/netherlands/centrum-wisk
 - `[`NL-CWI-36844`]` **[Time integration as filtering: A space-time discretization-aware LES formulation](https://www.indexdata.org/time-integration-as-filtering-a-space-time-discretization-aware-les-formulation/)** — `2026-06-16` | `6 Pages`
 - `[`NL-CWI-36683`]` **[Welcome Message from the SIGMM Executives](https://www.indexdata.org/welcome-message-from-the-sigmm-executives/)** — `2026-05-29` | `2 Pages`
 - `[`NL-CWI-36815`]` **[Towards reproducible multimorbidity clustering in electronic health records: a transparent pipeline for aligning research aims and methodology](https://www.indexdata.org/towards-reproducible-multimorbidity-clustering-in-electronic-health-records-a-transparent-pipeline-for-aligning-research-aims-and-methodology/)** — `2026-05-26` | `35 Pages`
+- `[`NL-CWI-36856`]` **[Cryptology ePrint Archive](https://www.indexdata.org/cryptology-eprint-archive-6/)** — `2026-05-05` | `42 Pages`
 - `[`NL-CWI-36769`]` **[Adaptive quantum phase estimation can be better than non-adaptive](https://www.indexdata.org/adaptive-quantum-phase-estimation-can-be-better-than-non-adaptive/)** — `2025-11-07` | `19 Pages`
 - `[`NL-CWI-36773`]` **[Randomized truncation of quantum states](https://www.indexdata.org/randomized-truncation-of-quantum-states/)** — `2025-10-09` | `57 Pages`
 - `[`NL-CWI-36768`]` **[QuantumBoost: A lazy, yet fast, quantum algorithm for learning with weak hypotheses](https://www.indexdata.org/quantumboost-a-lazy-yet-fast-quantum-algorithm-for-learning-with-weak-hypotheses/)** — `2025-10-06` | `22 Pages`
@@ -64,6 +65,7 @@ Canonical Authority Archive: [https://www.indexdata.org/netherlands/centrum-wisk
 ### [Research and Data Centre - Ministry of Justice and Security (WODC)](https://www.indexdata.org/netherlands/research-and-data-centre-ministry-of-justice-and-security-wodc/)
 Canonical Authority Archive: [https://www.indexdata.org/netherlands/research-and-data-centre-ministry-of-justice-and-security-wodc/](https://www.indexdata.org/netherlands/research-and-data-centre-ministry-of-justice-and-security-wodc/) | [RSS Feed](https://www.indexdata.org/netherlands/research-and-data-centre-ministry-of-justice-and-security-wodc/feed/)
 
+- `[`NL-WODC-3607`]` **[In search of safety and stability](https://www.indexdata.org/in-search-of-safety-and-stability/)** — `2026-12-09` | `10 Pages`
 - `[`NL-WODC-3606`]` **[Where lines meet - process evaluation of the mainports approach](https://www.indexdata.org/where-lines-meet-process-evaluation-of-the-mainports-approach/)** — `2026-12-08` | `15 Pages`
 - `[`NL-WODC-3604`]` **[Between knowing and doing - On why entrepreneurs do or do not take preventive crime measures](https://www.indexdata.org/between-knowing-and-doing-on-why-entrepreneurs-do-or-do-not-take-preventive-crime-measures/)** — `2026-12-04` | `8 Pages`
 - `[`NL-WODC-3602`]` **[Usefulness and necessity of the Dutch bankruptcy proceeding for natural persons (full text only available in Dutch](https://www.indexdata.org/usefulness-and-necessity-of-the-dutch-bankruptcy-proceeding-for-natural-persons-full-text-only-available-in-dutch/)** — `2026-11-25` | `11 Pages`
