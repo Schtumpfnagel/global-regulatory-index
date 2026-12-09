@@ -5,16 +5,16 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `3,990` across `118` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `3,995` across `118` issuing authorities  
 **Catalog Volumes:** [Part 1](united-kingdom.md) | **[Part 2 (Current)]** | [Part 3](united-kingdom-part-3.md)  
-**Last Automated Sync:** `2026-12-09 13:20 UTC`
+**Last Automated Sync:** `2026-12-09 14:04 UTC`
 
 ---
 
 ## Issuing Authorities in United Kingdom (118 Authorities)
 
 - **[HM Government Legislation](https://www.indexdata.org/united-kingdom/hm-government-legislation/)** (`501` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-government-legislation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government-legislation/feed/)
-- **[HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)** (`357` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
+- **[HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)** (`361` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
 - **[HM Treasury](https://www.indexdata.org/united-kingdom/hm-treasury/)** (`309` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-treasury/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-treasury/feed/)
 - **[Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)** (`213` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
 - **[Ministry of Housing, Communities and Local Government](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/)** (`212` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/feed/)
@@ -30,7 +30,7 @@
 - **[Traffic Commissioners for Great Britain](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/)** (`97` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/) | [RSS Feed](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/feed/)
 - **[Ministry of Defence](https://www.indexdata.org/united-kingdom/ministry-of-defence/)** (`89` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ministry-of-defence/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-defence/feed/)
 - **[Department for Work and Pensions](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/)** (`81` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/feed/)
-- **[HM Government](https://www.indexdata.org/united-kingdom/hm-government/)** (`77` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government/feed/)
+- **[HM Government](https://www.indexdata.org/united-kingdom/hm-government/)** (`78` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government/feed/)
 - **[Animal and Plant Health Agency](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/)** (`59` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/feed/)
 - **[Department for Environment, Food & Rural Affairs](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/)** (`54` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/feed/)
 - **[Intellectual Property Office](https://www.indexdata.org/united-kingdom/intellectual-property-office/)** (`43` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/intellectual-property-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/intellectual-property-office/feed/)
@@ -134,7 +134,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 3,990)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 3,995)
 
 ### [HM Government Legislation](https://www.indexdata.org/united-kingdom/hm-government-legislation/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-government-legislation/](https://www.indexdata.org/united-kingdom/hm-government-legislation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government-legislation/feed/)
@@ -395,8 +395,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-govern
 - `[`UKSI-2025-997`]` **[The Environment Agency (Holme Styes Reservoir) Drought (No. 2) Order 2025](https://www.indexdata.org/the-environment-agency-holme-styes-reservoir-drought-no-2-order-2025/)** — `2025-09-04` | `3 Pages`
 - `[`UKSI-2025-996`]` **[The Data (Use and Access) Act 2025 (Commencement No. 3 and Transitional and Saving Provisions) Regulations 2025](https://www.indexdata.org/the-data-use-and-access-act-2025-commencement-no-3-and-transitional-and-saving-provisions-regulations-2025/)** — `2025-09-04` | `4 Pages`
 - `[`UKSI-2025-982`]` **[The Data (Use and Access) Act 2025 (Commencement No. 2) Regulations 2025](https://www.indexdata.org/the-data-use-and-access-act-2025-commencement-no-2-regulations-2025/)** — `2025-09-02` | `4 Pages`
-- `[`UKSI-2025-967`]` **[The Wireless Telegraphy (Licence Charges for the 900 MHz Frequency Band and the 1800 MHz Frequency Band) Regulations 2025](https://www.indexdata.org/the-wireless-telegraphy-licence-charges-for-the-900-mhz-frequency-band-and-the-1800-mhz-frequency-band-regulations-2025/)** — `2025-08-13` | `4 Pages`
-- `[`UKPGA-2025-21`]` **[Football Governance Act 2025](https://www.indexdata.org/football-governance-act-2025/)** — `2025-07-21` | `136 Pages`
 
 ### [HM Treasury](https://www.indexdata.org/united-kingdom/hm-treasury/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-treasury/](https://www.indexdata.org/united-kingdom/hm-treasury/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-treasury/feed/)
@@ -536,8 +534,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-treasu
 - `[`UKSI-2025-1023`]` **[The Financial Services and Markets Act 2023 (Capital Buffers and Macro-prudential Measures) (Consequential Amendments) Regulations 2025](https://www.indexdata.org/the-financial-services-and-markets-act-2023-capital-buffers-and-macro-prudential-measures-consequential-amendments-regulations-2025/)** — `2025-09-15` | `8 Pages`
 - `[`UKSI-2025-1020`]` **[The Markets in Financial Instruments (Miscellaneous Amendments) Regulations 2025](https://www.indexdata.org/the-markets-in-financial-instruments-miscellaneous-amendments-regulations-2025/)** — `2025-09-15` | `24 Pages`
 - `[`UKSI-2025-1003`]` **[The Customs (Tariff and Miscellaneous Amendments) (No. 3) Regulations 2025](https://www.indexdata.org/the-customs-tariff-and-miscellaneous-amendments-no-3-regulations-2025/)** — `2025-09-08` | `4 Pages`
-- `[`UKSI-2025-948`]` **[The Finance Act 2009 (Section 101) (Alcohol Duty) (Appointed Day) Order 2025](https://www.indexdata.org/the-finance-act-2009-section-101-alcohol-duty-appointed-day-order-2025/)** — `2025-08-04` | `2 Pages`
-- `[`UKSI-2025-947`]` **[The Alcoholic Products (Repayment Interest Rate) (Alcohol Duty) Regulations 2025](https://www.indexdata.org/the-alcoholic-products-repayment-interest-rate-alcohol-duty-regulations-2025/)** — `2025-08-04` | `4 Pages`
 
 ### [Ministry of Housing, Communities and Local Government](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/feed/)
@@ -1002,7 +998,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 - `[`UKSI-2025-1046`]` **[The Designation of Schools Having a Religious Character (Independent Schools) (England) Order 2025](https://www.indexdata.org/the-designation-of-schools-having-a-religious-character-independent-schools-england-order-2025/)** — `2025-08-29` | `4 Pages`
 - `[`UKSI-2025-1045`]` **[The Designation of Schools Having a Religious Character (England) Order 2025](https://www.indexdata.org/the-designation-of-schools-having-a-religious-character-england-order-2025/)** — `2025-08-27` | `2 Pages`
 - `[`UKSI-2025-972`]` **[The Power to Award Degrees etc. (The Liverpool Institute for Performing Arts) Order 2025](https://www.indexdata.org/the-power-to-award-degrees-etc-the-liverpool-institute-for-performing-arts-order-2025/)** — `2025-08-21` | `2 Pages`
-- `[`UKSI-2025-962`]` **[The Diocese of Chichester (Educational Endowments) (Mountfield and Whatlington Church of England Primary School) Order 2025](https://www.indexdata.org/the-diocese-of-chichester-educational-endowments-mountfield-and-whatlington-church-of-england-primary-school-order-2025/)** — `2025-08-13` | `5 Pages`
 
 ### [Home Office](https://www.indexdata.org/united-kingdom/home-office/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/home-office/](https://www.indexdata.org/united-kingdom/home-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/home-office/feed/)
@@ -1520,6 +1515,33 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/environme
 - `[`UK-DGOV-2b1dc7a4-ff9-a45be695-8cf`]` **[Rivers and Sea 3.3% defended flood risk depths – present day — Rivers_and_Sea_Defended_and_Undefended_Depths_Product_Description.pdf](https://www.indexdata.org/rivers-and-sea-3-3-defended-flood-risk-depths-present-day-rivers_and_sea_defended_and_undefended_depths_product_description-pdf/)** — `2026-10-30` | `10 Pages`
 - `[`UK-DGOV-1589b7ec-230-d4c568fb-f56`]` **[Rivers and Sea defended and undefended flood risk extents - present day — Rivers and Sea Defended and Undefended Product Description.pdf](https://www.indexdata.org/rivers-and-sea-defended-and-undefended-flood-risk-extents-present-day-rivers-and-sea-defended-and-undefended-product-description-pdf/)** — `2026-10-30` | `9 Pages`
 
+### [Ministry of Defence](https://www.indexdata.org/united-kingdom/ministry-of-defence/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/ministry-of-defence/](https://www.indexdata.org/united-kingdom/ministry-of-defence/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-defence/feed/)
+
+- `[`UK-GOV-5c904541-7631-11e4-a3cb-005056011aef-9`]` **[Defence direction and guidance for training and education (JSP 822) — Chapter 7: Specific learning differences](https://www.indexdata.org/defence-direction-and-guidance-for-training-and-education-jsp-822-chapter-7-specific-learning-differences/)** — `2026-11-10` | `19 Pages`
+- `[`UK-GOV-5c904541-7631-11e4-a3cb-005056011aef-8`]` **[Defence direction and guidance for training and education (JSP 822) — Chapter 6: Functional skills (literacy and numeracy)](https://www.indexdata.org/defence-direction-and-guidance-for-training-and-education-jsp-822-chapter-6-functional-skills-literacy-and-numeracy/)** — `2026-11-10` | `16 Pages`
+- `[`UK-GOV-5c904541-7631-11e4-a3cb-005056011aef-7`]` **[Defence direction and guidance for training and education (JSP 822) — Chapter 5: Apprenticeships and accreditation](https://www.indexdata.org/defence-direction-and-guidance-for-training-and-education-jsp-822-chapter-5-apprenticeships-and-accreditation/)** — `2026-11-10` | `29 Pages`
+- `[`UK-GOV-5c904541-7631-11e4-a3cb-005056011aef-6`]` **[Defence direction and guidance for training and education (JSP 822) — Chapter 4: Care and welfare in training](https://www.indexdata.org/defence-direction-and-guidance-for-training-and-education-jsp-822-chapter-4-care-and-welfare-in-training/)** — `2026-11-10` | `61 Pages`
+- `[`UK-GOV-b3c047ed-62e2-4e96-9c6b-7ee75586f944-1`]` **[JADTEU airportability information and design guide](https://www.indexdata.org/jadteu-airportability-information-and-design-guide/)** — `2026-11-09` | `122 Pages`
+- `[`UK-GOV-eadbdc66-6e36-4e35-83c9-0a87df6cacc8-9`]` **[Military Court Service sentencing remarks 2026 — Rex v Trooper Joeli Naikelekele Ratu](https://www.indexdata.org/military-court-service-sentencing-remarks-2026-rex-v-trooper-joeli-naikelekele-ratu/)** — `2026-11-06` | `4 Pages`
+- `[`UK-GOV-eadbdc66-6e36-4e35-83c9-0a87df6cacc8-8`]` **[Military Court Service sentencing remarks 2026 — Rex v Lance Corporal Michael Alan Ward](https://www.indexdata.org/military-court-service-sentencing-remarks-2026-rex-v-lance-corporal-michael-alan-ward/)** — `2026-11-06` | `6 Pages`
+- `[`UK-GOV-eadbdc66-6e36-4e35-83c9-0a87df6cacc8-7`]` **[Military Court Service sentencing remarks 2026 — Rex v Captain Thomas Joseph Davies](https://www.indexdata.org/military-court-service-sentencing-remarks-2026-rex-v-captain-thomas-joseph-davies/)** — `2026-11-06` | `4 Pages`
+- `[`UK-GOV-eadbdc66-6e36-4e35-83c9-0a87df6cacc8-6`]` **[Military Court Service sentencing remarks 2026 — Rex v Lance Corporal Ganeshkumar Lawati](https://www.indexdata.org/military-court-service-sentencing-remarks-2026-rex-v-lance-corporal-ganeshkumar-lawati/)** — `2026-11-06` | `5 Pages`
+- `[`UK-GOV-eadbdc66-6e36-4e35-83c9-0a87df6cacc8-5`]` **[Military Court Service sentencing remarks 2026 — Rex v Private Raiv Francis](https://www.indexdata.org/military-court-service-sentencing-remarks-2026-rex-v-private-raiv-francis/)** — `2026-11-06` | `5 Pages`
+- `[`UK-GOV-409bd3d9-7f5c-47d0-86c6-70185af80d3c-1`]` **[The Service Complaint Process — The Service Complaint Process: Easy-read guide](https://www.indexdata.org/the-service-complaint-process-the-service-complaint-process-easy-read-guide/)** — `2026-11-06` | `3 Pages`
+- `[`UK-GOV-5fd979be-7631-11e4-a3cb-005056011aef-6`]` **[Notice of proposed amendments (NPA) documents — NPA 26/18](https://www.indexdata.org/notice-of-proposed-amendments-npa-documents-npa-26-18/)** — `2026-11-04` | `8 Pages`
+- `[`UKSI-2026-1066`]` **[The Armed Forces (Service Complaints Miscellaneous Provisions) (Amendment) Regulations 2026](https://www.indexdata.org/the-armed-forces-service-complaints-miscellaneous-provisions-amendment-regulations-2026/)** — `2026-10-06` | `4 Pages`
+- `[`UKSI-2026-1068`]` **[The Armed Forces (Service Complaints) (Amendment) (No. 2) Regulations 2026](https://www.indexdata.org/the-armed-forces-service-complaints-amendment-no-2-regulations-2026/)** — `2026-10-05` | `4 Pages`
+- `[`UKSI-2026-1067`]` **[The Armed Forces Commissioner Act 2025 (Commencement No. 2) Regulations 2026](https://www.indexdata.org/the-armed-forces-commissioner-act-2025-commencement-no-2-regulations-2026/)** — `2026-10-01` | `2 Pages`
+- `[`UKSI-2026-693`]` **[The Armed Forces (Review of Court Martial Sentence) (Amendment and Supplementary Provision) Regulations 2026](https://www.indexdata.org/the-armed-forces-review-of-court-martial-sentence-amendment-and-supplementary-provision-regulations-2026/)** — `2026-06-24` | `8 Pages`
+- `[`UKSI-2026-372`]` **[The Armed Forces Commissioner (Family Definition, and Consequential and Transitional Provision etc.) Regulations 2026](https://www.indexdata.org/the-armed-forces-commissioner-family-definition-and-consequential-and-transitional-provision-etc-regulations-2026/)** — `2026-03-23` | `4 Pages`
+- `[`UKSI-2026-286`]` **[The Protection of Military Remains Act 1986 (Designation of Vessels and Controlled Sites) Order 2026](https://www.indexdata.org/the-protection-of-military-remains-act-1986-designation-of-vessels-and-controlled-sites-order-2026/)** — `2026-03-09` | `8 Pages`
+- `[`UKSI-2026-24`]` **[The Armed Forces Commissioner (Service Complaints Investigations) Regulations 2026](https://www.indexdata.org/the-armed-forces-commissioner-service-complaints-investigations-regulations-2026/)** — `2026-01-08` | `12 Pages`
+- `[`UKSI-2026-14`]` **[The Armed Forces Commissioner Act 2025 (Commencement No. 1 and Transitional and Saving Provisions) Regulations 2026](https://www.indexdata.org/the-armed-forces-commissioner-act-2025-commencement-no-1-and-transitional-and-saving-provisions-regulations-2026/)** — `2026-01-08` | `4 Pages`
+- `[`UKSI-2026-21`]` **[The Armed Forces (Service Complaints) (Amendment) Regulations 2026](https://www.indexdata.org/the-armed-forces-service-complaints-amendment-regulations-2026/)** — `2026-01-07` | `2 Pages`
+- `[`UKSI-2025-1096`]` **[The Armed Forces Act 2006 (Continuation) Order 2025](https://www.indexdata.org/the-armed-forces-act-2006-continuation-order-2025/)** — `2025-10-15` | `2 Pages`
+- `[`UKPGA-2025-23`]` **[Armed Forces Commissioner Act 2025](https://www.indexdata.org/armed-forces-commissioner-act-2025/)** — `2025-09-03` | `20 Pages`
+
 ### [Animal and Plant Health Agency](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/feed/)
 
@@ -1545,29 +1567,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/animal-an
 - `[`UK-DGOV-e769d17f-71f-b30cfcbd-fdb`]` **[List of Type 2 (Long Journey) Authorised Transporters — Authorised Transporters November 2022](https://www.indexdata.org/list-of-type-2-long-journey-authorised-transporters-authorised-transporters-november-2022/)** — `2026-11-04` | `43 Pages`
 - `[`UK-DGOV-e769d17f-71f-b307f3b6-809`]` **[List of Type 2 (Long Journey) Authorised Transporters — Authorised Transporters April 2026](https://www.indexdata.org/list-of-type-2-long-journey-authorised-transporters-authorised-transporters-april-2026/)** — `2026-11-04` | `44 Pages`
 - `[`UK-DGOV-e769d17f-71f-a96a8b1e-ab3`]` **[List of Type 2 (Long Journey) Authorised Transporters — Authorised Transporters October 2023](https://www.indexdata.org/list-of-type-2-long-journey-authorised-transporters-authorised-transporters-october-2023/)** — `2026-11-04` | `40 Pages`
-
-### [Ministry of Defence](https://www.indexdata.org/united-kingdom/ministry-of-defence/)
-Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/ministry-of-defence/](https://www.indexdata.org/united-kingdom/ministry-of-defence/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-defence/feed/)
-
-- `[`UK-GOV-b3c047ed-62e2-4e96-9c6b-7ee75586f944-1`]` **[JADTEU airportability information and design guide](https://www.indexdata.org/jadteu-airportability-information-and-design-guide/)** — `2026-11-09` | `122 Pages`
-- `[`UK-GOV-eadbdc66-6e36-4e35-83c9-0a87df6cacc8-9`]` **[Military Court Service sentencing remarks 2026 — Rex v Trooper Joeli Naikelekele Ratu](https://www.indexdata.org/military-court-service-sentencing-remarks-2026-rex-v-trooper-joeli-naikelekele-ratu/)** — `2026-11-06` | `4 Pages`
-- `[`UK-GOV-eadbdc66-6e36-4e35-83c9-0a87df6cacc8-8`]` **[Military Court Service sentencing remarks 2026 — Rex v Lance Corporal Michael Alan Ward](https://www.indexdata.org/military-court-service-sentencing-remarks-2026-rex-v-lance-corporal-michael-alan-ward/)** — `2026-11-06` | `6 Pages`
-- `[`UK-GOV-eadbdc66-6e36-4e35-83c9-0a87df6cacc8-7`]` **[Military Court Service sentencing remarks 2026 — Rex v Captain Thomas Joseph Davies](https://www.indexdata.org/military-court-service-sentencing-remarks-2026-rex-v-captain-thomas-joseph-davies/)** — `2026-11-06` | `4 Pages`
-- `[`UK-GOV-eadbdc66-6e36-4e35-83c9-0a87df6cacc8-6`]` **[Military Court Service sentencing remarks 2026 — Rex v Lance Corporal Ganeshkumar Lawati](https://www.indexdata.org/military-court-service-sentencing-remarks-2026-rex-v-lance-corporal-ganeshkumar-lawati/)** — `2026-11-06` | `5 Pages`
-- `[`UK-GOV-eadbdc66-6e36-4e35-83c9-0a87df6cacc8-5`]` **[Military Court Service sentencing remarks 2026 — Rex v Private Raiv Francis](https://www.indexdata.org/military-court-service-sentencing-remarks-2026-rex-v-private-raiv-francis/)** — `2026-11-06` | `5 Pages`
-- `[`UK-GOV-409bd3d9-7f5c-47d0-86c6-70185af80d3c-1`]` **[The Service Complaint Process — The Service Complaint Process: Easy-read guide](https://www.indexdata.org/the-service-complaint-process-the-service-complaint-process-easy-read-guide/)** — `2026-11-06` | `3 Pages`
-- `[`UK-GOV-5fd979be-7631-11e4-a3cb-005056011aef-6`]` **[Notice of proposed amendments (NPA) documents — NPA 26/18](https://www.indexdata.org/notice-of-proposed-amendments-npa-documents-npa-26-18/)** — `2026-11-04` | `8 Pages`
-- `[`UKSI-2026-1066`]` **[The Armed Forces (Service Complaints Miscellaneous Provisions) (Amendment) Regulations 2026](https://www.indexdata.org/the-armed-forces-service-complaints-miscellaneous-provisions-amendment-regulations-2026/)** — `2026-10-06` | `4 Pages`
-- `[`UKSI-2026-1068`]` **[The Armed Forces (Service Complaints) (Amendment) (No. 2) Regulations 2026](https://www.indexdata.org/the-armed-forces-service-complaints-amendment-no-2-regulations-2026/)** — `2026-10-05` | `4 Pages`
-- `[`UKSI-2026-1067`]` **[The Armed Forces Commissioner Act 2025 (Commencement No. 2) Regulations 2026](https://www.indexdata.org/the-armed-forces-commissioner-act-2025-commencement-no-2-regulations-2026/)** — `2026-10-01` | `2 Pages`
-- `[`UKSI-2026-693`]` **[The Armed Forces (Review of Court Martial Sentence) (Amendment and Supplementary Provision) Regulations 2026](https://www.indexdata.org/the-armed-forces-review-of-court-martial-sentence-amendment-and-supplementary-provision-regulations-2026/)** — `2026-06-24` | `8 Pages`
-- `[`UKSI-2026-372`]` **[The Armed Forces Commissioner (Family Definition, and Consequential and Transitional Provision etc.) Regulations 2026](https://www.indexdata.org/the-armed-forces-commissioner-family-definition-and-consequential-and-transitional-provision-etc-regulations-2026/)** — `2026-03-23` | `4 Pages`
-- `[`UKSI-2026-286`]` **[The Protection of Military Remains Act 1986 (Designation of Vessels and Controlled Sites) Order 2026](https://www.indexdata.org/the-protection-of-military-remains-act-1986-designation-of-vessels-and-controlled-sites-order-2026/)** — `2026-03-09` | `8 Pages`
-- `[`UKSI-2026-24`]` **[The Armed Forces Commissioner (Service Complaints Investigations) Regulations 2026](https://www.indexdata.org/the-armed-forces-commissioner-service-complaints-investigations-regulations-2026/)** — `2026-01-08` | `12 Pages`
-- `[`UKSI-2026-14`]` **[The Armed Forces Commissioner Act 2025 (Commencement No. 1 and Transitional and Saving Provisions) Regulations 2026](https://www.indexdata.org/the-armed-forces-commissioner-act-2025-commencement-no-1-and-transitional-and-saving-provisions-regulations-2026/)** — `2026-01-08` | `4 Pages`
-- `[`UKSI-2026-21`]` **[The Armed Forces (Service Complaints) (Amendment) Regulations 2026](https://www.indexdata.org/the-armed-forces-service-complaints-amendment-regulations-2026/)** — `2026-01-07` | `2 Pages`
-- `[`UKSI-2025-1096`]` **[The Armed Forces Act 2006 (Continuation) Order 2025](https://www.indexdata.org/the-armed-forces-act-2006-continuation-order-2025/)** — `2025-10-15` | `2 Pages`
-- `[`UKPGA-2025-23`]` **[Armed Forces Commissioner Act 2025](https://www.indexdata.org/armed-forces-commissioner-act-2025/)** — `2025-09-03` | `20 Pages`
 
 ### [Department for Environment, Food & Rural Affairs](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/feed/)
@@ -1817,6 +1816,11 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-land-r
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/his-majesty-s-treasury/](https://www.indexdata.org/united-kingdom/his-majesty-s-treasury/) | [RSS Feed](https://www.indexdata.org/united-kingdom/his-majesty-s-treasury/feed/)
 
 - `[`UKSI-2026-1152`]` **[The Data-gathering (Ongoing Data: Interest and Payment Card Transactions) Regulations 2026](https://www.indexdata.org/the-data-gathering-ongoing-data-interest-and-payment-card-transactions-regulations-2026/)** — `2026-11-02` | `16 Pages`
+
+### [Independent Chief Inspector of Borders and Immigration](https://www.indexdata.org/united-kingdom/independent-chief-inspector-of-borders-and-immigration/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/independent-chief-inspector-of-borders-and-immigration/](https://www.indexdata.org/united-kingdom/independent-chief-inspector-of-borders-and-immigration/) | [RSS Feed](https://www.indexdata.org/united-kingdom/independent-chief-inspector-of-borders-and-immigration/feed/)
+
+- `[`UK-GOV-5d4db9b6-9b14-49eb-a7d2-99a1edfc78f7-1`]` **[An inspection of the UK-France Agreement on the Prevention of Dangerous Journeys (Operation Hillmore) (March – June 2026)](https://www.indexdata.org/an-inspection-of-the-uk-france-agreement-on-the-prevention-of-dangerous-journeys-operation-hillmore-march-june-2026/)** — `2026-11-10` | `40 Pages`
 
 ### [Local Government Boundary Commission for England](https://www.indexdata.org/united-kingdom/local-government-boundary-commission-for-england/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/local-government-boundary-commission-for-england/](https://www.indexdata.org/united-kingdom/local-government-boundary-commission-for-england/) | [RSS Feed](https://www.indexdata.org/united-kingdom/local-government-boundary-commission-for-england/feed/)
