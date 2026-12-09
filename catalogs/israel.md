@@ -6,7 +6,7 @@
 **Wikidata Sovereign Entity:** [`Q801`](https://www.wikidata.org/wiki/Q801)  
 **Governing Open-Government Framework:** *Israel Copyright Act, 2007*  
 **Total Indexed Dossiers in Israel:** `143` across `16` issuing authorities  
-**Last Automated Sync:** `2026-12-09 14:04 UTC`
+**Last Automated Sync:** `2026-12-09 14:59 UTC`
 
 ---
 
