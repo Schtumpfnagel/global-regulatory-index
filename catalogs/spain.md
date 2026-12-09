@@ -5,17 +5,17 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/spain/feed/](https://www.indexdata.org/spain/feed/)  
 **Wikidata Sovereign Entity:** [`Q29`](https://www.wikidata.org/wiki/Q29)  
 **Governing Open-Government Framework:** *Art. 13 TRLPI (RDL 1/1996) & Law 37/2007 on Re-use of Public Sector Information (RD 1495/2011)*  
-**Total Indexed Dossiers in Spain:** `50` across `10` issuing authorities  
-**Last Automated Sync:** `2026-12-09 09:58 UTC`
+**Total Indexed Dossiers in Spain:** `51` across `10` issuing authorities  
+**Last Automated Sync:** `2026-12-09 11:00 UTC`
 
 ---
 
 ## Issuing Authorities in Spain (10 Authorities)
 
 - **[Center for Energy, Environmental and Technological Research (CIEMAT)](https://www.indexdata.org/spain/center-for-energy-environmental-and-technological-research-ciemat/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/spain/center-for-energy-environmental-and-technological-research-ciemat/) | [RSS Feed](https://www.indexdata.org/spain/center-for-energy-environmental-and-technological-research-ciemat/feed/)
+- **[Ombudsman of Spain (Defensor del Pueblo)](https://www.indexdata.org/spain/ombudsman-of-spain-defensor-del-pueblo/)** (`9` dossiers) — [Authority Archive](https://www.indexdata.org/spain/ombudsman-of-spain-defensor-del-pueblo/) | [RSS Feed](https://www.indexdata.org/spain/ombudsman-of-spain-defensor-del-pueblo/feed/)
 - **[Government of Spain (Datos.gob.es)](https://www.indexdata.org/spain/government-of-spain-datos-gob-es/)** (`8` dossiers) — [Authority Archive](https://www.indexdata.org/spain/government-of-spain-datos-gob-es/) | [RSS Feed](https://www.indexdata.org/spain/government-of-spain-datos-gob-es/feed/)
 - **[National Institute of Aerospace Technology (Instituto Nacional de Técnica Aeroespacial - INTA)](https://www.indexdata.org/spain/national-institute-of-aerospace-technology-instituto-nacional-de-t-cnica-aeroespacial-inta/)** (`8` dossiers) — [Authority Archive](https://www.indexdata.org/spain/national-institute-of-aerospace-technology-instituto-nacional-de-t-cnica-aeroespacial-inta/) | [RSS Feed](https://www.indexdata.org/spain/national-institute-of-aerospace-technology-instituto-nacional-de-t-cnica-aeroespacial-inta/feed/)
-- **[Ombudsman of Spain (Defensor del Pueblo)](https://www.indexdata.org/spain/ombudsman-of-spain-defensor-del-pueblo/)** (`8` dossiers) — [Authority Archive](https://www.indexdata.org/spain/ombudsman-of-spain-defensor-del-pueblo/) | [RSS Feed](https://www.indexdata.org/spain/ombudsman-of-spain-defensor-del-pueblo/feed/)
 - **[Spanish National Research Council (CSIC)](https://www.indexdata.org/spain/spanish-national-research-council-csic/)** (`7` dossiers) — [Authority Archive](https://www.indexdata.org/spain/spanish-national-research-council-csic/) | [RSS Feed](https://www.indexdata.org/spain/spanish-national-research-council-csic/feed/)
 - **[National Institute for Aerospace Technology (Instituto Nacional de Técnica Aeroespacial - INTA)](https://www.indexdata.org/spain/national-institute-for-aerospace-technology-instituto-nacional-de-t-cnica-aeroespacial-inta/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/spain/national-institute-for-aerospace-technology-instituto-nacional-de-t-cnica-aeroespacial-inta/) | [RSS Feed](https://www.indexdata.org/spain/national-institute-for-aerospace-technology-instituto-nacional-de-t-cnica-aeroespacial-inta/feed/)
 - **[Spanish National Center for Cardiovascular Research (CNIC)](https://www.indexdata.org/spain/spanish-national-center-for-cardiovascular-research-cnic/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/spain/spanish-national-center-for-cardiovascular-research-cnic/) | [RSS Feed](https://www.indexdata.org/spain/spanish-national-center-for-cardiovascular-research-cnic/feed/)
@@ -25,7 +25,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–50 of 50)
+## Indexed Statutory & Regulatory Dossiers (Records 1–51 of 51)
 
 ### [Center for Energy, Environmental and Technological Research (CIEMAT)](https://www.indexdata.org/spain/center-for-energy-environmental-and-technological-research-ciemat/)
 Canonical Authority Archive: [https://www.indexdata.org/spain/center-for-energy-environmental-and-technological-research-ciemat/](https://www.indexdata.org/spain/center-for-energy-environmental-and-technological-research-ciemat/) | [RSS Feed](https://www.indexdata.org/spain/center-for-energy-environmental-and-technological-research-ciemat/feed/)
@@ -40,6 +40,19 @@ Canonical Authority Archive: [https://www.indexdata.org/spain/center-for-energy-
 - `[`ES-CIEMAT-20.500.14855-5876`]` **[Leaching and drying of herbaceous bales with different density to improve their combustion performance](https://www.indexdata.org/leaching-and-drying-of-herbaceous-bales-with-different-density-to-improve-their-combustion-performance/)** — `2026-07-22` | `9 Pages`
 - `[`ES-CIEMAT-20.500.14855-5875`]` **[Quality assessment of olive stones and nut shells for residential combustion applications](https://www.indexdata.org/quality-assessment-of-olive-stones-and-nut-shells-for-residential-combustion-applications/)** — `2026-06-25` | `12 Pages`
 - `[`ES-OA-W7219463425`]` **[Spremembe emisij ključnih onesnaževal kot posledica izvajanja ukrepov v sektorjih, ki so blizu prebivalstvu](https://www.indexdata.org/spremembe-emisij-kljucnih-onesnazeval-kot-posledica-izvajanja-ukrepov-v-sektorjih-ki-so-blizu-prebivalstvu/)** — `2025-09-22` | `12 Pages`
+
+### [Ombudsman of Spain (Defensor del Pueblo)](https://www.indexdata.org/spain/ombudsman-of-spain-defensor-del-pueblo/)
+Canonical Authority Archive: [https://www.indexdata.org/spain/ombudsman-of-spain-defensor-del-pueblo/](https://www.indexdata.org/spain/ombudsman-of-spain-defensor-del-pueblo/) | [RSS Feed](https://www.indexdata.org/spain/ombudsman-of-spain-defensor-del-pueblo/feed/)
+
+- `[`ES-DEFENSOR-5744`]` **[Informe-anual-MNP-2025-Ingles](https://www.indexdata.org/informe-anual-mnp-2025-ingles-2/)** — `2026-12-09` | `121 Pages`
+- `[`ES-DEFENSOR-5733`]` **[Informe anual MNP 2025 - Ingles](https://www.indexdata.org/informe-anual-mnp-2025-ingles/)** — `2026-05-20` | `121 Pages`
+- `[`ES-DEFENSOR-5717`]` **[INGLES_DDHH como INDH](https://www.indexdata.org/ingles_ddhh-como-indh/)** — `2026-03-27` | `23 Pages`
+- `[`ES-DEFENSOR-5706`]` **[Informe_2024_MNP_EN](https://www.indexdata.org/informe_2024_mnp_en/)** — `2025-07-08` | `117 Pages`
+- `[`ES-DEFENSOR-5418`]` **[Informe_2023_MNP_eng](https://www.indexdata.org/informe_2023_mnp_eng/)** — `2024-12-16` | `103 Pages`
+- `[`ES-DEFENSOR-5381`]` **[RESUMEN_Informe_2022_MNP_ENG](https://www.indexdata.org/resumen_informe_2022_mnp_eng/)** — `2023-07-25` | `60 Pages`
+- `[`ES-DEFENSOR-5291`]` **[Resumen MNP 2021_ingles](https://www.indexdata.org/resumen-mnp-2021_ingles/)** — `2022-09-22` | `99 Pages`
+- `[`ES-DEFENSOR-5181`]` **[Executive Summary 2021 Annual Report](https://www.indexdata.org/executive-summary-2021-annual-report/)** — `2022-05-03` | `10 Pages`
+- `[`ES-DEFENSOR-5179`]` **[Executive Summary 2020 Annual Report](https://www.indexdata.org/executive-summary-2020-annual-report/)** — `2022-05-03` | `22 Pages`
 
 ### [Government of Spain (Datos.gob.es)](https://www.indexdata.org/spain/government-of-spain-datos-gob-es/)
 Canonical Authority Archive: [https://www.indexdata.org/spain/government-of-spain-datos-gob-es/](https://www.indexdata.org/spain/government-of-spain-datos-gob-es/) | [RSS Feed](https://www.indexdata.org/spain/government-of-spain-datos-gob-es/feed/)
@@ -64,18 +77,6 @@ Canonical Authority Archive: [https://www.indexdata.org/spain/national-institute
 - `[`ES-INTA-20.500.12666-1860`]` **[Upper limits on atmospheric abundances of KELT-11b and WASP-69b from a retrieval approach](https://www.indexdata.org/upper-limits-on-atmospheric-abundances-of-kelt-11b-and-wasp-69b-from-a-retrieval-approach/)** — `2025-12-12` | `18 Pages`
 - `[`ES-INTA-20.500.12666-1636`]` **[Hot Corrosion and Mechanical Performance of Aluminide Coated Austenitic Steel](https://www.indexdata.org/hot-corrosion-and-mechanical-performance-of-aluminide-coated-austenitic-steel/)** — `2025-11-18` | `13 Pages`
 - `[`ES-INTA-20.500.12666-1796`]` **[Evaluation of the uncertainty of the spectral UV irradiance measured by double- and single-monochromator Brewer spectrophotometers](https://www.indexdata.org/evaluation-of-the-uncertainty-of-the-spectral-uv-irradiance-measured-by-double-and-single-monochromator-brewer-spectrophotometers/)** — `2025-10-30` | `22 Pages`
-
-### [Ombudsman of Spain (Defensor del Pueblo)](https://www.indexdata.org/spain/ombudsman-of-spain-defensor-del-pueblo/)
-Canonical Authority Archive: [https://www.indexdata.org/spain/ombudsman-of-spain-defensor-del-pueblo/](https://www.indexdata.org/spain/ombudsman-of-spain-defensor-del-pueblo/) | [RSS Feed](https://www.indexdata.org/spain/ombudsman-of-spain-defensor-del-pueblo/feed/)
-
-- `[`ES-DEFENSOR-5733`]` **[Informe anual MNP 2025 - Ingles](https://www.indexdata.org/informe-anual-mnp-2025-ingles/)** — `2026-05-20` | `121 Pages`
-- `[`ES-DEFENSOR-5717`]` **[INGLES_DDHH como INDH](https://www.indexdata.org/ingles_ddhh-como-indh/)** — `2026-03-27` | `23 Pages`
-- `[`ES-DEFENSOR-5706`]` **[Informe_2024_MNP_EN](https://www.indexdata.org/informe_2024_mnp_en/)** — `2025-07-08` | `117 Pages`
-- `[`ES-DEFENSOR-5418`]` **[Informe_2023_MNP_eng](https://www.indexdata.org/informe_2023_mnp_eng/)** — `2024-12-16` | `103 Pages`
-- `[`ES-DEFENSOR-5381`]` **[RESUMEN_Informe_2022_MNP_ENG](https://www.indexdata.org/resumen_informe_2022_mnp_eng/)** — `2023-07-25` | `60 Pages`
-- `[`ES-DEFENSOR-5291`]` **[Resumen MNP 2021_ingles](https://www.indexdata.org/resumen-mnp-2021_ingles/)** — `2022-09-22` | `99 Pages`
-- `[`ES-DEFENSOR-5181`]` **[Executive Summary 2021 Annual Report](https://www.indexdata.org/executive-summary-2021-annual-report/)** — `2022-05-03` | `10 Pages`
-- `[`ES-DEFENSOR-5179`]` **[Executive Summary 2020 Annual Report](https://www.indexdata.org/executive-summary-2020-annual-report/)** — `2022-05-03` | `22 Pages`
 
 ### [Spanish National Research Council (CSIC)](https://www.indexdata.org/spain/spanish-national-research-council-csic/)
 Canonical Authority Archive: [https://www.indexdata.org/spain/spanish-national-research-council-csic/](https://www.indexdata.org/spain/spanish-national-research-council-csic/) | [RSS Feed](https://www.indexdata.org/spain/spanish-national-research-council-csic/feed/)

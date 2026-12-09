@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,123` across `257` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,127` across `257` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | **[Part 7 (Current)]** | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-09 09:58 UTC`
+**Last Automated Sync:** `2026-12-09 11:00 UTC`
 
 ---
 
@@ -18,7 +18,7 @@
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,192` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`920` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`535` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`447` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`451` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`319` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
 - **[Energy Department](https://www.indexdata.org/united-states/energy-department/)** (`261` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/energy-department/) | [RSS Feed](https://www.indexdata.org/united-states/energy-department/feed/)
@@ -273,7 +273,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 9,001–10,500 of 16,123)
+## Indexed Statutory & Regulatory Dossiers (Records 9,001–10,500 of 16,127)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
@@ -621,11 +621,11 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-av
 - `[`2024-17318`]` **[Airworthiness Directives; MD Helicopters, LLC, Helicopters](https://www.indexdata.org/airworthiness-directives-md-helicopters-llc-helicopters-7/)** — `2024-08-28` | `4 Pages`
 - `[`2024-19067`]` **[Standard Instrument Approach Procedures, and Takeoff Minimums and Obstacle Departure Procedures; Miscellaneous Amendments](https://www.indexdata.org/standard-instrument-approach-procedures-and-takeoff-minimums-and-obstacle-departure-procedures-miscellaneous-amendments-105/)** — `2024-08-27` | `3 Pages`
 - `[`2024-19066`]` **[Standard Instrument Approach Procedures, and Takeoff Minimums and Obstacle Departure Procedures; Miscellaneous Amendments](https://www.indexdata.org/standard-instrument-approach-procedures-and-takeoff-minimums-and-obstacle-departure-procedures-miscellaneous-amendments-106/)** — `2024-08-27` | `3 Pages`
-- `[`2024-18511`]` **[System Safety Assessments](https://www.indexdata.org/system-safety-assessments/)** — `2024-08-27` | `30 Pages`
 
 ### [Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/environmental-protection-agency/](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
 
+- `[`2024-30654`]` **[Air Plan Approval; Air Plan Disapproval; Delaware; Removal of Excess Emissions Provisions; Final Correction](https://www.indexdata.org/air-plan-approval-air-plan-disapproval-delaware-removal-of-excess-emissions-provisions-final-correction/)** — `2024-12-23` | `3 Pages`
 - `[`2024-30404`]` **[Air Plan Approval; Delaware; 2022 Amendments to Delaware's Ambient Air Quality Standards](https://www.indexdata.org/air-plan-approval-delaware-2022-amendments-to-delawares-ambient-air-quality-standards/)** — `2024-12-23` | `3 Pages`
 - `[`2024-30401`]` **[Lead Wheel Weights; Petition for Rulemaking Under the Toxic Substances Control Act (TSCA); Decision Not To Proceed With a Rulemaking](https://www.indexdata.org/lead-wheel-weights-petition-for-rulemaking-under-the-toxic-substances-control-act-tsca-decision-not-to-proceed-with-a-rulemaking/)** — `2024-12-23` | `8 Pages`
 - `[`2024-30245`]` **[National Emission Standards for Hazardous Air Pollutants; Delegation of Authority to Oklahoma](https://www.indexdata.org/national-emission-standards-for-hazardous-air-pollutants-delegation-of-authority-to-oklahoma-4/)** — `2024-12-23` | `5 Pages`
@@ -969,7 +969,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guar
 - `[`2024-19576`]` **[Safety Zone; West Passage Narragansett Bay, Jamestown, RI](https://www.indexdata.org/safety-zone-west-passage-narragansett-bay-jamestown-ri-2/)** — `2024-08-29` | `4 Pages`
 - `[`2024-19379`]` **[Regulated Navigation Area; Port of Miami, Miami, FL](https://www.indexdata.org/regulated-navigation-area-port-of-miami-miami-fl-2/)** — `2024-08-28` | `3 Pages`
 - `[`2024-19089`]` **[Great Lakes Pilotage Rates-2025 Annual Review](https://www.indexdata.org/great-lakes-pilotage-rates-2025-annual-review-2/)** — `2024-08-28` | `2 Pages`
-- `[`2024-19045`]` **[Safety Zone; West River Entrance, Shady Side, MD](https://www.indexdata.org/safety-zone-west-river-entrance-shady-side-md/)** — `2024-08-26` | `3 Pages`
 
 ### [National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
@@ -1164,6 +1163,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/fish-and-w
 ### [Internal Revenue Service](https://www.indexdata.org/united-states/internal-revenue-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/internal-revenue-service/](https://www.indexdata.org/united-states/internal-revenue-service/) | [RSS Feed](https://www.indexdata.org/united-states/internal-revenue-service/feed/)
 
+- `[`2024-29958`]` **[Corporate Alternative Minimum Tax Applicable After 2022; Technical Correction](https://www.indexdata.org/corporate-alternative-minimum-tax-applicable-after-2022-technical-correction/)** — `2024-12-26` | `7 Pages`
 - `[`2024-29074`]` **[Rules for Supervisory Approval of Penalties](https://www.indexdata.org/rules-for-supervisory-approval-of-penalties/)** — `2024-12-23` | `7 Pages`
 - `[`2024-29651`]` **[Definition of the Term “Coverage Month” for Computing the Premium Tax Credit](https://www.indexdata.org/definition-of-the-term-coverage-month-for-computing-the-premium-tax-credit/)** — `2024-12-18` | `6 Pages`
 - `[`2024-28190`]` **[Definition of Energy Property and Rules Applicable to the Energy Credit](https://www.indexdata.org/definition-of-energy-property-and-rules-applicable-to-the-energy-credit/)** — `2024-12-12` | `63 Pages`
@@ -1236,7 +1236,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/food-and-d
 - `[`2024-19720`]` **[Medical Devices; Neurological Devices; Classification of the Digital Therapy Device for Attention Deficit Hyperactivity Disorder](https://www.indexdata.org/medical-devices-neurological-devices-classification-of-the-digital-therapy-device-for-attention-deficit-hyperactivity-disorder/)** — `2024-09-03` | `2 Pages`
 - `[`2024-19481`]` **[Prohibition of Sale of Tobacco Products to Persons Younger Than 21 Years of Age](https://www.indexdata.org/prohibition-of-sale-of-tobacco-products-to-persons-younger-than-21-years-of-age/)** — `2024-08-30` | `4 Pages`
 - `[`2024-19414`]` **[Medical Devices and Device-Led Combination Products; Voluntary Malfunction Summary Reporting for Manufacturers](https://www.indexdata.org/medical-devices-and-device-led-combination-products-voluntary-malfunction-summary-reporting-for-manufacturers/)** — `2024-08-29` | `5 Pages`
-- `[`2024-19059`]` **[Mammography Quality Standards Act and Regulation Amendments: Small Entity Compliance Guide; Guidance for Industry and Food and Drug Administration Staff; Availability](https://www.indexdata.org/mammography-quality-standards-act-and-regulation-amendments-small-entity-compliance-guide-guidance-for-industry-and-food-and-drug-administration-staff-availability/)** — `2024-08-26` | `2 Pages`
 
 ### [Industry and Security Bureau](https://www.indexdata.org/united-states/industry-and-security-bureau/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/industry-and-security-bureau/](https://www.indexdata.org/united-states/industry-and-security-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/industry-and-security-bureau/feed/)
@@ -1271,6 +1270,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/industry-a
 ### [Office of the Secretary](https://www.indexdata.org/united-states/office-of-the-secretary/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/office-of-the-secretary/](https://www.indexdata.org/united-states/office-of-the-secretary/) | [RSS Feed](https://www.indexdata.org/united-states/office-of-the-secretary/feed/)
 
+- `[`2024-29371`]` **[Regulations Governing Practice Before the Internal Revenue Service](https://www.indexdata.org/regulations-governing-practice-before-the-internal-revenue-service/)** — `2024-12-26` | `20 Pages`
 - `[`2024-29639`]` **[Privacy Act of 1974; Implementation](https://www.indexdata.org/privacy-act-of-1974-implementation-13/)** — `2024-12-23` | `4 Pages`
 - `[`2024-29916`]` **[Privacy Act of 1974; Implementation](https://www.indexdata.org/privacy-act-of-1974-implementation-14/)** — `2024-12-20` | `3 Pages`
 - `[`2024-29993`]` **[Implementation of HAVANA Act of 2021](https://www.indexdata.org/implementation-of-havana-act-of-2021/)** — `2024-12-18` | `3 Pages`
@@ -1480,6 +1480,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/health-and
 ### [Consumer Financial Protection Bureau](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/consumer-financial-protection-bureau/](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/feed/)
 
+- `[`2024-30653`]` **[Truth in Lending Act (Regulation Z) Adjustment to Asset-Size Exemption Threshold](https://www.indexdata.org/truth-in-lending-act-regulation-z-adjustment-to-asset-size-exemption-threshold-2/)** — `2024-12-23` | `5 Pages`
 - `[`2024-29292`]` **[Fair Credit Reporting Act (Regulation V); Identity Theft and Coerced Debt](https://www.indexdata.org/fair-credit-reporting-act-regulation-v-identity-theft-and-coerced-debt/)** — `2024-12-13` | `2 Pages`
 - `[`2024-28690`]` **[Protecting Americans From Harmful Data Broker Practices (Regulation V)](https://www.indexdata.org/protecting-americans-from-harmful-data-broker-practices-regulation-v/)** — `2024-12-13` | `61 Pages`
 - `[`2024-27836`]` **[Defining Larger Participants of a Market for General-Use Digital Consumer Payment Applications](https://www.indexdata.org/defining-larger-participants-of-a-market-for-general-use-digital-consumer-payment-applications/)** — `2024-12-10` | `73 Pages`
@@ -1677,7 +1678,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/education-
 - `[`2024-22195`]` **[Education Department General Administrative Regulations and Related Regulatory Provisions; Correction](https://www.indexdata.org/education-department-general-administrative-regulations-and-related-regulatory-provisions-correction/)** — `2024-09-27` | `2 Pages`
 - `[`2024-21277`]` **[Final Waiver and Extension of the Project Period for the Postsecondary Programs for Students With Intellectual Disabilities-National Technical Assistance and Dissemination Center (PPSID-NTAD) Program](https://www.indexdata.org/final-waiver-and-extension-of-the-project-period-for-the-postsecondary-programs-for-students-with-intellectual-disabilities-national-technical-assistance-and-dissemination-center-ppsid-ntad-program/)** — `2024-09-19` | `2 Pages`
 - `[`2024-17239`]` **[Education Department General Administrative Regulations and Related Regulatory Provisions](https://www.indexdata.org/education-department-general-administrative-regulations-and-related-regulatory-provisions/)** — `2024-08-29` | `47 Pages`
-- `[`2024-18856`]` **[National Resource Centers Program and Foreign Language and Area Studies Fellowships Program](https://www.indexdata.org/national-resource-centers-program-and-foreign-language-and-area-studies-fellowships-program/)** — `2024-08-27` | `31 Pages`
 
 ### [Federal Railroad Administration](https://www.indexdata.org/united-states/federal-railroad-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-railroad-administration/](https://www.indexdata.org/united-states/federal-railroad-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-railroad-administration/feed/)

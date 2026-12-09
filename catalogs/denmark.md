@@ -5,8 +5,8 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/denmark/feed/](https://www.indexdata.org/denmark/feed/)  
 **Wikidata Sovereign Entity:** [`Q35`](https://www.wikidata.org/wiki/Q35)  
 **Governing Open-Government Framework:** *Ophavsretsloven § 9 (LBK nr 1144 af 23/10/2014) / PSI-loven (CC BY 4.0)*  
-**Total Indexed Dossiers in Denmark:** `55` across `9` issuing authorities  
-**Last Automated Sync:** `2026-12-09 09:58 UTC`
+**Total Indexed Dossiers in Denmark:** `56` across `9` issuing authorities  
+**Last Automated Sync:** `2026-12-09 11:00 UTC`
 
 ---
 
@@ -14,7 +14,7 @@
 
 - **[Geological Survey of Denmark and Greenland (GEUS)](https://www.indexdata.org/denmark/geological-survey-of-denmark-and-greenland-geus/)** (`21` dossiers) — [Authority Archive](https://www.indexdata.org/denmark/geological-survey-of-denmark-and-greenland-geus/) | [RSS Feed](https://www.indexdata.org/denmark/geological-survey-of-denmark-and-greenland-geus/feed/)
 - **[Rigsrevisionen (National Audit Office of Denmark)](https://www.indexdata.org/denmark/rigsrevisionen-national-audit-office-of-denmark/)** (`13` dossiers) — [Authority Archive](https://www.indexdata.org/denmark/rigsrevisionen-national-audit-office-of-denmark/) | [RSS Feed](https://www.indexdata.org/denmark/rigsrevisionen-national-audit-office-of-denmark/feed/)
-- **[Ministry of Climate, Energy and Utilities (Klima-, Energi- og Forsyningsministeriet)](https://www.indexdata.org/denmark/ministry-of-climate-energy-and-utilities-klima-energi-og-forsyningsministeriet/)** (`6` dossiers) — [Authority Archive](https://www.indexdata.org/denmark/ministry-of-climate-energy-and-utilities-klima-energi-og-forsyningsministeriet/) | [RSS Feed](https://www.indexdata.org/denmark/ministry-of-climate-energy-and-utilities-klima-energi-og-forsyningsministeriet/feed/)
+- **[Ministry of Climate, Energy and Utilities (Klima-, Energi- og Forsyningsministeriet)](https://www.indexdata.org/denmark/ministry-of-climate-energy-and-utilities-klima-energi-og-forsyningsministeriet/)** (`7` dossiers) — [Authority Archive](https://www.indexdata.org/denmark/ministry-of-climate-energy-and-utilities-klima-energi-og-forsyningsministeriet/) | [RSS Feed](https://www.indexdata.org/denmark/ministry-of-climate-energy-and-utilities-klima-energi-og-forsyningsministeriet/feed/)
 - **[Ministry of Justice (Justitsministeriet)](https://www.indexdata.org/denmark/ministry-of-justice-justitsministeriet/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/denmark/ministry-of-justice-justitsministeriet/) | [RSS Feed](https://www.indexdata.org/denmark/ministry-of-justice-justitsministeriet/feed/)
 - **[Danish Institute for International Studies (DIIS)](https://www.indexdata.org/denmark/danish-institute-for-international-studies-diis/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/denmark/danish-institute-for-international-studies-diis/) | [RSS Feed](https://www.indexdata.org/denmark/danish-institute-for-international-studies-diis/feed/)
 - **[Open Data DK](https://www.indexdata.org/denmark/open-data-dk/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/denmark/open-data-dk/) | [RSS Feed](https://www.indexdata.org/denmark/open-data-dk/feed/)
@@ -24,7 +24,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–55 of 55)
+## Indexed Statutory & Regulatory Dossiers (Records 1–56 of 56)
 
 ### [Geological Survey of Denmark and Greenland (GEUS)](https://www.indexdata.org/denmark/geological-survey-of-denmark-and-greenland-geus/)
 Canonical Authority Archive: [https://www.indexdata.org/denmark/geological-survey-of-denmark-and-greenland-geus/](https://www.indexdata.org/denmark/geological-survey-of-denmark-and-greenland-geus/) | [RSS Feed](https://www.indexdata.org/denmark/geological-survey-of-denmark-and-greenland-geus/feed/)
@@ -72,6 +72,7 @@ Canonical Authority Archive: [https://www.indexdata.org/denmark/rigsrevisionen-n
 Canonical Authority Archive: [https://www.indexdata.org/denmark/ministry-of-climate-energy-and-utilities-klima-energi-og-forsyningsministeriet/](https://www.indexdata.org/denmark/ministry-of-climate-energy-and-utilities-klima-energi-og-forsyningsministeriet/) | [RSS Feed](https://www.indexdata.org/denmark/ministry-of-climate-energy-and-utilities-klima-energi-og-forsyningsministeriet/feed/)
 
 - `[`DK-KEFM-ny-aftale-om-havvindsudbud-i`]` **[Ny aftale om havvindsudbud i Nordsøen &#124; Klima-, Energi- og Forsyningsministeriet](https://www.indexdata.org/ny-aftale-om-havvindsudbud-i-nordsoen-klima-energi-og-forsyningsministeriet/)** — `2026-12-01` | `2 Pages`
+- `[`DK-KEFM-aftale-sikrer-hurtigere-elne`]` **[Aftale sikrer hurtigere elnet og bedre vilkår for naboer &#124; Klima-, Energi- og Forsyningsministeriet](https://www.indexdata.org/aftale-sikrer-hurtigere-elnet-og-bedre-vilkar-for-naboer-klima-energi-og-forsyningsministeriet/)** — `2026-12-01` | `10 Pages`
 - `[`DK-KEFM-ny-analyse-skal-belyse-om-en`]` **[Ny analyse skal belyse, om Energinet har de rette rammer til fremtidens opgaver &#124; Klima-, Energi- og Forsyningsministeriet](https://www.indexdata.org/ny-analyse-skal-belyse-om-energinet-har-de-rette-rammer-til-fremtidens-opgaver-klima-energi-og-forsyningsministeriet/)** — `2026-11-01` | `4 Pages`
 - `[`DK-KEFM-ny-aftale-skal-goere-danmark`]` **[Ny aftale skal gøre Danmark grønnere i stuerne og på vejene &#124; Klima-, Energi- og Forsyningsministeriet](https://www.indexdata.org/ny-aftale-skal-gore-danmark-gronnere-i-stuerne-og-pa-vejene-klima-energi-og-forsyningsministeriet/)** — `2026-11-01` | `7 Pages`
 - `[`DK-KEFM-det-faste-screeningsforloeb`]` **[Det faste screeningsforløb &#124; Klima-, Energi- og Forsyningsministeriet](https://www.indexdata.org/det-faste-screeningsforlob-klima-energi-og-forsyningsministeriet/)** — `2026-11-01` | `4 Pages`
