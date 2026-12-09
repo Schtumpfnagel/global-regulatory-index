@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,101` across `257` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,102` across `257` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-09 01:59 UTC`
+**Last Automated Sync:** `2026-12-09 03:03 UTC`
 
 ---
 
@@ -60,7 +60,7 @@
 - **[Health and Human Services Department](https://www.indexdata.org/united-states/health-and-human-services-department/)** (`63` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/health-and-human-services-department/) | [RSS Feed](https://www.indexdata.org/united-states/health-and-human-services-department/feed/)
 - **[Centers for Disease Control and Prevention (CDC)](https://www.indexdata.org/united-states/centers-for-disease-control-and-prevention-cdc/)** (`62` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/centers-for-disease-control-and-prevention-cdc/) | [RSS Feed](https://www.indexdata.org/united-states/centers-for-disease-control-and-prevention-cdc/feed/)
 - **[General Services Administration](https://www.indexdata.org/united-states/general-services-administration/)** (`62` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/general-services-administration/) | [RSS Feed](https://www.indexdata.org/united-states/general-services-administration/feed/)
-- **[State of Hawaii — Department of Land and Natural Resources](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/)** (`59` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/) | [RSS Feed](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/feed/)
+- **[State of Hawaii — Department of Land and Natural Resources](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/)** (`60` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/) | [RSS Feed](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/feed/)
 - **[Children and Families Administration](https://www.indexdata.org/united-states/children-and-families-administration/)** (`58` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/children-and-families-administration/) | [RSS Feed](https://www.indexdata.org/united-states/children-and-families-administration/feed/)
 - **[Comptroller of the Currency](https://www.indexdata.org/united-states/comptroller-of-the-currency/)** (`57` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/comptroller-of-the-currency/) | [RSS Feed](https://www.indexdata.org/united-states/comptroller-of-the-currency/feed/)
 - **[Congressional Research Service (CRS)](https://www.indexdata.org/united-states/congressional-research-service-crs/)** (`56` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/congressional-research-service-crs/) | [RSS Feed](https://www.indexdata.org/united-states/congressional-research-service-crs/feed/)
@@ -273,7 +273,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,101)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,102)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -944,6 +944,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/centers-fo
 ### [State of Hawaii — Department of Land and Natural Resources](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/) | [RSS Feed](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/feed/)
 
+- `[`US-HI-DLNR-40998`]` **[H-1T-12-08-26](https://www.indexdata.org/h-1t-12-08-26/)** — `2026-12-01` | `25 Pages`
 - `[`US-HI-DLNR-40989`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — D-7a](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-d-7a/)** — `2026-12-01` | `8 Pages`
 - `[`US-HI-DLNR-40988`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — D-11a](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-d-11a/)** — `2026-12-01` | `10 Pages`
 - `[`US-HI-DLNR-40987`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — D-3a](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-d-3a/)** — `2026-12-01` | `6 Pages`
@@ -1289,35 +1290,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/executive-
 - `[`US-FR-2026-22789`]` **[The American Declaration of Freedom in Space](https://www.indexdata.org/the-american-declaration-of-freedom-in-space/)** — `2026-11-06` | `2 Pages`
 - `[`US-FR-2026-22787`]` **[Anti-Communism Week, 2026](https://www.indexdata.org/anti-communism-week-2026/)** — `2026-11-06` | `2 Pages`
 
-### [Federal Highway Administration (FHWA)](https://www.indexdata.org/united-states/federal-highway-administration-fhwa/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-highway-administration-fhwa/](https://www.indexdata.org/united-states/federal-highway-administration-fhwa/) | [RSS Feed](https://www.indexdata.org/united-states/federal-highway-administration-fhwa/feed/)
-
-- `[`US-DOT-ROSAP-89283`]` **[Evaluation of Critical Shear Strength of Soils in Nebraska Based on Revised CPT](https://www.indexdata.org/evaluation-of-critical-shear-strength-of-soils-in-nebraska-based-on-revised-cpt/)** — `2026-12-07` | `126 Pages`
-- `[`US-DOT-ROSAP-94581`]` **[Phase 3 Operational Capability Showcase Summary - Georgia Department of Transportation Safe Trips in a Connected Transportation Network](https://www.indexdata.org/phase-3-operational-capability-showcase-summary-georgia-department-of-transportation-safe-trips-in-a-connected-transportation-network/)** — `2026-11-24` | `37 Pages`
-- `[`US-DOT-ROSAP-41317`]` **[Hydraulic Design of Highway Culverts](https://www.indexdata.org/hydraulic-design-of-highway-culverts/)** — `2026-11-19` | `323 Pages`
-- `[`US-DOT-ROSAP-94465`]` **[Operational Readiness Plan (ORP) - GDOT ITS4US Deployment Project](https://www.indexdata.org/operational-readiness-plan-orp-gdot-its4us-deployment-project/)** — `2026-11-18` | `68 Pages`
-- `[`US-DOT-ROSAP-94464`]` **[Phase 1 System Requirements Specification (SyRS) - GDOT ITS4US Deployment Project](https://www.indexdata.org/phase-1-system-requirements-specification-syrs-gdot-its4us-deployment-project/)** — `2026-11-18` | `153 Pages`
-- `[`US-DOT-ROSAP-94463`]` **[Phase 2 Comprehensive Installation Plan (CIP) - Safe Trips in a Connected Transportation Network ITS4US Deployment Project](https://www.indexdata.org/phase-2-comprehensive-installation-plan-cip-safe-trips-in-a-connected-transportation-network-its4us-deployment-project/)** — `2026-11-18` | `67 Pages`
-- `[`US-DOT-ROSAP-94462`]` **[Phase 2 System Architecture Document - Safe Trips in a Connected Transportation Network ITS4US Deployment Project](https://www.indexdata.org/phase-2-system-architecture-document-safe-trips-in-a-connected-transportation-network-its4us-deployment-project/)** — `2026-11-18` | `121 Pages`
-- `[`US-DOT-ROSAP-94461`]` **[Phase 2 Performance Measurement and Evaluation Support Plan (PMESP) - GDOT ITS4US Deployment Project](https://www.indexdata.org/phase-2-performance-measurement-and-evaluation-support-plan-pmesp-gdot-its4us-deployment-project/)** — `2026-11-18` | `143 Pages`
-- `[`US-DOT-ROSAP-94460`]` **[Phase 2 Integrated Complete Trip Deployment Plan - GDOT ITS4US Deployment Project](https://www.indexdata.org/phase-2-integrated-complete-trip-deployment-plan-gdot-its4us-deployment-project/)** — `2026-11-18` | `96 Pages`
-- `[`US-DOT-ROSAP-94458`]` **[Develop Guidelines for Evaluation of Embankment Conditions in Bridge Approach Slabs and Pavement Structures &#91;Project Summary Report&#93;](https://www.indexdata.org/develop-guidelines-for-evaluation-of-embankment-conditions-in-bridge-approach-slabs-and-pavement-structures-project-summary-report/)** — `2026-11-16` | `2 Pages`
-- `[`US-DOT-ROSAP-94457`]` **[Develop Guidelines for Evaluation of Embankment Conditions in Bridge Approach Slabs and Pavement Structures](https://www.indexdata.org/develop-guidelines-for-evaluation-of-embankment-conditions-in-bridge-approach-slabs-and-pavement-structures/)** — `2026-11-16` | `532 Pages`
-- `[`US-DOT-ROSAP-4285`]` **[Vehicle proximity alert system for highway-railroad grade crossings-prototype research](https://www.indexdata.org/vehicle-proximity-alert-system-for-highway-railroad-grade-crossings-prototype-research/)** — `2026-11-16` | `129 Pages`
-- `[`US-DOT-ROSAP-36929`]` **[Evaluation of MOBILE Vehicle Emission Model](https://www.indexdata.org/evaluation-of-mobile-vehicle-emission-model/)** — `2026-11-16` | `228 Pages`
-- `[`US-DOT-ROSAP-89271`]` **[SENTRY-X: Enclave-Assisted Anonymous Yet Auditable Broadcast for Real-Time V2X Systems](https://www.indexdata.org/sentry-x-enclave-assisted-anonymous-yet-auditable-broadcast-for-real-time-v2x-systems/)** — `2026-11-09` | `36 Pages`
-- `[`US-DOT-ROSAP-94269`]` **[Transportation Management Area (TMA) Certification Review Highlights and Trends 2020- 2023](https://www.indexdata.org/transportation-management-area-tma-certification-review-highlights-and-trends-2020-2023/)** — `2026-11-04` | `22 Pages`
-- `[`US-DOT-ROSAP-94256`]` **[Ensuring PNT Resilience](https://www.indexdata.org/ensuring-pnt-resilience/)** — `2026-11-03` | `48 Pages`
-- `[`US-DOT-ROSAP-94254`]` **[Data-Driven Modeling and Anomaly Detection of Attacked HATS](https://www.indexdata.org/data-driven-modeling-and-anomaly-detection-of-attacked-hats/)** — `2026-11-03` | `117 Pages`
-- `[`US-DOT-ROSAP-94253`]` **[Traveler Information for Rural Maryland](https://www.indexdata.org/traveler-information-for-rural-maryland/)** — `2026-11-03` | `67 Pages`
-- `[`US-DOT-ROSAP-94251`]` **[Improving Internal Communications With SHA Employees](https://www.indexdata.org/improving-internal-communications-with-sha-employees/)** — `2026-11-03` | `133 Pages`
-- `[`US-DOT-ROSAP-94222`]` **[Effect of Carbon-Negative Carbon Black on Concrete Properties &#91;Research Project Brief&#93;](https://www.indexdata.org/effect-of-carbon-negative-carbon-black-on-concrete-properties-research-project-brief/)** — `2026-11-03` | `2 Pages`
-- `[`US-DOT-ROSAP-94221`]` **[Effect of Carbon-Negative Carbon Black on Concrete Properties](https://www.indexdata.org/effect-of-carbon-negative-carbon-black-on-concrete-properties/)** — `2026-11-03` | `33 Pages`
-- `[`US-DOT-ROSAP-94173`]` **[Central Building Information Modeling (BIM) Transportation Library - Proof of Concept and Deployment Plan](https://www.indexdata.org/central-building-information-modeling-bim-transportation-library-proof-of-concept-and-deployment-plan/)** — `2026-10-29` | `60 Pages`
-- `[`US-DOT-ROSAP-86424`]` **[Towards a Centralized BIM Transportation Library](https://www.indexdata.org/towards-a-centralized-bim-transportation-library/)** — `2026-10-29` | `113 Pages`
-- `[`US-DOT-ROSAP-60818`]` **[Roadway Lighting's Effect on Pedestrian Safety at Intersection and Midblock Crosswalks](https://www.indexdata.org/roadway-lightings-effect-on-pedestrian-safety-at-intersection-and-midblock-crosswalks/)** — `2026-10-28` | `61 Pages`
-- `[`US-DOT-ROSAP-94164`]` **[Work Zone Safety: Everybody's Responsibility: 2018 National Work Zone Awareness Week](https://www.indexdata.org/work-zone-safety-everybodys-responsibility-2018-national-work-zone-awareness-week/)** — `2026-10-26` | `2 Pages`
-
 ### [U.S. Geological Survey (USGS)](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-geological-survey-usgs/](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/feed/)
 
@@ -1346,6 +1318,34 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-geolog
 - `[`US-DOI-USGS-fs20263034`]` **[The National Wildlife Disease Database](https://www.indexdata.org/the-national-wildlife-disease-database/)** — `2026-10-30` | `2 Pages`
 - `[`US-DOI-USGS-dr1232`]` **[Distribution, abundance, and habitat characteristics of Coastal Cactus Wrens ( Campylorhynchus brunneicapillus ) in San Diego County, California—2025 data summary](https://www.indexdata.org/distribution-abundance-and-habitat-characteristics-of-coastal-cactus-wrens-campylorhynchus-brunneicapillus-in-san-diego-county-california-2025-data-summary/)** — `2026-10-30` | `28 Pages`
 - `[`US-DOI-USGS-sir20265073`]` **[Slip tendency and dilation tendency of Quaternary faults in the Great Basin region, Arizona, California, Idaho, Nevada, Oregon, Utah, and Wyoming](https://www.indexdata.org/slip-tendency-and-dilation-tendency-of-quaternary-faults-in-the-great-basin-region-arizona-california-idaho-nevada-oregon-utah-and-wyoming/)** — `2026-10-29` | `22 Pages`
+
+### [Federal Highway Administration (FHWA)](https://www.indexdata.org/united-states/federal-highway-administration-fhwa/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-highway-administration-fhwa/](https://www.indexdata.org/united-states/federal-highway-administration-fhwa/) | [RSS Feed](https://www.indexdata.org/united-states/federal-highway-administration-fhwa/feed/)
+
+- `[`US-DOT-ROSAP-89283`]` **[Evaluation of Critical Shear Strength of Soils in Nebraska Based on Revised CPT](https://www.indexdata.org/evaluation-of-critical-shear-strength-of-soils-in-nebraska-based-on-revised-cpt/)** — `2026-12-07` | `126 Pages`
+- `[`US-DOT-ROSAP-94581`]` **[Phase 3 Operational Capability Showcase Summary - Georgia Department of Transportation Safe Trips in a Connected Transportation Network](https://www.indexdata.org/phase-3-operational-capability-showcase-summary-georgia-department-of-transportation-safe-trips-in-a-connected-transportation-network/)** — `2026-11-24` | `37 Pages`
+- `[`US-DOT-ROSAP-41317`]` **[Hydraulic Design of Highway Culverts](https://www.indexdata.org/hydraulic-design-of-highway-culverts/)** — `2026-11-19` | `323 Pages`
+- `[`US-DOT-ROSAP-94465`]` **[Operational Readiness Plan (ORP) - GDOT ITS4US Deployment Project](https://www.indexdata.org/operational-readiness-plan-orp-gdot-its4us-deployment-project/)** — `2026-11-18` | `68 Pages`
+- `[`US-DOT-ROSAP-94464`]` **[Phase 1 System Requirements Specification (SyRS) - GDOT ITS4US Deployment Project](https://www.indexdata.org/phase-1-system-requirements-specification-syrs-gdot-its4us-deployment-project/)** — `2026-11-18` | `153 Pages`
+- `[`US-DOT-ROSAP-94463`]` **[Phase 2 Comprehensive Installation Plan (CIP) - Safe Trips in a Connected Transportation Network ITS4US Deployment Project](https://www.indexdata.org/phase-2-comprehensive-installation-plan-cip-safe-trips-in-a-connected-transportation-network-its4us-deployment-project/)** — `2026-11-18` | `67 Pages`
+- `[`US-DOT-ROSAP-94462`]` **[Phase 2 System Architecture Document - Safe Trips in a Connected Transportation Network ITS4US Deployment Project](https://www.indexdata.org/phase-2-system-architecture-document-safe-trips-in-a-connected-transportation-network-its4us-deployment-project/)** — `2026-11-18` | `121 Pages`
+- `[`US-DOT-ROSAP-94461`]` **[Phase 2 Performance Measurement and Evaluation Support Plan (PMESP) - GDOT ITS4US Deployment Project](https://www.indexdata.org/phase-2-performance-measurement-and-evaluation-support-plan-pmesp-gdot-its4us-deployment-project/)** — `2026-11-18` | `143 Pages`
+- `[`US-DOT-ROSAP-94460`]` **[Phase 2 Integrated Complete Trip Deployment Plan - GDOT ITS4US Deployment Project](https://www.indexdata.org/phase-2-integrated-complete-trip-deployment-plan-gdot-its4us-deployment-project/)** — `2026-11-18` | `96 Pages`
+- `[`US-DOT-ROSAP-94458`]` **[Develop Guidelines for Evaluation of Embankment Conditions in Bridge Approach Slabs and Pavement Structures &#91;Project Summary Report&#93;](https://www.indexdata.org/develop-guidelines-for-evaluation-of-embankment-conditions-in-bridge-approach-slabs-and-pavement-structures-project-summary-report/)** — `2026-11-16` | `2 Pages`
+- `[`US-DOT-ROSAP-94457`]` **[Develop Guidelines for Evaluation of Embankment Conditions in Bridge Approach Slabs and Pavement Structures](https://www.indexdata.org/develop-guidelines-for-evaluation-of-embankment-conditions-in-bridge-approach-slabs-and-pavement-structures/)** — `2026-11-16` | `532 Pages`
+- `[`US-DOT-ROSAP-4285`]` **[Vehicle proximity alert system for highway-railroad grade crossings-prototype research](https://www.indexdata.org/vehicle-proximity-alert-system-for-highway-railroad-grade-crossings-prototype-research/)** — `2026-11-16` | `129 Pages`
+- `[`US-DOT-ROSAP-36929`]` **[Evaluation of MOBILE Vehicle Emission Model](https://www.indexdata.org/evaluation-of-mobile-vehicle-emission-model/)** — `2026-11-16` | `228 Pages`
+- `[`US-DOT-ROSAP-89271`]` **[SENTRY-X: Enclave-Assisted Anonymous Yet Auditable Broadcast for Real-Time V2X Systems](https://www.indexdata.org/sentry-x-enclave-assisted-anonymous-yet-auditable-broadcast-for-real-time-v2x-systems/)** — `2026-11-09` | `36 Pages`
+- `[`US-DOT-ROSAP-94269`]` **[Transportation Management Area (TMA) Certification Review Highlights and Trends 2020- 2023](https://www.indexdata.org/transportation-management-area-tma-certification-review-highlights-and-trends-2020-2023/)** — `2026-11-04` | `22 Pages`
+- `[`US-DOT-ROSAP-94256`]` **[Ensuring PNT Resilience](https://www.indexdata.org/ensuring-pnt-resilience/)** — `2026-11-03` | `48 Pages`
+- `[`US-DOT-ROSAP-94254`]` **[Data-Driven Modeling and Anomaly Detection of Attacked HATS](https://www.indexdata.org/data-driven-modeling-and-anomaly-detection-of-attacked-hats/)** — `2026-11-03` | `117 Pages`
+- `[`US-DOT-ROSAP-94253`]` **[Traveler Information for Rural Maryland](https://www.indexdata.org/traveler-information-for-rural-maryland/)** — `2026-11-03` | `67 Pages`
+- `[`US-DOT-ROSAP-94251`]` **[Improving Internal Communications With SHA Employees](https://www.indexdata.org/improving-internal-communications-with-sha-employees/)** — `2026-11-03` | `133 Pages`
+- `[`US-DOT-ROSAP-94222`]` **[Effect of Carbon-Negative Carbon Black on Concrete Properties &#91;Research Project Brief&#93;](https://www.indexdata.org/effect-of-carbon-negative-carbon-black-on-concrete-properties-research-project-brief/)** — `2026-11-03` | `2 Pages`
+- `[`US-DOT-ROSAP-94221`]` **[Effect of Carbon-Negative Carbon Black on Concrete Properties](https://www.indexdata.org/effect-of-carbon-negative-carbon-black-on-concrete-properties/)** — `2026-11-03` | `33 Pages`
+- `[`US-DOT-ROSAP-94173`]` **[Central Building Information Modeling (BIM) Transportation Library - Proof of Concept and Deployment Plan](https://www.indexdata.org/central-building-information-modeling-bim-transportation-library-proof-of-concept-and-deployment-plan/)** — `2026-10-29` | `60 Pages`
+- `[`US-DOT-ROSAP-86424`]` **[Towards a Centralized BIM Transportation Library](https://www.indexdata.org/towards-a-centralized-bim-transportation-library/)** — `2026-10-29` | `113 Pages`
+- `[`US-DOT-ROSAP-60818`]` **[Roadway Lighting's Effect on Pedestrian Safety at Intersection and Midblock Crosswalks](https://www.indexdata.org/roadway-lightings-effect-on-pedestrian-safety-at-intersection-and-midblock-crosswalks/)** — `2026-10-28` | `61 Pages`
 
 ### [Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/environmental-protection-agency/](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
