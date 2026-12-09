@@ -4,9 +4,9 @@
 **Canonical Jurisdiction Archive Hub:** [https://www.indexdata.org/international/](https://www.indexdata.org/international/)  
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/international/feed/](https://www.indexdata.org/international/feed/)  
 **Governing Open-Government Framework:** *WB OA Policy / CC BY 3.0 IGO & CC BY 4.0*  
-**Total Indexed Dossiers in International:** `1,588` across `29` issuing authorities  
+**Total Indexed Dossiers in International:** `1,590` across `29` issuing authorities  
 **Catalog Volumes:** [Part 1](international.md) | **[Part 2 (Current)]**  
-**Last Automated Sync:** `2026-12-09 00:53 UTC`
+**Last Automated Sync:** `2026-12-09 01:59 UTC`
 
 ---
 
@@ -16,7 +16,7 @@
 - **[World Bank](https://www.indexdata.org/international/world-bank/)** (`265` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/) | [Wikidata `Q7164`](https://www.wikidata.org/wiki/Q7164)
 - **[Food and Agriculture Organization (FAO)](https://www.indexdata.org/international/food-and-agriculture-organization-fao/)** (`260` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao/feed/) | [Wikidata `Q82151`](https://www.wikidata.org/wiki/Q82151)
 - **[European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)** (`149` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/) | [Wikidata `Q899683`](https://www.wikidata.org/wiki/Q899683)
-- **[European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/)** (`126` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/feed/) | [Wikidata `Q806640`](https://www.wikidata.org/wiki/Q806640)
+- **[European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/)** (`128` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/feed/) | [Wikidata `Q806640`](https://www.wikidata.org/wiki/Q806640)
 - **[Organisation for Economic Co-operation and Development (OECD)](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/)** (`113` dossiers) — [Authority Archive](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/) | [RSS Feed](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/feed/) | [Wikidata `Q41550`](https://www.wikidata.org/wiki/Q41550)
 - **[European Court of Auditors (ECA)](https://www.indexdata.org/international/european-court-of-auditors-eca/)** (`86` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-court-of-auditors-eca/) | [RSS Feed](https://www.indexdata.org/international/european-court-of-auditors-eca/feed/) | [Wikidata `Q8919`](https://www.wikidata.org/wiki/Q8919)
 - **[European Insurance and Occupational Pensions Authority (EIOPA)](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/)** (`86` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/) | [RSS Feed](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/feed/) | [Wikidata `Q1377613`](https://www.wikidata.org/wiki/Q1377613)
@@ -44,11 +44,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–1,588 of 1,588)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–1,590 of 1,590)
 
 ### [European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-food-safety-authority-efsa/](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/)
 
+- `[`EFSA-CELLAR-0EAB6C74-A1D3-11ED-B508-01AA75ED71A1`]` **[Call for expressions of interest for membership of the Scientific Panels and the Scientific Committee of the European Food Safety Authority 2023 – Parma, Italy (EFSA/E/2023/01)](https://www.indexdata.org/call-for-expressions-of-interest-for-membership-of-the-scientific-panels-and-the-scientific-committee-of-the-european-food-safety-authority-2023-parma-italy-efsa-e-2023-01/)** — `2023-02-01` | `8 Pages`
 - `[`EFSA-CELLAR-D2EA234A-A10D-11ED-B508-01AA75ED71A1`]` **[Statement of revenue and expenditure for the 2023 financial year – European Food Safety Authority (EFSA) 2023/C 38/08](https://www.indexdata.org/statement-of-revenue-and-expenditure-for-the-2023-financial-year-european-food-safety-authority-efsa-2023-c-38-08/)** — `2023-01-31` | `6 Pages`
 - `[`EFSA-KJ-7322634`]` **[EFSA Climate Suitability Analysis of Xanthomonas citri pv. viticola](https://www.indexdata.org/efsa-climate-suitability-analysis-of-xanthomonas-citri-pv-viticola/)** — `2022-12-02` | `13 Pages`
 - `[`EFSA-KJ-7313310`]` **[Modified Mycotoxins, a Still Unresolved Issue](https://www.indexdata.org/modified-mycotoxins-a-still-unresolved-issue/)** — `2022-11-09` | `17 Pages`
@@ -87,6 +88,7 @@ Canonical Authority Archive: [https://www.indexdata.org/international/european-f
 ### [European Insurance and Occupational Pensions Authority (EIOPA)](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/) | [RSS Feed](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/feed/)
 
+- `[`EIOPA-CELLAR-6179034A-A111-11ED-B508-01AA75ED71A1`]` **[Statement of revenue and expenditure of the European Insurance and Occupational Pensions Authority for the financial year 2022 – amending budget No 2 2023/C 38/31](https://www.indexdata.org/statement-of-revenue-and-expenditure-of-the-european-insurance-and-occupational-pensions-authority-for-the-financial-year-2022-amending-budget-no-2-2023-c-38-31/)** — `2023-01-31` | `6 Pages`
 - `[`EIOPA-CELLAR-1D7FA790-A10F-11ED-B508-01AA75ED71A1`]` **[Statement of revenue and expenditure for the 2023 financial year – European Insurance and Occupational Pensions Authority (EIOPA) 2023/C 38/14](https://www.indexdata.org/statement-of-revenue-and-expenditure-for-the-2023-financial-year-european-insurance-and-occupational-pensions-authority-eiopa-2023-c-38-14/)** — `2023-01-31` | `6 Pages`
 - `[`EIOPA-CELLAR-EA644DC2-565E-11ED-92ED-01AA75ED71A1`]` **[Statement of revenue and expenditure of the European Insurance and Occupational Pensions Authority for the financial year 2022 – amending budget No 1 2022/C 415/04](https://www.indexdata.org/statement-of-revenue-and-expenditure-of-the-european-insurance-and-occupational-pensions-authority-for-the-financial-year-2022-amending-budget-no-1-2022-c-415-04/)** — `2022-10-28` | `6 Pages`
 - `[`EIOPA-CELLAR-34A28DC7-3FA7-11ED-92ED-01AA75ED71A1`]` **[Credit protection insurance (CPI) sold via banks.](https://www.indexdata.org/credit-protection-insurance-cpi-sold-via-banks/)** — `2022-10-07` | `120 Pages`

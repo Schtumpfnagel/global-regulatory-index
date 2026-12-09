@@ -5,21 +5,21 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/philippines/feed/](https://www.indexdata.org/philippines/feed/)  
 **Wikidata Sovereign Entity:** [`Q928`](https://www.wikidata.org/wiki/Q928)  
 **Governing Open-Government Framework:** *R.A. 8293 § 176.1 & Open Data Philippines Policy*  
-**Total Indexed Dossiers in Philippines:** `760` across `13` issuing authorities  
-**Last Automated Sync:** `2026-12-09 00:53 UTC`
+**Total Indexed Dossiers in Philippines:** `764` across `13` issuing authorities  
+**Last Automated Sync:** `2026-12-09 01:59 UTC`
 
 ---
 
 ## Issuing Authorities in Philippines (13 Authorities)
 
-- **[Department of Agriculture](https://www.indexdata.org/philippines/department-of-agriculture/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/department-of-agriculture/) | [RSS Feed](https://www.indexdata.org/philippines/department-of-agriculture/feed/)
+- **[Department of Agriculture](https://www.indexdata.org/philippines/department-of-agriculture/)** (`285` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/department-of-agriculture/) | [RSS Feed](https://www.indexdata.org/philippines/department-of-agriculture/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/philippines/food-and-drug-administration/)** (`121` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/philippines/food-and-drug-administration/feed/)
 - **[National Privacy Commission](https://www.indexdata.org/philippines/national-privacy-commission/)** (`86` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/national-privacy-commission/) | [RSS Feed](https://www.indexdata.org/philippines/national-privacy-commission/feed/)
 - **[Maritime Industry Authority](https://www.indexdata.org/philippines/maritime-industry-authority/)** (`81` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/maritime-industry-authority/) | [RSS Feed](https://www.indexdata.org/philippines/maritime-industry-authority/feed/)
 - **[Board of Investments](https://www.indexdata.org/philippines/board-of-investments/)** (`53` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/board-of-investments/) | [RSS Feed](https://www.indexdata.org/philippines/board-of-investments/feed/)
 - **[Commission on Human Rights](https://www.indexdata.org/philippines/commission-on-human-rights/)** (`52` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/commission-on-human-rights/) | [RSS Feed](https://www.indexdata.org/philippines/commission-on-human-rights/feed/)
 - **[Cooperative Development Authority](https://www.indexdata.org/philippines/cooperative-development-authority/)** (`45` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/cooperative-development-authority/) | [RSS Feed](https://www.indexdata.org/philippines/cooperative-development-authority/feed/)
-- **[Government Procurement Policy Board](https://www.indexdata.org/philippines/government-procurement-policy-board/)** (`32` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/government-procurement-policy-board/) | [RSS Feed](https://www.indexdata.org/philippines/government-procurement-policy-board/feed/)
+- **[Government Procurement Policy Board](https://www.indexdata.org/philippines/government-procurement-policy-board/)** (`33` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/government-procurement-policy-board/) | [RSS Feed](https://www.indexdata.org/philippines/government-procurement-policy-board/feed/)
 - **[Philippine Carabao Center](https://www.indexdata.org/philippines/philippine-carabao-center/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/philippine-carabao-center/) | [RSS Feed](https://www.indexdata.org/philippines/philippine-carabao-center/feed/)
 - **[Food and Nutrition Research Institute](https://www.indexdata.org/philippines/food-and-nutrition-research-institute/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/food-and-nutrition-research-institute/) | [RSS Feed](https://www.indexdata.org/philippines/food-and-nutrition-research-institute/feed/)
 - **[Philippine Rice Research Institute](https://www.indexdata.org/philippines/philippine-rice-research-institute/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/philippine-rice-research-institute/) | [RSS Feed](https://www.indexdata.org/philippines/philippine-rice-research-institute/feed/)
@@ -28,11 +28,14 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–760 of 760)
+## Indexed Statutory & Regulatory Dossiers (Records 1–764 of 764)
 
 ### [Department of Agriculture](https://www.indexdata.org/philippines/department-of-agriculture/)
 Canonical Authority Archive: [https://www.indexdata.org/philippines/department-of-agriculture/](https://www.indexdata.org/philippines/department-of-agriculture/) | [RSS Feed](https://www.indexdata.org/philippines/department-of-agriculture/feed/)
 
+- `[`PH-DA-114899`]` **[Clippings for December 8, 2026](https://www.indexdata.org/clippings-for-december-8-2026/)** — `2026-12-09` | `16 Pages`
+- `[`PH-DA-114892`]` **[Clippings for December 9, 2026](https://www.indexdata.org/clippings-for-december-9-2026/)** — `2026-12-09` | `21 Pages`
+- `[`PH-DA-114890`]` **[Daily Cigarette Price Monitoring December 8, 2026](https://www.indexdata.org/daily-cigarette-price-monitoring-december-8-2026/)** — `2026-12-09` | `15 Pages`
 - `[`PH-DA-114888`]` **[December-8-2026-Cigarette-Prevailing-Retail-Prices-in-NCR](https://www.indexdata.org/december-8-2026-cigarette-prevailing-retail-prices-in-ncr/)** — `2026-12-08` | `15 Pages`
 - `[`PH-DA-114886`]` **[Daily Price Index December 8, 2026](https://www.indexdata.org/daily-price-index-december-8-2026/)** — `2026-12-08` | `12 Pages`
 - `[`PH-DA-114884`]` **[Price Monitoring December 8, 2026](https://www.indexdata.org/price-monitoring-december-8-2026/)** — `2026-12-08` | `6 Pages`
@@ -781,6 +784,7 @@ Canonical Authority Archive: [https://www.indexdata.org/philippines/cooperative-
 ### [Government Procurement Policy Board](https://www.indexdata.org/philippines/government-procurement-policy-board/)
 Canonical Authority Archive: [https://www.indexdata.org/philippines/government-procurement-policy-board/](https://www.indexdata.org/philippines/government-procurement-policy-board/) | [RSS Feed](https://www.indexdata.org/philippines/government-procurement-policy-board/feed/)
 
+- `[`PH-GPPB-16836`]` **[BAC-GDS-IMD-2026-007(EPA) Rebidding](https://www.indexdata.org/bac-gds-imd-2026-007epa-rebidding/)** — `2026-12-09` | `90 Pages`
 - `[`PH-GPPB-16831`]` **[2026 APP Positive List as of 30 Nov 2026](https://www.indexdata.org/2026-app-positive-list-as-of-30-nov-2026/)** — `2026-12-04` | `47 Pages`
 - `[`PH-GPPB-16830`]` **[2024 APP Submission-Positive List (as of 30 Nov 2026)](https://www.indexdata.org/2024-app-submission-positive-list-as-of-30-nov-2026/)** — `2026-12-03` | `36 Pages`
 - `[`PH-GPPB-16801`]` **[PO-SD-2026-11-026 Tokens for the Government Procurement Policy Board Members and Inter-Agency Technical Working Group, Partner Agencies and Development Partner (2)](https://www.indexdata.org/po-sd-2026-11-026-tokens-for-the-government-procurement-policy-board-members-and-inter-agency-technical-working-group-partner-agencies-and-development-partner-2/)** — `2026-12-01` | `3 Pages`
