@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `3,932` across `117` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `3,936` across `117` issuing authorities  
 **Catalog Volumes:** [Part 1](united-kingdom.md) | **[Part 2 (Current)]** | [Part 3](united-kingdom-part-3.md)  
-**Last Automated Sync:** `2026-12-09 04:58 UTC`
+**Last Automated Sync:** `2026-12-09 05:58 UTC`
 
 ---
 
@@ -38,9 +38,9 @@
 - **[Offshore Petroleum Regulator for Environment and Decommissioning](https://www.indexdata.org/united-kingdom/offshore-petroleum-regulator-for-environment-and-decommissioning/)** (`33` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/offshore-petroleum-regulator-for-environment-and-decommissioning/) | [RSS Feed](https://www.indexdata.org/united-kingdom/offshore-petroleum-regulator-for-environment-and-decommissioning/feed/)
 - **[British Geological Survey](https://www.indexdata.org/united-kingdom/british-geological-survey/)** (`31` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/british-geological-survey/) | [RSS Feed](https://www.indexdata.org/united-kingdom/british-geological-survey/feed/)
 - **[HM Land Registry](https://www.indexdata.org/united-kingdom/hm-land-registry/)** (`24` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-land-registry/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-land-registry/feed/)
+- **[Intellectual Property Office](https://www.indexdata.org/united-kingdom/intellectual-property-office/)** (`24` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/intellectual-property-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/intellectual-property-office/feed/)
 - **[Natural History Museum](https://www.indexdata.org/united-kingdom/natural-history-museum/)** (`24` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/natural-history-museum/) | [RSS Feed](https://www.indexdata.org/united-kingdom/natural-history-museum/feed/)
 - **[National Audit Office](https://www.indexdata.org/united-kingdom/national-audit-office/)** (`22` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/national-audit-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/national-audit-office/feed/)
-- **[Intellectual Property Office](https://www.indexdata.org/united-kingdom/intellectual-property-office/)** (`20` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/intellectual-property-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/intellectual-property-office/feed/)
 - **[Competition and Markets Authority](https://www.indexdata.org/united-kingdom/competition-and-markets-authority/)** (`19` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/competition-and-markets-authority/) | [RSS Feed](https://www.indexdata.org/united-kingdom/competition-and-markets-authority/feed/)
 - **[UK Visas and Immigration](https://www.indexdata.org/united-kingdom/uk-visas-and-immigration/)** (`18` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/uk-visas-and-immigration/) | [RSS Feed](https://www.indexdata.org/united-kingdom/uk-visas-and-immigration/feed/)
 - **[Department for Business, Innovation, Science and Trade](https://www.indexdata.org/united-kingdom/department-for-business-innovation-science-and-trade/)** (`17` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-business-innovation-science-and-trade/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-business-innovation-science-and-trade/feed/)
@@ -133,7 +133,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 3,932)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 3,936)
 
 ### [HM Government Legislation](https://www.indexdata.org/united-kingdom/hm-government-legislation/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-government-legislation/](https://www.indexdata.org/united-kingdom/hm-government-legislation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government-legislation/feed/)
@@ -417,7 +417,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-govern
 - `[`UKSI-2025-675`]` **[The National Security Act 2023 (Foreign Activities and Foreign Influence Registration Scheme: Publication) Regulations 2025](https://www.indexdata.org/the-national-security-act-2023-foreign-activities-and-foreign-influence-registration-scheme-publication-regulations-2025/)** — `2025-06-10` | `8 Pages`
 - `[`UKSI-2025-674`]` **[The National Security Act 2023 (Commencement No. 2) Regulations 2025](https://www.indexdata.org/the-national-security-act-2023-commencement-no-2-regulations-2025/)** — `2025-06-10` | `2 Pages`
 - `[`UKSI-2025-669`]` **[The Wireless Telegraphy (Licence Award) Regulations 2025](https://www.indexdata.org/the-wireless-telegraphy-licence-award-regulations-2025/)** — `2025-06-10` | `64 Pages`
-- `[`UKSI-2025-694`]` **[The Infrastructure Planning (Onshore Wind and Solar Generation) Order 2025](https://www.indexdata.org/the-infrastructure-planning-onshore-wind-and-solar-generation-order-2025/)** — `2025-06-09` | `8 Pages`
 
 ### [HM Treasury](https://www.indexdata.org/united-kingdom/hm-treasury/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-treasury/](https://www.indexdata.org/united-kingdom/hm-treasury/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-treasury/feed/)
@@ -1042,7 +1041,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 - `[`UKSI-2025-962`]` **[The Diocese of Chichester (Educational Endowments) (Mountfield and Whatlington Church of England Primary School) Order 2025](https://www.indexdata.org/the-diocese-of-chichester-educational-endowments-mountfield-and-whatlington-church-of-england-primary-school-order-2025/)** — `2025-08-13` | `5 Pages`
 - `[`UKSI-2025-677`]` **[The Inspectors of Education, Children’s Services and Skills (No. 3) Order 2025](https://www.indexdata.org/the-inspectors-of-education-childrens-services-and-skills-no-3-order-2025/)** — `2025-06-11` | `4 Pages`
 - `[`UKSI-2025-676`]` **[The National Security Act 2023 (Foreign Activities and Foreign Influence Registration Scheme: Exemptions for Certain Foreign Power Investment Funds, Education, Government Administration and Public Bodies) Regulations 2025](https://www.indexdata.org/the-national-security-act-2023-foreign-activities-and-foreign-influence-registration-scheme-exemptions-for-certain-foreign-power-investment-funds-education-government-administration-and-public-bod/)** — `2025-06-10` | `8 Pages`
-- `[`UKSI-2025-665`]` **[The Diocese of Chelmsford (Educational Endowments) (Takeley Church of England School) Order 2025](https://www.indexdata.org/the-diocese-of-chelmsford-educational-endowments-takeley-church-of-england-school-order-2025/)** — `2025-06-10` | `5 Pages`
 
 ### [Home Office](https://www.indexdata.org/united-kingdom/home-office/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/home-office/](https://www.indexdata.org/united-kingdom/home-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/home-office/feed/)
@@ -1126,74 +1124,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/home-offi
 - `[`UKSI-2025-875`]` **[The Justice and Security (Northern Ireland) Act 2007 (Extension of Duration of Non-jury Trial Provisions) Order 2025](https://www.indexdata.org/the-justice-and-security-northern-ireland-act-2007-extension-of-duration-of-non-jury-trial-provisions-order-2025/)** — `2025-07-15` | `2 Pages`
 - `[`UKSI-2025-681`]` **[The Criminal Justice Act 1988 (Offensive Weapons) (Amendment, Surrender and Compensation) (England and Wales) Order 2025](https://www.indexdata.org/the-criminal-justice-act-1988-offensive-weapons-amendment-surrender-and-compensation-england-and-wales-order-2025/)** — `2025-06-11` | `16 Pages`
 
-### [Department for Energy Security and Net Zero](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/)
-Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/feed/)
-
-- `[`UKSI-2026-1151`]` **[The Contracts for Difference (Electricity Supplier Obligations) (Amendment) Regulations 2026](https://www.indexdata.org/the-contracts-for-difference-electricity-supplier-obligations-amendment-regulations-2026/)** — `2026-11-02` | `2 Pages`
-- `[`UKSI-2026-1121`]` **[The Boiler Upgrade Scheme (Amendment to the Energy Act 2008 etc.) Regulations 2026](https://www.indexdata.org/the-boiler-upgrade-scheme-amendment-to-the-energy-act-2008-etc-regulations-2026/)** — `2026-10-21` | `4 Pages`
-- `[`UKSI-2026-1070`]` **[The Five Estuaries Offshore Wind Farm (Correction) Order 2026](https://www.indexdata.org/the-five-estuaries-offshore-wind-farm-correction-order-2026/)** — `2026-10-05` | `68 Pages`
-- `[`UKSI-2026-1051`]` **[The Green Gas Support Scheme (Amendment) Regulations 2026](https://www.indexdata.org/the-green-gas-support-scheme-amendment-regulations-2026/)** — `2026-09-23` | `8 Pages`
-- `[`UKSI-2026-995`]` **[The Carbon Border Adjustment Mechanism (Emissions and Verification) Regulations 2026](https://www.indexdata.org/the-carbon-border-adjustment-mechanism-emissions-and-verification-regulations-2026/)** — `2026-09-08` | `12 Pages`
-- `[`UKSI-2026-994`]` **[The Finance Act 2009, Sections 101 and 102 (Carbon Border Adjustment Mechanism) (Interest) (Appointed Day) Order 2026](https://www.indexdata.org/the-finance-act-2009-sections-101-and-102-carbon-border-adjustment-mechanism-interest-appointed-day-order-2026/)** — `2026-09-08` | `2 Pages`
-- `[`UKSI-2026-991`]` **[The Warm Home Discount (Reconciliation) (Amendment) Regulations 2026](https://www.indexdata.org/the-warm-home-discount-reconciliation-amendment-regulations-2026/)** — `2026-09-04` | `12 Pages`
-- `[`UKSI-2026-979`]` **[The Energy Prices Act 2022 (Extension of Time Limit) (No. 2) Regulations 2026](https://www.indexdata.org/the-energy-prices-act-2022-extension-of-time-limit-no-2-regulations-2026/)** — `2026-09-04` | `2 Pages`
-- `[`UKSI-2026-1025`]` **[The Beacon Fen Energy Park Order 2026](https://www.indexdata.org/the-beacon-fen-energy-park-order-2026/)** — `2026-08-21` | `168 Pages`
-- `[`UKSI-2026-853`]` **[The Offshore (Oil and Gas) Installation and Pipeline Abandonment Charges (Revocation) Regulations 2026](https://www.indexdata.org/the-offshore-oil-and-gas-installation-and-pipeline-abandonment-charges-revocation-regulations-2026/)** — `2026-07-16` | `8 Pages`
-- `[`UKSI-2026-850`]` **[The Electricity Capacity (Amendment and Transitional Provision) Regulations 2026](https://www.indexdata.org/the-electricity-capacity-amendment-and-transitional-provision-regulations-2026/)** — `2026-07-16` | `12 Pages`
-- `[`UKSI-2026-848`]` **[The Plugs and Sockets etc. (Safety) Regulations 1994 and Electricity Safety, Quality and Continuity Regulations 2002 (Amendment) Regulations 2026](https://www.indexdata.org/the-plugs-and-sockets-etc-safety-regulations-1994-and-electricity-safety-quality-and-continuity-regulations-2002-amendment-regulations-2026/)** — `2026-07-16` | `4 Pages`
-- `[`UKSI-2026-846`]` **[The Energy Act 2023 (Commencement No. 5, Saving Provisions) Regulations 2026](https://www.indexdata.org/the-energy-act-2023-commencement-no-5-saving-provisions-regulations-2026/)** — `2026-07-16` | `4 Pages`
-- `[`UKSI-2026-844`]` **[The Contracts for Difference (Definition of Eligible Generator) (Amendment) Regulations 2026](https://www.indexdata.org/the-contracts-for-difference-definition-of-eligible-generator-amendment-regulations-2026/)** — `2026-07-16` | `2 Pages`
-- `[`UKPGA-2026-26`]` **[Taxation (Energy and Vehicles) Act 2026](https://www.indexdata.org/taxation-energy-and-vehicles-act-2026/)** — `2026-07-15` | `9 Pages`
-- `[`UKSI-2026-830`]` **[Carbon Border Adjustment Mechanism](https://www.indexdata.org/carbon-border-adjustment-mechanism/)** — `2026-07-14` | `4 Pages`
-- `[`UKSI-2026-809`]` **[The Carbon Border Adjustment Mechanism (Calculation of CBAM Rate and Determination of Carbon Price Relief) Regulations 2026](https://www.indexdata.org/the-carbon-border-adjustment-mechanism-calculation-of-cbam-rate-and-determination-of-carbon-price-relief-regulations-2026/)** — `2026-07-13` | `12 Pages`
-- `[`UKSI-2026-802`]` **[The Carbon Border Adjustment Mechanism (Administrative Provisions) Regulations 2026](https://www.indexdata.org/the-carbon-border-adjustment-mechanism-administrative-provisions-regulations-2026/)** — `2026-07-13` | `12 Pages`
-- `[`UKSI-2026-835`]` **[The Nuclear Safeguards (EU Exit and Fees) (Amendment) Regulations 2026](https://www.indexdata.org/the-nuclear-safeguards-eu-exit-and-fees-amendment-regulations-2026/)** — `2026-07-09` | `48 Pages`
-- `[`UKSI-2026-786`]` **[The Civil Nuclear Constabulary (Barred List and Advisory List) Regulations 2026](https://www.indexdata.org/the-civil-nuclear-constabulary-barred-list-and-advisory-list-regulations-2026/)** — `2026-07-08` | `12 Pages`
-- `[`UKSI-2026-750`]` **[The Ecodesign for Energy-Related Products and Energy Information (Amendment) Regulations 2026](https://www.indexdata.org/the-ecodesign-for-energy-related-products-and-energy-information-amendment-regulations-2026/)** — `2026-07-03` | `8 Pages`
-- `[`UKSI-2026-701`]` **[The Energy Savings Opportunity Scheme (Amendment) Regulations 2026](https://www.indexdata.org/the-energy-savings-opportunity-scheme-amendment-regulations-2026/)** — `2026-06-23` | `16 Pages`
-- `[`UKSI-2026-678`]` **[The Contracts for Difference (Allocation) (Amendment) Regulations 2026](https://www.indexdata.org/the-contracts-for-difference-allocation-amendment-regulations-2026/)** — `2026-06-23` | `8 Pages`
-- `[`UKSI-2026-675`]` **[The Energy Prices Act 2022 (Amendment) (Northern Ireland) Regulations 2026](https://www.indexdata.org/the-energy-prices-act-2022-amendment-northern-ireland-regulations-2026/)** — `2026-06-19` | `2 Pages`
-- `[`UKSI-2026-635`]` **[The Offshore Installations (Safety Zones) Order 2026](https://www.indexdata.org/the-offshore-installations-safety-zones-order-2026/)** — `2026-06-15` | `8 Pages`
-- `[`UKSI-2026-608`]` **[The Morecambe Offshore Windfarm Generation Assets (Correction) Order 2026](https://www.indexdata.org/the-morecambe-offshore-windfarm-generation-assets-correction-order-2026/)** — `2026-06-05` | `8 Pages`
-- `[`UKSI-2026-606`]` **[The Cory Decarbonisation Project (Correction) Order 2026](https://www.indexdata.org/the-cory-decarbonisation-project-correction-order-2026/)** — `2026-06-05` | `4 Pages`
-- `[`UKSI-2026-667`]` **[The Sunnica Energy Farm (Amendment) Order 2026](https://www.indexdata.org/the-sunnica-energy-farm-amendment-order-2026/)** — `2026-05-21` | `4 Pages`
-- `[`UKSI-2026-577`]` **[The Dogger Bank South East and West Offshore Wind Farms Order 2026](https://www.indexdata.org/the-dogger-bank-south-east-and-west-offshore-wind-farms-order-2026/)** — `2026-05-14` | `336 Pages`
-- `[`UKSI-2026-567`]` **[The North Falls Offshore Wind Farm Order 2026](https://www.indexdata.org/the-north-falls-offshore-wind-farm-order-2026/)** — `2026-05-14` | `272 Pages`
-- `[`UKSI-2026-533`]` **[The North Lincolnshire Green Energy Park (Correction) Order 2026](https://www.indexdata.org/the-north-lincolnshire-green-energy-park-correction-order-2026/)** — `2026-05-14` | `8 Pages`
-- `[`UKSI-2026-508`]` **[The Conservation of Habitats and Species (Offshore Wind) (Amendment etc.) Regulations 2026](https://www.indexdata.org/the-conservation-of-habitats-and-species-offshore-wind-amendment-etc-regulations-2026/)** — `2026-05-08` | `12 Pages`
-- `[`UKSI-2026-488`]` **[The Warm Home Discount (Scotland) Regulations 2026](https://www.indexdata.org/the-warm-home-discount-scotland-regulations-2026/)** — `2026-04-30` | `36 Pages`
-- `[`UKSI-2026-452`]` **[The Energy Prices Act 2022 (Extension of Time Limit) Regulations 2026](https://www.indexdata.org/the-energy-prices-act-2022-extension-of-time-limit-regulations-2026/)** — `2026-04-22` | `2 Pages`
-- `[`UKSI-2026-441`]` **[The Morgan Offshore Wind Project Generation Assets (Correction) Order 2026](https://www.indexdata.org/the-morgan-offshore-wind-project-generation-assets-correction-order-2026/)** — `2026-04-08` | `4 Pages`
-- `[`UKSI-2026-380`]` **[The Renewables Obligation (Amendment) Order 2026](https://www.indexdata.org/the-renewables-obligation-amendment-order-2026/)** — `2026-03-26` | `4 Pages`
-- `[`UKSI-2026-361`]` **[The Electricity and Gas (Energy Company Obligation) (Amendment) (Specified Period) Order 2026](https://www.indexdata.org/the-electricity-and-gas-energy-company-obligation-amendment-specified-period-order-2026/)** — `2026-03-25` | `4 Pages`
-- `[`UKSI-2026-318`]` **[The Ecodesign for Energy-Related Products and Energy Information (Household Tumble Dryers) Regulations 2026](https://www.indexdata.org/the-ecodesign-for-energy-related-products-and-energy-information-household-tumble-dryers-regulations-2026/)** — `2026-03-19` | `60 Pages`
-- `[`UKSI-2026-243`]` **[The Energy-Intensive Industry Electricity Support Payments and Levy (Amendment) Regulations 2026](https://www.indexdata.org/the-energy-intensive-industry-electricity-support-payments-and-levy-amendment-regulations-2026/)** — `2026-03-05` | `2 Pages`
-- `[`UKSI-2026-240`]` **[The Non-Domestic Rating (Renewable Energy Projects) (Amendment) Regulations 2026](https://www.indexdata.org/the-non-domestic-rating-renewable-energy-projects-amendment-regulations-2026/)** — `2026-03-04` | `8 Pages`
-- `[`UKSI-2026-89`]` **[The Forestry Act 1967 (Consent to Renewable Electricity Development) (England) Regulations 2026](https://www.indexdata.org/the-forestry-act-1967-consent-to-renewable-electricity-development-england-regulations-2026/)** — `2026-02-02` | `2 Pages`
-- `[`UKSI-2026-73`]` **[The Electricity and Gas (Standards of Performance) (Suppliers) (Amendment) Regulations 2026](https://www.indexdata.org/the-electricity-and-gas-standards-of-performance-suppliers-amendment-regulations-2026/)** — `2026-01-27` | `8 Pages`
-- `[`UKSI-2026-7`]` **[The Heat Networks (Market Framework) (Great Britain) (Amendment) Regulations 2026](https://www.indexdata.org/the-heat-networks-market-framework-great-britain-amendment-regulations-2026/)** — `2026-01-06` | `12 Pages`
-- `[`UKSI-2026-2`]` **[The Feed-in Tariffs (Amendment) Order 2026](https://www.indexdata.org/the-feed-in-tariffs-amendment-order-2026/)** — `2026-01-06` | `2 Pages`
-- `[`UKSI-2026-10`]` **[The Heat Networks (Market Framework) (Great Britain) (Amendment) (No. 2) Regulations 2026](https://www.indexdata.org/the-heat-networks-market-framework-great-britain-amendment-no-2-regulations-2026/)** — `2026-01-06` | `2 Pages`
-- `[`UKSI-2025-1379`]` **[The Oil and Gas Authority (Carbon Storage and Offshore Petroleum) (Specified Periods for Disclosure of Protected Material) Regulations 2025](https://www.indexdata.org/the-oil-and-gas-authority-carbon-storage-and-offshore-petroleum-specified-periods-for-disclosure-of-protected-material-regulations-2025/)** — `2025-12-19` | `16 Pages`
-- `[`UKSI-2025-1363`]` **[The Norfolk Vanguard Offshore Wind Farm (Amendment) (No. 3) Order 2025](https://www.indexdata.org/the-norfolk-vanguard-offshore-wind-farm-amendment-no-3-order-2025/)** — `2025-12-18` | `4 Pages`
-- `[`UKSI-2025-1362`]` **[The Norfolk Boreas Offshore Wind Farm (Amendment) (No. 2) Order 2025](https://www.indexdata.org/the-norfolk-boreas-offshore-wind-farm-amendment-no-2-order-2025/)** — `2025-12-18` | `4 Pages`
-- `[`UKSI-2025-1376`]` **[The Five Estuaries Offshore Wind Farm Order 2025](https://www.indexdata.org/the-five-estuaries-offshore-wind-farm-order-2025/)** — `2025-12-17` | `272 Pages`
-- `[`UKSI-2025-1372`]` **[The Helios Renewable Energy Project Order 2025](https://www.indexdata.org/the-helios-renewable-energy-project-order-2025/)** — `2025-12-03` | `116 Pages`
-- `[`UKSI-2025-1366`]` **[The Morecambe Offshore Windfarm Generation Assets Order 2025](https://www.indexdata.org/the-morecambe-offshore-windfarm-generation-assets-order-2025/)** — `2025-12-01` | `76 Pages`
-- `[`UKSI-2025-1230`]` **[The Marine Recovery Funds Regulations 2025](https://www.indexdata.org/the-marine-recovery-funds-regulations-2025/)** — `2025-11-24` | `12 Pages`
-- `[`UKSI-2025-1264`]` **[The Dogger Bank Creyke Beck Offshore Wind Farm (Amendment) Order 2025](https://www.indexdata.org/the-dogger-bank-creyke-beck-offshore-wind-farm-amendment-order-2025/)** — `2025-11-20` | `8 Pages`
-- `[`UKSI-2025-1208`]` **[The Clean Heat Market Mechanism (Amendment) Regulations 2025](https://www.indexdata.org/the-clean-heat-market-mechanism-amendment-regulations-2025/)** — `2025-11-18` | `4 Pages`
-- `[`UKSI-2025-1173`]` **[The Energy Act 2023 (Commencement No. 4) Regulations 2025](https://www.indexdata.org/the-energy-act-2023-commencement-no-4-regulations-2025/)** — `2025-11-06` | `4 Pages`
-- `[`UKSI-2025-1171`]` **[The Nuclear Installations (Prescribed Conditions and Excepted Matter) Regulations 2025](https://www.indexdata.org/the-nuclear-installations-prescribed-conditions-and-excepted-matter-regulations-2025/)** — `2025-11-06` | `4 Pages`
-- `[`UKSI-2025-1227`]` **[The Cory Decarbonisation Project Order 2025](https://www.indexdata.org/the-cory-decarbonisation-project-order-2025/)** — `2025-11-05` | `144 Pages`
-- `[`UKSI-2025-1123`]` **[The Mona Offshore Wind Farm (Correction) Order 2025](https://www.indexdata.org/the-mona-offshore-wind-farm-correction-order-2025/)** — `2025-10-23` | `8 Pages`
-- `[`UKSI-2025-1001`]` **[The Electricity (Individual Exemption from the Requirement for a Generation Licence) (Riverside Energy Park) (England) Order 2025](https://www.indexdata.org/the-electricity-individual-exemption-from-the-requirement-for-a-generation-licence-riverside-energy-park-england-order-2025/)** — `2025-09-08` | `2 Pages`
-- `[`UKSI-2025-1012`]` **[The Morgan Offshore Wind Project Generation Assets Order 2025](https://www.indexdata.org/the-morgan-offshore-wind-project-generation-assets-order-2025/)** — `2025-08-29` | `72 Pages`
-- `[`UKSI-2025-968`]` **[The Viking CCS Carbon Dioxide Pipeline (Correction) Order 2025](https://www.indexdata.org/the-viking-ccs-carbon-dioxide-pipeline-correction-order-2025/)** — `2025-08-19` | `8 Pages`
-- `[`UKSI-2025-838`]` **[The Civil Nuclear Police Authority (Borrowing Limit) (Amendment) Order 2025](https://www.indexdata.org/the-civil-nuclear-police-authority-borrowing-limit-amendment-order-2025/)** — `2025-07-10` | `2 Pages`
-- `[`UKSI-2025-870`]` **[The Mona Offshore Wind Farm Order 2025](https://www.indexdata.org/the-mona-offshore-wind-farm-order-2025/)** — `2025-07-04` | `192 Pages`
-- `[`UKSI-2025-762`]` **[The Electricity Act 1989 (Requirement of Consent for Solar Generating Stations) (England) Order 2025](https://www.indexdata.org/the-electricity-act-1989-requirement-of-consent-for-solar-generating-stations-england-order-2025/)** — `2025-06-09` | `2 Pages`
-
 ### [Department for Business and Trade](https://www.indexdata.org/united-kingdom/department-for-business-and-trade/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-business-and-trade/](https://www.indexdata.org/united-kingdom/department-for-business-and-trade/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-business-and-trade/feed/)
 
@@ -1261,6 +1191,73 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 - `[`UKSI-2025-874`]` **[The Protection and Disclosure of Personal Information (Amendment) Regulations 2025](https://www.indexdata.org/the-protection-and-disclosure-of-personal-information-amendment-regulations-2025/)** — `2025-07-15` | `16 Pages`
 - `[`UKSI-2025-679`]` **[The Trade Marks (Isle of Man) (Amendment) Order 2025](https://www.indexdata.org/the-trade-marks-isle-of-man-amendment-order-2025/)** — `2025-06-11` | `4 Pages`
 
+### [Department for Energy Security and Net Zero](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/feed/)
+
+- `[`UKSI-2026-1151`]` **[The Contracts for Difference (Electricity Supplier Obligations) (Amendment) Regulations 2026](https://www.indexdata.org/the-contracts-for-difference-electricity-supplier-obligations-amendment-regulations-2026/)** — `2026-11-02` | `2 Pages`
+- `[`UKSI-2026-1121`]` **[The Boiler Upgrade Scheme (Amendment to the Energy Act 2008 etc.) Regulations 2026](https://www.indexdata.org/the-boiler-upgrade-scheme-amendment-to-the-energy-act-2008-etc-regulations-2026/)** — `2026-10-21` | `4 Pages`
+- `[`UKSI-2026-1070`]` **[The Five Estuaries Offshore Wind Farm (Correction) Order 2026](https://www.indexdata.org/the-five-estuaries-offshore-wind-farm-correction-order-2026/)** — `2026-10-05` | `68 Pages`
+- `[`UKSI-2026-1051`]` **[The Green Gas Support Scheme (Amendment) Regulations 2026](https://www.indexdata.org/the-green-gas-support-scheme-amendment-regulations-2026/)** — `2026-09-23` | `8 Pages`
+- `[`UKSI-2026-995`]` **[The Carbon Border Adjustment Mechanism (Emissions and Verification) Regulations 2026](https://www.indexdata.org/the-carbon-border-adjustment-mechanism-emissions-and-verification-regulations-2026/)** — `2026-09-08` | `12 Pages`
+- `[`UKSI-2026-994`]` **[The Finance Act 2009, Sections 101 and 102 (Carbon Border Adjustment Mechanism) (Interest) (Appointed Day) Order 2026](https://www.indexdata.org/the-finance-act-2009-sections-101-and-102-carbon-border-adjustment-mechanism-interest-appointed-day-order-2026/)** — `2026-09-08` | `2 Pages`
+- `[`UKSI-2026-991`]` **[The Warm Home Discount (Reconciliation) (Amendment) Regulations 2026](https://www.indexdata.org/the-warm-home-discount-reconciliation-amendment-regulations-2026/)** — `2026-09-04` | `12 Pages`
+- `[`UKSI-2026-979`]` **[The Energy Prices Act 2022 (Extension of Time Limit) (No. 2) Regulations 2026](https://www.indexdata.org/the-energy-prices-act-2022-extension-of-time-limit-no-2-regulations-2026/)** — `2026-09-04` | `2 Pages`
+- `[`UKSI-2026-1025`]` **[The Beacon Fen Energy Park Order 2026](https://www.indexdata.org/the-beacon-fen-energy-park-order-2026/)** — `2026-08-21` | `168 Pages`
+- `[`UKSI-2026-853`]` **[The Offshore (Oil and Gas) Installation and Pipeline Abandonment Charges (Revocation) Regulations 2026](https://www.indexdata.org/the-offshore-oil-and-gas-installation-and-pipeline-abandonment-charges-revocation-regulations-2026/)** — `2026-07-16` | `8 Pages`
+- `[`UKSI-2026-850`]` **[The Electricity Capacity (Amendment and Transitional Provision) Regulations 2026](https://www.indexdata.org/the-electricity-capacity-amendment-and-transitional-provision-regulations-2026/)** — `2026-07-16` | `12 Pages`
+- `[`UKSI-2026-848`]` **[The Plugs and Sockets etc. (Safety) Regulations 1994 and Electricity Safety, Quality and Continuity Regulations 2002 (Amendment) Regulations 2026](https://www.indexdata.org/the-plugs-and-sockets-etc-safety-regulations-1994-and-electricity-safety-quality-and-continuity-regulations-2002-amendment-regulations-2026/)** — `2026-07-16` | `4 Pages`
+- `[`UKSI-2026-846`]` **[The Energy Act 2023 (Commencement No. 5, Saving Provisions) Regulations 2026](https://www.indexdata.org/the-energy-act-2023-commencement-no-5-saving-provisions-regulations-2026/)** — `2026-07-16` | `4 Pages`
+- `[`UKSI-2026-844`]` **[The Contracts for Difference (Definition of Eligible Generator) (Amendment) Regulations 2026](https://www.indexdata.org/the-contracts-for-difference-definition-of-eligible-generator-amendment-regulations-2026/)** — `2026-07-16` | `2 Pages`
+- `[`UKPGA-2026-26`]` **[Taxation (Energy and Vehicles) Act 2026](https://www.indexdata.org/taxation-energy-and-vehicles-act-2026/)** — `2026-07-15` | `9 Pages`
+- `[`UKSI-2026-830`]` **[Carbon Border Adjustment Mechanism](https://www.indexdata.org/carbon-border-adjustment-mechanism/)** — `2026-07-14` | `4 Pages`
+- `[`UKSI-2026-809`]` **[The Carbon Border Adjustment Mechanism (Calculation of CBAM Rate and Determination of Carbon Price Relief) Regulations 2026](https://www.indexdata.org/the-carbon-border-adjustment-mechanism-calculation-of-cbam-rate-and-determination-of-carbon-price-relief-regulations-2026/)** — `2026-07-13` | `12 Pages`
+- `[`UKSI-2026-802`]` **[The Carbon Border Adjustment Mechanism (Administrative Provisions) Regulations 2026](https://www.indexdata.org/the-carbon-border-adjustment-mechanism-administrative-provisions-regulations-2026/)** — `2026-07-13` | `12 Pages`
+- `[`UKSI-2026-835`]` **[The Nuclear Safeguards (EU Exit and Fees) (Amendment) Regulations 2026](https://www.indexdata.org/the-nuclear-safeguards-eu-exit-and-fees-amendment-regulations-2026/)** — `2026-07-09` | `48 Pages`
+- `[`UKSI-2026-786`]` **[The Civil Nuclear Constabulary (Barred List and Advisory List) Regulations 2026](https://www.indexdata.org/the-civil-nuclear-constabulary-barred-list-and-advisory-list-regulations-2026/)** — `2026-07-08` | `12 Pages`
+- `[`UKSI-2026-750`]` **[The Ecodesign for Energy-Related Products and Energy Information (Amendment) Regulations 2026](https://www.indexdata.org/the-ecodesign-for-energy-related-products-and-energy-information-amendment-regulations-2026/)** — `2026-07-03` | `8 Pages`
+- `[`UKSI-2026-701`]` **[The Energy Savings Opportunity Scheme (Amendment) Regulations 2026](https://www.indexdata.org/the-energy-savings-opportunity-scheme-amendment-regulations-2026/)** — `2026-06-23` | `16 Pages`
+- `[`UKSI-2026-678`]` **[The Contracts for Difference (Allocation) (Amendment) Regulations 2026](https://www.indexdata.org/the-contracts-for-difference-allocation-amendment-regulations-2026/)** — `2026-06-23` | `8 Pages`
+- `[`UKSI-2026-675`]` **[The Energy Prices Act 2022 (Amendment) (Northern Ireland) Regulations 2026](https://www.indexdata.org/the-energy-prices-act-2022-amendment-northern-ireland-regulations-2026/)** — `2026-06-19` | `2 Pages`
+- `[`UKSI-2026-635`]` **[The Offshore Installations (Safety Zones) Order 2026](https://www.indexdata.org/the-offshore-installations-safety-zones-order-2026/)** — `2026-06-15` | `8 Pages`
+- `[`UKSI-2026-608`]` **[The Morecambe Offshore Windfarm Generation Assets (Correction) Order 2026](https://www.indexdata.org/the-morecambe-offshore-windfarm-generation-assets-correction-order-2026/)** — `2026-06-05` | `8 Pages`
+- `[`UKSI-2026-606`]` **[The Cory Decarbonisation Project (Correction) Order 2026](https://www.indexdata.org/the-cory-decarbonisation-project-correction-order-2026/)** — `2026-06-05` | `4 Pages`
+- `[`UKSI-2026-667`]` **[The Sunnica Energy Farm (Amendment) Order 2026](https://www.indexdata.org/the-sunnica-energy-farm-amendment-order-2026/)** — `2026-05-21` | `4 Pages`
+- `[`UKSI-2026-577`]` **[The Dogger Bank South East and West Offshore Wind Farms Order 2026](https://www.indexdata.org/the-dogger-bank-south-east-and-west-offshore-wind-farms-order-2026/)** — `2026-05-14` | `336 Pages`
+- `[`UKSI-2026-567`]` **[The North Falls Offshore Wind Farm Order 2026](https://www.indexdata.org/the-north-falls-offshore-wind-farm-order-2026/)** — `2026-05-14` | `272 Pages`
+- `[`UKSI-2026-533`]` **[The North Lincolnshire Green Energy Park (Correction) Order 2026](https://www.indexdata.org/the-north-lincolnshire-green-energy-park-correction-order-2026/)** — `2026-05-14` | `8 Pages`
+- `[`UKSI-2026-508`]` **[The Conservation of Habitats and Species (Offshore Wind) (Amendment etc.) Regulations 2026](https://www.indexdata.org/the-conservation-of-habitats-and-species-offshore-wind-amendment-etc-regulations-2026/)** — `2026-05-08` | `12 Pages`
+- `[`UKSI-2026-488`]` **[The Warm Home Discount (Scotland) Regulations 2026](https://www.indexdata.org/the-warm-home-discount-scotland-regulations-2026/)** — `2026-04-30` | `36 Pages`
+- `[`UKSI-2026-452`]` **[The Energy Prices Act 2022 (Extension of Time Limit) Regulations 2026](https://www.indexdata.org/the-energy-prices-act-2022-extension-of-time-limit-regulations-2026/)** — `2026-04-22` | `2 Pages`
+- `[`UKSI-2026-441`]` **[The Morgan Offshore Wind Project Generation Assets (Correction) Order 2026](https://www.indexdata.org/the-morgan-offshore-wind-project-generation-assets-correction-order-2026/)** — `2026-04-08` | `4 Pages`
+- `[`UKSI-2026-380`]` **[The Renewables Obligation (Amendment) Order 2026](https://www.indexdata.org/the-renewables-obligation-amendment-order-2026/)** — `2026-03-26` | `4 Pages`
+- `[`UKSI-2026-361`]` **[The Electricity and Gas (Energy Company Obligation) (Amendment) (Specified Period) Order 2026](https://www.indexdata.org/the-electricity-and-gas-energy-company-obligation-amendment-specified-period-order-2026/)** — `2026-03-25` | `4 Pages`
+- `[`UKSI-2026-318`]` **[The Ecodesign for Energy-Related Products and Energy Information (Household Tumble Dryers) Regulations 2026](https://www.indexdata.org/the-ecodesign-for-energy-related-products-and-energy-information-household-tumble-dryers-regulations-2026/)** — `2026-03-19` | `60 Pages`
+- `[`UKSI-2026-243`]` **[The Energy-Intensive Industry Electricity Support Payments and Levy (Amendment) Regulations 2026](https://www.indexdata.org/the-energy-intensive-industry-electricity-support-payments-and-levy-amendment-regulations-2026/)** — `2026-03-05` | `2 Pages`
+- `[`UKSI-2026-240`]` **[The Non-Domestic Rating (Renewable Energy Projects) (Amendment) Regulations 2026](https://www.indexdata.org/the-non-domestic-rating-renewable-energy-projects-amendment-regulations-2026/)** — `2026-03-04` | `8 Pages`
+- `[`UKSI-2026-89`]` **[The Forestry Act 1967 (Consent to Renewable Electricity Development) (England) Regulations 2026](https://www.indexdata.org/the-forestry-act-1967-consent-to-renewable-electricity-development-england-regulations-2026/)** — `2026-02-02` | `2 Pages`
+- `[`UKSI-2026-73`]` **[The Electricity and Gas (Standards of Performance) (Suppliers) (Amendment) Regulations 2026](https://www.indexdata.org/the-electricity-and-gas-standards-of-performance-suppliers-amendment-regulations-2026/)** — `2026-01-27` | `8 Pages`
+- `[`UKSI-2026-7`]` **[The Heat Networks (Market Framework) (Great Britain) (Amendment) Regulations 2026](https://www.indexdata.org/the-heat-networks-market-framework-great-britain-amendment-regulations-2026/)** — `2026-01-06` | `12 Pages`
+- `[`UKSI-2026-2`]` **[The Feed-in Tariffs (Amendment) Order 2026](https://www.indexdata.org/the-feed-in-tariffs-amendment-order-2026/)** — `2026-01-06` | `2 Pages`
+- `[`UKSI-2026-10`]` **[The Heat Networks (Market Framework) (Great Britain) (Amendment) (No. 2) Regulations 2026](https://www.indexdata.org/the-heat-networks-market-framework-great-britain-amendment-no-2-regulations-2026/)** — `2026-01-06` | `2 Pages`
+- `[`UKSI-2025-1379`]` **[The Oil and Gas Authority (Carbon Storage and Offshore Petroleum) (Specified Periods for Disclosure of Protected Material) Regulations 2025](https://www.indexdata.org/the-oil-and-gas-authority-carbon-storage-and-offshore-petroleum-specified-periods-for-disclosure-of-protected-material-regulations-2025/)** — `2025-12-19` | `16 Pages`
+- `[`UKSI-2025-1363`]` **[The Norfolk Vanguard Offshore Wind Farm (Amendment) (No. 3) Order 2025](https://www.indexdata.org/the-norfolk-vanguard-offshore-wind-farm-amendment-no-3-order-2025/)** — `2025-12-18` | `4 Pages`
+- `[`UKSI-2025-1362`]` **[The Norfolk Boreas Offshore Wind Farm (Amendment) (No. 2) Order 2025](https://www.indexdata.org/the-norfolk-boreas-offshore-wind-farm-amendment-no-2-order-2025/)** — `2025-12-18` | `4 Pages`
+- `[`UKSI-2025-1376`]` **[The Five Estuaries Offshore Wind Farm Order 2025](https://www.indexdata.org/the-five-estuaries-offshore-wind-farm-order-2025/)** — `2025-12-17` | `272 Pages`
+- `[`UKSI-2025-1372`]` **[The Helios Renewable Energy Project Order 2025](https://www.indexdata.org/the-helios-renewable-energy-project-order-2025/)** — `2025-12-03` | `116 Pages`
+- `[`UKSI-2025-1366`]` **[The Morecambe Offshore Windfarm Generation Assets Order 2025](https://www.indexdata.org/the-morecambe-offshore-windfarm-generation-assets-order-2025/)** — `2025-12-01` | `76 Pages`
+- `[`UKSI-2025-1230`]` **[The Marine Recovery Funds Regulations 2025](https://www.indexdata.org/the-marine-recovery-funds-regulations-2025/)** — `2025-11-24` | `12 Pages`
+- `[`UKSI-2025-1264`]` **[The Dogger Bank Creyke Beck Offshore Wind Farm (Amendment) Order 2025](https://www.indexdata.org/the-dogger-bank-creyke-beck-offshore-wind-farm-amendment-order-2025/)** — `2025-11-20` | `8 Pages`
+- `[`UKSI-2025-1208`]` **[The Clean Heat Market Mechanism (Amendment) Regulations 2025](https://www.indexdata.org/the-clean-heat-market-mechanism-amendment-regulations-2025/)** — `2025-11-18` | `4 Pages`
+- `[`UKSI-2025-1173`]` **[The Energy Act 2023 (Commencement No. 4) Regulations 2025](https://www.indexdata.org/the-energy-act-2023-commencement-no-4-regulations-2025/)** — `2025-11-06` | `4 Pages`
+- `[`UKSI-2025-1171`]` **[The Nuclear Installations (Prescribed Conditions and Excepted Matter) Regulations 2025](https://www.indexdata.org/the-nuclear-installations-prescribed-conditions-and-excepted-matter-regulations-2025/)** — `2025-11-06` | `4 Pages`
+- `[`UKSI-2025-1227`]` **[The Cory Decarbonisation Project Order 2025](https://www.indexdata.org/the-cory-decarbonisation-project-order-2025/)** — `2025-11-05` | `144 Pages`
+- `[`UKSI-2025-1123`]` **[The Mona Offshore Wind Farm (Correction) Order 2025](https://www.indexdata.org/the-mona-offshore-wind-farm-correction-order-2025/)** — `2025-10-23` | `8 Pages`
+- `[`UKSI-2025-1001`]` **[The Electricity (Individual Exemption from the Requirement for a Generation Licence) (Riverside Energy Park) (England) Order 2025](https://www.indexdata.org/the-electricity-individual-exemption-from-the-requirement-for-a-generation-licence-riverside-energy-park-england-order-2025/)** — `2025-09-08` | `2 Pages`
+- `[`UKSI-2025-1012`]` **[The Morgan Offshore Wind Project Generation Assets Order 2025](https://www.indexdata.org/the-morgan-offshore-wind-project-generation-assets-order-2025/)** — `2025-08-29` | `72 Pages`
+- `[`UKSI-2025-968`]` **[The Viking CCS Carbon Dioxide Pipeline (Correction) Order 2025](https://www.indexdata.org/the-viking-ccs-carbon-dioxide-pipeline-correction-order-2025/)** — `2025-08-19` | `8 Pages`
+- `[`UKSI-2025-838`]` **[The Civil Nuclear Police Authority (Borrowing Limit) (Amendment) Order 2025](https://www.indexdata.org/the-civil-nuclear-police-authority-borrowing-limit-amendment-order-2025/)** — `2025-07-10` | `2 Pages`
+- `[`UKSI-2025-870`]` **[The Mona Offshore Wind Farm Order 2025](https://www.indexdata.org/the-mona-offshore-wind-farm-order-2025/)** — `2025-07-04` | `192 Pages`
+
 ### [Department of Health and Social Care](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/feed/)
 
@@ -1308,7 +1305,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 - `[`UKSI-2025-986`]` **[The Personal Injuries (NHS Charges) (Amounts) (Amendment) Regulations 2025 (revoked)](https://www.indexdata.org/the-personal-injuries-nhs-charges-amounts-amendment-regulations-2025-revoked/)** — `2025-09-01` | `4 Pages`
 - `[`UKSI-2025-984`]` **[The Dentists Act 1984 (Medical Authorities) Order 2025](https://www.indexdata.org/the-dentists-act-1984-medical-authorities-order-2025/)** — `2025-08-27` | `2 Pages`
 - `[`UKSI-2025-950`]` **[The Health and Social Care Information Standards (Procedure) Regulations 2025](https://www.indexdata.org/the-health-and-social-care-information-standards-procedure-regulations-2025/)** — `2025-07-09` | `4 Pages`
-- `[`UKSI-2025-667`]` **[The Branded Health Service Medicines (Costs) (Amendment) Regulations 2025](https://www.indexdata.org/the-branded-health-service-medicines-costs-amendment-regulations-2025/)** — `2025-06-09` | `4 Pages`
 
 ### [Traffic Commissioners for Great Britain](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/) | [RSS Feed](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/feed/)
@@ -1735,12 +1731,25 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/national-
 - `[`UK-NAO-64511`]` **[National Audit Office: restructuring of integrated care boards](https://www.indexdata.org/national-audit-office-restructuring-of-integrated-care-boards/)** — `2026-11-03` | `56 Pages`
 - `[`UK-NAO-64501`]` **[National Audit Office: hm treasury do 2025 26](https://www.indexdata.org/national-audit-office-hm-treasury-do-2025-26/)** — `2026-11-03` | `22 Pages`
 
+### [Office of the Schools Adjudicator](https://www.indexdata.org/united-kingdom/office-of-the-schools-adjudicator/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/office-of-the-schools-adjudicator/](https://www.indexdata.org/united-kingdom/office-of-the-schools-adjudicator/) | [RSS Feed](https://www.indexdata.org/united-kingdom/office-of-the-schools-adjudicator/feed/)
+
+- `[`UK-GOV-c679efd6-97af-493d-ad8a-95524274d0f5-8`]` **[OSA annual reports — Office of the Schools Adjudicator annual report: September 2017 to August 2018](https://www.indexdata.org/osa-annual-reports-office-of-the-schools-adjudicator-annual-report-september-2017-to-august-2018/)** — `2026-11-09` | `42 Pages`
+- `[`UK-GOV-c679efd6-97af-493d-ad8a-95524274d0f5-7`]` **[OSA annual reports — Office of the Schools Adjudicator annual report: September 2018 to August 2019](https://www.indexdata.org/osa-annual-reports-office-of-the-schools-adjudicator-annual-report-september-2018-to-august-2019/)** — `2026-11-09` | `41 Pages`
+- `[`UK-GOV-c679efd6-97af-493d-ad8a-95524274d0f5-6`]` **[OSA annual reports — Office of the Schools Adjudicator report of our work: September 2019 to December 2020](https://www.indexdata.org/osa-annual-reports-office-of-the-schools-adjudicator-report-of-our-work-september-2019-to-december-2020/)** — `2026-11-09` | `37 Pages`
+
 ### [UK Parliament — Central Arbitration Committee](https://www.indexdata.org/united-kingdom/uk-parliament-central-arbitration-committee/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/uk-parliament-central-arbitration-committee/](https://www.indexdata.org/united-kingdom/uk-parliament-central-arbitration-committee/) | [RSS Feed](https://www.indexdata.org/united-kingdom/uk-parliament-central-arbitration-committee/feed/)
 
 - `[`UK-GOV-b6a87318-664f-4d48-a602-761fdbfe491f-2`]` **[Employer’s application for a determination where a trade union and employer have not entered into an access agreement — Response to an application by an employer under section 70ZE of the Trade Union and Labour Relations (Consolidation) Act 1992](https://www.indexdata.org/employers-application-for-a-determination-where-a-trade-union-and-employer-have-not-entered-into-an-access-agreement-response-to-an-application-by-an-employer-under-section-70ze-of/)** — `2026-11-09` | `4 Pages`
 - `[`UK-GOV-b6a87318-664f-4d48-a602-761fdbfe491f-1`]` **[Employer’s application for a determination where a trade union and employer have not entered into an access agreement — Application under section 70ZE of Trade Union and Labour Relations (Consolidation) Act 1992](https://www.indexdata.org/employers-application-for-a-determination-where-a-trade-union-and-employer-have-not-entered-into-an-access-agreement-application-under-section-70ze-of-trade-union-and-labour-relatio/)** — `2026-11-09` | `6 Pages`
 - `[`UK-GOV-4448d334-c76f-4f5f-a207-daf23e3071b0-2`]` **[Complaint that a party has breached a statutory access agreement, or a third party has taken steps to prevent access — Response to a complaint under section 70ZH of the Trade Union and Labour Relations (Consolidation) Act 1992](https://www.indexdata.org/complaint-that-a-party-has-breached-a-statutory-access-agreement-or-a-third-party-has-taken-steps-to-prevent-access-response-to-a-complaint-under-section-70zh-of-the-trade-union-and-labour/)** — `2026-11-09` | `5 Pages`
+
+### [Foreign, Commonwealth & Development Office](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/feed/)
+
+- `[`UK-GOV-bcaf7da2-49f0-4d7c-a169-b1f26011a589-1`]` **[UK/Korea: Agreement on the Protection of Classified Military Information &#91;TS No.44/2026&#93;](https://www.indexdata.org/uk-korea-agreement-on-the-protection-of-classified-military-information-ts-no-44-2026/)** — `2026-11-09` | `15 Pages`
+- `[`UK-GOV-11a74320-cdb0-45e4-931f-53d099e38416-1`]` **[Hong Kong International Convention for the Safe and Environmentally Sound Recycling of Ships, 2009 &#91;MS No.12/2026&#93;](https://www.indexdata.org/hong-kong-international-convention-for-the-safe-and-environmentally-sound-recycling-of-ships-2009-ms-no-12-2026/)** — `2026-11-09` | `64 Pages`
 
 ### [Intellectual Property Office](https://www.indexdata.org/united-kingdom/intellectual-property-office/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/intellectual-property-office/](https://www.indexdata.org/united-kingdom/intellectual-property-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/intellectual-property-office/feed/)
@@ -1780,11 +1789,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/competiti
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/family-procedure-rule-committee/](https://www.indexdata.org/united-kingdom/family-procedure-rule-committee/) | [RSS Feed](https://www.indexdata.org/united-kingdom/family-procedure-rule-committee/feed/)
 
 - `[`UKSI-2026-1124`]` **[The Family Procedure (Amendment No. 2) Rules 2026](https://www.indexdata.org/the-family-procedure-amendment-no-2-rules-2026/)** — `2026-10-22` | `4 Pages`
-
-### [Foreign, Commonwealth & Development Office](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/)
-Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/feed/)
-
-- `[`UK-GOV-11a74320-cdb0-45e4-931f-53d099e38416-1`]` **[Hong Kong International Convention for the Safe and Environmentally Sound Recycling of Ships, 2009 &#91;MS No.12/2026&#93;](https://www.indexdata.org/hong-kong-international-convention-for-the-safe-and-environmentally-sound-recycling-of-ships-2009-ms-no-12-2026/)** — `2026-11-09` | `64 Pages`
 
 ### [HM Land Registry](https://www.indexdata.org/united-kingdom/hm-land-registry/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-land-registry/](https://www.indexdata.org/united-kingdom/hm-land-registry/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-land-registry/feed/)
