@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,151` across `258` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,152` across `258` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | **[Part 7 (Current)]** | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-09 17:01 UTC`
+**Last Automated Sync:** `2026-12-09 18:00 UTC`
 
 ---
 
@@ -18,7 +18,7 @@
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,192` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`920` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`535` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`453` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`454` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`319` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
 - **[Energy Department](https://www.indexdata.org/united-states/energy-department/)** (`261` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/energy-department/) | [RSS Feed](https://www.indexdata.org/united-states/energy-department/feed/)
@@ -274,11 +274,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 9,001–10,500 of 16,151)
+## Indexed Statutory & Regulatory Dossiers (Records 9,001–10,500 of 16,152)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
 
+- `[`2024-30669`]` **[Airworthiness Directives; The Boeing Company Airplanes](https://www.indexdata.org/airworthiness-directives-the-boeing-company-airplanes-170/)** — `2024-12-26` | `5 Pages`
 - `[`2024-30623`]` **[Establishment of Class E Airspace; Dubois, WY](https://www.indexdata.org/establishment-of-class-e-airspace-dubois-wy/)** — `2024-12-26` | `2 Pages`
 - `[`2024-30250`]` **[Notice of Public Meeting, and Request for Comment on the Modernization of Pilot Schools.](https://www.indexdata.org/notice-of-public-meeting-and-request-for-comment-on-the-modernization-of-pilot-schools-2/)** — `2024-12-26` | `2 Pages`
 - `[`2024-30549`]` **[Airworthiness Directives; Deutsche Aircraft GmbH (Type Certificate Previously Held by 328 Support Services GmbH; AvCraft Aerospace GmbH; Fairchild Dornier GmbH; Dornier Luftfahrt GmbH) Airplanes](https://www.indexdata.org/airworthiness-directives-deutsche-aircraft-gmbh-type-certificate-previously-held-by-328-support-services-gmbh-avcraft-aerospace-gmbh-fairchild-dornier-gmbh-dornier-luftfahrt-gmbh-airplanes-4/)** — `2024-12-23` | `4 Pages`
@@ -1528,22 +1529,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/housing-an
 - `[`2024-20545`]` **[Manufactured Home Construction and Safety Standards](https://www.indexdata.org/manufactured-home-construction-and-safety-standards/)** — `2024-09-16` | `56 Pages`
 - `[`2024-19807`]` **[Adoption of 2020 Core Based Statistical Area Standards](https://www.indexdata.org/adoption-of-2020-core-based-statistical-area-standards-2/)** — `2024-09-06` | `4 Pages`
 
-### [National Aeronautics and Space Administration](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/national-aeronautics-and-space-administration/](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration/feed/)
-
-- `[`2024-29375`]` **[Federal Acquisition Regulation; Technical Amendments](https://www.indexdata.org/federal-acquisition-regulation-technical-amendments-3/)** — `2024-12-16` | `2 Pages`
-- `[`2024-29374`]` **[Federal Acquisition Regulation: Certification of Service-Disabled Veteran-Owned Small Businesses](https://www.indexdata.org/federal-acquisition-regulation-certification-of-service-disabled-veteran-owned-small-businesses/)** — `2024-12-16` | `4 Pages`
-- `[`2024-29373`]` **[Federal Acquisition Regulation: Training To Prevent Human Trafficking for Certain Air Carriers](https://www.indexdata.org/federal-acquisition-regulation-training-to-prevent-human-trafficking-for-certain-air-carriers/)** — `2024-12-16` | `2 Pages`
-- `[`2024-27851`]` **[Federal Acquisition Regulation: Inflation Adjustment of Acquisition-Related Thresholds](https://www.indexdata.org/federal-acquisition-regulation-inflation-adjustment-of-acquisition-related-thresholds-2/)** — `2024-11-29` | `8 Pages`
-- `[`2024-26065`]` **[Federal Acquisition Regulation; Federal Acquisition Circular 2025-01; Small Entity Compliance Guide](https://www.indexdata.org/federal-acquisition-regulation-federal-acquisition-circular-2025-01-small-entity-compliance-guide/)** — `2024-11-12` | `2 Pages`
-- `[`2024-26062`]` **[Federal Acquisition Regulation: Clarification of System for Award Management Preaward Registration Requirements](https://www.indexdata.org/federal-acquisition-regulation-clarification-of-system-for-award-management-preaward-registration-requirements-2/)** — `2024-11-12` | `4 Pages`
-- `[`2024-26061`]` **[Federal Acquisition Regulation: Prohibition on Unmanned Aircraft Systems From Covered Foreign Entities](https://www.indexdata.org/federal-acquisition-regulation-prohibition-on-unmanned-aircraft-systems-from-covered-foreign-entities-2/)** — `2024-11-12` | `9 Pages`
-- `[`2024-24395`]` **[Federal Acquisition Regulation: List of Domestically Nonavailable Articles](https://www.indexdata.org/federal-acquisition-regulation-list-of-domestically-nonavailable-articles-2/)** — `2024-10-23` | `5 Pages`
-- `[`2024-21005`]` **[Uniform Administrative Requirements, Cost Principles, and Audit Requirements for Federal Awards](https://www.indexdata.org/uniform-administrative-requirements-cost-principles-and-audit-requirements-for-federal-awards-2/)** — `2024-09-17` | `2 Pages`
-- `[`2024-19174`]` **[Federal Acquisition Regulation; Technical Amendments](https://www.indexdata.org/federal-acquisition-regulation-technical-amendments-4/)** — `2024-08-29` | `2 Pages`
-- `[`2024-19173`]` **[Federal Acquisition Regulation: Reference to Penalty Threshold](https://www.indexdata.org/federal-acquisition-regulation-reference-to-penalty-threshold/)** — `2024-08-29` | `2 Pages`
-- `[`2024-19024`]` **[Federal Acquisition Regulation: Prohibition on the Use of Reverse Auctions for Complex, Specialized, or Substantial Design and Construction Services](https://www.indexdata.org/federal-acquisition-regulation-prohibition-on-the-use-of-reverse-auctions-for-complex-specialized-or-substantial-design-and-construction-services/)** — `2024-08-29` | `4 Pages`
-
 ### [Small Business Administration](https://www.indexdata.org/united-states/small-business-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/small-business-administration/](https://www.indexdata.org/united-states/small-business-administration/) | [RSS Feed](https://www.indexdata.org/united-states/small-business-administration/feed/)
 
@@ -1574,6 +1559,21 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/](https://
 - `[`2024-28993`]` **[Spectrum Sharing Rules for NGSO Fixed-Satellite Service Systems](https://www.indexdata.org/spectrum-sharing-rules-for-ngso-fixed-satellite-service-systems/)** — `2024-12-13` | `2 Pages`
 - `[`GDI-419534`]` **[Airworthiness Directives; Rolls-Royce Deutschland Ltd & Co KG Engines](https://www.indexdata.org/airworthiness-directives-rolls-royce-deutschland-ltd-co-kg-engines-33/)** — `2024-12-02` | `2 Pages`
 - `[`GDI-419529`]` **[Airworthiness Directives; Airbus Canada Limited Partnership (Type Certificate Previously Held by C Series Aircraft Limited Partnership (CSALP)) Airplanes](https://www.indexdata.org/airworthiness-directives-airbus-canada-limited-partnership-type-certificate-previously-held-by-c-series-aircraft-limited-partnership-csalp-airplanes/)** — `2024-12-02` | `2 Pages`
+
+### [National Aeronautics and Space Administration](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/national-aeronautics-and-space-administration/](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration/feed/)
+
+- `[`2024-29375`]` **[Federal Acquisition Regulation; Technical Amendments](https://www.indexdata.org/federal-acquisition-regulation-technical-amendments-3/)** — `2024-12-16` | `2 Pages`
+- `[`2024-29374`]` **[Federal Acquisition Regulation: Certification of Service-Disabled Veteran-Owned Small Businesses](https://www.indexdata.org/federal-acquisition-regulation-certification-of-service-disabled-veteran-owned-small-businesses/)** — `2024-12-16` | `4 Pages`
+- `[`2024-29373`]` **[Federal Acquisition Regulation: Training To Prevent Human Trafficking for Certain Air Carriers](https://www.indexdata.org/federal-acquisition-regulation-training-to-prevent-human-trafficking-for-certain-air-carriers/)** — `2024-12-16` | `2 Pages`
+- `[`2024-27851`]` **[Federal Acquisition Regulation: Inflation Adjustment of Acquisition-Related Thresholds](https://www.indexdata.org/federal-acquisition-regulation-inflation-adjustment-of-acquisition-related-thresholds-2/)** — `2024-11-29` | `8 Pages`
+- `[`2024-26065`]` **[Federal Acquisition Regulation; Federal Acquisition Circular 2025-01; Small Entity Compliance Guide](https://www.indexdata.org/federal-acquisition-regulation-federal-acquisition-circular-2025-01-small-entity-compliance-guide/)** — `2024-11-12` | `2 Pages`
+- `[`2024-26062`]` **[Federal Acquisition Regulation: Clarification of System for Award Management Preaward Registration Requirements](https://www.indexdata.org/federal-acquisition-regulation-clarification-of-system-for-award-management-preaward-registration-requirements-2/)** — `2024-11-12` | `4 Pages`
+- `[`2024-26061`]` **[Federal Acquisition Regulation: Prohibition on Unmanned Aircraft Systems From Covered Foreign Entities](https://www.indexdata.org/federal-acquisition-regulation-prohibition-on-unmanned-aircraft-systems-from-covered-foreign-entities-2/)** — `2024-11-12` | `9 Pages`
+- `[`2024-24395`]` **[Federal Acquisition Regulation: List of Domestically Nonavailable Articles](https://www.indexdata.org/federal-acquisition-regulation-list-of-domestically-nonavailable-articles-2/)** — `2024-10-23` | `5 Pages`
+- `[`2024-21005`]` **[Uniform Administrative Requirements, Cost Principles, and Audit Requirements for Federal Awards](https://www.indexdata.org/uniform-administrative-requirements-cost-principles-and-audit-requirements-for-federal-awards-2/)** — `2024-09-17` | `2 Pages`
+- `[`2024-19174`]` **[Federal Acquisition Regulation; Technical Amendments](https://www.indexdata.org/federal-acquisition-regulation-technical-amendments-4/)** — `2024-08-29` | `2 Pages`
+- `[`2024-19173`]` **[Federal Acquisition Regulation: Reference to Penalty Threshold](https://www.indexdata.org/federal-acquisition-regulation-reference-to-penalty-threshold/)** — `2024-08-29` | `2 Pages`
 
 ### [National Highway Traffic Safety Administration](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-highway-traffic-safety-administration/](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration/feed/)

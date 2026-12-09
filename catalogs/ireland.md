@@ -5,17 +5,17 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/ireland/feed/](https://www.indexdata.org/ireland/feed/)  
 **Wikidata Sovereign Entity:** [`Q27`](https://www.wikidata.org/wiki/Q27)  
 **Governing Open-Government Framework:** *PSI License / CC BY 4.0 / Oireachtas Open Data PSI Licence (S.I. No. 279/2005, S.I. No. 525/2015 & S.I. No. 376/2021)*  
-**Total Indexed Dossiers in Ireland:** `255` across `41` issuing authorities  
-**Last Automated Sync:** `2026-12-09 17:01 UTC`
+**Total Indexed Dossiers in Ireland:** `262` across `42` issuing authorities  
+**Last Automated Sync:** `2026-12-09 18:00 UTC`
 
 ---
 
-## Issuing Authorities in Ireland (41 Authorities)
+## Issuing Authorities in Ireland (42 Authorities)
 
 - **[Dáil Éireann](https://www.indexdata.org/ireland/d-il-ireann/)** (`32` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/d-il-ireann/) | [RSS Feed](https://www.indexdata.org/ireland/d-il-ireann/feed/)
 - **[The Arts Council](https://www.indexdata.org/ireland/the-arts-council/)** (`22` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/the-arts-council/) | [RSS Feed](https://www.indexdata.org/ireland/the-arts-council/feed/)
+- **[Economic and Social Research Institute (ESRI)](https://www.indexdata.org/ireland/economic-and-social-research-institute-esri/)** (`18` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/economic-and-social-research-institute-esri/) | [RSS Feed](https://www.indexdata.org/ireland/economic-and-social-research-institute-esri/feed/)
 - **[Health Research Board (HRB)](https://www.indexdata.org/ireland/health-research-board-hrb/)** (`18` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/health-research-board-hrb/) | [RSS Feed](https://www.indexdata.org/ireland/health-research-board-hrb/feed/)
-- **[Economic and Social Research Institute (ESRI)](https://www.indexdata.org/ireland/economic-and-social-research-institute-esri/)** (`17` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/economic-and-social-research-institute-esri/) | [RSS Feed](https://www.indexdata.org/ireland/economic-and-social-research-institute-esri/feed/)
 - **[Revenue Commissioners](https://www.indexdata.org/ireland/revenue-commissioners/)** (`13` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/revenue-commissioners/) | [RSS Feed](https://www.indexdata.org/ireland/revenue-commissioners/feed/)
 - **[Irish Fiscal Advisory Council](https://www.indexdata.org/ireland/irish-fiscal-advisory-council/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/irish-fiscal-advisory-council/) | [RSS Feed](https://www.indexdata.org/ireland/irish-fiscal-advisory-council/feed/)
 - **[Marine Institute](https://www.indexdata.org/ireland/marine-institute/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/marine-institute/) | [RSS Feed](https://www.indexdata.org/ireland/marine-institute/feed/)
@@ -28,6 +28,7 @@
 - **[Minister for Health](https://www.indexdata.org/ireland/minister-for-health/)** (`7` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/minister-for-health/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-health/feed/)
 - **[Minister for Housing, Local Government and Heritage](https://www.indexdata.org/ireland/minister-for-housing-local-government-and-heritage/)** (`7` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/minister-for-housing-local-government-and-heritage/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-housing-local-government-and-heritage/feed/)
 - **[Department of Agriculture and Fisheries](https://www.indexdata.org/ireland/department-of-agriculture-and-fisheries/)** (`6` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/department-of-agriculture-and-fisheries/) | [RSS Feed](https://www.indexdata.org/ireland/department-of-agriculture-and-fisheries/feed/)
+- **[Health Service Executive (HSE)](https://www.indexdata.org/ireland/health-service-executive-hse/)** (`6` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/health-service-executive-hse/) | [RSS Feed](https://www.indexdata.org/ireland/health-service-executive-hse/feed/)
 - **[The Pensions Authority](https://www.indexdata.org/ireland/the-pensions-authority/)** (`6` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/the-pensions-authority/) | [RSS Feed](https://www.indexdata.org/ireland/the-pensions-authority/feed/)
 - **[Minister for Climate, Energy and the Environment](https://www.indexdata.org/ireland/minister-for-climate-energy-and-the-environment/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/minister-for-climate-energy-and-the-environment/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-climate-energy-and-the-environment/feed/)
 - **[Minister for Children, Disability and Equality](https://www.indexdata.org/ireland/minister-for-children-disability-and-equality/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/minister-for-children-disability-and-equality/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-children-disability-and-equality/feed/)
@@ -56,7 +57,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–255 of 255)
+## Indexed Statutory & Regulatory Dossiers (Records 1–262 of 262)
 
 ### [Dáil Éireann](https://www.indexdata.org/ireland/d-il-ireann/)
 Canonical Authority Archive: [https://www.indexdata.org/ireland/d-il-ireann/](https://www.indexdata.org/ireland/d-il-ireann/) | [RSS Feed](https://www.indexdata.org/ireland/d-il-ireann/feed/)
@@ -120,6 +121,28 @@ Canonical Authority Archive: [https://www.indexdata.org/ireland/the-arts-council
 - `[`IE-AC-36601`]` **[2027 Dámhachtain Sparánachta Ceoil Treoirlínte](https://www.indexdata.org/2027-damhachtain-sparanachta-ceoil-treoirlinte/)** — `2026-11-02` | `52 Pages`
 - `[`IE-AC-36598`]` **[2027 Dámhachtain Sparánachta na nAmharc-Ealaíon Babhta 1 Treoirlínte](https://www.indexdata.org/2027-damhachtain-sparanachta-na-namharc-ealaion-babhta-1-treoirlinte/)** — `2026-11-02` | `60 Pages`
 
+### [Economic and Social Research Institute (ESRI)](https://www.indexdata.org/ireland/economic-and-social-research-institute-esri/)
+Canonical Authority Archive: [https://www.indexdata.org/ireland/economic-and-social-research-institute-esri/](https://www.indexdata.org/ireland/economic-and-social-research-institute-esri/) | [RSS Feed](https://www.indexdata.org/ireland/economic-and-social-research-institute-esri/feed/)
+
+- `[`IE-OA-W7242182484`]` **[Assessing property level rental growth trends](https://www.indexdata.org/assessing-property-level-rental-growth-trends/)** — `2026-12-03` | `48 Pages`
+- `[`IE-OA-W7241982017`]` **[Projections of demand and bed capacity requirements for public adult critical care services in Ireland, 2023–2040: Based on the Hippocrates model](https://www.indexdata.org/projections-of-demand-and-bed-capacity-requirements-for-public-adult-critical-care-services-in-ireland-2023-2040-based-on-the-hippocrates-model/)** — `2026-12-02` | `59 Pages`
+- `[`IE-OA-W7238846761`]` **[Projections of demand and bed capacity requirements for public psychiatric inpatient services in Ireland, 2023–2040: Based on the Hippocrates model](https://www.indexdata.org/projections-of-demand-and-bed-capacity-requirements-for-public-psychiatric-inpatient-services-in-ireland-2023-2040-based-on-the-hippocrates-model/)** — `2026-11-24` | `81 Pages`
+- `[`IE-OA-W7234587531`]` **[Chronic absence in Irish schools, 2022/23 and 2023/24: Prevalence, intensity and reasons](https://www.indexdata.org/chronic-absence-in-irish-schools-2022-23-and-2023-24-prevalence-intensity-and-reasons/)** — `2026-11-16` | `120 Pages`
+- `[`IE-OA-W7134237866`]` **[A review of residential heat decarbonisation in Ireland](https://www.indexdata.org/a-review-of-residential-heat-decarbonisation-in-ireland/)** — `2026-03-09` | `27 Pages`
+- `[`IE-OA-W7125698991`]` **[School-level patterns of non-attendance, 2022/23 and 2023/24](https://www.indexdata.org/school-level-patterns-of-non-attendance-2022-23-and-2023-24/)** — `2026-01-26` | `187 Pages`
+- `[`IE-OA-W4416310111`]` **[Afterschool care for school-aged children in Ireland](https://www.indexdata.org/afterschool-care-for-school-aged-children-in-ireland/)** — `2025-11-18` | `91 Pages`
+- `[`IE-OA-W4414653055`]` **[Projections of regional demand and bed capacity requirements for public acute hospitals in Ireland, 2023–2040: Based on the Hippocrates model](https://www.indexdata.org/projections-of-regional-demand-and-bed-capacity-requirements-for-public-acute-hospitals-in-ireland-2023-2040-based-on-the-hippocrates-model/)** — `2025-09-30` | `137 Pages`
+- `[`IE-OA-W4413705277`]` **[Experience of bullying and bullying behaviours in childhood and adolescence](https://www.indexdata.org/experience-of-bullying-and-bullying-behaviours-in-childhood-and-adolescence/)** — `2025-08-26` | `88 Pages`
+- `[`IE-OA-W4411245221`]` **[Including non-resident fathers in cohort research: a scoping study](https://www.indexdata.org/including-non-resident-fathers-in-cohort-research-a-scoping-study/)** — `2025-06-04` | `86 Pages`
+- `[`IE-OA-W4405297299`]` **[Quarterly Economic Commentary, Winter 2024](https://www.indexdata.org/quarterly-economic-commentary-winter-2024/)** — `2024-12-12` | `128 Pages`
+- `[`IE-OA-W4404918616`]` **[Non-EU nationals in irregular employment in Ireland](https://www.indexdata.org/non-eu-nationals-in-irregular-employment-in-ireland/)** — `2024-12-03` | `71 Pages`
+- `[`IE-OA-W4403394686`]` **[An analysis of Population-Based Resource Allocation for health and social care in Ireland](https://www.indexdata.org/an-analysis-of-population-based-resource-allocation-for-health-and-social-care-in-ireland/)** — `2024-10-15` | `95 Pages`
+- `[`IE-OA-W4402192158`]` **[Poverty, income inequality and living standards in Ireland: Fourth annual report](https://www.indexdata.org/poverty-income-inequality-and-living-standards-in-ireland-fourth-annual-report/)** — `2024-09-03` | `63 Pages`
+- `[`IE-OA-W4408360575`]` **[Adjusting estimates of poverty for the cost of disability](https://www.indexdata.org/adjusting-estimates-of-poverty-for-the-cost-of-disability/)** — `2024-03-12` | `70 Pages`
+- `[`IE-OA-W4389548308`]` **[Distributional impact of tax and welfare policies: Budget 2024](https://www.indexdata.org/distributional-impact-of-tax-and-welfare-policies-budget-2024/)** — `2023-12-11` | `19 Pages`
+- `[`IE-OA-W4224233040`]` **[Origin and Integration: Housing and Family among migrants in the 2016 Irish Census](https://www.indexdata.org/origin-and-integration-housing-and-family-among-migrants-in-the-2016-irish-census/)** — `2022-04-07` | `152 Pages`
+- `[`IE-OA-W4317179106`]` **[Wages and working conditions of non-Irish nationals in Ireland](https://www.indexdata.org/wages-and-working-conditions-of-non-irish-nationals-in-ireland/)** — `2022-01-19` | `141 Pages`
+
 ### [Health Research Board (HRB)](https://www.indexdata.org/ireland/health-research-board-hrb/)
 Canonical Authority Archive: [https://www.indexdata.org/ireland/health-research-board-hrb/](https://www.indexdata.org/ireland/health-research-board-hrb/) | [RSS Feed](https://www.indexdata.org/ireland/health-research-board-hrb/feed/)
 
@@ -141,27 +164,6 @@ Canonical Authority Archive: [https://www.indexdata.org/ireland/health-research-
 - `[`IE-HRB-33250`]` **[An-Bord-Taighde-Slainte-Tuarascail-Bhliantuil-2025](https://www.indexdata.org/an-bord-taighde-slainte-tuarascail-bhliantuil-2025/)** — `2026-10-19` | `48 Pages`
 - `[`IE-HRB-33226`]` **[HRB Public Review Form General](https://www.indexdata.org/hrb-public-review-form-general/)** — `2026-10-16` | `7 Pages`
 - `[`IE-HRB-33066`]` **[Evidence review on assitive technology](https://www.indexdata.org/evidence-review-on-assitive-technology/)** — `2026-10-05` | `249 Pages`
-
-### [Economic and Social Research Institute (ESRI)](https://www.indexdata.org/ireland/economic-and-social-research-institute-esri/)
-Canonical Authority Archive: [https://www.indexdata.org/ireland/economic-and-social-research-institute-esri/](https://www.indexdata.org/ireland/economic-and-social-research-institute-esri/) | [RSS Feed](https://www.indexdata.org/ireland/economic-and-social-research-institute-esri/feed/)
-
-- `[`IE-OA-W7241982017`]` **[Projections of demand and bed capacity requirements for public adult critical care services in Ireland, 2023–2040: Based on the Hippocrates model](https://www.indexdata.org/projections-of-demand-and-bed-capacity-requirements-for-public-adult-critical-care-services-in-ireland-2023-2040-based-on-the-hippocrates-model/)** — `2026-12-02` | `59 Pages`
-- `[`IE-OA-W7238846761`]` **[Projections of demand and bed capacity requirements for public psychiatric inpatient services in Ireland, 2023–2040: Based on the Hippocrates model](https://www.indexdata.org/projections-of-demand-and-bed-capacity-requirements-for-public-psychiatric-inpatient-services-in-ireland-2023-2040-based-on-the-hippocrates-model/)** — `2026-11-24` | `81 Pages`
-- `[`IE-OA-W7234587531`]` **[Chronic absence in Irish schools, 2022/23 and 2023/24: Prevalence, intensity and reasons](https://www.indexdata.org/chronic-absence-in-irish-schools-2022-23-and-2023-24-prevalence-intensity-and-reasons/)** — `2026-11-16` | `120 Pages`
-- `[`IE-OA-W7134237866`]` **[A review of residential heat decarbonisation in Ireland](https://www.indexdata.org/a-review-of-residential-heat-decarbonisation-in-ireland/)** — `2026-03-09` | `27 Pages`
-- `[`IE-OA-W7125698991`]` **[School-level patterns of non-attendance, 2022/23 and 2023/24](https://www.indexdata.org/school-level-patterns-of-non-attendance-2022-23-and-2023-24/)** — `2026-01-26` | `187 Pages`
-- `[`IE-OA-W4416310111`]` **[Afterschool care for school-aged children in Ireland](https://www.indexdata.org/afterschool-care-for-school-aged-children-in-ireland/)** — `2025-11-18` | `91 Pages`
-- `[`IE-OA-W4414653055`]` **[Projections of regional demand and bed capacity requirements for public acute hospitals in Ireland, 2023–2040: Based on the Hippocrates model](https://www.indexdata.org/projections-of-regional-demand-and-bed-capacity-requirements-for-public-acute-hospitals-in-ireland-2023-2040-based-on-the-hippocrates-model/)** — `2025-09-30` | `137 Pages`
-- `[`IE-OA-W4413705277`]` **[Experience of bullying and bullying behaviours in childhood and adolescence](https://www.indexdata.org/experience-of-bullying-and-bullying-behaviours-in-childhood-and-adolescence/)** — `2025-08-26` | `88 Pages`
-- `[`IE-OA-W4411245221`]` **[Including non-resident fathers in cohort research: a scoping study](https://www.indexdata.org/including-non-resident-fathers-in-cohort-research-a-scoping-study/)** — `2025-06-04` | `86 Pages`
-- `[`IE-OA-W4405297299`]` **[Quarterly Economic Commentary, Winter 2024](https://www.indexdata.org/quarterly-economic-commentary-winter-2024/)** — `2024-12-12` | `128 Pages`
-- `[`IE-OA-W4404918616`]` **[Non-EU nationals in irregular employment in Ireland](https://www.indexdata.org/non-eu-nationals-in-irregular-employment-in-ireland/)** — `2024-12-03` | `71 Pages`
-- `[`IE-OA-W4403394686`]` **[An analysis of Population-Based Resource Allocation for health and social care in Ireland](https://www.indexdata.org/an-analysis-of-population-based-resource-allocation-for-health-and-social-care-in-ireland/)** — `2024-10-15` | `95 Pages`
-- `[`IE-OA-W4402192158`]` **[Poverty, income inequality and living standards in Ireland: Fourth annual report](https://www.indexdata.org/poverty-income-inequality-and-living-standards-in-ireland-fourth-annual-report/)** — `2024-09-03` | `63 Pages`
-- `[`IE-OA-W4408360575`]` **[Adjusting estimates of poverty for the cost of disability](https://www.indexdata.org/adjusting-estimates-of-poverty-for-the-cost-of-disability/)** — `2024-03-12` | `70 Pages`
-- `[`IE-OA-W4389548308`]` **[Distributional impact of tax and welfare policies: Budget 2024](https://www.indexdata.org/distributional-impact-of-tax-and-welfare-policies-budget-2024/)** — `2023-12-11` | `19 Pages`
-- `[`IE-OA-W4224233040`]` **[Origin and Integration: Housing and Family among migrants in the 2016 Irish Census](https://www.indexdata.org/origin-and-integration-housing-and-family-among-migrants-in-the-2016-irish-census/)** — `2022-04-07` | `152 Pages`
-- `[`IE-OA-W4317179106`]` **[Wages and working conditions of non-Irish nationals in Ireland](https://www.indexdata.org/wages-and-working-conditions-of-non-irish-nationals-in-ireland/)** — `2022-01-19` | `141 Pages`
 
 ### [Revenue Commissioners](https://www.indexdata.org/ireland/revenue-commissioners/)
 Canonical Authority Archive: [https://www.indexdata.org/ireland/revenue-commissioners/](https://www.indexdata.org/ireland/revenue-commissioners/) | [RSS Feed](https://www.indexdata.org/ireland/revenue-commissioners/feed/)
@@ -316,6 +318,16 @@ Canonical Authority Archive: [https://www.indexdata.org/ireland/department-of-ag
 - `[`IE-MARINE-10793-405`]` **[Papers Presented to the 7th Session of the EIFAC Working Party on Eel](https://www.indexdata.org/papers-presented-to-the-7th-session-of-the-eifac-working-party-on-eel/)** — `2011-07-06` | `83 Pages`
 - `[`IE-MARINE-10793-397`]` **[The Effects of Drainage on the Trimblestown River](https://www.indexdata.org/the-effects-of-drainage-on-the-trimblestown-river/)** — `2011-07-06` | `21 Pages`
 - `[`IE-MARINE-10793-396`]` **[Pelagic Eggs and Young Stages of Fishes Taken on the South Coast of Ireland in 1967](https://www.indexdata.org/pelagic-eggs-and-young-stages-of-fishes-taken-on-the-south-coast-of-ireland-in-1967/)** — `2011-07-01` | `35 Pages`
+
+### [Health Service Executive (HSE)](https://www.indexdata.org/ireland/health-service-executive-hse/)
+Canonical Authority Archive: [https://www.indexdata.org/ireland/health-service-executive-hse/](https://www.indexdata.org/ireland/health-service-executive-hse/) | [RSS Feed](https://www.indexdata.org/ireland/health-service-executive-hse/feed/)
+
+- `[`IE-OA-W7210095465`]` **[COVID-19 Daily Operations Update Acute Hospitals Performance Management and Improvement Unit 2000hrs Sunday 18th October 2020](https://www.indexdata.org/covid-19-daily-operations-update-acute-hospitals-performance-management-and-improvement-unit-2000hrs-sunday-18th-october-2020/)** — `2020-11-20` | `18 Pages`
+- `[`IE-OA-W7209534775`]` **[COVID-19 Daily Operations Update Acute Hospitals Performance Management and Improvement Unit 2000hrs Sunday 27th September 2020](https://www.indexdata.org/covid-19-daily-operations-update-acute-hospitals-performance-management-and-improvement-unit-2000hrs-sunday-27th-september-2020/)** — `2020-11-20` | `18 Pages`
+- `[`IE-OA-W7209240002`]` **[COVID-19 Daily Operations Update Acute Hospitals Performance Management and Improvement Unit 2000hrs Monday 26th October 2020](https://www.indexdata.org/covid-19-daily-operations-update-acute-hospitals-performance-management-and-improvement-unit-2000hrs-monday-26th-october-2020/)** — `2020-11-20` | `18 Pages`
+- `[`IE-OA-W7210184691`]` **[COVID-19 Daily Operations Update Acute Hospitals Performance Management and Improvement Unit 2000hrs Tuesday 15th September 2020](https://www.indexdata.org/covid-19-daily-operations-update-acute-hospitals-performance-management-and-improvement-unit-2000hrs-tuesday-15th-september-2020/)** — `2020-11-12` | `18 Pages`
+- `[`IE-OA-W7208982279`]` **[COVID-19 Daily Operations Update Acute Hospitals Performance Management and Improvement Unit 2000hrs Thursday 17th September 2020](https://www.indexdata.org/covid-19-daily-operations-update-acute-hospitals-performance-management-and-improvement-unit-2000hrs-thursday-17th-september-2020/)** — `2020-11-12` | `18 Pages`
+- `[`IE-OA-W7210233650`]` **[COVID-19 Daily Operations Update Acute Hospitals Performance Management and Improvement Unit 2000hrs Wednesday 12th August 2020](https://www.indexdata.org/covid-19-daily-operations-update-acute-hospitals-performance-management-and-improvement-unit-2000hrs-wednesday-12th-august-2020/)** — `2020-09-08` | `17 Pages`
 
 ### [The Pensions Authority](https://www.indexdata.org/ireland/the-pensions-authority/)
 Canonical Authority Archive: [https://www.indexdata.org/ireland/the-pensions-authority/](https://www.indexdata.org/ireland/the-pensions-authority/) | [RSS Feed](https://www.indexdata.org/ireland/the-pensions-authority/feed/)
