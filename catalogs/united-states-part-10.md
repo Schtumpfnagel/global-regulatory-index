@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,150` across `258` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,151` across `258` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | **[Part 10 (Current)]** | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-09 16:00 UTC`
+**Last Automated Sync:** `2026-12-09 17:01 UTC`
 
 ---
 
@@ -204,6 +204,7 @@
 - **[Bureau of Transportation Statistics (BTS)](https://www.indexdata.org/united-states/bureau-of-transportation-statistics-bts/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/bureau-of-transportation-statistics-bts/) | [RSS Feed](https://www.indexdata.org/united-states/bureau-of-transportation-statistics-bts/feed/)
 - **[Economic Analysis Bureau](https://www.indexdata.org/united-states/economic-analysis-bureau/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/economic-analysis-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/economic-analysis-bureau/feed/)
 - **[Export-Import Bank](https://www.indexdata.org/united-states/export-import-bank/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/export-import-bank/) | [RSS Feed](https://www.indexdata.org/united-states/export-import-bank/feed/)
+- **[Federal Deposit Insurance Corporation (FDIC)](https://www.indexdata.org/united-states/federal-deposit-insurance-corporation-fdic/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-deposit-insurance-corporation-fdic/) | [RSS Feed](https://www.indexdata.org/united-states/federal-deposit-insurance-corporation-fdic/feed/)
 - **[Federal Mine Safety and Health Review Commission](https://www.indexdata.org/united-states/federal-mine-safety-and-health-review-commission/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-mine-safety-and-health-review-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-mine-safety-and-health-review-commission/feed/)
 - **[Financial Research Office](https://www.indexdata.org/united-states/financial-research-office/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/financial-research-office/) | [RSS Feed](https://www.indexdata.org/united-states/financial-research-office/feed/)
 - **[Financial Stability Oversight Council](https://www.indexdata.org/united-states/financial-stability-oversight-council/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/financial-stability-oversight-council/) | [RSS Feed](https://www.indexdata.org/united-states/financial-stability-oversight-council/feed/)
@@ -242,7 +243,6 @@
 - **[Federal Acquisition Security Council](https://www.indexdata.org/united-states/federal-acquisition-security-council/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-acquisition-security-council/) | [RSS Feed](https://www.indexdata.org/united-states/federal-acquisition-security-council/feed/)
 - **[Federal Bureau of Investigation](https://www.indexdata.org/united-states/federal-bureau-of-investigation/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-bureau-of-investigation/) | [RSS Feed](https://www.indexdata.org/united-states/federal-bureau-of-investigation/feed/)
 - **[Federal Contract Compliance Program Office](https://www.indexdata.org/united-states/federal-contract-compliance-program-office/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-contract-compliance-program-office/) | [RSS Feed](https://www.indexdata.org/united-states/federal-contract-compliance-program-office/feed/)
-- **[Federal Deposit Insurance Corporation (FDIC)](https://www.indexdata.org/united-states/federal-deposit-insurance-corporation-fdic/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-deposit-insurance-corporation-fdic/) | [RSS Feed](https://www.indexdata.org/united-states/federal-deposit-insurance-corporation-fdic/feed/)
 - **[Federal Financial Institutions Examination Council](https://www.indexdata.org/united-states/federal-financial-institutions-examination-council/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-financial-institutions-examination-council/) | [RSS Feed](https://www.indexdata.org/united-states/federal-financial-institutions-examination-council/feed/)
 - **[Federal Permitting Improvement Steering Council](https://www.indexdata.org/united-states/federal-permitting-improvement-steering-council/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-permitting-improvement-steering-council/) | [RSS Feed](https://www.indexdata.org/united-states/federal-permitting-improvement-steering-council/feed/)
 - **[Foreign-Trade Zones Board](https://www.indexdata.org/united-states/foreign-trade-zones-board/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/foreign-trade-zones-board/) | [RSS Feed](https://www.indexdata.org/united-states/foreign-trade-zones-board/feed/)
@@ -274,7 +274,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 13,501–15,000 of 16,150)
+## Indexed Statutory & Regulatory Dossiers (Records 13,501–15,000 of 16,151)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
@@ -931,6 +931,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guar
 ### [National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
 
+- `[`2023-28482`]` **[Fisheries Off West Coast States; Coastal Pelagic Species Fisheries; Harvest Specifications for the Central Subpopulation of Northern Anchovy](https://www.indexdata.org/fisheries-off-west-coast-states-coastal-pelagic-species-fisheries-harvest-specifications-for-the-central-subpopulation-of-northern-anchovy-2/)** — `2023-12-27` | `4 Pages`
 - `[`2023-28339`]` **[Magnuson-Stevens Act Provisions; Fisheries Off West Coast States; Pacific Coast Groundfish Fishery; Pacific Coast Groundfish Fishery Management Plan; 2024 Specifications and Management Measures Corrections](https://www.indexdata.org/magnuson-stevens-act-provisions-fisheries-off-west-coast-states-pacific-coast-groundfish-fishery-pacific-coast-groundfish-fishery-management-plan-2024-specifications-and-management-measures-correc/)** — `2023-12-27` | `7 Pages`
 - `[`2023-28465`]` **[Fisheries of the Exclusive Economic Zone Off Alaska; Reallocation of Pacific Cod in the Western Regulatory Area of the Gulf of Alaska](https://www.indexdata.org/fisheries-of-the-exclusive-economic-zone-off-alaska-reallocation-of-pacific-cod-in-the-western-regulatory-area-of-the-gulf-of-alaska-4/)** — `2023-12-26` | `2 Pages`
 - `[`2023-28416`]` **[Fisheries of the Exclusive Economic Zone Off Alaska; Pacific Cod by Catcher/Processors Using Hook-and-Line Gear in the Western Regulatory Area of the Gulf of Alaska](https://www.indexdata.org/fisheries-of-the-exclusive-economic-zone-off-alaska-pacific-cod-by-catcher-processors-using-hook-and-line-gear-in-the-western-regulatory-area-of-the-gulf-of-alaska/)** — `2023-12-26` | `2 Pages`
@@ -1046,7 +1047,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/national-o
 - `[`2023-18089`]` **[Magnuson-Stevens Act Provisions; Fisheries Off West Coast States; Pacific Coast Groundfish Fishery Management Plan; Amendment 31](https://www.indexdata.org/magnuson-stevens-act-provisions-fisheries-off-west-coast-states-pacific-coast-groundfish-fishery-management-plan-amendment-31/)** — `2023-08-23` | `6 Pages`
 - `[`2023-18072`]` **[Fisheries of the Exclusive Economic Zone Off Alaska; Amendment 122 to the Fishery Management Plan for Groundfish of the Bering Sea and Aleutian Islands Management Area; Pacific Cod Trawl Cooperative Program; Correction](https://www.indexdata.org/fisheries-of-the-exclusive-economic-zone-off-alaska-amendment-122-to-the-fishery-management-plan-for-groundfish-of-the-bering-sea-and-aleutian-islands-management-area-pacific-cod-trawl-cooperative-p-2/)** — `2023-08-22` | `2 Pages`
 - `[`2023-17915`]` **[Atlantic Highly Migratory Species; Atlantic Bluefin Tuna Fisheries; Closure of the General Category June Through August Fishery for 2023](https://www.indexdata.org/atlantic-highly-migratory-species-atlantic-bluefin-tuna-fisheries-closure-of-the-general-category-june-through-august-fishery-for-2023/)** — `2023-08-21` | `2 Pages`
-- `[`2023-17910`]` **[Fisheries of the Exclusive Economic Zone Off Alaska; Reallocation of Pacific Cod in the Bering Sea and Aleutian Islands Management Area](https://www.indexdata.org/fisheries-of-the-exclusive-economic-zone-off-alaska-reallocation-of-pacific-cod-in-the-bering-sea-and-aleutian-islands-management-area-13/)** — `2023-08-21` | `2 Pages`
 
 ### [Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-communications-commission/](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)

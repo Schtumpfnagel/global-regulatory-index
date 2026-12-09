@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,150` across `258` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,151` across `258` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | **[Part 8 (Current)]** | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-09 16:00 UTC`
+**Last Automated Sync:** `2026-12-09 17:01 UTC`
 
 ---
 
@@ -204,6 +204,7 @@
 - **[Bureau of Transportation Statistics (BTS)](https://www.indexdata.org/united-states/bureau-of-transportation-statistics-bts/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/bureau-of-transportation-statistics-bts/) | [RSS Feed](https://www.indexdata.org/united-states/bureau-of-transportation-statistics-bts/feed/)
 - **[Economic Analysis Bureau](https://www.indexdata.org/united-states/economic-analysis-bureau/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/economic-analysis-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/economic-analysis-bureau/feed/)
 - **[Export-Import Bank](https://www.indexdata.org/united-states/export-import-bank/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/export-import-bank/) | [RSS Feed](https://www.indexdata.org/united-states/export-import-bank/feed/)
+- **[Federal Deposit Insurance Corporation (FDIC)](https://www.indexdata.org/united-states/federal-deposit-insurance-corporation-fdic/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-deposit-insurance-corporation-fdic/) | [RSS Feed](https://www.indexdata.org/united-states/federal-deposit-insurance-corporation-fdic/feed/)
 - **[Federal Mine Safety and Health Review Commission](https://www.indexdata.org/united-states/federal-mine-safety-and-health-review-commission/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-mine-safety-and-health-review-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-mine-safety-and-health-review-commission/feed/)
 - **[Financial Research Office](https://www.indexdata.org/united-states/financial-research-office/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/financial-research-office/) | [RSS Feed](https://www.indexdata.org/united-states/financial-research-office/feed/)
 - **[Financial Stability Oversight Council](https://www.indexdata.org/united-states/financial-stability-oversight-council/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/financial-stability-oversight-council/) | [RSS Feed](https://www.indexdata.org/united-states/financial-stability-oversight-council/feed/)
@@ -242,7 +243,6 @@
 - **[Federal Acquisition Security Council](https://www.indexdata.org/united-states/federal-acquisition-security-council/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-acquisition-security-council/) | [RSS Feed](https://www.indexdata.org/united-states/federal-acquisition-security-council/feed/)
 - **[Federal Bureau of Investigation](https://www.indexdata.org/united-states/federal-bureau-of-investigation/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-bureau-of-investigation/) | [RSS Feed](https://www.indexdata.org/united-states/federal-bureau-of-investigation/feed/)
 - **[Federal Contract Compliance Program Office](https://www.indexdata.org/united-states/federal-contract-compliance-program-office/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-contract-compliance-program-office/) | [RSS Feed](https://www.indexdata.org/united-states/federal-contract-compliance-program-office/feed/)
-- **[Federal Deposit Insurance Corporation (FDIC)](https://www.indexdata.org/united-states/federal-deposit-insurance-corporation-fdic/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-deposit-insurance-corporation-fdic/) | [RSS Feed](https://www.indexdata.org/united-states/federal-deposit-insurance-corporation-fdic/feed/)
 - **[Federal Financial Institutions Examination Council](https://www.indexdata.org/united-states/federal-financial-institutions-examination-council/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-financial-institutions-examination-council/) | [RSS Feed](https://www.indexdata.org/united-states/federal-financial-institutions-examination-council/feed/)
 - **[Federal Permitting Improvement Steering Council](https://www.indexdata.org/united-states/federal-permitting-improvement-steering-council/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-permitting-improvement-steering-council/) | [RSS Feed](https://www.indexdata.org/united-states/federal-permitting-improvement-steering-council/feed/)
 - **[Foreign-Trade Zones Board](https://www.indexdata.org/united-states/foreign-trade-zones-board/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/foreign-trade-zones-board/) | [RSS Feed](https://www.indexdata.org/united-states/foreign-trade-zones-board/feed/)
@@ -274,7 +274,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 10,501–12,000 of 16,150)
+## Indexed Statutory & Regulatory Dossiers (Records 10,501–12,000 of 16,151)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
@@ -969,7 +969,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guar
 - `[`2024-09266`]` **[Safety Zone; Lower Mississippi River, Natchez, MS](https://www.indexdata.org/safety-zone-lower-mississippi-river-natchez-ms-2/)** — `2024-04-30` | `3 Pages`
 - `[`2024-09259`]` **[Safety Zone; Sabine River, Orange, TX](https://www.indexdata.org/safety-zone-sabine-river-orange-tx/)** — `2024-04-30` | `3 Pages`
 - `[`2024-09194`]` **[Special Local Regulation; Back River, Baltimore County, MD](https://www.indexdata.org/special-local-regulation-back-river-baltimore-county-md-2/)** — `2024-04-30` | `6 Pages`
-- `[`2024-09103`]` **[Security Zone; Port Valdez and Valdez Narrows, Valdez, AK](https://www.indexdata.org/security-zone-port-valdez-and-valdez-narrows-valdez-ak/)** — `2024-04-29` | `2 Pages`
 
 ### [National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
@@ -1090,6 +1089,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/national-o
 ### [Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-communications-commission/](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
 
+- `[`2024-18938`]` **[Supporting Survivors of Domestic and Sexual Violence, Lifeline and Link Up Reform Modernization](https://www.indexdata.org/supporting-survivors-of-domestic-and-sexual-violence-lifeline-and-link-up-reform-modernization-2/)** — `2024-08-29` | `2 Pages`
 - `[`2024-18605`]` **[Incarcerated People's Communications Services; Implementation of the Martha Wright-Reed Act; Rates for Interstate Inmate Calling Services](https://www.indexdata.org/incarcerated-peoples-communications-services-implementation-of-the-martha-wright-reed-act-rates-for-interstate-inmate-calling-services-3/)** — `2024-08-26` | `7 Pages`
 - `[`2024-18604`]` **[Process Reform for Executive Branch Review of Certain FCC Applications and Petitions Involving Foreign Ownership](https://www.indexdata.org/process-reform-for-executive-branch-review-of-certain-fcc-applications-and-petitions-involving-foreign-ownership-2/)** — `2024-08-23` | `3 Pages`
 - `[`2024-18606`]` **[Disruptions to Communications; Improving 911 Reliability; Concerning Disruptions to Communications](https://www.indexdata.org/disruptions-to-communications-improving-911-reliability-concerning-disruptions-to-communications/)** — `2024-08-21` | `3 Pages`

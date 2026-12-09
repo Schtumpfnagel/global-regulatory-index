@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,150` across `258` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,151` across `258` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | **[Part 3 (Current)]** | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-09 16:00 UTC`
+**Last Automated Sync:** `2026-12-09 17:01 UTC`
 
 ---
 
@@ -204,6 +204,7 @@
 - **[Bureau of Transportation Statistics (BTS)](https://www.indexdata.org/united-states/bureau-of-transportation-statistics-bts/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/bureau-of-transportation-statistics-bts/) | [RSS Feed](https://www.indexdata.org/united-states/bureau-of-transportation-statistics-bts/feed/)
 - **[Economic Analysis Bureau](https://www.indexdata.org/united-states/economic-analysis-bureau/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/economic-analysis-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/economic-analysis-bureau/feed/)
 - **[Export-Import Bank](https://www.indexdata.org/united-states/export-import-bank/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/export-import-bank/) | [RSS Feed](https://www.indexdata.org/united-states/export-import-bank/feed/)
+- **[Federal Deposit Insurance Corporation (FDIC)](https://www.indexdata.org/united-states/federal-deposit-insurance-corporation-fdic/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-deposit-insurance-corporation-fdic/) | [RSS Feed](https://www.indexdata.org/united-states/federal-deposit-insurance-corporation-fdic/feed/)
 - **[Federal Mine Safety and Health Review Commission](https://www.indexdata.org/united-states/federal-mine-safety-and-health-review-commission/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-mine-safety-and-health-review-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-mine-safety-and-health-review-commission/feed/)
 - **[Financial Research Office](https://www.indexdata.org/united-states/financial-research-office/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/financial-research-office/) | [RSS Feed](https://www.indexdata.org/united-states/financial-research-office/feed/)
 - **[Financial Stability Oversight Council](https://www.indexdata.org/united-states/financial-stability-oversight-council/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/financial-stability-oversight-council/) | [RSS Feed](https://www.indexdata.org/united-states/financial-stability-oversight-council/feed/)
@@ -242,7 +243,6 @@
 - **[Federal Acquisition Security Council](https://www.indexdata.org/united-states/federal-acquisition-security-council/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-acquisition-security-council/) | [RSS Feed](https://www.indexdata.org/united-states/federal-acquisition-security-council/feed/)
 - **[Federal Bureau of Investigation](https://www.indexdata.org/united-states/federal-bureau-of-investigation/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-bureau-of-investigation/) | [RSS Feed](https://www.indexdata.org/united-states/federal-bureau-of-investigation/feed/)
 - **[Federal Contract Compliance Program Office](https://www.indexdata.org/united-states/federal-contract-compliance-program-office/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-contract-compliance-program-office/) | [RSS Feed](https://www.indexdata.org/united-states/federal-contract-compliance-program-office/feed/)
-- **[Federal Deposit Insurance Corporation (FDIC)](https://www.indexdata.org/united-states/federal-deposit-insurance-corporation-fdic/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-deposit-insurance-corporation-fdic/) | [RSS Feed](https://www.indexdata.org/united-states/federal-deposit-insurance-corporation-fdic/feed/)
 - **[Federal Financial Institutions Examination Council](https://www.indexdata.org/united-states/federal-financial-institutions-examination-council/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-financial-institutions-examination-council/) | [RSS Feed](https://www.indexdata.org/united-states/federal-financial-institutions-examination-council/feed/)
 - **[Federal Permitting Improvement Steering Council](https://www.indexdata.org/united-states/federal-permitting-improvement-steering-council/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-permitting-improvement-steering-council/) | [RSS Feed](https://www.indexdata.org/united-states/federal-permitting-improvement-steering-council/feed/)
 - **[Foreign-Trade Zones Board](https://www.indexdata.org/united-states/foreign-trade-zones-board/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/foreign-trade-zones-board/) | [RSS Feed](https://www.indexdata.org/united-states/foreign-trade-zones-board/feed/)
@@ -274,7 +274,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 16,150)
+## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 16,151)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
@@ -960,7 +960,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/environmen
 - `[`2026-05875`]` **[Air Plan Approval; Iowa; Revisions to Iowa Air Quality Regulations](https://www.indexdata.org/air-plan-approval-iowa-revisions-to-iowa-air-quality-regulations-2/)** — `2026-03-26` | `9 Pages`
 - `[`2026-05863`]` **[Florida: Final Authorization of State Hazardous Waste Management Program Revisions](https://www.indexdata.org/florida-final-authorization-of-state-hazardous-waste-management-program-revisions-2/)** — `2026-03-26` | `2 Pages`
 - `[`2026-05862`]` **[Florida: Final Authorization of State Hazardous Waste Management Program Revisions](https://www.indexdata.org/florida-final-authorization-of-state-hazardous-waste-management-program-revisions-3/)** — `2026-03-26` | `4 Pages`
-- `[`2026-05773`]` **[Dimethylpolysiloxane in Pesticide Formulations; Exemption From the Requirement for a Tolerance](https://www.indexdata.org/dimethylpolysiloxane-in-pesticide-formulations-exemption-from-the-requirement-for-a-tolerance/)** — `2026-03-25` | `4 Pages`
 
 ### [National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
@@ -1250,6 +1249,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/alcohol-to
 ### [Nuclear Regulatory Commission](https://www.indexdata.org/united-states/nuclear-regulatory-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/nuclear-regulatory-commission/](https://www.indexdata.org/united-states/nuclear-regulatory-commission/) | [RSS Feed](https://www.indexdata.org/united-states/nuclear-regulatory-commission/feed/)
 
+- `[`2026-14208`]` **[Reforming and Modernizing the NRC's Radiation Protection Framework](https://www.indexdata.org/reforming-and-modernizing-the-nrcs-radiation-protection-framework/)** — `2026-07-15` | `49 Pages`
 - `[`2026-13687`]` **[Implementation of the National Environmental Policy Act](https://www.indexdata.org/implementation-of-the-national-environmental-policy-act/)** — `2026-07-07` | `48 Pages`
 - `[`2026-13302`]` **[Integrated Low-Level Radioactive Waste Disposal](https://www.indexdata.org/integrated-low-level-radioactive-waste-disposal/)** — `2026-07-01` | `59 Pages`
 - `[`2026-13261`]` **[List of Approved Spent Fuel Storage Casks: NAC International, Inc., MAGNASTOR® Storage System, Certificate of Compliance No. 1031, Amendment Nos. 16 and 17 and Revisions to Amendment Nos. 0 Through 16](https://www.indexdata.org/list-of-approved-spent-fuel-storage-casks-nac-international-inc-magnastor-storage-system-certificate-of-compliance-no-1031-amendment-nos-16-and-17-and-revisions-to-amendment-nos-0-throu/)** — `2026-07-01` | `4 Pages`
