@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,149` across `258` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,150` across `258` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | **[Part 6 (Current)]** | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-09 14:59 UTC`
+**Last Automated Sync:** `2026-12-09 16:00 UTC`
 
 ---
 
@@ -53,8 +53,8 @@
 - **[Land Management Bureau](https://www.indexdata.org/united-states/land-management-bureau/)** (`80` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/land-management-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/land-management-bureau/feed/)
 - **[State Department](https://www.indexdata.org/united-states/state-department/)** (`80` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/state-department/) | [RSS Feed](https://www.indexdata.org/united-states/state-department/feed/)
 - **[Federal Trade Commission](https://www.indexdata.org/united-states/federal-trade-commission/)** (`67` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-trade-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-trade-commission/feed/)
+- **[U.S. Department of Energy (DOE)](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/)** (`67` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/feed/)
 - **[Occupational Safety and Health Administration](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/)** (`66` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/) | [RSS Feed](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/feed/)
-- **[U.S. Department of Energy (DOE)](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/)** (`66` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/feed/)
 - **[United States Congress](https://www.indexdata.org/united-states/united-states-congress/)** (`65` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-congress/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-congress/feed/)
 - **[Small Business Administration](https://www.indexdata.org/united-states/small-business-administration/)** (`64` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/small-business-administration/) | [RSS Feed](https://www.indexdata.org/united-states/small-business-administration/feed/)
 - **[Health and Human Services Department](https://www.indexdata.org/united-states/health-and-human-services-department/)** (`63` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/health-and-human-services-department/) | [RSS Feed](https://www.indexdata.org/united-states/health-and-human-services-department/feed/)
@@ -274,11 +274,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 7,501–9,000 of 16,149)
+## Indexed Statutory & Regulatory Dossiers (Records 7,501–9,000 of 16,150)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
 
+- `[`2025-10032`]` **[Airworthiness Directives; Airbus Helicopters](https://www.indexdata.org/airworthiness-directives-airbus-helicopters-112/)** — `2025-06-03` | `3 Pages`
 - `[`2025-10024`]` **[Airworthiness Directives; General Electric Company Engines](https://www.indexdata.org/airworthiness-directives-general-electric-company-engines-11/)** — `2025-06-03` | `4 Pages`
 - `[`2025-10001`]` **[Changes to Application for Certification Process](https://www.indexdata.org/changes-to-application-for-certification-process/)** — `2025-06-03` | `2 Pages`
 - `[`2025-09998`]` **[Amendment of Class D Airspace; Jupiter, FL](https://www.indexdata.org/amendment-of-class-d-airspace-jupiter-fl-2/)** — `2025-06-03` | `2 Pages`
@@ -1456,28 +1457,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/consumer-f
 - `[`2024-29699`]` **[Overdraft Lending: Very Large Financial Institutions](https://www.indexdata.org/overdraft-lending-very-large-financial-institutions/)** — `2024-12-30` | `78 Pages`
 - `[`2024-30652`]` **[Home Mortgage Disclosure (Regulation C) Adjustment to Asset-Size Exemption Threshold](https://www.indexdata.org/home-mortgage-disclosure-regulation-c-adjustment-to-asset-size-exemption-threshold-2/)** — `2024-12-27` | `3 Pages`
 
-### [Education Department](https://www.indexdata.org/united-states/education-department/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/education-department/](https://www.indexdata.org/united-states/education-department/) | [RSS Feed](https://www.indexdata.org/united-states/education-department/feed/)
-
-- `[`2025-09093`]` **[Proposed Priorities and Definitions-Secretary's Supplemental Priorities and Definitions on Evidence-Based Literacy, Education Choice, and Returning Education to the States](https://www.indexdata.org/proposed-priorities-and-definitions-secretarys-supplemental-priorities-and-definitions-on-evidence-based-literacy-education-choice-and-returning-education-to-the-states/)** — `2025-05-21` | `6 Pages`
-- `[`2025-08969`]` **[Proposed Waiver and Extension of the Project Period With Funding for Arts in Education National Program](https://www.indexdata.org/proposed-waiver-and-extension-of-the-project-period-with-funding-for-arts-in-education-national-program-2/)** — `2025-05-20` | `2 Pages`
-- `[`2025-08157`]` **[Negotiated Rulemaking Committee; Negotiator Nominations and Schedule of Committee Meetings](https://www.indexdata.org/negotiated-rulemaking-committee-negotiator-nominations-and-schedule-of-committee-meetings/)** — `2025-05-12` | `3 Pages`
-- `[`2025-05825`]` **[Intent To Receive Public Feedback for the Development of Proposed Regulations and Establish Negotiated Rulemaking Committee](https://www.indexdata.org/intent-to-receive-public-feedback-for-the-development-of-proposed-regulations-and-establish-negotiated-rulemaking-committee/)** — `2025-04-04` | `3 Pages`
-- `[`2025-01419`]` **[Adjustment of Civil Monetary Penalties for Inflation](https://www.indexdata.org/adjustment-of-civil-monetary-penalties-for-inflation/)** — `2025-01-21` | `4 Pages`
-- `[`2025-00985`]` **[Technical Assistance on State Data Collection-National Technical Assistance Center To Improve State Capacity To Collect, Report, Analyze, and Use Accurate IDEA Part B and Part C Fiscal Data](https://www.indexdata.org/technical-assistance-on-state-data-collection-national-technical-assistance-center-to-improve-state-capacity-to-collect-report-analyze-and-use-accurate-idea-part-b-and-part-c-fiscal-data-2/)** — `2025-01-21` | `8 Pages`
-- `[`2025-00268`]` **[Rehabilitation Long-Term Training Program](https://www.indexdata.org/rehabilitation-long-term-training-program/)** — `2025-01-21` | `6 Pages`
-- `[`2025-01337`]` **[Rehabilitation Training Program-National Vocational Rehabilitation Technical Assistance Center](https://www.indexdata.org/rehabilitation-training-program-national-vocational-rehabilitation-technical-assistance-center/)** — `2025-01-17` | `9 Pages`
-- `[`2025-01317`]` **[Indian Education Discretionary Grant Programs; Professional Development Program](https://www.indexdata.org/indian-education-discretionary-grant-programs-professional-development-program/)** — `2025-01-17` | `6 Pages`
-- `[`2025-00724`]` **[Income-Contingent Repayment Plan Options](https://www.indexdata.org/income-contingent-repayment-plan-options/)** — `2025-01-15` | `8 Pages`
-- `[`2025-00124`]` **[Amendments to Definitions and Related Provisions Under the Randolph-Sheppard Vending Facility Program](https://www.indexdata.org/amendments-to-definitions-and-related-provisions-under-the-randolph-sheppard-vending-facility-program/)** — `2025-01-10` | `24 Pages`
-- `[`2024-31031`]` **[Program Integrity and Institutional Quality: Distance Education and Return of Title IV, HEA Funds](https://www.indexdata.org/program-integrity-and-institutional-quality-distance-education-and-return-of-title-iv-hea-funds/)** — `2025-01-03` | `35 Pages`
-- `[`2024-31217`]` **[Improving Income Driven Repayment for the William D. Ford Federal Direct Loan Program and the Federal Family Education Loan (FFEL) Program; Correction](https://www.indexdata.org/improving-income-driven-repayment-for-the-william-d-ford-federal-direct-loan-program-and-the-federal-family-education-loan-ffel-program-correction/)** — `2024-12-31` | `2 Pages`
-- `[`2024-31187`]` **[Assistance to States for the Education of Children With Disabilities; Withdrawal](https://www.indexdata.org/assistance-to-states-for-the-education-of-children-with-disabilities-withdrawal/)** — `2024-12-27` | `2 Pages`
-- `[`2024-30923`]` **[Direct Grant Programs, State-Administered Formula Grant Programs; Withdrawal](https://www.indexdata.org/direct-grant-programs-state-administered-formula-grant-programs-withdrawal/)** — `2024-12-26` | `2 Pages`
-- `[`2024-30921`]` **[Nondiscrimination on the Basis of Sex in Education Programs or Activities Receiving Federal Financial Assistance: Sex-Related Eligibility Criteria for Male and Female Athletic Teams; Withdrawal](https://www.indexdata.org/nondiscrimination-on-the-basis-of-sex-in-education-programs-or-activities-receiving-federal-financial-assistance-sex-related-eligibility-criteria-for-male-and-female-athletic-teams-withdrawal/)** — `2024-12-26` | `2 Pages`
-- `[`2024-30919`]` **[Program Integrity and Institutional Quality: State Authorization, Cash Management, Accreditation and Related Issues](https://www.indexdata.org/program-integrity-and-institutional-quality-state-authorization-cash-management-accreditation-and-related-issues/)** — `2024-12-26` | `3 Pages`
-- `[`2024-30606`]` **[Student Debt Relief for the William D. Ford Federal Direct Loan Program (Direct Loans), the Federal Family Education Loan (FFEL) Program, the Federal Perkins Loan (Perkins) Program, and the Health Education Assistance Loan (HEAL) Program; Withdrawal](https://www.indexdata.org/student-debt-relief-for-the-william-d-ford-federal-direct-loan-program-direct-loans-the-federal-family-education-loan-ffel-program-the-federal-perkins-loan-perkins-program-and-the-health-edu/)** — `2024-12-26` | `2 Pages`
-
 ### [Office of the Secretary](https://www.indexdata.org/united-states/office-of-the-secretary/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/office-of-the-secretary/](https://www.indexdata.org/united-states/office-of-the-secretary/) | [RSS Feed](https://www.indexdata.org/united-states/office-of-the-secretary/feed/)
 
@@ -1520,6 +1499,27 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/agricultur
 - `[`2024-31140`]` **[Formulas for Calculating Hourly and Unit Fees for FGIS Services](https://www.indexdata.org/formulas-for-calculating-hourly-and-unit-fees-for-fgis-services/)** — `2025-01-06` | `5 Pages`
 - `[`2024-31144`]` **[Section 8e Import Inspection Fee Structure](https://www.indexdata.org/section-8e-import-inspection-fee-structure/)** — `2024-12-30` | `4 Pages`
 - `[`2024-30603`]` **[Fees for Official Inspection and Weighing Services Under the United States Grain Standards Act](https://www.indexdata.org/fees-for-official-inspection-and-weighing-services-under-the-united-states-grain-standards-act/)** — `2024-12-27` | `6 Pages`
+
+### [Education Department](https://www.indexdata.org/united-states/education-department/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/education-department/](https://www.indexdata.org/united-states/education-department/) | [RSS Feed](https://www.indexdata.org/united-states/education-department/feed/)
+
+- `[`2025-09093`]` **[Proposed Priorities and Definitions-Secretary's Supplemental Priorities and Definitions on Evidence-Based Literacy, Education Choice, and Returning Education to the States](https://www.indexdata.org/proposed-priorities-and-definitions-secretarys-supplemental-priorities-and-definitions-on-evidence-based-literacy-education-choice-and-returning-education-to-the-states/)** — `2025-05-21` | `6 Pages`
+- `[`2025-08969`]` **[Proposed Waiver and Extension of the Project Period With Funding for Arts in Education National Program](https://www.indexdata.org/proposed-waiver-and-extension-of-the-project-period-with-funding-for-arts-in-education-national-program-2/)** — `2025-05-20` | `2 Pages`
+- `[`2025-08157`]` **[Negotiated Rulemaking Committee; Negotiator Nominations and Schedule of Committee Meetings](https://www.indexdata.org/negotiated-rulemaking-committee-negotiator-nominations-and-schedule-of-committee-meetings/)** — `2025-05-12` | `3 Pages`
+- `[`2025-05825`]` **[Intent To Receive Public Feedback for the Development of Proposed Regulations and Establish Negotiated Rulemaking Committee](https://www.indexdata.org/intent-to-receive-public-feedback-for-the-development-of-proposed-regulations-and-establish-negotiated-rulemaking-committee/)** — `2025-04-04` | `3 Pages`
+- `[`2025-01419`]` **[Adjustment of Civil Monetary Penalties for Inflation](https://www.indexdata.org/adjustment-of-civil-monetary-penalties-for-inflation/)** — `2025-01-21` | `4 Pages`
+- `[`2025-00985`]` **[Technical Assistance on State Data Collection-National Technical Assistance Center To Improve State Capacity To Collect, Report, Analyze, and Use Accurate IDEA Part B and Part C Fiscal Data](https://www.indexdata.org/technical-assistance-on-state-data-collection-national-technical-assistance-center-to-improve-state-capacity-to-collect-report-analyze-and-use-accurate-idea-part-b-and-part-c-fiscal-data-2/)** — `2025-01-21` | `8 Pages`
+- `[`2025-00268`]` **[Rehabilitation Long-Term Training Program](https://www.indexdata.org/rehabilitation-long-term-training-program/)** — `2025-01-21` | `6 Pages`
+- `[`2025-01337`]` **[Rehabilitation Training Program-National Vocational Rehabilitation Technical Assistance Center](https://www.indexdata.org/rehabilitation-training-program-national-vocational-rehabilitation-technical-assistance-center/)** — `2025-01-17` | `9 Pages`
+- `[`2025-01317`]` **[Indian Education Discretionary Grant Programs; Professional Development Program](https://www.indexdata.org/indian-education-discretionary-grant-programs-professional-development-program/)** — `2025-01-17` | `6 Pages`
+- `[`2025-00724`]` **[Income-Contingent Repayment Plan Options](https://www.indexdata.org/income-contingent-repayment-plan-options/)** — `2025-01-15` | `8 Pages`
+- `[`2025-00124`]` **[Amendments to Definitions and Related Provisions Under the Randolph-Sheppard Vending Facility Program](https://www.indexdata.org/amendments-to-definitions-and-related-provisions-under-the-randolph-sheppard-vending-facility-program/)** — `2025-01-10` | `24 Pages`
+- `[`2024-31031`]` **[Program Integrity and Institutional Quality: Distance Education and Return of Title IV, HEA Funds](https://www.indexdata.org/program-integrity-and-institutional-quality-distance-education-and-return-of-title-iv-hea-funds/)** — `2025-01-03` | `35 Pages`
+- `[`2024-31217`]` **[Improving Income Driven Repayment for the William D. Ford Federal Direct Loan Program and the Federal Family Education Loan (FFEL) Program; Correction](https://www.indexdata.org/improving-income-driven-repayment-for-the-william-d-ford-federal-direct-loan-program-and-the-federal-family-education-loan-ffel-program-correction/)** — `2024-12-31` | `2 Pages`
+- `[`2024-31187`]` **[Assistance to States for the Education of Children With Disabilities; Withdrawal](https://www.indexdata.org/assistance-to-states-for-the-education-of-children-with-disabilities-withdrawal/)** — `2024-12-27` | `2 Pages`
+- `[`2024-30923`]` **[Direct Grant Programs, State-Administered Formula Grant Programs; Withdrawal](https://www.indexdata.org/direct-grant-programs-state-administered-formula-grant-programs-withdrawal/)** — `2024-12-26` | `2 Pages`
+- `[`2024-30921`]` **[Nondiscrimination on the Basis of Sex in Education Programs or Activities Receiving Federal Financial Assistance: Sex-Related Eligibility Criteria for Male and Female Athletic Teams; Withdrawal](https://www.indexdata.org/nondiscrimination-on-the-basis-of-sex-in-education-programs-or-activities-receiving-federal-financial-assistance-sex-related-eligibility-criteria-for-male-and-female-athletic-teams-withdrawal/)** — `2024-12-26` | `2 Pages`
+- `[`2024-30919`]` **[Program Integrity and Institutional Quality: State Authorization, Cash Management, Accreditation and Related Issues](https://www.indexdata.org/program-integrity-and-institutional-quality-state-authorization-cash-management-accreditation-and-related-issues/)** — `2024-12-26` | `3 Pages`
 
 ### [Postal Service](https://www.indexdata.org/united-states/postal-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/postal-service/](https://www.indexdata.org/united-states/postal-service/) | [RSS Feed](https://www.indexdata.org/united-states/postal-service/feed/)

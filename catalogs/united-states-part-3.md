@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,149` across `258` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,150` across `258` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | **[Part 3 (Current)]** | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-09 14:59 UTC`
+**Last Automated Sync:** `2026-12-09 16:00 UTC`
 
 ---
 
@@ -53,8 +53,8 @@
 - **[Land Management Bureau](https://www.indexdata.org/united-states/land-management-bureau/)** (`80` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/land-management-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/land-management-bureau/feed/)
 - **[State Department](https://www.indexdata.org/united-states/state-department/)** (`80` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/state-department/) | [RSS Feed](https://www.indexdata.org/united-states/state-department/feed/)
 - **[Federal Trade Commission](https://www.indexdata.org/united-states/federal-trade-commission/)** (`67` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-trade-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-trade-commission/feed/)
+- **[U.S. Department of Energy (DOE)](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/)** (`67` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/feed/)
 - **[Occupational Safety and Health Administration](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/)** (`66` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/) | [RSS Feed](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/feed/)
-- **[U.S. Department of Energy (DOE)](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/)** (`66` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/feed/)
 - **[United States Congress](https://www.indexdata.org/united-states/united-states-congress/)** (`65` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-congress/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-congress/feed/)
 - **[Small Business Administration](https://www.indexdata.org/united-states/small-business-administration/)** (`64` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/small-business-administration/) | [RSS Feed](https://www.indexdata.org/united-states/small-business-administration/feed/)
 - **[Health and Human Services Department](https://www.indexdata.org/united-states/health-and-human-services-department/)** (`63` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/health-and-human-services-department/) | [RSS Feed](https://www.indexdata.org/united-states/health-and-human-services-department/feed/)
@@ -274,7 +274,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 16,149)
+## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 16,150)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
@@ -600,6 +600,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-av
 ### [Coast Guard](https://www.indexdata.org/united-states/coast-guard/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guard/](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 
+- `[`2026-14207`]` **[Safety Zones; Recurring Events in Captain of the Port Duluth Zone](https://www.indexdata.org/safety-zones-recurring-events-in-captain-of-the-port-duluth-zone/)** — `2026-07-15` | `4 Pages`
 - `[`2026-14127`]` **[Safety Zone; Charleston Harbor, Charleston, SC](https://www.indexdata.org/safety-zone-charleston-harbor-charleston-sc/)** — `2026-07-14` | `2 Pages`
 - `[`2026-14113`]` **[Safety Zone; Dyes Inlet, Silverdale, WA](https://www.indexdata.org/safety-zone-dyes-inlet-silverdale-wa/)** — `2026-07-14` | `2 Pages`
 - `[`2026-14045`]` **[Safety Zone; Fireworks Display, Lavaca Bay, Point Comfort, TX](https://www.indexdata.org/safety-zone-fireworks-display-lavaca-bay-point-comfort-tx/)** — `2026-07-13` | `3 Pages`
@@ -1110,7 +1111,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/food-and-d
 - `[`2026-07365`]` **[Medical Devices; Ear, Nose, and Throat Devices; Classification of the Transcutaneous Electrical Nerve Stimulator for the Relief of Congestion](https://www.indexdata.org/medical-devices-ear-nose-and-throat-devices-classification-of-the-transcutaneous-electrical-nerve-stimulator-for-the-relief-of-congestion/)** — `2026-04-16` | `3 Pages`
 - `[`2026-06295`]` **[Filing of Color Additive Petition From the International Association of Color Manufacturers; Request To Amend the Color Additive Regulations To Remove the Solvents Methylene Chloride, Trichloroethylene, and Ethylene Dichloride](https://www.indexdata.org/filing-of-color-additive-petition-from-the-international-association-of-color-manufacturers-request-to-amend-the-color-additive-regulations-to-remove-the-solvents-methylene-chloride-trichloroethylen/)** — `2026-04-01` | `4 Pages`
 - `[`2026-06064`]` **[Microbiology Devices; Reclassification of Mycobacterium Tuberculosis Cell-Mediated Immunity Tests and Immune Response Enzyme-Linked Immunospot Tests](https://www.indexdata.org/microbiology-devices-reclassification-of-mycobacterium-tuberculosis-cell-mediated-immunity-tests-and-immune-response-enzyme-linked-immunospot-tests/)** — `2026-03-30` | `11 Pages`
-- `[`2026-05772`]` **[General and Plastic Surgery Devices; Reclassification of Optical Diagnostic Devices for Melanoma Detection and Electrical Impedance Spectrometers, To Be Renamed Software-Aided Adjunctive Diagnostic Devices for Use on Skin Lesions by Physicians Trained in the Diagnosis and Management of Skin Cancer](https://www.indexdata.org/general-and-plastic-surgery-devices-reclassification-of-optical-diagnostic-devices-for-melanoma-detection-and-electrical-impedance-spectrometers-to-be-renamed-software-aided-adjunctive-diagnostic-de/)** — `2026-03-25` | `14 Pages`
 
 ### [Pipeline and Hazardous Materials Safety Administration](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/) | [RSS Feed](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/feed/)
