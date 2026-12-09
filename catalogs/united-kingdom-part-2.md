@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `4,033` across `119` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `4,042` across `119` issuing authorities  
 **Catalog Volumes:** [Part 1](united-kingdom.md) | **[Part 2 (Current)]** | [Part 3](united-kingdom-part-3.md)  
-**Last Automated Sync:** `2026-12-09 19:01 UTC`
+**Last Automated Sync:** `2026-12-09 19:57 UTC`
 
 ---
 
@@ -26,9 +26,9 @@
 - **[Department for Energy Security and Net Zero](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/)** (`133` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/feed/)
 - **[Department for Business and Trade](https://www.indexdata.org/united-kingdom/department-for-business-and-trade/)** (`119` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-business-and-trade/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-business-and-trade/feed/)
 - **[Department of Health and Social Care](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/)** (`105` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/feed/)
+- **[HM Government](https://www.indexdata.org/united-kingdom/hm-government/)** (`103` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government/feed/)
 - **[Environment Agency](https://www.indexdata.org/united-kingdom/environment-agency/)** (`102` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/environment-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/environment-agency/feed/)
 - **[Traffic Commissioners for Great Britain](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/)** (`97` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/) | [RSS Feed](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/feed/)
-- **[HM Government](https://www.indexdata.org/united-kingdom/hm-government/)** (`94` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government/feed/)
 - **[Ministry of Defence](https://www.indexdata.org/united-kingdom/ministry-of-defence/)** (`89` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ministry-of-defence/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-defence/feed/)
 - **[Department for Work and Pensions](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/)** (`81` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/feed/)
 - **[Animal and Plant Health Agency](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/)** (`59` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/feed/)
@@ -135,7 +135,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 4,033)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 4,042)
 
 ### [HM Government Legislation](https://www.indexdata.org/united-kingdom/hm-government-legislation/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-government-legislation/](https://www.indexdata.org/united-kingdom/hm-government-legislation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government-legislation/feed/)
@@ -386,10 +386,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-govern
 - `[`UKSI-2025-1094`]` **[The Hovercraft (Application of Enactments) (Amendment) Order 2025](https://www.indexdata.org/the-hovercraft-application-of-enactments-amendment-order-2025/)** — `2025-10-15` | `8 Pages`
 - `[`UKSI-2025-1105`]` **[The Tillbridge Solar Order 2025](https://www.indexdata.org/the-tillbridge-solar-order-2025/)** — `2025-10-14` | `212 Pages`
 - `[`UKSI-2025-1084`]` **[The A66 Northern Trans-Pennine Development Consent (Correction) Order 2025](https://www.indexdata.org/the-a66-northern-trans-pennine-development-consent-correction-order-2025/)** — `2025-10-14` | `4 Pages`
-- `[`UKSI-2025-1082`]` **[The Veterinary Surgeons (Recognition of University Degree) (Harper and Keele) Order of Council 2025](https://www.indexdata.org/the-veterinary-surgeons-recognition-of-university-degree-harper-and-keele-order-of-council-2025/)** — `2025-10-13` | `2 Pages`
-- `[`UKSI-2025-1090`]` **[The A46 Newark Bypass Development Consent Order 2025](https://www.indexdata.org/the-a46-newark-bypass-development-consent-order-2025/)** — `2025-10-01` | `172 Pages`
-- `[`UKSI-2025-1025`]` **[The Access to the Countryside (Coastal Margin) (Felixstowe Ferry to Bawdsey) Order 2025](https://www.indexdata.org/the-access-to-the-countryside-coastal-margin-felixstowe-ferry-to-bawdsey-order-2025/)** — `2025-09-16` | `4 Pages`
-- `[`UKSI-2025-1024`]` **[The Access to the Countryside (Coastal Margin) (Isle of Wight) (No. 1) Order 2025](https://www.indexdata.org/the-access-to-the-countryside-coastal-margin-isle-of-wight-no-1-order-2025/)** — `2025-09-16` | `4 Pages`
 
 ### [HM Treasury](https://www.indexdata.org/united-kingdom/hm-treasury/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-treasury/](https://www.indexdata.org/united-kingdom/hm-treasury/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-treasury/feed/)
@@ -527,11 +523,12 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-treasu
 - `[`UKSI-2025-1113`]` **[The Occupational Pension Schemes (Collective Money Purchase Schemes) (Miscellaneous Amendments) Regulations 2025](https://www.indexdata.org/the-occupational-pension-schemes-collective-money-purchase-schemes-miscellaneous-amendments-regulations-2025/)** — `2025-10-22` | `4 Pages`
 - `[`UKSI-2025-1115`]` **[The Public Service (Civil Servants and Others) Pensions (Remediable Service) (Amendment) Regulations 2025](https://www.indexdata.org/the-public-service-civil-servants-and-others-pensions-remediable-service-amendment-regulations-2025/)** — `2025-10-20` | `16 Pages`
 - `[`UKSI-2025-1092`]` **[The Global Irregular Migration and Trafficking in Persons Sanctions (Overseas Territories) Order 2025](https://www.indexdata.org/the-global-irregular-migration-and-trafficking-in-persons-sanctions-overseas-territories-order-2025/)** — `2025-10-15` | `20 Pages`
-- `[`UKSI-2025-1080`]` **[The Designation of Special Tax Sites (Flintshire and Wrexham Investment Zone) Regulations 2025](https://www.indexdata.org/the-designation-of-special-tax-sites-flintshire-and-wrexham-investment-zone-regulations-2025/)** — `2025-10-14` | `2 Pages`
 
 ### [HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
 
+- `[`UK-GOV-e7e25f56-e469-4e0d-873b-503818972be9-1`]` **[Order a transcript of court or tribunal proceedings: Form EX107 — Request form: EX107](https://www.indexdata.org/order-a-transcript-of-court-or-tribunal-proceedings-form-ex107-request-form-ex107/)** — `2026-11-10` | `14 Pages`
+- `[`UK-GOV-e3e87877-f060-4f0a-83c7-f699701f3cb4-1`]` **[E Nash v Oaklands School (Comm) and The West Brook Trust: 2305311/2020 — E Nash v Oaklands School (Comm) and The West Brook Trust: 2305311/2020 - Strike Out](https://www.indexdata.org/e-nash-v-oaklands-school-comm-and-the-west-brook-trust-2305311-2020-e-nash-v-oaklands-school-comm-and-the-west-brook-trust-2305311-2020-strike-out/)** — `2026-11-10` | `2 Pages`
 - `[`UK-GOV-d5e50817-d4b3-414a-ba9d-3d4819fb4054-2`]` **[Mr W K Parsons v Virgin Media Ltd: 1311351/2024 — Mr W K Parsons v Virgin Media Ltd: 1311351/2024 - Strike Out](https://www.indexdata.org/mr-w-k-parsons-v-virgin-media-ltd-1311351-2024-mr-w-k-parsons-v-virgin-media-ltd-1311351-2024-strike-out/)** — `2026-11-10` | `2 Pages`
 - `[`UK-GOV-b44b259d-a20c-40b3-a0ea-35052152d88e-1`]` **[Mr S Dimoloulos v Tesla Motors Ltd: 6012941/2025 — Mr S Dimoloulos v Tesla Motors Ltd: 6012941/2025 - Dismissal](https://www.indexdata.org/mr-s-dimoloulos-v-tesla-motors-ltd-6012941-2025-mr-s-dimoloulos-v-tesla-motors-ltd-6012941-2025-dismissal/)** — `2026-11-10` | `2 Pages`
 - `[`UK-GOV-7e23885f-cf7c-45ba-9ee7-154dfcd1b8b5-1`]` **[39, Crouch Park, Pooles Lane, Hullbridge, Hockley, Essex SS5 6PX;CAM/22UL/PHC/2023/0002](https://www.indexdata.org/39-crouch-park-pooles-lane-hullbridge-hockley-essex-ss5-6pxcam-22ul-phc-2023-0002/)** — `2026-11-10` | `14 Pages`
@@ -735,7 +732,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/ministry-
 - `[`UKSI-2025-1237`]` **[The Milton Keynes (Electoral Changes) Order 2025](https://www.indexdata.org/the-milton-keynes-electoral-changes-order-2025/)** — `2025-11-18` | `12 Pages`
 - `[`UKSI-2025-1172`]` **[The Construction Products (Amendment) Regulations 2025](https://www.indexdata.org/the-construction-products-amendment-regulations-2025/)** — `2025-11-06` | `8 Pages`
 - `[`UKSI-2025-1093`]` **[The Non-Domestic Rating (Definition of Qualifying Retail, Hospitality or Leisure Hereditament) Regulations 2025](https://www.indexdata.org/the-non-domestic-rating-definition-of-qualifying-retail-hospitality-or-leisure-hereditament-regulations-2025/)** — `2025-10-14` | `8 Pages`
-- `[`UKSI-2025-1026`]` **[The Local Audit (Amendment of Definition of Smaller Authority) Regulations 2025](https://www.indexdata.org/the-local-audit-amendment-of-definition-of-smaller-authority-regulations-2025/)** — `2025-09-16` | `2 Pages`
 
 ### [Department for Transport](https://www.indexdata.org/united-kingdom/department-for-transport/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-transport/](https://www.indexdata.org/united-kingdom/department-for-transport/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-transport/feed/)
@@ -826,7 +822,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 - `[`UKSI-2025-1102`]` **[The M32 Motorway (Junctions 1 to 3) (40 and 60 Miles Per Hour Speed Limits) Regulations 2025](https://www.indexdata.org/the-m32-motorway-junctions-1-to-3-40-and-60-miles-per-hour-speed-limits-regulations-2025/)** — `2025-10-15` | `4 Pages`
 - `[`UKSI-2025-1101`]` **[The Vehicle Emissions Trading Schemes (Amendment) (No. 2) Order 2025](https://www.indexdata.org/the-vehicle-emissions-trading-schemes-amendment-no-2-order-2025/)** — `2025-10-15` | `32 Pages`
 - `[`UKSI-2025-1085`]` **[The Motor Vehicles (Driving Licences) (Amendment) (No. 5) Regulations 2025](https://www.indexdata.org/the-motor-vehicles-driving-licences-amendment-no-5-regulations-2025/)** — `2025-10-14` | `2 Pages`
-- `[`UKSI-2025-1178`]` **[The East Sussex County Council (Exceat Bridge Replacement – A259 Eastbourne Road) Bridge Scheme 2023 Confirmation Instrument 2025](https://www.indexdata.org/the-east-sussex-county-council-exceat-bridge-replacement-a259-eastbourne-road-bridge-scheme-2023-confirmation-instrument-2025/)** — `2025-10-07` | `8 Pages`
 
 ### [Department for Environment, Food and Rural Affairs](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/feed/)
@@ -912,7 +907,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 - `[`UKSI-2025-1170`]` **[The Phytosanitary Conditions (Amendment) (No. 2) Regulations 2025](https://www.indexdata.org/the-phytosanitary-conditions-amendment-no-2-regulations-2025/)** — `2025-11-05` | `8 Pages`
 - `[`UKSI-2025-1129`]` **[The Bathing Water (Amendment) (England and Wales) Regulations 2025](https://www.indexdata.org/the-bathing-water-amendment-england-and-wales-regulations-2025/)** — `2025-10-27` | `8 Pages`
 - `[`UKSI-2025-1111`]` **[The Organic Production (Amendment) Regulations 2025](https://www.indexdata.org/the-organic-production-amendment-regulations-2025/)** — `2025-10-21` | `4 Pages`
-- `[`UKSI-2025-1029`]` **[The Free-Range Poultrymeat Marketing Standards (Amendment) (England) Regulations 2025](https://www.indexdata.org/the-free-range-poultrymeat-marketing-standards-amendment-england-regulations-2025/)** — `2025-09-16` | `2 Pages`
 
 ### [Home Office](https://www.indexdata.org/united-kingdom/home-office/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/home-office/](https://www.indexdata.org/united-kingdom/home-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/home-office/feed/)
@@ -1345,7 +1339,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/ministry-
 - `[`UKSI-2025-1229`]` **[The Civil Procedure (Amendment No. 3) Rules 2025](https://www.indexdata.org/the-civil-procedure-amendment-no-3-rules-2025/)** — `2025-11-24` | `12 Pages`
 - `[`UKSI-2025-1242`]` **[The Family Procedure (Amendment) Rules 2025](https://www.indexdata.org/the-family-procedure-amendment-rules-2025/)** — `2025-11-20` | `4 Pages`
 - `[`UKSI-2025-1126`]` **[The Court and Public Guardian Fees (Miscellaneous Amendments) Order 2025](https://www.indexdata.org/the-court-and-public-guardian-fees-miscellaneous-amendments-order-2025/)** — `2025-10-27` | `8 Pages`
-- `[`UKSI-2025-1187`]` **[The Criminal Justice Act 2003 (Removal of Prisoners for Deportation) Order 2025](https://www.indexdata.org/the-criminal-justice-act-2003-removal-of-prisoners-for-deportation-order-2025/)** — `2025-09-16` | `2 Pages`
 
 ### [Department for Work and Pensions](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/feed/)
@@ -1581,6 +1574,23 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/marine-ma
 - `[`UK-GOV-ff657fab-7ecc-42e2-b646-c7802f50dc80-94`]` **[United Kingdom Single Issuing Authority (UKSIA) — UK Foreign Vessel Licence (EU Vessels) Variation 6 Conditions 23 September 2024](https://www.indexdata.org/united-kingdom-single-issuing-authority-uksia-uk-foreign-vessel-licence-eu-vessels-variation-6-conditions-23-september-2024/)** — `2026-11-05` | `21 Pages`
 - `[`UK-GOV-ff657fab-7ecc-42e2-b646-c7802f50dc80-93`]` **[United Kingdom Single Issuing Authority (UKSIA) — UK Foreign Vessel Licence (NOR Vessels) Variation 3 Conditions 23 September 2024](https://www.indexdata.org/united-kingdom-single-issuing-authority-uksia-uk-foreign-vessel-licence-nor-vessels-variation-3-conditions-23-september-2024/)** — `2026-11-05` | `21 Pages`
 
+### [Medicines and Healthcare products Regulatory Agency](https://www.indexdata.org/united-kingdom/medicines-and-healthcare-products-regulatory-agency/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/medicines-and-healthcare-products-regulatory-agency/](https://www.indexdata.org/united-kingdom/medicines-and-healthcare-products-regulatory-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/medicines-and-healthcare-products-regulatory-agency/feed/)
+
+- `[`UK-GOV-dffa7f45-186c-4834-aeaf-da180ca587c7-9`]` **[Marketing authorisations granted in 2026 — Marketing authorisations granted 15 to 30 June 2026](https://www.indexdata.org/marketing-authorisations-granted-in-2026-marketing-authorisations-granted-15-to-30-june-2026/)** — `2026-11-10` | `2 Pages`
+- `[`UK-GOV-dffa7f45-186c-4834-aeaf-da180ca587c7-8`]` **[Marketing authorisations granted in 2026 — Marketing authorisations granted 1 to 14 July 2026](https://www.indexdata.org/marketing-authorisations-granted-in-2026-marketing-authorisations-granted-1-to-14-july-2026/)** — `2026-11-10` | `2 Pages`
+- `[`UK-GOV-dffa7f45-186c-4834-aeaf-da180ca587c7-7`]` **[Marketing authorisations granted in 2026 — Marketing authorisations granted 15 to 31 July 2026](https://www.indexdata.org/marketing-authorisations-granted-in-2026-marketing-authorisations-granted-15-to-31-july-2026/)** — `2026-11-10` | `3 Pages`
+- `[`UK-GOV-dffa7f45-186c-4834-aeaf-da180ca587c7-6`]` **[Marketing authorisations granted in 2026 — Marketing authorisations granted 1 Aug to 14 Aug 2026](https://www.indexdata.org/marketing-authorisations-granted-in-2026-marketing-authorisations-granted-1-aug-to-14-aug-2026/)** — `2026-11-10` | `3 Pages`
+- `[`UK-GOV-dffa7f45-186c-4834-aeaf-da180ca587c7-5`]` **[Marketing authorisations granted in 2026 — Marketing authorisations granted 15 to 31 August 2026](https://www.indexdata.org/marketing-authorisations-granted-in-2026-marketing-authorisations-granted-15-to-31-august-2026/)** — `2026-11-10` | `3 Pages`
+- `[`UK-GOV-dffa7f45-186c-4834-aeaf-da180ca587c7-4`]` **[Marketing authorisations granted in 2026 — Marketing authorisations granted 1 to 14 September 2026](https://www.indexdata.org/marketing-authorisations-granted-in-2026-marketing-authorisations-granted-1-to-14-september-2026/)** — `2026-11-10` | `2 Pages`
+- `[`UK-GOV-dffa7f45-186c-4834-aeaf-da180ca587c7-3`]` **[Marketing authorisations granted in 2026 — Marketing authorisations granted 15 to 30 September 2026](https://www.indexdata.org/marketing-authorisations-granted-in-2026-marketing-authorisations-granted-15-to-30-september-2026/)** — `2026-11-10` | `2 Pages`
+- `[`UK-GOV-dffa7f45-186c-4834-aeaf-da180ca587c7-20`]` **[Marketing authorisations granted in 2026 — Marketing authorisations granted 1 to 14 January](https://www.indexdata.org/marketing-authorisations-granted-in-2026-marketing-authorisations-granted-1-to-14-january/)** — `2026-11-10` | `2 Pages`
+- `[`UK-GOV-dc97ad55-3c92-4865-b45f-608c6e41144f-9`]` **[Human medicines: register of electronic export certificates — Register of electronic export certificates issued by MHRA (Human) - January 2026](https://www.indexdata.org/human-medicines-register-of-electronic-export-certificates-register-of-electronic-export-certificates-issued-by-mhra-human-january-2026/)** — `2026-11-09` | `10 Pages`
+- `[`UK-GOV-dc97ad55-3c92-4865-b45f-608c6e41144f-8`]` **[Human medicines: register of electronic export certificates — Register of electronic export certificates issued by MHRA (Human) - March 2026](https://www.indexdata.org/human-medicines-register-of-electronic-export-certificates-register-of-electronic-export-certificates-issued-by-mhra-human-march-2026/)** — `2026-11-09` | `12 Pages`
+- `[`UK-GOV-dc97ad55-3c92-4865-b45f-608c6e41144f-7`]` **[Human medicines: register of electronic export certificates — Register of electronic export certificates issued by MHRA (Human) - April 2026](https://www.indexdata.org/human-medicines-register-of-electronic-export-certificates-register-of-electronic-export-certificates-issued-by-mhra-human-april-2026/)** — `2026-11-09` | `11 Pages`
+- `[`UK-GOV-c12c0d86-9e33-4d6e-9eda-b7ba91b7a787-2`]` **[International Recognition Procedure — Validation checklist form](https://www.indexdata.org/international-recognition-procedure-validation-checklist-form/)** — `2026-11-06` | `2 Pages`
+- `[`UK-GOV-c12c0d86-9e33-4d6e-9eda-b7ba91b7a787-1`]` **[International Recognition Procedure — IRP initial validation checklist](https://www.indexdata.org/international-recognition-procedure-irp-initial-validation-checklist/)** — `2026-11-06` | `2 Pages`
+
 ### [British Geological Survey](https://www.indexdata.org/united-kingdom/british-geological-survey/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/british-geological-survey/](https://www.indexdata.org/united-kingdom/british-geological-survey/) | [RSS Feed](https://www.indexdata.org/united-kingdom/british-geological-survey/feed/)
 
@@ -1668,16 +1678,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/maritime-
 - `[`UK-GOV-5f209bab-7631-11e4-a3cb-005056011aef-1`]` **[How to apply for a UK Certificate of Proficiency for Able Seafarer Deck — MSF 4310 Application for a certificate of proficiency as able seafarer deck regulation II/5](https://www.indexdata.org/how-to-apply-for-a-uk-certificate-of-proficiency-for-able-seafarer-deck-msf-4310-application-for-a-certificate-of-proficiency-as-able-seafarer-deck-regulation-ii-5/)** — `2026-11-01` | `4 Pages`
 - `[`UK-GOV-4f3dce26-6a19-4b6c-98af-9c64666c2455-1`]` **[MSN 1862 (M) - Amendment 1 - UK Requirements for Deck Ratings](https://www.indexdata.org/msn-1862-m-amendment-1-uk-requirements-for-deck-ratings/)** — `2026-11-01` | `26 Pages`
 - `[`UK-GOV-25bea314-33fa-4bba-adcf-173f2134a05a-1`]` **[MSN 1863 (M+F) - Amendment 1 - UK Requirements for Engine Room Ratings](https://www.indexdata.org/msn-1863-mf-amendment-1-uk-requirements-for-engine-room-ratings/)** — `2026-11-01` | `17 Pages`
-
-### [Medicines and Healthcare products Regulatory Agency](https://www.indexdata.org/united-kingdom/medicines-and-healthcare-products-regulatory-agency/)
-Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/medicines-and-healthcare-products-regulatory-agency/](https://www.indexdata.org/united-kingdom/medicines-and-healthcare-products-regulatory-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/medicines-and-healthcare-products-regulatory-agency/feed/)
-
-- `[`UK-GOV-dffa7f45-186c-4834-aeaf-da180ca587c7-20`]` **[Marketing authorisations granted in 2026 — Marketing authorisations granted 1 to 14 January](https://www.indexdata.org/marketing-authorisations-granted-in-2026-marketing-authorisations-granted-1-to-14-january/)** — `2026-11-10` | `2 Pages`
-- `[`UK-GOV-dc97ad55-3c92-4865-b45f-608c6e41144f-9`]` **[Human medicines: register of electronic export certificates — Register of electronic export certificates issued by MHRA (Human) - January 2026](https://www.indexdata.org/human-medicines-register-of-electronic-export-certificates-register-of-electronic-export-certificates-issued-by-mhra-human-january-2026/)** — `2026-11-09` | `10 Pages`
-- `[`UK-GOV-dc97ad55-3c92-4865-b45f-608c6e41144f-8`]` **[Human medicines: register of electronic export certificates — Register of electronic export certificates issued by MHRA (Human) - March 2026](https://www.indexdata.org/human-medicines-register-of-electronic-export-certificates-register-of-electronic-export-certificates-issued-by-mhra-human-march-2026/)** — `2026-11-09` | `12 Pages`
-- `[`UK-GOV-dc97ad55-3c92-4865-b45f-608c6e41144f-7`]` **[Human medicines: register of electronic export certificates — Register of electronic export certificates issued by MHRA (Human) - April 2026](https://www.indexdata.org/human-medicines-register-of-electronic-export-certificates-register-of-electronic-export-certificates-issued-by-mhra-human-april-2026/)** — `2026-11-09` | `11 Pages`
-- `[`UK-GOV-c12c0d86-9e33-4d6e-9eda-b7ba91b7a787-2`]` **[International Recognition Procedure — Validation checklist form](https://www.indexdata.org/international-recognition-procedure-validation-checklist-form/)** — `2026-11-06` | `2 Pages`
-- `[`UK-GOV-c12c0d86-9e33-4d6e-9eda-b7ba91b7a787-1`]` **[International Recognition Procedure — IRP initial validation checklist](https://www.indexdata.org/international-recognition-procedure-irp-initial-validation-checklist/)** — `2026-11-06` | `2 Pages`
 
 ### [Department for Business, Innovation, Science and Trade](https://www.indexdata.org/united-kingdom/department-for-business-innovation-science-and-trade/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-business-innovation-science-and-trade/](https://www.indexdata.org/united-kingdom/department-for-business-innovation-science-and-trade/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-business-innovation-science-and-trade/feed/)
