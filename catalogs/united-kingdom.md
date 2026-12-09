@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `4,050` across `120` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `4,058` across `120` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-kingdom-part-2.md) | [Part 3](united-kingdom-part-3.md)  
-**Last Automated Sync:** `2026-12-09 20:08 UTC`
+**Last Automated Sync:** `2026-12-09 21:01 UTC`
 
 ---
 
@@ -47,6 +47,7 @@
 - **[Government Legal Department](https://www.indexdata.org/united-kingdom/government-legal-department/)** (`17` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/government-legal-department/) | [RSS Feed](https://www.indexdata.org/united-kingdom/government-legal-department/feed/)
 - **[Maritime and Coastguard Agency](https://www.indexdata.org/united-kingdom/maritime-and-coastguard-agency/)** (`15` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/maritime-and-coastguard-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/maritime-and-coastguard-agency/feed/)
 - **[Medicines and Healthcare products Regulatory Agency](https://www.indexdata.org/united-kingdom/medicines-and-healthcare-products-regulatory-agency/)** (`15` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/medicines-and-healthcare-products-regulatory-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/medicines-and-healthcare-products-regulatory-agency/feed/)
+- **[UK Parliament — Family Procedure Rule Committee](https://www.indexdata.org/united-kingdom/uk-parliament-family-procedure-rule-committee/)** (`15` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/uk-parliament-family-procedure-rule-committee/) | [RSS Feed](https://www.indexdata.org/united-kingdom/uk-parliament-family-procedure-rule-committee/feed/)
 - **[Natural England](https://www.indexdata.org/united-kingdom/natural-england/)** (`14` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/natural-england/) | [RSS Feed](https://www.indexdata.org/united-kingdom/natural-england/feed/)
 - **[Office for Product Safety and Standards](https://www.indexdata.org/united-kingdom/office-for-product-safety-and-standards/)** (`14` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/office-for-product-safety-and-standards/) | [RSS Feed](https://www.indexdata.org/united-kingdom/office-for-product-safety-and-standards/feed/)
 - **[HM Prison and Probation Service](https://www.indexdata.org/united-kingdom/hm-prison-and-probation-service/)** (`13` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-prison-and-probation-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-prison-and-probation-service/feed/)
@@ -59,7 +60,6 @@
 - **[Rochdale Borough Council](https://www.indexdata.org/united-kingdom/rochdale-borough-council/)** (`9` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/rochdale-borough-council/) | [RSS Feed](https://www.indexdata.org/united-kingdom/rochdale-borough-council/feed/)
 - **[Planning Inspectorate](https://www.indexdata.org/united-kingdom/planning-inspectorate/)** (`8` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/planning-inspectorate/) | [RSS Feed](https://www.indexdata.org/united-kingdom/planning-inspectorate/feed/)
 - **[UK Parliament — Committee on Fuel Poverty](https://www.indexdata.org/united-kingdom/uk-parliament-committee-on-fuel-poverty/)** (`8` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/uk-parliament-committee-on-fuel-poverty/) | [RSS Feed](https://www.indexdata.org/united-kingdom/uk-parliament-committee-on-fuel-poverty/feed/)
-- **[UK Parliament — Family Procedure Rule Committee](https://www.indexdata.org/united-kingdom/uk-parliament-family-procedure-rule-committee/)** (`7` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/uk-parliament-family-procedure-rule-committee/) | [RSS Feed](https://www.indexdata.org/united-kingdom/uk-parliament-family-procedure-rule-committee/feed/)
 - **[Building Digital UK](https://www.indexdata.org/united-kingdom/building-digital-uk/)** (`6` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/building-digital-uk/) | [RSS Feed](https://www.indexdata.org/united-kingdom/building-digital-uk/feed/)
 - **[Office of the Schools Adjudicator](https://www.indexdata.org/united-kingdom/office-of-the-schools-adjudicator/)** (`6` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/office-of-the-schools-adjudicator/) | [RSS Feed](https://www.indexdata.org/united-kingdom/office-of-the-schools-adjudicator/feed/)
 - **[Ofsted](https://www.indexdata.org/united-kingdom/ofsted/)** (`6` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ofsted/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ofsted/feed/)
@@ -136,7 +136,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 4,050)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 4,058)
 
 ### [HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
@@ -900,14 +900,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/ministry-
 - `[`UK-GOV-eadbdc66-6e36-4e35-83c9-0a87df6cacc8-28`]` **[Military Court Service sentencing remarks 2026 — Rex v Lance Corporal Aaron Scott Mann](https://www.indexdata.org/military-court-service-sentencing-remarks-2026-rex-v-lance-corporal-aaron-scott-mann/)** — `2026-11-10` | `8 Pages`
 - `[`UK-GOV-eadbdc66-6e36-4e35-83c9-0a87df6cacc8-27`]` **[Military Court Service sentencing remarks 2026 — Rex v Logistician Sian Dowsett](https://www.indexdata.org/military-court-service-sentencing-remarks-2026-rex-v-logistician-sian-dowsett/)** — `2026-11-10` | `8 Pages`
 - `[`UK-GOV-eadbdc66-6e36-4e35-83c9-0a87df6cacc8-25`]` **[Military Court Service sentencing remarks 2026 — Rex v Bombardier Michael Joseph Murley](https://www.indexdata.org/military-court-service-sentencing-remarks-2026-rex-v-bombardier-michael-joseph-murley/)** — `2026-11-10` | `4 Pages`
-- `[`UK-GOV-eadbdc66-6e36-4e35-83c9-0a87df6cacc8-24`]` **[Military Court Service sentencing remarks 2026 — Rex v Staff Sergeant Michael John Harvey](https://www.indexdata.org/military-court-service-sentencing-remarks-2026-rex-v-staff-sergeant-michael-john-harvey/)** — `2026-11-10` | `5 Pages`
-- `[`UK-GOV-eadbdc66-6e36-4e35-83c9-0a87df6cacc8-23`]` **[Military Court Service sentencing remarks 2026 — Rex v Ex-Lieutenant Commander John Douglas Cursiter](https://www.indexdata.org/military-court-service-sentencing-remarks-2026-rex-v-ex-lieutenant-commander-john-douglas-cursiter/)** — `2026-11-10` | `7 Pages`
-- `[`UK-GOV-eadbdc66-6e36-4e35-83c9-0a87df6cacc8-22`]` **[Military Court Service sentencing remarks 2026 — Rex v Corporal Oliver Andrew Husband](https://www.indexdata.org/military-court-service-sentencing-remarks-2026-rex-v-corporal-oliver-andrew-husband/)** — `2026-11-10` | `4 Pages`
-- `[`UK-GOV-eadbdc66-6e36-4e35-83c9-0a87df6cacc8-21`]` **[Military Court Service sentencing remarks 2026 — Rex v Private Oliver Michael Cook](https://www.indexdata.org/military-court-service-sentencing-remarks-2026-rex-v-private-oliver-michael-cook/)** — `2026-11-10` | `3 Pages`
-- `[`UK-GOV-eadbdc66-6e36-4e35-83c9-0a87df6cacc8-20`]` **[Military Court Service sentencing remarks 2026 — Rex v Sapper Thomas Joseph Eden](https://www.indexdata.org/military-court-service-sentencing-remarks-2026-rex-v-sapper-thomas-joseph-eden/)** — `2026-11-10` | `3 Pages`
-- `[`UK-GOV-eadbdc66-6e36-4e35-83c9-0a87df6cacc8-2`]` **[Military Court Service sentencing remarks 2026 — R v Private Christopher Kerr Laird](https://www.indexdata.org/military-court-service-sentencing-remarks-2026-r-v-private-christopher-kerr-laird/)** — `2026-11-10` | `4 Pages`
-- `[`UK-GOV-eadbdc66-6e36-4e35-83c9-0a87df6cacc8-17`]` **[Military Court Service sentencing remarks 2026 — Rex v Colour Sergeant Matthew Symes](https://www.indexdata.org/military-court-service-sentencing-remarks-2026-rex-v-colour-sergeant-matthew-symes/)** — `2026-11-10` | `3 Pages`
-- `[`UK-GOV-eadbdc66-6e36-4e35-83c9-0a87df6cacc8-16`]` **[Military Court Service sentencing remarks 2026 — Rex v Ex-Ranger Paul McCann](https://www.indexdata.org/military-court-service-sentencing-remarks-2026-rex-v-ex-ranger-paul-mccann/)** — `2026-11-10` | `5 Pages`
 
 ### [Department for Environment, Food & Rural Affairs](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/feed/)
@@ -1424,6 +1416,25 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/governmen
 - `[`UK-GOV-811b1c6c-07a7-423a-8cf1-8f0a73506927-7`]` **[GLD Staff FOI releases — 24 501 GLD members of staff providing general advisory and legislation services to DWP](https://www.indexdata.org/gld-staff-foi-releases-24-501-gld-members-of-staff-providing-general-advisory-and-legislation-services-to-dwp/)** — `2026-11-26` | `2 Pages`
 - `[`UK-GOV-811b1c6c-07a7-423a-8cf1-8f0a73506927-63`]` **[GLD Staff FOI releases — 25 138 Tied to 25 115 Internal Guidance on report corruption complaints legal risk](https://www.indexdata.org/gld-staff-foi-releases-25-138-tied-to-25-115-internal-guidance-on-report-corruption-complaints-legal-risk/)** — `2026-11-26` | `3 Pages`
 
+### [UK Parliament — Family Procedure Rule Committee](https://www.indexdata.org/united-kingdom/uk-parliament-family-procedure-rule-committee/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/uk-parliament-family-procedure-rule-committee/](https://www.indexdata.org/united-kingdom/uk-parliament-family-procedure-rule-committee/) | [RSS Feed](https://www.indexdata.org/united-kingdom/uk-parliament-family-procedure-rule-committee/feed/)
+
+- `[`UK-GOV-5f5aafac-7631-11e4-a3cb-005056011aef-9`]` **[About us - Family Procedure Rule Committee — 9 June 2025 minutes](https://www.indexdata.org/about-us-family-procedure-rule-committee-9-june-2025-minutes/)** — `2026-12-09` | `7 Pages`
+- `[`UK-GOV-5f5aafac-7631-11e4-a3cb-005056011aef-8`]` **[About us - Family Procedure Rule Committee — 12 May 2025 minutes](https://www.indexdata.org/about-us-family-procedure-rule-committee-12-may-2025-minutes/)** — `2026-12-09` | `8 Pages`
+- `[`UK-GOV-5f5aafac-7631-11e4-a3cb-005056011aef-7`]` **[About us - Family Procedure Rule Committee — June 2025 priorities table](https://www.indexdata.org/about-us-family-procedure-rule-committee-june-2025-priorities-table/)** — `2026-12-09` | `7 Pages`
+- `[`UK-GOV-5f5aafac-7631-11e4-a3cb-005056011aef-6`]` **[About us - Family Procedure Rule Committee — 7 April 2025 minutes](https://www.indexdata.org/about-us-family-procedure-rule-committee-7-april-2025-minutes/)** — `2026-12-09` | `8 Pages`
+- `[`UK-GOV-5f5aafac-7631-11e4-a3cb-005056011aef-5`]` **[About us - Family Procedure Rule Committee — May 2025 priorities table](https://www.indexdata.org/about-us-family-procedure-rule-committee-may-2025-priorities-table/)** — `2026-12-09` | `7 Pages`
+- `[`UK-GOV-5f5aafac-7631-11e4-a3cb-005056011aef-42`]` **[About us - Family Procedure Rule Committee — December 2026 priorities table](https://www.indexdata.org/about-us-family-procedure-rule-committee-december-2026-priorities-table/)** — `2026-12-09` | `8 Pages`
+- `[`UK-GOV-5f5aafac-7631-11e4-a3cb-005056011aef-40`]` **[About us - Family Procedure Rule Committee — 2 November 2026 minutes](https://www.indexdata.org/about-us-family-procedure-rule-committee-2-november-2026-minutes/)** — `2026-12-09` | `16 Pages`
+- `[`UK-GOV-5f5aafac-7631-11e4-a3cb-005056011aef-4`]` **[About us - Family Procedure Rule Committee — 3 March 2025 minutes](https://www.indexdata.org/about-us-family-procedure-rule-committee-3-march-2025-minutes/)** — `2026-12-09` | `7 Pages`
+- `[`UK-GOV-5f5aafac-7631-11e4-a3cb-005056011aef-38`]` **[About us - Family Procedure Rule Committee — November 2026 priorities table](https://www.indexdata.org/about-us-family-procedure-rule-committee-november-2026-priorities-table/)** — `2026-12-09` | `7 Pages`
+- `[`UK-GOV-5f5aafac-7631-11e4-a3cb-005056011aef-37`]` **[About us - Family Procedure Rule Committee — 5 October 2026 minutes](https://www.indexdata.org/about-us-family-procedure-rule-committee-5-october-2026-minutes/)** — `2026-12-09` | `15 Pages`
+- `[`UK-GOV-5f5aafac-7631-11e4-a3cb-005056011aef-36`]` **[About us - Family Procedure Rule Committee — October 2026 priorities table](https://www.indexdata.org/about-us-family-procedure-rule-committee-october-2026-priorities-table/)** — `2026-12-09` | `7 Pages`
+- `[`UK-GOV-5f5aafac-7631-11e4-a3cb-005056011aef-35`]` **[About us - Family Procedure Rule Committee — 5 October 2026 agenda](https://www.indexdata.org/about-us-family-procedure-rule-committee-5-october-2026-agenda/)** — `2026-12-09` | `2 Pages`
+- `[`UK-GOV-5f5aafac-7631-11e4-a3cb-005056011aef-34`]` **[About us - Family Procedure Rule Committee — 6 July 2026 minutes](https://www.indexdata.org/about-us-family-procedure-rule-committee-6-july-2026-minutes/)** — `2026-12-09` | `18 Pages`
+- `[`UK-GOV-5f5aafac-7631-11e4-a3cb-005056011aef-33`]` **[About us - Family Procedure Rule Committee — July 2026 priorities table](https://www.indexdata.org/about-us-family-procedure-rule-committee-july-2026-priorities-table/)** — `2026-12-09` | `6 Pages`
+- `[`UK-GOV-5f5aafac-7631-11e4-a3cb-005056011aef-31`]` **[About us - Family Procedure Rule Committee — 15 June 2026 minutes](https://www.indexdata.org/about-us-family-procedure-rule-committee-15-june-2026-minutes/)** — `2026-12-09` | `13 Pages`
+
 ### [HM Land Registry](https://www.indexdata.org/united-kingdom/hm-land-registry/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-land-registry/](https://www.indexdata.org/united-kingdom/hm-land-registry/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-land-registry/feed/)
 
@@ -1642,17 +1653,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-revenu
 - `[`UK-GOV-d1ca5988-7276-46ec-ba35-f93f8e41daf3-1`]` **[Transfer Pricing: International Controlled Transactions Schedule — Draft legislation](https://www.indexdata.org/transfer-pricing-international-controlled-transactions-schedule-draft-legislation/)** — `2026-11-26` | `9 Pages`
 - `[`UK-GOV-67894958-f176-43de-9427-c199400a3ad2-1`]` **[Individual Savings Accounts (ISAs) compliance package — Draft legislation](https://www.indexdata.org/individual-savings-accounts-isas-compliance-package-draft-legislation/)** — `2026-11-17` | `2 Pages`
 - `[`UK-GOV-49ed15db-111a-4508-afbf-7bd85a0d69b7-1`]` **[Named tax avoidance schemes, promoters, enablers and suppliers — Evidence of marketing material used by tax avoidance promoters and suppliers (example PDF)](https://www.indexdata.org/named-tax-avoidance-schemes-promoters-enablers-and-suppliers-evidence-of-marketing-material-used-by-tax-avoidance-promoters-and-suppliers-example-pdf/)** — `2026-11-12` | `5 Pages`
-
-### [UK Parliament — Family Procedure Rule Committee](https://www.indexdata.org/united-kingdom/uk-parliament-family-procedure-rule-committee/)
-Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/uk-parliament-family-procedure-rule-committee/](https://www.indexdata.org/united-kingdom/uk-parliament-family-procedure-rule-committee/) | [RSS Feed](https://www.indexdata.org/united-kingdom/uk-parliament-family-procedure-rule-committee/feed/)
-
-- `[`UK-GOV-5f5aafac-7631-11e4-a3cb-005056011aef-9`]` **[About us - Family Procedure Rule Committee — 9 June 2025 minutes](https://www.indexdata.org/about-us-family-procedure-rule-committee-9-june-2025-minutes/)** — `2026-12-09` | `7 Pages`
-- `[`UK-GOV-5f5aafac-7631-11e4-a3cb-005056011aef-8`]` **[About us - Family Procedure Rule Committee — 12 May 2025 minutes](https://www.indexdata.org/about-us-family-procedure-rule-committee-12-may-2025-minutes/)** — `2026-12-09` | `8 Pages`
-- `[`UK-GOV-5f5aafac-7631-11e4-a3cb-005056011aef-7`]` **[About us - Family Procedure Rule Committee — June 2025 priorities table](https://www.indexdata.org/about-us-family-procedure-rule-committee-june-2025-priorities-table/)** — `2026-12-09` | `7 Pages`
-- `[`UK-GOV-5f5aafac-7631-11e4-a3cb-005056011aef-6`]` **[About us - Family Procedure Rule Committee — 7 April 2025 minutes](https://www.indexdata.org/about-us-family-procedure-rule-committee-7-april-2025-minutes/)** — `2026-12-09` | `8 Pages`
-- `[`UK-GOV-5f5aafac-7631-11e4-a3cb-005056011aef-5`]` **[About us - Family Procedure Rule Committee — May 2025 priorities table](https://www.indexdata.org/about-us-family-procedure-rule-committee-may-2025-priorities-table/)** — `2026-12-09` | `7 Pages`
-- `[`UK-GOV-5f5aafac-7631-11e4-a3cb-005056011aef-42`]` **[About us - Family Procedure Rule Committee — December 2026 priorities table](https://www.indexdata.org/about-us-family-procedure-rule-committee-december-2026-priorities-table/)** — `2026-12-09` | `8 Pages`
-- `[`UK-GOV-5f5aafac-7631-11e4-a3cb-005056011aef-40`]` **[About us - Family Procedure Rule Committee — 2 November 2026 minutes](https://www.indexdata.org/about-us-family-procedure-rule-committee-2-november-2026-minutes/)** — `2026-12-09` | `16 Pages`
 
 ### [Building Digital UK](https://www.indexdata.org/united-kingdom/building-digital-uk/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/building-digital-uk/](https://www.indexdata.org/united-kingdom/building-digital-uk/) | [RSS Feed](https://www.indexdata.org/united-kingdom/building-digital-uk/feed/)
