@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `3,936` across `117` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `3,943` across `117` issuing authorities  
 **Catalog Volumes:** [Part 1](united-kingdom.md) | [Part 2](united-kingdom-part-2.md) | **[Part 3 (Current)]**  
-**Last Automated Sync:** `2026-12-09 05:58 UTC`
+**Last Automated Sync:** `2026-12-09 06:20 UTC`
 
 ---
 
@@ -37,8 +37,8 @@
 - **[Foreign, Commonwealth & Development Office](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/)** (`36` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/feed/)
 - **[Offshore Petroleum Regulator for Environment and Decommissioning](https://www.indexdata.org/united-kingdom/offshore-petroleum-regulator-for-environment-and-decommissioning/)** (`33` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/offshore-petroleum-regulator-for-environment-and-decommissioning/) | [RSS Feed](https://www.indexdata.org/united-kingdom/offshore-petroleum-regulator-for-environment-and-decommissioning/feed/)
 - **[British Geological Survey](https://www.indexdata.org/united-kingdom/british-geological-survey/)** (`31` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/british-geological-survey/) | [RSS Feed](https://www.indexdata.org/united-kingdom/british-geological-survey/feed/)
+- **[Intellectual Property Office](https://www.indexdata.org/united-kingdom/intellectual-property-office/)** (`31` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/intellectual-property-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/intellectual-property-office/feed/)
 - **[HM Land Registry](https://www.indexdata.org/united-kingdom/hm-land-registry/)** (`24` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-land-registry/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-land-registry/feed/)
-- **[Intellectual Property Office](https://www.indexdata.org/united-kingdom/intellectual-property-office/)** (`24` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/intellectual-property-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/intellectual-property-office/feed/)
 - **[Natural History Museum](https://www.indexdata.org/united-kingdom/natural-history-museum/)** (`24` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/natural-history-museum/) | [RSS Feed](https://www.indexdata.org/united-kingdom/natural-history-museum/feed/)
 - **[National Audit Office](https://www.indexdata.org/united-kingdom/national-audit-office/)** (`22` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/national-audit-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/national-audit-office/feed/)
 - **[Competition and Markets Authority](https://www.indexdata.org/united-kingdom/competition-and-markets-authority/)** (`19` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/competition-and-markets-authority/) | [RSS Feed](https://www.indexdata.org/united-kingdom/competition-and-markets-authority/feed/)
@@ -133,11 +133,15 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 3,001–3,936 of 3,936)
+## Indexed Statutory & Regulatory Dossiers (Records 3,001–3,943 of 3,943)
 
 ### [HM Government Legislation](https://www.indexdata.org/united-kingdom/hm-government-legislation/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-government-legislation/](https://www.indexdata.org/united-kingdom/hm-government-legislation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government-legislation/feed/)
 
+- `[`UKSI-2025-684`]` **[The National Security Act 2023 (Foreign Activities and Foreign Influence Registration Scheme: Specified Persons) (Russia) Regulations 2025](https://www.indexdata.org/the-national-security-act-2023-foreign-activities-and-foreign-influence-registration-scheme-specified-persons-russia-regulations-2025/)** — `2025-06-10` | `4 Pages`
+- `[`UKSI-2025-675`]` **[The National Security Act 2023 (Foreign Activities and Foreign Influence Registration Scheme: Publication) Regulations 2025](https://www.indexdata.org/the-national-security-act-2023-foreign-activities-and-foreign-influence-registration-scheme-publication-regulations-2025/)** — `2025-06-10` | `8 Pages`
+- `[`UKSI-2025-674`]` **[The National Security Act 2023 (Commencement No. 2) Regulations 2025](https://www.indexdata.org/the-national-security-act-2023-commencement-no-2-regulations-2025/)** — `2025-06-10` | `2 Pages`
+- `[`UKSI-2025-669`]` **[The Wireless Telegraphy (Licence Award) Regulations 2025](https://www.indexdata.org/the-wireless-telegraphy-licence-award-regulations-2025/)** — `2025-06-10` | `64 Pages`
 - `[`UKSI-2025-694`]` **[The Infrastructure Planning (Onshore Wind and Solar Generation) Order 2025](https://www.indexdata.org/the-infrastructure-planning-onshore-wind-and-solar-generation-order-2025/)** — `2025-06-09` | `8 Pages`
 - `[`UKSI-2025-664`]` **[The Private Security Industry Act 2001 (Exemption) (Aviation Security) (Amendment) Regulations 2025](https://www.indexdata.org/the-private-security-industry-act-2001-exemption-aviation-security-amendment-regulations-2025/)** — `2025-06-09` | `4 Pages`
 - `[`UKSI-2025-656`]` **[The Investigatory Powers (Codes of Practice, Review of Notices and Technical Advisory Board) Regulations 2025](https://www.indexdata.org/the-investigatory-powers-codes-of-practice-review-of-notices-and-technical-advisory-board-regulations-2025/)** — `2025-06-05` | `8 Pages`
@@ -364,6 +368,8 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-govern
 ### [HM Treasury](https://www.indexdata.org/united-kingdom/hm-treasury/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-treasury/](https://www.indexdata.org/united-kingdom/hm-treasury/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-treasury/feed/)
 
+- `[`UKSI-2025-670`]` **[The Pension Fund Clearing Obligation Exemption (Amendment) Regulations 2025](https://www.indexdata.org/the-pension-fund-clearing-obligation-exemption-amendment-regulations-2025/)** — `2025-06-10` | `2 Pages`
+- `[`UKSI-2025-666`]` **[The Private Intermittent Securities and Capital Exchange System (Exemption from Stamp Duties) Regulations 2025](https://www.indexdata.org/the-private-intermittent-securities-and-capital-exchange-system-exemption-from-stamp-duties-regulations-2025/)** — `2025-06-10` | `2 Pages`
 - `[`UKSI-2025-653`]` **[The Capital Buffers and Macro-prudential Measures Regulations 2025](https://www.indexdata.org/the-capital-buffers-and-macro-prudential-measures-regulations-2025/)** — `2025-06-04` | `12 Pages`
 - `[`UKSI-2025-583`]` **[The Financial Services and Markets Act 2023 (Private Intermittent Securities and Capital Exchange System Sandbox) Regulations 2025](https://www.indexdata.org/the-financial-services-and-markets-act-2023-private-intermittent-securities-and-capital-exchange-system-sandbox-regulations-2025/)** — `2025-05-14` | `28 Pages`
 - `[`UKSI-2025-578`]` **[The Value Added Tax (Amendment) Regulations 2025](https://www.indexdata.org/the-value-added-tax-amendment-regulations-2025/)** — `2025-05-14` | `2 Pages`
@@ -676,6 +682,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 ### [Department for Education](https://www.indexdata.org/united-kingdom/department-for-education/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-education/](https://www.indexdata.org/united-kingdom/department-for-education/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-education/feed/)
 
+- `[`UKSI-2025-676`]` **[The National Security Act 2023 (Foreign Activities and Foreign Influence Registration Scheme: Exemptions for Certain Foreign Power Investment Funds, Education, Government Administration and Public Bodies) Regulations 2025](https://www.indexdata.org/the-national-security-act-2023-foreign-activities-and-foreign-influence-registration-scheme-exemptions-for-certain-foreign-power-investment-funds-education-government-administration-and-public-bod/)** — `2025-06-10` | `8 Pages`
 - `[`UKSI-2025-665`]` **[The Diocese of Chelmsford (Educational Endowments) (Takeley Church of England School) Order 2025](https://www.indexdata.org/the-diocese-of-chelmsford-educational-endowments-takeley-church-of-england-school-order-2025/)** — `2025-06-10` | `5 Pages`
 - `[`UKSI-2025-660`]` **[The Institute for Apprenticeships and Technical Education (Transfer of Functions etc) Act 2025 (Consequential Amendments) Regulations 2025](https://www.indexdata.org/the-institute-for-apprenticeships-and-technical-education-transfer-of-functions-etc-act-2025-consequential-amendments-regulations-2025/)** — `2025-06-09` | `4 Pages`
 - `[`UKSI-2025-648`]` **[The Diocese of Canterbury (Educational Endowments) (Sturry Church of England Primary School) Order 2025](https://www.indexdata.org/the-diocese-of-canterbury-educational-endowments-sturry-church-of-england-primary-school-order-2025/)** — `2025-06-04` | `5 Pages`

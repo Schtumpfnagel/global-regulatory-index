@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `3,936` across `117` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `3,943` across `117` issuing authorities  
 **Catalog Volumes:** [Part 1](united-kingdom.md) | **[Part 2 (Current)]** | [Part 3](united-kingdom-part-3.md)  
-**Last Automated Sync:** `2026-12-09 05:58 UTC`
+**Last Automated Sync:** `2026-12-09 06:20 UTC`
 
 ---
 
@@ -37,8 +37,8 @@
 - **[Foreign, Commonwealth & Development Office](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/)** (`36` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/feed/)
 - **[Offshore Petroleum Regulator for Environment and Decommissioning](https://www.indexdata.org/united-kingdom/offshore-petroleum-regulator-for-environment-and-decommissioning/)** (`33` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/offshore-petroleum-regulator-for-environment-and-decommissioning/) | [RSS Feed](https://www.indexdata.org/united-kingdom/offshore-petroleum-regulator-for-environment-and-decommissioning/feed/)
 - **[British Geological Survey](https://www.indexdata.org/united-kingdom/british-geological-survey/)** (`31` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/british-geological-survey/) | [RSS Feed](https://www.indexdata.org/united-kingdom/british-geological-survey/feed/)
+- **[Intellectual Property Office](https://www.indexdata.org/united-kingdom/intellectual-property-office/)** (`31` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/intellectual-property-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/intellectual-property-office/feed/)
 - **[HM Land Registry](https://www.indexdata.org/united-kingdom/hm-land-registry/)** (`24` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-land-registry/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-land-registry/feed/)
-- **[Intellectual Property Office](https://www.indexdata.org/united-kingdom/intellectual-property-office/)** (`24` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/intellectual-property-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/intellectual-property-office/feed/)
 - **[Natural History Museum](https://www.indexdata.org/united-kingdom/natural-history-museum/)** (`24` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/natural-history-museum/) | [RSS Feed](https://www.indexdata.org/united-kingdom/natural-history-museum/feed/)
 - **[National Audit Office](https://www.indexdata.org/united-kingdom/national-audit-office/)** (`22` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/national-audit-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/national-audit-office/feed/)
 - **[Competition and Markets Authority](https://www.indexdata.org/united-kingdom/competition-and-markets-authority/)** (`19` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/competition-and-markets-authority/) | [RSS Feed](https://www.indexdata.org/united-kingdom/competition-and-markets-authority/feed/)
@@ -133,7 +133,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 3,936)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 3,943)
 
 ### [HM Government Legislation](https://www.indexdata.org/united-kingdom/hm-government-legislation/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-government-legislation/](https://www.indexdata.org/united-kingdom/hm-government-legislation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government-legislation/feed/)
@@ -413,10 +413,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-govern
 - `[`UKSI-2025-732`]` **[The Teversham Award Drains Variation Order 2025](https://www.indexdata.org/the-teversham-award-drains-variation-order-2025/)** — `2025-06-11` | `4 Pages`
 - `[`UKSI-2025-718`]` **[The Economic Crime and Corporate Transparency Act 2023 (Commencement No. 5) Regulations 2025](https://www.indexdata.org/the-economic-crime-and-corporate-transparency-act-2023-commencement-no-5-regulations-2025/)** — `2025-06-10` | `4 Pages`
 - `[`UKSI-2025-685`]` **[The National Security Act 2023 (Foreign Activities and Foreign Influence Registration Scheme: Specified Persons) (Iran) Regulations 2025](https://www.indexdata.org/the-national-security-act-2023-foreign-activities-and-foreign-influence-registration-scheme-specified-persons-iran-regulations-2025/)** — `2025-06-10` | `4 Pages`
-- `[`UKSI-2025-684`]` **[The National Security Act 2023 (Foreign Activities and Foreign Influence Registration Scheme: Specified Persons) (Russia) Regulations 2025](https://www.indexdata.org/the-national-security-act-2023-foreign-activities-and-foreign-influence-registration-scheme-specified-persons-russia-regulations-2025/)** — `2025-06-10` | `4 Pages`
-- `[`UKSI-2025-675`]` **[The National Security Act 2023 (Foreign Activities and Foreign Influence Registration Scheme: Publication) Regulations 2025](https://www.indexdata.org/the-national-security-act-2023-foreign-activities-and-foreign-influence-registration-scheme-publication-regulations-2025/)** — `2025-06-10` | `8 Pages`
-- `[`UKSI-2025-674`]` **[The National Security Act 2023 (Commencement No. 2) Regulations 2025](https://www.indexdata.org/the-national-security-act-2023-commencement-no-2-regulations-2025/)** — `2025-06-10` | `2 Pages`
-- `[`UKSI-2025-669`]` **[The Wireless Telegraphy (Licence Award) Regulations 2025](https://www.indexdata.org/the-wireless-telegraphy-licence-award-regulations-2025/)** — `2025-06-10` | `64 Pages`
 
 ### [HM Treasury](https://www.indexdata.org/united-kingdom/hm-treasury/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-treasury/](https://www.indexdata.org/united-kingdom/hm-treasury/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-treasury/feed/)
@@ -567,8 +563,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-treasu
 - `[`UKSI-2025-859`]` **[The Financial Services and Markets Act 2000 (Regulated Activities etc.) (Amendment) Order 2025](https://www.indexdata.org/the-financial-services-and-markets-act-2000-regulated-activities-etc-amendment-order-2025/)** — `2025-07-14` | `16 Pages`
 - `[`UKSI-2025-877`]` **[The Proceeds of Crime (Money Laundering) (Threshold Amount) (Amendment) Order 2025](https://www.indexdata.org/the-proceeds-of-crime-money-laundering-threshold-amount-amendment-order-2025/)** — `2025-07-10` | `2 Pages`
 - `[`UKSI-2025-688`]` **[The Payment Services and Payment Accounts (Contract Termination) (Amendment) Regulations 2025](https://www.indexdata.org/the-payment-services-and-payment-accounts-contract-termination-amendment-regulations-2025/)** — `2025-06-12` | `8 Pages`
-- `[`UKSI-2025-670`]` **[The Pension Fund Clearing Obligation Exemption (Amendment) Regulations 2025](https://www.indexdata.org/the-pension-fund-clearing-obligation-exemption-amendment-regulations-2025/)** — `2025-06-10` | `2 Pages`
-- `[`UKSI-2025-666`]` **[The Private Intermittent Securities and Capital Exchange System (Exemption from Stamp Duties) Regulations 2025](https://www.indexdata.org/the-private-intermittent-securities-and-capital-exchange-system-exemption-from-stamp-duties-regulations-2025/)** — `2025-06-10` | `2 Pages`
 
 ### [Ministry of Housing, Communities and Local Government](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/feed/)
@@ -777,6 +771,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 ### [HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
 
+- `[`UK-GOV-d612a82e-aebd-49e2-bef7-99341c85f048-1`]` **[33 Windermere Drive, Bury, Gt Manchester, BL9 9QF: MAN/00BM/MRA/2026/0086 — BL9 9QF_MAN/00BM/MRA/2026/0086_Decision](https://www.indexdata.org/33-windermere-drive-bury-gt-manchester-bl9-9qf-man-00bm-mra-2026-0086-bl9-9qf_man-00bm-mra-2026-0086_decision/)** — `2026-11-09` | `4 Pages`
 - `[`UK-GOV-95f0ba8e-05f2-4df2-88fb-bbc7a59568a2-1`]` **[41 Piggottshill Lane, Harpenden, Hertfordshire, AL5 1LT: CAM/26UG/MRA/2026/0069 — AL5 1LT_CAM/26UG/MRA/2026/0069_Decision](https://www.indexdata.org/41-piggottshill-lane-harpenden-hertfordshire-al5-1lt-cam-26ug-mra-2026-0069-al5-1lt_cam-26ug-mra-2026-0069_decision/)** — `2026-11-09` | `8 Pages`
 - `[`UK-GOV-928be2fe-3c4d-44ef-a4fa-13cd7e3d9d62-1`]` **[5 Achilles Close, St James Place, London, SE1 5HE: LON/00BE/MNR/2026/0441 — SE1 5HE_LON/00BE/MNR/2026/0441_Decision](https://www.indexdata.org/5-achilles-close-st-james-place-london-se1-5he-lon-00be-mnr-2026-0441-se1-5he_lon-00be-mnr-2026-0441_decision/)** — `2026-11-09` | `7 Pages`
 - `[`UK-GOV-85e36f90-502b-4658-ac3b-1bd72b953e7c-1`]` **[75 Oakwood Drive, St Albans, Hertfordshire AL4 0UL: CAM/26UG/MRA/2026/0079 — AL4 0UL_CAM/26UG/MRA/2026/0079_Decision](https://www.indexdata.org/75-oakwood-drive-st-albans-hertfordshire-al4-0ul-cam-26ug-mra-2026-0079-al4-0ul_cam-26ug-mra-2026-0079_decision/)** — `2026-11-09` | `7 Pages`
@@ -1040,7 +1035,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 - `[`UKSI-2025-972`]` **[The Power to Award Degrees etc. (The Liverpool Institute for Performing Arts) Order 2025](https://www.indexdata.org/the-power-to-award-degrees-etc-the-liverpool-institute-for-performing-arts-order-2025/)** — `2025-08-21` | `2 Pages`
 - `[`UKSI-2025-962`]` **[The Diocese of Chichester (Educational Endowments) (Mountfield and Whatlington Church of England Primary School) Order 2025](https://www.indexdata.org/the-diocese-of-chichester-educational-endowments-mountfield-and-whatlington-church-of-england-primary-school-order-2025/)** — `2025-08-13` | `5 Pages`
 - `[`UKSI-2025-677`]` **[The Inspectors of Education, Children’s Services and Skills (No. 3) Order 2025](https://www.indexdata.org/the-inspectors-of-education-childrens-services-and-skills-no-3-order-2025/)** — `2025-06-11` | `4 Pages`
-- `[`UKSI-2025-676`]` **[The National Security Act 2023 (Foreign Activities and Foreign Influence Registration Scheme: Exemptions for Certain Foreign Power Investment Funds, Education, Government Administration and Public Bodies) Regulations 2025](https://www.indexdata.org/the-national-security-act-2023-foreign-activities-and-foreign-influence-registration-scheme-exemptions-for-certain-foreign-power-investment-funds-education-government-administration-and-public-bod/)** — `2025-06-10` | `8 Pages`
 
 ### [Home Office](https://www.indexdata.org/united-kingdom/home-office/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/home-office/](https://www.indexdata.org/united-kingdom/home-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/home-office/feed/)
@@ -1594,6 +1588,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/ministry-
 ### [Department for Environment, Food & Rural Affairs](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/feed/)
 
+- `[`UK-GOV-d0256735-ad1f-4804-8b28-96e8cbd532f4-1`]` **[Bird flu: near Dersingham, King’s Lynn and West Norfolk, Norfolk (AIV 2026/26) — Download the declaration of an avian influenza protection zone and surveillance zone (PDF)](https://www.indexdata.org/bird-flu-near-dersingham-kings-lynn-and-west-norfolk-norfolk-aiv-2026-26-download-the-declaration-of-an-avian-influenza-protection-zone-and-surveillance-zone-pdf/)** — `2026-11-09` | `16 Pages`
 - `[`UK-GOV-60e72778-b172-43c2-b873-429e3f8c28de-1`]` **[Bird flu: near Garstang, Wyre, Lancashire (AIV 2026/24) — Download the declaration of an avian influenza protection zone and surveillance zone (PDF)](https://www.indexdata.org/bird-flu-near-garstang-wyre-lancashire-aiv-2026-24-download-the-declaration-of-an-avian-influenza-protection-zone-and-surveillance-zone-pdf/)** — `2026-11-07` | `16 Pages`
 - `[`UK-GOV-53fcc963-e8b6-4828-a645-d8929938c877-1`]` **[Bird flu: near Pocklington, East Riding of Yorkshire, East Riding of Yorkshire (AIV 2026/25) — Download the declaration of an avian influenza protection zone and surveillance zone (PDF)](https://www.indexdata.org/bird-flu-near-pocklington-east-riding-of-yorkshire-east-riding-of-yorkshire-aiv-2026-25-download-the-declaration-of-an-avian-influenza-protection-zone-and-surveillance-zone-pdf/)** — `2026-11-07` | `16 Pages`
 - `[`UK-GOV-581ddc88-0573-486e-813d-723fbf9f743c-1`]` **[Bovine TB control strategy for England](https://www.indexdata.org/bovine-tb-control-strategy-for-england/)** — `2026-11-05` | `55 Pages`
@@ -1621,6 +1616,19 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/british-g
 - `[`UK-DGOV-70b78c87-05e-d0142457-6c4`]` **[Photos, XRF elements, total N and C, and isotopic data (d18O, d13C) from Deep Sea Drilling Project Site 225 cores, central Red Sea — Deep Sea Drilling project Report](https://www.indexdata.org/photos-xrf-elements-total-n-and-c-and-isotopic-data-d18o-d13c-from-deep-sea-drilling-project-site-225-cores-central-red-sea-deep-sea-drilling-project-report/)** — `2026-10-30` | `56 Pages`
 - `[`UK-DGOV-5b97702b-c55-aabf183b-2c3`]` **[EU Project Report: SiteChar - Characterisation of European CO2 storage, Final Report — Resource locator](https://www.indexdata.org/eu-project-report-sitechar-characterisation-of-european-co2-storage-final-report-resource-locator/)** — `2026-10-30` | `31 Pages`
 - `[`UK-DGOV-091eaae6-318-d8707634-386`]` **[EU Project Report: The RISCS Guide - A guide to potential impacts of leakage from CO2 storage — Resource locator](https://www.indexdata.org/eu-project-report-the-riscs-guide-a-guide-to-potential-impacts-of-leakage-from-co2-storage-resource-locator/)** — `2026-10-30` | `70 Pages`
+
+### [HM Passport Office](https://www.indexdata.org/united-kingdom/hm-passport-office/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-passport-office/](https://www.indexdata.org/united-kingdom/hm-passport-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-passport-office/feed/)
+
+- `[`UK-GOV-d6ad0209-91dd-428d-8482-106b2498c2d4-3`]` **[Application to re-register a birth following marriage or civil partnership of mother and second female parent — How to apply for a child’s birth re-registration following the mother and second female parent’s marriage or civil partnership (English)](https://www.indexdata.org/application-to-re-register-a-birth-following-marriage-or-civil-partnership-of-mother-and-second-female-parent-how-to-apply-for-a-childs-birth-re-registration-following-the-mother-an-2/)** — `2026-11-09` | `4 Pages`
+- `[`UK-GOV-d6ad0209-91dd-428d-8482-106b2498c2d4-2`]` **[Application to re-register a birth following marriage or civil partnership of mother and second female parent — Application for the re-registration of a child’s birth following the marriage or civil partnership of the mother and second female parent (English and Welsh)](https://www.indexdata.org/application-to-re-register-a-birth-following-marriage-or-civil-partnership-of-mother-and-second-female-parent-application-for-the-re-registration-of-a-childs-birth-following-the-mar/)** — `2026-11-09` | `4 Pages`
+- `[`UK-GOV-d6ad0209-91dd-428d-8482-106b2498c2d4-1`]` **[Application to re-register a birth following marriage or civil partnership of mother and second female parent — Application for the re-registration of a child’s birth following the marriage or civil partnership of the mother and second female parent (English)](https://www.indexdata.org/application-to-re-register-a-birth-following-marriage-or-civil-partnership-of-mother-and-second-female-parent-application-for-the-re-registration-of-a-childs-birth-following-the-mar-2/)** — `2026-11-09` | `2 Pages`
+- `[`UK-GOV-a3f93bbe-05f0-458d-b8b5-bdff193eb41b-4`]` **[Application to re-register a child’s birth and add the second female parent’s details — How to apply for a birth re-registration to add the second female parent’s details (English and Welsh)](https://www.indexdata.org/application-to-re-register-a-childs-birth-and-add-the-second-female-parents-details-how-to-apply-for-a-birth-re-registration-to-add-the-second-female-parents-detai/)** — `2026-11-09` | `7 Pages`
+- `[`UK-GOV-a3f93bbe-05f0-458d-b8b5-bdff193eb41b-3`]` **[Application to re-register a child’s birth and add the second female parent’s details — How to apply for a child’s birth re-registration and add the second female parent’s details (English)](https://www.indexdata.org/application-to-re-register-a-childs-birth-and-add-the-second-female-parents-details-how-to-apply-for-a-childs-birth-re-registration-and-add-the-second-female-paren/)** — `2026-11-09` | `4 Pages`
+- `[`UK-GOV-a3f93bbe-05f0-458d-b8b5-bdff193eb41b-2`]` **[Application to re-register a child’s birth and add the second female parent’s details — Application for the re-registration of a child’s birth and add the second female parent’s details (English and Welsh)](https://www.indexdata.org/application-to-re-register-a-childs-birth-and-add-the-second-female-parents-details-application-for-the-re-registration-of-a-childs-birth-and-add-the-second-female/)** — `2026-11-09` | `4 Pages`
+- `[`UK-GOV-5e16d17e-7631-11e4-a3cb-005056011aef-2`]` **[Application form to correct details on a death registration — How to apply for a correction to a death entry](https://www.indexdata.org/application-form-to-correct-details-on-a-death-registration-how-to-apply-for-a-correction-to-a-death-entry/)** — `2026-11-09` | `4 Pages`
+- `[`UK-GOV-5e16d17e-7631-11e4-a3cb-005056011aef-1`]` **[Application form to correct details on a death registration](https://www.indexdata.org/application-form-to-correct-details-on-a-death-registration/)** — `2026-11-09` | `4 Pages`
+- `[`UK-GOV-5e16d134-7631-11e4-a3cb-005056011aef-1`]` **[Application form to remove the wrong father's details from a birth registration](https://www.indexdata.org/application-form-to-remove-the-wrong-fathers-details-from-a-birth-registration/)** — `2026-11-09` | `4 Pages`
 
 ### [Rochdale Borough Council](https://www.indexdata.org/united-kingdom/rochdale-borough-council/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/rochdale-borough-council/](https://www.indexdata.org/united-kingdom/rochdale-borough-council/) | [RSS Feed](https://www.indexdata.org/united-kingdom/rochdale-borough-council/feed/)
@@ -1657,16 +1665,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/veterinar
 - `[`UK-GOV-89bf753b-f286-4b5f-90ee-08e8b46dc2ad-2`]` **[VMD Published Standards 2026 to 2027: Monitoring performance — Performance Report Summary - September 2026](https://www.indexdata.org/vmd-published-standards-2026-to-2027-monitoring-performance-performance-report-summary-september-2026/)** — `2026-11-09` | `4 Pages`
 - `[`UK-GOV-89bf753b-f286-4b5f-90ee-08e8b46dc2ad-1`]` **[VMD Published Standards 2026 to 2027: Monitoring performance — Performance Report Summary - October 2026](https://www.indexdata.org/vmd-published-standards-2026-to-2027-monitoring-performance-performance-report-summary-october-2026/)** — `2026-11-09` | `4 Pages`
 
-### [HM Passport Office](https://www.indexdata.org/united-kingdom/hm-passport-office/)
-Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-passport-office/](https://www.indexdata.org/united-kingdom/hm-passport-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-passport-office/feed/)
-
-- `[`UK-GOV-a3f93bbe-05f0-458d-b8b5-bdff193eb41b-4`]` **[Application to re-register a child’s birth and add the second female parent’s details — How to apply for a birth re-registration to add the second female parent’s details (English and Welsh)](https://www.indexdata.org/application-to-re-register-a-childs-birth-and-add-the-second-female-parents-details-how-to-apply-for-a-birth-re-registration-to-add-the-second-female-parents-detai/)** — `2026-11-09` | `7 Pages`
-- `[`UK-GOV-a3f93bbe-05f0-458d-b8b5-bdff193eb41b-3`]` **[Application to re-register a child’s birth and add the second female parent’s details — How to apply for a child’s birth re-registration and add the second female parent’s details (English)](https://www.indexdata.org/application-to-re-register-a-childs-birth-and-add-the-second-female-parents-details-how-to-apply-for-a-childs-birth-re-registration-and-add-the-second-female-paren/)** — `2026-11-09` | `4 Pages`
-- `[`UK-GOV-a3f93bbe-05f0-458d-b8b5-bdff193eb41b-2`]` **[Application to re-register a child’s birth and add the second female parent’s details — Application for the re-registration of a child’s birth and add the second female parent’s details (English and Welsh)](https://www.indexdata.org/application-to-re-register-a-childs-birth-and-add-the-second-female-parents-details-application-for-the-re-registration-of-a-childs-birth-and-add-the-second-female/)** — `2026-11-09` | `4 Pages`
-- `[`UK-GOV-5e16d17e-7631-11e4-a3cb-005056011aef-2`]` **[Application form to correct details on a death registration — How to apply for a correction to a death entry](https://www.indexdata.org/application-form-to-correct-details-on-a-death-registration-how-to-apply-for-a-correction-to-a-death-entry/)** — `2026-11-09` | `4 Pages`
-- `[`UK-GOV-5e16d17e-7631-11e4-a3cb-005056011aef-1`]` **[Application form to correct details on a death registration](https://www.indexdata.org/application-form-to-correct-details-on-a-death-registration/)** — `2026-11-09` | `4 Pages`
-- `[`UK-GOV-5e16d134-7631-11e4-a3cb-005056011aef-1`]` **[Application form to remove the wrong father's details from a birth registration](https://www.indexdata.org/application-form-to-remove-the-wrong-fathers-details-from-a-birth-registration/)** — `2026-11-09` | `4 Pages`
-
 ### [Department for Business, Innovation, Science and Trade](https://www.indexdata.org/united-kingdom/department-for-business-innovation-science-and-trade/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-business-innovation-science-and-trade/](https://www.indexdata.org/united-kingdom/department-for-business-innovation-science-and-trade/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-business-innovation-science-and-trade/feed/)
 
@@ -1702,6 +1700,14 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/cabinet-o
 - `[`UK-GOV-8cb56210-606c-4b0c-b821-b09eaf25a972-10`]` **[Update on the Government response to the Humble Address motion — Letter to Chair of the Public Administration and Constitutional Affairs Committee - 5 November 2026](https://www.indexdata.org/update-on-the-government-response-to-the-humble-address-motion-letter-to-chair-of-the-public-administration-and-constitutional-affairs-committee-5-november-2026/)** — `2026-11-05` | `2 Pages`
 - `[`UK-GOV-0b34fefe-e127-4bcc-8966-47a3c19b1ff4-1`]` **[Cabinet Secretary's Objectives 2026-27 — Cabinet Secretary's Objectives 2026-27 (updated)](https://www.indexdata.org/cabinet-secretarys-objectives-2026-27-cabinet-secretarys-objectives-2026-27-updated/)** — `2026-11-05` | `6 Pages`
 
+### [Office of the Schools Adjudicator](https://www.indexdata.org/united-kingdom/office-of-the-schools-adjudicator/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/office-of-the-schools-adjudicator/](https://www.indexdata.org/united-kingdom/office-of-the-schools-adjudicator/) | [RSS Feed](https://www.indexdata.org/united-kingdom/office-of-the-schools-adjudicator/feed/)
+
+- `[`UK-GOV-c679efd6-97af-493d-ad8a-95524274d0f5-9`]` **[OSA annual reports — Office of the Schools Adjudicator annual report: September 2016 to August 2017](https://www.indexdata.org/osa-annual-reports-office-of-the-schools-adjudicator-annual-report-september-2016-to-august-2017/)** — `2026-11-09` | `41 Pages`
+- `[`UK-GOV-c679efd6-97af-493d-ad8a-95524274d0f5-8`]` **[OSA annual reports — Office of the Schools Adjudicator annual report: September 2017 to August 2018](https://www.indexdata.org/osa-annual-reports-office-of-the-schools-adjudicator-annual-report-september-2017-to-august-2018/)** — `2026-11-09` | `42 Pages`
+- `[`UK-GOV-c679efd6-97af-493d-ad8a-95524274d0f5-7`]` **[OSA annual reports — Office of the Schools Adjudicator annual report: September 2018 to August 2019](https://www.indexdata.org/osa-annual-reports-office-of-the-schools-adjudicator-annual-report-september-2018-to-august-2019/)** — `2026-11-09` | `41 Pages`
+- `[`UK-GOV-c679efd6-97af-493d-ad8a-95524274d0f5-6`]` **[OSA annual reports — Office of the Schools Adjudicator report of our work: September 2019 to December 2020](https://www.indexdata.org/osa-annual-reports-office-of-the-schools-adjudicator-report-of-our-work-september-2019-to-december-2020/)** — `2026-11-09` | `37 Pages`
+
 ### [Regulator of Social Housing](https://www.indexdata.org/united-kingdom/regulator-of-social-housing/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/regulator-of-social-housing/](https://www.indexdata.org/united-kingdom/regulator-of-social-housing/) | [RSS Feed](https://www.indexdata.org/united-kingdom/regulator-of-social-housing/feed/)
 
@@ -1730,13 +1736,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/national-
 - `[`UK-NAO-64512`]` **[National Audit Office: restructuring of integrated care boards summary](https://www.indexdata.org/national-audit-office-restructuring-of-integrated-care-boards-summary/)** — `2026-11-03` | `11 Pages`
 - `[`UK-NAO-64511`]` **[National Audit Office: restructuring of integrated care boards](https://www.indexdata.org/national-audit-office-restructuring-of-integrated-care-boards/)** — `2026-11-03` | `56 Pages`
 - `[`UK-NAO-64501`]` **[National Audit Office: hm treasury do 2025 26](https://www.indexdata.org/national-audit-office-hm-treasury-do-2025-26/)** — `2026-11-03` | `22 Pages`
-
-### [Office of the Schools Adjudicator](https://www.indexdata.org/united-kingdom/office-of-the-schools-adjudicator/)
-Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/office-of-the-schools-adjudicator/](https://www.indexdata.org/united-kingdom/office-of-the-schools-adjudicator/) | [RSS Feed](https://www.indexdata.org/united-kingdom/office-of-the-schools-adjudicator/feed/)
-
-- `[`UK-GOV-c679efd6-97af-493d-ad8a-95524274d0f5-8`]` **[OSA annual reports — Office of the Schools Adjudicator annual report: September 2017 to August 2018](https://www.indexdata.org/osa-annual-reports-office-of-the-schools-adjudicator-annual-report-september-2017-to-august-2018/)** — `2026-11-09` | `42 Pages`
-- `[`UK-GOV-c679efd6-97af-493d-ad8a-95524274d0f5-7`]` **[OSA annual reports — Office of the Schools Adjudicator annual report: September 2018 to August 2019](https://www.indexdata.org/osa-annual-reports-office-of-the-schools-adjudicator-annual-report-september-2018-to-august-2019/)** — `2026-11-09` | `41 Pages`
-- `[`UK-GOV-c679efd6-97af-493d-ad8a-95524274d0f5-6`]` **[OSA annual reports — Office of the Schools Adjudicator report of our work: September 2019 to December 2020](https://www.indexdata.org/osa-annual-reports-office-of-the-schools-adjudicator-report-of-our-work-september-2019-to-december-2020/)** — `2026-11-09` | `37 Pages`
 
 ### [UK Parliament — Central Arbitration Committee](https://www.indexdata.org/united-kingdom/uk-parliament-central-arbitration-committee/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/uk-parliament-central-arbitration-committee/](https://www.indexdata.org/united-kingdom/uk-parliament-central-arbitration-committee/) | [RSS Feed](https://www.indexdata.org/united-kingdom/uk-parliament-central-arbitration-committee/feed/)
@@ -1774,6 +1773,12 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/secretary
 
 - `[`UKSI-2026-1162`]` **[The Strategic Planning Authorities (Spatial Development Strategy) Regulations 2026](https://www.indexdata.org/the-strategic-planning-authorities-spatial-development-strategy-regulations-2026/)** — `2026-11-04` | `12 Pages`
 - `[`UKSI-2026-1160`]` **[The Seafarers (Wages and Working Conditions) Regulations 2026](https://www.indexdata.org/the-seafarers-wages-and-working-conditions-regulations-2026/)** — `2026-11-02` | `32 Pages`
+
+### [UK Defence Innovation](https://www.indexdata.org/united-kingdom/uk-defence-innovation/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/uk-defence-innovation/](https://www.indexdata.org/united-kingdom/uk-defence-innovation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/uk-defence-innovation/feed/)
+
+- `[`UK-GOV-d3e70947-8acd-4549-8d67-1418b2f4dd4c-1`]` **[Electro Optic Sensing Technologies — Electro Optic Sensing Technologies: Example Contract](https://www.indexdata.org/electro-optic-sensing-technologies-electro-optic-sensing-technologies-example-contract/)** — `2026-11-09` | `32 Pages`
+- `[`UK-GOV-c7b6600e-b70a-4a6c-b770-aaee76aaa395-1`]` **[Space to Innovate: Delta Drop — Space to Innovate Delta Drop: Terms and Conditions](https://www.indexdata.org/space-to-innovate-delta-drop-space-to-innovate-delta-drop-terms-and-conditions/)** — `2026-11-06` | `32 Pages`
 
 ### [Commissioners for His Majesty’s Revenue and Customs](https://www.indexdata.org/united-kingdom/commissioners-for-his-majesty-s-revenue-and-customs/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/commissioners-for-his-majesty-s-revenue-and-customs/](https://www.indexdata.org/united-kingdom/commissioners-for-his-majesty-s-revenue-and-customs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/commissioners-for-his-majesty-s-revenue-and-customs/feed/)
@@ -1859,11 +1864,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/teaching-
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/transport-for-london/](https://www.indexdata.org/united-kingdom/transport-for-london/) | [RSS Feed](https://www.indexdata.org/united-kingdom/transport-for-london/feed/)
 
 - `[`UKSI-2026-1122`]` **[The Pedicabs (London) (Amendment) Regulations 2026](https://www.indexdata.org/the-pedicabs-london-amendment-regulations-2026/)** — `2026-10-27` | `7 Pages`
-
-### [UK Defence Innovation](https://www.indexdata.org/united-kingdom/uk-defence-innovation/)
-Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/uk-defence-innovation/](https://www.indexdata.org/united-kingdom/uk-defence-innovation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/uk-defence-innovation/feed/)
-
-- `[`UK-GOV-c7b6600e-b70a-4a6c-b770-aaee76aaa395-1`]` **[Space to Innovate: Delta Drop — Space to Innovate Delta Drop: Terms and Conditions](https://www.indexdata.org/space-to-innovate-delta-drop-space-to-innovate-delta-drop-terms-and-conditions/)** — `2026-11-06` | `32 Pages`
 
 ### [UK Health Security Agency](https://www.indexdata.org/united-kingdom/uk-health-security-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/uk-health-security-agency/](https://www.indexdata.org/united-kingdom/uk-health-security-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/uk-health-security-agency/feed/)

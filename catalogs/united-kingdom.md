@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `3,936` across `117` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `3,943` across `117` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-kingdom-part-2.md) | [Part 3](united-kingdom-part-3.md)  
-**Last Automated Sync:** `2026-12-09 05:58 UTC`
+**Last Automated Sync:** `2026-12-09 06:20 UTC`
 
 ---
 
@@ -37,8 +37,8 @@
 - **[Foreign, Commonwealth & Development Office](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/)** (`36` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/feed/)
 - **[Offshore Petroleum Regulator for Environment and Decommissioning](https://www.indexdata.org/united-kingdom/offshore-petroleum-regulator-for-environment-and-decommissioning/)** (`33` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/offshore-petroleum-regulator-for-environment-and-decommissioning/) | [RSS Feed](https://www.indexdata.org/united-kingdom/offshore-petroleum-regulator-for-environment-and-decommissioning/feed/)
 - **[British Geological Survey](https://www.indexdata.org/united-kingdom/british-geological-survey/)** (`31` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/british-geological-survey/) | [RSS Feed](https://www.indexdata.org/united-kingdom/british-geological-survey/feed/)
+- **[Intellectual Property Office](https://www.indexdata.org/united-kingdom/intellectual-property-office/)** (`31` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/intellectual-property-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/intellectual-property-office/feed/)
 - **[HM Land Registry](https://www.indexdata.org/united-kingdom/hm-land-registry/)** (`24` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-land-registry/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-land-registry/feed/)
-- **[Intellectual Property Office](https://www.indexdata.org/united-kingdom/intellectual-property-office/)** (`24` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/intellectual-property-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/intellectual-property-office/feed/)
 - **[Natural History Museum](https://www.indexdata.org/united-kingdom/natural-history-museum/)** (`24` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/natural-history-museum/) | [RSS Feed](https://www.indexdata.org/united-kingdom/natural-history-museum/feed/)
 - **[National Audit Office](https://www.indexdata.org/united-kingdom/national-audit-office/)** (`22` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/national-audit-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/national-audit-office/feed/)
 - **[Competition and Markets Authority](https://www.indexdata.org/united-kingdom/competition-and-markets-authority/)** (`19` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/competition-and-markets-authority/) | [RSS Feed](https://www.indexdata.org/united-kingdom/competition-and-markets-authority/feed/)
@@ -133,7 +133,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 3,936)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 3,943)
 
 ### [HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
@@ -385,7 +385,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts
 - `[`UK-GOV-f65426bb-9e4d-435e-883d-df01c9acdc2b-1`]` **[44 Achilles Close London SE1 5HE:LON/00BE/MNR/2026/0400 — SE1 5HE_LON/00BE/MNR/2026/0400_Decision](https://www.indexdata.org/44-achilles-close-london-se1-5helon-00be-mnr-2026-0400-se1-5he_lon-00be-mnr-2026-0400_decision/)** — `2026-11-09` | `4 Pages`
 - `[`UK-GOV-e6f254d1-729b-4c27-aebc-1e31d1288f2a-1`]` **[2 Scarlet Oak Close, Telford, TF1 3FN: BIR/00GF/MNR/2025/0847 — TF1 3FN_BIR/00GF/MNR/2025/0847_Decision](https://www.indexdata.org/2-scarlet-oak-close-telford-tf1-3fn-bir-00gf-mnr-2025-0847-tf1-3fn_bir-00gf-mnr-2025-0847_decision/)** — `2026-11-09` | `5 Pages`
 - `[`UK-GOV-d8fd2b5a-3b5d-40a1-81e5-a7f44ff97969-1`]` **[Mr H Afshar and Others v Addison Lee Ltd: 3306435/2020 and Others — Mr H Afshar and Others v Addison Lee Ltd: 3306435/2020 and Others - Reconsideration](https://www.indexdata.org/mr-h-afshar-and-others-v-addison-lee-ltd-3306435-2020-and-others-mr-h-afshar-and-others-v-addison-lee-ltd-3306435-2020-and-others-reconsideration/)** — `2026-11-09` | `2 Pages`
-- `[`UK-GOV-d612a82e-aebd-49e2-bef7-99341c85f048-1`]` **[33 Windermere Drive, Bury, Gt Manchester, BL9 9QF: MAN/00BM/MRA/2026/0086 — BL9 9QF_MAN/00BM/MRA/2026/0086_Decision](https://www.indexdata.org/33-windermere-drive-bury-gt-manchester-bl9-9qf-man-00bm-mra-2026-0086-bl9-9qf_man-00bm-mra-2026-0086_decision/)** — `2026-11-09` | `4 Pages`
 
 ### [Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
@@ -943,7 +942,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 - `[`UK-GOV-7a1625e4-749e-461d-a592-c5d7982abcc3-1`]` **[Bird flu: avian influenza prevention zone (AIPZ) (England) — Avian Influenza Prevention Zone (England) declaration (PDF)](https://www.indexdata.org/bird-flu-avian-influenza-prevention-zone-aipz-england-avian-influenza-prevention-zone-england-declaration-pdf/)** — `2026-11-12` | `14 Pages`
 - `[`UK-GOV-68ad6faa-6d32-4fb2-a711-816569d8af61-1`]` **[Communities and Households Statistics for Rural England — Statistical Digest of Rural England - Communities and Households](https://www.indexdata.org/communities-and-households-statistics-for-rural-england-statistical-digest-of-rural-england-communities-and-households/)** — `2026-11-11` | `85 Pages`
 - `[`UK-GOV-099e75f6-de52-4f41-aaa9-16d83cd69fc1-1`]` **[Bird flu: near Market Rasen, West Lindsay, Lincolnshire (AIV2026/27) — Download the declaration of an avian influenza protection zone and surveillance zone (PDF)](https://www.indexdata.org/bird-flu-near-market-rasen-west-lindsay-lincolnshire-aiv2026-27-download-the-declaration-of-an-avian-influenza-protection-zone-and-surveillance-zone-pdf/)** — `2026-11-11` | `16 Pages`
-- `[`UK-GOV-d0256735-ad1f-4804-8b28-96e8cbd532f4-1`]` **[Bird flu: near Dersingham, King’s Lynn and West Norfolk, Norfolk (AIV 2026/26) — Download the declaration of an avian influenza protection zone and surveillance zone (PDF)](https://www.indexdata.org/bird-flu-near-dersingham-kings-lynn-and-west-norfolk-norfolk-aiv-2026-26-download-the-declaration-of-an-avian-influenza-protection-zone-and-surveillance-zone-pdf/)** — `2026-11-09` | `16 Pages`
 
 ### [Animal and Plant Health Agency](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/feed/)
@@ -1137,6 +1135,39 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/offshore-
 - `[`UK-GOV-911d8ca9-e434-4931-b7f3-28bd7c1bf992-79`]` **[Deep Drilling Screening Directions – 2026 — Hamilton A Platform - INJECTOR WELL 110/13-H2 - Liverpool Bay CCS Limited - DR/2605/0 - Decision Date 17/03/2026](https://www.indexdata.org/deep-drilling-screening-directions-2026-hamilton-a-platform-injector-well-110-13-h2-liverpool-bay-ccs-limited-dr-2605-0-decision-date-17-03-2026/)** — `2026-11-16` | `16 Pages`
 - `[`UK-GOV-911d8ca9-e434-4931-b7f3-28bd7c1bf992-78`]` **[Deep Drilling Screening Directions – 2026 — PENGUIN WEST, DRILLING PRODUCER WELL 211/13a- PAC (A06) - Adura Operations Limited - DR/2636/0 - Decision date 18/03/2026](https://www.indexdata.org/deep-drilling-screening-directions-2026-penguin-west-drilling-producer-well-211-13a-pac-a06-adura-operations-limited-dr-2636-0-decision-date-18-03-2026/)** — `2026-11-16` | `11 Pages`
 
+### [Intellectual Property Office](https://www.indexdata.org/united-kingdom/intellectual-property-office/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/intellectual-property-office/](https://www.indexdata.org/united-kingdom/intellectual-property-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/intellectual-property-office/feed/)
+
+- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-95`]` **[Requests to amend a patent after grant — EP1995167](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-ep1995167/)** — `2026-12-09` | `2 Pages`
+- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-94`]` **[Requests to amend a patent after grant — EP2022349](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-ep2022349/)** — `2026-12-09` | `2 Pages`
+- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-93`]` **[Requests to amend a patent after grant — GB2498410](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-gb2498410/)** — `2026-12-09` | `18 Pages`
+- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-92`]` **[Requests to amend a patent after grant — GB2439562](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-gb2439562/)** — `2026-12-09` | `12 Pages`
+- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-91`]` **[Requests to amend a patent after grant — GB2469454](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-gb2469454/)** — `2026-12-09` | `2 Pages`
+- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-90`]` **[Requests to amend a patent after grant — EP0817637-amendment](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-ep0817637-amendment/)** — `2026-12-09` | `7 Pages`
+- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-89`]` **[Requests to amend a patent after grant — GB2519195](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-gb2519195/)** — `2026-12-09` | `10 Pages`
+- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-88`]` **[Requests to amend a patent after grant — EP1240041](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-ep1240041/)** — `2026-12-09` | `2 Pages`
+- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-87`]` **[Requests to amend a patent after grant — GB2380918](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-gb2380918/)** — `2026-12-09` | `10 Pages`
+- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-80`]` **[Requests to amend a patent after grant — EP1252179](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-ep1252179/)** — `2026-12-09` | `11 Pages`
+- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-8`]` **[Requests to amend a patent after grant — EP1085877](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-ep1085877/)** — `2026-12-09` | `7 Pages`
+- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-79`]` **[Requests to amend a patent after grant — EP1586580](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-ep1586580/)** — `2026-12-09` | `2 Pages`
+- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-78`]` **[Requests to amend a patent after grant — GB2381461](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-gb2381461/)** — `2026-12-09` | `5 Pages`
+- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-77`]` **[Requests to amend a patent after grant — EP0934061](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-ep0934061/)** — `2026-12-09` | `4 Pages`
+- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-76`]` **[Requests to amend a patent after grant — GB2381201](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-gb2381201/)** — `2026-12-09` | `7 Pages`
+- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-75`]` **[Requests to amend a patent after grant — GB2389052](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-gb2389052/)** — `2026-12-09` | `4 Pages`
+- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-74`]` **[Requests to amend a patent after grant — EP1721606](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-ep1721606/)** — `2026-12-09` | `8 Pages`
+- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-71`]` **[Requests to amend a patent after grant — EP1252179](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-ep1252179-2/)** — `2026-12-09` | `11 Pages`
+- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-70`]` **[Requests to amend a patent after grant — EP1115417](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-ep1115417/)** — `2026-12-09` | `3 Pages`
+- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-69`]` **[Requests to amend a patent after grant — EP2375336](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-ep2375336/)** — `2026-12-09` | `45 Pages`
+- `[`UK-GOV-a97b6cb7-f92e-4036-b56d-e8c67ed6dd0b-8`]` **[Requests for opinions: 2026 — Opinion 08/26](https://www.indexdata.org/requests-for-opinions-2026-opinion-08-26/)** — `2026-12-01` | `9 Pages`
+- `[`UK-GOV-a97b6cb7-f92e-4036-b56d-e8c67ed6dd0b-7`]` **[Requests for opinions: 2026 — Opinion 07/26](https://www.indexdata.org/requests-for-opinions-2026-opinion-07-26/)** — `2026-12-01` | `20 Pages`
+- `[`UK-GOV-a97b6cb7-f92e-4036-b56d-e8c67ed6dd0b-6`]` **[Requests for opinions: 2026 — Opinion 06/26](https://www.indexdata.org/requests-for-opinions-2026-opinion-06-26/)** — `2026-12-01` | `11 Pages`
+- `[`UK-GOV-a97b6cb7-f92e-4036-b56d-e8c67ed6dd0b-5`]` **[Requests for opinions: 2026 — Opinion 05/26](https://www.indexdata.org/requests-for-opinions-2026-opinion-05-26/)** — `2026-12-01` | `11 Pages`
+- `[`UK-GOV-a97b6cb7-f92e-4036-b56d-e8c67ed6dd0b-9`]` **[Requests for opinions: 2026 — Opinion 09/26](https://www.indexdata.org/requests-for-opinions-2026-opinion-09-26/)** — `2026-11-18` | `8 Pages`
+- `[`UK-GOV-8c09ce97-46db-4590-a1e1-3c0ccc5075be-1`]` **[Trade marks: standard opposition — Statement of use](https://www.indexdata.org/trade-marks-standard-opposition-statement-of-use/)** — `2026-11-18` | `3 Pages`
+- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-99`]` **[Requests to amend a patent after grant — GB2513461](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-gb2513461/)** — `2026-11-16` | `4 Pages`
+- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-96`]` **[Requests to amend a patent after grant — EP1422218](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-ep1422218/)** — `2026-11-16` | `3 Pages`
+- `[`UK-GOV-b3cb0f77-91ef-4879-aa5d-e968be5abb9b-1`]` **[Design hearing decision: O/0992/26](https://www.indexdata.org/design-hearing-decision-o-0992-26/)** — `2026-11-11` | `35 Pages`
+
 ### [Ministry of Housing, Communities and Local Government](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/feed/)
 
@@ -1255,32 +1286,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-land-r
 - `[`UK-GOV-b8865285-012f-4ac8-a334-0532e1d02dc5-92`]` **[HM Land Registry: local land charges search results — Maldon District Council](https://www.indexdata.org/hm-land-registry-local-land-charges-search-results-maldon-district-council/)** — `2026-11-10` | `2 Pages`
 - `[`UK-GOV-b8865285-012f-4ac8-a334-0532e1d02dc5-91`]` **[HM Land Registry: local land charges search results — Calderdale Metropolitan Borough Council](https://www.indexdata.org/hm-land-registry-local-land-charges-search-results-calderdale-metropolitan-borough-council/)** — `2026-11-10` | `3 Pages`
 - `[`UK-GOV-b8865285-012f-4ac8-a334-0532e1d02dc5-90`]` **[HM Land Registry: local land charges search results — Rugby Borough Council](https://www.indexdata.org/hm-land-registry-local-land-charges-search-results-rugby-borough-council/)** — `2026-11-10` | `3 Pages`
-
-### [Intellectual Property Office](https://www.indexdata.org/united-kingdom/intellectual-property-office/)
-Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/intellectual-property-office/](https://www.indexdata.org/united-kingdom/intellectual-property-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/intellectual-property-office/feed/)
-
-- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-95`]` **[Requests to amend a patent after grant — EP1995167](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-ep1995167/)** — `2026-12-09` | `2 Pages`
-- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-94`]` **[Requests to amend a patent after grant — EP2022349](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-ep2022349/)** — `2026-12-09` | `2 Pages`
-- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-93`]` **[Requests to amend a patent after grant — GB2498410](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-gb2498410/)** — `2026-12-09` | `18 Pages`
-- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-92`]` **[Requests to amend a patent after grant — GB2439562](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-gb2439562/)** — `2026-12-09` | `12 Pages`
-- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-91`]` **[Requests to amend a patent after grant — GB2469454](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-gb2469454/)** — `2026-12-09` | `2 Pages`
-- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-90`]` **[Requests to amend a patent after grant — EP0817637-amendment](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-ep0817637-amendment/)** — `2026-12-09` | `7 Pages`
-- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-89`]` **[Requests to amend a patent after grant — GB2519195](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-gb2519195/)** — `2026-12-09` | `10 Pages`
-- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-88`]` **[Requests to amend a patent after grant — EP1240041](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-ep1240041/)** — `2026-12-09` | `2 Pages`
-- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-87`]` **[Requests to amend a patent after grant — GB2380918](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-gb2380918/)** — `2026-12-09` | `10 Pages`
-- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-80`]` **[Requests to amend a patent after grant — EP1252179](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-ep1252179/)** — `2026-12-09` | `11 Pages`
-- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-8`]` **[Requests to amend a patent after grant — EP1085877](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-ep1085877/)** — `2026-12-09` | `7 Pages`
-- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-79`]` **[Requests to amend a patent after grant — EP1586580](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-ep1586580/)** — `2026-12-09` | `2 Pages`
-- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-78`]` **[Requests to amend a patent after grant — GB2381461](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-gb2381461/)** — `2026-12-09` | `5 Pages`
-- `[`UK-GOV-a97b6cb7-f92e-4036-b56d-e8c67ed6dd0b-8`]` **[Requests for opinions: 2026 — Opinion 08/26](https://www.indexdata.org/requests-for-opinions-2026-opinion-08-26/)** — `2026-12-01` | `9 Pages`
-- `[`UK-GOV-a97b6cb7-f92e-4036-b56d-e8c67ed6dd0b-7`]` **[Requests for opinions: 2026 — Opinion 07/26](https://www.indexdata.org/requests-for-opinions-2026-opinion-07-26/)** — `2026-12-01` | `20 Pages`
-- `[`UK-GOV-a97b6cb7-f92e-4036-b56d-e8c67ed6dd0b-6`]` **[Requests for opinions: 2026 — Opinion 06/26](https://www.indexdata.org/requests-for-opinions-2026-opinion-06-26/)** — `2026-12-01` | `11 Pages`
-- `[`UK-GOV-a97b6cb7-f92e-4036-b56d-e8c67ed6dd0b-5`]` **[Requests for opinions: 2026 — Opinion 05/26](https://www.indexdata.org/requests-for-opinions-2026-opinion-05-26/)** — `2026-12-01` | `11 Pages`
-- `[`UK-GOV-a97b6cb7-f92e-4036-b56d-e8c67ed6dd0b-9`]` **[Requests for opinions: 2026 — Opinion 09/26](https://www.indexdata.org/requests-for-opinions-2026-opinion-09-26/)** — `2026-11-18` | `8 Pages`
-- `[`UK-GOV-8c09ce97-46db-4590-a1e1-3c0ccc5075be-1`]` **[Trade marks: standard opposition — Statement of use](https://www.indexdata.org/trade-marks-standard-opposition-statement-of-use/)** — `2026-11-18` | `3 Pages`
-- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-99`]` **[Requests to amend a patent after grant — GB2513461](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-gb2513461/)** — `2026-11-16` | `4 Pages`
-- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-96`]` **[Requests to amend a patent after grant — EP1422218](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-ep1422218/)** — `2026-11-16` | `3 Pages`
-- `[`UK-GOV-b3cb0f77-91ef-4879-aa5d-e968be5abb9b-1`]` **[Design hearing decision: O/0992/26](https://www.indexdata.org/design-hearing-decision-o-0992-26/)** — `2026-11-11` | `35 Pages`
 
 ### [British Geological Survey](https://www.indexdata.org/united-kingdom/british-geological-survey/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/british-geological-survey/](https://www.indexdata.org/united-kingdom/british-geological-survey/) | [RSS Feed](https://www.indexdata.org/united-kingdom/british-geological-survey/feed/)
@@ -1699,15 +1704,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/forestry-
 - `[`UK-GOV-cb3a533d-3c44-4af3-b90b-f0ed9a33130a-5`]` **[Sweet chestnut blight: identification, reporting and control — Sweet chestnut blight notice and map of the demarcated area (November 2026)](https://www.indexdata.org/sweet-chestnut-blight-identification-reporting-and-control-sweet-chestnut-blight-notice-and-map-of-the-demarcated-area-november-2026/)** — `2026-11-10` | `5 Pages`
 - `[`UK-GOV-cb3a533d-3c44-4af3-b90b-f0ed9a33130a-4`]` **[Sweet chestnut blight: identification, reporting and control — Sweet chestnut blight notice (August 2026)](https://www.indexdata.org/sweet-chestnut-blight-identification-reporting-and-control-sweet-chestnut-blight-notice-august-2026/)** — `2026-11-10` | `5 Pages`
 
-### [HM Passport Office](https://www.indexdata.org/united-kingdom/hm-passport-office/)
-Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-passport-office/](https://www.indexdata.org/united-kingdom/hm-passport-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-passport-office/feed/)
-
-- `[`UK-GOV-54953b9d-6c0f-4c2d-99ce-4262ddc933e8-1`]` **[Confirming ID: referees](https://www.indexdata.org/confirming-id-referees/)** — `2026-11-13` | `80 Pages`
-- `[`UK-GOV-d6ad0209-91dd-428d-8482-106b2498c2d4-4`]` **[Application to re-register a birth following marriage or civil partnership of mother and second female parent — How to apply for a child’s birth re-registration following the mother and second female parent’s marriage or civil partnership (English and Welsh)](https://www.indexdata.org/application-to-re-register-a-birth-following-marriage-or-civil-partnership-of-mother-and-second-female-parent-how-to-apply-for-a-childs-birth-re-registration-following-the-mother-an/)** — `2026-11-09` | `6 Pages`
-- `[`UK-GOV-d6ad0209-91dd-428d-8482-106b2498c2d4-3`]` **[Application to re-register a birth following marriage or civil partnership of mother and second female parent — How to apply for a child’s birth re-registration following the mother and second female parent’s marriage or civil partnership (English)](https://www.indexdata.org/application-to-re-register-a-birth-following-marriage-or-civil-partnership-of-mother-and-second-female-parent-how-to-apply-for-a-childs-birth-re-registration-following-the-mother-an-2/)** — `2026-11-09` | `4 Pages`
-- `[`UK-GOV-d6ad0209-91dd-428d-8482-106b2498c2d4-2`]` **[Application to re-register a birth following marriage or civil partnership of mother and second female parent — Application for the re-registration of a child’s birth following the marriage or civil partnership of the mother and second female parent (English and Welsh)](https://www.indexdata.org/application-to-re-register-a-birth-following-marriage-or-civil-partnership-of-mother-and-second-female-parent-application-for-the-re-registration-of-a-childs-birth-following-the-mar/)** — `2026-11-09` | `4 Pages`
-- `[`UK-GOV-d6ad0209-91dd-428d-8482-106b2498c2d4-1`]` **[Application to re-register a birth following marriage or civil partnership of mother and second female parent — Application for the re-registration of a child’s birth following the marriage or civil partnership of the mother and second female parent (English)](https://www.indexdata.org/application-to-re-register-a-birth-following-marriage-or-civil-partnership-of-mother-and-second-female-parent-application-for-the-re-registration-of-a-childs-birth-following-the-mar-2/)** — `2026-11-09` | `2 Pages`
-
 ### [Office for Veterans' Affairs](https://www.indexdata.org/united-kingdom/office-for-veterans-affairs/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/office-for-veterans-affairs/](https://www.indexdata.org/united-kingdom/office-for-veterans-affairs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/office-for-veterans-affairs/feed/)
 
@@ -1817,13 +1813,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/office-of
 - `[`UKSI-2026-1283`]` **[The Wireless Telegraphy (Mobile Spectrum Trading) (Amendment) Regulations 2026](https://www.indexdata.org/the-wireless-telegraphy-mobile-spectrum-trading-amendment-regulations-2026/)** — `2026-12-03` | `2 Pages`
 - `[`UKSI-2026-1256`]` **[The Wireless Telegraphy (Licence Award) Regulations 2026](https://www.indexdata.org/the-wireless-telegraphy-licence-award-regulations-2026/)** — `2026-11-26` | `20 Pages`
 
-### [Office of the Schools Adjudicator](https://www.indexdata.org/united-kingdom/office-of-the-schools-adjudicator/)
-Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/office-of-the-schools-adjudicator/](https://www.indexdata.org/united-kingdom/office-of-the-schools-adjudicator/) | [RSS Feed](https://www.indexdata.org/united-kingdom/office-of-the-schools-adjudicator/feed/)
-
-- `[`UK-GOV-0e1015dc-af51-493b-ac53-adc8897e313e-1`]` **[Beis Yaakov Primary School: 2 December 2026 — ADA4647: Beis Yaakov Primary School](https://www.indexdata.org/beis-yaakov-primary-school-2-december-2026-ada4647-beis-yaakov-primary-school/)** — `2026-12-07` | `26 Pages`
-- `[`UK-GOV-ded38618-fa53-4741-98f4-279ed9d19fb2-1`]` **[Lawnswood School: 17 November 2026 — VAR2822: Lawnswood School](https://www.indexdata.org/lawnswood-school-17-november-2026-var2822-lawnswood-school/)** — `2026-11-17` | `5 Pages`
-- `[`UK-GOV-c679efd6-97af-493d-ad8a-95524274d0f5-9`]` **[OSA annual reports — Office of the Schools Adjudicator annual report: September 2016 to August 2017](https://www.indexdata.org/osa-annual-reports-office-of-the-schools-adjudicator-annual-report-september-2016-to-august-2017/)** — `2026-11-09` | `41 Pages`
-
 ### [Transport for Greater Manchester](https://www.indexdata.org/united-kingdom/transport-for-greater-manchester/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/transport-for-greater-manchester/](https://www.indexdata.org/united-kingdom/transport-for-greater-manchester/) | [RSS Feed](https://www.indexdata.org/united-kingdom/transport-for-greater-manchester/feed/)
 
@@ -1850,11 +1839,23 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/education
 - `[`UK-DGOV-6f979630-d80-df99a605-c41`]` **[Learning Aim Reference Service — LARS table and field definitions: version 010 (applicable from August 2024)](https://www.indexdata.org/learning-aim-reference-service-lars-table-and-field-definitions-version-010-applicable-from-august-2024/)** — `2026-11-12` | `33 Pages`
 - `[`UK-DGOV-6f979630-d80-189407ef-5e2`]` **[Learning Aim Reference Service — LARS table and field definitions version 011 applicable from August 2025](https://www.indexdata.org/learning-aim-reference-service-lars-table-and-field-definitions-version-011-applicable-from-august-2025/)** — `2026-11-12` | `48 Pages`
 
+### [HM Passport Office](https://www.indexdata.org/united-kingdom/hm-passport-office/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-passport-office/](https://www.indexdata.org/united-kingdom/hm-passport-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-passport-office/feed/)
+
+- `[`UK-GOV-54953b9d-6c0f-4c2d-99ce-4262ddc933e8-1`]` **[Confirming ID: referees](https://www.indexdata.org/confirming-id-referees/)** — `2026-11-13` | `80 Pages`
+- `[`UK-GOV-d6ad0209-91dd-428d-8482-106b2498c2d4-4`]` **[Application to re-register a birth following marriage or civil partnership of mother and second female parent — How to apply for a child’s birth re-registration following the mother and second female parent’s marriage or civil partnership (English and Welsh)](https://www.indexdata.org/application-to-re-register-a-birth-following-marriage-or-civil-partnership-of-mother-and-second-female-parent-how-to-apply-for-a-childs-birth-re-registration-following-the-mother-an/)** — `2026-11-09` | `6 Pages`
+
 ### [Independent Chief Inspector of Borders and Immigration](https://www.indexdata.org/united-kingdom/independent-chief-inspector-of-borders-and-immigration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/independent-chief-inspector-of-borders-and-immigration/](https://www.indexdata.org/united-kingdom/independent-chief-inspector-of-borders-and-immigration/) | [RSS Feed](https://www.indexdata.org/united-kingdom/independent-chief-inspector-of-borders-and-immigration/feed/)
 
 - `[`UK-GOV-5d4db9b6-9b14-49eb-a7d2-99a1edfc78f7-2`]` **[An inspection of the UK-France Agreement on the Prevention of Dangerous Journeys (Operation Hillmore) (March – June 2026) — An inspection of the UK-France Agreement on the Prevention of Dangerous Journeys (Operation Hillmore) (March – June 2026) &#91;Large print&#93;](https://www.indexdata.org/an-inspection-of-the-uk-france-agreement-on-the-prevention-of-dangerous-journeys-operation-hillmore-march-june-2026-an-inspection-of-the-uk-france-agreement-on-the-prevention-o/)** — `2026-11-10` | `68 Pages`
 - `[`UK-GOV-5d4db9b6-9b14-49eb-a7d2-99a1edfc78f7-1`]` **[An inspection of the UK-France Agreement on the Prevention of Dangerous Journeys (Operation Hillmore) (March – June 2026)](https://www.indexdata.org/an-inspection-of-the-uk-france-agreement-on-the-prevention-of-dangerous-journeys-operation-hillmore-march-june-2026/)** — `2026-11-10` | `40 Pages`
+
+### [Office of the Schools Adjudicator](https://www.indexdata.org/united-kingdom/office-of-the-schools-adjudicator/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/office-of-the-schools-adjudicator/](https://www.indexdata.org/united-kingdom/office-of-the-schools-adjudicator/) | [RSS Feed](https://www.indexdata.org/united-kingdom/office-of-the-schools-adjudicator/feed/)
+
+- `[`UK-GOV-0e1015dc-af51-493b-ac53-adc8897e313e-1`]` **[Beis Yaakov Primary School: 2 December 2026 — ADA4647: Beis Yaakov Primary School](https://www.indexdata.org/beis-yaakov-primary-school-2-december-2026-ada4647-beis-yaakov-primary-school/)** — `2026-12-07` | `26 Pages`
+- `[`UK-GOV-ded38618-fa53-4741-98f4-279ed9d19fb2-1`]` **[Lawnswood School: 17 November 2026 — VAR2822: Lawnswood School](https://www.indexdata.org/lawnswood-school-17-november-2026-var2822-lawnswood-school/)** — `2026-11-17` | `5 Pages`
 
 ### [OpenDataNI](https://www.indexdata.org/united-kingdom/opendatani/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/opendatani/](https://www.indexdata.org/united-kingdom/opendatani/) | [RSS Feed](https://www.indexdata.org/united-kingdom/opendatani/feed/)
@@ -2035,11 +2036,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/secretary
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/secretary-of-state-for-work-and-pensions/](https://www.indexdata.org/united-kingdom/secretary-of-state-for-work-and-pensions/) | [RSS Feed](https://www.indexdata.org/united-kingdom/secretary-of-state-for-work-and-pensions/feed/)
 
 - `[`UKSI-2026-1241`]` **[The Pension Schemes Act 2026 (Commencement No. 2 and Transitional Provisions) Regulations 2026](https://www.indexdata.org/the-pension-schemes-act-2026-commencement-no-2-and-transitional-provisions-regulations-2026/)** — `2026-11-24` | `12 Pages`
-
-### [UK Defence Innovation](https://www.indexdata.org/united-kingdom/uk-defence-innovation/)
-Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/uk-defence-innovation/](https://www.indexdata.org/united-kingdom/uk-defence-innovation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/uk-defence-innovation/feed/)
-
-- `[`UK-GOV-d3e70947-8acd-4549-8d67-1418b2f4dd4c-1`]` **[Electro Optic Sensing Technologies — Electro Optic Sensing Technologies: Example Contract](https://www.indexdata.org/electro-optic-sensing-technologies-electro-optic-sensing-technologies-example-contract/)** — `2026-11-09` | `32 Pages`
 
 ### [UK Parliament — Committee on Toxicity of Chemicals in Food, Consumer Products and the Environment](https://www.indexdata.org/united-kingdom/uk-parliament-committee-on-toxicity-of-chemicals-in-food-consumer-products-and-the-environment/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/uk-parliament-committee-on-toxicity-of-chemicals-in-food-consumer-products-and-the-environment/](https://www.indexdata.org/united-kingdom/uk-parliament-committee-on-toxicity-of-chemicals-in-food-consumer-products-and-the-environment/) | [RSS Feed](https://www.indexdata.org/united-kingdom/uk-parliament-committee-on-toxicity-of-chemicals-in-food-consumer-products-and-the-environment/feed/)
