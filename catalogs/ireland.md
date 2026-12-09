@@ -5,8 +5,8 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/ireland/feed/](https://www.indexdata.org/ireland/feed/)  
 **Wikidata Sovereign Entity:** [`Q27`](https://www.wikidata.org/wiki/Q27)  
 **Governing Open-Government Framework:** *PSI License / CC BY 4.0 / Oireachtas Open Data PSI Licence (S.I. No. 279/2005, S.I. No. 525/2015 & S.I. No. 376/2021)*  
-**Total Indexed Dossiers in Ireland:** `262` across `42` issuing authorities  
-**Last Automated Sync:** `2026-12-09 19:57 UTC`
+**Total Indexed Dossiers in Ireland:** `266` across `42` issuing authorities  
+**Last Automated Sync:** `2026-12-09 20:08 UTC`
 
 ---
 
@@ -16,12 +16,12 @@
 - **[The Arts Council](https://www.indexdata.org/ireland/the-arts-council/)** (`22` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/the-arts-council/) | [RSS Feed](https://www.indexdata.org/ireland/the-arts-council/feed/)
 - **[Economic and Social Research Institute (ESRI)](https://www.indexdata.org/ireland/economic-and-social-research-institute-esri/)** (`18` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/economic-and-social-research-institute-esri/) | [RSS Feed](https://www.indexdata.org/ireland/economic-and-social-research-institute-esri/feed/)
 - **[Health Research Board (HRB)](https://www.indexdata.org/ireland/health-research-board-hrb/)** (`18` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/health-research-board-hrb/) | [RSS Feed](https://www.indexdata.org/ireland/health-research-board-hrb/feed/)
-- **[Revenue Commissioners](https://www.indexdata.org/ireland/revenue-commissioners/)** (`13` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/revenue-commissioners/) | [RSS Feed](https://www.indexdata.org/ireland/revenue-commissioners/feed/)
+- **[Revenue Commissioners](https://www.indexdata.org/ireland/revenue-commissioners/)** (`16` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/revenue-commissioners/) | [RSS Feed](https://www.indexdata.org/ireland/revenue-commissioners/feed/)
+- **[Department of Housing, Local Government and Heritage](https://www.indexdata.org/ireland/department-of-housing-local-government-and-heritage/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/department-of-housing-local-government-and-heritage/) | [RSS Feed](https://www.indexdata.org/ireland/department-of-housing-local-government-and-heritage/feed/)
 - **[Irish Fiscal Advisory Council](https://www.indexdata.org/ireland/irish-fiscal-advisory-council/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/irish-fiscal-advisory-council/) | [RSS Feed](https://www.indexdata.org/ireland/irish-fiscal-advisory-council/feed/)
 - **[Marine Institute](https://www.indexdata.org/ireland/marine-institute/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/marine-institute/) | [RSS Feed](https://www.indexdata.org/ireland/marine-institute/feed/)
 - **[Minister for Justice, Home Affairs and Migration](https://www.indexdata.org/ireland/minister-for-justice-home-affairs-and-migration/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/minister-for-justice-home-affairs-and-migration/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-justice-home-affairs-and-migration/feed/)
 - **[Seanad Éireann](https://www.indexdata.org/ireland/seanad-ireann/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/seanad-ireann/) | [RSS Feed](https://www.indexdata.org/ireland/seanad-ireann/feed/)
-- **[Department of Housing, Local Government and Heritage](https://www.indexdata.org/ireland/department-of-housing-local-government-and-heritage/)** (`9` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/department-of-housing-local-government-and-heritage/) | [RSS Feed](https://www.indexdata.org/ireland/department-of-housing-local-government-and-heritage/feed/)
 - **[Irish Human Rights and Equality Commission (IHREC)](https://www.indexdata.org/ireland/irish-human-rights-and-equality-commission-ihrec/)** (`9` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/irish-human-rights-and-equality-commission-ihrec/) | [RSS Feed](https://www.indexdata.org/ireland/irish-human-rights-and-equality-commission-ihrec/feed/)
 - **[National Treasury Management Agency (NTMA)](https://www.indexdata.org/ireland/national-treasury-management-agency-ntma/)** (`8` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/national-treasury-management-agency-ntma/) | [RSS Feed](https://www.indexdata.org/ireland/national-treasury-management-agency-ntma/feed/)
 - **[Minister for Finance](https://www.indexdata.org/ireland/minister-for-finance/)** (`7` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/minister-for-finance/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-finance/feed/)
@@ -57,7 +57,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–262 of 262)
+## Indexed Statutory & Regulatory Dossiers (Records 1–266 of 266)
 
 ### [Dáil Éireann](https://www.indexdata.org/ireland/d-il-ireann/)
 Canonical Authority Archive: [https://www.indexdata.org/ireland/d-il-ireann/](https://www.indexdata.org/ireland/d-il-ireann/) | [RSS Feed](https://www.indexdata.org/ireland/d-il-ireann/feed/)
@@ -172,8 +172,11 @@ Canonical Authority Archive: [https://www.indexdata.org/ireland/revenue-commissi
 - `[`IE-DATAGOV-7b73b09e-4131-46`]` **[Flat-rate expense allowances](https://www.indexdata.org/flat-rate-expense-allowances/)** — `2020-12-09` | `10 Pages`
 - `[`IE-DATAGOV-b830ae87-1386-4f`]` **[Register of gaming licences](https://www.indexdata.org/register-of-gaming-licences/)** — `2020-12-01` | `15 Pages`
 - `[`IE-DATAGOV-84d28918-fa17-47`]` **[Relief on Disposal of Certain Land or Buildings (Section 604A)](https://www.indexdata.org/relief-on-disposal-of-certain-land-or-buildings-section-604a/)** — `2020-06-17` | `8 Pages`
+- `[`IE-DATAGOV-80f59b95-31a5-49`]` **[Foreign Earnings Deduction statistics](https://www.indexdata.org/foreign-earnings-deduction-statistics/)** — `2019-11-13` | `6 Pages`
 - `[`IE-DATAGOV-05807c17-11e6-42`]` **[Film Relief (Section 481 Film Tax Credit)](https://www.indexdata.org/film-relief-section-481-film-tax-credit/)** — `2019-01-01` | `10 Pages`
 - `[`IE-DATAGOV-2f3577f7-8e5e-48`]` **[Irish rental income](https://www.indexdata.org/irish-rental-income/)** — `2018-10-09` | `6 Pages`
+- `[`IE-DATAGOV-1a1942fd-abde-4a`]` **[Individualised gross income distributions](https://www.indexdata.org/individualised-gross-income-distributions/)** — `2018-07-30` | `11 Pages`
+- `[`IE-DATAGOV-dd406d1a-0db8-45`]` **[Register of licensed marked fuel traders](https://www.indexdata.org/register-of-licensed-marked-fuel-traders/)** — `2017-06-01` | `208 Pages`
 - `[`IE-DATAGOV-1ac6e518-34dd-42`]` **[Revenue Annual Reports](https://www.indexdata.org/revenue-annual-reports/)** — `2016-06-01` | `130 Pages`
 - `[`IE-DATAGOV-2c3d7c2a-1c20-48`]` **[Historic alcohol receipts](https://www.indexdata.org/historic-alcohol-receipts/)** — `2015-06-01` | `2 Pages`
 - `[`IE-DATAGOV-462fa5c7-8d55-4a`]` **[Geographical breakdown of CAT receipts](https://www.indexdata.org/geographical-breakdown-of-cat-receipts/)** — `2012-06-01` | `15 Pages`
@@ -181,6 +184,20 @@ Canonical Authority Archive: [https://www.indexdata.org/ireland/revenue-commissi
 - `[`IE-DATAGOV-a2ab6535-d020-46`]` **[Costs of tax expenditures (credits, allowances and reliefs)](https://www.indexdata.org/costs-of-tax-expenditures-credits-allowances-and-reliefs/)** — `2005-06-01` | `22 Pages`
 - `[`IE-DATAGOV-cfe11834-1898-4f`]` **[Revenue net receipts by taxhead](https://www.indexdata.org/revenue-net-receipts-by-taxhead/)** — `2004-06-01` | `3 Pages`
 - `[`IE-DATAGOV-58cf6b83-8568-4b`]` **[Excise Licences](https://www.indexdata.org/excise-licences/)** — `2004-06-01` | `6 Pages`
+
+### [Department of Housing, Local Government and Heritage](https://www.indexdata.org/ireland/department-of-housing-local-government-and-heritage/)
+Canonical Authority Archive: [https://www.indexdata.org/ireland/department-of-housing-local-government-and-heritage/](https://www.indexdata.org/ireland/department-of-housing-local-government-and-heritage/) | [RSS Feed](https://www.indexdata.org/ireland/department-of-housing-local-government-and-heritage/feed/)
+
+- `[`IE-DATAGOV-d8092fff-40f7-4b`]` **[2019 Local election results](https://www.indexdata.org/2019-local-election-results/)** — `2026-11-10` | `250 Pages`
+- `[`IE-DATAGOV-a346551c-eb44-4a`]` **[2014 Local election results](https://www.indexdata.org/2014-local-election-results/)** — `2026-11-10` | `360 Pages`
+- `[`IE-DATAGOV-0dc64295-a186-44`]` **[2009 Local election results](https://www.indexdata.org/2009-local-election-results/)** — `2026-11-10` | `239 Pages`
+- `[`IE-DATAGOV-a8f25da2-31ac-40`]` **[1945 Local election results](https://www.indexdata.org/1945-local-election-results/)** — `2026-11-06` | `152 Pages`
+- `[`IE-DATAGOV-70055dc1-1f18-43`]` **[2024 Local election results](https://www.indexdata.org/2024-local-election-results/)** — `2026-10-30` | `332 Pages`
+- `[`IE-DATAGOV-0f259824-1e75-4e`]` **[1999 Local election results](https://www.indexdata.org/1999-local-election-results/)** — `2026-10-30` | `200 Pages`
+- `[`IE-DATAGOV-b6764a8a-2b78-4f`]` **[2004 Local election results](https://www.indexdata.org/2004-local-election-results/)** — `2026-10-29` | `241 Pages`
+- `[`IE-DATAGOV-9c3feb52-06fb-4f`]` **[Harbour Seal Moult Thermal-imaging Aerial Survey 2024](https://www.indexdata.org/harbour-seal-moult-thermal-imaging-aerial-survey-2024/)** — `2026-03-24` | `39 Pages`
+- `[`IE-DATAGOV-d951178c-3a61-4e`]` **[NPWS Flora Protection Order Map Viewer – Bryophytes data](https://www.indexdata.org/npws-flora-protection-order-map-viewer-bryophytes-data/)** — `2018-01-13` | `29 Pages`
+- `[`IE-DATAGOV-4303ac09-a80d-46`]` **[Sand Dunes Monitoring Project 2011](https://www.indexdata.org/sand-dunes-monitoring-project-2011/)** — `2013-09-27` | `166 Pages`
 
 ### [Irish Fiscal Advisory Council](https://www.indexdata.org/ireland/irish-fiscal-advisory-council/)
 Canonical Authority Archive: [https://www.indexdata.org/ireland/irish-fiscal-advisory-council/](https://www.indexdata.org/ireland/irish-fiscal-advisory-council/) | [RSS Feed](https://www.indexdata.org/ireland/irish-fiscal-advisory-council/feed/)
@@ -237,19 +254,6 @@ Canonical Authority Archive: [https://www.indexdata.org/ireland/seanad-ireann/](
 - `[`IE-BILL-2026-60`]` **[Electoral (Amendment) (Voting Age) Bill 2026](https://www.indexdata.org/electoral-amendment-voting-age-bill-2026/)** — `2026-06-10` | `8 Pages`
 - `[`IE-BILL-2026-56`]` **[Prohibition of Lethal Autonomous Weapons Systems Bill 2026](https://www.indexdata.org/prohibition-of-lethal-autonomous-weapons-systems-bill-2026/)** — `2026-05-27` | `8 Pages`
 - `[`IE-BILL-2026-55`]` **[Air Navigation and Transport (Amendment) Bill 2026](https://www.indexdata.org/air-navigation-and-transport-amendment-bill-2026/)** — `2026-05-27` | `10 Pages`
-
-### [Department of Housing, Local Government and Heritage](https://www.indexdata.org/ireland/department-of-housing-local-government-and-heritage/)
-Canonical Authority Archive: [https://www.indexdata.org/ireland/department-of-housing-local-government-and-heritage/](https://www.indexdata.org/ireland/department-of-housing-local-government-and-heritage/) | [RSS Feed](https://www.indexdata.org/ireland/department-of-housing-local-government-and-heritage/feed/)
-
-- `[`IE-DATAGOV-d8092fff-40f7-4b`]` **[2019 Local election results](https://www.indexdata.org/2019-local-election-results/)** — `2026-11-10` | `250 Pages`
-- `[`IE-DATAGOV-a346551c-eb44-4a`]` **[2014 Local election results](https://www.indexdata.org/2014-local-election-results/)** — `2026-11-10` | `360 Pages`
-- `[`IE-DATAGOV-a8f25da2-31ac-40`]` **[1945 Local election results](https://www.indexdata.org/1945-local-election-results/)** — `2026-11-06` | `152 Pages`
-- `[`IE-DATAGOV-70055dc1-1f18-43`]` **[2024 Local election results](https://www.indexdata.org/2024-local-election-results/)** — `2026-10-30` | `332 Pages`
-- `[`IE-DATAGOV-0f259824-1e75-4e`]` **[1999 Local election results](https://www.indexdata.org/1999-local-election-results/)** — `2026-10-30` | `200 Pages`
-- `[`IE-DATAGOV-b6764a8a-2b78-4f`]` **[2004 Local election results](https://www.indexdata.org/2004-local-election-results/)** — `2026-10-29` | `241 Pages`
-- `[`IE-DATAGOV-9c3feb52-06fb-4f`]` **[Harbour Seal Moult Thermal-imaging Aerial Survey 2024](https://www.indexdata.org/harbour-seal-moult-thermal-imaging-aerial-survey-2024/)** — `2026-03-24` | `39 Pages`
-- `[`IE-DATAGOV-d951178c-3a61-4e`]` **[NPWS Flora Protection Order Map Viewer – Bryophytes data](https://www.indexdata.org/npws-flora-protection-order-map-viewer-bryophytes-data/)** — `2018-01-13` | `29 Pages`
-- `[`IE-DATAGOV-4303ac09-a80d-46`]` **[Sand Dunes Monitoring Project 2011](https://www.indexdata.org/sand-dunes-monitoring-project-2011/)** — `2013-09-27` | `166 Pages`
 
 ### [Irish Human Rights and Equality Commission (IHREC)](https://www.indexdata.org/ireland/irish-human-rights-and-equality-commission-ihrec/)
 Canonical Authority Archive: [https://www.indexdata.org/ireland/irish-human-rights-and-equality-commission-ihrec/](https://www.indexdata.org/ireland/irish-human-rights-and-equality-commission-ihrec/) | [RSS Feed](https://www.indexdata.org/ireland/irish-human-rights-and-equality-commission-ihrec/feed/)
