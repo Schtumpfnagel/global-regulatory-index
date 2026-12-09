@@ -5,15 +5,15 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/european-union/feed/](https://www.indexdata.org/european-union/feed/)  
 **Wikidata Sovereign Entity:** [`Q458`](https://www.wikidata.org/wiki/Q458)  
 **Governing Open-Government Framework:** *Commission Decision 2011/833/EU*  
-**Total Indexed Dossiers in European Union:** `5,555` across `29` issuing authorities  
+**Total Indexed Dossiers in European Union:** `5,556` across `29` issuing authorities  
 **Catalog Volumes:** [Part 1](european-union.md) | **[Part 2 (Current)]** | [Part 3](european-union-part-3.md) | [Part 4](european-union-part-4.md)  
-**Last Automated Sync:** `2026-12-09 12:12 UTC`
+**Last Automated Sync:** `2026-12-09 13:20 UTC`
 
 ---
 
 ## Issuing Authorities in European Union (29 Authorities)
 
-- **[European Investment Bank (EIB)](https://www.indexdata.org/european-union/european-investment-bank-eib/)** (`2,559` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-investment-bank-eib/) | [RSS Feed](https://www.indexdata.org/european-union/european-investment-bank-eib/feed/) | [Wikidata `Q192247`](https://www.wikidata.org/wiki/Q192247)
+- **[European Investment Bank (EIB)](https://www.indexdata.org/european-union/european-investment-bank-eib/)** (`2,560` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-investment-bank-eib/) | [RSS Feed](https://www.indexdata.org/european-union/european-investment-bank-eib/feed/) | [Wikidata `Q192247`](https://www.wikidata.org/wiki/Q192247)
 - **[European Commission](https://www.indexdata.org/european-union/european-commission/)** (`1,062` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-commission/) | [RSS Feed](https://www.indexdata.org/european-union/european-commission/feed/)
 - **[European Parliament and Council of the EU](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-eu/)** (`646` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-eu/) | [RSS Feed](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-eu/feed/)
 - **[Council of the European Union](https://www.indexdata.org/european-union/council-of-the-european-union/)** (`638` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/council-of-the-european-union/) | [RSS Feed](https://www.indexdata.org/european-union/council-of-the-european-union/feed/)
@@ -45,11 +45,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 5,555)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 5,556)
 
 ### [European Commission](https://www.indexdata.org/european-union/european-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/european-union/european-commission/](https://www.indexdata.org/european-union/european-commission/) | [RSS Feed](https://www.indexdata.org/european-union/european-commission/feed/)
 
+- `[`CELEX-32026R0586`]` **[Commission Implementing Regulation (EU) 2026/586 of 17 March 2026 imposing a definitive anti-dumping duty and definitively collecting the provisional duty imposed on imports of phosphorous acid originating in the People’s Republic of China](https://www.indexdata.org/commission-implementing-regulation-eu-2026-586-of-17-march-2026-imposing-a-definitive-anti-dumping-duty-and-definitively-collecting-the-provisional-duty-imposed-on-imports-of-phosphorous-acid-o/)** — `2026-03-17` | `7 Pages`
 - `[`CELEX-32026R0562`]` **[Commission Regulation (EU) 2026/562 of 16 March 2026 declaring certain categories of aid in the rail, inland waterways and multimodal transport sector compatible with the internal market in application of Articles 93, 107 and 108 of the Treaty on the Functioning of the European Union](https://www.indexdata.org/commission-regulation-eu-2026-562-of-16-march-2026-declaring-certain-categories-of-aid-in-the-rail-inland-waterways-and-multimodal-transport-sector-compatible-with-the-internal-market-in-appli/)** — `2026-03-16` | `37 Pages`
 - `[`CELEX-32026D0560`]` **[Commission Implementing Decision (EU) 2026/560 of 16 March 2026 terminating the anti-dumping procedure concerning imports of certain cast iron articles originating in India and Türkiye](https://www.indexdata.org/commission-implementing-decision-eu-2026-560-of-16-march-2026-terminating-the-anti-dumping-procedure-concerning-imports-of-certain-cast-iron-articles-originating-in-india-and-turkiye/)** — `2026-03-16` | `2 Pages`
 - `[`CELEX-32026R0585`]` **[Commission Implementing Regulation (EU) 2026/585 of 13 March 2026 concerning the denial of authorisation of ginseng extract from Panax ginseng C.A. Meyer as a feed additive for cats and dogs](https://www.indexdata.org/commission-implementing-regulation-eu-2026-585-of-13-march-2026-concerning-the-denial-of-authorisation-of-ginseng-extract-from-panax-ginseng-c-a-meyer-as-a-feed-additive-for-cats-and-dogs/)** — `2026-03-13` | `2 Pages`
@@ -1212,7 +1213,6 @@ Canonical Authority Archive: [https://www.indexdata.org/european-union/european-
 - `[`EIB-PIPE-20080371_nts2_en`]` **[EIB Project Environmental Assessment: 20080371 Nts2](https://www.indexdata.org/eib-project-environmental-assessment-20080371-nts2/)** — `2025-04-15` | `21 Pages`
 - `[`EIB-PIPE-20080371_nts1_en`]` **[EIB Project Environmental Assessment: 20080371 Nts1](https://www.indexdata.org/eib-project-environmental-assessment-20080371-nts1/)** — `2025-04-15` | `19 Pages`
 - `[`EIB-PIPE-20080333_nts_en`]` **[EIB Project Environmental Assessment: 20080333 Non-Technical Summary (NTS)](https://www.indexdata.org/eib-project-environmental-assessment-20080333-non-technical-summary-nts/)** — `2025-04-15` | `50 Pages`
-- `[`EIB-PIPE-20080333_nts1_en`]` **[EIB Project Environmental Assessment: 20080333 Nts1](https://www.indexdata.org/eib-project-environmental-assessment-20080333-nts1/)** — `2025-04-15` | `28 Pages`
 
 ### [Council of the European Union](https://www.indexdata.org/european-union/council-of-the-european-union/)
 Canonical Authority Archive: [https://www.indexdata.org/european-union/council-of-the-european-union/](https://www.indexdata.org/european-union/council-of-the-european-union/) | [RSS Feed](https://www.indexdata.org/european-union/council-of-the-european-union/feed/)

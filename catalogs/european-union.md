@@ -5,15 +5,15 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/european-union/feed/](https://www.indexdata.org/european-union/feed/)  
 **Wikidata Sovereign Entity:** [`Q458`](https://www.wikidata.org/wiki/Q458)  
 **Governing Open-Government Framework:** *Commission Decision 2011/833/EU*  
-**Total Indexed Dossiers in European Union:** `5,555` across `29` issuing authorities  
+**Total Indexed Dossiers in European Union:** `5,556` across `29` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](european-union-part-2.md) | [Part 3](european-union-part-3.md) | [Part 4](european-union-part-4.md)  
-**Last Automated Sync:** `2026-12-09 12:12 UTC`
+**Last Automated Sync:** `2026-12-09 13:20 UTC`
 
 ---
 
 ## Issuing Authorities in European Union (29 Authorities)
 
-- **[European Investment Bank (EIB)](https://www.indexdata.org/european-union/european-investment-bank-eib/)** (`2,559` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-investment-bank-eib/) | [RSS Feed](https://www.indexdata.org/european-union/european-investment-bank-eib/feed/) | [Wikidata `Q192247`](https://www.wikidata.org/wiki/Q192247)
+- **[European Investment Bank (EIB)](https://www.indexdata.org/european-union/european-investment-bank-eib/)** (`2,560` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-investment-bank-eib/) | [RSS Feed](https://www.indexdata.org/european-union/european-investment-bank-eib/feed/) | [Wikidata `Q192247`](https://www.wikidata.org/wiki/Q192247)
 - **[European Commission](https://www.indexdata.org/european-union/european-commission/)** (`1,062` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-commission/) | [RSS Feed](https://www.indexdata.org/european-union/european-commission/feed/)
 - **[European Parliament and Council of the EU](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-eu/)** (`646` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-eu/) | [RSS Feed](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-eu/feed/)
 - **[Council of the European Union](https://www.indexdata.org/european-union/council-of-the-european-union/)** (`638` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/council-of-the-european-union/) | [RSS Feed](https://www.indexdata.org/european-union/council-of-the-european-union/feed/)
@@ -45,7 +45,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 5,555)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 5,556)
 
 ### [European Commission](https://www.indexdata.org/european-union/european-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/european-union/european-commission/](https://www.indexdata.org/european-union/european-commission/) | [RSS Feed](https://www.indexdata.org/european-union/european-commission/feed/)
@@ -635,7 +635,6 @@ Canonical Authority Archive: [https://www.indexdata.org/european-union/european-
 - `[`CELEX-32026D0721`]` **[Commission Implementing Decision (EU) 2026/721 of 20 March 2026 amending the Annex to Implementing Decision (EU) 2023/2447 concerning emergency measures in relation to outbreaks of highly pathogenic avian influenza in certain Member States (notified under document C(2026) 1994)](https://www.indexdata.org/commission-implementing-decision-eu-2026-721-of-20-march-2026-amending-the-annex-to-implementing-decision-eu-2023-2447-concerning-emergency-measures-in-relation-to-outbreaks-of-highly-pa/)** — `2026-03-20` | `48 Pages`
 - `[`CELEX-32026D0717`]` **[Commission Implementing Decision (EU) 2026/717 of 20 March 2026 amending the Annex to Implementing Decision (EU) 2025/2256 concerning emergency measures in relation to outbreaks of Newcastle disease in Poland (notified under document C(2026) 1995)](https://www.indexdata.org/commission-implementing-decision-eu-2026-717-of-20-march-2026-amending-the-annex-to-implementing-decision-eu-2025-2256-concerning-emergency-measures-in-relation-to-outbreaks-of-newcastle/)** — `2026-03-20` | `14 Pages`
 - `[`CELEX-32026R0693`]` **[Commission Implementing Regulation (EU) 2026/693 of 19 March 2026 amending Implementing Regulation (EU) 2023/1695 as regards new testing specifications, a set of reduced specifications and transitional measures](https://www.indexdata.org/commission-implementing-regulation-eu-2026-693-of-19-march-2026-amending-implementing-regulation-eu-2023-1695-as-regards-new-testing-specifications-a-set-of-reduced-specifications-and-t/)** — `2026-03-19` | `186 Pages`
-- `[`CELEX-32026R0586`]` **[Commission Implementing Regulation (EU) 2026/586 of 17 March 2026 imposing a definitive anti-dumping duty and definitively collecting the provisional duty imposed on imports of phosphorous acid originating in the People’s Republic of China](https://www.indexdata.org/commission-implementing-regulation-eu-2026-586-of-17-march-2026-imposing-a-definitive-anti-dumping-duty-and-definitively-collecting-the-provisional-duty-imposed-on-imports-of-phosphorous-acid-o/)** — `2026-03-17` | `7 Pages`
 
 ### [Council of the European Union](https://www.indexdata.org/european-union/council-of-the-european-union/)
 Canonical Authority Archive: [https://www.indexdata.org/european-union/council-of-the-european-union/](https://www.indexdata.org/european-union/council-of-the-european-union/) | [RSS Feed](https://www.indexdata.org/european-union/council-of-the-european-union/feed/)
@@ -1496,6 +1495,7 @@ Canonical Authority Archive: [https://www.indexdata.org/european-union/european-
 ### [European Investment Bank (EIB)](https://www.indexdata.org/european-union/european-investment-bank-eib/)
 Canonical Authority Archive: [https://www.indexdata.org/european-union/european-investment-bank-eib/](https://www.indexdata.org/european-union/european-investment-bank-eib/) | [RSS Feed](https://www.indexdata.org/european-union/european-investment-bank-eib/feed/)
 
+- `[`EIB-EMN-15831-takeaway-document_ac26`]` **[EIB Institute & European Microfinance: Takeaway Document Ac26](https://www.indexdata.org/eib-institute-european-microfinance-takeaway-document-ac26/)** — `2026-12-09` | `27 Pages`
 - `[`EIB-EMN-15780-2-2-r4w_ia_greece_36-2-2`]` **[EIB Institute & European Microfinance: 2.2 r4w ia Greece 36 2 1](https://www.indexdata.org/eib-institute-european-microfinance-2-2-r4w-ia-greece-36-2-1/)** — `2026-11-17` | `91 Pages`
 - `[`EIB-EMN-15779-1-2-r4w_ia_spain_34-2`]` **[EIB Institute & European Microfinance: 1.2 r4w ia Spain 34 1](https://www.indexdata.org/eib-institute-european-microfinance-1-2-r4w-ia-spain-34-1/)** — `2026-11-17` | `83 Pages`
 - `[`EIB-EMN-15775-1-2-r4w_ia_spain_34`]` **[EIB Institute & European Microfinance: 1.2 r4w ia Spain 34](https://www.indexdata.org/eib-institute-european-microfinance-1-2-r4w-ia-spain-34/)** — `2026-11-17` | `83 Pages`

@@ -5,15 +5,15 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/european-union/feed/](https://www.indexdata.org/european-union/feed/)  
 **Wikidata Sovereign Entity:** [`Q458`](https://www.wikidata.org/wiki/Q458)  
 **Governing Open-Government Framework:** *Commission Decision 2011/833/EU*  
-**Total Indexed Dossiers in European Union:** `5,555` across `29` issuing authorities  
+**Total Indexed Dossiers in European Union:** `5,556` across `29` issuing authorities  
 **Catalog Volumes:** [Part 1](european-union.md) | [Part 2](european-union-part-2.md) | **[Part 3 (Current)]** | [Part 4](european-union-part-4.md)  
-**Last Automated Sync:** `2026-12-09 12:12 UTC`
+**Last Automated Sync:** `2026-12-09 13:20 UTC`
 
 ---
 
 ## Issuing Authorities in European Union (29 Authorities)
 
-- **[European Investment Bank (EIB)](https://www.indexdata.org/european-union/european-investment-bank-eib/)** (`2,559` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-investment-bank-eib/) | [RSS Feed](https://www.indexdata.org/european-union/european-investment-bank-eib/feed/) | [Wikidata `Q192247`](https://www.wikidata.org/wiki/Q192247)
+- **[European Investment Bank (EIB)](https://www.indexdata.org/european-union/european-investment-bank-eib/)** (`2,560` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-investment-bank-eib/) | [RSS Feed](https://www.indexdata.org/european-union/european-investment-bank-eib/feed/) | [Wikidata `Q192247`](https://www.wikidata.org/wiki/Q192247)
 - **[European Commission](https://www.indexdata.org/european-union/european-commission/)** (`1,062` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-commission/) | [RSS Feed](https://www.indexdata.org/european-union/european-commission/feed/)
 - **[European Parliament and Council of the EU](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-eu/)** (`646` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-eu/) | [RSS Feed](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-eu/feed/)
 - **[Council of the European Union](https://www.indexdata.org/european-union/council-of-the-european-union/)** (`638` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/council-of-the-european-union/) | [RSS Feed](https://www.indexdata.org/european-union/council-of-the-european-union/feed/)
@@ -45,11 +45,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 5,555)
+## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 5,556)
 
 ### [European Investment Bank (EIB)](https://www.indexdata.org/european-union/european-investment-bank-eib/)
 Canonical Authority Archive: [https://www.indexdata.org/european-union/european-investment-bank-eib/](https://www.indexdata.org/european-union/european-investment-bank-eib/) | [RSS Feed](https://www.indexdata.org/european-union/european-investment-bank-eib/feed/)
 
+- `[`EIB-PIPE-20080333_nts1_en`]` **[EIB Project Environmental Assessment: 20080333 Nts1](https://www.indexdata.org/eib-project-environmental-assessment-20080333-nts1/)** — `2025-04-15` | `28 Pages`
 - `[`EIB-PIPE-20080330_eia_en`]` **[EIB Project Environmental Assessment: 20080330 Environmental Impact Assessment (EIA)](https://www.indexdata.org/eib-project-environmental-assessment-20080330-environmental-impact-assessment-eia/)** — `2025-04-15` | `189 Pages`
 - `[`EIB-PIPE-20080330_eia2_en`]` **[EIB Project Environmental Assessment: 20080330 Eia2](https://www.indexdata.org/eib-project-environmental-assessment-20080330-eia2/)** — `2025-04-15` | `197 Pages`
 - `[`EIB-PIPE-20080330_eia1_en`]` **[EIB Project Environmental Assessment: 20080330 Eia1](https://www.indexdata.org/eib-project-environmental-assessment-20080330-eia1/)** — `2025-04-15` | `214 Pages`
@@ -1549,7 +1550,6 @@ Canonical Authority Archive: [https://www.indexdata.org/european-union/european-
 - `[`EIB-EFS-eibis_2016_portugal_en`]` **[EIB Investment Survey (EIBIS) 2016 Portugal](https://www.indexdata.org/eib-investment-survey-eibis-2016-portugal/)** — `2025-04-14` | `20 Pages`
 - `[`EIB-EFS-eibis_2016_poland_en`]` **[EIB Investment Survey (EIBIS) 2016 Poland](https://www.indexdata.org/eib-investment-survey-eibis-2016-poland/)** — `2025-04-14` | `20 Pages`
 - `[`EIB-EFS-eibis_2016_netherlands_en`]` **[EIB Investment Survey (EIBIS) 2016 Netherlands](https://www.indexdata.org/eib-investment-survey-eibis-2016-netherlands/)** — `2025-04-14` | `20 Pages`
-- `[`EIB-EFS-eibis_2016_malta_en`]` **[EIB Investment Survey (EIBIS) 2016 Malta](https://www.indexdata.org/eib-investment-survey-eibis-2016-malta/)** — `2025-04-14` | `20 Pages`
 
 ---
 
