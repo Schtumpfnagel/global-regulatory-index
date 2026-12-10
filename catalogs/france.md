@@ -5,14 +5,14 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/france/feed/](https://www.indexdata.org/france/feed/)  
 **Wikidata Sovereign Entity:** [`Q142`](https://www.wikidata.org/wiki/Q142)  
 **Governing Open-Government Framework:** *CRPA Art. L321-1 to L323-7 / Loi n° 2016-1321*  
-**Total Indexed Dossiers in France:** `973` across `21` issuing authorities  
-**Last Automated Sync:** `2026-12-10 21:00 UTC`
+**Total Indexed Dossiers in France:** `976` across `21` issuing authorities  
+**Last Automated Sync:** `2026-12-10 22:00 UTC`
 
 ---
 
 ## Issuing Authorities in France (21 Authorities)
 
-- **[Financial Markets Authority (Autorité des marchés financiers - AMF)](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/)** (`615` dossiers) — [Authority Archive](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/) | [RSS Feed](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/feed/)
+- **[Financial Markets Authority (Autorité des marchés financiers - AMF)](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/)** (`618` dossiers) — [Authority Archive](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/) | [RSS Feed](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/feed/)
 - **[French Agricultural Research Centre for International Development (CIRAD)](https://www.indexdata.org/france/french-agricultural-research-centre-for-international-development-cirad/)** (`81` dossiers) — [Authority Archive](https://www.indexdata.org/france/french-agricultural-research-centre-for-international-development-cirad/) | [RSS Feed](https://www.indexdata.org/france/french-agricultural-research-centre-for-international-development-cirad/feed/)
 - **[Ministry of Higher Education and Research — Recherche Data Gouv](https://www.indexdata.org/france/ministry-of-higher-education-and-research-recherche-data-gouv/)** (`37` dossiers) — [Authority Archive](https://www.indexdata.org/france/ministry-of-higher-education-and-research-recherche-data-gouv/) | [RSS Feed](https://www.indexdata.org/france/ministry-of-higher-education-and-research-recherche-data-gouv/feed/)
 - **[Banque de France](https://www.indexdata.org/france/banque-de-france/)** (`35` dossiers) — [Authority Archive](https://www.indexdata.org/france/banque-de-france/) | [RSS Feed](https://www.indexdata.org/france/banque-de-france/feed/)
@@ -36,7 +36,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–973 of 973)
+## Indexed Statutory & Regulatory Dossiers (Records 1–976 of 976)
 
 ### [Financial Markets Authority (Autorité des marchés financiers - AMF)](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/)
 Canonical Authority Archive: [https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/) | [RSS Feed](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/feed/)
@@ -50,6 +50,9 @@ Canonical Authority Archive: [https://www.indexdata.org/france/financial-markets
 - `[`FR-INFOFI-117578_20261210`]` **[ALSTOM S.A: Alstom will support Groupe ADP in developing Paris-Charles de Gaulle airport through the modernisation, operation and maintenance of its metro system and the construction of a new connecting line — Inside Information](https://www.indexdata.org/alstom-s-a-alstom-will-support-groupe-adp-in-developing-paris-charles-de-gaulle-airport-through-the-modernisation-operation-and-maintenance-of-its-metro-system-and-the-construction-of-a-new-connecti/)** — `2026-12-10` | `4 Pages`
 - `[`FR-INFOFI-117397_20261210`]` **[CREDIT AGRICOLE FINANCEMENT DE L'HABITAT SFH : EARLY REPURCHASE OF ISIN : FR001400JM33 — Inside Information](https://www.indexdata.org/credit-agricole-financement-de-lhabitat-sfh-early-repurchase-of-isin-fr001400jm33-inside-information/)** — `2026-12-10` | `2 Pages`
 - `[`FR-INFOFI-083987_20261210`]` **[Eiffage wins in consortium two contracts worth €354 million (Eiffage share) with Groupe ADP at Paris-Charles de Gaulle — Inside Information](https://www.indexdata.org/eiffage-wins-in-consortium-two-contracts-worth-e354-million-eiffage-share-with-groupe-adp-at-paris-charles-de-gaulle-inside-information/)** — `2026-12-10` | `2 Pages`
+- `[`FR-INFOFI-083985_20261210`]` **[Aéroports de Paris S.A - Signing of the 2027-2034 Economic Regulation Agreement — Inside Information](https://www.indexdata.org/aeroports-de-paris-s-a-signing-of-the-2027-2034-economic-regulation-agreement-inside-information/)** — `2026-12-10` | `5 Pages`
+- `[`FR-INFOFI-082654_20261210`]` **[KALRAY LAUNCHES A COMPREHENSIVE IP PORTFOLIO TO ACCELERATE THE DESIGN OF AI CHIPS — Inside Information](https://www.indexdata.org/kalray-launches-a-comprehensive-ip-portfolio-to-accelerate-the-design-of-ai-chips-inside-information/)** — `2026-12-10` | `4 Pages`
+- `[`FR-INFOFI-082652_20261210`]` **[Proposed strengthening of governance to be put to the Annual General Meeting on 18 December 2026 — Inside Information](https://www.indexdata.org/proposed-strengthening-of-governance-to-be-put-to-the-annual-general-meeting-on-18-december-2026-inside-information/)** — `2026-12-10` | `3 Pages`
 - `[`FR-INFOFI-082644_20261210`]` **[ERRATUM - 2026-2027 half-year results — Inside Information](https://www.indexdata.org/erratum-2026-2027-half-year-results-inside-information/)** — `2026-12-10` | `3 Pages`
 - `[`FR-INFOFI-082636_20261210`]` **[DRONE VOLT is expanding its ambitions in the monitoring of extra-high-voltage power grids through Powerline and LineDrone — Inside Information](https://www.indexdata.org/drone-volt-is-expanding-its-ambitions-in-the-monitoring-of-extra-high-voltage-power-grids-through-powerline-and-linedrone-inside-information/)** — `2026-12-10` | `3 Pages`
 - `[`FR-INFOFI-009009_20261210`]` **[VALBIOTIS SA: ValbiotisPRO® Cholestérol, an alternative free from red yeast rice and monacolins, backed by a high level of clinical evidence — Inside Information](https://www.indexdata.org/valbiotis-sa-valbiotispro-cholesterol-an-alternative-free-from-red-yeast-rice-and-monacolins-backed-by-a-high-level-of-clinical-evidence-inside-information/)** — `2026-12-10` | `6 Pages`
@@ -1069,7 +1072,7 @@ Canonical Authority Archive: [https://www.indexdata.org/france/international-cen
 ### [Directorate of Legal and Administrative Information (Direction de l'information légale et administrative - DILA)](https://www.indexdata.org/france/directorate-of-legal-and-administrative-information-direction-de-l-information-l-gale-et-administrative-dila/)
 Canonical Authority Archive: [https://www.indexdata.org/france/directorate-of-legal-and-administrative-information-direction-de-l-information-l-gale-et-administrative-dila/](https://www.indexdata.org/france/directorate-of-legal-and-administrative-information-direction-de-l-information-l-gale-et-administrative-dila/) | [RSS Feed](https://www.indexdata.org/france/directorate-of-legal-and-administrative-information-direction-de-l-information-l-gale-et-administrative-dila/feed/)
 
-- `[`FR-DILA-ANN-api-lannuaire-administration-locale-competence-geographique-documentation_technique_api_annuaire_administration_competence_geographique_pdf`]` **[api-lannuaire-administration-locale-competence-geographique — Documentation-technique-API-Annuaire-administration-competence-geographique](https://www.indexdata.org/api-lannuaire-administration-locale-competence-geographique-documentation-technique-api-annuaire-administration-competence-geographique-683/)** — `2024-03-26` | `7 Pages`
+- `[`FR-DILA-ANN-api-lannuaire-administration-locale-competence-geographique-documentation_technique_api_annuaire_administration_competence_geographique_pdf`]` **[api-lannuaire-administration-locale-competence-geographique — Documentation-technique-API-Annuaire-administration-competence-geographique](https://www.indexdata.org/api-lannuaire-administration-locale-competence-geographique-documentation-technique-api-annuaire-administration-competence-geographique-684/)** — `2024-03-26` | `7 Pages`
 - `[`FR-DILA-ANN-api-lannuaire-administration-documentation_technique_api_annuaire_de_l_administration_pdf`]` **[api-lannuaire-administration — Documentation-technique-API-Annuaire-de-l-administration](https://www.indexdata.org/api-lannuaire-administration-documentation-technique-api-annuaire-de-l-administration/)** — `2023-12-11` | `9 Pages`
 
 ### [French Agency for Ecological Transition (Agence de la transition écologique - ADEME)](https://www.indexdata.org/france/french-agency-for-ecological-transition-agence-de-la-transition-cologique-ademe/)

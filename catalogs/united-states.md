@@ -5,13 +5,13 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,220` across `258` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,223` across `259` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-10 21:00 UTC`
+**Last Automated Sync:** `2026-12-10 22:00 UTC`
 
 ---
 
-## Issuing Authorities in United States (258 Authorities)
+## Issuing Authorities in United States (259 Authorities)
 
 - **[Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)** (`3,480` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
 - **[Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)** (`1,890` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
@@ -82,8 +82,8 @@
 - **[Animal and Plant Health Inspection Service](https://www.indexdata.org/united-states/animal-and-plant-health-inspection-service/)** (`40` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/animal-and-plant-health-inspection-service/) | [RSS Feed](https://www.indexdata.org/united-states/animal-and-plant-health-inspection-service/feed/)
 - **[Patent and Trademark Office](https://www.indexdata.org/united-states/patent-and-trademark-office/)** (`39` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/patent-and-trademark-office/) | [RSS Feed](https://www.indexdata.org/united-states/patent-and-trademark-office/feed/)
 - **[National Park Service](https://www.indexdata.org/united-states/national-park-service/)** (`38` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-park-service/) | [RSS Feed](https://www.indexdata.org/united-states/national-park-service/feed/)
+- **[Employment and Training Administration](https://www.indexdata.org/united-states/employment-and-training-administration/)** (`37` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/employment-and-training-administration/) | [RSS Feed](https://www.indexdata.org/united-states/employment-and-training-administration/feed/)
 - **[Mine Safety and Health Administration](https://www.indexdata.org/united-states/mine-safety-and-health-administration/)** (`37` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/mine-safety-and-health-administration/) | [RSS Feed](https://www.indexdata.org/united-states/mine-safety-and-health-administration/feed/)
-- **[Employment and Training Administration](https://www.indexdata.org/united-states/employment-and-training-administration/)** (`36` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/employment-and-training-administration/) | [RSS Feed](https://www.indexdata.org/united-states/employment-and-training-administration/feed/)
 - **[U.S. Government Accountability Office (GAO)](https://www.indexdata.org/united-states/u-s-government-accountability-office-gao/)** (`35` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-government-accountability-office-gao/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-government-accountability-office-gao/feed/)
 - **[Pension Benefit Guaranty Corporation](https://www.indexdata.org/united-states/pension-benefit-guaranty-corporation/)** (`34` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/pension-benefit-guaranty-corporation/) | [RSS Feed](https://www.indexdata.org/united-states/pension-benefit-guaranty-corporation/feed/)
 - **[U.S. Geological Survey (USGS)](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/)** (`34` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/feed/)
@@ -159,6 +159,7 @@
 - **[Natural Resources Revenue Office](https://www.indexdata.org/united-states/natural-resources-revenue-office/)** (`8` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/natural-resources-revenue-office/) | [RSS Feed](https://www.indexdata.org/united-states/natural-resources-revenue-office/feed/)
 - **[U.S. Environmental Protection Agency (EPA)](https://www.indexdata.org/united-states/u-s-environmental-protection-agency-epa/)** (`8` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-environmental-protection-agency-epa/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-environmental-protection-agency-epa/feed/)
 - **[Architectural and Transportation Barriers Compliance Board](https://www.indexdata.org/united-states/architectural-and-transportation-barriers-compliance-board/)** (`7` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/architectural-and-transportation-barriers-compliance-board/) | [RSS Feed](https://www.indexdata.org/united-states/architectural-and-transportation-barriers-compliance-board/feed/)
+- **[Consumer Financial Protection Bureau (CFPB)](https://www.indexdata.org/united-states/consumer-financial-protection-bureau-cfpb/)** (`7` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/consumer-financial-protection-bureau-cfpb/) | [RSS Feed](https://www.indexdata.org/united-states/consumer-financial-protection-bureau-cfpb/feed/)
 - **[Council on Environmental Quality](https://www.indexdata.org/united-states/council-on-environmental-quality/)** (`7` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/council-on-environmental-quality/) | [RSS Feed](https://www.indexdata.org/united-states/council-on-environmental-quality/feed/)
 - **[Delaware River Basin Commission](https://www.indexdata.org/united-states/delaware-river-basin-commission/)** (`7` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/delaware-river-basin-commission/) | [RSS Feed](https://www.indexdata.org/united-states/delaware-river-basin-commission/feed/)
 - **[Economic Development Administration](https://www.indexdata.org/united-states/economic-development-administration/)** (`7` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/economic-development-administration/) | [RSS Feed](https://www.indexdata.org/united-states/economic-development-administration/feed/)
@@ -170,7 +171,6 @@
 - **[Selective Service System](https://www.indexdata.org/united-states/selective-service-system/)** (`7` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/selective-service-system/) | [RSS Feed](https://www.indexdata.org/united-states/selective-service-system/feed/)
 - **[U.S. Food and Drug Administration (FDA)](https://www.indexdata.org/united-states/u-s-food-and-drug-administration-fda/)** (`7` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-food-and-drug-administration-fda/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-food-and-drug-administration-fda/feed/)
 - **[Workers' Compensation Programs Office](https://www.indexdata.org/united-states/workers-compensation-programs-office/)** (`7` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/workers-compensation-programs-office/) | [RSS Feed](https://www.indexdata.org/united-states/workers-compensation-programs-office/feed/)
-- **[Consumer Financial Protection Bureau (CFPB)](https://www.indexdata.org/united-states/consumer-financial-protection-bureau-cfpb/)** (`6` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/consumer-financial-protection-bureau-cfpb/) | [RSS Feed](https://www.indexdata.org/united-states/consumer-financial-protection-bureau-cfpb/feed/)
 - **[Defense Nuclear Facilities Safety Board](https://www.indexdata.org/united-states/defense-nuclear-facilities-safety-board/)** (`6` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/defense-nuclear-facilities-safety-board/) | [RSS Feed](https://www.indexdata.org/united-states/defense-nuclear-facilities-safety-board/feed/)
 - **[Federal Communications Commission (FCC)](https://www.indexdata.org/united-states/federal-communications-commission-fcc/)** (`6` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission-fcc/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission-fcc/feed/)
 - **[Labor-Management Standards Office](https://www.indexdata.org/united-states/labor-management-standards-office/)** (`6` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/labor-management-standards-office/) | [RSS Feed](https://www.indexdata.org/united-states/labor-management-standards-office/feed/)
@@ -246,6 +246,7 @@
 - **[Federal Contract Compliance Program Office](https://www.indexdata.org/united-states/federal-contract-compliance-program-office/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-contract-compliance-program-office/) | [RSS Feed](https://www.indexdata.org/united-states/federal-contract-compliance-program-office/feed/)
 - **[Federal Financial Institutions Examination Council](https://www.indexdata.org/united-states/federal-financial-institutions-examination-council/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-financial-institutions-examination-council/) | [RSS Feed](https://www.indexdata.org/united-states/federal-financial-institutions-examination-council/feed/)
 - **[Federal Permitting Improvement Steering Council](https://www.indexdata.org/united-states/federal-permitting-improvement-steering-council/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-permitting-improvement-steering-council/) | [RSS Feed](https://www.indexdata.org/united-states/federal-permitting-improvement-steering-council/feed/)
+- **[Federal Trade Commission (FTC)](https://www.indexdata.org/united-states/federal-trade-commission-ftc/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-trade-commission-ftc/) | [RSS Feed](https://www.indexdata.org/united-states/federal-trade-commission-ftc/feed/)
 - **[Foreign-Trade Zones Board](https://www.indexdata.org/united-states/foreign-trade-zones-board/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/foreign-trade-zones-board/) | [RSS Feed](https://www.indexdata.org/united-states/foreign-trade-zones-board/feed/)
 - **[Health Data, Technology, and Interoperability: Certification Program](https://www.indexdata.org/united-states/health-data-technology-and-interoperability-certification-program/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/health-data-technology-and-interoperability-certification-program/) | [RSS Feed](https://www.indexdata.org/united-states/health-data-technology-and-interoperability-certification-program/feed/)
 - **[Health Resources and Services Administration](https://www.indexdata.org/united-states/health-resources-and-services-administration/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/health-resources-and-services-administration/) | [RSS Feed](https://www.indexdata.org/united-states/health-resources-and-services-administration/feed/)
@@ -274,7 +275,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,220)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,223)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -592,9 +593,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-
 - `[`US-CHRG-119hhrg65555`]` **[Serial No. 119-47 - ALWAYS READY: A DAY IN THE LIFE OF A UNITED STATES COAST GUARD MEMBER](https://www.indexdata.org/serial-no-119-47-always-ready-a-day-in-the-life-of-a-united-states-coast-guard-member/)** — `2026-10-29` | `35 Pages`
 - `[`US-CHRG-119hhrg64504`]` **[Serial No. 119-46 - DATA CENTERS, TELECOMMUNICATIONS NETWORKS, AND SPACE-BASED SYSTEMS: MODERNIZING DHS'S SRMA ROLE FOR THE COMMUNICATIONS AND IT SECTORS](https://www.indexdata.org/serial-no-119-46-data-centers-telecommunications-networks-and-space-based-systems-modernizing-dhss-srma-role-for-the-communications-and-it-sectors/)** — `2026-10-29` | `49 Pages`
 - `[`US-CHRG-119hhrg63596`]` **[Serial No. 119-55 - LOWERING HEALTHCARE COSTS FOR ALL AMERICANS: AN EXAMINATION OF HEALTH INSURANCE AFFORDABILITY](https://www.indexdata.org/serial-no-119-55-lowering-healthcare-costs-for-all-americans-an-examination-of-health-insurance-affordability/)** — `2026-10-29` | `144 Pages`
-- `[`US-BILLS-119hres1640ih`]` **[H. Res. 1640 (IH) - Expressing support for the designation of October 2026 as "National Financial Planning Month".](https://www.indexdata.org/h-res-1640-ih-expressing-support-for-the-designation-of-october-2026-as-national-financial-planning-month/)** — `2026-10-29` | `5 Pages`
-- `[`US-BILLS-119hres1623ih`]` **[H. Res. 1623 (IH) - Expressing support for the recognition of October 2026, as "National Dyslexia Awareness Month".](https://www.indexdata.org/h-res-1623-ih-expressing-support-for-the-recognition-of-october-2026-as-national-dyslexia-awareness-month/)** — `2026-10-29` | `3 Pages`
-- `[`US-BILLS-119hr10917ih`]` **[H.R. 10917 (IH) - Wildfire Emergency Act of 2026](https://www.indexdata.org/h-r-10917-ih-wildfire-emergency-act-of-2026/)** — `2026-10-29` | `43 Pages`
 
 ### [United States Senate](https://www.indexdata.org/united-states/united-states-senate/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/united-states-senate/](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
@@ -1674,6 +1672,17 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-enviro
 - `[`US-FR-2026-24689`]` **[Air Plan Approval; Missouri; Redesignation of the Missouri portion of the St. Louis, MO-IL Area to Attainment of the 2015 Ozone Standards](https://www.indexdata.org/air-plan-approval-missouri-redesignation-of-the-missouri-portion-of-the-st-louis-mo-il-area-to-attainment-of-the-2015-ozone-standards-2/)** — `2026-12-04` | `19 Pages`
 - `[`US-FRPI-2026-23115`]` **[Pesticide Tolerance; Exemptions, Petitions, Revocations, etc.: Isocycloseram; Emergency Exemption](https://www.indexdata.org/pesticide-tolerance-exemptions-petitions-revocations-etc-isocycloseram-emergency-exemption/)** — `2026-11-12` | `13 Pages`
 
+### [Consumer Financial Protection Bureau (CFPB)](https://www.indexdata.org/united-states/consumer-financial-protection-bureau-cfpb/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/consumer-financial-protection-bureau-cfpb/](https://www.indexdata.org/united-states/consumer-financial-protection-bureau-cfpb/) | [RSS Feed](https://www.indexdata.org/united-states/consumer-financial-protection-bureau-cfpb/feed/)
+
+- `[`US-FRPI-2026-25387`]` **[Streamlining Mortgage Servicing for Borrowers Experiencing Payment Difficulties](https://www.indexdata.org/streamlining-mortgage-servicing-for-borrowers-experiencing-payment-difficulties/)** — `2026-12-10` | `253 Pages`
+- `[`US-FR-2026-25165`]` **[Truth in Lending (Regulation Z) Annual Threshold Adjustments (Credit Cards, HOEPA, and Qualified Mortgages)](https://www.indexdata.org/truth-in-lending-regulation-z-annual-threshold-adjustments-credit-cards-hoepa-and-qualified-mortgages-4/)** — `2026-12-10` | `8 Pages`
+- `[`US-FR-2026-25161`]` **[Fair Credit Reporting Act Disclosures](https://www.indexdata.org/fair-credit-reporting-act-disclosures-4/)** — `2026-12-10` | `2 Pages`
+- `[`US-FR-2026-24346`]` **[Truth in Lending (Regulation Z)](https://www.indexdata.org/truth-in-lending-regulation-z-6/)** — `2026-11-28` | `6 Pages`
+- `[`US-FR-2026-24345`]` **[Consumer Leasing (Regulation M)](https://www.indexdata.org/consumer-leasing-regulation-m-6/)** — `2026-11-28` | `4 Pages`
+- `[`US-FRPI-2026-24346`]` **[Truth in Lending (Regulation Z)](https://www.indexdata.org/truth-in-lending-regulation-z-4/)** — `2026-11-25` | `24 Pages`
+- `[`US-FRPI-2026-24345`]` **[Consumer Leasing (Regulation M)](https://www.indexdata.org/consumer-leasing-regulation-m-4/)** — `2026-11-25` | `15 Pages`
+
 ### [U.S. Food and Drug Administration (FDA)](https://www.indexdata.org/united-states/u-s-food-and-drug-administration-fda/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-food-and-drug-administration-fda/](https://www.indexdata.org/united-states/u-s-food-and-drug-administration-fda/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-food-and-drug-administration-fda/feed/)
 
@@ -1684,16 +1693,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-food-a
 - `[`US-FRPI-2026-24479`]` **[Request for Information: Section 505(b)(2) Applications Proposing Nonprescription Use](https://www.indexdata.org/request-for-information-section-505b2-applications-proposing-nonprescription-use/)** — `2026-12-02` | `11 Pages`
 - `[`US-FRPI-2026-24478`]` **[Guidance: E6(R3) Good Clinical Practice: Annex 2; International Council for Harmonisation](https://www.indexdata.org/guidance-e6r3-good-clinical-practice-annex-2-international-council-for-harmonisation/)** — `2026-12-02` | `7 Pages`
 - `[`US-FRPI-2026-23112`]` **[Revocation of the Color Additive Listing for Use of Orange B on Casings or Surfaces of Frankfurters and Sausages; Confirmation of Effective Date](https://www.indexdata.org/revocation-of-the-color-additive-listing-for-use-of-orange-b-on-casings-or-surfaces-of-frankfurters-and-sausages-confirmation-of-effective-date/)** — `2026-11-12` | `3 Pages`
-
-### [Consumer Financial Protection Bureau (CFPB)](https://www.indexdata.org/united-states/consumer-financial-protection-bureau-cfpb/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/consumer-financial-protection-bureau-cfpb/](https://www.indexdata.org/united-states/consumer-financial-protection-bureau-cfpb/) | [RSS Feed](https://www.indexdata.org/united-states/consumer-financial-protection-bureau-cfpb/feed/)
-
-- `[`US-FR-2026-25165`]` **[Truth in Lending (Regulation Z) Annual Threshold Adjustments (Credit Cards, HOEPA, and Qualified Mortgages)](https://www.indexdata.org/truth-in-lending-regulation-z-annual-threshold-adjustments-credit-cards-hoepa-and-qualified-mortgages-4/)** — `2026-12-10` | `8 Pages`
-- `[`US-FR-2026-25161`]` **[Fair Credit Reporting Act Disclosures](https://www.indexdata.org/fair-credit-reporting-act-disclosures-4/)** — `2026-12-10` | `2 Pages`
-- `[`US-FR-2026-24346`]` **[Truth in Lending (Regulation Z)](https://www.indexdata.org/truth-in-lending-regulation-z-6/)** — `2026-11-28` | `6 Pages`
-- `[`US-FR-2026-24345`]` **[Consumer Leasing (Regulation M)](https://www.indexdata.org/consumer-leasing-regulation-m-6/)** — `2026-11-28` | `4 Pages`
-- `[`US-FRPI-2026-24346`]` **[Truth in Lending (Regulation Z)](https://www.indexdata.org/truth-in-lending-regulation-z-4/)** — `2026-11-25` | `24 Pages`
-- `[`US-FRPI-2026-24345`]` **[Consumer Leasing (Regulation M)](https://www.indexdata.org/consumer-leasing-regulation-m-4/)** — `2026-11-25` | `15 Pages`
 
 ### [Equal Employment Opportunity Commission](https://www.indexdata.org/united-states/equal-employment-opportunity-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/equal-employment-opportunity-commission/](https://www.indexdata.org/united-states/equal-employment-opportunity-commission/) | [RSS Feed](https://www.indexdata.org/united-states/equal-employment-opportunity-commission/feed/)
@@ -1912,6 +1911,13 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/defense-de
 - `[`US-FRPI-2026-23655`]` **[Arms Sales](https://www.indexdata.org/arms-sales-2/)** — `2026-11-19` | `6 Pages`
 - `[`US-FRPI-2026-23654`]` **[Arms Sales](https://www.indexdata.org/arms-sales-3/)** — `2026-11-19` | `4 Pages`
 
+### [Employment and Training Administration](https://www.indexdata.org/united-states/employment-and-training-administration/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/employment-and-training-administration/](https://www.indexdata.org/united-states/employment-and-training-administration/) | [RSS Feed](https://www.indexdata.org/united-states/employment-and-training-administration/feed/)
+
+- `[`US-FRPI-2026-25257`]` **[Exercise of Time-Limited Authority to Increase the Fiscal Year 2027 Numerical Limitation for the H-2B Temporary Nonagricultural Worker Program](https://www.indexdata.org/exercise-of-time-limited-authority-to-increase-the-fiscal-year-2027-numerical-limitation-for-the-h-2b-temporary-nonagricultural-worker-program/)** — `2026-12-10` | `124 Pages`
+- `[`2026-23370`]` **[Modernizing the Labor Market Test and Improving Protections for U.S. Workers in the PERM Immigrant Visa Program](https://www.indexdata.org/modernizing-the-labor-market-test-and-improving-protections-for-u-s-workers-in-the-perm-immigrant-visa-program/)** — `2026-11-17` | `107 Pages`
+- `[`2026-22903`]` **[Unemployment Insurance Program National Minimum Weekly Work Search Requirements](https://www.indexdata.org/unemployment-insurance-program-national-minimum-weekly-work-search-requirements/)** — `2026-11-10` | `22 Pages`
+
 ### [Homeland Security Department](https://www.indexdata.org/united-states/homeland-security-department/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/homeland-security-department/](https://www.indexdata.org/united-states/homeland-security-department/) | [RSS Feed](https://www.indexdata.org/united-states/homeland-security-department/feed/)
 
@@ -2016,12 +2022,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/employee-b
 
 - `[`2026-23936`]` **[Loyalty and the Exclusive Purpose Rule in Selecting Plan Investments and Exercising Shareholder Rights](https://www.indexdata.org/loyalty-and-the-exclusive-purpose-rule-in-selecting-plan-investments-and-exercising-shareholder-rights/)** — `2026-11-24` | `46 Pages`
 - `[`2026-22306`]` **[Improving Transparency Into Pharmacy Benefit Manager Fee Disclosure](https://www.indexdata.org/improving-transparency-into-pharmacy-benefit-manager-fee-disclosure-2/)** — `2026-10-31` | `105 Pages`
-
-### [Employment and Training Administration](https://www.indexdata.org/united-states/employment-and-training-administration/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/employment-and-training-administration/](https://www.indexdata.org/united-states/employment-and-training-administration/) | [RSS Feed](https://www.indexdata.org/united-states/employment-and-training-administration/feed/)
-
-- `[`2026-23370`]` **[Modernizing the Labor Market Test and Improving Protections for U.S. Workers in the PERM Immigrant Visa Program](https://www.indexdata.org/modernizing-the-labor-market-test-and-improving-protections-for-u-s-workers-in-the-perm-immigrant-visa-program/)** — `2026-11-17` | `107 Pages`
-- `[`2026-22903`]` **[Unemployment Insurance Program National Minimum Weekly Work Search Requirements](https://www.indexdata.org/unemployment-insurance-program-national-minimum-weekly-work-search-requirements/)** — `2026-11-10` | `22 Pages`
 
 ### [Federal Deposit Insurance Corporation (FDIC)](https://www.indexdata.org/united-states/federal-deposit-insurance-corporation-fdic/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-deposit-insurance-corporation-fdic/](https://www.indexdata.org/united-states/federal-deposit-insurance-corporation-fdic/) | [RSS Feed](https://www.indexdata.org/united-states/federal-deposit-insurance-corporation-fdic/feed/)
@@ -2176,6 +2176,11 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-de
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-mediation-and-conciliation-service/](https://www.indexdata.org/united-states/federal-mediation-and-conciliation-service/) | [RSS Feed](https://www.indexdata.org/united-states/federal-mediation-and-conciliation-service/feed/)
 
 - `[`2026-24660`]` **[Federal Sector Labor Arbitration](https://www.indexdata.org/federal-sector-labor-arbitration/)** — `2026-12-04` | `32 Pages`
+
+### [Federal Trade Commission (FTC)](https://www.indexdata.org/united-states/federal-trade-commission-ftc/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-trade-commission-ftc/](https://www.indexdata.org/united-states/federal-trade-commission-ftc/) | [RSS Feed](https://www.indexdata.org/united-states/federal-trade-commission-ftc/feed/)
+
+- `[`US-FRPI-2026-25402`]` **[Meetings; Sunshine Act](https://www.indexdata.org/meetings-sunshine-act-27/)** — `2026-12-10` | `2 Pages`
 
 ### [Great Lakes St. Lawrence Seaway Development Corporation](https://www.indexdata.org/united-states/great-lakes-st-lawrence-seaway-development-corporation/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/great-lakes-st-lawrence-seaway-development-corporation/](https://www.indexdata.org/united-states/great-lakes-st-lawrence-seaway-development-corporation/) | [RSS Feed](https://www.indexdata.org/united-states/great-lakes-st-lawrence-seaway-development-corporation/feed/)
