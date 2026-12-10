@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,199` across `258` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,203` across `258` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | **[Part 5 (Current)]** | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-10 14:07 UTC`
+**Last Automated Sync:** `2026-12-10 15:27 UTC`
 
 ---
 
@@ -18,7 +18,7 @@
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,192` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`920` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`535` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`472` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`475` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`319` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
 - **[Energy Department](https://www.indexdata.org/united-states/energy-department/)** (`261` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/energy-department/) | [RSS Feed](https://www.indexdata.org/united-states/energy-department/feed/)
@@ -72,7 +72,7 @@
 - **[Justice Department](https://www.indexdata.org/united-states/justice-department/)** (`50` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/justice-department/) | [RSS Feed](https://www.indexdata.org/united-states/justice-department/feed/)
 - **[National Aeronautics and Space Administration (NASA)](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/)** (`49` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/) | [RSS Feed](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/feed/)
 - **[Alcohol, Tobacco, Firearms, and Explosives Bureau](https://www.indexdata.org/united-states/alcohol-tobacco-firearms-and-explosives-bureau/)** (`48` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/alcohol-tobacco-firearms-and-explosives-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/alcohol-tobacco-firearms-and-explosives-bureau/feed/)
-- **[National Oceanic and Atmospheric Administration (NOAA)](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration-noaa/)** (`47` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration-noaa/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration-noaa/feed/)
+- **[National Oceanic and Atmospheric Administration (NOAA)](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration-noaa/)** (`48` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration-noaa/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration-noaa/feed/)
 - **[Postal Regulatory Commission](https://www.indexdata.org/united-states/postal-regulatory-commission/)** (`47` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/postal-regulatory-commission/) | [RSS Feed](https://www.indexdata.org/united-states/postal-regulatory-commission/feed/)
 - **[Alcohol and Tobacco Tax and Trade Bureau](https://www.indexdata.org/united-states/alcohol-and-tobacco-tax-and-trade-bureau/)** (`44` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/alcohol-and-tobacco-tax-and-trade-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/alcohol-and-tobacco-tax-and-trade-bureau/feed/)
 - **[Federal Deposit Insurance Corporation](https://www.indexdata.org/united-states/federal-deposit-insurance-corporation/)** (`44` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-deposit-insurance-corporation/) | [RSS Feed](https://www.indexdata.org/united-states/federal-deposit-insurance-corporation/feed/)
@@ -274,11 +274,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 6,001–7,500 of 16,199)
+## Indexed Statutory & Regulatory Dossiers (Records 6,001–7,500 of 16,203)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
 
+- `[`2025-19869`]` **[Standard Instrument Approach Procedures, and Takeoff Minimums and Obstacle Departure Procedures; Miscellaneous Amendments](https://www.indexdata.org/standard-instrument-approach-procedures-and-takeoff-minimums-and-obstacle-departure-procedures-miscellaneous-amendments-44/)** — `2025-11-13` | `2 Pages`
 - `[`2025-19868`]` **[Standard Instrument Approach Procedures, and Takeoff Minimums and Obstacle Departure Procedures; Miscellaneous Amendments](https://www.indexdata.org/standard-instrument-approach-procedures-and-takeoff-minimums-and-obstacle-departure-procedures-miscellaneous-amendments-45/)** — `2025-11-13` | `3 Pages`
 - `[`2025-19785`]` **[Airworthiness Directives; Bell Textron Canada Limited Helicopters](https://www.indexdata.org/airworthiness-directives-bell-textron-canada-limited-helicopters-24/)** — `2025-11-05` | `4 Pages`
 - `[`2025-19784`]` **[Airworthiness Directives; MHI RJ Aviation ULC (Type Certificate Previously Held by Bombardier, Inc.) Airplanes](https://www.indexdata.org/airworthiness-directives-mhi-rj-aviation-ulc-type-certificate-previously-held-by-bombardier-inc-airplanes-8/)** — `2025-11-05` | `4 Pages`
@@ -575,12 +576,13 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-av
 - `[`2025-10431`]` **[Amendment of Class D and E Airspace Over Hickory and Morganton, NC](https://www.indexdata.org/amendment-of-class-d-and-e-airspace-over-hickory-and-morganton-nc-2/)** — `2025-06-10` | `3 Pages`
 - `[`2025-10424`]` **[Amendment of Class D and Class E5 Airspace Over Kinston, NC](https://www.indexdata.org/amendment-of-class-d-and-class-e5-airspace-over-kinston-nc-2/)** — `2025-06-10` | `2 Pages`
 - `[`2025-10422`]` **[Amendment of Class D and Class E5 Airspace; Revocation of Class E4 Airspace Dover, DE](https://www.indexdata.org/amendment-of-class-d-and-class-e5-airspace-revocation-of-class-e4-airspace-dover-de-2/)** — `2025-06-10` | `3 Pages`
-- `[`2025-10366`]` **[Establishment of Class E Airspace; Blue Hill, ME](https://www.indexdata.org/establishment-of-class-e-airspace-blue-hill-me/)** — `2025-06-09` | `2 Pages`
-- `[`2025-10349`]` **[Amendment of Class D Airspace; Bedford, MA](https://www.indexdata.org/amendment-of-class-d-airspace-bedford-ma/)** — `2025-06-09` | `2 Pages`
 
 ### [Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/environmental-protection-agency/](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
 
+- `[`2025-19884`]` **[Approval of Clean Air Plans; San Joaquin Valley, California; Contingency Measures for 1997 Ozone Standards](https://www.indexdata.org/approval-of-clean-air-plans-san-joaquin-valley-california-contingency-measures-for-1997-ozone-standards-2/)** — `2025-11-14` | `14 Pages`
+- `[`2025-19882`]` **[Perfluoroalkyl and Polyfluoroalkyl Substances (PFAS) Data Reporting and Recordkeeping Under the Toxic Substances Control Act (TSCA); Revision to Regulation](https://www.indexdata.org/perfluoroalkyl-and-polyfluoroalkyl-substances-pfas-data-reporting-and-recordkeeping-under-the-toxic-substances-control-act-tsca-revision-to-regulation/)** — `2025-11-13` | `15 Pages`
+- `[`2025-19881`]` **[Methylene Chloride; Regulation Under the Toxic Substances Control Act (TSCA); Compliance Date Extension](https://www.indexdata.org/methylene-chloride-regulation-under-the-toxic-substances-control-act-tsca-compliance-date-extension/)** — `2025-11-13` | `7 Pages`
 - `[`2025-19824`]` **[Air Plan Approval; Utah; Interstate Transport of Air Pollution for the 2008 8-Hour Ozone National Ambient Air Quality Standard](https://www.indexdata.org/air-plan-approval-utah-interstate-transport-of-air-pollution-for-the-2008-8-hour-ozone-national-ambient-air-quality-standard/)** — `2025-11-10` | `2 Pages`
 - `[`2025-19815`]` **[National Emission Standards for Hazardous Air Pollutants From Hazardous Waste Combustors: Residual Risk and Technology Review; Withdrawal of Proposed Revisions to Standards for Periods of Malfunction](https://www.indexdata.org/national-emission-standards-for-hazardous-air-pollutants-from-hazardous-waste-combustors-residual-risk-and-technology-review-withdrawal-of-proposed-revisions-to-standards-for-periods-of-malfunction/)** — `2025-11-10` | `42 Pages`
 - `[`2025-19812`]` **[Protection of Stratospheric Ozone: Listing of Substitutes Under the Significant New Alternatives Policy Program in Refrigeration and Air Conditioning and Fire Suppression](https://www.indexdata.org/protection-of-stratospheric-ozone-listing-of-substitutes-under-the-significant-new-alternatives-policy-program-in-refrigeration-and-air-conditioning-and-fire-suppression/)** — `2025-11-10` | `46 Pages`
@@ -930,8 +932,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guar
 - `[`2025-10488`]` **[Special Local Regulation; 49th Annual Swim Around Key West, Key West, FL](https://www.indexdata.org/special-local-regulation-49th-annual-swim-around-key-west-key-west-fl/)** — `2025-06-10` | `2 Pages`
 - `[`2025-10429`]` **[Security Zone; Potomac River and Anacostia River, and Adjacent Waters; Washington, DC](https://www.indexdata.org/security-zone-potomac-river-and-anacostia-river-and-adjacent-waters-washington-dc-2/)** — `2025-06-10` | `2 Pages`
 - `[`2025-10418`]` **[Drawbridge Operation Regulation; Inside Thorofare, Ventnor City, New Jersey](https://www.indexdata.org/drawbridge-operation-regulation-inside-thorofare-ventnor-city-new-jersey-2/)** — `2025-06-09` | `2 Pages`
-- `[`2025-10385`]` **[Special Local Regulation; San Diego and Mission Bay, San Diego, CA](https://www.indexdata.org/special-local-regulation-san-diego-and-mission-bay-san-diego-ca/)** — `2025-06-09` | `3 Pages`
-- `[`2025-10383`]` **[Safety Zone; Firework Display; Appomattox River, Hopewell, VA](https://www.indexdata.org/safety-zone-firework-display-appomattox-river-hopewell-va/)** — `2025-06-09` | `3 Pages`
 
 ### [National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)

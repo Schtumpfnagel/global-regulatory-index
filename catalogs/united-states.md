@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,199` across `258` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,203` across `258` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-10 14:07 UTC`
+**Last Automated Sync:** `2026-12-10 15:27 UTC`
 
 ---
 
@@ -18,7 +18,7 @@
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,192` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`920` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`535` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`472` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`475` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`319` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
 - **[Energy Department](https://www.indexdata.org/united-states/energy-department/)** (`261` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/energy-department/) | [RSS Feed](https://www.indexdata.org/united-states/energy-department/feed/)
@@ -72,7 +72,7 @@
 - **[Justice Department](https://www.indexdata.org/united-states/justice-department/)** (`50` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/justice-department/) | [RSS Feed](https://www.indexdata.org/united-states/justice-department/feed/)
 - **[National Aeronautics and Space Administration (NASA)](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/)** (`49` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/) | [RSS Feed](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/feed/)
 - **[Alcohol, Tobacco, Firearms, and Explosives Bureau](https://www.indexdata.org/united-states/alcohol-tobacco-firearms-and-explosives-bureau/)** (`48` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/alcohol-tobacco-firearms-and-explosives-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/alcohol-tobacco-firearms-and-explosives-bureau/feed/)
-- **[National Oceanic and Atmospheric Administration (NOAA)](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration-noaa/)** (`47` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration-noaa/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration-noaa/feed/)
+- **[National Oceanic and Atmospheric Administration (NOAA)](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration-noaa/)** (`48` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration-noaa/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration-noaa/feed/)
 - **[Postal Regulatory Commission](https://www.indexdata.org/united-states/postal-regulatory-commission/)** (`47` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/postal-regulatory-commission/) | [RSS Feed](https://www.indexdata.org/united-states/postal-regulatory-commission/feed/)
 - **[Alcohol and Tobacco Tax and Trade Bureau](https://www.indexdata.org/united-states/alcohol-and-tobacco-tax-and-trade-bureau/)** (`44` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/alcohol-and-tobacco-tax-and-trade-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/alcohol-and-tobacco-tax-and-trade-bureau/feed/)
 - **[Federal Deposit Insurance Corporation](https://www.indexdata.org/united-states/federal-deposit-insurance-corporation/)** (`44` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-deposit-insurance-corporation/) | [RSS Feed](https://www.indexdata.org/united-states/federal-deposit-insurance-corporation/feed/)
@@ -274,11 +274,13 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,199)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,203)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 
+- `[`US-CRPT-119hrpt928`]` **[U.S. House of Representatives Committee Report 119-928](https://www.indexdata.org/u-s-house-of-representatives-committee-report-119-928/)** — `2026-12-01` | `2 Pages`
+- `[`US-CRPT-119hrpt927`]` **[H. Rept. 119-927](https://www.indexdata.org/h-rept-119-927/)** — `2026-12-01` | `2 Pages`
 - `[`US-CRPT-119hrpt926`]` **[H. Rept. 119-926](https://www.indexdata.org/h-rept-119-926/)** — `2026-12-01` | `4 Pages`
 - `[`US-CRPT-119hrpt901`]` **[H. Rept. 119-901](https://www.indexdata.org/h-rept-119-901/)** — `2026-12-01` | `4 Pages`
 - `[`US-CRPT-119hrpt900`]` **[H. Rept. 119-900](https://www.indexdata.org/h-rept-119-900/)** — `2026-12-01` | `3 Pages`
@@ -326,6 +328,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-
 - `[`US-BILLS-119hr1669eh`]` **[H.R. 1669 (EH) - An Act To amend the Public Health Service Act to reauthorize the Stop, Observe, Ask, and Respond to Health and Wellness Training Program.](https://www.indexdata.org/h-r-1669-eh-an-act-to-amend-the-public-health-service-act-to-reauthorize-the-stop-observe-ask-and-respond-to-health-and-wellness-training-program/)** — `2026-12-01` | `4 Pages`
 - `[`US-BILLS-119hr1493eas`]` **[H.R. 1493 (EAS) - Dennis John Benigno Traumatic Brain Injury Program Reauthorization Act of 2026](https://www.indexdata.org/h-r-1493-eas-dennis-john-benigno-traumatic-brain-injury-program-reauthorization-act-of-2026/)** — `2026-12-01` | `12 Pages`
 - `[`US-BILLS-119hr11293ih`]` **[H.R. 11293 (IH) - EXIM Sanctions Risk Mitigation Act](https://www.indexdata.org/h-r-11293-ih-exim-sanctions-risk-mitigation-act/)** — `2026-12-01` | `2 Pages`
+- `[`US-BILLS-119hr11277ih`]` **[H.R. 11277 (IH) - EXIM Small- and Medium-Sized Business Inclusion Act](https://www.indexdata.org/h-r-11277-ih-exim-small-and-medium-sized-business-inclusion-act/)** — `2026-12-01` | `2 Pages`
 - `[`US-BILLS-119hr11271ih`]` **[H.R. 11271 (IH) - EXIM Regional Export Finance Centers Act](https://www.indexdata.org/h-r-11271-ih-exim-regional-export-finance-centers-act/)** — `2026-12-01` | `3 Pages`
 - `[`US-BILLS-119hr11264ih`]` **[H.R. 11264 (IH) - Get Politics Out of Accreditation Act](https://www.indexdata.org/h-r-11264-ih-get-politics-out-of-accreditation-act/)** — `2026-12-01` | `5 Pages`
 - `[`US-BILLS-119hr11259ih`]` **[H.R. 11259 (IH) - Ratepayer Right to Know Act](https://www.indexdata.org/h-r-11259-ih-ratepayer-right-to-know-act/)** — `2026-12-01` | `7 Pages`
@@ -609,8 +612,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-
 - `[`US-BILLS-119hr10770ih`]` **[H.R. 10770 (IH) - 340B Rebate Model Delay Act](https://www.indexdata.org/h-r-10770-ih-340b-rebate-model-delay-act/)** — `2026-10-29` | `3 Pages`
 - `[`US-BILLS-119hr10765ih`]` **[H.R. 10765 (IH) - Preserving and Remembering the History of Trump and other Tyrants Act](https://www.indexdata.org/h-r-10765-ih-preserving-and-remembering-the-history-of-trump-and-other-tyrants-act/)** — `2026-10-29` | `6 Pages`
 - `[`US-BILLS-119hr10741ih`]` **[H.R. 10741 (IH) - Free Child Care for America Act](https://www.indexdata.org/h-r-10741-ih-free-child-care-for-america-act/)** — `2026-10-29` | `156 Pages`
-- `[`US-BILLS-119hr10737ih`]` **[H.R. 10737 (IH) - Establishing Gold Standard Science Act](https://www.indexdata.org/h-r-10737-ih-establishing-gold-standard-science-act/)** — `2026-10-29` | `11 Pages`
-- `[`US-BILLS-119hjres219ih`]` **[H.J. Res. 219 (IH) - Proposing an amendment to the Constitution of the United States to require a Judge to be a natural born citizen of the United States.](https://www.indexdata.org/h-j-res-219-ih-proposing-an-amendment-to-the-constitution-of-the-united-states-to-require-a-judge-to-be-a-natural-born-citizen-of-the-united-states/)** — `2026-10-29` | `2 Pages`
 
 ### [United States Senate](https://www.indexdata.org/united-states/united-states-senate/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/united-states-senate/](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
@@ -1114,6 +1115,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/national-a
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration-noaa/](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration-noaa/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration-noaa/feed/)
 
 - `[`US-FRPI-2026-25192`]` **[Fisheries of the Northeastern United States: Omnibus Management Flexibility Amendment to New England Fishery Management Council Fishery Management Plans](https://www.indexdata.org/fisheries-of-the-northeastern-united-states-omnibus-management-flexibility-amendment-to-new-england-fishery-management-council-fishery-management-plans-3/)** — `2026-12-10` | `32 Pages`
+- `[`US-DOC-NOAA-29630`]` **[Lower Duwamish River Natural Resource Damage Assessment and Restoration: Bluefield Holdings Inc.'s Project One, King County, Washington](https://www.indexdata.org/lower-duwamish-river-natural-resource-damage-assessment-and-restoration-bluefield-holdings-inc-s-project-one-king-county-washington/)** — `2026-12-09` | `30 Pages`
 - `[`US-DOC-NOAA-78083`]` **[State of the Geomagnetic Field](https://www.indexdata.org/state-of-the-geomagnetic-field/)** — `2026-12-08` | `20 Pages`
 - `[`US-DOC-NOAA-49977`]` **[Airborne Laser Hydrography Symposium III, October 5-6, 1977](https://www.indexdata.org/airborne-laser-hydrography-symposium-iii-october-5-6-1977/)** — `2026-12-08` | `257 Pages`
 - `[`US-DOC-NOAA-49552`]` **[Chart no. 1: United States of America nautical chart symbols and abbreviations, 6th edition](https://www.indexdata.org/chart-no-1-united-states-of-america-nautical-chart-symbols-and-abbreviations-6th-edition/)** — `2026-12-08` | `30 Pages`
@@ -1897,13 +1899,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/animal-and
 - `[`2026-23818`]` **[Horse Protection Amendments; Extension of Postponement of Regulations](https://www.indexdata.org/horse-protection-amendments-extension-of-postponement-of-regulations/)** — `2026-11-21` | `3 Pages`
 - `[`US-FR-2026-23302`]` **[Notice of Request for Approval of a New Information Collection; Highly Pathogenic Avian Influenza: Administration of Vaccine in Zoos](https://www.indexdata.org/notice-of-request-for-approval-of-a-new-information-collection-highly-pathogenic-avian-influenza-administration-of-vaccine-in-zoos/)** — `2026-11-14` | `2 Pages`
 
-### [Children and Families Administration](https://www.indexdata.org/united-states/children-and-families-administration/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/children-and-families-administration/](https://www.indexdata.org/united-states/children-and-families-administration/) | [RSS Feed](https://www.indexdata.org/united-states/children-and-families-administration/feed/)
-
-- `[`US-FRPI-2026-25055`]` **[Work Participation Rate Calculation Changes: Recalibration of the Caseload Reduction Credit and Prohibition of Small Checks in Work Participation Rate Calculation](https://www.indexdata.org/work-participation-rate-calculation-changes-recalibration-of-the-caseload-reduction-credit-and-prohibition-of-small-checks-in-work-participation-rate-calculation-2/)** — `2026-12-09` | `19 Pages`
-- `[`2026-23279`]` **[Restoring Flexibility To Support Head Start Program Access](https://www.indexdata.org/restoring-flexibility-to-support-head-start-program-access-2/)** — `2026-11-14` | `11 Pages`
-- `[`2026-22123`]` **[Reducing Bureaucracy and Burden for Block Grants](https://www.indexdata.org/reducing-bureaucracy-and-burden-for-block-grants/)** — `2026-10-29` | `5 Pages`
-
 ### [Copyright Royalty Board](https://www.indexdata.org/united-states/copyright-royalty-board/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/copyright-royalty-board/](https://www.indexdata.org/united-states/copyright-royalty-board/) | [RSS Feed](https://www.indexdata.org/united-states/copyright-royalty-board/feed/)
 
@@ -1999,6 +1994,12 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/bureau-of-
 - `[`US-DOT-ROSAP-94340`]` **[FLOW Report: A Summary of Program Development and Supply Chain Insights](https://www.indexdata.org/flow-report-a-summary-of-program-development-and-supply-chain-insights/)** — `2026-11-10` | `16 Pages`
 - `[`US-DOT-ROSAP-88515`]` **[Transportation Statistics Annual Report 2025](https://www.indexdata.org/transportation-statistics-annual-report-2025/)** — `2026-11-06` | `90 Pages`
 
+### [Children and Families Administration](https://www.indexdata.org/united-states/children-and-families-administration/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/children-and-families-administration/](https://www.indexdata.org/united-states/children-and-families-administration/) | [RSS Feed](https://www.indexdata.org/united-states/children-and-families-administration/feed/)
+
+- `[`US-FRPI-2026-25055`]` **[Work Participation Rate Calculation Changes: Recalibration of the Caseload Reduction Credit and Prohibition of Small Checks in Work Participation Rate Calculation](https://www.indexdata.org/work-participation-rate-calculation-changes-recalibration-of-the-caseload-reduction-credit-and-prohibition-of-small-checks-in-work-participation-rate-calculation-2/)** — `2026-12-09` | `19 Pages`
+- `[`2026-23279`]` **[Restoring Flexibility To Support Head Start Program Access](https://www.indexdata.org/restoring-flexibility-to-support-head-start-program-access-2/)** — `2026-11-14` | `11 Pages`
+
 ### [Commerce Department](https://www.indexdata.org/united-states/commerce-department/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/commerce-department/](https://www.indexdata.org/united-states/commerce-department/) | [RSS Feed](https://www.indexdata.org/united-states/commerce-department/feed/)
 
@@ -2034,12 +2035,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/forest-ser
 
 - `[`2026-24129`]` **[Locatable Minerals](https://www.indexdata.org/locatable-minerals-2/)** — `2026-11-26` | `2 Pages`
 - `[`2026-22296`]` **[Administrative Site Leases](https://www.indexdata.org/administrative-site-leases-2/)** — `2026-10-31` | `4 Pages`
-
-### [Health and Human Services Department](https://www.indexdata.org/united-states/health-and-human-services-department/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/health-and-human-services-department/](https://www.indexdata.org/united-states/health-and-human-services-department/) | [RSS Feed](https://www.indexdata.org/united-states/health-and-human-services-department/feed/)
-
-- `[`2026-24493`]` **[Increasing the Limit for Nonrecurring Adoption Expenses](https://www.indexdata.org/increasing-the-limit-for-nonrecurring-adoption-expenses/)** — `2026-12-03` | `5 Pages`
-- `[`2026-22122`]` **[Mandatory Guidelines for Federal Workplace Drug Testing Programs Using Urine (UrMG)](https://www.indexdata.org/mandatory-guidelines-for-federal-workplace-drug-testing-programs-using-urine-urmg/)** — `2026-10-29` | `48 Pages`
 
 ### [Internal Revenue Service (IRS)](https://www.indexdata.org/united-states/internal-revenue-service-irs/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/internal-revenue-service-irs/](https://www.indexdata.org/united-states/internal-revenue-service-irs/) | [RSS Feed](https://www.indexdata.org/united-states/internal-revenue-service-irs/feed/)
@@ -2192,6 +2187,11 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/great-lake
 Canonical Authority Archive: [https://www.indexdata.org/united-states/health-resources-and-services-administration/](https://www.indexdata.org/united-states/health-resources-and-services-administration/) | [RSS Feed](https://www.indexdata.org/united-states/health-resources-and-services-administration/feed/)
 
 - `[`US-FRPI-2026-25053`]` **[Hearings, Meetings, Proceedings, etc.: Advisory Commission on Childhood Vaccines](https://www.indexdata.org/hearings-meetings-proceedings-etc-advisory-commission-on-childhood-vaccines/)** — `2026-12-09` | `2 Pages`
+
+### [Health and Human Services Department](https://www.indexdata.org/united-states/health-and-human-services-department/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/health-and-human-services-department/](https://www.indexdata.org/united-states/health-and-human-services-department/) | [RSS Feed](https://www.indexdata.org/united-states/health-and-human-services-department/feed/)
+
+- `[`2026-24493`]` **[Increasing the Limit for Nonrecurring Adoption Expenses](https://www.indexdata.org/increasing-the-limit-for-nonrecurring-adoption-expenses/)** — `2026-12-03` | `5 Pages`
 
 ### [Institute of Museum and Library Services](https://www.indexdata.org/united-states/institute-of-museum-and-library-services/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/institute-of-museum-and-library-services/](https://www.indexdata.org/united-states/institute-of-museum-and-library-services/) | [RSS Feed](https://www.indexdata.org/united-states/institute-of-museum-and-library-services/feed/)

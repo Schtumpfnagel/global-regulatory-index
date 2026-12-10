@@ -5,15 +5,15 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,094` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,095` across `171` issuing authorities  
 **Catalog Volumes:** [Part 1](united-nations.md) | [Part 2](united-nations-part-2.md) | **[Part 3 (Current)]** | [Part 4](united-nations-part-4.md) | [Part 5](united-nations-part-5.md)  
-**Last Automated Sync:** `2026-12-10 14:07 UTC`
+**Last Automated Sync:** `2026-12-10 15:27 UTC`
 
 ---
 
 ## Issuing Authorities in United Nations (171 Authorities)
 
-- **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,027` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
+- **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,028` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 - **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`546` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
 - **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`514` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
 - **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`505` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
@@ -187,7 +187,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 7,094)
+## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 7,095)
 
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
@@ -1080,6 +1080,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-a
 ### [Security Council](https://www.indexdata.org/united-nations/security-council/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/security-council/](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
 
+- `[`UN-S-2026-347`]` **[Identical letters dated 22 April 2026 from the Permanent Representative of Kuwait to the United Nations addressed to the Secretary-General and the President of the Security Council](https://www.indexdata.org/s-2026-347-identical-letters-dated-22-april-2026-from-the-permanent-representative-of-kuwait-to-the-united-nations-addressed-to-the-secretary-general-and-the-president-of-the-security-council/)** — `2026-04-22` | `2 Pages`
 - `[`UN-S-2026-346`]` **[Letter dated 20 April 2026 from the Permanent Representative of Bahrain to the United Nations addressed to the Secretary-General](https://www.indexdata.org/s-2026-346-letter-dated-20-april-2026-from-the-permanent-representative-of-bahrain-to-the-united-nations-addressed-to-the-secretary-general/)** — `2026-04-22` | `4 Pages`
 - `[`UN-S-2026-345`]` **[Letter dated 21 April 2026 from the Secretary-General addressed to the President of the Security Council](https://www.indexdata.org/s-2026-345-letter-dated-21-april-2026-from-the-secretary-general-addressed-to-the-president-of-the-security-council/)** — `2026-04-22` | `3 Pages`
 - `[`UN-S-2026-321`]` **[Conflict-related sexual violence — report of the Secretary-General](https://www.indexdata.org/s-2026-321-conflict-related-sexual-violence-report-of-the-secretary-general/)** — `2026-04-21` | `35 Pages`
@@ -1538,7 +1539,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/economic-
 - `[`UN-E-CN.9-2026-NGO-7`]` **[Statement — submitted by Asian-Pacific Resource and Research Centre for Women](https://www.indexdata.org/e-cn-9-2026-ngo-7-statement-submitted-by-asian-pacific-resource-and-research-centre-for-women/)** — `2026-01-21` | `4 Pages`
 - `[`UN-E-CN.9-2026-NGO-6`]` **[Statement — submitted by African Cultural Promotions Inc, Association of Women Professional Financial Managers, Chibuzor Human Resource Development Organization, Civil Society Legislative Advocacy Centre, Divine Mercy Foundation for Helpless and Vulnerable Persons, Heal the Land Initiative in Nigeria, i-Smile International, Irene Menakaya School Onitsha, Law Explorer Development & Assistance Initiative, Leah Charity Foundation, Naval Officers Wives Association of Nigeria, Tabernacle Worship and Prayer Ministry Inc., and Women and Child Watch Initiatives](https://www.indexdata.org/e-cn-9-2026-ngo-6-statement-submitted-by-african-cultural-promotions-inc-association-of-women-professional-financial-managers-chibuzor-human-resource-development-organization-civil-soci/)** — `2026-01-21` | `3 Pages`
 - `[`UN-E-CN.9-2026-NGO-5`]` **[Statement — submitted by Kathak Academy](https://www.indexdata.org/e-cn-9-2026-ngo-5-statement-submitted-by-kathak-academy/)** — `2026-01-21` | `3 Pages`
-- `[`UN-E-CN.9-2026-NGO-4`]` **[Statement — submitted by Women's Health and Education Center](https://www.indexdata.org/e-cn-9-2026-ngo-4-statement-submitted-by-womens-health-and-education-center/)** — `2026-01-21` | `4 Pages`
 
 ### [Programmes and Funds](https://www.indexdata.org/united-nations/programmes-and-funds/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/programmes-and-funds/](https://www.indexdata.org/united-nations/programmes-and-funds/) | [RSS Feed](https://www.indexdata.org/united-nations/programmes-and-funds/feed/)

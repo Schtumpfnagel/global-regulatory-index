@@ -5,15 +5,15 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,094` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,095` across `171` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-nations-part-2.md) | [Part 3](united-nations-part-3.md) | [Part 4](united-nations-part-4.md) | [Part 5](united-nations-part-5.md)  
-**Last Automated Sync:** `2026-12-10 14:07 UTC`
+**Last Automated Sync:** `2026-12-10 15:27 UTC`
 
 ---
 
 ## Issuing Authorities in United Nations (171 Authorities)
 
-- **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,027` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
+- **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,028` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 - **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`546` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
 - **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`514` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
 - **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`505` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
@@ -187,11 +187,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 7,094)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 7,095)
 
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 
+- `[`UN-A-CONF.240-2026-10`]` **[Report of the Credentials Committee — 2026 United Nations Water Conference to Accelerate the Implementation of Sustainable Development Goal 6: Ensure availability and sustainable management of water and sanitation for all, Abu Dhabi, 8–10 December 2026](https://www.indexdata.org/a-conf-240-2026-10-report-of-the-credentials-committee-2026-united-nations-water-conference-to-accelerate-the-implementation-of-sustainable-development-goal-6-ensure-availability-and-sust/)** — `2026-12-09` | `3 Pages`
 - `[`UN-A-81-7-Add.16`]` **[Revised estimates resulting from resolutions and decisions adopted by the General Assembly at its 80th session — 17th report of the Advisory Committee on Administrative and Budgetary Questions on the proposed programme budget for 2027](https://www.indexdata.org/a-81-7-add-16-revised-estimates-resulting-from-resolutions-and-decisions-adopted-by-the-general-assembly-at-its-80th-session-17th-report-of-the-advisory-committee-on-administrative-and-bud/)** — `2026-11-24` | `4 Pages`
 - `[`UN-A-AC.96-SR.791`]` **[Summary record of the 791st meeting, held at the Palais des Nations, Geneva, on Thursday, 15 October 2026 — Executive Committee of the Programme of the United Nations High Commissioner for Refugees, 77th session](https://www.indexdata.org/a-ac-96-sr-791-summary-record-of-the-791st-meeting-held-at-the-palais-des-nations-geneva-on-thursday-15-october-2026-executive-committee-of-the-programme-of-the-united-nations-high-com/)** — `2026-11-20` | `25 Pages`
 - `[`UN-A-C.2-81-L.58`]` **[International financial system and development — amendment to draft resolution A/C.2/81/L.47](https://www.indexdata.org/a-c-2-81-l-58-international-financial-system-and-development-amendment-to-draft-resolution-a-c-2-81-l-47/)** — `2026-11-19` | `2 Pages`
@@ -1154,7 +1155,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-a
 - `[`UN-A-81-152`]` **[United Nations Regional Centre for Peace and Disarmament in Africa — report of the Secretary-General](https://www.indexdata.org/a-81-152-united-nations-regional-centre-for-peace-and-disarmament-in-africa-report-of-the-secretary-general/)** — `2026-07-08` | `12 Pages`
 - `[`UN-A-81-151`]` **[Disarmament and non-proliferation education — report of the Secretary-General](https://www.indexdata.org/a-81-151-disarmament-and-non-proliferation-education-report-of-the-secretary-general/)** — `2026-07-08` | `25 Pages`
 - `[`UN-A-81-139`]` **[Follow-up to the 14th United Nations Congress on Crime Prevention and Criminal Justice and preparations for the 15th United Nations Congress on Crime Prevention and Criminal Justice — report of the Secretary-General](https://www.indexdata.org/a-81-139-follow-up-to-the-14th-united-nations-congress-on-crime-prevention-and-criminal-justice-and-preparations-for-the-15th-united-nations-congress-on-crime-prevention-and-criminal-justice/)** — `2026-07-08` | `8 Pages`
-- `[`UN-A-81-138`]` **[Addressing and countering the world drug problem — report of the Secretary-General](https://www.indexdata.org/a-81-138-addressing-and-countering-the-world-drug-problem-report-of-the-secretary-general/)** — `2026-07-08` | `19 Pages`
 
 ### [Security Council](https://www.indexdata.org/united-nations/security-council/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/security-council/](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)

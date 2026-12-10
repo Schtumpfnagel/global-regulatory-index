@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `4,076` across `121` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `4,077` across `121` issuing authorities  
 **Catalog Volumes:** [Part 1](united-kingdom.md) | [Part 2](united-kingdom-part-2.md) | **[Part 3 (Current)]**  
-**Last Automated Sync:** `2026-12-10 14:07 UTC`
+**Last Automated Sync:** `2026-12-10 15:27 UTC`
 
 ---
 
@@ -92,6 +92,7 @@
 - **[Independent Chief Inspector of Borders and Immigration](https://www.indexdata.org/united-kingdom/independent-chief-inspector-of-borders-and-immigration/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/independent-chief-inspector-of-borders-and-immigration/) | [RSS Feed](https://www.indexdata.org/united-kingdom/independent-chief-inspector-of-borders-and-immigration/feed/)
 - **[Local Government Boundary Commission for England](https://www.indexdata.org/united-kingdom/local-government-boundary-commission-for-england/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/local-government-boundary-commission-for-england/) | [RSS Feed](https://www.indexdata.org/united-kingdom/local-government-boundary-commission-for-england/feed/)
 - **[OpenDataNI](https://www.indexdata.org/united-kingdom/opendatani/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/opendatani/) | [RSS Feed](https://www.indexdata.org/united-kingdom/opendatani/feed/)
+- **[Privy Council](https://www.indexdata.org/united-kingdom/privy-council/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/privy-council/) | [RSS Feed](https://www.indexdata.org/united-kingdom/privy-council/feed/)
 - **[Rail Accident Investigation Branch](https://www.indexdata.org/united-kingdom/rail-accident-investigation-branch/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/rail-accident-investigation-branch/) | [RSS Feed](https://www.indexdata.org/united-kingdom/rail-accident-investigation-branch/feed/)
 - **[UK Defence Innovation](https://www.indexdata.org/united-kingdom/uk-defence-innovation/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/uk-defence-innovation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/uk-defence-innovation/feed/)
 - **[Youth Justice Board for England and Wales](https://www.indexdata.org/united-kingdom/youth-justice-board-for-england-and-wales/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/youth-justice-board-for-england-and-wales/) | [RSS Feed](https://www.indexdata.org/united-kingdom/youth-justice-board-for-england-and-wales/feed/)
@@ -119,7 +120,6 @@
 - **[Office of the Public Guardian](https://www.indexdata.org/united-kingdom/office-of-the-public-guardian/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/office-of-the-public-guardian/) | [RSS Feed](https://www.indexdata.org/united-kingdom/office-of-the-public-guardian/feed/)
 - **[Ofqual](https://www.indexdata.org/united-kingdom/ofqual/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ofqual/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ofqual/feed/)
 - **[Prime Minister's Office, No 10](https://www.indexdata.org/united-kingdom/prime-minister-s-office-no-10/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/prime-minister-s-office-no-10/) | [RSS Feed](https://www.indexdata.org/united-kingdom/prime-minister-s-office-no-10/feed/)
-- **[Privy Council](https://www.indexdata.org/united-kingdom/privy-council/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/privy-council/) | [RSS Feed](https://www.indexdata.org/united-kingdom/privy-council/feed/)
 - **[Privy Council of the United Kingdom](https://www.indexdata.org/united-kingdom/privy-council-of-the-united-kingdom/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/privy-council-of-the-united-kingdom/) | [RSS Feed](https://www.indexdata.org/united-kingdom/privy-council-of-the-united-kingdom/feed/)
 - **[Registrar General for England and Wales](https://www.indexdata.org/united-kingdom/registrar-general-for-england-and-wales/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/registrar-general-for-england-and-wales/) | [RSS Feed](https://www.indexdata.org/united-kingdom/registrar-general-for-england-and-wales/feed/)
 - **[Reserve Forces' and Cadets' Associations](https://www.indexdata.org/united-kingdom/reserve-forces-and-cadets-associations/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/reserve-forces-and-cadets-associations/) | [RSS Feed](https://www.indexdata.org/united-kingdom/reserve-forces-and-cadets-associations/feed/)
@@ -137,11 +137,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,076 of 4,076)
+## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,077 of 4,077)
 
 ### [HM Government Legislation](https://www.indexdata.org/united-kingdom/hm-government-legislation/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-government-legislation/](https://www.indexdata.org/united-kingdom/hm-government-legislation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government-legislation/feed/)
 
+- `[`UKPGA-2025-25`]` **[Deprivation of Citizenship Orders (Effect during Appeal) Act 2025](https://www.indexdata.org/deprivation-of-citizenship-orders-effect-during-appeal-act-2025/)** — `2025-10-27` | `7 Pages`
 - `[`UKPGA-2025-24`]` **[Bus Services Act 2025](https://www.indexdata.org/bus-services-act-2025/)** — `2025-10-27` | `57 Pages`
 - `[`UKSI-2025-1124`]` **[The Byers Gill Solar (Correction) Order 2025](https://www.indexdata.org/the-byers-gill-solar-correction-order-2025/)** — `2025-10-24` | `4 Pages`
 - `[`UKSI-2025-1175`]` **[The Stonestreet Green Solar Order 2025](https://www.indexdata.org/the-stonestreet-green-solar-order-2025/)** — `2025-10-22` | `168 Pages`

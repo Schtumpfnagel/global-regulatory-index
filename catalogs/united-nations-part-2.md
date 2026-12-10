@@ -5,15 +5,15 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,094` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,095` across `171` issuing authorities  
 **Catalog Volumes:** [Part 1](united-nations.md) | **[Part 2 (Current)]** | [Part 3](united-nations-part-3.md) | [Part 4](united-nations-part-4.md) | [Part 5](united-nations-part-5.md)  
-**Last Automated Sync:** `2026-12-10 14:07 UTC`
+**Last Automated Sync:** `2026-12-10 15:27 UTC`
 
 ---
 
 ## Issuing Authorities in United Nations (171 Authorities)
 
-- **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,027` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
+- **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,028` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 - **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`546` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
 - **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`514` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
 - **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`505` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
@@ -187,11 +187,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 7,094)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 7,095)
 
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 
+- `[`UN-A-81-138`]` **[Addressing and countering the world drug problem — report of the Secretary-General](https://www.indexdata.org/a-81-138-addressing-and-countering-the-world-drug-problem-report-of-the-secretary-general/)** — `2026-07-08` | `19 Pages`
 - `[`UN-A-80-L.90`]` **[Modalities for the Intergovernmental Review of the Implementation of the Buenos Aires outcome document of the 2nd High-level UN Conference on South-South Cooperation — draft resolution](https://www.indexdata.org/a-80-l-90-modalities-for-the-intergovernmental-review-of-the-implementation-of-the-buenos-aires-outcome-document-of-the-2nd-high-level-un-conference-on-south-south-cooperation-draft-resolu/)** — `2026-07-08` | `4 Pages`
 - `[`UN-A-80-L.89`]` **[Political Declaration to Renew Commitment and Accelerate the Implementation of the New Urban Agenda — draft resolution](https://www.indexdata.org/a-80-l-89-political-declaration-to-renew-commitment-and-accelerate-the-implementation-of-the-new-urban-agenda-draft-resolution/)** — `2026-07-08` | `13 Pages`
 - `[`UN-A-80-L.88`]` **[Year of International Law, 2028 — draft resolution](https://www.indexdata.org/a-80-l-88-year-of-international-law-2028-draft-resolution/)** — `2026-07-08` | `2 Pages`
@@ -1279,7 +1280,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/security-
 - `[`UN-S-2026-348`]` **[Letter dated 22 April 2026 from the Permanent Representative of the Islamic Republic of Iran to the United Nations addressed to the Secretary-General and the President of the Security Council](https://www.indexdata.org/s-2026-348-letter-dated-22-april-2026-from-the-permanent-representative-of-the-islamic-republic-of-iran-to-the-united-nations-addressed-to-the-secretary-general-and-the-president-of-the-security-cou/)** — `2026-04-23` | `3 Pages`
 - `[`UN-S-2026-275`]` **[Identical letters dated 1 April 2026 from the Permanent Representative of Jordan to the United Nations addressed to the Secretary-General and the President of the Security Council](https://www.indexdata.org/s-2026-275-identical-letters-dated-1-april-2026-from-the-permanent-representative-of-jordan-to-the-united-nations-addressed-to-the-secretary-general-and-the-president-of-the-security-council/)** — `2026-04-23` | `3 Pages`
 - `[`UN-S-2026-353`]` **[Letter dated 22 April 2026 from the Permanent Representative of the Islamic Republic of Iran to the United Nations addressed to the Secretary-General and the President of the Security Council](https://www.indexdata.org/s-2026-353-letter-dated-22-april-2026-from-the-permanent-representative-of-the-islamic-republic-of-iran-to-the-united-nations-addressed-to-the-secretary-general-and-the-president-of-the-security-cou/)** — `2026-04-22` | `2 Pages`
-- `[`UN-S-2026-347`]` **[Identical letters dated 22 April 2026 from the Permanent Representative of Kuwait to the United Nations addressed to the Secretary-General and the President of the Security Council](https://www.indexdata.org/s-2026-347-identical-letters-dated-22-april-2026-from-the-permanent-representative-of-kuwait-to-the-united-nations-addressed-to-the-secretary-general-and-the-president-of-the-security-council/)** — `2026-04-22` | `2 Pages`
 
 ### [UN General Assembly (UNGA)](https://www.indexdata.org/united-nations/un-general-assembly-unga/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-general-assembly-unga/](https://www.indexdata.org/united-nations/un-general-assembly-unga/) | [RSS Feed](https://www.indexdata.org/united-nations/un-general-assembly-unga/feed/)
