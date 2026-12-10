@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,218` across `258` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,220` across `258` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-10 20:00 UTC`
+**Last Automated Sync:** `2026-12-10 21:00 UTC`
 
 ---
 
@@ -52,7 +52,7 @@
 - **[Commodity Futures Trading Commission](https://www.indexdata.org/united-states/commodity-futures-trading-commission/)** (`81` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/commodity-futures-trading-commission/) | [RSS Feed](https://www.indexdata.org/united-states/commodity-futures-trading-commission/feed/)
 - **[Land Management Bureau](https://www.indexdata.org/united-states/land-management-bureau/)** (`80` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/land-management-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/land-management-bureau/feed/)
 - **[State Department](https://www.indexdata.org/united-states/state-department/)** (`80` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/state-department/) | [RSS Feed](https://www.indexdata.org/united-states/state-department/feed/)
-- **[U.S. Department of Energy (DOE)](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/)** (`73` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/feed/)
+- **[U.S. Department of Energy (DOE)](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/)** (`75` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/feed/)
 - **[Federal Trade Commission](https://www.indexdata.org/united-states/federal-trade-commission/)** (`67` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-trade-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-trade-commission/feed/)
 - **[State of Hawaii — Department of Land and Natural Resources](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/)** (`67` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/) | [RSS Feed](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/feed/)
 - **[Occupational Safety and Health Administration](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/)** (`66` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/) | [RSS Feed](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/feed/)
@@ -274,7 +274,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,218)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,220)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -595,8 +595,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-
 - `[`US-BILLS-119hres1640ih`]` **[H. Res. 1640 (IH) - Expressing support for the designation of October 2026 as "National Financial Planning Month".](https://www.indexdata.org/h-res-1640-ih-expressing-support-for-the-designation-of-october-2026-as-national-financial-planning-month/)** — `2026-10-29` | `5 Pages`
 - `[`US-BILLS-119hres1623ih`]` **[H. Res. 1623 (IH) - Expressing support for the recognition of October 2026, as "National Dyslexia Awareness Month".](https://www.indexdata.org/h-res-1623-ih-expressing-support-for-the-recognition-of-october-2026-as-national-dyslexia-awareness-month/)** — `2026-10-29` | `3 Pages`
 - `[`US-BILLS-119hr10917ih`]` **[H.R. 10917 (IH) - Wildfire Emergency Act of 2026](https://www.indexdata.org/h-r-10917-ih-wildfire-emergency-act-of-2026/)** — `2026-10-29` | `43 Pages`
-- `[`US-BILLS-119hr10909ih`]` **[H.R. 10909 (IH) - Deaths in Custody Reporting Reform Act](https://www.indexdata.org/h-r-10909-ih-deaths-in-custody-reporting-reform-act/)** — `2026-10-29` | `35 Pages`
-- `[`US-BILLS-119hr10890ih`]` **[H.R. 10890 (IH) - To amend the Internal Revenue Code of 1986 to establish the motor fuel deduction.](https://www.indexdata.org/h-r-10890-ih-to-amend-the-internal-revenue-code-of-1986-to-establish-the-motor-fuel-deduction/)** — `2026-10-29` | `3 Pages`
 
 ### [United States Senate](https://www.indexdata.org/united-states/united-states-senate/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/united-states-senate/](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
@@ -721,6 +719,8 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/united-sta
 ### [U.S. Department of Energy (DOE)](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-department-of-energy-doe/](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/feed/)
 
+- `[`US-DOE-OSTI-17432042`]` **[Test-Beam Performance of the AstroPix Silicon Sensor for Imaging Calorimetry](https://www.indexdata.org/test-beam-performance-of-the-astropix-silicon-sensor-for-imaging-calorimetry/)** — `2026-12-10` | `9 Pages`
+- `[`US-DOE-OSTI-17432030`]` **[A Strength-Augmented Phase-Field Fracture Framework for Crack Nucleation Using Arbitrary Data-Driven Strength Surfaces](https://www.indexdata.org/a-strength-augmented-phase-field-fracture-framework-for-crack-nucleation-using-arbitrary-data-driven-strength-surfaces/)** — `2026-12-10` | `22 Pages`
 - `[`US-DOE-OSTI-17431968`]` **[Frequency-dependent dielectric behavior of aerosol jet-printed nanodiamond thin films](https://www.indexdata.org/frequency-dependent-dielectric-behavior-of-aerosol-jet-printed-nanodiamond-thin-films/)** — `2026-12-10` | `9 Pages`
 - `[`US-DOE-OSTI-17431952`]` **[Measurement of the muon flux at the Sanford Underground Research Facility with the LUX-ZEPLIN dark matter detector](https://www.indexdata.org/measurement-of-the-muon-flux-at-the-sanford-underground-research-facility-with-the-lux-zeplin-dark-matter-detector/)** — `2026-12-10` | `24 Pages`
 - `[`US-DOE-OSTI-17431931`]` **[Microporous N-Boc-functionalized poly(isatin fluorene) thin-film composite membranes for hydrocarbon separations](https://www.indexdata.org/microporous-n-boc-functionalized-polyisatin-fluorene-thin-film-composite-membranes-for-hydrocarbon-separations/)** — `2026-12-10` | `11 Pages`

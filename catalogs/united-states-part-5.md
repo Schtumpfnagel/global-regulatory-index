@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,218` across `258` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,220` across `258` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | **[Part 5 (Current)]** | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-10 20:00 UTC`
+**Last Automated Sync:** `2026-12-10 21:00 UTC`
 
 ---
 
@@ -52,7 +52,7 @@
 - **[Commodity Futures Trading Commission](https://www.indexdata.org/united-states/commodity-futures-trading-commission/)** (`81` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/commodity-futures-trading-commission/) | [RSS Feed](https://www.indexdata.org/united-states/commodity-futures-trading-commission/feed/)
 - **[Land Management Bureau](https://www.indexdata.org/united-states/land-management-bureau/)** (`80` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/land-management-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/land-management-bureau/feed/)
 - **[State Department](https://www.indexdata.org/united-states/state-department/)** (`80` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/state-department/) | [RSS Feed](https://www.indexdata.org/united-states/state-department/feed/)
-- **[U.S. Department of Energy (DOE)](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/)** (`73` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/feed/)
+- **[U.S. Department of Energy (DOE)](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/)** (`75` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/feed/)
 - **[Federal Trade Commission](https://www.indexdata.org/united-states/federal-trade-commission/)** (`67` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-trade-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-trade-commission/feed/)
 - **[State of Hawaii — Department of Land and Natural Resources](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/)** (`67` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/) | [RSS Feed](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/feed/)
 - **[Occupational Safety and Health Administration](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/)** (`66` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/) | [RSS Feed](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/feed/)
@@ -274,7 +274,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 6,001–7,500 of 16,218)
+## Indexed Statutory & Regulatory Dossiers (Records 6,001–7,500 of 16,220)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
@@ -573,11 +573,12 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-av
 - `[`2025-10683`]` **[Airworthiness Directives; Bombardier Inc. Airplanes](https://www.indexdata.org/airworthiness-directives-bombardier-inc-airplanes-32/)** — `2025-06-12` | `4 Pages`
 - `[`2025-10673`]` **[Amendment of Class E Airspace; Hagerstown, MD](https://www.indexdata.org/amendment-of-class-e-airspace-hagerstown-md/)** — `2025-06-12` | `3 Pages`
 - `[`2025-10529`]` **[Establishment of Class E Airspace; Zuni, NM](https://www.indexdata.org/establishment-of-class-e-airspace-zuni-nm-3/)** — `2025-06-10` | `3 Pages`
-- `[`2025-10485`]` **[Airworthiness Directives; Airbus SAS Airplanes](https://www.indexdata.org/airworthiness-directives-airbus-sas-airplanes-134/)** — `2025-06-10` | `3 Pages`
 
 ### [Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/environmental-protection-agency/](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
 
+- `[`2025-19920`]` **[Technical Amendments to the EPCRA Hazardous Chemical Inventory Reporting Requirements To Conform to the 2024 OSHA Hazard Communication Standard](https://www.indexdata.org/technical-amendments-to-the-epcra-hazardous-chemical-inventory-reporting-requirements-to-conform-to-the-2024-osha-hazard-communication-standard-2/)** — `2025-11-17` | `26 Pages`
+- `[`2025-19918`]` **[National Oil and Hazardous Substances Pollution Contingency Plan; Extension of Transition Period for New Product Schedule Listing](https://www.indexdata.org/national-oil-and-hazardous-substances-pollution-contingency-plan-extension-of-transition-period-for-new-product-schedule-listing/)** — `2025-11-17` | `7 Pages`
 - `[`2025-19917`]` **[Fluazinam; Pesticide Tolerances](https://www.indexdata.org/fluazinam-pesticide-tolerances/)** — `2025-11-17` | `4 Pages`
 - `[`2025-19916`]` **[Oxirane, Methyl-, Polymer With Oxirane, Monobutyl Ether and Oxirane, 2-Methyl, Polymer With Oxirane, Monomethyl Ether in Pesticide Formulations; Exemption From the Requirement for a Tolerance](https://www.indexdata.org/oxirane-methyl-polymer-with-oxirane-monobutyl-ether-and-oxirane-2-methyl-polymer-with-oxirane-monomethyl-ether-in-pesticide-formulations-exemption-from-the-requirement-for-a-tolerance/)** — `2025-11-17` | `5 Pages`
 - `[`2025-19915`]` **[Castor Oil, Polymer With 2-Ethylhexanol, Maleic Anhydride and Soybean Oil, Sodium Salt in Pesticide Formulations: Tolerance Exemption](https://www.indexdata.org/castor-oil-polymer-with-2-ethylhexanol-maleic-anhydride-and-soybean-oil-sodium-salt-in-pesticide-formulations-tolerance-exemption/)** — `2025-11-17` | `5 Pages`
@@ -932,7 +933,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guar
 - `[`2025-10682`]` **[Safety Zone; Southern California Annual Firework Events for the San Diego Captain of the Port Zone](https://www.indexdata.org/safety-zone-southern-california-annual-firework-events-for-the-san-diego-captain-of-the-port-zone-3/)** — `2025-06-12` | `2 Pages`
 - `[`2025-10608`]` **[Regulated Navigation Area; Cuyahoga River, Cleveland, OH](https://www.indexdata.org/regulated-navigation-area-cuyahoga-river-cleveland-oh/)** — `2025-06-11` | `4 Pages`
 - `[`2025-10584`]` **[Safety Zone; Corpus Christi Ship Channel, Port Aransas, TX](https://www.indexdata.org/safety-zone-corpus-christi-ship-channel-port-aransas-tx/)** — `2025-06-10` | `2 Pages`
-- `[`2025-10488`]` **[Special Local Regulation; 49th Annual Swim Around Key West, Key West, FL](https://www.indexdata.org/special-local-regulation-49th-annual-swim-around-key-west-key-west-fl/)** — `2025-06-10` | `2 Pages`
 
 ### [National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
