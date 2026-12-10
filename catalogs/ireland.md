@@ -5,8 +5,8 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/ireland/feed/](https://www.indexdata.org/ireland/feed/)  
 **Wikidata Sovereign Entity:** [`Q27`](https://www.wikidata.org/wiki/Q27)  
 **Governing Open-Government Framework:** *PSI License / CC BY 4.0 / Oireachtas Open Data PSI Licence (S.I. No. 279/2005, S.I. No. 525/2015 & S.I. No. 376/2021)*  
-**Total Indexed Dossiers in Ireland:** `275` across `42` issuing authorities  
-**Last Automated Sync:** `2026-12-10 16:33 UTC`
+**Total Indexed Dossiers in Ireland:** `276` across `42` issuing authorities  
+**Last Automated Sync:** `2026-12-10 17:20 UTC`
 
 ---
 
@@ -15,8 +15,8 @@
 - **[Dáil Éireann](https://www.indexdata.org/ireland/d-il-ireann/)** (`33` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/d-il-ireann/) | [RSS Feed](https://www.indexdata.org/ireland/d-il-ireann/feed/)
 - **[The Arts Council](https://www.indexdata.org/ireland/the-arts-council/)** (`22` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/the-arts-council/) | [RSS Feed](https://www.indexdata.org/ireland/the-arts-council/feed/)
 - **[Revenue Commissioners](https://www.indexdata.org/ireland/revenue-commissioners/)** (`20` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/revenue-commissioners/) | [RSS Feed](https://www.indexdata.org/ireland/revenue-commissioners/feed/)
+- **[Health Research Board (HRB)](https://www.indexdata.org/ireland/health-research-board-hrb/)** (`19` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/health-research-board-hrb/) | [RSS Feed](https://www.indexdata.org/ireland/health-research-board-hrb/feed/)
 - **[Economic and Social Research Institute (ESRI)](https://www.indexdata.org/ireland/economic-and-social-research-institute-esri/)** (`18` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/economic-and-social-research-institute-esri/) | [RSS Feed](https://www.indexdata.org/ireland/economic-and-social-research-institute-esri/feed/)
-- **[Health Research Board (HRB)](https://www.indexdata.org/ireland/health-research-board-hrb/)** (`18` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/health-research-board-hrb/) | [RSS Feed](https://www.indexdata.org/ireland/health-research-board-hrb/feed/)
 - **[Department of Housing, Local Government and Heritage](https://www.indexdata.org/ireland/department-of-housing-local-government-and-heritage/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/department-of-housing-local-government-and-heritage/) | [RSS Feed](https://www.indexdata.org/ireland/department-of-housing-local-government-and-heritage/feed/)
 - **[Irish Fiscal Advisory Council](https://www.indexdata.org/ireland/irish-fiscal-advisory-council/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/irish-fiscal-advisory-council/) | [RSS Feed](https://www.indexdata.org/ireland/irish-fiscal-advisory-council/feed/)
 - **[Marine Institute](https://www.indexdata.org/ireland/marine-institute/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/marine-institute/) | [RSS Feed](https://www.indexdata.org/ireland/marine-institute/feed/)
@@ -57,7 +57,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–275 of 275)
+## Indexed Statutory & Regulatory Dossiers (Records 1–276 of 276)
 
 ### [Dáil Éireann](https://www.indexdata.org/ireland/d-il-ireann/)
 Canonical Authority Archive: [https://www.indexdata.org/ireland/d-il-ireann/](https://www.indexdata.org/ireland/d-il-ireann/) | [RSS Feed](https://www.indexdata.org/ireland/d-il-ireann/feed/)
@@ -146,6 +146,29 @@ Canonical Authority Archive: [https://www.indexdata.org/ireland/revenue-commissi
 - `[`IE-DATAGOV-cfe11834-1898-4f`]` **[Revenue net receipts by taxhead](https://www.indexdata.org/revenue-net-receipts-by-taxhead/)** — `2004-06-01` | `3 Pages`
 - `[`IE-DATAGOV-58cf6b83-8568-4b`]` **[Excise Licences](https://www.indexdata.org/excise-licences/)** — `2004-06-01` | `6 Pages`
 
+### [Health Research Board (HRB)](https://www.indexdata.org/ireland/health-research-board-hrb/)
+Canonical Authority Archive: [https://www.indexdata.org/ireland/health-research-board-hrb/](https://www.indexdata.org/ireland/health-research-board-hrb/) | [RSS Feed](https://www.indexdata.org/ireland/health-research-board-hrb/feed/)
+
+- `[`IE-HRB-33880`]` **[HRB Policy on Gender in Research Funding V3.0 2026](https://www.indexdata.org/hrb-policy-on-gender-in-research-funding-v3-0-2026/)** — `2026-12-10` | `6 Pages`
+- `[`IE-HRB-33847`]` **[Irish probable suicide deaths 2018](https://www.indexdata.org/irish-probable-suicide-deaths-2018/)** — `2026-12-09` | `60 Pages`
+- `[`IE-HRB-33837`]` **[HRB Board Minutes May 22 2026.docx](https://www.indexdata.org/hrb-board-minutes-may-22-2026-docx/)** — `2026-12-08` | `5 Pages`
+- `[`IE-HRB-33836`]` **[HRB Board Minutes June 19 2026.docx](https://www.indexdata.org/hrb-board-minutes-june-19-2026-docx/)** — `2026-12-08` | `7 Pages`
+- `[`IE-HRB-33835`]` **[HRB Board Minutes April 17 2026.docx](https://www.indexdata.org/hrb-board-minutes-april-17-2026-docx/)** — `2026-12-08` | `6 Pages`
+- `[`IE-HRB-33741`]` **[HRB Evidence Review 10](https://www.indexdata.org/hrb-evidence-review-10-2/)** — `2026-12-02` | `162 Pages`
+- `[`IE-HRB-33736`]` **[HRB JTC2027 Budget Guidance](https://www.indexdata.org/hrb-jtc2027-budget-guidance/)** — `2026-12-02` | `7 Pages`
+- `[`IE-HRB-33735`]` **[HRB FAQs ERDERA JTC 2027](https://www.indexdata.org/hrb-faqs-erdera-jtc-2027/)** — `2026-12-02` | `5 Pages`
+- `[`IE-HRB-33651`]` **[HRB Evidence Review Perinatal Mental Health](https://www.indexdata.org/hrb-evidence-review-perinatal-mental-health/)** — `2026-11-30` | `374 Pages`
+- `[`IE-HRB-33519`]` **[HRB FAQs THCS JTC2027](https://www.indexdata.org/hrb-faqs-thcs-jtc2027/)** — `2026-11-19` | `5 Pages`
+- `[`IE-HRB-33500`]` **[HRB FAQs OHAMR JTC2027](https://www.indexdata.org/hrb-faqs-ohamr-jtc2027/)** — `2026-11-18` | `6 Pages`
+- `[`IE-HRB-33479`]` **[HRB Evidence Review 10](https://www.indexdata.org/hrb-evidence-review-10/)** — `2026-11-16` | `162 Pages`
+- `[`IE-HRB-33353`]` **[RESSA Plain Language Summary of Findings and Recommendations](https://www.indexdata.org/ressa-plain-language-summary-of-findings-and-recommendations/)** — `2026-11-06` | `6 Pages`
+- `[`IE-HRB-33311`]` **[HRB ERA4Health JTC Budget Guidance 2027](https://www.indexdata.org/hrb-era4health-jtc-budget-guidance-2027/)** — `2026-10-30` | `6 Pages`
+- `[`IE-HRB-33292`]` **[Annual Report on the Activities of Irish Psychiatric Units and Hospitals 2025](https://www.indexdata.org/annual-report-on-the-activities-of-irish-psychiatric-units-and-hospitals-2025/)** — `2026-10-29` | `37 Pages`
+- `[`IE-HRB-33287`]` **[Drugnet 96](https://www.indexdata.org/drugnet-96/)** — `2026-10-28` | `52 Pages`
+- `[`IE-HRB-33250`]` **[An-Bord-Taighde-Slainte-Tuarascail-Bhliantuil-2025](https://www.indexdata.org/an-bord-taighde-slainte-tuarascail-bhliantuil-2025/)** — `2026-10-19` | `48 Pages`
+- `[`IE-HRB-33226`]` **[HRB Public Review Form General](https://www.indexdata.org/hrb-public-review-form-general/)** — `2026-10-16` | `7 Pages`
+- `[`IE-HRB-33066`]` **[Evidence review on assitive technology](https://www.indexdata.org/evidence-review-on-assitive-technology/)** — `2026-10-05` | `249 Pages`
+
 ### [Economic and Social Research Institute (ESRI)](https://www.indexdata.org/ireland/economic-and-social-research-institute-esri/)
 Canonical Authority Archive: [https://www.indexdata.org/ireland/economic-and-social-research-institute-esri/](https://www.indexdata.org/ireland/economic-and-social-research-institute-esri/) | [RSS Feed](https://www.indexdata.org/ireland/economic-and-social-research-institute-esri/feed/)
 
@@ -167,28 +190,6 @@ Canonical Authority Archive: [https://www.indexdata.org/ireland/economic-and-soc
 - `[`IE-OA-W4389548308`]` **[Distributional impact of tax and welfare policies: Budget 2024](https://www.indexdata.org/distributional-impact-of-tax-and-welfare-policies-budget-2024/)** — `2023-12-11` | `19 Pages`
 - `[`IE-OA-W4224233040`]` **[Origin and Integration: Housing and Family among migrants in the 2016 Irish Census](https://www.indexdata.org/origin-and-integration-housing-and-family-among-migrants-in-the-2016-irish-census/)** — `2022-04-07` | `152 Pages`
 - `[`IE-OA-W4317179106`]` **[Wages and working conditions of non-Irish nationals in Ireland](https://www.indexdata.org/wages-and-working-conditions-of-non-irish-nationals-in-ireland/)** — `2022-01-19` | `141 Pages`
-
-### [Health Research Board (HRB)](https://www.indexdata.org/ireland/health-research-board-hrb/)
-Canonical Authority Archive: [https://www.indexdata.org/ireland/health-research-board-hrb/](https://www.indexdata.org/ireland/health-research-board-hrb/) | [RSS Feed](https://www.indexdata.org/ireland/health-research-board-hrb/feed/)
-
-- `[`IE-HRB-33847`]` **[Irish probable suicide deaths 2018](https://www.indexdata.org/irish-probable-suicide-deaths-2018/)** — `2026-12-09` | `60 Pages`
-- `[`IE-HRB-33837`]` **[HRB Board Minutes May 22 2026.docx](https://www.indexdata.org/hrb-board-minutes-may-22-2026-docx/)** — `2026-12-08` | `5 Pages`
-- `[`IE-HRB-33836`]` **[HRB Board Minutes June 19 2026.docx](https://www.indexdata.org/hrb-board-minutes-june-19-2026-docx/)** — `2026-12-08` | `7 Pages`
-- `[`IE-HRB-33835`]` **[HRB Board Minutes April 17 2026.docx](https://www.indexdata.org/hrb-board-minutes-april-17-2026-docx/)** — `2026-12-08` | `6 Pages`
-- `[`IE-HRB-33741`]` **[HRB Evidence Review 10](https://www.indexdata.org/hrb-evidence-review-10-2/)** — `2026-12-02` | `162 Pages`
-- `[`IE-HRB-33736`]` **[HRB JTC2027 Budget Guidance](https://www.indexdata.org/hrb-jtc2027-budget-guidance/)** — `2026-12-02` | `7 Pages`
-- `[`IE-HRB-33735`]` **[HRB FAQs ERDERA JTC 2027](https://www.indexdata.org/hrb-faqs-erdera-jtc-2027/)** — `2026-12-02` | `5 Pages`
-- `[`IE-HRB-33651`]` **[HRB Evidence Review Perinatal Mental Health](https://www.indexdata.org/hrb-evidence-review-perinatal-mental-health/)** — `2026-11-30` | `374 Pages`
-- `[`IE-HRB-33519`]` **[HRB FAQs THCS JTC2027](https://www.indexdata.org/hrb-faqs-thcs-jtc2027/)** — `2026-11-19` | `5 Pages`
-- `[`IE-HRB-33500`]` **[HRB FAQs OHAMR JTC2027](https://www.indexdata.org/hrb-faqs-ohamr-jtc2027/)** — `2026-11-18` | `6 Pages`
-- `[`IE-HRB-33479`]` **[HRB Evidence Review 10](https://www.indexdata.org/hrb-evidence-review-10/)** — `2026-11-16` | `162 Pages`
-- `[`IE-HRB-33353`]` **[RESSA Plain Language Summary of Findings and Recommendations](https://www.indexdata.org/ressa-plain-language-summary-of-findings-and-recommendations/)** — `2026-11-06` | `6 Pages`
-- `[`IE-HRB-33311`]` **[HRB ERA4Health JTC Budget Guidance 2027](https://www.indexdata.org/hrb-era4health-jtc-budget-guidance-2027/)** — `2026-10-30` | `6 Pages`
-- `[`IE-HRB-33292`]` **[Annual Report on the Activities of Irish Psychiatric Units and Hospitals 2025](https://www.indexdata.org/annual-report-on-the-activities-of-irish-psychiatric-units-and-hospitals-2025/)** — `2026-10-29` | `37 Pages`
-- `[`IE-HRB-33287`]` **[Drugnet 96](https://www.indexdata.org/drugnet-96/)** — `2026-10-28` | `52 Pages`
-- `[`IE-HRB-33250`]` **[An-Bord-Taighde-Slainte-Tuarascail-Bhliantuil-2025](https://www.indexdata.org/an-bord-taighde-slainte-tuarascail-bhliantuil-2025/)** — `2026-10-19` | `48 Pages`
-- `[`IE-HRB-33226`]` **[HRB Public Review Form General](https://www.indexdata.org/hrb-public-review-form-general/)** — `2026-10-16` | `7 Pages`
-- `[`IE-HRB-33066`]` **[Evidence review on assitive technology](https://www.indexdata.org/evidence-review-on-assitive-technology/)** — `2026-10-05` | `249 Pages`
 
 ### [Department of Housing, Local Government and Heritage](https://www.indexdata.org/ireland/department-of-housing-local-government-and-heritage/)
 Canonical Authority Archive: [https://www.indexdata.org/ireland/department-of-housing-local-government-and-heritage/](https://www.indexdata.org/ireland/department-of-housing-local-government-and-heritage/) | [RSS Feed](https://www.indexdata.org/ireland/department-of-housing-local-government-and-heritage/feed/)

@@ -5,16 +5,16 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,095` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,097` across `171` issuing authorities  
 **Catalog Volumes:** [Part 1](united-nations.md) | [Part 2](united-nations-part-2.md) | **[Part 3 (Current)]** | [Part 4](united-nations-part-4.md) | [Part 5](united-nations-part-5.md)  
-**Last Automated Sync:** `2026-12-10 16:33 UTC`
+**Last Automated Sync:** `2026-12-10 17:20 UTC`
 
 ---
 
 ## Issuing Authorities in United Nations (171 Authorities)
 
 - **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,028` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
-- **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`546` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
+- **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`548` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
 - **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`514` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
 - **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`505` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
 - **[UN General Assembly (UNGA)](https://www.indexdata.org/united-nations/un-general-assembly-unga/)** (`462` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-general-assembly-unga/) | [RSS Feed](https://www.indexdata.org/united-nations/un-general-assembly-unga/feed/)
@@ -187,7 +187,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 7,095)
+## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 7,097)
 
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
@@ -1080,6 +1080,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-a
 ### [Security Council](https://www.indexdata.org/united-nations/security-council/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/security-council/](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
 
+- `[`UN-S-2026-353`]` **[Letter dated 22 April 2026 from the Permanent Representative of the Islamic Republic of Iran to the United Nations addressed to the Secretary-General and the President of the Security Council](https://www.indexdata.org/s-2026-353-letter-dated-22-april-2026-from-the-permanent-representative-of-the-islamic-republic-of-iran-to-the-united-nations-addressed-to-the-secretary-general-and-the-president-of-the-security-cou/)** — `2026-04-22` | `2 Pages`
 - `[`UN-S-2026-347`]` **[Identical letters dated 22 April 2026 from the Permanent Representative of Kuwait to the United Nations addressed to the Secretary-General and the President of the Security Council](https://www.indexdata.org/s-2026-347-identical-letters-dated-22-april-2026-from-the-permanent-representative-of-kuwait-to-the-united-nations-addressed-to-the-secretary-general-and-the-president-of-the-security-council/)** — `2026-04-22` | `2 Pages`
 - `[`UN-S-2026-346`]` **[Letter dated 20 April 2026 from the Permanent Representative of Bahrain to the United Nations addressed to the Secretary-General](https://www.indexdata.org/s-2026-346-letter-dated-20-april-2026-from-the-permanent-representative-of-bahrain-to-the-united-nations-addressed-to-the-secretary-general/)** — `2026-04-22` | `4 Pages`
 - `[`UN-S-2026-345`]` **[Letter dated 21 April 2026 from the Secretary-General addressed to the President of the Security Council](https://www.indexdata.org/s-2026-345-letter-dated-21-april-2026-from-the-secretary-general-addressed-to-the-president-of-the-security-council/)** — `2026-04-22` | `3 Pages`
@@ -1537,8 +1538,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/economic-
 - `[`UN-E-CN.9-2026-NGO-11`]` **[Statement](https://www.indexdata.org/e-cn-9-2026-ngo-11-statement/)** — `2026-01-22` | `4 Pages`
 - `[`UN-E-CN.9-2026-NGO-10`]` **[Statement](https://www.indexdata.org/e-cn-9-2026-ngo-10-statement/)** — `2026-01-22` | `3 Pages`
 - `[`UN-E-CN.9-2026-NGO-7`]` **[Statement — submitted by Asian-Pacific Resource and Research Centre for Women](https://www.indexdata.org/e-cn-9-2026-ngo-7-statement-submitted-by-asian-pacific-resource-and-research-centre-for-women/)** — `2026-01-21` | `4 Pages`
-- `[`UN-E-CN.9-2026-NGO-6`]` **[Statement — submitted by African Cultural Promotions Inc, Association of Women Professional Financial Managers, Chibuzor Human Resource Development Organization, Civil Society Legislative Advocacy Centre, Divine Mercy Foundation for Helpless and Vulnerable Persons, Heal the Land Initiative in Nigeria, i-Smile International, Irene Menakaya School Onitsha, Law Explorer Development & Assistance Initiative, Leah Charity Foundation, Naval Officers Wives Association of Nigeria, Tabernacle Worship and Prayer Ministry Inc., and Women and Child Watch Initiatives](https://www.indexdata.org/e-cn-9-2026-ngo-6-statement-submitted-by-african-cultural-promotions-inc-association-of-women-professional-financial-managers-chibuzor-human-resource-development-organization-civil-soci/)** — `2026-01-21` | `3 Pages`
-- `[`UN-E-CN.9-2026-NGO-5`]` **[Statement — submitted by Kathak Academy](https://www.indexdata.org/e-cn-9-2026-ngo-5-statement-submitted-by-kathak-academy/)** — `2026-01-21` | `3 Pages`
 
 ### [Programmes and Funds](https://www.indexdata.org/united-nations/programmes-and-funds/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/programmes-and-funds/](https://www.indexdata.org/united-nations/programmes-and-funds/) | [RSS Feed](https://www.indexdata.org/united-nations/programmes-and-funds/feed/)
@@ -1630,6 +1629,18 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-develo
 - `[`UNDP-EB-4111847`]` **[&#91;DP/2026/15/Add.1&#93; Report of the UNDP on the recommendations of the Joint Inspection Unit in 2025](https://www.indexdata.org/dp-2026-15-add-1-report-of-the-undp-on-the-recommendations-of-the-joint-inspection-unit-in-2025-2/)** — `2026-04-08` | `18 Pages`
 - `[`UNDP-EB-4111846`]` **[&#91;DP/2026/13&#93; UNDP : annual report of the Office of Audit and Investigations on internal audit and investigation activities in 2025](https://www.indexdata.org/dp-2026-13-undp-annual-report-of-the-office-of-audit-and-investigations-on-internal-audit-and-investigation-activities-in-2025-2/)** — `2026-04-08` | `25 Pages`
 
+### [UN High Commissioner for Refugees (UNHCR)](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/)
+Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/) | [RSS Feed](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/feed/)
+
+- `[`UNHCR-NADA-1398`]` **[Afghanistan — Household Multi-Sectoral Need Assessment (MSNA) - 2025 H1](https://www.indexdata.org/afghanistan-household-multi-sectoral-need-assessment-msna-2025-h1/)** — `2026-04-22` | `74 Pages`
+- `[`UNHCR-HDX-1212`]` **[Socio-Economic Insights Survey (SEIS) - 2024](https://www.indexdata.org/socio-economic-insights-survey-seis-2024/)** — `2026-04-08` | `68 Pages`
+- `[`UNHCR-HDX-1214`]` **[Bulgaria - Socio-Economic Insights Survey (SEIS) - June/July 2024](https://www.indexdata.org/bulgaria-socio-economic-insights-survey-seis-june-july-2024/)** — `2026-04-07` | `328 Pages`
+- `[`UNHCR-NADA-1430`]` **[Poland — Socio-Economic Insights Survey (SEIS) - 2025](https://www.indexdata.org/poland-socio-economic-insights-survey-seis-2025/)** — `2026-04-01` | `323 Pages`
+- `[`UNHCR-NADA-1419`]` **[Afghanistan — Community Based Protection Monitoring - 2025 H1](https://www.indexdata.org/afghanistan-community-based-protection-monitoring-2025-h1/)** — `2026-03-23` | `121 Pages`
+- `[`UNHCR-HDX-1425`]` **[Cameroon - Socio-Economic Profiling Survey - 2024](https://www.indexdata.org/cameroon-socio-economic-profiling-survey-2024/)** — `2026-03-12` | `199 Pages`
+- `[`UNHCR-NADA-1454`]` **[Rwanda — Results Monitoring Survey, 2025](https://www.indexdata.org/rwanda-results-monitoring-survey-2025/)** — `2026-02-20` | `14 Pages`
+- `[`UNHCR-NADA-1453`]` **[Vulnerability Assessment of Syrian Refugees in Lebanon, 2025](https://www.indexdata.org/vulnerability-assessment-of-syrian-refugees-in-lebanon-2025/)** — `2026-01-30` | `87 Pages`
+
 ### [Islamic Republic of Iran](https://www.indexdata.org/united-nations/islamic-republic-of-iran/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/islamic-republic-of-iran/](https://www.indexdata.org/united-nations/islamic-republic-of-iran/) | [RSS Feed](https://www.indexdata.org/united-nations/islamic-republic-of-iran/feed/)
 
@@ -1640,17 +1651,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/islamic-r
 - `[`UN-NPT-CONF.2026-WP.18`]` **[Establishment of a Middle East zone free of nuclear weapons — report](https://www.indexdata.org/npt-conf-2026-wp-18-establishment-of-a-middle-east-zone-free-of-nuclear-weapons-report/)** — `2026-03-19` | `4 Pages`
 - `[`UN-NPT-CONF.2026-24`]` **[Implementation of article VI of the Treaty on the Non-Proliferation of Nuclear Weapons — report](https://www.indexdata.org/npt-conf-2026-24-implementation-of-article-vi-of-the-treaty-on-the-non-proliferation-of-nuclear-weapons-report/)** — `2026-03-18` | `5 Pages`
 - `[`UN-NPT-CONF.2026-23`]` **[Establishment of a Middle East zone free of nuclear weapons — report](https://www.indexdata.org/npt-conf-2026-23-establishment-of-a-middle-east-zone-free-of-nuclear-weapons-report/)** — `2026-03-18` | `5 Pages`
-
-### [UN High Commissioner for Refugees (UNHCR)](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/)
-Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/) | [RSS Feed](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/feed/)
-
-- `[`UNHCR-HDX-1212`]` **[Socio-Economic Insights Survey (SEIS) - 2024](https://www.indexdata.org/socio-economic-insights-survey-seis-2024/)** — `2026-04-08` | `68 Pages`
-- `[`UNHCR-HDX-1214`]` **[Bulgaria - Socio-Economic Insights Survey (SEIS) - June/July 2024](https://www.indexdata.org/bulgaria-socio-economic-insights-survey-seis-june-july-2024/)** — `2026-04-07` | `328 Pages`
-- `[`UNHCR-NADA-1430`]` **[Poland — Socio-Economic Insights Survey (SEIS) - 2025](https://www.indexdata.org/poland-socio-economic-insights-survey-seis-2025/)** — `2026-04-01` | `323 Pages`
-- `[`UNHCR-NADA-1419`]` **[Afghanistan — Community Based Protection Monitoring - 2025 H1](https://www.indexdata.org/afghanistan-community-based-protection-monitoring-2025-h1/)** — `2026-03-23` | `121 Pages`
-- `[`UNHCR-HDX-1425`]` **[Cameroon - Socio-Economic Profiling Survey - 2024](https://www.indexdata.org/cameroon-socio-economic-profiling-survey-2024/)** — `2026-03-12` | `199 Pages`
-- `[`UNHCR-NADA-1454`]` **[Rwanda — Results Monitoring Survey, 2025](https://www.indexdata.org/rwanda-results-monitoring-survey-2025/)** — `2026-02-20` | `14 Pages`
-- `[`UNHCR-NADA-1453`]` **[Vulnerability Assessment of Syrian Refugees in Lebanon, 2025](https://www.indexdata.org/vulnerability-assessment-of-syrian-refugees-in-lebanon-2025/)** — `2026-01-30` | `87 Pages`
 
 ### [Secretariat](https://www.indexdata.org/united-nations/secretariat/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/secretariat/](https://www.indexdata.org/united-nations/secretariat/) | [RSS Feed](https://www.indexdata.org/united-nations/secretariat/feed/)

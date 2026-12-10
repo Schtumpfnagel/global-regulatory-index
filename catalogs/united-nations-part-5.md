@@ -5,16 +5,16 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,095` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,097` across `171` issuing authorities  
 **Catalog Volumes:** [Part 1](united-nations.md) | [Part 2](united-nations-part-2.md) | [Part 3](united-nations-part-3.md) | [Part 4](united-nations-part-4.md) | **[Part 5 (Current)]**  
-**Last Automated Sync:** `2026-12-10 16:33 UTC`
+**Last Automated Sync:** `2026-12-10 17:20 UTC`
 
 ---
 
 ## Issuing Authorities in United Nations (171 Authorities)
 
 - **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,028` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
-- **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`546` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
+- **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`548` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
 - **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`514` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
 - **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`505` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
 - **[UN General Assembly (UNGA)](https://www.indexdata.org/united-nations/un-general-assembly-unga/)** (`462` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-general-assembly-unga/) | [RSS Feed](https://www.indexdata.org/united-nations/un-general-assembly-unga/feed/)
@@ -187,7 +187,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 6,001–7,095 of 7,095)
+## Indexed Statutory & Regulatory Dossiers (Records 6,001–7,097 of 7,097)
 
 ### [UN Development Programme (UNDP)](https://www.indexdata.org/united-nations/un-development-programme-undp/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-development-programme-undp/](https://www.indexdata.org/united-nations/un-development-programme-undp/) | [RSS Feed](https://www.indexdata.org/united-nations/un-development-programme-undp/feed/)
@@ -680,6 +680,8 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-high-c
 ### [UN Security Council (UNSC)](https://www.indexdata.org/united-nations/un-security-council-unsc/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-security-council-unsc/](https://www.indexdata.org/united-nations/un-security-council-unsc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-security-council-unsc/feed/)
 
+- `[`UN-S-2024-988`]` **[Letter dated 28 December 2024 from the Permanent Representative of the United Arab Emirates to the United Nations addressed to the President of the Security Council](https://www.indexdata.org/s-2024-988-letter-dated-28-december-2024-from-the-permanent-representative-of-the-united-arab-emirates-to-the-united-nations-addressed-to-the-president-of-the-security-council/)** — `2024-12-30` | `2 Pages`
+- `[`UN-S-2024-985`]` **[Letter dated 27 December 2024 from the Permanent Representative of Malta to the United Nations addressed to the President of the Security Council](https://www.indexdata.org/s-2024-985-letter-dated-27-december-2024-from-the-permanent-representative-of-malta-to-the-united-nations-addressed-to-the-president-of-the-security-council/)** — `2024-12-30` | `15 Pages`
 - `[`UN-S-2024-981`]` **[Letter dated 27 December 2024 from the Permanent Representative of Switzerland to the United Nations addressed to the President of the Security Council](https://www.indexdata.org/s-2024-981-letter-dated-27-december-2024-from-the-permanent-representative-of-switzerland-to-the-united-nations-addressed-to-the-president-of-the-security-council/)** — `2024-12-30` | `4 Pages`
 - `[`UN-S-2024-960`]` **[Credentials of the representatives, deputy representatives and alternate representatives of the members of the Security Council elected for the period 2025-2026 — Report of the Secretary-General](https://www.indexdata.org/s-2024-960-credentials-of-the-representatives-deputy-representatives-and-alternate-representatives-of-the-members-of-the-security-council-elected-for-the-period-2025-2026-report-of-the-se/)** — `2024-12-30` | `2 Pages`
 - `[`UN-S-RES-2767-2024`]` **[Resolution 2767 (2024)](https://www.indexdata.org/s-res-2767-2024-resolution-2767-2024/)** — `2024-12-27` | `13 Pages`

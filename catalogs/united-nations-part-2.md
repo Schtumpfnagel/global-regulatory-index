@@ -5,16 +5,16 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,095` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,097` across `171` issuing authorities  
 **Catalog Volumes:** [Part 1](united-nations.md) | **[Part 2 (Current)]** | [Part 3](united-nations-part-3.md) | [Part 4](united-nations-part-4.md) | [Part 5](united-nations-part-5.md)  
-**Last Automated Sync:** `2026-12-10 16:33 UTC`
+**Last Automated Sync:** `2026-12-10 17:20 UTC`
 
 ---
 
 ## Issuing Authorities in United Nations (171 Authorities)
 
 - **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,028` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
-- **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`546` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
+- **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`548` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
 - **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`514` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
 - **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`505` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
 - **[UN General Assembly (UNGA)](https://www.indexdata.org/united-nations/un-general-assembly-unga/)** (`462` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-general-assembly-unga/) | [RSS Feed](https://www.indexdata.org/united-nations/un-general-assembly-unga/feed/)
@@ -187,11 +187,13 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 7,095)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 7,097)
 
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 
+- `[`UN-A-81-151`]` **[Disarmament and non-proliferation education — report of the Secretary-General](https://www.indexdata.org/a-81-151-disarmament-and-non-proliferation-education-report-of-the-secretary-general/)** — `2026-07-08` | `25 Pages`
+- `[`UN-A-81-139`]` **[Follow-up to the 14th United Nations Congress on Crime Prevention and Criminal Justice and preparations for the 15th United Nations Congress on Crime Prevention and Criminal Justice — report of the Secretary-General](https://www.indexdata.org/a-81-139-follow-up-to-the-14th-united-nations-congress-on-crime-prevention-and-criminal-justice-and-preparations-for-the-15th-united-nations-congress-on-crime-prevention-and-criminal-justice/)** — `2026-07-08` | `8 Pages`
 - `[`UN-A-81-138`]` **[Addressing and countering the world drug problem — report of the Secretary-General](https://www.indexdata.org/a-81-138-addressing-and-countering-the-world-drug-problem-report-of-the-secretary-general/)** — `2026-07-08` | `19 Pages`
 - `[`UN-A-80-L.90`]` **[Modalities for the Intergovernmental Review of the Implementation of the Buenos Aires outcome document of the 2nd High-level UN Conference on South-South Cooperation — draft resolution](https://www.indexdata.org/a-80-l-90-modalities-for-the-intergovernmental-review-of-the-implementation-of-the-buenos-aires-outcome-document-of-the-2nd-high-level-un-conference-on-south-south-cooperation-draft-resolu/)** — `2026-07-08` | `4 Pages`
 - `[`UN-A-80-L.89`]` **[Political Declaration to Renew Commitment and Accelerate the Implementation of the New Urban Agenda — draft resolution](https://www.indexdata.org/a-80-l-89-political-declaration-to-renew-commitment-and-accelerate-the-implementation-of-the-new-urban-agenda-draft-resolution/)** — `2026-07-08` | `13 Pages`
@@ -1279,7 +1281,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/security-
 - `[`UN-S-2026-350`]` **[Letter dated 22 April 2026 from the Permanent Representative of the Islamic Republic of Iran to the United Nations addressed to the Secretary-General and the President of the Security Council](https://www.indexdata.org/s-2026-350-letter-dated-22-april-2026-from-the-permanent-representative-of-the-islamic-republic-of-iran-to-the-united-nations-addressed-to-the-secretary-general-and-the-president-of-the-security-cou/)** — `2026-04-23` | `3 Pages`
 - `[`UN-S-2026-348`]` **[Letter dated 22 April 2026 from the Permanent Representative of the Islamic Republic of Iran to the United Nations addressed to the Secretary-General and the President of the Security Council](https://www.indexdata.org/s-2026-348-letter-dated-22-april-2026-from-the-permanent-representative-of-the-islamic-republic-of-iran-to-the-united-nations-addressed-to-the-secretary-general-and-the-president-of-the-security-cou/)** — `2026-04-23` | `3 Pages`
 - `[`UN-S-2026-275`]` **[Identical letters dated 1 April 2026 from the Permanent Representative of Jordan to the United Nations addressed to the Secretary-General and the President of the Security Council](https://www.indexdata.org/s-2026-275-identical-letters-dated-1-april-2026-from-the-permanent-representative-of-jordan-to-the-united-nations-addressed-to-the-secretary-general-and-the-president-of-the-security-council/)** — `2026-04-23` | `3 Pages`
-- `[`UN-S-2026-353`]` **[Letter dated 22 April 2026 from the Permanent Representative of the Islamic Republic of Iran to the United Nations addressed to the Secretary-General and the President of the Security Council](https://www.indexdata.org/s-2026-353-letter-dated-22-april-2026-from-the-permanent-representative-of-the-islamic-republic-of-iran-to-the-united-nations-addressed-to-the-secretary-general-and-the-president-of-the-security-cou/)** — `2026-04-22` | `2 Pages`
 
 ### [UN General Assembly (UNGA)](https://www.indexdata.org/united-nations/un-general-assembly-unga/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-general-assembly-unga/](https://www.indexdata.org/united-nations/un-general-assembly-unga/) | [RSS Feed](https://www.indexdata.org/united-nations/un-general-assembly-unga/feed/)
@@ -1684,7 +1685,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-high-c
 - `[`UNHCR-NADA-1465`]` **[Afghanistan — Household Multi-Sectoral Need Assessment - 2025 H2](https://www.indexdata.org/afghanistan-household-multi-sectoral-need-assessment-2025-h2/)** — `2026-05-19` | `14 Pages`
 - `[`UNHCR-HDX-1464`]` **[Afghanistan - Community Based Protection Monitoring - 2025 H2](https://www.indexdata.org/afghanistan-community-based-protection-monitoring-2025-h2/)** — `2026-05-18` | `88 Pages`
 - `[`UNHCR-NADA-1455`]` **[Sudan — Multi Sectoral Needs Assessment - 2025](https://www.indexdata.org/sudan-multi-sectoral-needs-assessment-2025/)** — `2026-05-06` | `31 Pages`
-- `[`UNHCR-NADA-1398`]` **[Afghanistan — Household Multi-Sectoral Need Assessment (MSNA) - 2025 H1](https://www.indexdata.org/afghanistan-household-multi-sectoral-need-assessment-msna-2025-h1/)** — `2026-04-22` | `74 Pages`
 
 ### [United Nations Office for Disarmament Affairs](https://www.indexdata.org/united-nations/united-nations-office-for-disarmament-affairs/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/united-nations-office-for-disarmament-affairs/](https://www.indexdata.org/united-nations/united-nations-office-for-disarmament-affairs/) | [RSS Feed](https://www.indexdata.org/united-nations/united-nations-office-for-disarmament-affairs/feed/)

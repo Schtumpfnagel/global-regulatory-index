@@ -5,16 +5,16 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,095` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,097` across `171` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-nations-part-2.md) | [Part 3](united-nations-part-3.md) | [Part 4](united-nations-part-4.md) | [Part 5](united-nations-part-5.md)  
-**Last Automated Sync:** `2026-12-10 16:33 UTC`
+**Last Automated Sync:** `2026-12-10 17:20 UTC`
 
 ---
 
 ## Issuing Authorities in United Nations (171 Authorities)
 
 - **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,028` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
-- **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`546` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
+- **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`548` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
 - **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`514` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
 - **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`505` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
 - **[UN General Assembly (UNGA)](https://www.indexdata.org/united-nations/un-general-assembly-unga/)** (`462` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-general-assembly-unga/) | [RSS Feed](https://www.indexdata.org/united-nations/un-general-assembly-unga/feed/)
@@ -187,7 +187,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 7,095)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 7,097)
 
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
@@ -1153,8 +1153,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-a
 - `[`UN-A-81-154`]` **[Mongolia's international security and nuclear-weapon-free status — report of the Secretary-General](https://www.indexdata.org/a-81-154-mongolias-international-security-and-nuclear-weapon-free-status-report-of-the-secretary-general/)** — `2026-07-08` | `11 Pages`
 - `[`UN-A-81-153`]` **[United Nations Regional Centre for Peace and Disarmament in Asia and the Pacific — report of the Secretary-General](https://www.indexdata.org/a-81-153-united-nations-regional-centre-for-peace-and-disarmament-in-asia-and-the-pacific-report-of-the-secretary-general/)** — `2026-07-08` | `11 Pages`
 - `[`UN-A-81-152`]` **[United Nations Regional Centre for Peace and Disarmament in Africa — report of the Secretary-General](https://www.indexdata.org/a-81-152-united-nations-regional-centre-for-peace-and-disarmament-in-africa-report-of-the-secretary-general/)** — `2026-07-08` | `12 Pages`
-- `[`UN-A-81-151`]` **[Disarmament and non-proliferation education — report of the Secretary-General](https://www.indexdata.org/a-81-151-disarmament-and-non-proliferation-education-report-of-the-secretary-general/)** — `2026-07-08` | `25 Pages`
-- `[`UN-A-81-139`]` **[Follow-up to the 14th United Nations Congress on Crime Prevention and Criminal Justice and preparations for the 15th United Nations Congress on Crime Prevention and Criminal Justice — report of the Secretary-General](https://www.indexdata.org/a-81-139-follow-up-to-the-14th-united-nations-congress-on-crime-prevention-and-criminal-justice-and-preparations-for-the-15th-united-nations-congress-on-crime-prevention-and-criminal-justice/)** — `2026-07-08` | `8 Pages`
 
 ### [Security Council](https://www.indexdata.org/united-nations/security-council/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/security-council/](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
@@ -1460,6 +1458,8 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/human-rig
 ### [Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/economic-and-social-council/](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
 
+- `[`UN-E-C.12-ZMB-Q-2`]` **[List of issues in relation to the 2nd periodic report of Zambia — Committee on Economic, Social and Cultural Rights](https://www.indexdata.org/e-c-12-zmb-q-2-list-of-issues-in-relation-to-the-2nd-periodic-report-of-zambia-committee-on-economic-social-and-cultural-rights/)** — `2026-12-09` | `10 Pages`
+- `[`UN-E-C.12-AUT-CO-5`]` **[Concluding observations on the 5th periodic report of Austria — Committee on Economic, Social and Cultural Rights](https://www.indexdata.org/e-c-12-aut-co-5-concluding-observations-on-the-5th-periodic-report-of-austria-committee-on-economic-social-and-cultural-rights/)** — `2026-12-08` | `14 Pages`
 - `[`UN-E-CN.6-2027-NGO-99`]` **[Statement](https://www.indexdata.org/e-cn-6-2027-ngo-99-statement/)** — `2026-11-28` | `3 Pages`
 - `[`UN-E-CN.6-2027-NGO-98`]` **[Statement](https://www.indexdata.org/e-cn-6-2027-ngo-98-statement/)** — `2026-11-28` | `3 Pages`
 - `[`UN-E-CN.6-2027-NGO-91`]` **[Statement](https://www.indexdata.org/e-cn-6-2027-ngo-91-statement/)** — `2026-11-28` | `4 Pages`

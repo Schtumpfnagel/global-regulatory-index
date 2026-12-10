@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/canada/feed/](https://www.indexdata.org/canada/feed/)  
 **Wikidata Sovereign Entity:** [`Q16`](https://www.wikidata.org/wiki/Q16)  
 **Governing Open-Government Framework:** *Reproduction of Federal Law Order (SI/97-5)*  
-**Total Indexed Dossiers in Canada:** `5,417` across `35` issuing authorities  
+**Total Indexed Dossiers in Canada:** `5,418` across `35` issuing authorities  
 **Catalog Volumes:** [Part 1](canada.md) | **[Part 2 (Current)]** | [Part 3](canada-part-3.md) | [Part 4](canada-part-4.md)  
-**Last Automated Sync:** `2026-12-10 16:33 UTC`
+**Last Automated Sync:** `2026-12-10 17:20 UTC`
 
 ---
 
@@ -32,7 +32,7 @@
 - **[Government of Yukon](https://www.indexdata.org/canada/government-of-yukon/)** (`30` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-yukon/) | [RSS Feed](https://www.indexdata.org/canada/government-of-yukon/feed/)
 - **[International Development Research Centre](https://www.indexdata.org/canada/international-development-research-centre/)** (`28` dossiers) — [Authority Archive](https://www.indexdata.org/canada/international-development-research-centre/) | [RSS Feed](https://www.indexdata.org/canada/international-development-research-centre/feed/)
 - **[Department of National Defence](https://www.indexdata.org/canada/department-of-national-defence/)** (`17` dossiers) — [Authority Archive](https://www.indexdata.org/canada/department-of-national-defence/) | [RSS Feed](https://www.indexdata.org/canada/department-of-national-defence/feed/)
-- **[Government of Northwest Territories](https://www.indexdata.org/canada/government-of-northwest-territories/)** (`11` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-northwest-territories/) | [RSS Feed](https://www.indexdata.org/canada/government-of-northwest-territories/feed/)
+- **[Government of Northwest Territories](https://www.indexdata.org/canada/government-of-northwest-territories/)** (`12` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-northwest-territories/) | [RSS Feed](https://www.indexdata.org/canada/government-of-northwest-territories/feed/)
 - **[Governor in Council](https://www.indexdata.org/canada/governor-in-council/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/canada/governor-in-council/) | [RSS Feed](https://www.indexdata.org/canada/governor-in-council/feed/)
 - **[Telefilm Canada](https://www.indexdata.org/canada/telefilm-canada/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/canada/telefilm-canada/) | [RSS Feed](https://www.indexdata.org/canada/telefilm-canada/feed/)
 - **[Government of Alberta](https://www.indexdata.org/canada/government-of-alberta/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-alberta/) | [RSS Feed](https://www.indexdata.org/canada/government-of-alberta/feed/)
@@ -51,11 +51,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 5,417)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 5,418)
 
 ### [Department of Justice Canada](https://www.indexdata.org/canada/department-of-justice-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-justice-canada/](https://www.indexdata.org/canada/department-of-justice-canada/) | [RSS Feed](https://www.indexdata.org/canada/department-of-justice-canada/feed/)
 
+- `[`SOR-78-767`]` **[Fishing and Recreational Harbours Regulations](https://www.indexdata.org/fishing-and-recreational-harbours-regulations/)** — `2026-09-30` | `79 Pages`
 - `[`SOR-78-748`]` **[I.C.S.P.R.C.P. Status Order](https://www.indexdata.org/i-c-s-p-r-c-p-status-order/)** — `2026-09-30` | `5 Pages`
 - `[`SOR-78-609`]` **[White Pea Bean Stabilization 1977 Regulations](https://www.indexdata.org/white-pea-bean-stabilization-1977-regulations/)** — `2026-09-30` | `3 Pages`
 - `[`SOR-78-587`]` **[Federal-Provincial Fiscal Arrangements and Established Programs Financing Regulations, 1977](https://www.indexdata.org/federal-provincial-fiscal-arrangements-and-established-programs-financing-regulations-1977/)** — `2026-09-30` | `3 Pages`
@@ -1038,7 +1039,6 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-jus
 - `[`SOR-2002-215`]` **[Canadian Payments Association Election of Directors Regulations](https://www.indexdata.org/canadian-payments-association-election-of-directors-regulations-2/)** — `2026-09-30` | `3 Pages`
 - `[`SOR-2002-195`]` **[Regulations Clarifying the Application of Provisions of the Convention on the Privileges and Immunities of the United Nations](https://www.indexdata.org/regulations-clarifying-the-application-of-provisions-of-the-convention-on-the-privileges-and-immunities-of-the-united-nations/)** — `2026-09-30` | `6 Pages`
 - `[`SOR-2002-180`]` **[CATSA Aerodrome Designation Regulations](https://www.indexdata.org/catsa-aerodrome-designation-regulations/)** — `2026-09-30` | `8 Pages`
-- `[`SOR-2002-172`]` **[Vessels Registry Fees Tariff](https://www.indexdata.org/vessels-registry-fees-tariff/)** — `2026-09-30` | `3 Pages`
 
 ### [Transport Canada](https://www.indexdata.org/canada/transport-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/transport-canada/](https://www.indexdata.org/canada/transport-canada/) | [RSS Feed](https://www.indexdata.org/canada/transport-canada/feed/)
