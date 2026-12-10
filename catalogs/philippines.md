@@ -5,20 +5,20 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/philippines/feed/](https://www.indexdata.org/philippines/feed/)  
 **Wikidata Sovereign Entity:** [`Q928`](https://www.wikidata.org/wiki/Q928)  
 **Governing Open-Government Framework:** *R.A. 8293 § 176.1 & Open Data Philippines Policy*  
-**Total Indexed Dossiers in Philippines:** `782` across `13` issuing authorities  
-**Last Automated Sync:** `2026-12-10 02:57 UTC`
+**Total Indexed Dossiers in Philippines:** `787` across `13` issuing authorities  
+**Last Automated Sync:** `2026-12-10 04:00 UTC`
 
 ---
 
 ## Issuing Authorities in Philippines (13 Authorities)
 
-- **[Department of Agriculture](https://www.indexdata.org/philippines/department-of-agriculture/)** (`296` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/department-of-agriculture/) | [RSS Feed](https://www.indexdata.org/philippines/department-of-agriculture/feed/)
+- **[Department of Agriculture](https://www.indexdata.org/philippines/department-of-agriculture/)** (`298` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/department-of-agriculture/) | [RSS Feed](https://www.indexdata.org/philippines/department-of-agriculture/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/philippines/food-and-drug-administration/)** (`121` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/philippines/food-and-drug-administration/feed/)
 - **[National Privacy Commission](https://www.indexdata.org/philippines/national-privacy-commission/)** (`86` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/national-privacy-commission/) | [RSS Feed](https://www.indexdata.org/philippines/national-privacy-commission/feed/)
 - **[Maritime Industry Authority](https://www.indexdata.org/philippines/maritime-industry-authority/)** (`81` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/maritime-industry-authority/) | [RSS Feed](https://www.indexdata.org/philippines/maritime-industry-authority/feed/)
+- **[Commission on Human Rights](https://www.indexdata.org/philippines/commission-on-human-rights/)** (`54` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/commission-on-human-rights/) | [RSS Feed](https://www.indexdata.org/philippines/commission-on-human-rights/feed/)
 - **[Board of Investments](https://www.indexdata.org/philippines/board-of-investments/)** (`53` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/board-of-investments/) | [RSS Feed](https://www.indexdata.org/philippines/board-of-investments/feed/)
-- **[Commission on Human Rights](https://www.indexdata.org/philippines/commission-on-human-rights/)** (`52` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/commission-on-human-rights/) | [RSS Feed](https://www.indexdata.org/philippines/commission-on-human-rights/feed/)
-- **[Cooperative Development Authority](https://www.indexdata.org/philippines/cooperative-development-authority/)** (`45` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/cooperative-development-authority/) | [RSS Feed](https://www.indexdata.org/philippines/cooperative-development-authority/feed/)
+- **[Cooperative Development Authority](https://www.indexdata.org/philippines/cooperative-development-authority/)** (`46` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/cooperative-development-authority/) | [RSS Feed](https://www.indexdata.org/philippines/cooperative-development-authority/feed/)
 - **[Government Procurement Policy Board](https://www.indexdata.org/philippines/government-procurement-policy-board/)** (`40` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/government-procurement-policy-board/) | [RSS Feed](https://www.indexdata.org/philippines/government-procurement-policy-board/feed/)
 - **[Philippine Carabao Center](https://www.indexdata.org/philippines/philippine-carabao-center/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/philippine-carabao-center/) | [RSS Feed](https://www.indexdata.org/philippines/philippine-carabao-center/feed/)
 - **[Food and Nutrition Research Institute](https://www.indexdata.org/philippines/food-and-nutrition-research-institute/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/food-and-nutrition-research-institute/) | [RSS Feed](https://www.indexdata.org/philippines/food-and-nutrition-research-institute/feed/)
@@ -28,11 +28,13 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–782 of 782)
+## Indexed Statutory & Regulatory Dossiers (Records 1–787 of 787)
 
 ### [Department of Agriculture](https://www.indexdata.org/philippines/department-of-agriculture/)
 Canonical Authority Archive: [https://www.indexdata.org/philippines/department-of-agriculture/](https://www.indexdata.org/philippines/department-of-agriculture/) | [RSS Feed](https://www.indexdata.org/philippines/department-of-agriculture/feed/)
 
+- `[`PH-DA-114985`]` **[dc64 s2026](https://www.indexdata.org/dc64-s2026/)** — `2026-12-10` | `2 Pages`
+- `[`PH-DA-114984`]` **[dc63 s2026](https://www.indexdata.org/dc63-s2026/)** — `2026-12-10` | `2 Pages`
 - `[`PH-DA-114969`]` **[Clippings for December 10, 2026](https://www.indexdata.org/clippings-for-december-10-2026/)** — `2026-12-10` | `18 Pages`
 - `[`PH-DA-114967`]` **[so1682 s2026](https://www.indexdata.org/so1682-s2026/)** — `2026-12-10` | `2 Pages`
 - `[`PH-DA-114966`]` **[so1681 s2026](https://www.indexdata.org/so1681-s2026/)** — `2026-12-10` | `2 Pages`
@@ -630,6 +632,64 @@ Canonical Authority Archive: [https://www.indexdata.org/philippines/maritime-ind
 - `[`PH-MARINA-25921`]` **[PHILGEPS POSTING OFFSITE BACK-UP](https://www.indexdata.org/philgeps-posting-offsite-back-up-2/)** — `2026-10-09` | `3 Pages`
 - `[`PH-MARINA-25919`]` **[BIDDING DOCUMENTS OFFSITE BACK-UP FOR POSTING](https://www.indexdata.org/bidding-documents-offsite-back-up-for-posting/)** — `2026-10-09` | `95 Pages`
 
+### [Commission on Human Rights](https://www.indexdata.org/philippines/commission-on-human-rights/)
+Canonical Authority Archive: [https://www.indexdata.org/philippines/commission-on-human-rights/](https://www.indexdata.org/philippines/commission-on-human-rights/) | [RSS Feed](https://www.indexdata.org/philippines/commission-on-human-rights/feed/)
+
+- `[`PH-CHR-88296`]` **[Beyond the Veils of Resilience Voices of Filipino-Muslim Women](https://www.indexdata.org/beyond-the-veils-of-resilience-voices-of-filipino-muslim-women/)** — `2026-12-10` | `74 Pages`
+- `[`PH-CHR-88286`]` **[RFQ 2026-10-144 Supply and Delivery of gender mainstreaming guidebook HRPCO-CGEWHR](https://www.indexdata.org/rfq-2026-10-144-supply-and-delivery-of-gender-mainstreaming-guidebook-hrpco-cgewhr/)** — `2026-12-10` | `7 Pages`
+- `[`PH-CHR-88259`]` **[2026-164 Bid Docs. CCTV](https://www.indexdata.org/2026-164-bid-docs-cctv/)** — `2026-11-27` | `96 Pages`
+- `[`PH-CHR-88253`]` **[EPA-2027-009 – Security – bid docs.](https://www.indexdata.org/epa-2027-009-security-bid-docs/)** — `2026-11-27` | `98 Pages`
+- `[`PH-CHR-88250`]` **[EPA-2027-007- Janitorial – bid docs.](https://www.indexdata.org/epa-2027-007-janitorial-bid-docs/)** — `2026-11-27` | `100 Pages`
+- `[`PH-CHR-88235`]` **[Bid Docs – Webmail Hosting](https://www.indexdata.org/bid-docs-webmail-hosting/)** — `2026-11-26` | `88 Pages`
+- `[`PH-CHR-88224`]` **[Indicative APP FY 2027 – RO 5 v2](https://www.indexdata.org/indicative-app-fy-2027-ro-5-v2/)** — `2026-11-23` | `2 Pages`
+- `[`PH-CHR-88215`]` **[3rd Qtr -CHR-FARS AS oF THE QUARTER ENDING SEPTEMBER 30, 2026](https://www.indexdata.org/3rd-qtr-chr-fars-as-of-the-quarter-ending-september-30-2026/)** — `2026-11-23` | `18 Pages`
+- `[`PH-CHR-88207`]` **[2026-155 Bid Docs. HCI – 11-16-2026](https://www.indexdata.org/2026-155-bid-docs-hci-11-16-2026/)** — `2026-11-17` | `95 Pages`
+- `[`PH-CHR-88204`]` **[RFQ 2026-11-160 – Supply and Delivery of Three (3) Digital Cameras for Forensic Investigative Missions](https://www.indexdata.org/rfq-2026-11-160-supply-and-delivery-of-three-3-digital-cameras-for-forensic-investigative-missions/)** — `2026-11-17` | `8 Pages`
+- `[`PH-CHR-88201`]` **[RFQ 2026-11-159 – Supply and Delivery of Conference and Livestreaming Camera](https://www.indexdata.org/rfq-2026-11-159-supply-and-delivery-of-conference-and-livestreaming-camera/)** — `2026-11-17` | `8 Pages`
+- `[`PH-CHR-88198`]` **[2026-157 – Bid Docs. Facial Recognition – 11-16-2026](https://www.indexdata.org/2026-157-bid-docs-facial-recognition-11-16-2026-2/)** — `2026-11-17` | `94 Pages`
+- `[`PH-CHR-88196`]` **[2026-157 Bid Docs. Facial Recognition – 11-16-2026](https://www.indexdata.org/2026-157-bid-docs-facial-recognition-11-16-2026/)** — `2026-11-16` | `94 Pages`
+- `[`PH-CHR-88194`]` **[Bid Docs – Facial Recognition (Re bidding)](https://www.indexdata.org/bid-docs-facial-recognition-re-bidding/)** — `2026-11-16` | `94 Pages`
+- `[`PH-CHR-88188`]` **[RFQ 2026-11-154 – Desk Calendar](https://www.indexdata.org/rfq-2026-11-154-desk-calendar/)** — `2026-11-16` | `6 Pages`
+- `[`PH-CHR-88161`]` **[2026-10-144 – RFQ Supply and Delivery of gender mainstreaming guidebook HRPCO-CGEWHR](https://www.indexdata.org/2026-10-144-rfq-supply-and-delivery-of-gender-mainstreaming-guidebook-hrpco-cgewhr/)** — `2026-11-03` | `7 Pages`
+- `[`PH-CHR-88112`]` **[Media Statement No. 71-2026 SEANF Disqualifies MNHRC From Continued Membership in SEANF](https://www.indexdata.org/media-statement-no-71-2026-seanf-disqualifies-mnhrc-from-continued-membership-in-seanf/)** — `2026-10-21` | `2 Pages`
+- `[`PH-CHR-88109`]` **[Updated Checklist of Eligibility Requirements for CHROMES](https://www.indexdata.org/updated-checklist-of-eligibility-requirements-for-chromes/)** — `2026-10-21` | `2 Pages`
+- `[`PH-CHR-88103`]` **[CHROMES – RFEI](https://www.indexdata.org/chromes-rfei/)** — `2026-10-21` | `29 Pages`
+- `[`PH-CHR-88099`]` **[DTMS – RFEI](https://www.indexdata.org/dtms-rfei/)** — `2026-10-21` | `30 Pages`
+- `[`PH-CHR-88072`]` **[Bid Docs – Facial Recognition and Biometric with API](https://www.indexdata.org/bid-docs-facial-recognition-and-biometric-with-api/)** — `2026-10-12` | `105 Pages`
+- `[`PH-CHR-88069`]` **[Bid Docs – Microsoft Office LTSC](https://www.indexdata.org/bid-docs-microsoft-office-ltsc/)** — `2026-10-12` | `85 Pages`
+- `[`PH-CHR-88054`]` **[CS Form No. 9 Revised 2025 – Request for Publication of Vacant Positions as of 10-12-2026 Central Office (Final)](https://www.indexdata.org/cs-form-no-9-revised-2025-request-for-publication-of-vacant-positions-as-of-10-12-2026-central-office-final/)** — `2026-10-12` | `2 Pages`
+- `[`PH-CHR-88031`]` **[RFQ 2026-10-132 Supply and Delivery of Wellness Gift Set](https://www.indexdata.org/rfq-2026-10-132-supply-and-delivery-of-wellness-gift-set/)** — `2026-10-08` | `13 Pages`
+- `[`PH-CHR-88017`]` **[APPROVED FAR AS OF JUNE 30 2026](https://www.indexdata.org/approved-far-as-of-june-30-2026/)** — `2026-10-08` | `17 Pages`
+- `[`PH-CHR-88016`]` **[APPROVED BAR-1 AS OF JUNE 30 2026](https://www.indexdata.org/approved-bar-1-as-of-june-30-2026/)** — `2026-10-08` | `8 Pages`
+- `[`PH-CHR-88003`]` **[POSITION PAPER ON THE UNNUMBERED SUBSTITUTE BILL TO “THE ARTIFICIAL INTELLIGENCE DEVELOPMENT AND REGULATION BILL”](https://www.indexdata.org/position-paper-on-the-unnumbered-substitute-bill-to-the-artificial-intelligence-development-and-regulation-bill/)** — `2026-10-07` | `10 Pages`
+- `[`PH-CHR-87988`]` **[APP-CSE 2027 – RO 5](https://www.indexdata.org/app-cse-2027-ro-5/)** — `2026-10-06` | `9 Pages`
+- `[`PH-CHR-87974`]` **[CHR (VI) No.POL2026-014](https://www.indexdata.org/chr-vi-no-pol2026-014/)** — `2026-10-02` | `30 Pages`
+- `[`PH-CHR-87971`]` **[RFQ 2026-10-126 – Supply and Delivery of IEC Materials (book)](https://www.indexdata.org/rfq-2026-10-126-supply-and-delivery-of-iec-materials-book/)** — `2026-10-02` | `5 Pages`
+- `[`PH-CHR-87968`]` **[RFQ 2026-10-123 – Supply and Delivery of Traditional Media Placement](https://www.indexdata.org/rfq-2026-10-123-supply-and-delivery-of-traditional-media-placement/)** — `2026-10-02` | `6 Pages`
+- `[`PH-CHR-87965`]` **[RFQ 2026-10-120 – Supply and Delivery of Various Inks (HP)](https://www.indexdata.org/rfq-2026-10-120-supply-and-delivery-of-various-inks-hp/)** — `2026-10-02` | `5 Pages`
+- `[`PH-CHR-87929`]` **[Indicative APP FY 2027 – RO 10 1](https://www.indexdata.org/indicative-app-fy-2027-ro-10-1/)** — `2026-09-30` | `3 Pages`
+- `[`PH-CHR-87924`]` **[APP-CSE 2027 – RO 12](https://www.indexdata.org/app-cse-2027-ro-12/)** — `2026-09-30` | `9 Pages`
+- `[`PH-CHR-87912`]` **[CHR (VI) No.POL2026-012](https://www.indexdata.org/chr-vi-no-pol2026-012/)** — `2026-09-30` | `43 Pages`
+- `[`PH-CHR-87910`]` **[Indicative APP FY 2027 – RO NCR 1](https://www.indexdata.org/indicative-app-fy-2027-ro-ncr-1/)** — `2026-09-30` | `2 Pages`
+- `[`PH-CHR-87905`]` **[Indicative APP FY 2027 – RO 12(1)](https://www.indexdata.org/indicative-app-fy-2027-ro-121/)** — `2026-09-30` | `3 Pages`
+- `[`PH-CHR-87898`]` **[Human Rights Advisory on the Strengthening of the Implementation](https://www.indexdata.org/human-rights-advisory-on-the-strengthening-of-the-implementation/)** — `2026-09-29` | `9 Pages`
+- `[`PH-CHR-87876`]` **[Indicative APP FY 2027 – RO NCR](https://www.indexdata.org/indicative-app-fy-2027-ro-ncr/)** — `2026-09-29` | `2 Pages`
+- `[`PH-CHR-87868`]` **[Indicative APP FY 2027 – RO 7](https://www.indexdata.org/indicative-app-fy-2027-ro-7/)** — `2026-09-29` | `3 Pages`
+- `[`PH-CHR-87865`]` **[Indicative APP FY 2027 – RO 6](https://www.indexdata.org/indicative-app-fy-2027-ro-6/)** — `2026-09-29` | `2 Pages`
+- `[`PH-CHR-87857`]` **[Indicative APP FY 2027 – RO NIR](https://www.indexdata.org/indicative-app-fy-2027-ro-nir/)** — `2026-09-29` | `2 Pages`
+- `[`PH-CHR-87849`]` **[Indicative APP FY 2027 – RO 11](https://www.indexdata.org/indicative-app-fy-2027-ro-11/)** — `2026-09-29` | `2 Pages`
+- `[`PH-CHR-87845`]` **[Indicative APP FY 2027 – RO 8](https://www.indexdata.org/indicative-app-fy-2027-ro-8/)** — `2026-09-29` | `5 Pages`
+- `[`PH-CHR-87838`]` **[Indicative APP FY 2027 – RO 4A](https://www.indexdata.org/indicative-app-fy-2027-ro-4a/)** — `2026-09-29` | `2 Pages`
+- `[`PH-CHR-87834`]` **[Indicative APP FY 2027 – RO 3](https://www.indexdata.org/indicative-app-fy-2027-ro-3/)** — `2026-09-29` | `4 Pages`
+- `[`PH-CHR-87831`]` **[Indicative APP FY 2027 – RO 1](https://www.indexdata.org/indicative-app-fy-2027-ro-1/)** — `2026-09-29` | `2 Pages`
+- `[`PH-CHR-87826`]` **[Media Statement SEANF No 62 2026 SEANF Commences Formal Review Of](https://www.indexdata.org/media-statement-seanf-no-62-2026-seanf-commences-formal-review-of/)** — `2026-09-28` | `2 Pages`
+- `[`PH-CHR-87819`]` **[Indicative APP FY 2027 – RO 5](https://www.indexdata.org/indicative-app-fy-2027-ro-5/)** — `2026-09-25` | `2 Pages`
+- `[`PH-CHR-87817`]` **[RFQ 2026-09-111 Supply, Delivery, and Installation of Gym Equipment mtga](https://www.indexdata.org/rfq-2026-09-111-supply-delivery-and-installation-of-gym-equipment-mtga/)** — `2026-09-25` | `5 Pages`
+- `[`PH-CHR-87813`]` **[RFQ 2026-09-114 Preventive for Auxiliary Systems with TOR](https://www.indexdata.org/rfq-2026-09-114-preventive-for-auxiliary-systems-with-tor/)** — `2026-09-25` | `16 Pages`
+- `[`PH-CHR-87806`]` **[Indicative APP FY 2027 – RO 12](https://www.indexdata.org/indicative-app-fy-2027-ro-12/)** — `2026-09-25` | `3 Pages`
+- `[`PH-CHR-87801`]` **[Indicative APP FY 2027 – RO 10](https://www.indexdata.org/indicative-app-fy-2027-ro-10/)** — `2026-09-25` | `3 Pages`
+- `[`PH-CHR-87798`]` **[Indicative APP FY 2027 – RO 9](https://www.indexdata.org/indicative-app-fy-2027-ro-9/)** — `2026-09-25` | `3 Pages`
+
 ### [Board of Investments](https://www.indexdata.org/philippines/board-of-investments/)
 Canonical Authority Archive: [https://www.indexdata.org/philippines/board-of-investments/](https://www.indexdata.org/philippines/board-of-investments/) | [RSS Feed](https://www.indexdata.org/philippines/board-of-investments/feed/)
 
@@ -687,65 +747,10 @@ Canonical Authority Archive: [https://www.indexdata.org/philippines/board-of-inv
 - `[`PH-BOI-20107`]` **[IIPS BOI Endorsement to SEC for Establishment of RHQ ROHQ or Conversion of RHQ to ROHQ](https://www.indexdata.org/iips-boi-endorsement-to-sec-for-establishment-of-rhq-rohq-or-conversion-of-rhq-to-rohq/)** — `2026-06-05` | `3 Pages`
 - `[`PH-BOI-20105`]` **[IDS Application for Registration under RA 11534 as amended by RA 12066 and Book 1 of Executive Order No 226](https://www.indexdata.org/ids-application-for-registration-under-ra-11534-as-amended-by-ra-12066-and-book-1-of-executive-order-no-226/)** — `2026-06-05` | `9 Pages`
 
-### [Commission on Human Rights](https://www.indexdata.org/philippines/commission-on-human-rights/)
-Canonical Authority Archive: [https://www.indexdata.org/philippines/commission-on-human-rights/](https://www.indexdata.org/philippines/commission-on-human-rights/) | [RSS Feed](https://www.indexdata.org/philippines/commission-on-human-rights/feed/)
-
-- `[`PH-CHR-88259`]` **[2026-164 Bid Docs. CCTV](https://www.indexdata.org/2026-164-bid-docs-cctv/)** — `2026-11-27` | `96 Pages`
-- `[`PH-CHR-88253`]` **[EPA-2027-009 – Security – bid docs.](https://www.indexdata.org/epa-2027-009-security-bid-docs/)** — `2026-11-27` | `98 Pages`
-- `[`PH-CHR-88250`]` **[EPA-2027-007- Janitorial – bid docs.](https://www.indexdata.org/epa-2027-007-janitorial-bid-docs/)** — `2026-11-27` | `100 Pages`
-- `[`PH-CHR-88235`]` **[Bid Docs – Webmail Hosting](https://www.indexdata.org/bid-docs-webmail-hosting/)** — `2026-11-26` | `88 Pages`
-- `[`PH-CHR-88224`]` **[Indicative APP FY 2027 – RO 5 v2](https://www.indexdata.org/indicative-app-fy-2027-ro-5-v2/)** — `2026-11-23` | `2 Pages`
-- `[`PH-CHR-88215`]` **[3rd Qtr -CHR-FARS AS oF THE QUARTER ENDING SEPTEMBER 30, 2026](https://www.indexdata.org/3rd-qtr-chr-fars-as-of-the-quarter-ending-september-30-2026/)** — `2026-11-23` | `18 Pages`
-- `[`PH-CHR-88207`]` **[2026-155 Bid Docs. HCI – 11-16-2026](https://www.indexdata.org/2026-155-bid-docs-hci-11-16-2026/)** — `2026-11-17` | `95 Pages`
-- `[`PH-CHR-88204`]` **[RFQ 2026-11-160 – Supply and Delivery of Three (3) Digital Cameras for Forensic Investigative Missions](https://www.indexdata.org/rfq-2026-11-160-supply-and-delivery-of-three-3-digital-cameras-for-forensic-investigative-missions/)** — `2026-11-17` | `8 Pages`
-- `[`PH-CHR-88201`]` **[RFQ 2026-11-159 – Supply and Delivery of Conference and Livestreaming Camera](https://www.indexdata.org/rfq-2026-11-159-supply-and-delivery-of-conference-and-livestreaming-camera/)** — `2026-11-17` | `8 Pages`
-- `[`PH-CHR-88198`]` **[2026-157 – Bid Docs. Facial Recognition – 11-16-2026](https://www.indexdata.org/2026-157-bid-docs-facial-recognition-11-16-2026-2/)** — `2026-11-17` | `94 Pages`
-- `[`PH-CHR-88196`]` **[2026-157 Bid Docs. Facial Recognition – 11-16-2026](https://www.indexdata.org/2026-157-bid-docs-facial-recognition-11-16-2026/)** — `2026-11-16` | `94 Pages`
-- `[`PH-CHR-88194`]` **[Bid Docs – Facial Recognition (Re bidding)](https://www.indexdata.org/bid-docs-facial-recognition-re-bidding/)** — `2026-11-16` | `94 Pages`
-- `[`PH-CHR-88188`]` **[RFQ 2026-11-154 – Desk Calendar](https://www.indexdata.org/rfq-2026-11-154-desk-calendar/)** — `2026-11-16` | `6 Pages`
-- `[`PH-CHR-88161`]` **[2026-10-144 – RFQ Supply and Delivery of gender mainstreaming guidebook HRPCO-CGEWHR](https://www.indexdata.org/2026-10-144-rfq-supply-and-delivery-of-gender-mainstreaming-guidebook-hrpco-cgewhr/)** — `2026-11-03` | `7 Pages`
-- `[`PH-CHR-88112`]` **[Media Statement No. 71-2026 SEANF Disqualifies MNHRC From Continued Membership in SEANF](https://www.indexdata.org/media-statement-no-71-2026-seanf-disqualifies-mnhrc-from-continued-membership-in-seanf/)** — `2026-10-21` | `2 Pages`
-- `[`PH-CHR-88109`]` **[Updated Checklist of Eligibility Requirements for CHROMES](https://www.indexdata.org/updated-checklist-of-eligibility-requirements-for-chromes/)** — `2026-10-21` | `2 Pages`
-- `[`PH-CHR-88103`]` **[CHROMES – RFEI](https://www.indexdata.org/chromes-rfei/)** — `2026-10-21` | `29 Pages`
-- `[`PH-CHR-88099`]` **[DTMS – RFEI](https://www.indexdata.org/dtms-rfei/)** — `2026-10-21` | `30 Pages`
-- `[`PH-CHR-88072`]` **[Bid Docs – Facial Recognition and Biometric with API](https://www.indexdata.org/bid-docs-facial-recognition-and-biometric-with-api/)** — `2026-10-12` | `105 Pages`
-- `[`PH-CHR-88069`]` **[Bid Docs – Microsoft Office LTSC](https://www.indexdata.org/bid-docs-microsoft-office-ltsc/)** — `2026-10-12` | `85 Pages`
-- `[`PH-CHR-88054`]` **[CS Form No. 9 Revised 2025 – Request for Publication of Vacant Positions as of 10-12-2026 Central Office (Final)](https://www.indexdata.org/cs-form-no-9-revised-2025-request-for-publication-of-vacant-positions-as-of-10-12-2026-central-office-final/)** — `2026-10-12` | `2 Pages`
-- `[`PH-CHR-88031`]` **[RFQ 2026-10-132 Supply and Delivery of Wellness Gift Set](https://www.indexdata.org/rfq-2026-10-132-supply-and-delivery-of-wellness-gift-set/)** — `2026-10-08` | `13 Pages`
-- `[`PH-CHR-88017`]` **[APPROVED FAR AS OF JUNE 30 2026](https://www.indexdata.org/approved-far-as-of-june-30-2026/)** — `2026-10-08` | `17 Pages`
-- `[`PH-CHR-88016`]` **[APPROVED BAR-1 AS OF JUNE 30 2026](https://www.indexdata.org/approved-bar-1-as-of-june-30-2026/)** — `2026-10-08` | `8 Pages`
-- `[`PH-CHR-88003`]` **[POSITION PAPER ON THE UNNUMBERED SUBSTITUTE BILL TO “THE ARTIFICIAL INTELLIGENCE DEVELOPMENT AND REGULATION BILL”](https://www.indexdata.org/position-paper-on-the-unnumbered-substitute-bill-to-the-artificial-intelligence-development-and-regulation-bill/)** — `2026-10-07` | `10 Pages`
-- `[`PH-CHR-87988`]` **[APP-CSE 2027 – RO 5](https://www.indexdata.org/app-cse-2027-ro-5/)** — `2026-10-06` | `9 Pages`
-- `[`PH-CHR-87974`]` **[CHR (VI) No.POL2026-014](https://www.indexdata.org/chr-vi-no-pol2026-014/)** — `2026-10-02` | `30 Pages`
-- `[`PH-CHR-87971`]` **[RFQ 2026-10-126 – Supply and Delivery of IEC Materials (book)](https://www.indexdata.org/rfq-2026-10-126-supply-and-delivery-of-iec-materials-book/)** — `2026-10-02` | `5 Pages`
-- `[`PH-CHR-87968`]` **[RFQ 2026-10-123 – Supply and Delivery of Traditional Media Placement](https://www.indexdata.org/rfq-2026-10-123-supply-and-delivery-of-traditional-media-placement/)** — `2026-10-02` | `6 Pages`
-- `[`PH-CHR-87965`]` **[RFQ 2026-10-120 – Supply and Delivery of Various Inks (HP)](https://www.indexdata.org/rfq-2026-10-120-supply-and-delivery-of-various-inks-hp/)** — `2026-10-02` | `5 Pages`
-- `[`PH-CHR-87929`]` **[Indicative APP FY 2027 – RO 10 1](https://www.indexdata.org/indicative-app-fy-2027-ro-10-1/)** — `2026-09-30` | `3 Pages`
-- `[`PH-CHR-87924`]` **[APP-CSE 2027 – RO 12](https://www.indexdata.org/app-cse-2027-ro-12/)** — `2026-09-30` | `9 Pages`
-- `[`PH-CHR-87912`]` **[CHR (VI) No.POL2026-012](https://www.indexdata.org/chr-vi-no-pol2026-012/)** — `2026-09-30` | `43 Pages`
-- `[`PH-CHR-87910`]` **[Indicative APP FY 2027 – RO NCR 1](https://www.indexdata.org/indicative-app-fy-2027-ro-ncr-1/)** — `2026-09-30` | `2 Pages`
-- `[`PH-CHR-87905`]` **[Indicative APP FY 2027 – RO 12(1)](https://www.indexdata.org/indicative-app-fy-2027-ro-121/)** — `2026-09-30` | `3 Pages`
-- `[`PH-CHR-87898`]` **[Human Rights Advisory on the Strengthening of the Implementation](https://www.indexdata.org/human-rights-advisory-on-the-strengthening-of-the-implementation/)** — `2026-09-29` | `9 Pages`
-- `[`PH-CHR-87876`]` **[Indicative APP FY 2027 – RO NCR](https://www.indexdata.org/indicative-app-fy-2027-ro-ncr/)** — `2026-09-29` | `2 Pages`
-- `[`PH-CHR-87868`]` **[Indicative APP FY 2027 – RO 7](https://www.indexdata.org/indicative-app-fy-2027-ro-7/)** — `2026-09-29` | `3 Pages`
-- `[`PH-CHR-87865`]` **[Indicative APP FY 2027 – RO 6](https://www.indexdata.org/indicative-app-fy-2027-ro-6/)** — `2026-09-29` | `2 Pages`
-- `[`PH-CHR-87857`]` **[Indicative APP FY 2027 – RO NIR](https://www.indexdata.org/indicative-app-fy-2027-ro-nir/)** — `2026-09-29` | `2 Pages`
-- `[`PH-CHR-87849`]` **[Indicative APP FY 2027 – RO 11](https://www.indexdata.org/indicative-app-fy-2027-ro-11/)** — `2026-09-29` | `2 Pages`
-- `[`PH-CHR-87845`]` **[Indicative APP FY 2027 – RO 8](https://www.indexdata.org/indicative-app-fy-2027-ro-8/)** — `2026-09-29` | `5 Pages`
-- `[`PH-CHR-87838`]` **[Indicative APP FY 2027 – RO 4A](https://www.indexdata.org/indicative-app-fy-2027-ro-4a/)** — `2026-09-29` | `2 Pages`
-- `[`PH-CHR-87834`]` **[Indicative APP FY 2027 – RO 3](https://www.indexdata.org/indicative-app-fy-2027-ro-3/)** — `2026-09-29` | `4 Pages`
-- `[`PH-CHR-87831`]` **[Indicative APP FY 2027 – RO 1](https://www.indexdata.org/indicative-app-fy-2027-ro-1/)** — `2026-09-29` | `2 Pages`
-- `[`PH-CHR-87826`]` **[Media Statement SEANF No 62 2026 SEANF Commences Formal Review Of](https://www.indexdata.org/media-statement-seanf-no-62-2026-seanf-commences-formal-review-of/)** — `2026-09-28` | `2 Pages`
-- `[`PH-CHR-87819`]` **[Indicative APP FY 2027 – RO 5](https://www.indexdata.org/indicative-app-fy-2027-ro-5/)** — `2026-09-25` | `2 Pages`
-- `[`PH-CHR-87817`]` **[RFQ 2026-09-111 Supply, Delivery, and Installation of Gym Equipment mtga](https://www.indexdata.org/rfq-2026-09-111-supply-delivery-and-installation-of-gym-equipment-mtga/)** — `2026-09-25` | `5 Pages`
-- `[`PH-CHR-87813`]` **[RFQ 2026-09-114 Preventive for Auxiliary Systems with TOR](https://www.indexdata.org/rfq-2026-09-114-preventive-for-auxiliary-systems-with-tor/)** — `2026-09-25` | `16 Pages`
-- `[`PH-CHR-87806`]` **[Indicative APP FY 2027 – RO 12](https://www.indexdata.org/indicative-app-fy-2027-ro-12/)** — `2026-09-25` | `3 Pages`
-- `[`PH-CHR-87801`]` **[Indicative APP FY 2027 – RO 10](https://www.indexdata.org/indicative-app-fy-2027-ro-10/)** — `2026-09-25` | `3 Pages`
-- `[`PH-CHR-87798`]` **[Indicative APP FY 2027 – RO 9](https://www.indexdata.org/indicative-app-fy-2027-ro-9/)** — `2026-09-25` | `3 Pages`
-
 ### [Cooperative Development Authority](https://www.indexdata.org/philippines/cooperative-development-authority/)
 Canonical Authority Archive: [https://www.indexdata.org/philippines/cooperative-development-authority/](https://www.indexdata.org/philippines/cooperative-development-authority/) | [RSS Feed](https://www.indexdata.org/philippines/cooperative-development-authority/feed/)
 
+- `[`PH-CDA-71860`]` **[&#91;WRITE UP&#93; Learning Exchange Visit.version2](https://www.indexdata.org/write-up-learning-exchange-visit-version2/)** — `2026-12-10` | `5 Pages`
 - `[`PH-CDA-71756`]` **[RFQ 2026 – 233 TOYOTA PMS (1)](https://www.indexdata.org/rfq-2026-233-toyota-pms-1/)** — `2026-12-01` | `2 Pages`
 - `[`PH-CDA-71755`]` **[RFQ – 2026- 251 AIRCON CLEANING (1)](https://www.indexdata.org/rfq-2026-251-aircon-cleaning-1/)** — `2026-12-01` | `2 Pages`
 - `[`PH-CDA-71754`]` **[RFQ – 2026- 249 PEST CONTROL SERVICE EPA (1)](https://www.indexdata.org/rfq-2026-249-pest-control-service-epa-1/)** — `2026-12-01` | `3 Pages`

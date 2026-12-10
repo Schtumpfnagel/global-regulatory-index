@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/canada/feed/](https://www.indexdata.org/canada/feed/)  
 **Wikidata Sovereign Entity:** [`Q16`](https://www.wikidata.org/wiki/Q16)  
 **Governing Open-Government Framework:** *Reproduction of Federal Law Order (SI/97-5)*  
-**Total Indexed Dossiers in Canada:** `5,416` across `35` issuing authorities  
+**Total Indexed Dossiers in Canada:** `5,417` across `35` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](canada-part-2.md) | [Part 3](canada-part-3.md) | [Part 4](canada-part-4.md)  
-**Last Automated Sync:** `2026-12-10 02:57 UTC`
+**Last Automated Sync:** `2026-12-10 04:00 UTC`
 
 ---
 
@@ -17,7 +17,7 @@
 - **[Transport Canada](https://www.indexdata.org/canada/transport-canada/)** (`639` dossiers) — [Authority Archive](https://www.indexdata.org/canada/transport-canada/) | [RSS Feed](https://www.indexdata.org/canada/transport-canada/feed/)
 - **[Department of Finance Canada](https://www.indexdata.org/canada/department-of-finance-canada/)** (`360` dossiers) — [Authority Archive](https://www.indexdata.org/canada/department-of-finance-canada/) | [RSS Feed](https://www.indexdata.org/canada/department-of-finance-canada/feed/)
 - **[Crown-Indigenous Relations and Northern Affairs Canada](https://www.indexdata.org/canada/crown-indigenous-relations-and-northern-affairs-canada/)** (`156` dossiers) — [Authority Archive](https://www.indexdata.org/canada/crown-indigenous-relations-and-northern-affairs-canada/) | [RSS Feed](https://www.indexdata.org/canada/crown-indigenous-relations-and-northern-affairs-canada/feed/)
-- **[Natural Resources Canada](https://www.indexdata.org/canada/natural-resources-canada/)** (`143` dossiers) — [Authority Archive](https://www.indexdata.org/canada/natural-resources-canada/) | [RSS Feed](https://www.indexdata.org/canada/natural-resources-canada/feed/)
+- **[Natural Resources Canada](https://www.indexdata.org/canada/natural-resources-canada/)** (`144` dossiers) — [Authority Archive](https://www.indexdata.org/canada/natural-resources-canada/) | [RSS Feed](https://www.indexdata.org/canada/natural-resources-canada/feed/)
 - **[Health Canada](https://www.indexdata.org/canada/health-canada/)** (`84` dossiers) — [Authority Archive](https://www.indexdata.org/canada/health-canada/) | [RSS Feed](https://www.indexdata.org/canada/health-canada/feed/)
 - **[Innovation, Science and Economic Development Canada](https://www.indexdata.org/canada/innovation-science-and-economic-development-canada/)** (`81` dossiers) — [Authority Archive](https://www.indexdata.org/canada/innovation-science-and-economic-development-canada/) | [RSS Feed](https://www.indexdata.org/canada/innovation-science-and-economic-development-canada/feed/)
 - **[Environment and Climate Change Canada](https://www.indexdata.org/canada/environment-and-climate-change-canada/)** (`72` dossiers) — [Authority Archive](https://www.indexdata.org/canada/environment-and-climate-change-canada/) | [RSS Feed](https://www.indexdata.org/canada/environment-and-climate-change-canada/feed/)
@@ -51,7 +51,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 5,416)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 5,417)
 
 ### [Department of Justice Canada](https://www.indexdata.org/canada/department-of-justice-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-justice-canada/](https://www.indexdata.org/canada/department-of-justice-canada/) | [RSS Feed](https://www.indexdata.org/canada/department-of-justice-canada/feed/)
@@ -942,7 +942,6 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-jus
 - `[`SOR-78-830`]` **[Wood Buffalo National Park Game Regulations](https://www.indexdata.org/wood-buffalo-national-park-game-regulations/)** — `2026-09-30` | `28 Pages`
 - `[`SOR-78-793`]` **[FAO Privileges and Immunities Order](https://www.indexdata.org/fao-privileges-and-immunities-order/)** — `2026-09-30` | `5 Pages`
 - `[`SOR-78-767`]` **[Fishing and Recreational Harbours Regulations](https://www.indexdata.org/fishing-and-recreational-harbours-regulations/)** — `2026-09-30` | `79 Pages`
-- `[`SOR-78-748`]` **[I.C.S.P.R.C.P. Status Order](https://www.indexdata.org/i-c-s-p-r-c-p-status-order/)** — `2026-09-30` | `5 Pages`
 
 ### [Transport Canada](https://www.indexdata.org/canada/transport-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/transport-canada/](https://www.indexdata.org/canada/transport-canada/) | [RSS Feed](https://www.indexdata.org/canada/transport-canada/feed/)
@@ -1308,6 +1307,7 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-fin
 ### [Natural Resources Canada](https://www.indexdata.org/canada/natural-resources-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/natural-resources-canada/](https://www.indexdata.org/canada/natural-resources-canada/) | [RSS Feed](https://www.indexdata.org/canada/natural-resources-canada/feed/)
 
+- `[`CA-FOSRC-1845-352496`]` **[Phytophthora root rot: A threat to Christmas trees?](https://www.indexdata.org/phytophthora-root-rot-a-threat-to-christmas-trees/)** — `2026-12-09` | `2 Pages`
 - `[`CA-FOSRC-1845-352236`]` **[Three-dimensional data management current practices, data risk assessment, and recommendations for geoscience data management](https://www.indexdata.org/three-dimensional-data-management-current-practices-data-risk-assessment-and-recommendations-for-geoscience-data-management/)** — `2026-12-08` | `67 Pages`
 - `[`CA-FOSRC-1845-352208`]` **[Results of a Participatory Workshop on Social Science Research Needs Related to Wildfires in Eastern Canada](https://www.indexdata.org/results-of-a-participatory-workshop-on-social-science-research-needs-related-to-wildfires-in-eastern-canada/)** — `2026-12-08` | `58 Pages`
 - `[`CA-FOSRC-1845-352125`]` **[Quantitative hydrocarbon resource estimation in Canadian frontier basins: probabilistic methods using world analogues, applied to Baffin Fan Play, Nunavut](https://www.indexdata.org/quantitative-hydrocarbon-resource-estimation-in-canadian-frontier-basins-probabilistic-methods-using-world-analogues-applied-to-baffin-fan-play-nunavut/)** — `2026-11-26` | `55 Pages`

@@ -4,9 +4,9 @@
 **Canonical Jurisdiction Archive Hub:** [https://www.indexdata.org/international/](https://www.indexdata.org/international/)  
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/international/feed/](https://www.indexdata.org/international/feed/)  
 **Governing Open-Government Framework:** *WB OA Policy / CC BY 3.0 IGO & CC BY 4.0*  
-**Total Indexed Dossiers in International:** `1,609` across `30` issuing authorities  
+**Total Indexed Dossiers in International:** `1,611` across `30` issuing authorities  
 **Catalog Volumes:** [Part 1](international.md) | **[Part 2 (Current)]**  
-**Last Automated Sync:** `2026-12-10 02:57 UTC`
+**Last Automated Sync:** `2026-12-10 04:00 UTC`
 
 ---
 
@@ -16,7 +16,7 @@
 - **[World Bank](https://www.indexdata.org/international/world-bank/)** (`272` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/) | [Wikidata `Q7164`](https://www.wikidata.org/wiki/Q7164)
 - **[Food and Agriculture Organization (FAO)](https://www.indexdata.org/international/food-and-agriculture-organization-fao/)** (`264` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao/feed/) | [Wikidata `Q82151`](https://www.wikidata.org/wiki/Q82151)
 - **[European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)** (`150` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/) | [Wikidata `Q899683`](https://www.wikidata.org/wiki/Q899683)
-- **[European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/)** (`129` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/feed/) | [Wikidata `Q806640`](https://www.wikidata.org/wiki/Q806640)
+- **[European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/)** (`131` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/feed/) | [Wikidata `Q806640`](https://www.wikidata.org/wiki/Q806640)
 - **[Organisation for Economic Co-operation and Development (OECD)](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/)** (`113` dossiers) — [Authority Archive](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/) | [RSS Feed](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/feed/) | [Wikidata `Q41550`](https://www.wikidata.org/wiki/Q41550)
 - **[European Court of Auditors (ECA)](https://www.indexdata.org/international/european-court-of-auditors-eca/)** (`86` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-court-of-auditors-eca/) | [RSS Feed](https://www.indexdata.org/international/european-court-of-auditors-eca/feed/) | [Wikidata `Q8919`](https://www.wikidata.org/wiki/Q8919)
 - **[European Insurance and Occupational Pensions Authority (EIOPA)](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/)** (`86` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/) | [RSS Feed](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/feed/) | [Wikidata `Q1377613`](https://www.wikidata.org/wiki/Q1377613)
@@ -45,7 +45,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–1,609 of 1,609)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–1,611 of 1,611)
 
 ### [European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-food-safety-authority-efsa/](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/)
@@ -164,6 +164,7 @@ Canonical Authority Archive: [https://www.indexdata.org/international/world-bank
 ### [International Labour Organization (ILO)](https://www.indexdata.org/international/international-labour-organization-ilo/)
 Canonical Authority Archive: [https://www.indexdata.org/international/international-labour-organization-ilo/](https://www.indexdata.org/international/international-labour-organization-ilo/) | [RSS Feed](https://www.indexdata.org/international/international-labour-organization-ilo/feed/)
 
+- `[`ILO-OA-10.4160-cip.2023.08.003`]` **[Validation Study for the Development of Vendor Business Schools in the Philippines](https://www.indexdata.org/validation-study-for-the-development-of-vendor-business-schools-in-the-philippines/)** — `2023-08-01` | `63 Pages`
 - `[`ILO-OAIRE-dedup_wf_002-cd092d07fb9fe2345784dac2e6a76861`]` **[Financial mechanisms for innovative social and solidarity economy ecosystems:The case of Quebec](https://www.indexdata.org/financial-mechanisms-for-innovative-social-and-solidarity-economy-ecosystemsthe-case-of-quebec/)** — `2021-11-25` | `50 Pages`
 - `[`ILO-OAIRE-dedup_wf_002-084dccc4a7aea97ee817d00ee640e415`]` **[The migrant pay gap::Understanding wage differences between migrants and nationals](https://www.indexdata.org/the-migrant-pay-gapunderstanding-wage-differences-between-migrants-and-nationals/)** — `2020-12-14` | `192 Pages`
 - `[`ILO-OAIRE-dedup_wf_002-e7123f0adc2228fd2a4f133081887f7b`]` **[The right to social security in the Constitution of the Republic of Poland](https://www.indexdata.org/the-right-to-social-security-in-the-constitution-of-the-republic-of-poland/)** — `2016-01-01` | `339 Pages`
@@ -183,6 +184,11 @@ Canonical Authority Archive: [https://www.indexdata.org/international/world-bank
 
 - `[`WB-OA-W4313212742`]` **[Revisiting Entrepreneurial Ecosystems](https://www.indexdata.org/revisiting-entrepreneurial-ecosystems/)** — `2022-11-01` | `28 Pages`
 - `[`WB-OA-W4295885868`]` **[Turning COVID-19 Vaccines into Vaccinations: New Evidence from Sub-Saharan Africa](https://www.indexdata.org/turning-covid-19-vaccines-into-vaccinations-new-evidence-from-sub-saharan-africa/)** — `2022-08-01` | `30 Pages`
+
+### [European Court of Auditors (ECA)](https://www.indexdata.org/international/european-court-of-auditors-eca/)
+Canonical Authority Archive: [https://www.indexdata.org/international/european-court-of-auditors-eca/](https://www.indexdata.org/international/european-court-of-auditors-eca/) | [RSS Feed](https://www.indexdata.org/international/european-court-of-auditors-eca/feed/)
+
+- `[`ECA-SP-9553C110-3017`]` **[CEI 828 - General information](https://www.indexdata.org/cei-828-general-information/)** — `2023-08-02` | `7 Pages`
 
 ---
 

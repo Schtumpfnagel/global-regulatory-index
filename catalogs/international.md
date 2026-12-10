@@ -4,9 +4,9 @@
 **Canonical Jurisdiction Archive Hub:** [https://www.indexdata.org/international/](https://www.indexdata.org/international/)  
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/international/feed/](https://www.indexdata.org/international/feed/)  
 **Governing Open-Government Framework:** *WB OA Policy / CC BY 3.0 IGO & CC BY 4.0*  
-**Total Indexed Dossiers in International:** `1,609` across `30` issuing authorities  
+**Total Indexed Dossiers in International:** `1,611` across `30` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](international-part-2.md)  
-**Last Automated Sync:** `2026-12-10 02:57 UTC`
+**Last Automated Sync:** `2026-12-10 04:00 UTC`
 
 ---
 
@@ -16,7 +16,7 @@
 - **[World Bank](https://www.indexdata.org/international/world-bank/)** (`272` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/) | [Wikidata `Q7164`](https://www.wikidata.org/wiki/Q7164)
 - **[Food and Agriculture Organization (FAO)](https://www.indexdata.org/international/food-and-agriculture-organization-fao/)** (`264` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao/feed/) | [Wikidata `Q82151`](https://www.wikidata.org/wiki/Q82151)
 - **[European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)** (`150` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/) | [Wikidata `Q899683`](https://www.wikidata.org/wiki/Q899683)
-- **[European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/)** (`129` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/feed/) | [Wikidata `Q806640`](https://www.wikidata.org/wiki/Q806640)
+- **[European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/)** (`131` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/feed/) | [Wikidata `Q806640`](https://www.wikidata.org/wiki/Q806640)
 - **[Organisation for Economic Co-operation and Development (OECD)](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/)** (`113` dossiers) — [Authority Archive](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/) | [RSS Feed](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/feed/) | [Wikidata `Q41550`](https://www.wikidata.org/wiki/Q41550)
 - **[European Court of Auditors (ECA)](https://www.indexdata.org/international/european-court-of-auditors-eca/)** (`86` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-court-of-auditors-eca/) | [RSS Feed](https://www.indexdata.org/international/european-court-of-auditors-eca/feed/) | [Wikidata `Q8919`](https://www.wikidata.org/wiki/Q8919)
 - **[European Insurance and Occupational Pensions Authority (EIOPA)](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/)** (`86` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/) | [RSS Feed](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/feed/) | [Wikidata `Q1377613`](https://www.wikidata.org/wiki/Q1377613)
@@ -45,7 +45,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 1,609)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 1,611)
 
 ### [European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-securities-and-markets-authority-esma/](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/)
@@ -896,6 +896,8 @@ Canonical Authority Archive: [https://www.indexdata.org/international/world-bank
 ### [European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/feed/)
 
+- `[`ECDC-CELLAR-D5CAAD2F-F44B-11F1-A9C0-01AA75ED71A1`]` **[Surveillance and targeted testing for the early detection of zoonotic influenza in humans during the winter period in the EU/EEA : November 2026](https://www.indexdata.org/surveillance-and-targeted-testing-for-the-early-detection-of-zoonotic-influenza-in-humans-during-the-winter-period-in-the-eu-eea-november-2026/)** — `2026-12-08` | `12 Pages`
+- `[`ECDC-CELLAR-1D6FE4C4-F44C-11F1-A9C0-01AA75ED71A1`]` **[HIV/AIDS surveillance in Europe 2026 : 2025 data](https://www.indexdata.org/hiv-aids-surveillance-in-europe-2026-2025-data/)** — `2026-12-08` | `76 Pages`
 - `[`ECDC-DOC-RSV-IMMUNISATION-RAPID-REVIEW-POPULATION-LEVEL-I`]` **[Rapid review of population-level impact and real-world effectiveness of respiratory syncytial virus immunisation strategies](https://www.indexdata.org/rapid-review-of-population-level-impact-and-real-world-effectiveness-of-respiratory-syncytial-virus-immunisation-strategies/)** — `2026-12-07` | `57 Pages`
 - `[`ECDC-CELLAR-879E1BEB-F382-11F1-A9C0-01AA75ED71A1`]` **[Rapid review of population-level impact and real- world effectiveness of respiratory syncytial virus immunisation strategies : data from studies published 2020–2025](https://www.indexdata.org/rapid-review-of-population-level-impact-and-real-world-effectiveness-of-respiratory-syncytial-virus-immunisation-strategies-data-from-studies-published-2020-2025/)** — `2026-12-07` | `57 Pages`
 - `[`ECDC-OA-W7242628320`]` **[Investigation of a tularaemia outbreak linked to environmental exposure during an outdoor sports event in Ås, Norway, September 2025](https://www.indexdata.org/investigation-of-a-tularaemia-outbreak-linked-to-environmental-exposure-during-an-outdoor-sports-event-in-as-norway-september-2025/)** — `2026-12-03` | `13 Pages`
@@ -1340,7 +1342,6 @@ Canonical Authority Archive: [https://www.indexdata.org/international/european-c
 - `[`ECA-CELLAR-31A88269-FCC1-11F0-8DA5-01AA75ED71A1`]` **[Specific measures to support agriculture in the EU outermost regions : help keep agriculture competitive but long-term development uncertain. Special report 03/2026](https://www.indexdata.org/specific-measures-to-support-agriculture-in-the-eu-outermost-regions-help-keep-agriculture-competitive-but-long-term-development-uncertain-special-report-03-2026/)** — `2026-01-28` | `54 Pages`
 - `[`ECA-CELLAR-042979C7-FCC1-11F0-8DA5-01AA75ED71A1`]` **[Opinion 01/2026 (pursuant to Article 322(1) TFEU) for a Regulation of the European Parliament and of the Council on establishing the European Competitiveness Fund (“the ECF”), including the specific programme for defence research and innovation activities, repealing Regulations (EU) 2021/522, (EU) 2021/694, (EU) 2021/697, (EU) 2021/783, repealing provisions of Regulations (EU) 2021/696 , (EU) 2023/588, (EU), and amending Regulation (EU) &#91;EDIP&#93; (SEC(2025) 555 final; SWD(2025) 555 final; SWD(2025) 556 final)](https://www.indexdata.org/opinion-01-2026-pursuant-to-article-3221-tfeu-for-a-regulation-of-the-european-parliament-and-of-the-council-on-establishing-the-european-competitiveness-fund-the-ecf-includin/)** — `2026-01-28` | `43 Pages`
 - `[`ECA-SP-9553C110-3021`]` **[CEI – External experts in geo-blocking, EU law and U digital single market (notice - pdf format)](https://www.indexdata.org/cei-external-experts-in-geo-blocking-eu-law-and-u-digital-single-market-notice-pdf-format/)** — `2024-01-09` | `18 Pages`
-- `[`ECA-SP-9553C110-3017`]` **[CEI 828 - General information](https://www.indexdata.org/cei-828-general-information/)** — `2023-08-02` | `7 Pages`
 
 ### [European Insurance and Occupational Pensions Authority (EIOPA)](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/) | [RSS Feed](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/feed/)
@@ -1656,11 +1657,6 @@ Canonical Authority Archive: [https://www.indexdata.org/international/food-and-a
 Canonical Authority Archive: [https://www.indexdata.org/international/food-and-agriculture-organization-fao-regional-office-for-africa-raf/](https://www.indexdata.org/international/food-and-agriculture-organization-fao-regional-office-for-africa-raf/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao-regional-office-for-africa-raf/feed/)
 
 - `[`FAO-NT361EN`]` **[LARC/26/INF/14 - Closing productivity gaps in Latin America and the Caribbean: Pathways for efficient, inclusive, sustainable and resilient agricultural growth through science and innovation](https://www.indexdata.org/larc-26-inf-14-closing-productivity-gaps-in-latin-america-and-the-caribbean-pathways-for-efficient-inclusive-sustainable-and-resilient-agricultural-growth-through-science-and-innovation/)** — `2026-11-08` | `12 Pages`
-
-### [International Labour Organization (ILO)](https://www.indexdata.org/international/international-labour-organization-ilo/)
-Canonical Authority Archive: [https://www.indexdata.org/international/international-labour-organization-ilo/](https://www.indexdata.org/international/international-labour-organization-ilo/) | [RSS Feed](https://www.indexdata.org/international/international-labour-organization-ilo/feed/)
-
-- `[`ILO-OA-10.4160-cip.2023.08.003`]` **[Validation Study for the Development of Vendor Business Schools in the Philippines](https://www.indexdata.org/validation-study-for-the-development-of-vendor-business-schools-in-the-philippines/)** — `2023-08-01` | `63 Pages`
 
 ### [International Labour Organization (ILO) — Research Department](https://www.indexdata.org/international/international-labour-organization-ilo-research-department/)
 Canonical Authority Archive: [https://www.indexdata.org/international/international-labour-organization-ilo-research-department/](https://www.indexdata.org/international/international-labour-organization-ilo-research-department/) | [RSS Feed](https://www.indexdata.org/international/international-labour-organization-ilo-research-department/feed/)

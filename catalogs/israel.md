@@ -5,15 +5,15 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/israel/feed/](https://www.indexdata.org/israel/feed/)  
 **Wikidata Sovereign Entity:** [`Q801`](https://www.wikidata.org/wiki/Q801)  
 **Governing Open-Government Framework:** *Israel Copyright Act, 2007*  
-**Total Indexed Dossiers in Israel:** `143` across `16` issuing authorities  
-**Last Automated Sync:** `2026-12-10 02:57 UTC`
+**Total Indexed Dossiers in Israel:** `144` across `16` issuing authorities  
+**Last Automated Sync:** `2026-12-10 04:00 UTC`
 
 ---
 
 ## Issuing Authorities in Israel (16 Authorities)
 
+- **[Israel Innovation Authority (IIA)](https://www.indexdata.org/israel/israel-innovation-authority-iia/)** (`29` dossiers) — [Authority Archive](https://www.indexdata.org/israel/israel-innovation-authority-iia/) | [RSS Feed](https://www.indexdata.org/israel/israel-innovation-authority-iia/feed/)
 - **[Israel Nature and Parks Authority (INPA)](https://www.indexdata.org/israel/israel-nature-and-parks-authority-inpa/)** (`29` dossiers) — [Authority Archive](https://www.indexdata.org/israel/israel-nature-and-parks-authority-inpa/) | [RSS Feed](https://www.indexdata.org/israel/israel-nature-and-parks-authority-inpa/feed/)
-- **[Israel Innovation Authority (IIA)](https://www.indexdata.org/israel/israel-innovation-authority-iia/)** (`28` dossiers) — [Authority Archive](https://www.indexdata.org/israel/israel-innovation-authority-iia/) | [RSS Feed](https://www.indexdata.org/israel/israel-innovation-authority-iia/feed/)
 - **[Central Bureau of Statistics (CBS)](https://www.indexdata.org/israel/central-bureau-of-statistics-cbs/)** (`17` dossiers) — [Authority Archive](https://www.indexdata.org/israel/central-bureau-of-statistics-cbs/) | [RSS Feed](https://www.indexdata.org/israel/central-bureau-of-statistics-cbs/feed/)
 - **[Israel National Institute for Health Policy Research (NIHP)](https://www.indexdata.org/israel/israel-national-institute-for-health-policy-research-nihp/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/israel/israel-national-institute-for-health-policy-research-nihp/) | [RSS Feed](https://www.indexdata.org/israel/israel-national-institute-for-health-policy-research-nihp/feed/)
 - **[Israel Oceanographic and Limnological Research (IOLR)](https://www.indexdata.org/israel/israel-oceanographic-and-limnological-research-iolr/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/israel/israel-oceanographic-and-limnological-research-iolr/) | [RSS Feed](https://www.indexdata.org/israel/israel-oceanographic-and-limnological-research-iolr/feed/)
@@ -31,7 +31,40 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–143 of 143)
+## Indexed Statutory & Regulatory Dossiers (Records 1–144 of 144)
+
+### [Israel Innovation Authority (IIA)](https://www.indexdata.org/israel/israel-innovation-authority-iia/)
+Canonical Authority Archive: [https://www.indexdata.org/israel/israel-innovation-authority-iia/](https://www.indexdata.org/israel/israel-innovation-authority-iia/) | [RSS Feed](https://www.indexdata.org/israel/israel-innovation-authority-iia/feed/)
+
+- `[`IL-IIA-64881`]` **[Period-Financial-Report-Guidelines_accessible 25.11.26](https://www.indexdata.org/period-financial-report-guidelines_accessible-25-11-26/)** — `2026-12-09` | `19 Pages`
+- `[`IL-IIA-63873`]` **[Webinar with Start2 – 301126](https://www.indexdata.org/webinar-with-start2-301126/)** — `2026-12-03` | `32 Pages`
+- `[`IL-IIA-EN-23395`]` **[Quantum Report 2026](https://www.indexdata.org/quantum-report-2026/)** — `2026-10-26` | `36 Pages`
+- `[`IL-IIA-61915`]` **[RISE](https://www.indexdata.org/rise/)** — `2026-10-21` | `61 Pages`
+- `[`IL-IIA-EN-23251`]` **[Desertification Report](https://www.indexdata.org/desertification-report/)** — `2026-09-17` | `61 Pages`
+- `[`IL-IIA-60162`]` **[MTEC-26-MultiTopic Slides](https://www.indexdata.org/mtec-26-multitopic-slides/)** — `2026-09-17` | `20 Pages`
+- `[`IL-IIA-59752`]` **[budget-comparison-report_accesible2](https://www.indexdata.org/budget-comparison-report_accesible2/)** — `2026-09-01` | `23 Pages`
+- `[`IL-IIA-EN-23099`]` **[Taiwan-Israel-Joint-RD-Program-Guidelines-April-2026](https://www.indexdata.org/taiwan-israel-joint-rd-program-guidelines-april-2026/)** — `2026-08-25` | `4 Pages`
+- `[`IL-IIA-EN-23041`]` **[High-Tech Employment Survey_english](https://www.indexdata.org/high-tech-employment-survey_english/)** — `2026-08-12` | `22 Pages`
+- `[`IL-IIA-59461`]` **[Breakthrough bio](https://www.indexdata.org/breakthrough-bio/)** — `2026-08-12` | `40 Pages`
+- `[`IL-IIA-EN-23026`]` **[High-Tech Employment Survey_eng_no embargo](https://www.indexdata.org/high-tech-employment-survey_eng_no-embargo/)** — `2026-08-11` | `22 Pages`
+- `[`IL-IIA-EN-22101`]` **[National Bioconvergence Program Activity Summary Midterm Report 18.6.26](https://www.indexdata.org/national-bioconvergence-program-activity-summary-midterm-report-18-6-26/)** — `2026-06-21` | `32 Pages`
+- `[`IL-IIA-EN-21954`]` **[The State of High-Tech-2026Eng](https://www.indexdata.org/the-state-of-high-tech-2026eng/)** — `2026-05-30` | `68 Pages`
+- `[`IL-IIA-EN-21816`]` **[Women in High-Tech 2025 (2)](https://www.indexdata.org/women-in-high-tech-2025-2/)** — `2026-05-06` | `31 Pages`
+- `[`IL-IIA-EN-21792`]` **[AI Strategy 2026 – ENG](https://www.indexdata.org/ai-strategy-2026-eng/)** — `2026-05-05` | `64 Pages`
+- `[`IL-IIA-EN-21761`]` **[Shandong Guidelines 2026](https://www.indexdata.org/shandong-guidelines-2026/)** — `2026-04-30` | `4 Pages`
+- `[`IL-IIA-EN-21758`]` **[AZ Guidelines 2026](https://www.indexdata.org/az-guidelines-2026/)** — `2026-04-30` | `4 Pages`
+- `[`IL-IIA-EN-21726`]` **[Bioconvergence Program-Activity Report_April 2026](https://www.indexdata.org/bioconvergence-program-activity-report_april-2026/)** — `2026-04-13` | `32 Pages`
+- `[`IL-IIA-EN-21724`]` **[National Bioconvergence Program Report](https://www.indexdata.org/national-bioconvergence-program-report/)** — `2026-04-13` | `32 Pages`
+- `[`IL-IIA-EN-21690`]` **[Companies Survey Roaring Lion Report](https://www.indexdata.org/companies-survey-roaring-lion-report/)** — `2026-03-30` | `17 Pages`
+- `[`IL-IIA-EN-21687`]` **[Innovation Authority Companies Survey ENG – 30_3_26](https://www.indexdata.org/innovation-authority-companies-survey-eng-30_3_26/)** — `2026-03-29` | `17 Pages`
+- `[`IL-IIA-EN-21617`]` **[Women in High-Tech 2026](https://www.indexdata.org/women-in-high-tech-2026/)** — `2026-03-01` | `31 Pages`
+- `[`IL-IIA-EN-21602`]` **[Women in High-Tech 2026](https://www.indexdata.org/women-in-high-tech-2026-2/)** — `2026-03-01` | `31 Pages`
+- `[`IL-IIA-EN-21487`]` **[Innovation Authority Zviran Employers Survey Report ENG 29_1_2026](https://www.indexdata.org/innovation-authority-zviran-employers-survey-report-eng-29_1_2026/)** — `2026-01-29` | `23 Pages`
+- `[`IL-IIA-EN-21483`]` **[High-Tech Employment Report 2025](https://www.indexdata.org/high-tech-employment-report-2025/)** — `2026-01-28` | `24 Pages`
+- `[`IL-IIA-EN-21262`]` **[Annual Report The State of High-Tech_2025](https://www.indexdata.org/annual-report-the-state-of-high-tech_2025/)** — `2025-12-15` | `64 Pages`
+- `[`IL-IIA-EN-21076`]` **[AI Tools Usage Brookdale Research](https://www.indexdata.org/ai-tools-usage-brookdale-research/)** — `2025-11-25` | `49 Pages`
+- `[`IL-IIA-EN-20100`]` **[Israeli Deep Tech report 2025_Dealroom](https://www.indexdata.org/israeli-deep-tech-report-2025_dealroom/)** — `2025-09-17` | `44 Pages`
+- `[`IL-IIA-EN-19955`]` **[Hong Kong-Guidelines](https://www.indexdata.org/hong-kong-guidelines/)** — `2025-09-09` | `4 Pages`
 
 ### [Israel Nature and Parks Authority (INPA)](https://www.indexdata.org/israel/israel-nature-and-parks-authority-inpa/)
 Canonical Authority Archive: [https://www.indexdata.org/israel/israel-nature-and-parks-authority-inpa/](https://www.indexdata.org/israel/israel-nature-and-parks-authority-inpa/) | [RSS Feed](https://www.indexdata.org/israel/israel-nature-and-parks-authority-inpa/feed/)
@@ -65,38 +98,6 @@ Canonical Authority Archive: [https://www.indexdata.org/israel/israel-nature-and
 - `[`IL-INPA-EN-252830`]` **[Tel Arad NP Family Ceremony form](https://www.indexdata.org/tel-arad-np-family-ceremony-form/)** — `2024-11-10` | `4 Pages`
 - `[`IL-INPA-EN-252829`]` **[Korazim NP family ceremony form](https://www.indexdata.org/korazim-np-family-ceremony-form-2/)** — `2024-11-10` | `3 Pages`
 - `[`IL-INPA-EN-252828`]` **[Herodium Park Family Ceremony form](https://www.indexdata.org/herodium-park-family-ceremony-form/)** — `2024-11-10` | `3 Pages`
-
-### [Israel Innovation Authority (IIA)](https://www.indexdata.org/israel/israel-innovation-authority-iia/)
-Canonical Authority Archive: [https://www.indexdata.org/israel/israel-innovation-authority-iia/](https://www.indexdata.org/israel/israel-innovation-authority-iia/) | [RSS Feed](https://www.indexdata.org/israel/israel-innovation-authority-iia/feed/)
-
-- `[`IL-IIA-63873`]` **[Webinar with Start2 – 301126](https://www.indexdata.org/webinar-with-start2-301126/)** — `2026-12-03` | `32 Pages`
-- `[`IL-IIA-EN-23395`]` **[Quantum Report 2026](https://www.indexdata.org/quantum-report-2026/)** — `2026-10-26` | `36 Pages`
-- `[`IL-IIA-61915`]` **[RISE](https://www.indexdata.org/rise/)** — `2026-10-21` | `61 Pages`
-- `[`IL-IIA-EN-23251`]` **[Desertification Report](https://www.indexdata.org/desertification-report/)** — `2026-09-17` | `61 Pages`
-- `[`IL-IIA-60162`]` **[MTEC-26-MultiTopic Slides](https://www.indexdata.org/mtec-26-multitopic-slides/)** — `2026-09-17` | `20 Pages`
-- `[`IL-IIA-59752`]` **[budget-comparison-report_accesible2](https://www.indexdata.org/budget-comparison-report_accesible2/)** — `2026-09-01` | `23 Pages`
-- `[`IL-IIA-EN-23099`]` **[Taiwan-Israel-Joint-RD-Program-Guidelines-April-2026](https://www.indexdata.org/taiwan-israel-joint-rd-program-guidelines-april-2026/)** — `2026-08-25` | `4 Pages`
-- `[`IL-IIA-EN-23041`]` **[High-Tech Employment Survey_english](https://www.indexdata.org/high-tech-employment-survey_english/)** — `2026-08-12` | `22 Pages`
-- `[`IL-IIA-59461`]` **[Breakthrough bio](https://www.indexdata.org/breakthrough-bio/)** — `2026-08-12` | `40 Pages`
-- `[`IL-IIA-EN-23026`]` **[High-Tech Employment Survey_eng_no embargo](https://www.indexdata.org/high-tech-employment-survey_eng_no-embargo/)** — `2026-08-11` | `22 Pages`
-- `[`IL-IIA-EN-22101`]` **[National Bioconvergence Program Activity Summary Midterm Report 18.6.26](https://www.indexdata.org/national-bioconvergence-program-activity-summary-midterm-report-18-6-26/)** — `2026-06-21` | `32 Pages`
-- `[`IL-IIA-EN-21954`]` **[The State of High-Tech-2026Eng](https://www.indexdata.org/the-state-of-high-tech-2026eng/)** — `2026-05-30` | `68 Pages`
-- `[`IL-IIA-EN-21816`]` **[Women in High-Tech 2025 (2)](https://www.indexdata.org/women-in-high-tech-2025-2/)** — `2026-05-06` | `31 Pages`
-- `[`IL-IIA-EN-21792`]` **[AI Strategy 2026 – ENG](https://www.indexdata.org/ai-strategy-2026-eng/)** — `2026-05-05` | `64 Pages`
-- `[`IL-IIA-EN-21761`]` **[Shandong Guidelines 2026](https://www.indexdata.org/shandong-guidelines-2026/)** — `2026-04-30` | `4 Pages`
-- `[`IL-IIA-EN-21758`]` **[AZ Guidelines 2026](https://www.indexdata.org/az-guidelines-2026/)** — `2026-04-30` | `4 Pages`
-- `[`IL-IIA-EN-21726`]` **[Bioconvergence Program-Activity Report_April 2026](https://www.indexdata.org/bioconvergence-program-activity-report_april-2026/)** — `2026-04-13` | `32 Pages`
-- `[`IL-IIA-EN-21724`]` **[National Bioconvergence Program Report](https://www.indexdata.org/national-bioconvergence-program-report/)** — `2026-04-13` | `32 Pages`
-- `[`IL-IIA-EN-21690`]` **[Companies Survey Roaring Lion Report](https://www.indexdata.org/companies-survey-roaring-lion-report/)** — `2026-03-30` | `17 Pages`
-- `[`IL-IIA-EN-21687`]` **[Innovation Authority Companies Survey ENG – 30_3_26](https://www.indexdata.org/innovation-authority-companies-survey-eng-30_3_26/)** — `2026-03-29` | `17 Pages`
-- `[`IL-IIA-EN-21617`]` **[Women in High-Tech 2026](https://www.indexdata.org/women-in-high-tech-2026/)** — `2026-03-01` | `31 Pages`
-- `[`IL-IIA-EN-21602`]` **[Women in High-Tech 2026](https://www.indexdata.org/women-in-high-tech-2026-2/)** — `2026-03-01` | `31 Pages`
-- `[`IL-IIA-EN-21487`]` **[Innovation Authority Zviran Employers Survey Report ENG 29_1_2026](https://www.indexdata.org/innovation-authority-zviran-employers-survey-report-eng-29_1_2026/)** — `2026-01-29` | `23 Pages`
-- `[`IL-IIA-EN-21483`]` **[High-Tech Employment Report 2025](https://www.indexdata.org/high-tech-employment-report-2025/)** — `2026-01-28` | `24 Pages`
-- `[`IL-IIA-EN-21262`]` **[Annual Report The State of High-Tech_2025](https://www.indexdata.org/annual-report-the-state-of-high-tech_2025/)** — `2025-12-15` | `64 Pages`
-- `[`IL-IIA-EN-21076`]` **[AI Tools Usage Brookdale Research](https://www.indexdata.org/ai-tools-usage-brookdale-research/)** — `2025-11-25` | `49 Pages`
-- `[`IL-IIA-EN-20100`]` **[Israeli Deep Tech report 2025_Dealroom](https://www.indexdata.org/israeli-deep-tech-report-2025_dealroom/)** — `2025-09-17` | `44 Pages`
-- `[`IL-IIA-EN-19955`]` **[Hong Kong-Guidelines](https://www.indexdata.org/hong-kong-guidelines/)** — `2025-09-09` | `4 Pages`
 
 ### [Central Bureau of Statistics (CBS)](https://www.indexdata.org/israel/central-bureau-of-statistics-cbs/)
 Canonical Authority Archive: [https://www.indexdata.org/israel/central-bureau-of-statistics-cbs/](https://www.indexdata.org/israel/central-bureau-of-statistics-cbs/) | [RSS Feed](https://www.indexdata.org/israel/central-bureau-of-statistics-cbs/feed/)

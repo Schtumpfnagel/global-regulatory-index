@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/canada/feed/](https://www.indexdata.org/canada/feed/)  
 **Wikidata Sovereign Entity:** [`Q16`](https://www.wikidata.org/wiki/Q16)  
 **Governing Open-Government Framework:** *Reproduction of Federal Law Order (SI/97-5)*  
-**Total Indexed Dossiers in Canada:** `5,416` across `35` issuing authorities  
+**Total Indexed Dossiers in Canada:** `5,417` across `35` issuing authorities  
 **Catalog Volumes:** [Part 1](canada.md) | [Part 2](canada-part-2.md) | **[Part 3 (Current)]** | [Part 4](canada-part-4.md)  
-**Last Automated Sync:** `2026-12-10 02:57 UTC`
+**Last Automated Sync:** `2026-12-10 04:00 UTC`
 
 ---
 
@@ -17,7 +17,7 @@
 - **[Transport Canada](https://www.indexdata.org/canada/transport-canada/)** (`639` dossiers) — [Authority Archive](https://www.indexdata.org/canada/transport-canada/) | [RSS Feed](https://www.indexdata.org/canada/transport-canada/feed/)
 - **[Department of Finance Canada](https://www.indexdata.org/canada/department-of-finance-canada/)** (`360` dossiers) — [Authority Archive](https://www.indexdata.org/canada/department-of-finance-canada/) | [RSS Feed](https://www.indexdata.org/canada/department-of-finance-canada/feed/)
 - **[Crown-Indigenous Relations and Northern Affairs Canada](https://www.indexdata.org/canada/crown-indigenous-relations-and-northern-affairs-canada/)** (`156` dossiers) — [Authority Archive](https://www.indexdata.org/canada/crown-indigenous-relations-and-northern-affairs-canada/) | [RSS Feed](https://www.indexdata.org/canada/crown-indigenous-relations-and-northern-affairs-canada/feed/)
-- **[Natural Resources Canada](https://www.indexdata.org/canada/natural-resources-canada/)** (`143` dossiers) — [Authority Archive](https://www.indexdata.org/canada/natural-resources-canada/) | [RSS Feed](https://www.indexdata.org/canada/natural-resources-canada/feed/)
+- **[Natural Resources Canada](https://www.indexdata.org/canada/natural-resources-canada/)** (`144` dossiers) — [Authority Archive](https://www.indexdata.org/canada/natural-resources-canada/) | [RSS Feed](https://www.indexdata.org/canada/natural-resources-canada/feed/)
 - **[Health Canada](https://www.indexdata.org/canada/health-canada/)** (`84` dossiers) — [Authority Archive](https://www.indexdata.org/canada/health-canada/) | [RSS Feed](https://www.indexdata.org/canada/health-canada/feed/)
 - **[Innovation, Science and Economic Development Canada](https://www.indexdata.org/canada/innovation-science-and-economic-development-canada/)** (`81` dossiers) — [Authority Archive](https://www.indexdata.org/canada/innovation-science-and-economic-development-canada/) | [RSS Feed](https://www.indexdata.org/canada/innovation-science-and-economic-development-canada/feed/)
 - **[Environment and Climate Change Canada](https://www.indexdata.org/canada/environment-and-climate-change-canada/)** (`72` dossiers) — [Authority Archive](https://www.indexdata.org/canada/environment-and-climate-change-canada/) | [RSS Feed](https://www.indexdata.org/canada/environment-and-climate-change-canada/feed/)
@@ -51,11 +51,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 5,416)
+## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 5,417)
 
 ### [Department of Justice Canada](https://www.indexdata.org/canada/department-of-justice-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-justice-canada/](https://www.indexdata.org/canada/department-of-justice-canada/) | [RSS Feed](https://www.indexdata.org/canada/department-of-justice-canada/feed/)
 
+- `[`SOR-2002-164`]` **[National Capital Commission Animal Regulations](https://www.indexdata.org/national-capital-commission-animal-regulations/)** — `2026-09-30` | `30 Pages`
 - `[`SOR-2002-156`]` **[Rules of the Supreme Court of Canada](https://www.indexdata.org/rules-of-the-supreme-court-of-canada/)** — `2026-09-30` | `127 Pages`
 - `[`SOR-2002-148`]` **[Regulations Designating Persons and Categories of Persons — Other Than Travellers Destined for the United States — Who May Enter a Preclearance Area](https://www.indexdata.org/regulations-designating-persons-and-categories-of-persons-other-than-travellers-destined-for-the-united-states-who-may-enter-a-preclearance-area/)** — `2026-09-30` | `3 Pages`
 - `[`SOR-2002-147`]` **[Passenger Information Regulations (Preclearance Act)](https://www.indexdata.org/passenger-information-regulations-preclearance-act/)** — `2026-09-30` | `3 Pages`
@@ -1512,23 +1513,6 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/immigration-refug
 - `[`SI-2003-214`]` **[Order Transferring from the Minister of Citizenship and Immigration to the Deputy Prime Minister and Minister of Public Safety and Emergency Preparedness the Control and Supervision of the Canada Border Services Agency](https://www.indexdata.org/order-transferring-from-the-minister-of-citizenship-and-immigration-to-the-deputy-prime-minister-and-minister-of-public-safety-and-emergency-preparedness-the-control-and-supervision-of-the-canada-bord/)** — `2026-09-30` | `4 Pages`
 - `[`S-22.5`]` **[Strengthening Canada’s Immigration System and Borders Act](https://www.indexdata.org/strengthening-canadas-immigration-system-and-borders-act/)** — `2026-09-30` | `22 Pages`
 
-### [Agriculture and Agri-Food Canada](https://www.indexdata.org/canada/agriculture-and-agri-food-canada/)
-Canonical Authority Archive: [https://www.indexdata.org/canada/agriculture-and-agri-food-canada/](https://www.indexdata.org/canada/agriculture-and-agri-food-canada/) | [RSS Feed](https://www.indexdata.org/canada/agriculture-and-agri-food-canada/feed/)
-
-- `[`SOR-2001-207`]` **[Railway Company Pay Out of Excess Revenue for the Movement of Grain Regulations](https://www.indexdata.org/railway-company-pay-out-of-excess-revenue-for-the-movement-of-grain-regulations/)** — `2026-09-30` | `6 Pages`
-- `[`SOR-2000-306`]` **[Rules of the Board of Arbitration (Agriculture and Agri-Food)](https://www.indexdata.org/rules-of-the-board-of-arbitration-agriculture-and-agri-food/)** — `2026-09-30` | `15 Pages`
-- `[`SOR-2000-187`]` **[Agriculture and Agri-Food Administrative Monetary Penalties Regulations](https://www.indexdata.org/agriculture-and-agri-food-administrative-monetary-penalties-regulations/)** — `2026-09-30` | `93 Pages`
-- `[`SI-96-52`]` **[Order Transferring Food Inspection Activities from the Minister of National Health and Welfare to the Minister of Agriculture and Agri-Food and Transferring Food Safety Policy Activities from the Department of Agriculture and Agri-Food to the Department of National Health and Welfare](https://www.indexdata.org/order-transferring-food-inspection-activities-from-the-minister-of-national-health-and-welfare-to-the-minister-of-agriculture-and-agri-food-and-transferring-food-safety-policy-activities-from-the-depa/)** — `2026-09-30` | `5 Pages`
-- `[`SI-95-44`]` **[Order Transferring from the Minister of Agriculture and Agri-Food to the Minister of National Health and Welfare, the Powers, Duties and Functions under Certain Acts](https://www.indexdata.org/order-transferring-from-the-minister-of-agriculture-and-agri-food-to-the-minister-of-national-health-and-welfare-the-powers-duties-and-functions-under-certain-acts/)** — `2026-09-30` | `4 Pages`
-- `[`SI-94-147`]` **[Order Authorizing the Minister of Agriculture to Prescribe Fees](https://www.indexdata.org/order-authorizing-the-minister-of-agriculture-to-prescribe-fees/)** — `2026-09-30` | `4 Pages`
-- `[`SI-92-147`]` **[Order Authorizing the Minister of Agriculture to Prescribe Fees](https://www.indexdata.org/order-authorizing-the-minister-of-agriculture-to-prescribe-fees-2/)** — `2026-09-30` | `4 Pages`
-- `[`SI-86-140`]` **[Minister of Agriculture Authority to Prescribe Fees Order](https://www.indexdata.org/minister-of-agriculture-authority-to-prescribe-fees-order-2/)** — `2026-09-30` | `4 Pages`
-- `[`SI-86-139`]` **[Minister of Agriculture Authority to Prescribe Fees Order](https://www.indexdata.org/minister-of-agriculture-authority-to-prescribe-fees-order/)** — `2026-09-30` | `4 Pages`
-- `[`SI-86-138`]` **[Minister of Agriculture Authority to Prescribe Fees Order](https://www.indexdata.org/minister-of-agriculture-authority-to-prescribe-fees-order-3/)** — `2026-09-30` | `4 Pages`
-- `[`SI-83-96`]` **[Meat Inspection Overtime Inspection Fees Remission Order](https://www.indexdata.org/meat-inspection-overtime-inspection-fees-remission-order/)** — `2026-09-30` | `5 Pages`
-- `[`S-8`]` **[Seeds Act](https://www.indexdata.org/seeds-act/)** — `2026-09-30` | `20 Pages`
-- `[`S-1.1`]` **[Safe Food for Canadians Act](https://www.indexdata.org/safe-food-for-canadians-act/)** — `2026-09-30` | `41 Pages`
-
 ### [Health Canada](https://www.indexdata.org/canada/health-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/health-canada/](https://www.indexdata.org/canada/health-canada/) | [RSS Feed](https://www.indexdata.org/canada/health-canada/feed/)
 
@@ -1545,6 +1529,22 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/health-canada/](h
 - `[`SI-2006-128`]` **[Order Designating the Minister of Health as Appropriate Minister with Respect to the Assisted Human Reproduction Agency of Canada for Purposes of the Act](https://www.indexdata.org/order-designating-the-minister-of-health-as-appropriate-minister-with-respect-to-the-assisted-human-reproduction-agency-of-canada-for-purposes-of-the-act/)** — `2026-09-30` | `4 Pages`
 - `[`SI-2005-114`]` **[List of Pest Control Product Formulants and Contaminants of Health or Environmental Concern](https://www.indexdata.org/list-of-pest-control-product-formulants-and-contaminants-of-health-or-environmental-concern/)** — `2026-09-30` | `7 Pages`
 - `[`SI-2004-123`]` **[Order Transferring from the Department of Health to the Public Health Agency of Canada the Control and Supervision of the Population and Public Health Branch and Ordering the Minister of Health to Preside Over the Agency](https://www.indexdata.org/order-transferring-from-the-department-of-health-to-the-public-health-agency-of-canada-the-control-and-supervision-of-the-population-and-public-health-branch-and-ordering-the-minister-of-health-to-pre/)** — `2026-09-30` | `4 Pages`
+
+### [Agriculture and Agri-Food Canada](https://www.indexdata.org/canada/agriculture-and-agri-food-canada/)
+Canonical Authority Archive: [https://www.indexdata.org/canada/agriculture-and-agri-food-canada/](https://www.indexdata.org/canada/agriculture-and-agri-food-canada/) | [RSS Feed](https://www.indexdata.org/canada/agriculture-and-agri-food-canada/feed/)
+
+- `[`SOR-2001-207`]` **[Railway Company Pay Out of Excess Revenue for the Movement of Grain Regulations](https://www.indexdata.org/railway-company-pay-out-of-excess-revenue-for-the-movement-of-grain-regulations/)** — `2026-09-30` | `6 Pages`
+- `[`SOR-2000-306`]` **[Rules of the Board of Arbitration (Agriculture and Agri-Food)](https://www.indexdata.org/rules-of-the-board-of-arbitration-agriculture-and-agri-food/)** — `2026-09-30` | `15 Pages`
+- `[`SOR-2000-187`]` **[Agriculture and Agri-Food Administrative Monetary Penalties Regulations](https://www.indexdata.org/agriculture-and-agri-food-administrative-monetary-penalties-regulations/)** — `2026-09-30` | `93 Pages`
+- `[`SI-96-52`]` **[Order Transferring Food Inspection Activities from the Minister of National Health and Welfare to the Minister of Agriculture and Agri-Food and Transferring Food Safety Policy Activities from the Department of Agriculture and Agri-Food to the Department of National Health and Welfare](https://www.indexdata.org/order-transferring-food-inspection-activities-from-the-minister-of-national-health-and-welfare-to-the-minister-of-agriculture-and-agri-food-and-transferring-food-safety-policy-activities-from-the-depa/)** — `2026-09-30` | `5 Pages`
+- `[`SI-95-44`]` **[Order Transferring from the Minister of Agriculture and Agri-Food to the Minister of National Health and Welfare, the Powers, Duties and Functions under Certain Acts](https://www.indexdata.org/order-transferring-from-the-minister-of-agriculture-and-agri-food-to-the-minister-of-national-health-and-welfare-the-powers-duties-and-functions-under-certain-acts/)** — `2026-09-30` | `4 Pages`
+- `[`SI-94-147`]` **[Order Authorizing the Minister of Agriculture to Prescribe Fees](https://www.indexdata.org/order-authorizing-the-minister-of-agriculture-to-prescribe-fees/)** — `2026-09-30` | `4 Pages`
+- `[`SI-92-147`]` **[Order Authorizing the Minister of Agriculture to Prescribe Fees](https://www.indexdata.org/order-authorizing-the-minister-of-agriculture-to-prescribe-fees-2/)** — `2026-09-30` | `4 Pages`
+- `[`SI-86-140`]` **[Minister of Agriculture Authority to Prescribe Fees Order](https://www.indexdata.org/minister-of-agriculture-authority-to-prescribe-fees-order-2/)** — `2026-09-30` | `4 Pages`
+- `[`SI-86-139`]` **[Minister of Agriculture Authority to Prescribe Fees Order](https://www.indexdata.org/minister-of-agriculture-authority-to-prescribe-fees-order/)** — `2026-09-30` | `4 Pages`
+- `[`SI-86-138`]` **[Minister of Agriculture Authority to Prescribe Fees Order](https://www.indexdata.org/minister-of-agriculture-authority-to-prescribe-fees-order-3/)** — `2026-09-30` | `4 Pages`
+- `[`SI-83-96`]` **[Meat Inspection Overtime Inspection Fees Remission Order](https://www.indexdata.org/meat-inspection-overtime-inspection-fees-remission-order/)** — `2026-09-30` | `5 Pages`
+- `[`S-8`]` **[Seeds Act](https://www.indexdata.org/seeds-act/)** — `2026-09-30` | `20 Pages`
 
 ### [Global Affairs Canada](https://www.indexdata.org/canada/global-affairs-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/global-affairs-canada/](https://www.indexdata.org/canada/global-affairs-canada/) | [RSS Feed](https://www.indexdata.org/canada/global-affairs-canada/feed/)
