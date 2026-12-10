@@ -5,8 +5,8 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/denmark/feed/](https://www.indexdata.org/denmark/feed/)  
 **Wikidata Sovereign Entity:** [`Q35`](https://www.wikidata.org/wiki/Q35)  
 **Governing Open-Government Framework:** *Ophavsretsloven § 9 (LBK nr 1144 af 23/10/2014) / PSI-loven (CC BY 4.0)*  
-**Total Indexed Dossiers in Denmark:** `59` across `9` issuing authorities  
-**Last Automated Sync:** `2026-12-10 10:08 UTC`
+**Total Indexed Dossiers in Denmark:** `60` across `9` issuing authorities  
+**Last Automated Sync:** `2026-12-10 10:28 UTC`
 
 ---
 
@@ -15,8 +15,8 @@
 - **[Geological Survey of Denmark and Greenland (GEUS)](https://www.indexdata.org/denmark/geological-survey-of-denmark-and-greenland-geus/)** (`21` dossiers) — [Authority Archive](https://www.indexdata.org/denmark/geological-survey-of-denmark-and-greenland-geus/) | [RSS Feed](https://www.indexdata.org/denmark/geological-survey-of-denmark-and-greenland-geus/feed/)
 - **[Rigsrevisionen (National Audit Office of Denmark)](https://www.indexdata.org/denmark/rigsrevisionen-national-audit-office-of-denmark/)** (`13` dossiers) — [Authority Archive](https://www.indexdata.org/denmark/rigsrevisionen-national-audit-office-of-denmark/) | [RSS Feed](https://www.indexdata.org/denmark/rigsrevisionen-national-audit-office-of-denmark/feed/)
 - **[Ministry of Climate, Energy and Utilities (Klima-, Energi- og Forsyningsministeriet)](https://www.indexdata.org/denmark/ministry-of-climate-energy-and-utilities-klima-energi-og-forsyningsministeriet/)** (`7` dossiers) — [Authority Archive](https://www.indexdata.org/denmark/ministry-of-climate-energy-and-utilities-klima-energi-og-forsyningsministeriet/) | [RSS Feed](https://www.indexdata.org/denmark/ministry-of-climate-energy-and-utilities-klima-energi-og-forsyningsministeriet/feed/)
+- **[Danish Financial Supervisory Authority (Finanstilsynet)](https://www.indexdata.org/denmark/danish-financial-supervisory-authority-finanstilsynet/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/denmark/danish-financial-supervisory-authority-finanstilsynet/) | [RSS Feed](https://www.indexdata.org/denmark/danish-financial-supervisory-authority-finanstilsynet/feed/)
 - **[Ministry of Justice (Justitsministeriet)](https://www.indexdata.org/denmark/ministry-of-justice-justitsministeriet/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/denmark/ministry-of-justice-justitsministeriet/) | [RSS Feed](https://www.indexdata.org/denmark/ministry-of-justice-justitsministeriet/feed/)
-- **[Danish Financial Supervisory Authority (Finanstilsynet)](https://www.indexdata.org/denmark/danish-financial-supervisory-authority-finanstilsynet/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/denmark/danish-financial-supervisory-authority-finanstilsynet/) | [RSS Feed](https://www.indexdata.org/denmark/danish-financial-supervisory-authority-finanstilsynet/feed/)
 - **[Danish Institute for International Studies (DIIS)](https://www.indexdata.org/denmark/danish-institute-for-international-studies-diis/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/denmark/danish-institute-for-international-studies-diis/) | [RSS Feed](https://www.indexdata.org/denmark/danish-institute-for-international-studies-diis/feed/)
 - **[Open Data DK](https://www.indexdata.org/denmark/open-data-dk/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/denmark/open-data-dk/) | [RSS Feed](https://www.indexdata.org/denmark/open-data-dk/feed/)
 - **[The Danish Center for Social Science Research (VIVE)](https://www.indexdata.org/denmark/the-danish-center-for-social-science-research-vive/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/denmark/the-danish-center-for-social-science-research-vive/) | [RSS Feed](https://www.indexdata.org/denmark/the-danish-center-for-social-science-research-vive/feed/)
@@ -24,7 +24,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–59 of 59)
+## Indexed Statutory & Regulatory Dossiers (Records 1–60 of 60)
 
 ### [Geological Survey of Denmark and Greenland (GEUS)](https://www.indexdata.org/denmark/geological-survey-of-denmark-and-greenland-geus/)
 Canonical Authority Archive: [https://www.indexdata.org/denmark/geological-survey-of-denmark-and-greenland-geus/](https://www.indexdata.org/denmark/geological-survey-of-denmark-and-greenland-geus/) | [RSS Feed](https://www.indexdata.org/denmark/geological-survey-of-denmark-and-greenland-geus/feed/)
@@ -79,6 +79,15 @@ Canonical Authority Archive: [https://www.indexdata.org/denmark/ministry-of-clim
 - `[`DK-KEFM-klimastatus-og-fremskrivning`]` **[Klimastatus og –fremskrivning 2024 &#124; Klima-, Energi- og Forsyningsministeriet](https://www.indexdata.org/klimastatus-og-fremskrivning-2024-klima-energi-og-forsyningsministeriet/)** — `2026-10-01` | `104 Pages`
 - `[`DK-KEFM-6971`]` **[Assessment of the Economic Value of Positioning Services in Denmark (London Economics Report for SDFE / KEFM)](https://www.indexdata.org/assessment-of-the-economic-value-of-positioning-services-in-denmark-london-economics-report-for-sdfe-kefm/)** — `2019-03-01` | `33 Pages`
 
+### [Danish Financial Supervisory Authority (Finanstilsynet)](https://www.indexdata.org/denmark/danish-financial-supervisory-authority-finanstilsynet/)
+Canonical Authority Archive: [https://www.indexdata.org/denmark/danish-financial-supervisory-authority-finanstilsynet/](https://www.indexdata.org/denmark/danish-financial-supervisory-authority-finanstilsynet/) | [RSS Feed](https://www.indexdata.org/denmark/danish-financial-supervisory-authority-finanstilsynet/feed/)
+
+- `[`DK-FTIL-nye-krav-skal-holde-kriminel`]` **[Nye krav skal holde kriminelle aktører ude af leasingbranchen &#124; Finanstilsynet](https://www.indexdata.org/nye-krav-skal-holde-kriminelle-aktorer-ude-af-leasingbranchen-finanstilsynet/)** — `2026-12-01` | `17 Pages`
+- `[`DK-FTIL-fdvatp`]` **[FDVATP - Årsindberetning for ATP &#124; Finanstilsynet](https://www.indexdata.org/fdvatp-arsindberetning-for-atp-finanstilsynet/)** — `2026-12-01` | `17 Pages`
+- `[`DK-FTIL-ansoegning-om-tilladelse-som`]` **[Ansøgning om tilladelse som leasingvirksomhed af motorkøretøjer på forholdsmæssig registreringsafgift &#124; Finanstilsynet](https://www.indexdata.org/ansogning-om-tilladelse-som-leasingvirksomhed-af-motorkoretojer-pa-forholdsmaessig-registreringsafgift-finanstilsynet/)** — `2026-12-01` | `17 Pages`
+- `[`DK-FTIL-abis`]` **[ABIS - Halvårsberetning og årsberetning &#124; Finanstilsynet](https://www.indexdata.org/abis-halvarsberetning-og-arsberetning-finanstilsynet/)** — `2026-12-01` | `17 Pages`
+- `[`DK-FTIL-639220250315385569`]` **[Financial Supervisory Reporting Deadlines and EBA Schedule (COREP / FINREP / MREL)](https://www.indexdata.org/financial-supervisory-reporting-deadlines-and-eba-schedule-corep-finrep-mrel/)** — `2026-08-01` | `17 Pages`
+
 ### [Ministry of Justice (Justitsministeriet)](https://www.indexdata.org/denmark/ministry-of-justice-justitsministeriet/)
 Canonical Authority Archive: [https://www.indexdata.org/denmark/ministry-of-justice-justitsministeriet/](https://www.indexdata.org/denmark/ministry-of-justice-justitsministeriet/) | [RSS Feed](https://www.indexdata.org/denmark/ministry-of-justice-justitsministeriet/feed/)
 
@@ -87,14 +96,6 @@ Canonical Authority Archive: [https://www.indexdata.org/denmark/ministry-of-just
 - `[`DK-JM-28419`]` **[lovgivning-folketingsaaret-2026-2027](https://www.indexdata.org/lovgivning-folketingsaaret-2026-2027/)** — `2026-11-01` | `66 Pages`
 - `[`DK-JM-28399`]` **[Liste over auktionledere](https://www.indexdata.org/liste-over-auktionledere/)** — `2026-10-01` | `9 Pages`
 - `[`DK-JM-28364`]` **[Effekten af Ungdomskriminalitetsnævnet med fokus på recidiv og skoletilknytning – en delevaluering af Ungdomskriminalitetsnævnet](https://www.indexdata.org/effekten-af-ungdomskriminalitetsnaevnet-med-fokus-pa-recidiv-og-skoletilknytning-en-delevaluering-af-ungdomskriminalitetsnaevnet/)** — `2026-10-01` | `72 Pages`
-
-### [Danish Financial Supervisory Authority (Finanstilsynet)](https://www.indexdata.org/denmark/danish-financial-supervisory-authority-finanstilsynet/)
-Canonical Authority Archive: [https://www.indexdata.org/denmark/danish-financial-supervisory-authority-finanstilsynet/](https://www.indexdata.org/denmark/danish-financial-supervisory-authority-finanstilsynet/) | [RSS Feed](https://www.indexdata.org/denmark/danish-financial-supervisory-authority-finanstilsynet/feed/)
-
-- `[`DK-FTIL-fdvatp`]` **[FDVATP - Årsindberetning for ATP &#124; Finanstilsynet](https://www.indexdata.org/fdvatp-arsindberetning-for-atp-finanstilsynet/)** — `2026-12-01` | `17 Pages`
-- `[`DK-FTIL-ansoegning-om-tilladelse-som`]` **[Ansøgning om tilladelse som leasingvirksomhed af motorkøretøjer på forholdsmæssig registreringsafgift &#124; Finanstilsynet](https://www.indexdata.org/ansogning-om-tilladelse-som-leasingvirksomhed-af-motorkoretojer-pa-forholdsmaessig-registreringsafgift-finanstilsynet/)** — `2026-12-01` | `17 Pages`
-- `[`DK-FTIL-abis`]` **[ABIS - Halvårsberetning og årsberetning &#124; Finanstilsynet](https://www.indexdata.org/abis-halvarsberetning-og-arsberetning-finanstilsynet/)** — `2026-12-01` | `17 Pages`
-- `[`DK-FTIL-639220250315385569`]` **[Financial Supervisory Reporting Deadlines and EBA Schedule (COREP / FINREP / MREL)](https://www.indexdata.org/financial-supervisory-reporting-deadlines-and-eba-schedule-corep-finrep-mrel/)** — `2026-08-01` | `17 Pages`
 
 ### [Danish Institute for International Studies (DIIS)](https://www.indexdata.org/denmark/danish-institute-for-international-studies-diis/)
 Canonical Authority Archive: [https://www.indexdata.org/denmark/danish-institute-for-international-studies-diis/](https://www.indexdata.org/denmark/danish-institute-for-international-studies-diis/) | [RSS Feed](https://www.indexdata.org/denmark/danish-institute-for-international-studies-diis/feed/)

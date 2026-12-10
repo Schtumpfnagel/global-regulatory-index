@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,186` across `258` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,188` across `258` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | **[Part 3 (Current)]** | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-10 10:08 UTC`
+**Last Automated Sync:** `2026-12-10 10:28 UTC`
 
 ---
 
@@ -18,7 +18,7 @@
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,192` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`920` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`535` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`465` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`467` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`319` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
 - **[Energy Department](https://www.indexdata.org/united-states/energy-department/)** (`261` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/energy-department/) | [RSS Feed](https://www.indexdata.org/united-states/energy-department/feed/)
@@ -274,11 +274,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 16,186)
+## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 16,188)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
 
+- `[`2026-14471`]` **[Establishment of Class E Airspace; Peoria, IL](https://www.indexdata.org/establishment-of-class-e-airspace-peoria-il-2/)** — `2026-07-17` | `2 Pages`
 - `[`2026-14447`]` **[Standard Instrument Approach Procedures, and Takeoff Minimums and Obstacle Departure Procedures; Miscellaneous Amendments](https://www.indexdata.org/standard-instrument-approach-procedures-and-takeoff-minimums-and-obstacle-departure-procedures-miscellaneous-amendments-14/)** — `2026-07-17` | `3 Pages`
 - `[`2026-14446`]` **[Standard Instrument Approach Procedures, and Takeoff Minimums and Obstacle Departure Procedures; Miscellaneous Amendments](https://www.indexdata.org/standard-instrument-approach-procedures-and-takeoff-minimums-and-obstacle-departure-procedures-miscellaneous-amendments-15/)** — `2026-07-17` | `2 Pages`
 - `[`2026-14391`]` **[Amendment of Class D Airspace and Class E Airspace Over New Bedford, MA](https://www.indexdata.org/amendment-of-class-d-airspace-and-class-e-airspace-over-new-bedford-ma/)** — `2026-07-16` | `2 Pages`
@@ -968,7 +969,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/environmen
 - `[`2026-06384`]` **[Air Plan Approval; Connecticut; New Source Review Permit Program State Plan Revision](https://www.indexdata.org/air-plan-approval-connecticut-new-source-review-permit-program-state-plan-revision/)** — `2026-04-02` | `3 Pages`
 - `[`2026-06304`]` **[National Emission Standards for Hazardous Air Pollutants: Chemical Manufacturing Area Sources Technology Review](https://www.indexdata.org/national-emission-standards-for-hazardous-air-pollutants-chemical-manufacturing-area-sources-technology-review/)** — `2026-04-01` | `37 Pages`
 - `[`2026-06275`]` **[Renewable Fuel Standard (RFS) Program: Standards for 2026 and 2027, Partial Waiver of 2025 Cellulosic Biofuel Volume Requirement, and Other Changes](https://www.indexdata.org/renewable-fuel-standard-rfs-program-standards-for-2026-and-2027-partial-waiver-of-2025-cellulosic-biofuel-volume-requirement-and-other-changes/)** — `2026-04-01` | `113 Pages`
-- `[`2026-06066`]` **[Reporting Deadline Extension for the Health and Safety Data Reporting Rule Under Toxic Substance Control Act (TSCA) Section 8(d)](https://www.indexdata.org/reporting-deadline-extension-for-the-health-and-safety-data-reporting-rule-under-toxic-substance-control-act-tsca-section-8d-2/)** — `2026-03-30` | `4 Pages`
 
 ### [National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
@@ -1112,7 +1112,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/food-and-d
 - `[`2026-07366`]` **[Physical Medicine Devices; Reclassification of Non-Invasive Bone Growth Stimulators](https://www.indexdata.org/physical-medicine-devices-reclassification-of-non-invasive-bone-growth-stimulators/)** — `2026-04-16` | `11 Pages`
 - `[`2026-07365`]` **[Medical Devices; Ear, Nose, and Throat Devices; Classification of the Transcutaneous Electrical Nerve Stimulator for the Relief of Congestion](https://www.indexdata.org/medical-devices-ear-nose-and-throat-devices-classification-of-the-transcutaneous-electrical-nerve-stimulator-for-the-relief-of-congestion/)** — `2026-04-16` | `3 Pages`
 - `[`2026-06295`]` **[Filing of Color Additive Petition From the International Association of Color Manufacturers; Request To Amend the Color Additive Regulations To Remove the Solvents Methylene Chloride, Trichloroethylene, and Ethylene Dichloride](https://www.indexdata.org/filing-of-color-additive-petition-from-the-international-association-of-color-manufacturers-request-to-amend-the-color-additive-regulations-to-remove-the-solvents-methylene-chloride-trichloroethylen/)** — `2026-04-01` | `4 Pages`
-- `[`2026-06064`]` **[Microbiology Devices; Reclassification of Mycobacterium Tuberculosis Cell-Mediated Immunity Tests and Immune Response Enzyme-Linked Immunospot Tests](https://www.indexdata.org/microbiology-devices-reclassification-of-mycobacterium-tuberculosis-cell-mediated-immunity-tests-and-immune-response-enzyme-linked-immunospot-tests/)** — `2026-03-30` | `11 Pages`
 
 ### [Pipeline and Hazardous Materials Safety Administration](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/) | [RSS Feed](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/feed/)
@@ -1383,6 +1382,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/drug-enfor
 ### [Energy Department](https://www.indexdata.org/united-states/energy-department/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/energy-department/](https://www.indexdata.org/united-states/energy-department/) | [RSS Feed](https://www.indexdata.org/united-states/energy-department/feed/)
 
+- `[`2026-14461`]` **[Implementing Voluntary Agreements Under the Defense Production Act](https://www.indexdata.org/implementing-voluntary-agreements-under-the-defense-production-act/)** — `2026-07-17` | `7 Pages`
 - `[`2026-14333`]` **[Financial Assistance Regulations-Conflict of Interest and Conflict of Commitment Policy Requirements](https://www.indexdata.org/financial-assistance-regulations-conflict-of-interest-and-conflict-of-commitment-policy-requirements/)** — `2026-07-16` | `14 Pages`
 - `[`2026-14043`]` **[Administrative False Claims and Procedures](https://www.indexdata.org/administrative-false-claims-and-procedures/)** — `2026-07-13` | `5 Pages`
 - `[`2026-13875`]` **[Zero-Based Regulating](https://www.indexdata.org/zero-based-regulating/)** — `2026-07-09` | `3 Pages`

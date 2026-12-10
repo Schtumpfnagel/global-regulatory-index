@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,186` across `258` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,188` across `258` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | **[Part 4 (Current)]** | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-10 10:08 UTC`
+**Last Automated Sync:** `2026-12-10 10:28 UTC`
 
 ---
 
@@ -18,7 +18,7 @@
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,192` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`920` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`535` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`465` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`467` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`319` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
 - **[Energy Department](https://www.indexdata.org/united-states/energy-department/)** (`261` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/energy-department/) | [RSS Feed](https://www.indexdata.org/united-states/energy-department/feed/)
@@ -274,7 +274,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 4,501–6,000 of 16,186)
+## Indexed Statutory & Regulatory Dossiers (Records 4,501–6,000 of 16,188)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
@@ -662,6 +662,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-av
 ### [Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/environmental-protection-agency/](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
 
+- `[`2026-06066`]` **[Reporting Deadline Extension for the Health and Safety Data Reporting Rule Under Toxic Substance Control Act (TSCA) Section 8(d)](https://www.indexdata.org/reporting-deadline-extension-for-the-health-and-safety-data-reporting-rule-under-toxic-substance-control-act-tsca-section-8d-2/)** — `2026-03-30` | `4 Pages`
 - `[`2026-05977`]` **[Perchloroethylene (PCE) and Carbon Tetrachloride (CTC); Regulation Under the Toxic Substances Control Act (TSCA); Compliance Date Extensions](https://www.indexdata.org/perchloroethylene-pce-and-carbon-tetrachloride-ctc-regulation-under-the-toxic-substances-control-act-tsca-compliance-date-extensions-2/)** — `2026-03-27` | `8 Pages`
 - `[`2026-05876`]` **[Hazardous Waste Management System; Identification and Listing of Hazardous Waste](https://www.indexdata.org/hazardous-waste-management-system-identification-and-listing-of-hazardous-waste/)** — `2026-03-26` | `8 Pages`
 - `[`2026-05875`]` **[Air Plan Approval; Iowa; Revisions to Iowa Air Quality Regulations](https://www.indexdata.org/air-plan-approval-iowa-revisions-to-iowa-air-quality-regulations-2/)** — `2026-03-26` | `9 Pages`
@@ -1005,8 +1006,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/national-o
 - `[`2025-20206`]` **[Fisheries of the Northeastern United States; Atlantic Herring Fishery; Adjustment to the 2025 Specifications](https://www.indexdata.org/fisheries-of-the-northeastern-united-states-atlantic-herring-fishery-adjustment-to-the-2025-specifications/)** — `2025-11-18` | `2 Pages`
 - `[`2025-20016`]` **[Fisheries Off West Coast States; Modification of the West Coast Salmon Fisheries; Inseason Actions #6-#8](https://www.indexdata.org/fisheries-off-west-coast-states-modification-of-the-west-coast-salmon-fisheries-inseason-actions-6-8/)** — `2025-11-17` | `3 Pages`
 - `[`2025-19837`]` **[Fisheries of the Northeastern United States; Blueline Tilefish Fishery; 2025 Blueline Tilefish Commercial Quota Harvested](https://www.indexdata.org/fisheries-of-the-northeastern-united-states-blueline-tilefish-fishery-2025-blueline-tilefish-commercial-quota-harvested/)** — `2025-11-10` | `2 Pages`
-- `[`2025-19810`]` **[Fisheries of the Northeastern United States; Summer Flounder Fishery; 2025 Commercial Quota Harvested for the Commonwealth of Massachusetts](https://www.indexdata.org/fisheries-of-the-northeastern-united-states-summer-flounder-fishery-2025-commercial-quota-harvested-for-the-commonwealth-of-massachusetts/)** — `2025-11-07` | `2 Pages`
-- `[`2025-19806`]` **[Takes of Marine Mammals Incidental to Specified Activities; Taking Marine Mammals Incidental to Military Readiness Activities in the Atlantic Fleet Training and Testing Study Area](https://www.indexdata.org/takes-of-marine-mammals-incidental-to-specified-activities-taking-marine-mammals-incidental-to-military-readiness-activities-in-the-atlantic-fleet-training-and-testing-study-area/)** — `2025-11-07` | `219 Pages`
 
 ### [Coast Guard](https://www.indexdata.org/united-states/coast-guard/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guard/](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
@@ -1286,6 +1285,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/centers-fo
 ### [Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/food-and-drug-administration/](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 
+- `[`2026-06064`]` **[Microbiology Devices; Reclassification of Mycobacterium Tuberculosis Cell-Mediated Immunity Tests and Immune Response Enzyme-Linked Immunospot Tests](https://www.indexdata.org/microbiology-devices-reclassification-of-mycobacterium-tuberculosis-cell-mediated-immunity-tests-and-immune-response-enzyme-linked-immunospot-tests/)** — `2026-03-30` | `11 Pages`
 - `[`2026-05772`]` **[General and Plastic Surgery Devices; Reclassification of Optical Diagnostic Devices for Melanoma Detection and Electrical Impedance Spectrometers, To Be Renamed Software-Aided Adjunctive Diagnostic Devices for Use on Skin Lesions by Physicians Trained in the Diagnosis and Management of Skin Cancer](https://www.indexdata.org/general-and-plastic-surgery-devices-reclassification-of-optical-diagnostic-devices-for-melanoma-detection-and-electrical-impedance-spectrometers-to-be-renamed-software-aided-adjunctive-diagnostic-de/)** — `2026-03-25` | `14 Pages`
 - `[`2026-05733`]` **[Listing of Color Additive Exempt From Certification; Spirulina Extract; Delay of Effective Date](https://www.indexdata.org/listing-of-color-additive-exempt-from-certification-spirulina-extract-delay-of-effective-date/)** — `2026-03-24` | `2 Pages`
 - `[`2026-05732`]` **[Listing of Color Additive Exempt From Certification; Beetroot Red; Delay of Effective Date](https://www.indexdata.org/listing-of-color-additive-exempt-from-certification-beetroot-red-delay-of-effective-date/)** — `2026-03-24` | `2 Pages`

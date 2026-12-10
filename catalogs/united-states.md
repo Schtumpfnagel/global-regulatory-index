@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,186` across `258` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,188` across `258` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-10 10:08 UTC`
+**Last Automated Sync:** `2026-12-10 10:28 UTC`
 
 ---
 
@@ -18,7 +18,7 @@
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,192` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`920` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`535` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`465` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`467` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`319` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
 - **[Energy Department](https://www.indexdata.org/united-states/energy-department/)** (`261` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/energy-department/) | [RSS Feed](https://www.indexdata.org/united-states/energy-department/feed/)
@@ -274,7 +274,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,186)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,188)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -312,6 +312,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-
 - `[`US-BILLS-119hr8495rh`]` **[H.R. 8495 (RH) - Financial Services and General Government Appropriations Act, 2027](https://www.indexdata.org/h-r-8495-rh-financial-services-and-general-government-appropriations-act-2027/)** — `2026-12-01` | `200 Pages`
 - `[`US-BILLS-119hr8463eas`]` **[H.R. 8463 (EAS) - Pre-Payment Fraud Prevention and Treasury Data Access Act](https://www.indexdata.org/h-r-8463-eas-pre-payment-fraud-prevention-and-treasury-data-access-act/)** — `2026-12-01` | `38 Pages`
 - `[`US-BILLS-119hr8419eh`]` **[H.R. 8419 (EH) - An Act To designate the facility of the United States Postal Service located at 3255 Northwest 94th Avenue in Coral Springs, Florida, as the "Nancy Metayer Post Office Building".](https://www.indexdata.org/h-r-8419-eh-an-act-to-designate-the-facility-of-the-united-states-postal-service-located-at-3255-northwest-94th-avenue-in-coral-springs-florida-as-the-nancy-metayer-post-office-building/)** — `2026-12-01` | `4 Pages`
+- `[`US-BILLS-119hr7495rh`]` **[H.R. 7495 (RH) - To authorize the establishment of memorials to the Wisconsin infantry officers and enlisted men who fought in the Battle of Antietam and the Second Battle of Bull Run, and for other purposes.](https://www.indexdata.org/h-r-7495-rh-to-authorize-the-establishment-of-memorials-to-the-wisconsin-infantry-officers-and-enlisted-men-who-fought-in-the-battle-of-antietam-and-the-second-battle-of-bull-run-and-for-other-p/)** — `2026-12-01` | `6 Pages`
 - `[`US-BILLS-119hr5267eh`]` **[H.R. 5267 (EH) - American Franchise Act](https://www.indexdata.org/h-r-5267-eh-american-franchise-act/)** — `2026-12-01` | `12 Pages`
 - `[`US-BILLS-119hr4931eas`]` **[H.R. 4931 (EAS) - National Park System Long-Term Lease Investment Act](https://www.indexdata.org/h-r-4931-eas-national-park-system-long-term-lease-investment-act/)** — `2026-12-01` | `8 Pages`
 - `[`US-BILLS-119hr4624enr`]` **[H.R. 4624 (ENR) - Muhammad Ali American Boxing Revival Act of 2026](https://www.indexdata.org/h-r-4624-enr-muhammad-ali-american-boxing-revival-act-of-2026/)** — `2026-12-01` | `13 Pages`
@@ -321,6 +322,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-
 - `[`US-BILLS-119hr185eh`]` **[H.R. 185 (EH) - Epstein Files Transparency Act II](https://www.indexdata.org/h-r-185-eh-epstein-files-transparency-act-ii/)** — `2026-12-01` | `20 Pages`
 - `[`US-BILLS-119hr1669eh`]` **[H.R. 1669 (EH) - An Act To amend the Public Health Service Act to reauthorize the Stop, Observe, Ask, and Respond to Health and Wellness Training Program.](https://www.indexdata.org/h-r-1669-eh-an-act-to-amend-the-public-health-service-act-to-reauthorize-the-stop-observe-ask-and-respond-to-health-and-wellness-training-program/)** — `2026-12-01` | `4 Pages`
 - `[`US-BILLS-119hr1493eas`]` **[H.R. 1493 (EAS) - Dennis John Benigno Traumatic Brain Injury Program Reauthorization Act of 2026](https://www.indexdata.org/h-r-1493-eas-dennis-john-benigno-traumatic-brain-injury-program-reauthorization-act-of-2026/)** — `2026-12-01` | `12 Pages`
+- `[`US-BILLS-119hr11293ih`]` **[H.R. 11293 (IH) - EXIM Sanctions Risk Mitigation Act](https://www.indexdata.org/h-r-11293-ih-exim-sanctions-risk-mitigation-act/)** — `2026-12-01` | `2 Pages`
 - `[`US-BILLS-119hr11264ih`]` **[H.R. 11264 (IH) - Get Politics Out of Accreditation Act](https://www.indexdata.org/h-r-11264-ih-get-politics-out-of-accreditation-act/)** — `2026-12-01` | `5 Pages`
 - `[`US-BILLS-119hr11259ih`]` **[H.R. 11259 (IH) - Ratepayer Right to Know Act](https://www.indexdata.org/h-r-11259-ih-ratepayer-right-to-know-act/)** — `2026-12-01` | `7 Pages`
 - `[`US-BILLS-119hr11258ih`]` **[H.R. 11258 (IH) - Abortion Justice Act of 2026](https://www.indexdata.org/h-r-11258-ih-abortion-justice-act-of-2026/)** — `2026-12-01` | `26 Pages`
@@ -1477,24 +1479,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/national-p
 - `[`US-FRPI-2026-22985`]` **[Inventory Completion: Verde Valley Archaeology Center and Museum, Camp Verde, AZ](https://www.indexdata.org/inventory-completion-verde-valley-archaeology-center-and-museum-camp-verde-az/)** — `2026-11-10` | `3 Pages`
 - `[`US-FRPI-2026-22984`]` **[Inventory Completion: U.S. Department of Agriculture, Forest Service, Fremont-Winema National Forest, Lakeview, OR](https://www.indexdata.org/inventory-completion-u-s-department-of-agriculture-forest-service-fremont-winema-national-forest-lakeview-or/)** — `2026-11-10` | `3 Pages`
 
-### [Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-communications-commission/](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
-
-- `[`2026-24570`]` **[Reforming the High-Cost Program for an All-IP Future, Connect America Fund: A National Broadband Plan for our Future High-Cost Universal Support](https://www.indexdata.org/reforming-the-high-cost-program-for-an-all-ip-future-connect-america-fund-a-national-broadband-plan-for-our-future-high-cost-universal-support-2/)** — `2026-12-03` | `5 Pages`
-- `[`2026-24013`]` **[Auction of Flexible-Use Licenses in the Upper C-Band for Next-Generation Wireless Services; Notice and Filing Requirements, Minimum Opening Bids, Upfront Payments, and Other Procedures for Auction 115; Bidding Scheduled To Begin April 27, 2027](https://www.indexdata.org/auction-of-flexible-use-licenses-in-the-upper-c-band-for-next-generation-wireless-services-notice-and-filing-requirements-minimum-opening-bids-upfront-payments-and-other-procedures-for-auction-115/)** — `2026-11-25` | `32 Pages`
-- `[`2026-23830`]` **[Connect America Fund; A National Broadband Plan for Our Future High-Cost Universal Support, Reforming the High-Cost Program for an All-IP Future, Safeguarding Universal Service Funding Through Effective Applicant Vetting](https://www.indexdata.org/connect-america-fund-a-national-broadband-plan-for-our-future-high-cost-universal-support-reforming-the-high-cost-program-for-an-all-ip-future-safeguarding-universal-service-funding-through-effecti/)** — `2026-11-21` | `9 Pages`
-- `[`2026-23812`]` **[Cybersecurity Labeling for Internet of Things](https://www.indexdata.org/cybersecurity-labeling-for-internet-of-things-5/)** — `2026-11-21` | `20 Pages`
-- `[`2026-23522`]` **[Protecting Consumers From SIM-Swap and Port-Out Fraud](https://www.indexdata.org/protecting-consumers-from-sim-swap-and-port-out-fraud-5/)** — `2026-11-18` | `2 Pages`
-- `[`2026-23400`]` **[Protecting Consumers From SIM-Swap and Port-Out Fraud](https://www.indexdata.org/protecting-consumers-from-sim-swap-and-port-out-fraud-3/)** — `2026-11-17` | `2 Pages`
-- `[`2026-23385`]` **[Modernizing the Commission's National Environmental Policy Act Rules](https://www.indexdata.org/modernizing-the-commissions-national-environmental-policy-act-rules-3/)** — `2026-11-17` | `45 Pages`
-- `[`2026-22833`]` **[Television Broadcasting Services Odessa, Texas](https://www.indexdata.org/television-broadcasting-services-odessa-texas/)** — `2026-11-08` | `2 Pages`
-- `[`2026-22601`]` **[Video Relay Service Improvements; Incarcerated People's Communication Services; Implementation of the Martha Wright-Reed Act; Rates for Interstate Inmate Calling Services; Access to Video Conferencing](https://www.indexdata.org/video-relay-service-improvements-incarcerated-peoples-communication-services-implementation-of-the-martha-wright-reed-act-rates-for-interstate-inmate-calling-services-access-to-video-conferencin/)** — `2026-11-05` | `4 Pages`
-- `[`2026-22600`]` **[Modernizing Spectrum Sharing for Satellite Broadband](https://www.indexdata.org/modernizing-spectrum-sharing-for-satellite-broadband-3/)** — `2026-11-05` | `2 Pages`
-- `[`2026-22408`]` **[Review of the Commission's Broadcast and Cable Equal Employment Opportunity Rules and Policies; Delete, Delete, Delete](https://www.indexdata.org/review-of-the-commissions-broadcast-and-cable-equal-employment-opportunity-rules-and-policies-delete-delete-delete/)** — `2026-11-03` | `2 Pages`
-- `[`2026-22337`]` **[Unleashing the Power of Unlicensed Ultra-Wideband Devices; Petition of Robert Bosch LLC for Amendment of the Part 15 Subpart F Ultra-Wideband Rules; and Petition of Alliance for Automative Innovation et al. To Amend Part 15 of the FCC's Rules To Permit the Operation of Certain Ultra-Wideband Devices](https://www.indexdata.org/unleashing-the-power-of-unlicensed-ultra-wideband-devices-petition-of-robert-bosch-llc-for-amendment-of-the-part-15-subpart-f-ultra-wideband-rules-and-petition-of-alliance-for-automative-innovation/)** — `2026-10-31` | `14 Pages`
-- `[`2026-22334`]` **[Reducing Barriers to Network Improvements and Service Changes, Accelerating Network Modernization; Correction](https://www.indexdata.org/reducing-barriers-to-network-improvements-and-service-changes-accelerating-network-modernization-correction/)** — `2026-10-31` | `3 Pages`
-- `[`2026-22037`]` **[Upper C-Band (3.98-4.2 GHz); Expanding Flexible Use of the 3.7 to 4.2 GHz Band](https://www.indexdata.org/upper-c-band-3-98-4-2-ghz-expanding-flexible-use-of-the-3-7-to-4-2-ghz-band-3/)** — `2026-10-29` | `3 Pages`
-
 ### [Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/food-and-drug-administration/](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 
@@ -1529,6 +1513,23 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guar
 - `[`2026-22269`]` **[Safety Zone; M/T KALAHARI, Gulf of America, Pascagoula, MS](https://www.indexdata.org/safety-zone-m-t-kalahari-gulf-of-america-pascagoula-ms/)** — `2026-10-30` | `3 Pages`
 - `[`2026-22249`]` **[Safety Zone; S.S. UNITED STATES Dead Ship Tow, Sector Mobile Captain of the Port Zone, Mobile, AL](https://www.indexdata.org/safety-zone-s-s-united-states-dead-ship-tow-sector-mobile-captain-of-the-port-zone-mobile-al/)** — `2026-10-30` | `2 Pages`
 - `[`2026-22078`]` **[Safety Zone; Firework Display; Cumberland River, Hendersonville, TN](https://www.indexdata.org/safety-zone-firework-display-cumberland-river-hendersonville-tn/)** — `2026-10-29` | `3 Pages`
+
+### [Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-communications-commission/](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
+
+- `[`2026-24570`]` **[Reforming the High-Cost Program for an All-IP Future, Connect America Fund: A National Broadband Plan for our Future High-Cost Universal Support](https://www.indexdata.org/reforming-the-high-cost-program-for-an-all-ip-future-connect-america-fund-a-national-broadband-plan-for-our-future-high-cost-universal-support-2/)** — `2026-12-03` | `5 Pages`
+- `[`2026-24013`]` **[Auction of Flexible-Use Licenses in the Upper C-Band for Next-Generation Wireless Services; Notice and Filing Requirements, Minimum Opening Bids, Upfront Payments, and Other Procedures for Auction 115; Bidding Scheduled To Begin April 27, 2027](https://www.indexdata.org/auction-of-flexible-use-licenses-in-the-upper-c-band-for-next-generation-wireless-services-notice-and-filing-requirements-minimum-opening-bids-upfront-payments-and-other-procedures-for-auction-115/)** — `2026-11-25` | `32 Pages`
+- `[`2026-23830`]` **[Connect America Fund; A National Broadband Plan for Our Future High-Cost Universal Support, Reforming the High-Cost Program for an All-IP Future, Safeguarding Universal Service Funding Through Effective Applicant Vetting](https://www.indexdata.org/connect-america-fund-a-national-broadband-plan-for-our-future-high-cost-universal-support-reforming-the-high-cost-program-for-an-all-ip-future-safeguarding-universal-service-funding-through-effecti/)** — `2026-11-21` | `9 Pages`
+- `[`2026-23812`]` **[Cybersecurity Labeling for Internet of Things](https://www.indexdata.org/cybersecurity-labeling-for-internet-of-things-5/)** — `2026-11-21` | `20 Pages`
+- `[`2026-23522`]` **[Protecting Consumers From SIM-Swap and Port-Out Fraud](https://www.indexdata.org/protecting-consumers-from-sim-swap-and-port-out-fraud-5/)** — `2026-11-18` | `2 Pages`
+- `[`2026-23400`]` **[Protecting Consumers From SIM-Swap and Port-Out Fraud](https://www.indexdata.org/protecting-consumers-from-sim-swap-and-port-out-fraud-3/)** — `2026-11-17` | `2 Pages`
+- `[`2026-23385`]` **[Modernizing the Commission's National Environmental Policy Act Rules](https://www.indexdata.org/modernizing-the-commissions-national-environmental-policy-act-rules-3/)** — `2026-11-17` | `45 Pages`
+- `[`2026-22833`]` **[Television Broadcasting Services Odessa, Texas](https://www.indexdata.org/television-broadcasting-services-odessa-texas/)** — `2026-11-08` | `2 Pages`
+- `[`2026-22601`]` **[Video Relay Service Improvements; Incarcerated People's Communication Services; Implementation of the Martha Wright-Reed Act; Rates for Interstate Inmate Calling Services; Access to Video Conferencing](https://www.indexdata.org/video-relay-service-improvements-incarcerated-peoples-communication-services-implementation-of-the-martha-wright-reed-act-rates-for-interstate-inmate-calling-services-access-to-video-conferencin/)** — `2026-11-05` | `4 Pages`
+- `[`2026-22600`]` **[Modernizing Spectrum Sharing for Satellite Broadband](https://www.indexdata.org/modernizing-spectrum-sharing-for-satellite-broadband-3/)** — `2026-11-05` | `2 Pages`
+- `[`2026-22408`]` **[Review of the Commission's Broadcast and Cable Equal Employment Opportunity Rules and Policies; Delete, Delete, Delete](https://www.indexdata.org/review-of-the-commissions-broadcast-and-cable-equal-employment-opportunity-rules-and-policies-delete-delete-delete/)** — `2026-11-03` | `2 Pages`
+- `[`2026-22337`]` **[Unleashing the Power of Unlicensed Ultra-Wideband Devices; Petition of Robert Bosch LLC for Amendment of the Part 15 Subpart F Ultra-Wideband Rules; and Petition of Alliance for Automative Innovation et al. To Amend Part 15 of the FCC's Rules To Permit the Operation of Certain Ultra-Wideband Devices](https://www.indexdata.org/unleashing-the-power-of-unlicensed-ultra-wideband-devices-petition-of-robert-bosch-llc-for-amendment-of-the-part-15-subpart-f-ultra-wideband-rules-and-petition-of-alliance-for-automative-innovation/)** — `2026-10-31` | `14 Pages`
+- `[`2026-22334`]` **[Reducing Barriers to Network Improvements and Service Changes, Accelerating Network Modernization; Correction](https://www.indexdata.org/reducing-barriers-to-network-improvements-and-service-changes-accelerating-network-modernization-correction/)** — `2026-10-31` | `3 Pages`
 
 ### [Drug Enforcement Administration](https://www.indexdata.org/united-states/drug-enforcement-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/drug-enforcement-administration/](https://www.indexdata.org/united-states/drug-enforcement-administration/) | [RSS Feed](https://www.indexdata.org/united-states/drug-enforcement-administration/feed/)
@@ -2236,11 +2237,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/pipeline-a
 Canonical Authority Archive: [https://www.indexdata.org/united-states/postal-regulatory-commission/](https://www.indexdata.org/united-states/postal-regulatory-commission/) | [RSS Feed](https://www.indexdata.org/united-states/postal-regulatory-commission/feed/)
 
 - `[`US-FRPI-2026-23448`]` **[New Postal Products](https://www.indexdata.org/new-postal-products/)** — `2026-11-17` | `4 Pages`
-
-### [Rural Housing Service](https://www.indexdata.org/united-states/rural-housing-service/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/rural-housing-service/](https://www.indexdata.org/united-states/rural-housing-service/) | [RSS Feed](https://www.indexdata.org/united-states/rural-housing-service/feed/)
-
-- `[`2026-22038`]` **[Single Family Housing Guaranteed Loan Program-Income Producing Accessory Dwelling Unit (ADU) Provisions](https://www.indexdata.org/single-family-housing-guaranteed-loan-program-income-producing-accessory-dwelling-unit-adu-provisions-2/)** — `2026-10-29` | `4 Pages`
 
 ### [Rural Utilities Service](https://www.indexdata.org/united-states/rural-utilities-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/rural-utilities-service/](https://www.indexdata.org/united-states/rural-utilities-service/) | [RSS Feed](https://www.indexdata.org/united-states/rural-utilities-service/feed/)
