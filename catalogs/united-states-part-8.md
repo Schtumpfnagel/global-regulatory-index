@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,190` across `258` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,192` across `258` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | **[Part 8 (Current)]** | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-10 11:39 UTC`
+**Last Automated Sync:** `2026-12-10 12:55 UTC`
 
 ---
 
@@ -18,7 +18,7 @@
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,192` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`920` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`535` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`469` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`471` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`319` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
 - **[Energy Department](https://www.indexdata.org/united-states/energy-department/)** (`261` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/energy-department/) | [RSS Feed](https://www.indexdata.org/united-states/energy-department/feed/)
@@ -274,7 +274,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 10,501–12,000 of 16,190)
+## Indexed Statutory & Regulatory Dossiers (Records 10,501–12,000 of 16,192)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
@@ -595,11 +595,11 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-av
 - `[`2024-09238`]` **[Amendment of Class E Airspace; Hastings, NE](https://www.indexdata.org/amendment-of-class-e-airspace-hastings-ne-2/)** — `2024-05-01` | `2 Pages`
 - `[`2024-09236`]` **[Amendment of Class E Airspace; Beloit, KS](https://www.indexdata.org/amendment-of-class-e-airspace-beloit-ks-2/)** — `2024-05-01` | `2 Pages`
 - `[`2024-09235`]` **[Amendment of Class E Airspace; Chanute, KS](https://www.indexdata.org/amendment-of-class-e-airspace-chanute-ks-2/)** — `2024-05-01` | `2 Pages`
-- `[`2024-09013`]` **[Airworthiness Directives; Airbus SAS Airplanes](https://www.indexdata.org/airworthiness-directives-airbus-sas-airplanes-247/)** — `2024-05-01` | `4 Pages`
 
 ### [Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/environmental-protection-agency/](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
 
+- `[`2024-19531`]` **[Phenol; Revoking Exemption From the Requirement of a Pesticide Tolerance](https://www.indexdata.org/phenol-revoking-exemption-from-the-requirement-of-a-pesticide-tolerance/)** — `2024-08-30` | `3 Pages`
 - `[`2024-19374`]` **[Air Plan Revisions; California; Motor Vehicle Inspection and Maintenance Program](https://www.indexdata.org/air-plan-revisions-california-motor-vehicle-inspection-and-maintenance-program/)** — `2024-08-30` | `4 Pages`
 - `[`2024-19189`]` **[Air Plan Approval; Ohio; Regional Haze Plan for the Second Implementation Period](https://www.indexdata.org/air-plan-approval-ohio-regional-haze-plan-for-the-second-implementation-period-3/)** — `2024-08-30` | `28 Pages`
 - `[`2024-18766`]` **[National Emission Standards for Hazardous Air Pollutants: Reciprocating Internal Combustion Engines and New Source Performance Standards: Internal Combustion Engines; Electronic Reporting](https://www.indexdata.org/national-emission-standards-for-hazardous-air-pollutants-reciprocating-internal-combustion-engines-and-new-source-performance-standards-internal-combustion-engines-electronic-reporting/)** — `2024-08-30` | `21 Pages`
@@ -805,7 +805,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/environmen
 - `[`2024-04029`]` **[Prevention of Significant Deterioration (PSD) and Nonattainment New Source Review (NNSR): Regulations Related to Project Emissions Accounting](https://www.indexdata.org/prevention-of-significant-deterioration-psd-and-nonattainment-new-source-review-nnsr-regulations-related-to-project-emissions-accounting/)** — `2024-05-03` | `36 Pages`
 - `[`2024-09428`]` **[Addition of Diisononyl Phthalate Category; Community Right-to-Know Toxic Chemical Release Reporting; Correction](https://www.indexdata.org/addition-of-diisononyl-phthalate-category-community-right-to-know-toxic-chemical-release-reporting-correction/)** — `2024-05-02` | `7 Pages`
 - `[`2024-09427`]` **[Water Quality Standards Regulatory Revisions To Protect Tribal Reserved Rights](https://www.indexdata.org/water-quality-standards-regulatory-revisions-to-protect-tribal-reserved-rights/)** — `2024-05-02` | `32 Pages`
-- `[`2024-08937`]` **[Department of Energy Hanford Mixed Radioactive Waste Land Disposal Restrictions Variance](https://www.indexdata.org/department-of-energy-hanford-mixed-radioactive-waste-land-disposal-restrictions-variance/)** — `2024-05-01` | `3 Pages`
 
 ### [Coast Guard](https://www.indexdata.org/united-states/coast-guard/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guard/](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
@@ -1248,6 +1247,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/fish-and-w
 ### [Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/food-and-drug-administration/](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 
+- `[`2024-19481`]` **[Prohibition of Sale of Tobacco Products to Persons Younger Than 21 Years of Age](https://www.indexdata.org/prohibition-of-sale-of-tobacco-products-to-persons-younger-than-21-years-of-age/)** — `2024-08-30` | `4 Pages`
 - `[`2024-19414`]` **[Medical Devices and Device-Led Combination Products; Voluntary Malfunction Summary Reporting for Manufacturers](https://www.indexdata.org/medical-devices-and-device-led-combination-products-voluntary-malfunction-summary-reporting-for-manufacturers/)** — `2024-08-29` | `5 Pages`
 - `[`2024-19059`]` **[Mammography Quality Standards Act and Regulation Amendments: Small Entity Compliance Guide; Guidance for Industry and Food and Drug Administration Staff; Availability](https://www.indexdata.org/mammography-quality-standards-act-and-regulation-amendments-small-entity-compliance-guide-guidance-for-industry-and-food-and-drug-administration-staff-availability/)** — `2024-08-26` | `2 Pages`
 - `[`2024-18824`]` **[Food Additives Permitted in Feed and Drinking Water of Animals; Fermented Ammoniated Condensed Whey](https://www.indexdata.org/food-additives-permitted-in-feed-and-drinking-water-of-animals-fermented-ammoniated-condensed-whey/)** — `2024-08-22` | `2 Pages`

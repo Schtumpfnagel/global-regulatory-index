@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,088` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,092` across `171` issuing authorities  
 **Catalog Volumes:** [Part 1](united-nations.md) | [Part 2](united-nations-part-2.md) | **[Part 3 (Current)]** | [Part 4](united-nations-part-4.md) | [Part 5](united-nations-part-5.md)  
-**Last Automated Sync:** `2026-12-10 11:39 UTC`
+**Last Automated Sync:** `2026-12-10 12:55 UTC`
 
 ---
 
@@ -15,8 +15,8 @@
 
 - **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,027` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 - **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`546` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
-- **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`512` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
-- **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`503` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
+- **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`514` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
+- **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`505` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
 - **[UN General Assembly (UNGA)](https://www.indexdata.org/united-nations/un-general-assembly-unga/)** (`462` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-general-assembly-unga/) | [RSS Feed](https://www.indexdata.org/united-nations/un-general-assembly-unga/feed/)
 - **[UN Security Council (UNSC)](https://www.indexdata.org/united-nations/un-security-council-unsc/)** (`348` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-security-council-unsc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-security-council-unsc/feed/)
 - **[UN Human Rights Council & Treaty Bodies](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/)** (`270` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/feed/)
@@ -187,7 +187,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 7,088)
+## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 7,092)
 
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
@@ -1080,6 +1080,8 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-a
 ### [Security Council](https://www.indexdata.org/united-nations/security-council/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/security-council/](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
 
+- `[`UN-S-2026-346`]` **[Letter dated 20 April 2026 from the Permanent Representative of Bahrain to the United Nations addressed to the Secretary-General](https://www.indexdata.org/s-2026-346-letter-dated-20-april-2026-from-the-permanent-representative-of-bahrain-to-the-united-nations-addressed-to-the-secretary-general/)** — `2026-04-22` | `4 Pages`
+- `[`UN-S-2026-345`]` **[Letter dated 21 April 2026 from the Secretary-General addressed to the President of the Security Council](https://www.indexdata.org/s-2026-345-letter-dated-21-april-2026-from-the-secretary-general-addressed-to-the-president-of-the-security-council/)** — `2026-04-22` | `3 Pages`
 - `[`UN-S-2026-321`]` **[Conflict-related sexual violence — report of the Secretary-General](https://www.indexdata.org/s-2026-321-conflict-related-sexual-violence-report-of-the-secretary-general/)** — `2026-04-21` | `35 Pages`
 - `[`UN-S-2026-317`]` **[Identical letters dated 10 April 2026 from the Permanent Representative of Saudi Arabia to the United Nations addressed to the Secretary-General and the President of the Security Council](https://www.indexdata.org/s-2026-317-identical-letters-dated-10-april-2026-from-the-permanent-representative-of-saudi-arabia-to-the-united-nations-addressed-to-the-secretary-general-and-the-president-of-the-security-council/)** — `2026-04-21` | `52 Pages`
 - `[`UN-S-2026-342`]` **[Letter dated 20 April 2026 from the Permanent Representative of the Islamic Republic of Iran to the United Nations addressed to the Secretary-General and the President of the Security Council](https://www.indexdata.org/s-2026-342-letter-dated-20-april-2026-from-the-permanent-representative-of-the-islamic-republic-of-iran-to-the-united-nations-addressed-to-the-secretary-general-and-the-president-of-the-security-cou/)** — `2026-04-20` | `125 Pages`
@@ -1537,10 +1539,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/economic-
 - `[`UN-E-CN.9-2026-NGO-6`]` **[Statement — submitted by African Cultural Promotions Inc, Association of Women Professional Financial Managers, Chibuzor Human Resource Development Organization, Civil Society Legislative Advocacy Centre, Divine Mercy Foundation for Helpless and Vulnerable Persons, Heal the Land Initiative in Nigeria, i-Smile International, Irene Menakaya School Onitsha, Law Explorer Development & Assistance Initiative, Leah Charity Foundation, Naval Officers Wives Association of Nigeria, Tabernacle Worship and Prayer Ministry Inc., and Women and Child Watch Initiatives](https://www.indexdata.org/e-cn-9-2026-ngo-6-statement-submitted-by-african-cultural-promotions-inc-association-of-women-professional-financial-managers-chibuzor-human-resource-development-organization-civil-soci/)** — `2026-01-21` | `3 Pages`
 - `[`UN-E-CN.9-2026-NGO-5`]` **[Statement — submitted by Kathak Academy](https://www.indexdata.org/e-cn-9-2026-ngo-5-statement-submitted-by-kathak-academy/)** — `2026-01-21` | `3 Pages`
 - `[`UN-E-CN.9-2026-NGO-4`]` **[Statement — submitted by Women's Health and Education Center](https://www.indexdata.org/e-cn-9-2026-ngo-4-statement-submitted-by-womens-health-and-education-center/)** — `2026-01-21` | `4 Pages`
-- `[`UN-E-CN.9-2026-NGO-3`]` **[Statement — submitted by Grae Matta Foundation](https://www.indexdata.org/e-cn-9-2026-ngo-3-statement-submitted-by-grae-matta-foundation/)** — `2026-01-21` | `4 Pages`
-- `[`UN-E-CN.9-2026-NGO-2`]` **[Statement — submitted by Priests for Life](https://www.indexdata.org/e-cn-9-2026-ngo-2-statement-submitted-by-priests-for-life/)** — `2026-01-21` | `4 Pages`
-- `[`UN-E-CN.9-2026-NGO-19`]` **[Statement](https://www.indexdata.org/e-cn-9-2026-ngo-19-statement/)** — `2026-01-21` | `5 Pages`
-- `[`UN-E-CN.9-2026-3`]` **[Programmes and interventions on population, technology and research in the context of sustainable development — report of the Secretary-General](https://www.indexdata.org/e-cn-9-2026-3-programmes-and-interventions-on-population-technology-and-research-in-the-context-of-sustainable-development-report-of-the-secretary-general/)** — `2026-01-21` | `17 Pages`
 
 ### [Programmes and Funds](https://www.indexdata.org/united-nations/programmes-and-funds/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/programmes-and-funds/](https://www.indexdata.org/united-nations/programmes-and-funds/) | [RSS Feed](https://www.indexdata.org/united-nations/programmes-and-funds/feed/)
@@ -1594,6 +1592,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/2026-revi
 ### [United Nations Secretariat](https://www.indexdata.org/united-nations/united-nations-secretariat/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/united-nations-secretariat/](https://www.indexdata.org/united-nations/united-nations-secretariat/) | [RSS Feed](https://www.indexdata.org/united-nations/united-nations-secretariat/feed/)
 
+- `[`UN-NV-2026-13`]` **[Diplomatic relations between Guinea-Bissau and Uzbekistan as of 22 April 2026](https://www.indexdata.org/nv-2026-13-diplomatic-relations-between-guinea-bissau-and-uzbekistan-as-of-22-april-2026/)** — `2026-04-22` | `6 Pages`
 - `[`UN-NPT-CONF.2026-30`]` **[Financial report — 2026 Review Conference of the Parties to the Treaty on the Non-Proliferation of Nuclear Weapons, New York, 27 April–22 May 2026](https://www.indexdata.org/npt-conf-2026-30-financial-report-2026-review-conference-of-the-parties-to-the-treaty-on-the-non-proliferation-of-nuclear-weapons-new-york-27-april-22-may-2026/)** — `2026-04-07` | `6 Pages`
 - `[`UN-NV-2026-11`]` **[Diplomatic relations between Republic of Moldova and Federated States of Micronesia as of 2 April 2026](https://www.indexdata.org/nv-2026-11-diplomatic-relations-between-republic-of-moldova-and-federated-states-of-micronesia-as-of-2-april-2026/)** — `2026-04-02` | `4 Pages`
 - `[`UN-NPT-CONF.2026-31`]` **[Implementation of the resolution on the Middle East adopted by the 1995 Review and Extension Conference of the Parties to the Treaty on the Non-Proliferation of Nuclear Weapons — background paper](https://www.indexdata.org/npt-conf-2026-31-implementation-of-the-resolution-on-the-middle-east-adopted-by-the-1995-review-and-extension-conference-of-the-parties-to-the-treaty-on-the-non-proliferation-of-nuclear-weapons/)** — `2026-04-02` | `19 Pages`
@@ -1906,6 +1905,11 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/republic-
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/republic-of-kazakhstan/](https://www.indexdata.org/united-nations/republic-of-kazakhstan/) | [RSS Feed](https://www.indexdata.org/united-nations/republic-of-kazakhstan/feed/)
 
 - `[`UN-NPT-CONF.2026-WP.50`]` **[Chair's summary at the conclusion of the workshop on fostering cooperation and enhancing consultation: mechanisms among the existing nuclear-weapon-free zones, Astana, Kazakhstan, 27 and 28 August 2024 — working paper](https://www.indexdata.org/npt-conf-2026-wp-50-chairs-summary-at-the-conclusion-of-the-workshop-on-fostering-cooperation-and-enhancing-consultation-mechanisms-among-the-existing-nuclear-weapon-free-zones-astana-kazakhsta/)** — `2026-04-20` | `4 Pages`
+
+### [Republic of South Africa](https://www.indexdata.org/united-nations/republic-of-south-africa/)
+Canonical Authority Archive: [https://www.indexdata.org/united-nations/republic-of-south-africa/](https://www.indexdata.org/united-nations/republic-of-south-africa/) | [RSS Feed](https://www.indexdata.org/united-nations/republic-of-south-africa/feed/)
+
+- `[`UN-NPT-CONF.2026-37`]` **[Implementation of the conclusions and recommendations for follow-on actions of the 2010 Review Conference of the Parties to the Treaty on the Non-Proliferation of Nuclear Weapons — report](https://www.indexdata.org/npt-conf-2026-37-implementation-of-the-conclusions-and-recommendations-for-follow-on-actions-of-the-2010-review-conference-of-the-parties-to-the-treaty-on-the-non-proliferation-of-nuclear-weapons/)** — `2026-04-22` | `10 Pages`
 
 ### [Republic of Türkiye](https://www.indexdata.org/united-nations/republic-of-t-rkiye/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/republic-of-t-rkiye/](https://www.indexdata.org/united-nations/republic-of-t-rkiye/) | [RSS Feed](https://www.indexdata.org/united-nations/republic-of-t-rkiye/feed/)

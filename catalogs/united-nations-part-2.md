@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,088` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,092` across `171` issuing authorities  
 **Catalog Volumes:** [Part 1](united-nations.md) | **[Part 2 (Current)]** | [Part 3](united-nations-part-3.md) | [Part 4](united-nations-part-4.md) | [Part 5](united-nations-part-5.md)  
-**Last Automated Sync:** `2026-12-10 11:39 UTC`
+**Last Automated Sync:** `2026-12-10 12:55 UTC`
 
 ---
 
@@ -15,8 +15,8 @@
 
 - **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,027` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 - **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`546` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
-- **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`512` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
-- **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`503` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
+- **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`514` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
+- **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`505` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
 - **[UN General Assembly (UNGA)](https://www.indexdata.org/united-nations/un-general-assembly-unga/)** (`462` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-general-assembly-unga/) | [RSS Feed](https://www.indexdata.org/united-nations/un-general-assembly-unga/feed/)
 - **[UN Security Council (UNSC)](https://www.indexdata.org/united-nations/un-security-council-unsc/)** (`348` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-security-council-unsc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-security-council-unsc/feed/)
 - **[UN Human Rights Council & Treaty Bodies](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/)** (`270` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/feed/)
@@ -187,11 +187,14 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 7,088)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 7,092)
 
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 
+- `[`UN-A-80-L.90`]` **[Modalities for the Intergovernmental Review of the Implementation of the Buenos Aires outcome document of the 2nd High-level UN Conference on South-South Cooperation — draft resolution](https://www.indexdata.org/a-80-l-90-modalities-for-the-intergovernmental-review-of-the-implementation-of-the-buenos-aires-outcome-document-of-the-2nd-high-level-un-conference-on-south-south-cooperation-draft-resolu/)** — `2026-07-08` | `4 Pages`
+- `[`UN-A-80-L.89`]` **[Political Declaration to Renew Commitment and Accelerate the Implementation of the New Urban Agenda — draft resolution](https://www.indexdata.org/a-80-l-89-political-declaration-to-renew-commitment-and-accelerate-the-implementation-of-the-new-urban-agenda-draft-resolution/)** — `2026-07-08` | `13 Pages`
+- `[`UN-A-80-L.88`]` **[Year of International Law, 2028 — draft resolution](https://www.indexdata.org/a-80-l-88-year-of-international-law-2028-draft-resolution/)** — `2026-07-08` | `2 Pages`
 - `[`UN-A-HRC-63-41`]` **[Progress report on the 7th session of the Open-Ended Intergovernmental Working Group to Elaborate the Content of an International Regulatory Framework on the Regulation, Monitoring and Oversight of the Activities of Private Military and Security Companies](https://www.indexdata.org/a-hrc-63-41-progress-report-on-the-7th-session-of-the-open-ended-intergovernmental-working-group-to-elaborate-the-content-of-an-international-regulatory-framework-on-the-regulation-monitoring-and-o/)** — `2026-07-06` | `12 Pages`
 - `[`UN-A-HRC-63-37`]` **[Report of the Working Group on the Right to Development on its 27th session, Geneva, 18-21 May 2026](https://www.indexdata.org/a-hrc-63-37-report-of-the-working-group-on-the-right-to-development-on-its-27th-session-geneva-18-21-may-2026/)** — `2026-07-06` | `20 Pages`
 - `[`UN-A-HRC-63-30-Add.1`]` **[Visit to Botswana — report of the Special Rapporteur on the Rights of Indigenous Peoples on his visit to Botswana](https://www.indexdata.org/a-hrc-63-30-add-1-visit-to-botswana-report-of-the-special-rapporteur-on-the-rights-of-indigenous-peoples-on-his-visit-to-botswana/)** — `2026-07-06` | `22 Pages`
@@ -1147,6 +1150,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/economic-
 ### [Security Council](https://www.indexdata.org/united-nations/security-council/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/security-council/](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
 
+- `[`UN-S-2026-555`]` **[Letter dated 6 July 2026 from the Permanent Representative of the Islamic Republic of Iran to the United Nations addressed to the Secretary-General](https://www.indexdata.org/s-2026-555-letter-dated-6-july-2026-from-the-permanent-representative-of-the-islamic-republic-of-iran-to-the-united-nations-addressed-to-the-secretary-general/)** — `2026-07-06` | `2 Pages`
 - `[`UN-S-2026-554`]` **[Letter dated 2 July 2026 from the Secretary-General addressed to the President of the Security Council](https://www.indexdata.org/s-2026-554-letter-dated-2-july-2026-from-the-secretary-general-addressed-to-the-president-of-the-security-council/)** — `2026-07-06` | `7 Pages`
 - `[`UN-S-2026-553`]` **[Letter dated 1 July 2026 from the Permanent Representative of the Democratic Republic of the Congo to the United Nations addressed to the Secretary-General](https://www.indexdata.org/s-2026-553-letter-dated-1-july-2026-from-the-permanent-representative-of-the-democratic-republic-of-the-congo-to-the-united-nations-addressed-to-the-secretary-general/)** — `2026-07-06` | `4 Pages`
 - `[`UN-S-2026-552`]` **[Letter dated 1 July 2026 from the Permanent Representative of the Democratic Republic of the Congo to the United Nations addressed to the Secretary-General](https://www.indexdata.org/s-2026-552-letter-dated-1-july-2026-from-the-permanent-representative-of-the-democratic-republic-of-the-congo-to-the-united-nations-addressed-to-the-secretary-general/)** — `2026-07-06` | `3 Pages`
@@ -1276,8 +1280,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/security-
 - `[`UN-S-2026-275`]` **[Identical letters dated 1 April 2026 from the Permanent Representative of Jordan to the United Nations addressed to the Secretary-General and the President of the Security Council](https://www.indexdata.org/s-2026-275-identical-letters-dated-1-april-2026-from-the-permanent-representative-of-jordan-to-the-united-nations-addressed-to-the-secretary-general-and-the-president-of-the-security-council/)** — `2026-04-23` | `3 Pages`
 - `[`UN-S-2026-353`]` **[Letter dated 22 April 2026 from the Permanent Representative of the Islamic Republic of Iran to the United Nations addressed to the Secretary-General and the President of the Security Council](https://www.indexdata.org/s-2026-353-letter-dated-22-april-2026-from-the-permanent-representative-of-the-islamic-republic-of-iran-to-the-united-nations-addressed-to-the-secretary-general-and-the-president-of-the-security-cou/)** — `2026-04-22` | `2 Pages`
 - `[`UN-S-2026-347`]` **[Identical letters dated 22 April 2026 from the Permanent Representative of Kuwait to the United Nations addressed to the Secretary-General and the President of the Security Council](https://www.indexdata.org/s-2026-347-identical-letters-dated-22-april-2026-from-the-permanent-representative-of-kuwait-to-the-united-nations-addressed-to-the-secretary-general-and-the-president-of-the-security-council/)** — `2026-04-22` | `2 Pages`
-- `[`UN-S-2026-346`]` **[Letter dated 20 April 2026 from the Permanent Representative of Bahrain to the United Nations addressed to the Secretary-General](https://www.indexdata.org/s-2026-346-letter-dated-20-april-2026-from-the-permanent-representative-of-bahrain-to-the-united-nations-addressed-to-the-secretary-general/)** — `2026-04-22` | `4 Pages`
-- `[`UN-S-2026-345`]` **[Letter dated 21 April 2026 from the Secretary-General addressed to the President of the Security Council](https://www.indexdata.org/s-2026-345-letter-dated-21-april-2026-from-the-secretary-general-addressed-to-the-president-of-the-security-council/)** — `2026-04-22` | `3 Pages`
 
 ### [UN General Assembly (UNGA)](https://www.indexdata.org/united-nations/un-general-assembly-unga/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-general-assembly-unga/](https://www.indexdata.org/united-nations/un-general-assembly-unga/) | [RSS Feed](https://www.indexdata.org/united-nations/un-general-assembly-unga/feed/)
@@ -1624,7 +1626,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/united-na
 - `[`UN-NPT-CONF.2026-INF-4`]` **[Draft proposed programme of work — 2026 Review Conference of the Parties to the Treaty on the Non-Proliferation of Nuclear Weapons, New York, 27 April-22 May 2026](https://www.indexdata.org/npt-conf-2026-inf-4-draft-proposed-programme-of-work-2026-review-conference-of-the-parties-to-the-treaty-on-the-non-proliferation-of-nuclear-weapons-new-york-27-april-22-may-2026/)** — `2026-04-27` | `2 Pages`
 - `[`UN-NPT-CONF.2026-INF-5`]` **[List of non-governmental organizations — 2026 Review Conference of the Parties to the Treaty on the Non-Proliferation of Nuclear Weapons, New York, 27 April–22 May 2026](https://www.indexdata.org/npt-conf-2026-inf-5-list-of-non-governmental-organizations-2026-review-conference-of-the-parties-to-the-treaty-on-the-non-proliferation-of-nuclear-weapons-new-york-27-april-22-ma/)** — `2026-04-24` | `5 Pages`
 - `[`UN-NV-2026-14`]` **[Diplomatic relations between Côte d'Ivoire and Guyana as of 23 April 2026](https://www.indexdata.org/nv-2026-14-diplomatic-relations-between-cote-divoire-and-guyana-as-of-23-april-2026/)** — `2026-04-23` | `5 Pages`
-- `[`UN-NV-2026-13`]` **[Diplomatic relations between Guinea-Bissau and Uzbekistan as of 22 April 2026](https://www.indexdata.org/nv-2026-13-diplomatic-relations-between-guinea-bissau-and-uzbekistan-as-of-22-april-2026/)** — `2026-04-22` | `6 Pages`
 
 ### [2026 Review Conference of the Parties to the Treaty on the Non-Proliferation of Nuclear Weapons](https://www.indexdata.org/united-nations/2026-review-conference-of-the-parties-to-the-treaty-on-the-non-proliferation-of-nuclear-weapons/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/2026-review-conference-of-the-parties-to-the-treaty-on-the-non-proliferation-of-nuclear-weapons/](https://www.indexdata.org/united-nations/2026-review-conference-of-the-parties-to-the-treaty-on-the-non-proliferation-of-nuclear-weapons/) | [RSS Feed](https://www.indexdata.org/united-nations/2026-review-conference-of-the-parties-to-the-treaty-on-the-non-proliferation-of-nuclear-weapons/feed/)
@@ -1851,11 +1852,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/republic-
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/republic-of-slovenia/](https://www.indexdata.org/united-nations/republic-of-slovenia/) | [RSS Feed](https://www.indexdata.org/united-nations/republic-of-slovenia/feed/)
 
 - `[`UN-NPT-CONF.2026-47`]` **[Implementation of the action plan of the 2010 Review Conference of the Parties to the Treaty on the Non-Proliferation of Nuclear Weapons — report](https://www.indexdata.org/npt-conf-2026-47-implementation-of-the-action-plan-of-the-2010-review-conference-of-the-parties-to-the-treaty-on-the-non-proliferation-of-nuclear-weapons-report/)** — `2026-05-04` | `8 Pages`
-
-### [Republic of South Africa](https://www.indexdata.org/united-nations/republic-of-south-africa/)
-Canonical Authority Archive: [https://www.indexdata.org/united-nations/republic-of-south-africa/](https://www.indexdata.org/united-nations/republic-of-south-africa/) | [RSS Feed](https://www.indexdata.org/united-nations/republic-of-south-africa/feed/)
-
-- `[`UN-NPT-CONF.2026-37`]` **[Implementation of the conclusions and recommendations for follow-on actions of the 2010 Review Conference of the Parties to the Treaty on the Non-Proliferation of Nuclear Weapons — report](https://www.indexdata.org/npt-conf-2026-37-implementation-of-the-conclusions-and-recommendations-for-follow-on-actions-of-the-2010-review-conference-of-the-parties-to-the-treaty-on-the-non-proliferation-of-nuclear-weapons/)** — `2026-04-22` | `10 Pages`
 
 ### [Swiss Federal Department of Foreign Affairs](https://www.indexdata.org/united-nations/swiss-federal-department-of-foreign-affairs/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/swiss-federal-department-of-foreign-affairs/](https://www.indexdata.org/united-nations/swiss-federal-department-of-foreign-affairs/) | [RSS Feed](https://www.indexdata.org/united-nations/swiss-federal-department-of-foreign-affairs/feed/)

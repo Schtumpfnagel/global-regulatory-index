@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,190` across `258` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,192` across `258` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-10 11:39 UTC`
+**Last Automated Sync:** `2026-12-10 12:55 UTC`
 
 ---
 
@@ -18,7 +18,7 @@
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,192` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`920` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`535` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`469` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`471` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`319` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
 - **[Energy Department](https://www.indexdata.org/united-states/energy-department/)** (`261` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/energy-department/) | [RSS Feed](https://www.indexdata.org/united-states/energy-department/feed/)
@@ -274,7 +274,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,190)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,192)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -297,6 +297,8 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-
 - `[`US-CHRG-119hhrg64566`]` **[Serial No. 119-61 - MEMORIALIZING OUR VETERANS: OUTREACH, UPKEEP, AND COMMUNITY PARTNERSHIPS AT VETERANS CEMETERIES](https://www.indexdata.org/serial-no-119-61-memorializing-our-veterans-outreach-upkeep-and-community-partnerships-at-veterans-cemeteries/)** — `2026-12-01` | `70 Pages`
 - `[`US-CHRG-119hhrg64476`]` **[Serial No. 119-78 - SANCTUARY POLICIES, TRAGIC CONSEQUENCES](https://www.indexdata.org/serial-no-119-78-sanctuary-policies-tragic-consequences/)** — `2026-12-01` | `104 Pages`
 - `[`US-CHRG-119hhrg63763`]` **[Serial No. 119-87 - OVERSIGHT HEARING ON EXAMINING THE PRESIDENT'S FISCAL YEAR 2027 BUDGET REQUEST FOR THE DEPARTMENT OF THE INTERIOR](https://www.indexdata.org/serial-no-119-87-oversight-hearing-on-examining-the-presidents-fiscal-year-2027-budget-request-for-the-department-of-the-interior/)** — `2026-12-01` | `152 Pages`
+- `[`US-CDOC-119hdoc215`]` **[H. Doc. 119-215 - NOTIFICATION OF DESIGNATION OF ANTHONY D'ESPOSITO AS ACTING INSPECTOR GENERAL OF THE FEDERAL HOUSING FINANCE AGENCY](https://www.indexdata.org/h-doc-119-215-notification-of-designation-of-anthony-desposito-as-acting-inspector-general-of-the-federal-housing-finance-agency/)** — `2026-12-01` | `3 Pages`
+- `[`US-CDOC-119hdoc214`]` **[H. Doc. 119-214 - NOTIFICATION OF DESIGNATION OF KEVIN HUSE AS ACTING INSPECTOR GENERAL OF THE SOCIAL SECURITY ADMINISTRATION](https://www.indexdata.org/h-doc-119-214-notification-of-designation-of-kevin-huse-as-acting-inspector-general-of-the-social-security-administration/)** — `2026-12-01` | `3 Pages`
 - `[`US-CDOC-119hdoc213`]` **[H. Doc. 119-213 - CONTINUATION OF THE NATIONAL EMERGENCY WITH RESPECT TO HUMAN RIGHTS ABUSE](https://www.indexdata.org/h-doc-119-213-continuation-of-the-national-emergency-with-respect-to-human-rights-abuse/)** — `2026-12-01` | `5 Pages`
 - `[`US-CDOC-119hdoc212`]` **[H. Doc. 119-212 - CONTINUATION OF THE NATIONAL EMERGENCY WITH RESPECT TO GLOBAL ILLICIT DRUG TRAFFICKING](https://www.indexdata.org/h-doc-119-212-continuation-of-the-national-emergency-with-respect-to-global-illicit-drug-trafficking/)** — `2026-12-01` | `5 Pages`
 - `[`US-BILLS-119hres1693rh`]` **[H. Res. 1693 (RH) - Providing for consideration of the bill (H.R. 11270) to provide for the reform and continuation of agricultural and other programs of the Department of Agriculture through fiscal year 2031, and for other purposes.](https://www.indexdata.org/h-res-1693-rh-providing-for-consideration-of-the-bill-h-r-11270-to-provide-for-the-reform-and-continuation-of-agricultural-and-other-programs-of-the-department-of-agriculture-through-fiscal-y/)** — `2026-12-01` | `4 Pages`
@@ -1393,7 +1395,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/environmen
 - `[`2026-22176`]` **[Dimethyl Sulfoxide in Pesticide Formulations; Exemptions From the Requirement of a Tolerance](https://www.indexdata.org/dimethyl-sulfoxide-in-pesticide-formulations-exemptions-from-the-requirement-of-a-tolerance/)** — `2026-10-30` | `5 Pages`
 - `[`2026-22085`]` **[Alaska Underground Injection Control (UIC) Program; Class VI Primacy](https://www.indexdata.org/alaska-underground-injection-control-uic-program-class-vi-primacy/)** — `2026-10-29` | `7 Pages`
 - `[`2026-22082`]` **[Additional Reconsideration Standards of Performance for New, Reconstructed, and Modified Sources and Emissions Guidelines for Existing Sources: Oil and Natural Gas Sector Climate Review](https://www.indexdata.org/additional-reconsideration-standards-of-performance-for-new-reconstructed-and-modified-sources-and-emissions-guidelines-for-existing-sources-oil-and-natural-gas-sector-climate-review/)** — `2026-10-29` | `128 Pages`
-- `[`2026-22063`]` **[Air Plan Approval and Air Quality Designation; TN; Attainment Plan and Redesignation of the Sullivan County Nonattainment Area for the 2010 1-Hour Primary SO2 NAAQS](https://www.indexdata.org/air-plan-approval-and-air-quality-designation-tn-attainment-plan-and-redesignation-of-the-sullivan-county-nonattainment-area-for-the-2010-1-hour-primary-so2-naaqs/)** — `2026-10-29` | `25 Pages`
 
 ### [Federal Railroad Administration (FRA)](https://www.indexdata.org/united-states/federal-railroad-administration-fra/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-railroad-administration-fra/](https://www.indexdata.org/united-states/federal-railroad-administration-fra/) | [RSS Feed](https://www.indexdata.org/united-states/federal-railroad-administration-fra/feed/)
@@ -1497,23 +1498,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/food-and-d
 - `[`2026-22180`]` **[Medical Devices; Radiology Devices; Classification of the Radiology Software for Referral of Findings Related to Fibrotic Lung Disease](https://www.indexdata.org/medical-devices-radiology-devices-classification-of-the-radiology-software-for-referral-of-findings-related-to-fibrotic-lung-disease/)** — `2026-10-30` | `4 Pages`
 - `[`2026-22179`]` **[Medical Devices; General and Plastic Surgery Devices; Classification of the Software-Aided Adjunctive Diagnostic Device for Use by Physicians on Lesions Suspicious for Skin Cancer](https://www.indexdata.org/medical-devices-general-and-plastic-surgery-devices-classification-of-the-software-aided-adjunctive-diagnostic-device-for-use-by-physicians-on-lesions-suspicious-for-skin-cancer/)** — `2026-10-30` | `3 Pages`
 
-### [Coast Guard](https://www.indexdata.org/united-states/coast-guard/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guard/](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
-
-- `[`2026-24486`]` **[Safety Zone; Missouri River, Mile Marker 377.5-378, Parkville, MO](https://www.indexdata.org/safety-zone-missouri-river-mile-marker-377-5-378-parkville-mo/)** — `2026-12-03` | `3 Pages`
-- `[`2026-24354`]` **[Safety Zone; Charleston Captain of the Port Zone, Charleston, SC](https://www.indexdata.org/safety-zone-charleston-captain-of-the-port-zone-charleston-sc/)** — `2026-12-01` | `3 Pages`
-- `[`2026-24144`]` **[Special Local Regulation; Savannah River, Savannah, GA](https://www.indexdata.org/special-local-regulation-savannah-river-savannah-ga/)** — `2026-11-26` | `2 Pages`
-- `[`2026-24010`]` **[Safety Zone; Brownsville Ship Channel, Brownsville, TX](https://www.indexdata.org/safety-zone-brownsville-ship-channel-brownsville-tx-2/)** — `2026-11-25` | `2 Pages`
-- `[`2026-23953`]` **[Safety Zone; Pasquotank River Harbor, Elizabeth City, NC](https://www.indexdata.org/safety-zone-pasquotank-river-harbor-elizabeth-city-nc-2/)** — `2026-11-24` | `2 Pages`
-- `[`2026-23405`]` **[Safety Zone; Monongahela River, Pittsburgh, PA](https://www.indexdata.org/safety-zone-monongahela-river-pittsburgh-pa-2/)** — `2026-11-17` | `2 Pages`
-- `[`2026-23304`]` **[Safety Zone; Huron River, Huron, OH](https://www.indexdata.org/safety-zone-huron-river-huron-oh/)** — `2026-11-14` | `2 Pages`
-- `[`2026-23148`]` **[Safety Zone; Massachusetts Bay, Boston, MA](https://www.indexdata.org/safety-zone-massachusetts-bay-boston-ma-2/)** — `2026-11-13` | `4 Pages`
-- `[`2026-22734`]` **[Drawbridge Operation Regulation; Harlem River, Between the Boroughs of Manhattan and the Bronx, New York City, New York](https://www.indexdata.org/drawbridge-operation-regulation-harlem-river-between-the-boroughs-of-manhattan-and-the-bronx-new-york-city-new-york/)** — `2026-11-06` | `3 Pages`
-- `[`2026-22677`]` **[Drawbridge Operation Regulation; Wishkah River, Aberdeen, WA](https://www.indexdata.org/drawbridge-operation-regulation-wishkah-river-aberdeen-wa-3/)** — `2026-11-06` | `3 Pages`
-- `[`2026-22269`]` **[Safety Zone; M/T KALAHARI, Gulf of America, Pascagoula, MS](https://www.indexdata.org/safety-zone-m-t-kalahari-gulf-of-america-pascagoula-ms/)** — `2026-10-30` | `3 Pages`
-- `[`2026-22249`]` **[Safety Zone; S.S. UNITED STATES Dead Ship Tow, Sector Mobile Captain of the Port Zone, Mobile, AL](https://www.indexdata.org/safety-zone-s-s-united-states-dead-ship-tow-sector-mobile-captain-of-the-port-zone-mobile-al/)** — `2026-10-30` | `2 Pages`
-- `[`2026-22078`]` **[Safety Zone; Firework Display; Cumberland River, Hendersonville, TN](https://www.indexdata.org/safety-zone-firework-display-cumberland-river-hendersonville-tn/)** — `2026-10-29` | `3 Pages`
-
 ### [Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-communications-commission/](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
 
@@ -1530,6 +1514,22 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-co
 - `[`2026-22408`]` **[Review of the Commission's Broadcast and Cable Equal Employment Opportunity Rules and Policies; Delete, Delete, Delete](https://www.indexdata.org/review-of-the-commissions-broadcast-and-cable-equal-employment-opportunity-rules-and-policies-delete-delete-delete/)** — `2026-11-03` | `2 Pages`
 - `[`2026-22337`]` **[Unleashing the Power of Unlicensed Ultra-Wideband Devices; Petition of Robert Bosch LLC for Amendment of the Part 15 Subpart F Ultra-Wideband Rules; and Petition of Alliance for Automative Innovation et al. To Amend Part 15 of the FCC's Rules To Permit the Operation of Certain Ultra-Wideband Devices](https://www.indexdata.org/unleashing-the-power-of-unlicensed-ultra-wideband-devices-petition-of-robert-bosch-llc-for-amendment-of-the-part-15-subpart-f-ultra-wideband-rules-and-petition-of-alliance-for-automative-innovation/)** — `2026-10-31` | `14 Pages`
 - `[`2026-22334`]` **[Reducing Barriers to Network Improvements and Service Changes, Accelerating Network Modernization; Correction](https://www.indexdata.org/reducing-barriers-to-network-improvements-and-service-changes-accelerating-network-modernization-correction/)** — `2026-10-31` | `3 Pages`
+
+### [Coast Guard](https://www.indexdata.org/united-states/coast-guard/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guard/](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
+
+- `[`2026-24486`]` **[Safety Zone; Missouri River, Mile Marker 377.5-378, Parkville, MO](https://www.indexdata.org/safety-zone-missouri-river-mile-marker-377-5-378-parkville-mo/)** — `2026-12-03` | `3 Pages`
+- `[`2026-24354`]` **[Safety Zone; Charleston Captain of the Port Zone, Charleston, SC](https://www.indexdata.org/safety-zone-charleston-captain-of-the-port-zone-charleston-sc/)** — `2026-12-01` | `3 Pages`
+- `[`2026-24144`]` **[Special Local Regulation; Savannah River, Savannah, GA](https://www.indexdata.org/special-local-regulation-savannah-river-savannah-ga/)** — `2026-11-26` | `2 Pages`
+- `[`2026-24010`]` **[Safety Zone; Brownsville Ship Channel, Brownsville, TX](https://www.indexdata.org/safety-zone-brownsville-ship-channel-brownsville-tx-2/)** — `2026-11-25` | `2 Pages`
+- `[`2026-23953`]` **[Safety Zone; Pasquotank River Harbor, Elizabeth City, NC](https://www.indexdata.org/safety-zone-pasquotank-river-harbor-elizabeth-city-nc-2/)** — `2026-11-24` | `2 Pages`
+- `[`2026-23405`]` **[Safety Zone; Monongahela River, Pittsburgh, PA](https://www.indexdata.org/safety-zone-monongahela-river-pittsburgh-pa-2/)** — `2026-11-17` | `2 Pages`
+- `[`2026-23304`]` **[Safety Zone; Huron River, Huron, OH](https://www.indexdata.org/safety-zone-huron-river-huron-oh/)** — `2026-11-14` | `2 Pages`
+- `[`2026-23148`]` **[Safety Zone; Massachusetts Bay, Boston, MA](https://www.indexdata.org/safety-zone-massachusetts-bay-boston-ma-2/)** — `2026-11-13` | `4 Pages`
+- `[`2026-22734`]` **[Drawbridge Operation Regulation; Harlem River, Between the Boroughs of Manhattan and the Bronx, New York City, New York](https://www.indexdata.org/drawbridge-operation-regulation-harlem-river-between-the-boroughs-of-manhattan-and-the-bronx-new-york-city-new-york/)** — `2026-11-06` | `3 Pages`
+- `[`2026-22677`]` **[Drawbridge Operation Regulation; Wishkah River, Aberdeen, WA](https://www.indexdata.org/drawbridge-operation-regulation-wishkah-river-aberdeen-wa-3/)** — `2026-11-06` | `3 Pages`
+- `[`2026-22269`]` **[Safety Zone; M/T KALAHARI, Gulf of America, Pascagoula, MS](https://www.indexdata.org/safety-zone-m-t-kalahari-gulf-of-america-pascagoula-ms/)** — `2026-10-30` | `3 Pages`
+- `[`2026-22249`]` **[Safety Zone; S.S. UNITED STATES Dead Ship Tow, Sector Mobile Captain of the Port Zone, Mobile, AL](https://www.indexdata.org/safety-zone-s-s-united-states-dead-ship-tow-sector-mobile-captain-of-the-port-zone-mobile-al/)** — `2026-10-30` | `2 Pages`
 
 ### [Drug Enforcement Administration](https://www.indexdata.org/united-states/drug-enforcement-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/drug-enforcement-administration/](https://www.indexdata.org/united-states/drug-enforcement-administration/) | [RSS Feed](https://www.indexdata.org/united-states/drug-enforcement-administration/feed/)

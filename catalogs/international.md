@@ -4,9 +4,9 @@
 **Canonical Jurisdiction Archive Hub:** [https://www.indexdata.org/international/](https://www.indexdata.org/international/)  
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/international/feed/](https://www.indexdata.org/international/feed/)  
 **Governing Open-Government Framework:** *WB OA Policy / CC BY 3.0 IGO & CC BY 4.0*  
-**Total Indexed Dossiers in International:** `1,619` across `30` issuing authorities  
+**Total Indexed Dossiers in International:** `1,620` across `30` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](international-part-2.md)  
-**Last Automated Sync:** `2026-12-10 11:39 UTC`
+**Last Automated Sync:** `2026-12-10 12:55 UTC`
 
 ---
 
@@ -16,7 +16,7 @@
 - **[World Bank](https://www.indexdata.org/international/world-bank/)** (`275` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/) | [Wikidata `Q7164`](https://www.wikidata.org/wiki/Q7164)
 - **[Food and Agriculture Organization (FAO)](https://www.indexdata.org/international/food-and-agriculture-organization-fao/)** (`264` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao/feed/) | [Wikidata `Q82151`](https://www.wikidata.org/wiki/Q82151)
 - **[European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)** (`151` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/) | [Wikidata `Q899683`](https://www.wikidata.org/wiki/Q899683)
-- **[European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/)** (`134` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/feed/) | [Wikidata `Q806640`](https://www.wikidata.org/wiki/Q806640)
+- **[European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/)** (`135` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/feed/) | [Wikidata `Q806640`](https://www.wikidata.org/wiki/Q806640)
 - **[Organisation for Economic Co-operation and Development (OECD)](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/)** (`113` dossiers) — [Authority Archive](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/) | [RSS Feed](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/feed/) | [Wikidata `Q41550`](https://www.wikidata.org/wiki/Q41550)
 - **[European Court of Auditors (ECA)](https://www.indexdata.org/international/european-court-of-auditors-eca/)** (`86` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-court-of-auditors-eca/) | [RSS Feed](https://www.indexdata.org/international/european-court-of-auditors-eca/feed/) | [Wikidata `Q8919`](https://www.wikidata.org/wiki/Q8919)
 - **[European Insurance and Occupational Pensions Authority (EIOPA)](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/)** (`86` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/) | [RSS Feed](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/feed/) | [Wikidata `Q1377613`](https://www.wikidata.org/wiki/Q1377613)
@@ -45,7 +45,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 1,619)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 1,620)
 
 ### [European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-securities-and-markets-authority-esma/](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/)
@@ -963,6 +963,7 @@ Canonical Authority Archive: [https://www.indexdata.org/international/european-c
 - `[`ECDC-CELLAR-4033C8CC-BE07-11F1-9AAE-01AA75ED71A1`]` **[Prevention, testing and treatment services for migrant populations in relation to HIV, tuberculosis, viral hepatitis and sexually transmitted infections : availability and access in the European Union/European Economic Area, 2025](https://www.indexdata.org/prevention-testing-and-treatment-services-for-migrant-populations-in-relation-to-hiv-tuberculosis-viral-hepatitis-and-sexually-transmitted-infections-availability-and-access-in-the-european-union/)** — `2026-09-29` | `21 Pages`
 - `[`ECDC-CELLAR-2718531B-BE07-11F1-9AAE-01AA75ED71A1`]` **[From evidence to practice : successful models for improved testing, linkage to and retention in care for migrant populations, related to HIV, TB, viral hepatitis and STIs in the EU/EEA](https://www.indexdata.org/from-evidence-to-practice-successful-models-for-improved-testing-linkage-to-and-retention-in-care-for-migrant-populations-related-to-hiv-tb-viral-hepatitis-and-stis-in-the-eu-eea/)** — `2026-09-29` | `49 Pages`
 - `[`ECDC-DOC-COMMUNICABLE-DISEASE-THREATS-REPORT-19-25-SEPTEM`]` **[Communicable disease threats report, 19-25 September 2026, week 39](https://www.indexdata.org/communicable-disease-threats-report-19-25-september-2026-week-39/)** — `2026-09-25` | `19 Pages`
+- `[`ECDC-DOC-AUDIT-STANDARDS-CARE-HIV-TESTING`]` **[Audit of standards of care for HIV testing](https://www.indexdata.org/audit-of-standards-of-care-for-hiv-testing-2/)** — `2026-09-25` | `32 Pages`
 - `[`ECDC-OA-W7214194559`]` **[Widespread European outbreaks of Salmonella Enteritidis related to chicken meat from Poland, 2023](https://www.indexdata.org/widespread-european-outbreaks-of-salmonella-enteritidis-related-to-chicken-meat-from-poland-2023/)** — `2026-09-24` | `9 Pages`
 - `[`ECDC-CELLAR-30878E7D-BB1A-11F1-81DE-01AA75ED71A1`]` **[European standards of prevention and care : module on antenatal screening for HIV, hepatitis B and syphilis](https://www.indexdata.org/european-standards-of-prevention-and-care-module-on-antenatal-screening-for-hiv-hepatitis-b-and-syphilis/)** — `2026-09-24` | `25 Pages`
 - `[`ECDC-CELLAR-4D36640D-B7C0-11F1-81DE-01AA75ED71A1`]` **[Overview of the provision of prevention and testing for HIV and sexually transmitted infections for sex workers in the European Union and European Economic Area](https://www.indexdata.org/overview-of-the-provision-of-prevention-and-testing-for-hiv-and-sexually-transmitted-infections-for-sex-workers-in-the-european-union-and-european-economic-area/)** — `2026-09-22` | `14 Pages`
@@ -1253,7 +1254,6 @@ Canonical Authority Archive: [https://www.indexdata.org/international/european-f
 - `[`EFSA-CELLAR-99A284B4-8432-11EE-99BA-01AA75ED71A1`]` **[Surveillance, prevention and control of West Nile virus and Usutu virus infections in the EU/EEA.](https://www.indexdata.org/surveillance-prevention-and-control-of-west-nile-virus-and-usutu-virus-infections-in-the-eu-eea/)** — `2023-11-14` | `49 Pages`
 - `[`EFSA-CELLAR-18E76E6E-8434-11EE-99BA-01AA75ED71A1`]` **[Three clusters of Salmonella Enteritidis ST11 infections linked to chicken meat and chicken meat products.](https://www.indexdata.org/three-clusters-of-salmonella-enteritidis-st11-infections-linked-to-chicken-meat-and-chicken-meat-products/)** — `2023-11-14` | `34 Pages`
 - `[`EFSA-KJ-8198908`]` **[Annex B – Analytical methods for the quantification and characterisation of mineral oil hydrocarbons in food](https://www.indexdata.org/annex-b-analytical-methods-for-the-quantification-and-characterisation-of-mineral-oil-hydrocarbons-in-food/)** — `2023-09-12` | `12 Pages`
-- `[`EFSA-KJ-8198819`]` **[Annex A – Known sources of mineral oil hydrocarbons present in Food](https://www.indexdata.org/annex-a-known-sources-of-mineral-oil-hydrocarbons-present-in-food/)** — `2023-09-12` | `9 Pages`
 
 ### [European Court of Auditors (ECA)](https://www.indexdata.org/international/european-court-of-auditors-eca/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-court-of-auditors-eca/](https://www.indexdata.org/international/european-court-of-auditors-eca/) | [RSS Feed](https://www.indexdata.org/international/european-court-of-auditors-eca/feed/)

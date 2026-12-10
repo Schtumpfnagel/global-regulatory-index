@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,088` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,092` across `171` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-nations-part-2.md) | [Part 3](united-nations-part-3.md) | [Part 4](united-nations-part-4.md) | [Part 5](united-nations-part-5.md)  
-**Last Automated Sync:** `2026-12-10 11:39 UTC`
+**Last Automated Sync:** `2026-12-10 12:55 UTC`
 
 ---
 
@@ -15,8 +15,8 @@
 
 - **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,027` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 - **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`546` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
-- **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`512` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
-- **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`503` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
+- **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`514` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
+- **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`505` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
 - **[UN General Assembly (UNGA)](https://www.indexdata.org/united-nations/un-general-assembly-unga/)** (`462` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-general-assembly-unga/) | [RSS Feed](https://www.indexdata.org/united-nations/un-general-assembly-unga/feed/)
 - **[UN Security Council (UNSC)](https://www.indexdata.org/united-nations/un-security-council-unsc/)** (`348` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-security-council-unsc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-security-council-unsc/feed/)
 - **[UN Human Rights Council & Treaty Bodies](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/)** (`270` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/feed/)
@@ -187,7 +187,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 7,088)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 7,092)
 
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
@@ -1155,13 +1155,12 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-a
 - `[`UN-A-81-151`]` **[Disarmament and non-proliferation education — report of the Secretary-General](https://www.indexdata.org/a-81-151-disarmament-and-non-proliferation-education-report-of-the-secretary-general/)** — `2026-07-08` | `25 Pages`
 - `[`UN-A-81-139`]` **[Follow-up to the 14th United Nations Congress on Crime Prevention and Criminal Justice and preparations for the 15th United Nations Congress on Crime Prevention and Criminal Justice — report of the Secretary-General](https://www.indexdata.org/a-81-139-follow-up-to-the-14th-united-nations-congress-on-crime-prevention-and-criminal-justice-and-preparations-for-the-15th-united-nations-congress-on-crime-prevention-and-criminal-justice/)** — `2026-07-08` | `8 Pages`
 - `[`UN-A-81-138`]` **[Addressing and countering the world drug problem — report of the Secretary-General](https://www.indexdata.org/a-81-138-addressing-and-countering-the-world-drug-problem-report-of-the-secretary-general/)** — `2026-07-08` | `19 Pages`
-- `[`UN-A-80-L.90`]` **[Modalities for the Intergovernmental Review of the Implementation of the Buenos Aires outcome document of the 2nd High-level UN Conference on South-South Cooperation — draft resolution](https://www.indexdata.org/a-80-l-90-modalities-for-the-intergovernmental-review-of-the-implementation-of-the-buenos-aires-outcome-document-of-the-2nd-high-level-un-conference-on-south-south-cooperation-draft-resolu/)** — `2026-07-08` | `4 Pages`
-- `[`UN-A-80-L.89`]` **[Political Declaration to Renew Commitment and Accelerate the Implementation of the New Urban Agenda — draft resolution](https://www.indexdata.org/a-80-l-89-political-declaration-to-renew-commitment-and-accelerate-the-implementation-of-the-new-urban-agenda-draft-resolution/)** — `2026-07-08` | `13 Pages`
-- `[`UN-A-80-L.88`]` **[Year of International Law, 2028 — draft resolution](https://www.indexdata.org/a-80-l-88-year-of-international-law-2028-draft-resolution/)** — `2026-07-08` | `2 Pages`
 
 ### [Security Council](https://www.indexdata.org/united-nations/security-council/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/security-council/](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
 
+- `[`UN-S-RES-2840-2026`]` **[Resolution 2840 (2026)](https://www.indexdata.org/s-res-2840-2026-resolution-2840-2026/)** — `2026-12-07` | `5 Pages`
+- `[`UN-S-2026-953`]` **[Draft resolution](https://www.indexdata.org/s-2026-953-draft-resolution/)** — `2026-12-07` | `5 Pages`
 - `[`UN-S-RES-2839-2026`]` **[Resolution 2839 (2026)](https://www.indexdata.org/s-res-2839-2026-resolution-2839-2026/)** — `2026-11-30` | `12 Pages`
 - `[`UN-S-2026-930`]` **[Draft resolution](https://www.indexdata.org/s-2026-930-draft-resolution/)** — `2026-11-30` | `12 Pages`
 - `[`UN-S-PV.10272`]` **[Security Council, 81st year — 10272nd meeting, Friday, 13 November 2026, New York](https://www.indexdata.org/s-pv-10272-security-council-81st-year-10272nd-meeting-friday-13-november-2026-new-york/)** — `2026-11-25` | `7 Pages`
@@ -1328,11 +1327,12 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/security-
 - `[`UN-S-2026-561`]` **[Letter dated 8 July 2026 from the Permanent Representative of the Islamic Republic of Iran to the United Nations addressed to the Secretary-General](https://www.indexdata.org/s-2026-561-letter-dated-8-july-2026-from-the-permanent-representative-of-the-islamic-republic-of-iran-to-the-united-nations-addressed-to-the-secretary-general/)** — `2026-07-08` | `2 Pages`
 - `[`UN-S-2026-560`]` **[Letter dated 8 July 2026 from the Permanent Representative of the Islamic Republic of Iran to the United Nations addressed to the Secretary-General and the President of the Security Council](https://www.indexdata.org/s-2026-560-letter-dated-8-july-2026-from-the-permanent-representative-of-the-islamic-republic-of-iran-to-the-united-nations-addressed-to-the-secretary-general-and-the-president-of-the-security-counc/)** — `2026-07-08` | `2 Pages`
 - `[`UN-S-2026-556`]` **[Letter dated 6 July 2026 from the Permanent Representative of Yemen to the United Nations addressed to the President of the Security Council](https://www.indexdata.org/s-2026-556-letter-dated-6-july-2026-from-the-permanent-representative-of-yemen-to-the-united-nations-addressed-to-the-president-of-the-security-council/)** — `2026-07-08` | `3 Pages`
-- `[`UN-S-2026-555`]` **[Letter dated 6 July 2026 from the Permanent Representative of the Islamic Republic of Iran to the United Nations addressed to the Secretary-General](https://www.indexdata.org/s-2026-555-letter-dated-6-july-2026-from-the-permanent-representative-of-the-islamic-republic-of-iran-to-the-united-nations-addressed-to-the-secretary-general/)** — `2026-07-06` | `2 Pages`
 
 ### [Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/human-rights-bodies/](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
 
+- `[`UN-CCPR-C-146-D-4269-2022`]` **[Decision adopted by the Committee under the Optional Protocol, concerning communication No. 4269/2022 — Human Rights Committee](https://www.indexdata.org/ccpr-c-146-d-4269-2022-decision-adopted-by-the-committee-under-the-optional-protocol-concerning-communication-no-4269-2022-human-rights-committee/)** — `2026-12-09` | `2 Pages`
+- `[`UN-CCPR-C-146-D-3603-2019`]` **[Decision adopted by the Committee under the Optional Protocol, concerning communication No. 3603/2019 — Human Rights Committee](https://www.indexdata.org/ccpr-c-146-d-3603-2019-decision-adopted-by-the-committee-under-the-optional-protocol-concerning-communication-no-3603-2019-human-rights-committee/)** — `2026-12-09` | `4 Pages`
 - `[`UN-CCPR-C-ROU-QPR-6`]` **[List of issues prior to submission of the 6th periodic report of Romania — Human Rights Committee](https://www.indexdata.org/ccpr-c-rou-qpr-6-list-of-issues-prior-to-submission-of-the-6th-periodic-report-of-romania-human-rights-committee/)** — `2026-11-30` | `6 Pages`
 - `[`UN-CRC-C-OPSC-IRN-RQ-1`]` **[Replies of the Islamic Republic of Iran to the list of issues in relation to its report submitted under article 12 (1) of the Optional Protocol to the Convention on the Rights of the Child on the Sale of Children, Child Prostitution and Child Pornography](https://www.indexdata.org/crc-c-opsc-irn-rq-1-replies-of-the-islamic-republic-of-iran-to-the-list-of-issues-in-relation-to-its-report-submitted-under-article-12-1-of-the-optional-protocol-to-the-convention-on-the-rights-of/)** — `2026-11-27` | `19 Pages`
 - `[`UN-CRC-C-IRN-RQ-5-6`]` **[Replies of the Islamic Republic of Iran to the list of issues in relation to its combined 5th and 6th periodic reports — Convention on the Rights of the Child](https://www.indexdata.org/crc-c-irn-rq-5-6-replies-of-the-islamic-republic-of-iran-to-the-list-of-issues-in-relation-to-its-combined-5th-and-6th-periodic-reports-convention-on-the-rights-of-the-child/)** — `2026-11-27` | `22 Pages`

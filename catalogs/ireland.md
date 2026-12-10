@@ -5,18 +5,18 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/ireland/feed/](https://www.indexdata.org/ireland/feed/)  
 **Wikidata Sovereign Entity:** [`Q27`](https://www.wikidata.org/wiki/Q27)  
 **Governing Open-Government Framework:** *PSI License / CC BY 4.0 / Oireachtas Open Data PSI Licence (S.I. No. 279/2005, S.I. No. 525/2015 & S.I. No. 376/2021)*  
-**Total Indexed Dossiers in Ireland:** `270` across `42` issuing authorities  
-**Last Automated Sync:** `2026-12-10 11:39 UTC`
+**Total Indexed Dossiers in Ireland:** `275` across `42` issuing authorities  
+**Last Automated Sync:** `2026-12-10 12:55 UTC`
 
 ---
 
 ## Issuing Authorities in Ireland (42 Authorities)
 
-- **[Dáil Éireann](https://www.indexdata.org/ireland/d-il-ireann/)** (`32` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/d-il-ireann/) | [RSS Feed](https://www.indexdata.org/ireland/d-il-ireann/feed/)
+- **[Dáil Éireann](https://www.indexdata.org/ireland/d-il-ireann/)** (`33` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/d-il-ireann/) | [RSS Feed](https://www.indexdata.org/ireland/d-il-ireann/feed/)
 - **[The Arts Council](https://www.indexdata.org/ireland/the-arts-council/)** (`22` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/the-arts-council/) | [RSS Feed](https://www.indexdata.org/ireland/the-arts-council/feed/)
+- **[Revenue Commissioners](https://www.indexdata.org/ireland/revenue-commissioners/)** (`20` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/revenue-commissioners/) | [RSS Feed](https://www.indexdata.org/ireland/revenue-commissioners/feed/)
 - **[Economic and Social Research Institute (ESRI)](https://www.indexdata.org/ireland/economic-and-social-research-institute-esri/)** (`18` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/economic-and-social-research-institute-esri/) | [RSS Feed](https://www.indexdata.org/ireland/economic-and-social-research-institute-esri/feed/)
 - **[Health Research Board (HRB)](https://www.indexdata.org/ireland/health-research-board-hrb/)** (`18` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/health-research-board-hrb/) | [RSS Feed](https://www.indexdata.org/ireland/health-research-board-hrb/feed/)
-- **[Revenue Commissioners](https://www.indexdata.org/ireland/revenue-commissioners/)** (`16` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/revenue-commissioners/) | [RSS Feed](https://www.indexdata.org/ireland/revenue-commissioners/feed/)
 - **[Department of Housing, Local Government and Heritage](https://www.indexdata.org/ireland/department-of-housing-local-government-and-heritage/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/department-of-housing-local-government-and-heritage/) | [RSS Feed](https://www.indexdata.org/ireland/department-of-housing-local-government-and-heritage/feed/)
 - **[Irish Fiscal Advisory Council](https://www.indexdata.org/ireland/irish-fiscal-advisory-council/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/irish-fiscal-advisory-council/) | [RSS Feed](https://www.indexdata.org/ireland/irish-fiscal-advisory-council/feed/)
 - **[Marine Institute](https://www.indexdata.org/ireland/marine-institute/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/marine-institute/) | [RSS Feed](https://www.indexdata.org/ireland/marine-institute/feed/)
@@ -57,11 +57,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–270 of 270)
+## Indexed Statutory & Regulatory Dossiers (Records 1–275 of 275)
 
 ### [Dáil Éireann](https://www.indexdata.org/ireland/d-il-ireann/)
 Canonical Authority Archive: [https://www.indexdata.org/ireland/d-il-ireann/](https://www.indexdata.org/ireland/d-il-ireann/) | [RSS Feed](https://www.indexdata.org/ireland/d-il-ireann/feed/)
 
+- `[`IE-BILL-2026-119`]` **[Child Trafficking and Pornography (Amendment) Bill 2026](https://www.indexdata.org/child-trafficking-and-pornography-amendment-bill-2026/)** — `2026-12-09` | `8 Pages`
 - `[`IE-BILL-2026-118`]` **[Electricity Regulation (Consumer Protection) Bill 2026](https://www.indexdata.org/electricity-regulation-consumer-protection-bill-2026/)** — `2026-11-25` | `8 Pages`
 - `[`IE-BILL-2026-117`]` **[Agentic Artificial Intelligence in Public Services Bill 2026](https://www.indexdata.org/agentic-artificial-intelligence-in-public-services-bill-2026/)** — `2026-11-24` | `18 Pages`
 - `[`IE-BILL-2026-115`]` **[Property Services (Regulation) (Amendment) Bill 2026](https://www.indexdata.org/property-services-regulation-amendment-bill-2026/)** — `2026-11-18` | `8 Pages`
@@ -121,6 +122,30 @@ Canonical Authority Archive: [https://www.indexdata.org/ireland/the-arts-council
 - `[`IE-AC-36601`]` **[2027 Dámhachtain Sparánachta Ceoil Treoirlínte](https://www.indexdata.org/2027-damhachtain-sparanachta-ceoil-treoirlinte/)** — `2026-11-02` | `52 Pages`
 - `[`IE-AC-36598`]` **[2027 Dámhachtain Sparánachta na nAmharc-Ealaíon Babhta 1 Treoirlínte](https://www.indexdata.org/2027-damhachtain-sparanachta-na-namharc-ealaion-babhta-1-treoirlinte/)** — `2026-11-02` | `60 Pages`
 
+### [Revenue Commissioners](https://www.indexdata.org/ireland/revenue-commissioners/)
+Canonical Authority Archive: [https://www.indexdata.org/ireland/revenue-commissioners/](https://www.indexdata.org/ireland/revenue-commissioners/) | [RSS Feed](https://www.indexdata.org/ireland/revenue-commissioners/feed/)
+
+- `[`IE-DATAGOV-9e1be176-9d2f-43`]` **[Property Tax Statistics](https://www.indexdata.org/property-tax-statistics/)** — `2026-11-30` | `10 Pages`
+- `[`IE-DATAGOV-7b73b09e-4131-46`]` **[Flat-rate expense allowances](https://www.indexdata.org/flat-rate-expense-allowances/)** — `2020-12-09` | `10 Pages`
+- `[`IE-DATAGOV-b830ae87-1386-4f`]` **[Register of gaming licences](https://www.indexdata.org/register-of-gaming-licences/)** — `2020-12-01` | `15 Pages`
+- `[`IE-DATAGOV-84d28918-fa17-47`]` **[Relief on Disposal of Certain Land or Buildings (Section 604A)](https://www.indexdata.org/relief-on-disposal-of-certain-land-or-buildings-section-604a/)** — `2020-06-17` | `8 Pages`
+- `[`IE-DATAGOV-80f59b95-31a5-49`]` **[Foreign Earnings Deduction statistics](https://www.indexdata.org/foreign-earnings-deduction-statistics/)** — `2019-11-13` | `6 Pages`
+- `[`IE-DATAGOV-05807c17-11e6-42`]` **[Film Relief (Section 481 Film Tax Credit)](https://www.indexdata.org/film-relief-section-481-film-tax-credit/)** — `2019-01-01` | `10 Pages`
+- `[`IE-DATAGOV-2f3577f7-8e5e-48`]` **[Irish rental income](https://www.indexdata.org/irish-rental-income/)** — `2018-10-09` | `6 Pages`
+- `[`IE-DATAGOV-1a1942fd-abde-4a`]` **[Individualised gross income distributions](https://www.indexdata.org/individualised-gross-income-distributions/)** — `2018-07-30` | `11 Pages`
+- `[`IE-DATAGOV-193827b0-f9a6-4e`]` **[Register of licensed remote bookmaking operations](https://www.indexdata.org/register-of-licensed-remote-bookmaking-operations/)** — `2017-07-06` | `14 Pages`
+- `[`IE-DATAGOV-dd406d1a-0db8-45`]` **[Register of licensed marked fuel traders](https://www.indexdata.org/register-of-licensed-marked-fuel-traders/)** — `2017-06-01` | `208 Pages`
+- `[`IE-DATAGOV-c68b9922-1f37-47`]` **[Register of bookmaking offices](https://www.indexdata.org/register-of-bookmaking-offices/)** — `2017-06-01` | `112 Pages`
+- `[`IE-DATAGOV-838b32fe-bdea-4c`]` **[Licensed auto-fuel traders](https://www.indexdata.org/licensed-auto-fuel-traders/)** — `2017-06-01` | `325 Pages`
+- `[`IE-DATAGOV-07a4ef91-5eec-43`]` **[Register of licensed bookmakers](https://www.indexdata.org/register-of-licensed-bookmakers/)** — `2017-06-01` | `34 Pages`
+- `[`IE-DATAGOV-1ac6e518-34dd-42`]` **[Revenue Annual Reports](https://www.indexdata.org/revenue-annual-reports/)** — `2016-06-01` | `130 Pages`
+- `[`IE-DATAGOV-2c3d7c2a-1c20-48`]` **[Historic alcohol receipts](https://www.indexdata.org/historic-alcohol-receipts/)** — `2015-06-01` | `2 Pages`
+- `[`IE-DATAGOV-462fa5c7-8d55-4a`]` **[Geographical breakdown of CAT receipts](https://www.indexdata.org/geographical-breakdown-of-cat-receipts/)** — `2012-06-01` | `15 Pages`
+- `[`IE-DATAGOV-434b4c22-da9a-45`]` **[Revenue net receipts by sector](https://www.indexdata.org/revenue-net-receipts-by-sector/)** — `2012-06-01` | `15 Pages`
+- `[`IE-DATAGOV-a2ab6535-d020-46`]` **[Costs of tax expenditures (credits, allowances and reliefs)](https://www.indexdata.org/costs-of-tax-expenditures-credits-allowances-and-reliefs/)** — `2005-06-01` | `22 Pages`
+- `[`IE-DATAGOV-cfe11834-1898-4f`]` **[Revenue net receipts by taxhead](https://www.indexdata.org/revenue-net-receipts-by-taxhead/)** — `2004-06-01` | `3 Pages`
+- `[`IE-DATAGOV-58cf6b83-8568-4b`]` **[Excise Licences](https://www.indexdata.org/excise-licences/)** — `2004-06-01` | `6 Pages`
+
 ### [Economic and Social Research Institute (ESRI)](https://www.indexdata.org/ireland/economic-and-social-research-institute-esri/)
 Canonical Authority Archive: [https://www.indexdata.org/ireland/economic-and-social-research-institute-esri/](https://www.indexdata.org/ireland/economic-and-social-research-institute-esri/) | [RSS Feed](https://www.indexdata.org/ireland/economic-and-social-research-institute-esri/feed/)
 
@@ -164,26 +189,6 @@ Canonical Authority Archive: [https://www.indexdata.org/ireland/health-research-
 - `[`IE-HRB-33250`]` **[An-Bord-Taighde-Slainte-Tuarascail-Bhliantuil-2025](https://www.indexdata.org/an-bord-taighde-slainte-tuarascail-bhliantuil-2025/)** — `2026-10-19` | `48 Pages`
 - `[`IE-HRB-33226`]` **[HRB Public Review Form General](https://www.indexdata.org/hrb-public-review-form-general/)** — `2026-10-16` | `7 Pages`
 - `[`IE-HRB-33066`]` **[Evidence review on assitive technology](https://www.indexdata.org/evidence-review-on-assitive-technology/)** — `2026-10-05` | `249 Pages`
-
-### [Revenue Commissioners](https://www.indexdata.org/ireland/revenue-commissioners/)
-Canonical Authority Archive: [https://www.indexdata.org/ireland/revenue-commissioners/](https://www.indexdata.org/ireland/revenue-commissioners/) | [RSS Feed](https://www.indexdata.org/ireland/revenue-commissioners/feed/)
-
-- `[`IE-DATAGOV-9e1be176-9d2f-43`]` **[Property Tax Statistics](https://www.indexdata.org/property-tax-statistics/)** — `2026-11-30` | `10 Pages`
-- `[`IE-DATAGOV-7b73b09e-4131-46`]` **[Flat-rate expense allowances](https://www.indexdata.org/flat-rate-expense-allowances/)** — `2020-12-09` | `10 Pages`
-- `[`IE-DATAGOV-b830ae87-1386-4f`]` **[Register of gaming licences](https://www.indexdata.org/register-of-gaming-licences/)** — `2020-12-01` | `15 Pages`
-- `[`IE-DATAGOV-84d28918-fa17-47`]` **[Relief on Disposal of Certain Land or Buildings (Section 604A)](https://www.indexdata.org/relief-on-disposal-of-certain-land-or-buildings-section-604a/)** — `2020-06-17` | `8 Pages`
-- `[`IE-DATAGOV-80f59b95-31a5-49`]` **[Foreign Earnings Deduction statistics](https://www.indexdata.org/foreign-earnings-deduction-statistics/)** — `2019-11-13` | `6 Pages`
-- `[`IE-DATAGOV-05807c17-11e6-42`]` **[Film Relief (Section 481 Film Tax Credit)](https://www.indexdata.org/film-relief-section-481-film-tax-credit/)** — `2019-01-01` | `10 Pages`
-- `[`IE-DATAGOV-2f3577f7-8e5e-48`]` **[Irish rental income](https://www.indexdata.org/irish-rental-income/)** — `2018-10-09` | `6 Pages`
-- `[`IE-DATAGOV-1a1942fd-abde-4a`]` **[Individualised gross income distributions](https://www.indexdata.org/individualised-gross-income-distributions/)** — `2018-07-30` | `11 Pages`
-- `[`IE-DATAGOV-dd406d1a-0db8-45`]` **[Register of licensed marked fuel traders](https://www.indexdata.org/register-of-licensed-marked-fuel-traders/)** — `2017-06-01` | `208 Pages`
-- `[`IE-DATAGOV-1ac6e518-34dd-42`]` **[Revenue Annual Reports](https://www.indexdata.org/revenue-annual-reports/)** — `2016-06-01` | `130 Pages`
-- `[`IE-DATAGOV-2c3d7c2a-1c20-48`]` **[Historic alcohol receipts](https://www.indexdata.org/historic-alcohol-receipts/)** — `2015-06-01` | `2 Pages`
-- `[`IE-DATAGOV-462fa5c7-8d55-4a`]` **[Geographical breakdown of CAT receipts](https://www.indexdata.org/geographical-breakdown-of-cat-receipts/)** — `2012-06-01` | `15 Pages`
-- `[`IE-DATAGOV-434b4c22-da9a-45`]` **[Revenue net receipts by sector](https://www.indexdata.org/revenue-net-receipts-by-sector/)** — `2012-06-01` | `15 Pages`
-- `[`IE-DATAGOV-a2ab6535-d020-46`]` **[Costs of tax expenditures (credits, allowances and reliefs)](https://www.indexdata.org/costs-of-tax-expenditures-credits-allowances-and-reliefs/)** — `2005-06-01` | `22 Pages`
-- `[`IE-DATAGOV-cfe11834-1898-4f`]` **[Revenue net receipts by taxhead](https://www.indexdata.org/revenue-net-receipts-by-taxhead/)** — `2004-06-01` | `3 Pages`
-- `[`IE-DATAGOV-58cf6b83-8568-4b`]` **[Excise Licences](https://www.indexdata.org/excise-licences/)** — `2004-06-01` | `6 Pages`
 
 ### [Department of Housing, Local Government and Heritage](https://www.indexdata.org/ireland/department-of-housing-local-government-and-heritage/)
 Canonical Authority Archive: [https://www.indexdata.org/ireland/department-of-housing-local-government-and-heritage/](https://www.indexdata.org/ireland/department-of-housing-local-government-and-heritage/) | [RSS Feed](https://www.indexdata.org/ireland/department-of-housing-local-government-and-heritage/feed/)
