@@ -4,16 +4,16 @@
 **Canonical Jurisdiction Archive Hub:** [https://www.indexdata.org/international/](https://www.indexdata.org/international/)  
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/international/feed/](https://www.indexdata.org/international/feed/)  
 **Governing Open-Government Framework:** *WB OA Policy / CC BY 3.0 IGO & CC BY 4.0*  
-**Total Indexed Dossiers in International:** `1,620` across `30` issuing authorities  
+**Total Indexed Dossiers in International:** `1,622` across `30` issuing authorities  
 **Catalog Volumes:** [Part 1](international.md) | **[Part 2 (Current)]**  
-**Last Automated Sync:** `2026-12-10 12:55 UTC`
+**Last Automated Sync:** `2026-12-10 14:07 UTC`
 
 ---
 
 ## Issuing Authorities in International (30 Authorities)
 
 - **[European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)** (`313` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/) | [Wikidata `Q1377617`](https://www.wikidata.org/wiki/Q1377617)
-- **[World Bank](https://www.indexdata.org/international/world-bank/)** (`275` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/) | [Wikidata `Q7164`](https://www.wikidata.org/wiki/Q7164)
+- **[World Bank](https://www.indexdata.org/international/world-bank/)** (`277` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/) | [Wikidata `Q7164`](https://www.wikidata.org/wiki/Q7164)
 - **[Food and Agriculture Organization (FAO)](https://www.indexdata.org/international/food-and-agriculture-organization-fao/)** (`264` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao/feed/) | [Wikidata `Q82151`](https://www.wikidata.org/wiki/Q82151)
 - **[European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)** (`151` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/) | [Wikidata `Q899683`](https://www.wikidata.org/wiki/Q899683)
 - **[European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/)** (`135` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/feed/) | [Wikidata `Q806640`](https://www.wikidata.org/wiki/Q806640)
@@ -45,11 +45,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–1,620 of 1,620)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–1,622 of 1,622)
 
 ### [European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-food-safety-authority-efsa/](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/)
 
+- `[`EFSA-KJ-8198908`]` **[Annex B – Analytical methods for the quantification and characterisation of mineral oil hydrocarbons in food](https://www.indexdata.org/annex-b-analytical-methods-for-the-quantification-and-characterisation-of-mineral-oil-hydrocarbons-in-food/)** — `2023-09-12` | `12 Pages`
 - `[`EFSA-KJ-8198819`]` **[Annex A – Known sources of mineral oil hydrocarbons present in Food](https://www.indexdata.org/annex-a-known-sources-of-mineral-oil-hydrocarbons-present-in-food/)** — `2023-09-12` | `9 Pages`
 - `[`EFSA-CELLAR-375BFBB5-4798-11EE-BBDC-01AA75ED71A1`]` **[Corrigendum to Statement of revenue and expenditure for the 2023 financial year – European Food Safety Authority (EFSA) – amending budget No 1 (Official Journal of the European Union C 191 of 31 May 2023) 2023/C 308/04](https://www.indexdata.org/corrigendum-to-statement-of-revenue-and-expenditure-for-the-2023-financial-year-european-food-safety-authority-efsa-amending-budget-no-1-official-journal-of-the-european-union-c/)** — `2023-08-31` | `2 Pages`
 - `[`EFSA-KJ-8297283`]` **[Workshop Modern Predictive Microbiology Analysis in R](https://www.indexdata.org/workshop-modern-predictive-microbiology-analysis-in-r/)** — `2023-08-29` | `2 Pages`
@@ -155,6 +156,7 @@ Canonical Authority Archive: [https://www.indexdata.org/international/european-b
 ### [World Bank](https://www.indexdata.org/international/world-bank/)
 Canonical Authority Archive: [https://www.indexdata.org/international/world-bank/](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/)
 
+- `[`WB-OKR-10986-40373`]` **[Decarbonizing Urban Transport for Development](https://www.indexdata.org/decarbonizing-urban-transport-for-development/)** — `2023-09-20` | `101 Pages`
 - `[`WB-OKR-10986-40216`]` **[Missing SDG Gender Indicators](https://www.indexdata.org/missing-sdg-gender-indicators/)** — `2023-08-15` | `37 Pages`
 - `[`WB-OA-W4313212429`]` **[Did the 2018 Trade War Improve Job Opportunities for US Workers?](https://www.indexdata.org/did-the-2018-trade-war-improve-job-opportunities-for-us-workers/)** — `2022-12-01` | `48 Pages`
 - `[`WB-OA-W4313213574`]` **[Pollution and Labor Productivity: Evidence from Chilean Cities](https://www.indexdata.org/pollution-and-labor-productivity-evidence-from-chilean-cities/)** — `2022-11-01` | `24 Pages`
