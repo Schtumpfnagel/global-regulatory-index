@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,207` across `258` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,214` across `258` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | **[Part 7 (Current)]** | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-10 17:20 UTC`
+**Last Automated Sync:** `2026-12-10 18:12 UTC`
 
 ---
 
@@ -52,8 +52,8 @@
 - **[Commodity Futures Trading Commission](https://www.indexdata.org/united-states/commodity-futures-trading-commission/)** (`81` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/commodity-futures-trading-commission/) | [RSS Feed](https://www.indexdata.org/united-states/commodity-futures-trading-commission/feed/)
 - **[Land Management Bureau](https://www.indexdata.org/united-states/land-management-bureau/)** (`80` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/land-management-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/land-management-bureau/feed/)
 - **[State Department](https://www.indexdata.org/united-states/state-department/)** (`80` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/state-department/) | [RSS Feed](https://www.indexdata.org/united-states/state-department/feed/)
+- **[U.S. Department of Energy (DOE)](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/)** (`72` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/feed/)
 - **[Federal Trade Commission](https://www.indexdata.org/united-states/federal-trade-commission/)** (`67` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-trade-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-trade-commission/feed/)
-- **[U.S. Department of Energy (DOE)](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/)** (`67` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/feed/)
 - **[Occupational Safety and Health Administration](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/)** (`66` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/) | [RSS Feed](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/feed/)
 - **[United States Congress](https://www.indexdata.org/united-states/united-states-congress/)** (`65` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-congress/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-congress/feed/)
 - **[Small Business Administration](https://www.indexdata.org/united-states/small-business-administration/)** (`64` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/small-business-administration/) | [RSS Feed](https://www.indexdata.org/united-states/small-business-administration/feed/)
@@ -70,16 +70,16 @@
 - **[Federal Highway Administration](https://www.indexdata.org/united-states/federal-highway-administration/)** (`51` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-highway-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-highway-administration/feed/)
 - **[Financial Crimes Enforcement Network](https://www.indexdata.org/united-states/financial-crimes-enforcement-network/)** (`50` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/financial-crimes-enforcement-network/) | [RSS Feed](https://www.indexdata.org/united-states/financial-crimes-enforcement-network/feed/)
 - **[Justice Department](https://www.indexdata.org/united-states/justice-department/)** (`50` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/justice-department/) | [RSS Feed](https://www.indexdata.org/united-states/justice-department/feed/)
-- **[National Aeronautics and Space Administration (NASA)](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/)** (`49` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/) | [RSS Feed](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/feed/)
+- **[National Aeronautics and Space Administration (NASA)](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/)** (`50` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/) | [RSS Feed](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/feed/)
 - **[Alcohol, Tobacco, Firearms, and Explosives Bureau](https://www.indexdata.org/united-states/alcohol-tobacco-firearms-and-explosives-bureau/)** (`48` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/alcohol-tobacco-firearms-and-explosives-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/alcohol-tobacco-firearms-and-explosives-bureau/feed/)
 - **[National Oceanic and Atmospheric Administration (NOAA)](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration-noaa/)** (`48` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration-noaa/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration-noaa/feed/)
 - **[Postal Regulatory Commission](https://www.indexdata.org/united-states/postal-regulatory-commission/)** (`47` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/postal-regulatory-commission/) | [RSS Feed](https://www.indexdata.org/united-states/postal-regulatory-commission/feed/)
 - **[Alcohol and Tobacco Tax and Trade Bureau](https://www.indexdata.org/united-states/alcohol-and-tobacco-tax-and-trade-bureau/)** (`44` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/alcohol-and-tobacco-tax-and-trade-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/alcohol-and-tobacco-tax-and-trade-bureau/feed/)
 - **[Federal Deposit Insurance Corporation](https://www.indexdata.org/united-states/federal-deposit-insurance-corporation/)** (`44` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-deposit-insurance-corporation/) | [RSS Feed](https://www.indexdata.org/united-states/federal-deposit-insurance-corporation/feed/)
 - **[Forest Service](https://www.indexdata.org/united-states/forest-service/)** (`41` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/forest-service/) | [RSS Feed](https://www.indexdata.org/united-states/forest-service/feed/)
+- **[National Marine Fisheries Service (NOAA Fisheries)](https://www.indexdata.org/united-states/national-marine-fisheries-service-noaa-fisheries/)** (`41` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-marine-fisheries-service-noaa-fisheries/) | [RSS Feed](https://www.indexdata.org/united-states/national-marine-fisheries-service-noaa-fisheries/feed/)
 - **[Rural Housing Service](https://www.indexdata.org/united-states/rural-housing-service/)** (`41` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/rural-housing-service/) | [RSS Feed](https://www.indexdata.org/united-states/rural-housing-service/feed/)
 - **[Animal and Plant Health Inspection Service](https://www.indexdata.org/united-states/animal-and-plant-health-inspection-service/)** (`40` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/animal-and-plant-health-inspection-service/) | [RSS Feed](https://www.indexdata.org/united-states/animal-and-plant-health-inspection-service/feed/)
-- **[National Marine Fisheries Service (NOAA Fisheries)](https://www.indexdata.org/united-states/national-marine-fisheries-service-noaa-fisheries/)** (`40` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-marine-fisheries-service-noaa-fisheries/) | [RSS Feed](https://www.indexdata.org/united-states/national-marine-fisheries-service-noaa-fisheries/feed/)
 - **[Patent and Trademark Office](https://www.indexdata.org/united-states/patent-and-trademark-office/)** (`39` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/patent-and-trademark-office/) | [RSS Feed](https://www.indexdata.org/united-states/patent-and-trademark-office/feed/)
 - **[National Park Service](https://www.indexdata.org/united-states/national-park-service/)** (`38` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-park-service/) | [RSS Feed](https://www.indexdata.org/united-states/national-park-service/feed/)
 - **[Mine Safety and Health Administration](https://www.indexdata.org/united-states/mine-safety-and-health-administration/)** (`37` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/mine-safety-and-health-administration/) | [RSS Feed](https://www.indexdata.org/united-states/mine-safety-and-health-administration/feed/)
@@ -274,7 +274,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 9,001–10,500 of 16,207)
+## Indexed Statutory & Regulatory Dossiers (Records 9,001–10,500 of 16,214)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
@@ -618,6 +618,9 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-av
 ### [Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/environmental-protection-agency/](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
 
+- `[`2024-30747`]` **[Air Plan Disapproval; Louisiana; Removal of Excess Emissions Provisions; Correction](https://www.indexdata.org/air-plan-disapproval-louisiana-removal-of-excess-emissions-provisions-correction/)** — `2024-12-30` | `3 Pages`
+- `[`2024-30740`]` **[Air Plan Approval; Ohio; Title V Operating Permit Rules Revisions](https://www.indexdata.org/air-plan-approval-ohio-title-v-operating-permit-rules-revisions-2/)** — `2024-12-30` | `2 Pages`
+- `[`2024-30739`]` **[Air Plan Approval; Ohio; Title V Operating Permit Rules Revisions](https://www.indexdata.org/air-plan-approval-ohio-title-v-operating-permit-rules-revisions/)** — `2024-12-30` | `3 Pages`
 - `[`2024-30735`]` **[Air Plan Approval; Ohio; Nitrogen Oxide Standards Rules](https://www.indexdata.org/air-plan-approval-ohio-nitrogen-oxide-standards-rules/)** — `2024-12-30` | `2 Pages`
 - `[`2024-30734`]` **[Air Plan Approval; Ohio; Nitrogen Oxide Standards Rules](https://www.indexdata.org/air-plan-approval-ohio-nitrogen-oxide-standards-rules-2/)** — `2024-12-30` | `3 Pages`
 - `[`2024-30513`]` **[Federal Implementation Plan for Nonattainment New Source Review Program; Mojave Desert Air Quality Management District, California](https://www.indexdata.org/federal-implementation-plan-for-nonattainment-new-source-review-program-mojave-desert-air-quality-management-district-california/)** — `2024-12-30` | `26 Pages`
@@ -856,8 +859,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/environmen
 - `[`2024-19616`]` **[Finding of Failure to Attain by the Attainment Date for the 2010 1-Hour Primary Sulfur Dioxide National Ambient Air Quality Standard; Louisiana; Evangeline Parish Nonattainment Area](https://www.indexdata.org/finding-of-failure-to-attain-by-the-attainment-date-for-the-2010-1-hour-primary-sulfur-dioxide-national-ambient-air-quality-standard-louisiana-evangeline-parish-nonattainment-area-2/)** — `2024-09-04` | `6 Pages`
 - `[`2024-19581`]` **[Approval and Promulgation of State Implementation Plans; New Jersey; Elements of the 2008 and 2015 Ozone National Ambient Air Quality Standards](https://www.indexdata.org/approval-and-promulgation-of-state-implementation-plans-new-jersey-elements-of-the-2008-and-2015-ozone-national-ambient-air-quality-standards/)** — `2024-09-04` | `5 Pages`
 - `[`2024-18933`]` **[Greenhouse Gas Reporting Rule: Revisions and Confidentiality Determinations for Petroleum and Natural Gas Systems; Correction](https://www.indexdata.org/greenhouse-gas-reporting-rule-revisions-and-confidentiality-determinations-for-petroleum-and-natural-gas-systems-correction/)** — `2024-09-04` | `11 Pages`
-- `[`2024-17711`]` **[Partial Approval and Partial Disapproval of Air Quality State Implementation Plans; Arizona; 2015 Ozone Infrastructure Requirements](https://www.indexdata.org/partial-approval-and-partial-disapproval-of-air-quality-state-implementation-plans-arizona-2015-ozone-infrastructure-requirements/)** — `2024-09-04` | `9 Pages`
-- `[`2024-19699`]` **[Air Plan Approval; New Jersey; NOX SIP Call and Removal of CAIR](https://www.indexdata.org/air-plan-approval-new-jersey-nox-sip-call-and-removal-of-cair/)** — `2024-09-03` | `4 Pages`
 
 ### [Coast Guard](https://www.indexdata.org/united-states/coast-guard/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guard/](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
@@ -1235,10 +1236,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/food-and-d
 - `[`2024-19868`]` **[Medical Devices; Dental Devices; Classification of the Radiofrequency Toothbrush](https://www.indexdata.org/medical-devices-dental-devices-classification-of-the-radiofrequency-toothbrush/)** — `2024-09-05` | `2 Pages`
 - `[`2024-19824`]` **[Medical Devices; Hematology and Pathology Devices; Classification of the Heparin and Direct Oral Factor Xa Inhibitor Drug Test System](https://www.indexdata.org/medical-devices-hematology-and-pathology-devices-classification-of-the-heparin-and-direct-oral-factor-xa-inhibitor-drug-test-system/)** — `2024-09-05` | `3 Pages`
 - `[`2024-19736`]` **[Medical Devices; Cardiovascular Devices; Classification of the Adjunctive Open Loop Fluid Therapy Recommender](https://www.indexdata.org/medical-devices-cardiovascular-devices-classification-of-the-adjunctive-open-loop-fluid-therapy-recommender/)** — `2024-09-05` | `3 Pages`
-- `[`2024-19726`]` **[Medical Devices; Orthopedic Devices; Classification of the Intervertebral Body Graft Containment Device](https://www.indexdata.org/medical-devices-orthopedic-devices-classification-of-the-intervertebral-body-graft-containment-device/)** — `2024-09-03` | `3 Pages`
-- `[`2024-19725`]` **[Medical Devices; Dental Devices; Classification of the Neuromuscular Tongue Muscle Stimulator for the Reduction of Snoring and Obstructive Sleep Apnea](https://www.indexdata.org/medical-devices-dental-devices-classification-of-the-neuromuscular-tongue-muscle-stimulator-for-the-reduction-of-snoring-and-obstructive-sleep-apnea/)** — `2024-09-03` | `3 Pages`
-- `[`2024-19722`]` **[Medical Devices; Physical Medicine Devices; Classification of the External Compression Device for Internal Jugular Vein Compression](https://www.indexdata.org/medical-devices-physical-medicine-devices-classification-of-the-external-compression-device-for-internal-jugular-vein-compression/)** — `2024-09-03` | `2 Pages`
-- `[`2024-19720`]` **[Medical Devices; Neurological Devices; Classification of the Digital Therapy Device for Attention Deficit Hyperactivity Disorder](https://www.indexdata.org/medical-devices-neurological-devices-classification-of-the-digital-therapy-device-for-attention-deficit-hyperactivity-disorder/)** — `2024-09-03` | `2 Pages`
 
 ### [Industry and Security Bureau](https://www.indexdata.org/united-states/industry-and-security-bureau/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/industry-and-security-bureau/](https://www.indexdata.org/united-states/industry-and-security-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/industry-and-security-bureau/feed/)
@@ -1446,6 +1443,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/agricultur
 ### [Consumer Financial Protection Bureau](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/consumer-financial-protection-bureau/](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/feed/)
 
+- `[`2024-30988`]` **[Consumer Financial Protection Circular 2024-07: Design, Marketing, and Administration of Credit Card Rewards Programs](https://www.indexdata.org/consumer-financial-protection-circular-2024-07-design-marketing-and-administration-of-credit-card-rewards-programs/)** — `2024-12-30` | `5 Pages`
 - `[`2024-29699`]` **[Overdraft Lending: Very Large Financial Institutions](https://www.indexdata.org/overdraft-lending-very-large-financial-institutions/)** — `2024-12-30` | `78 Pages`
 - `[`2024-30652`]` **[Home Mortgage Disclosure (Regulation C) Adjustment to Asset-Size Exemption Threshold](https://www.indexdata.org/home-mortgage-disclosure-regulation-c-adjustment-to-asset-size-exemption-threshold-2/)** — `2024-12-27` | `3 Pages`
 - `[`2024-30653`]` **[Truth in Lending Act (Regulation Z) Adjustment to Asset-Size Exemption Threshold](https://www.indexdata.org/truth-in-lending-act-regulation-z-adjustment-to-asset-size-exemption-threshold-2/)** — `2024-12-23` | `5 Pages`
@@ -1610,6 +1608,20 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/homeland-s
 - `[`2024-22303`]` **[Homeland Security Acquisition Regulation, Make Personal Protective Equipment in America Act Restrictions on Foreign Acquisition (HSAR Case 2024-003)](https://www.indexdata.org/homeland-security-acquisition-regulation-make-personal-protective-equipment-in-america-act-restrictions-on-foreign-acquisition-hsar-case-2024-003-2/)** — `2024-10-01` | `6 Pages`
 - `[`2024-22050`]` **[Designation of Qatar for the Visa Waiver Program](https://www.indexdata.org/designation-of-qatar-for-the-visa-waiver-program/)** — `2024-09-26` | `3 Pages`
 
+### [National Aeronautics and Space Administration](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/national-aeronautics-and-space-administration/](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration/feed/)
+
+- `[`2024-30937`]` **[Federal Acquisition Regulation: Prohibition on Unmanned Aircraft Systems From Covered Foreign Entities](https://www.indexdata.org/federal-acquisition-regulation-prohibition-on-unmanned-aircraft-systems-from-covered-foreign-entities/)** — `2024-12-30` | `2 Pages`
+- `[`2024-29375`]` **[Federal Acquisition Regulation; Technical Amendments](https://www.indexdata.org/federal-acquisition-regulation-technical-amendments-3/)** — `2024-12-16` | `2 Pages`
+- `[`2024-29374`]` **[Federal Acquisition Regulation: Certification of Service-Disabled Veteran-Owned Small Businesses](https://www.indexdata.org/federal-acquisition-regulation-certification-of-service-disabled-veteran-owned-small-businesses/)** — `2024-12-16` | `4 Pages`
+- `[`2024-29373`]` **[Federal Acquisition Regulation: Training To Prevent Human Trafficking for Certain Air Carriers](https://www.indexdata.org/federal-acquisition-regulation-training-to-prevent-human-trafficking-for-certain-air-carriers/)** — `2024-12-16` | `2 Pages`
+- `[`2024-27851`]` **[Federal Acquisition Regulation: Inflation Adjustment of Acquisition-Related Thresholds](https://www.indexdata.org/federal-acquisition-regulation-inflation-adjustment-of-acquisition-related-thresholds-2/)** — `2024-11-29` | `8 Pages`
+- `[`2024-26065`]` **[Federal Acquisition Regulation; Federal Acquisition Circular 2025-01; Small Entity Compliance Guide](https://www.indexdata.org/federal-acquisition-regulation-federal-acquisition-circular-2025-01-small-entity-compliance-guide/)** — `2024-11-12` | `2 Pages`
+- `[`2024-26062`]` **[Federal Acquisition Regulation: Clarification of System for Award Management Preaward Registration Requirements](https://www.indexdata.org/federal-acquisition-regulation-clarification-of-system-for-award-management-preaward-registration-requirements-2/)** — `2024-11-12` | `4 Pages`
+- `[`2024-26061`]` **[Federal Acquisition Regulation: Prohibition on Unmanned Aircraft Systems From Covered Foreign Entities](https://www.indexdata.org/federal-acquisition-regulation-prohibition-on-unmanned-aircraft-systems-from-covered-foreign-entities-2/)** — `2024-11-12` | `9 Pages`
+- `[`2024-24395`]` **[Federal Acquisition Regulation: List of Domestically Nonavailable Articles](https://www.indexdata.org/federal-acquisition-regulation-list-of-domestically-nonavailable-articles-2/)** — `2024-10-23` | `5 Pages`
+- `[`2024-21005`]` **[Uniform Administrative Requirements, Cost Principles, and Audit Requirements for Federal Awards](https://www.indexdata.org/uniform-administrative-requirements-cost-principles-and-audit-requirements-for-federal-awards-2/)** — `2024-09-17` | `2 Pages`
+
 ### [National Highway Traffic Safety Administration](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-highway-traffic-safety-administration/](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration/feed/)
 
@@ -1651,19 +1663,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-en
 - `[`2024-22231`]` **[Critical Infrastructure Protection Reliability Standard CIP-015-1-Cyber Security-Internal Network Security Monitoring](https://www.indexdata.org/critical-infrastructure-protection-reliability-standard-cip-015-1-cyber-security-internal-network-security-monitoring-2/)** — `2024-09-27` | `6 Pages`
 - `[`2024-20312`]` **[Alliance for Tribal Clean Energy; Notice of Petition for Rulemaking and Intent To Hold Tribal Consultation Meetings](https://www.indexdata.org/alliance-for-tribal-clean-energy-notice-of-petition-for-rulemaking-and-intent-to-hold-tribal-consultation-meetings/)** — `2024-09-12` | `2 Pages`
 
-### [National Aeronautics and Space Administration](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/national-aeronautics-and-space-administration/](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration/feed/)
-
-- `[`2024-29375`]` **[Federal Acquisition Regulation; Technical Amendments](https://www.indexdata.org/federal-acquisition-regulation-technical-amendments-3/)** — `2024-12-16` | `2 Pages`
-- `[`2024-29374`]` **[Federal Acquisition Regulation: Certification of Service-Disabled Veteran-Owned Small Businesses](https://www.indexdata.org/federal-acquisition-regulation-certification-of-service-disabled-veteran-owned-small-businesses/)** — `2024-12-16` | `4 Pages`
-- `[`2024-29373`]` **[Federal Acquisition Regulation: Training To Prevent Human Trafficking for Certain Air Carriers](https://www.indexdata.org/federal-acquisition-regulation-training-to-prevent-human-trafficking-for-certain-air-carriers/)** — `2024-12-16` | `2 Pages`
-- `[`2024-27851`]` **[Federal Acquisition Regulation: Inflation Adjustment of Acquisition-Related Thresholds](https://www.indexdata.org/federal-acquisition-regulation-inflation-adjustment-of-acquisition-related-thresholds-2/)** — `2024-11-29` | `8 Pages`
-- `[`2024-26065`]` **[Federal Acquisition Regulation; Federal Acquisition Circular 2025-01; Small Entity Compliance Guide](https://www.indexdata.org/federal-acquisition-regulation-federal-acquisition-circular-2025-01-small-entity-compliance-guide/)** — `2024-11-12` | `2 Pages`
-- `[`2024-26062`]` **[Federal Acquisition Regulation: Clarification of System for Award Management Preaward Registration Requirements](https://www.indexdata.org/federal-acquisition-regulation-clarification-of-system-for-award-management-preaward-registration-requirements-2/)** — `2024-11-12` | `4 Pages`
-- `[`2024-26061`]` **[Federal Acquisition Regulation: Prohibition on Unmanned Aircraft Systems From Covered Foreign Entities](https://www.indexdata.org/federal-acquisition-regulation-prohibition-on-unmanned-aircraft-systems-from-covered-foreign-entities-2/)** — `2024-11-12` | `9 Pages`
-- `[`2024-24395`]` **[Federal Acquisition Regulation: List of Domestically Nonavailable Articles](https://www.indexdata.org/federal-acquisition-regulation-list-of-domestically-nonavailable-articles-2/)** — `2024-10-23` | `5 Pages`
-- `[`2024-21005`]` **[Uniform Administrative Requirements, Cost Principles, and Audit Requirements for Federal Awards](https://www.indexdata.org/uniform-administrative-requirements-cost-principles-and-audit-requirements-for-federal-awards-2/)** — `2024-09-17` | `2 Pages`
-
 ### [Securities and Exchange Commission](https://www.indexdata.org/united-states/securities-and-exchange-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/securities-and-exchange-commission/](https://www.indexdata.org/united-states/securities-and-exchange-commission/) | [RSS Feed](https://www.indexdata.org/united-states/securities-and-exchange-commission/feed/)
 
@@ -1687,6 +1686,17 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/alcohol-an
 - `[`2024-23655`]` **[Establishment of the Crystal Springs of Napa Valley Viticultural Area; Modification of the Calistoga Viticultural Area](https://www.indexdata.org/establishment-of-the-crystal-springs-of-napa-valley-viticultural-area-modification-of-the-calistoga-viticultural-area/)** — `2024-10-16` | `5 Pages`
 - `[`2024-22470`]` **[Modernization of Permit Application Requirements for Wine Premises](https://www.indexdata.org/modernization-of-permit-application-requirements-for-wine-premises/)** — `2024-10-02` | `13 Pages`
 - `[`2024-20237`]` **[Standards of Fill for Wine and Distilled Spirits](https://www.indexdata.org/standards-of-fill-for-wine-and-distilled-spirits-2/)** — `2024-09-09` | `5 Pages`
+
+### [Drug Enforcement Administration](https://www.indexdata.org/united-states/drug-enforcement-administration/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/drug-enforcement-administration/](https://www.indexdata.org/united-states/drug-enforcement-administration/) | [RSS Feed](https://www.indexdata.org/united-states/drug-enforcement-administration/feed/)
+
+- `[`2024-30798`]` **[Schedules of Controlled Substances: Placement of Seven Specific Fentanyl-Related Substances in Schedule I](https://www.indexdata.org/schedules-of-controlled-substances-placement-of-seven-specific-fentanyl-related-substances-in-schedule-i-2/)** — `2024-12-30` | `10 Pages`
+- `[`2024-30359`]` **[Schedules of Controlled Substances: Placement of 4-Chloromethcathinone in Schedule I](https://www.indexdata.org/schedules-of-controlled-substances-placement-of-4-chloromethcathinone-in-schedule-i-2/)** — `2024-12-30` | `9 Pages`
+- `[`2024-27018`]` **[Third Temporary Extension of COVID-19 Telemedicine Flexibilities for Prescription of Controlled Medications](https://www.indexdata.org/third-temporary-extension-of-covid-19-telemedicine-flexibilities-for-prescription-of-controlled-medications/)** — `2024-11-19` | `5 Pages`
+- `[`2024-24616`]` **[Possible Control of Phenethyl Bromide as a List I Chemical](https://www.indexdata.org/possible-control-of-phenethyl-bromide-as-a-list-i-chemical/)** — `2024-10-28` | `4 Pages`
+- `[`2024-24635`]` **[Schedules of Controlled Substances: Placement of Butonitazene, Flunitazene, and Metodesnitazene Substances in Schedule I](https://www.indexdata.org/schedules-of-controlled-substances-placement-of-butonitazene-flunitazene-and-metodesnitazene-substances-in-schedule-i/)** — `2024-10-25` | `4 Pages`
+- `[`2024-24083`]` **[Schedules of Controlled Substances: Placement of Ethylphenidate in Schedule I](https://www.indexdata.org/schedules-of-controlled-substances-placement-of-ethylphenidate-in-schedule-i/)** — `2024-10-22` | `6 Pages`
+- `[`2024-21058`]` **[Schedules of Controlled Substances: Temporary Placement of N-Pyrrolidino Metonitazene and N-Pyrrolidino Protonitazene in Schedule I](https://www.indexdata.org/schedules-of-controlled-substances-temporary-placement-of-n-pyrrolidino-metonitazene-and-n-pyrrolidino-protonitazene-in-schedule-i-2/)** — `2024-09-17` | `6 Pages`
 
 ### [Federal Railroad Administration](https://www.indexdata.org/united-states/federal-railroad-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-railroad-administration/](https://www.indexdata.org/united-states/federal-railroad-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-railroad-administration/feed/)
@@ -1720,16 +1730,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/personnel-
 - `[`2024-27662`]` **[Prevailing Rate Systems; Abolishment of Calhoun, Alabama, as a Nonappropriated Fund Federal Wage System Wage Area](https://www.indexdata.org/prevailing-rate-systems-abolishment-of-calhoun-alabama-as-a-nonappropriated-fund-federal-wage-system-wage-area/)** — `2024-11-26` | `2 Pages`
 - `[`2024-24796`]` **[Postal Service Health Benefits Program: Additional Requirements and Clarifications](https://www.indexdata.org/postal-service-health-benefits-program-additional-requirements-and-clarifications/)** — `2024-10-24` | `23 Pages`
 - `[`2024-22933`]` **[Prevailing Rate Systems; Change in Criteria for Defining Appropriated Fund Federal Wage System Wage Areas](https://www.indexdata.org/prevailing-rate-systems-change-in-criteria-for-defining-appropriated-fund-federal-wage-system-wage-areas-2/)** — `2024-10-11` | `49 Pages`
-
-### [Drug Enforcement Administration](https://www.indexdata.org/united-states/drug-enforcement-administration/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/drug-enforcement-administration/](https://www.indexdata.org/united-states/drug-enforcement-administration/) | [RSS Feed](https://www.indexdata.org/united-states/drug-enforcement-administration/feed/)
-
-- `[`2024-30359`]` **[Schedules of Controlled Substances: Placement of 4-Chloromethcathinone in Schedule I](https://www.indexdata.org/schedules-of-controlled-substances-placement-of-4-chloromethcathinone-in-schedule-i-2/)** — `2024-12-30` | `9 Pages`
-- `[`2024-27018`]` **[Third Temporary Extension of COVID-19 Telemedicine Flexibilities for Prescription of Controlled Medications](https://www.indexdata.org/third-temporary-extension-of-covid-19-telemedicine-flexibilities-for-prescription-of-controlled-medications/)** — `2024-11-19` | `5 Pages`
-- `[`2024-24616`]` **[Possible Control of Phenethyl Bromide as a List I Chemical](https://www.indexdata.org/possible-control-of-phenethyl-bromide-as-a-list-i-chemical/)** — `2024-10-28` | `4 Pages`
-- `[`2024-24635`]` **[Schedules of Controlled Substances: Placement of Butonitazene, Flunitazene, and Metodesnitazene Substances in Schedule I](https://www.indexdata.org/schedules-of-controlled-substances-placement-of-butonitazene-flunitazene-and-metodesnitazene-substances-in-schedule-i/)** — `2024-10-25` | `4 Pages`
-- `[`2024-24083`]` **[Schedules of Controlled Substances: Placement of Ethylphenidate in Schedule I](https://www.indexdata.org/schedules-of-controlled-substances-placement-of-ethylphenidate-in-schedule-i/)** — `2024-10-22` | `6 Pages`
-- `[`2024-21058`]` **[Schedules of Controlled Substances: Temporary Placement of N-Pyrrolidino Metonitazene and N-Pyrrolidino Protonitazene in Schedule I](https://www.indexdata.org/schedules-of-controlled-substances-temporary-placement-of-n-pyrrolidino-metonitazene-and-n-pyrrolidino-protonitazene-in-schedule-i-2/)** — `2024-09-17` | `6 Pages`
 
 ### [Federal Reserve System](https://www.indexdata.org/united-states/federal-reserve-system/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-reserve-system/](https://www.indexdata.org/united-states/federal-reserve-system/) | [RSS Feed](https://www.indexdata.org/united-states/federal-reserve-system/feed/)
@@ -1779,15 +1779,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/children-a
 - `[`2024-28072`]` **[Adoption and Foster Care Analysis and Reporting System](https://www.indexdata.org/adoption-and-foster-care-analysis-and-reporting-system-2/)** — `2024-12-05` | `22 Pages`
 - `[`2024-27626`]` **[Investigations of Child Abuse and Neglect Rule](https://www.indexdata.org/investigations-of-child-abuse-and-neglect-rule/)** — `2024-11-27` | `25 Pages`
 - `[`2024-25440`]` **[Head Start Program CLASS Implementation Date Delay](https://www.indexdata.org/head-start-program-class-implementation-date-delay/)** — `2024-11-06` | `5 Pages`
-
-### [Commodity Futures Trading Commission](https://www.indexdata.org/united-states/commodity-futures-trading-commission/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/commodity-futures-trading-commission/](https://www.indexdata.org/united-states/commodity-futures-trading-commission/) | [RSS Feed](https://www.indexdata.org/united-states/commodity-futures-trading-commission/feed/)
-
-- `[`2024-28742`]` **[Provisions Common to Registered Entities; Correction](https://www.indexdata.org/provisions-common-to-registered-entities-correction/)** — `2024-12-06` | `2 Pages`
-- `[`2024-24388`]` **[Provisions Common to Registered Entities](https://www.indexdata.org/provisions-common-to-registered-entities/)** — `2024-11-07` | `36 Pages`
-- `[`2024-23105`]` **[Commission Guidance Regarding the Listing of Voluntary Carbon Credit Derivative Contracts](https://www.indexdata.org/commission-guidance-regarding-the-listing-of-voluntary-carbon-credit-derivative-contracts/)** — `2024-10-15` | `30 Pages`
-- `[`2024-21682`]` **[Commodity Pool Operators, Commodity Trading Advisors, and Commodity Pools Operated: Updating the `Qualified Eligible Person' Definition; Adding Minimum Disclosure Requirements for Pools and Trading Programs; Permitting Monthly Account Statements for Funds of Funds; Technical Amendments](https://www.indexdata.org/commodity-pool-operators-commodity-trading-advisors-and-commodity-pools-operated-updating-the-qualified-eligible-person-definition-adding-minimum-disclosure-requirements-for-pools-and-trading-p/)** — `2024-09-26` | `23 Pages`
-- `[`2024-18445`]` **[Incorporation of Changes in the Commission's Administrative Structure, Remove Superfluous Verbiage, and Correct Inaccurate Text](https://www.indexdata.org/incorporation-of-changes-in-the-commissions-administrative-structure-remove-superfluous-verbiage-and-correct-inaccurate-text/)** — `2024-09-04` | `19 Pages`
 
 ### [Federal Election Commission](https://www.indexdata.org/united-states/federal-election-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-election-commission/](https://www.indexdata.org/united-states/federal-election-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-election-commission/feed/)
@@ -1843,6 +1834,14 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/postal-ser
 - `[`2024-26434`]` **[Service Standards for Market-Dominant Mail Products](https://www.indexdata.org/service-standards-for-market-dominant-mail-products-2/)** — `2024-11-15` | `9 Pages`
 - `[`2024-22086`]` **[Address Correction Notices IMpb](https://www.indexdata.org/address-correction-notices-impb/)** — `2024-09-30` | `3 Pages`
 
+### [Commodity Futures Trading Commission](https://www.indexdata.org/united-states/commodity-futures-trading-commission/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/commodity-futures-trading-commission/](https://www.indexdata.org/united-states/commodity-futures-trading-commission/) | [RSS Feed](https://www.indexdata.org/united-states/commodity-futures-trading-commission/feed/)
+
+- `[`2024-28742`]` **[Provisions Common to Registered Entities; Correction](https://www.indexdata.org/provisions-common-to-registered-entities-correction/)** — `2024-12-06` | `2 Pages`
+- `[`2024-24388`]` **[Provisions Common to Registered Entities](https://www.indexdata.org/provisions-common-to-registered-entities/)** — `2024-11-07` | `36 Pages`
+- `[`2024-23105`]` **[Commission Guidance Regarding the Listing of Voluntary Carbon Credit Derivative Contracts](https://www.indexdata.org/commission-guidance-regarding-the-listing-of-voluntary-carbon-credit-derivative-contracts/)** — `2024-10-15` | `30 Pages`
+- `[`2024-21682`]` **[Commodity Pool Operators, Commodity Trading Advisors, and Commodity Pools Operated: Updating the `Qualified Eligible Person' Definition; Adding Minimum Disclosure Requirements for Pools and Trading Programs; Permitting Monthly Account Statements for Funds of Funds; Technical Amendments](https://www.indexdata.org/commodity-pool-operators-commodity-trading-advisors-and-commodity-pools-operated-updating-the-qualified-eligible-person-definition-adding-minimum-disclosure-requirements-for-pools-and-trading-p/)** — `2024-09-26` | `23 Pages`
+
 ### [Copyright Office, Library of Congress](https://www.indexdata.org/united-states/copyright-office-library-of-congress/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/copyright-office-library-of-congress/](https://www.indexdata.org/united-states/copyright-office-library-of-congress/) | [RSS Feed](https://www.indexdata.org/united-states/copyright-office-library-of-congress/feed/)
 
@@ -1866,6 +1865,14 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-hi
 - `[`2024-25757`]` **[Interstate System Access](https://www.indexdata.org/interstate-system-access/)** — `2024-11-07` | `11 Pages`
 - `[`2024-25065`]` **[Work Zone Safety and Mobility and Temporary Traffic Control Devices](https://www.indexdata.org/work-zone-safety-and-mobility-and-temporary-traffic-control-devices/)** — `2024-11-01` | `18 Pages`
 - `[`2024-23751`]` **[Procedures for Abatement of Highway Traffic Noise and Construction Noise](https://www.indexdata.org/procedures-for-abatement-of-highway-traffic-noise-and-construction-noise/)** — `2024-10-18` | `25 Pages`
+
+### [Federal Housing Finance Agency](https://www.indexdata.org/united-states/federal-housing-finance-agency/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-housing-finance-agency/](https://www.indexdata.org/united-states/federal-housing-finance-agency/) | [RSS Feed](https://www.indexdata.org/united-states/federal-housing-finance-agency/feed/)
+
+- `[`2024-30793`]` **[2025-2027 Enterprise Housing Goals](https://www.indexdata.org/2025-2027-enterprise-housing-goals/)** — `2024-12-30` | `24 Pages`
+- `[`2024-24767`]` **[Federal Home Loan Bank System Boards of Directors and Executive Management](https://www.indexdata.org/federal-home-loan-bank-system-boards-of-directors-and-executive-management/)** — `2024-11-04` | `29 Pages`
+- `[`2024-22865`]` **[Unsecured Credit Limits for Federal Home Loan Banks](https://www.indexdata.org/unsecured-credit-limits-for-federal-home-loan-banks/)** — `2024-10-03` | `6 Pages`
+- `[`2024-22393`]` **[Suspended Counterparty Program](https://www.indexdata.org/suspended-counterparty-program-2/)** — `2024-10-01` | `5 Pages`
 
 ### [Federal Trade Commission](https://www.indexdata.org/united-states/federal-trade-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-trade-commission/](https://www.indexdata.org/united-states/federal-trade-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-trade-commission/feed/)
@@ -1926,13 +1933,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/executive-
 - `[`2024-30774`]` **[Security Bars and Processing; Delay of Effective Date](https://www.indexdata.org/security-bars-and-processing-delay-of-effective-date/)** — `2024-12-27` | `6 Pages`
 - `[`2024-30500`]` **[Clarification Regarding Bars to Eligibility During Credible Fear and Reasonable Fear Review](https://www.indexdata.org/clarification-regarding-bars-to-eligibility-during-credible-fear-and-reasonable-fear-review/)** — `2024-12-27` | `12 Pages`
 - `[`2024-22602`]` **[Securing the Border](https://www.indexdata.org/securing-the-border/)** — `2024-10-07` | `130 Pages`
-
-### [Federal Housing Finance Agency](https://www.indexdata.org/united-states/federal-housing-finance-agency/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-housing-finance-agency/](https://www.indexdata.org/united-states/federal-housing-finance-agency/) | [RSS Feed](https://www.indexdata.org/united-states/federal-housing-finance-agency/feed/)
-
-- `[`2024-24767`]` **[Federal Home Loan Bank System Boards of Directors and Executive Management](https://www.indexdata.org/federal-home-loan-bank-system-boards-of-directors-and-executive-management/)** — `2024-11-04` | `29 Pages`
-- `[`2024-22865`]` **[Unsecured Credit Limits for Federal Home Loan Banks](https://www.indexdata.org/unsecured-credit-limits-for-federal-home-loan-banks/)** — `2024-10-03` | `6 Pages`
-- `[`2024-22393`]` **[Suspended Counterparty Program](https://www.indexdata.org/suspended-counterparty-program-2/)** — `2024-10-01` | `5 Pages`
 
 ### [Food Safety and Inspection Service](https://www.indexdata.org/united-states/food-safety-and-inspection-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/food-safety-and-inspection-service/](https://www.indexdata.org/united-states/food-safety-and-inspection-service/) | [RSS Feed](https://www.indexdata.org/united-states/food-safety-and-inspection-service/feed/)

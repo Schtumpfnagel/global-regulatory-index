@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `4,086` across `121` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `4,088` across `121` issuing authorities  
 **Catalog Volumes:** [Part 1](united-kingdom.md) | **[Part 2 (Current)]** | [Part 3](united-kingdom-part-3.md)  
-**Last Automated Sync:** `2026-12-10 17:20 UTC`
+**Last Automated Sync:** `2026-12-10 18:12 UTC`
 
 ---
 
@@ -15,7 +15,7 @@
 
 - **[HM Government Legislation](https://www.indexdata.org/united-kingdom/hm-government-legislation/)** (`501` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-government-legislation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government-legislation/feed/)
 - **[HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)** (`363` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
-- **[HM Treasury](https://www.indexdata.org/united-kingdom/hm-treasury/)** (`311` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-treasury/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-treasury/feed/)
+- **[HM Treasury](https://www.indexdata.org/united-kingdom/hm-treasury/)** (`313` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-treasury/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-treasury/feed/)
 - **[Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)** (`219` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
 - **[Ministry of Housing, Communities and Local Government](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/)** (`213` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/feed/)
 - **[Department for Transport](https://www.indexdata.org/united-kingdom/department-for-transport/)** (`202` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-transport/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-transport/feed/)
@@ -137,7 +137,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 4,086)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 4,088)
 
 ### [HM Government Legislation](https://www.indexdata.org/united-kingdom/hm-government-legislation/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-government-legislation/](https://www.indexdata.org/united-kingdom/hm-government-legislation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government-legislation/feed/)
@@ -375,7 +375,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-govern
 - `[`UKSI-2025-1149`]` **[The Wireless Telegraphy (Mobile Spectrum Trading) (Amendment) (No. 2) Regulations 2025](https://www.indexdata.org/the-wireless-telegraphy-mobile-spectrum-trading-amendment-no-2-regulations-2025/)** — `2025-10-30` | `2 Pages`
 - `[`UKSI-2025-1140`]` **[The Northern Ireland Troubles (Legacy and Reconciliation) Act 2023 (Commencement No. 2 and Transitional Provisions) (Amendment No. 2) Regulations 2025](https://www.indexdata.org/the-northern-ireland-troubles-legacy-and-reconciliation-act-2023-commencement-no-2-and-transitional-provisions-amendment-no-2-regulations-2025/)** — `2025-10-29` | `2 Pages`
 - `[`UKSI-2025-1136`]` **[The M5 Junction 10 Development Consent (Correction) Order 2025](https://www.indexdata.org/the-m5-junction-10-development-consent-correction-order-2025/)** — `2025-10-29` | `4 Pages`
-- `[`UKSI-2025-1143`]` **[The Net Zero Teesside (Amendment) Order 2025](https://www.indexdata.org/the-net-zero-teesside-amendment-order-2025/)** — `2025-10-28` | `8 Pages`
 
 ### [HM Treasury](https://www.indexdata.org/united-kingdom/hm-treasury/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-treasury/](https://www.indexdata.org/united-kingdom/hm-treasury/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-treasury/feed/)
@@ -886,7 +885,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 - `[`UKSI-2025-1202`]` **[The European Registers of Road Transport Undertakings (Disclosure of Information) (Amendment) Regulations 2025](https://www.indexdata.org/the-european-registers-of-road-transport-undertakings-disclosure-of-information-amendment-regulations-2025/)** — `2025-11-17` | `24 Pages`
 - `[`UKSI-2025-1181`]` **[The Civil Enforcement of Parking Contraventions (County of East Sussex) (Amendment), Bus Lane Contraventions (Approved Local Authorities) (Amendment) and Moving Traffic Contraventions Designation Order 2025](https://www.indexdata.org/the-civil-enforcement-of-parking-contraventions-county-of-east-sussex-amendment-bus-lane-contraventions-approved-local-authorities-amendment-and-moving-traffic-contraventions-designation-orde/)** — `2025-11-11` | `4 Pages`
 - `[`UKSI-2025-1179`]` **[The Access to the Countryside (Coastal Margin) (Portsmouth to South Hayling) Order 2025](https://www.indexdata.org/the-access-to-the-countryside-coastal-margin-portsmouth-to-south-hayling-order-2025/)** — `2025-11-11` | `4 Pages`
-- `[`UKSI-2025-1150`]` **[The Aviation Safety (Amendment) Regulations 2025](https://www.indexdata.org/the-aviation-safety-amendment-regulations-2025/)** — `2025-10-28` | `8 Pages`
 
 ### [Department for Education](https://www.indexdata.org/united-kingdom/department-for-education/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-education/](https://www.indexdata.org/united-kingdom/department-for-education/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-education/feed/)
@@ -1716,6 +1714,14 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/cabinet-o
 - `[`UK-GOV-8cb56210-606c-4b0c-b821-b09eaf25a972-10`]` **[Update on the Government response to the Humble Address motion — Letter to Chair of the Public Administration and Constitutional Affairs Committee - 5 November 2026](https://www.indexdata.org/update-on-the-government-response-to-the-humble-address-motion-letter-to-chair-of-the-public-administration-and-constitutional-affairs-committee-5-november-2026/)** — `2026-11-05` | `2 Pages`
 - `[`UK-GOV-0b34fefe-e127-4bcc-8966-47a3c19b1ff4-1`]` **[Cabinet Secretary's Objectives 2026-27 — Cabinet Secretary's Objectives 2026-27 (updated)](https://www.indexdata.org/cabinet-secretarys-objectives-2026-27-cabinet-secretarys-objectives-2026-27-updated/)** — `2026-11-05` | `6 Pages`
 
+### [National Audit Office](https://www.indexdata.org/united-kingdom/national-audit-office/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/national-audit-office/](https://www.indexdata.org/united-kingdom/national-audit-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/national-audit-office/feed/)
+
+- `[`UK-NAO-64535`]` **[National Audit Office: nao board minutes 21 07 26](https://www.indexdata.org/national-audit-office-nao-board-minutes-21-07-26/)** — `2026-11-10` | `6 Pages`
+- `[`UK-NAO-64512`]` **[National Audit Office: restructuring of integrated care boards summary](https://www.indexdata.org/national-audit-office-restructuring-of-integrated-care-boards-summary/)** — `2026-11-03` | `11 Pages`
+- `[`UK-NAO-64511`]` **[National Audit Office: restructuring of integrated care boards](https://www.indexdata.org/national-audit-office-restructuring-of-integrated-care-boards/)** — `2026-11-03` | `56 Pages`
+- `[`UK-NAO-64501`]` **[National Audit Office: hm treasury do 2025 26](https://www.indexdata.org/national-audit-office-hm-treasury-do-2025-26/)** — `2026-11-03` | `22 Pages`
+
 ### [Office of the Schools Adjudicator](https://www.indexdata.org/united-kingdom/office-of-the-schools-adjudicator/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/office-of-the-schools-adjudicator/](https://www.indexdata.org/united-kingdom/office-of-the-schools-adjudicator/) | [RSS Feed](https://www.indexdata.org/united-kingdom/office-of-the-schools-adjudicator/feed/)
 
@@ -1752,13 +1758,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/legal-aid
 - `[`UK-GOV-030da3ab-e9c0-45e9-aa54-1a21bb02496c-8`]` **[Submit a Bulk Claim (SaBC) — Guide to the changes in reporting crime lower work](https://www.indexdata.org/submit-a-bulk-claim-sabc-guide-to-the-changes-in-reporting-crime-lower-work/)** — `2026-11-03` | `42 Pages`
 - `[`UK-GOV-030da3ab-e9c0-45e9-aa54-1a21bb02496c-7`]` **[Submit a Bulk Claim (SaBC) — Guidance for reporting crime lower work](https://www.indexdata.org/submit-a-bulk-claim-sabc-guidance-for-reporting-crime-lower-work/)** — `2026-11-03` | `136 Pages`
 - `[`UK-GOV-030da3ab-e9c0-45e9-aa54-1a21bb02496c-6`]` **[Submit a Bulk Claim (SaBC) — Guidance for Reporting Legal Help and Mediation Work on SaBC_V8.0_ 26 October 2026](https://www.indexdata.org/submit-a-bulk-claim-sabc-guidance-for-reporting-legal-help-and-mediation-work-on-sabc_v8-0_-26-october-2026/)** — `2026-11-03` | `191 Pages`
-
-### [National Audit Office](https://www.indexdata.org/united-kingdom/national-audit-office/)
-Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/national-audit-office/](https://www.indexdata.org/united-kingdom/national-audit-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/national-audit-office/feed/)
-
-- `[`UK-NAO-64512`]` **[National Audit Office: restructuring of integrated care boards summary](https://www.indexdata.org/national-audit-office-restructuring-of-integrated-care-boards-summary/)** — `2026-11-03` | `11 Pages`
-- `[`UK-NAO-64511`]` **[National Audit Office: restructuring of integrated care boards](https://www.indexdata.org/national-audit-office-restructuring-of-integrated-care-boards/)** — `2026-11-03` | `56 Pages`
-- `[`UK-NAO-64501`]` **[National Audit Office: hm treasury do 2025 26](https://www.indexdata.org/national-audit-office-hm-treasury-do-2025-26/)** — `2026-11-03` | `22 Pages`
 
 ### [Foreign, Commonwealth & Development Office](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/feed/)
@@ -1831,6 +1830,11 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/governmen
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/his-majesty-s-treasury/](https://www.indexdata.org/united-kingdom/his-majesty-s-treasury/) | [RSS Feed](https://www.indexdata.org/united-kingdom/his-majesty-s-treasury/feed/)
 
 - `[`UKSI-2026-1152`]` **[The Data-gathering (Ongoing Data: Interest and Payment Card Transactions) Regulations 2026](https://www.indexdata.org/the-data-gathering-ongoing-data-interest-and-payment-card-transactions-regulations-2026/)** — `2026-11-02` | `16 Pages`
+
+### [Law Commission](https://www.indexdata.org/united-kingdom/law-commission/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/law-commission/](https://www.indexdata.org/united-kingdom/law-commission/) | [RSS Feed](https://www.indexdata.org/united-kingdom/law-commission/feed/)
+
+- `[`UK-LAWCOM-5296`]` **[Law Commission: Response from Governement – Cohabitation and financial remedies reform](https://www.indexdata.org/law-commission-response-from-governement-cohabitation-and-financial-remedies-reform/)** — `2026-11-10` | `3 Pages`
 
 ### [Local Government Boundary Commission for England](https://www.indexdata.org/united-kingdom/local-government-boundary-commission-for-england/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/local-government-boundary-commission-for-england/](https://www.indexdata.org/united-kingdom/local-government-boundary-commission-for-england/) | [RSS Feed](https://www.indexdata.org/united-kingdom/local-government-boundary-commission-for-england/feed/)

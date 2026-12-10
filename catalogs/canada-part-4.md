@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/canada/feed/](https://www.indexdata.org/canada/feed/)  
 **Wikidata Sovereign Entity:** [`Q16`](https://www.wikidata.org/wiki/Q16)  
 **Governing Open-Government Framework:** *Reproduction of Federal Law Order (SI/97-5)*  
-**Total Indexed Dossiers in Canada:** `5,418` across `35` issuing authorities  
+**Total Indexed Dossiers in Canada:** `5,419` across `35` issuing authorities  
 **Catalog Volumes:** [Part 1](canada.md) | [Part 2](canada-part-2.md) | [Part 3](canada-part-3.md) | **[Part 4 (Current)]**  
-**Last Automated Sync:** `2026-12-10 17:20 UTC`
+**Last Automated Sync:** `2026-12-10 18:12 UTC`
 
 ---
 
@@ -35,7 +35,7 @@
 - **[Government of Northwest Territories](https://www.indexdata.org/canada/government-of-northwest-territories/)** (`12` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-northwest-territories/) | [RSS Feed](https://www.indexdata.org/canada/government-of-northwest-territories/feed/)
 - **[Governor in Council](https://www.indexdata.org/canada/governor-in-council/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/canada/governor-in-council/) | [RSS Feed](https://www.indexdata.org/canada/governor-in-council/feed/)
 - **[Telefilm Canada](https://www.indexdata.org/canada/telefilm-canada/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/canada/telefilm-canada/) | [RSS Feed](https://www.indexdata.org/canada/telefilm-canada/feed/)
-- **[Government of Alberta](https://www.indexdata.org/canada/government-of-alberta/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-alberta/) | [RSS Feed](https://www.indexdata.org/canada/government-of-alberta/feed/)
+- **[Government of Alberta](https://www.indexdata.org/canada/government-of-alberta/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-alberta/) | [RSS Feed](https://www.indexdata.org/canada/government-of-alberta/feed/)
 - **[Government of British Columbia](https://www.indexdata.org/canada/government-of-british-columbia/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-british-columbia/) | [RSS Feed](https://www.indexdata.org/canada/government-of-british-columbia/feed/)
 - **[Government of Ontario](https://www.indexdata.org/canada/government-of-ontario/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-ontario/) | [RSS Feed](https://www.indexdata.org/canada/government-of-ontario/feed/)
 - **[Canada Economic Development for Quebec Regions](https://www.indexdata.org/canada/canada-economic-development-for-quebec-regions/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/canada/canada-economic-development-for-quebec-regions/) | [RSS Feed](https://www.indexdata.org/canada/canada-economic-development-for-quebec-regions/feed/)
@@ -51,11 +51,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 4,501–5,418 of 5,418)
+## Indexed Statutory & Regulatory Dossiers (Records 4,501–5,419 of 5,419)
 
 ### [Department of Justice Canada](https://www.indexdata.org/canada/department-of-justice-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-justice-canada/](https://www.indexdata.org/canada/department-of-justice-canada/) | [RSS Feed](https://www.indexdata.org/canada/department-of-justice-canada/feed/)
 
+- `[`S-1.5`]` **[Sahtu Dene and Metis Land Claim Settlement Act](https://www.indexdata.org/sahtu-dene-and-metis-land-claim-settlement-act/)** — `2026-09-30` | `8 Pages`
 - `[`S-1`]` **[Safe Containers Convention Act](https://www.indexdata.org/safe-containers-convention-act/)** — `2026-09-30` | `37 Pages`
 - `[`R-9`]` **[Royal Canadian Mint Act](https://www.indexdata.org/royal-canadian-mint-act/)** — `2026-09-30` | `19 Pages`
 - `[`R-8.6`]` **[Royal Assent Act](https://www.indexdata.org/royal-assent-act/)** — `2026-09-30` | `5 Pages`

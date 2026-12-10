@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/canada/feed/](https://www.indexdata.org/canada/feed/)  
 **Wikidata Sovereign Entity:** [`Q16`](https://www.wikidata.org/wiki/Q16)  
 **Governing Open-Government Framework:** *Reproduction of Federal Law Order (SI/97-5)*  
-**Total Indexed Dossiers in Canada:** `5,418` across `35` issuing authorities  
+**Total Indexed Dossiers in Canada:** `5,419` across `35` issuing authorities  
 **Catalog Volumes:** [Part 1](canada.md) | **[Part 2 (Current)]** | [Part 3](canada-part-3.md) | [Part 4](canada-part-4.md)  
-**Last Automated Sync:** `2026-12-10 17:20 UTC`
+**Last Automated Sync:** `2026-12-10 18:12 UTC`
 
 ---
 
@@ -35,7 +35,7 @@
 - **[Government of Northwest Territories](https://www.indexdata.org/canada/government-of-northwest-territories/)** (`12` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-northwest-territories/) | [RSS Feed](https://www.indexdata.org/canada/government-of-northwest-territories/feed/)
 - **[Governor in Council](https://www.indexdata.org/canada/governor-in-council/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/canada/governor-in-council/) | [RSS Feed](https://www.indexdata.org/canada/governor-in-council/feed/)
 - **[Telefilm Canada](https://www.indexdata.org/canada/telefilm-canada/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/canada/telefilm-canada/) | [RSS Feed](https://www.indexdata.org/canada/telefilm-canada/feed/)
-- **[Government of Alberta](https://www.indexdata.org/canada/government-of-alberta/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-alberta/) | [RSS Feed](https://www.indexdata.org/canada/government-of-alberta/feed/)
+- **[Government of Alberta](https://www.indexdata.org/canada/government-of-alberta/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-alberta/) | [RSS Feed](https://www.indexdata.org/canada/government-of-alberta/feed/)
 - **[Government of British Columbia](https://www.indexdata.org/canada/government-of-british-columbia/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-british-columbia/) | [RSS Feed](https://www.indexdata.org/canada/government-of-british-columbia/feed/)
 - **[Government of Ontario](https://www.indexdata.org/canada/government-of-ontario/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-ontario/) | [RSS Feed](https://www.indexdata.org/canada/government-of-ontario/feed/)
 - **[Canada Economic Development for Quebec Regions](https://www.indexdata.org/canada/canada-economic-development-for-quebec-regions/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/canada/canada-economic-development-for-quebec-regions/) | [RSS Feed](https://www.indexdata.org/canada/canada-economic-development-for-quebec-regions/feed/)
@@ -51,7 +51,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 5,418)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 5,419)
 
 ### [Department of Justice Canada](https://www.indexdata.org/canada/department-of-justice-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-justice-canada/](https://www.indexdata.org/canada/department-of-justice-canada/) | [RSS Feed](https://www.indexdata.org/canada/department-of-justice-canada/feed/)
@@ -1038,11 +1038,11 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-jus
 - `[`SOR-2002-216`]` **[Retail Association Regulations](https://www.indexdata.org/retail-association-regulations/)** — `2026-09-30` | `5 Pages`
 - `[`SOR-2002-215`]` **[Canadian Payments Association Election of Directors Regulations](https://www.indexdata.org/canadian-payments-association-election-of-directors-regulations-2/)** — `2026-09-30` | `3 Pages`
 - `[`SOR-2002-195`]` **[Regulations Clarifying the Application of Provisions of the Convention on the Privileges and Immunities of the United Nations](https://www.indexdata.org/regulations-clarifying-the-application-of-provisions-of-the-convention-on-the-privileges-and-immunities-of-the-united-nations/)** — `2026-09-30` | `6 Pages`
-- `[`SOR-2002-180`]` **[CATSA Aerodrome Designation Regulations](https://www.indexdata.org/catsa-aerodrome-designation-regulations/)** — `2026-09-30` | `8 Pages`
 
 ### [Transport Canada](https://www.indexdata.org/canada/transport-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/transport-canada/](https://www.indexdata.org/canada/transport-canada/) | [RSS Feed](https://www.indexdata.org/canada/transport-canada/feed/)
 
+- `[`SOR-78-771`]` **[Charlo Airport Zoning Regulations](https://www.indexdata.org/charlo-airport-zoning-regulations/)** — `2026-09-30` | `8 Pages`
 - `[`SOR-78-73`]` **[Canada Shipping Act Gold Franc Conversion Regulations](https://www.indexdata.org/canada-shipping-act-gold-franc-conversion-regulations/)** — `2026-09-30` | `5 Pages`
 - `[`SOR-78-657`]` **[Sept-Iles Airport Zoning Regulations](https://www.indexdata.org/sept-iles-airport-zoning-regulations/)** — `2026-09-30` | `22 Pages`
 - `[`SOR-78-384`]` **[General Import Permit No. 19](https://www.indexdata.org/general-import-permit-no-19/)** — `2026-09-30` | `3 Pages`

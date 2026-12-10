@@ -5,18 +5,18 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,097` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,102` across `171` issuing authorities  
 **Catalog Volumes:** [Part 1](united-nations.md) | [Part 2](united-nations-part-2.md) | **[Part 3 (Current)]** | [Part 4](united-nations-part-4.md) | [Part 5](united-nations-part-5.md)  
-**Last Automated Sync:** `2026-12-10 17:20 UTC`
+**Last Automated Sync:** `2026-12-10 18:12 UTC`
 
 ---
 
 ## Issuing Authorities in United Nations (171 Authorities)
 
 - **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,028` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
-- **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`548` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
+- **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`550` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
 - **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`514` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
-- **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`505` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
+- **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`508` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
 - **[UN General Assembly (UNGA)](https://www.indexdata.org/united-nations/un-general-assembly-unga/)** (`462` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-general-assembly-unga/) | [RSS Feed](https://www.indexdata.org/united-nations/un-general-assembly-unga/feed/)
 - **[UN Security Council (UNSC)](https://www.indexdata.org/united-nations/un-security-council-unsc/)** (`348` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-security-council-unsc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-security-council-unsc/feed/)
 - **[UN Human Rights Council & Treaty Bodies](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/)** (`270` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/feed/)
@@ -187,11 +187,16 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 7,097)
+## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 7,102)
 
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 
+- `[`UN-A-81-83`]` **[Responsibility of international organizations : compilation of decisions of international courts and tribunals — report of the Secretary-General](https://www.indexdata.org/a-81-83-responsibility-of-international-organizations-compilation-of-decisions-of-international-courts-and-tribunals-report-of-the-secretary-general/)** — `2026-04-23` | `2 Pages`
+- `[`UN-A-81-6-Sect.-17`]` **[Proposed programme budget for 2027 — Part 4, — International cooperation for development — Section 17, — UN-Women — Programme 14, — Gender equality and the empowerment of women](https://www.indexdata.org/a-81-6-sect-17-proposed-programme-budget-for-2027-part-4-international-cooperation-for-development-section-17-un-women-programme-14/)** — `2026-04-23` | `32 Pages`
+- `[`UN-A-80-716`]` **[Sustained implementation of the responsibility to protect at the national, regional and multilateral levels — report of the Secretary-General](https://www.indexdata.org/a-80-716-sustained-implementation-of-the-responsibility-to-protect-at-the-national-regional-and-multilateral-levels-report-of-the-secretary-general/)** — `2026-04-23` | `12 Pages`
+- `[`UN-A-80-715`]` **[Letter dated 22 April 2026 from the Permanent Representative of the Islamic Republic of Iran to the United Nations addressed to the Secretary-General and the President of the General Assembly](https://www.indexdata.org/a-80-715-letter-dated-22-april-2026-from-the-permanent-representative-of-the-islamic-republic-of-iran-to-the-united-nations-addressed-to-the-secretary-general-and-the-president-of-the-general-assemb/)** — `2026-04-23` | `2 Pages`
+- `[`UN-A-80-714`]` **[Letter dated 16 April 2026 from the Permanent Representative of Türkiye to the United Nations addressed to the Secretary-General](https://www.indexdata.org/a-80-714-letter-dated-16-april-2026-from-the-permanent-representative-of-turkiye-to-the-united-nations-addressed-to-the-secretary-general/)** — `2026-04-23` | `7 Pages`
 - `[`UN-A-HRC-62-38`]` **[Peace and international solidarity — report of the Independent Expert on Human Rights and International Solidarity, Cecilia M. Bailliet](https://www.indexdata.org/a-hrc-62-38-peace-and-international-solidarity-report-of-the-independent-expert-on-human-rights-and-international-solidarity-cecilia-m-bailliet/)** — `2026-04-22` | `19 Pages`
 - `[`UN-A-HRC-62-31`]` **[Implementation and enhancement of international cooperation in the field of human rights — report of the United Nations High Commissioner for Human Rights](https://www.indexdata.org/a-hrc-62-31-implementation-and-enhancement-of-international-cooperation-in-the-field-of-human-rights-report-of-the-united-nations-high-commissioner-for-human-rights/)** — `2026-04-22` | `16 Pages`
 - `[`UN-A-CONF.241-INF-1-Rev.1`]` **[Information for participants — 15th United Nations Congress on Crime Prevention and Criminal Justice Abu Dhabi, 26 September-1 October 2026](https://www.indexdata.org/a-conf-241-inf-1-rev-1-information-for-participants-15th-united-nations-congress-on-crime-prevention-and-criminal-justice-abu-dhabi-26-september-1-october-2026/)** — `2026-04-22` | `16 Pages`
@@ -1073,9 +1078,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-a
 - `[`UN-A-HRC-WG.6-52-MOZ-3`]` **[Summary of stakeholders' submissions on Mozambique — &#91;Universal Periodic Review&#93; : report of the Office of the United Nations High Commissioner for Human Rights](https://www.indexdata.org/a-hrc-wg-6-52-moz-3-summary-of-stakeholders-submissions-on-mozambique-universal-periodic-review-report-of-the-office-of-the-united-nations-high-commissioner-for-human-rights/)** — `2026-01-23` | `14 Pages`
 - `[`UN-A-80-597`]` **[Results of the survey to support the review of the standard rate of reimbursement to troop- and police-contributing countries — report of the Secretary-General](https://www.indexdata.org/a-80-597-results-of-the-survey-to-support-the-review-of-the-standard-rate-of-reimbursement-to-troop-and-police-contributing-countries-report-of-the-secretary-general/)** — `2026-01-23` | `11 Pages`
 - `[`UN-A-80-596`]` **[Budget performance for the period from 1 July 2024 to 30 June 2025 and budget for the period from 1 July 2026 to 30 June 2027 for the United Nations Disengagement Observer Force — report of the Secretary-General](https://www.indexdata.org/a-80-596-budget-performance-for-the-period-from-1-july-2024-to-30-june-2025-and-budget-for-the-period-from-1-july-2026-to-30-june-2027-for-the-united-nations-disengagement-observer-force-r/)** — `2026-01-23` | `24 Pages`
-- `[`UN-A-HRC-WG.6-52-SOM-3`]` **[Summary of stakeholders' submissions on Somalia — &#91;Universal Periodic Review&#93; : report of the Office of the United Nations High Commissioner for Human Rights](https://www.indexdata.org/a-hrc-wg-6-52-som-3-summary-of-stakeholders-submissions-on-somalia-universal-periodic-review-report-of-the-office-of-the-united-nations-high-commissioner-for-human-rights/)** — `2026-01-22` | `13 Pages`
-- `[`UN-A-HRC-61-44`]` **[International assistance and cooperation — report of the Independent Expert on the Effects of Foreign Debt and Other Related International Financial Obligations of States on the Full Enjoyment of All Human Rights, particularly Economic, Social and Cultural Rights, Attiya Waris](https://www.indexdata.org/a-hrc-61-44-international-assistance-and-cooperation-report-of-the-independent-expert-on-the-effects-of-foreign-debt-and-other-related-international-financial-obligations-of-states-on-the/)** — `2026-01-22` | `20 Pages`
-- `[`UN-A-81-63`]` **[Information from Non-Self-Governing Territories transmitted under Article 73 e of the Charter of the United Nations — report of the Secretary-General](https://www.indexdata.org/a-81-63-information-from-non-self-governing-territories-transmitted-under-article-73-e-of-the-charter-of-the-united-nations-report-of-the-secretary-general/)** — `2026-01-22` | `4 Pages`
 
 ### [Security Council](https://www.indexdata.org/united-nations/security-council/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/security-council/](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
@@ -1537,7 +1539,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/economic-
 - `[`UN-E-CN.9-2026-NGO-12`]` **[Statement](https://www.indexdata.org/e-cn-9-2026-ngo-12-statement/)** — `2026-01-22` | `4 Pages`
 - `[`UN-E-CN.9-2026-NGO-11`]` **[Statement](https://www.indexdata.org/e-cn-9-2026-ngo-11-statement/)** — `2026-01-22` | `4 Pages`
 - `[`UN-E-CN.9-2026-NGO-10`]` **[Statement](https://www.indexdata.org/e-cn-9-2026-ngo-10-statement/)** — `2026-01-22` | `3 Pages`
-- `[`UN-E-CN.9-2026-NGO-7`]` **[Statement — submitted by Asian-Pacific Resource and Research Centre for Women](https://www.indexdata.org/e-cn-9-2026-ngo-7-statement-submitted-by-asian-pacific-resource-and-research-centre-for-women/)** — `2026-01-21` | `4 Pages`
 
 ### [Programmes and Funds](https://www.indexdata.org/united-nations/programmes-and-funds/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/programmes-and-funds/](https://www.indexdata.org/united-nations/programmes-and-funds/) | [RSS Feed](https://www.indexdata.org/united-nations/programmes-and-funds/feed/)
@@ -1570,7 +1571,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/programme
 - `[`UN-DP-FPA-CPD-PAN-5`]` **[United Nations Population Fund — Country programme document for Panama](https://www.indexdata.org/dp-fpa-cpd-pan-5-united-nations-population-fund-country-programme-document-for-panama/)** — `2026-01-22` | `10 Pages`
 - `[`UN-DP-FPA-CPD-MEX-8`]` **[United Nations Population Fund — country programme document for Mexico](https://www.indexdata.org/dp-fpa-cpd-mex-8-united-nations-population-fund-country-programme-document-for-mexico/)** — `2026-01-22` | `11 Pages`
 - `[`UN-DP-FPA-CPD-CUB-10`]` **[United Nations Population Fund — Country programme document for Cuba](https://www.indexdata.org/dp-fpa-cpd-cub-10-united-nations-population-fund-country-programme-document-for-cuba/)** — `2026-01-22` | `12 Pages`
-- `[`UN-DP-FPA-CPD-ARG-2`]` **[United Nations Population Fund — country programme document for Argentina](https://www.indexdata.org/dp-fpa-cpd-arg-2-united-nations-population-fund-country-programme-document-for-argentina/)** — `2026-01-22` | `11 Pages`
 
 ### [2026 Review Conference of the Parties to the Treaty on the Non-Proliferation of Nuclear Weapons](https://www.indexdata.org/united-nations/2026-review-conference-of-the-parties-to-the-treaty-on-the-non-proliferation-of-nuclear-weapons/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/2026-review-conference-of-the-parties-to-the-treaty-on-the-non-proliferation-of-nuclear-weapons/](https://www.indexdata.org/united-nations/2026-review-conference-of-the-parties-to-the-treaty-on-the-non-proliferation-of-nuclear-weapons/) | [RSS Feed](https://www.indexdata.org/united-nations/2026-review-conference-of-the-parties-to-the-treaty-on-the-non-proliferation-of-nuclear-weapons/feed/)

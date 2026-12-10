@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/canada/feed/](https://www.indexdata.org/canada/feed/)  
 **Wikidata Sovereign Entity:** [`Q16`](https://www.wikidata.org/wiki/Q16)  
 **Governing Open-Government Framework:** *Reproduction of Federal Law Order (SI/97-5)*  
-**Total Indexed Dossiers in Canada:** `5,418` across `35` issuing authorities  
+**Total Indexed Dossiers in Canada:** `5,419` across `35` issuing authorities  
 **Catalog Volumes:** [Part 1](canada.md) | [Part 2](canada-part-2.md) | **[Part 3 (Current)]** | [Part 4](canada-part-4.md)  
-**Last Automated Sync:** `2026-12-10 17:20 UTC`
+**Last Automated Sync:** `2026-12-10 18:12 UTC`
 
 ---
 
@@ -35,7 +35,7 @@
 - **[Government of Northwest Territories](https://www.indexdata.org/canada/government-of-northwest-territories/)** (`12` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-northwest-territories/) | [RSS Feed](https://www.indexdata.org/canada/government-of-northwest-territories/feed/)
 - **[Governor in Council](https://www.indexdata.org/canada/governor-in-council/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/canada/governor-in-council/) | [RSS Feed](https://www.indexdata.org/canada/governor-in-council/feed/)
 - **[Telefilm Canada](https://www.indexdata.org/canada/telefilm-canada/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/canada/telefilm-canada/) | [RSS Feed](https://www.indexdata.org/canada/telefilm-canada/feed/)
-- **[Government of Alberta](https://www.indexdata.org/canada/government-of-alberta/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-alberta/) | [RSS Feed](https://www.indexdata.org/canada/government-of-alberta/feed/)
+- **[Government of Alberta](https://www.indexdata.org/canada/government-of-alberta/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-alberta/) | [RSS Feed](https://www.indexdata.org/canada/government-of-alberta/feed/)
 - **[Government of British Columbia](https://www.indexdata.org/canada/government-of-british-columbia/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-british-columbia/) | [RSS Feed](https://www.indexdata.org/canada/government-of-british-columbia/feed/)
 - **[Government of Ontario](https://www.indexdata.org/canada/government-of-ontario/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-ontario/) | [RSS Feed](https://www.indexdata.org/canada/government-of-ontario/feed/)
 - **[Canada Economic Development for Quebec Regions](https://www.indexdata.org/canada/canada-economic-development-for-quebec-regions/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/canada/canada-economic-development-for-quebec-regions/) | [RSS Feed](https://www.indexdata.org/canada/canada-economic-development-for-quebec-regions/feed/)
@@ -51,11 +51,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 5,418)
+## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 5,419)
 
 ### [Department of Justice Canada](https://www.indexdata.org/canada/department-of-justice-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-justice-canada/](https://www.indexdata.org/canada/department-of-justice-canada/) | [RSS Feed](https://www.indexdata.org/canada/department-of-justice-canada/feed/)
 
+- `[`SOR-2002-180`]` **[CATSA Aerodrome Designation Regulations](https://www.indexdata.org/catsa-aerodrome-designation-regulations/)** — `2026-09-30` | `8 Pages`
 - `[`SOR-2002-172`]` **[Vessels Registry Fees Tariff](https://www.indexdata.org/vessels-registry-fees-tariff/)** — `2026-09-30` | `3 Pages`
 - `[`SOR-2002-164`]` **[National Capital Commission Animal Regulations](https://www.indexdata.org/national-capital-commission-animal-regulations/)** — `2026-09-30` | `30 Pages`
 - `[`SOR-2002-156`]` **[Rules of the Supreme Court of Canada](https://www.indexdata.org/rules-of-the-supreme-court-of-canada/)** — `2026-09-30` | `127 Pages`
@@ -1049,7 +1050,6 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-jus
 - `[`S-10.2`]` **[Sioux Valley Dakota Nation Governance Act](https://www.indexdata.org/sioux-valley-dakota-nation-governance-act/)** — `2026-09-30` | `11 Pages`
 - `[`S-10.1`]` **[Sikh Heritage Month Act](https://www.indexdata.org/sikh-heritage-month-act/)** — `2026-09-30` | `5 Pages`
 - `[`S-10.01`]` **[Shipping Conferences Exemption Act, 1987](https://www.indexdata.org/shipping-conferences-exemption-act-1987/)** — `2026-09-30` | `19 Pages`
-- `[`S-1.5`]` **[Sahtu Dene and Metis Land Claim Settlement Act](https://www.indexdata.org/sahtu-dene-and-metis-land-claim-settlement-act/)** — `2026-09-30` | `8 Pages`
 
 ### [Transport Canada](https://www.indexdata.org/canada/transport-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/transport-canada/](https://www.indexdata.org/canada/transport-canada/) | [RSS Feed](https://www.indexdata.org/canada/transport-canada/feed/)
