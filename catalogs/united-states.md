@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,158` across `258` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,159` across `258` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-10 01:56 UTC`
+**Last Automated Sync:** `2026-12-10 02:57 UTC`
 
 ---
 
@@ -57,8 +57,8 @@
 - **[Occupational Safety and Health Administration](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/)** (`66` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/) | [RSS Feed](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/feed/)
 - **[United States Congress](https://www.indexdata.org/united-states/united-states-congress/)** (`65` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-congress/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-congress/feed/)
 - **[Small Business Administration](https://www.indexdata.org/united-states/small-business-administration/)** (`64` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/small-business-administration/) | [RSS Feed](https://www.indexdata.org/united-states/small-business-administration/feed/)
+- **[State of Hawaii — Department of Land and Natural Resources](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/)** (`64` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/) | [RSS Feed](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/feed/)
 - **[Health and Human Services Department](https://www.indexdata.org/united-states/health-and-human-services-department/)** (`63` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/health-and-human-services-department/) | [RSS Feed](https://www.indexdata.org/united-states/health-and-human-services-department/feed/)
-- **[State of Hawaii — Department of Land and Natural Resources](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/)** (`63` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/) | [RSS Feed](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/feed/)
 - **[Centers for Disease Control and Prevention (CDC)](https://www.indexdata.org/united-states/centers-for-disease-control-and-prevention-cdc/)** (`62` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/centers-for-disease-control-and-prevention-cdc/) | [RSS Feed](https://www.indexdata.org/united-states/centers-for-disease-control-and-prevention-cdc/feed/)
 - **[General Services Administration](https://www.indexdata.org/united-states/general-services-administration/)** (`62` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/general-services-administration/) | [RSS Feed](https://www.indexdata.org/united-states/general-services-administration/feed/)
 - **[Children and Families Administration](https://www.indexdata.org/united-states/children-and-families-administration/)** (`59` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/children-and-families-administration/) | [RSS Feed](https://www.indexdata.org/united-states/children-and-families-administration/feed/)
@@ -274,7 +274,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,158)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,159)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -800,6 +800,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-depart
 ### [State of Hawaii — Department of Land and Natural Resources](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/) | [RSS Feed](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/feed/)
 
+- `[`US-HI-DLNR-41007`]` **[H-1T-12-09-26](https://www.indexdata.org/h-1t-12-09-26/)** — `2026-12-01` | `7 Pages`
 - `[`US-HI-DLNR-41005`]` **[H-1T-12-08-26-2](https://www.indexdata.org/h-1t-12-08-26-2/)** — `2026-12-01` | `17 Pages`
 - `[`US-HI-DLNR-41004`]` **[H-1T-12-08-26-1](https://www.indexdata.org/h-1t-12-08-26-1/)** — `2026-12-01` | `25 Pages`
 - `[`US-HI-DLNR-41002`]` **[Agenda-261211a](https://www.indexdata.org/agenda-261211a/)** — `2026-12-01` | `7 Pages`
@@ -1476,24 +1477,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/national-p
 - `[`US-FRPI-2026-22985`]` **[Inventory Completion: Verde Valley Archaeology Center and Museum, Camp Verde, AZ](https://www.indexdata.org/inventory-completion-verde-valley-archaeology-center-and-museum-camp-verde-az/)** — `2026-11-10` | `3 Pages`
 - `[`US-FRPI-2026-22984`]` **[Inventory Completion: U.S. Department of Agriculture, Forest Service, Fremont-Winema National Forest, Lakeview, OR](https://www.indexdata.org/inventory-completion-u-s-department-of-agriculture-forest-service-fremont-winema-national-forest-lakeview-or/)** — `2026-11-10` | `3 Pages`
 
-### [Coast Guard](https://www.indexdata.org/united-states/coast-guard/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guard/](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
-
-- `[`2026-24486`]` **[Safety Zone; Missouri River, Mile Marker 377.5-378, Parkville, MO](https://www.indexdata.org/safety-zone-missouri-river-mile-marker-377-5-378-parkville-mo/)** — `2026-12-03` | `3 Pages`
-- `[`2026-24354`]` **[Safety Zone; Charleston Captain of the Port Zone, Charleston, SC](https://www.indexdata.org/safety-zone-charleston-captain-of-the-port-zone-charleston-sc/)** — `2026-12-01` | `3 Pages`
-- `[`2026-24144`]` **[Special Local Regulation; Savannah River, Savannah, GA](https://www.indexdata.org/special-local-regulation-savannah-river-savannah-ga/)** — `2026-11-26` | `2 Pages`
-- `[`2026-24010`]` **[Safety Zone; Brownsville Ship Channel, Brownsville, TX](https://www.indexdata.org/safety-zone-brownsville-ship-channel-brownsville-tx-2/)** — `2026-11-25` | `2 Pages`
-- `[`2026-23953`]` **[Safety Zone; Pasquotank River Harbor, Elizabeth City, NC](https://www.indexdata.org/safety-zone-pasquotank-river-harbor-elizabeth-city-nc-2/)** — `2026-11-24` | `2 Pages`
-- `[`2026-23405`]` **[Safety Zone; Monongahela River, Pittsburgh, PA](https://www.indexdata.org/safety-zone-monongahela-river-pittsburgh-pa-2/)** — `2026-11-17` | `2 Pages`
-- `[`2026-23304`]` **[Safety Zone; Huron River, Huron, OH](https://www.indexdata.org/safety-zone-huron-river-huron-oh/)** — `2026-11-14` | `2 Pages`
-- `[`2026-23148`]` **[Safety Zone; Massachusetts Bay, Boston, MA](https://www.indexdata.org/safety-zone-massachusetts-bay-boston-ma-2/)** — `2026-11-13` | `4 Pages`
-- `[`2026-22734`]` **[Drawbridge Operation Regulation; Harlem River, Between the Boroughs of Manhattan and the Bronx, New York City, New York](https://www.indexdata.org/drawbridge-operation-regulation-harlem-river-between-the-boroughs-of-manhattan-and-the-bronx-new-york-city-new-york/)** — `2026-11-06` | `3 Pages`
-- `[`2026-22677`]` **[Drawbridge Operation Regulation; Wishkah River, Aberdeen, WA](https://www.indexdata.org/drawbridge-operation-regulation-wishkah-river-aberdeen-wa-3/)** — `2026-11-06` | `3 Pages`
-- `[`2026-22269`]` **[Safety Zone; M/T KALAHARI, Gulf of America, Pascagoula, MS](https://www.indexdata.org/safety-zone-m-t-kalahari-gulf-of-america-pascagoula-ms/)** — `2026-10-30` | `3 Pages`
-- `[`2026-22249`]` **[Safety Zone; S.S. UNITED STATES Dead Ship Tow, Sector Mobile Captain of the Port Zone, Mobile, AL](https://www.indexdata.org/safety-zone-s-s-united-states-dead-ship-tow-sector-mobile-captain-of-the-port-zone-mobile-al/)** — `2026-10-30` | `2 Pages`
-- `[`2026-22078`]` **[Safety Zone; Firework Display; Cumberland River, Hendersonville, TN](https://www.indexdata.org/safety-zone-firework-display-cumberland-river-hendersonville-tn/)** — `2026-10-29` | `3 Pages`
-- `[`2026-21949`]` **[Special Local Regulation; Port Miami Main Shipping Channel, Miami FL](https://www.indexdata.org/special-local-regulation-port-miami-main-shipping-channel-miami-fl/)** — `2026-10-28` | `3 Pages`
-
 ### [Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-communications-commission/](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
 
@@ -1529,6 +1512,23 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/food-and-d
 - `[`2026-22181`]` **[Medical Devices; Anesthesiology Devices; Classification of the Spinal Imaging System for Neuraxial Procedures](https://www.indexdata.org/medical-devices-anesthesiology-devices-classification-of-the-spinal-imaging-system-for-neuraxial-procedures/)** — `2026-10-30` | `3 Pages`
 - `[`2026-22180`]` **[Medical Devices; Radiology Devices; Classification of the Radiology Software for Referral of Findings Related to Fibrotic Lung Disease](https://www.indexdata.org/medical-devices-radiology-devices-classification-of-the-radiology-software-for-referral-of-findings-related-to-fibrotic-lung-disease/)** — `2026-10-30` | `4 Pages`
 - `[`2026-22179`]` **[Medical Devices; General and Plastic Surgery Devices; Classification of the Software-Aided Adjunctive Diagnostic Device for Use by Physicians on Lesions Suspicious for Skin Cancer](https://www.indexdata.org/medical-devices-general-and-plastic-surgery-devices-classification-of-the-software-aided-adjunctive-diagnostic-device-for-use-by-physicians-on-lesions-suspicious-for-skin-cancer/)** — `2026-10-30` | `3 Pages`
+
+### [Coast Guard](https://www.indexdata.org/united-states/coast-guard/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guard/](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
+
+- `[`2026-24486`]` **[Safety Zone; Missouri River, Mile Marker 377.5-378, Parkville, MO](https://www.indexdata.org/safety-zone-missouri-river-mile-marker-377-5-378-parkville-mo/)** — `2026-12-03` | `3 Pages`
+- `[`2026-24354`]` **[Safety Zone; Charleston Captain of the Port Zone, Charleston, SC](https://www.indexdata.org/safety-zone-charleston-captain-of-the-port-zone-charleston-sc/)** — `2026-12-01` | `3 Pages`
+- `[`2026-24144`]` **[Special Local Regulation; Savannah River, Savannah, GA](https://www.indexdata.org/special-local-regulation-savannah-river-savannah-ga/)** — `2026-11-26` | `2 Pages`
+- `[`2026-24010`]` **[Safety Zone; Brownsville Ship Channel, Brownsville, TX](https://www.indexdata.org/safety-zone-brownsville-ship-channel-brownsville-tx-2/)** — `2026-11-25` | `2 Pages`
+- `[`2026-23953`]` **[Safety Zone; Pasquotank River Harbor, Elizabeth City, NC](https://www.indexdata.org/safety-zone-pasquotank-river-harbor-elizabeth-city-nc-2/)** — `2026-11-24` | `2 Pages`
+- `[`2026-23405`]` **[Safety Zone; Monongahela River, Pittsburgh, PA](https://www.indexdata.org/safety-zone-monongahela-river-pittsburgh-pa-2/)** — `2026-11-17` | `2 Pages`
+- `[`2026-23304`]` **[Safety Zone; Huron River, Huron, OH](https://www.indexdata.org/safety-zone-huron-river-huron-oh/)** — `2026-11-14` | `2 Pages`
+- `[`2026-23148`]` **[Safety Zone; Massachusetts Bay, Boston, MA](https://www.indexdata.org/safety-zone-massachusetts-bay-boston-ma-2/)** — `2026-11-13` | `4 Pages`
+- `[`2026-22734`]` **[Drawbridge Operation Regulation; Harlem River, Between the Boroughs of Manhattan and the Bronx, New York City, New York](https://www.indexdata.org/drawbridge-operation-regulation-harlem-river-between-the-boroughs-of-manhattan-and-the-bronx-new-york-city-new-york/)** — `2026-11-06` | `3 Pages`
+- `[`2026-22677`]` **[Drawbridge Operation Regulation; Wishkah River, Aberdeen, WA](https://www.indexdata.org/drawbridge-operation-regulation-wishkah-river-aberdeen-wa-3/)** — `2026-11-06` | `3 Pages`
+- `[`2026-22269`]` **[Safety Zone; M/T KALAHARI, Gulf of America, Pascagoula, MS](https://www.indexdata.org/safety-zone-m-t-kalahari-gulf-of-america-pascagoula-ms/)** — `2026-10-30` | `3 Pages`
+- `[`2026-22249`]` **[Safety Zone; S.S. UNITED STATES Dead Ship Tow, Sector Mobile Captain of the Port Zone, Mobile, AL](https://www.indexdata.org/safety-zone-s-s-united-states-dead-ship-tow-sector-mobile-captain-of-the-port-zone-mobile-al/)** — `2026-10-30` | `2 Pages`
+- `[`2026-22078`]` **[Safety Zone; Firework Display; Cumberland River, Hendersonville, TN](https://www.indexdata.org/safety-zone-firework-display-cumberland-river-hendersonville-tn/)** — `2026-10-29` | `3 Pages`
 
 ### [Drug Enforcement Administration](https://www.indexdata.org/united-states/drug-enforcement-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/drug-enforcement-administration/](https://www.indexdata.org/united-states/drug-enforcement-administration/) | [RSS Feed](https://www.indexdata.org/united-states/drug-enforcement-administration/feed/)
