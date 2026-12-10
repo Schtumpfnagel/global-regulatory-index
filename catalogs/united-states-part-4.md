@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,214` across `258` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,218` across `258` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | **[Part 4 (Current)]** | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-10 18:12 UTC`
+**Last Automated Sync:** `2026-12-10 18:59 UTC`
 
 ---
 
@@ -52,12 +52,12 @@
 - **[Commodity Futures Trading Commission](https://www.indexdata.org/united-states/commodity-futures-trading-commission/)** (`81` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/commodity-futures-trading-commission/) | [RSS Feed](https://www.indexdata.org/united-states/commodity-futures-trading-commission/feed/)
 - **[Land Management Bureau](https://www.indexdata.org/united-states/land-management-bureau/)** (`80` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/land-management-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/land-management-bureau/feed/)
 - **[State Department](https://www.indexdata.org/united-states/state-department/)** (`80` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/state-department/) | [RSS Feed](https://www.indexdata.org/united-states/state-department/feed/)
-- **[U.S. Department of Energy (DOE)](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/)** (`72` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/feed/)
+- **[U.S. Department of Energy (DOE)](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/)** (`73` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/feed/)
 - **[Federal Trade Commission](https://www.indexdata.org/united-states/federal-trade-commission/)** (`67` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-trade-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-trade-commission/feed/)
+- **[State of Hawaii — Department of Land and Natural Resources](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/)** (`67` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/) | [RSS Feed](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/feed/)
 - **[Occupational Safety and Health Administration](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/)** (`66` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/) | [RSS Feed](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/feed/)
 - **[United States Congress](https://www.indexdata.org/united-states/united-states-congress/)** (`65` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-congress/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-congress/feed/)
 - **[Small Business Administration](https://www.indexdata.org/united-states/small-business-administration/)** (`64` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/small-business-administration/) | [RSS Feed](https://www.indexdata.org/united-states/small-business-administration/feed/)
-- **[State of Hawaii — Department of Land and Natural Resources](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/)** (`64` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/) | [RSS Feed](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/feed/)
 - **[Health and Human Services Department](https://www.indexdata.org/united-states/health-and-human-services-department/)** (`63` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/health-and-human-services-department/) | [RSS Feed](https://www.indexdata.org/united-states/health-and-human-services-department/feed/)
 - **[Centers for Disease Control and Prevention (CDC)](https://www.indexdata.org/united-states/centers-for-disease-control-and-prevention-cdc/)** (`62` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/centers-for-disease-control-and-prevention-cdc/) | [RSS Feed](https://www.indexdata.org/united-states/centers-for-disease-control-and-prevention-cdc/feed/)
 - **[General Services Administration](https://www.indexdata.org/united-states/general-services-administration/)** (`62` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/general-services-administration/) | [RSS Feed](https://www.indexdata.org/united-states/general-services-administration/feed/)
@@ -274,11 +274,13 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 4,501–6,000 of 16,214)
+## Indexed Statutory & Regulatory Dossiers (Records 4,501–6,000 of 16,218)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
 
+- `[`2026-06369`]` **[Airworthiness Directives; Bell Textron Canada Limited Helicopters](https://www.indexdata.org/airworthiness-directives-bell-textron-canada-limited-helicopters-18/)** — `2026-04-01` | `3 Pages`
+- `[`2026-06305`]` **[Establishment of Class E Airspace; Jewett, TX](https://www.indexdata.org/establishment-of-class-e-airspace-jewett-tx-2/)** — `2026-04-01` | `2 Pages`
 - `[`2026-06214`]` **[Modification of Class E Airspace; Denver International Airport, Denver, CO](https://www.indexdata.org/modification-of-class-e-airspace-denver-international-airport-denver-co/)** — `2026-03-31` | `2 Pages`
 - `[`2026-06086`]` **[Amendment of Class D Airspace; Teterboro, NJ](https://www.indexdata.org/amendment-of-class-d-airspace-teterboro-nj/)** — `2026-03-30` | `2 Pages`
 - `[`2026-06085`]` **[Airworthiness Directives; Airbus SAS Airplanes](https://www.indexdata.org/airworthiness-directives-airbus-sas-airplanes-61/)** — `2026-03-30` | `4 Pages`
@@ -888,10 +890,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/environmen
 - `[`2025-19921`]` **[Technical Amendments to the EPCRA Hazardous Chemical Inventory Reporting Requirements To Conform to the 2024 OSHA Hazard Communication Standard](https://www.indexdata.org/technical-amendments-to-the-epcra-hazardous-chemical-inventory-reporting-requirements-to-conform-to-the-2024-osha-hazard-communication-standard/)** — `2025-11-17` | `19 Pages`
 - `[`2025-19920`]` **[Technical Amendments to the EPCRA Hazardous Chemical Inventory Reporting Requirements To Conform to the 2024 OSHA Hazard Communication Standard](https://www.indexdata.org/technical-amendments-to-the-epcra-hazardous-chemical-inventory-reporting-requirements-to-conform-to-the-2024-osha-hazard-communication-standard-2/)** — `2025-11-17` | `26 Pages`
 - `[`2025-19918`]` **[National Oil and Hazardous Substances Pollution Contingency Plan; Extension of Transition Period for New Product Schedule Listing](https://www.indexdata.org/national-oil-and-hazardous-substances-pollution-contingency-plan-extension-of-transition-period-for-new-product-schedule-listing/)** — `2025-11-17` | `7 Pages`
-- `[`2025-19917`]` **[Fluazinam; Pesticide Tolerances](https://www.indexdata.org/fluazinam-pesticide-tolerances/)** — `2025-11-17` | `4 Pages`
-- `[`2025-19916`]` **[Oxirane, Methyl-, Polymer With Oxirane, Monobutyl Ether and Oxirane, 2-Methyl, Polymer With Oxirane, Monomethyl Ether in Pesticide Formulations; Exemption From the Requirement for a Tolerance](https://www.indexdata.org/oxirane-methyl-polymer-with-oxirane-monobutyl-ether-and-oxirane-2-methyl-polymer-with-oxirane-monomethyl-ether-in-pesticide-formulations-exemption-from-the-requirement-for-a-tolerance/)** — `2025-11-17` | `5 Pages`
-- `[`2025-19915`]` **[Castor Oil, Polymer With 2-Ethylhexanol, Maleic Anhydride and Soybean Oil, Sodium Salt in Pesticide Formulations: Tolerance Exemption](https://www.indexdata.org/castor-oil-polymer-with-2-ethylhexanol-maleic-anhydride-and-soybean-oil-sodium-salt-in-pesticide-formulations-tolerance-exemption/)** — `2025-11-17` | `5 Pages`
-- `[`2025-19913`]` **[Various Fragrance Components in Pesticide Formulations; Exemption From the Requirement for a Tolerance](https://www.indexdata.org/various-fragrance-components-in-pesticide-formulations-exemption-from-the-requirement-for-a-tolerance/)** — `2025-11-17` | `38 Pages`
 
 ### [National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
@@ -1308,6 +1306,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/centers-fo
 ### [Nuclear Regulatory Commission](https://www.indexdata.org/united-states/nuclear-regulatory-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/nuclear-regulatory-commission/](https://www.indexdata.org/united-states/nuclear-regulatory-commission/) | [RSS Feed](https://www.indexdata.org/united-states/nuclear-regulatory-commission/feed/)
 
+- `[`2026-06373`]` **[List of Approved Spent Fuel Storage Casks: Holtec International HI-STORM UMAX Canister Storage System, Certificate of Compliance No. 1040, Amendment No. 5](https://www.indexdata.org/list-of-approved-spent-fuel-storage-casks-holtec-international-hi-storm-umax-canister-storage-system-certificate-of-compliance-no-1040-amendment-no-5-2/)** — `2026-04-02` | `6 Pages`
 - `[`2026-06049`]` **[Categorical Exclusions From Environmental Review](https://www.indexdata.org/categorical-exclusions-from-environmental-review/)** — `2026-03-30` | `16 Pages`
 - `[`2026-06048`]` **[Risk-Informed, Technology-Inclusive Regulatory Framework for Advanced Reactors](https://www.indexdata.org/risk-informed-technology-inclusive-regulatory-framework-for-advanced-reactors/)** — `2026-03-30` | `186 Pages`
 - `[`2026-04823`]` **[Fee Schedules; Fee Recovery for Fiscal Year 2026](https://www.indexdata.org/fee-schedules-fee-recovery-for-fiscal-year-2026-2/)** — `2026-03-12` | `35 Pages`
@@ -1485,6 +1484,22 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/personnel-
 - `[`2025-22738`]` **[Recruitment and Relocation Incentive Waivers](https://www.indexdata.org/recruitment-and-relocation-incentive-waivers/)** — `2025-12-15` | `12 Pages`
 - `[`2025-22411`]` **[Sunset of the Pathways Presidential Management Fellows Program; Correction](https://www.indexdata.org/sunset-of-the-pathways-presidential-management-fellows-program-correction/)** — `2025-12-10` | `2 Pages`
 
+### [Consumer Product Safety Commission](https://www.indexdata.org/united-states/consumer-product-safety-commission/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/consumer-product-safety-commission/](https://www.indexdata.org/united-states/consumer-product-safety-commission/) | [RSS Feed](https://www.indexdata.org/united-states/consumer-product-safety-commission/feed/)
+
+- `[`2026-06306`]` **[Safety Standard for Gates and Enclosures](https://www.indexdata.org/safety-standard-for-gates-and-enclosures/)** — `2026-04-01` | `5 Pages`
+- `[`2026-06080`]` **[Safety Standard for Portable Hook-On Chairs](https://www.indexdata.org/safety-standard-for-portable-hook-on-chairs/)** — `2026-03-30` | `5 Pages`
+- `[`2026-04749`]` **[Notice of Availability and Request for Comment: Revision to the Voluntary Standard for Toddler Beds](https://www.indexdata.org/notice-of-availability-and-request-for-comment-revision-to-the-voluntary-standard-for-toddler-beds/)** — `2026-03-11` | `2 Pages`
+- `[`2026-03387`]` **[Notification of Availability and Request for Comment: Revision to the Voluntary Standard for Full-Size Baby Cribs](https://www.indexdata.org/notification-of-availability-and-request-for-comment-revision-to-the-voluntary-standard-for-full-size-baby-cribs/)** — `2026-02-20` | `2 Pages`
+- `[`2026-02855`]` **[Safety Standard for Crib Mattresses](https://www.indexdata.org/safety-standard-for-crib-mattresses/)** — `2026-02-12` | `8 Pages`
+- `[`2026-01807`]` **[Notice of Availability and Request for Comment: Revision to the Voluntary Standard for Infant and Cradle Swings](https://www.indexdata.org/notice-of-availability-and-request-for-comment-revision-to-the-voluntary-standard-for-infant-and-cradle-swings/)** — `2026-01-29` | `2 Pages`
+- `[`2026-01776`]` **[Notice of Availability and Request for Comment: Revision to the Voluntary Standard for Portable Hook-On Chairs](https://www.indexdata.org/notice-of-availability-and-request-for-comment-revision-to-the-voluntary-standard-for-portable-hook-on-chairs/)** — `2026-01-29` | `2 Pages`
+- `[`2026-01497`]` **[Notice of Availability and Request for Comment: Revision to the Voluntary Standard for Gates and Enclosures](https://www.indexdata.org/notice-of-availability-and-request-for-comment-revision-to-the-voluntary-standard-for-gates-and-enclosures/)** — `2026-01-27` | `2 Pages`
+- `[`2025-22827`]` **[Mandatory Toy Safety Standards: Requirements for Neck Floats](https://www.indexdata.org/mandatory-toy-safety-standards-requirements-for-neck-floats/)** — `2025-12-15` | `44 Pages`
+- `[`2025-22697`]` **[Safety Standard for Bassinets and Cradles](https://www.indexdata.org/safety-standard-for-bassinets-and-cradles/)** — `2025-12-12` | `5 Pages`
+- `[`2025-22643`]` **[Safety Standard for Toys: Requirements for Water Beads](https://www.indexdata.org/safety-standard-for-toys-requirements-for-water-beads/)** — `2025-12-12` | `40 Pages`
+- `[`2025-21876`]` **[Notice of Availability and Request for Comment: Revision to the Voluntary Standard for Crib Mattresses](https://www.indexdata.org/notice-of-availability-and-request-for-comment-revision-to-the-voluntary-standard-for-crib-mattresses/)** — `2025-12-03` | `2 Pages`
+
 ### [Postal Service](https://www.indexdata.org/united-states/postal-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/postal-service/](https://www.indexdata.org/united-states/postal-service/) | [RSS Feed](https://www.indexdata.org/united-states/postal-service/feed/)
 
@@ -1531,21 +1546,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/commerce-d
 - `[`2026-00687`]` **[Removing Redundant, Obsolete, and Inefficient Provisions From the Regulations Governing Restrictions on Lobbying](https://www.indexdata.org/removing-redundant-obsolete-and-inefficient-provisions-from-the-regulations-governing-restrictions-on-lobbying-2/)** — `2026-01-15` | `3 Pages`
 - `[`2026-00686`]` **[Removing Obsolete Regulations Related to the Voluntary Consumer Product Information Labeling Program](https://www.indexdata.org/removing-obsolete-regulations-related-to-the-voluntary-consumer-product-information-labeling-program/)** — `2026-01-15` | `3 Pages`
 - `[`2026-00685`]` **[Removing Unnecessary Department-Specific Regulations Related to Employee Responsibilities and Conduct](https://www.indexdata.org/removing-unnecessary-department-specific-regulations-related-to-employee-responsibilities-and-conduct/)** — `2026-01-15` | `3 Pages`
-
-### [Consumer Product Safety Commission](https://www.indexdata.org/united-states/consumer-product-safety-commission/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/consumer-product-safety-commission/](https://www.indexdata.org/united-states/consumer-product-safety-commission/) | [RSS Feed](https://www.indexdata.org/united-states/consumer-product-safety-commission/feed/)
-
-- `[`2026-06080`]` **[Safety Standard for Portable Hook-On Chairs](https://www.indexdata.org/safety-standard-for-portable-hook-on-chairs/)** — `2026-03-30` | `5 Pages`
-- `[`2026-04749`]` **[Notice of Availability and Request for Comment: Revision to the Voluntary Standard for Toddler Beds](https://www.indexdata.org/notice-of-availability-and-request-for-comment-revision-to-the-voluntary-standard-for-toddler-beds/)** — `2026-03-11` | `2 Pages`
-- `[`2026-03387`]` **[Notification of Availability and Request for Comment: Revision to the Voluntary Standard for Full-Size Baby Cribs](https://www.indexdata.org/notification-of-availability-and-request-for-comment-revision-to-the-voluntary-standard-for-full-size-baby-cribs/)** — `2026-02-20` | `2 Pages`
-- `[`2026-02855`]` **[Safety Standard for Crib Mattresses](https://www.indexdata.org/safety-standard-for-crib-mattresses/)** — `2026-02-12` | `8 Pages`
-- `[`2026-01807`]` **[Notice of Availability and Request for Comment: Revision to the Voluntary Standard for Infant and Cradle Swings](https://www.indexdata.org/notice-of-availability-and-request-for-comment-revision-to-the-voluntary-standard-for-infant-and-cradle-swings/)** — `2026-01-29` | `2 Pages`
-- `[`2026-01776`]` **[Notice of Availability and Request for Comment: Revision to the Voluntary Standard for Portable Hook-On Chairs](https://www.indexdata.org/notice-of-availability-and-request-for-comment-revision-to-the-voluntary-standard-for-portable-hook-on-chairs/)** — `2026-01-29` | `2 Pages`
-- `[`2026-01497`]` **[Notice of Availability and Request for Comment: Revision to the Voluntary Standard for Gates and Enclosures](https://www.indexdata.org/notice-of-availability-and-request-for-comment-revision-to-the-voluntary-standard-for-gates-and-enclosures/)** — `2026-01-27` | `2 Pages`
-- `[`2025-22827`]` **[Mandatory Toy Safety Standards: Requirements for Neck Floats](https://www.indexdata.org/mandatory-toy-safety-standards-requirements-for-neck-floats/)** — `2025-12-15` | `44 Pages`
-- `[`2025-22697`]` **[Safety Standard for Bassinets and Cradles](https://www.indexdata.org/safety-standard-for-bassinets-and-cradles/)** — `2025-12-12` | `5 Pages`
-- `[`2025-22643`]` **[Safety Standard for Toys: Requirements for Water Beads](https://www.indexdata.org/safety-standard-for-toys-requirements-for-water-beads/)** — `2025-12-12` | `40 Pages`
-- `[`2025-21876`]` **[Notice of Availability and Request for Comment: Revision to the Voluntary Standard for Crib Mattresses](https://www.indexdata.org/notice-of-availability-and-request-for-comment-revision-to-the-voluntary-standard-for-crib-mattresses/)** — `2025-12-03` | `2 Pages`
 
 ### [Federal Reserve System](https://www.indexdata.org/united-states/federal-reserve-system/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-reserve-system/](https://www.indexdata.org/united-states/federal-reserve-system/) | [RSS Feed](https://www.indexdata.org/united-states/federal-reserve-system/feed/)

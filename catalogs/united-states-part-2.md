@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,214` across `258` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,218` across `258` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | **[Part 2 (Current)]** | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-10 18:12 UTC`
+**Last Automated Sync:** `2026-12-10 18:59 UTC`
 
 ---
 
@@ -52,12 +52,12 @@
 - **[Commodity Futures Trading Commission](https://www.indexdata.org/united-states/commodity-futures-trading-commission/)** (`81` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/commodity-futures-trading-commission/) | [RSS Feed](https://www.indexdata.org/united-states/commodity-futures-trading-commission/feed/)
 - **[Land Management Bureau](https://www.indexdata.org/united-states/land-management-bureau/)** (`80` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/land-management-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/land-management-bureau/feed/)
 - **[State Department](https://www.indexdata.org/united-states/state-department/)** (`80` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/state-department/) | [RSS Feed](https://www.indexdata.org/united-states/state-department/feed/)
-- **[U.S. Department of Energy (DOE)](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/)** (`72` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/feed/)
+- **[U.S. Department of Energy (DOE)](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/)** (`73` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/feed/)
 - **[Federal Trade Commission](https://www.indexdata.org/united-states/federal-trade-commission/)** (`67` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-trade-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-trade-commission/feed/)
+- **[State of Hawaii — Department of Land and Natural Resources](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/)** (`67` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/) | [RSS Feed](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/feed/)
 - **[Occupational Safety and Health Administration](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/)** (`66` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/) | [RSS Feed](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/feed/)
 - **[United States Congress](https://www.indexdata.org/united-states/united-states-congress/)** (`65` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-congress/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-congress/feed/)
 - **[Small Business Administration](https://www.indexdata.org/united-states/small-business-administration/)** (`64` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/small-business-administration/) | [RSS Feed](https://www.indexdata.org/united-states/small-business-administration/feed/)
-- **[State of Hawaii — Department of Land and Natural Resources](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/)** (`64` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/) | [RSS Feed](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/feed/)
 - **[Health and Human Services Department](https://www.indexdata.org/united-states/health-and-human-services-department/)** (`63` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/health-and-human-services-department/) | [RSS Feed](https://www.indexdata.org/united-states/health-and-human-services-department/feed/)
 - **[Centers for Disease Control and Prevention (CDC)](https://www.indexdata.org/united-states/centers-for-disease-control-and-prevention-cdc/)** (`62` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/centers-for-disease-control-and-prevention-cdc/) | [RSS Feed](https://www.indexdata.org/united-states/centers-for-disease-control-and-prevention-cdc/feed/)
 - **[General Services Administration](https://www.indexdata.org/united-states/general-services-administration/)** (`62` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/general-services-administration/) | [RSS Feed](https://www.indexdata.org/united-states/general-services-administration/feed/)
@@ -274,7 +274,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 16,214)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 16,218)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
@@ -555,6 +555,10 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-av
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 
+- `[`US-BILLS-119hr10883ih`]` **[H.R. 10883 (IH) - American Home Mobility Act](https://www.indexdata.org/h-r-10883-ih-american-home-mobility-act/)** — `2026-10-29` | `3 Pages`
+- `[`US-BILLS-119hr10878ih`]` **[H.R. 10878 (IH) - Truth and Accountability Commission Act](https://www.indexdata.org/h-r-10878-ih-truth-and-accountability-commission-act/)** — `2026-10-29` | `18 Pages`
+- `[`US-BILLS-119hr10877ih`]` **[H.R. 10877 (IH) - Brews to Barns Act of 2026](https://www.indexdata.org/h-r-10877-ih-brews-to-barns-act-of-2026/)** — `2026-10-29` | `4 Pages`
+- `[`US-BILLS-119hr10876ih`]` **[H.R. 10876 (IH) - Behavioral Healthcare Deregulation Act](https://www.indexdata.org/h-r-10876-ih-behavioral-healthcare-deregulation-act/)** — `2026-10-29` | `8 Pages`
 - `[`US-BILLS-119hr10821ih`]` **[H.R. 10821 (IH) - To amend the Federal Deposit Insurance Act to make changes to the Standard Maximum Deposit Insurance Amount, and for other purposes.](https://www.indexdata.org/h-r-10821-ih-to-amend-the-federal-deposit-insurance-act-to-make-changes-to-the-standard-maximum-deposit-insurance-amount-and-for-other-purposes/)** — `2026-10-29` | `4 Pages`
 - `[`US-BILLS-119hr10820ih`]` **[H.R. 10820 (IH) - Epstein Wall Street Records Act of 2026](https://www.indexdata.org/h-r-10820-ih-epstein-wall-street-records-act-of-2026/)** — `2026-10-29` | `11 Pages`
 - `[`US-BILLS-119hr10819ih`]` **[H.R. 10819 (IH) - United States-India Interparliamentary Group Act](https://www.indexdata.org/h-r-10819-ih-united-states-india-interparliamentary-group-act/)** — `2026-10-29` | `4 Pages`
@@ -921,9 +925,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guar
 - `[`2026-14894`]` **[Safety Zone; Lake Erie, Avon Lake, OH](https://www.indexdata.org/safety-zone-lake-erie-avon-lake-oh/)** — `2026-07-23` | `2 Pages`
 - `[`2026-14883`]` **[Special Local Regulation; Lake Erie, Fairport Harbor, OH](https://www.indexdata.org/special-local-regulation-lake-erie-fairport-harbor-oh/)** — `2026-07-23` | `2 Pages`
 - `[`2026-14794`]` **[Special Local Regulation; San Pedro Bay, CA](https://www.indexdata.org/special-local-regulation-san-pedro-bay-ca/)** — `2026-07-22` | `2 Pages`
-- `[`2026-14647`]` **[Safety Zone; Pier 66, Elliott Bay, Seattle, WA](https://www.indexdata.org/safety-zone-pier-66-elliott-bay-seattle-wa/)** — `2026-07-21` | `2 Pages`
-- `[`2026-14645`]` **[Special Local Regulations; Marine Events Within the Captain of the Port Charleston](https://www.indexdata.org/special-local-regulations-marine-events-within-the-captain-of-the-port-charleston/)** — `2026-07-21` | `2 Pages`
-- `[`2026-14644`]` **[Safety Zone; Outer Harbor, Buffalo, NY](https://www.indexdata.org/safety-zone-outer-harbor-buffalo-ny-2/)** — `2026-07-21` | `2 Pages`
 
 ### [National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
@@ -1553,20 +1554,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/national-h
 - `[`2026-15743`]` **[Federal Motor Vehicle Safety Standards; Child Restraint Anchorage Systems; Child Restraint Systems](https://www.indexdata.org/federal-motor-vehicle-safety-standards-child-restraint-anchorage-systems-child-restraint-systems/)** — `2026-08-04` | `17 Pages`
 - `[`2026-15482`]` **[Temporary Exemption From Motor Vehicle Safety and Bumper Standards](https://www.indexdata.org/temporary-exemption-from-motor-vehicle-safety-and-bumper-standards/)** — `2026-07-31` | `7 Pages`
 
-### [Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/fish-and-wildlife-service/](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
-
-- `[`2026-21371`]` **[Marine Mammals; Incidental Take of Polar Bears and Pacific Walruses in the Beaufort Sea and North Slope of Alaska](https://www.indexdata.org/marine-mammals-incidental-take-of-polar-bears-and-pacific-walruses-in-the-beaufort-sea-and-north-slope-of-alaska/)** — `2026-10-19` | `71 Pages`
-- `[`2026-20315`]` **[Endangered and Threatened Wildlife and Plants; Four Species Not Warranted for Listing as Endangered or Threatened Species](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-four-species-not-warranted-for-listing-as-endangered-or-threatened-species/)** — `2026-10-05` | `9 Pages`
-- `[`2026-20123`]` **[General Provisions; Revised List of Birds Protected by the Migratory Bird Treaty Act](https://www.indexdata.org/general-provisions-revised-list-of-birds-protected-by-the-migratory-bird-treaty-act/)** — `2026-10-01` | `47 Pages`
-- `[`2026-19723`]` **[National Wildlife Refuge System; 2026-2027 Station-Specific Hunting and Sport Fishing Regulations; Correction](https://www.indexdata.org/national-wildlife-refuge-system-2026-2027-station-specific-hunting-and-sport-fishing-regulations-correction/)** — `2026-09-25` | `3 Pages`
-- `[`2026-18470`]` **[Endangered and Threatened Wildlife and Plants; Removal of Gila Chub From the List of Endangered and Threatened Wildlife](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-removal-of-gila-chub-from-the-list-of-endangered-and-threatened-wildlife/)** — `2026-09-10` | `2 Pages`
-- `[`2026-18123`]` **[Endangered and Threatened Wildlife and Plants; Nine Species Not Warranted for Listing as Endangered or Threatened Species](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-nine-species-not-warranted-for-listing-as-endangered-or-threatened-species/)** — `2026-09-04` | `15 Pages`
-- `[`2026-17895`]` **[National Wildlife Refuge System; 2026-2027 Station-Specific Hunting and Sport Fishing Regulations](https://www.indexdata.org/national-wildlife-refuge-system-2026-2027-station-specific-hunting-and-sport-fishing-regulations/)** — `2026-09-01` | `77 Pages`
-- `[`2026-17733`]` **[Process for Authorizing Seasonal Migratory Game Bird Hunting](https://www.indexdata.org/process-for-authorizing-seasonal-migratory-game-bird-hunting/)** — `2026-08-31` | `22 Pages`
-- `[`2026-15299`]` **[Endangered and Threatened Wildlife and Plants; Endangered Species Status for Florida Keys Mole Skink; Correction](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-endangered-species-status-for-florida-keys-mole-skink-correction/)** — `2026-07-29` | `2 Pages`
-- `[`2026-14638`]` **[Endangered and Threatened Wildlife and Plants; 12-Month Finding for the San Francisco Estuary Distinct Population Segment of White Sturgeon](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-12-month-finding-for-the-san-francisco-estuary-distinct-population-segment-of-white-sturgeon/)** — `2026-07-21` | `15 Pages`
-
 ### [Food And Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/food-and-drug-administration/](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 
@@ -1634,6 +1621,19 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/education-
 - `[`2026-15019`]` **[Rescinding Portions of the Department of Education Title VI Regulations To Align With the Statutory Text and Conform to Executive Order 14281](https://www.indexdata.org/rescinding-portions-of-the-department-of-education-title-vi-regulations-to-align-with-the-statutory-text-and-conform-to-executive-order-14281/)** — `2026-07-24` | `10 Pages`
 - `[`2026-15009`]` **[Final Waivers and Extensions of the Project Periods With Funding for the Native American Career and Technical Education Program (NACTEP)](https://www.indexdata.org/final-waivers-and-extensions-of-the-project-periods-with-funding-for-the-native-american-career-and-technical-education-program-nactep/)** — `2026-07-24` | `2 Pages`
 - `[`2026-14892`]` **[Rescinding Guidelines for Eliminating Discrimination and Denial of Services on the Basis of Race, Color, National Origin, Sex, and Handicap in Vocational Education Programs](https://www.indexdata.org/rescinding-guidelines-for-eliminating-discrimination-and-denial-of-services-on-the-basis-of-race-color-national-origin-sex-and-handicap-in-vocational-education-programs/)** — `2026-07-23` | `10 Pages`
+
+### [Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/fish-and-wildlife-service/](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
+
+- `[`2026-21371`]` **[Marine Mammals; Incidental Take of Polar Bears and Pacific Walruses in the Beaufort Sea and North Slope of Alaska](https://www.indexdata.org/marine-mammals-incidental-take-of-polar-bears-and-pacific-walruses-in-the-beaufort-sea-and-north-slope-of-alaska/)** — `2026-10-19` | `71 Pages`
+- `[`2026-20315`]` **[Endangered and Threatened Wildlife and Plants; Four Species Not Warranted for Listing as Endangered or Threatened Species](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-four-species-not-warranted-for-listing-as-endangered-or-threatened-species/)** — `2026-10-05` | `9 Pages`
+- `[`2026-20123`]` **[General Provisions; Revised List of Birds Protected by the Migratory Bird Treaty Act](https://www.indexdata.org/general-provisions-revised-list-of-birds-protected-by-the-migratory-bird-treaty-act/)** — `2026-10-01` | `47 Pages`
+- `[`2026-19723`]` **[National Wildlife Refuge System; 2026-2027 Station-Specific Hunting and Sport Fishing Regulations; Correction](https://www.indexdata.org/national-wildlife-refuge-system-2026-2027-station-specific-hunting-and-sport-fishing-regulations-correction/)** — `2026-09-25` | `3 Pages`
+- `[`2026-18470`]` **[Endangered and Threatened Wildlife and Plants; Removal of Gila Chub From the List of Endangered and Threatened Wildlife](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-removal-of-gila-chub-from-the-list-of-endangered-and-threatened-wildlife/)** — `2026-09-10` | `2 Pages`
+- `[`2026-18123`]` **[Endangered and Threatened Wildlife and Plants; Nine Species Not Warranted for Listing as Endangered or Threatened Species](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-nine-species-not-warranted-for-listing-as-endangered-or-threatened-species/)** — `2026-09-04` | `15 Pages`
+- `[`2026-17895`]` **[National Wildlife Refuge System; 2026-2027 Station-Specific Hunting and Sport Fishing Regulations](https://www.indexdata.org/national-wildlife-refuge-system-2026-2027-station-specific-hunting-and-sport-fishing-regulations/)** — `2026-09-01` | `77 Pages`
+- `[`2026-17733`]` **[Process for Authorizing Seasonal Migratory Game Bird Hunting](https://www.indexdata.org/process-for-authorizing-seasonal-migratory-game-bird-hunting/)** — `2026-08-31` | `22 Pages`
+- `[`2026-15299`]` **[Endangered and Threatened Wildlife and Plants; Endangered Species Status for Florida Keys Mole Skink; Correction](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-endangered-species-status-for-florida-keys-mole-skink-correction/)** — `2026-07-29` | `2 Pages`
 
 ### [National Park Service](https://www.indexdata.org/united-states/national-park-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-park-service/](https://www.indexdata.org/united-states/national-park-service/) | [RSS Feed](https://www.indexdata.org/united-states/national-park-service/feed/)

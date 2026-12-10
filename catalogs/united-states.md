@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,214` across `258` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,218` across `258` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-10 18:12 UTC`
+**Last Automated Sync:** `2026-12-10 18:59 UTC`
 
 ---
 
@@ -52,12 +52,12 @@
 - **[Commodity Futures Trading Commission](https://www.indexdata.org/united-states/commodity-futures-trading-commission/)** (`81` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/commodity-futures-trading-commission/) | [RSS Feed](https://www.indexdata.org/united-states/commodity-futures-trading-commission/feed/)
 - **[Land Management Bureau](https://www.indexdata.org/united-states/land-management-bureau/)** (`80` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/land-management-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/land-management-bureau/feed/)
 - **[State Department](https://www.indexdata.org/united-states/state-department/)** (`80` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/state-department/) | [RSS Feed](https://www.indexdata.org/united-states/state-department/feed/)
-- **[U.S. Department of Energy (DOE)](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/)** (`72` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/feed/)
+- **[U.S. Department of Energy (DOE)](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/)** (`73` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/feed/)
 - **[Federal Trade Commission](https://www.indexdata.org/united-states/federal-trade-commission/)** (`67` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-trade-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-trade-commission/feed/)
+- **[State of Hawaii — Department of Land and Natural Resources](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/)** (`67` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/) | [RSS Feed](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/feed/)
 - **[Occupational Safety and Health Administration](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/)** (`66` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/) | [RSS Feed](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/feed/)
 - **[United States Congress](https://www.indexdata.org/united-states/united-states-congress/)** (`65` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-congress/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-congress/feed/)
 - **[Small Business Administration](https://www.indexdata.org/united-states/small-business-administration/)** (`64` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/small-business-administration/) | [RSS Feed](https://www.indexdata.org/united-states/small-business-administration/feed/)
-- **[State of Hawaii — Department of Land and Natural Resources](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/)** (`64` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/) | [RSS Feed](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/feed/)
 - **[Health and Human Services Department](https://www.indexdata.org/united-states/health-and-human-services-department/)** (`63` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/health-and-human-services-department/) | [RSS Feed](https://www.indexdata.org/united-states/health-and-human-services-department/feed/)
 - **[Centers for Disease Control and Prevention (CDC)](https://www.indexdata.org/united-states/centers-for-disease-control-and-prevention-cdc/)** (`62` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/centers-for-disease-control-and-prevention-cdc/) | [RSS Feed](https://www.indexdata.org/united-states/centers-for-disease-control-and-prevention-cdc/feed/)
 - **[General Services Administration](https://www.indexdata.org/united-states/general-services-administration/)** (`62` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/general-services-administration/) | [RSS Feed](https://www.indexdata.org/united-states/general-services-administration/feed/)
@@ -274,7 +274,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,214)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,218)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -597,10 +597,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-
 - `[`US-BILLS-119hr10917ih`]` **[H.R. 10917 (IH) - Wildfire Emergency Act of 2026](https://www.indexdata.org/h-r-10917-ih-wildfire-emergency-act-of-2026/)** — `2026-10-29` | `43 Pages`
 - `[`US-BILLS-119hr10909ih`]` **[H.R. 10909 (IH) - Deaths in Custody Reporting Reform Act](https://www.indexdata.org/h-r-10909-ih-deaths-in-custody-reporting-reform-act/)** — `2026-10-29` | `35 Pages`
 - `[`US-BILLS-119hr10890ih`]` **[H.R. 10890 (IH) - To amend the Internal Revenue Code of 1986 to establish the motor fuel deduction.](https://www.indexdata.org/h-r-10890-ih-to-amend-the-internal-revenue-code-of-1986-to-establish-the-motor-fuel-deduction/)** — `2026-10-29` | `3 Pages`
-- `[`US-BILLS-119hr10883ih`]` **[H.R. 10883 (IH) - American Home Mobility Act](https://www.indexdata.org/h-r-10883-ih-american-home-mobility-act/)** — `2026-10-29` | `3 Pages`
-- `[`US-BILLS-119hr10878ih`]` **[H.R. 10878 (IH) - Truth and Accountability Commission Act](https://www.indexdata.org/h-r-10878-ih-truth-and-accountability-commission-act/)** — `2026-10-29` | `18 Pages`
-- `[`US-BILLS-119hr10877ih`]` **[H.R. 10877 (IH) - Brews to Barns Act of 2026](https://www.indexdata.org/h-r-10877-ih-brews-to-barns-act-of-2026/)** — `2026-10-29` | `4 Pages`
-- `[`US-BILLS-119hr10876ih`]` **[H.R. 10876 (IH) - Behavioral Healthcare Deregulation Act](https://www.indexdata.org/h-r-10876-ih-behavioral-healthcare-deregulation-act/)** — `2026-10-29` | `8 Pages`
 
 ### [United States Senate](https://www.indexdata.org/united-states/united-states-senate/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/united-states-senate/](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
@@ -725,6 +721,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/united-sta
 ### [U.S. Department of Energy (DOE)](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-department-of-energy-doe/](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/feed/)
 
+- `[`US-DOE-OSTI-17431968`]` **[Frequency-dependent dielectric behavior of aerosol jet-printed nanodiamond thin films](https://www.indexdata.org/frequency-dependent-dielectric-behavior-of-aerosol-jet-printed-nanodiamond-thin-films/)** — `2026-12-10` | `9 Pages`
 - `[`US-DOE-OSTI-17431952`]` **[Measurement of the muon flux at the Sanford Underground Research Facility with the LUX-ZEPLIN dark matter detector](https://www.indexdata.org/measurement-of-the-muon-flux-at-the-sanford-underground-research-facility-with-the-lux-zeplin-dark-matter-detector/)** — `2026-12-10` | `24 Pages`
 - `[`US-DOE-OSTI-17431931`]` **[Microporous N-Boc-functionalized poly(isatin fluorene) thin-film composite membranes for hydrocarbon separations](https://www.indexdata.org/microporous-n-boc-functionalized-polyisatin-fluorene-thin-film-composite-membranes-for-hydrocarbon-separations/)** — `2026-12-10` | `11 Pages`
 - `[`US-DOE-OSTI-17431907`]` **[The Muon Anomalous Magnetic Moment: An Experimental Review in the Era of the Final Fermilab Muon g-2 Result](https://www.indexdata.org/the-muon-anomalous-magnetic-moment-an-experimental-review-in-the-era-of-the-final-fermilab-muon-g-2-result/)** — `2026-12-10` | `17 Pages`
@@ -801,6 +798,9 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-depart
 ### [State of Hawaii — Department of Land and Natural Resources](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/) | [RSS Feed](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/feed/)
 
+- `[`US-HI-DLNR-41011`]` **[H-1T-12-09-26-2](https://www.indexdata.org/h-1t-12-09-26-2/)** — `2026-12-01` | `8 Pages`
+- `[`US-HI-DLNR-41010`]` **[D-2T-12-09-26](https://www.indexdata.org/d-2t-12-09-26/)** — `2026-12-01` | `4 Pages`
+- `[`US-HI-DLNR-41009`]` **[H-1T-12-09-26-1](https://www.indexdata.org/h-1t-12-09-26-1/)** — `2026-12-01` | `7 Pages`
 - `[`US-HI-DLNR-41007`]` **[H-1T-12-09-26](https://www.indexdata.org/h-1t-12-09-26/)** — `2026-12-01` | `7 Pages`
 - `[`US-HI-DLNR-41005`]` **[H-1T-12-08-26-2](https://www.indexdata.org/h-1t-12-08-26-2/)** — `2026-12-01` | `17 Pages`
 - `[`US-HI-DLNR-41004`]` **[H-1T-12-08-26-1](https://www.indexdata.org/h-1t-12-08-26-1/)** — `2026-12-01` | `25 Pages`

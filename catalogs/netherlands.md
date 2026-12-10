@@ -5,14 +5,14 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/netherlands/feed/](https://www.indexdata.org/netherlands/feed/)  
 **Wikidata Sovereign Entity:** [`Q55`](https://www.wikidata.org/wiki/Q55)  
 **Governing Open-Government Framework:** *Auteurswet Art. 11 & Art. 15b / Who / CC0 1.0 / CC BY 4.0*  
-**Total Indexed Dossiers in Netherlands:** `47` across `5` issuing authorities  
-**Last Automated Sync:** `2026-12-10 18:12 UTC`
+**Total Indexed Dossiers in Netherlands:** `48` across `5` issuing authorities  
+**Last Automated Sync:** `2026-12-10 18:59 UTC`
 
 ---
 
 ## Issuing Authorities in Netherlands (5 Authorities)
 
-- **[Royal Netherlands Aerospace Centre (NLR)](https://www.indexdata.org/netherlands/royal-netherlands-aerospace-centre-nlr/)** (`17` dossiers) — [Authority Archive](https://www.indexdata.org/netherlands/royal-netherlands-aerospace-centre-nlr/) | [RSS Feed](https://www.indexdata.org/netherlands/royal-netherlands-aerospace-centre-nlr/feed/)
+- **[Royal Netherlands Aerospace Centre (NLR)](https://www.indexdata.org/netherlands/royal-netherlands-aerospace-centre-nlr/)** (`18` dossiers) — [Authority Archive](https://www.indexdata.org/netherlands/royal-netherlands-aerospace-centre-nlr/) | [RSS Feed](https://www.indexdata.org/netherlands/royal-netherlands-aerospace-centre-nlr/feed/)
 - **[Centrum Wiskunde & Informatica (CWI)](https://www.indexdata.org/netherlands/centrum-wiskunde-informatica-cwi/)** (`16` dossiers) — [Authority Archive](https://www.indexdata.org/netherlands/centrum-wiskunde-informatica-cwi/) | [RSS Feed](https://www.indexdata.org/netherlands/centrum-wiskunde-informatica-cwi/feed/)
 - **[Research and Data Centre - Ministry of Justice and Security (WODC)](https://www.indexdata.org/netherlands/research-and-data-centre-ministry-of-justice-and-security-wodc/)** (`12` dossiers) — [Authority Archive](https://www.indexdata.org/netherlands/research-and-data-centre-ministry-of-justice-and-security-wodc/) | [RSS Feed](https://www.indexdata.org/netherlands/research-and-data-centre-ministry-of-justice-and-security-wodc/feed/)
 - **[House of Representatives of the Netherlands (Tweede Kamer)](https://www.indexdata.org/netherlands/house-of-representatives-of-the-netherlands-tweede-kamer/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/netherlands/house-of-representatives-of-the-netherlands-tweede-kamer/) | [RSS Feed](https://www.indexdata.org/netherlands/house-of-representatives-of-the-netherlands-tweede-kamer/feed/)
@@ -20,7 +20,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–47 of 47)
+## Indexed Statutory & Regulatory Dossiers (Records 1–48 of 48)
 
 ### [Royal Netherlands Aerospace Centre (NLR)](https://www.indexdata.org/netherlands/royal-netherlands-aerospace-centre-nlr/)
 Canonical Authority Archive: [https://www.indexdata.org/netherlands/royal-netherlands-aerospace-centre-nlr/](https://www.indexdata.org/netherlands/royal-netherlands-aerospace-centre-nlr/) | [RSS Feed](https://www.indexdata.org/netherlands/royal-netherlands-aerospace-centre-nlr/feed/)
@@ -31,6 +31,7 @@ Canonical Authority Archive: [https://www.indexdata.org/netherlands/royal-nether
 - `[`NL-NLR-ERF-4634`]` **[Analysis, Development, And Simulation Of A Mission System For MUM-T Operational Scenarios](https://www.indexdata.org/analysis-development-and-simulation-of-a-mission-system-for-mum-t-operational-scenarios/)** — `2026-08-13` | `11 Pages`
 - `[`NL-NLR-ERF-4583`]` **[Rotor Component Load Reconstruction For Fiber Bragg-Instrumented Rotor Blades](https://www.indexdata.org/rotor-component-load-reconstruction-for-fiber-bragg-instrumented-rotor-blades/)** — `2026-08-13` | `19 Pages`
 - `[`NL-NLR-ERF-4579`]` **[Verification And Validation Of Cfd Software By Onera, Dlr, Airbus For Helicopter Fuselages](https://www.indexdata.org/verification-and-validation-of-cfd-software-by-onera-dlr-airbus-for-helicopter-fuselages/)** — `2026-08-13` | `13 Pages`
+- `[`NL-NLR-ERF-4473`]` **[Flight Dynamic Modeling and Stability of a Small-Scale Side-By-Side Helicopter for Urban Air Mobility](https://www.indexdata.org/flight-dynamic-modeling-and-stability-of-a-small-scale-side-by-side-helicopter-for-urban-air-mobility/)** — `2026-08-11` | `18 Pages`
 - `[`NL-NLR-WP-18678`]` **[ILT 2026 10383 EU 2017 373 certificate NLR v1.0 11 May 2026](https://www.indexdata.org/ilt-2026-10383-eu-2017-373-certificate-nlr-v1-0-11-may-2026/)** — `2026-05-12` | `2 Pages`
 - `[`NL-NLR-WP-12874`]` **[E1312 Testing and Evaluation](https://www.indexdata.org/e1312-testing-and-evaluation/)** — `2026-05-06` | `36 Pages`
 - `[`NL-NLR-WP-18237`]` **[ICES 2020 294 Mini MPL Design and modelling iss01](https://www.indexdata.org/ices-2020-294-mini-mpl-design-and-modelling-iss01/)** — `2026-03-12` | `12 Pages`
