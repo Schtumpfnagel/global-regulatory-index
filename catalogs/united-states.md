@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,188` across `258` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,190` across `258` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-10 10:28 UTC`
+**Last Automated Sync:** `2026-12-10 11:39 UTC`
 
 ---
 
@@ -18,7 +18,7 @@
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,192` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`920` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`535` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`467` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`469` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`319` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
 - **[Energy Department](https://www.indexdata.org/united-states/energy-department/)** (`261` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/energy-department/) | [RSS Feed](https://www.indexdata.org/united-states/energy-department/feed/)
@@ -274,7 +274,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,188)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,190)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -323,6 +323,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-
 - `[`US-BILLS-119hr1669eh`]` **[H.R. 1669 (EH) - An Act To amend the Public Health Service Act to reauthorize the Stop, Observe, Ask, and Respond to Health and Wellness Training Program.](https://www.indexdata.org/h-r-1669-eh-an-act-to-amend-the-public-health-service-act-to-reauthorize-the-stop-observe-ask-and-respond-to-health-and-wellness-training-program/)** — `2026-12-01` | `4 Pages`
 - `[`US-BILLS-119hr1493eas`]` **[H.R. 1493 (EAS) - Dennis John Benigno Traumatic Brain Injury Program Reauthorization Act of 2026](https://www.indexdata.org/h-r-1493-eas-dennis-john-benigno-traumatic-brain-injury-program-reauthorization-act-of-2026/)** — `2026-12-01` | `12 Pages`
 - `[`US-BILLS-119hr11293ih`]` **[H.R. 11293 (IH) - EXIM Sanctions Risk Mitigation Act](https://www.indexdata.org/h-r-11293-ih-exim-sanctions-risk-mitigation-act/)** — `2026-12-01` | `2 Pages`
+- `[`US-BILLS-119hr11271ih`]` **[H.R. 11271 (IH) - EXIM Regional Export Finance Centers Act](https://www.indexdata.org/h-r-11271-ih-exim-regional-export-finance-centers-act/)** — `2026-12-01` | `3 Pages`
 - `[`US-BILLS-119hr11264ih`]` **[H.R. 11264 (IH) - Get Politics Out of Accreditation Act](https://www.indexdata.org/h-r-11264-ih-get-politics-out-of-accreditation-act/)** — `2026-12-01` | `5 Pages`
 - `[`US-BILLS-119hr11259ih`]` **[H.R. 11259 (IH) - Ratepayer Right to Know Act](https://www.indexdata.org/h-r-11259-ih-ratepayer-right-to-know-act/)** — `2026-12-01` | `7 Pages`
 - `[`US-BILLS-119hr11258ih`]` **[H.R. 11258 (IH) - Abortion Justice Act of 2026](https://www.indexdata.org/h-r-11258-ih-abortion-justice-act-of-2026/)** — `2026-12-01` | `26 Pages`
@@ -352,6 +353,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-
 - `[`US-BILLS-119hr11153ih`]` **[H.R. 11153 (IH) - Protecting Americans from All-Hazards Preparedness Act](https://www.indexdata.org/h-r-11153-ih-protecting-americans-from-all-hazards-preparedness-act/)** — `2026-12-01` | `64 Pages`
 - `[`US-BILLS-119hr11092ih`]` **[H.R. 11092 (IH) - Policing Insider Trading in Prediction Markets Act of 2026](https://www.indexdata.org/h-r-11092-ih-policing-insider-trading-in-prediction-markets-act-of-2026/)** — `2026-12-01` | `10 Pages`
 - `[`US-BILLS-119hr11090ih`]` **[H.R. 11090 (IH) - Bolstering Long-term Understanding and Exploration of the Great Lakes, Oceans, Bays, and Estuaries Act](https://www.indexdata.org/h-r-11090-ih-bolstering-long-term-understanding-and-exploration-of-the-great-lakes-oceans-bays-and-estuaries-act/)** — `2026-12-01` | `80 Pages`
+- `[`US-BILLS-119hconres127ih`]` **[H. Con. Res. 127 (IH) - Directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran and Ukraine.](https://www.indexdata.org/h-con-res-127-ih-directing-the-president-pursuant-to-section-5c-of-the-war-powers-resolution-to-remove-united-states-armed-forces-from-hostilities-with-iran-and-ukraine/)** — `2026-12-01` | `3 Pages`
 - `[`US-BILLS-119hr10959ih`]` **[H.R. 10959 (IH) - Right to Re-Enroll Act of 2026](https://www.indexdata.org/h-r-10959-ih-right-to-re-enroll-act-of-2026/)** — `2026-11-07` | `5 Pages`
 - `[`US-BILLS-119hr10958ih`]` **[H.R. 10958 (IH) - Clothing Microplastic Transparency Act of 2026](https://www.indexdata.org/h-r-10958-ih-clothing-microplastic-transparency-act-of-2026/)** — `2026-11-07` | `3 Pages`
 - `[`US-BILLS-119hr10957ih`]` **[H.R. 10957 (IH) - Plastics Understanding and Removal through Government Evaluation Act](https://www.indexdata.org/h-r-10957-ih-plastics-understanding-and-removal-through-government-evaluation-act/)** — `2026-11-07` | `8 Pages`
@@ -994,7 +996,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-av
 - `[`2026-22223`]` **[Standard Instrument Approach Procedures, and Takeoff Minimums and Obstacle Departure Procedures; Miscellaneous Amendments](https://www.indexdata.org/standard-instrument-approach-procedures-and-takeoff-minimums-and-obstacle-departure-procedures-miscellaneous-amendments-171/)** — `2026-10-30` | `2 Pages`
 - `[`2026-22222`]` **[Standard Instrument Approach Procedures, and Takeoff Minimums and Obstacle Departure Procedures; Miscellaneous Amendments](https://www.indexdata.org/standard-instrument-approach-procedures-and-takeoff-minimums-and-obstacle-departure-procedures-miscellaneous-amendments-172/)** — `2026-10-30` | `3 Pages`
 - `[`2026-22197`]` **[Amendment of Class D and Establishment of Class E Airspace; Chandler and Phoenix, AZ](https://www.indexdata.org/amendment-of-class-d-and-establishment-of-class-e-airspace-chandler-and-phoenix-az-2/)** — `2026-10-30` | `5 Pages`
-- `[`2026-22042`]` **[Establishment of Class D Airspace; Winter Haven, FL](https://www.indexdata.org/establishment-of-class-d-airspace-winter-haven-fl/)** — `2026-10-29` | `2 Pages`
 
 ### [Federal Aviation Administration (FAA)](https://www.indexdata.org/united-states/federal-aviation-administration-faa/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration-faa/](https://www.indexdata.org/united-states/federal-aviation-administration-faa/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration-faa/feed/)
@@ -1393,7 +1394,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/environmen
 - `[`2026-22085`]` **[Alaska Underground Injection Control (UIC) Program; Class VI Primacy](https://www.indexdata.org/alaska-underground-injection-control-uic-program-class-vi-primacy/)** — `2026-10-29` | `7 Pages`
 - `[`2026-22082`]` **[Additional Reconsideration Standards of Performance for New, Reconstructed, and Modified Sources and Emissions Guidelines for Existing Sources: Oil and Natural Gas Sector Climate Review](https://www.indexdata.org/additional-reconsideration-standards-of-performance-for-new-reconstructed-and-modified-sources-and-emissions-guidelines-for-existing-sources-oil-and-natural-gas-sector-climate-review/)** — `2026-10-29` | `128 Pages`
 - `[`2026-22063`]` **[Air Plan Approval and Air Quality Designation; TN; Attainment Plan and Redesignation of the Sullivan County Nonattainment Area for the 2010 1-Hour Primary SO2 NAAQS](https://www.indexdata.org/air-plan-approval-and-air-quality-designation-tn-attainment-plan-and-redesignation-of-the-sullivan-county-nonattainment-area-for-the-2010-1-hour-primary-so2-naaqs/)** — `2026-10-29` | `25 Pages`
-- `[`2026-22055`]` **[Air Plan Approval; California; Reasonable Further Progress Plan for the Coachella Valley Ozone Nonattainment Area](https://www.indexdata.org/air-plan-approval-california-reasonable-further-progress-plan-for-the-coachella-valley-ozone-nonattainment-area/)** — `2026-10-29` | `9 Pages`
 
 ### [Federal Railroad Administration (FRA)](https://www.indexdata.org/united-states/federal-railroad-administration-fra/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-railroad-administration-fra/](https://www.indexdata.org/united-states/federal-railroad-administration-fra/) | [RSS Feed](https://www.indexdata.org/united-states/federal-railroad-administration-fra/feed/)

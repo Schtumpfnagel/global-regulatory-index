@@ -5,8 +5,8 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/ireland/feed/](https://www.indexdata.org/ireland/feed/)  
 **Wikidata Sovereign Entity:** [`Q27`](https://www.wikidata.org/wiki/Q27)  
 **Governing Open-Government Framework:** *PSI License / CC BY 4.0 / Oireachtas Open Data PSI Licence (S.I. No. 279/2005, S.I. No. 525/2015 & S.I. No. 376/2021)*  
-**Total Indexed Dossiers in Ireland:** `268` across `42` issuing authorities  
-**Last Automated Sync:** `2026-12-10 10:28 UTC`
+**Total Indexed Dossiers in Ireland:** `270` across `42` issuing authorities  
+**Last Automated Sync:** `2026-12-10 11:39 UTC`
 
 ---
 
@@ -22,8 +22,8 @@
 - **[Marine Institute](https://www.indexdata.org/ireland/marine-institute/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/marine-institute/) | [RSS Feed](https://www.indexdata.org/ireland/marine-institute/feed/)
 - **[Minister for Justice, Home Affairs and Migration](https://www.indexdata.org/ireland/minister-for-justice-home-affairs-and-migration/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/minister-for-justice-home-affairs-and-migration/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-justice-home-affairs-and-migration/feed/)
 - **[Seanad Éireann](https://www.indexdata.org/ireland/seanad-ireann/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/seanad-ireann/) | [RSS Feed](https://www.indexdata.org/ireland/seanad-ireann/feed/)
+- **[Health Service Executive (HSE)](https://www.indexdata.org/ireland/health-service-executive-hse/)** (`9` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/health-service-executive-hse/) | [RSS Feed](https://www.indexdata.org/ireland/health-service-executive-hse/feed/)
 - **[Irish Human Rights and Equality Commission (IHREC)](https://www.indexdata.org/ireland/irish-human-rights-and-equality-commission-ihrec/)** (`9` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/irish-human-rights-and-equality-commission-ihrec/) | [RSS Feed](https://www.indexdata.org/ireland/irish-human-rights-and-equality-commission-ihrec/feed/)
-- **[Health Service Executive (HSE)](https://www.indexdata.org/ireland/health-service-executive-hse/)** (`8` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/health-service-executive-hse/) | [RSS Feed](https://www.indexdata.org/ireland/health-service-executive-hse/feed/)
 - **[National Treasury Management Agency (NTMA)](https://www.indexdata.org/ireland/national-treasury-management-agency-ntma/)** (`8` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/national-treasury-management-agency-ntma/) | [RSS Feed](https://www.indexdata.org/ireland/national-treasury-management-agency-ntma/feed/)
 - **[Minister for Finance](https://www.indexdata.org/ireland/minister-for-finance/)** (`7` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/minister-for-finance/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-finance/feed/)
 - **[Minister for Health](https://www.indexdata.org/ireland/minister-for-health/)** (`7` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/minister-for-health/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-health/feed/)
@@ -31,8 +31,8 @@
 - **[Department of Agriculture and Fisheries](https://www.indexdata.org/ireland/department-of-agriculture-and-fisheries/)** (`6` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/department-of-agriculture-and-fisheries/) | [RSS Feed](https://www.indexdata.org/ireland/department-of-agriculture-and-fisheries/feed/)
 - **[The Pensions Authority](https://www.indexdata.org/ireland/the-pensions-authority/)** (`6` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/the-pensions-authority/) | [RSS Feed](https://www.indexdata.org/ireland/the-pensions-authority/feed/)
 - **[Minister for Climate, Energy and the Environment](https://www.indexdata.org/ireland/minister-for-climate-energy-and-the-environment/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/minister-for-climate-energy-and-the-environment/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-climate-energy-and-the-environment/feed/)
+- **[Minister for Culture, Communications and Sport](https://www.indexdata.org/ireland/minister-for-culture-communications-and-sport/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/minister-for-culture-communications-and-sport/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-culture-communications-and-sport/feed/)
 - **[Minister for Children, Disability and Equality](https://www.indexdata.org/ireland/minister-for-children-disability-and-equality/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/minister-for-children-disability-and-equality/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-children-disability-and-equality/feed/)
-- **[Minister for Culture, Communications and Sport](https://www.indexdata.org/ireland/minister-for-culture-communications-and-sport/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/minister-for-culture-communications-and-sport/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-culture-communications-and-sport/feed/)
 - **[Minister for Enterprise, Tourism and Employment](https://www.indexdata.org/ireland/minister-for-enterprise-tourism-and-employment/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/minister-for-enterprise-tourism-and-employment/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-enterprise-tourism-and-employment/feed/)
 - **[Minister for Social Protection](https://www.indexdata.org/ireland/minister-for-social-protection/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/minister-for-social-protection/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-social-protection/feed/)
 - **[Commission for Communications Regulation (ComReg)](https://www.indexdata.org/ireland/commission-for-communications-regulation-comreg/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/commission-for-communications-regulation-comreg/) | [RSS Feed](https://www.indexdata.org/ireland/commission-for-communications-regulation-comreg/feed/)
@@ -57,7 +57,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–268 of 268)
+## Indexed Statutory & Regulatory Dossiers (Records 1–270 of 270)
 
 ### [Dáil Éireann](https://www.indexdata.org/ireland/d-il-ireann/)
 Canonical Authority Archive: [https://www.indexdata.org/ireland/d-il-ireann/](https://www.indexdata.org/ireland/d-il-ireann/) | [RSS Feed](https://www.indexdata.org/ireland/d-il-ireann/feed/)
@@ -255,6 +255,19 @@ Canonical Authority Archive: [https://www.indexdata.org/ireland/seanad-ireann/](
 - `[`IE-BILL-2026-56`]` **[Prohibition of Lethal Autonomous Weapons Systems Bill 2026](https://www.indexdata.org/prohibition-of-lethal-autonomous-weapons-systems-bill-2026/)** — `2026-05-27` | `8 Pages`
 - `[`IE-BILL-2026-55`]` **[Air Navigation and Transport (Amendment) Bill 2026](https://www.indexdata.org/air-navigation-and-transport-amendment-bill-2026/)** — `2026-05-27` | `10 Pages`
 
+### [Health Service Executive (HSE)](https://www.indexdata.org/ireland/health-service-executive-hse/)
+Canonical Authority Archive: [https://www.indexdata.org/ireland/health-service-executive-hse/](https://www.indexdata.org/ireland/health-service-executive-hse/) | [RSS Feed](https://www.indexdata.org/ireland/health-service-executive-hse/feed/)
+
+- `[`IE-OA-W7210249567`]` **[COVID-19 Daily Operations Update Acute Hospitals Performance Management and Improvement Unit 2000hrs Tuesday 20th October 2020](https://www.indexdata.org/covid-19-daily-operations-update-acute-hospitals-performance-management-and-improvement-unit-2000hrs-tuesday-20th-october-2020/)** — `2020-11-20` | `18 Pages`
+- `[`IE-OA-W7210095465`]` **[COVID-19 Daily Operations Update Acute Hospitals Performance Management and Improvement Unit 2000hrs Sunday 18th October 2020](https://www.indexdata.org/covid-19-daily-operations-update-acute-hospitals-performance-management-and-improvement-unit-2000hrs-sunday-18th-october-2020/)** — `2020-11-20` | `18 Pages`
+- `[`IE-OA-W7209819996`]` **[COVID-19 Daily Operations Update Acute Hospitals Performance Management and Improvement Unit 2000hrs Tuesday 29th September 2020](https://www.indexdata.org/covid-19-daily-operations-update-acute-hospitals-performance-management-and-improvement-unit-2000hrs-tuesday-29th-september-2020/)** — `2020-11-20` | `18 Pages`
+- `[`IE-OA-W7209588032`]` **[COVID-19 Daily Operations Update Acute Hospitals Performance Management and Improvement Unit 2000hrs Friday 30th October 2020](https://www.indexdata.org/covid-19-daily-operations-update-acute-hospitals-performance-management-and-improvement-unit-2000hrs-friday-30th-october-2020/)** — `2020-11-20` | `18 Pages`
+- `[`IE-OA-W7209534775`]` **[COVID-19 Daily Operations Update Acute Hospitals Performance Management and Improvement Unit 2000hrs Sunday 27th September 2020](https://www.indexdata.org/covid-19-daily-operations-update-acute-hospitals-performance-management-and-improvement-unit-2000hrs-sunday-27th-september-2020/)** — `2020-11-20` | `18 Pages`
+- `[`IE-OA-W7209240002`]` **[COVID-19 Daily Operations Update Acute Hospitals Performance Management and Improvement Unit 2000hrs Monday 26th October 2020](https://www.indexdata.org/covid-19-daily-operations-update-acute-hospitals-performance-management-and-improvement-unit-2000hrs-monday-26th-october-2020/)** — `2020-11-20` | `18 Pages`
+- `[`IE-OA-W7210184691`]` **[COVID-19 Daily Operations Update Acute Hospitals Performance Management and Improvement Unit 2000hrs Tuesday 15th September 2020](https://www.indexdata.org/covid-19-daily-operations-update-acute-hospitals-performance-management-and-improvement-unit-2000hrs-tuesday-15th-september-2020/)** — `2020-11-12` | `18 Pages`
+- `[`IE-OA-W7208982279`]` **[COVID-19 Daily Operations Update Acute Hospitals Performance Management and Improvement Unit 2000hrs Thursday 17th September 2020](https://www.indexdata.org/covid-19-daily-operations-update-acute-hospitals-performance-management-and-improvement-unit-2000hrs-thursday-17th-september-2020/)** — `2020-11-12` | `18 Pages`
+- `[`IE-OA-W7210233650`]` **[COVID-19 Daily Operations Update Acute Hospitals Performance Management and Improvement Unit 2000hrs Wednesday 12th August 2020](https://www.indexdata.org/covid-19-daily-operations-update-acute-hospitals-performance-management-and-improvement-unit-2000hrs-wednesday-12th-august-2020/)** — `2020-09-08` | `17 Pages`
+
 ### [Irish Human Rights and Equality Commission (IHREC)](https://www.indexdata.org/ireland/irish-human-rights-and-equality-commission-ihrec/)
 Canonical Authority Archive: [https://www.indexdata.org/ireland/irish-human-rights-and-equality-commission-ihrec/](https://www.indexdata.org/ireland/irish-human-rights-and-equality-commission-ihrec/) | [RSS Feed](https://www.indexdata.org/ireland/irish-human-rights-and-equality-commission-ihrec/feed/)
 
@@ -267,18 +280,6 @@ Canonical Authority Archive: [https://www.indexdata.org/ireland/irish-human-righ
 - `[`IE-IHREC-ihrec-submission-to-the-fourth-universal-p`]` **[IHREC Submission to the Fourth Universal Periodic Review Cycle for Ireland](https://www.indexdata.org/ihrec-submission-to-the-fourth-universal-periodic-review-cycle-for-ireland/)** — `2026-08-24` | `24 Pages`
 - `[`IE-IHREC-ihrec-2025-annual-report-and-appendices-ac`]` **[IHREC 2025 Annual Report and Appendices Accessible](https://www.indexdata.org/ihrec-2025-annual-report-and-appendices-accessible/)** — `2026-07-29` | `146 Pages`
 - `[`IE-IHREC-review-of-the-compliance-of-the-disability`]` **[Review of the compliance of the Disability Act 2005 with the UN Convention on the Rights of Persons with Disabilities](https://www.indexdata.org/review-of-the-compliance-of-the-disability-act-2005-with-the-un-convention-on-the-rights-of-persons-with-disabilities/)** — `2026-06-05` | `61 Pages`
-
-### [Health Service Executive (HSE)](https://www.indexdata.org/ireland/health-service-executive-hse/)
-Canonical Authority Archive: [https://www.indexdata.org/ireland/health-service-executive-hse/](https://www.indexdata.org/ireland/health-service-executive-hse/) | [RSS Feed](https://www.indexdata.org/ireland/health-service-executive-hse/feed/)
-
-- `[`IE-OA-W7210249567`]` **[COVID-19 Daily Operations Update Acute Hospitals Performance Management and Improvement Unit 2000hrs Tuesday 20th October 2020](https://www.indexdata.org/covid-19-daily-operations-update-acute-hospitals-performance-management-and-improvement-unit-2000hrs-tuesday-20th-october-2020/)** — `2020-11-20` | `18 Pages`
-- `[`IE-OA-W7210095465`]` **[COVID-19 Daily Operations Update Acute Hospitals Performance Management and Improvement Unit 2000hrs Sunday 18th October 2020](https://www.indexdata.org/covid-19-daily-operations-update-acute-hospitals-performance-management-and-improvement-unit-2000hrs-sunday-18th-october-2020/)** — `2020-11-20` | `18 Pages`
-- `[`IE-OA-W7209819996`]` **[COVID-19 Daily Operations Update Acute Hospitals Performance Management and Improvement Unit 2000hrs Tuesday 29th September 2020](https://www.indexdata.org/covid-19-daily-operations-update-acute-hospitals-performance-management-and-improvement-unit-2000hrs-tuesday-29th-september-2020/)** — `2020-11-20` | `18 Pages`
-- `[`IE-OA-W7209534775`]` **[COVID-19 Daily Operations Update Acute Hospitals Performance Management and Improvement Unit 2000hrs Sunday 27th September 2020](https://www.indexdata.org/covid-19-daily-operations-update-acute-hospitals-performance-management-and-improvement-unit-2000hrs-sunday-27th-september-2020/)** — `2020-11-20` | `18 Pages`
-- `[`IE-OA-W7209240002`]` **[COVID-19 Daily Operations Update Acute Hospitals Performance Management and Improvement Unit 2000hrs Monday 26th October 2020](https://www.indexdata.org/covid-19-daily-operations-update-acute-hospitals-performance-management-and-improvement-unit-2000hrs-monday-26th-october-2020/)** — `2020-11-20` | `18 Pages`
-- `[`IE-OA-W7210184691`]` **[COVID-19 Daily Operations Update Acute Hospitals Performance Management and Improvement Unit 2000hrs Tuesday 15th September 2020](https://www.indexdata.org/covid-19-daily-operations-update-acute-hospitals-performance-management-and-improvement-unit-2000hrs-tuesday-15th-september-2020/)** — `2020-11-12` | `18 Pages`
-- `[`IE-OA-W7208982279`]` **[COVID-19 Daily Operations Update Acute Hospitals Performance Management and Improvement Unit 2000hrs Thursday 17th September 2020](https://www.indexdata.org/covid-19-daily-operations-update-acute-hospitals-performance-management-and-improvement-unit-2000hrs-thursday-17th-september-2020/)** — `2020-11-12` | `18 Pages`
-- `[`IE-OA-W7210233650`]` **[COVID-19 Daily Operations Update Acute Hospitals Performance Management and Improvement Unit 2000hrs Wednesday 12th August 2020](https://www.indexdata.org/covid-19-daily-operations-update-acute-hospitals-performance-management-and-improvement-unit-2000hrs-wednesday-12th-august-2020/)** — `2020-09-08` | `17 Pages`
 
 ### [National Treasury Management Agency (NTMA)](https://www.indexdata.org/ireland/national-treasury-management-agency-ntma/)
 Canonical Authority Archive: [https://www.indexdata.org/ireland/national-treasury-management-agency-ntma/](https://www.indexdata.org/ireland/national-treasury-management-agency-ntma/) | [RSS Feed](https://www.indexdata.org/ireland/national-treasury-management-agency-ntma/feed/)
@@ -354,6 +355,15 @@ Canonical Authority Archive: [https://www.indexdata.org/ireland/minister-for-cli
 - `[`IE-ACT-2026-5`]` **[Environment (Miscellaneous Provisions) Act 2026](https://www.indexdata.org/environment-miscellaneous-provisions-act-2026/)** — `2026-03-12` | `34 Pages`
 - `[`IE-ACT-2025-12`]` **[Electricity (Supply) (Amendment) Act 2025](https://www.indexdata.org/electricity-supply-amendment-act-2025/)** — `2025-11-20` | `7 Pages`
 
+### [Minister for Culture, Communications and Sport](https://www.indexdata.org/ireland/minister-for-culture-communications-and-sport/)
+Canonical Authority Archive: [https://www.indexdata.org/ireland/minister-for-culture-communications-and-sport/](https://www.indexdata.org/ireland/minister-for-culture-communications-and-sport/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-culture-communications-and-sport/feed/)
+
+- `[`IE-ACT-2026-41`]` **[Broadcasting (Amendment) Act 2026](https://www.indexdata.org/broadcasting-amendment-act-2026/)** — `2026-12-04` | `74 Pages`
+- `[`IE-ACT-2026-39`]` **[Media Regulation Act 2026](https://www.indexdata.org/media-regulation-act-2026/)** — `2026-11-25` | `45 Pages`
+- `[`IE-BILL-2026-54`]` **[Broadcasting (Amendment) Bill 2026](https://www.indexdata.org/broadcasting-amendment-bill-2026/)** — `2026-09-22` | `76 Pages`
+- `[`IE-ACT-2026-28`]` **[Postal and Telecommunications Services (Amendment) Act 2026](https://www.indexdata.org/postal-and-telecommunications-services-amendment-act-2026/)** — `2026-07-20` | `5 Pages`
+- `[`IE-ACT-2025-15`]` **[Irish Film Board (Amendment) Act 2025](https://www.indexdata.org/irish-film-board-amendment-act-2025/)** — `2025-12-16` | `5 Pages`
+
 ### [Minister for Children, Disability and Equality](https://www.indexdata.org/ireland/minister-for-children-disability-and-equality/)
 Canonical Authority Archive: [https://www.indexdata.org/ireland/minister-for-children-disability-and-equality/](https://www.indexdata.org/ireland/minister-for-children-disability-and-equality/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-children-disability-and-equality/feed/)
 
@@ -361,14 +371,6 @@ Canonical Authority Archive: [https://www.indexdata.org/ireland/minister-for-chi
 - `[`IE-BILL-2026-95`]` **[Employment Equality and Institutional Burials (Amendment) Bill 2026](https://www.indexdata.org/employment-equality-and-institutional-burials-amendment-bill-2026/)** — `2026-10-13` | `12 Pages`
 - `[`IE-BILL-2026-88`]` **[Disability (Amendment) Bill 2026](https://www.indexdata.org/disability-amendment-bill-2026/)** — `2026-09-18` | `12 Pages`
 - `[`IE-ACT-2026-8`]` **[Assisted Decision-Making (Capacity) (Amendment) Act 2026](https://www.indexdata.org/assisted-decision-making-capacity-amendment-act-2026/)** — `2026-03-31` | `7 Pages`
-
-### [Minister for Culture, Communications and Sport](https://www.indexdata.org/ireland/minister-for-culture-communications-and-sport/)
-Canonical Authority Archive: [https://www.indexdata.org/ireland/minister-for-culture-communications-and-sport/](https://www.indexdata.org/ireland/minister-for-culture-communications-and-sport/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-culture-communications-and-sport/feed/)
-
-- `[`IE-ACT-2026-39`]` **[Media Regulation Act 2026](https://www.indexdata.org/media-regulation-act-2026/)** — `2026-11-25` | `45 Pages`
-- `[`IE-BILL-2026-54`]` **[Broadcasting (Amendment) Bill 2026](https://www.indexdata.org/broadcasting-amendment-bill-2026/)** — `2026-09-22` | `76 Pages`
-- `[`IE-ACT-2026-28`]` **[Postal and Telecommunications Services (Amendment) Act 2026](https://www.indexdata.org/postal-and-telecommunications-services-amendment-act-2026/)** — `2026-07-20` | `5 Pages`
-- `[`IE-ACT-2025-15`]` **[Irish Film Board (Amendment) Act 2025](https://www.indexdata.org/irish-film-board-amendment-act-2025/)** — `2025-12-16` | `5 Pages`
 
 ### [Minister for Enterprise, Tourism and Employment](https://www.indexdata.org/ireland/minister-for-enterprise-tourism-and-employment/)
 Canonical Authority Archive: [https://www.indexdata.org/ireland/minister-for-enterprise-tourism-and-employment/](https://www.indexdata.org/ireland/minister-for-enterprise-tourism-and-employment/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-enterprise-tourism-and-employment/feed/)
