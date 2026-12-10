@@ -5,14 +5,14 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/france/feed/](https://www.indexdata.org/france/feed/)  
 **Wikidata Sovereign Entity:** [`Q142`](https://www.wikidata.org/wiki/Q142)  
 **Governing Open-Government Framework:** *CRPA Art. L321-1 to L323-7 / Loi n° 2016-1321*  
-**Total Indexed Dossiers in France:** `976` across `21` issuing authorities  
-**Last Automated Sync:** `2026-12-10 22:00 UTC`
+**Total Indexed Dossiers in France:** `977` across `21` issuing authorities  
+**Last Automated Sync:** `2026-12-10 22:57 UTC`
 
 ---
 
 ## Issuing Authorities in France (21 Authorities)
 
-- **[Financial Markets Authority (Autorité des marchés financiers - AMF)](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/)** (`618` dossiers) — [Authority Archive](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/) | [RSS Feed](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/feed/)
+- **[Financial Markets Authority (Autorité des marchés financiers - AMF)](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/)** (`619` dossiers) — [Authority Archive](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/) | [RSS Feed](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/feed/)
 - **[French Agricultural Research Centre for International Development (CIRAD)](https://www.indexdata.org/france/french-agricultural-research-centre-for-international-development-cirad/)** (`81` dossiers) — [Authority Archive](https://www.indexdata.org/france/french-agricultural-research-centre-for-international-development-cirad/) | [RSS Feed](https://www.indexdata.org/france/french-agricultural-research-centre-for-international-development-cirad/feed/)
 - **[Ministry of Higher Education and Research — Recherche Data Gouv](https://www.indexdata.org/france/ministry-of-higher-education-and-research-recherche-data-gouv/)** (`37` dossiers) — [Authority Archive](https://www.indexdata.org/france/ministry-of-higher-education-and-research-recherche-data-gouv/) | [RSS Feed](https://www.indexdata.org/france/ministry-of-higher-education-and-research-recherche-data-gouv/feed/)
 - **[Banque de France](https://www.indexdata.org/france/banque-de-france/)** (`35` dossiers) — [Authority Archive](https://www.indexdata.org/france/banque-de-france/) | [RSS Feed](https://www.indexdata.org/france/banque-de-france/feed/)
@@ -36,7 +36,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–976 of 976)
+## Indexed Statutory & Regulatory Dossiers (Records 1–977 of 977)
 
 ### [Financial Markets Authority (Autorité des marchés financiers - AMF)](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/)
 Canonical Authority Archive: [https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/) | [RSS Feed](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/feed/)
@@ -44,6 +44,7 @@ Canonical Authority Archive: [https://www.indexdata.org/france/financial-markets
 - `[`FR-INFOFI-170571_20261210`]` **[Inside Information / Other news releases](https://www.indexdata.org/inside-information-other-news-releases-93/)** — `2026-12-10` | `2 Pages`
 - `[`FR-INFOFI-170569_20261210`]` **[Inside Information / Other news releases](https://www.indexdata.org/inside-information-other-news-releases-92/)** — `2026-12-10` | `2 Pages`
 - `[`FR-INFOFI-117620_20261210`]` **[LIPIOJOINT Receives Breakthrough Medical Device Status in Europe — Inside Information](https://www.indexdata.org/lipiojoint-receives-breakthrough-medical-device-status-in-europe-inside-information/)** — `2026-12-10` | `2 Pages`
+- `[`FR-INFOFI-117616_20261210`]` **[Societe Generale: shares and voting rights as of 30 November 2026 — Total number of voting rights and capital](https://www.indexdata.org/societe-generale-shares-and-voting-rights-as-of-30-november-2026-total-number-of-voting-rights-and-capital/)** — `2026-12-10` | `2 Pages`
 - `[`FR-INFOFI-117615_20261210`]` **[Hermès International : Shares and voting rights as of 30th November 2026 — Total number of voting rights and capital](https://www.indexdata.org/hermes-international-shares-and-voting-rights-as-of-30th-november-2026-total-number-of-voting-rights-and-capital/)** — `2026-12-10` | `2 Pages`
 - `[`FR-INFOFI-117613_20261210`]` **[EDF: The EDF Board of Directors Authorises the Final Investment Decision for the First 6 Reactors of the EPR2 Programme and the Launch of Studies for 8 Additional Reactors — Inside Information](https://www.indexdata.org/edf-the-edf-board-of-directors-authorises-the-final-investment-decision-for-the-first-6-reactors-of-the-epr2-programme-and-the-launch-of-studies-for-8-additional-reactors-inside-information/)** — `2026-12-10` | `2 Pages`
 - `[`FR-INFOFI-117610_20261210`]` **[Transactions by persons discharging managerial responsibilities — Inside Information](https://www.indexdata.org/transactions-by-persons-discharging-managerial-responsibilities-inside-information/)** — `2026-12-10` | `2 Pages`
@@ -1072,7 +1073,7 @@ Canonical Authority Archive: [https://www.indexdata.org/france/international-cen
 ### [Directorate of Legal and Administrative Information (Direction de l'information légale et administrative - DILA)](https://www.indexdata.org/france/directorate-of-legal-and-administrative-information-direction-de-l-information-l-gale-et-administrative-dila/)
 Canonical Authority Archive: [https://www.indexdata.org/france/directorate-of-legal-and-administrative-information-direction-de-l-information-l-gale-et-administrative-dila/](https://www.indexdata.org/france/directorate-of-legal-and-administrative-information-direction-de-l-information-l-gale-et-administrative-dila/) | [RSS Feed](https://www.indexdata.org/france/directorate-of-legal-and-administrative-information-direction-de-l-information-l-gale-et-administrative-dila/feed/)
 
-- `[`FR-DILA-ANN-api-lannuaire-administration-locale-competence-geographique-documentation_technique_api_annuaire_administration_competence_geographique_pdf`]` **[api-lannuaire-administration-locale-competence-geographique — Documentation-technique-API-Annuaire-administration-competence-geographique](https://www.indexdata.org/api-lannuaire-administration-locale-competence-geographique-documentation-technique-api-annuaire-administration-competence-geographique-684/)** — `2024-03-26` | `7 Pages`
+- `[`FR-DILA-ANN-api-lannuaire-administration-locale-competence-geographique-documentation_technique_api_annuaire_administration_competence_geographique_pdf`]` **[api-lannuaire-administration-locale-competence-geographique — Documentation-technique-API-Annuaire-administration-competence-geographique](https://www.indexdata.org/api-lannuaire-administration-locale-competence-geographique-documentation-technique-api-annuaire-administration-competence-geographique-685/)** — `2024-03-26` | `7 Pages`
 - `[`FR-DILA-ANN-api-lannuaire-administration-documentation_technique_api_annuaire_de_l_administration_pdf`]` **[api-lannuaire-administration — Documentation-technique-API-Annuaire-de-l-administration](https://www.indexdata.org/api-lannuaire-administration-documentation-technique-api-annuaire-de-l-administration/)** — `2023-12-11` | `9 Pages`
 
 ### [French Agency for Ecological Transition (Agence de la transition écologique - ADEME)](https://www.indexdata.org/france/french-agency-for-ecological-transition-agence-de-la-transition-cologique-ademe/)
