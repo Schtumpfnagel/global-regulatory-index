@@ -5,19 +5,19 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/philippines/feed/](https://www.indexdata.org/philippines/feed/)  
 **Wikidata Sovereign Entity:** [`Q928`](https://www.wikidata.org/wiki/Q928)  
 **Governing Open-Government Framework:** *R.A. 8293 § 176.1 & Open Data Philippines Policy*  
-**Total Indexed Dossiers in Philippines:** `787` across `13` issuing authorities  
-**Last Automated Sync:** `2026-12-10 04:57 UTC`
+**Total Indexed Dossiers in Philippines:** `790` across `13` issuing authorities  
+**Last Automated Sync:** `2026-12-10 05:59 UTC`
 
 ---
 
 ## Issuing Authorities in Philippines (13 Authorities)
 
-- **[Department of Agriculture](https://www.indexdata.org/philippines/department-of-agriculture/)** (`298` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/department-of-agriculture/) | [RSS Feed](https://www.indexdata.org/philippines/department-of-agriculture/feed/)
+- **[Department of Agriculture](https://www.indexdata.org/philippines/department-of-agriculture/)** (`300` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/department-of-agriculture/) | [RSS Feed](https://www.indexdata.org/philippines/department-of-agriculture/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/philippines/food-and-drug-administration/)** (`121` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/philippines/food-and-drug-administration/feed/)
 - **[National Privacy Commission](https://www.indexdata.org/philippines/national-privacy-commission/)** (`86` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/national-privacy-commission/) | [RSS Feed](https://www.indexdata.org/philippines/national-privacy-commission/feed/)
 - **[Maritime Industry Authority](https://www.indexdata.org/philippines/maritime-industry-authority/)** (`81` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/maritime-industry-authority/) | [RSS Feed](https://www.indexdata.org/philippines/maritime-industry-authority/feed/)
+- **[Board of Investments](https://www.indexdata.org/philippines/board-of-investments/)** (`54` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/board-of-investments/) | [RSS Feed](https://www.indexdata.org/philippines/board-of-investments/feed/)
 - **[Commission on Human Rights](https://www.indexdata.org/philippines/commission-on-human-rights/)** (`54` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/commission-on-human-rights/) | [RSS Feed](https://www.indexdata.org/philippines/commission-on-human-rights/feed/)
-- **[Board of Investments](https://www.indexdata.org/philippines/board-of-investments/)** (`53` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/board-of-investments/) | [RSS Feed](https://www.indexdata.org/philippines/board-of-investments/feed/)
 - **[Cooperative Development Authority](https://www.indexdata.org/philippines/cooperative-development-authority/)** (`46` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/cooperative-development-authority/) | [RSS Feed](https://www.indexdata.org/philippines/cooperative-development-authority/feed/)
 - **[Government Procurement Policy Board](https://www.indexdata.org/philippines/government-procurement-policy-board/)** (`40` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/government-procurement-policy-board/) | [RSS Feed](https://www.indexdata.org/philippines/government-procurement-policy-board/feed/)
 - **[Philippine Carabao Center](https://www.indexdata.org/philippines/philippine-carabao-center/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/philippine-carabao-center/) | [RSS Feed](https://www.indexdata.org/philippines/philippine-carabao-center/feed/)
@@ -28,11 +28,13 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–787 of 787)
+## Indexed Statutory & Regulatory Dossiers (Records 1–790 of 790)
 
 ### [Department of Agriculture](https://www.indexdata.org/philippines/department-of-agriculture/)
 Canonical Authority Archive: [https://www.indexdata.org/philippines/department-of-agriculture/](https://www.indexdata.org/philippines/department-of-agriculture/) | [RSS Feed](https://www.indexdata.org/philippines/department-of-agriculture/feed/)
 
+- `[`PH-DA-114993`]` **[December 10, 2026 DPI AFC](https://www.indexdata.org/december-10-2026-dpi-afc/)** — `2026-12-10` | `12 Pages`
+- `[`PH-DA-114990`]` **[mc49 s2026](https://www.indexdata.org/mc49-s2026/)** — `2026-12-10` | `12 Pages`
 - `[`PH-DA-114985`]` **[dc64 s2026](https://www.indexdata.org/dc64-s2026/)** — `2026-12-10` | `2 Pages`
 - `[`PH-DA-114984`]` **[dc63 s2026](https://www.indexdata.org/dc63-s2026/)** — `2026-12-10` | `2 Pages`
 - `[`PH-DA-114969`]` **[Clippings for December 10, 2026](https://www.indexdata.org/clippings-for-december-10-2026/)** — `2026-12-10` | `18 Pages`
@@ -632,6 +634,64 @@ Canonical Authority Archive: [https://www.indexdata.org/philippines/maritime-ind
 - `[`PH-MARINA-25921`]` **[PHILGEPS POSTING OFFSITE BACK-UP](https://www.indexdata.org/philgeps-posting-offsite-back-up-2/)** — `2026-10-09` | `3 Pages`
 - `[`PH-MARINA-25919`]` **[BIDDING DOCUMENTS OFFSITE BACK-UP FOR POSTING](https://www.indexdata.org/bidding-documents-offsite-back-up-for-posting/)** — `2026-10-09` | `95 Pages`
 
+### [Board of Investments](https://www.indexdata.org/philippines/board-of-investments/)
+Canonical Authority Archive: [https://www.indexdata.org/philippines/board-of-investments/](https://www.indexdata.org/philippines/board-of-investments/) | [RSS Feed](https://www.indexdata.org/philippines/board-of-investments/feed/)
+
+- `[`PH-BOI-21021`]` **[2025-APP 1st changes](https://www.indexdata.org/2025-app-1st-changes/)** — `2026-12-10` | `9 Pages`
+- `[`PH-BOI-20958`]` **[TOR – Queueing Management System](https://www.indexdata.org/tor-queueing-management-system/)** — `2026-11-25` | `11 Pages`
+- `[`PH-BOI-20864`]` **[Metalcasting Industry Profile](https://www.indexdata.org/metalcasting-industry-profile/)** — `2026-11-24` | `2 Pages`
+- `[`PH-BOI-20863`]` **[The Philippine Iron & Steel Industry Profile ao09june2026](https://www.indexdata.org/the-philippine-iron-steel-industry-profile-ao09june2026/)** — `2026-11-24` | `3 Pages`
+- `[`PH-BOI-20862`]` **[The Philippine Aerospace Industry Profile ao09june2026](https://www.indexdata.org/the-philippine-aerospace-industry-profile-ao09june2026/)** — `2026-11-24` | `3 Pages`
+- `[`PH-BOI-20860`]` **[Agr-Machineries Industry Profile](https://www.indexdata.org/agr-machineries-industry-profile/)** — `2026-11-24` | `2 Pages`
+- `[`PH-BOI-20812`]` **[TOR for the Translation of BOI Investment Promotion Materials](https://www.indexdata.org/tor-for-the-translation-of-boi-investment-promotion-materials/)** — `2026-11-11` | `7 Pages`
+- `[`PH-BOI-20811`]` **[TOR Steel perimeter fence](https://www.indexdata.org/tor-steel-perimeter-fence/)** — `2026-11-11` | `2 Pages`
+- `[`PH-BOI-20765`]` **[TOR – MS SQL Terms of Reference](https://www.indexdata.org/tor-ms-sql-terms-of-reference/)** — `2026-11-06` | `3 Pages`
+- `[`PH-BOI-20707`]` **[NGPA PBDs 2026-008 SIEM –](https://www.indexdata.org/ngpa-pbds-2026-008-siem/)** — `2026-10-30` | `105 Pages`
+- `[`PH-BOI-20706`]` **[NGPA PBDs 2026-007 Virtualization Modernization Solution –](https://www.indexdata.org/ngpa-pbds-2026-007-virtualization-modernization-solution/)** — `2026-10-30` | `103 Pages`
+- `[`PH-BOI-20705`]` **[TOR-SIEM (1)](https://www.indexdata.org/tor-siem-1/)** — `2026-10-30` | `22 Pages`
+- `[`PH-BOI-20704`]` **[TOR – Virtualization Modernization Solution – Final-Signed (1)](https://www.indexdata.org/tor-virtualization-modernization-solution-final-signed-1/)** — `2026-10-30` | `17 Pages`
+- `[`PH-BOI-20702`]` **[TOR Video wall](https://www.indexdata.org/tor-video-wall/)** — `2026-10-22` | `5 Pages`
+- `[`PH-BOI-20674`]` **[RD 2026 Sep](https://www.indexdata.org/rd-2026-sep/)** — `2026-10-12` | `9 Pages`
+- `[`PH-BOI-20596`]` **[Bid docsBOSS Enhancement](https://www.indexdata.org/bid-docsboss-enhancement/)** — `2026-09-29` | `114 Pages`
+- `[`PH-BOI-20560`]` **[Industry Profile – PLASTICS (JUNE 2026)](https://www.indexdata.org/industry-profile-plastics-june-2026/)** — `2026-09-22` | `2 Pages`
+- `[`PH-BOI-20559`]` **[2026 S&E Industry Profile](https://www.indexdata.org/2026-se-industry-profile/)** — `2026-09-22` | `2 Pages`
+- `[`PH-BOI-20558`]` **[Industry Profile – FURNITURE (JUNE 2026)](https://www.indexdata.org/industry-profile-furniture-june-2026/)** — `2026-09-22` | `2 Pages`
+- `[`PH-BOI-20557`]` **[Footwear Industry Profile Feb2026](https://www.indexdata.org/footwear-industry-profile-feb2026/)** — `2026-09-22` | `2 Pages`
+- `[`PH-BOI-20556`]` **[2026 Textile – Garments Industry Profile (as of 21 May 2026)](https://www.indexdata.org/2026-textile-garments-industry-profile-as-of-21-may-2026/)** — `2026-09-22` | `3 Pages`
+- `[`PH-BOI-20555`]` **[Pharma Industry Profile aoApr2026](https://www.indexdata.org/pharma-industry-profile-aoapr2026/)** — `2026-09-22` | `2 Pages`
+- `[`PH-BOI-20554`]` **[Industry Profile – Chemicals aoJun2026](https://www.indexdata.org/industry-profile-chemicals-aojun2026/)** — `2026-09-22` | `2 Pages`
+- `[`PH-BOI-20552`]` **[Industry Profile – Oleochemicals aoJune 2026](https://www.indexdata.org/industry-profile-oleochemicals-aojune-2026/)** — `2026-09-22` | `2 Pages`
+- `[`PH-BOI-20537`]` **[Draft Guidelines in the Availment of the EDR Incentive](https://www.indexdata.org/draft-guidelines-in-the-availment-of-the-edr-incentive/)** — `2026-09-17` | `7 Pages`
+- `[`PH-BOI-20528`]` **[2026 VAT Zero-Rating Certificate Sept](https://www.indexdata.org/2026-vat-zero-rating-certificate-sept/)** — `2026-09-15` | `17 Pages`
+- `[`PH-BOI-20521`]` **[RD 2026 Aug](https://www.indexdata.org/rd-2026-aug/)** — `2026-09-11` | `8 Pages`
+- `[`PH-BOI-20506`]` **[Draft MC 2026 on ITH IRR Under RA No. 12066](https://www.indexdata.org/draft-mc-2026-on-ith-irr-under-ra-no-12066/)** — `2026-09-10` | `7 Pages`
+- `[`PH-BOI-20502`]` **[Draft MC 2026 Guidelines on SCIT Availment](https://www.indexdata.org/draft-mc-2026-guidelines-on-scit-availment/)** — `2026-09-10` | `6 Pages`
+- `[`PH-BOI-20445`]` **[RFO Building Consolidated for website posting July31](https://www.indexdata.org/rfo-building-consolidated-for-website-posting-july31/)** — `2026-08-14` | `11 Pages`
+- `[`PH-BOI-20444`]` **[RFO Land Consolidated for website posting July31](https://www.indexdata.org/rfo-land-consolidated-for-website-posting-july31/)** — `2026-08-14` | `10 Pages`
+- `[`PH-BOI-20388`]` **[RD Jul 2026](https://www.indexdata.org/rd-jul-2026/)** — `2026-08-11` | `7 Pages`
+- `[`PH-BOI-20326`]` **[SEP SME COMPETE+ Project as of 09 July 2026](https://www.indexdata.org/sep-sme-compete-project-as-of-09-july-2026/)** — `2026-07-28` | `61 Pages`
+- `[`PH-BOI-20325`]` **[ESMS SBC WB COMPETE+ full version as of 09 July 2026](https://www.indexdata.org/esms-sbc-wb-compete-full-version-as-of-09-july-2026/)** — `2026-07-28` | `76 Pages`
+- `[`PH-BOI-20324`]` **[ESCP SME COMPETE+ as of 09 July 2026](https://www.indexdata.org/escp-sme-compete-as-of-09-july-2026/)** — `2026-07-28` | `11 Pages`
+- `[`PH-BOI-20296`]` **[Modifications (1) – Budgetary Modifications](https://www.indexdata.org/modifications-1-budgetary-modifications/)** — `2026-07-22` | `3 Pages`
+- `[`PH-BOI-20233`]` **[RD 2026 June](https://www.indexdata.org/rd-2026-june/)** — `2026-07-09` | `6 Pages`
+- `[`PH-BOI-20221`]` **[Guide to filling out the PDS 2026](https://www.indexdata.org/guide-to-filling-out-the-pds-2026/)** — `2026-07-02` | `4 Pages`
+- `[`PH-BOI-20215`]` **[BOI-Peoples-FOI-Manual-updated-06252026](https://www.indexdata.org/boi-peoples-foi-manual-updated-06252026/)** — `2026-06-26` | `16 Pages`
+- `[`PH-BOI-20159`]` **[RD 2026 May](https://www.indexdata.org/rd-2026-may/)** — `2026-06-10` | `5 Pages`
+- `[`PH-BOI-20129`]` **[IDS Application for Registration of Export Enterprises that are Non-Philippine Nationals under Republic Act No. 704, or the Foreign Investments](https://www.indexdata.org/ids-application-for-registration-of-export-enterprises-that-are-non-philippine-nationals-under-republic-act-no-704-or-the-foreign-investments/)** — `2026-06-05` | `3 Pages`
+- `[`PH-BOI-20127`]` **[Infocoms Design and Layout of BOI Collaterals](https://www.indexdata.org/infocoms-design-and-layout-of-boi-collaterals/)** — `2026-06-05` | `2 Pages`
+- `[`PH-BOI-20124`]` **[FAS Request for Petty Cash Fund](https://www.indexdata.org/fas-request-for-petty-cash-fund/)** — `2026-06-05` | `2 Pages`
+- `[`PH-BOI-20123`]` **[FAS Request for Personnel Records and 201 File Access](https://www.indexdata.org/fas-request-for-personnel-records-and-201-file-access/)** — `2026-06-05` | `2 Pages`
+- `[`PH-BOI-20122`]` **[FAS Request of Leave Monetization](https://www.indexdata.org/fas-request-of-leave-monetization/)** — `2026-06-05` | `2 Pages`
+- `[`PH-BOI-20116`]` **[PMD Walk-in Request for Data on Investment Statistics](https://www.indexdata.org/pmd-walk-in-request-for-data-on-investment-statistics/)** — `2026-06-05` | `2 Pages`
+- `[`PH-BOI-20115`]` **[PMD Online Request for Data on Investment Statistics](https://www.indexdata.org/pmd-online-request-for-data-on-investment-statistics/)** — `2026-06-05` | `4 Pages`
+- `[`PH-BOI-20113`]` **[LCS Endorsement of Good Standing](https://www.indexdata.org/lcs-endorsement-of-good-standing/)** — `2026-06-05` | `2 Pages`
+- `[`PH-BOI-20112`]` **[LCS Certificate of Qualification to Import Tax and Duty free Spare Parts and Supplies under Article 39l of EO 226 The Omnibus Investments Code o](https://www.indexdata.org/lcs-certificate-of-qualification-to-import-tax-and-duty-free-spare-parts-and-supplies-under-article-39l-of-eo-226-the-omnibus-investments-code-o/)** — `2026-06-05` | `3 Pages`
+- `[`PH-BOI-20111`]` **[LCS Certificate of Non-Local Availability](https://www.indexdata.org/lcs-certificate-of-non-local-availability/)** — `2026-06-05` | `3 Pages`
+- `[`PH-BOI-20110`]` **[LCS Certificate of Entitlement to Tax Incentives for projects registered under EO 226 Corporate Recovery and Tax Incentives for Enterprises Act](https://www.indexdata.org/lcs-certificate-of-entitlement-to-tax-incentives-for-projects-registered-under-eo-226-corporate-recovery-and-tax-incentives-for-enterprises-act/)** — `2026-06-05` | `3 Pages`
+- `[`PH-BOI-20108`]` **[IIPS Conduct of Investment Briefing for Foreign Investors as part of the Inbound Business Mission](https://www.indexdata.org/iips-conduct-of-investment-briefing-for-foreign-investors-as-part-of-the-inbound-business-mission/)** — `2026-06-05` | `2 Pages`
+- `[`PH-BOI-20107`]` **[IIPS BOI Endorsement to SEC for Establishment of RHQ ROHQ or Conversion of RHQ to ROHQ](https://www.indexdata.org/iips-boi-endorsement-to-sec-for-establishment-of-rhq-rohq-or-conversion-of-rhq-to-rohq/)** — `2026-06-05` | `3 Pages`
+- `[`PH-BOI-20105`]` **[IDS Application for Registration under RA 11534 as amended by RA 12066 and Book 1 of Executive Order No 226](https://www.indexdata.org/ids-application-for-registration-under-ra-11534-as-amended-by-ra-12066-and-book-1-of-executive-order-no-226/)** — `2026-06-05` | `9 Pages`
+
 ### [Commission on Human Rights](https://www.indexdata.org/philippines/commission-on-human-rights/)
 Canonical Authority Archive: [https://www.indexdata.org/philippines/commission-on-human-rights/](https://www.indexdata.org/philippines/commission-on-human-rights/) | [RSS Feed](https://www.indexdata.org/philippines/commission-on-human-rights/feed/)
 
@@ -689,63 +749,6 @@ Canonical Authority Archive: [https://www.indexdata.org/philippines/commission-o
 - `[`PH-CHR-87806`]` **[Indicative APP FY 2027 – RO 12](https://www.indexdata.org/indicative-app-fy-2027-ro-12/)** — `2026-09-25` | `3 Pages`
 - `[`PH-CHR-87801`]` **[Indicative APP FY 2027 – RO 10](https://www.indexdata.org/indicative-app-fy-2027-ro-10/)** — `2026-09-25` | `3 Pages`
 - `[`PH-CHR-87798`]` **[Indicative APP FY 2027 – RO 9](https://www.indexdata.org/indicative-app-fy-2027-ro-9/)** — `2026-09-25` | `3 Pages`
-
-### [Board of Investments](https://www.indexdata.org/philippines/board-of-investments/)
-Canonical Authority Archive: [https://www.indexdata.org/philippines/board-of-investments/](https://www.indexdata.org/philippines/board-of-investments/) | [RSS Feed](https://www.indexdata.org/philippines/board-of-investments/feed/)
-
-- `[`PH-BOI-20958`]` **[TOR – Queueing Management System](https://www.indexdata.org/tor-queueing-management-system/)** — `2026-11-25` | `11 Pages`
-- `[`PH-BOI-20864`]` **[Metalcasting Industry Profile](https://www.indexdata.org/metalcasting-industry-profile/)** — `2026-11-24` | `2 Pages`
-- `[`PH-BOI-20863`]` **[The Philippine Iron & Steel Industry Profile ao09june2026](https://www.indexdata.org/the-philippine-iron-steel-industry-profile-ao09june2026/)** — `2026-11-24` | `3 Pages`
-- `[`PH-BOI-20862`]` **[The Philippine Aerospace Industry Profile ao09june2026](https://www.indexdata.org/the-philippine-aerospace-industry-profile-ao09june2026/)** — `2026-11-24` | `3 Pages`
-- `[`PH-BOI-20860`]` **[Agr-Machineries Industry Profile](https://www.indexdata.org/agr-machineries-industry-profile/)** — `2026-11-24` | `2 Pages`
-- `[`PH-BOI-20812`]` **[TOR for the Translation of BOI Investment Promotion Materials](https://www.indexdata.org/tor-for-the-translation-of-boi-investment-promotion-materials/)** — `2026-11-11` | `7 Pages`
-- `[`PH-BOI-20811`]` **[TOR Steel perimeter fence](https://www.indexdata.org/tor-steel-perimeter-fence/)** — `2026-11-11` | `2 Pages`
-- `[`PH-BOI-20765`]` **[TOR – MS SQL Terms of Reference](https://www.indexdata.org/tor-ms-sql-terms-of-reference/)** — `2026-11-06` | `3 Pages`
-- `[`PH-BOI-20707`]` **[NGPA PBDs 2026-008 SIEM –](https://www.indexdata.org/ngpa-pbds-2026-008-siem/)** — `2026-10-30` | `105 Pages`
-- `[`PH-BOI-20706`]` **[NGPA PBDs 2026-007 Virtualization Modernization Solution –](https://www.indexdata.org/ngpa-pbds-2026-007-virtualization-modernization-solution/)** — `2026-10-30` | `103 Pages`
-- `[`PH-BOI-20705`]` **[TOR-SIEM (1)](https://www.indexdata.org/tor-siem-1/)** — `2026-10-30` | `22 Pages`
-- `[`PH-BOI-20704`]` **[TOR – Virtualization Modernization Solution – Final-Signed (1)](https://www.indexdata.org/tor-virtualization-modernization-solution-final-signed-1/)** — `2026-10-30` | `17 Pages`
-- `[`PH-BOI-20702`]` **[TOR Video wall](https://www.indexdata.org/tor-video-wall/)** — `2026-10-22` | `5 Pages`
-- `[`PH-BOI-20674`]` **[RD 2026 Sep](https://www.indexdata.org/rd-2026-sep/)** — `2026-10-12` | `9 Pages`
-- `[`PH-BOI-20596`]` **[Bid docsBOSS Enhancement](https://www.indexdata.org/bid-docsboss-enhancement/)** — `2026-09-29` | `114 Pages`
-- `[`PH-BOI-20560`]` **[Industry Profile – PLASTICS (JUNE 2026)](https://www.indexdata.org/industry-profile-plastics-june-2026/)** — `2026-09-22` | `2 Pages`
-- `[`PH-BOI-20559`]` **[2026 S&E Industry Profile](https://www.indexdata.org/2026-se-industry-profile/)** — `2026-09-22` | `2 Pages`
-- `[`PH-BOI-20558`]` **[Industry Profile – FURNITURE (JUNE 2026)](https://www.indexdata.org/industry-profile-furniture-june-2026/)** — `2026-09-22` | `2 Pages`
-- `[`PH-BOI-20557`]` **[Footwear Industry Profile Feb2026](https://www.indexdata.org/footwear-industry-profile-feb2026/)** — `2026-09-22` | `2 Pages`
-- `[`PH-BOI-20556`]` **[2026 Textile – Garments Industry Profile (as of 21 May 2026)](https://www.indexdata.org/2026-textile-garments-industry-profile-as-of-21-may-2026/)** — `2026-09-22` | `3 Pages`
-- `[`PH-BOI-20555`]` **[Pharma Industry Profile aoApr2026](https://www.indexdata.org/pharma-industry-profile-aoapr2026/)** — `2026-09-22` | `2 Pages`
-- `[`PH-BOI-20554`]` **[Industry Profile – Chemicals aoJun2026](https://www.indexdata.org/industry-profile-chemicals-aojun2026/)** — `2026-09-22` | `2 Pages`
-- `[`PH-BOI-20552`]` **[Industry Profile – Oleochemicals aoJune 2026](https://www.indexdata.org/industry-profile-oleochemicals-aojune-2026/)** — `2026-09-22` | `2 Pages`
-- `[`PH-BOI-20537`]` **[Draft Guidelines in the Availment of the EDR Incentive](https://www.indexdata.org/draft-guidelines-in-the-availment-of-the-edr-incentive/)** — `2026-09-17` | `7 Pages`
-- `[`PH-BOI-20528`]` **[2026 VAT Zero-Rating Certificate Sept](https://www.indexdata.org/2026-vat-zero-rating-certificate-sept/)** — `2026-09-15` | `17 Pages`
-- `[`PH-BOI-20521`]` **[RD 2026 Aug](https://www.indexdata.org/rd-2026-aug/)** — `2026-09-11` | `8 Pages`
-- `[`PH-BOI-20506`]` **[Draft MC 2026 on ITH IRR Under RA No. 12066](https://www.indexdata.org/draft-mc-2026-on-ith-irr-under-ra-no-12066/)** — `2026-09-10` | `7 Pages`
-- `[`PH-BOI-20502`]` **[Draft MC 2026 Guidelines on SCIT Availment](https://www.indexdata.org/draft-mc-2026-guidelines-on-scit-availment/)** — `2026-09-10` | `6 Pages`
-- `[`PH-BOI-20445`]` **[RFO Building Consolidated for website posting July31](https://www.indexdata.org/rfo-building-consolidated-for-website-posting-july31/)** — `2026-08-14` | `11 Pages`
-- `[`PH-BOI-20444`]` **[RFO Land Consolidated for website posting July31](https://www.indexdata.org/rfo-land-consolidated-for-website-posting-july31/)** — `2026-08-14` | `10 Pages`
-- `[`PH-BOI-20388`]` **[RD Jul 2026](https://www.indexdata.org/rd-jul-2026/)** — `2026-08-11` | `7 Pages`
-- `[`PH-BOI-20326`]` **[SEP SME COMPETE+ Project as of 09 July 2026](https://www.indexdata.org/sep-sme-compete-project-as-of-09-july-2026/)** — `2026-07-28` | `61 Pages`
-- `[`PH-BOI-20325`]` **[ESMS SBC WB COMPETE+ full version as of 09 July 2026](https://www.indexdata.org/esms-sbc-wb-compete-full-version-as-of-09-july-2026/)** — `2026-07-28` | `76 Pages`
-- `[`PH-BOI-20324`]` **[ESCP SME COMPETE+ as of 09 July 2026](https://www.indexdata.org/escp-sme-compete-as-of-09-july-2026/)** — `2026-07-28` | `11 Pages`
-- `[`PH-BOI-20296`]` **[Modifications (1) – Budgetary Modifications](https://www.indexdata.org/modifications-1-budgetary-modifications/)** — `2026-07-22` | `3 Pages`
-- `[`PH-BOI-20233`]` **[RD 2026 June](https://www.indexdata.org/rd-2026-june/)** — `2026-07-09` | `6 Pages`
-- `[`PH-BOI-20221`]` **[Guide to filling out the PDS 2026](https://www.indexdata.org/guide-to-filling-out-the-pds-2026/)** — `2026-07-02` | `4 Pages`
-- `[`PH-BOI-20215`]` **[BOI-Peoples-FOI-Manual-updated-06252026](https://www.indexdata.org/boi-peoples-foi-manual-updated-06252026/)** — `2026-06-26` | `16 Pages`
-- `[`PH-BOI-20159`]` **[RD 2026 May](https://www.indexdata.org/rd-2026-may/)** — `2026-06-10` | `5 Pages`
-- `[`PH-BOI-20129`]` **[IDS Application for Registration of Export Enterprises that are Non-Philippine Nationals under Republic Act No. 704, or the Foreign Investments](https://www.indexdata.org/ids-application-for-registration-of-export-enterprises-that-are-non-philippine-nationals-under-republic-act-no-704-or-the-foreign-investments/)** — `2026-06-05` | `3 Pages`
-- `[`PH-BOI-20127`]` **[Infocoms Design and Layout of BOI Collaterals](https://www.indexdata.org/infocoms-design-and-layout-of-boi-collaterals/)** — `2026-06-05` | `2 Pages`
-- `[`PH-BOI-20124`]` **[FAS Request for Petty Cash Fund](https://www.indexdata.org/fas-request-for-petty-cash-fund/)** — `2026-06-05` | `2 Pages`
-- `[`PH-BOI-20123`]` **[FAS Request for Personnel Records and 201 File Access](https://www.indexdata.org/fas-request-for-personnel-records-and-201-file-access/)** — `2026-06-05` | `2 Pages`
-- `[`PH-BOI-20122`]` **[FAS Request of Leave Monetization](https://www.indexdata.org/fas-request-of-leave-monetization/)** — `2026-06-05` | `2 Pages`
-- `[`PH-BOI-20116`]` **[PMD Walk-in Request for Data on Investment Statistics](https://www.indexdata.org/pmd-walk-in-request-for-data-on-investment-statistics/)** — `2026-06-05` | `2 Pages`
-- `[`PH-BOI-20115`]` **[PMD Online Request for Data on Investment Statistics](https://www.indexdata.org/pmd-online-request-for-data-on-investment-statistics/)** — `2026-06-05` | `4 Pages`
-- `[`PH-BOI-20113`]` **[LCS Endorsement of Good Standing](https://www.indexdata.org/lcs-endorsement-of-good-standing/)** — `2026-06-05` | `2 Pages`
-- `[`PH-BOI-20112`]` **[LCS Certificate of Qualification to Import Tax and Duty free Spare Parts and Supplies under Article 39l of EO 226 The Omnibus Investments Code o](https://www.indexdata.org/lcs-certificate-of-qualification-to-import-tax-and-duty-free-spare-parts-and-supplies-under-article-39l-of-eo-226-the-omnibus-investments-code-o/)** — `2026-06-05` | `3 Pages`
-- `[`PH-BOI-20111`]` **[LCS Certificate of Non-Local Availability](https://www.indexdata.org/lcs-certificate-of-non-local-availability/)** — `2026-06-05` | `3 Pages`
-- `[`PH-BOI-20110`]` **[LCS Certificate of Entitlement to Tax Incentives for projects registered under EO 226 Corporate Recovery and Tax Incentives for Enterprises Act](https://www.indexdata.org/lcs-certificate-of-entitlement-to-tax-incentives-for-projects-registered-under-eo-226-corporate-recovery-and-tax-incentives-for-enterprises-act/)** — `2026-06-05` | `3 Pages`
-- `[`PH-BOI-20108`]` **[IIPS Conduct of Investment Briefing for Foreign Investors as part of the Inbound Business Mission](https://www.indexdata.org/iips-conduct-of-investment-briefing-for-foreign-investors-as-part-of-the-inbound-business-mission/)** — `2026-06-05` | `2 Pages`
-- `[`PH-BOI-20107`]` **[IIPS BOI Endorsement to SEC for Establishment of RHQ ROHQ or Conversion of RHQ to ROHQ](https://www.indexdata.org/iips-boi-endorsement-to-sec-for-establishment-of-rhq-rohq-or-conversion-of-rhq-to-rohq/)** — `2026-06-05` | `3 Pages`
-- `[`PH-BOI-20105`]` **[IDS Application for Registration under RA 11534 as amended by RA 12066 and Book 1 of Executive Order No 226](https://www.indexdata.org/ids-application-for-registration-under-ra-11534-as-amended-by-ra-12066-and-book-1-of-executive-order-no-226/)** — `2026-06-05` | `9 Pages`
 
 ### [Cooperative Development Authority](https://www.indexdata.org/philippines/cooperative-development-authority/)
 Canonical Authority Archive: [https://www.indexdata.org/philippines/cooperative-development-authority/](https://www.indexdata.org/philippines/cooperative-development-authority/) | [RSS Feed](https://www.indexdata.org/philippines/cooperative-development-authority/feed/)

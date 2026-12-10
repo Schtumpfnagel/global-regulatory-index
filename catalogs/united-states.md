@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,159` across `258` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,162` across `258` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-10 04:57 UTC`
+**Last Automated Sync:** `2026-12-10 05:59 UTC`
 
 ---
 
@@ -18,7 +18,7 @@
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,192` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`920` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`535` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`454` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`455` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`319` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
 - **[Energy Department](https://www.indexdata.org/united-states/energy-department/)** (`261` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/energy-department/) | [RSS Feed](https://www.indexdata.org/united-states/energy-department/feed/)
@@ -28,7 +28,7 @@
 - **[Centers for Medicare & Medicaid Services](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/)** (`180` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/) | [RSS Feed](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/feed/)
 - **[Office of the Secretary](https://www.indexdata.org/united-states/office-of-the-secretary/)** (`174` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/office-of-the-secretary/) | [RSS Feed](https://www.indexdata.org/united-states/office-of-the-secretary/feed/)
 - **[Pipeline and Hazardous Materials Safety Administration](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/)** (`164` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/) | [RSS Feed](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/feed/)
-- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`135` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
+- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`137` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
 - **[Education Department](https://www.indexdata.org/united-states/education-department/)** (`134` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/education-department/) | [RSS Feed](https://www.indexdata.org/united-states/education-department/feed/)
 - **[Foreign Assets Control Office](https://www.indexdata.org/united-states/foreign-assets-control-office/)** (`131` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/foreign-assets-control-office/) | [RSS Feed](https://www.indexdata.org/united-states/foreign-assets-control-office/feed/)
 - **[Drug Enforcement Administration](https://www.indexdata.org/united-states/drug-enforcement-administration/)** (`124` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/drug-enforcement-administration/) | [RSS Feed](https://www.indexdata.org/united-states/drug-enforcement-administration/feed/)
@@ -274,7 +274,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,159)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,162)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -307,6 +307,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-
 - `[`US-BILLS-119hres1676ih`]` **[H. Res. 1676 (IH) - Supporting the designation of November 2026 as "National Homeless Children and Youth Awareness Month".](https://www.indexdata.org/h-res-1676-ih-supporting-the-designation-of-november-2026-as-national-homeless-children-and-youth-awareness-month/)** — `2026-12-01` | `4 Pages`
 - `[`US-BILLS-119hr8495rh`]` **[H.R. 8495 (RH) - Financial Services and General Government Appropriations Act, 2027](https://www.indexdata.org/h-r-8495-rh-financial-services-and-general-government-appropriations-act-2027/)** — `2026-12-01` | `200 Pages`
 - `[`US-BILLS-119hr8463eas`]` **[H.R. 8463 (EAS) - Pre-Payment Fraud Prevention and Treasury Data Access Act](https://www.indexdata.org/h-r-8463-eas-pre-payment-fraud-prevention-and-treasury-data-access-act/)** — `2026-12-01` | `38 Pages`
+- `[`US-BILLS-119hr8419eh`]` **[H.R. 8419 (EH) - An Act To designate the facility of the United States Postal Service located at 3255 Northwest 94th Avenue in Coral Springs, Florida, as the "Nancy Metayer Post Office Building".](https://www.indexdata.org/h-r-8419-eh-an-act-to-designate-the-facility-of-the-united-states-postal-service-located-at-3255-northwest-94th-avenue-in-coral-springs-florida-as-the-nancy-metayer-post-office-building/)** — `2026-12-01` | `4 Pages`
 - `[`US-BILLS-119hr5267eh`]` **[H.R. 5267 (EH) - American Franchise Act](https://www.indexdata.org/h-r-5267-eh-american-franchise-act/)** — `2026-12-01` | `12 Pages`
 - `[`US-BILLS-119hr4931eas`]` **[H.R. 4931 (EAS) - National Park System Long-Term Lease Investment Act](https://www.indexdata.org/h-r-4931-eas-national-park-system-long-term-lease-investment-act/)** — `2026-12-01` | `8 Pages`
 - `[`US-BILLS-119hr4624enr`]` **[H.R. 4624 (ENR) - Muhammad Ali American Boxing Revival Act of 2026](https://www.indexdata.org/h-r-4624-enr-muhammad-ali-american-boxing-revival-act-of-2026/)** — `2026-12-01` | `13 Pages`
@@ -649,6 +650,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/united-sta
 - `[`US-BILLS-119s4623es`]` **[S. 4623 (ES) - An Act To designate the facility of the United States Postal Service located at 12109 New Kent Highway in New Kent, Virginia, as the "Patricia Paige Post Office".](https://www.indexdata.org/s-4623-es-an-act-to-designate-the-facility-of-the-united-states-postal-service-located-at-12109-new-kent-highway-in-new-kent-virginia-as-the-patricia-paige-post-office/)** — `2026-12-01` | `4 Pages`
 - `[`US-BILLS-119s4600es`]` **[S. 4600 (ES) - South China Sea Strategy Act of 2026](https://www.indexdata.org/s-4600-es-south-china-sea-strategy-act-of-2026/)** — `2026-12-01` | `8 Pages`
 - `[`US-BILLS-119s4595rs`]` **[S. 4595 (RS) - Mullica River Watershed Wild and Scenic River Study Act of 2026](https://www.indexdata.org/s-4595-rs-mullica-river-watershed-wild-and-scenic-river-study-act-of-2026/)** — `2026-12-01` | `6 Pages`
+- `[`US-BILLS-119s4395enr`]` **[S. 4395 (ENR) - Terrorism Risk Insurance Program Reauthorization Act of 2026](https://www.indexdata.org/s-4395-enr-terrorism-risk-insurance-program-reauthorization-act-of-2026/)** — `2026-12-01` | `2 Pages`
 - `[`US-BILLS-119s388es`]` **[S. 388 (ES) - Promoting Resilient Buildings Act](https://www.indexdata.org/s-388-es-promoting-resilient-buildings-act/)** — `2026-12-01` | `4 Pages`
 - `[`US-BILLS-119s3885es`]` **[S. 3885 (ES) - Aviation Innovation and Global Competitiveness Act](https://www.indexdata.org/s-3885-es-aviation-innovation-and-global-competitiveness-act/)** — `2026-12-01` | `12 Pages`
 - `[`US-BILLS-119s3878es`]` **[S. 3878 (ES) - An Act To establish the Grand Village of the Natchez Indians and Jefferson College as affiliated areas of the National Park System, and for other purposes.](https://www.indexdata.org/s-3878-es-an-act-to-establish-the-grand-village-of-the-natchez-indians-and-jefferson-college-as-affiliated-areas-of-the-national-park-system-and-for-other-purposes/)** — `2026-12-01` | `6 Pages`
@@ -656,6 +658,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/united-sta
 - `[`US-BILLS-119s3296enr`]` **[S. 3296 (ENR) - Improving Access to Workers’ Compensation for Injured Federal Workers Act of 2025](https://www.indexdata.org/s-3296-enr-improving-access-to-workers-compensation-for-injured-federal-workers-act-of-2025/)** — `2026-12-01` | `2 Pages`
 - `[`US-BILLS-119s3175es`]` **[S. 3175 (ES) - Community Involvement and Partnership in Zone Improvement Plans Act of 2025](https://www.indexdata.org/s-3175-es-community-involvement-and-partnership-in-zone-improvement-plans-act-of-2025/)** — `2026-12-01` | `10 Pages`
 - `[`US-BILLS-119s2807rs`]` **[S. 2807 (RS) - Restoring the Sanctity of Public Entombments, Cemeteries, and Tributes Act of 2026](https://www.indexdata.org/s-2807-rs-restoring-the-sanctity-of-public-entombments-cemeteries-and-tributes-act-of-2026/)** — `2026-12-01` | `6 Pages`
+- `[`US-BILLS-119s2682enr`]` **[S. 2682 (ENR) - Captain Paul W. 'Bud' Bucha VA Medical Center Act of 2025](https://www.indexdata.org/s-2682-enr-captain-paul-w-bud-bucha-va-medical-center-act-of-2025/)** — `2026-12-01` | `3 Pages`
 - `[`US-CHRG-119shrg65604`]` **[S. Hrg. 119-550 - THE DEPARTMENT'S CYBER FORCE GENERATION PLAN AND THE ASSOCIATED IMPLEMENTATION PLAN](https://www.indexdata.org/s-hrg-119-550-the-departments-cyber-force-generation-plan-and-the-associated-implementation-plan/)** — `2026-11-05` | `42 Pages`
 - `[`US-CHRG-119shrg65595`]` **[S. Hrg. 119-548 - THE NEED FOR SPEED: HOW TECHNOLOGICAL ADVANCES ARE DRIVING TRANSPORTATION INNOVATION](https://www.indexdata.org/s-hrg-119-548-the-need-for-speed-how-technological-advances-are-driving-transportation-innovation/)** — `2026-11-05` | `140 Pages`
 - `[`US-CHRG-119shrg64351`]` **[S. Hrg. 119-499 - COUNTING THE COST: COMMUNIST CHINA'S TOLL ON OLDER AMERICANS' HEALTH, FINANCES, AND SECURITY](https://www.indexdata.org/s-hrg-119-499-counting-the-cost-communist-chinas-toll-on-older-americans-health-finances-and-security/)** — `2026-11-03` | `79 Pages`
@@ -989,7 +992,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-av
 - `[`2026-22197`]` **[Amendment of Class D and Establishment of Class E Airspace; Chandler and Phoenix, AZ](https://www.indexdata.org/amendment-of-class-d-and-establishment-of-class-e-airspace-chandler-and-phoenix-az-2/)** — `2026-10-30` | `5 Pages`
 - `[`2026-22042`]` **[Establishment of Class D Airspace; Winter Haven, FL](https://www.indexdata.org/establishment-of-class-d-airspace-winter-haven-fl/)** — `2026-10-29` | `2 Pages`
 - `[`2026-21995`]` **[Establishment of Class E Airspace; Ottawa, IL; Correction](https://www.indexdata.org/establishment-of-class-e-airspace-ottawa-il-correction/)** — `2026-10-28` | `2 Pages`
-- `[`2026-21978`]` **[Modification of Class E Airspace, Samaritan North Lincoln Hospital Heliport, Lincoln City, OR](https://www.indexdata.org/modification-of-class-e-airspace-samaritan-north-lincoln-hospital-heliport-lincoln-city-or/)** — `2026-10-28` | `2 Pages`
 
 ### [Federal Aviation Administration (FAA)](https://www.indexdata.org/united-states/federal-aviation-administration-faa/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration-faa/](https://www.indexdata.org/united-states/federal-aviation-administration-faa/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration-faa/feed/)
@@ -1390,7 +1392,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/environmen
 - `[`2026-22082`]` **[Additional Reconsideration Standards of Performance for New, Reconstructed, and Modified Sources and Emissions Guidelines for Existing Sources: Oil and Natural Gas Sector Climate Review](https://www.indexdata.org/additional-reconsideration-standards-of-performance-for-new-reconstructed-and-modified-sources-and-emissions-guidelines-for-existing-sources-oil-and-natural-gas-sector-climate-review/)** — `2026-10-29` | `128 Pages`
 - `[`2026-22063`]` **[Air Plan Approval and Air Quality Designation; TN; Attainment Plan and Redesignation of the Sullivan County Nonattainment Area for the 2010 1-Hour Primary SO2 NAAQS](https://www.indexdata.org/air-plan-approval-and-air-quality-designation-tn-attainment-plan-and-redesignation-of-the-sullivan-county-nonattainment-area-for-the-2010-1-hour-primary-so2-naaqs/)** — `2026-10-29` | `25 Pages`
 - `[`2026-22055`]` **[Air Plan Approval; California; Reasonable Further Progress Plan for the Coachella Valley Ozone Nonattainment Area](https://www.indexdata.org/air-plan-approval-california-reasonable-further-progress-plan-for-the-coachella-valley-ozone-nonattainment-area/)** — `2026-10-29` | `9 Pages`
-- `[`2026-21963`]` **[Voluntary Consensus Standards Update; Formaldehyde Emission Standards for Composite Wood Products](https://www.indexdata.org/voluntary-consensus-standards-update-formaldehyde-emission-standards-for-composite-wood-products-2/)** — `2026-10-28` | `11 Pages`
 
 ### [Federal Railroad Administration (FRA)](https://www.indexdata.org/united-states/federal-railroad-administration-fra/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-railroad-administration-fra/](https://www.indexdata.org/united-states/federal-railroad-administration-fra/) | [RSS Feed](https://www.indexdata.org/united-states/federal-railroad-administration-fra/feed/)
@@ -2219,11 +2220,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/national-e
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-institute-of-standards-and-technology-nist/](https://www.indexdata.org/united-states/national-institute-of-standards-and-technology-nist/) | [RSS Feed](https://www.indexdata.org/united-states/national-institute-of-standards-and-technology-nist/feed/)
 
 - `[`US-NIST-nist.hb.133-2026`]` **[NIST handbook 133 — checking the net contents of packaged goods (2026 Ed.)](https://www.indexdata.org/nist-handbook-133-checking-the-net-contents-of-packaged-goods-2026-ed/)** — `2026-11-07` | `298 Pages`
-
-### [National Park Service](https://www.indexdata.org/united-states/national-park-service/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/national-park-service/](https://www.indexdata.org/united-states/national-park-service/) | [RSS Feed](https://www.indexdata.org/united-states/national-park-service/feed/)
-
-- `[`2026-21965`]` **[Alaska; Wildlife, Harvest, and Access; Correction](https://www.indexdata.org/alaska-wildlife-harvest-and-access-correction/)** — `2026-10-28` | `2 Pages`
 
 ### [Occupational Safety and Health Review Commission](https://www.indexdata.org/united-states/occupational-safety-and-health-review-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/occupational-safety-and-health-review-commission/](https://www.indexdata.org/united-states/occupational-safety-and-health-review-commission/) | [RSS Feed](https://www.indexdata.org/united-states/occupational-safety-and-health-review-commission/feed/)
