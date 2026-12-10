@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,183` across `258` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,186` across `258` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | **[Part 9 (Current)]** | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-10 09:06 UTC`
+**Last Automated Sync:** `2026-12-10 10:08 UTC`
 
 ---
 
@@ -18,7 +18,7 @@
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,192` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`920` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`535` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`462` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`465` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`319` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
 - **[Energy Department](https://www.indexdata.org/united-states/energy-department/)** (`261` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/energy-department/) | [RSS Feed](https://www.indexdata.org/united-states/energy-department/feed/)
@@ -274,7 +274,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 12,001–13,500 of 16,183)
+## Indexed Statutory & Regulatory Dossiers (Records 12,001–13,500 of 16,186)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
@@ -901,9 +901,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guar
 - `[`2023-28757`]` **[Safety Zone; Fireworks Display, Pacific Ocean, Westport, WA](https://www.indexdata.org/safety-zone-fireworks-display-pacific-ocean-westport-wa/)** — `2023-12-29` | `3 Pages`
 - `[`2023-28756`]` **[Safety Zone; Laguna Madre, South Padre Island, TX](https://www.indexdata.org/safety-zone-laguna-madre-south-padre-island-tx-7/)** — `2023-12-29` | `3 Pages`
 - `[`2023-28656`]` **[Establish Anchorage Ground; Rice Island Anchorage, Columbia River, Oregon and Washington](https://www.indexdata.org/establish-anchorage-ground-rice-island-anchorage-columbia-river-oregon-and-washington-2/)** — `2023-12-28` | `3 Pages`
-- `[`2023-28654`]` **[Establish Anchorage Ground; Crims Island Anchorage, Columbia River, Oregon and Washington](https://www.indexdata.org/establish-anchorage-ground-crims-island-anchorage-columbia-river-oregon-and-washington/)** — `2023-12-28` | `3 Pages`
-- `[`2023-28652`]` **[Establish Anchorage Ground; Port Westward Anchorage, Columbia River, Oregon and Washington](https://www.indexdata.org/establish-anchorage-ground-port-westward-anchorage-columbia-river-oregon-and-washington-3/)** — `2023-12-28` | `3 Pages`
-- `[`2023-28650`]` **[Safety Zone; Erie Canal, North Tonawanda, NY](https://www.indexdata.org/safety-zone-erie-canal-north-tonawanda-ny-3/)** — `2023-12-28` | `3 Pages`
 
 ### [National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
@@ -1085,6 +1082,43 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-co
 - `[`2023-28765`]` **[Rates for Interstate Inmate Calling Services](https://www.indexdata.org/rates-for-interstate-inmate-calling-services/)** — `2024-01-03` | `3 Pages`
 - `[`2023-27811`]` **[Schools and Libraries Cybersecurity Pilot Program](https://www.indexdata.org/schools-and-libraries-cybersecurity-pilot-program-3/)** — `2023-12-29` | `23 Pages`
 
+### [Energy Department](https://www.indexdata.org/united-states/energy-department/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/energy-department/](https://www.indexdata.org/united-states/energy-department/) | [RSS Feed](https://www.indexdata.org/united-states/energy-department/feed/)
+
+- `[`2024-08196`]` **[Clean Energy for New Federal Buildings and Major Renovations of Federal Buildings](https://www.indexdata.org/clean-energy-for-new-federal-buildings-and-major-renovations-of-federal-buildings/)** — `2024-05-01` | `56 Pages`
+- `[`2024-08157`]` **[Coordination of Federal Authorizations for Electric Transmission Facilities](https://www.indexdata.org/coordination-of-federal-authorizations-for-electric-transmission-facilities/)** — `2024-05-01` | `71 Pages`
+- `[`2024-09186`]` **[National Environmental Policy Act Implementing Procedures](https://www.indexdata.org/national-environmental-policy-act-implementing-procedures-2/)** — `2024-04-30` | `21 Pages`
+- `[`2024-09134`]` **[Elemental Mercury Management and Storage Fees](https://www.indexdata.org/elemental-mercury-management-and-storage-fees/)** — `2024-04-29` | `2 Pages`
+- `[`2024-09105`]` **[Statutory Updates to the Advanced Technology Vehicles Manufacturing Program](https://www.indexdata.org/statutory-updates-to-the-advanced-technology-vehicles-manufacturing-program/)** — `2024-04-29` | `8 Pages`
+- `[`2024-08984`]` **[Mandatory Transmission and Distribution Planning Support Activities](https://www.indexdata.org/mandatory-transmission-and-distribution-planning-support-activities-2/)** — `2024-04-29` | `3 Pages`
+- `[`2024-08212`]` **[Energy Conservation Program: Energy Conservation Standards for Dishwashers](https://www.indexdata.org/energy-conservation-program-energy-conservation-standards-for-dishwashers-2/)** — `2024-04-24` | `88 Pages`
+- `[`2024-08211`]` **[Energy Conservation Program: Energy Conservation Standards for Dishwashers](https://www.indexdata.org/energy-conservation-program-energy-conservation-standards-for-dishwashers-3/)** — `2024-04-24` | `19 Pages`
+- `[`2024-07480`]` **[Energy Conservation Program: Energy Conservation Standards for Distribution Transformers](https://www.indexdata.org/energy-conservation-program-energy-conservation-standards-for-distribution-transformers-2/)** — `2024-04-22` | `210 Pages`
+- `[`2024-07831`]` **[Energy Conservation Program: Energy Conservation Standards for General Service Lamps](https://www.indexdata.org/energy-conservation-program-energy-conservation-standards-for-general-service-lamps/)** — `2024-04-19` | `110 Pages`
+- `[`2024-07612`]` **[Energy Conservation Program: Test Procedure for Uninterruptible Power Supplies](https://www.indexdata.org/energy-conservation-program-test-procedure-for-uninterruptible-power-supplies/)** — `2024-04-19` | `14 Pages`
+- `[`2024-07620`]` **[Energy Conservation Program: Test Procedure for Consumer Furnace Fans](https://www.indexdata.org/energy-conservation-program-test-procedure-for-consumer-furnace-fans/)** — `2024-04-12` | `25 Pages`
+- `[`2024-07114`]` **[Energy Conservation Program for Appliance Standards: Procedures, Interpretations, and Policies for Consideration in New or Revised Energy Conservation Standards and Test Procedures for Consumer Products and Commercial/Industrial Equipment](https://www.indexdata.org/energy-conservation-program-for-appliance-standards-procedures-interpretations-and-policies-for-consideration-in-new-or-revised-energy-conservation-standards-and-test-procedures-for-consumer-produc/)** — `2024-04-08` | `24 Pages`
+- `[`2024-04784`]` **[Energy Conservation Program: Test Procedure for Central Air Conditioners and Heat Pumps](https://www.indexdata.org/energy-conservation-program-test-procedure-for-central-air-conditioners-and-heat-pumps-4/)** — `2024-04-05` | `61 Pages`
+- `[`2024-06690`]` **[Energy Conservation Program: Clarifying Amendments to the Error Correction Rule](https://www.indexdata.org/energy-conservation-program-clarifying-amendments-to-the-error-correction-rule/)** — `2024-04-03` | `12 Pages`
+- `[`2024-06101`]` **[Petroleum-Equivalent Fuel Economy Calculation](https://www.indexdata.org/petroleum-equivalent-fuel-economy-calculation-3/)** — `2024-03-29` | `20 Pages`
+- `[`2024-05762`]` **[Energy Savings Performance Contract Procedures and Methods Technical Amendment](https://www.indexdata.org/energy-savings-performance-contract-procedures-and-methods-technical-amendment/)** — `2024-03-19` | `2 Pages`
+- `[`2024-04737`]` **[Energy Conservation Program: Energy Conservation Standards for Residential Clothes Washers](https://www.indexdata.org/energy-conservation-program-energy-conservation-standards-for-residential-clothes-washers-3/)** — `2024-03-15` | `19 Pages`
+- `[`2024-04736`]` **[Energy Conservation Program: Energy Conservation Standards for Residential Clothes Washers](https://www.indexdata.org/energy-conservation-program-energy-conservation-standards-for-residential-clothes-washers-4/)** — `2024-03-15` | `101 Pages`
+- `[`2024-05462`]` **[Energy Conservation Program: Energy Conservation Standards for Walk-In Coolers and Freezers](https://www.indexdata.org/energy-conservation-program-energy-conservation-standards-for-walk-in-coolers-and-freezers/)** — `2024-03-14` | `24 Pages`
+- `[`2024-04766`]` **[Energy Conservation Program: Energy Conservation Standards for Consumer Clothes Dryers](https://www.indexdata.org/energy-conservation-program-energy-conservation-standards-for-consumer-clothes-dryers-3/)** — `2024-03-12` | `16 Pages`
+- `[`2024-04765`]` **[Energy Conservation Program: Energy Conservation Standards for Consumer Clothes Dryers](https://www.indexdata.org/energy-conservation-program-energy-conservation-standards-for-consumer-clothes-dryers-2/)** — `2024-03-12` | `80 Pages`
+- `[`2024-04772`]` **[Energy Conservation Program: Energy Conservation Standards for Dishwashers, Residential Clothes Washers, and Consumer Clothes Dryers](https://www.indexdata.org/energy-conservation-program-energy-conservation-standards-for-dishwashers-residential-clothes-washers-and-consumer-clothes-dryers-3/)** — `2024-03-11` | `6 Pages`
+- `[`2024-03876`]` **[Clean Energy for New Federal Buildings and Major Renovations of Federal Buildings; Correction](https://www.indexdata.org/clean-energy-for-new-federal-buildings-and-major-renovations-of-federal-buildings-correction/)** — `2024-02-26` | `2 Pages`
+- `[`2024-02008`]` **[Energy Conservation Program: Energy Conservation Standards for Consumer Conventional Cooking Products](https://www.indexdata.org/energy-conservation-program-energy-conservation-standards-for-consumer-conventional-cooking-products-4/)** — `2024-02-14` | `114 Pages`
+- `[`2024-02007`]` **[Energy Conservation Program: Energy Conservation Standards for Consumer Conventional Cooking Products](https://www.indexdata.org/energy-conservation-program-energy-conservation-standards-for-consumer-conventional-cooking-products-3/)** — `2024-02-14` | `16 Pages`
+- `[`2024-00452`]` **[Fall 2023 Unified Agenda of Regulatory and Deregulatory Actions](https://www.indexdata.org/fall-2023-unified-agenda-of-regulatory-and-deregulatory-actions-2/)** — `2024-02-09` | `5 Pages`
+- `[`2024-01874`]` **[Procedures for Determining Eligibility for Access to Classified Matter or Special Nuclear Material](https://www.indexdata.org/procedures-for-determining-eligibility-for-access-to-classified-matter-or-special-nuclear-material-2/)** — `2024-01-31` | `7 Pages`
+- `[`2023-28976`]` **[Energy Conservation Program: Energy Conservation Standards for Fans and Blowers](https://www.indexdata.org/energy-conservation-program-energy-conservation-standards-for-fans-and-blowers/)** — `2024-01-19` | `162 Pages`
+- `[`2023-28978`]` **[Energy Conservation Program: Energy Conservation Standards for Refrigerators, Refrigerator-Freezers, and Freezers](https://www.indexdata.org/energy-conservation-program-energy-conservation-standards-for-refrigerators-refrigerator-freezers-and-freezers-3/)** — `2024-01-17` | `91 Pages`
+- `[`2023-28977`]` **[Energy Conservation Program: Energy Conservation Standards for Refrigerators, Refrigerator-Freezers, and Freezers](https://www.indexdata.org/energy-conservation-program-energy-conservation-standards-for-refrigerators-refrigerator-freezers-and-freezers-2/)** — `2024-01-17` | `24 Pages`
+- `[`2023-28828`]` **[Inflation Adjustment of Civil Monetary Penalties](https://www.indexdata.org/inflation-adjustment-of-civil-monetary-penalties-9/)** — `2024-01-09` | `5 Pages`
+- `[`2024-00153`]` **[Civil Nuclear Credit Program and Recapture of Credits](https://www.indexdata.org/civil-nuclear-credit-program-and-recapture-of-credits-2/)** — `2024-01-08` | `9 Pages`
+
 ### [Office of the Secretary](https://www.indexdata.org/united-states/office-of-the-secretary/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/office-of-the-secretary/](https://www.indexdata.org/united-states/office-of-the-secretary/) | [RSS Feed](https://www.indexdata.org/united-states/office-of-the-secretary/feed/)
 
@@ -1121,41 +1155,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/office-of-
 - `[`2024-00318`]` **[Privacy Act Regulations; Exemption for the Law Enforcement Records Management System](https://www.indexdata.org/privacy-act-regulations-exemption-for-the-law-enforcement-records-management-system-2/)** — `2024-01-10` | `4 Pages`
 - `[`2023-28857`]` **[Health Data, Technology, and Interoperability: Certification Program Updates, Algorithm Transparency, and Information Sharing](https://www.indexdata.org/health-data-technology-and-interoperability-certification-program-updates-algorithm-transparency-and-information-sharing/)** — `2024-01-09` | `247 Pages`
 - `[`2024-00005`]` **[Natural Resource Damages for Hazardous Substances](https://www.indexdata.org/natural-resource-damages-for-hazardous-substances-3/)** — `2024-01-05` | `7 Pages`
-
-### [Energy Department](https://www.indexdata.org/united-states/energy-department/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/energy-department/](https://www.indexdata.org/united-states/energy-department/) | [RSS Feed](https://www.indexdata.org/united-states/energy-department/feed/)
-
-- `[`2024-09186`]` **[National Environmental Policy Act Implementing Procedures](https://www.indexdata.org/national-environmental-policy-act-implementing-procedures-2/)** — `2024-04-30` | `21 Pages`
-- `[`2024-09134`]` **[Elemental Mercury Management and Storage Fees](https://www.indexdata.org/elemental-mercury-management-and-storage-fees/)** — `2024-04-29` | `2 Pages`
-- `[`2024-09105`]` **[Statutory Updates to the Advanced Technology Vehicles Manufacturing Program](https://www.indexdata.org/statutory-updates-to-the-advanced-technology-vehicles-manufacturing-program/)** — `2024-04-29` | `8 Pages`
-- `[`2024-08984`]` **[Mandatory Transmission and Distribution Planning Support Activities](https://www.indexdata.org/mandatory-transmission-and-distribution-planning-support-activities-2/)** — `2024-04-29` | `3 Pages`
-- `[`2024-08212`]` **[Energy Conservation Program: Energy Conservation Standards for Dishwashers](https://www.indexdata.org/energy-conservation-program-energy-conservation-standards-for-dishwashers-2/)** — `2024-04-24` | `88 Pages`
-- `[`2024-08211`]` **[Energy Conservation Program: Energy Conservation Standards for Dishwashers](https://www.indexdata.org/energy-conservation-program-energy-conservation-standards-for-dishwashers-3/)** — `2024-04-24` | `19 Pages`
-- `[`2024-07480`]` **[Energy Conservation Program: Energy Conservation Standards for Distribution Transformers](https://www.indexdata.org/energy-conservation-program-energy-conservation-standards-for-distribution-transformers-2/)** — `2024-04-22` | `210 Pages`
-- `[`2024-07831`]` **[Energy Conservation Program: Energy Conservation Standards for General Service Lamps](https://www.indexdata.org/energy-conservation-program-energy-conservation-standards-for-general-service-lamps/)** — `2024-04-19` | `110 Pages`
-- `[`2024-07612`]` **[Energy Conservation Program: Test Procedure for Uninterruptible Power Supplies](https://www.indexdata.org/energy-conservation-program-test-procedure-for-uninterruptible-power-supplies/)** — `2024-04-19` | `14 Pages`
-- `[`2024-07620`]` **[Energy Conservation Program: Test Procedure for Consumer Furnace Fans](https://www.indexdata.org/energy-conservation-program-test-procedure-for-consumer-furnace-fans/)** — `2024-04-12` | `25 Pages`
-- `[`2024-07114`]` **[Energy Conservation Program for Appliance Standards: Procedures, Interpretations, and Policies for Consideration in New or Revised Energy Conservation Standards and Test Procedures for Consumer Products and Commercial/Industrial Equipment](https://www.indexdata.org/energy-conservation-program-for-appliance-standards-procedures-interpretations-and-policies-for-consideration-in-new-or-revised-energy-conservation-standards-and-test-procedures-for-consumer-produc/)** — `2024-04-08` | `24 Pages`
-- `[`2024-04784`]` **[Energy Conservation Program: Test Procedure for Central Air Conditioners and Heat Pumps](https://www.indexdata.org/energy-conservation-program-test-procedure-for-central-air-conditioners-and-heat-pumps-4/)** — `2024-04-05` | `61 Pages`
-- `[`2024-06690`]` **[Energy Conservation Program: Clarifying Amendments to the Error Correction Rule](https://www.indexdata.org/energy-conservation-program-clarifying-amendments-to-the-error-correction-rule/)** — `2024-04-03` | `12 Pages`
-- `[`2024-06101`]` **[Petroleum-Equivalent Fuel Economy Calculation](https://www.indexdata.org/petroleum-equivalent-fuel-economy-calculation-3/)** — `2024-03-29` | `20 Pages`
-- `[`2024-05762`]` **[Energy Savings Performance Contract Procedures and Methods Technical Amendment](https://www.indexdata.org/energy-savings-performance-contract-procedures-and-methods-technical-amendment/)** — `2024-03-19` | `2 Pages`
-- `[`2024-04737`]` **[Energy Conservation Program: Energy Conservation Standards for Residential Clothes Washers](https://www.indexdata.org/energy-conservation-program-energy-conservation-standards-for-residential-clothes-washers-3/)** — `2024-03-15` | `19 Pages`
-- `[`2024-04736`]` **[Energy Conservation Program: Energy Conservation Standards for Residential Clothes Washers](https://www.indexdata.org/energy-conservation-program-energy-conservation-standards-for-residential-clothes-washers-4/)** — `2024-03-15` | `101 Pages`
-- `[`2024-05462`]` **[Energy Conservation Program: Energy Conservation Standards for Walk-In Coolers and Freezers](https://www.indexdata.org/energy-conservation-program-energy-conservation-standards-for-walk-in-coolers-and-freezers/)** — `2024-03-14` | `24 Pages`
-- `[`2024-04766`]` **[Energy Conservation Program: Energy Conservation Standards for Consumer Clothes Dryers](https://www.indexdata.org/energy-conservation-program-energy-conservation-standards-for-consumer-clothes-dryers-3/)** — `2024-03-12` | `16 Pages`
-- `[`2024-04765`]` **[Energy Conservation Program: Energy Conservation Standards for Consumer Clothes Dryers](https://www.indexdata.org/energy-conservation-program-energy-conservation-standards-for-consumer-clothes-dryers-2/)** — `2024-03-12` | `80 Pages`
-- `[`2024-04772`]` **[Energy Conservation Program: Energy Conservation Standards for Dishwashers, Residential Clothes Washers, and Consumer Clothes Dryers](https://www.indexdata.org/energy-conservation-program-energy-conservation-standards-for-dishwashers-residential-clothes-washers-and-consumer-clothes-dryers-3/)** — `2024-03-11` | `6 Pages`
-- `[`2024-03876`]` **[Clean Energy for New Federal Buildings and Major Renovations of Federal Buildings; Correction](https://www.indexdata.org/clean-energy-for-new-federal-buildings-and-major-renovations-of-federal-buildings-correction/)** — `2024-02-26` | `2 Pages`
-- `[`2024-02008`]` **[Energy Conservation Program: Energy Conservation Standards for Consumer Conventional Cooking Products](https://www.indexdata.org/energy-conservation-program-energy-conservation-standards-for-consumer-conventional-cooking-products-4/)** — `2024-02-14` | `114 Pages`
-- `[`2024-02007`]` **[Energy Conservation Program: Energy Conservation Standards for Consumer Conventional Cooking Products](https://www.indexdata.org/energy-conservation-program-energy-conservation-standards-for-consumer-conventional-cooking-products-3/)** — `2024-02-14` | `16 Pages`
-- `[`2024-00452`]` **[Fall 2023 Unified Agenda of Regulatory and Deregulatory Actions](https://www.indexdata.org/fall-2023-unified-agenda-of-regulatory-and-deregulatory-actions-2/)** — `2024-02-09` | `5 Pages`
-- `[`2024-01874`]` **[Procedures for Determining Eligibility for Access to Classified Matter or Special Nuclear Material](https://www.indexdata.org/procedures-for-determining-eligibility-for-access-to-classified-matter-or-special-nuclear-material-2/)** — `2024-01-31` | `7 Pages`
-- `[`2023-28976`]` **[Energy Conservation Program: Energy Conservation Standards for Fans and Blowers](https://www.indexdata.org/energy-conservation-program-energy-conservation-standards-for-fans-and-blowers/)** — `2024-01-19` | `162 Pages`
-- `[`2023-28978`]` **[Energy Conservation Program: Energy Conservation Standards for Refrigerators, Refrigerator-Freezers, and Freezers](https://www.indexdata.org/energy-conservation-program-energy-conservation-standards-for-refrigerators-refrigerator-freezers-and-freezers-3/)** — `2024-01-17` | `91 Pages`
-- `[`2023-28977`]` **[Energy Conservation Program: Energy Conservation Standards for Refrigerators, Refrigerator-Freezers, and Freezers](https://www.indexdata.org/energy-conservation-program-energy-conservation-standards-for-refrigerators-refrigerator-freezers-and-freezers-2/)** — `2024-01-17` | `24 Pages`
-- `[`2023-28828`]` **[Inflation Adjustment of Civil Monetary Penalties](https://www.indexdata.org/inflation-adjustment-of-civil-monetary-penalties-9/)** — `2024-01-09` | `5 Pages`
-- `[`2024-00153`]` **[Civil Nuclear Credit Program and Recapture of Credits](https://www.indexdata.org/civil-nuclear-credit-program-and-recapture-of-credits-2/)** — `2024-01-08` | `9 Pages`
 
 ### [Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/fish-and-wildlife-service/](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
@@ -1648,6 +1647,18 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-mo
 - `[`2024-00262`]` **[Fees for the Unified Carrier Registration Plan and Agreement](https://www.indexdata.org/fees-for-the-unified-carrier-registration-plan-and-agreement-5/)** — `2024-01-09` | `7 Pages`
 - `[`2024-00016`]` **[General Technical, Organizational, Conforming, and Correcting Amendments to the Federal Motor Carrier Safety Regulations; Correction](https://www.indexdata.org/general-technical-organizational-conforming-and-correcting-amendments-to-the-federal-motor-carrier-safety-regulations-correction/)** — `2024-01-05` | `2 Pages`
 
+### [Land Management Bureau](https://www.indexdata.org/united-states/land-management-bureau/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/land-management-bureau/](https://www.indexdata.org/united-states/land-management-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/land-management-bureau/feed/)
+
+- `[`2024-08099`]` **[Rights-of-Way, Leasing, and Operations for Renewable Energy](https://www.indexdata.org/rights-of-way-leasing-and-operations-for-renewable-energy/)** — `2024-05-01` | `51 Pages`
+- `[`2024-08608`]` **[Final Supplementary Rule for Public Lands in the Cotoni-Coast Dairies Unit of the California Coastal National Monument in Santa Cruz County, CA](https://www.indexdata.org/final-supplementary-rule-for-public-lands-in-the-cotoni-coast-dairies-unit-of-the-california-coastal-national-monument-in-santa-cruz-county-ca/)** — `2024-04-29` | `5 Pages`
+- `[`2024-08138`]` **[Fluid Mineral Leases and Leasing Process](https://www.indexdata.org/fluid-mineral-leases-and-leasing-process/)** — `2024-04-23` | `90 Pages`
+- `[`2024-06997`]` **[Update of the Communications Uses Program, Cost Recovery Fee Schedules, and Section 512 of FLPMA for Rights-of-Way](https://www.indexdata.org/update-of-the-communications-uses-program-cost-recovery-fee-schedules-and-section-512-of-flpma-for-rights-of-way/)** — `2024-04-12` | `56 Pages`
+- `[`2024-06827`]` **[Waste Prevention, Production Subject to Royalties, and Resource Conservation](https://www.indexdata.org/waste-prevention-production-subject-to-royalties-and-resource-conservation-2/)** — `2024-04-10` | `55 Pages`
+- `[`2024-03732`]` **[Public Lands Administered by the Tres Rios Field Office in Archuleta, La Plata, Montezuma, Dolores, San Miguel, and Montrose Counties; and by the Gunnison Field Office in Gunnison, Ouray, San Juan, and Hinsdale Counties, CO](https://www.indexdata.org/public-lands-administered-by-the-tres-rios-field-office-in-archuleta-la-plata-montezuma-dolores-san-miguel-and-montrose-counties-and-by-the-gunnison-field-office-in-gunnison-ouray-san-juan-an/)** — `2024-02-28` | `7 Pages`
+- `[`2024-03842`]` **[Onshore Oil and Gas Operations and Coal Trespass-Annual Civil Penalties Inflation Adjustments](https://www.indexdata.org/onshore-oil-and-gas-operations-and-coal-trespass-annual-civil-penalties-inflation-adjustments-2/)** — `2024-02-26` | `3 Pages`
+- `[`2024-01399`]` **[Public Lands in the Colorado River Valley, Grand Junction and Kremmling Field Offices, and the Dominguez-Escalante National Conservation Area, CO](https://www.indexdata.org/public-lands-in-the-colorado-river-valley-grand-junction-and-kremmling-field-offices-and-the-dominguez-escalante-national-conservation-area-co/)** — `2024-01-25` | `9 Pages`
+
 ### [Patent and Trademark Office](https://www.indexdata.org/united-states/patent-and-trademark-office/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/patent-and-trademark-office/](https://www.indexdata.org/united-states/patent-and-trademark-office/) | [RSS Feed](https://www.indexdata.org/united-states/patent-and-trademark-office/feed/)
 
@@ -1704,17 +1715,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/justice-de
 - `[`2024-01934`]` **[Whistleblower Protection for Federal Bureau of Investigation Employees](https://www.indexdata.org/whistleblower-protection-for-federal-bureau-of-investigation-employees/)** — `2024-02-02` | `11 Pages`
 - `[`2024-00553`]` **[Nondiscrimination on the Basis of Disability; Accessibility of Medical Diagnostic Equipment of State and Local Government Entities](https://www.indexdata.org/nondiscrimination-on-the-basis-of-disability-accessibility-of-medical-diagnostic-equipment-of-state-and-local-government-entities-2/)** — `2024-01-12` | `13 Pages`
 - `[`2024-00282`]` **[Privacy Act Regulations](https://www.indexdata.org/privacy-act-regulations-5/)** — `2024-01-10` | `11 Pages`
-
-### [Land Management Bureau](https://www.indexdata.org/united-states/land-management-bureau/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/land-management-bureau/](https://www.indexdata.org/united-states/land-management-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/land-management-bureau/feed/)
-
-- `[`2024-08608`]` **[Final Supplementary Rule for Public Lands in the Cotoni-Coast Dairies Unit of the California Coastal National Monument in Santa Cruz County, CA](https://www.indexdata.org/final-supplementary-rule-for-public-lands-in-the-cotoni-coast-dairies-unit-of-the-california-coastal-national-monument-in-santa-cruz-county-ca/)** — `2024-04-29` | `5 Pages`
-- `[`2024-08138`]` **[Fluid Mineral Leases and Leasing Process](https://www.indexdata.org/fluid-mineral-leases-and-leasing-process/)** — `2024-04-23` | `90 Pages`
-- `[`2024-06997`]` **[Update of the Communications Uses Program, Cost Recovery Fee Schedules, and Section 512 of FLPMA for Rights-of-Way](https://www.indexdata.org/update-of-the-communications-uses-program-cost-recovery-fee-schedules-and-section-512-of-flpma-for-rights-of-way/)** — `2024-04-12` | `56 Pages`
-- `[`2024-06827`]` **[Waste Prevention, Production Subject to Royalties, and Resource Conservation](https://www.indexdata.org/waste-prevention-production-subject-to-royalties-and-resource-conservation-2/)** — `2024-04-10` | `55 Pages`
-- `[`2024-03732`]` **[Public Lands Administered by the Tres Rios Field Office in Archuleta, La Plata, Montezuma, Dolores, San Miguel, and Montrose Counties; and by the Gunnison Field Office in Gunnison, Ouray, San Juan, and Hinsdale Counties, CO](https://www.indexdata.org/public-lands-administered-by-the-tres-rios-field-office-in-archuleta-la-plata-montezuma-dolores-san-miguel-and-montrose-counties-and-by-the-gunnison-field-office-in-gunnison-ouray-san-juan-an/)** — `2024-02-28` | `7 Pages`
-- `[`2024-03842`]` **[Onshore Oil and Gas Operations and Coal Trespass-Annual Civil Penalties Inflation Adjustments](https://www.indexdata.org/onshore-oil-and-gas-operations-and-coal-trespass-annual-civil-penalties-inflation-adjustments-2/)** — `2024-02-26` | `3 Pages`
-- `[`2024-01399`]` **[Public Lands in the Colorado River Valley, Grand Junction and Kremmling Field Offices, and the Dominguez-Escalante National Conservation Area, CO](https://www.indexdata.org/public-lands-in-the-colorado-river-valley-grand-junction-and-kremmling-field-offices-and-the-dominguez-escalante-national-conservation-area-co/)** — `2024-01-25` | `9 Pages`
 
 ### [Small Business Administration](https://www.indexdata.org/united-states/small-business-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/small-business-administration/](https://www.indexdata.org/united-states/small-business-administration/) | [RSS Feed](https://www.indexdata.org/united-states/small-business-administration/feed/)

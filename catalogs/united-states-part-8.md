@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,183` across `258` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,186` across `258` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | **[Part 8 (Current)]** | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-10 09:06 UTC`
+**Last Automated Sync:** `2026-12-10 10:08 UTC`
 
 ---
 
@@ -18,7 +18,7 @@
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,192` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`920` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`535` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`462` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`465` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`319` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
 - **[Energy Department](https://www.indexdata.org/united-states/energy-department/)** (`261` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/energy-department/) | [RSS Feed](https://www.indexdata.org/united-states/energy-department/feed/)
@@ -274,11 +274,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 10,501–12,000 of 16,183)
+## Indexed Statutory & Regulatory Dossiers (Records 10,501–12,000 of 16,186)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
 
+- `[`2024-19406`]` **[Establishment of Class E Airspace; Akiachak Airport, Akiachak, AK](https://www.indexdata.org/establishment-of-class-e-airspace-akiachak-airport-akiachak-ak/)** — `2024-08-30` | `2 Pages`
 - `[`2024-19356`]` **[Amendment of Jet Route J-133 and Establishment of Area Navigation Route Q-801 in the Vicinity of Anchorage, AK](https://www.indexdata.org/amendment-of-jet-route-j-133-and-establishment-of-area-navigation-route-q-801-in-the-vicinity-of-anchorage-ak-2/)** — `2024-08-30` | `3 Pages`
 - `[`2024-19340`]` **[Amendment of Alaskan Very High Frequency Omnidirectional Range Federal Airway V-477 in the Vicinity of Ambler, AK](https://www.indexdata.org/amendment-of-alaskan-very-high-frequency-omnidirectional-range-federal-airway-v-477-in-the-vicinity-of-ambler-ak/)** — `2024-08-30` | `2 Pages`
 - `[`2024-19339`]` **[Amendment of United States Area Navigation (RNAV) Routes T-328 in the Vicinity of Deer Park, Washington](https://www.indexdata.org/amendment-of-united-states-area-navigation-rnav-routes-t-328-in-the-vicinity-of-deer-park-washington/)** — `2024-08-30` | `3 Pages`
@@ -597,6 +598,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-av
 ### [Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/environmental-protection-agency/](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
 
+- `[`2024-19374`]` **[Air Plan Revisions; California; Motor Vehicle Inspection and Maintenance Program](https://www.indexdata.org/air-plan-revisions-california-motor-vehicle-inspection-and-maintenance-program/)** — `2024-08-30` | `4 Pages`
 - `[`2024-19189`]` **[Air Plan Approval; Ohio; Regional Haze Plan for the Second Implementation Period](https://www.indexdata.org/air-plan-approval-ohio-regional-haze-plan-for-the-second-implementation-period-3/)** — `2024-08-30` | `28 Pages`
 - `[`2024-18766`]` **[National Emission Standards for Hazardous Air Pollutants: Reciprocating Internal Combustion Engines and New Source Performance Standards: Internal Combustion Engines; Electronic Reporting](https://www.indexdata.org/national-emission-standards-for-hazardous-air-pollutants-reciprocating-internal-combustion-engines-and-new-source-performance-standards-internal-combustion-engines-electronic-reporting/)** — `2024-08-30` | `21 Pages`
 - `[`2024-19456`]` **[Lactic Acid and L-Lactic Acid; Exemption From the Requirement of a Tolerance](https://www.indexdata.org/lactic-acid-and-l-lactic-acid-exemption-from-the-requirement-of-a-tolerance/)** — `2024-08-29` | `4 Pages`
@@ -1211,6 +1213,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/office-of-
 ### [Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/fish-and-wildlife-service/](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
 
+- `[`2024-19420`]` **[Migratory Bird Hunting; 2024-25 Seasons for Certain Migratory Game Birds](https://www.indexdata.org/migratory-bird-hunting-2024-25-seasons-for-certain-migratory-game-birds/)** — `2024-08-30` | `35 Pages`
 - `[`2024-18864`]` **[Migratory Bird Hunting; Final 2024-25 Frameworks for Migratory Bird Hunting Regulations](https://www.indexdata.org/migratory-bird-hunting-final-2024-25-frameworks-for-migratory-bird-hunting-regulations/)** — `2024-08-26` | `35 Pages`
 - `[`2024-17237`]` **[Endangered and Threatened Wildlife and Plants; Threatened Species Status With Section 4(d) Rule for the Santa Ana Speckled Dace](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-threatened-species-status-with-section-4d-rule-for-the-santa-ana-speckled-dace/)** — `2024-08-13` | `20 Pages`
 - `[`2024-17435`]` **[Endangered and Threatened Wildlife and Plants; List of Endangered and Threatened Wildlife: Updating Entries for Five Coral Species and Adding Three Nonessential Experimental Populations of Chinook Salmon](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-list-of-endangered-and-threatened-wildlife-updating-entries-for-five-coral-species-and-adding-three-nonessential-experimental-populations-of-chinook-sal/)** — `2024-08-12` | `3 Pages`
@@ -1381,8 +1384,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/energy-dep
 - `[`2024-08001`]` **[Energy Conservation Program: Energy Conservation Standards for Miscellaneous Refrigeration Products](https://www.indexdata.org/energy-conservation-program-energy-conservation-standards-for-miscellaneous-refrigeration-products-3/)** — `2024-05-07` | `74 Pages`
 - `[`2024-09209`]` **[Energy Conservation Program: Energy Conservation Standards for Consumer Water Heaters](https://www.indexdata.org/energy-conservation-program-energy-conservation-standards-for-consumer-water-heaters-2/)** — `2024-05-06` | `169 Pages`
 - `[`2024-08913`]` **[Interpretation of Foreign Entity of Concern](https://www.indexdata.org/interpretation-of-foreign-entity-of-concern/)** — `2024-05-06` | `13 Pages`
-- `[`2024-08196`]` **[Clean Energy for New Federal Buildings and Major Renovations of Federal Buildings](https://www.indexdata.org/clean-energy-for-new-federal-buildings-and-major-renovations-of-federal-buildings/)** — `2024-05-01` | `56 Pages`
-- `[`2024-08157`]` **[Coordination of Federal Authorizations for Electric Transmission Facilities](https://www.indexdata.org/coordination-of-federal-authorizations-for-electric-transmission-facilities/)** — `2024-05-01` | `71 Pages`
 
 ### [Foreign Assets Control Office](https://www.indexdata.org/united-states/foreign-assets-control-office/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/foreign-assets-control-office/](https://www.indexdata.org/united-states/foreign-assets-control-office/) | [RSS Feed](https://www.indexdata.org/united-states/foreign-assets-control-office/feed/)
@@ -1747,16 +1748,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-en
 - `[`2024-10879`]` **[Applications for Permits To Site Interstate Electric Transmission Facilities](https://www.indexdata.org/applications-for-permits-to-site-interstate-electric-transmission-facilities-2/)** — `2024-05-29` | `59 Pages`
 - `[`2024-09438`]` **[Standards for Business Practices and Communication Protocols for Public Utilities](https://www.indexdata.org/standards-for-business-practices-and-communication-protocols-for-public-utilities-2/)** — `2024-05-06` | `11 Pages`
 
-### [Land Management Bureau](https://www.indexdata.org/united-states/land-management-bureau/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/land-management-bureau/](https://www.indexdata.org/united-states/land-management-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/land-management-bureau/feed/)
-
-- `[`2024-17065`]` **[Temporary Closure and Restriction Orders](https://www.indexdata.org/temporary-closure-and-restriction-orders/)** — `2024-08-07` | `15 Pages`
-- `[`2024-14301`]` **[Required Fees for Mining Claims or Sites](https://www.indexdata.org/required-fees-for-mining-claims-or-sites/)** — `2024-07-01` | `5 Pages`
-- `[`2024-14299`]` **[Rights-of-Way, Leasing, and Operations for Renewable Energy; Corrections](https://www.indexdata.org/rights-of-way-leasing-and-operations-for-renewable-energy-corrections/)** — `2024-06-28` | `2 Pages`
-- `[`2024-08821`]` **[Conservation and Landscape Health](https://www.indexdata.org/conservation-and-landscape-health/)** — `2024-05-09` | `42 Pages`
-- `[`2024-08585`]` **[Management and Protection of the National Petroleum Reserve in Alaska](https://www.indexdata.org/management-and-protection-of-the-national-petroleum-reserve-in-alaska/)** — `2024-05-07` | `49 Pages`
-- `[`2024-08099`]` **[Rights-of-Way, Leasing, and Operations for Renewable Energy](https://www.indexdata.org/rights-of-way-leasing-and-operations-for-renewable-energy/)** — `2024-05-01` | `51 Pages`
-
 ### [Postal Regulatory Commission](https://www.indexdata.org/united-states/postal-regulatory-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/postal-regulatory-commission/](https://www.indexdata.org/united-states/postal-regulatory-commission/) | [RSS Feed](https://www.indexdata.org/united-states/postal-regulatory-commission/feed/)
 
@@ -1785,6 +1776,15 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/animal-and
 - `[`2024-09717`]` **[Use of Electronic Identification Eartags as Official Identification in Cattle and Bison](https://www.indexdata.org/use-of-electronic-identification-eartags-as-official-identification-in-cattle-and-bison/)** — `2024-05-09` | `27 Pages`
 - `[`2024-09469`]` **[Horse Protection Amendments](https://www.indexdata.org/horse-protection-amendments/)** — `2024-05-08` | `58 Pages`
 - `[`2024-09348`]` **[User Fees for Agricultural Quarantine and Inspection Services](https://www.indexdata.org/user-fees-for-agricultural-quarantine-and-inspection-services/)** — `2024-05-07` | `49 Pages`
+
+### [Land Management Bureau](https://www.indexdata.org/united-states/land-management-bureau/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/land-management-bureau/](https://www.indexdata.org/united-states/land-management-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/land-management-bureau/feed/)
+
+- `[`2024-17065`]` **[Temporary Closure and Restriction Orders](https://www.indexdata.org/temporary-closure-and-restriction-orders/)** — `2024-08-07` | `15 Pages`
+- `[`2024-14301`]` **[Required Fees for Mining Claims or Sites](https://www.indexdata.org/required-fees-for-mining-claims-or-sites/)** — `2024-07-01` | `5 Pages`
+- `[`2024-14299`]` **[Rights-of-Way, Leasing, and Operations for Renewable Energy; Corrections](https://www.indexdata.org/rights-of-way-leasing-and-operations-for-renewable-energy-corrections/)** — `2024-06-28` | `2 Pages`
+- `[`2024-08821`]` **[Conservation and Landscape Health](https://www.indexdata.org/conservation-and-landscape-health/)** — `2024-05-09` | `42 Pages`
+- `[`2024-08585`]` **[Management and Protection of the National Petroleum Reserve in Alaska](https://www.indexdata.org/management-and-protection-of-the-national-petroleum-reserve-in-alaska/)** — `2024-05-07` | `49 Pages`
 
 ### [National Park Service](https://www.indexdata.org/united-states/national-park-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-park-service/](https://www.indexdata.org/united-states/national-park-service/) | [RSS Feed](https://www.indexdata.org/united-states/national-park-service/feed/)

@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,183` across `258` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,186` across `258` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | **[Part 7 (Current)]** | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-10 09:06 UTC`
+**Last Automated Sync:** `2026-12-10 10:08 UTC`
 
 ---
 
@@ -18,7 +18,7 @@
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,192` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`920` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`535` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`462` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`465` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`319` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
 - **[Energy Department](https://www.indexdata.org/united-states/energy-department/)** (`261` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/energy-department/) | [RSS Feed](https://www.indexdata.org/united-states/energy-department/feed/)
@@ -274,11 +274,13 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 9,001–10,500 of 16,183)
+## Indexed Statutory & Regulatory Dossiers (Records 9,001–10,500 of 16,186)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
 
+- `[`2024-30918`]` **[Airworthiness Directives; The Boeing Company Airplanes](https://www.indexdata.org/airworthiness-directives-the-boeing-company-airplanes-169/)** — `2024-12-27` | `3 Pages`
+- `[`2024-30855`]` **[Special Conditions: Safran Electric & Power S.A. Model ENGINeUS 100A1 Electric Engines](https://www.indexdata.org/special-conditions-safran-electric-power-s-a-model-engineus-100a1-electric-engines/)** — `2024-12-27` | `15 Pages`
 - `[`2024-30785`]` **[Airworthiness Directives; General Electric Company Engines](https://www.indexdata.org/airworthiness-directives-general-electric-company-engines-22/)** — `2024-12-27` | `3 Pages`
 - `[`2024-30763`]` **[Airworthiness Directives; Deutsche Aircraft GmbH (Type Certificate Previously Held by 328 Support Services GmbH; AvCraft Aerospace GmbH; Fairchild Dornier GmbH; Dornier Luftfahrt GmbH) Airplanes](https://www.indexdata.org/airworthiness-directives-deutsche-aircraft-gmbh-type-certificate-previously-held-by-328-support-services-gmbh-avcraft-aerospace-gmbh-fairchild-dornier-gmbh-dornier-luftfahrt-gmbh-airplanes-3/)** — `2024-12-27` | `4 Pages`
 - `[`2024-30669`]` **[Airworthiness Directives; The Boeing Company Airplanes](https://www.indexdata.org/airworthiness-directives-the-boeing-company-airplanes-170/)** — `2024-12-26` | `5 Pages`
@@ -616,7 +618,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-av
 - `[`2024-19534`]` **[Airworthiness Directives; Airbus Defense and Space S.A. (Formerly Known as Construcciones Aeronauticas, S.A.) Airplanes](https://www.indexdata.org/airworthiness-directives-airbus-defense-and-space-s-a-formerly-known-as-construcciones-aeronauticas-s-a-airplanes-3/)** — `2024-08-30` | `4 Pages`
 - `[`2024-19477`]` **[Amendment of Class E Airspace; Zanesville, OH](https://www.indexdata.org/amendment-of-class-e-airspace-zanesville-oh-2/)** — `2024-08-30` | `3 Pages`
 - `[`2024-19476`]` **[Airworthiness Directives; Schempp-Hirth Flugzeugbau GmbH Gliders](https://www.indexdata.org/airworthiness-directives-schempp-hirth-flugzeugbau-gmbh-gliders-5/)** — `2024-08-30` | `3 Pages`
-- `[`2024-19406`]` **[Establishment of Class E Airspace; Akiachak Airport, Akiachak, AK](https://www.indexdata.org/establishment-of-class-e-airspace-akiachak-airport-akiachak-ak/)** — `2024-08-30` | `2 Pages`
 
 ### [Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/environmental-protection-agency/](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
@@ -861,7 +862,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/environmen
 - `[`2024-19599`]` **[Determination of Attainment by the Attainment Date for the 2010 1-Hour Primary Sulfur Dioxide National Ambient Air Quality Standard; Texas; Freestone-Anderson and Titus Counties](https://www.indexdata.org/determination-of-attainment-by-the-attainment-date-for-the-2010-1-hour-primary-sulfur-dioxide-national-ambient-air-quality-standard-texas-freestone-anderson-and-titus-counties-2/)** — `2024-09-03` | `8 Pages`
 - `[`2024-19548`]` **[Air Plan Approval; Wisconsin; Infrastructure SIP Requirements for the 2015 Ozone NAAQS](https://www.indexdata.org/air-plan-approval-wisconsin-infrastructure-sip-requirements-for-the-2015-ozone-naaqs/)** — `2024-08-30` | `6 Pages`
 - `[`2024-19531`]` **[Phenol; Revoking Exemption From the Requirement of a Pesticide Tolerance](https://www.indexdata.org/phenol-revoking-exemption-from-the-requirement-of-a-pesticide-tolerance/)** — `2024-08-30` | `3 Pages`
-- `[`2024-19374`]` **[Air Plan Revisions; California; Motor Vehicle Inspection and Maintenance Program](https://www.indexdata.org/air-plan-revisions-california-motor-vehicle-inspection-and-maintenance-program/)** — `2024-08-30` | `4 Pages`
 
 ### [Coast Guard](https://www.indexdata.org/united-states/coast-guard/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guard/](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
@@ -976,6 +976,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guar
 ### [National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
 
+- `[`2024-30823`]` **[Taking and Importing Marine Mammals; Taking Marine Mammals Incidental to U.S. Navy Repair and Replacement of the Q8 Bulkhead at Naval Station Norfolk](https://www.indexdata.org/taking-and-importing-marine-mammals-taking-marine-mammals-incidental-to-u-s-navy-repair-and-replacement-of-the-q8-bulkhead-at-naval-station-norfolk/)** — `2024-12-27` | `2 Pages`
 - `[`2024-30714`]` **[Fisheries of the Exclusive Economic Zone Off Alaska; Inseason Adjustment to the 2025 Bering Sea and Aleutian Islands Pollock, Atka Mackerel, and Pacific Cod Total Allowable Catch Amounts](https://www.indexdata.org/fisheries-of-the-exclusive-economic-zone-off-alaska-inseason-adjustment-to-the-2025-bering-sea-and-aleutian-islands-pollock-atka-mackerel-and-pacific-cod-total-allowable-catch-amounts/)** — `2024-12-27` | `4 Pages`
 - `[`2024-30580`]` **[Fisheries Off West Coast States; Modification of the West Coast Salmon Fisheries; Inseason Actions #4-16](https://www.indexdata.org/fisheries-off-west-coast-states-modification-of-the-west-coast-salmon-fisheries-inseason-actions-4-16/)** — `2024-12-26` | `5 Pages`
 - `[`2024-30430`]` **[Pacific Halibut Fisheries of the West Coast; 2025 Catch Sharing Plan and Recreational Fishery Management Measures](https://www.indexdata.org/pacific-halibut-fisheries-of-the-west-coast-2025-catch-sharing-plan-and-recreational-fishery-management-measures-2/)** — `2024-12-26` | `6 Pages`
@@ -1160,7 +1161,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/fish-and-w
 - `[`2024-20106`]` **[Endangered and Threatened Wildlife and Plants; Endangered Species Status for Black Creek Crayfish and Designation of Critical Habitat](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-endangered-species-status-for-black-creek-crayfish-and-designation-of-critical-habitat/)** — `2024-09-10` | `43 Pages`
 - `[`2024-19330`]` **[Endangered and Threatened Wildlife and Plants; Removal of the Apache Trout From the List of Endangered and Threatened Wildlife](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-removal-of-the-apache-trout-from-the-list-of-endangered-and-threatened-wildlife/)** — `2024-09-06` | `19 Pages`
 - `[`2024-19843`]` **[Endangered and Threatened Wildlife and Plants; Endangered Species Status for West Virginia Spring Salamander and Designation of Critical Habitat](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-endangered-species-status-for-west-virginia-spring-salamander-and-designation-of-critical-habitat/)** — `2024-09-05` | `2 Pages`
-- `[`2024-19420`]` **[Migratory Bird Hunting; 2024-25 Seasons for Certain Migratory Game Birds](https://www.indexdata.org/migratory-bird-hunting-2024-25-seasons-for-certain-migratory-game-birds/)** — `2024-08-30` | `35 Pages`
 
 ### [Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/food-and-drug-administration/](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)

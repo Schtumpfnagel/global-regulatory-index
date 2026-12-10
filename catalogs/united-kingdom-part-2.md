@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `4,069` across `120` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `4,071` across `120` issuing authorities  
 **Catalog Volumes:** [Part 1](united-kingdom.md) | **[Part 2 (Current)]** | [Part 3](united-kingdom-part-3.md)  
-**Last Automated Sync:** `2026-12-10 09:06 UTC`
+**Last Automated Sync:** `2026-12-10 10:08 UTC`
 
 ---
 
@@ -25,7 +25,7 @@
 - **[Ministry of Justice](https://www.indexdata.org/united-kingdom/ministry-of-justice/)** (`148` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ministry-of-justice/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-justice/feed/)
 - **[Department for Energy Security and Net Zero](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/)** (`133` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/feed/)
 - **[Department for Business and Trade](https://www.indexdata.org/united-kingdom/department-for-business-and-trade/)** (`119` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-business-and-trade/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-business-and-trade/feed/)
-- **[HM Government](https://www.indexdata.org/united-kingdom/hm-government/)** (`110` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government/feed/)
+- **[HM Government](https://www.indexdata.org/united-kingdom/hm-government/)** (`112` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government/feed/)
 - **[Department of Health and Social Care](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/)** (`105` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/feed/)
 - **[Environment Agency](https://www.indexdata.org/united-kingdom/environment-agency/)** (`102` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/environment-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/environment-agency/feed/)
 - **[Traffic Commissioners for Great Britain](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/)** (`97` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/) | [RSS Feed](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/feed/)
@@ -136,7 +136,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 4,069)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 4,071)
 
 ### [HM Government Legislation](https://www.indexdata.org/united-kingdom/hm-government-legislation/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-government-legislation/](https://www.indexdata.org/united-kingdom/hm-government-legislation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government-legislation/feed/)
@@ -967,7 +967,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 - `[`UKSI-2025-1184`]` **[The Education (Inspectors of Education and Training in Wales) Order 2025](https://www.indexdata.org/the-education-inspectors-of-education-and-training-in-wales-order-2025/)** — `2025-11-12` | `2 Pages`
 - `[`UKSI-2025-1166`]` **[The Diocese of Leeds (Educational Endowments) (Horton in Ribblesdale Church of England School) Order 2025](https://www.indexdata.org/the-diocese-of-leeds-educational-endowments-horton-in-ribblesdale-church-of-england-school-order-2025/)** — `2025-11-07` | `5 Pages`
 - `[`UKSI-2025-1127`]` **[The Power to Award Degrees etc. (University for the Creative Arts) Order 2025](https://www.indexdata.org/the-power-to-award-degrees-etc-university-for-the-creative-arts-order-2025/)** — `2025-10-24` | `2 Pages`
-- `[`UKSI-2025-1120`]` **[The Coasting Schools (England) (Amendment) Regulations 2025](https://www.indexdata.org/the-coasting-schools-england-amendment-regulations-2025/)** — `2025-10-23` | `4 Pages`
 
 ### [Home Office](https://www.indexdata.org/united-kingdom/home-office/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/home-office/](https://www.indexdata.org/united-kingdom/home-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/home-office/feed/)
@@ -1228,11 +1227,12 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 - `[`UKSI-2025-1173`]` **[The Energy Act 2023 (Commencement No. 4) Regulations 2025](https://www.indexdata.org/the-energy-act-2023-commencement-no-4-regulations-2025/)** — `2025-11-06` | `4 Pages`
 - `[`UKSI-2025-1171`]` **[The Nuclear Installations (Prescribed Conditions and Excepted Matter) Regulations 2025](https://www.indexdata.org/the-nuclear-installations-prescribed-conditions-and-excepted-matter-regulations-2025/)** — `2025-11-06` | `4 Pages`
 - `[`UKSI-2025-1227`]` **[The Cory Decarbonisation Project Order 2025](https://www.indexdata.org/the-cory-decarbonisation-project-order-2025/)** — `2025-11-05` | `144 Pages`
-- `[`UKSI-2025-1123`]` **[The Mona Offshore Wind Farm (Correction) Order 2025](https://www.indexdata.org/the-mona-offshore-wind-farm-correction-order-2025/)** — `2025-10-23` | `8 Pages`
 
 ### [Ministry of Defence](https://www.indexdata.org/united-kingdom/ministry-of-defence/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/ministry-of-defence/](https://www.indexdata.org/united-kingdom/ministry-of-defence/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-defence/feed/)
 
+- `[`UK-GOV-eadbdc66-6e36-4e35-83c9-0a87df6cacc8-37`]` **[Military Court Service sentencing remarks 2026 — Rex v Lance Bombardier Mosese Lewanivusu NASILASILA](https://www.indexdata.org/military-court-service-sentencing-remarks-2026-rex-v-lance-bombardier-mosese-lewanivusu-nasilasila/)** — `2026-11-10` | `5 Pages`
+- `[`UK-GOV-eadbdc66-6e36-4e35-83c9-0a87df6cacc8-36`]` **[Military Court Service sentencing remarks 2026 — Rex v Chief Technician Damian Jame Parr](https://www.indexdata.org/military-court-service-sentencing-remarks-2026-rex-v-chief-technician-damian-jame-parr/)** — `2026-11-10` | `5 Pages`
 - `[`UK-GOV-eadbdc66-6e36-4e35-83c9-0a87df6cacc8-35`]` **[Military Court Service sentencing remarks 2026 — R v Lance Corporal Terry DEADMAN](https://www.indexdata.org/military-court-service-sentencing-remarks-2026-r-v-lance-corporal-terry-deadman/)** — `2026-11-10` | `8 Pages`
 - `[`UK-GOV-eadbdc66-6e36-4e35-83c9-0a87df6cacc8-34`]` **[Military Court Service sentencing remarks 2026 — Rex v Corporal Shayne Joshua Jack Hewitt and Corporal Alexander James Conway](https://www.indexdata.org/military-court-service-sentencing-remarks-2026-rex-v-corporal-shayne-joshua-jack-hewitt-and-corporal-alexander-james-conway/)** — `2026-11-10` | `6 Pages`
 - `[`UK-GOV-eadbdc66-6e36-4e35-83c9-0a87df6cacc8-33`]` **[Military Court Service sentencing remarks 2026 — Rex v Able Rate Reece Lee Nicholls](https://www.indexdata.org/military-court-service-sentencing-remarks-2026-rex-v-able-rate-reece-lee-nicholls/)** — `2026-11-10` | `3 Pages`

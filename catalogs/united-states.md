@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,183` across `258` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,186` across `258` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-10 09:06 UTC`
+**Last Automated Sync:** `2026-12-10 10:08 UTC`
 
 ---
 
@@ -18,7 +18,7 @@
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,192` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`920` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`535` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`462` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`465` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`319` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
 - **[Energy Department](https://www.indexdata.org/united-states/energy-department/)** (`261` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/energy-department/) | [RSS Feed](https://www.indexdata.org/united-states/energy-department/feed/)
@@ -274,7 +274,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,183)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,186)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -321,12 +321,15 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-
 - `[`US-BILLS-119hr185eh`]` **[H.R. 185 (EH) - Epstein Files Transparency Act II](https://www.indexdata.org/h-r-185-eh-epstein-files-transparency-act-ii/)** — `2026-12-01` | `20 Pages`
 - `[`US-BILLS-119hr1669eh`]` **[H.R. 1669 (EH) - An Act To amend the Public Health Service Act to reauthorize the Stop, Observe, Ask, and Respond to Health and Wellness Training Program.](https://www.indexdata.org/h-r-1669-eh-an-act-to-amend-the-public-health-service-act-to-reauthorize-the-stop-observe-ask-and-respond-to-health-and-wellness-training-program/)** — `2026-12-01` | `4 Pages`
 - `[`US-BILLS-119hr1493eas`]` **[H.R. 1493 (EAS) - Dennis John Benigno Traumatic Brain Injury Program Reauthorization Act of 2026](https://www.indexdata.org/h-r-1493-eas-dennis-john-benigno-traumatic-brain-injury-program-reauthorization-act-of-2026/)** — `2026-12-01` | `12 Pages`
+- `[`US-BILLS-119hr11264ih`]` **[H.R. 11264 (IH) - Get Politics Out of Accreditation Act](https://www.indexdata.org/h-r-11264-ih-get-politics-out-of-accreditation-act/)** — `2026-12-01` | `5 Pages`
 - `[`US-BILLS-119hr11259ih`]` **[H.R. 11259 (IH) - Ratepayer Right to Know Act](https://www.indexdata.org/h-r-11259-ih-ratepayer-right-to-know-act/)** — `2026-12-01` | `7 Pages`
 - `[`US-BILLS-119hr11258ih`]` **[H.R. 11258 (IH) - Abortion Justice Act of 2026](https://www.indexdata.org/h-r-11258-ih-abortion-justice-act-of-2026/)** — `2026-12-01` | `26 Pages`
 - `[`US-BILLS-119hr11257ih`]` **[H.R. 11257 (IH) - Community Voting Navigator Program Act](https://www.indexdata.org/h-r-11257-ih-community-voting-navigator-program-act/)** — `2026-12-01` | `5 Pages`
 - `[`US-BILLS-119hr11255ih`]` **[H.R. 11255 (IH) - To amend the National Defense Authorization Act for Fiscal Year 2022 to modify required investments in improving military unaccompanied housing, and for other purposes.](https://www.indexdata.org/h-r-11255-ih-to-amend-the-national-defense-authorization-act-for-fiscal-year-2022-to-modify-required-investments-in-improving-military-unaccompanied-housing-and-for-other-purposes/)** — `2026-12-01` | `2 Pages`
 - `[`US-BILLS-119hr11254ih`]` **[H.R. 11254 (IH) - To amend title 10, United States Code, to require landlords of certain privatized military housing to notify tenants of a complaint database under certain circumstances.](https://www.indexdata.org/h-r-11254-ih-to-amend-title-10-united-states-code-to-require-landlords-of-certain-privatized-military-housing-to-notify-tenants-of-a-complaint-database-under-certain-circumstances/)** — `2026-12-01` | `2 Pages`
 - `[`US-BILLS-119hr11252ih`]` **[H.R. 11252 (IH) - Mental Health Support for Foster Youth Act](https://www.indexdata.org/h-r-11252-ih-mental-health-support-for-foster-youth-act/)** — `2026-12-01` | `3 Pages`
+- `[`US-BILLS-119hr11247ih`]` **[H.R. 11247 (IH) - Removing Unqualified and Dangerous DHS Agents Act](https://www.indexdata.org/h-r-11247-ih-removing-unqualified-and-dangerous-dhs-agents-act/)** — `2026-12-01` | `11 Pages`
+- `[`US-BILLS-119hr11246ih`]` **[H.R. 11246 (IH) - Nuclear Weapons Technicians Exposure and Cancer Harm Study Act](https://www.indexdata.org/h-r-11246-ih-nuclear-weapons-technicians-exposure-and-cancer-harm-study-act/)** — `2026-12-01` | `9 Pages`
 - `[`US-BILLS-119hr11244ih`]` **[H.R. 11244 (IH) - Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027](https://www.indexdata.org/h-r-11244-ih-michael-d-rogers-national-defense-authorization-act-for-fiscal-year-2027/)** — `2026-12-01` | `4110 Pages`
 - `[`US-BILLS-119hr11243ih`]` **[H.R. 11243 (IH) - Child Care Assistance for Maternal Health Act of 2026](https://www.indexdata.org/h-r-11243-ih-child-care-assistance-for-maternal-health-act-of-2026/)** — `2026-12-01` | `9 Pages`
 - `[`US-BILLS-119hr11240ih`]` **[H.R. 11240 (IH) - Hemp Guardrails Act](https://www.indexdata.org/h-r-11240-ih-hemp-guardrails-act/)** — `2026-12-01` | `28 Pages`
@@ -1644,19 +1647,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-custom
 - `[`2026-22735`]` **[Heightened Requirements for Foreign Importers of Record](https://www.indexdata.org/heightened-requirements-for-foreign-importers-of-record/)** — `2026-11-06` | `31 Pages`
 - `[`2026-22089`]` **[Pleasure Vessels of Malta Entitled To Cruising Licenses](https://www.indexdata.org/pleasure-vessels-of-malta-entitled-to-cruising-licenses/)** — `2026-10-29` | `3 Pages`
 
-### [United States Congress](https://www.indexdata.org/united-states/united-states-congress/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/united-states-congress/](https://www.indexdata.org/united-states/united-states-congress/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-congress/feed/)
-
-- `[`US-PLAW-119publ143`]` **[Public Law 119 - 143 - Common Cents Act](https://www.indexdata.org/public-law-119-143-common-cents-act/)** — `2026-12-01` | `6 Pages`
-- `[`US-CHRG-119jhrg63983`]` **[S. Hrg. 119-438 - KEEPING OUR PROMISES: LABOR INFLOWS,MAINTAINING COMPETITIVENESS, AND SUPPORTING AN AGING POPULATION](https://www.indexdata.org/s-hrg-119-438-keeping-our-promises-labor-inflowsmaintaining-competitiveness-and-supporting-an-aging-population/)** — `2026-11-01` | `68 Pages`
-- `[`US-PLAW-119publ105`]` **[Public Law 119 - 105 - An act to remove restrictions from a parcel of land in Paducah, Kentucky.](https://www.indexdata.org/public-law-119-105-an-act-to-remove-restrictions-from-a-parcel-of-land-in-paducah-kentucky/)** — `2026-10-30` | `2 Pages`
-- `[`US-CHRG-119jhrg64578`]` **[Joint Hearing, 119th Congress - A SON AND DAUGHTER'S APPEAL TO XI JINPING TO RELEASE THEIR FATHER, JIMMY LAI](https://www.indexdata.org/joint-hearing-119th-congress-a-son-and-daughters-appeal-to-xi-jinping-to-release-their-father-jimmy-lai/)** — `2026-10-30` | `59 Pages`
-- `[`US-PLAW-119publ136`]` **[Public Law 119 - 136 - Mystic Alerts Act](https://www.indexdata.org/public-law-119-136-mystic-alerts-act/)** — `2026-10-29` | `4 Pages`
-- `[`US-PLAW-119publ135`]` **[Public Law 119 - 135 - Reversionary Interest Conveyance Act](https://www.indexdata.org/public-law-119-135-reversionary-interest-conveyance-act/)** — `2026-10-29` | `2 Pages`
-- `[`US-PLAW-119publ133`]` **[Public Law 119 - 133 - Chiricahua National Park Act](https://www.indexdata.org/public-law-119-133-chiricahua-national-park-act/)** — `2026-10-28` | `2 Pages`
-- `[`US-PLAW-119publ130`]` **[Public Law 119 - 130 - Southcentral Foundation Land Transfer Act of 2025](https://www.indexdata.org/public-law-119-130-southcentral-foundation-land-transfer-act-of-2025/)** — `2026-10-28` | `2 Pages`
-- `[`US-PLAW-119publ128`]` **[Public Law 119 - 128 - Lower Elwha Klallam Tribe Project Lands Restoration Act](https://www.indexdata.org/public-law-119-128-lower-elwha-klallam-tribe-project-lands-restoration-act/)** — `2026-10-28` | `2 Pages`
-
 ### [Industry and Security Bureau](https://www.indexdata.org/united-states/industry-and-security-bureau/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/industry-and-security-bureau/](https://www.indexdata.org/united-states/industry-and-security-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/industry-and-security-bureau/feed/)
 
@@ -1770,6 +1760,16 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-govern
 - `[`US-GAO-gao-27-108491`]` **[U.S. Patent and Trademark Office: Patent Backlog Reduction Efforts Pose Risks to Examiner Retention and Examination Quality](https://www.indexdata.org/u-s-patent-and-trademark-office-patent-backlog-reduction-efforts-pose-risks-to-examiner-retention-and-examination-quality/)** — `2026-11-05` | `44 Pages`
 - `[`US-GAO-gao-27-108190`]` **[International Collaboration: Federal Banking Agencies Actively Participated in Standard-Setting Bodies](https://www.indexdata.org/international-collaboration-federal-banking-agencies-actively-participated-in-standard-setting-bodies/)** — `2026-11-05` | `45 Pages`
 - `[`US-GAO-gao-27-107925`]` **[Superfund: EPA Should Collect and Use Information on the Effectiveness of Its Recovery of Cleanup Costs](https://www.indexdata.org/superfund-epa-should-collect-and-use-information-on-the-effectiveness-of-its-recovery-of-cleanup-costs/)** — `2026-11-05` | `71 Pages`
+
+### [United States Congress](https://www.indexdata.org/united-states/united-states-congress/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/united-states-congress/](https://www.indexdata.org/united-states/united-states-congress/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-congress/feed/)
+
+- `[`US-PLAW-119publ143`]` **[Public Law 119 - 143 - Common Cents Act](https://www.indexdata.org/public-law-119-143-common-cents-act/)** — `2026-12-01` | `6 Pages`
+- `[`US-CHRG-119jhrg63983`]` **[S. Hrg. 119-438 - KEEPING OUR PROMISES: LABOR INFLOWS,MAINTAINING COMPETITIVENESS, AND SUPPORTING AN AGING POPULATION](https://www.indexdata.org/s-hrg-119-438-keeping-our-promises-labor-inflowsmaintaining-competitiveness-and-supporting-an-aging-population/)** — `2026-11-01` | `68 Pages`
+- `[`US-PLAW-119publ105`]` **[Public Law 119 - 105 - An act to remove restrictions from a parcel of land in Paducah, Kentucky.](https://www.indexdata.org/public-law-119-105-an-act-to-remove-restrictions-from-a-parcel-of-land-in-paducah-kentucky/)** — `2026-10-30` | `2 Pages`
+- `[`US-CHRG-119jhrg64578`]` **[Joint Hearing, 119th Congress - A SON AND DAUGHTER'S APPEAL TO XI JINPING TO RELEASE THEIR FATHER, JIMMY LAI](https://www.indexdata.org/joint-hearing-119th-congress-a-son-and-daughters-appeal-to-xi-jinping-to-release-their-father-jimmy-lai/)** — `2026-10-30` | `59 Pages`
+- `[`US-PLAW-119publ136`]` **[Public Law 119 - 136 - Mystic Alerts Act](https://www.indexdata.org/public-law-119-136-mystic-alerts-act/)** — `2026-10-29` | `4 Pages`
+- `[`US-PLAW-119publ135`]` **[Public Law 119 - 135 - Reversionary Interest Conveyance Act](https://www.indexdata.org/public-law-119-135-reversionary-interest-conveyance-act/)** — `2026-10-29` | `2 Pages`
 
 ### [Financial Crimes Enforcement Network](https://www.indexdata.org/united-states/financial-crimes-enforcement-network/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/financial-crimes-enforcement-network/](https://www.indexdata.org/united-states/financial-crimes-enforcement-network/) | [RSS Feed](https://www.indexdata.org/united-states/financial-crimes-enforcement-network/feed/)
