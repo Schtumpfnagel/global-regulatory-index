@@ -5,14 +5,14 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/france/feed/](https://www.indexdata.org/france/feed/)  
 **Wikidata Sovereign Entity:** [`Q142`](https://www.wikidata.org/wiki/Q142)  
 **Governing Open-Government Framework:** *CRPA Art. L321-1 to L323-7 / Loi n° 2016-1321*  
-**Total Indexed Dossiers in France:** `949` across `21` issuing authorities  
-**Last Automated Sync:** `2026-12-10 00:00 UTC`
+**Total Indexed Dossiers in France:** `951` across `21` issuing authorities  
+**Last Automated Sync:** `2026-12-10 00:57 UTC`
 
 ---
 
 ## Issuing Authorities in France (21 Authorities)
 
-- **[Financial Markets Authority (Autorité des marchés financiers - AMF)](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/)** (`601` dossiers) — [Authority Archive](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/) | [RSS Feed](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/feed/)
+- **[Financial Markets Authority (Autorité des marchés financiers - AMF)](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/)** (`603` dossiers) — [Authority Archive](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/) | [RSS Feed](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/feed/)
 - **[French Agricultural Research Centre for International Development (CIRAD)](https://www.indexdata.org/france/french-agricultural-research-centre-for-international-development-cirad/)** (`79` dossiers) — [Authority Archive](https://www.indexdata.org/france/french-agricultural-research-centre-for-international-development-cirad/) | [RSS Feed](https://www.indexdata.org/france/french-agricultural-research-centre-for-international-development-cirad/feed/)
 - **[Banque de France](https://www.indexdata.org/france/banque-de-france/)** (`35` dossiers) — [Authority Archive](https://www.indexdata.org/france/banque-de-france/) | [RSS Feed](https://www.indexdata.org/france/banque-de-france/feed/)
 - **[National Institute of Statistics and Economic Studies (INSEE)](https://www.indexdata.org/france/national-institute-of-statistics-and-economic-studies-insee/)** (`34` dossiers) — [Authority Archive](https://www.indexdata.org/france/national-institute-of-statistics-and-economic-studies-insee/) | [RSS Feed](https://www.indexdata.org/france/national-institute-of-statistics-and-economic-studies-insee/feed/)
@@ -36,7 +36,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–949 of 949)
+## Indexed Statutory & Regulatory Dossiers (Records 1–951 of 951)
 
 ### [Financial Markets Authority (Autorité des marchés financiers - AMF)](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/)
 Canonical Authority Archive: [https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/) | [RSS Feed](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/feed/)
@@ -45,6 +45,7 @@ Canonical Authority Archive: [https://www.indexdata.org/france/financial-markets
 - `[`FR-INFOFI-170561_20261209`]` **[Inside Information / Other news releases](https://www.indexdata.org/inside-information-other-news-releases-91/)** — `2026-12-09` | `3 Pages`
 - `[`FR-INFOFI-170555_20261209`]` **[Inside Information / News release on accounts, results](https://www.indexdata.org/inside-information-news-release-on-accounts-results-17/)** — `2026-12-09` | `5 Pages`
 - `[`FR-INFOFI-170541_20261209`]` **[Inside Information / News release on accounts, results](https://www.indexdata.org/inside-information-news-release-on-accounts-results-16/)** — `2026-12-09` | `10 Pages`
+- `[`FR-INFOFI-117483_20261209`]` **[The Bouygues group, TF1 group and RTL group sign a Memorandum of Understanding to enter into exclusive negotiations to create a leading French player in TV broadcasting and free streaming — Inside Information](https://www.indexdata.org/the-bouygues-group-tf1-group-and-rtl-group-sign-a-memorandum-of-understanding-to-enter-into-exclusive-negotiations-to-create-a-leading-french-player-in-tv-broadcasting-and-free-streaming-in/)** — `2026-12-09` | `7 Pages`
 - `[`FR-INFOFI-117478_20261209`]` **[RUBIS COMPLETES ITS TRANSFORMATION INTO A PUBLIC LIMITED COMPANY WITH A MANAGEMENT BOARD AND A SUPERVISORY BOARD — Inside Information](https://www.indexdata.org/rubis-completes-its-transformation-into-a-public-limited-company-with-a-management-board-and-a-supervisory-board-inside-information/)** — `2026-12-09` | `2 Pages`
 - `[`FR-INFOFI-117448_20261209`]` **[UBISOFT ANNOUNCES A c.€450 MILLION INVESTMENT FROM TENCENT, SUPPORTING UBISOFT’S STRATEGIC ROADMAP — Inside Information](https://www.indexdata.org/ubisoft-announces-a-c-e450-million-investment-from-tencent-supporting-ubisofts-strategic-roadmap-inside-information/)** — `2026-12-09` | `4 Pages`
 - `[`FR-INFOFI-117412_20261209`]` **[Solutions30 continues to deploy its diversification into energy in Spain — Inside Information](https://www.indexdata.org/solutions30-continues-to-deploy-its-diversification-into-energy-in-spain-inside-information/)** — `2026-12-09` | `2 Pages`
@@ -54,6 +55,7 @@ Canonical Authority Archive: [https://www.indexdata.org/france/financial-markets
 - `[`FR-INFOFI-117293_20261209`]` **[Transfer of the listing of Vantiva shares to Euronext Growth Paris on December 11, 2026 — Inside Information](https://www.indexdata.org/transfer-of-the-listing-of-vantiva-shares-to-euronext-growth-paris-on-december-11-2026-inside-information/)** — `2026-12-09` | `2 Pages`
 - `[`FR-INFOFI-117289_20261209`]` **[TMS Co., Ltd. establishes Glorna Therapeutics as next step towards NOX-A12 restart — Inside Information](https://www.indexdata.org/tms-co-ltd-establishes-glorna-therapeutics-as-next-step-towards-nox-a12-restart-inside-information/)** — `2026-12-09` | `2 Pages`
 - `[`FR-INFOFI-117257_20261209`]` **[Transgene is Conducting the Preliminary Immunogenicity Analysis from the Randomized Phase 2 Trial of TG4050 for Presentation in H1 2027 — Inside Information](https://www.indexdata.org/transgene-is-conducting-the-preliminary-immunogenicity-analysis-from-the-randomized-phase-2-trial-of-tg4050-for-presentation-in-h1-2027-inside-information/)** — `2026-12-09` | `2 Pages`
+- `[`FR-INFOFI-112421_20261209`]` **[Voting Rights and Shares Capital of the Company — Total number of voting rights and capital](https://www.indexdata.org/voting-rights-and-shares-capital-of-the-company-total-number-of-voting-rights-and-capital-2/)** — `2026-12-09` | `2 Pages`
 - `[`FR-INFOFI-083980_20261209`]` **[Half-Year Results 2026/2027 and availability of the half-year financial report — Inside Information](https://www.indexdata.org/half-year-results-2026-2027-and-availability-of-the-half-year-financial-report-inside-information/)** — `2026-12-09` | `5 Pages`
 - `[`FR-INFOFI-083968_20261209`]` **[Launch of a €250 million tranche of its share buyback program — Inside Information](https://www.indexdata.org/launch-of-a-e250-million-tranche-of-its-share-buyback-program-inside-information/)** — `2026-12-09` | `2 Pages`
 - `[`FR-INFOFI-082638_20261209`]` **[2026-2027 half-year results — Inside Information](https://www.indexdata.org/2026-2027-half-year-results-inside-information/)** — `2026-12-09` | `3 Pages`
@@ -1045,7 +1047,7 @@ Canonical Authority Archive: [https://www.indexdata.org/france/international-cen
 ### [Directorate of Legal and Administrative Information (Direction de l'information légale et administrative - DILA)](https://www.indexdata.org/france/directorate-of-legal-and-administrative-information-direction-de-l-information-l-gale-et-administrative-dila/)
 Canonical Authority Archive: [https://www.indexdata.org/france/directorate-of-legal-and-administrative-information-direction-de-l-information-l-gale-et-administrative-dila/](https://www.indexdata.org/france/directorate-of-legal-and-administrative-information-direction-de-l-information-l-gale-et-administrative-dila/) | [RSS Feed](https://www.indexdata.org/france/directorate-of-legal-and-administrative-information-direction-de-l-information-l-gale-et-administrative-dila/feed/)
 
-- `[`FR-DILA-ANN-api-lannuaire-administration-locale-competence-geographique-documentation_technique_api_annuaire_administration_competence_geographique_pdf`]` **[api-lannuaire-administration-locale-competence-geographique — Documentation-technique-API-Annuaire-administration-competence-geographique](https://www.indexdata.org/api-lannuaire-administration-locale-competence-geographique-documentation-technique-api-annuaire-administration-competence-geographique-664/)** — `2024-03-26` | `7 Pages`
+- `[`FR-DILA-ANN-api-lannuaire-administration-locale-competence-geographique-documentation_technique_api_annuaire_administration_competence_geographique_pdf`]` **[api-lannuaire-administration-locale-competence-geographique — Documentation-technique-API-Annuaire-administration-competence-geographique](https://www.indexdata.org/api-lannuaire-administration-locale-competence-geographique-documentation-technique-api-annuaire-administration-competence-geographique-665/)** — `2024-03-26` | `7 Pages`
 - `[`FR-DILA-ANN-api-lannuaire-administration-documentation_technique_api_annuaire_de_l_administration_pdf`]` **[api-lannuaire-administration — Documentation-technique-API-Annuaire-de-l-administration](https://www.indexdata.org/api-lannuaire-administration-documentation-technique-api-annuaire-de-l-administration/)** — `2023-12-11` | `9 Pages`
 
 ### [French Agency for Ecological Transition (Agence de la transition écologique - ADEME)](https://www.indexdata.org/france/french-agency-for-ecological-transition-agence-de-la-transition-cologique-ademe/)
