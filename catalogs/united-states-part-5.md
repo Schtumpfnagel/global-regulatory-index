@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,162` across `258` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,166` across `258` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | **[Part 5 (Current)]** | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-10 05:59 UTC`
+**Last Automated Sync:** `2026-12-10 06:57 UTC`
 
 ---
 
@@ -18,7 +18,7 @@
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,192` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`920` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`535` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`455` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`459` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`319` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
 - **[Energy Department](https://www.indexdata.org/united-states/energy-department/)** (`261` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/energy-department/) | [RSS Feed](https://www.indexdata.org/united-states/energy-department/feed/)
@@ -274,7 +274,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 6,001–7,500 of 16,162)
+## Indexed Statutory & Regulatory Dossiers (Records 6,001–7,500 of 16,166)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
@@ -581,11 +581,12 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-av
 - `[`2025-10316`]` **[Airworthiness Directives; The Boeing Company Airplanes](https://www.indexdata.org/airworthiness-directives-the-boeing-company-airplanes-119/)** — `2025-06-06` | `3 Pages`
 - `[`2025-10097`]` **[Airworthiness Directives; Robinson Helicopter Company Helicopters](https://www.indexdata.org/airworthiness-directives-robinson-helicopter-company-helicopters/)** — `2025-06-06` | `5 Pages`
 - `[`2025-10180`]` **[Special Conditions: Delta Flight Products, Non-Rechargeable Lithium Batteries and Battery System Installations](https://www.indexdata.org/special-conditions-delta-flight-products-non-rechargeable-lithium-batteries-and-battery-system-installations/)** — `2025-06-04` | `3 Pages`
-- `[`2025-10102`]` **[Amendment of Class E Airspace; Mineral Wells, TX](https://www.indexdata.org/amendment-of-class-e-airspace-mineral-wells-tx/)** — `2025-06-04` | `2 Pages`
 
 ### [Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/environmental-protection-agency/](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
 
+- `[`2025-19713`]` **[Air Plan Approval; AK; Regional Haze Plan for the Second Implementation Period](https://www.indexdata.org/air-plan-approval-ak-regional-haze-plan-for-the-second-implementation-period/)** — `2025-10-30` | `26 Pages`
+- `[`2025-19712`]` **[ASFBIOF01-02 Polypeptide; Exemption From the Requirement of a Pesticide Tolerance](https://www.indexdata.org/asfbiof01-02-polypeptide-exemption-from-the-requirement-of-a-pesticide-tolerance/)** — `2025-10-30` | `3 Pages`
 - `[`2025-19673`]` **[Modification of Significant New Use Rules of Certain Chemical Substances (23-1.M)](https://www.indexdata.org/modification-of-significant-new-use-rules-of-certain-chemical-substances-23-1-m/)** — `2025-10-28` | `9 Pages`
 - `[`2025-19638`]` **[Air Plan Approval; Arizona; Interstate Transport Requirements for the 2012 Fine Particulate Matter National Ambient Air Quality Standard](https://www.indexdata.org/air-plan-approval-arizona-interstate-transport-requirements-for-the-2012-fine-particulate-matter-national-ambient-air-quality-standard/)** — `2025-10-23` | `3 Pages`
 - `[`2025-19637`]` **[Approval and Promulgation of Air Quality Implementation Plans; Nevada; Regional Haze State Implementation Plan for the Second Implementation Period](https://www.indexdata.org/approval-and-promulgation-of-air-quality-implementation-plans-nevada-regional-haze-state-implementation-plan-for-the-second-implementation-period-2/)** — `2025-10-23` | `22 Pages`
@@ -1013,7 +1014,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/national-o
 - `[`2025-10954`]` **[Atlantic Highly Migratory Species; Atlantic Bluefin Tuna Fisheries; Angling Category Retention Limit Adjustment](https://www.indexdata.org/atlantic-highly-migratory-species-atlantic-bluefin-tuna-fisheries-angling-category-retention-limit-adjustment-2/)** — `2025-06-16` | `5 Pages`
 - `[`2025-10561`]` **[Snapper-Grouper Fishery of the South Atlantic; Amendment 59](https://www.indexdata.org/snapper-grouper-fishery-of-the-south-atlantic-amendment-59/)** — `2025-06-11` | `13 Pages`
 - `[`2025-10330`]` **[Pacific Halibut Fisheries of the West Coast; 2025 Catch Sharing Plan; Inseason Action](https://www.indexdata.org/pacific-halibut-fisheries-of-the-west-coast-2025-catch-sharing-plan-inseason-action-2/)** — `2025-06-06` | `2 Pages`
-- `[`2025-10110`]` **[Fisheries of the Exclusive Economic Zone Off Alaska; Amendment 125 to the Bering Sea and Aleutian Islands Fishery Management Plan; Pacific Cod Small Boat Access](https://www.indexdata.org/fisheries-of-the-exclusive-economic-zone-off-alaska-amendment-125-to-the-bering-sea-and-aleutian-islands-fishery-management-plan-pacific-cod-small-boat-access-3/)** — `2025-06-04` | `2 Pages`
 
 ### [Federal Railroad Administration](https://www.indexdata.org/united-states/federal-railroad-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-railroad-administration/](https://www.indexdata.org/united-states/federal-railroad-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-railroad-administration/feed/)
@@ -1077,67 +1077,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-ra
 - `[`2025-12104`]` **[Repealing Outdated Railroad Workplace Safety Requirements and Making Other Improvements](https://www.indexdata.org/repealing-outdated-railroad-workplace-safety-requirements-and-making-other-improvements-2/)** — `2025-07-01` | `5 Pages`
 - `[`2025-12103`]` **[Administrative Updates to the Federal Railroad Administration's Railroad Workplace Safety Regulations](https://www.indexdata.org/administrative-updates-to-the-federal-railroad-administrations-railroad-workplace-safety-regulations/)** — `2025-07-01` | `3 Pages`
 
-### [Pipeline and Hazardous Materials Safety Administration](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/) | [RSS Feed](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/feed/)
-
-- `[`2025-19341`]` **[Pipeline Safety: Standards Update-API Spec 6D](https://www.indexdata.org/pipeline-safety-standards-update-api-spec-6d/)** — `2025-10-02` | `2 Pages`
-- `[`2025-19340`]` **[Pipeline Safety: Standards Update-API RP 1170 and API RP 1171](https://www.indexdata.org/pipeline-safety-standards-update-api-rp-1170-and-api-rp-1171/)** — `2025-10-02` | `2 Pages`
-- `[`2025-19329`]` **[Pipeline Safety: Standards Update-ASTM F2145](https://www.indexdata.org/pipeline-safety-standards-update-astm-f2145/)** — `2025-10-02` | `2 Pages`
-- `[`2025-19328`]` **[Pipeline Safety: Standards Update-ASTM F1973](https://www.indexdata.org/pipeline-safety-standards-update-astm-f1973-2/)** — `2025-10-02` | `2 Pages`
-- `[`2025-19323`]` **[Pipeline Safety: Property Damage Definition for Incident Reporting on Gas Pipelines and Accidents on Hazardous Liquid Pipelines](https://www.indexdata.org/pipeline-safety-property-damage-definition-for-incident-reporting-on-gas-pipelines-and-accidents-on-hazardous-liquid-pipelines/)** — `2025-10-02` | `2 Pages`
-- `[`2025-19322`]` **[Pipeline Safety: Integration of Innovative Remote Sensing Technologies for Right-of-Way Patrols on Gas and Hazardous Liquid Pipelines](https://www.indexdata.org/pipeline-safety-integration-of-innovative-remote-sensing-technologies-for-right-of-way-patrols-on-gas-and-hazardous-liquid-pipelines-2/)** — `2025-10-02` | `2 Pages`
-- `[`2025-15988`]` **[Pipeline Safety: Periodic Standards Update II](https://www.indexdata.org/pipeline-safety-periodic-standards-update-ii/)** — `2025-08-21` | `18 Pages`
-- `[`2025-15141`]` **[Pipeline Safety: Clarifying Recordkeeping Requirements for Testing in MAOP Reconfirmation Regulation](https://www.indexdata.org/pipeline-safety-clarifying-recordkeeping-requirements-for-testing-in-maop-reconfirmation-regulation/)** — `2025-08-08` | `2 Pages`
-- `[`2025-12132`]` **[Pipeline Safety: Rationalize Special Permit Conditions](https://www.indexdata.org/pipeline-safety-rationalize-special-permit-conditions/)** — `2025-07-01` | `4 Pages`
-- `[`2025-12131`]` **[Pipeline Safety: Codify Enforcement Discretion on Incidental Gathering Lines](https://www.indexdata.org/pipeline-safety-codify-enforcement-discretion-on-incidental-gathering-lines/)** — `2025-07-01` | `4 Pages`
-- `[`2025-12130`]` **[Pipeline Safety: Exception for In-Plant Piping Systems](https://www.indexdata.org/pipeline-safety-exception-for-in-plant-piping-systems/)** — `2025-07-01` | `4 Pages`
-- `[`2025-12128`]` **[Pipeline Safety: Harmonize Class Location Change Pressure Test Requirements With Subpart J Pressure Test Requirements](https://www.indexdata.org/pipeline-safety-harmonize-class-location-change-pressure-test-requirements-with-subpart-j-pressure-test-requirements/)** — `2025-07-01` | `4 Pages`
-- `[`2025-12127`]` **[Hazardous Materials: Reducing Costs to Domestic Shippers and Carriers of Limited Quantities](https://www.indexdata.org/hazardous-materials-reducing-costs-to-domestic-shippers-and-carriers-of-limited-quantities-2/)** — `2025-07-01` | `4 Pages`
-- `[`2025-12122`]` **[Pipeline Safety: Standards Update-ASTM A578/A578M](https://www.indexdata.org/pipeline-safety-standards-update-astm-a578-a578m/)** — `2025-07-01` | `4 Pages`
-- `[`2025-12121`]` **[Hazardous Materials: Adoption of Department of Transportation Special Permit 21287](https://www.indexdata.org/hazardous-materials-adoption-of-department-of-transportation-special-permit-21287-2/)** — `2025-07-01` | `5 Pages`
-- `[`2025-12118`]` **[Pipeline Safety: Eliminating Burdensome and Duplicative Deadlines for Gas Pipeline Coating Damage Assessments and Remedial Actions](https://www.indexdata.org/pipeline-safety-eliminating-burdensome-and-duplicative-deadlines-for-gas-pipeline-coating-damage-assessments-and-remedial-actions/)** — `2025-07-01` | `5 Pages`
-- `[`2025-12117`]` **[Pipeline Safety: Atmospheric Corrosion Reassessment for Pipeline Replacements](https://www.indexdata.org/pipeline-safety-atmospheric-corrosion-reassessment-for-pipeline-replacements/)** — `2025-07-01` | `4 Pages`
-- `[`2025-12116`]` **[Pipeline Safety: Periodic Updates of Regulatory References to Technical Standards and Miscellaneous Amendments; Additional Technical Amendments; Response to Petition for Reconsideration](https://www.indexdata.org/pipeline-safety-periodic-updates-of-regulatory-references-to-technical-standards-and-miscellaneous-amendments-additional-technical-amendments-response-to-petition-for-reconsideration/)** — `2025-07-01` | `4 Pages`
-- `[`2025-12115`]` **[Pipeline Safety: Clarifying Recordkeeping Requirements for Testing in MAOP Reconfirmation Regulation](https://www.indexdata.org/pipeline-safety-clarifying-recordkeeping-requirements-for-testing-in-maop-reconfirmation-regulation-2/)** — `2025-07-01` | `4 Pages`
-- `[`2025-12114`]` **[Pipeline Safety: Integration of Innovative Remote Sensing Technologies for Right-of-Way Patrols on Gas and Hazardous Liquid Pipelines](https://www.indexdata.org/pipeline-safety-integration-of-innovative-remote-sensing-technologies-for-right-of-way-patrols-on-gas-and-hazardous-liquid-pipelines-3/)** — `2025-07-01` | `4 Pages`
-- `[`2025-12113`]` **[Pipeline Safety: Property Damage Definition for Incident Reporting on Gas Pipelines and Accidents on Hazardous Liquid Pipelines](https://www.indexdata.org/pipeline-safety-property-damage-definition-for-incident-reporting-on-gas-pipelines-and-accidents-on-hazardous-liquid-pipelines-2/)** — `2025-07-01` | `5 Pages`
-- `[`2025-12112`]` **[Pipeline Safety: Adjust Annual Report Filing Timelines](https://www.indexdata.org/pipeline-safety-adjust-annual-report-filing-timelines/)** — `2025-07-01` | `4 Pages`
-- `[`2025-12100`]` **[Hazardous Materials: Adoption of Department of Transportation Special Permit 21379](https://www.indexdata.org/hazardous-materials-adoption-of-department-of-transportation-special-permit-21379-2/)** — `2025-07-01` | `4 Pages`
-- `[`2025-12099`]` **[Hazardous Materials: Adoption of Department of Transportation Special Permits 12412 and 11646 Into the Hazardous Materials Regulations](https://www.indexdata.org/hazardous-materials-adoption-of-department-of-transportation-special-permits-12412-and-11646-into-the-hazardous-materials-regulations-2/)** — `2025-07-01` | `5 Pages`
-- `[`2025-12098`]` **[Hazardous Materials: Removing Burdensome Rail Reporting Requirements](https://www.indexdata.org/hazardous-materials-removing-burdensome-rail-reporting-requirements-2/)** — `2025-07-01` | `5 Pages`
-- `[`2025-12096`]` **[Hazardous Materials: Reducing Recordkeeping Requirements for Domestic Carriers](https://www.indexdata.org/hazardous-materials-reducing-recordkeeping-requirements-for-domestic-carriers-2/)** — `2025-07-01` | `4 Pages`
-- `[`2025-12095`]` **[Hazardous Materials: Reduce Training Burdens for America's Farmers](https://www.indexdata.org/hazardous-materials-reduce-training-burdens-for-americas-farmers-2/)** — `2025-07-01` | `4 Pages`
-- `[`2025-12093`]` **[Pipeline Safety: Standards Update-ASTM F2945](https://www.indexdata.org/pipeline-safety-standards-update-astm-f2945/)** — `2025-07-01` | `5 Pages`
-- `[`2025-12090`]` **[Hazardous Materials: Adoption of Department of Transportation Special Permit 21478](https://www.indexdata.org/hazardous-materials-adoption-of-department-of-transportation-special-permit-21478-2/)** — `2025-07-01` | `6 Pages`
-- `[`2025-12089`]` **[Pipeline Safety: Standards Update PPI-TR 3](https://www.indexdata.org/pipeline-safety-standards-update-ppi-tr-3/)** — `2025-07-01` | `5 Pages`
-- `[`2025-12088`]` **[Pipeline Safety: Standards Update-ASTM F2817](https://www.indexdata.org/pipeline-safety-standards-update-astm-f2817/)** — `2025-07-01` | `5 Pages`
-- `[`2025-12085`]` **[Hazardous Materials: Modernizing Payments To and From America's Bank Account](https://www.indexdata.org/hazardous-materials-modernizing-payments-to-and-from-americas-bank-account-2/)** — `2025-07-01` | `4 Pages`
-- `[`2025-12084`]` **[Hazardous Materials: Improving Efficiencies for Special Permits and Approvals Renewals](https://www.indexdata.org/hazardous-materials-improving-efficiencies-for-special-permits-and-approvals-renewals-2/)** — `2025-07-01` | `4 Pages`
-- `[`2025-12083`]` **[Hazardous Materials: Adoption of Department of Transportation Special Permit 14175](https://www.indexdata.org/hazardous-materials-adoption-of-department-of-transportation-special-permit-14175-2/)** — `2025-07-01` | `6 Pages`
-- `[`2025-12082`]` **[Hazardous Materials: Allowing Fireworks Certification Agencies (FCAs) To Approve Professional Fireworks](https://www.indexdata.org/hazardous-materials-allowing-fireworks-certification-agencies-fcas-to-approve-professional-fireworks-2/)** — `2025-07-01` | `7 Pages`
-- `[`2025-12081`]` **[Hazardous Materials: Reducing Burdens by Allowing Continued Use of Department of Transportation Special Permit Packagings](https://www.indexdata.org/hazardous-materials-reducing-burdens-by-allowing-continued-use-of-department-of-transportation-special-permit-packagings-2/)** — `2025-07-01` | `4 Pages`
-- `[`2025-12080`]` **[Pipeline Safety: Standards Update-NFPA 70](https://www.indexdata.org/pipeline-safety-standards-update-nfpa-70/)** — `2025-07-01` | `4 Pages`
-- `[`2025-12079`]` **[Pipeline Safety: Standards Update-PPI-TR 4](https://www.indexdata.org/pipeline-safety-standards-update-ppi-tr-4/)** — `2025-07-01` | `5 Pages`
-- `[`2025-12078`]` **[Pipeline Safety: Standards Update-ASTM F2767](https://www.indexdata.org/pipeline-safety-standards-update-astm-f2767-3/)** — `2025-07-01` | `4 Pages`
-- `[`2025-12076`]` **[Pipeline Safety: Rationalize Calculation of Regulatory Filing and Compliance Deadlines](https://www.indexdata.org/pipeline-safety-rationalize-calculation-of-regulatory-filing-and-compliance-deadlines/)** — `2025-07-01` | `4 Pages`
-- `[`2025-12075`]` **[Pipeline Safety: Standards Update-ASTM F2600](https://www.indexdata.org/pipeline-safety-standards-update-astm-f2600/)** — `2025-07-01` | `5 Pages`
-- `[`2025-12074`]` **[Pipeline Safety: Standards Update-ASTM F2145](https://www.indexdata.org/pipeline-safety-standards-update-astm-f2145-2/)** — `2025-07-01` | `5 Pages`
-- `[`2025-12073`]` **[Pipeline Safety: Standards Update-ASTM A381/A381M](https://www.indexdata.org/pipeline-safety-standards-update-astm-a381-a381m/)** — `2025-07-01` | `5 Pages`
-- `[`2025-12072`]` **[Pipeline Safety: Standards Update-ASTM A53/A53M](https://www.indexdata.org/pipeline-safety-standards-update-astm-a53-a53m-2/)** — `2025-07-01` | `5 Pages`
-- `[`2025-12071`]` **[Pipeline Safety: Standards Update-API RP 2026](https://www.indexdata.org/pipeline-safety-standards-update-api-rp-2026/)** — `2025-07-01` | `4 Pages`
-- `[`2025-12070`]` **[Pipeline Safety: Standards Update-API STD 620](https://www.indexdata.org/pipeline-safety-standards-update-api-std-620/)** — `2025-07-01` | `5 Pages`
-- `[`2025-12069`]` **[Pipeline Safety: Standards Update-API RP 1170 and API RP 1171](https://www.indexdata.org/pipeline-safety-standards-update-api-rp-1170-and-api-rp-1171-2/)** — `2025-07-01` | `5 Pages`
-- `[`2025-12068`]` **[Pipeline Safety: Standards Update-API Spec 6D](https://www.indexdata.org/pipeline-safety-standards-update-api-spec-6d-2/)** — `2025-07-01` | `5 Pages`
-- `[`2025-12067`]` **[Hazardous Materials: Remove Redundant List of U.S. EPA CERCLA Hazardous Substances](https://www.indexdata.org/hazardous-materials-remove-redundant-list-of-u-s-epa-cercla-hazardous-substances-2/)** — `2025-07-01` | `5 Pages`
-- `[`2025-12066`]` **[Hazardous Materials: Reducing Undue Paperwork Burdens to Domestic Carriers](https://www.indexdata.org/hazardous-materials-reducing-undue-paperwork-burdens-to-domestic-carriers-2/)** — `2025-07-01` | `4 Pages`
-- `[`2025-12065`]` **[Hazardous Materials: Reducing Burdens on Domestic Companies Using Battery-Powered Equipment in Trades](https://www.indexdata.org/hazardous-materials-reducing-burdens-on-domestic-companies-using-battery-powered-equipment-in-trades-2/)** — `2025-07-01` | `4 Pages`
-- `[`2025-12064`]` **[Hazardous Materials: Reducing Burdens on Domestic Aerosol Shippers](https://www.indexdata.org/hazardous-materials-reducing-burdens-on-domestic-aerosol-shippers-2/)** — `2025-07-01` | `5 Pages`
-- `[`2025-12063`]` **[Pipeline Safety: Standards Update-ASTM F1973](https://www.indexdata.org/pipeline-safety-standards-update-astm-f1973-3/)** — `2025-07-01` | `4 Pages`
-- `[`2025-11436`]` **[Hazardous Materials: Liquefied Natural Gas by Rail](https://www.indexdata.org/hazardous-materials-liquefied-natural-gas-by-rail/)** — `2025-06-23` | `5 Pages`
-- `[`2025-10348`]` **[Pipeline Safety: Notice of Intent To Prepare an Environmental Impact Statement for the Amendments to Liquefied Natural Gas Facilities Rulemaking](https://www.indexdata.org/pipeline-safety-notice-of-intent-to-prepare-an-environmental-impact-statement-for-the-amendments-to-liquefied-natural-gas-facilities-rulemaking/)** — `2025-06-06` | `2 Pages`
-- `[`2025-10091`]` **[Hazardous Materials: Mandatory Regulatory Reviews To Unleash American Energy and Improve Government Efficiency](https://www.indexdata.org/hazardous-materials-mandatory-regulatory-reviews-to-unleash-american-energy-and-improve-government-efficiency/)** — `2025-06-04` | `5 Pages`
-- `[`2025-10090`]` **[Pipeline Safety: Mandatory Regulatory Reviews To Unleash American Energy and Improve Government Efficiency](https://www.indexdata.org/pipeline-safety-mandatory-regulatory-reviews-to-unleash-american-energy-and-improve-government-efficiency/)** — `2025-06-04` | `4 Pages`
-
 ### [Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-communications-commission/](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
 
@@ -1196,6 +1135,65 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-co
 - `[`2025-10476`]` **[Lower 37 GHz Band and Use of Spectrum Bands Above 24 GHz for Mobile Radio Service](https://www.indexdata.org/lower-37-ghz-band-and-use-of-spectrum-bands-above-24-ghz-for-mobile-radio-service-2/)** — `2025-06-12` | `16 Pages`
 - `[`2025-10050`]` **[Review of Submarine Cable Landing License Rules and Procedures To Assess Evolving National Security, Law Enforcement, Foreign Policy, and Trade Policy Risks; Schedule of Application Fees](https://www.indexdata.org/review-of-submarine-cable-landing-license-rules-and-procedures-to-assess-evolving-national-security-law-enforcement-foreign-policy-and-trade-policy-risks-schedule-of-application-fees/)** — `2025-06-11` | `2 Pages`
 - `[`2025-10478`]` **[Sponsorship Identification Requirements for Foreign Government-Provided Programming](https://www.indexdata.org/sponsorship-identification-requirements-for-foreign-government-provided-programming/)** — `2025-06-10` | `2 Pages`
+
+### [Pipeline and Hazardous Materials Safety Administration](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/) | [RSS Feed](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/feed/)
+
+- `[`2025-19341`]` **[Pipeline Safety: Standards Update-API Spec 6D](https://www.indexdata.org/pipeline-safety-standards-update-api-spec-6d/)** — `2025-10-02` | `2 Pages`
+- `[`2025-19340`]` **[Pipeline Safety: Standards Update-API RP 1170 and API RP 1171](https://www.indexdata.org/pipeline-safety-standards-update-api-rp-1170-and-api-rp-1171/)** — `2025-10-02` | `2 Pages`
+- `[`2025-19329`]` **[Pipeline Safety: Standards Update-ASTM F2145](https://www.indexdata.org/pipeline-safety-standards-update-astm-f2145/)** — `2025-10-02` | `2 Pages`
+- `[`2025-19328`]` **[Pipeline Safety: Standards Update-ASTM F1973](https://www.indexdata.org/pipeline-safety-standards-update-astm-f1973-2/)** — `2025-10-02` | `2 Pages`
+- `[`2025-19323`]` **[Pipeline Safety: Property Damage Definition for Incident Reporting on Gas Pipelines and Accidents on Hazardous Liquid Pipelines](https://www.indexdata.org/pipeline-safety-property-damage-definition-for-incident-reporting-on-gas-pipelines-and-accidents-on-hazardous-liquid-pipelines/)** — `2025-10-02` | `2 Pages`
+- `[`2025-19322`]` **[Pipeline Safety: Integration of Innovative Remote Sensing Technologies for Right-of-Way Patrols on Gas and Hazardous Liquid Pipelines](https://www.indexdata.org/pipeline-safety-integration-of-innovative-remote-sensing-technologies-for-right-of-way-patrols-on-gas-and-hazardous-liquid-pipelines-2/)** — `2025-10-02` | `2 Pages`
+- `[`2025-15988`]` **[Pipeline Safety: Periodic Standards Update II](https://www.indexdata.org/pipeline-safety-periodic-standards-update-ii/)** — `2025-08-21` | `18 Pages`
+- `[`2025-15141`]` **[Pipeline Safety: Clarifying Recordkeeping Requirements for Testing in MAOP Reconfirmation Regulation](https://www.indexdata.org/pipeline-safety-clarifying-recordkeeping-requirements-for-testing-in-maop-reconfirmation-regulation/)** — `2025-08-08` | `2 Pages`
+- `[`2025-12132`]` **[Pipeline Safety: Rationalize Special Permit Conditions](https://www.indexdata.org/pipeline-safety-rationalize-special-permit-conditions/)** — `2025-07-01` | `4 Pages`
+- `[`2025-12131`]` **[Pipeline Safety: Codify Enforcement Discretion on Incidental Gathering Lines](https://www.indexdata.org/pipeline-safety-codify-enforcement-discretion-on-incidental-gathering-lines/)** — `2025-07-01` | `4 Pages`
+- `[`2025-12130`]` **[Pipeline Safety: Exception for In-Plant Piping Systems](https://www.indexdata.org/pipeline-safety-exception-for-in-plant-piping-systems/)** — `2025-07-01` | `4 Pages`
+- `[`2025-12128`]` **[Pipeline Safety: Harmonize Class Location Change Pressure Test Requirements With Subpart J Pressure Test Requirements](https://www.indexdata.org/pipeline-safety-harmonize-class-location-change-pressure-test-requirements-with-subpart-j-pressure-test-requirements/)** — `2025-07-01` | `4 Pages`
+- `[`2025-12127`]` **[Hazardous Materials: Reducing Costs to Domestic Shippers and Carriers of Limited Quantities](https://www.indexdata.org/hazardous-materials-reducing-costs-to-domestic-shippers-and-carriers-of-limited-quantities-2/)** — `2025-07-01` | `4 Pages`
+- `[`2025-12122`]` **[Pipeline Safety: Standards Update-ASTM A578/A578M](https://www.indexdata.org/pipeline-safety-standards-update-astm-a578-a578m/)** — `2025-07-01` | `4 Pages`
+- `[`2025-12121`]` **[Hazardous Materials: Adoption of Department of Transportation Special Permit 21287](https://www.indexdata.org/hazardous-materials-adoption-of-department-of-transportation-special-permit-21287-2/)** — `2025-07-01` | `5 Pages`
+- `[`2025-12118`]` **[Pipeline Safety: Eliminating Burdensome and Duplicative Deadlines for Gas Pipeline Coating Damage Assessments and Remedial Actions](https://www.indexdata.org/pipeline-safety-eliminating-burdensome-and-duplicative-deadlines-for-gas-pipeline-coating-damage-assessments-and-remedial-actions/)** — `2025-07-01` | `5 Pages`
+- `[`2025-12117`]` **[Pipeline Safety: Atmospheric Corrosion Reassessment for Pipeline Replacements](https://www.indexdata.org/pipeline-safety-atmospheric-corrosion-reassessment-for-pipeline-replacements/)** — `2025-07-01` | `4 Pages`
+- `[`2025-12116`]` **[Pipeline Safety: Periodic Updates of Regulatory References to Technical Standards and Miscellaneous Amendments; Additional Technical Amendments; Response to Petition for Reconsideration](https://www.indexdata.org/pipeline-safety-periodic-updates-of-regulatory-references-to-technical-standards-and-miscellaneous-amendments-additional-technical-amendments-response-to-petition-for-reconsideration/)** — `2025-07-01` | `4 Pages`
+- `[`2025-12115`]` **[Pipeline Safety: Clarifying Recordkeeping Requirements for Testing in MAOP Reconfirmation Regulation](https://www.indexdata.org/pipeline-safety-clarifying-recordkeeping-requirements-for-testing-in-maop-reconfirmation-regulation-2/)** — `2025-07-01` | `4 Pages`
+- `[`2025-12114`]` **[Pipeline Safety: Integration of Innovative Remote Sensing Technologies for Right-of-Way Patrols on Gas and Hazardous Liquid Pipelines](https://www.indexdata.org/pipeline-safety-integration-of-innovative-remote-sensing-technologies-for-right-of-way-patrols-on-gas-and-hazardous-liquid-pipelines-3/)** — `2025-07-01` | `4 Pages`
+- `[`2025-12113`]` **[Pipeline Safety: Property Damage Definition for Incident Reporting on Gas Pipelines and Accidents on Hazardous Liquid Pipelines](https://www.indexdata.org/pipeline-safety-property-damage-definition-for-incident-reporting-on-gas-pipelines-and-accidents-on-hazardous-liquid-pipelines-2/)** — `2025-07-01` | `5 Pages`
+- `[`2025-12112`]` **[Pipeline Safety: Adjust Annual Report Filing Timelines](https://www.indexdata.org/pipeline-safety-adjust-annual-report-filing-timelines/)** — `2025-07-01` | `4 Pages`
+- `[`2025-12100`]` **[Hazardous Materials: Adoption of Department of Transportation Special Permit 21379](https://www.indexdata.org/hazardous-materials-adoption-of-department-of-transportation-special-permit-21379-2/)** — `2025-07-01` | `4 Pages`
+- `[`2025-12099`]` **[Hazardous Materials: Adoption of Department of Transportation Special Permits 12412 and 11646 Into the Hazardous Materials Regulations](https://www.indexdata.org/hazardous-materials-adoption-of-department-of-transportation-special-permits-12412-and-11646-into-the-hazardous-materials-regulations-2/)** — `2025-07-01` | `5 Pages`
+- `[`2025-12098`]` **[Hazardous Materials: Removing Burdensome Rail Reporting Requirements](https://www.indexdata.org/hazardous-materials-removing-burdensome-rail-reporting-requirements-2/)** — `2025-07-01` | `5 Pages`
+- `[`2025-12096`]` **[Hazardous Materials: Reducing Recordkeeping Requirements for Domestic Carriers](https://www.indexdata.org/hazardous-materials-reducing-recordkeeping-requirements-for-domestic-carriers-2/)** — `2025-07-01` | `4 Pages`
+- `[`2025-12095`]` **[Hazardous Materials: Reduce Training Burdens for America's Farmers](https://www.indexdata.org/hazardous-materials-reduce-training-burdens-for-americas-farmers-2/)** — `2025-07-01` | `4 Pages`
+- `[`2025-12093`]` **[Pipeline Safety: Standards Update-ASTM F2945](https://www.indexdata.org/pipeline-safety-standards-update-astm-f2945/)** — `2025-07-01` | `5 Pages`
+- `[`2025-12090`]` **[Hazardous Materials: Adoption of Department of Transportation Special Permit 21478](https://www.indexdata.org/hazardous-materials-adoption-of-department-of-transportation-special-permit-21478-2/)** — `2025-07-01` | `6 Pages`
+- `[`2025-12089`]` **[Pipeline Safety: Standards Update PPI-TR 3](https://www.indexdata.org/pipeline-safety-standards-update-ppi-tr-3/)** — `2025-07-01` | `5 Pages`
+- `[`2025-12088`]` **[Pipeline Safety: Standards Update-ASTM F2817](https://www.indexdata.org/pipeline-safety-standards-update-astm-f2817/)** — `2025-07-01` | `5 Pages`
+- `[`2025-12085`]` **[Hazardous Materials: Modernizing Payments To and From America's Bank Account](https://www.indexdata.org/hazardous-materials-modernizing-payments-to-and-from-americas-bank-account-2/)** — `2025-07-01` | `4 Pages`
+- `[`2025-12084`]` **[Hazardous Materials: Improving Efficiencies for Special Permits and Approvals Renewals](https://www.indexdata.org/hazardous-materials-improving-efficiencies-for-special-permits-and-approvals-renewals-2/)** — `2025-07-01` | `4 Pages`
+- `[`2025-12083`]` **[Hazardous Materials: Adoption of Department of Transportation Special Permit 14175](https://www.indexdata.org/hazardous-materials-adoption-of-department-of-transportation-special-permit-14175-2/)** — `2025-07-01` | `6 Pages`
+- `[`2025-12082`]` **[Hazardous Materials: Allowing Fireworks Certification Agencies (FCAs) To Approve Professional Fireworks](https://www.indexdata.org/hazardous-materials-allowing-fireworks-certification-agencies-fcas-to-approve-professional-fireworks-2/)** — `2025-07-01` | `7 Pages`
+- `[`2025-12081`]` **[Hazardous Materials: Reducing Burdens by Allowing Continued Use of Department of Transportation Special Permit Packagings](https://www.indexdata.org/hazardous-materials-reducing-burdens-by-allowing-continued-use-of-department-of-transportation-special-permit-packagings-2/)** — `2025-07-01` | `4 Pages`
+- `[`2025-12080`]` **[Pipeline Safety: Standards Update-NFPA 70](https://www.indexdata.org/pipeline-safety-standards-update-nfpa-70/)** — `2025-07-01` | `4 Pages`
+- `[`2025-12079`]` **[Pipeline Safety: Standards Update-PPI-TR 4](https://www.indexdata.org/pipeline-safety-standards-update-ppi-tr-4/)** — `2025-07-01` | `5 Pages`
+- `[`2025-12078`]` **[Pipeline Safety: Standards Update-ASTM F2767](https://www.indexdata.org/pipeline-safety-standards-update-astm-f2767-3/)** — `2025-07-01` | `4 Pages`
+- `[`2025-12076`]` **[Pipeline Safety: Rationalize Calculation of Regulatory Filing and Compliance Deadlines](https://www.indexdata.org/pipeline-safety-rationalize-calculation-of-regulatory-filing-and-compliance-deadlines/)** — `2025-07-01` | `4 Pages`
+- `[`2025-12075`]` **[Pipeline Safety: Standards Update-ASTM F2600](https://www.indexdata.org/pipeline-safety-standards-update-astm-f2600/)** — `2025-07-01` | `5 Pages`
+- `[`2025-12074`]` **[Pipeline Safety: Standards Update-ASTM F2145](https://www.indexdata.org/pipeline-safety-standards-update-astm-f2145-2/)** — `2025-07-01` | `5 Pages`
+- `[`2025-12073`]` **[Pipeline Safety: Standards Update-ASTM A381/A381M](https://www.indexdata.org/pipeline-safety-standards-update-astm-a381-a381m/)** — `2025-07-01` | `5 Pages`
+- `[`2025-12072`]` **[Pipeline Safety: Standards Update-ASTM A53/A53M](https://www.indexdata.org/pipeline-safety-standards-update-astm-a53-a53m-2/)** — `2025-07-01` | `5 Pages`
+- `[`2025-12071`]` **[Pipeline Safety: Standards Update-API RP 2026](https://www.indexdata.org/pipeline-safety-standards-update-api-rp-2026/)** — `2025-07-01` | `4 Pages`
+- `[`2025-12070`]` **[Pipeline Safety: Standards Update-API STD 620](https://www.indexdata.org/pipeline-safety-standards-update-api-std-620/)** — `2025-07-01` | `5 Pages`
+- `[`2025-12069`]` **[Pipeline Safety: Standards Update-API RP 1170 and API RP 1171](https://www.indexdata.org/pipeline-safety-standards-update-api-rp-1170-and-api-rp-1171-2/)** — `2025-07-01` | `5 Pages`
+- `[`2025-12068`]` **[Pipeline Safety: Standards Update-API Spec 6D](https://www.indexdata.org/pipeline-safety-standards-update-api-spec-6d-2/)** — `2025-07-01` | `5 Pages`
+- `[`2025-12067`]` **[Hazardous Materials: Remove Redundant List of U.S. EPA CERCLA Hazardous Substances](https://www.indexdata.org/hazardous-materials-remove-redundant-list-of-u-s-epa-cercla-hazardous-substances-2/)** — `2025-07-01` | `5 Pages`
+- `[`2025-12066`]` **[Hazardous Materials: Reducing Undue Paperwork Burdens to Domestic Carriers](https://www.indexdata.org/hazardous-materials-reducing-undue-paperwork-burdens-to-domestic-carriers-2/)** — `2025-07-01` | `4 Pages`
+- `[`2025-12065`]` **[Hazardous Materials: Reducing Burdens on Domestic Companies Using Battery-Powered Equipment in Trades](https://www.indexdata.org/hazardous-materials-reducing-burdens-on-domestic-companies-using-battery-powered-equipment-in-trades-2/)** — `2025-07-01` | `4 Pages`
+- `[`2025-12064`]` **[Hazardous Materials: Reducing Burdens on Domestic Aerosol Shippers](https://www.indexdata.org/hazardous-materials-reducing-burdens-on-domestic-aerosol-shippers-2/)** — `2025-07-01` | `5 Pages`
+- `[`2025-12063`]` **[Pipeline Safety: Standards Update-ASTM F1973](https://www.indexdata.org/pipeline-safety-standards-update-astm-f1973-3/)** — `2025-07-01` | `4 Pages`
+- `[`2025-11436`]` **[Hazardous Materials: Liquefied Natural Gas by Rail](https://www.indexdata.org/hazardous-materials-liquefied-natural-gas-by-rail/)** — `2025-06-23` | `5 Pages`
+- `[`2025-10348`]` **[Pipeline Safety: Notice of Intent To Prepare an Environmental Impact Statement for the Amendments to Liquefied Natural Gas Facilities Rulemaking](https://www.indexdata.org/pipeline-safety-notice-of-intent-to-prepare-an-environmental-impact-statement-for-the-amendments-to-liquefied-natural-gas-facilities-rulemaking/)** — `2025-06-06` | `2 Pages`
 
 ### [Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/food-and-drug-administration/](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
@@ -1638,6 +1636,19 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/surface-mi
 - `[`2025-11906`]` **[Wyoming Regulatory Program](https://www.indexdata.org/wyoming-regulatory-program-3/)** — `2025-06-27` | `3 Pages`
 - `[`2025-10999`]` **[Rescission of the “Ten-Day Notices and Corrective Action for State Regulatory Program Issues” Rule, Issued April 9, 2024](https://www.indexdata.org/rescission-of-the-ten-day-notices-and-corrective-action-for-state-regulatory-program-issues-rule-issued-april-9-2024-2/)** — `2025-06-16` | `7 Pages`
 
+### [Homeland Security Department](https://www.indexdata.org/united-states/homeland-security-department/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/homeland-security-department/](https://www.indexdata.org/united-states/homeland-security-department/) | [RSS Feed](https://www.indexdata.org/united-states/homeland-security-department/feed/)
+
+- `[`2025-19702`]` **[Removal of the Automatic Extension of Employment Authorization Documents](https://www.indexdata.org/removal-of-the-automatic-extension-of-employment-authorization-documents/)** — `2025-10-30` | `22 Pages`
+- `[`2025-19655`]` **[Collection of Biometric Data From Aliens Upon Entry to and Departure From the United States](https://www.indexdata.org/collection-of-biometric-data-from-aliens-upon-entry-to-and-departure-from-the-united-states/)** — `2025-10-27` | `42 Pages`
+- `[`2025-19642`]` **[U.S. Citizenship and Immigration Services Employment-Based Immigrant Visa, Fifth Preference (EB-5) Fee Rule](https://www.indexdata.org/u-s-citizenship-and-immigration-services-employment-based-immigrant-visa-fifth-preference-eb-5-fee-rule-2/)** — `2025-10-23` | `37 Pages`
+- `[`2025-19235`]` **[Facilitating Earlier Filing of Certain Electronically Submitted H-2A Petitions](https://www.indexdata.org/facilitating-earlier-filing-of-certain-electronically-submitted-h-2a-petitions/)** — `2025-10-02` | `6 Pages`
+- `[`2025-18473`]` **[Weighted Selection Process for Registrants and Petitioners Seeking To File Cap-Subject H-1B Petitions](https://www.indexdata.org/weighted-selection-process-for-registrants-and-petitioners-seeking-to-file-cap-subject-h-1b-petitions-2/)** — `2025-09-24` | `36 Pages`
+- `[`2025-16978`]` **[Codification of Certain U.S. Citizenship and Immigration Services Law Enforcement Authorities](https://www.indexdata.org/codification-of-certain-u-s-citizenship-and-immigration-services-law-enforcement-authorities/)** — `2025-09-05` | `8 Pages`
+- `[`2025-16809`]` **[Ratification of Department Action](https://www.indexdata.org/ratification-of-department-action-3/)** — `2025-09-02` | `2 Pages`
+- `[`2025-16554`]` **[Establishing a Fixed Time Period of Admission and an Extension of Stay Procedure for Nonimmigrant Academic Students, Exchange Visitors, and Representatives of Foreign Information Media](https://www.indexdata.org/establishing-a-fixed-time-period-of-admission-and-an-extension-of-stay-procedure-for-nonimmigrant-academic-students-exchange-visitors-and-representatives-of-foreign-information-media-2/)** — `2025-08-28` | `46 Pages`
+- `[`2025-10223`]` **[Protection of Federal Property](https://www.indexdata.org/protection-of-federal-property/)** — `2025-06-09` | `6 Pages`
+
 ### [Employment and Training Administration](https://www.indexdata.org/united-states/employment-and-training-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/employment-and-training-administration/](https://www.indexdata.org/united-states/employment-and-training-administration/) | [RSS Feed](https://www.indexdata.org/united-states/employment-and-training-administration/feed/)
 
@@ -1661,18 +1672,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-pr
 - `[`2025-13614`]` **[Federal Acquisition Regulation: Ending Procurement and Forced Use of Paper Straws](https://www.indexdata.org/federal-acquisition-regulation-ending-procurement-and-forced-use-of-paper-straws/)** — `2025-07-21` | `4 Pages`
 - `[`2025-10611`]` **[Federal Acquisition Regulation: Protests of Orders Under Certain Multiple-Award Contracts](https://www.indexdata.org/federal-acquisition-regulation-protests-of-orders-under-certain-multiple-award-contracts/)** — `2025-06-12` | `2 Pages`
 - `[`2025-10610`]` **[Federal Acquisition Regulation: Small Business Participation on Certain Multiple-Award Contracts](https://www.indexdata.org/federal-acquisition-regulation-small-business-participation-on-certain-multiple-award-contracts/)** — `2025-06-12` | `2 Pages`
-
-### [Homeland Security Department](https://www.indexdata.org/united-states/homeland-security-department/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/homeland-security-department/](https://www.indexdata.org/united-states/homeland-security-department/) | [RSS Feed](https://www.indexdata.org/united-states/homeland-security-department/feed/)
-
-- `[`2025-19655`]` **[Collection of Biometric Data From Aliens Upon Entry to and Departure From the United States](https://www.indexdata.org/collection-of-biometric-data-from-aliens-upon-entry-to-and-departure-from-the-united-states/)** — `2025-10-27` | `42 Pages`
-- `[`2025-19642`]` **[U.S. Citizenship and Immigration Services Employment-Based Immigrant Visa, Fifth Preference (EB-5) Fee Rule](https://www.indexdata.org/u-s-citizenship-and-immigration-services-employment-based-immigrant-visa-fifth-preference-eb-5-fee-rule-2/)** — `2025-10-23` | `37 Pages`
-- `[`2025-19235`]` **[Facilitating Earlier Filing of Certain Electronically Submitted H-2A Petitions](https://www.indexdata.org/facilitating-earlier-filing-of-certain-electronically-submitted-h-2a-petitions/)** — `2025-10-02` | `6 Pages`
-- `[`2025-18473`]` **[Weighted Selection Process for Registrants and Petitioners Seeking To File Cap-Subject H-1B Petitions](https://www.indexdata.org/weighted-selection-process-for-registrants-and-petitioners-seeking-to-file-cap-subject-h-1b-petitions-2/)** — `2025-09-24` | `36 Pages`
-- `[`2025-16978`]` **[Codification of Certain U.S. Citizenship and Immigration Services Law Enforcement Authorities](https://www.indexdata.org/codification-of-certain-u-s-citizenship-and-immigration-services-law-enforcement-authorities/)** — `2025-09-05` | `8 Pages`
-- `[`2025-16809`]` **[Ratification of Department Action](https://www.indexdata.org/ratification-of-department-action-3/)** — `2025-09-02` | `2 Pages`
-- `[`2025-16554`]` **[Establishing a Fixed Time Period of Admission and an Extension of Stay Procedure for Nonimmigrant Academic Students, Exchange Visitors, and Representatives of Foreign Information Media](https://www.indexdata.org/establishing-a-fixed-time-period-of-admission-and-an-extension-of-stay-procedure-for-nonimmigrant-academic-students-exchange-visitors-and-representatives-of-foreign-information-media-2/)** — `2025-08-28` | `46 Pages`
-- `[`2025-10223`]` **[Protection of Federal Property](https://www.indexdata.org/protection-of-federal-property/)** — `2025-06-09` | `6 Pages`
 
 ### [Personnel Management Office](https://www.indexdata.org/united-states/personnel-management-office/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/personnel-management-office/](https://www.indexdata.org/united-states/personnel-management-office/) | [RSS Feed](https://www.indexdata.org/united-states/personnel-management-office/feed/)
@@ -1914,6 +1913,13 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/alcohol-an
 - `[`2025-18878`]` **[Tobacco Product Floor Stocks Tax; Removal of Obsolete Regulations](https://www.indexdata.org/tobacco-product-floor-stocks-tax-removal-of-obsolete-regulations/)** — `2025-09-29` | `2 Pages`
 - `[`2025-18281`]` **[Implementation of Refund Procedures for Craft Beverage Modernization Act Federal Excise Tax Benefits Applicable to Imported Alcohol](https://www.indexdata.org/implementation-of-refund-procedures-for-craft-beverage-modernization-act-federal-excise-tax-benefits-applicable-to-imported-alcohol/)** — `2025-09-22` | `10 Pages`
 
+### [Comptroller of the Currency](https://www.indexdata.org/united-states/comptroller-of-the-currency/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/comptroller-of-the-currency/](https://www.indexdata.org/united-states/comptroller-of-the-currency/) | [RSS Feed](https://www.indexdata.org/united-states/comptroller-of-the-currency/feed/)
+
+- `[`2025-19711`]` **[Unsafe or Unsound Practices, Matters Requiring Attention](https://www.indexdata.org/unsafe-or-unsound-practices-matters-requiring-attention-2/)** — `2025-10-30` | `15 Pages`
+- `[`2025-13559`]` **[Community Reinvestment Act Regulations](https://www.indexdata.org/community-reinvestment-act-regulations-2/)** — `2025-07-18` | `54 Pages`
+- `[`2025-12787`]` **[Regulatory Capital Rule: Modifications to the Enhanced Supplementary Leverage Ratio Standards for U.S. Global Systemically Important Bank Holding Companies and Their Subsidiary Depository Institutions; Total Loss-Absorbing Capacity and Long-Term Debt Requirements for U.S. Global Systemically Important Bank Holding Companies](https://www.indexdata.org/regulatory-capital-rule-modifications-to-the-enhanced-supplementary-leverage-ratio-standards-for-u-s-global-systemically-important-bank-holding-companies-and-their-subsidiary-depository-institutions-2/)** — `2025-07-10` | `38 Pages`
+
 ### [Farm Service Agency](https://www.indexdata.org/united-states/farm-service-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/farm-service-agency/](https://www.indexdata.org/united-states/farm-service-agency/) | [RSS Feed](https://www.indexdata.org/united-states/farm-service-agency/feed/)
 
@@ -1996,12 +2002,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/army-depar
 
 - `[`2025-15081`]` **[Litigation; Amendment](https://www.indexdata.org/litigation-amendment/)** — `2025-08-08` | `2 Pages`
 - `[`2025-12318`]` **[Environmental Analysis of Army Actions (AR 200-2)](https://www.indexdata.org/environmental-analysis-of-army-actions-ar-200-2/)** — `2025-07-03` | `4 Pages`
-
-### [Comptroller of the Currency](https://www.indexdata.org/united-states/comptroller-of-the-currency/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/comptroller-of-the-currency/](https://www.indexdata.org/united-states/comptroller-of-the-currency/) | [RSS Feed](https://www.indexdata.org/united-states/comptroller-of-the-currency/feed/)
-
-- `[`2025-13559`]` **[Community Reinvestment Act Regulations](https://www.indexdata.org/community-reinvestment-act-regulations-2/)** — `2025-07-18` | `54 Pages`
-- `[`2025-12787`]` **[Regulatory Capital Rule: Modifications to the Enhanced Supplementary Leverage Ratio Standards for U.S. Global Systemically Important Bank Holding Companies and Their Subsidiary Depository Institutions; Total Loss-Absorbing Capacity and Long-Term Debt Requirements for U.S. Global Systemically Important Bank Holding Companies](https://www.indexdata.org/regulatory-capital-rule-modifications-to-the-enhanced-supplementary-leverage-ratio-standards-for-u-s-global-systemically-important-bank-holding-companies-and-their-subsidiary-depository-institutions-2/)** — `2025-07-10` | `38 Pages`
 
 ### [Economic Analysis Bureau](https://www.indexdata.org/united-states/economic-analysis-bureau/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/economic-analysis-bureau/](https://www.indexdata.org/united-states/economic-analysis-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/economic-analysis-bureau/feed/)

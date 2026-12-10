@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,162` across `258` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,166` across `258` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-10 05:59 UTC`
+**Last Automated Sync:** `2026-12-10 06:57 UTC`
 
 ---
 
@@ -18,7 +18,7 @@
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,192` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`920` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`535` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`455` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`459` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`319` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
 - **[Energy Department](https://www.indexdata.org/united-states/energy-department/)** (`261` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/energy-department/) | [RSS Feed](https://www.indexdata.org/united-states/energy-department/feed/)
@@ -274,7 +274,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,162)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,166)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -299,6 +299,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-
 - `[`US-CHRG-119hhrg63763`]` **[Serial No. 119-87 - OVERSIGHT HEARING ON EXAMINING THE PRESIDENT'S FISCAL YEAR 2027 BUDGET REQUEST FOR THE DEPARTMENT OF THE INTERIOR](https://www.indexdata.org/serial-no-119-87-oversight-hearing-on-examining-the-presidents-fiscal-year-2027-budget-request-for-the-department-of-the-interior/)** — `2026-12-01` | `152 Pages`
 - `[`US-CDOC-119hdoc213`]` **[H. Doc. 119-213 - CONTINUATION OF THE NATIONAL EMERGENCY WITH RESPECT TO HUMAN RIGHTS ABUSE](https://www.indexdata.org/h-doc-119-213-continuation-of-the-national-emergency-with-respect-to-human-rights-abuse/)** — `2026-12-01` | `5 Pages`
 - `[`US-CDOC-119hdoc212`]` **[H. Doc. 119-212 - CONTINUATION OF THE NATIONAL EMERGENCY WITH RESPECT TO GLOBAL ILLICIT DRUG TRAFFICKING](https://www.indexdata.org/h-doc-119-212-continuation-of-the-national-emergency-with-respect-to-global-illicit-drug-trafficking/)** — `2026-12-01` | `5 Pages`
+- `[`US-BILLS-119hres1689eh`]` **[H. Res. 1689 (EH) - Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027](https://www.indexdata.org/h-res-1689-eh-further-continuing-appropriations-legislative-branch-military-construction-and-veterans-affairs-and-extensions-act-2027/)** — `2026-12-01` | `192 Pages`
 - `[`US-BILLS-119hres1688ih`]` **[H. Res. 1688 (IH) - Honoring the life and legacy of John Wayne, recognizing his enduring contributions to the cultural heritage of the United States, and expressing disappointment in the decision to remove his name from the Orange County, California, airport.](https://www.indexdata.org/h-res-1688-ih-honoring-the-life-and-legacy-of-john-wayne-recognizing-his-enduring-contributions-to-the-cultural-heritage-of-the-united-states-and-expressing-disappointment-in-the-decision-to-r/)** — `2026-12-01` | `4 Pages`
 - `[`US-BILLS-119hres1682ih`]` **[H. Res. 1682 (IH) - Commemorating the 85th anniversary of the Civil Air Patrol.](https://www.indexdata.org/h-res-1682-ih-commemorating-the-85th-anniversary-of-the-civil-air-patrol/)** — `2026-12-01` | `4 Pages`
 - `[`US-BILLS-119hres1681ih`]` **[H. Res. 1681 (IH) - Commemorating and supporting the goals of World AIDS Day.](https://www.indexdata.org/h-res-1681-ih-commemorating-and-supporting-the-goals-of-world-aids-day/)** — `2026-12-01` | `9 Pages`
@@ -318,10 +319,13 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-
 - `[`US-BILLS-119hr1669eh`]` **[H.R. 1669 (EH) - An Act To amend the Public Health Service Act to reauthorize the Stop, Observe, Ask, and Respond to Health and Wellness Training Program.](https://www.indexdata.org/h-r-1669-eh-an-act-to-amend-the-public-health-service-act-to-reauthorize-the-stop-observe-ask-and-respond-to-health-and-wellness-training-program/)** — `2026-12-01` | `4 Pages`
 - `[`US-BILLS-119hr1493eas`]` **[H.R. 1493 (EAS) - Dennis John Benigno Traumatic Brain Injury Program Reauthorization Act of 2026](https://www.indexdata.org/h-r-1493-eas-dennis-john-benigno-traumatic-brain-injury-program-reauthorization-act-of-2026/)** — `2026-12-01` | `12 Pages`
 - `[`US-BILLS-119hr11259ih`]` **[H.R. 11259 (IH) - Ratepayer Right to Know Act](https://www.indexdata.org/h-r-11259-ih-ratepayer-right-to-know-act/)** — `2026-12-01` | `7 Pages`
+- `[`US-BILLS-119hr11258ih`]` **[H.R. 11258 (IH) - Abortion Justice Act of 2026](https://www.indexdata.org/h-r-11258-ih-abortion-justice-act-of-2026/)** — `2026-12-01` | `26 Pages`
 - `[`US-BILLS-119hr11257ih`]` **[H.R. 11257 (IH) - Community Voting Navigator Program Act](https://www.indexdata.org/h-r-11257-ih-community-voting-navigator-program-act/)** — `2026-12-01` | `5 Pages`
 - `[`US-BILLS-119hr11255ih`]` **[H.R. 11255 (IH) - To amend the National Defense Authorization Act for Fiscal Year 2022 to modify required investments in improving military unaccompanied housing, and for other purposes.](https://www.indexdata.org/h-r-11255-ih-to-amend-the-national-defense-authorization-act-for-fiscal-year-2022-to-modify-required-investments-in-improving-military-unaccompanied-housing-and-for-other-purposes/)** — `2026-12-01` | `2 Pages`
 - `[`US-BILLS-119hr11254ih`]` **[H.R. 11254 (IH) - To amend title 10, United States Code, to require landlords of certain privatized military housing to notify tenants of a complaint database under certain circumstances.](https://www.indexdata.org/h-r-11254-ih-to-amend-title-10-united-states-code-to-require-landlords-of-certain-privatized-military-housing-to-notify-tenants-of-a-complaint-database-under-certain-circumstances/)** — `2026-12-01` | `2 Pages`
+- `[`US-BILLS-119hr11252ih`]` **[H.R. 11252 (IH) - Mental Health Support for Foster Youth Act](https://www.indexdata.org/h-r-11252-ih-mental-health-support-for-foster-youth-act/)** — `2026-12-01` | `3 Pages`
 - `[`US-BILLS-119hr11244ih`]` **[H.R. 11244 (IH) - Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027](https://www.indexdata.org/h-r-11244-ih-michael-d-rogers-national-defense-authorization-act-for-fiscal-year-2027/)** — `2026-12-01` | `4110 Pages`
+- `[`US-BILLS-119hr11243ih`]` **[H.R. 11243 (IH) - Child Care Assistance for Maternal Health Act of 2026](https://www.indexdata.org/h-r-11243-ih-child-care-assistance-for-maternal-health-act-of-2026/)** — `2026-12-01` | `9 Pages`
 - `[`US-BILLS-119hr11240ih`]` **[H.R. 11240 (IH) - Hemp Guardrails Act](https://www.indexdata.org/h-r-11240-ih-hemp-guardrails-act/)** — `2026-12-01` | `28 Pages`
 - `[`US-BILLS-119hr11211ih`]` **[H.R. 11211 (IH) - Military Press Independence Act of 2026](https://www.indexdata.org/h-r-11211-ih-military-press-independence-act-of-2026/)** — `2026-12-01` | `7 Pages`
 - `[`US-BILLS-119hr11210ih`]` **[H.R. 11210 (IH) - Protecting Pentagon Press Freedom Act of 2026](https://www.indexdata.org/h-r-11210-ih-protecting-pentagon-press-freedom-act-of-2026/)** — `2026-12-01` | `3 Pages`
@@ -607,7 +611,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-
 - `[`US-BILLS-119hr10855ih`]` **[H.R. 10855 (IH) - Quantifying Uncertainty and Action to Help Optimize Growth of Shellfish Act of 2026](https://www.indexdata.org/h-r-10855-ih-quantifying-uncertainty-and-action-to-help-optimize-growth-of-shellfish-act-of-2026/)** — `2026-10-28` | `13 Pages`
 - `[`US-BILLS-119hr10733ih`]` **[H.R. 10733 (IH) - Improving Justice Programs through Science Act of 2026](https://www.indexdata.org/h-r-10733-ih-improving-justice-programs-through-science-act-of-2026/)** — `2026-10-28` | `7 Pages`
 - `[`US-BILLS-119hr10683ih`]` **[H.R. 10683 (IH) - Modern Skies Act](https://www.indexdata.org/h-r-10683-ih-modern-skies-act/)** — `2026-10-28` | `12 Pages`
-- `[`US-BILLS-119hr10544ih`]` **[H.R. 10544 (IH) - Ovarian Cancer Improving and Modernizing Prevention, Access, Care, and Testing Act](https://www.indexdata.org/h-r-10544-ih-ovarian-cancer-improving-and-modernizing-prevention-access-care-and-testing-act/)** — `2026-10-28` | `15 Pages`
 
 ### [United States Senate](https://www.indexdata.org/united-states/united-states-senate/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/united-states-senate/](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
@@ -991,7 +994,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-av
 - `[`2026-22222`]` **[Standard Instrument Approach Procedures, and Takeoff Minimums and Obstacle Departure Procedures; Miscellaneous Amendments](https://www.indexdata.org/standard-instrument-approach-procedures-and-takeoff-minimums-and-obstacle-departure-procedures-miscellaneous-amendments-172/)** — `2026-10-30` | `3 Pages`
 - `[`2026-22197`]` **[Amendment of Class D and Establishment of Class E Airspace; Chandler and Phoenix, AZ](https://www.indexdata.org/amendment-of-class-d-and-establishment-of-class-e-airspace-chandler-and-phoenix-az-2/)** — `2026-10-30` | `5 Pages`
 - `[`2026-22042`]` **[Establishment of Class D Airspace; Winter Haven, FL](https://www.indexdata.org/establishment-of-class-d-airspace-winter-haven-fl/)** — `2026-10-29` | `2 Pages`
-- `[`2026-21995`]` **[Establishment of Class E Airspace; Ottawa, IL; Correction](https://www.indexdata.org/establishment-of-class-e-airspace-ottawa-il-correction/)** — `2026-10-28` | `2 Pages`
 
 ### [Federal Aviation Administration (FAA)](https://www.indexdata.org/united-states/federal-aviation-administration-faa/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration-faa/](https://www.indexdata.org/united-states/federal-aviation-administration-faa/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration-faa/feed/)
@@ -1457,7 +1459,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/national-o
 - `[`2026-23251`]` **[Fisheries of the Exclusive Economic Zone off Alaska; Pelagic Trawl Gear Definition](https://www.indexdata.org/fisheries-of-the-exclusive-economic-zone-off-alaska-pelagic-trawl-gear-definition/)** — `2026-11-14` | `9 Pages`
 - `[`2026-22815`]` **[Pacific Island Fisheries; Commercial Fishing in the Pacific Remote Islands Marine National Monument Expansion](https://www.indexdata.org/pacific-island-fisheries-commercial-fishing-in-the-pacific-remote-islands-marine-national-monument-expansion/)** — `2026-11-08` | `7 Pages`
 - `[`2026-22695`]` **[Fisheries of the Exclusive Economic Zone Off Alaska; Amendment 128 to the FMP for Groundfish of the Bering Sea and Aleutian Islands Management Area and Amendment 116 to the FMP for the Groundfish Fisheries of the Gulf of Alaska; Small Sablefish Release](https://www.indexdata.org/fisheries-of-the-exclusive-economic-zone-off-alaska-amendment-128-to-the-fmp-for-groundfish-of-the-bering-sea-and-aleutian-islands-management-area-and-amendment-116-to-the-fmp-for-the-groundfish-fish/)** — `2026-11-06` | `3 Pages`
-- `[`2026-22007`]` **[Fisheries of the Northeastern United States; Atlantic Bluefish Fishery; Quota Transfer From New York to North Carolina](https://www.indexdata.org/fisheries-of-the-northeastern-united-states-atlantic-bluefish-fishery-quota-transfer-from-new-york-to-north-carolina-2/)** — `2026-10-28` | `2 Pages`
 
 ### [National Park Service (NPS)](https://www.indexdata.org/united-states/national-park-service-nps/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-park-service-nps/](https://www.indexdata.org/united-states/national-park-service-nps/) | [RSS Feed](https://www.indexdata.org/united-states/national-park-service-nps/feed/)
@@ -2180,11 +2181,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-ac
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-deposit-insurance-corporation/](https://www.indexdata.org/united-states/federal-deposit-insurance-corporation/) | [RSS Feed](https://www.indexdata.org/united-states/federal-deposit-insurance-corporation/feed/)
 
 - `[`2026-22495`]` **[Large-Bank Deposit Insurance Determination Modernization](https://www.indexdata.org/large-bank-deposit-insurance-determination-modernization/)** — `2026-11-04` | `43 Pages`
-
-### [Government Ethics Office](https://www.indexdata.org/united-states/government-ethics-office/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/government-ethics-office/](https://www.indexdata.org/united-states/government-ethics-office/) | [RSS Feed](https://www.indexdata.org/united-states/government-ethics-office/feed/)
-
-- `[`2026-21997`]` **[Executive Branch Financial Disclosure and Standards of Ethical Conduct Regulations](https://www.indexdata.org/executive-branch-financial-disclosure-and-standards-of-ethical-conduct-regulations-2/)** — `2026-10-28` | `4 Pages`
 
 ### [Great Lakes St. Lawrence Seaway Development Corporation](https://www.indexdata.org/united-states/great-lakes-st-lawrence-seaway-development-corporation/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/great-lakes-st-lawrence-seaway-development-corporation/](https://www.indexdata.org/united-states/great-lakes-st-lawrence-seaway-development-corporation/) | [RSS Feed](https://www.indexdata.org/united-states/great-lakes-st-lawrence-seaway-development-corporation/feed/)
