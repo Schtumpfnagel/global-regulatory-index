@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,234` across `259` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,235` across `259` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | **[Part 3 (Current)]** | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-11 06:04 UTC`
+**Last Automated Sync:** `2026-12-11 06:59 UTC`
 
 ---
 
@@ -52,7 +52,7 @@
 - **[Commodity Futures Trading Commission](https://www.indexdata.org/united-states/commodity-futures-trading-commission/)** (`81` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/commodity-futures-trading-commission/) | [RSS Feed](https://www.indexdata.org/united-states/commodity-futures-trading-commission/feed/)
 - **[Land Management Bureau](https://www.indexdata.org/united-states/land-management-bureau/)** (`80` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/land-management-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/land-management-bureau/feed/)
 - **[State Department](https://www.indexdata.org/united-states/state-department/)** (`80` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/state-department/) | [RSS Feed](https://www.indexdata.org/united-states/state-department/feed/)
-- **[U.S. Department of Energy (DOE)](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/)** (`75` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/feed/)
+- **[U.S. Department of Energy (DOE)](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/)** (`76` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/feed/)
 - **[State of Hawaii — Department of Land and Natural Resources](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/)** (`72` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/) | [RSS Feed](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/feed/)
 - **[Federal Trade Commission](https://www.indexdata.org/united-states/federal-trade-commission/)** (`67` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-trade-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-trade-commission/feed/)
 - **[Occupational Safety and Health Administration](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/)** (`66` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/) | [RSS Feed](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/feed/)
@@ -275,7 +275,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 16,234)
+## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 16,235)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
@@ -968,7 +968,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/environmen
 - `[`2026-06662`]` **[Drinking Water Contaminant Candidate List 6-Draft](https://www.indexdata.org/drinking-water-contaminant-candidate-list-6-draft/)** — `2026-04-06` | `10 Pages`
 - `[`2026-06443`]` **[Clean Air Act Operating Permit Program Revision; California; Monterey Bay Air Resources District](https://www.indexdata.org/clean-air-act-operating-permit-program-revision-california-monterey-bay-air-resources-district/)** — `2026-04-02` | `3 Pages`
 - `[`2026-06442`]` **[Air Plan Approval; Wisconsin; Moderate Attainment Plan Elements for Wisconsin's 2015 Ozone Standard Areas](https://www.indexdata.org/air-plan-approval-wisconsin-moderate-attainment-plan-elements-for-wisconsins-2015-ozone-standard-areas-2/)** — `2026-04-02` | `10 Pages`
-- `[`2026-06441`]` **[Finding of Failure To Attain the 2006 24-Hour PM2.5 Standards; California; San Joaquin Valley; Error Correction](https://www.indexdata.org/finding-of-failure-to-attain-the-2006-24-hour-pm2-5-standards-california-san-joaquin-valley-error-correction-2/)** — `2026-04-02` | `8 Pages`
 
 ### [National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
@@ -1677,6 +1676,17 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/veterans-a
 - `[`2026-09144`]` **[Updates to Waiver of Charges for Copayments](https://www.indexdata.org/updates-to-waiver-of-charges-for-copayments/)** — `2026-05-08` | `2 Pages`
 - `[`2026-08809`]` **[Veteran Readiness and Employment Program: Improving Development and Delivery of Individualized Rehabilitation Plans](https://www.indexdata.org/veteran-readiness-and-employment-program-improving-development-and-delivery-of-individualized-rehabilitation-plans/)** — `2026-05-06` | `3 Pages`
 
+### [Occupational Safety and Health Administration](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/occupational-safety-and-health-administration/](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/) | [RSS Feed](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/feed/)
+
+- `[`2026-14839`]` **[1, 3-Butadiene](https://www.indexdata.org/1-3-butadiene/)** — `2026-07-22` | `2 Pages`
+- `[`2026-11126`]` **[1,2-dibromo-3-chloropropane; 1, 3-Butadiene; 13 Carcinogens (4-Nitrobiphenyl, etc.); Acrylonitrile; Asbestos; Benzene; Cadmium; Coke Oven Emissions; Cotton Dust; Ethylene Oxide; Formaldehyde; Inorganic Arsenic; Lead; Methylene Chloride; Methylenedianiline; Vinyl Chloride; Amending the Medical Evaluation Requirements in the Respiratory Protection Standard for Certain Types of Respirators; Safety Color Code for Marking Physical Hazards; Textiles; Sawmills; Safety Color Code for Marking Physical Hazards for Shipyard Employment; and Walking-Working Surfaces](https://www.indexdata.org/12-dibromo-3-chloropropane-1-3-butadiene-13-carcinogens-4-nitrobiphenyl-etc-acrylonitrile-asbestos-benzene-cadmium-coke-oven-emissions-cotton-dust-ethylene-oxide-formaldehyde-inorgani/)** — `2026-06-03` | `3 Pages`
+- `[`2026-11093`]` **[Amending the Medical Evaluation Requirements in the Respiratory Protection Standard for Certain Types of Respirators](https://www.indexdata.org/amending-the-medical-evaluation-requirements-in-the-respiratory-protection-standard-for-certain-types-of-respirators/)** — `2026-06-03` | `2 Pages`
+- `[`2026-08260`]` **[Open Fires in Marine Terminals](https://www.indexdata.org/open-fires-in-marine-terminals/)** — `2026-04-28` | `5 Pages`
+- `[`2026-08108`]` **[Puerto Rico State Plan; Operational Status Agreement; Change in Level of Federal Enforcement: Private Sector Employment on Federal Properties and Marine Construction Conducted by Private Sector Employees](https://www.indexdata.org/puerto-rico-state-plan-operational-status-agreement-change-in-level-of-federal-enforcement-private-sector-employment-on-federal-properties-and-marine-construction-conducted-by-private-sector-employ/)** — `2026-04-24` | `3 Pages`
+- `[`2026-07600`]` **[House Falls in Marine Terminals](https://www.indexdata.org/house-falls-in-marine-terminals/)** — `2026-04-17` | `5 Pages`
+- `[`2026-06578`]` **[Walking-Working Surfaces](https://www.indexdata.org/walking-working-surfaces/)** — `2026-04-06` | `6 Pages`
+
 ### [Postal Service](https://www.indexdata.org/united-states/postal-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/postal-service/](https://www.indexdata.org/united-states/postal-service/) | [RSS Feed](https://www.indexdata.org/united-states/postal-service/feed/)
 
@@ -1749,16 +1759,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/land-manag
 - `[`2026-09386`]` **[Rescission of Conservation and Landscape Health Rule](https://www.indexdata.org/rescission-of-conservation-and-landscape-health-rule/)** — `2026-05-12` | `10 Pages`
 - `[`2026-08386`]` **[Waste Prevention, Production Subject to Royalties, and Resource Conservation; Extension of Phase-In Requirements](https://www.indexdata.org/waste-prevention-production-subject-to-royalties-and-resource-conservation-extension-of-phase-in-requirements/)** — `2026-04-30` | `2 Pages`
 - `[`2026-08280`]` **[Revisions to Regulations Regarding Oil and Gas Leasing; Fees, Rentals, and Royalties](https://www.indexdata.org/revisions-to-regulations-regarding-oil-and-gas-leasing-fees-rentals-and-royalties/)** — `2026-04-29` | `4 Pages`
-
-### [Occupational Safety and Health Administration](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/occupational-safety-and-health-administration/](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/) | [RSS Feed](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/feed/)
-
-- `[`2026-11126`]` **[1,2-dibromo-3-chloropropane; 1, 3-Butadiene; 13 Carcinogens (4-Nitrobiphenyl, etc.); Acrylonitrile; Asbestos; Benzene; Cadmium; Coke Oven Emissions; Cotton Dust; Ethylene Oxide; Formaldehyde; Inorganic Arsenic; Lead; Methylene Chloride; Methylenedianiline; Vinyl Chloride; Amending the Medical Evaluation Requirements in the Respiratory Protection Standard for Certain Types of Respirators; Safety Color Code for Marking Physical Hazards; Textiles; Sawmills; Safety Color Code for Marking Physical Hazards for Shipyard Employment; and Walking-Working Surfaces](https://www.indexdata.org/12-dibromo-3-chloropropane-1-3-butadiene-13-carcinogens-4-nitrobiphenyl-etc-acrylonitrile-asbestos-benzene-cadmium-coke-oven-emissions-cotton-dust-ethylene-oxide-formaldehyde-inorgani/)** — `2026-06-03` | `3 Pages`
-- `[`2026-11093`]` **[Amending the Medical Evaluation Requirements in the Respiratory Protection Standard for Certain Types of Respirators](https://www.indexdata.org/amending-the-medical-evaluation-requirements-in-the-respiratory-protection-standard-for-certain-types-of-respirators/)** — `2026-06-03` | `2 Pages`
-- `[`2026-08260`]` **[Open Fires in Marine Terminals](https://www.indexdata.org/open-fires-in-marine-terminals/)** — `2026-04-28` | `5 Pages`
-- `[`2026-08108`]` **[Puerto Rico State Plan; Operational Status Agreement; Change in Level of Federal Enforcement: Private Sector Employment on Federal Properties and Marine Construction Conducted by Private Sector Employees](https://www.indexdata.org/puerto-rico-state-plan-operational-status-agreement-change-in-level-of-federal-enforcement-private-sector-employment-on-federal-properties-and-marine-construction-conducted-by-private-sector-employ/)** — `2026-04-24` | `3 Pages`
-- `[`2026-07600`]` **[House Falls in Marine Terminals](https://www.indexdata.org/house-falls-in-marine-terminals/)** — `2026-04-17` | `5 Pages`
-- `[`2026-06578`]` **[Walking-Working Surfaces](https://www.indexdata.org/walking-working-surfaces/)** — `2026-04-06` | `6 Pages`
 
 ### [Consumer Product Safety Commission](https://www.indexdata.org/united-states/consumer-product-safety-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/consumer-product-safety-commission/](https://www.indexdata.org/united-states/consumer-product-safety-commission/) | [RSS Feed](https://www.indexdata.org/united-states/consumer-product-safety-commission/feed/)
