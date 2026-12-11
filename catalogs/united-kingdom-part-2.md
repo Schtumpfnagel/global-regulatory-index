@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `4,093` across `121` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `4,095` across `121` issuing authorities  
 **Catalog Volumes:** [Part 1](united-kingdom.md) | **[Part 2 (Current)]** | [Part 3](united-kingdom-part-3.md)  
-**Last Automated Sync:** `2026-12-11 04:10 UTC`
+**Last Automated Sync:** `2026-12-11 05:06 UTC`
 
 ---
 
@@ -16,7 +16,7 @@
 - **[HM Government Legislation](https://www.indexdata.org/united-kingdom/hm-government-legislation/)** (`501` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-government-legislation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government-legislation/feed/)
 - **[HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)** (`363` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
 - **[HM Treasury](https://www.indexdata.org/united-kingdom/hm-treasury/)** (`313` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-treasury/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-treasury/feed/)
-- **[Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)** (`220` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
+- **[Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)** (`222` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
 - **[Ministry of Housing, Communities and Local Government](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/)** (`213` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/feed/)
 - **[Department for Transport](https://www.indexdata.org/united-kingdom/department-for-transport/)** (`202` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-transport/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-transport/feed/)
 - **[Department for Education](https://www.indexdata.org/united-kingdom/department-for-education/)** (`181` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-education/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-education/feed/)
@@ -137,7 +137,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 4,093)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 4,095)
 
 ### [HM Government Legislation](https://www.indexdata.org/united-kingdom/hm-government-legislation/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-government-legislation/](https://www.indexdata.org/united-kingdom/hm-government-legislation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government-legislation/feed/)
@@ -501,8 +501,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-treasu
 - `[`UKSI-2025-1182`]` **[The Financial Services (Gibraltar) (Amendment) (EU Exit) Regulations 2025](https://www.indexdata.org/the-financial-services-gibraltar-amendment-eu-exit-regulations-2025/)** — `2025-11-11` | `2 Pages`
 - `[`UKSI-2025-1158`]` **[The Customs Tariff (Preferential Trade Arrangements) (Amendment) Regulations 2025](https://www.indexdata.org/the-customs-tariff-preferential-trade-arrangements-amendment-regulations-2025/)** — `2025-11-04` | `4 Pages`
 - `[`UKSI-2025-1154`]` **[The Financial Services and Markets Act 2000 (Regulated Activities etc.) (Amendment) (No. 2) Order 2025](https://www.indexdata.org/the-financial-services-and-markets-act-2000-regulated-activities-etc-amendment-no-2-order-2025/)** — `2025-11-03` | `4 Pages`
-- `[`UKSI-2025-1147`]` **[The Financial Services (Overseas Recognition Regime Designations) Regulations 2025](https://www.indexdata.org/the-financial-services-overseas-recognition-regime-designations-regulations-2025/)** — `2025-10-30` | `8 Pages`
-- `[`UKSI-2025-1146`]` **[The Economic Crime (Anti-Money Laundering) Levy (Amendment) Regulations 2025](https://www.indexdata.org/the-economic-crime-anti-money-laundering-levy-amendment-regulations-2025/)** — `2025-10-30` | `2 Pages`
 
 ### [HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
@@ -720,6 +718,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/ministry-
 ### [Department for Transport](https://www.indexdata.org/united-kingdom/department-for-transport/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-transport/](https://www.indexdata.org/united-kingdom/department-for-transport/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-transport/feed/)
 
+- `[`UKSI-2026-1178`]` **[The Air Navigation (Restriction of Flying) (RAF Mildenhall, Norfolk) (Emergency) Regulations 2026](https://www.indexdata.org/the-air-navigation-restriction-of-flying-raf-mildenhall-norfolk-emergency-regulations-2026/)** — `2026-11-10` | `2 Pages`
 - `[`UKSI-2026-1177`]` **[The Air Navigation (Restriction of Flying) (RAF Feltwell, Norfolk) (Emergency) Regulations 2026](https://www.indexdata.org/the-air-navigation-restriction-of-flying-raf-feltwell-norfolk-emergency-regulations-2026/)** — `2026-11-10` | `2 Pages`
 - `[`UKSI-2026-1176`]` **[The Air Navigation (Restriction of Flying) (RAF Lakenheath, Norfolk) (Emergency) Regulations 2026](https://www.indexdata.org/the-air-navigation-restriction-of-flying-raf-lakenheath-norfolk-emergency-regulations-2026/)** — `2026-11-10` | `2 Pages`
 - `[`UKSI-2026-1170`]` **[The Air Navigation (Restriction of Flying) (Tilbury Docks, Essex) Regulations 2026](https://www.indexdata.org/the-air-navigation-restriction-of-flying-tilbury-docks-essex-regulations-2026/)** — `2026-11-10` | `2 Pages`
@@ -1667,6 +1666,16 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/veterinar
 - `[`UK-GOV-89bf753b-f286-4b5f-90ee-08e8b46dc2ad-2`]` **[VMD Published Standards 2026 to 2027: Monitoring performance — Performance Report Summary - September 2026](https://www.indexdata.org/vmd-published-standards-2026-to-2027-monitoring-performance-performance-report-summary-september-2026/)** — `2026-11-09` | `4 Pages`
 - `[`UK-GOV-89bf753b-f286-4b5f-90ee-08e8b46dc2ad-1`]` **[VMD Published Standards 2026 to 2027: Monitoring performance — Performance Report Summary - October 2026](https://www.indexdata.org/vmd-published-standards-2026-to-2027-monitoring-performance-performance-report-summary-october-2026/)** — `2026-11-09` | `4 Pages`
 
+### [Department for Digital, Culture, Media and Sport](https://www.indexdata.org/united-kingdom/department-for-digital-culture-media-and-sport/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-digital-culture-media-and-sport/](https://www.indexdata.org/united-kingdom/department-for-digital-culture-media-and-sport/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-digital-culture-media-and-sport/feed/)
+
+- `[`UKSI-2026-1179`]` **[The Radio Selection Services (Designation) Regulations 2026](https://www.indexdata.org/the-radio-selection-services-designation-regulations-2026/)** — `2026-11-10` | `4 Pages`
+- `[`UK-GOV-03a4663f-565d-45c7-983f-ca6b2dbeb4df-1`]` **[2026 Remembrance Sunday commemorations: order of service](https://www.indexdata.org/2026-remembrance-sunday-commemorations-order-of-service/)** — `2026-11-08` | `4 Pages`
+- `[`UKSI-2026-1149`]` **[The Charities (Russell-Cotes Art Gallery and Museum) Order 2026](https://www.indexdata.org/the-charities-russell-cotes-art-gallery-and-museum-order-2026/)** — `2026-11-02` | `12 Pages`
+- `[`UK-DGOV-14218517-ef1-2523f476-46a`]` **[Organogram of Staff Roles & Salaries — Organogram, as of 30/06/2010 (from legacy dataset)](https://www.indexdata.org/organogram-of-staff-roles-salaries-organogram-as-of-30-06-2010-from-legacy-dataset-2/)** — `2026-10-30` | `5 Pages`
+- `[`UKSI-2026-1135`]` **[The Football Governance Act 2025 (Commencement No. 5) Regulations 2026](https://www.indexdata.org/the-football-governance-act-2025-commencement-no-5-regulations-2026/)** — `2026-10-27` | `8 Pages`
+- `[`UKSI-2026-1119`]` **[The Electronic Communications and Wireless Telegraphy (Amendment and Saving Provision) Regulations 2026](https://www.indexdata.org/the-electronic-communications-and-wireless-telegraphy-amendment-and-saving-provision-regulations-2026/)** — `2026-10-22` | `4 Pages`
+
 ### [Maritime and Coastguard Agency](https://www.indexdata.org/united-kingdom/maritime-and-coastguard-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/maritime-and-coastguard-agency/](https://www.indexdata.org/united-kingdom/maritime-and-coastguard-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/maritime-and-coastguard-agency/feed/)
 
@@ -1695,15 +1704,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 - `[`UK-GOV-9004953c-87ec-4439-9619-9f814512335a-2`]` **[Designated standards: radio equipment — Designated standards: radio equipment – notice of publication, 21 January 2026](https://www.indexdata.org/designated-standards-radio-equipment-designated-standards-radio-equipment-notice-of-publication-21-january-2026/)** — `2026-11-03` | `28 Pages`
 - `[`UK-GOV-9004953c-87ec-4439-9619-9f814512335a-1`]` **[Designated standards: radio equipment — Designated standards: radio equipment – notice of publication, 3 November 2026](https://www.indexdata.org/designated-standards-radio-equipment-designated-standards-radio-equipment-notice-of-publication-3-november-2026/)** — `2026-11-03` | `32 Pages`
 - `[`UKSI-2026-1129`]` **[The Code of Practice (Access and Unfair Practices During the Recognition and Derecognition Process) Order 2026](https://www.indexdata.org/the-code-of-practice-access-and-unfair-practices-during-the-recognition-and-derecognition-process-order-2026/)** — `2026-10-26` | `4 Pages`
-
-### [Department for Digital, Culture, Media and Sport](https://www.indexdata.org/united-kingdom/department-for-digital-culture-media-and-sport/)
-Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-digital-culture-media-and-sport/](https://www.indexdata.org/united-kingdom/department-for-digital-culture-media-and-sport/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-digital-culture-media-and-sport/feed/)
-
-- `[`UK-GOV-03a4663f-565d-45c7-983f-ca6b2dbeb4df-1`]` **[2026 Remembrance Sunday commemorations: order of service](https://www.indexdata.org/2026-remembrance-sunday-commemorations-order-of-service/)** — `2026-11-08` | `4 Pages`
-- `[`UKSI-2026-1149`]` **[The Charities (Russell-Cotes Art Gallery and Museum) Order 2026](https://www.indexdata.org/the-charities-russell-cotes-art-gallery-and-museum-order-2026/)** — `2026-11-02` | `12 Pages`
-- `[`UK-DGOV-14218517-ef1-2523f476-46a`]` **[Organogram of Staff Roles & Salaries — Organogram, as of 30/06/2010 (from legacy dataset)](https://www.indexdata.org/organogram-of-staff-roles-salaries-organogram-as-of-30-06-2010-from-legacy-dataset-2/)** — `2026-10-30` | `5 Pages`
-- `[`UKSI-2026-1135`]` **[The Football Governance Act 2025 (Commencement No. 5) Regulations 2026](https://www.indexdata.org/the-football-governance-act-2025-commencement-no-5-regulations-2026/)** — `2026-10-27` | `8 Pages`
-- `[`UKSI-2026-1119`]` **[The Electronic Communications and Wireless Telegraphy (Amendment and Saving Provision) Regulations 2026](https://www.indexdata.org/the-electronic-communications-and-wireless-telegraphy-amendment-and-saving-provision-regulations-2026/)** — `2026-10-22` | `4 Pages`
 
 ### [UK Parliament — Central Arbitration Committee](https://www.indexdata.org/united-kingdom/uk-parliament-central-arbitration-committee/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/uk-parliament-central-arbitration-committee/](https://www.indexdata.org/united-kingdom/uk-parliament-central-arbitration-committee/) | [RSS Feed](https://www.indexdata.org/united-kingdom/uk-parliament-central-arbitration-committee/feed/)

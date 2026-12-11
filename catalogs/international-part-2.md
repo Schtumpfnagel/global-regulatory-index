@@ -4,16 +4,16 @@
 **Canonical Jurisdiction Archive Hub:** [https://www.indexdata.org/international/](https://www.indexdata.org/international/)  
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/international/feed/](https://www.indexdata.org/international/feed/)  
 **Governing Open-Government Framework:** *WB OA Policy / CC BY 3.0 IGO & CC BY 4.0*  
-**Total Indexed Dossiers in International:** `1,641` across `30` issuing authorities  
+**Total Indexed Dossiers in International:** `1,646` across `30` issuing authorities  
 **Catalog Volumes:** [Part 1](international.md) | **[Part 2 (Current)]**  
-**Last Automated Sync:** `2026-12-11 04:10 UTC`
+**Last Automated Sync:** `2026-12-11 05:06 UTC`
 
 ---
 
 ## Issuing Authorities in International (30 Authorities)
 
 - **[European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)** (`316` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/) | [Wikidata `Q1377617`](https://www.wikidata.org/wiki/Q1377617)
-- **[World Bank](https://www.indexdata.org/international/world-bank/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/) | [Wikidata `Q7164`](https://www.wikidata.org/wiki/Q7164)
+- **[World Bank](https://www.indexdata.org/international/world-bank/)** (`287` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/) | [Wikidata `Q7164`](https://www.wikidata.org/wiki/Q7164)
 - **[Food and Agriculture Organization (FAO)](https://www.indexdata.org/international/food-and-agriculture-organization-fao/)** (`271` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao/feed/) | [Wikidata `Q82151`](https://www.wikidata.org/wiki/Q82151)
 - **[European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)** (`151` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/) | [Wikidata `Q899683`](https://www.wikidata.org/wiki/Q899683)
 - **[European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/)** (`135` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/feed/) | [Wikidata `Q806640`](https://www.wikidata.org/wiki/Q806640)
@@ -45,11 +45,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–1,641 of 1,641)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–1,646 of 1,646)
 
 ### [European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-food-safety-authority-efsa/](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/)
 
+- `[`EFSA-KJ-10516616`]` **[Effectiveness of methods for controlling wild boar movement (wild boar separation): protocol for literature review and scenarios definition](https://www.indexdata.org/effectiveness-of-methods-for-controlling-wild-boar-movement-wild-boar-separation-protocol-for-literature-review-and-scenarios-definition/)** — `2024-01-16` | `17 Pages`
 - `[`EFSA-KJ-10418302`]` **[Summary Report of Zoonoses, Alimentary and Water-borne Infections in the Slovak Republic in 2022](https://www.indexdata.org/summary-report-of-zoonoses-alimentary-and-water-borne-infections-in-the-slovak-republic-in-2022/)** — `2023-12-21` | `25 Pages`
 - `[`EFSA-KJ-10649052`]` **[Guidelines of the Scientific Committee of the Spanish Agency for Food Safety and Nutrition (AESAN) on the information required to perform the assessment of processing aids that are intended to be used in the preparation and production of food](https://www.indexdata.org/guidelines-of-the-scientific-committee-of-the-spanish-agency-for-food-safety-and-nutrition-aesan-on-the-information-required-to-perform-the-assessment-of-processing-aids-that-are-intended-to-be-used/)** — `2023-12-14` | `14 Pages`
 - `[`EFSA-KJ-10374035`]` **[Webinar on NoBa Land Cover Retriever – A web app for retrieving CORINE Land Cover data needed in the statistical assessment and planning of quarantine pest surveys](https://www.indexdata.org/webinar-on-noba-land-cover-retriever-a-web-app-for-retrieving-corine-land-cover-data-needed-in-the-statistical-assessment-and-planning-of-quarantine-pest-surveys/)** — `2023-12-14` | `17 Pages`
@@ -112,6 +113,8 @@ Canonical Authority Archive: [https://www.indexdata.org/international/european-f
 ### [European Insurance and Occupational Pensions Authority (EIOPA)](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/) | [RSS Feed](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/feed/)
 
+- `[`EIOPA-CELLAR-8B9A876E-C0C3-11EE-B164-01AA75ED71A1`]` **[Consumer trends report 2022.](https://www.indexdata.org/consumer-trends-report-2022/)** — `2024-01-31` | `59 Pages`
+- `[`EIOPA-CELLAR-1E68A9BE-BFDC-11EE-B164-01AA75ED71A1`]` **[Statement of revenue and expenditure for the 2024 financial year – European Insurance and Occupational Pensions Authority (EIOPA)](https://www.indexdata.org/statement-of-revenue-and-expenditure-for-the-2024-financial-year-european-insurance-and-occupational-pensions-authority-eiopa/)** — `2024-01-31` | `5 Pages`
 - `[`EIOPA-CELLAR-244675A5-778F-11EE-99BA-01AA75ED71A1`]` **[Statement of revenue and expenditure for the 2023 financial year – European Insurance and Occupational Pensions Authority (EIOPA) – amending budget No 2](https://www.indexdata.org/statement-of-revenue-and-expenditure-for-the-2023-financial-year-european-insurance-and-occupational-pensions-authority-eiopa-amending-budget-no-2/)** — `2023-10-31` | `6 Pages`
 - `[`EIOPA-CELLAR-EC66F5E3-72E2-11EE-9220-01AA75ED71A1`]` **[Welcome to EIOPA.](https://www.indexdata.org/welcome-to-eiopa/)** — `2023-10-24` | `36 Pages`
 - `[`EIOPA-CELLAR-6ECF8A64-0FE0-11EE-B12E-01AA75ED71A1`]` **[Annual report 2022.](https://www.indexdata.org/annual-report-2022/)** — `2023-06-16` | `76 Pages`
@@ -146,6 +149,7 @@ Canonical Authority Archive: [https://www.indexdata.org/international/european-i
 ### [European Banking Authority (EBA)](https://www.indexdata.org/international/european-banking-authority-eba/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-banking-authority-eba/](https://www.indexdata.org/international/european-banking-authority-eba/) | [RSS Feed](https://www.indexdata.org/international/european-banking-authority-eba/feed/)
 
+- `[`EBA-CELLAR-9D1BEC91-BFDB-11EE-B164-01AA75ED71A1`]` **[Statement of revenue and expenditure for the 2023 financial year – European Banking Authority (EBA) – amending budget No 3](https://www.indexdata.org/statement-of-revenue-and-expenditure-for-the-2023-financial-year-european-banking-authority-eba-amending-budget-no-3/)** — `2024-01-31` | `5 Pages`
 - `[`EBA-CELLAR-EB7799B8-A06C-11EE-B164-01AA75ED71A1`]` **[Statement of revenue and expenditure for the 2023 financial year – European Banking Authority (EBA) – amending budget No 2](https://www.indexdata.org/statement-of-revenue-and-expenditure-for-the-2023-financial-year-european-banking-authority-eba-amending-budget-no-2/)** — `2023-12-22` | `5 Pages`
 - `[`EBA-CELLAR-60D3EE1E-82B4-11EE-99BA-01AA75ED71A1`]` **[The calibration of the IRB supervisory formula : a case study.](https://www.indexdata.org/the-calibration-of-the-irb-supervisory-formula-a-case-study/)** — `2023-11-10` | `31 Pages`
 - `[`EBA-CELLAR-1626E123-81E3-11EE-99BA-01AA75ED71A1`]` **[The EU regulatory framework for market risk and prudent valuation : are the rules too procyclical? : evidence from the covid-19 pandemic and the 2022 global energy crisis.](https://www.indexdata.org/the-eu-regulatory-framework-for-market-risk-and-prudent-valuation-are-the-rules-too-procyclical-evidence-from-the-covid-19-pandemic-and-the-2022-global-energy-crisis/)** — `2023-11-10` | `38 Pages`
@@ -169,6 +173,7 @@ Canonical Authority Archive: [https://www.indexdata.org/international/european-b
 ### [World Bank](https://www.indexdata.org/international/world-bank/)
 Canonical Authority Archive: [https://www.indexdata.org/international/world-bank/](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/)
 
+- `[`WB-OA-W4391151200`]` **[COVID-19, School Closures, and Student Learning Outcomes: New Global Evidence from PISA](https://www.indexdata.org/covid-19-school-closures-and-student-learning-outcomes-new-global-evidence-from-pisa/)** — `2024-01-22` | `32 Pages`
 - `[`WB-OA-W4389067433`]` **[Migration, families, and counterfactual families](https://www.indexdata.org/migration-families-and-counterfactual-families/)** — `2023-12-07` | `53 Pages`
 - `[`WB-OA-W4389153825`]` **[Reassessing the Impacts of Exports on Local Labor Market Outcomes: A Supply Chain Perspective — Evidence from the Arab Republic of Egypt](https://www.indexdata.org/reassessing-the-impacts-of-exports-on-local-labor-market-outcomes-a-supply-chain-perspective-evidence-from-the-arab-republic-of-egypt/)** — `2023-11-28` | `18 Pages`
 - `[`WB-OKR-10986-40373`]` **[Decarbonizing Urban Transport for Development](https://www.indexdata.org/decarbonizing-urban-transport-for-development/)** — `2023-09-20` | `101 Pages`
