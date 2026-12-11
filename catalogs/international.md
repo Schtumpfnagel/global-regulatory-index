@@ -4,9 +4,9 @@
 **Canonical Jurisdiction Archive Hub:** [https://www.indexdata.org/international/](https://www.indexdata.org/international/)  
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/international/feed/](https://www.indexdata.org/international/feed/)  
 **Governing Open-Government Framework:** *WB OA Policy / CC BY 3.0 IGO & CC BY 4.0*  
-**Total Indexed Dossiers in International:** `1,649` across `30` issuing authorities  
+**Total Indexed Dossiers in International:** `1,650` across `30` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](international-part-2.md)  
-**Last Automated Sync:** `2026-12-11 15:04 UTC`
+**Last Automated Sync:** `2026-12-11 16:30 UTC`
 
 ---
 
@@ -23,7 +23,7 @@
 - **[European Banking Authority (EBA)](https://www.indexdata.org/international/european-banking-authority-eba/)** (`51` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-banking-authority-eba/) | [RSS Feed](https://www.indexdata.org/international/european-banking-authority-eba/feed/) | [Wikidata `Q1377610`](https://www.wikidata.org/wiki/Q1377610)
 - **[European Central Bank (ECB)](https://www.indexdata.org/international/european-central-bank-ecb/)** (`49` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-central-bank-ecb/) | [RSS Feed](https://www.indexdata.org/international/european-central-bank-ecb/feed/) | [Wikidata `Q8901`](https://www.wikidata.org/wiki/Q8901)
 - **[Food and Agriculture Organization (FAO) — FAO Council](https://www.indexdata.org/international/food-and-agriculture-organization-fao-fao-council/)** (`24` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao-fao-council/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao-fao-council/feed/)
-- **[World Intellectual Property Organization (WIPO)](https://www.indexdata.org/international/world-intellectual-property-organization-wipo/)** (`22` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-intellectual-property-organization-wipo/) | [RSS Feed](https://www.indexdata.org/international/world-intellectual-property-organization-wipo/feed/) | [Wikidata `Q177773`](https://www.wikidata.org/wiki/Q177773)
+- **[World Intellectual Property Organization (WIPO)](https://www.indexdata.org/international/world-intellectual-property-organization-wipo/)** (`23` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-intellectual-property-organization-wipo/) | [RSS Feed](https://www.indexdata.org/international/world-intellectual-property-organization-wipo/feed/) | [Wikidata `Q177773`](https://www.wikidata.org/wiki/Q177773)
 - **[World Bank — Energy Sector Management Assistance Program (ESMAP)](https://www.indexdata.org/international/world-bank-energy-sector-management-assistance-program-esmap/)** (`9` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank-energy-sector-management-assistance-program-esmap/) | [RSS Feed](https://www.indexdata.org/international/world-bank-energy-sector-management-assistance-program-esmap/feed/)
 - **[International Labour Organization (ILO)](https://www.indexdata.org/international/international-labour-organization-ilo/)** (`7` dossiers) — [Authority Archive](https://www.indexdata.org/international/international-labour-organization-ilo/) | [RSS Feed](https://www.indexdata.org/international/international-labour-organization-ilo/feed/) | [Wikidata `Q54129`](https://www.wikidata.org/wiki/Q54129)
 - **[Food and Agriculture Organization (FAO) — Fishery Committee for the Eastern Central Atlantic (CECAF)](https://www.indexdata.org/international/food-and-agriculture-organization-fao-fishery-committee-for-the-eastern-central-atlantic-cecaf/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao-fishery-committee-for-the-eastern-central-atlantic-cecaf/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao-fishery-committee-for-the-eastern-central-atlantic-cecaf/feed/)
@@ -45,7 +45,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 1,649)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 1,650)
 
 ### [European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-securities-and-markets-authority-esma/](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/)
@@ -1495,7 +1495,6 @@ Canonical Authority Archive: [https://www.indexdata.org/international/european-b
 - `[`EBA-CELLAR-8EC42FDF-E800-11EE-9EA8-01AA75ED71A1`]` **[EUCLID : the platform for banking and financial data.](https://www.indexdata.org/euclid-the-platform-for-banking-and-financial-data/)** — `2024-03-15` | `2 Pages`
 - `[`EBA-CELLAR-E1264EEF-E4E2-11EE-8B2B-01AA75ED71A1`]` **[The EBA’s approach to monitoring the functioning of AML/CFT colleges.](https://www.indexdata.org/the-ebas-approach-to-monitoring-the-functioning-of-aml-cft-colleges/)** — `2024-03-07` | `3 Pages`
 - `[`EBA-CELLAR-19766D02-CBB3-11EE-95D9-01AA75ED71A1`]` **[Executive summary of the annual report 2022.](https://www.indexdata.org/executive-summary-of-the-annual-report-2022/)** — `2024-02-14` | `26 Pages`
-- `[`EBA-CELLAR-8824EA15-C4D6-11EE-95D9-01AA75ED71A1`]` **[Towards an enhanced DPM Standard.](https://www.indexdata.org/towards-an-enhanced-dpm-standard/)** — `2024-02-05` | `2 Pages`
 
 ### [Food and Agriculture Organization (FAO) — FAO Council](https://www.indexdata.org/international/food-and-agriculture-organization-fao-fao-council/)
 Canonical Authority Archive: [https://www.indexdata.org/international/food-and-agriculture-organization-fao-fao-council/](https://www.indexdata.org/international/food-and-agriculture-organization-fao-fao-council/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao-fao-council/feed/)
@@ -1528,6 +1527,7 @@ Canonical Authority Archive: [https://www.indexdata.org/international/food-and-a
 ### [World Intellectual Property Organization (WIPO)](https://www.indexdata.org/international/world-intellectual-property-organization-wipo/)
 Canonical Authority Archive: [https://www.indexdata.org/international/world-intellectual-property-organization-wipo/](https://www.indexdata.org/international/world-intellectual-property-organization-wipo/) | [RSS Feed](https://www.indexdata.org/international/world-intellectual-property-organization-wipo/feed/)
 
+- `[`WIPO-60873`]` **[WIPO IP Facts and Figures 2026](https://www.indexdata.org/wipo-ip-facts-and-figures-2026/)** — `2026-11-18` | `44 Pages`
 - `[`WIPO-60797`]` **[Insuring Innovation — A Pocket Guide to IP and Insurance for SMEs](https://www.indexdata.org/insuring-innovation-a-pocket-guide-to-ip-and-insurance-for-smes/)** — `2026-11-03` | `42 Pages`
 - `[`WIPO-60684`]` **[Green Technology Book — Solutions for Restoring Climate-impacted Ecosystems](https://www.indexdata.org/green-technology-book-solutions-for-restoring-climate-impacted-ecosystems/)** — `2026-10-07` | `270 Pages`
 - `[`WIPO-60683`]` **[Embedded Collective Governance and Firm Strategy — The Case of New Zealand’s Māori Advisory Committee](https://www.indexdata.org/embedded-collective-governance-and-firm-strategy-the-case-of-new-zealands-maori-advisory-committee/)** — `2026-10-05` | `31 Pages`

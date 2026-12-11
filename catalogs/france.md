@@ -6,7 +6,7 @@
 **Wikidata Sovereign Entity:** [`Q142`](https://www.wikidata.org/wiki/Q142)  
 **Governing Open-Government Framework:** *CRPA Art. L321-1 to L323-7 / Loi n° 2016-1321*  
 **Total Indexed Dossiers in France:** `983` across `21` issuing authorities  
-**Last Automated Sync:** `2026-12-11 15:04 UTC`
+**Last Automated Sync:** `2026-12-11 16:30 UTC`
 
 ---
 

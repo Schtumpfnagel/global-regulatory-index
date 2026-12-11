@@ -5,16 +5,16 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,110` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,111` across `171` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-nations-part-2.md) | [Part 3](united-nations-part-3.md) | [Part 4](united-nations-part-4.md) | [Part 5](united-nations-part-5.md)  
-**Last Automated Sync:** `2026-12-11 15:04 UTC`
+**Last Automated Sync:** `2026-12-11 16:30 UTC`
 
 ---
 
 ## Issuing Authorities in United Nations (171 Authorities)
 
 - **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,028` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
-- **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`550` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
+- **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`551` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
 - **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`514` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
 - **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`511` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
 - **[UN General Assembly (UNGA)](https://www.indexdata.org/united-nations/un-general-assembly-unga/)** (`462` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-general-assembly-unga/) | [RSS Feed](https://www.indexdata.org/united-nations/un-general-assembly-unga/feed/)
@@ -187,7 +187,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 7,110)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 7,111)
 
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
@@ -1144,7 +1144,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-a
 - `[`UN-A-HRC-RES-62-12`]` **[Independence and impartiality of the judiciary, jurors and assessors, and the independence of lawyers — mandate of Special Rapporteur on the Independence of Judges and Lawyers : resolution](https://www.indexdata.org/a-hrc-res-62-12-independence-and-impartiality-of-the-judiciary-jurors-and-assessors-and-the-independence-of-lawyers-mandate-of-special-rapporteur-on-the-independence-of-judges-and-lawyer/)** — `2026-07-08` | `6 Pages`
 - `[`UN-A-HRC-RES-62-11`]` **[Freedom of opinion and expression — resolution](https://www.indexdata.org/a-hrc-res-62-11-freedom-of-opinion-and-expression-resolution/)** — `2026-07-08` | `11 Pages`
 - `[`UN-A-HRC-RES-62-10`]` **[Mandate of Special Rapporteur on Extrajudicial, Summary or Arbitrary Executions — resolution](https://www.indexdata.org/a-hrc-res-62-10-mandate-of-special-rapporteur-on-extrajudicial-summary-or-arbitrary-executions-resolution/)** — `2026-07-08` | `3 Pages`
-- `[`UN-A-HRC-RES-62-1`]` **[Human rights situation in and around El Obeid, in the context of the ongoing conflict in the Sudan — resolution](https://www.indexdata.org/a-hrc-res-62-1-human-rights-situation-in-and-around-el-obeid-in-the-context-of-the-ongoing-conflict-in-the-sudan-resolution/)** — `2026-07-08` | `5 Pages`
 
 ### [Security Council](https://www.indexdata.org/united-nations/security-council/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/security-council/](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
@@ -1456,6 +1455,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/human-rig
 ### [Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/economic-and-social-council/](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
 
+- `[`UN-E-C.12-KOR-RQ-5`]` **[Replies of the Republic of Korea to the list of issues in relation to its 5th periodic report — Committee on Economic, Social and Cultural Rights](https://www.indexdata.org/e-c-12-kor-rq-5-replies-of-the-republic-of-korea-to-the-list-of-issues-in-relation-to-its-5th-periodic-report-committee-on-economic-social-and-cultural-rights/)** — `2026-12-11` | `22 Pages`
 - `[`UN-E-C.12-PAK-CO-2`]` **[Concluding observations on the 2nd periodic report of Pakistan — Committee on Economic, Social and Cultural Rights](https://www.indexdata.org/e-c-12-pak-co-2-concluding-observations-on-the-2nd-periodic-report-of-pakistan-committee-on-economic-social-and-cultural-rights/)** — `2026-12-10` | `16 Pages`
 - `[`UN-E-C.12-ZMB-Q-2`]` **[List of issues in relation to the 2nd periodic report of Zambia — Committee on Economic, Social and Cultural Rights](https://www.indexdata.org/e-c-12-zmb-q-2-list-of-issues-in-relation-to-the-2nd-periodic-report-of-zambia-committee-on-economic-social-and-cultural-rights/)** — `2026-12-09` | `10 Pages`
 - `[`UN-E-C.12-SVK-Q-4`]` **[List of issues in relation to the 4th periodic report of Slovakia — Committee on Economic, Social and Cultural Rights](https://www.indexdata.org/e-c-12-svk-q-4-list-of-issues-in-relation-to-the-4th-periodic-report-of-slovakia-committee-on-economic-social-and-cultural-rights/)** — `2026-12-08` | `8 Pages`

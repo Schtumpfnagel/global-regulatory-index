@@ -5,16 +5,16 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,110` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,111` across `171` issuing authorities  
 **Catalog Volumes:** [Part 1](united-nations.md) | [Part 2](united-nations-part-2.md) | [Part 3](united-nations-part-3.md) | **[Part 4 (Current)]** | [Part 5](united-nations-part-5.md)  
-**Last Automated Sync:** `2026-12-11 15:04 UTC`
+**Last Automated Sync:** `2026-12-11 16:30 UTC`
 
 ---
 
 ## Issuing Authorities in United Nations (171 Authorities)
 
 - **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,028` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
-- **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`550` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
+- **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`551` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
 - **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`514` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
 - **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`511` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
 - **[UN General Assembly (UNGA)](https://www.indexdata.org/united-nations/un-general-assembly-unga/)** (`462` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-general-assembly-unga/) | [RSS Feed](https://www.indexdata.org/united-nations/un-general-assembly-unga/feed/)
@@ -187,7 +187,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 4,501–6,000 of 7,110)
+## Indexed Statutory & Regulatory Dossiers (Records 4,501–6,000 of 7,111)
 
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
@@ -909,7 +909,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-genera
 - `[`UN-A-RES-79-235`]` **[Promotion of inclusive and effective international tax cooperation at the United Nations](https://www.indexdata.org/a-res-79-235-promotion-of-inclusive-and-effective-international-tax-cooperation-at-the-united-nations/)** — `2024-12-31` | `3 Pages`
 - `[`UN-A-RES-79-234`]` **[Promotion of international cooperation to combat illicit financial flows and strengthen good practices on assets return to foster sustainable development](https://www.indexdata.org/a-res-79-234-promotion-of-international-cooperation-to-combat-illicit-financial-flows-and-strengthen-good-practices-on-assets-return-to-foster-sustainable-development/)** — `2024-12-31` | `11 Pages`
 - `[`UN-A-ES-10-1018`]` **[Identical letters dated 30 December 2024 from the Permanent Observer of the State of Palestine to the United Nations addressed to the Secretary-General, the President of the General Assembly and the President of the Security Council](https://www.indexdata.org/a-es-10-1018-identical-letters-dated-30-december-2024-from-the-permanent-observer-of-the-state-of-palestine-to-the-united-nations-addressed-to-the-secretary-general-the-president-of-the-general-ass/)** — `2024-12-31` | `4 Pages`
-- `[`UN-A-79-714`]` **[Letter dated 20 December 2024 from the Permanent Representative of Kazakhstan to the United Nations addressed to the Secretary-General, the President of the General Assembly and the President of the Security Council](https://www.indexdata.org/a-79-714-letter-dated-20-december-2024-from-the-permanent-representative-of-kazakhstan-to-the-united-nations-addressed-to-the-secretary-general-the-president-of-the-general-assembly-and-the-preside/)** — `2024-12-31` | `10 Pages`
 
 ### [UN Security Council (UNSC)](https://www.indexdata.org/united-nations/un-security-council-unsc/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-security-council-unsc/](https://www.indexdata.org/united-nations/un-security-council-unsc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-security-council-unsc/feed/)
@@ -1663,6 +1662,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-high-c
 ### [Programmes and Funds](https://www.indexdata.org/united-nations/programmes-and-funds/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/programmes-and-funds/](https://www.indexdata.org/united-nations/programmes-and-funds/) | [RSS Feed](https://www.indexdata.org/united-nations/programmes-and-funds/feed/)
 
+- `[`UN-DP-FPA-CPD-URY-5`]` **[United Nations Population Fund — Country programme document for Uruguay](https://www.indexdata.org/dp-fpa-cpd-ury-5-united-nations-population-fund-country-programme-document-for-uruguay/)** — `2026-01-22` | `11 Pages`
 - `[`UN-DP-FPA-CPD-PAN-5`]` **[United Nations Population Fund — Country programme document for Panama](https://www.indexdata.org/dp-fpa-cpd-pan-5-united-nations-population-fund-country-programme-document-for-panama/)** — `2026-01-22` | `10 Pages`
 - `[`UN-DP-FPA-CPD-MEX-8`]` **[United Nations Population Fund — country programme document for Mexico](https://www.indexdata.org/dp-fpa-cpd-mex-8-united-nations-population-fund-country-programme-document-for-mexico/)** — `2026-01-22` | `11 Pages`
 - `[`UN-DP-FPA-CPD-CUB-10`]` **[United Nations Population Fund — Country programme document for Cuba](https://www.indexdata.org/dp-fpa-cpd-cub-10-united-nations-population-fund-country-programme-document-for-cuba/)** — `2026-01-22` | `12 Pages`
