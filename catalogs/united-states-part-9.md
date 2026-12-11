@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,290` across `261` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,291` across `261` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | **[Part 9 (Current)]** | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-11 21:36 UTC`
+**Last Automated Sync:** `2026-12-11 22:46 UTC`
 
 ---
 
@@ -32,7 +32,7 @@
 - **[Education Department](https://www.indexdata.org/united-states/education-department/)** (`134` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/education-department/) | [RSS Feed](https://www.indexdata.org/united-states/education-department/feed/)
 - **[Foreign Assets Control Office](https://www.indexdata.org/united-states/foreign-assets-control-office/)** (`131` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/foreign-assets-control-office/) | [RSS Feed](https://www.indexdata.org/united-states/foreign-assets-control-office/feed/)
 - **[Drug Enforcement Administration](https://www.indexdata.org/united-states/drug-enforcement-administration/)** (`124` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/drug-enforcement-administration/) | [RSS Feed](https://www.indexdata.org/united-states/drug-enforcement-administration/feed/)
-- **[Industry and Security Bureau](https://www.indexdata.org/united-states/industry-and-security-bureau/)** (`123` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/industry-and-security-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/industry-and-security-bureau/feed/)
+- **[Industry and Security Bureau](https://www.indexdata.org/united-states/industry-and-security-bureau/)** (`124` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/industry-and-security-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/industry-and-security-bureau/feed/)
 - **[Securities and Exchange Commission](https://www.indexdata.org/united-states/securities-and-exchange-commission/)** (`119` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/securities-and-exchange-commission/) | [RSS Feed](https://www.indexdata.org/united-states/securities-and-exchange-commission/feed/)
 - **[Personnel Management Office](https://www.indexdata.org/united-states/personnel-management-office/)** (`117` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/personnel-management-office/) | [RSS Feed](https://www.indexdata.org/united-states/personnel-management-office/feed/)
 - **[Veterans Affairs Department](https://www.indexdata.org/united-states/veterans-affairs-department/)** (`116` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/veterans-affairs-department/) | [RSS Feed](https://www.indexdata.org/united-states/veterans-affairs-department/feed/)
@@ -277,11 +277,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 12,001–13,500 of 16,290)
+## Indexed Statutory & Regulatory Dossiers (Records 12,001–13,500 of 16,291)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
 
+- `[`2024-09904`]` **[Control of Non-Volatile Particulate Matter From Aircraft Engines: Emission Standards and Test Procedures; Correction](https://www.indexdata.org/control-of-non-volatile-particulate-matter-from-aircraft-engines-emission-standards-and-test-procedures-correction/)** — `2024-05-07` | `2 Pages`
 - `[`2024-09825`]` **[Special Conditions: Airbus Helicopters Model H160-B Helicopter; Extended Duration of Flight After Loss of Main Gearbox Lubrication](https://www.indexdata.org/special-conditions-airbus-helicopters-model-h160-b-helicopter-extended-duration-of-flight-after-loss-of-main-gearbox-lubrication/)** — `2024-05-07` | `3 Pages`
 - `[`2024-09660`]` **[Special Conditions: Airbus Model A321neo Extra-Long Range (XLR) Airplane; Cabin Evacuation-Protection From Fuel Tank Explosion Due to External Fuel-Fed Ground Fire](https://www.indexdata.org/special-conditions-airbus-model-a321neo-extra-long-range-xlr-airplane-cabin-evacuation-protection-from-fuel-tank-explosion-due-to-external-fuel-fed-ground-fire-2/)** — `2024-05-07` | `4 Pages`
 - `[`2024-09564`]` **[Airworthiness Directives; CFM International, S.A. Engines](https://www.indexdata.org/airworthiness-directives-cfm-international-s-a-engines-20/)** — `2024-05-06` | `3 Pages`
@@ -2019,12 +2020,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-em
 - `[`2024-02204`]` **[National Flood Insurance Program: Standard Flood Insurance Policy, Homeowner Flood Form](https://www.indexdata.org/national-flood-insurance-program-standard-flood-insurance-policy-homeowner-flood-form/)** — `2024-02-06` | `46 Pages`
 - `[`2024-00677`]` **[Individual Assistance Program Equity](https://www.indexdata.org/individual-assistance-program-equity/)** — `2024-01-22` | `136 Pages`
 
-### [Federal Maritime Commission](https://www.indexdata.org/united-states/federal-maritime-commission/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-maritime-commission/](https://www.indexdata.org/united-states/federal-maritime-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-maritime-commission/feed/)
-
-- `[`2024-02926`]` **[Demurrage and Detention Billing Requirements](https://www.indexdata.org/demurrage-and-detention-billing-requirements/)** — `2024-02-26` | `34 Pages`
-- `[`2024-00354`]` **[Inflation Adjustment of Civil Monetary Penalties](https://www.indexdata.org/inflation-adjustment-of-civil-monetary-penalties-8/)** — `2024-01-10` | `2 Pages`
-
 ### [Federal Railroad Administration](https://www.indexdata.org/united-states/federal-railroad-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-railroad-administration/](https://www.indexdata.org/united-states/federal-railroad-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-railroad-administration/feed/)
 
@@ -2140,6 +2135,11 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/executive-
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-commuications-commission/](https://www.indexdata.org/united-states/federal-commuications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-commuications-commission/feed/)
 
 - `[`2024-05391`]` **[Modernizing and Expanding Access to the 70/80/90 GHz Bands; Further Notice of Proposed Rulemaking](https://www.indexdata.org/modernizing-and-expanding-access-to-the-70-80-90-ghz-bands-further-notice-of-proposed-rulemaking/)** — `2024-04-29` | `6 Pages`
+
+### [Federal Maritime Commission](https://www.indexdata.org/united-states/federal-maritime-commission/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-maritime-commission/](https://www.indexdata.org/united-states/federal-maritime-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-maritime-commission/feed/)
+
+- `[`2024-02926`]` **[Demurrage and Detention Billing Requirements](https://www.indexdata.org/demurrage-and-detention-billing-requirements/)** — `2024-02-26` | `34 Pages`
 
 ### [Federal Procurement Policy Office](https://www.indexdata.org/united-states/federal-procurement-policy-office/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-procurement-policy-office/](https://www.indexdata.org/united-states/federal-procurement-policy-office/) | [RSS Feed](https://www.indexdata.org/united-states/federal-procurement-policy-office/feed/)
