@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,229` across `259` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,232` across `259` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | **[Part 2 (Current)]** | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-11 02:58 UTC`
+**Last Automated Sync:** `2026-12-11 04:00 UTC`
 
 ---
 
@@ -18,7 +18,7 @@
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,192` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`920` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`535` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`475` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`478` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`319` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
 - **[Energy Department](https://www.indexdata.org/united-states/energy-department/)** (`261` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/energy-department/) | [RSS Feed](https://www.indexdata.org/united-states/energy-department/feed/)
@@ -275,7 +275,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 16,229)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 16,232)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
@@ -933,7 +933,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guar
 - `[`2026-14895`]` **[Safety Zone; Lake St. Clair; New Baltimore, MI](https://www.indexdata.org/safety-zone-lake-st-clair-new-baltimore-mi-2/)** — `2026-07-23` | `3 Pages`
 - `[`2026-14894`]` **[Safety Zone; Lake Erie, Avon Lake, OH](https://www.indexdata.org/safety-zone-lake-erie-avon-lake-oh/)** — `2026-07-23` | `2 Pages`
 - `[`2026-14883`]` **[Special Local Regulation; Lake Erie, Fairport Harbor, OH](https://www.indexdata.org/special-local-regulation-lake-erie-fairport-harbor-oh/)** — `2026-07-23` | `2 Pages`
-- `[`2026-14794`]` **[Special Local Regulation; San Pedro Bay, CA](https://www.indexdata.org/special-local-regulation-san-pedro-bay-ca/)** — `2026-07-22` | `2 Pages`
 
 ### [National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
@@ -1006,7 +1005,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/national-o
 - `[`2026-15018`]` **[Pacific Island Fisheries; 2026-2028 Annual Catch Limits and Accountability Measures for Deepwater Shrimp and Precious Coral Fisheries in Hawaii](https://www.indexdata.org/pacific-island-fisheries-2026-2028-annual-catch-limits-and-accountability-measures-for-deepwater-shrimp-and-precious-coral-fisheries-in-hawaii/)** — `2026-07-24` | `3 Pages`
 - `[`2026-15005`]` **[Fisheries of the Exclusive Economic Zone Off Alaska; Pacific Ocean Perch in the West Yakutat District of the Gulf of Alaska](https://www.indexdata.org/fisheries-of-the-exclusive-economic-zone-off-alaska-pacific-ocean-perch-in-the-west-yakutat-district-of-the-gulf-of-alaska/)** — `2026-07-24` | `2 Pages`
 - `[`2026-14993`]` **[Fisheries of the Exclusive Economic Zone Off Alaska; Dusky Rockfish in the West Yakutat District of the Gulf of Alaska](https://www.indexdata.org/fisheries-of-the-exclusive-economic-zone-off-alaska-dusky-rockfish-in-the-west-yakutat-district-of-the-gulf-of-alaska/)** — `2026-07-24` | `2 Pages`
-- `[`2026-14798`]` **[Coastal Migratory Pelagic Resources in the Gulf of America and Atlantic Region; Framework Amendment 14](https://www.indexdata.org/coastal-migratory-pelagic-resources-in-the-gulf-of-america-and-atlantic-region-framework-amendment-14/)** — `2026-07-22` | `4 Pages`
 
 ### [United States Congress](https://www.indexdata.org/united-states/united-states-congress/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/united-states-congress/](https://www.indexdata.org/united-states/united-states-congress/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-congress/feed/)
@@ -1152,6 +1150,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/food-and-d
 ### [Congressional Research Service (CRS)](https://www.indexdata.org/united-states/congressional-research-service-crs/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/congressional-research-service-crs/](https://www.indexdata.org/united-states/congressional-research-service-crs/) | [RSS Feed](https://www.indexdata.org/united-states/congressional-research-service-crs/feed/)
 
+- `[`US-CRS-R49495`]` **[Decommissioning Offshore Oil and Gas Infrastructure: Issues for Congress](https://www.indexdata.org/decommissioning-offshore-oil-and-gas-infrastructure-issues-for-congress/)** — `2026-10-29` | `26 Pages`
 - `[`US-CRS-LSB11497`]` **[Equity and Good Conscience Debt Waiver Statutes](https://www.indexdata.org/equity-and-good-conscience-debt-waiver-statutes/)** — `2026-10-29` | `6 Pages`
 - `[`US-CRS-R49494`]` **[The Federal Fleet of Oceanographic Research Vessels: Issues for Congress](https://www.indexdata.org/the-federal-fleet-of-oceanographic-research-vessels-issues-for-congress/)** — `2026-10-28` | `23 Pages`
 - `[`US-CRS-LSB11496`]` **[Delay in Changes to Hemp Definition: Cannabinoids Not Capable of Being Naturally Produced by the Cannabis Plant](https://www.indexdata.org/delay-in-changes-to-hemp-definition-cannabinoids-not-capable-of-being-naturally-produced-by-the-cannabis-plant/)** — `2026-10-28` | `5 Pages`
@@ -1664,6 +1663,19 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/postal-ser
 - `[`2026-16016`]` **[New Mailing Standards for Live Animals](https://www.indexdata.org/new-mailing-standards-for-live-animals-2/)** — `2026-08-06` | `2 Pages`
 - `[`2026-15420`]` **[Duty Collection for Domestic Mail Arriving From Certain Insular Possessions and Territories](https://www.indexdata.org/duty-collection-for-domestic-mail-arriving-from-certain-insular-possessions-and-territories/)** — `2026-07-30` | `3 Pages`
 
+### [U.S. Geological Survey (USGS)](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-geological-survey-usgs/](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/feed/)
+
+- `[`US-DOI-USGS-sir20265073`]` **[Slip tendency and dilation tendency of Quaternary faults in the Great Basin region, Arizona, California, Idaho, Nevada, Oregon, Utah, and Wyoming](https://www.indexdata.org/slip-tendency-and-dilation-tendency-of-quaternary-faults-in-the-great-basin-region-arizona-california-idaho-nevada-oregon-utah-and-wyoming/)** — `2026-10-29` | `22 Pages`
+- `[`US-DOI-USGS-fs20263031`]` **[Assessment of Undiscovered Conventional Gas Resources in the Northern Alaska Province, 2026](https://www.indexdata.org/assessment-of-undiscovered-conventional-gas-resources-in-the-northern-alaska-province-2026/)** — `2026-10-21` | `6 Pages`
+- `[`US-DOI-USGS-ofr20261033`]` **[ECCOE Landsat quarterly calibration and validation report—Quarter 2, 2026](https://www.indexdata.org/eccoe-landsat-quarterly-calibration-and-validation-report-quarter-2-2026/)** — `2026-10-20` | `70 Pages`
+- `[`US-DOI-USGS-ofr20261032`]` **[ECCOE Landsat quarterly calibration and validation report—Quarter 1, 2026](https://www.indexdata.org/eccoe-landsat-quarterly-calibration-and-validation-report-quarter-1-2026/)** — `2026-10-19` | `66 Pages`
+- `[`US-DOI-USGS-sir20265060`]` **[Streamflow assessment of Birch Creek, southern boundary of the Blackfeet Indian Reservation, Pondera County, northwestern Montana—Synoptic and continuous streamflow measurements through 2022](https://www.indexdata.org/streamflow-assessment-of-birch-creek-southern-boundary-of-the-blackfeet-indian-reservation-pondera-county-northwestern-montana-synoptic-and-continuous-streamflow-measurements-through-2022/)** — `2026-10-15` | `54 Pages`
+- `[`US-DOI-USGS-sir20265042`]` **[A spatial analysis of the groundwater emergence flood hazard in Long Island, New York, and coastal areas surrounding Long Island Sound in New York, Connecticut, and Rhode Island](https://www.indexdata.org/a-spatial-analysis-of-the-groundwater-emergence-flood-hazard-in-long-island-new-york-and-coastal-areas-surrounding-long-island-sound-in-new-york-connecticut-and-rhode-island/)** — `2026-10-15` | `36 Pages`
+- `[`US-DOI-USGS-fs20263026`]` **[Global Fiducials Library](https://www.indexdata.org/global-fiducials-library/)** — `2026-10-14` | `2 Pages`
+- `[`US-DOI-USGS-dr1233`]` **[Terrain-based map of mélange and intact rock at the junction of Coastal and Central Belt rocks of the Franciscan Complex between Gualala and Ukiah, northern California Coast Ranges](https://www.indexdata.org/terrain-based-map-of-melange-and-intact-rock-at-the-junction-of-coastal-and-central-belt-rocks-of-the-franciscan-complex-between-gualala-and-ukiah-northern-california-coast-ranges/)** — `2026-10-14` | `28 Pages`
+- `[`US-DOI-USGS-dr1234`]` **[Range-wide population trend analysis for greater sage-grouse ( Centrocercus urophasianus )—Updated 1960–2025](https://www.indexdata.org/range-wide-population-trend-analysis-for-greater-sage-grouse-centrocercus-urophasianus-updated-1960-2025/)** — `2026-10-09` | `56 Pages`
+
 ### [Energy Department](https://www.indexdata.org/united-states/energy-department/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/energy-department/](https://www.indexdata.org/united-states/energy-department/) | [RSS Feed](https://www.indexdata.org/united-states/energy-department/feed/)
 
@@ -1687,18 +1699,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-re
 - `[`2026-19860`]` **[Implementing the Federal Reserve Board's Responsibilities Under the GENIUS Act](https://www.indexdata.org/implementing-the-federal-reserve-boards-responsibilities-under-the-genius-act/)** — `2026-09-29` | `104 Pages`
 - `[`2026-15777`]` **[Loans to Executive Officers, Directors, and Principal Shareholders of Member Banks; Bank Holding Companies](https://www.indexdata.org/loans-to-executive-officers-directors-and-principal-shareholders-of-member-banks-bank-holding-companies/)** — `2026-08-04` | `43 Pages`
 - `[`2026-15774`]` **[Regulatory Modernization and Relief for Mutual Holding Companies](https://www.indexdata.org/regulatory-modernization-and-relief-for-mutual-holding-companies/)** — `2026-08-04` | `35 Pages`
-
-### [U.S. Geological Survey (USGS)](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-geological-survey-usgs/](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/feed/)
-
-- `[`US-DOI-USGS-fs20263031`]` **[Assessment of Undiscovered Conventional Gas Resources in the Northern Alaska Province, 2026](https://www.indexdata.org/assessment-of-undiscovered-conventional-gas-resources-in-the-northern-alaska-province-2026/)** — `2026-10-21` | `6 Pages`
-- `[`US-DOI-USGS-ofr20261033`]` **[ECCOE Landsat quarterly calibration and validation report—Quarter 2, 2026](https://www.indexdata.org/eccoe-landsat-quarterly-calibration-and-validation-report-quarter-2-2026/)** — `2026-10-20` | `70 Pages`
-- `[`US-DOI-USGS-ofr20261032`]` **[ECCOE Landsat quarterly calibration and validation report—Quarter 1, 2026](https://www.indexdata.org/eccoe-landsat-quarterly-calibration-and-validation-report-quarter-1-2026/)** — `2026-10-19` | `66 Pages`
-- `[`US-DOI-USGS-sir20265060`]` **[Streamflow assessment of Birch Creek, southern boundary of the Blackfeet Indian Reservation, Pondera County, northwestern Montana—Synoptic and continuous streamflow measurements through 2022](https://www.indexdata.org/streamflow-assessment-of-birch-creek-southern-boundary-of-the-blackfeet-indian-reservation-pondera-county-northwestern-montana-synoptic-and-continuous-streamflow-measurements-through-2022/)** — `2026-10-15` | `54 Pages`
-- `[`US-DOI-USGS-sir20265042`]` **[A spatial analysis of the groundwater emergence flood hazard in Long Island, New York, and coastal areas surrounding Long Island Sound in New York, Connecticut, and Rhode Island](https://www.indexdata.org/a-spatial-analysis-of-the-groundwater-emergence-flood-hazard-in-long-island-new-york-and-coastal-areas-surrounding-long-island-sound-in-new-york-connecticut-and-rhode-island/)** — `2026-10-15` | `36 Pages`
-- `[`US-DOI-USGS-fs20263026`]` **[Global Fiducials Library](https://www.indexdata.org/global-fiducials-library/)** — `2026-10-14` | `2 Pages`
-- `[`US-DOI-USGS-dr1233`]` **[Terrain-based map of mélange and intact rock at the junction of Coastal and Central Belt rocks of the Franciscan Complex between Gualala and Ukiah, northern California Coast Ranges](https://www.indexdata.org/terrain-based-map-of-melange-and-intact-rock-at-the-junction-of-coastal-and-central-belt-rocks-of-the-franciscan-complex-between-gualala-and-ukiah-northern-california-coast-ranges/)** — `2026-10-14` | `28 Pages`
-- `[`US-DOI-USGS-dr1234`]` **[Range-wide population trend analysis for greater sage-grouse ( Centrocercus urophasianus )—Updated 1960–2025](https://www.indexdata.org/range-wide-population-trend-analysis-for-greater-sage-grouse-centrocercus-urophasianus-updated-1960-2025/)** — `2026-10-09` | `56 Pages`
 
 ### [Federal Trade Commission](https://www.indexdata.org/united-states/federal-trade-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-trade-commission/](https://www.indexdata.org/united-states/federal-trade-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-trade-commission/feed/)
@@ -1933,6 +1933,13 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/executive-
 - `[`2026-17146`]` **[Inflation Adjustment for EOIR OBBBA Fees; Fiscal Year 2027](https://www.indexdata.org/inflation-adjustment-for-eoir-obbba-fees-fiscal-year-2027/)** — `2026-08-21` | `4 Pages`
 - `[`2026-15458`]` **[Civil Money Penalty for Actions in Contempt of an Immigration Judge's Proper Exercise of Authority](https://www.indexdata.org/civil-money-penalty-for-actions-in-contempt-of-an-immigration-judges-proper-exercise-of-authority/)** — `2026-07-30` | `16 Pages`
 
+### [Federal Aviation Administration (FAA)](https://www.indexdata.org/united-states/federal-aviation-administration-faa/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration-faa/](https://www.indexdata.org/united-states/federal-aviation-administration-faa/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration-faa/feed/)
+
+- `[`US-DOT-ROSAP-58419`]` **[Field Evaluation of Whole Airliner Decontamination Technologies for Narrow-Body Aircraft](https://www.indexdata.org/field-evaluation-of-whole-airliner-decontamination-technologies-for-narrow-body-aircraft/)** — `2026-10-29` | `16 Pages`
+- `[`US-DOT-ROSAP-94166`]` **[Analysis of Kiosk-Based Remote Exams for Aeromedical Certification: Proof of Concept and Preliminary Diagnostic Performance Studies](https://www.indexdata.org/analysis-of-kiosk-based-remote-exams-for-aeromedical-certification-proof-of-concept-and-preliminary-diagnostic-performance-studies/)** — `2026-10-26` | `49 Pages`
+- `[`US-DOT-ROSAP-94160`]` **[ATC Data Link Testbed External Interface Definitions](https://www.indexdata.org/atc-data-link-testbed-external-interface-definitions/)** — `2026-10-26` | `67 Pages`
+
 ### [Federal Mediation and Conciliation Service](https://www.indexdata.org/united-states/federal-mediation-and-conciliation-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-mediation-and-conciliation-service/](https://www.indexdata.org/united-states/federal-mediation-and-conciliation-service/) | [RSS Feed](https://www.indexdata.org/united-states/federal-mediation-and-conciliation-service/feed/)
 
@@ -2006,12 +2013,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/copyright-
 - `[`2026-21939`]` **[Exemptions To Permit Circumvention of Access Controls on Copyrighted Works](https://www.indexdata.org/exemptions-to-permit-circumvention-of-access-controls-on-copyrighted-works-4/)** — `2026-10-28` | `21 Pages`
 - `[`2026-16465`]` **[Group Registration of Updates to a News Website](https://www.indexdata.org/group-registration-of-updates-to-a-news-website/)** — `2026-08-13` | `3 Pages`
 
-### [Federal Aviation Administration (FAA)](https://www.indexdata.org/united-states/federal-aviation-administration-faa/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration-faa/](https://www.indexdata.org/united-states/federal-aviation-administration-faa/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration-faa/feed/)
-
-- `[`US-DOT-ROSAP-94166`]` **[Analysis of Kiosk-Based Remote Exams for Aeromedical Certification: Proof of Concept and Preliminary Diagnostic Performance Studies](https://www.indexdata.org/analysis-of-kiosk-based-remote-exams-for-aeromedical-certification-proof-of-concept-and-preliminary-diagnostic-performance-studies/)** — `2026-10-26` | `49 Pages`
-- `[`US-DOT-ROSAP-94160`]` **[ATC Data Link Testbed External Interface Definitions](https://www.indexdata.org/atc-data-link-testbed-external-interface-definitions/)** — `2026-10-26` | `67 Pages`
-
 ### [Federal Energy Regulatory Commission](https://www.indexdata.org/united-states/federal-energy-regulatory-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-energy-regulatory-commission/](https://www.indexdata.org/united-states/federal-energy-regulatory-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-energy-regulatory-commission/feed/)
 
@@ -2077,12 +2078,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/office-of-
 
 - `[`2026-21943`]` **[Health Data, Technology, and Interoperability: ONC Deregulatory Actions To Unleash Prosperity](https://www.indexdata.org/health-data-technology-and-interoperability-onc-deregulatory-actions-to-unleash-prosperity/)** — `2026-10-28` | `83 Pages`
 - `[`2026-14893`]` **[Rescinding Guidelines for Eliminating Discrimination and Denial of Services on the Basis of Race, Color, National Origin, Sex, and Handicap in Vocational Education Programs](https://www.indexdata.org/rescinding-guidelines-for-eliminating-discrimination-and-denial-of-services-on-the-basis-of-race-color-national-origin-sex-and-handicap-in-vocational-education-programs-2/)** — `2026-07-23` | `7 Pages`
-
-### [Patent and Trademark Office](https://www.indexdata.org/united-states/patent-and-trademark-office/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/patent-and-trademark-office/](https://www.indexdata.org/united-states/patent-and-trademark-office/) | [RSS Feed](https://www.indexdata.org/united-states/patent-and-trademark-office/feed/)
-
-- `[`2026-17437`]` **[International Trademark Classification Changes](https://www.indexdata.org/international-trademark-classification-changes/)** — `2026-08-26` | `4 Pages`
-- `[`2026-14793`]` **[Requirement To Identify All Real Parties in Interest to a Third Party Request for an Ex Parte Reexamination](https://www.indexdata.org/requirement-to-identify-all-real-parties-in-interest-to-a-third-party-request-for-an-ex-parte-reexamination/)** — `2026-07-22` | `5 Pages`
 
 ### [Pension Benefit Guaranty Corporation](https://www.indexdata.org/united-states/pension-benefit-guaranty-corporation/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/pension-benefit-guaranty-corporation/](https://www.indexdata.org/united-states/pension-benefit-guaranty-corporation/) | [RSS Feed](https://www.indexdata.org/united-states/pension-benefit-guaranty-corporation/feed/)
@@ -2238,6 +2233,11 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/occupation
 Canonical Authority Archive: [https://www.indexdata.org/united-states/ocean-energy-management-bureau/](https://www.indexdata.org/united-states/ocean-energy-management-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/ocean-energy-management-bureau/feed/)
 
 - `[`2026-21346`]` **[Outer Continental Shelf Oil and Gas Leasing; Corrections](https://www.indexdata.org/outer-continental-shelf-oil-and-gas-leasing-corrections/)** — `2026-10-19` | `3 Pages`
+
+### [Patent and Trademark Office](https://www.indexdata.org/united-states/patent-and-trademark-office/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/patent-and-trademark-office/](https://www.indexdata.org/united-states/patent-and-trademark-office/) | [RSS Feed](https://www.indexdata.org/united-states/patent-and-trademark-office/feed/)
+
+- `[`2026-17437`]` **[International Trademark Classification Changes](https://www.indexdata.org/international-trademark-classification-changes/)** — `2026-08-26` | `4 Pages`
 
 ### [Prisons Bureau](https://www.indexdata.org/united-states/prisons-bureau/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/prisons-bureau/](https://www.indexdata.org/united-states/prisons-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/prisons-bureau/feed/)

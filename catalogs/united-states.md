@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,229` across `259` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,232` across `259` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-11 02:58 UTC`
+**Last Automated Sync:** `2026-12-11 04:00 UTC`
 
 ---
 
@@ -18,7 +18,7 @@
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,192` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`920` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`535` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`475` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`478` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`319` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
 - **[Energy Department](https://www.indexdata.org/united-states/energy-department/)** (`261` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/energy-department/) | [RSS Feed](https://www.indexdata.org/united-states/energy-department/feed/)
@@ -275,7 +275,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,229)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,232)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -327,9 +327,12 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-
 - `[`US-BILLS-119hr2317eas`]` **[H.R. 2317 (EAS) - Northern Nevada Economic Development and Conservation Act of 2026](https://www.indexdata.org/h-r-2317-eas-northern-nevada-economic-development-and-conservation-act-of-2026/)** — `2026-12-01` | `162 Pages`
 - `[`US-BILLS-119hr185eh`]` **[H.R. 185 (EH) - Epstein Files Transparency Act II](https://www.indexdata.org/h-r-185-eh-epstein-files-transparency-act-ii/)** — `2026-12-01` | `20 Pages`
 - `[`US-BILLS-119hr1669eh`]` **[H.R. 1669 (EH) - An Act To amend the Public Health Service Act to reauthorize the Stop, Observe, Ask, and Respond to Health and Wellness Training Program.](https://www.indexdata.org/h-r-1669-eh-an-act-to-amend-the-public-health-service-act-to-reauthorize-the-stop-observe-ask-and-respond-to-health-and-wellness-training-program/)** — `2026-12-01` | `4 Pages`
+- `[`US-BILLS-119hr1493enr`]` **[H.R. 1493 (ENR) - Dennis John Benigno Traumatic Brain Injury Program Reauthorization Act of 2026](https://www.indexdata.org/h-r-1493-enr-dennis-john-benigno-traumatic-brain-injury-program-reauthorization-act-of-2026/)** — `2026-12-01` | `4 Pages`
 - `[`US-BILLS-119hr1493eas`]` **[H.R. 1493 (EAS) - Dennis John Benigno Traumatic Brain Injury Program Reauthorization Act of 2026](https://www.indexdata.org/h-r-1493-eas-dennis-john-benigno-traumatic-brain-injury-program-reauthorization-act-of-2026/)** — `2026-12-01` | `12 Pages`
 - `[`US-BILLS-119hr11293ih`]` **[H.R. 11293 (IH) - EXIM Sanctions Risk Mitigation Act](https://www.indexdata.org/h-r-11293-ih-exim-sanctions-risk-mitigation-act/)** — `2026-12-01` | `2 Pages`
 - `[`US-BILLS-119hr11277ih`]` **[H.R. 11277 (IH) - EXIM Small- and Medium-Sized Business Inclusion Act](https://www.indexdata.org/h-r-11277-ih-exim-small-and-medium-sized-business-inclusion-act/)** — `2026-12-01` | `2 Pages`
+- `[`US-BILLS-119hr11273ih`]` **[H.R. 11273 (IH) - EXIM Independent Accountability Act](https://www.indexdata.org/h-r-11273-ih-exim-independent-accountability-act/)** — `2026-12-01` | `2 Pages`
+- `[`US-BILLS-119hr11272ih`]` **[H.R. 11272 (IH) - EXIM China Imports Oversight Act](https://www.indexdata.org/h-r-11272-ih-exim-china-imports-oversight-act/)** — `2026-12-01` | `4 Pages`
 - `[`US-BILLS-119hr11271ih`]` **[H.R. 11271 (IH) - EXIM Regional Export Finance Centers Act](https://www.indexdata.org/h-r-11271-ih-exim-regional-export-finance-centers-act/)** — `2026-12-01` | `3 Pages`
 - `[`US-BILLS-119hr11264ih`]` **[H.R. 11264 (IH) - Get Politics Out of Accreditation Act](https://www.indexdata.org/h-r-11264-ih-get-politics-out-of-accreditation-act/)** — `2026-12-01` | `5 Pages`
 - `[`US-BILLS-119hr11259ih`]` **[H.R. 11259 (IH) - Ratepayer Right to Know Act](https://www.indexdata.org/h-r-11259-ih-ratepayer-right-to-know-act/)** — `2026-12-01` | `7 Pages`
@@ -1049,7 +1052,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-av
 - `[`US-DOT-ROSAP-94169`]` **[Bleed-Air Sensing: Wireless Sensor Networks in Mock-up Cabin](https://www.indexdata.org/bleed-air-sensing-wireless-sensor-networks-in-mock-up-cabin/)** — `2026-10-29` | `19 Pages`
 - `[`US-DOT-ROSAP-94168`]` **[Bleed Air Contaminant Particulate Measurements &#91;Presentation&#93;](https://www.indexdata.org/bleed-air-contaminant-particulate-measurements-presentation/)** — `2026-10-29` | `17 Pages`
 - `[`US-DOT-ROSAP-58420`]` **[Field Evaluation of Whole Airliner Decontamination Technologies - Wide-Body Aircraft with Dual-Use Application for Railcars](https://www.indexdata.org/field-evaluation-of-whole-airliner-decontamination-technologies-wide-body-aircraft-with-dual-use-application-for-railcars/)** — `2026-10-29` | `20 Pages`
-- `[`US-DOT-ROSAP-58419`]` **[Field Evaluation of Whole Airliner Decontamination Technologies for Narrow-Body Aircraft](https://www.indexdata.org/field-evaluation-of-whole-airliner-decontamination-technologies-for-narrow-body-aircraft/)** — `2026-10-29` | `16 Pages`
 
 ### [National Aeronautics and Space Administration (NASA)](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/) | [RSS Feed](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/feed/)
@@ -1293,7 +1295,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-geolog
 - `[`US-DOI-USGS-tm6C3`]` **[An updated decision-support tool for grassland birds in the Avian-Impact Offset Method](https://www.indexdata.org/an-updated-decision-support-tool-for-grassland-birds-in-the-avian-impact-offset-method/)** — `2026-11-04` | `22 Pages`
 - `[`US-DOI-USGS-fs20263034`]` **[The National Wildlife Disease Database](https://www.indexdata.org/the-national-wildlife-disease-database/)** — `2026-10-30` | `2 Pages`
 - `[`US-DOI-USGS-dr1232`]` **[Distribution, abundance, and habitat characteristics of Coastal Cactus Wrens ( Campylorhynchus brunneicapillus ) in San Diego County, California—2025 data summary](https://www.indexdata.org/distribution-abundance-and-habitat-characteristics-of-coastal-cactus-wrens-campylorhynchus-brunneicapillus-in-san-diego-county-california-2025-data-summary/)** — `2026-10-30` | `28 Pages`
-- `[`US-DOI-USGS-sir20265073`]` **[Slip tendency and dilation tendency of Quaternary faults in the Great Basin region, Arizona, California, Idaho, Nevada, Oregon, Utah, and Wyoming](https://www.indexdata.org/slip-tendency-and-dilation-tendency-of-quaternary-faults-in-the-great-basin-region-arizona-california-idaho-nevada-oregon-utah-and-wyoming/)** — `2026-10-29` | `22 Pages`
 
 ### [U.S. Nuclear Regulatory Commission (NRC)](https://www.indexdata.org/united-states/u-s-nuclear-regulatory-commission-nrc/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-nuclear-regulatory-commission-nrc/](https://www.indexdata.org/united-states/u-s-nuclear-regulatory-commission-nrc/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-nuclear-regulatory-commission-nrc/feed/)
@@ -1373,7 +1374,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/congressio
 - `[`US-CRS-IN12750`]` **[A Slowdown in U.S. Labor Supply Growth](https://www.indexdata.org/a-slowdown-in-u-s-labor-supply-growth/)** — `2026-10-30` | `4 Pages`
 - `[`US-CRS-IF13341`]` **[The U.S. Sentencing Commission Approves Drone Sentencing Enhancement](https://www.indexdata.org/the-u-s-sentencing-commission-approves-drone-sentencing-enhancement/)** — `2026-10-30` | `3 Pages`
 - `[`US-CRS-IF13340`]` **[MSPB Moves Away from Douglas Factors in Misconduct Cases](https://www.indexdata.org/mspb-moves-away-from-douglas-factors-in-misconduct-cases/)** — `2026-10-30` | `3 Pages`
-- `[`US-CRS-R49495`]` **[Decommissioning Offshore Oil and Gas Infrastructure: Issues for Congress](https://www.indexdata.org/decommissioning-offshore-oil-and-gas-infrastructure-issues-for-congress/)** — `2026-10-29` | `26 Pages`
 
 ### [Federal Railroad Administration (FRA)](https://www.indexdata.org/united-states/federal-railroad-administration-fra/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-railroad-administration-fra/](https://www.indexdata.org/united-states/federal-railroad-administration-fra/) | [RSS Feed](https://www.indexdata.org/united-states/federal-railroad-administration-fra/feed/)
