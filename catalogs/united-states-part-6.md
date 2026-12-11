@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,223` across `259` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,229` across `259` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | **[Part 6 (Current)]** | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-10 23:58 UTC`
+**Last Automated Sync:** `2026-12-11 01:00 UTC`
 
 ---
 
@@ -53,8 +53,8 @@
 - **[Land Management Bureau](https://www.indexdata.org/united-states/land-management-bureau/)** (`80` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/land-management-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/land-management-bureau/feed/)
 - **[State Department](https://www.indexdata.org/united-states/state-department/)** (`80` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/state-department/) | [RSS Feed](https://www.indexdata.org/united-states/state-department/feed/)
 - **[U.S. Department of Energy (DOE)](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/)** (`75` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/feed/)
+- **[State of Hawaii — Department of Land and Natural Resources](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/)** (`72` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/) | [RSS Feed](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/feed/)
 - **[Federal Trade Commission](https://www.indexdata.org/united-states/federal-trade-commission/)** (`67` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-trade-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-trade-commission/feed/)
-- **[State of Hawaii — Department of Land and Natural Resources](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/)** (`67` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/) | [RSS Feed](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/feed/)
 - **[Occupational Safety and Health Administration](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/)** (`66` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/) | [RSS Feed](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/feed/)
 - **[United States Congress](https://www.indexdata.org/united-states/united-states-congress/)** (`65` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-congress/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-congress/feed/)
 - **[Small Business Administration](https://www.indexdata.org/united-states/small-business-administration/)** (`64` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/small-business-administration/) | [RSS Feed](https://www.indexdata.org/united-states/small-business-administration/feed/)
@@ -68,9 +68,9 @@
 - **[U.S. Customs and Border Protection](https://www.indexdata.org/united-states/u-s-customs-and-border-protection/)** (`56` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-customs-and-border-protection/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-customs-and-border-protection/feed/)
 - **[Federal Reserve System](https://www.indexdata.org/united-states/federal-reserve-system/)** (`55` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-reserve-system/) | [RSS Feed](https://www.indexdata.org/united-states/federal-reserve-system/feed/)
 - **[Federal Highway Administration](https://www.indexdata.org/united-states/federal-highway-administration/)** (`51` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-highway-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-highway-administration/feed/)
+- **[National Aeronautics and Space Administration (NASA)](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/)** (`51` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/) | [RSS Feed](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/feed/)
 - **[Financial Crimes Enforcement Network](https://www.indexdata.org/united-states/financial-crimes-enforcement-network/)** (`50` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/financial-crimes-enforcement-network/) | [RSS Feed](https://www.indexdata.org/united-states/financial-crimes-enforcement-network/feed/)
 - **[Justice Department](https://www.indexdata.org/united-states/justice-department/)** (`50` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/justice-department/) | [RSS Feed](https://www.indexdata.org/united-states/justice-department/feed/)
-- **[National Aeronautics and Space Administration (NASA)](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/)** (`50` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/) | [RSS Feed](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/feed/)
 - **[Alcohol, Tobacco, Firearms, and Explosives Bureau](https://www.indexdata.org/united-states/alcohol-tobacco-firearms-and-explosives-bureau/)** (`48` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/alcohol-tobacco-firearms-and-explosives-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/alcohol-tobacco-firearms-and-explosives-bureau/feed/)
 - **[National Oceanic and Atmospheric Administration (NOAA)](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration-noaa/)** (`48` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration-noaa/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration-noaa/feed/)
 - **[Postal Regulatory Commission](https://www.indexdata.org/united-states/postal-regulatory-commission/)** (`47` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/postal-regulatory-commission/) | [RSS Feed](https://www.indexdata.org/united-states/postal-regulatory-commission/feed/)
@@ -275,7 +275,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 7,501–9,000 of 16,223)
+## Indexed Statutory & Regulatory Dossiers (Records 7,501–9,000 of 16,229)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
@@ -751,6 +751,9 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-av
 ### [Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/environmental-protection-agency/](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
 
+- `[`2025-10541`]` **[Air Plan Approval; Arizona; Maricopa County Air Quality Department; Correction](https://www.indexdata.org/air-plan-approval-arizona-maricopa-county-air-quality-department-correction/)** — `2025-06-11` | `2 Pages`
+- `[`2025-10528`]` **[Fuels Regulatory Streamlining Sampling and Testing Updates; Correction](https://www.indexdata.org/fuels-regulatory-streamlining-sampling-and-testing-updates-correction/)** — `2025-06-11` | `2 Pages`
+- `[`2025-10031`]` **[Utah: Final Authorization of State Hazardous Waste Management Program Revisions and Incorporation by Reference](https://www.indexdata.org/utah-final-authorization-of-state-hazardous-waste-management-program-revisions-and-incorporation-by-reference/)** — `2025-06-11` | `3 Pages`
 - `[`2025-10307`]` **[Pesticide Tolerances; Implementing Registration Review Decisions for Certain Pesticides (Capric (Decanoic) Acid, Caprylic (Octanoic) Acid, and Pelargonic (Nonanoic) Acid)](https://www.indexdata.org/pesticide-tolerances-implementing-registration-review-decisions-for-certain-pesticides-capric-decanoic-acid-caprylic-octanoic-acid-and-pelargonic-nonanoic-acid/)** — `2025-06-10` | `4 Pages`
 - `[`2025-10410`]` **[Certain Existing Chemicals; Request To Submit Unpublished Health and Safety Data Under the Toxic Substances Control Act (TSCA); Extension of Submission Deadline](https://www.indexdata.org/certain-existing-chemicals-request-to-submit-unpublished-health-and-safety-data-under-the-toxic-substances-control-act-tsca-extension-of-submission-deadline/)** — `2025-06-09` | `4 Pages`
 - `[`2025-10208`]` **[Pesticide Tolerances; Implementing Registration Review Decisions for Certain Pesticides; Hydrogen Cyanide, et al.](https://www.indexdata.org/pesticide-tolerances-implementing-registration-review-decisions-for-certain-pesticides-hydrogen-cyanide-et-al-2/)** — `2025-06-09` | `8 Pages`
@@ -915,6 +918,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/environmen
 ### [Coast Guard](https://www.indexdata.org/united-states/coast-guard/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guard/](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 
+- `[`2025-10584`]` **[Safety Zone; Corpus Christi Ship Channel, Port Aransas, TX](https://www.indexdata.org/safety-zone-corpus-christi-ship-channel-port-aransas-tx/)** — `2025-06-10` | `2 Pages`
 - `[`2025-10488`]` **[Special Local Regulation; 49th Annual Swim Around Key West, Key West, FL](https://www.indexdata.org/special-local-regulation-49th-annual-swim-around-key-west-key-west-fl/)** — `2025-06-10` | `2 Pages`
 - `[`2025-10429`]` **[Security Zone; Potomac River and Anacostia River, and Adjacent Waters; Washington, DC](https://www.indexdata.org/security-zone-potomac-river-and-anacostia-river-and-adjacent-waters-washington-dc-2/)** — `2025-06-10` | `2 Pages`
 - `[`2025-10418`]` **[Drawbridge Operation Regulation; Inside Thorofare, Ventnor City, New Jersey](https://www.indexdata.org/drawbridge-operation-regulation-inside-thorofare-ventnor-city-new-jersey-2/)** — `2025-06-09` | `2 Pages`
@@ -1006,9 +1010,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guar
 - `[`2024-31658`]` **[2021 3rd Quarter Listings; Safety Zones, Security Zones, and Special Local Regulations](https://www.indexdata.org/2021-3rd-quarter-listings-safety-zones-security-zones-and-special-local-regulations/)** — `2025-01-07` | `2 Pages`
 - `[`2024-31636`]` **[Security Zone; Potomac River and Anacostia River, and Adjacent Waters, Washington, DC](https://www.indexdata.org/security-zone-potomac-river-and-anacostia-river-and-adjacent-waters-washington-dc-5/)** — `2025-01-06` | `2 Pages`
 - `[`2024-31392`]` **[Safety Zone; San Francisco New Year's Eve Fireworks; San Francisco Bay, San Francisco, CA](https://www.indexdata.org/safety-zone-san-francisco-new-years-eve-fireworks-san-francisco-bay-san-francisco-ca/)** — `2024-12-31` | `2 Pages`
-- `[`2024-31311`]` **[Safety Zone; Kernwood Avenue Bridge Repairs-Danvers River, Salem, MA, and Beverly, MA](https://www.indexdata.org/safety-zone-kernwood-avenue-bridge-repairs-danvers-river-salem-ma-and-beverly-ma/)** — `2024-12-30` | `4 Pages`
-- `[`2024-31274`]` **[Safety Zone; Annual Fireworks Displays and Other Events in the Eighth Coast Guard District Requiring Safety Zones](https://www.indexdata.org/safety-zone-annual-fireworks-displays-and-other-events-in-the-eighth-coast-guard-district-requiring-safety-zones/)** — `2024-12-30` | `2 Pages`
-- `[`2024-31268`]` **[Regulated Navigation Area; Port of Miami, Miami, FL](https://www.indexdata.org/regulated-navigation-area-port-of-miami-miami-fl/)** — `2024-12-30` | `3 Pages`
 
 ### [National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
@@ -1086,7 +1087,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/national-o
 - `[`2025-00552`]` **[Fisheries of the Caribbean, Gulf of Mexico, and South Atlantic; Snapper-Grouper Fishery of the South Atlantic; Amendment 59](https://www.indexdata.org/fisheries-of-the-caribbean-gulf-of-mexico-and-south-atlantic-snapper-grouper-fishery-of-the-south-atlantic-amendment-59/)** — `2025-01-14` | `11 Pages`
 - `[`2025-00625`]` **[Atlantic Highly Migratory Species; Atlantic Bluefin Tuna Fisheries; General Category January Through March Quota Transfer](https://www.indexdata.org/atlantic-highly-migratory-species-atlantic-bluefin-tuna-fisheries-general-category-january-through-march-quota-transfer-2/)** — `2025-01-13` | `3 Pages`
 - `[`2025-00536`]` **[Fisheries of the Northeastern United States; Atlantic Herring Fishery; 2025 Management Area 1B Possession Limit Adjustment](https://www.indexdata.org/fisheries-of-the-northeastern-united-states-atlantic-herring-fishery-2025-management-area-1b-possession-limit-adjustment/)** — `2025-01-13` | `2 Pages`
-- `[`2024-31315`]` **[International Fisheries; Pacific Tuna Fisheries; 2025-2026 Commercial Fishing Restrictions for Pacific Bluefin Tuna in the Eastern Pacific Ocean](https://www.indexdata.org/international-fisheries-pacific-tuna-fisheries-2025-2026-commercial-fishing-restrictions-for-pacific-bluefin-tuna-in-the-eastern-pacific-ocean-2/)** — `2024-12-30` | `6 Pages`
 
 ### [Energy Department](https://www.indexdata.org/united-states/energy-department/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/energy-department/](https://www.indexdata.org/united-states/energy-department/) | [RSS Feed](https://www.indexdata.org/united-states/energy-department/feed/)
@@ -1167,6 +1167,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/energy-dep
 ### [Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-communications-commission/](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
 
+- `[`2025-10050`]` **[Review of Submarine Cable Landing License Rules and Procedures To Assess Evolving National Security, Law Enforcement, Foreign Policy, and Trade Policy Risks; Schedule of Application Fees](https://www.indexdata.org/review-of-submarine-cable-landing-license-rules-and-procedures-to-assess-evolving-national-security-law-enforcement-foreign-policy-and-trade-policy-risks-schedule-of-application-fees/)** — `2025-06-11` | `2 Pages`
 - `[`2025-10478`]` **[Sponsorship Identification Requirements for Foreign Government-Provided Programming](https://www.indexdata.org/sponsorship-identification-requirements-for-foreign-government-provided-programming/)** — `2025-06-10` | `2 Pages`
 - `[`2025-09279`]` **[Facilitating Implementation of Next Generation 911 Services (NG911); Improving 911 Reliability](https://www.indexdata.org/facilitating-implementation-of-next-generation-911-services-ng911-improving-911-reliability-3/)** — `2025-06-04` | `44 Pages`
 - `[`2025-09278`]` **[FM Terrestrial Digital Audio Broadcasting Systems](https://www.indexdata.org/fm-terrestrial-digital-audio-broadcasting-systems/)** — `2025-05-23` | `3 Pages`
@@ -1219,7 +1220,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-co
 - `[`2025-00494`]` **[Annual Adjustment of Civil Monetary Penalties To Reflect Inflation](https://www.indexdata.org/annual-adjustment-of-civil-monetary-penalties-to-reflect-inflation/)** — `2025-01-15` | `4 Pages`
 - `[`2024-29967`]` **[Spectrum Rules and Policies for the Operation of Unmanned Aircraft Systems](https://www.indexdata.org/spectrum-rules-and-policies-for-the-operation-of-unmanned-aircraft-systems/)** — `2025-01-08` | `21 Pages`
 - `[`2024-30501`]` **[Access to Video Conferencing](https://www.indexdata.org/access-to-video-conferencing/)** — `2025-01-02` | `11 Pages`
-- `[`2024-29485`]` **[Connect America Fund, Alaska Connect Fund, Connect America Fund-Alaska Plan, ETC Annual Reports and Certifications, Telecommunications Carriers Eligible To Receive Universal Service Support, Universal Service Reform-Mobility Fund](https://www.indexdata.org/connect-america-fund-alaska-connect-fund-connect-america-fund-alaska-plan-etc-annual-reports-and-certifications-telecommunications-carriers-eligible-to-receive-universal-service-support-universal/)** — `2024-12-31` | `39 Pages`
 
 ### [Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/food-and-drug-administration/](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
@@ -1458,7 +1458,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/office-of-
 - `[`2025-00334`]` **[Privacy Act Regulations](https://www.indexdata.org/privacy-act-regulations-2/)** — `2025-01-10` | `2 Pages`
 - `[`2024-30358`]` **[Practices Before the Department of the Interior](https://www.indexdata.org/practices-before-the-department-of-the-interior-2/)** — `2025-01-10` | `100 Pages`
 - `[`2024-30983`]` **[HIPAA Security Rule To Strengthen the Cybersecurity of Electronic Protected Health Information](https://www.indexdata.org/hipaa-security-rule-to-strengthen-the-cybersecurity-of-electronic-protected-health-information/)** — `2025-01-06` | `125 Pages`
-- `[`2024-31310`]` **[Civil Monetary Penalty Adjustments for Inflation](https://www.indexdata.org/civil-monetary-penalty-adjustments-for-inflation-3/)** — `2024-12-30` | `4 Pages`
 
 ### [Postal Service](https://www.indexdata.org/united-states/postal-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/postal-service/](https://www.indexdata.org/united-states/postal-service/) | [RSS Feed](https://www.indexdata.org/united-states/postal-service/feed/)
@@ -1726,6 +1725,17 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/national-p
 - `[`2024-31578`]` **[Powered Micromobility Devices](https://www.indexdata.org/powered-micromobility-devices-2/)** — `2025-01-16` | `7 Pages`
 - `[`2025-00509`]` **[Glen Canyon National Recreation Area; Motor Vehicles](https://www.indexdata.org/glen-canyon-national-recreation-area-motor-vehicles/)** — `2025-01-13` | `11 Pages`
 
+### [Veterans Affairs Department](https://www.indexdata.org/united-states/veterans-affairs-department/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/veterans-affairs-department/](https://www.indexdata.org/united-states/veterans-affairs-department/) | [RSS Feed](https://www.indexdata.org/united-states/veterans-affairs-department/feed/)
+
+- `[`2025-10435`]` **[Reporting to the National Practitioner Data Bank](https://www.indexdata.org/reporting-to-the-national-practitioner-data-bank/)** — `2025-06-11` | `4 Pages`
+- `[`2024-29907`]` **[Post-9/11 Improvements, Fry Scholarship, and Interval Payments Amendments](https://www.indexdata.org/post-9-11-improvements-fry-scholarship-and-interval-payments-amendments/)** — `2025-01-16` | `35 Pages`
+- `[`2025-00094`]` **[Federal Civil Penalties Inflation Adjustment Act Amendments](https://www.indexdata.org/federal-civil-penalties-inflation-adjustment-act-amendments/)** — `2025-01-10` | `2 Pages`
+- `[`2024-31776`]` **[Presumptive Service Connection for Leukemias, Multiple Myelomas, Myelodysplastic Syndromes, and Myelofibrosis Due to Exposure to Fine Particulate Matter](https://www.indexdata.org/presumptive-service-connection-for-leukemias-multiple-myelomas-myelodysplastic-syndromes-and-myelofibrosis-due-to-exposure-to-fine-particulate-matter/)** — `2025-01-10` | `8 Pages`
+- `[`2024-31494`]` **[Exempting Whole Health Well-Being Services From Copayment](https://www.indexdata.org/exempting-whole-health-well-being-services-from-copayment-2/)** — `2025-01-03` | `4 Pages`
+- `[`2024-31220`]` **[Presumptive Service Connection for Bladder, Ureter, and Related Genitourinary Cancers Due to Exposure to Fine Particulate Matter](https://www.indexdata.org/presumptive-service-connection-for-bladder-ureter-and-related-genitourinary-cancers-due-to-exposure-to-fine-particulate-matter/)** — `2025-01-02` | `8 Pages`
+- `[`2024-31230`]` **[Veterans Legacy Grants Program Improvements](https://www.indexdata.org/veterans-legacy-grants-program-improvements/)** — `2024-12-31` | `3 Pages`
+
 ### [Consumer Product Safety Commission](https://www.indexdata.org/united-states/consumer-product-safety-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/consumer-product-safety-commission/](https://www.indexdata.org/united-states/consumer-product-safety-commission/) | [RSS Feed](https://www.indexdata.org/united-states/consumer-product-safety-commission/feed/)
 
@@ -1745,16 +1755,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-tr
 - `[`2025-00634`]` **[Petition for Rulemaking of Central Office of Reform and Efficiency (Negative Option Rule)](https://www.indexdata.org/petition-for-rulemaking-of-central-office-of-reform-and-efficiency-negative-option-rule/)** — `2025-01-21` | `2 Pages`
 - `[`2025-01361`]` **[Adjustments to Civil Penalty Amounts](https://www.indexdata.org/adjustments-to-civil-penalty-amounts/)** — `2025-01-17` | `3 Pages`
 - `[`2024-30293`]` **[Trade Regulation Rule on Unfair or Deceptive Fees](https://www.indexdata.org/trade-regulation-rule-on-unfair-or-deceptive-fees/)** — `2025-01-10` | `102 Pages`
-
-### [Veterans Affairs Department](https://www.indexdata.org/united-states/veterans-affairs-department/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/veterans-affairs-department/](https://www.indexdata.org/united-states/veterans-affairs-department/) | [RSS Feed](https://www.indexdata.org/united-states/veterans-affairs-department/feed/)
-
-- `[`2024-29907`]` **[Post-9/11 Improvements, Fry Scholarship, and Interval Payments Amendments](https://www.indexdata.org/post-9-11-improvements-fry-scholarship-and-interval-payments-amendments/)** — `2025-01-16` | `35 Pages`
-- `[`2025-00094`]` **[Federal Civil Penalties Inflation Adjustment Act Amendments](https://www.indexdata.org/federal-civil-penalties-inflation-adjustment-act-amendments/)** — `2025-01-10` | `2 Pages`
-- `[`2024-31776`]` **[Presumptive Service Connection for Leukemias, Multiple Myelomas, Myelodysplastic Syndromes, and Myelofibrosis Due to Exposure to Fine Particulate Matter](https://www.indexdata.org/presumptive-service-connection-for-leukemias-multiple-myelomas-myelodysplastic-syndromes-and-myelofibrosis-due-to-exposure-to-fine-particulate-matter/)** — `2025-01-10` | `8 Pages`
-- `[`2024-31494`]` **[Exempting Whole Health Well-Being Services From Copayment](https://www.indexdata.org/exempting-whole-health-well-being-services-from-copayment-2/)** — `2025-01-03` | `4 Pages`
-- `[`2024-31220`]` **[Presumptive Service Connection for Bladder, Ureter, and Related Genitourinary Cancers Due to Exposure to Fine Particulate Matter](https://www.indexdata.org/presumptive-service-connection-for-bladder-ureter-and-related-genitourinary-cancers-due-to-exposure-to-fine-particulate-matter/)** — `2025-01-02` | `8 Pages`
-- `[`2024-31230`]` **[Veterans Legacy Grants Program Improvements](https://www.indexdata.org/veterans-legacy-grants-program-improvements/)** — `2024-12-31` | `3 Pages`
 
 ### [Alcohol and Tobacco Tax and Trade Bureau](https://www.indexdata.org/united-states/alcohol-and-tobacco-tax-and-trade-bureau/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/alcohol-and-tobacco-tax-and-trade-bureau/](https://www.indexdata.org/united-states/alcohol-and-tobacco-tax-and-trade-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/alcohol-and-tobacco-tax-and-trade-bureau/feed/)

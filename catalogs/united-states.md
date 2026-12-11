@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,223` across `259` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,229` across `259` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-10 23:58 UTC`
+**Last Automated Sync:** `2026-12-11 01:00 UTC`
 
 ---
 
@@ -53,8 +53,8 @@
 - **[Land Management Bureau](https://www.indexdata.org/united-states/land-management-bureau/)** (`80` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/land-management-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/land-management-bureau/feed/)
 - **[State Department](https://www.indexdata.org/united-states/state-department/)** (`80` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/state-department/) | [RSS Feed](https://www.indexdata.org/united-states/state-department/feed/)
 - **[U.S. Department of Energy (DOE)](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/)** (`75` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/feed/)
+- **[State of Hawaii — Department of Land and Natural Resources](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/)** (`72` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/) | [RSS Feed](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/feed/)
 - **[Federal Trade Commission](https://www.indexdata.org/united-states/federal-trade-commission/)** (`67` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-trade-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-trade-commission/feed/)
-- **[State of Hawaii — Department of Land and Natural Resources](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/)** (`67` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/) | [RSS Feed](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/feed/)
 - **[Occupational Safety and Health Administration](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/)** (`66` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/) | [RSS Feed](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/feed/)
 - **[United States Congress](https://www.indexdata.org/united-states/united-states-congress/)** (`65` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-congress/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-congress/feed/)
 - **[Small Business Administration](https://www.indexdata.org/united-states/small-business-administration/)** (`64` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/small-business-administration/) | [RSS Feed](https://www.indexdata.org/united-states/small-business-administration/feed/)
@@ -68,9 +68,9 @@
 - **[U.S. Customs and Border Protection](https://www.indexdata.org/united-states/u-s-customs-and-border-protection/)** (`56` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-customs-and-border-protection/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-customs-and-border-protection/feed/)
 - **[Federal Reserve System](https://www.indexdata.org/united-states/federal-reserve-system/)** (`55` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-reserve-system/) | [RSS Feed](https://www.indexdata.org/united-states/federal-reserve-system/feed/)
 - **[Federal Highway Administration](https://www.indexdata.org/united-states/federal-highway-administration/)** (`51` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-highway-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-highway-administration/feed/)
+- **[National Aeronautics and Space Administration (NASA)](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/)** (`51` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/) | [RSS Feed](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/feed/)
 - **[Financial Crimes Enforcement Network](https://www.indexdata.org/united-states/financial-crimes-enforcement-network/)** (`50` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/financial-crimes-enforcement-network/) | [RSS Feed](https://www.indexdata.org/united-states/financial-crimes-enforcement-network/feed/)
 - **[Justice Department](https://www.indexdata.org/united-states/justice-department/)** (`50` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/justice-department/) | [RSS Feed](https://www.indexdata.org/united-states/justice-department/feed/)
-- **[National Aeronautics and Space Administration (NASA)](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/)** (`50` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/) | [RSS Feed](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/feed/)
 - **[Alcohol, Tobacco, Firearms, and Explosives Bureau](https://www.indexdata.org/united-states/alcohol-tobacco-firearms-and-explosives-bureau/)** (`48` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/alcohol-tobacco-firearms-and-explosives-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/alcohol-tobacco-firearms-and-explosives-bureau/feed/)
 - **[National Oceanic and Atmospheric Administration (NOAA)](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration-noaa/)** (`48` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration-noaa/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration-noaa/feed/)
 - **[Postal Regulatory Commission](https://www.indexdata.org/united-states/postal-regulatory-commission/)** (`47` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/postal-regulatory-commission/) | [RSS Feed](https://www.indexdata.org/united-states/postal-regulatory-commission/feed/)
@@ -275,7 +275,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,223)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,229)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -590,9 +590,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-
 - `[`US-BILLS-119hr10306rh`]` **[H.R. 10306 (RH) - Technical Correction to the Shoshone-Paiute Tribes of the Duck Valley Reservation Water Rights Settlement Act of 2025](https://www.indexdata.org/h-r-10306-rh-technical-correction-to-the-shoshone-paiute-tribes-of-the-duck-valley-reservation-water-rights-settlement-act-of-2025/)** — `2026-10-30` | `6 Pages`
 - `[`US-BILLS-119hr10136rh`]` **[H.R. 10136 (RH) - Crossett Experimental Forest Act of 2026](https://www.indexdata.org/h-r-10136-rh-crossett-experimental-forest-act-of-2026/)** — `2026-10-30` | `8 Pages`
 - `[`US-BILLS-119hconres125ih`]` **[H. Con. Res. 125 (IH) - Expressing support for the designation of the week of November 9 through November 15, 2026, as "National Caregiving Youth Week" to raise awareness and encourage national recognition of children and adolescents under 18 years of age who serve as a primary or secondary caregiver for family or household members.](https://www.indexdata.org/h-con-res-125-ih-expressing-support-for-the-designation-of-the-week-of-november-9-through-november-15-2026-as-national-caregiving-youth-week-to-raise-awareness-and-encourage-national-reco/)** — `2026-10-30` | `5 Pages`
-- `[`US-CHRG-119hhrg65555`]` **[Serial No. 119-47 - ALWAYS READY: A DAY IN THE LIFE OF A UNITED STATES COAST GUARD MEMBER](https://www.indexdata.org/serial-no-119-47-always-ready-a-day-in-the-life-of-a-united-states-coast-guard-member/)** — `2026-10-29` | `35 Pages`
-- `[`US-CHRG-119hhrg64504`]` **[Serial No. 119-46 - DATA CENTERS, TELECOMMUNICATIONS NETWORKS, AND SPACE-BASED SYSTEMS: MODERNIZING DHS'S SRMA ROLE FOR THE COMMUNICATIONS AND IT SECTORS](https://www.indexdata.org/serial-no-119-46-data-centers-telecommunications-networks-and-space-based-systems-modernizing-dhss-srma-role-for-the-communications-and-it-sectors/)** — `2026-10-29` | `49 Pages`
-- `[`US-CHRG-119hhrg63596`]` **[Serial No. 119-55 - LOWERING HEALTHCARE COSTS FOR ALL AMERICANS: AN EXAMINATION OF HEALTH INSURANCE AFFORDABILITY](https://www.indexdata.org/serial-no-119-55-lowering-healthcare-costs-for-all-americans-an-examination-of-health-insurance-affordability/)** — `2026-10-29` | `144 Pages`
 
 ### [United States Senate](https://www.indexdata.org/united-states/united-states-senate/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/united-states-senate/](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
@@ -711,8 +708,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/united-sta
 - `[`US-CHRG-119shrg64451`]` **[S. Hrg. 119-513 - THE AI DECEPTION MACHINE: DEEPFAKES, CHATBOTS, AND THE NEW FRONTIER OF SENIOR FRAUD](https://www.indexdata.org/s-hrg-119-513-the-ai-deception-machine-deepfakes-chatbots-and-the-new-frontier-of-senior-fraud/)** — `2026-10-30` | `156 Pages`
 - `[`US-BILLS-119s675rh`]` **[S. 675 (RH) - Theodore Roosevelt Presidential Library Act](https://www.indexdata.org/s-675-rh-theodore-roosevelt-presidential-library-act/)** — `2026-10-30` | `6 Pages`
 - `[`US-BILLS-119s5677is`]` **[S. 5677 (IS) - Lone Star Coastal National Recreation Area Act](https://www.indexdata.org/s-5677-is-lone-star-coastal-national-recreation-area-act/)** — `2026-10-30` | `29 Pages`
-- `[`US-CHRG-119shrg65583`]` **[S. Hrg. 119-497 - &#91;ERRATA&#93; HIT THE ROAD, MAC: THE FUTURE OF SELF-DRIVING CARS](https://www.indexdata.org/s-hrg-119-497-errata-hit-the-road-mac-the-future-of-self-driving-cars/)** — `2026-10-29` | `2 Pages`
-- `[`US-CHRG-119shrg63365`]` **[S. Hrg. 119-352 - SUNSHINE WEEK: BRINGING SECRET GOVERNMENT SPENDING TO LIGHT](https://www.indexdata.org/s-hrg-119-352-sunshine-week-bringing-secret-government-spending-to-light/)** — `2026-10-29` | `84 Pages`
 
 ### [U.S. Department of Energy (DOE)](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-department-of-energy-doe/](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/feed/)
@@ -796,6 +791,11 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-depart
 ### [State of Hawaii — Department of Land and Natural Resources](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/) | [RSS Feed](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/feed/)
 
+- `[`US-HI-DLNR-41024`]` **[Agenda-261211b](https://www.indexdata.org/agenda-261211b/)** — `2026-12-01` | `7 Pages`
+- `[`US-HI-DLNR-41021`]` **[D-2T-12-10-26](https://www.indexdata.org/d-2t-12-10-26/)** — `2026-12-01` | `2 Pages`
+- `[`US-HI-DLNR-41020`]` **[D-8T-12-10-26](https://www.indexdata.org/d-8t-12-10-26/)** — `2026-12-01` | `10 Pages`
+- `[`US-HI-DLNR-41018`]` **[D-4T-12-10-26](https://www.indexdata.org/d-4t-12-10-26/)** — `2026-12-01` | `2 Pages`
+- `[`US-HI-DLNR-41017`]` **[D-14T-12-10-26](https://www.indexdata.org/d-14t-12-10-26/)** — `2026-12-01` | `3 Pages`
 - `[`US-HI-DLNR-41011`]` **[H-1T-12-09-26-2](https://www.indexdata.org/h-1t-12-09-26-2/)** — `2026-12-01` | `8 Pages`
 - `[`US-HI-DLNR-41010`]` **[D-2T-12-09-26](https://www.indexdata.org/d-2t-12-09-26/)** — `2026-12-01` | `4 Pages`
 - `[`US-HI-DLNR-41009`]` **[H-1T-12-09-26-1](https://www.indexdata.org/h-1t-12-09-26-1/)** — `2026-12-01` | `7 Pages`
@@ -1056,6 +1056,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/national-a
 
 - `[`US-FRPI-2026-24828`]` **[Agency Information Collection Activities; Proposals, Submissions, and Approvals: Generic Clearance for Improving Customer Experience](https://www.indexdata.org/agency-information-collection-activities-proposals-submissions-and-approvals-generic-clearance-for-improving-customer-experience/)** — `2026-12-07` | `4 Pages`
 - `[`US-NASA-NTRS-20260011227`]` **[Cryo-Characterization and Mechanical Results of Yarn Candidates for Spacesuits and Softgoods in the Lunar Environment](https://www.indexdata.org/cryo-characterization-and-mechanical-results-of-yarn-candidates-for-spacesuits-and-softgoods-in-the-lunar-environment/)** — `2026-12-04` | `11 Pages`
+- `[`US-NASA-SCI-1537055`]` **[ProbeWhitePaper2026 Dec10](https://www.indexdata.org/probewhitepaper2026-dec10/)** — `2026-12-01` | `64 Pages`
 - `[`US-NASA-SCI-1536308`]` **[ProbeWhitePaper Draft Posted 20261210](https://www.indexdata.org/probewhitepaper-draft-posted-20261210/)** — `2026-12-01` | `64 Pages`
 - `[`US-NASA-SCI-1535768`]` **[Mars Science Laboratory Science Team Papers — Nov. 30, 2026](https://www.indexdata.org/mars-science-laboratory-science-team-papers-nov-30-2026/)** — `2026-12-01` | `63 Pages`
 - `[`US-NASA-SCI-1533899`]` **[Back LexiconHeliophysicsPosters](https://www.indexdata.org/back-lexiconheliophysicsposters/)** — `2026-12-01` | `3 Pages`
@@ -1373,7 +1374,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/congressio
 - `[`US-CRS-IF13341`]` **[The U.S. Sentencing Commission Approves Drone Sentencing Enhancement](https://www.indexdata.org/the-u-s-sentencing-commission-approves-drone-sentencing-enhancement/)** — `2026-10-30` | `3 Pages`
 - `[`US-CRS-IF13340`]` **[MSPB Moves Away from Douglas Factors in Misconduct Cases](https://www.indexdata.org/mspb-moves-away-from-douglas-factors-in-misconduct-cases/)** — `2026-10-30` | `3 Pages`
 - `[`US-CRS-R49495`]` **[Decommissioning Offshore Oil and Gas Infrastructure: Issues for Congress](https://www.indexdata.org/decommissioning-offshore-oil-and-gas-infrastructure-issues-for-congress/)** — `2026-10-29` | `26 Pages`
-- `[`US-CRS-LSB11497`]` **[Equity and Good Conscience Debt Waiver Statutes](https://www.indexdata.org/equity-and-good-conscience-debt-waiver-statutes/)** — `2026-10-29` | `6 Pages`
 
 ### [Federal Railroad Administration (FRA)](https://www.indexdata.org/united-states/federal-railroad-administration-fra/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-railroad-administration-fra/](https://www.indexdata.org/united-states/federal-railroad-administration-fra/) | [RSS Feed](https://www.indexdata.org/united-states/federal-railroad-administration-fra/feed/)
