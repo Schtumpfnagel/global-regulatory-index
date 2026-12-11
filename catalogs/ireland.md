@@ -5,8 +5,8 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/ireland/feed/](https://www.indexdata.org/ireland/feed/)  
 **Wikidata Sovereign Entity:** [`Q27`](https://www.wikidata.org/wiki/Q27)  
 **Governing Open-Government Framework:** *PSI License / CC BY 4.0 / Oireachtas Open Data PSI Licence (S.I. No. 279/2005, S.I. No. 525/2015 & S.I. No. 376/2021)*  
-**Total Indexed Dossiers in Ireland:** `276` across `42` issuing authorities  
-**Last Automated Sync:** `2026-12-11 08:59 UTC`
+**Total Indexed Dossiers in Ireland:** `278` across `42` issuing authorities  
+**Last Automated Sync:** `2026-12-11 10:07 UTC`
 
 ---
 
@@ -17,10 +17,10 @@
 - **[Revenue Commissioners](https://www.indexdata.org/ireland/revenue-commissioners/)** (`20` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/revenue-commissioners/) | [RSS Feed](https://www.indexdata.org/ireland/revenue-commissioners/feed/)
 - **[Health Research Board (HRB)](https://www.indexdata.org/ireland/health-research-board-hrb/)** (`19` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/health-research-board-hrb/) | [RSS Feed](https://www.indexdata.org/ireland/health-research-board-hrb/feed/)
 - **[Economic and Social Research Institute (ESRI)](https://www.indexdata.org/ireland/economic-and-social-research-institute-esri/)** (`18` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/economic-and-social-research-institute-esri/) | [RSS Feed](https://www.indexdata.org/ireland/economic-and-social-research-institute-esri/feed/)
+- **[Minister for Justice, Home Affairs and Migration](https://www.indexdata.org/ireland/minister-for-justice-home-affairs-and-migration/)** (`11` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/minister-for-justice-home-affairs-and-migration/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-justice-home-affairs-and-migration/feed/)
 - **[Department of Housing, Local Government and Heritage](https://www.indexdata.org/ireland/department-of-housing-local-government-and-heritage/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/department-of-housing-local-government-and-heritage/) | [RSS Feed](https://www.indexdata.org/ireland/department-of-housing-local-government-and-heritage/feed/)
 - **[Irish Fiscal Advisory Council](https://www.indexdata.org/ireland/irish-fiscal-advisory-council/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/irish-fiscal-advisory-council/) | [RSS Feed](https://www.indexdata.org/ireland/irish-fiscal-advisory-council/feed/)
 - **[Marine Institute](https://www.indexdata.org/ireland/marine-institute/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/marine-institute/) | [RSS Feed](https://www.indexdata.org/ireland/marine-institute/feed/)
-- **[Minister for Justice, Home Affairs and Migration](https://www.indexdata.org/ireland/minister-for-justice-home-affairs-and-migration/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/minister-for-justice-home-affairs-and-migration/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-justice-home-affairs-and-migration/feed/)
 - **[Seanad Éireann](https://www.indexdata.org/ireland/seanad-ireann/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/seanad-ireann/) | [RSS Feed](https://www.indexdata.org/ireland/seanad-ireann/feed/)
 - **[Health Service Executive (HSE)](https://www.indexdata.org/ireland/health-service-executive-hse/)** (`9` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/health-service-executive-hse/) | [RSS Feed](https://www.indexdata.org/ireland/health-service-executive-hse/feed/)
 - **[Irish Human Rights and Equality Commission (IHREC)](https://www.indexdata.org/ireland/irish-human-rights-and-equality-commission-ihrec/)** (`9` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/irish-human-rights-and-equality-commission-ihrec/) | [RSS Feed](https://www.indexdata.org/ireland/irish-human-rights-and-equality-commission-ihrec/feed/)
@@ -37,13 +37,13 @@
 - **[Minister for Social Protection](https://www.indexdata.org/ireland/minister-for-social-protection/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/minister-for-social-protection/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-social-protection/feed/)
 - **[Commission for Communications Regulation (ComReg)](https://www.indexdata.org/ireland/commission-for-communications-regulation-comreg/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/commission-for-communications-regulation-comreg/) | [RSS Feed](https://www.indexdata.org/ireland/commission-for-communications-regulation-comreg/feed/)
 - **[Geological Survey Ireland](https://www.indexdata.org/ireland/geological-survey-ireland/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/geological-survey-ireland/) | [RSS Feed](https://www.indexdata.org/ireland/geological-survey-ireland/feed/)
+- **[Minister for Public Expenditure, Infrastructure, Public Service Reform and Digitalisation](https://www.indexdata.org/ireland/minister-for-public-expenditure-infrastructure-public-service-reform-and-digitalisation/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/minister-for-public-expenditure-infrastructure-public-service-reform-and-digitalisation/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-public-expenditure-infrastructure-public-service-reform-and-digitalisation/feed/)
 - **[Minister for Public Expenditure, National Development Plan Delivery and Reform](https://www.indexdata.org/ireland/minister-for-public-expenditure-national-development-plan-delivery-and-reform/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/minister-for-public-expenditure-national-development-plan-delivery-and-reform/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-public-expenditure-national-development-plan-delivery-and-reform/feed/)
 - **[Minister for Transport](https://www.indexdata.org/ireland/minister-for-transport/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/minister-for-transport/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-transport/feed/)
 - **[Department of the Marine](https://www.indexdata.org/ireland/department-of-the-marine/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/department-of-the-marine/) | [RSS Feed](https://www.indexdata.org/ireland/department-of-the-marine/feed/)
 - **[Higher Education Authority (HEA)](https://www.indexdata.org/ireland/higher-education-authority-hea/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/higher-education-authority-hea/) | [RSS Feed](https://www.indexdata.org/ireland/higher-education-authority-hea/feed/)
 - **[Minister for Enterprise, Trade and Employment](https://www.indexdata.org/ireland/minister-for-enterprise-trade-and-employment/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/minister-for-enterprise-trade-and-employment/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-enterprise-trade-and-employment/feed/)
 - **[Minister for Foreign Affairs and Trade](https://www.indexdata.org/ireland/minister-for-foreign-affairs-and-trade/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/minister-for-foreign-affairs-and-trade/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-foreign-affairs-and-trade/feed/)
-- **[Minister for Public Expenditure, Infrastructure, Public Service Reform and Digitalisation](https://www.indexdata.org/ireland/minister-for-public-expenditure-infrastructure-public-service-reform-and-digitalisation/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/minister-for-public-expenditure-infrastructure-public-service-reform-and-digitalisation/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-public-expenditure-infrastructure-public-service-reform-and-digitalisation/feed/)
 - **[Waterways Ireland](https://www.indexdata.org/ireland/waterways-ireland/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/waterways-ireland/) | [RSS Feed](https://www.indexdata.org/ireland/waterways-ireland/feed/)
 - **[Department of Fisheries](https://www.indexdata.org/ireland/department-of-fisheries/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/department-of-fisheries/) | [RSS Feed](https://www.indexdata.org/ireland/department-of-fisheries/feed/)
 - **[Department of Fisheries and Forestry](https://www.indexdata.org/ireland/department-of-fisheries-and-forestry/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/department-of-fisheries-and-forestry/) | [RSS Feed](https://www.indexdata.org/ireland/department-of-fisheries-and-forestry/feed/)
@@ -57,7 +57,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–276 of 276)
+## Indexed Statutory & Regulatory Dossiers (Records 1–278 of 278)
 
 ### [Dáil Éireann](https://www.indexdata.org/ireland/d-il-ireann/)
 Canonical Authority Archive: [https://www.indexdata.org/ireland/d-il-ireann/](https://www.indexdata.org/ireland/d-il-ireann/) | [RSS Feed](https://www.indexdata.org/ireland/d-il-ireann/feed/)
@@ -191,6 +191,21 @@ Canonical Authority Archive: [https://www.indexdata.org/ireland/economic-and-soc
 - `[`IE-OA-W4224233040`]` **[Origin and Integration: Housing and Family among migrants in the 2016 Irish Census](https://www.indexdata.org/origin-and-integration-housing-and-family-among-migrants-in-the-2016-irish-census/)** — `2022-04-07` | `152 Pages`
 - `[`IE-OA-W4317179106`]` **[Wages and working conditions of non-Irish nationals in Ireland](https://www.indexdata.org/wages-and-working-conditions-of-non-irish-nationals-in-ireland/)** — `2022-01-19` | `141 Pages`
 
+### [Minister for Justice, Home Affairs and Migration](https://www.indexdata.org/ireland/minister-for-justice-home-affairs-and-migration/)
+Canonical Authority Archive: [https://www.indexdata.org/ireland/minister-for-justice-home-affairs-and-migration/](https://www.indexdata.org/ireland/minister-for-justice-home-affairs-and-migration/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-justice-home-affairs-and-migration/feed/)
+
+- `[`IE-BILL-2026-120`]` **[National Cyber Security Bill 2026](https://www.indexdata.org/national-cyber-security-bill-2026/)** — `2026-12-11` | `144 Pages`
+- `[`IE-ACT-2026-34`]` **[Criminal Law, Civil Law and Defence (Miscellaneous Provisions) Act 2026](https://www.indexdata.org/criminal-law-civil-law-and-defence-miscellaneous-provisions-act-2026/)** — `2026-07-23` | `131 Pages`
+- `[`IE-ACT-2026-30`]` **[Guardianship of Infants and Child Care (Amendment) Act 2026](https://www.indexdata.org/guardianship-of-infants-and-child-care-amendment-act-2026/)** — `2026-07-21` | `17 Pages`
+- `[`IE-ACT-2026-29`]` **[Domestic Violence Judgments Register Act 2026](https://www.indexdata.org/domestic-violence-judgments-register-act-2026/)** — `2026-07-21` | `9 Pages`
+- `[`IE-ACT-2026-26`]` **[Garda Síochána (Recording Devices) (Amendment) Act 2026](https://www.indexdata.org/garda-siochana-recording-devices-amendment-act-2026/)** — `2026-07-16` | `16 Pages`
+- `[`IE-ACT-2026-21`]` **[Criminal Justice (International Cooperation on Electronic Evidence and Other Matters) Act 2026](https://www.indexdata.org/criminal-justice-international-cooperation-on-electronic-evidence-and-other-matters-act-2026/)** — `2026-07-15` | `54 Pages`
+- `[`IE-ACT-2026-19`]` **[Criminal Justice (Terrorist Offences) (Amendment) Act 2026](https://www.indexdata.org/criminal-justice-terrorist-offences-amendment-act-2026/)** — `2026-07-07` | `39 Pages`
+- `[`IE-BILL-2026-76`]` **[Strategic Lawsuits against Public Participation Bill 2026](https://www.indexdata.org/strategic-lawsuits-against-public-participation-bill-2026/)** — `2026-07-01` | `22 Pages`
+- `[`IE-ACT-2026-12`]` **[International Co-operation (Omagh Bombing Inquiry) Act 2026](https://www.indexdata.org/international-co-operation-omagh-bombing-inquiry-act-2026/)** — `2026-06-03` | `17 Pages`
+- `[`IE-ACT-2026-9`]` **[International Protection Act 2026](https://www.indexdata.org/international-protection-act-2026/)** — `2026-04-22` | `291 Pages`
+- `[`IE-ACT-2025-13`]` **[Courts and Civil Law (Miscellaneous Provisions) Act 2025](https://www.indexdata.org/courts-and-civil-law-miscellaneous-provisions-act-2025/)** — `2025-12-10` | `12 Pages`
+
 ### [Department of Housing, Local Government and Heritage](https://www.indexdata.org/ireland/department-of-housing-local-government-and-heritage/)
 Canonical Authority Archive: [https://www.indexdata.org/ireland/department-of-housing-local-government-and-heritage/](https://www.indexdata.org/ireland/department-of-housing-local-government-and-heritage/) | [RSS Feed](https://www.indexdata.org/ireland/department-of-housing-local-government-and-heritage/feed/)
 
@@ -232,20 +247,6 @@ Canonical Authority Archive: [https://www.indexdata.org/ireland/marine-institute
 - `[`IE-MARINE-10793-1921`]` **[Newport Research Facility, Annual Report No. 48 (a), 2002](https://www.indexdata.org/newport-research-facility-annual-report-no-48-a-2002/)** — `2024-07-09` | `37 Pages`
 - `[`IE-MARINE-10793-1916`]` **[Newport Research Facility, Annual Report No. 48, 2003](https://www.indexdata.org/newport-research-facility-annual-report-no-48-2003/)** — `2024-06-12` | `65 Pages`
 - `[`IE-DATAGOV-a5d0f330-b254-4e`]` **[SeaRover 2018 Deep Water Reef Habitat & Species Video Analysis Report](https://www.indexdata.org/searover-2018-deep-water-reef-habitat-species-video-analysis-report/)** — `2022-11-25` | `433 Pages`
-
-### [Minister for Justice, Home Affairs and Migration](https://www.indexdata.org/ireland/minister-for-justice-home-affairs-and-migration/)
-Canonical Authority Archive: [https://www.indexdata.org/ireland/minister-for-justice-home-affairs-and-migration/](https://www.indexdata.org/ireland/minister-for-justice-home-affairs-and-migration/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-justice-home-affairs-and-migration/feed/)
-
-- `[`IE-ACT-2026-34`]` **[Criminal Law, Civil Law and Defence (Miscellaneous Provisions) Act 2026](https://www.indexdata.org/criminal-law-civil-law-and-defence-miscellaneous-provisions-act-2026/)** — `2026-07-23` | `131 Pages`
-- `[`IE-ACT-2026-30`]` **[Guardianship of Infants and Child Care (Amendment) Act 2026](https://www.indexdata.org/guardianship-of-infants-and-child-care-amendment-act-2026/)** — `2026-07-21` | `17 Pages`
-- `[`IE-ACT-2026-29`]` **[Domestic Violence Judgments Register Act 2026](https://www.indexdata.org/domestic-violence-judgments-register-act-2026/)** — `2026-07-21` | `9 Pages`
-- `[`IE-ACT-2026-26`]` **[Garda Síochána (Recording Devices) (Amendment) Act 2026](https://www.indexdata.org/garda-siochana-recording-devices-amendment-act-2026/)** — `2026-07-16` | `16 Pages`
-- `[`IE-ACT-2026-21`]` **[Criminal Justice (International Cooperation on Electronic Evidence and Other Matters) Act 2026](https://www.indexdata.org/criminal-justice-international-cooperation-on-electronic-evidence-and-other-matters-act-2026/)** — `2026-07-15` | `54 Pages`
-- `[`IE-ACT-2026-19`]` **[Criminal Justice (Terrorist Offences) (Amendment) Act 2026](https://www.indexdata.org/criminal-justice-terrorist-offences-amendment-act-2026/)** — `2026-07-07` | `39 Pages`
-- `[`IE-BILL-2026-76`]` **[Strategic Lawsuits against Public Participation Bill 2026](https://www.indexdata.org/strategic-lawsuits-against-public-participation-bill-2026/)** — `2026-07-01` | `22 Pages`
-- `[`IE-ACT-2026-12`]` **[International Co-operation (Omagh Bombing Inquiry) Act 2026](https://www.indexdata.org/international-co-operation-omagh-bombing-inquiry-act-2026/)** — `2026-06-03` | `17 Pages`
-- `[`IE-ACT-2026-9`]` **[International Protection Act 2026](https://www.indexdata.org/international-protection-act-2026/)** — `2026-04-22` | `291 Pages`
-- `[`IE-ACT-2025-13`]` **[Courts and Civil Law (Miscellaneous Provisions) Act 2025](https://www.indexdata.org/courts-and-civil-law-miscellaneous-provisions-act-2025/)** — `2025-12-10` | `12 Pages`
 
 ### [Seanad Éireann](https://www.indexdata.org/ireland/seanad-ireann/)
 Canonical Authority Archive: [https://www.indexdata.org/ireland/seanad-ireann/](https://www.indexdata.org/ireland/seanad-ireann/) | [RSS Feed](https://www.indexdata.org/ireland/seanad-ireann/feed/)
@@ -408,6 +409,13 @@ Canonical Authority Archive: [https://www.indexdata.org/ireland/geological-surve
 - `[`IE-GSI-9406`]` **[TOSCO expedition 1.0](https://www.indexdata.org/tosco-expedition-1-0/)** — `2026-07-21` | `2 Pages`
 - `[`IE-GSI-9405`]` **[TOSCO expedition](https://www.indexdata.org/tosco-expedition/)** — `2026-07-21` | `2 Pages`
 
+### [Minister for Public Expenditure, Infrastructure, Public Service Reform and Digitalisation](https://www.indexdata.org/ireland/minister-for-public-expenditure-infrastructure-public-service-reform-and-digitalisation/)
+Canonical Authority Archive: [https://www.indexdata.org/ireland/minister-for-public-expenditure-infrastructure-public-service-reform-and-digitalisation/](https://www.indexdata.org/ireland/minister-for-public-expenditure-infrastructure-public-service-reform-and-digitalisation/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-public-expenditure-infrastructure-public-service-reform-and-digitalisation/feed/)
+
+- `[`IE-BILL-2026-121`]` **[Appropriation Bill 2026](https://www.indexdata.org/appropriation-bill-2026/)** — `2026-12-11` | `20 Pages`
+- `[`IE-ACT-2026-16`]` **[Critical Infrastructure Act 2026](https://www.indexdata.org/critical-infrastructure-act-2026/)** — `2026-06-25` | `10 Pages`
+- `[`IE-ACT-2025-17`]` **[Appropriation Act 2025](https://www.indexdata.org/appropriation-act-2025/)** — `2025-12-20` | `14 Pages`
+
 ### [Minister for Public Expenditure, National Development Plan Delivery and Reform](https://www.indexdata.org/ireland/minister-for-public-expenditure-national-development-plan-delivery-and-reform/)
 Canonical Authority Archive: [https://www.indexdata.org/ireland/minister-for-public-expenditure-national-development-plan-delivery-and-reform/](https://www.indexdata.org/ireland/minister-for-public-expenditure-national-development-plan-delivery-and-reform/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-public-expenditure-national-development-plan-delivery-and-reform/feed/)
 
@@ -445,12 +453,6 @@ Canonical Authority Archive: [https://www.indexdata.org/ireland/minister-for-for
 
 - `[`IE-ACT-2026-35`]` **[Israeli Settlements in the Occupied Palestinian Territory (Prohibition of Importation of Goods) Act 2026](https://www.indexdata.org/israeli-settlements-in-the-occupied-palestinian-territory-prohibition-of-importation-of-goods-act-2026/)** — `2026-07-23` | `10 Pages`
 - `[`IE-ACT-2026-13`]` **[Arbitration (Amendment) Act 2026](https://www.indexdata.org/arbitration-amendment-act-2026/)** — `2026-06-17` | `7 Pages`
-
-### [Minister for Public Expenditure, Infrastructure, Public Service Reform and Digitalisation](https://www.indexdata.org/ireland/minister-for-public-expenditure-infrastructure-public-service-reform-and-digitalisation/)
-Canonical Authority Archive: [https://www.indexdata.org/ireland/minister-for-public-expenditure-infrastructure-public-service-reform-and-digitalisation/](https://www.indexdata.org/ireland/minister-for-public-expenditure-infrastructure-public-service-reform-and-digitalisation/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-public-expenditure-infrastructure-public-service-reform-and-digitalisation/feed/)
-
-- `[`IE-ACT-2026-16`]` **[Critical Infrastructure Act 2026](https://www.indexdata.org/critical-infrastructure-act-2026/)** — `2026-06-25` | `10 Pages`
-- `[`IE-ACT-2025-17`]` **[Appropriation Act 2025](https://www.indexdata.org/appropriation-act-2025/)** — `2025-12-20` | `14 Pages`
 
 ### [Waterways Ireland](https://www.indexdata.org/ireland/waterways-ireland/)
 Canonical Authority Archive: [https://www.indexdata.org/ireland/waterways-ireland/](https://www.indexdata.org/ireland/waterways-ireland/) | [RSS Feed](https://www.indexdata.org/ireland/waterways-ireland/feed/)
