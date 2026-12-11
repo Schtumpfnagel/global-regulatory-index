@@ -5,16 +5,16 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `4,113` across `121` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `4,118` across `121` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-kingdom-part-2.md) | [Part 3](united-kingdom-part-3.md)  
-**Last Automated Sync:** `2026-12-11 11:22 UTC`
+**Last Automated Sync:** `2026-12-11 12:18 UTC`
 
 ---
 
 ## Issuing Authorities in United Kingdom (121 Authorities)
 
 - **[HM Government Legislation](https://www.indexdata.org/united-kingdom/hm-government-legislation/)** (`501` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-government-legislation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government-legislation/feed/)
-- **[HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)** (`368` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
+- **[HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)** (`372` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
 - **[HM Treasury](https://www.indexdata.org/united-kingdom/hm-treasury/)** (`313` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-treasury/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-treasury/feed/)
 - **[Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)** (`226` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
 - **[Ministry of Housing, Communities and Local Government](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/)** (`213` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/feed/)
@@ -94,6 +94,7 @@
 - **[Foreign, Commonwealth and Development Office](https://www.indexdata.org/united-kingdom/foreign-commonwealth-and-development-office/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/foreign-commonwealth-and-development-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/foreign-commonwealth-and-development-office/feed/)
 - **[Independent Chief Inspector of Borders and Immigration](https://www.indexdata.org/united-kingdom/independent-chief-inspector-of-borders-and-immigration/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/independent-chief-inspector-of-borders-and-immigration/) | [RSS Feed](https://www.indexdata.org/united-kingdom/independent-chief-inspector-of-borders-and-immigration/feed/)
 - **[Local Government Boundary Commission for England](https://www.indexdata.org/united-kingdom/local-government-boundary-commission-for-england/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/local-government-boundary-commission-for-england/) | [RSS Feed](https://www.indexdata.org/united-kingdom/local-government-boundary-commission-for-england/feed/)
+- **[Ofqual](https://www.indexdata.org/united-kingdom/ofqual/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ofqual/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ofqual/feed/)
 - **[OpenDataNI](https://www.indexdata.org/united-kingdom/opendatani/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/opendatani/) | [RSS Feed](https://www.indexdata.org/united-kingdom/opendatani/feed/)
 - **[Rail Accident Investigation Branch](https://www.indexdata.org/united-kingdom/rail-accident-investigation-branch/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/rail-accident-investigation-branch/) | [RSS Feed](https://www.indexdata.org/united-kingdom/rail-accident-investigation-branch/feed/)
 - **[Youth Justice Board for England and Wales](https://www.indexdata.org/united-kingdom/youth-justice-board-for-england-and-wales/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/youth-justice-board-for-england-and-wales/) | [RSS Feed](https://www.indexdata.org/united-kingdom/youth-justice-board-for-england-and-wales/feed/)
@@ -118,7 +119,6 @@
 - **[Nuclear Decommissioning Authority](https://www.indexdata.org/united-kingdom/nuclear-decommissioning-authority/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/nuclear-decommissioning-authority/) | [RSS Feed](https://www.indexdata.org/united-kingdom/nuclear-decommissioning-authority/feed/)
 - **[Office of Communications (Ofcom)](https://www.indexdata.org/united-kingdom/office-of-communications-ofcom/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/office-of-communications-ofcom/) | [RSS Feed](https://www.indexdata.org/united-kingdom/office-of-communications-ofcom/feed/)
 - **[Office of the Public Guardian](https://www.indexdata.org/united-kingdom/office-of-the-public-guardian/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/office-of-the-public-guardian/) | [RSS Feed](https://www.indexdata.org/united-kingdom/office-of-the-public-guardian/feed/)
-- **[Ofqual](https://www.indexdata.org/united-kingdom/ofqual/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ofqual/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ofqual/feed/)
 - **[Prime Minister's Office, No 10](https://www.indexdata.org/united-kingdom/prime-minister-s-office-no-10/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/prime-minister-s-office-no-10/) | [RSS Feed](https://www.indexdata.org/united-kingdom/prime-minister-s-office-no-10/feed/)
 - **[Privy Council of the United Kingdom](https://www.indexdata.org/united-kingdom/privy-council-of-the-united-kingdom/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/privy-council-of-the-united-kingdom/) | [RSS Feed](https://www.indexdata.org/united-kingdom/privy-council-of-the-united-kingdom/feed/)
 - **[Registrar General for England and Wales](https://www.indexdata.org/united-kingdom/registrar-general-for-england-and-wales/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/registrar-general-for-england-and-wales/) | [RSS Feed](https://www.indexdata.org/united-kingdom/registrar-general-for-england-and-wales/feed/)
@@ -137,15 +137,19 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 4,113)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 4,118)
 
 ### [HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
 
 - `[`UK-GOV-ff4e7ec4-c9ca-4682-b500-b3db628a4433-1`]` **[Miss S Crawford v Kata Tipis Ltd: 6034182/2025 — Miss S Crawford v Kata Tipis Ltd: 6034182/2025 - Reserved Judgment](https://www.indexdata.org/miss-s-crawford-v-kata-tipis-ltd-6034182-2025-miss-s-crawford-v-kata-tipis-ltd-6034182-2025-reserved-judgment/)** — `2026-12-11` | `15 Pages`
 - `[`UK-GOV-fed9956e-278b-4a1b-abd5-101626719899-1`]` **[O Parrish v Kent Union Trading Ltd and Kent Student’s Union: 6007747/2026 — O Parrish v Kent Union Trading Ltd and Kent Student’s Union: 6007747/2026 - Interim Relief](https://www.indexdata.org/o-parrish-v-kent-union-trading-ltd-and-kent-students-union-6007747-2026-o-parrish-v-kent-union-trading-ltd-and-kent-students-union-6007747-2026-interim-relief/)** — `2026-12-11` | `18 Pages`
+- `[`UK-GOV-f982ddeb-ef67-4ccb-b076-e215ac42c299-1`]` **[45 Argento Tower London, SW18 4GA:LON/00BJ/MRA/2026/0172 — SW18 4GA_LON/00BJ/MRA/2026/0172_Decision](https://www.indexdata.org/45-argento-tower-london-sw18-4galon-00bj-mra-2026-0172-sw18-4ga_lon-00bj-mra-2026-0172_decision/)** — `2026-12-11` | `6 Pages`
+- `[`UK-GOV-eb59cbe2-84e9-45c4-adb6-72d42cd39c6e-1`]` **[S Jobson v The Metal Recycling Group Ltd: 3200774/2025 — S Jobson v The Metal Recycling Group Ltd: 3200774/2025 - Rule 22](https://www.indexdata.org/s-jobson-v-the-metal-recycling-group-ltd-3200774-2025-s-jobson-v-the-metal-recycling-group-ltd-3200774-2025-rule-22/)** — `2026-12-11` | `2 Pages`
 - `[`UK-GOV-ca4b3ae8-5f18-4d14-a557-efacd53a683a-1`]` **[20 Elmhurst Road, Enfield, Middlesex, EN3 5TB:LON/00AK/MRA/2026/0080 - Revised — EN3 5TB_LON/00AK/MRA/2026/0080_Decision_Revised](https://www.indexdata.org/20-elmhurst-road-enfield-middlesex-en3-5tblon-00ak-mra-2026-0080-revised-en3-5tb_lon-00ak-mra-2026-0080_decision_revised/)** — `2026-12-11` | `7 Pages`
+- `[`UK-GOV-bfd8514d-1c37-48aa-8b6c-1f1710177fa3-1`]` **[29 Waldon Gardens West End Southampton SO18 3QL:HAV/24UD/MRA/2026/0103 — SO18 3QL_HAV/24UD/MRA/2026/0103_Decision](https://www.indexdata.org/29-waldon-gardens-west-end-southampton-so18-3qlhav-24ud-mra-2026-0103-so18-3ql_hav-24ud-mra-2026-0103_decision/)** — `2026-12-11` | `6 Pages`
 - `[`UK-GOV-b60d3f67-80d7-455e-9c6f-fd1a73c9b4af-1`]` **[57 Wesley Road, Kiverton Park, Sheffield S26 6RJ:MAN/00CF/MRA/2026/0079 — S26 6RJ_MAN/00CF/MRA/2026/0079_Decision](https://www.indexdata.org/57-wesley-road-kiverton-park-sheffield-s26-6rjman-00cf-mra-2026-0079-s26-6rj_man-00cf-mra-2026-0079_decision/)** — `2026-12-11` | `6 Pages`
+- `[`UK-GOV-aa387158-abe7-4f83-85bf-2af4a4db2a9b-2`]` **[C Rufus v Redbridge Equalities and Community Council: 6041293/2025 — C Rufus v Redbridge Equalities and Community Council: 6041293/2025 - Reconsideration](https://www.indexdata.org/c-rufus-v-redbridge-equalities-and-community-council-6041293-2025-c-rufus-v-redbridge-equalities-and-community-council-6041293-2025-reconsideration/)** — `2026-12-11` | `7 Pages`
 - `[`UK-GOV-938ecc25-a9ed-41fe-9a7b-56cf45836e2b-1`]` **[63 Lancaster Road, Scunthorpe DN16 3JJ:MAN/00FD/MNR/2026/0165 — DN16 3JJ_MAN/00FD/MNR/2026/0165_Decision](https://www.indexdata.org/63-lancaster-road-scunthorpe-dn16-3jjman-00fd-mnr-2026-0165-dn16-3jj_man-00fd-mnr-2026-0165_decision/)** — `2026-12-11` | `6 Pages`
 - `[`UK-GOV-b0e1e750-183d-47df-9ae5-3d1e788de4c9-1`]` **[3 to 19 (odd), 22 to 52 (even) and Manor Farm Court, Holloway Road, London: BIR/00CN/EIA/2026/0037 — 261208 - PC - CTI v LB Newham MSV Costs Decision](https://www.indexdata.org/3-to-19-odd-22-to-52-even-and-manor-farm-court-holloway-road-london-bir-00cn-eia-2026-0037-261208-pc-cti-v-lb-newham-msv-costs-decision/)** — `2026-12-10` | `3 Pages`
 - `[`UK-GOV-c76943e1-698e-43c2-b557-bcf96317128f-1`]` **[K W Wong v British Airways plc: 6032707/2026 — K W Wong v British Airways plc: 6032707/2026 - Interim Relief](https://www.indexdata.org/k-w-wong-v-british-airways-plc-6032707-2026-k-w-wong-v-british-airways-plc-6032707-2026-interim-relief/)** — `2026-12-09` | `2 Pages`
@@ -1482,23 +1486,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/natural-e
 - `[`UK-DGOV-12b72196-1f2-747fc3c5-0fd`]` **[Ancient Woodland - Revised (England) - Completed Counties — Revised Ancient Woodland England - Spatial Metadata.pdf](https://www.indexdata.org/ancient-woodland-revised-england-completed-counties-revised-ancient-woodland-england-spatial-metadata-pdf/)** — `2026-11-26` | `3 Pages`
 - `[`UK-DGOV-12b72196-1f2-013a06a6-041`]` **[Ancient Woodland - Revised (England) - Completed Counties — Readme Supporting Document-Revised AWI.pdf](https://www.indexdata.org/ancient-woodland-revised-england-completed-counties-readme-supporting-document-revised-awi-pdf/)** — `2026-11-26` | `10 Pages`
 
-### [Natural History Museum](https://www.indexdata.org/united-kingdom/natural-history-museum/)
-Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/natural-history-museum/](https://www.indexdata.org/united-kingdom/natural-history-museum/) | [RSS Feed](https://www.indexdata.org/united-kingdom/natural-history-museum/feed/)
-
-- `[`UK-DGOV-b584179f-692-f30dfad5-e0e`]` **[The Natural History Museum expenditure over £25,000 — FOI report: expenditure >£500, November 2016](https://www.indexdata.org/the-natural-history-museum-expenditure-over-25000-foi-report-expenditure-500-november-2016/)** — `2026-11-11` | `117 Pages`
-- `[`UK-DGOV-b584179f-692-f1510d21-d28`]` **[The Natural History Museum expenditure over £25,000 — FOI report: expenditure >£500, February 2016](https://www.indexdata.org/the-natural-history-museum-expenditure-over-25000-foi-report-expenditure-500-february-2016/)** — `2026-11-11` | `109 Pages`
-- `[`UK-DGOV-b584179f-692-ee3b43dd-e60`]` **[The Natural History Museum expenditure over £25,000 — FOI report: expenditure >£500, June 2016](https://www.indexdata.org/the-natural-history-museum-expenditure-over-25000-foi-report-expenditure-500-june-2016/)** — `2026-11-11` | `64 Pages`
-- `[`UK-DGOV-b584179f-692-e5d37a04-798`]` **[The Natural History Museum expenditure over £25,000 — FOI report: expenditure >£500, May 2015](https://www.indexdata.org/the-natural-history-museum-expenditure-over-25000-foi-report-expenditure-500-may-2015/)** — `2026-11-11` | `62 Pages`
-- `[`UK-DGOV-b584179f-692-deaf797f-6c7`]` **[The Natural History Museum expenditure over £25,000 — FOI report: expenditure >£500, September 2016](https://www.indexdata.org/the-natural-history-museum-expenditure-over-25000-foi-report-expenditure-500-september-2016/)** — `2026-11-11` | `103 Pages`
-- `[`UK-DGOV-b584179f-692-d3170e68-8a2`]` **[The Natural History Museum expenditure over £25,000 — FOI report: expenditure >£500, July 2016](https://www.indexdata.org/the-natural-history-museum-expenditure-over-25000-foi-report-expenditure-500-july-2016/)** — `2026-11-11` | `84 Pages`
-- `[`UK-DGOV-b584179f-692-c4f8c2b3-8c0`]` **[The Natural History Museum expenditure over £25,000 — FOI report: expenditure >£500, February 2017](https://www.indexdata.org/the-natural-history-museum-expenditure-over-25000-foi-report-expenditure-500-february-2017/)** — `2026-11-11` | `84 Pages`
-- `[`UK-DGOV-b584179f-692-c195ede8-349`]` **[The Natural History Museum expenditure over £25,000 — FOI report: expenditure >£500, November 2015](https://www.indexdata.org/the-natural-history-museum-expenditure-over-25000-foi-report-expenditure-500-november-2015/)** — `2026-11-11` | `67 Pages`
-- `[`UK-DGOV-b584179f-692-babff249-8c8`]` **[The Natural History Museum expenditure over £25,000 — FOI report: expenditure >£500, April 2016](https://www.indexdata.org/the-natural-history-museum-expenditure-over-25000-foi-report-expenditure-500-april-2016/)** — `2026-11-11` | `71 Pages`
-- `[`UK-DGOV-b584179f-692-ad0f80ee-2af`]` **[The Natural History Museum expenditure over £25,000 — FOI report: expenditure >£500, May 2016](https://www.indexdata.org/the-natural-history-museum-expenditure-over-25000-foi-report-expenditure-500-may-2016/)** — `2026-11-11` | `85 Pages`
-- `[`UK-DGOV-b584179f-692-a364852c-aa8`]` **[The Natural History Museum expenditure over £25,000 — FOI report: expenditure >£500, December 2016](https://www.indexdata.org/the-natural-history-museum-expenditure-over-25000-foi-report-expenditure-500-december-2016/)** — `2026-11-11` | `89 Pages`
-- `[`UK-DGOV-b584179f-692-97167fb8-c38`]` **[The Natural History Museum expenditure over £25,000 — FOI report: expenditure >£500, March 2016](https://www.indexdata.org/the-natural-history-museum-expenditure-over-25000-foi-report-expenditure-500-march-2016/)** — `2026-11-11` | `273 Pages`
-- `[`UK-DGOV-b584179f-692-8d5bcf14-b10`]` **[The Natural History Museum expenditure over £25,000 — FOI report: expenditure >£500, August 2016](https://www.indexdata.org/the-natural-history-museum-expenditure-over-25000-foi-report-expenditure-500-august-2016/)** — `2026-11-11` | `65 Pages`
-
 ### [Department for Business, Innovation, Science and Trade](https://www.indexdata.org/united-kingdom/department-for-business-innovation-science-and-trade/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-business-innovation-science-and-trade/](https://www.indexdata.org/united-kingdom/department-for-business-innovation-science-and-trade/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-business-innovation-science-and-trade/feed/)
 
@@ -1615,6 +1602,18 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/maritime-
 - `[`UK-GOV-5f20a45e-7631-11e4-a3cb-005056011aef-4`]` **[Survey and inspection of fishing vessels chapters 1 to 17 (MSIS 27) — Chapter 3: Stability part B (MSIS 27)](https://www.indexdata.org/survey-and-inspection-of-fishing-vessels-chapters-1-to-17-msis-27-chapter-3-stability-part-b-msis-27/)** — `2026-11-13` | `61 Pages`
 - `[`UK-GOV-5f20a45e-7631-11e4-a3cb-005056011aef-3`]` **[Survey and inspection of fishing vessels chapters 1 to 17 (MSIS 27) — Chapter 3: Stability part A (MSIS 27)](https://www.indexdata.org/survey-and-inspection-of-fishing-vessels-chapters-1-to-17-msis-27-chapter-3-stability-part-a-msis-27/)** — `2026-11-13` | `19 Pages`
 - `[`UK-GOV-5f20a45e-7631-11e4-a3cb-005056011aef-21`]` **[Survey and inspection of fishing vessels chapters 1 to 17 (MSIS 27) — MSIS 27 chapter 1 appendix B](https://www.indexdata.org/survey-and-inspection-of-fishing-vessels-chapters-1-to-17-msis-27-msis-27-chapter-1-appendix-b/)** — `2026-11-13` | `40 Pages`
+
+### [Natural History Museum](https://www.indexdata.org/united-kingdom/natural-history-museum/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/natural-history-museum/](https://www.indexdata.org/united-kingdom/natural-history-museum/) | [RSS Feed](https://www.indexdata.org/united-kingdom/natural-history-museum/feed/)
+
+- `[`UK-DGOV-b584179f-692-f30dfad5-e0e`]` **[The Natural History Museum expenditure over £25,000 — FOI report: expenditure >£500, November 2016](https://www.indexdata.org/the-natural-history-museum-expenditure-over-25000-foi-report-expenditure-500-november-2016/)** — `2026-11-11` | `117 Pages`
+- `[`UK-DGOV-b584179f-692-f1510d21-d28`]` **[The Natural History Museum expenditure over £25,000 — FOI report: expenditure >£500, February 2016](https://www.indexdata.org/the-natural-history-museum-expenditure-over-25000-foi-report-expenditure-500-february-2016/)** — `2026-11-11` | `109 Pages`
+- `[`UK-DGOV-b584179f-692-ee3b43dd-e60`]` **[The Natural History Museum expenditure over £25,000 — FOI report: expenditure >£500, June 2016](https://www.indexdata.org/the-natural-history-museum-expenditure-over-25000-foi-report-expenditure-500-june-2016/)** — `2026-11-11` | `64 Pages`
+- `[`UK-DGOV-b584179f-692-e5d37a04-798`]` **[The Natural History Museum expenditure over £25,000 — FOI report: expenditure >£500, May 2015](https://www.indexdata.org/the-natural-history-museum-expenditure-over-25000-foi-report-expenditure-500-may-2015/)** — `2026-11-11` | `62 Pages`
+- `[`UK-DGOV-b584179f-692-deaf797f-6c7`]` **[The Natural History Museum expenditure over £25,000 — FOI report: expenditure >£500, September 2016](https://www.indexdata.org/the-natural-history-museum-expenditure-over-25000-foi-report-expenditure-500-september-2016/)** — `2026-11-11` | `103 Pages`
+- `[`UK-DGOV-b584179f-692-d3170e68-8a2`]` **[The Natural History Museum expenditure over £25,000 — FOI report: expenditure >£500, July 2016](https://www.indexdata.org/the-natural-history-museum-expenditure-over-25000-foi-report-expenditure-500-july-2016/)** — `2026-11-11` | `84 Pages`
+- `[`UK-DGOV-b584179f-692-c4f8c2b3-8c0`]` **[The Natural History Museum expenditure over £25,000 — FOI report: expenditure >£500, February 2017](https://www.indexdata.org/the-natural-history-museum-expenditure-over-25000-foi-report-expenditure-500-february-2017/)** — `2026-11-11` | `84 Pages`
+- `[`UK-DGOV-b584179f-692-c195ede8-349`]` **[The Natural History Museum expenditure over £25,000 — FOI report: expenditure >£500, November 2015](https://www.indexdata.org/the-natural-history-museum-expenditure-over-25000-foi-report-expenditure-500-november-2015/)** — `2026-11-11` | `67 Pages`
 
 ### [Planning Inspectorate](https://www.indexdata.org/united-kingdom/planning-inspectorate/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/planning-inspectorate/](https://www.indexdata.org/united-kingdom/planning-inspectorate/) | [RSS Feed](https://www.indexdata.org/united-kingdom/planning-inspectorate/feed/)
@@ -1868,6 +1867,12 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/office-of
 - `[`UK-GOV-0e1015dc-af51-493b-ac53-adc8897e313e-1`]` **[Beis Yaakov Primary School: 2 December 2026 — ADA4647: Beis Yaakov Primary School](https://www.indexdata.org/beis-yaakov-primary-school-2-december-2026-ada4647-beis-yaakov-primary-school/)** — `2026-12-07` | `26 Pages`
 - `[`UK-GOV-ded38618-fa53-4741-98f4-279ed9d19fb2-1`]` **[Lawnswood School: 17 November 2026 — VAR2822: Lawnswood School](https://www.indexdata.org/lawnswood-school-17-november-2026-var2822-lawnswood-school/)** — `2026-11-17` | `5 Pages`
 
+### [Ofqual](https://www.indexdata.org/united-kingdom/ofqual/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/ofqual/](https://www.indexdata.org/united-kingdom/ofqual/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ofqual/feed/)
+
+- `[`UK-GOV-f64d0320-bfcb-42b5-9003-ce8aa6bcbdb2-1`]` **[The use of selected response items in general qualifications](https://www.indexdata.org/the-use-of-selected-response-items-in-general-qualifications/)** — `2026-12-11` | `93 Pages`
+- `[`UK-GOV-601f3305-7631-11e4-a3cb-005056011aef-4`]` **[Complaints procedure - Ofqual — Complaints about Ofqual](https://www.indexdata.org/complaints-procedure-ofqual-complaints-about-ofqual/)** — `2026-11-13` | `9 Pages`
+
 ### [OpenDataNI](https://www.indexdata.org/united-kingdom/opendatani/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/opendatani/](https://www.indexdata.org/united-kingdom/opendatani/) | [RSS Feed](https://www.indexdata.org/united-kingdom/opendatani/feed/)
 
@@ -1987,11 +1992,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/nuclear-d
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/office-of-the-public-guardian/](https://www.indexdata.org/united-kingdom/office-of-the-public-guardian/) | [RSS Feed](https://www.indexdata.org/united-kingdom/office-of-the-public-guardian/feed/)
 
 - `[`UK-GOV-f5962a20-258c-4ba6-93bc-c32d7fb95093-1`]` **[Avoiding errors when completing a lasting power of attorney form](https://www.indexdata.org/avoiding-errors-when-completing-a-lasting-power-of-attorney-form/)** — `2026-11-17` | `13 Pages`
-
-### [Ofqual](https://www.indexdata.org/united-kingdom/ofqual/)
-Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/ofqual/](https://www.indexdata.org/united-kingdom/ofqual/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ofqual/feed/)
-
-- `[`UK-GOV-601f3305-7631-11e4-a3cb-005056011aef-4`]` **[Complaints procedure - Ofqual — Complaints about Ofqual](https://www.indexdata.org/complaints-procedure-ofqual-complaints-about-ofqual/)** — `2026-11-13` | `9 Pages`
 
 ### [Prime Minister's Office, No 10](https://www.indexdata.org/united-kingdom/prime-minister-s-office-no-10/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/prime-minister-s-office-no-10/](https://www.indexdata.org/united-kingdom/prime-minister-s-office-no-10/) | [RSS Feed](https://www.indexdata.org/united-kingdom/prime-minister-s-office-no-10/feed/)

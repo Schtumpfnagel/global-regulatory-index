@@ -5,21 +5,23 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/india/feed/](https://www.indexdata.org/india/feed/)  
 **Wikidata Sovereign Entity:** [`Q668`](https://www.wikidata.org/wiki/Q668)  
 **Governing Open-Government Framework:** *Section 52(1)(q) Copyright Act, 1957 & GODL-India*  
-**Total Indexed Dossiers in India:** `15` across `4` issuing authorities  
-**Last Automated Sync:** `2026-12-11 11:22 UTC`
+**Total Indexed Dossiers in India:** `17` across `6` issuing authorities  
+**Last Automated Sync:** `2026-12-11 12:18 UTC`
 
 ---
 
-## Issuing Authorities in India (4 Authorities)
+## Issuing Authorities in India (6 Authorities)
 
 - **[Committee on Agriculture, Animal Husbandry and Food Processing](https://www.indexdata.org/india/committee-on-agriculture-animal-husbandry-and-food-processing/)** (`8` dossiers) — [Authority Archive](https://www.indexdata.org/india/committee-on-agriculture-animal-husbandry-and-food-processing/) | [RSS Feed](https://www.indexdata.org/india/committee-on-agriculture-animal-husbandry-and-food-processing/feed/)
 - **[Central Pollution Control Board (CPCB)](https://www.indexdata.org/india/central-pollution-control-board-cpcb/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/india/central-pollution-control-board-cpcb/) | [RSS Feed](https://www.indexdata.org/india/central-pollution-control-board-cpcb/feed/)
 - **[Committee on Government Assurances](https://www.indexdata.org/india/committee-on-government-assurances/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/india/committee-on-government-assurances/) | [RSS Feed](https://www.indexdata.org/india/committee-on-government-assurances/feed/)
+- **[Committee on Coal, Mines and Steel](https://www.indexdata.org/india/committee-on-coal-mines-and-steel/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/india/committee-on-coal-mines-and-steel/) | [RSS Feed](https://www.indexdata.org/india/committee-on-coal-mines-and-steel/feed/)
+- **[Committee on Energy](https://www.indexdata.org/india/committee-on-energy/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/india/committee-on-energy/) | [RSS Feed](https://www.indexdata.org/india/committee-on-energy/feed/)
 - **[Estimates Committee](https://www.indexdata.org/india/estimates-committee/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/india/estimates-committee/) | [RSS Feed](https://www.indexdata.org/india/estimates-committee/feed/)
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–15 of 15)
+## Indexed Statutory & Regulatory Dossiers (Records 1–17 of 17)
 
 ### [Committee on Agriculture, Animal Husbandry and Food Processing](https://www.indexdata.org/india/committee-on-agriculture-animal-husbandry-and-food-processing/)
 Canonical Authority Archive: [https://www.indexdata.org/india/committee-on-agriculture-animal-husbandry-and-food-processing/](https://www.indexdata.org/india/committee-on-agriculture-animal-husbandry-and-food-processing/) | [RSS Feed](https://www.indexdata.org/india/committee-on-agriculture-animal-husbandry-and-food-processing/feed/)
@@ -46,6 +48,16 @@ Canonical Authority Archive: [https://www.indexdata.org/india/committee-on-gover
 
 - `[`IN-SANSAD-1539812`]` **[Eighth Report of Committee on Government Assurances (18th Lok Sabha) on Review of pending Assurances pertaining to the Ministry of Petroleum and Natural Gas](https://www.indexdata.org/eighth-report-of-committee-on-government-assurances-18th-lok-sabha-on-review-of-pending-assurances-pertaining-to-the-ministry-of-petroleum-and-natural-gas/)** — `2026-08-12` | `30 Pages`
 - `[`IN-SANSAD-1539811`]` **[Ninth Report of Committee on Government Assurances (18th Lok Sabha) on Review of Pending Assurances pertaining to the Ministry of New and Renewable Energy](https://www.indexdata.org/ninth-report-of-committee-on-government-assurances-18th-lok-sabha-on-review-of-pending-assurances-pertaining-to-the-ministry-of-new-and-renewable-energy/)** — `2026-08-12` | `37 Pages`
+
+### [Committee on Coal, Mines and Steel](https://www.indexdata.org/india/committee-on-coal-mines-and-steel/)
+Canonical Authority Archive: [https://www.indexdata.org/india/committee-on-coal-mines-and-steel/](https://www.indexdata.org/india/committee-on-coal-mines-and-steel/) | [RSS Feed](https://www.indexdata.org/india/committee-on-coal-mines-and-steel/feed/)
+
+- `[`IN-SANSAD-1544108`]` **[Thirtieth Report of the Standing Committee on Coal, Mines and Steel (18th Lok Sabha) on ''Role of Coal and Lignite Companies towards Aatmanirbhar Bharat'' pertaining to the Ministry of Coal.](https://www.indexdata.org/thirtieth-report-of-the-standing-committee-on-coal-mines-and-steel-18th-lok-sabha-on-role-of-coal-and-lignite-companies-towards-aatmanirbhar-bharat-pertaining-to-the-ministry-of-coal/)** — `2026-12-03` | `113 Pages`
+
+### [Committee on Energy](https://www.indexdata.org/india/committee-on-energy/)
+Canonical Authority Archive: [https://www.indexdata.org/india/committee-on-energy/](https://www.indexdata.org/india/committee-on-energy/) | [RSS Feed](https://www.indexdata.org/india/committee-on-energy/feed/)
+
+- `[`IN-SANSAD-1544109`]` **[Fourteenth Report of the Standing Committee on Energy (18th Lok Sabha) on Action Taken by the Government on Observations/Recommendations contained in the Eleventh Report Demands for Grants (2026-27) of the Ministry of Power of the Ministry of Power.](https://www.indexdata.org/fourteenth-report-of-the-standing-committee-on-energy-18th-lok-sabha-on-action-taken-by-the-government-on-observations-recommendations-contained-in-the-eleventh-report-demands-for-grants-2026-27-o/)** — `2026-12-03` | `93 Pages`
 
 ### [Estimates Committee](https://www.indexdata.org/india/estimates-committee/)
 Canonical Authority Archive: [https://www.indexdata.org/india/estimates-committee/](https://www.indexdata.org/india/estimates-committee/) | [RSS Feed](https://www.indexdata.org/india/estimates-committee/feed/)

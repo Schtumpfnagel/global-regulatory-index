@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/european-union/feed/](https://www.indexdata.org/european-union/feed/)  
 **Wikidata Sovereign Entity:** [`Q458`](https://www.wikidata.org/wiki/Q458)  
 **Governing Open-Government Framework:** *Commission Decision 2011/833/EU*  
-**Total Indexed Dossiers in European Union:** `5,565` across `29` issuing authorities  
+**Total Indexed Dossiers in European Union:** `5,566` across `29` issuing authorities  
 **Catalog Volumes:** [Part 1](european-union.md) | **[Part 2 (Current)]** | [Part 3](european-union-part-3.md) | [Part 4](european-union-part-4.md)  
-**Last Automated Sync:** `2026-12-11 11:22 UTC`
+**Last Automated Sync:** `2026-12-11 12:18 UTC`
 
 ---
 
@@ -20,7 +20,7 @@
 - **[European Investment Fund (EIF)](https://www.indexdata.org/european-union/european-investment-fund-eif/)** (`447` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-investment-fund-eif/) | [RSS Feed](https://www.indexdata.org/european-union/european-investment-fund-eif/feed/)
 - **[European Medicines Agency (EMA)](https://www.indexdata.org/european-union/european-medicines-agency-ema/)** (`133` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-medicines-agency-ema/) | [RSS Feed](https://www.indexdata.org/european-union/european-medicines-agency-ema/feed/) | [Wikidata `Q130146`](https://www.wikidata.org/wiki/Q130146)
 - **[European Central Bank (ECB)](https://www.indexdata.org/european-union/european-central-bank-ecb/)** (`25` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-central-bank-ecb/) | [RSS Feed](https://www.indexdata.org/european-union/european-central-bank-ecb/feed/) | [Wikidata `Q8901`](https://www.wikidata.org/wiki/Q8901)
-- **[European Environment Agency (EEA)](https://www.indexdata.org/european-union/european-environment-agency-eea/)** (`18` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-environment-agency-eea/) | [RSS Feed](https://www.indexdata.org/european-union/european-environment-agency-eea/feed/) | [Wikidata `Q693152`](https://www.wikidata.org/wiki/Q693152)
+- **[European Environment Agency (EEA)](https://www.indexdata.org/european-union/european-environment-agency-eea/)** (`19` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-environment-agency-eea/) | [RSS Feed](https://www.indexdata.org/european-union/european-environment-agency-eea/feed/) | [Wikidata `Q693152`](https://www.wikidata.org/wiki/Q693152)
 - **[Court of Justice of the European Union](https://www.indexdata.org/european-union/court-of-justice-of-the-european-union/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/court-of-justice-of-the-european-union/) | [RSS Feed](https://www.indexdata.org/european-union/court-of-justice-of-the-european-union/feed/)
 - **[European Parliament and Council of the European Union](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-european-union/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-european-union/) | [RSS Feed](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-european-union/feed/)
 - **[General Court of the European Union](https://www.indexdata.org/european-union/general-court-of-the-european-union/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/general-court-of-the-european-union/) | [RSS Feed](https://www.indexdata.org/european-union/general-court-of-the-european-union/feed/)
@@ -45,11 +45,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 5,565)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 5,566)
 
 ### [European Commission](https://www.indexdata.org/european-union/european-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/european-union/european-commission/](https://www.indexdata.org/european-union/european-commission/) | [RSS Feed](https://www.indexdata.org/european-union/european-commission/feed/)
 
+- `[`CELEX-32026R0636`]` **[Commission Implementing Regulation (EU) 2026/636 of 20 March 2026 adopting lists of third countries or territories that comply with certain conditions for non-commercial movements of pet animals](https://www.indexdata.org/commission-implementing-regulation-eu-2026-636-of-20-march-2026-adopting-lists-of-third-countries-or-territories-that-comply-with-certain-conditions-for-non-commercial-movements-of-pet-animals/)** — `2026-03-20` | `7 Pages`
 - `[`CELEX-32026D0732`]` **[Commission Implementing Decision (EU) 2026/732 of 20 March 2026 concerning certain interim emergency measures relating to foot and mouth disease in Greece (notified under document C(2026) 2029)](https://www.indexdata.org/commission-implementing-decision-eu-2026-732-of-20-march-2026-concerning-certain-interim-emergency-measures-relating-to-foot-and-mouth-disease-in-greece-notified-under-document-c2026-2029/)** — `2026-03-20` | `3 Pages`
 - `[`CELEX-32026D0721`]` **[Commission Implementing Decision (EU) 2026/721 of 20 March 2026 amending the Annex to Implementing Decision (EU) 2023/2447 concerning emergency measures in relation to outbreaks of highly pathogenic avian influenza in certain Member States (notified under document C(2026) 1994)](https://www.indexdata.org/commission-implementing-decision-eu-2026-721-of-20-march-2026-amending-the-annex-to-implementing-decision-eu-2023-2447-concerning-emergency-measures-in-relation-to-outbreaks-of-highly-pa/)** — `2026-03-20` | `48 Pages`
 - `[`CELEX-32026D0717`]` **[Commission Implementing Decision (EU) 2026/717 of 20 March 2026 amending the Annex to Implementing Decision (EU) 2025/2256 concerning emergency measures in relation to outbreaks of Newcastle disease in Poland (notified under document C(2026) 1995)](https://www.indexdata.org/commission-implementing-decision-eu-2026-717-of-20-march-2026-amending-the-annex-to-implementing-decision-eu-2025-2256-concerning-emergency-measures-in-relation-to-outbreaks-of-newcastle/)** — `2026-03-20` | `14 Pages`
@@ -1211,7 +1212,6 @@ Canonical Authority Archive: [https://www.indexdata.org/european-union/european-
 - `[`EIB-PIPE-20080462_esia3_en`]` **[EIB Project Environmental Assessment: 20080462 Esia3](https://www.indexdata.org/eib-project-environmental-assessment-20080462-esia3/)** — `2025-04-15` | `121 Pages`
 - `[`EIB-PIPE-20080462_esia2_en`]` **[EIB Project Environmental Assessment: 20080462 Esia2](https://www.indexdata.org/eib-project-environmental-assessment-20080462-esia2/)** — `2025-04-15` | `106 Pages`
 - `[`EIB-PIPE-20080462_esia1_en`]` **[EIB Project Environmental Assessment: 20080462 Esia1](https://www.indexdata.org/eib-project-environmental-assessment-20080462-esia1/)** — `2025-04-15` | `424 Pages`
-- `[`EIB-PIPE-20080459_nts_en`]` **[EIB Project Environmental Assessment: 20080459 Non-Technical Summary (NTS)](https://www.indexdata.org/eib-project-environmental-assessment-20080459-non-technical-summary-nts/)** — `2025-04-15` | `16 Pages`
 
 ### [Council of the European Union](https://www.indexdata.org/european-union/council-of-the-european-union/)
 Canonical Authority Archive: [https://www.indexdata.org/european-union/council-of-the-european-union/](https://www.indexdata.org/european-union/council-of-the-european-union/) | [RSS Feed](https://www.indexdata.org/european-union/council-of-the-european-union/feed/)

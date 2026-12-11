@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/european-union/feed/](https://www.indexdata.org/european-union/feed/)  
 **Wikidata Sovereign Entity:** [`Q458`](https://www.wikidata.org/wiki/Q458)  
 **Governing Open-Government Framework:** *Commission Decision 2011/833/EU*  
-**Total Indexed Dossiers in European Union:** `5,565` across `29` issuing authorities  
+**Total Indexed Dossiers in European Union:** `5,566` across `29` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](european-union-part-2.md) | [Part 3](european-union-part-3.md) | [Part 4](european-union-part-4.md)  
-**Last Automated Sync:** `2026-12-11 11:22 UTC`
+**Last Automated Sync:** `2026-12-11 12:18 UTC`
 
 ---
 
@@ -20,7 +20,7 @@
 - **[European Investment Fund (EIF)](https://www.indexdata.org/european-union/european-investment-fund-eif/)** (`447` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-investment-fund-eif/) | [RSS Feed](https://www.indexdata.org/european-union/european-investment-fund-eif/feed/)
 - **[European Medicines Agency (EMA)](https://www.indexdata.org/european-union/european-medicines-agency-ema/)** (`133` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-medicines-agency-ema/) | [RSS Feed](https://www.indexdata.org/european-union/european-medicines-agency-ema/feed/) | [Wikidata `Q130146`](https://www.wikidata.org/wiki/Q130146)
 - **[European Central Bank (ECB)](https://www.indexdata.org/european-union/european-central-bank-ecb/)** (`25` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-central-bank-ecb/) | [RSS Feed](https://www.indexdata.org/european-union/european-central-bank-ecb/feed/) | [Wikidata `Q8901`](https://www.wikidata.org/wiki/Q8901)
-- **[European Environment Agency (EEA)](https://www.indexdata.org/european-union/european-environment-agency-eea/)** (`18` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-environment-agency-eea/) | [RSS Feed](https://www.indexdata.org/european-union/european-environment-agency-eea/feed/) | [Wikidata `Q693152`](https://www.wikidata.org/wiki/Q693152)
+- **[European Environment Agency (EEA)](https://www.indexdata.org/european-union/european-environment-agency-eea/)** (`19` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-environment-agency-eea/) | [RSS Feed](https://www.indexdata.org/european-union/european-environment-agency-eea/feed/) | [Wikidata `Q693152`](https://www.wikidata.org/wiki/Q693152)
 - **[Court of Justice of the European Union](https://www.indexdata.org/european-union/court-of-justice-of-the-european-union/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/court-of-justice-of-the-european-union/) | [RSS Feed](https://www.indexdata.org/european-union/court-of-justice-of-the-european-union/feed/)
 - **[European Parliament and Council of the European Union](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-european-union/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-european-union/) | [RSS Feed](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-european-union/feed/)
 - **[General Court of the European Union](https://www.indexdata.org/european-union/general-court-of-the-european-union/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/general-court-of-the-european-union/) | [RSS Feed](https://www.indexdata.org/european-union/general-court-of-the-european-union/feed/)
@@ -45,7 +45,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 5,565)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 5,566)
 
 ### [European Commission](https://www.indexdata.org/european-union/european-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/european-union/european-commission/](https://www.indexdata.org/european-union/european-commission/) | [RSS Feed](https://www.indexdata.org/european-union/european-commission/feed/)
@@ -634,7 +634,6 @@ Canonical Authority Archive: [https://www.indexdata.org/european-union/european-
 - `[`CELEX-32026R0701`]` **[Commission Implementing Regulation (EU) 2026/701 of 23 March 2026 amending Implementing Regulation (EU) 2022/191 imposing a definitive anti-dumping duty on imports of certain iron or steel fasteners originating in the People’s Republic of China](https://www.indexdata.org/commission-implementing-regulation-eu-2026-701-of-23-march-2026-amending-implementing-regulation-eu-2022-191-imposing-a-definitive-anti-dumping-duty-on-imports-of-certain-iron-or-steel-f/)** — `2026-03-23` | `3 Pages`
 - `[`CELEX-32026R0698`]` **[Commission Implementing Regulation (EU) 2026/698 of 23 March 2026 correcting Implementing Regulation (EU) 2025/1135 imposing a definitive countervailing duty on imports of optical fibre cables originating in India and Implementing Regulation (EU) 2024/3014 imposing a definitive anti-dumping duty on imports of optical fibre cables originating in India](https://www.indexdata.org/commission-implementing-regulation-eu-2026-698-of-23-march-2026-correcting-implementing-regulation-eu-2025-1135-imposing-a-definitive-countervailing-duty-on-imports-of-optical-fibre-cabl/)** — `2026-03-23` | `3 Pages`
 - `[`CELEX-32026R0705`]` **[Commission Implementing Regulation (EU) 2026/705 of 20 March 2026 establishing model identification documents and model declarations for non-commercial movements of pet animals](https://www.indexdata.org/commission-implementing-regulation-eu-2026-705-of-20-march-2026-establishing-model-identification-documents-and-model-declarations-for-non-commercial-movements-of-pet-animals/)** — `2026-03-20` | `54 Pages`
-- `[`CELEX-32026R0636`]` **[Commission Implementing Regulation (EU) 2026/636 of 20 March 2026 adopting lists of third countries or territories that comply with certain conditions for non-commercial movements of pet animals](https://www.indexdata.org/commission-implementing-regulation-eu-2026-636-of-20-march-2026-adopting-lists-of-third-countries-or-territories-that-comply-with-certain-conditions-for-non-commercial-movements-of-pet-animals/)** — `2026-03-20` | `7 Pages`
 
 ### [Council of the European Union](https://www.indexdata.org/european-union/council-of-the-european-union/)
 Canonical Authority Archive: [https://www.indexdata.org/european-union/council-of-the-european-union/](https://www.indexdata.org/european-union/council-of-the-european-union/) | [RSS Feed](https://www.indexdata.org/european-union/council-of-the-european-union/feed/)
@@ -1535,6 +1534,7 @@ Canonical Authority Archive: [https://www.indexdata.org/european-union/european-
 ### [European Environment Agency (EEA)](https://www.indexdata.org/european-union/european-environment-agency-eea/)
 Canonical Authority Archive: [https://www.indexdata.org/european-union/european-environment-agency-eea/](https://www.indexdata.org/european-union/european-environment-agency-eea/) | [RSS Feed](https://www.indexdata.org/european-union/european-environment-agency-eea/feed/)
 
+- `[`EEA-RPT-MROPTT820248BBE8`]` **[EEA Report: Monitoring Report on Progress towards the 8th EAP Objectives 2026](https://www.indexdata.org/eea-report-monitoring-report-on-progress-towards-the-8th-eap-objectives-2026/)** — `2026-12-11` | `110 Pages`
 - `[`EEA-RPT-ZPMAO22026656DF1`]` **[EEA Report: Zero Pollution Monitoring and Outlook 2026](https://www.indexdata.org/eea-report-zero-pollution-monitoring-and-outlook-2026/)** — `2026-12-07` | `94 Pages`
 - `[`EEA-RPT-PPIEWIC00A50`]` **[EEA Report: Pfas Pollution in Europe Who Is Paying](https://www.indexdata.org/eea-report-pfas-pollution-in-europe-who-is-paying/)** — `2026-12-07` | `67 Pages`
 - `[`EEA-RPT-ESJERO19C9CC`]` **[EEA Report: Exploring Socially Just Energy Renovation of Residential Buildings](https://www.indexdata.org/eea-report-exploring-socially-just-energy-renovation-of-residential-buildings/)** — `2026-11-25` | `63 Pages`
