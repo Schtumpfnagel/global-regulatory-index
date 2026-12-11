@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,235` across `259` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,242` across `259` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | **[Part 5 (Current)]** | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-11 06:59 UTC`
+**Last Automated Sync:** `2026-12-11 08:01 UTC`
 
 ---
 
@@ -18,7 +18,7 @@
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,192` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`920` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`535` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`480` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`484` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`319` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
 - **[Energy Department](https://www.indexdata.org/united-states/energy-department/)** (`261` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/energy-department/) | [RSS Feed](https://www.indexdata.org/united-states/energy-department/feed/)
@@ -53,7 +53,7 @@
 - **[Land Management Bureau](https://www.indexdata.org/united-states/land-management-bureau/)** (`80` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/land-management-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/land-management-bureau/feed/)
 - **[State Department](https://www.indexdata.org/united-states/state-department/)** (`80` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/state-department/) | [RSS Feed](https://www.indexdata.org/united-states/state-department/feed/)
 - **[U.S. Department of Energy (DOE)](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/)** (`76` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/feed/)
-- **[State of Hawaii — Department of Land and Natural Resources](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/)** (`72` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/) | [RSS Feed](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/feed/)
+- **[State of Hawaii — Department of Land and Natural Resources](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/)** (`75` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/) | [RSS Feed](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/feed/)
 - **[Federal Trade Commission](https://www.indexdata.org/united-states/federal-trade-commission/)** (`67` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-trade-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-trade-commission/feed/)
 - **[Occupational Safety and Health Administration](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/)** (`66` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/) | [RSS Feed](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/feed/)
 - **[United States Congress](https://www.indexdata.org/united-states/united-states-congress/)** (`65` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-congress/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-congress/feed/)
@@ -275,11 +275,15 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 6,001–7,500 of 16,235)
+## Indexed Statutory & Regulatory Dossiers (Records 6,001–7,500 of 16,242)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
 
+- `[`2025-20017`]` **[Airworthiness Directives; Airbus SAS Airplanes](https://www.indexdata.org/airworthiness-directives-airbus-sas-airplanes-96/)** — `2025-11-17` | `4 Pages`
+- `[`2025-20015`]` **[Airworthiness Directives; Airbus SAS Airplanes](https://www.indexdata.org/airworthiness-directives-airbus-sas-airplanes-97/)** — `2025-11-17` | `4 Pages`
+- `[`2025-20014`]` **[Airworthiness Directives; The Boeing Company Airplanes](https://www.indexdata.org/airworthiness-directives-the-boeing-company-airplanes-90/)** — `2025-11-17` | `3 Pages`
+- `[`2025-20013`]` **[Airworthiness Directives; The Boeing Company Airplanes](https://www.indexdata.org/airworthiness-directives-the-boeing-company-airplanes-91/)** — `2025-11-17` | `3 Pages`
 - `[`2025-20012`]` **[Airworthiness Directives; Airbus SAS Airplanes](https://www.indexdata.org/airworthiness-directives-airbus-sas-airplanes-98/)** — `2025-11-17` | `5 Pages`
 - `[`2025-20011`]` **[Airworthiness Directives; Airbus SAS Airplanes](https://www.indexdata.org/airworthiness-directives-airbus-sas-airplanes-99/)** — `2025-11-17` | `5 Pages`
 - `[`2025-20010`]` **[Airworthiness Directives; The Boeing Company Airplanes](https://www.indexdata.org/airworthiness-directives-the-boeing-company-airplanes-92/)** — `2025-11-17` | `4 Pages`
@@ -933,11 +937,11 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guar
 - `[`2025-10765`]` **[Anchorage Regulations; Anchorage D & E Disestablishment, Chicago, IL](https://www.indexdata.org/anchorage-regulations-anchorage-d-e-disestablishment-chicago-il/)** — `2025-06-13` | `3 Pages`
 - `[`2025-10701`]` **[Safety Zone; Gulf of America; Sand Key Beach, Clearwater, FL](https://www.indexdata.org/safety-zone-gulf-of-america-sand-key-beach-clearwater-fl-2/)** — `2025-06-12` | `3 Pages`
 - `[`2025-10682`]` **[Safety Zone; Southern California Annual Firework Events for the San Diego Captain of the Port Zone](https://www.indexdata.org/safety-zone-southern-california-annual-firework-events-for-the-san-diego-captain-of-the-port-zone-3/)** — `2025-06-12` | `2 Pages`
-- `[`2025-10608`]` **[Regulated Navigation Area; Cuyahoga River, Cleveland, OH](https://www.indexdata.org/regulated-navigation-area-cuyahoga-river-cleveland-oh/)** — `2025-06-11` | `4 Pages`
 
 ### [National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
 
+- `[`2025-20016`]` **[Fisheries Off West Coast States; Modification of the West Coast Salmon Fisheries; Inseason Actions #6-#8](https://www.indexdata.org/fisheries-off-west-coast-states-modification-of-the-west-coast-salmon-fisheries-inseason-actions-6-8/)** — `2025-11-17` | `3 Pages`
 - `[`2025-19837`]` **[Fisheries of the Northeastern United States; Blueline Tilefish Fishery; 2025 Blueline Tilefish Commercial Quota Harvested](https://www.indexdata.org/fisheries-of-the-northeastern-united-states-blueline-tilefish-fishery-2025-blueline-tilefish-commercial-quota-harvested/)** — `2025-11-10` | `2 Pages`
 - `[`2025-19810`]` **[Fisheries of the Northeastern United States; Summer Flounder Fishery; 2025 Commercial Quota Harvested for the Commonwealth of Massachusetts](https://www.indexdata.org/fisheries-of-the-northeastern-united-states-summer-flounder-fishery-2025-commercial-quota-harvested-for-the-commonwealth-of-massachusetts/)** — `2025-11-07` | `2 Pages`
 - `[`2025-19806`]` **[Takes of Marine Mammals Incidental to Specified Activities; Taking Marine Mammals Incidental to Military Readiness Activities in the Atlantic Fleet Training and Testing Study Area](https://www.indexdata.org/takes-of-marine-mammals-incidental-to-specified-activities-taking-marine-mammals-incidental-to-military-readiness-activities-in-the-atlantic-fleet-training-and-testing-study-area/)** — `2025-11-07` | `219 Pages`
@@ -1079,64 +1083,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-ra
 - `[`2025-12104`]` **[Repealing Outdated Railroad Workplace Safety Requirements and Making Other Improvements](https://www.indexdata.org/repealing-outdated-railroad-workplace-safety-requirements-and-making-other-improvements-2/)** — `2025-07-01` | `5 Pages`
 - `[`2025-12103`]` **[Administrative Updates to the Federal Railroad Administration's Railroad Workplace Safety Regulations](https://www.indexdata.org/administrative-updates-to-the-federal-railroad-administrations-railroad-workplace-safety-regulations/)** — `2025-07-01` | `3 Pages`
 
-### [Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-communications-commission/](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
-
-- `[`2025-20001`]` **[2022 Quadrennial Regulatory Review-Review of the Commission's Broadcast Ownership Rules and Other Rules Adopted Pursuant to the Telecommunications Act of 1996](https://www.indexdata.org/2022-quadrennial-regulatory-review-review-of-the-commissions-broadcast-ownership-rules-and-other-rules-adopted-pursuant-to-the-telecommunications-act-of-1996/)** — `2025-11-17` | `10 Pages`
-- `[`2025-19658`]` **[Review of Submarine Cable Landing License Rules and Procedures To Assess Evolving National Security, Law Enforcement, Foreign Policy, and Trade Policy Risks](https://www.indexdata.org/review-of-submarine-cable-landing-license-rules-and-procedures-to-assess-evolving-national-security-law-enforcement-foreign-policy-and-trade-policy-risks-4/)** — `2025-10-27` | `56 Pages`
-- `[`2025-19657`]` **[Review of Submarine Cable Landing License Rules and Procedures To Assess Evolving National Security, Law Enforcement, Foreign Policy, and Trade Policy Risks](https://www.indexdata.org/review-of-submarine-cable-landing-license-rules-and-procedures-to-assess-evolving-national-security-law-enforcement-foreign-policy-and-trade-policy-risks-5/)** — `2025-10-27` | `22 Pages`
-- `[`2025-18189`]` **[Incarcerated People's Communications Services; Implementation of the Martha Wright-Reed Act; Rates for Interstate Inmate Calling Services](https://www.indexdata.org/incarcerated-peoples-communications-services-implementation-of-the-martha-wright-reed-act-rates-for-interstate-inmate-calling-services/)** — `2025-09-19` | `2 Pages`
-- `[`2025-17899`]` **[Resilient Networks; Concerning Disruptions to Communications](https://www.indexdata.org/resilient-networks-concerning-disruptions-to-communications-2/)** — `2025-09-16` | `5 Pages`
-- `[`2025-17898`]` **[Advanced Methods To Target and Eliminate Unlawful Robocalls](https://www.indexdata.org/advanced-methods-to-target-and-eliminate-unlawful-robocalls/)** — `2025-09-16` | `2 Pages`
-- `[`2025-17895`]` **[Implementation of the National Suicide Hotline Act of 2018](https://www.indexdata.org/implementation-of-the-national-suicide-hotline-act-of-2018/)** — `2025-09-16` | `17 Pages`
-- `[`2025-17218`]` **[Review of the Commission's Assessment and Collection of Regulatory Fees for Fiscal Year 2025](https://www.indexdata.org/review-of-the-commissions-assessment-and-collection-of-regulatory-fees-for-fiscal-year-2025-2/)** — `2025-09-08` | `81 Pages`
-- `[`2025-16990`]` **[Authorizing Permissive Use of the “Next Generation” Broadcast Television Standard](https://www.indexdata.org/authorizing-permissive-use-of-the-next-generation-broadcast-television-standard-2/)** — `2025-09-05` | `3 Pages`
-- `[`2025-16981`]` **[Price Cap Business Data Services; Regulation of Business Data Services for Rate-of-Return Local Exchange Carriers](https://www.indexdata.org/price-cap-business-data-services-regulation-of-business-data-services-for-rate-of-return-local-exchange-carriers/)** — `2025-09-04` | `13 Pages`
-- `[`2025-16980`]` **[Price Cap Business Data Services; Regulation of Business Data Services for Rate-of-Return Local Exchange Carriers](https://www.indexdata.org/price-cap-business-data-services-regulation-of-business-data-services-for-rate-of-return-local-exchange-carriers-2/)** — `2025-09-04` | `2 Pages`
-- `[`2025-16737`]` **[Resilient Networks; Disruptions to Communications](https://www.indexdata.org/resilient-networks-disruptions-to-communications/)** — `2025-09-02` | `9 Pages`
-- `[`2025-16641`]` **[Delete, Delete, Delete; Targeting and Eliminating Unlawful Text Messages; Rules and Regulations Implementing of the Telephone Consumer Protection Act of 1991; Advanced Methods To Target and Eliminate Unlawful Robocalls](https://www.indexdata.org/delete-delete-delete-targeting-and-eliminating-unlawful-text-messages-rules-and-regulations-implementing-of-the-telephone-consumer-protection-act-of-1991-advanced-methods-to-target-and-eliminate/)** — `2025-08-29` | `2 Pages`
-- `[`2025-16540`]` **[Reducing Barriers to Network Improvements and Service Changes](https://www.indexdata.org/reducing-barriers-to-network-improvements-and-service-changes-2/)** — `2025-08-28` | `26 Pages`
-- `[`2025-16375`]` **[Expediting Initial Processing of Satellite and Earth Station Applications; Space Innovation](https://www.indexdata.org/expediting-initial-processing-of-satellite-and-earth-station-applications-space-innovation/)** — `2025-08-27` | `12 Pages`
-- `[`2025-16374`]` **[Telecommunications Relay Service ASCII Format Requirement](https://www.indexdata.org/telecommunications-relay-service-ascii-format-requirement-2/)** — `2025-08-27` | `3 Pages`
-- `[`2025-16351`]` **[Delete, Delete, Delete; Removal of Obsolete Regulations](https://www.indexdata.org/delete-delete-delete-removal-of-obsolete-regulations-2/)** — `2025-08-26` | `2 Pages`
-- `[`2025-16333`]` **[Modernization of the Nation's Alerting Systems](https://www.indexdata.org/modernization-of-the-nations-alerting-systems/)** — `2025-08-26` | `13 Pages`
-- `[`2025-16332`]` **[Accelerating Wireline Broadband Deployment by Removing Barriers to Infrastructure Investment](https://www.indexdata.org/accelerating-wireline-broadband-deployment-by-removing-barriers-to-infrastructure-investment-2/)** — `2025-08-26` | `31 Pages`
-- `[`2025-16285`]` **[Promoting the Integrity and Security of Telecommunications Certification Bodies, Measurement Facilities, and the Equipment Authorization Program; Correction](https://www.indexdata.org/promoting-the-integrity-and-security-of-telecommunications-certification-bodies-measurement-facilities-and-the-equipment-authorization-program-correction/)** — `2025-08-26` | `2 Pages`
-- `[`2025-16162`]` **[Television Broadcasting Services West Point, Mississippi](https://www.indexdata.org/television-broadcasting-services-west-point-mississippi/)** — `2025-08-22` | `2 Pages`
-- `[`2025-16089`]` **[Protecting Consumers From Unauthorized Carrier Changes and Related Unauthorized Charges: Truth-in-Billing and Billing Format](https://www.indexdata.org/protecting-consumers-from-unauthorized-carrier-changes-and-related-unauthorized-charges-truth-in-billing-and-billing-format/)** — `2025-08-22` | `7 Pages`
-- `[`2025-16088`]` **[Accelerating Wireline Broadband Deployment by Removing Barriers to Infrastructure Investment](https://www.indexdata.org/accelerating-wireline-broadband-deployment-by-removing-barriers-to-infrastructure-investment-3/)** — `2025-08-22` | `24 Pages`
-- `[`2025-16078`]` **[Radio Broadcasting Services; Enterprise, Utah](https://www.indexdata.org/radio-broadcasting-services-enterprise-utah/)** — `2025-08-22` | `2 Pages`
-- `[`2025-15919`]` **[Delete, Delete, Delete; Removal of Obsolete Regulations](https://www.indexdata.org/delete-delete-delete-removal-of-obsolete-regulations-3/)** — `2025-08-20` | `3 Pages`
-- `[`2025-15818`]` **[Modernizing the Commission's National Environmental Policy Act Rules](https://www.indexdata.org/modernizing-the-commissions-national-environmental-policy-act-rules-2/)** — `2025-08-19` | `23 Pages`
-- `[`2025-15809`]` **[Call Authentication Trust Anchor](https://www.indexdata.org/call-authentication-trust-anchor/)** — `2025-08-19` | `16 Pages`
-- `[`2025-15438`]` **[Television Broadcasting Services Henderson, Nevada](https://www.indexdata.org/television-broadcasting-services-henderson-nevada/)** — `2025-08-14` | `2 Pages`
-- `[`2025-15349`]` **[Television Broadcasting Services Portland, Oregon](https://www.indexdata.org/television-broadcasting-services-portland-oregon/)** — `2025-08-13` | `2 Pages`
-- `[`2025-15107`]` **[Delete, Delete, Delete; Safeguarding and Securing the Open Internet; Restoring Internet Freedom; Implementation of the Local Competition Provisions in the Telecommunications Act of 1996; Interconnection Between Local Exchange Carriers and Commercial Mobile Radio Service Providers](https://www.indexdata.org/delete-delete-delete-safeguarding-and-securing-the-open-internet-restoring-internet-freedom-implementation-of-the-local-competition-provisions-in-the-telecommunications-act-of-1996-interconnecti/)** — `2025-08-08` | `3 Pages`
-- `[`2025-14970`]` **[Promoting the Integrity and Security of Telecommunications Certification Bodies, Measurement Facilities, and the Equipment Authorization Program](https://www.indexdata.org/promoting-the-integrity-and-security-of-telecommunications-certification-bodies-measurement-facilities-and-the-equipment-authorization-program-3/)** — `2025-08-07` | `27 Pages`
-- `[`2025-14725`]` **[Competitive Bidding Rules for Auction of AWS-3 Licenses](https://www.indexdata.org/competitive-bidding-rules-for-auction-of-aws-3-licenses/)** — `2025-08-04` | `12 Pages`
-- `[`2025-14704`]` **[Delete, Delete, Delete; Removal of Obsolete Regulations](https://www.indexdata.org/delete-delete-delete-removal-of-obsolete-regulations-4/)** — `2025-08-04` | `4 Pages`
-- `[`2025-14702`]` **[Delete, Delete, Delete; Delegations of Authority](https://www.indexdata.org/delete-delete-delete-delegations-of-authority/)** — `2025-08-04` | `3 Pages`
-- `[`2025-14506`]` **[Revising Spectrum Sharing Rules for Non-Geostationary Orbit, Fixed-Satellite Service Systems](https://www.indexdata.org/revising-spectrum-sharing-rules-for-non-geostationary-orbit-fixed-satellite-service-systems/)** — `2025-07-31` | `2 Pages`
-- `[`2025-14013`]` **[Program Originating FM Broadcast Booster Stations](https://www.indexdata.org/program-originating-fm-broadcast-booster-stations/)** — `2025-07-25` | `3 Pages`
-- `[`2025-13628`]` **[Television Broadcasting Services Las Vegas, Nevada](https://www.indexdata.org/television-broadcasting-services-las-vegas-nevada/)** — `2025-07-21` | `2 Pages`
-- `[`2025-13308`]` **[Promoting the Integrity and Security of Telecommunications Certification Bodies, Measurement Facilities, and the Equipment Authorization Program](https://www.indexdata.org/promoting-the-integrity-and-security-of-telecommunications-certification-bodies-measurement-facilities-and-the-equipment-authorization-program-4/)** — `2025-07-16` | `7 Pages`
-- `[`2025-13170`]` **[Wireless Telecommunications Bureau Designates for Hearing Dispute Regarding C-Band Reimbursement Claims](https://www.indexdata.org/wireless-telecommunications-bureau-designates-for-hearing-dispute-regarding-c-band-reimbursement-claims/)** — `2025-07-15` | `3 Pages`
-- `[`2025-13107`]` **[Cable Television Rate Regulations](https://www.indexdata.org/cable-television-rate-regulations/)** — `2025-07-14` | `13 Pages`
-- `[`2025-12696`]` **[Connect America Fund et al.](https://www.indexdata.org/connect-america-fund-et-al/)** — `2025-07-09` | `3 Pages`
-- `[`2025-12603`]` **[National Television Multiple Ownership Rule](https://www.indexdata.org/national-television-multiple-ownership-rule/)** — `2025-07-08` | `3 Pages`
-- `[`2025-12583`]` **[Wireline Competition Bureau Seeks To Refresh Record on Telephone Access Charges](https://www.indexdata.org/wireline-competition-bureau-seeks-to-refresh-record-on-telephone-access-charges/)** — `2025-07-07` | `2 Pages`
-- `[`2025-12579`]` **[Assessment and Collection of Space and Earth Station Regulatory Fees for Fiscal Year 2024](https://www.indexdata.org/assessment-and-collection-of-space-and-earth-station-regulatory-fees-for-fiscal-year-2024/)** — `2025-07-07` | `14 Pages`
-- `[`2025-12240`]` **[Establishing the Digital Opportunity Data Collection; Modernizing the FCC Form 477 Data Program](https://www.indexdata.org/establishing-the-digital-opportunity-data-collection-modernizing-the-fcc-form-477-data-program/)** — `2025-07-01` | `12 Pages`
-- `[`2025-11966`]` **[Satellite Spectrum Abundance](https://www.indexdata.org/satellite-spectrum-abundance/)** — `2025-06-27` | `16 Pages`
-- `[`2025-11477`]` **[Review of Foreign Ownership Policies for Broadcast, Common Carrier and Aeronautical Radio Licensees](https://www.indexdata.org/review-of-foreign-ownership-policies-for-broadcast-common-carrier-and-aeronautical-radio-licensees-2/)** — `2025-06-23` | `38 Pages`
-- `[`2025-11360`]` **[Protecting Our Communications Networks by Promoting Transparency Regarding Foreign Adversary Control](https://www.indexdata.org/protecting-our-communications-networks-by-promoting-transparency-regarding-foreign-adversary-control-2/)** — `2025-06-20` | `22 Pages`
-- `[`2025-11073`]` **[Review of the Commission's Assessment and Collection of Regulatory Fees for Fiscal Year 2025](https://www.indexdata.org/review-of-the-commissions-assessment-and-collection-of-regulatory-fees-for-fiscal-year-2025-3/)** — `2025-06-16` | `51 Pages`
-- `[`2025-10998`]` **[Call Authentication Trust Anchor](https://www.indexdata.org/call-authentication-trust-anchor-2/)** — `2025-06-16` | `15 Pages`
-- `[`2025-10997`]` **[Petition for Reconsideration of Action in Rulemaking Proceeding; Correction](https://www.indexdata.org/petition-for-reconsideration-of-action-in-rulemaking-proceeding-correction/)** — `2025-06-16` | `2 Pages`
-- `[`2025-10799`]` **[Modernizing Spectrum Sharing for Satellite Broadband](https://www.indexdata.org/modernizing-spectrum-sharing-for-satellite-broadband-2/)** — `2025-06-13` | `10 Pages`
-- `[`2025-10477`]` **[Lower 37 GHz Band and Use of Spectrum Bands Above 24 GHz for Mobile Radio Service](https://www.indexdata.org/lower-37-ghz-band-and-use-of-spectrum-bands-above-24-ghz-for-mobile-radio-service/)** — `2025-06-12` | `7 Pages`
-- `[`2025-10476`]` **[Lower 37 GHz Band and Use of Spectrum Bands Above 24 GHz for Mobile Radio Service](https://www.indexdata.org/lower-37-ghz-band-and-use-of-spectrum-bands-above-24-ghz-for-mobile-radio-service-2/)** — `2025-06-12` | `16 Pages`
-
 ### [Pipeline and Hazardous Materials Safety Administration](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/) | [RSS Feed](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/feed/)
 
@@ -1194,6 +1140,62 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/pipeline-a
 - `[`2025-12064`]` **[Hazardous Materials: Reducing Burdens on Domestic Aerosol Shippers](https://www.indexdata.org/hazardous-materials-reducing-burdens-on-domestic-aerosol-shippers-2/)** — `2025-07-01` | `5 Pages`
 - `[`2025-12063`]` **[Pipeline Safety: Standards Update-ASTM F1973](https://www.indexdata.org/pipeline-safety-standards-update-astm-f1973-3/)** — `2025-07-01` | `4 Pages`
 - `[`2025-11436`]` **[Hazardous Materials: Liquefied Natural Gas by Rail](https://www.indexdata.org/hazardous-materials-liquefied-natural-gas-by-rail/)** — `2025-06-23` | `5 Pages`
+
+### [Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-communications-commission/](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
+
+- `[`2025-20001`]` **[2022 Quadrennial Regulatory Review-Review of the Commission's Broadcast Ownership Rules and Other Rules Adopted Pursuant to the Telecommunications Act of 1996](https://www.indexdata.org/2022-quadrennial-regulatory-review-review-of-the-commissions-broadcast-ownership-rules-and-other-rules-adopted-pursuant-to-the-telecommunications-act-of-1996/)** — `2025-11-17` | `10 Pages`
+- `[`2025-19658`]` **[Review of Submarine Cable Landing License Rules and Procedures To Assess Evolving National Security, Law Enforcement, Foreign Policy, and Trade Policy Risks](https://www.indexdata.org/review-of-submarine-cable-landing-license-rules-and-procedures-to-assess-evolving-national-security-law-enforcement-foreign-policy-and-trade-policy-risks-4/)** — `2025-10-27` | `56 Pages`
+- `[`2025-19657`]` **[Review of Submarine Cable Landing License Rules and Procedures To Assess Evolving National Security, Law Enforcement, Foreign Policy, and Trade Policy Risks](https://www.indexdata.org/review-of-submarine-cable-landing-license-rules-and-procedures-to-assess-evolving-national-security-law-enforcement-foreign-policy-and-trade-policy-risks-5/)** — `2025-10-27` | `22 Pages`
+- `[`2025-18189`]` **[Incarcerated People's Communications Services; Implementation of the Martha Wright-Reed Act; Rates for Interstate Inmate Calling Services](https://www.indexdata.org/incarcerated-peoples-communications-services-implementation-of-the-martha-wright-reed-act-rates-for-interstate-inmate-calling-services/)** — `2025-09-19` | `2 Pages`
+- `[`2025-17899`]` **[Resilient Networks; Concerning Disruptions to Communications](https://www.indexdata.org/resilient-networks-concerning-disruptions-to-communications-2/)** — `2025-09-16` | `5 Pages`
+- `[`2025-17898`]` **[Advanced Methods To Target and Eliminate Unlawful Robocalls](https://www.indexdata.org/advanced-methods-to-target-and-eliminate-unlawful-robocalls/)** — `2025-09-16` | `2 Pages`
+- `[`2025-17895`]` **[Implementation of the National Suicide Hotline Act of 2018](https://www.indexdata.org/implementation-of-the-national-suicide-hotline-act-of-2018/)** — `2025-09-16` | `17 Pages`
+- `[`2025-17218`]` **[Review of the Commission's Assessment and Collection of Regulatory Fees for Fiscal Year 2025](https://www.indexdata.org/review-of-the-commissions-assessment-and-collection-of-regulatory-fees-for-fiscal-year-2025-2/)** — `2025-09-08` | `81 Pages`
+- `[`2025-16990`]` **[Authorizing Permissive Use of the “Next Generation” Broadcast Television Standard](https://www.indexdata.org/authorizing-permissive-use-of-the-next-generation-broadcast-television-standard-2/)** — `2025-09-05` | `3 Pages`
+- `[`2025-16981`]` **[Price Cap Business Data Services; Regulation of Business Data Services for Rate-of-Return Local Exchange Carriers](https://www.indexdata.org/price-cap-business-data-services-regulation-of-business-data-services-for-rate-of-return-local-exchange-carriers/)** — `2025-09-04` | `13 Pages`
+- `[`2025-16980`]` **[Price Cap Business Data Services; Regulation of Business Data Services for Rate-of-Return Local Exchange Carriers](https://www.indexdata.org/price-cap-business-data-services-regulation-of-business-data-services-for-rate-of-return-local-exchange-carriers-2/)** — `2025-09-04` | `2 Pages`
+- `[`2025-16737`]` **[Resilient Networks; Disruptions to Communications](https://www.indexdata.org/resilient-networks-disruptions-to-communications/)** — `2025-09-02` | `9 Pages`
+- `[`2025-16641`]` **[Delete, Delete, Delete; Targeting and Eliminating Unlawful Text Messages; Rules and Regulations Implementing of the Telephone Consumer Protection Act of 1991; Advanced Methods To Target and Eliminate Unlawful Robocalls](https://www.indexdata.org/delete-delete-delete-targeting-and-eliminating-unlawful-text-messages-rules-and-regulations-implementing-of-the-telephone-consumer-protection-act-of-1991-advanced-methods-to-target-and-eliminate/)** — `2025-08-29` | `2 Pages`
+- `[`2025-16540`]` **[Reducing Barriers to Network Improvements and Service Changes](https://www.indexdata.org/reducing-barriers-to-network-improvements-and-service-changes-2/)** — `2025-08-28` | `26 Pages`
+- `[`2025-16375`]` **[Expediting Initial Processing of Satellite and Earth Station Applications; Space Innovation](https://www.indexdata.org/expediting-initial-processing-of-satellite-and-earth-station-applications-space-innovation/)** — `2025-08-27` | `12 Pages`
+- `[`2025-16374`]` **[Telecommunications Relay Service ASCII Format Requirement](https://www.indexdata.org/telecommunications-relay-service-ascii-format-requirement-2/)** — `2025-08-27` | `3 Pages`
+- `[`2025-16351`]` **[Delete, Delete, Delete; Removal of Obsolete Regulations](https://www.indexdata.org/delete-delete-delete-removal-of-obsolete-regulations-2/)** — `2025-08-26` | `2 Pages`
+- `[`2025-16333`]` **[Modernization of the Nation's Alerting Systems](https://www.indexdata.org/modernization-of-the-nations-alerting-systems/)** — `2025-08-26` | `13 Pages`
+- `[`2025-16332`]` **[Accelerating Wireline Broadband Deployment by Removing Barriers to Infrastructure Investment](https://www.indexdata.org/accelerating-wireline-broadband-deployment-by-removing-barriers-to-infrastructure-investment-2/)** — `2025-08-26` | `31 Pages`
+- `[`2025-16285`]` **[Promoting the Integrity and Security of Telecommunications Certification Bodies, Measurement Facilities, and the Equipment Authorization Program; Correction](https://www.indexdata.org/promoting-the-integrity-and-security-of-telecommunications-certification-bodies-measurement-facilities-and-the-equipment-authorization-program-correction/)** — `2025-08-26` | `2 Pages`
+- `[`2025-16162`]` **[Television Broadcasting Services West Point, Mississippi](https://www.indexdata.org/television-broadcasting-services-west-point-mississippi/)** — `2025-08-22` | `2 Pages`
+- `[`2025-16089`]` **[Protecting Consumers From Unauthorized Carrier Changes and Related Unauthorized Charges: Truth-in-Billing and Billing Format](https://www.indexdata.org/protecting-consumers-from-unauthorized-carrier-changes-and-related-unauthorized-charges-truth-in-billing-and-billing-format/)** — `2025-08-22` | `7 Pages`
+- `[`2025-16088`]` **[Accelerating Wireline Broadband Deployment by Removing Barriers to Infrastructure Investment](https://www.indexdata.org/accelerating-wireline-broadband-deployment-by-removing-barriers-to-infrastructure-investment-3/)** — `2025-08-22` | `24 Pages`
+- `[`2025-16078`]` **[Radio Broadcasting Services; Enterprise, Utah](https://www.indexdata.org/radio-broadcasting-services-enterprise-utah/)** — `2025-08-22` | `2 Pages`
+- `[`2025-15919`]` **[Delete, Delete, Delete; Removal of Obsolete Regulations](https://www.indexdata.org/delete-delete-delete-removal-of-obsolete-regulations-3/)** — `2025-08-20` | `3 Pages`
+- `[`2025-15818`]` **[Modernizing the Commission's National Environmental Policy Act Rules](https://www.indexdata.org/modernizing-the-commissions-national-environmental-policy-act-rules-2/)** — `2025-08-19` | `23 Pages`
+- `[`2025-15809`]` **[Call Authentication Trust Anchor](https://www.indexdata.org/call-authentication-trust-anchor/)** — `2025-08-19` | `16 Pages`
+- `[`2025-15438`]` **[Television Broadcasting Services Henderson, Nevada](https://www.indexdata.org/television-broadcasting-services-henderson-nevada/)** — `2025-08-14` | `2 Pages`
+- `[`2025-15349`]` **[Television Broadcasting Services Portland, Oregon](https://www.indexdata.org/television-broadcasting-services-portland-oregon/)** — `2025-08-13` | `2 Pages`
+- `[`2025-15107`]` **[Delete, Delete, Delete; Safeguarding and Securing the Open Internet; Restoring Internet Freedom; Implementation of the Local Competition Provisions in the Telecommunications Act of 1996; Interconnection Between Local Exchange Carriers and Commercial Mobile Radio Service Providers](https://www.indexdata.org/delete-delete-delete-safeguarding-and-securing-the-open-internet-restoring-internet-freedom-implementation-of-the-local-competition-provisions-in-the-telecommunications-act-of-1996-interconnecti/)** — `2025-08-08` | `3 Pages`
+- `[`2025-14970`]` **[Promoting the Integrity and Security of Telecommunications Certification Bodies, Measurement Facilities, and the Equipment Authorization Program](https://www.indexdata.org/promoting-the-integrity-and-security-of-telecommunications-certification-bodies-measurement-facilities-and-the-equipment-authorization-program-3/)** — `2025-08-07` | `27 Pages`
+- `[`2025-14725`]` **[Competitive Bidding Rules for Auction of AWS-3 Licenses](https://www.indexdata.org/competitive-bidding-rules-for-auction-of-aws-3-licenses/)** — `2025-08-04` | `12 Pages`
+- `[`2025-14704`]` **[Delete, Delete, Delete; Removal of Obsolete Regulations](https://www.indexdata.org/delete-delete-delete-removal-of-obsolete-regulations-4/)** — `2025-08-04` | `4 Pages`
+- `[`2025-14702`]` **[Delete, Delete, Delete; Delegations of Authority](https://www.indexdata.org/delete-delete-delete-delegations-of-authority/)** — `2025-08-04` | `3 Pages`
+- `[`2025-14506`]` **[Revising Spectrum Sharing Rules for Non-Geostationary Orbit, Fixed-Satellite Service Systems](https://www.indexdata.org/revising-spectrum-sharing-rules-for-non-geostationary-orbit-fixed-satellite-service-systems/)** — `2025-07-31` | `2 Pages`
+- `[`2025-14013`]` **[Program Originating FM Broadcast Booster Stations](https://www.indexdata.org/program-originating-fm-broadcast-booster-stations/)** — `2025-07-25` | `3 Pages`
+- `[`2025-13628`]` **[Television Broadcasting Services Las Vegas, Nevada](https://www.indexdata.org/television-broadcasting-services-las-vegas-nevada/)** — `2025-07-21` | `2 Pages`
+- `[`2025-13308`]` **[Promoting the Integrity and Security of Telecommunications Certification Bodies, Measurement Facilities, and the Equipment Authorization Program](https://www.indexdata.org/promoting-the-integrity-and-security-of-telecommunications-certification-bodies-measurement-facilities-and-the-equipment-authorization-program-4/)** — `2025-07-16` | `7 Pages`
+- `[`2025-13170`]` **[Wireless Telecommunications Bureau Designates for Hearing Dispute Regarding C-Band Reimbursement Claims](https://www.indexdata.org/wireless-telecommunications-bureau-designates-for-hearing-dispute-regarding-c-band-reimbursement-claims/)** — `2025-07-15` | `3 Pages`
+- `[`2025-13107`]` **[Cable Television Rate Regulations](https://www.indexdata.org/cable-television-rate-regulations/)** — `2025-07-14` | `13 Pages`
+- `[`2025-12696`]` **[Connect America Fund et al.](https://www.indexdata.org/connect-america-fund-et-al/)** — `2025-07-09` | `3 Pages`
+- `[`2025-12603`]` **[National Television Multiple Ownership Rule](https://www.indexdata.org/national-television-multiple-ownership-rule/)** — `2025-07-08` | `3 Pages`
+- `[`2025-12583`]` **[Wireline Competition Bureau Seeks To Refresh Record on Telephone Access Charges](https://www.indexdata.org/wireline-competition-bureau-seeks-to-refresh-record-on-telephone-access-charges/)** — `2025-07-07` | `2 Pages`
+- `[`2025-12579`]` **[Assessment and Collection of Space and Earth Station Regulatory Fees for Fiscal Year 2024](https://www.indexdata.org/assessment-and-collection-of-space-and-earth-station-regulatory-fees-for-fiscal-year-2024/)** — `2025-07-07` | `14 Pages`
+- `[`2025-12240`]` **[Establishing the Digital Opportunity Data Collection; Modernizing the FCC Form 477 Data Program](https://www.indexdata.org/establishing-the-digital-opportunity-data-collection-modernizing-the-fcc-form-477-data-program/)** — `2025-07-01` | `12 Pages`
+- `[`2025-11966`]` **[Satellite Spectrum Abundance](https://www.indexdata.org/satellite-spectrum-abundance/)** — `2025-06-27` | `16 Pages`
+- `[`2025-11477`]` **[Review of Foreign Ownership Policies for Broadcast, Common Carrier and Aeronautical Radio Licensees](https://www.indexdata.org/review-of-foreign-ownership-policies-for-broadcast-common-carrier-and-aeronautical-radio-licensees-2/)** — `2025-06-23` | `38 Pages`
+- `[`2025-11360`]` **[Protecting Our Communications Networks by Promoting Transparency Regarding Foreign Adversary Control](https://www.indexdata.org/protecting-our-communications-networks-by-promoting-transparency-regarding-foreign-adversary-control-2/)** — `2025-06-20` | `22 Pages`
+- `[`2025-11073`]` **[Review of the Commission's Assessment and Collection of Regulatory Fees for Fiscal Year 2025](https://www.indexdata.org/review-of-the-commissions-assessment-and-collection-of-regulatory-fees-for-fiscal-year-2025-3/)** — `2025-06-16` | `51 Pages`
+- `[`2025-10998`]` **[Call Authentication Trust Anchor](https://www.indexdata.org/call-authentication-trust-anchor-2/)** — `2025-06-16` | `15 Pages`
+- `[`2025-10997`]` **[Petition for Reconsideration of Action in Rulemaking Proceeding; Correction](https://www.indexdata.org/petition-for-reconsideration-of-action-in-rulemaking-proceeding-correction/)** — `2025-06-16` | `2 Pages`
+- `[`2025-10799`]` **[Modernizing Spectrum Sharing for Satellite Broadband](https://www.indexdata.org/modernizing-spectrum-sharing-for-satellite-broadband-2/)** — `2025-06-13` | `10 Pages`
 
 ### [Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/food-and-drug-administration/](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
@@ -1574,6 +1576,22 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/office-of-
 - `[`2025-13581`]` **[Privacy Act of 1974; Implementation](https://www.indexdata.org/privacy-act-of-1974-implementation-11/)** — `2025-07-21` | `4 Pages`
 - `[`2025-12433`]` **[National Environmental Policy Act Implementing Regulations](https://www.indexdata.org/national-environmental-policy-act-implementing-regulations-2/)** — `2025-07-03` | `10 Pages`
 
+### [Surface Mining Reclamation and Enforcement Office](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/) | [RSS Feed](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/feed/)
+
+- `[`2025-20019`]` **[Ohio Regulatory Program](https://www.indexdata.org/ohio-regulatory-program-2/)** — `2025-11-17` | `4 Pages`
+- `[`2025-20018`]` **[Kentucky Regulatory Program](https://www.indexdata.org/kentucky-regulatory-program-2/)** — `2025-11-17` | `3 Pages`
+- `[`2025-15985`]` **[Montana Regulatory Program](https://www.indexdata.org/montana-regulatory-program-8/)** — `2025-08-21` | `2 Pages`
+- `[`2025-14722`]` **[Montana Regulatory Program](https://www.indexdata.org/montana-regulatory-program-9/)** — `2025-08-04` | `3 Pages`
+- `[`2025-14720`]` **[Montana Regulatory Program](https://www.indexdata.org/montana-regulatory-program-10/)** — `2025-08-04` | `3 Pages`
+- `[`2025-14719`]` **[Montana Regulatory Program](https://www.indexdata.org/montana-regulatory-program-11/)** — `2025-08-04` | `2 Pages`
+- `[`2025-14718`]` **[Montana Regulatory Program](https://www.indexdata.org/montana-regulatory-program-12/)** — `2025-08-04` | `3 Pages`
+- `[`2025-14245`]` **[Pennsylvania Regulatory Program](https://www.indexdata.org/pennsylvania-regulatory-program-2/)** — `2025-07-28` | `11 Pages`
+- `[`2025-14193`]` **[West Virginia Regulatory Program](https://www.indexdata.org/west-virginia-regulatory-program-6/)** — `2025-07-28` | `5 Pages`
+- `[`2025-11907`]` **[Pennsylvania Regulatory Program](https://www.indexdata.org/pennsylvania-regulatory-program-3/)** — `2025-06-27` | `9 Pages`
+- `[`2025-11906`]` **[Wyoming Regulatory Program](https://www.indexdata.org/wyoming-regulatory-program-3/)** — `2025-06-27` | `3 Pages`
+- `[`2025-10999`]` **[Rescission of the “Ten-Day Notices and Corrective Action for State Regulatory Program Issues” Rule, Issued April 9, 2024](https://www.indexdata.org/rescission-of-the-ten-day-notices-and-corrective-action-for-state-regulatory-program-issues-rule-issued-april-9-2024-2/)** — `2025-06-16` | `7 Pages`
+
 ### [Foreign Assets Control Office](https://www.indexdata.org/united-states/foreign-assets-control-office/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/foreign-assets-control-office/](https://www.indexdata.org/united-states/foreign-assets-control-office/) | [RSS Feed](https://www.indexdata.org/united-states/foreign-assets-control-office/feed/)
 
@@ -1633,20 +1651,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/homeland-s
 - `[`2025-16809`]` **[Ratification of Department Action](https://www.indexdata.org/ratification-of-department-action-3/)** — `2025-09-02` | `2 Pages`
 - `[`2025-16554`]` **[Establishing a Fixed Time Period of Admission and an Extension of Stay Procedure for Nonimmigrant Academic Students, Exchange Visitors, and Representatives of Foreign Information Media](https://www.indexdata.org/establishing-a-fixed-time-period-of-admission-and-an-extension-of-stay-procedure-for-nonimmigrant-academic-students-exchange-visitors-and-representatives-of-foreign-information-media-2/)** — `2025-08-28` | `46 Pages`
 
-### [Surface Mining Reclamation and Enforcement Office](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/) | [RSS Feed](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/feed/)
-
-- `[`2025-15985`]` **[Montana Regulatory Program](https://www.indexdata.org/montana-regulatory-program-8/)** — `2025-08-21` | `2 Pages`
-- `[`2025-14722`]` **[Montana Regulatory Program](https://www.indexdata.org/montana-regulatory-program-9/)** — `2025-08-04` | `3 Pages`
-- `[`2025-14720`]` **[Montana Regulatory Program](https://www.indexdata.org/montana-regulatory-program-10/)** — `2025-08-04` | `3 Pages`
-- `[`2025-14719`]` **[Montana Regulatory Program](https://www.indexdata.org/montana-regulatory-program-11/)** — `2025-08-04` | `2 Pages`
-- `[`2025-14718`]` **[Montana Regulatory Program](https://www.indexdata.org/montana-regulatory-program-12/)** — `2025-08-04` | `3 Pages`
-- `[`2025-14245`]` **[Pennsylvania Regulatory Program](https://www.indexdata.org/pennsylvania-regulatory-program-2/)** — `2025-07-28` | `11 Pages`
-- `[`2025-14193`]` **[West Virginia Regulatory Program](https://www.indexdata.org/west-virginia-regulatory-program-6/)** — `2025-07-28` | `5 Pages`
-- `[`2025-11907`]` **[Pennsylvania Regulatory Program](https://www.indexdata.org/pennsylvania-regulatory-program-3/)** — `2025-06-27` | `9 Pages`
-- `[`2025-11906`]` **[Wyoming Regulatory Program](https://www.indexdata.org/wyoming-regulatory-program-3/)** — `2025-06-27` | `3 Pages`
-- `[`2025-10999`]` **[Rescission of the “Ten-Day Notices and Corrective Action for State Regulatory Program Issues” Rule, Issued April 9, 2024](https://www.indexdata.org/rescission-of-the-ten-day-notices-and-corrective-action-for-state-regulatory-program-issues-rule-issued-april-9-2024-2/)** — `2025-06-16` | `7 Pages`
-
 ### [Employment and Training Administration](https://www.indexdata.org/united-states/employment-and-training-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/employment-and-training-administration/](https://www.indexdata.org/united-states/employment-and-training-administration/) | [RSS Feed](https://www.indexdata.org/united-states/employment-and-training-administration/feed/)
 
@@ -1658,18 +1662,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/employment
 - `[`2025-12275`]` **[Wagner-Peyser Act Employment Service Staffing](https://www.indexdata.org/wagner-peyser-act-employment-service-staffing-2/)** — `2025-07-01` | `7 Pages`
 - `[`2025-11848`]` **[Rescission of Coordinated Enforcement Regulations](https://www.indexdata.org/rescission-of-coordinated-enforcement-regulations-2/)** — `2025-07-01` | `4 Pages`
 - `[`2025-11742`]` **[Rescission of Workforce Investment Act Regulations](https://www.indexdata.org/rescission-of-workforce-investment-act-regulations-2/)** — `2025-07-01` | `4 Pages`
-
-### [Federal Procurement Policy Office](https://www.indexdata.org/united-states/federal-procurement-policy-office/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-procurement-policy-office/](https://www.indexdata.org/united-states/federal-procurement-policy-office/) | [RSS Feed](https://www.indexdata.org/united-states/federal-procurement-policy-office/feed/)
-
-- `[`2025-17480`]` **[Conformance of Cost Accounting Standards to Generally Accepted Accounting Principles for Operating Revenue and Lease Accounting](https://www.indexdata.org/conformance-of-cost-accounting-standards-to-generally-accepted-accounting-principles-for-operating-revenue-and-lease-accounting/)** — `2025-09-11` | `5 Pages`
-- `[`2025-17472`]` **[Conformance of Cost Accounting Standards to Generally Accepted Accounting Principles for Cost Accounting Standards 404, 408, 409, and 411](https://www.indexdata.org/conformance-of-cost-accounting-standards-to-generally-accepted-accounting-principles-for-cost-accounting-standards-404-408-409-and-411-2/)** — `2025-09-11` | `6 Pages`
-- `[`2025-16412`]` **[Federal Acquisition Regulation: Inflation Adjustment of Acquisition-Related Thresholds](https://www.indexdata.org/federal-acquisition-regulation-inflation-adjustment-of-acquisition-related-thresholds/)** — `2025-08-27` | `10 Pages`
-- `[`2025-14991`]` **[Federal Acquisition Regulation; Technical Amendments](https://www.indexdata.org/federal-acquisition-regulation-technical-amendments/)** — `2025-08-07` | `2 Pages`
-- `[`2025-14990`]` **[Federal Acquisition Regulation: Clarification of System for Award Management Preaward Registration Requirements](https://www.indexdata.org/federal-acquisition-regulation-clarification-of-system-for-award-management-preaward-registration-requirements/)** — `2025-08-07` | `3 Pages`
-- `[`2025-13614`]` **[Federal Acquisition Regulation: Ending Procurement and Forced Use of Paper Straws](https://www.indexdata.org/federal-acquisition-regulation-ending-procurement-and-forced-use-of-paper-straws/)** — `2025-07-21` | `4 Pages`
-- `[`2025-10611`]` **[Federal Acquisition Regulation: Protests of Orders Under Certain Multiple-Award Contracts](https://www.indexdata.org/federal-acquisition-regulation-protests-of-orders-under-certain-multiple-award-contracts/)** — `2025-06-12` | `2 Pages`
-- `[`2025-10610`]` **[Federal Acquisition Regulation: Small Business Participation on Certain Multiple-Award Contracts](https://www.indexdata.org/federal-acquisition-regulation-small-business-participation-on-certain-multiple-award-contracts/)** — `2025-06-12` | `2 Pages`
 
 ### [Financial Crimes Enforcement Network](https://www.indexdata.org/united-states/financial-crimes-enforcement-network/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/financial-crimes-enforcement-network/](https://www.indexdata.org/united-states/financial-crimes-enforcement-network/) | [RSS Feed](https://www.indexdata.org/united-states/financial-crimes-enforcement-network/feed/)
@@ -1760,6 +1752,16 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-de
 - `[`2025-13568`]` **[Establishment and Relocation of Branches and Offices](https://www.indexdata.org/establishment-and-relocation-of-branches-and-offices-2/)** — `2025-07-18` | `13 Pages`
 - `[`2025-13504`]` **[Parent Companies of Industrial Banks and Industrial Loan Companies; Withdrawal of Proposed Rule](https://www.indexdata.org/parent-companies-of-industrial-banks-and-industrial-loan-companies-withdrawal-of-proposed-rule/)** — `2025-07-18` | `2 Pages`
 - `[`2025-12493`]` **[Statement of Policy on Bank Merger Transactions](https://www.indexdata.org/statement-of-policy-on-bank-merger-transactions/)** — `2025-07-03` | `5 Pages`
+
+### [Federal Procurement Policy Office](https://www.indexdata.org/united-states/federal-procurement-policy-office/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-procurement-policy-office/](https://www.indexdata.org/united-states/federal-procurement-policy-office/) | [RSS Feed](https://www.indexdata.org/united-states/federal-procurement-policy-office/feed/)
+
+- `[`2025-17480`]` **[Conformance of Cost Accounting Standards to Generally Accepted Accounting Principles for Operating Revenue and Lease Accounting](https://www.indexdata.org/conformance-of-cost-accounting-standards-to-generally-accepted-accounting-principles-for-operating-revenue-and-lease-accounting/)** — `2025-09-11` | `5 Pages`
+- `[`2025-17472`]` **[Conformance of Cost Accounting Standards to Generally Accepted Accounting Principles for Cost Accounting Standards 404, 408, 409, and 411](https://www.indexdata.org/conformance-of-cost-accounting-standards-to-generally-accepted-accounting-principles-for-cost-accounting-standards-404-408-409-and-411-2/)** — `2025-09-11` | `6 Pages`
+- `[`2025-16412`]` **[Federal Acquisition Regulation: Inflation Adjustment of Acquisition-Related Thresholds](https://www.indexdata.org/federal-acquisition-regulation-inflation-adjustment-of-acquisition-related-thresholds/)** — `2025-08-27` | `10 Pages`
+- `[`2025-14991`]` **[Federal Acquisition Regulation; Technical Amendments](https://www.indexdata.org/federal-acquisition-regulation-technical-amendments/)** — `2025-08-07` | `2 Pages`
+- `[`2025-14990`]` **[Federal Acquisition Regulation: Clarification of System for Award Management Preaward Registration Requirements](https://www.indexdata.org/federal-acquisition-regulation-clarification-of-system-for-award-management-preaward-registration-requirements/)** — `2025-08-07` | `3 Pages`
+- `[`2025-13614`]` **[Federal Acquisition Regulation: Ending Procurement and Forced Use of Paper Straws](https://www.indexdata.org/federal-acquisition-regulation-ending-procurement-and-forced-use-of-paper-straws/)** — `2025-07-21` | `4 Pages`
 
 ### [Industry and Security Bureau](https://www.indexdata.org/united-states/industry-and-security-bureau/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/industry-and-security-bureau/](https://www.indexdata.org/united-states/industry-and-security-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/industry-and-security-bureau/feed/)
@@ -2023,12 +2025,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-la
 - `[`2025-16660`]` **[Changes to Geographical Jurisdictions and in Case Handling Procedures](https://www.indexdata.org/changes-to-geographical-jurisdictions-and-in-case-handling-procedures/)** — `2025-08-29` | `3 Pages`
 - `[`2025-12638`]` **[Implementation of the Administrative False Claims Act](https://www.indexdata.org/implementation-of-the-administrative-false-claims-act-6/)** — `2025-07-08` | `6 Pages`
 
-### [Food and Nutrition Service](https://www.indexdata.org/united-states/food-and-nutrition-service/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/food-and-nutrition-service/](https://www.indexdata.org/united-states/food-and-nutrition-service/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-nutrition-service/feed/)
-
-- `[`2025-18624`]` **[Updated Staple Food Stocking Standards for Retailers in the Supplemental Nutrition Assistance Program](https://www.indexdata.org/updated-staple-food-stocking-standards-for-retailers-in-the-supplemental-nutrition-assistance-program-2/)** — `2025-09-25` | `12 Pages`
-- `[`2025-10623`]` **[Summer Electronic Benefits Transfer for Children: Rescission of Obsolete Regulatory Provisions](https://www.indexdata.org/summer-electronic-benefits-transfer-for-children-rescission-of-obsolete-regulatory-provisions/)** — `2025-06-11` | `2 Pages`
-
 ### [Forest Service](https://www.indexdata.org/united-states/forest-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/forest-service/](https://www.indexdata.org/united-states/forest-service/) | [RSS Feed](https://www.indexdata.org/united-states/forest-service/feed/)
 
@@ -2040,12 +2036,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/health-and
 
 - `[`2025-16321`]` **[Terminating National Institutes of Health Minority Biomedical Research Support Program and Rescinding the Program's Related Regulation](https://www.indexdata.org/terminating-national-institutes-of-health-minority-biomedical-research-support-program-and-rescinding-the-programs-related-regulation/)** — `2025-08-26` | `2 Pages`
 - `[`2025-11606`]` **[Patient Protection and Affordable Care Act; Marketplace Integrity and Affordability](https://www.indexdata.org/patient-protection-and-affordable-care-act-marketplace-integrity-and-affordability/)** — `2025-06-25` | `151 Pages`
-
-### [Housing and Urban Development Department](https://www.indexdata.org/united-states/housing-and-urban-development-department/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/housing-and-urban-development-department/](https://www.indexdata.org/united-states/housing-and-urban-development-department/) | [RSS Feed](https://www.indexdata.org/united-states/housing-and-urban-development-department/feed/)
-
-- `[`2025-16979`]` **[Revising Residency Requirements for the Section 184 Indian Housing Loan Guarantee Program](https://www.indexdata.org/revising-residency-requirements-for-the-section-184-indian-housing-loan-guarantee-program/)** — `2025-09-04` | `3 Pages`
-- `[`2025-10519`]` **[Adjustment of Civil Monetary Penalty Amounts for 2025](https://www.indexdata.org/adjustment-of-civil-monetary-penalty-amounts-for-2025/)** — `2025-06-12` | `5 Pages`
 
 ### [Industrial Development Board of Blount County](https://www.indexdata.org/united-states/industrial-development-board-of-blount-county/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/industrial-development-board-of-blount-county/](https://www.indexdata.org/united-states/industrial-development-board-of-blount-county/) | [RSS Feed](https://www.indexdata.org/united-states/industrial-development-board-of-blount-county/feed/)
@@ -2133,10 +2123,20 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-tr
 
 - `[`2025-16430`]` **[Telemarketing Sales Rule Fees](https://www.indexdata.org/telemarketing-sales-rule-fees-2/)** — `2025-08-27` | `2 Pages`
 
+### [Food and Nutrition Service](https://www.indexdata.org/united-states/food-and-nutrition-service/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/food-and-nutrition-service/](https://www.indexdata.org/united-states/food-and-nutrition-service/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-nutrition-service/feed/)
+
+- `[`2025-18624`]` **[Updated Staple Food Stocking Standards for Retailers in the Supplemental Nutrition Assistance Program](https://www.indexdata.org/updated-staple-food-stocking-standards-for-retailers-in-the-supplemental-nutrition-assistance-program-2/)** — `2025-09-25` | `12 Pages`
+
 ### [Foreign Agricultural Service](https://www.indexdata.org/united-states/foreign-agricultural-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/foreign-agricultural-service/](https://www.indexdata.org/united-states/foreign-agricultural-service/) | [RSS Feed](https://www.indexdata.org/united-states/foreign-agricultural-service/feed/)
 
 - `[`2025-13461`]` **[Obsolete Provisions](https://www.indexdata.org/obsolete-provisions/)** — `2025-07-18` | `2 Pages`
+
+### [Housing and Urban Development Department](https://www.indexdata.org/united-states/housing-and-urban-development-department/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/housing-and-urban-development-department/](https://www.indexdata.org/united-states/housing-and-urban-development-department/) | [RSS Feed](https://www.indexdata.org/united-states/housing-and-urban-development-department/feed/)
+
+- `[`2025-16979`]` **[Revising Residency Requirements for the Section 184 Indian Housing Loan Guarantee Program](https://www.indexdata.org/revising-residency-requirements-for-the-section-184-indian-housing-loan-guarantee-program/)** — `2025-09-04` | `3 Pages`
 
 ### [Joint Board for Enrollment of Actuaries](https://www.indexdata.org/united-states/joint-board-for-enrollment-of-actuaries/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/joint-board-for-enrollment-of-actuaries/](https://www.indexdata.org/united-states/joint-board-for-enrollment-of-actuaries/) | [RSS Feed](https://www.indexdata.org/united-states/joint-board-for-enrollment-of-actuaries/feed/)
