@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `4,161` across `122` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `4,163` across `122` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-kingdom-part-2.md) | [Part 3](united-kingdom-part-3.md)  
-**Last Automated Sync:** `2026-12-11 20:56 UTC`
+**Last Automated Sync:** `2026-12-11 21:36 UTC`
 
 ---
 
@@ -36,7 +36,7 @@
 - **[Marine Management Organisation](https://www.indexdata.org/united-kingdom/marine-management-organisation/)** (`48` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/marine-management-organisation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/marine-management-organisation/feed/)
 - **[Intellectual Property Office](https://www.indexdata.org/united-kingdom/intellectual-property-office/)** (`43` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/intellectual-property-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/intellectual-property-office/feed/)
 - **[Foreign, Commonwealth & Development Office](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/)** (`36` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/feed/)
-- **[British Geological Survey](https://www.indexdata.org/united-kingdom/british-geological-survey/)** (`33` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/british-geological-survey/) | [RSS Feed](https://www.indexdata.org/united-kingdom/british-geological-survey/feed/)
+- **[British Geological Survey](https://www.indexdata.org/united-kingdom/british-geological-survey/)** (`35` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/british-geological-survey/) | [RSS Feed](https://www.indexdata.org/united-kingdom/british-geological-survey/feed/)
 - **[Offshore Petroleum Regulator for Environment and Decommissioning](https://www.indexdata.org/united-kingdom/offshore-petroleum-regulator-for-environment-and-decommissioning/)** (`33` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/offshore-petroleum-regulator-for-environment-and-decommissioning/) | [RSS Feed](https://www.indexdata.org/united-kingdom/offshore-petroleum-regulator-for-environment-and-decommissioning/feed/)
 - **[HM Land Registry](https://www.indexdata.org/united-kingdom/hm-land-registry/)** (`24` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-land-registry/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-land-registry/feed/)
 - **[National Audit Office](https://www.indexdata.org/united-kingdom/national-audit-office/)** (`24` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/national-audit-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/national-audit-office/feed/)
@@ -138,7 +138,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 4,161)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 4,163)
 
 ### [HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
@@ -396,8 +396,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts
 - `[`UK-GOV-de3f59d8-484e-436e-b2db-d903f2b5a241-1`]` **[3 Bodmin Grove, Nechells, Birmingham, B7 4PG: BIR/00CN/HNB/2026/0011](https://www.indexdata.org/3-bodmin-grove-nechells-birmingham-b7-4pg-bir-00cn-hnb-2026-0011/)** — `2026-11-11` | `13 Pages`
 - `[`UK-GOV-da1be0b6-4f5f-4b8e-ae94-5bf9c4e43b5b-3`]` **[Mr R Percy v West End Farm MOT Ltd: 3303871/2024 — Mr R Percy v West End Farm MOT Ltd: 3303871/2024 - Reconsideration](https://www.indexdata.org/mr-r-percy-v-west-end-farm-mot-ltd-3303871-2024-mr-r-percy-v-west-end-farm-mot-ltd-3303871-2024-reconsideration/)** — `2026-11-11` | `2 Pages`
 - `[`UK-GOV-da1be0b6-4f5f-4b8e-ae94-5bf9c4e43b5b-2`]` **[Mr R Percy v West End Farm MOT Ltd: 3303871/2024 — Mr R Percy v West End Farm MOT Ltd: 3303871/2024 - Judgment](https://www.indexdata.org/mr-r-percy-v-west-end-farm-mot-ltd-3303871-2024-mr-r-percy-v-west-end-farm-mot-ltd-3303871-2024-judgment/)** — `2026-11-11` | `2 Pages`
-- `[`UK-GOV-da1be0b6-4f5f-4b8e-ae94-5bf9c4e43b5b-1`]` **[Mr R Percy v West End Farm MOT Ltd: 3303871/2024 — Mr R Percy v West End Farm MOT Ltd: 3303871/2024 - Strike Out](https://www.indexdata.org/mr-r-percy-v-west-end-farm-mot-ltd-3303871-2024-mr-r-percy-v-west-end-farm-mot-ltd-3303871-2024-strike-out/)** — `2026-11-11` | `2 Pages`
-- `[`UK-GOV-d7c4568d-49d2-4129-afc4-8d6d06f37a9e-1`]` **[Mr J Bonnsain v Barclays Bank UK plc: 2412198/2023 — Mr J Bonnsain v Barclays Bank UK plc: 2412198/2023 - Judgment](https://www.indexdata.org/mr-j-bonnsain-v-barclays-bank-uk-plc-2412198-2023-mr-j-bonnsain-v-barclays-bank-uk-plc-2412198-2023-judgment/)** — `2026-11-11` | `2 Pages`
 
 ### [Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
@@ -1229,6 +1227,8 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/british-g
 
 - `[`UK-DGOV-fd4d6d4d-4c5-04d4643d-e05`]` **[Airborne geophysical data from HiRES1 project — IR/03/112 - The High Resolution Airborne Resource and Environmental Survey- (Phase 1) (HiRES-1): background, data processing and dissemination and future prospects - Report](https://www.indexdata.org/airborne-geophysical-data-from-hires1-project-ir-03-112-the-high-resolution-airborne-resource-and-environmental-survey-phase-1-hires-1-background-data-processing-and-dissemination-a-7/)** — `2026-12-11` | `36 Pages`
 - `[`UK-DGOV-c043db10-4db-bf9e44d0-3da`]` **[EU Project Report: RISC - Research into Impacts and Safety in CO2 Storage, Final Report — Resource locator](https://www.indexdata.org/eu-project-report-risc-research-into-impacts-and-safety-in-co2-storage-final-report-resource-locator-7/)** — `2026-12-11` | `42 Pages`
+- `[`UK-DGOV-9da9a6f0-023-5237e17e-836`]` **[Local and moment magnitudes of Preston New Road seismicity, 2018-2019 (NERC Grant NE/R018006/1) — Published Paper](https://www.indexdata.org/local-and-moment-magnitudes-of-preston-new-road-seismicity-2018-2019-nerc-grant-ne-r018006-1-published-paper-6/)** — `2026-12-11` | `32 Pages`
+- `[`UK-DGOV-87be3d18-4cc-56a862f8-878`]` **[Pan-European Geo-Constraints Map for suction bucket foundations — Pan-European Catalogue of Key Parameters for Offshore Wind Farm Siting – v2](https://www.indexdata.org/pan-european-geo-constraints-map-for-suction-bucket-foundations-pan-european-catalogue-of-key-parameters-for-offshore-wind-farm-siting-v2/)** — `2026-12-11` | `42 Pages`
 - `[`UK-DGOV-fd4d6d4d-4c5-d84b394c-d1f`]` **[Airborne geophysical data from HiRES1 project — IR/03/112 - The High Resolution Airborne Resource and Environmental Survey- (Phase 1) (HiRES-1): background, data processing and dissemination and future prospects - Report](https://www.indexdata.org/airborne-geophysical-data-from-hires1-project-ir-03-112-the-high-resolution-airborne-resource-and-environmental-survey-phase-1-hires-1-background-data-processing-and-dissemination-a-6/)** — `2026-12-04` | `36 Pages`
 - `[`UK-DGOV-c043db10-4db-3124d3bf-eb0`]` **[EU Project Report: RISC - Research into Impacts and Safety in CO2 Storage, Final Report — Resource locator](https://www.indexdata.org/eu-project-report-risc-research-into-impacts-and-safety-in-co2-storage-final-report-resource-locator-6/)** — `2026-12-04` | `42 Pages`
 - `[`UK-DGOV-9da9a6f0-023-2fe01ce7-2f5`]` **[Local and moment magnitudes of Preston New Road seismicity, 2018-2019 (NERC Grant NE/R018006/1) — Published Paper](https://www.indexdata.org/local-and-moment-magnitudes-of-preston-new-road-seismicity-2018-2019-nerc-grant-ne-r018006-1-published-paper-5/)** — `2026-12-04` | `32 Pages`

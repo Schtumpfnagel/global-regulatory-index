@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `4,161` across `122` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `4,163` across `122` issuing authorities  
 **Catalog Volumes:** [Part 1](united-kingdom.md) | **[Part 2 (Current)]** | [Part 3](united-kingdom-part-3.md)  
-**Last Automated Sync:** `2026-12-11 20:56 UTC`
+**Last Automated Sync:** `2026-12-11 21:36 UTC`
 
 ---
 
@@ -36,7 +36,7 @@
 - **[Marine Management Organisation](https://www.indexdata.org/united-kingdom/marine-management-organisation/)** (`48` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/marine-management-organisation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/marine-management-organisation/feed/)
 - **[Intellectual Property Office](https://www.indexdata.org/united-kingdom/intellectual-property-office/)** (`43` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/intellectual-property-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/intellectual-property-office/feed/)
 - **[Foreign, Commonwealth & Development Office](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/)** (`36` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/feed/)
-- **[British Geological Survey](https://www.indexdata.org/united-kingdom/british-geological-survey/)** (`33` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/british-geological-survey/) | [RSS Feed](https://www.indexdata.org/united-kingdom/british-geological-survey/feed/)
+- **[British Geological Survey](https://www.indexdata.org/united-kingdom/british-geological-survey/)** (`35` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/british-geological-survey/) | [RSS Feed](https://www.indexdata.org/united-kingdom/british-geological-survey/feed/)
 - **[Offshore Petroleum Regulator for Environment and Decommissioning](https://www.indexdata.org/united-kingdom/offshore-petroleum-regulator-for-environment-and-decommissioning/)** (`33` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/offshore-petroleum-regulator-for-environment-and-decommissioning/) | [RSS Feed](https://www.indexdata.org/united-kingdom/offshore-petroleum-regulator-for-environment-and-decommissioning/feed/)
 - **[HM Land Registry](https://www.indexdata.org/united-kingdom/hm-land-registry/)** (`24` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-land-registry/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-land-registry/feed/)
 - **[National Audit Office](https://www.indexdata.org/united-kingdom/national-audit-office/)** (`24` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/national-audit-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/national-audit-office/feed/)
@@ -138,7 +138,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 4,161)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 4,163)
 
 ### [HM Government Legislation](https://www.indexdata.org/united-kingdom/hm-government-legislation/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-government-legislation/](https://www.indexdata.org/united-kingdom/hm-government-legislation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government-legislation/feed/)
@@ -362,6 +362,8 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-govern
 ### [HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
 
+- `[`UK-GOV-da1be0b6-4f5f-4b8e-ae94-5bf9c4e43b5b-1`]` **[Mr R Percy v West End Farm MOT Ltd: 3303871/2024 — Mr R Percy v West End Farm MOT Ltd: 3303871/2024 - Strike Out](https://www.indexdata.org/mr-r-percy-v-west-end-farm-mot-ltd-3303871-2024-mr-r-percy-v-west-end-farm-mot-ltd-3303871-2024-strike-out/)** — `2026-11-11` | `2 Pages`
+- `[`UK-GOV-d7c4568d-49d2-4129-afc4-8d6d06f37a9e-1`]` **[Mr J Bonnsain v Barclays Bank UK plc: 2412198/2023 — Mr J Bonnsain v Barclays Bank UK plc: 2412198/2023 - Judgment](https://www.indexdata.org/mr-j-bonnsain-v-barclays-bank-uk-plc-2412198-2023-mr-j-bonnsain-v-barclays-bank-uk-plc-2412198-2023-judgment/)** — `2026-11-11` | `2 Pages`
 - `[`UK-GOV-cfb17236-3656-444b-86fa-79d4833921ba-4`]` **[Ms T Campbell v Lewisham and Greenwich NHS Trust: 2303596/2022 — Ms T Campbell v Lewisham and Greenwich NHS Trust: 2303596/2022 - Reconsideration](https://www.indexdata.org/ms-t-campbell-v-lewisham-and-greenwich-nhs-trust-2303596-2022-ms-t-campbell-v-lewisham-and-greenwich-nhs-trust-2303596-2022-reconsideration/)** — `2026-11-11` | `17 Pages`
 - `[`UK-GOV-cfb17236-3656-444b-86fa-79d4833921ba-3`]` **[Ms T Campbell v Lewisham and Greenwich NHS Trust: 2303596/2022 — Ms T Campbell v Lewisham and Greenwich NHS Trust: 2303596/2022 - Full Reasons and Reconsideration](https://www.indexdata.org/ms-t-campbell-v-lewisham-and-greenwich-nhs-trust-2303596-2022-ms-t-campbell-v-lewisham-and-greenwich-nhs-trust-2303596-2022-full-reasons-and-reconsideration/)** — `2026-11-11` | `24 Pages`
 - `[`UK-GOV-cfb17236-3656-444b-86fa-79d4833921ba-2`]` **[Ms T Campbell v Lewisham and Greenwich NHS Trust: 2303596/2022 — Ms T Campbell v Lewisham and Greenwich NHS Trust: 2303596/2022 - Judgment](https://www.indexdata.org/ms-t-campbell-v-lewisham-and-greenwich-nhs-trust-2303596-2022-ms-t-campbell-v-lewisham-and-greenwich-nhs-trust-2303596-2022-judgment/)** — `2026-11-11` | `7 Pages`
@@ -861,8 +863,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 - `[`UKSI-2025-1328`]` **[The Unmanned Aircraft (Market Surveillance Authority) Regulations 2025](https://www.indexdata.org/the-unmanned-aircraft-market-surveillance-authority-regulations-2025/)** — `2025-12-15` | `2 Pages`
 - `[`UKSI-2025-1298`]` **[The Merchant Shipping (Safety Measures for Ships Carrying Industrial Personnel and Special Personnel) Regulations 2025](https://www.indexdata.org/the-merchant-shipping-safety-measures-for-ships-carrying-industrial-personnel-and-special-personnel-regulations-2025/)** — `2025-12-15` | `24 Pages`
 - `[`UKSI-2025-1234`]` **[The Merchant Shipping (Polar Code) (Safety) Regulations 2025](https://www.indexdata.org/the-merchant-shipping-polar-code-safety-regulations-2025/)** — `2025-12-01` | `20 Pages`
-- `[`UKSI-2025-1258`]` **[The Railway Byelaws Amendment Order 2025](https://www.indexdata.org/the-railway-byelaws-amendment-order-2025/)** — `2025-11-27` | `8 Pages`
-- `[`UKSI-2025-1256`]` **[The Protection of Freedoms Act 2012 (Definition of Relevant Land) (Amendment) Order 2025](https://www.indexdata.org/the-protection-of-freedoms-act-2012-definition-of-relevant-land-amendment-order-2025/)** — `2025-11-27` | `2 Pages`
 
 ### [Home Office](https://www.indexdata.org/united-kingdom/home-office/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/home-office/](https://www.indexdata.org/united-kingdom/home-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/home-office/feed/)
