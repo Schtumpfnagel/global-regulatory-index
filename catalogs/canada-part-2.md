@@ -5,13 +5,13 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/canada/feed/](https://www.indexdata.org/canada/feed/)  
 **Wikidata Sovereign Entity:** [`Q16`](https://www.wikidata.org/wiki/Q16)  
 **Governing Open-Government Framework:** *Reproduction of Federal Law Order (SI/97-5)*  
-**Total Indexed Dossiers in Canada:** `5,420` across `36` issuing authorities  
+**Total Indexed Dossiers in Canada:** `5,421` across `37` issuing authorities  
 **Catalog Volumes:** [Part 1](canada.md) | **[Part 2 (Current)]** | [Part 3](canada-part-3.md) | [Part 4](canada-part-4.md)  
-**Last Automated Sync:** `2026-12-11 17:57 UTC`
+**Last Automated Sync:** `2026-12-11 18:58 UTC`
 
 ---
 
-## Issuing Authorities in Canada (36 Authorities)
+## Issuing Authorities in Canada (37 Authorities)
 
 - **[Department of Justice Canada](https://www.indexdata.org/canada/department-of-justice-canada/)** (`3,423` dossiers) — [Authority Archive](https://www.indexdata.org/canada/department-of-justice-canada/) | [RSS Feed](https://www.indexdata.org/canada/department-of-justice-canada/feed/)
 - **[Transport Canada](https://www.indexdata.org/canada/transport-canada/)** (`639` dossiers) — [Authority Archive](https://www.indexdata.org/canada/transport-canada/) | [RSS Feed](https://www.indexdata.org/canada/transport-canada/feed/)
@@ -41,6 +41,7 @@
 - **[Canada Economic Development for Quebec Regions](https://www.indexdata.org/canada/canada-economic-development-for-quebec-regions/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/canada/canada-economic-development-for-quebec-regions/) | [RSS Feed](https://www.indexdata.org/canada/canada-economic-development-for-quebec-regions/feed/)
 - **[Canada Revenue Agency](https://www.indexdata.org/canada/canada-revenue-agency/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/canada/canada-revenue-agency/) | [RSS Feed](https://www.indexdata.org/canada/canada-revenue-agency/feed/)
 - **[Defence Construction Canada](https://www.indexdata.org/canada/defence-construction-canada/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/canada/defence-construction-canada/) | [RSS Feed](https://www.indexdata.org/canada/defence-construction-canada/feed/)
+- **[Department of Finance](https://www.indexdata.org/canada/department-of-finance/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/canada/department-of-finance/) | [RSS Feed](https://www.indexdata.org/canada/department-of-finance/feed/)
 - **[Department of Fisheries and Oceans](https://www.indexdata.org/canada/department-of-fisheries-and-oceans/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/canada/department-of-fisheries-and-oceans/) | [RSS Feed](https://www.indexdata.org/canada/department-of-fisheries-and-oceans/feed/)
 - **[Department of Indian Affairs and Northern Development](https://www.indexdata.org/canada/department-of-indian-affairs-and-northern-development/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/canada/department-of-indian-affairs-and-northern-development/) | [RSS Feed](https://www.indexdata.org/canada/department-of-indian-affairs-and-northern-development/feed/)
 - **[Government of Nova Scotia](https://www.indexdata.org/canada/government-of-nova-scotia/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-nova-scotia/) | [RSS Feed](https://www.indexdata.org/canada/government-of-nova-scotia/feed/)
@@ -52,11 +53,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 5,420)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 5,421)
 
 ### [Department of Justice Canada](https://www.indexdata.org/canada/department-of-justice-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-justice-canada/](https://www.indexdata.org/canada/department-of-justice-canada/) | [RSS Feed](https://www.indexdata.org/canada/department-of-justice-canada/feed/)
 
+- `[`SOR-78-830`]` **[Wood Buffalo National Park Game Regulations](https://www.indexdata.org/wood-buffalo-national-park-game-regulations/)** — `2026-09-30` | `28 Pages`
 - `[`SOR-78-793`]` **[FAO Privileges and Immunities Order](https://www.indexdata.org/fao-privileges-and-immunities-order/)** — `2026-09-30` | `5 Pages`
 - `[`SOR-78-767`]` **[Fishing and Recreational Harbours Regulations](https://www.indexdata.org/fishing-and-recreational-harbours-regulations/)** — `2026-09-30` | `79 Pages`
 - `[`SOR-78-748`]` **[I.C.S.P.R.C.P. Status Order](https://www.indexdata.org/i-c-s-p-r-c-p-status-order/)** — `2026-09-30` | `5 Pages`
@@ -1039,7 +1041,6 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-jus
 - `[`SOR-2002-22`]` **[Canadian Chicken Licensing Regulations](https://www.indexdata.org/canadian-chicken-licensing-regulations/)** — `2026-09-30` | `27 Pages`
 - `[`SOR-2002-216`]` **[Retail Association Regulations](https://www.indexdata.org/retail-association-regulations/)** — `2026-09-30` | `5 Pages`
 - `[`SOR-2002-215`]` **[Canadian Payments Association Election of Directors Regulations](https://www.indexdata.org/canadian-payments-association-election-of-directors-regulations-2/)** — `2026-09-30` | `3 Pages`
-- `[`SOR-2002-195`]` **[Regulations Clarifying the Application of Provisions of the Convention on the Privileges and Immunities of the United Nations](https://www.indexdata.org/regulations-clarifying-the-application-of-provisions-of-the-convention-on-the-privileges-and-immunities-of-the-united-nations/)** — `2026-09-30` | `6 Pages`
 
 ### [Transport Canada](https://www.indexdata.org/canada/transport-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/transport-canada/](https://www.indexdata.org/canada/transport-canada/) | [RSS Feed](https://www.indexdata.org/canada/transport-canada/feed/)

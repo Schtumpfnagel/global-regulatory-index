@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,285` across `261` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,287` across `261` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-11 17:57 UTC`
+**Last Automated Sync:** `2026-12-11 18:58 UTC`
 
 ---
 
@@ -50,10 +50,10 @@
 - **[Federal Motor Carrier Safety Administration](https://www.indexdata.org/united-states/federal-motor-carrier-safety-administration/)** (`82` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-motor-carrier-safety-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-motor-carrier-safety-administration/feed/)
 - **[National Credit Union Administration](https://www.indexdata.org/united-states/national-credit-union-administration/)** (`82` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-credit-union-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-credit-union-administration/feed/)
 - **[Commodity Futures Trading Commission](https://www.indexdata.org/united-states/commodity-futures-trading-commission/)** (`81` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/commodity-futures-trading-commission/) | [RSS Feed](https://www.indexdata.org/united-states/commodity-futures-trading-commission/feed/)
+- **[U.S. Department of Energy (DOE)](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/)** (`81` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/feed/)
 - **[Land Management Bureau](https://www.indexdata.org/united-states/land-management-bureau/)** (`80` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/land-management-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/land-management-bureau/feed/)
 - **[State Department](https://www.indexdata.org/united-states/state-department/)** (`80` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/state-department/) | [RSS Feed](https://www.indexdata.org/united-states/state-department/feed/)
-- **[U.S. Department of Energy (DOE)](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/)** (`80` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/feed/)
-- **[State of Hawaii — Department of Land and Natural Resources](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/)** (`75` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/) | [RSS Feed](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/feed/)
+- **[State of Hawaii — Department of Land and Natural Resources](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/)** (`76` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/) | [RSS Feed](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/feed/)
 - **[Federal Trade Commission](https://www.indexdata.org/united-states/federal-trade-commission/)** (`67` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-trade-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-trade-commission/feed/)
 - **[Occupational Safety and Health Administration](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/)** (`66` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/) | [RSS Feed](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/feed/)
 - **[United States Congress](https://www.indexdata.org/united-states/united-states-congress/)** (`65` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-congress/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-congress/feed/)
@@ -277,7 +277,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,285)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,287)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -703,8 +703,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/united-sta
 - `[`US-CHRG-119shrg64622`]` **[S. Hrg. 119-526 - PROTECTING COLLEGE SPORTS: SUPPORTING STUDENT ATHLETES, RESTORING FAIR COMPETITION, AND SAVING THE GAMES FANS LOVE](https://www.indexdata.org/s-hrg-119-526-protecting-college-sports-supporting-student-athletes-restoring-fair-competition-and-saving-the-games-fans-love/)** — `2026-10-30` | `117 Pages`
 - `[`US-CHRG-119shrg64619`]` **[S. Hrg. 119-525 - NOMINATION TO THE NATIONAL AERONAUTICS AND SPACE ADMINISTRATION AND THE NATIONAL INSTITUTE OF STANDARDS AND TECHNOLOGY](https://www.indexdata.org/s-hrg-119-525-nomination-to-the-national-aeronautics-and-space-administration-and-the-national-institute-of-standards-and-technology/)** — `2026-10-30` | `160 Pages`
 - `[`US-CHRG-119shrg64617`]` **[S. Hrg. 119-524 - CLOSE CALLS: IMPROVING SAFETY ACROSS THE NATIONAL AIRSPACE SYSTEM](https://www.indexdata.org/s-hrg-119-524-close-calls-improving-safety-across-the-national-airspace-system/)** — `2026-10-30` | `88 Pages`
-- `[`US-CHRG-119shrg64582`]` **[S. Hrg. 119-521 - ARCTIC SECURITY INFRASTRUCTURE IMPERATIVE: ALIGNING U.S. MARITIME INVESTMENTS WITH NATIONAL SECURITY NEEDS](https://www.indexdata.org/s-hrg-119-521-arctic-security-infrastructure-imperative-aligning-u-s-maritime-investments-with-national-security-needs/)** — `2026-10-30` | `47 Pages`
-- `[`US-CHRG-119shrg64451`]` **[S. Hrg. 119-513 - THE AI DECEPTION MACHINE: DEEPFAKES, CHATBOTS, AND THE NEW FRONTIER OF SENIOR FRAUD](https://www.indexdata.org/s-hrg-119-513-the-ai-deception-machine-deepfakes-chatbots-and-the-new-frontier-of-senior-fraud/)** — `2026-10-30` | `156 Pages`
 
 ### [U.S. Department of Energy (DOE)](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-department-of-energy-doe/](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/feed/)
@@ -712,6 +710,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-depart
 - `[`US-DOE-OSTI-17432150`]` **[Performance of an event mode imaging system in high gamma radiation fields: A coupled experiment and modeling study](https://www.indexdata.org/performance-of-an-event-mode-imaging-system-in-high-gamma-radiation-fields-a-coupled-experiment-and-modeling-study/)** — `2026-12-11` | `8 Pages`
 - `[`US-DOE-OSTI-17432143`]` **[Length-sensitive screening of elongated biomass particles in a pilot-scale orbital screen: Experiments, shape-resolved discrete element method simulations, and surrogate modeling](https://www.indexdata.org/length-sensitive-screening-of-elongated-biomass-particles-in-a-pilot-scale-orbital-screen-experiments-shape-resolved-discrete-element-method-simulations-and-surrogate-modeling/)** — `2026-12-11` | `12 Pages`
 - `[`US-DOE-OSTI-17432077`]` **[Effect of bimodal grain distribution for ZrB2-SiC composite processing and mechanical properties](https://www.indexdata.org/effect-of-bimodal-grain-distribution-for-zrb2-sic-composite-processing-and-mechanical-properties/)** — `2026-12-11` | `29 Pages`
+- `[`US-DOE-OSTI-17432060`]` **[Relationship between project delivery system and historic nuclear power plant construction performance in the United States](https://www.indexdata.org/relationship-between-project-delivery-system-and-historic-nuclear-power-plant-construction-performance-in-the-united-states/)** — `2026-12-11` | `43 Pages`
 - `[`US-DOE-OSTI-17431926`]` **[Measurement of the muon flux at the Sanford Underground Research Facility with the LUX-ZEPLIN dark matter detector](https://www.indexdata.org/measurement-of-the-muon-flux-at-the-sanford-underground-research-facility-with-the-lux-zeplin-dark-matter-detector-2/)** — `2026-12-11` | `23 Pages`
 - `[`US-DOE-OSTI-17431912`]` **[Mortality of ultra-thin LGADs and PiN diodes from high energy deposition](https://www.indexdata.org/mortality-of-ultra-thin-lgads-and-pin-diodes-from-high-energy-deposition/)** — `2026-12-11` | `29 Pages`
 - `[`US-DOE-OSTI-17432042`]` **[Test-Beam Performance of the AstroPix Silicon Sensor for Imaging Calorimetry](https://www.indexdata.org/test-beam-performance-of-the-astropix-silicon-sensor-for-imaging-calorimetry/)** — `2026-12-10` | `9 Pages`
@@ -793,6 +792,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-depart
 ### [State of Hawaii — Department of Land and Natural Resources](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/) | [RSS Feed](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/feed/)
 
+- `[`US-HI-DLNR-41031`]` **[C-1T-12-11-26](https://www.indexdata.org/c-1t-12-11-26/)** — `2026-12-01` | `2 Pages`
 - `[`US-HI-DLNR-41029`]` **[D-17T-12-10-26](https://www.indexdata.org/d-17t-12-10-26/)** — `2026-12-01` | `2 Pages`
 - `[`US-HI-DLNR-41028`]` **[D-9T-12-10-26](https://www.indexdata.org/d-9t-12-10-26/)** — `2026-12-01` | `3 Pages`
 - `[`US-HI-DLNR-41026`]` **[C-1T-12-10-26](https://www.indexdata.org/c-1t-12-10-26/)** — `2026-12-01` | `2 Pages`
