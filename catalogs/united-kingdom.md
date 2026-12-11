@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `4,098` across `121` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `4,099` across `121` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-kingdom-part-2.md) | [Part 3](united-kingdom-part-3.md)  
-**Last Automated Sync:** `2026-12-11 08:01 UTC`
+**Last Automated Sync:** `2026-12-11 08:59 UTC`
 
 ---
 
@@ -88,6 +88,7 @@
 - **[Marine Accident Investigation Branch](https://www.indexdata.org/united-kingdom/marine-accident-investigation-branch/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/marine-accident-investigation-branch/) | [RSS Feed](https://www.indexdata.org/united-kingdom/marine-accident-investigation-branch/feed/)
 - **[Secretary of State for Transport](https://www.indexdata.org/united-kingdom/secretary-of-state-for-transport/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/secretary-of-state-for-transport/) | [RSS Feed](https://www.indexdata.org/united-kingdom/secretary-of-state-for-transport/feed/)
 - **[Transport for Greater Manchester](https://www.indexdata.org/united-kingdom/transport-for-greater-manchester/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/transport-for-greater-manchester/) | [RSS Feed](https://www.indexdata.org/united-kingdom/transport-for-greater-manchester/feed/)
+- **[UK Defence Innovation](https://www.indexdata.org/united-kingdom/uk-defence-innovation/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/uk-defence-innovation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/uk-defence-innovation/feed/)
 - **[Companies House](https://www.indexdata.org/united-kingdom/companies-house/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/companies-house/) | [RSS Feed](https://www.indexdata.org/united-kingdom/companies-house/feed/)
 - **[Education and Skills Funding Agency](https://www.indexdata.org/united-kingdom/education-and-skills-funding-agency/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/education-and-skills-funding-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/education-and-skills-funding-agency/feed/)
 - **[Foreign, Commonwealth and Development Office](https://www.indexdata.org/united-kingdom/foreign-commonwealth-and-development-office/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/foreign-commonwealth-and-development-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/foreign-commonwealth-and-development-office/feed/)
@@ -95,7 +96,6 @@
 - **[Local Government Boundary Commission for England](https://www.indexdata.org/united-kingdom/local-government-boundary-commission-for-england/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/local-government-boundary-commission-for-england/) | [RSS Feed](https://www.indexdata.org/united-kingdom/local-government-boundary-commission-for-england/feed/)
 - **[OpenDataNI](https://www.indexdata.org/united-kingdom/opendatani/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/opendatani/) | [RSS Feed](https://www.indexdata.org/united-kingdom/opendatani/feed/)
 - **[Rail Accident Investigation Branch](https://www.indexdata.org/united-kingdom/rail-accident-investigation-branch/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/rail-accident-investigation-branch/) | [RSS Feed](https://www.indexdata.org/united-kingdom/rail-accident-investigation-branch/feed/)
-- **[UK Defence Innovation](https://www.indexdata.org/united-kingdom/uk-defence-innovation/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/uk-defence-innovation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/uk-defence-innovation/feed/)
 - **[Youth Justice Board for England and Wales](https://www.indexdata.org/united-kingdom/youth-justice-board-for-england-and-wales/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/youth-justice-board-for-england-and-wales/) | [RSS Feed](https://www.indexdata.org/united-kingdom/youth-justice-board-for-england-and-wales/feed/)
 - **[Commissioners for His Majesty’s Revenue and Customs](https://www.indexdata.org/united-kingdom/commissioners-for-his-majesty-s-revenue-and-customs/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/commissioners-for-his-majesty-s-revenue-and-customs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/commissioners-for-his-majesty-s-revenue-and-customs/feed/)
 - **[Department for Education and Welsh Ministers](https://www.indexdata.org/united-kingdom/department-for-education-and-welsh-ministers/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-education-and-welsh-ministers/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-education-and-welsh-ministers/feed/)
@@ -137,7 +137,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 4,098)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 4,099)
 
 ### [HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
@@ -1365,28 +1365,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/uk-visas-
 - `[`UK-GOV-cb554ffd-0b1c-4dad-938f-3fd533c16a91-2`]` **[Ethiopia: country policy and information notes — Country policy and information note: Oromos, the Oromo Liberation Front and the Oromo Liberation Army, Ethiopia, March 2026](https://www.indexdata.org/ethiopia-country-policy-and-information-notes-country-policy-and-information-note-oromos-the-oromo-liberation-front-and-the-oromo-liberation-army-ethiopia-march-2026/)** — `2026-11-13` | `58 Pages`
 - `[`UK-GOV-cb554ffd-0b1c-4dad-938f-3fd533c16a91-1`]` **[Ethiopia: country policy and information notes — Country policy and information note: sufficiency of protection, Ethiopia, October 2026](https://www.indexdata.org/ethiopia-country-policy-and-information-notes-country-policy-and-information-note-sufficiency-of-protection-ethiopia-october-2026/)** — `2026-11-13` | `74 Pages`
 
-### [HM Treasury](https://www.indexdata.org/united-kingdom/hm-treasury/)
-Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-treasury/](https://www.indexdata.org/united-kingdom/hm-treasury/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-treasury/feed/)
-
-- `[`UKSI-2026-1303`]` **[The Child Trust Funds (Amendment) (No. 2) Regulations 2026](https://www.indexdata.org/the-child-trust-funds-amendment-no-2-regulations-2026/)** — `2026-12-09` | `2 Pages`
-- `[`UKSI-2026-1302`]` **[The Financial Services and Markets Act 2023 (Digital Securities Sandbox) (Amendment) Regulations 2026](https://www.indexdata.org/the-financial-services-and-markets-act-2023-digital-securities-sandbox-amendment-regulations-2026/)** — `2026-12-09` | `12 Pages`
-- `[`UKSI-2026-1299`]` **[The Excise Duties (Surcharges or Rebates) (Hydrocarbon Oils etc.) Order 2022 (Continuation) and Consequential Amendments Order 2026](https://www.indexdata.org/the-excise-duties-surcharges-or-rebates-hydrocarbon-oils-etc-order-2022-continuation-and-consequential-amendments-order-2026/)** — `2026-12-09` | `2 Pages`
-- `[`UKSI-2026-1298`]` **[The Individual Savings Account (Amendment) (No. 4) Regulations 2026](https://www.indexdata.org/the-individual-savings-account-amendment-no-4-regulations-2026/)** — `2026-12-09` | `2 Pages`
-- `[`UKSI-2026-1288`]` **[The Customs (Tariff and Miscellaneous Amendments) (No. 8) Regulations 2026](https://www.indexdata.org/the-customs-tariff-and-miscellaneous-amendments-no-8-regulations-2026/)** — `2026-12-07` | `8 Pages`
-- `[`UK-GOV-f4c3a0d2-297e-4f59-b0a4-bf5118e06d90-3`]` **[DEMAT: The Dematerialisation Market Action Taskforce — Letter of Re-appointment – Chair of the Dematerialisation Market Action Taskforce](https://www.indexdata.org/demat-the-dematerialisation-market-action-taskforce-letter-of-re-appointment-chair-of-the-dematerialisation-market-action-taskforce/)** — `2026-12-07` | `6 Pages`
-- `[`UK-GOV-f4c3a0d2-297e-4f59-b0a4-bf5118e06d90-2`]` **[DEMAT: The Dematerialisation Market Action Taskforce — Letter from Economic Secretary to the Treasury to Mark Austin CBE](https://www.indexdata.org/demat-the-dematerialisation-market-action-taskforce-letter-from-economic-secretary-to-the-treasury-to-mark-austin-cbe/)** — `2026-12-07` | `2 Pages`
-- `[`UKSI-2026-1266`]` **[The Financial Services and Markets Act 2023 (Commencement No. 16) Regulations 2026](https://www.indexdata.org/the-financial-services-and-markets-act-2023-commencement-no-16-regulations-2026/)** — `2026-12-02` | `8 Pages`
-- `[`UKSI-2026-1261`]` **[The Free Zones (Revocation and Amendment) Order 2026](https://www.indexdata.org/the-free-zones-revocation-and-amendment-order-2026/)** — `2026-12-01` | `2 Pages`
-- `[`UK-GOV-d20bdb61-884f-4b30-9fb9-0fabb63a6496-2`]` **[Treasury Minutes – November 2026 — Treasury Minutes - November 2026 (Accessible)](https://www.indexdata.org/treasury-minutes-november-2026-treasury-minutes-november-2026-accessible/)** — `2026-11-26` | `35 Pages`
-- `[`UK-GOV-d20bdb61-884f-4b30-9fb9-0fabb63a6496-1`]` **[Treasury Minutes – November 2026 — Treasury Minutes - November 2026](https://www.indexdata.org/treasury-minutes-november-2026-treasury-minutes-november-2026/)** — `2026-11-26` | `40 Pages`
-- `[`UKSI-2026-1218`]` **[The Individual Savings Account (Amendment and Revocation) Regulations 2026](https://www.indexdata.org/the-individual-savings-account-amendment-and-revocation-regulations-2026/)** — `2026-11-19` | `7 Pages`
-- `[`UKSI-2026-1217`]` **[The Value Added Tax (Drugs and Medicines) (Health and Welfare) Order 2026](https://www.indexdata.org/the-value-added-tax-drugs-and-medicines-health-and-welfare-order-2026/)** — `2026-11-19` | `2 Pages`
-- `[`UKSI-2026-1219`]` **[The Financial Services and Markets Act 2000 (Cryptoassets) (Miscellaneous Amendments) Regulations 2026](https://www.indexdata.org/the-financial-services-and-markets-act-2000-cryptoassets-miscellaneous-amendments-regulations-2026/)** — `2026-11-18` | `12 Pages`
-- `[`UKSI-2026-1215`]` **[The Financial Services and Markets Act 2023 (Addition of Relevant Enactments) Regulations 2026](https://www.indexdata.org/the-financial-services-and-markets-act-2023-addition-of-relevant-enactments-regulations-2026/)** — `2026-11-18` | `4 Pages`
-- `[`UKSI-2026-1206`]` **[The Bank Levy (Definitions and Amendments) Regulations 2026](https://www.indexdata.org/the-bank-levy-definitions-and-amendments-regulations-2026/)** — `2026-11-16` | `4 Pages`
-- `[`UKSI-2026-1203`]` **[The Critical Third Parties (Designation) (Amendment) Regulations 2026](https://www.indexdata.org/the-critical-third-parties-designation-amendment-regulations-2026/)** — `2026-11-16` | `2 Pages`
-- `[`UKSI-2026-1183`]` **[The Collective Investment Schemes (Amendment etc.) (EU Exit) (Amendment) Regulations 2026](https://www.indexdata.org/the-collective-investment-schemes-amendment-etc-eu-exit-amendment-regulations-2026/)** — `2026-11-10` | `2 Pages`
-
 ### [National Audit Office](https://www.indexdata.org/united-kingdom/national-audit-office/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/national-audit-office/](https://www.indexdata.org/united-kingdom/national-audit-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/national-audit-office/feed/)
 
@@ -1429,6 +1407,27 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/governmen
 - `[`UK-GOV-811b1c6c-07a7-423a-8cf1-8f0a73506927-8`]` **[GLD Staff FOI releases — 24 509 Breakdown of legal staff who resign Final response](https://www.indexdata.org/gld-staff-foi-releases-24-509-breakdown-of-legal-staff-who-resign-final-response/)** — `2026-11-26` | `2 Pages`
 - `[`UK-GOV-811b1c6c-07a7-423a-8cf1-8f0a73506927-7`]` **[GLD Staff FOI releases — 24 501 GLD members of staff providing general advisory and legislation services to DWP](https://www.indexdata.org/gld-staff-foi-releases-24-501-gld-members-of-staff-providing-general-advisory-and-legislation-services-to-dwp/)** — `2026-11-26` | `2 Pages`
 - `[`UK-GOV-811b1c6c-07a7-423a-8cf1-8f0a73506927-63`]` **[GLD Staff FOI releases — 25 138 Tied to 25 115 Internal Guidance on report corruption complaints legal risk](https://www.indexdata.org/gld-staff-foi-releases-25-138-tied-to-25-115-internal-guidance-on-report-corruption-complaints-legal-risk/)** — `2026-11-26` | `3 Pages`
+
+### [HM Treasury](https://www.indexdata.org/united-kingdom/hm-treasury/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-treasury/](https://www.indexdata.org/united-kingdom/hm-treasury/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-treasury/feed/)
+
+- `[`UKSI-2026-1303`]` **[The Child Trust Funds (Amendment) (No. 2) Regulations 2026](https://www.indexdata.org/the-child-trust-funds-amendment-no-2-regulations-2026/)** — `2026-12-09` | `2 Pages`
+- `[`UKSI-2026-1302`]` **[The Financial Services and Markets Act 2023 (Digital Securities Sandbox) (Amendment) Regulations 2026](https://www.indexdata.org/the-financial-services-and-markets-act-2023-digital-securities-sandbox-amendment-regulations-2026/)** — `2026-12-09` | `12 Pages`
+- `[`UKSI-2026-1299`]` **[The Excise Duties (Surcharges or Rebates) (Hydrocarbon Oils etc.) Order 2022 (Continuation) and Consequential Amendments Order 2026](https://www.indexdata.org/the-excise-duties-surcharges-or-rebates-hydrocarbon-oils-etc-order-2022-continuation-and-consequential-amendments-order-2026/)** — `2026-12-09` | `2 Pages`
+- `[`UKSI-2026-1298`]` **[The Individual Savings Account (Amendment) (No. 4) Regulations 2026](https://www.indexdata.org/the-individual-savings-account-amendment-no-4-regulations-2026/)** — `2026-12-09` | `2 Pages`
+- `[`UKSI-2026-1288`]` **[The Customs (Tariff and Miscellaneous Amendments) (No. 8) Regulations 2026](https://www.indexdata.org/the-customs-tariff-and-miscellaneous-amendments-no-8-regulations-2026/)** — `2026-12-07` | `8 Pages`
+- `[`UK-GOV-f4c3a0d2-297e-4f59-b0a4-bf5118e06d90-3`]` **[DEMAT: The Dematerialisation Market Action Taskforce — Letter of Re-appointment – Chair of the Dematerialisation Market Action Taskforce](https://www.indexdata.org/demat-the-dematerialisation-market-action-taskforce-letter-of-re-appointment-chair-of-the-dematerialisation-market-action-taskforce/)** — `2026-12-07` | `6 Pages`
+- `[`UK-GOV-f4c3a0d2-297e-4f59-b0a4-bf5118e06d90-2`]` **[DEMAT: The Dematerialisation Market Action Taskforce — Letter from Economic Secretary to the Treasury to Mark Austin CBE](https://www.indexdata.org/demat-the-dematerialisation-market-action-taskforce-letter-from-economic-secretary-to-the-treasury-to-mark-austin-cbe/)** — `2026-12-07` | `2 Pages`
+- `[`UKSI-2026-1266`]` **[The Financial Services and Markets Act 2023 (Commencement No. 16) Regulations 2026](https://www.indexdata.org/the-financial-services-and-markets-act-2023-commencement-no-16-regulations-2026/)** — `2026-12-02` | `8 Pages`
+- `[`UKSI-2026-1261`]` **[The Free Zones (Revocation and Amendment) Order 2026](https://www.indexdata.org/the-free-zones-revocation-and-amendment-order-2026/)** — `2026-12-01` | `2 Pages`
+- `[`UK-GOV-d20bdb61-884f-4b30-9fb9-0fabb63a6496-2`]` **[Treasury Minutes – November 2026 — Treasury Minutes - November 2026 (Accessible)](https://www.indexdata.org/treasury-minutes-november-2026-treasury-minutes-november-2026-accessible/)** — `2026-11-26` | `35 Pages`
+- `[`UK-GOV-d20bdb61-884f-4b30-9fb9-0fabb63a6496-1`]` **[Treasury Minutes – November 2026 — Treasury Minutes - November 2026](https://www.indexdata.org/treasury-minutes-november-2026-treasury-minutes-november-2026/)** — `2026-11-26` | `40 Pages`
+- `[`UKSI-2026-1218`]` **[The Individual Savings Account (Amendment and Revocation) Regulations 2026](https://www.indexdata.org/the-individual-savings-account-amendment-and-revocation-regulations-2026/)** — `2026-11-19` | `7 Pages`
+- `[`UKSI-2026-1217`]` **[The Value Added Tax (Drugs and Medicines) (Health and Welfare) Order 2026](https://www.indexdata.org/the-value-added-tax-drugs-and-medicines-health-and-welfare-order-2026/)** — `2026-11-19` | `2 Pages`
+- `[`UKSI-2026-1219`]` **[The Financial Services and Markets Act 2000 (Cryptoassets) (Miscellaneous Amendments) Regulations 2026](https://www.indexdata.org/the-financial-services-and-markets-act-2000-cryptoassets-miscellaneous-amendments-regulations-2026/)** — `2026-11-18` | `12 Pages`
+- `[`UKSI-2026-1215`]` **[The Financial Services and Markets Act 2023 (Addition of Relevant Enactments) Regulations 2026](https://www.indexdata.org/the-financial-services-and-markets-act-2023-addition-of-relevant-enactments-regulations-2026/)** — `2026-11-18` | `4 Pages`
+- `[`UKSI-2026-1206`]` **[The Bank Levy (Definitions and Amendments) Regulations 2026](https://www.indexdata.org/the-bank-levy-definitions-and-amendments-regulations-2026/)** — `2026-11-16` | `4 Pages`
+- `[`UKSI-2026-1203`]` **[The Critical Third Parties (Designation) (Amendment) Regulations 2026](https://www.indexdata.org/the-critical-third-parties-designation-amendment-regulations-2026/)** — `2026-11-16` | `2 Pages`
 
 ### [Office for Product Safety and Standards](https://www.indexdata.org/united-kingdom/office-for-product-safety-and-standards/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/office-for-product-safety-and-standards/](https://www.indexdata.org/united-kingdom/office-for-product-safety-and-standards/) | [RSS Feed](https://www.indexdata.org/united-kingdom/office-for-product-safety-and-standards/feed/)
@@ -2032,6 +2031,11 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/secretary
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/sir-john-soane-s-museum/](https://www.indexdata.org/united-kingdom/sir-john-soane-s-museum/) | [RSS Feed](https://www.indexdata.org/united-kingdom/sir-john-soane-s-museum/feed/)
 
 - `[`UK-GOV-3980054d-472b-4e44-8505-0c0a2520e9ff-1`]` **[Sir John Soane's Museum Annual Report and Accounts 2025 to 2026](https://www.indexdata.org/sir-john-soanes-museum-annual-report-and-accounts-2025-to-2026/)** — `2026-12-09` | `70 Pages`
+
+### [UK Defence Innovation](https://www.indexdata.org/united-kingdom/uk-defence-innovation/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/uk-defence-innovation/](https://www.indexdata.org/united-kingdom/uk-defence-innovation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/uk-defence-innovation/feed/)
+
+- `[`UK-GOV-7d83621d-8de8-47e0-a3e7-74a533225d07-1`]` **[Tactical Power Challenge — Tactical Power: Terms and Conditions](https://www.indexdata.org/tactical-power-challenge-tactical-power-terms-and-conditions/)** — `2026-12-11` | `32 Pages`
 
 ### [UK Parliament — Committee on Toxicity of Chemicals in Food, Consumer Products and the Environment](https://www.indexdata.org/united-kingdom/uk-parliament-committee-on-toxicity-of-chemicals-in-food-consumer-products-and-the-environment/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/uk-parliament-committee-on-toxicity-of-chemicals-in-food-consumer-products-and-the-environment/](https://www.indexdata.org/united-kingdom/uk-parliament-committee-on-toxicity-of-chemicals-in-food-consumer-products-and-the-environment/) | [RSS Feed](https://www.indexdata.org/united-kingdom/uk-parliament-committee-on-toxicity-of-chemicals-in-food-consumer-products-and-the-environment/feed/)

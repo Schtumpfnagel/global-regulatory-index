@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,242` across `259` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,246` across `259` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-11 08:01 UTC`
+**Last Automated Sync:** `2026-12-11 08:59 UTC`
 
 ---
 
@@ -18,7 +18,7 @@
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,192` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`920` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`535` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`484` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`488` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`319` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
 - **[Energy Department](https://www.indexdata.org/united-states/energy-department/)** (`261` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/energy-department/) | [RSS Feed](https://www.indexdata.org/united-states/energy-department/feed/)
@@ -275,7 +275,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,242)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,246)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -329,10 +329,13 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-
 - `[`US-BILLS-119hr1669eh`]` **[H.R. 1669 (EH) - An Act To amend the Public Health Service Act to reauthorize the Stop, Observe, Ask, and Respond to Health and Wellness Training Program.](https://www.indexdata.org/h-r-1669-eh-an-act-to-amend-the-public-health-service-act-to-reauthorize-the-stop-observe-ask-and-respond-to-health-and-wellness-training-program/)** — `2026-12-01` | `4 Pages`
 - `[`US-BILLS-119hr1493enr`]` **[H.R. 1493 (ENR) - Dennis John Benigno Traumatic Brain Injury Program Reauthorization Act of 2026](https://www.indexdata.org/h-r-1493-enr-dennis-john-benigno-traumatic-brain-injury-program-reauthorization-act-of-2026/)** — `2026-12-01` | `4 Pages`
 - `[`US-BILLS-119hr1493eas`]` **[H.R. 1493 (EAS) - Dennis John Benigno Traumatic Brain Injury Program Reauthorization Act of 2026](https://www.indexdata.org/h-r-1493-eas-dennis-john-benigno-traumatic-brain-injury-program-reauthorization-act-of-2026/)** — `2026-12-01` | `12 Pages`
+- `[`US-BILLS-119hr11331ih`]` **[H.R. 11331 (IH) - Federal Public Defense Commission Act of 2026](https://www.indexdata.org/h-r-11331-ih-federal-public-defense-commission-act-of-2026/)** — `2026-12-01` | `45 Pages`
 - `[`US-BILLS-119hr11321ih`]` **[H.R. 11321 (IH) - Health Care Extenders and Improvement Act](https://www.indexdata.org/h-r-11321-ih-health-care-extenders-and-improvement-act/)** — `2026-12-01` | `370 Pages`
 - `[`US-BILLS-119hr11293ih`]` **[H.R. 11293 (IH) - EXIM Sanctions Risk Mitigation Act](https://www.indexdata.org/h-r-11293-ih-exim-sanctions-risk-mitigation-act/)** — `2026-12-01` | `2 Pages`
 - `[`US-BILLS-119hr11291ih`]` **[H.R. 11291 (IH) - DPA Public Health Response Improvements Act of 2026](https://www.indexdata.org/h-r-11291-ih-dpa-public-health-response-improvements-act-of-2026/)** — `2026-12-01` | `3 Pages`
 - `[`US-BILLS-119hr11290ih`]` **[H.R. 11290 (IH) - EXIM Temporary Board Improvements Act](https://www.indexdata.org/h-r-11290-ih-exim-temporary-board-improvements-act/)** — `2026-12-01` | `4 Pages`
+- `[`US-BILLS-119hr11288ih`]` **[H.R. 11288 (IH) - EXIM Fraud Risk Management Act](https://www.indexdata.org/h-r-11288-ih-exim-fraud-risk-management-act/)** — `2026-12-01` | `4 Pages`
+- `[`US-BILLS-119hr11286ih`]` **[H.R. 11286 (IH) - EXIM Critical Skills Act](https://www.indexdata.org/h-r-11286-ih-exim-critical-skills-act/)** — `2026-12-01` | `3 Pages`
 - `[`US-BILLS-119hr11285ih`]` **[H.R. 11285 (IH) - CTEP Reauthorization and Advanced Technologies Act](https://www.indexdata.org/h-r-11285-ih-ctep-reauthorization-and-advanced-technologies-act/)** — `2026-12-01` | `2 Pages`
 - `[`US-BILLS-119hr11282ih`]` **[H.R. 11282 (IH) - CTEP Reauthorization and PPE Act](https://www.indexdata.org/h-r-11282-ih-ctep-reauthorization-and-ppe-act/)** — `2026-12-01` | `2 Pages`
 - `[`US-BILLS-119hr11281ih`]` **[H.R. 11281 (IH) - EXIM Speed for Small Business Act](https://www.indexdata.org/h-r-11281-ih-exim-speed-for-small-business-act/)** — `2026-12-01` | `2 Pages`
@@ -340,6 +343,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-
 - `[`US-BILLS-119hr11273ih`]` **[H.R. 11273 (IH) - EXIM Independent Accountability Act](https://www.indexdata.org/h-r-11273-ih-exim-independent-accountability-act/)** — `2026-12-01` | `2 Pages`
 - `[`US-BILLS-119hr11272ih`]` **[H.R. 11272 (IH) - EXIM China Imports Oversight Act](https://www.indexdata.org/h-r-11272-ih-exim-china-imports-oversight-act/)** — `2026-12-01` | `4 Pages`
 - `[`US-BILLS-119hr11271ih`]` **[H.R. 11271 (IH) - EXIM Regional Export Finance Centers Act](https://www.indexdata.org/h-r-11271-ih-exim-regional-export-finance-centers-act/)** — `2026-12-01` | `3 Pages`
+- `[`US-BILLS-119hr11265ih`]` **[H.R. 11265 (IH) - H–1B Enforcement and Accountability Act of 2026](https://www.indexdata.org/h-r-11265-ih-h-1b-enforcement-and-accountability-act-of-2026/)** — `2026-12-01` | `8 Pages`
 - `[`US-BILLS-119hr11264ih`]` **[H.R. 11264 (IH) - Get Politics Out of Accreditation Act](https://www.indexdata.org/h-r-11264-ih-get-politics-out-of-accreditation-act/)** — `2026-12-01` | `5 Pages`
 - `[`US-BILLS-119hr11259ih`]` **[H.R. 11259 (IH) - Ratepayer Right to Know Act](https://www.indexdata.org/h-r-11259-ih-ratepayer-right-to-know-act/)** — `2026-12-01` | `7 Pages`
 - `[`US-BILLS-119hr11258ih`]` **[H.R. 11258 (IH) - Abortion Justice Act of 2026](https://www.indexdata.org/h-r-11258-ih-abortion-justice-act-of-2026/)** — `2026-12-01` | `26 Pages`
@@ -1441,7 +1445,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/environmen
 - `[`2026-22647`]` **[Air Plan Revisions; Arizona; Maricopa County Air Quality Department; New Source Review; Emission Reduction Credits](https://www.indexdata.org/air-plan-revisions-arizona-maricopa-county-air-quality-department-new-source-review-emission-reduction-credits-2/)** — `2026-11-05` | `8 Pages`
 - `[`2026-22404`]` **[National Emission Standards for Hazardous Air Pollutants: Lime Manufacturing Plants Technology Review; Correction](https://www.indexdata.org/national-emission-standards-for-hazardous-air-pollutants-lime-manufacturing-plants-technology-review-correction-2/)** — `2026-11-03` | `2 Pages`
 - `[`2026-22295`]` **[Significant New Use Rules on Certain Chemical Substances (26-7)](https://www.indexdata.org/significant-new-use-rules-on-certain-chemical-substances-26-7/)** — `2026-10-31` | `19 Pages`
-- `[`2026-22176`]` **[Dimethyl Sulfoxide in Pesticide Formulations; Exemptions From the Requirement of a Tolerance](https://www.indexdata.org/dimethyl-sulfoxide-in-pesticide-formulations-exemptions-from-the-requirement-of-a-tolerance/)** — `2026-10-30` | `5 Pages`
 
 ### [National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
@@ -1482,24 +1485,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/national-p
 - `[`US-FRPI-2026-22985`]` **[Inventory Completion: Verde Valley Archaeology Center and Museum, Camp Verde, AZ](https://www.indexdata.org/inventory-completion-verde-valley-archaeology-center-and-museum-camp-verde-az/)** — `2026-11-10` | `3 Pages`
 - `[`US-FRPI-2026-22984`]` **[Inventory Completion: U.S. Department of Agriculture, Forest Service, Fremont-Winema National Forest, Lakeview, OR](https://www.indexdata.org/inventory-completion-u-s-department-of-agriculture-forest-service-fremont-winema-national-forest-lakeview-or/)** — `2026-11-10` | `3 Pages`
 
-### [Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/food-and-drug-administration/](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
-
-- `[`2026-24998`]` **[Zinpro Corporation, Filing of Food Additive Petition (Animal Use)](https://www.indexdata.org/zinpro-corporation-filing-of-food-additive-petition-animal-use/)** — `2026-12-09` | `2 Pages`
-- `[`2026-24984`]` **[Medical Devices; General Hospital and Personal Use Devices; Classification of the Body Temperature Sensing Software](https://www.indexdata.org/medical-devices-general-hospital-and-personal-use-devices-classification-of-the-body-temperature-sensing-software/)** — `2026-12-09` | `3 Pages`
-- `[`2026-24983`]` **[Medical Devices; General and Plastic Surgery Devices; Classification of the Electromechanical System for Open Microsurgery](https://www.indexdata.org/medical-devices-general-and-plastic-surgery-devices-classification-of-the-electromechanical-system-for-open-microsurgery/)** — `2026-12-09` | `4 Pages`
-- `[`2026-24982`]` **[Medical Devices; Orthopedic Devices; Classification of the Limb and Joint Salvage Device With Quaternary Ammonium Compound Coating](https://www.indexdata.org/medical-devices-orthopedic-devices-classification-of-the-limb-and-joint-salvage-device-with-quaternary-ammonium-compound-coating/)** — `2026-12-09` | `3 Pages`
-- `[`2026-24981`]` **[Medical Devices; Ophthalmic Devices; Classification of the Home Monitoring Ophthalmic Imaging Device](https://www.indexdata.org/medical-devices-ophthalmic-devices-classification-of-the-home-monitoring-ophthalmic-imaging-device/)** — `2026-12-09` | `4 Pages`
-- `[`2026-24980`]` **[Medical Devices; General Hospital and Personal Use Devices; Classification of the Software Device To Aid in the Prediction or Diagnosis of Sepsis](https://www.indexdata.org/medical-devices-general-hospital-and-personal-use-devices-classification-of-the-software-device-to-aid-in-the-prediction-or-diagnosis-of-sepsis/)** — `2026-12-09` | `3 Pages`
-- `[`2026-24659`]` **[Administrative Detention of Tobacco Products](https://www.indexdata.org/administrative-detention-of-tobacco-products/)** — `2026-12-04` | `12 Pages`
-- `[`2026-24517`]` **[Uniform Compliance Date for Food Labeling Regulations](https://www.indexdata.org/uniform-compliance-date-for-food-labeling-regulations-3/)** — `2026-12-03` | `2 Pages`
-- `[`2026-24009`]` **[VIAVI Solutions; Filing of Color Additive Petition](https://www.indexdata.org/viavi-solutions-filing-of-color-additive-petition/)** — `2026-11-25` | `2 Pages`
-- `[`2026-22593`]` **[Medical Devices; Hematology and Pathology Devices; Classification of the Digital Cervical Cytology Slide Imaging System With Artificial Intelligence Algorithm](https://www.indexdata.org/medical-devices-hematology-and-pathology-devices-classification-of-the-digital-cervical-cytology-slide-imaging-system-with-artificial-intelligence-algorithm/)** — `2026-11-05` | `4 Pages`
-- `[`2026-22182`]` **[Medical Devices; Anesthesiology Devices; Classification of the Over-the-Counter Device To Assess Risk of Sleep Apnea](https://www.indexdata.org/medical-devices-anesthesiology-devices-classification-of-the-over-the-counter-device-to-assess-risk-of-sleep-apnea/)** — `2026-10-30` | `4 Pages`
-- `[`2026-22181`]` **[Medical Devices; Anesthesiology Devices; Classification of the Spinal Imaging System for Neuraxial Procedures](https://www.indexdata.org/medical-devices-anesthesiology-devices-classification-of-the-spinal-imaging-system-for-neuraxial-procedures/)** — `2026-10-30` | `3 Pages`
-- `[`2026-22180`]` **[Medical Devices; Radiology Devices; Classification of the Radiology Software for Referral of Findings Related to Fibrotic Lung Disease](https://www.indexdata.org/medical-devices-radiology-devices-classification-of-the-radiology-software-for-referral-of-findings-related-to-fibrotic-lung-disease/)** — `2026-10-30` | `4 Pages`
-- `[`2026-22179`]` **[Medical Devices; General and Plastic Surgery Devices; Classification of the Software-Aided Adjunctive Diagnostic Device for Use by Physicians on Lesions Suspicious for Skin Cancer](https://www.indexdata.org/medical-devices-general-and-plastic-surgery-devices-classification-of-the-software-aided-adjunctive-diagnostic-device-for-use-by-physicians-on-lesions-suspicious-for-skin-cancer/)** — `2026-10-30` | `3 Pages`
-
 ### [Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-communications-commission/](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
 
@@ -1533,6 +1518,23 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-en
 - `[`US-FRPI-2026-22879`]` **[Combined Filings](https://www.indexdata.org/combined-filings-2/)** — `2026-11-09` | `11 Pages`
 - `[`US-FRPI-2026-22878`]` **[Institution of Section 206 Proceeding and Refund Effective Date: ConocoPhillips Co.](https://www.indexdata.org/institution-of-section-206-proceeding-and-refund-effective-date-conocophillips-co/)** — `2026-11-09` | `2 Pages`
 - `[`US-FRPI-2026-22877`]` **[Combined Filings](https://www.indexdata.org/combined-filings/)** — `2026-11-09` | `3 Pages`
+
+### [Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/food-and-drug-administration/](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
+
+- `[`2026-24998`]` **[Zinpro Corporation, Filing of Food Additive Petition (Animal Use)](https://www.indexdata.org/zinpro-corporation-filing-of-food-additive-petition-animal-use/)** — `2026-12-09` | `2 Pages`
+- `[`2026-24984`]` **[Medical Devices; General Hospital and Personal Use Devices; Classification of the Body Temperature Sensing Software](https://www.indexdata.org/medical-devices-general-hospital-and-personal-use-devices-classification-of-the-body-temperature-sensing-software/)** — `2026-12-09` | `3 Pages`
+- `[`2026-24983`]` **[Medical Devices; General and Plastic Surgery Devices; Classification of the Electromechanical System for Open Microsurgery](https://www.indexdata.org/medical-devices-general-and-plastic-surgery-devices-classification-of-the-electromechanical-system-for-open-microsurgery/)** — `2026-12-09` | `4 Pages`
+- `[`2026-24982`]` **[Medical Devices; Orthopedic Devices; Classification of the Limb and Joint Salvage Device With Quaternary Ammonium Compound Coating](https://www.indexdata.org/medical-devices-orthopedic-devices-classification-of-the-limb-and-joint-salvage-device-with-quaternary-ammonium-compound-coating/)** — `2026-12-09` | `3 Pages`
+- `[`2026-24981`]` **[Medical Devices; Ophthalmic Devices; Classification of the Home Monitoring Ophthalmic Imaging Device](https://www.indexdata.org/medical-devices-ophthalmic-devices-classification-of-the-home-monitoring-ophthalmic-imaging-device/)** — `2026-12-09` | `4 Pages`
+- `[`2026-24980`]` **[Medical Devices; General Hospital and Personal Use Devices; Classification of the Software Device To Aid in the Prediction or Diagnosis of Sepsis](https://www.indexdata.org/medical-devices-general-hospital-and-personal-use-devices-classification-of-the-software-device-to-aid-in-the-prediction-or-diagnosis-of-sepsis/)** — `2026-12-09` | `3 Pages`
+- `[`2026-24659`]` **[Administrative Detention of Tobacco Products](https://www.indexdata.org/administrative-detention-of-tobacco-products/)** — `2026-12-04` | `12 Pages`
+- `[`2026-24517`]` **[Uniform Compliance Date for Food Labeling Regulations](https://www.indexdata.org/uniform-compliance-date-for-food-labeling-regulations-3/)** — `2026-12-03` | `2 Pages`
+- `[`2026-24009`]` **[VIAVI Solutions; Filing of Color Additive Petition](https://www.indexdata.org/viavi-solutions-filing-of-color-additive-petition/)** — `2026-11-25` | `2 Pages`
+- `[`2026-22593`]` **[Medical Devices; Hematology and Pathology Devices; Classification of the Digital Cervical Cytology Slide Imaging System With Artificial Intelligence Algorithm](https://www.indexdata.org/medical-devices-hematology-and-pathology-devices-classification-of-the-digital-cervical-cytology-slide-imaging-system-with-artificial-intelligence-algorithm/)** — `2026-11-05` | `4 Pages`
+- `[`2026-22182`]` **[Medical Devices; Anesthesiology Devices; Classification of the Over-the-Counter Device To Assess Risk of Sleep Apnea](https://www.indexdata.org/medical-devices-anesthesiology-devices-classification-of-the-over-the-counter-device-to-assess-risk-of-sleep-apnea/)** — `2026-10-30` | `4 Pages`
+- `[`2026-22181`]` **[Medical Devices; Anesthesiology Devices; Classification of the Spinal Imaging System for Neuraxial Procedures](https://www.indexdata.org/medical-devices-anesthesiology-devices-classification-of-the-spinal-imaging-system-for-neuraxial-procedures/)** — `2026-10-30` | `3 Pages`
+- `[`2026-22180`]` **[Medical Devices; Radiology Devices; Classification of the Radiology Software for Referral of Findings Related to Fibrotic Lung Disease](https://www.indexdata.org/medical-devices-radiology-devices-classification-of-the-radiology-software-for-referral-of-findings-related-to-fibrotic-lung-disease/)** — `2026-10-30` | `4 Pages`
 
 ### [Coast Guard](https://www.indexdata.org/united-states/coast-guard/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guard/](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
@@ -1835,14 +1837,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/consumer-f
 - `[`2026-24346`]` **[Truth in Lending (Regulation Z)](https://www.indexdata.org/truth-in-lending-regulation-z-5/)** — `2026-11-28` | `6 Pages`
 - `[`2026-24345`]` **[Consumer Leasing (Regulation M)](https://www.indexdata.org/consumer-leasing-regulation-m-5/)** — `2026-11-28` | `4 Pages`
 
-### [Education Department](https://www.indexdata.org/united-states/education-department/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/education-department/](https://www.indexdata.org/united-states/education-department/) | [RSS Feed](https://www.indexdata.org/united-states/education-department/feed/)
-
-- `[`2026-24891`]` **[Impact Aid Programs; Corrections](https://www.indexdata.org/impact-aid-programs-corrections/)** — `2026-12-08` | `2 Pages`
-- `[`US-FR-2026-23616`]` **[Privacy Act of 1974; Matching Program](https://www.indexdata.org/privacy-act-of-1974-matching-program/)** — `2026-11-19` | `2 Pages`
-- `[`2026-22615`]` **[Proposed Priorities and Definitions-Secretary's Supplemental Priorities and Definitions](https://www.indexdata.org/proposed-priorities-and-definitions-secretarys-supplemental-priorities-and-definitions/)** — `2026-11-05` | `18 Pages`
-- `[`2026-22174`]` **[Accreditation, Innovation, and Modernization: The Secretary's Recognition of Accrediting Agencies; Institutional Eligibility Under the Higher Education Act of 1965, as Amended; Student Assistance General Provisions](https://www.indexdata.org/accreditation-innovation-and-modernization-the-secretarys-recognition-of-accrediting-agencies-institutional-eligibility-under-the-higher-education-act-of-1965-as-amended-student-assistance-gen-2/)** — `2026-10-30` | `109 Pages`
-
 ### [Federal Reserve System](https://www.indexdata.org/united-states/federal-reserve-system/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-reserve-system/](https://www.indexdata.org/united-states/federal-reserve-system/) | [RSS Feed](https://www.indexdata.org/united-states/federal-reserve-system/feed/)
 
@@ -1910,6 +1904,13 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/defense-de
 - `[`US-FRPI-2026-23656`]` **[Arms Sales](https://www.indexdata.org/arms-sales/)** — `2026-11-19` | `4 Pages`
 - `[`US-FRPI-2026-23655`]` **[Arms Sales](https://www.indexdata.org/arms-sales-2/)** — `2026-11-19` | `6 Pages`
 - `[`US-FRPI-2026-23654`]` **[Arms Sales](https://www.indexdata.org/arms-sales-3/)** — `2026-11-19` | `4 Pages`
+
+### [Education Department](https://www.indexdata.org/united-states/education-department/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/education-department/](https://www.indexdata.org/united-states/education-department/) | [RSS Feed](https://www.indexdata.org/united-states/education-department/feed/)
+
+- `[`2026-24891`]` **[Impact Aid Programs; Corrections](https://www.indexdata.org/impact-aid-programs-corrections/)** — `2026-12-08` | `2 Pages`
+- `[`US-FR-2026-23616`]` **[Privacy Act of 1974; Matching Program](https://www.indexdata.org/privacy-act-of-1974-matching-program/)** — `2026-11-19` | `2 Pages`
+- `[`2026-22615`]` **[Proposed Priorities and Definitions-Secretary's Supplemental Priorities and Definitions](https://www.indexdata.org/proposed-priorities-and-definitions-secretarys-supplemental-priorities-and-definitions/)** — `2026-11-05` | `18 Pages`
 
 ### [Employment and Training Administration](https://www.indexdata.org/united-states/employment-and-training-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/employment-and-training-administration/](https://www.indexdata.org/united-states/employment-and-training-administration/) | [RSS Feed](https://www.indexdata.org/united-states/employment-and-training-administration/feed/)
@@ -2226,11 +2227,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/national-i
 Canonical Authority Archive: [https://www.indexdata.org/united-states/occupational-safety-and-health-review-commission/](https://www.indexdata.org/united-states/occupational-safety-and-health-review-commission/) | [RSS Feed](https://www.indexdata.org/united-states/occupational-safety-and-health-review-commission/feed/)
 
 - `[`2026-23762`]` **[Regulations Implementing the Privacy Act](https://www.indexdata.org/regulations-implementing-the-privacy-act/)** — `2026-11-21` | `2 Pages`
-
-### [Office of the Secretary](https://www.indexdata.org/united-states/office-of-the-secretary/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/office-of-the-secretary/](https://www.indexdata.org/united-states/office-of-the-secretary/) | [RSS Feed](https://www.indexdata.org/united-states/office-of-the-secretary/feed/)
-
-- `[`2026-22165`]` **[Electronic Payments for FOIA Requests](https://www.indexdata.org/electronic-payments-for-foia-requests/)** — `2026-10-30` | `2 Pages`
 
 ### [Pipeline and Hazardous Materials Safety Administration](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/) | [RSS Feed](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/feed/)
