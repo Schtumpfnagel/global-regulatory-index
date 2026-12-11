@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/european-union/feed/](https://www.indexdata.org/european-union/feed/)  
 **Wikidata Sovereign Entity:** [`Q458`](https://www.wikidata.org/wiki/Q458)  
 **Governing Open-Government Framework:** *Commission Decision 2011/833/EU*  
-**Total Indexed Dossiers in European Union:** `5,561` across `29` issuing authorities  
+**Total Indexed Dossiers in European Union:** `5,565` across `29` issuing authorities  
 **Catalog Volumes:** [Part 1](european-union.md) | [Part 2](european-union-part-2.md) | **[Part 3 (Current)]** | [Part 4](european-union-part-4.md)  
-**Last Automated Sync:** `2026-12-11 01:56 UTC`
+**Last Automated Sync:** `2026-12-11 02:58 UTC`
 
 ---
 
@@ -18,7 +18,7 @@
 - **[European Parliament and Council of the EU](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-eu/)** (`646` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-eu/) | [RSS Feed](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-eu/feed/)
 - **[Council of the European Union](https://www.indexdata.org/european-union/council-of-the-european-union/)** (`638` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/council-of-the-european-union/) | [RSS Feed](https://www.indexdata.org/european-union/council-of-the-european-union/feed/)
 - **[European Investment Fund (EIF)](https://www.indexdata.org/european-union/european-investment-fund-eif/)** (`447` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-investment-fund-eif/) | [RSS Feed](https://www.indexdata.org/european-union/european-investment-fund-eif/feed/)
-- **[European Medicines Agency (EMA)](https://www.indexdata.org/european-union/european-medicines-agency-ema/)** (`129` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-medicines-agency-ema/) | [RSS Feed](https://www.indexdata.org/european-union/european-medicines-agency-ema/feed/) | [Wikidata `Q130146`](https://www.wikidata.org/wiki/Q130146)
+- **[European Medicines Agency (EMA)](https://www.indexdata.org/european-union/european-medicines-agency-ema/)** (`133` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-medicines-agency-ema/) | [RSS Feed](https://www.indexdata.org/european-union/european-medicines-agency-ema/feed/) | [Wikidata `Q130146`](https://www.wikidata.org/wiki/Q130146)
 - **[European Central Bank (ECB)](https://www.indexdata.org/european-union/european-central-bank-ecb/)** (`25` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-central-bank-ecb/) | [RSS Feed](https://www.indexdata.org/european-union/european-central-bank-ecb/feed/) | [Wikidata `Q8901`](https://www.wikidata.org/wiki/Q8901)
 - **[European Environment Agency (EEA)](https://www.indexdata.org/european-union/european-environment-agency-eea/)** (`18` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-environment-agency-eea/) | [RSS Feed](https://www.indexdata.org/european-union/european-environment-agency-eea/feed/) | [Wikidata `Q693152`](https://www.wikidata.org/wiki/Q693152)
 - **[Court of Justice of the European Union](https://www.indexdata.org/european-union/court-of-justice-of-the-european-union/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/court-of-justice-of-the-european-union/) | [RSS Feed](https://www.indexdata.org/european-union/court-of-justice-of-the-european-union/feed/)
@@ -45,11 +45,15 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 5,561)
+## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 5,565)
 
 ### [European Investment Bank (EIB)](https://www.indexdata.org/european-union/european-investment-bank-eib/)
 Canonical Authority Archive: [https://www.indexdata.org/european-union/european-investment-bank-eib/](https://www.indexdata.org/european-union/european-investment-bank-eib/) | [RSS Feed](https://www.indexdata.org/european-union/european-investment-bank-eib/feed/)
 
+- `[`EIB-PIPE-20080445_nts_en`]` **[EIB Project Environmental Assessment: 20080445 Non-Technical Summary (NTS)](https://www.indexdata.org/eib-project-environmental-assessment-20080445-non-technical-summary-nts/)** — `2025-04-15` | `7 Pages`
+- `[`EIB-PIPE-20080417_esia_en`]` **[EIB Project Environmental Assessment: 20080417 Environmental and Social Impact Assessment (ESIA)](https://www.indexdata.org/eib-project-environmental-assessment-20080417-environmental-and-social-impact-assessment-esia/)** — `2025-04-15` | `376 Pages`
+- `[`EIB-PIPE-20080413_nts_en`]` **[EIB Project Environmental Assessment: 20080413 Non-Technical Summary (NTS)](https://www.indexdata.org/eib-project-environmental-assessment-20080413-non-technical-summary-nts/)** — `2025-04-15` | `16 Pages`
+- `[`EIB-PIPE-20080381_nts_en`]` **[EIB Project Environmental Assessment: 20080381 Non-Technical Summary (NTS)](https://www.indexdata.org/eib-project-environmental-assessment-20080381-non-technical-summary-nts/)** — `2025-04-15` | `5 Pages`
 - `[`EIB-PIPE-20080371_nts_en`]` **[EIB Project Environmental Assessment: 20080371 Non-Technical Summary (NTS)](https://www.indexdata.org/eib-project-environmental-assessment-20080371-non-technical-summary-nts/)** — `2025-04-15` | `8 Pages`
 - `[`EIB-PIPE-20080371_nts3_en`]` **[EIB Project Environmental Assessment: 20080371 Nts3](https://www.indexdata.org/eib-project-environmental-assessment-20080371-nts3/)** — `2025-04-15` | `8 Pages`
 - `[`EIB-PIPE-20080371_nts2_en`]` **[EIB Project Environmental Assessment: 20080371 Nts2](https://www.indexdata.org/eib-project-environmental-assessment-20080371-nts2/)** — `2025-04-15` | `21 Pages`
@@ -1546,10 +1550,6 @@ Canonical Authority Archive: [https://www.indexdata.org/european-union/european-
 - `[`EIB-EFS-eibis_2017_austria_en`]` **[EIB Investment Survey (EIBIS) 2017 Austria](https://www.indexdata.org/eib-investment-survey-eibis-2017-austria/)** — `2025-04-14` | `24 Pages`
 - `[`EIB-EFS-eibis_2016_united_kingdom_en`]` **[EIB Investment Survey (EIBIS) 2016 United Kingdom](https://www.indexdata.org/eib-investment-survey-eibis-2016-united-kingdom/)** — `2025-04-14` | `20 Pages`
 - `[`EIB-EFS-eibis_2016_ue_en`]` **[EIB Investment Survey (EIBIS) 2016 ue](https://www.indexdata.org/eib-investment-survey-eibis-2016-ue/)** — `2025-04-14` | `28 Pages`
-- `[`EIB-EFS-eibis_2016_sweden_en`]` **[EIB Investment Survey (EIBIS) 2016 Sweden](https://www.indexdata.org/eib-investment-survey-eibis-2016-sweden/)** — `2025-04-14` | `20 Pages`
-- `[`EIB-EFS-eibis_2016_spain_en`]` **[EIB Investment Survey (EIBIS) 2016 Spain](https://www.indexdata.org/eib-investment-survey-eibis-2016-spain/)** — `2025-04-14` | `20 Pages`
-- `[`EIB-EFS-eibis_2016_slovenia_en`]` **[EIB Investment Survey (EIBIS) 2016 Slovenia](https://www.indexdata.org/eib-investment-survey-eibis-2016-slovenia/)** — `2025-04-14` | `20 Pages`
-- `[`EIB-EFS-eibis_2016_slovakia_en`]` **[EIB Investment Survey (EIBIS) 2016 Slovakia](https://www.indexdata.org/eib-investment-survey-eibis-2016-slovakia/)** — `2025-04-14` | `20 Pages`
 
 ---
 
