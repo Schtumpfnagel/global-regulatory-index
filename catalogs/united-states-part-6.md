@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,232` across `259` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,234` across `259` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | **[Part 6 (Current)]** | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-11 04:00 UTC`
+**Last Automated Sync:** `2026-12-11 04:10 UTC`
 
 ---
 
@@ -18,7 +18,7 @@
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,192` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`920` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`535` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`478` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`480` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`319` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
 - **[Energy Department](https://www.indexdata.org/united-states/energy-department/)** (`261` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/energy-department/) | [RSS Feed](https://www.indexdata.org/united-states/energy-department/feed/)
@@ -275,7 +275,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 7,501–9,000 of 16,232)
+## Indexed Statutory & Regulatory Dossiers (Records 7,501–9,000 of 16,234)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
@@ -916,7 +916,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/environmen
 - `[`2024-31617`]` **[Air Quality Designations; KY; Redesignation of the Kentucky Portion of the Louisville, KY-IN 2015 8-Hour Ozone Nonattainment Area to Attainment](https://www.indexdata.org/air-quality-designations-ky-redesignation-of-the-kentucky-portion-of-the-louisville-ky-in-2015-8-hour-ozone-nonattainment-area-to-attainment/)** — `2025-01-03` | `4 Pages`
 - `[`2024-30717`]` **[Air Plan Approval; Ohio; Moderate Attainment Plan Elements for the Cleveland Area for the 2015 Ozone Standard](https://www.indexdata.org/air-plan-approval-ohio-moderate-attainment-plan-elements-for-the-cleveland-area-for-the-2015-ozone-standard-2/)** — `2025-01-03` | `12 Pages`
 - `[`2024-31396`]` **[Air Plan Revisions; California; Feather River Air Quality Management District](https://www.indexdata.org/air-plan-revisions-california-feather-river-air-quality-management-district-2/)** — `2024-12-31` | `4 Pages`
-- `[`2024-30930`]` **[Preliminary Lists Identifying Manufacturers Subject to Fee Obligations for Five Chemical Substances Undergoing EPA-Initiated Risk Evaluations Under the Toxic Substances Control Act (TSCA); Notice of Availability and Request for Comment](https://www.indexdata.org/preliminary-lists-identifying-manufacturers-subject-to-fee-obligations-for-five-chemical-substances-undergoing-epa-initiated-risk-evaluations-under-the-toxic-substances-control-act-tsca-notice-of-a/)** — `2024-12-31` | `5 Pages`
 
 ### [Coast Guard](https://www.indexdata.org/united-states/coast-guard/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guard/](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
@@ -1017,6 +1016,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guar
 ### [National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
 
+- `[`2025-10561`]` **[Snapper-Grouper Fishery of the South Atlantic; Amendment 59](https://www.indexdata.org/snapper-grouper-fishery-of-the-south-atlantic-amendment-59/)** — `2025-06-11` | `13 Pages`
 - `[`2025-10330`]` **[Pacific Halibut Fisheries of the West Coast; 2025 Catch Sharing Plan; Inseason Action](https://www.indexdata.org/pacific-halibut-fisheries-of-the-west-coast-2025-catch-sharing-plan-inseason-action-2/)** — `2025-06-06` | `2 Pages`
 - `[`2025-10110`]` **[Fisheries of the Exclusive Economic Zone Off Alaska; Amendment 125 to the Bering Sea and Aleutian Islands Fishery Management Plan; Pacific Cod Small Boat Access](https://www.indexdata.org/fisheries-of-the-exclusive-economic-zone-off-alaska-amendment-125-to-the-bering-sea-and-aleutian-islands-fishery-management-plan-pacific-cod-small-boat-access-3/)** — `2025-06-04` | `2 Pages`
 - `[`2025-10069`]` **[Fisheries Off West Coast States; Coastal Pelagic Species Fisheries; Amendment 23 to the Coastal Pelagic Species Fishery Management Plan](https://www.indexdata.org/fisheries-off-west-coast-states-coastal-pelagic-species-fisheries-amendment-23-to-the-coastal-pelagic-species-fishery-management-plan/)** — `2025-06-03` | `4 Pages`
@@ -1227,6 +1227,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-co
 ### [Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/food-and-drug-administration/](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 
+- `[`2025-10549`]` **[Hematology and Pathology Devices; Reclassification of In Situ Hybridization Test Systems for Use With a Corresponding Approved Oncology Therapeutic Product](https://www.indexdata.org/hematology-and-pathology-devices-reclassification-of-in-situ-hybridization-test-systems-for-use-with-a-corresponding-approved-oncology-therapeutic-product-2/)** — `2025-06-11` | `10 Pages`
 - `[`2025-09883`]` **[Medical Devices; Immunology and Microbiology Devices; Classification of the Device To Detect Bacterial Protease Activity in Chronic Wound Fluid](https://www.indexdata.org/medical-devices-immunology-and-microbiology-devices-classification-of-the-device-to-detect-bacterial-protease-activity-in-chronic-wound-fluid/)** — `2025-06-02` | `3 Pages`
 - `[`2025-09837`]` **[Medical Devices; Radiology Devices; Classification of the Radiological Acquisition and/or Optimization Guidance System](https://www.indexdata.org/medical-devices-radiology-devices-classification-of-the-radiological-acquisition-and-or-optimization-guidance-system/)** — `2025-06-02` | `3 Pages`
 - `[`2025-09776`]` **[Medical Devices; Clinical Chemistry and Clinical Toxicology Devices; Classification of the Anti-Mullerian Hormone Test System](https://www.indexdata.org/medical-devices-clinical-chemistry-and-clinical-toxicology-devices-classification-of-the-anti-mullerian-hormone-test-system/)** — `2025-05-30` | `3 Pages`
@@ -1802,14 +1803,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/health-and
 - `[`2025-00670`]` **[Privacy Act; Implementation](https://www.indexdata.org/privacy-act-implementation-2/)** — `2025-01-16` | `5 Pages`
 - `[`2025-00425`]` **[Mandatory Guidelines for Federal Workplace Drug Testing Programs-Authorized Testing Panels](https://www.indexdata.org/mandatory-guidelines-for-federal-workplace-drug-testing-programs-authorized-testing-panels-2/)** — `2025-01-16` | `7 Pages`
 
-### [Children and Families Administration](https://www.indexdata.org/united-states/children-and-families-administration/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/children-and-families-administration/](https://www.indexdata.org/united-states/children-and-families-administration/) | [RSS Feed](https://www.indexdata.org/united-states/children-and-families-administration/feed/)
-
-- `[`2025-04971`]` **[Unaccompanied Children Program Foundational Rule; Update To Accord With Statutory Requirements](https://www.indexdata.org/unaccompanied-children-program-foundational-rule-update-to-accord-with-statutory-requirements/)** — `2025-03-25` | `3 Pages`
-- `[`2025-03147`]` **[Name Change From Office of Child Support Enforcement to Office of Child Support Services; Reopening of Comment Period and Delaying Effective Date](https://www.indexdata.org/name-change-from-office-of-child-support-enforcement-to-office-of-child-support-services-reopening-of-comment-period-and-delaying-effective-date/)** — `2025-02-27` | `2 Pages`
-- `[`2025-00638`]` **[Parentage Establishment in the Child Support Services Program; Withdrawal](https://www.indexdata.org/parentage-establishment-in-the-child-support-services-program-withdrawal/)** — `2025-01-15` | `2 Pages`
-- `[`2024-30987`]` **[Name Change From Office of Child Support Enforcement to Office of Child Support Services](https://www.indexdata.org/name-change-from-office-of-child-support-enforcement-to-office-of-child-support-services/)** — `2024-12-31` | `7 Pages`
-
 ### [Defense Acquisition Regulations System](https://www.indexdata.org/united-states/defense-acquisition-regulations-system/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/defense-acquisition-regulations-system/](https://www.indexdata.org/united-states/defense-acquisition-regulations-system/) | [RSS Feed](https://www.indexdata.org/united-states/defense-acquisition-regulations-system/feed/)
 
@@ -1865,6 +1858,13 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/surface-mi
 - `[`2025-01131`]` **[West Virginia Regulatory Program; Correction](https://www.indexdata.org/west-virginia-regulatory-program-correction/)** — `2025-01-17` | `2 Pages`
 - `[`2025-00333`]` **[Montana Regulatory Program](https://www.indexdata.org/montana-regulatory-program-13/)** — `2025-01-15` | `15 Pages`
 - `[`2025-00198`]` **[Wyoming Regulatory Program](https://www.indexdata.org/wyoming-regulatory-program-4/)** — `2025-01-13` | `8 Pages`
+
+### [Children and Families Administration](https://www.indexdata.org/united-states/children-and-families-administration/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/children-and-families-administration/](https://www.indexdata.org/united-states/children-and-families-administration/) | [RSS Feed](https://www.indexdata.org/united-states/children-and-families-administration/feed/)
+
+- `[`2025-04971`]` **[Unaccompanied Children Program Foundational Rule; Update To Accord With Statutory Requirements](https://www.indexdata.org/unaccompanied-children-program-foundational-rule-update-to-accord-with-statutory-requirements/)** — `2025-03-25` | `3 Pages`
+- `[`2025-03147`]` **[Name Change From Office of Child Support Enforcement to Office of Child Support Services; Reopening of Comment Period and Delaying Effective Date](https://www.indexdata.org/name-change-from-office-of-child-support-enforcement-to-office-of-child-support-services-reopening-of-comment-period-and-delaying-effective-date/)** — `2025-02-27` | `2 Pages`
+- `[`2025-00638`]` **[Parentage Establishment in the Child Support Services Program; Withdrawal](https://www.indexdata.org/parentage-establishment-in-the-child-support-services-program-withdrawal/)** — `2025-01-15` | `2 Pages`
 
 ### [Commodity Futures Trading Commission](https://www.indexdata.org/united-states/commodity-futures-trading-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/commodity-futures-trading-commission/](https://www.indexdata.org/united-states/commodity-futures-trading-commission/) | [RSS Feed](https://www.indexdata.org/united-states/commodity-futures-trading-commission/feed/)

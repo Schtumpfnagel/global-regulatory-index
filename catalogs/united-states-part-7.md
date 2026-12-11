@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,232` across `259` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,234` across `259` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | **[Part 7 (Current)]** | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-11 04:00 UTC`
+**Last Automated Sync:** `2026-12-11 04:10 UTC`
 
 ---
 
@@ -18,7 +18,7 @@
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,192` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`920` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`535` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`478` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`480` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`319` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
 - **[Energy Department](https://www.indexdata.org/united-states/energy-department/)** (`261` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/energy-department/) | [RSS Feed](https://www.indexdata.org/united-states/energy-department/feed/)
@@ -275,7 +275,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 9,001–10,500 of 16,232)
+## Indexed Statutory & Regulatory Dossiers (Records 9,001–10,500 of 16,234)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
@@ -621,6 +621,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-av
 ### [Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/environmental-protection-agency/](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
 
+- `[`2024-30930`]` **[Preliminary Lists Identifying Manufacturers Subject to Fee Obligations for Five Chemical Substances Undergoing EPA-Initiated Risk Evaluations Under the Toxic Substances Control Act (TSCA); Notice of Availability and Request for Comment](https://www.indexdata.org/preliminary-lists-identifying-manufacturers-subject-to-fee-obligations-for-five-chemical-substances-undergoing-epa-initiated-risk-evaluations-under-the-toxic-substances-control-act-tsca-notice-of-a/)** — `2024-12-31` | `5 Pages`
 - `[`2024-30747`]` **[Air Plan Disapproval; Louisiana; Removal of Excess Emissions Provisions; Correction](https://www.indexdata.org/air-plan-disapproval-louisiana-removal-of-excess-emissions-provisions-correction/)** — `2024-12-30` | `3 Pages`
 - `[`2024-30740`]` **[Air Plan Approval; Ohio; Title V Operating Permit Rules Revisions](https://www.indexdata.org/air-plan-approval-ohio-title-v-operating-permit-rules-revisions-2/)** — `2024-12-30` | `2 Pages`
 - `[`2024-30739`]` **[Air Plan Approval; Ohio; Title V Operating Permit Rules Revisions](https://www.indexdata.org/air-plan-approval-ohio-title-v-operating-permit-rules-revisions/)** — `2024-12-30` | `3 Pages`
@@ -967,7 +968,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guar
 - `[`2024-19945`]` **[Safety Zone; Upper Galveston Bay, Kemah, TX](https://www.indexdata.org/safety-zone-upper-galveston-bay-kemah-tx-2/)** — `2024-09-05` | `3 Pages`
 - `[`2024-19908`]` **[Special Local Regulation; Galveston Channel, Galveston, TX](https://www.indexdata.org/special-local-regulation-galveston-channel-galveston-tx-3/)** — `2024-09-05` | `3 Pages`
 - `[`2024-19847`]` **[Special Local Regulation; Seddon Channel, Tampa, FL](https://www.indexdata.org/special-local-regulation-seddon-channel-tampa-fl-2/)** — `2024-09-05` | `4 Pages`
-- `[`2024-19829`]` **[Special Local Regulations; Recurring Marine Events, Sector St. Petersburg](https://www.indexdata.org/special-local-regulations-recurring-marine-events-sector-st-petersburg-5/)** — `2024-09-05` | `5 Pages`
 
 ### [National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
@@ -1157,7 +1157,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/fish-and-w
 - `[`2024-20158`]` **[Endangered and Threatened Wildlife and Plants; Endangered Species Status for the Alabama Hickorynut and Threatened Status With Section 4(d) Rule for Obovaria cf. unicolor](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-endangered-species-status-for-the-alabama-hickorynut-and-threatened-status-with-section-4d-rule-for-obovaria-cf-unicolor/)** — `2024-09-10` | `20 Pages`
 - `[`2024-20106`]` **[Endangered and Threatened Wildlife and Plants; Endangered Species Status for Black Creek Crayfish and Designation of Critical Habitat](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-endangered-species-status-for-black-creek-crayfish-and-designation-of-critical-habitat/)** — `2024-09-10` | `43 Pages`
 - `[`2024-19330`]` **[Endangered and Threatened Wildlife and Plants; Removal of the Apache Trout From the List of Endangered and Threatened Wildlife](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-removal-of-the-apache-trout-from-the-list-of-endangered-and-threatened-wildlife/)** — `2024-09-06` | `19 Pages`
-- `[`2024-19843`]` **[Endangered and Threatened Wildlife and Plants; Endangered Species Status for West Virginia Spring Salamander and Designation of Critical Habitat](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-endangered-species-status-for-west-virginia-spring-salamander-and-designation-of-critical-habitat/)** — `2024-09-05` | `2 Pages`
 
 ### [Internal Revenue Service](https://www.indexdata.org/united-states/internal-revenue-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/internal-revenue-service/](https://www.indexdata.org/united-states/internal-revenue-service/) | [RSS Feed](https://www.indexdata.org/united-states/internal-revenue-service/feed/)
@@ -1730,6 +1729,16 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/personnel-
 - `[`2024-24796`]` **[Postal Service Health Benefits Program: Additional Requirements and Clarifications](https://www.indexdata.org/postal-service-health-benefits-program-additional-requirements-and-clarifications/)** — `2024-10-24` | `23 Pages`
 - `[`2024-22933`]` **[Prevailing Rate Systems; Change in Criteria for Defining Appropriated Fund Federal Wage System Wage Areas](https://www.indexdata.org/prevailing-rate-systems-change-in-criteria-for-defining-appropriated-fund-federal-wage-system-wage-areas-2/)** — `2024-10-11` | `49 Pages`
 
+### [Children and Families Administration](https://www.indexdata.org/united-states/children-and-families-administration/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/children-and-families-administration/](https://www.indexdata.org/united-states/children-and-families-administration/) | [RSS Feed](https://www.indexdata.org/united-states/children-and-families-administration/feed/)
+
+- `[`2024-30987`]` **[Name Change From Office of Child Support Enforcement to Office of Child Support Services](https://www.indexdata.org/name-change-from-office-of-child-support-enforcement-to-office-of-child-support-services/)** — `2024-12-31` | `7 Pages`
+- `[`2024-30755`]` **[Investigations of Child Abuse and Neglect Rule; Correction](https://www.indexdata.org/investigations-of-child-abuse-and-neglect-rule-correction/)** — `2024-12-26` | `2 Pages`
+- `[`2024-29081`]` **[Employment and Training Services for Noncustodial Parents in the Child Support Program](https://www.indexdata.org/employment-and-training-services-for-noncustodial-parents-in-the-child-support-program/)** — `2024-12-13` | `22 Pages`
+- `[`2024-28072`]` **[Adoption and Foster Care Analysis and Reporting System](https://www.indexdata.org/adoption-and-foster-care-analysis-and-reporting-system-2/)** — `2024-12-05` | `22 Pages`
+- `[`2024-27626`]` **[Investigations of Child Abuse and Neglect Rule](https://www.indexdata.org/investigations-of-child-abuse-and-neglect-rule/)** — `2024-11-27` | `25 Pages`
+- `[`2024-25440`]` **[Head Start Program CLASS Implementation Date Delay](https://www.indexdata.org/head-start-program-class-implementation-date-delay/)** — `2024-11-06` | `5 Pages`
+
 ### [Federal Motor Carrier Safety Administration](https://www.indexdata.org/united-states/federal-motor-carrier-safety-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-motor-carrier-safety-administration/](https://www.indexdata.org/united-states/federal-motor-carrier-safety-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-motor-carrier-safety-administration/feed/)
 
@@ -1789,15 +1798,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/state-depa
 - `[`2024-24091`]` **[International Traffic in Arms Regulations (ITAR): U.S. Munitions List Categories IV and XV](https://www.indexdata.org/international-traffic-in-arms-regulations-itar-u-s-munitions-list-categories-iv-and-xv/)** — `2024-10-23` | `24 Pages`
 - `[`2024-22297`]` **[Access to Information; Privacy Act Provisions](https://www.indexdata.org/access-to-information-privacy-act-provisions/)** — `2024-09-30` | `3 Pages`
 - `[`2024-21849`]` **[Amendment to the International Traffic in Arms Regulations: Prohibited Exports, Imports, and Sales to or From Certain Countries-Cyprus](https://www.indexdata.org/amendment-to-the-international-traffic-in-arms-regulations-prohibited-exports-imports-and-sales-to-or-from-certain-countries-cyprus-3/)** — `2024-09-27` | `3 Pages`
-
-### [Children and Families Administration](https://www.indexdata.org/united-states/children-and-families-administration/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/children-and-families-administration/](https://www.indexdata.org/united-states/children-and-families-administration/) | [RSS Feed](https://www.indexdata.org/united-states/children-and-families-administration/feed/)
-
-- `[`2024-30755`]` **[Investigations of Child Abuse and Neglect Rule; Correction](https://www.indexdata.org/investigations-of-child-abuse-and-neglect-rule-correction/)** — `2024-12-26` | `2 Pages`
-- `[`2024-29081`]` **[Employment and Training Services for Noncustodial Parents in the Child Support Program](https://www.indexdata.org/employment-and-training-services-for-noncustodial-parents-in-the-child-support-program/)** — `2024-12-13` | `22 Pages`
-- `[`2024-28072`]` **[Adoption and Foster Care Analysis and Reporting System](https://www.indexdata.org/adoption-and-foster-care-analysis-and-reporting-system-2/)** — `2024-12-05` | `22 Pages`
-- `[`2024-27626`]` **[Investigations of Child Abuse and Neglect Rule](https://www.indexdata.org/investigations-of-child-abuse-and-neglect-rule/)** — `2024-11-27` | `25 Pages`
-- `[`2024-25440`]` **[Head Start Program CLASS Implementation Date Delay](https://www.indexdata.org/head-start-program-class-implementation-date-delay/)** — `2024-11-06` | `5 Pages`
 
 ### [Federal Election Commission](https://www.indexdata.org/united-states/federal-election-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-election-commission/](https://www.indexdata.org/united-states/federal-election-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-election-commission/feed/)

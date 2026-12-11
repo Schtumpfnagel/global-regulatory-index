@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,232` across `259` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,234` across `259` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | **[Part 5 (Current)]** | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-11 04:00 UTC`
+**Last Automated Sync:** `2026-12-11 04:10 UTC`
 
 ---
 
@@ -18,7 +18,7 @@
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,192` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`920` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`535` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`478` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`480` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`319` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
 - **[Energy Department](https://www.indexdata.org/united-states/energy-department/)** (`261` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/energy-department/) | [RSS Feed](https://www.indexdata.org/united-states/energy-department/feed/)
@@ -275,11 +275,13 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 6,001–7,500 of 16,232)
+## Indexed Statutory & Regulatory Dossiers (Records 6,001–7,500 of 16,234)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
 
+- `[`2025-20011`]` **[Airworthiness Directives; Airbus SAS Airplanes](https://www.indexdata.org/airworthiness-directives-airbus-sas-airplanes-99/)** — `2025-11-17` | `5 Pages`
+- `[`2025-20010`]` **[Airworthiness Directives; The Boeing Company Airplanes](https://www.indexdata.org/airworthiness-directives-the-boeing-company-airplanes-92/)** — `2025-11-17` | `4 Pages`
 - `[`2025-20000`]` **[Renaming of Restricted Areas R-6302A, R-6302B, R-6302C, R-6302D, and R-6302E; Fort Cavazos, TX](https://www.indexdata.org/renaming-of-restricted-areas-r-6302a-r-6302b-r-6302c-r-6302d-and-r-6302e-fort-cavazos-tx/)** — `2025-11-17` | `3 Pages`
 - `[`2025-19900`]` **[Airworthiness Directives; Textron Aviation Inc. (Type Certificate Previously Held by Cessna Aircraft Company) Airplanes](https://www.indexdata.org/airworthiness-directives-textron-aviation-inc-type-certificate-previously-held-by-cessna-aircraft-company-airplanes-5/)** — `2025-11-17` | `4 Pages`
 - `[`2025-19891`]` **[Airworthiness Directives; The Boeing Company Airplanes](https://www.indexdata.org/airworthiness-directives-the-boeing-company-airplanes-93/)** — `2025-11-14` | `3 Pages`
@@ -1013,7 +1015,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/national-o
 - `[`2025-11554`]` **[Fisheries Off West Coast States; Modification of the West Coast Salmon Fisheries; Inseason Action #20](https://www.indexdata.org/fisheries-off-west-coast-states-modification-of-the-west-coast-salmon-fisheries-inseason-action-20/)** — `2025-06-24` | `2 Pages`
 - `[`2025-11159`]` **[Fisheries of the Exclusive Economic Zone off Alaska; Cook Inlet; Final 2025 Harvest Specifications for Salmon](https://www.indexdata.org/fisheries-of-the-exclusive-economic-zone-off-alaska-cook-inlet-final-2025-harvest-specifications-for-salmon/)** — `2025-06-17` | `9 Pages`
 - `[`2025-10954`]` **[Atlantic Highly Migratory Species; Atlantic Bluefin Tuna Fisheries; Angling Category Retention Limit Adjustment](https://www.indexdata.org/atlantic-highly-migratory-species-atlantic-bluefin-tuna-fisheries-angling-category-retention-limit-adjustment-2/)** — `2025-06-16` | `5 Pages`
-- `[`2025-10561`]` **[Snapper-Grouper Fishery of the South Atlantic; Amendment 59](https://www.indexdata.org/snapper-grouper-fishery-of-the-south-atlantic-amendment-59/)** — `2025-06-11` | `13 Pages`
 
 ### [Federal Railroad Administration](https://www.indexdata.org/united-states/federal-railroad-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-railroad-administration/](https://www.indexdata.org/united-states/federal-railroad-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-railroad-administration/feed/)
@@ -1236,7 +1237,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/food-and-d
 - `[`2025-10788`]` **[Medical Devices; Immunology and Microbiology Devices; Classification of the Clinical Mass Spectrometry Microorganism Identification and Differentiation System](https://www.indexdata.org/medical-devices-immunology-and-microbiology-devices-classification-of-the-clinical-mass-spectrometry-microorganism-identification-and-differentiation-system/)** — `2025-06-13` | `3 Pages`
 - `[`2025-10787`]` **[Medical Devices; Immunology and Microbiology Devices; Classification of the Cellular Analysis System for Multiplexed Antimicrobial Susceptibility Testing](https://www.indexdata.org/medical-devices-immunology-and-microbiology-devices-classification-of-the-cellular-analysis-system-for-multiplexed-antimicrobial-susceptibility-testing/)** — `2025-06-13` | `3 Pages`
 - `[`2025-10786`]` **[Medical Devices; Immunology and Microbiology Devices; Classification of the Device To Detect and Identify Fungal Nucleic Acids Directly in Respiratory Specimens](https://www.indexdata.org/medical-devices-immunology-and-microbiology-devices-classification-of-the-device-to-detect-and-identify-fungal-nucleic-acids-directly-in-respiratory-specimens/)** — `2025-06-13` | `4 Pages`
-- `[`2025-10549`]` **[Hematology and Pathology Devices; Reclassification of In Situ Hybridization Test Systems for Use With a Corresponding Approved Oncology Therapeutic Product](https://www.indexdata.org/hematology-and-pathology-devices-reclassification-of-in-situ-hybridization-test-systems-for-use-with-a-corresponding-approved-oncology-therapeutic-product-2/)** — `2025-06-11` | `10 Pages`
 
 ### [Occupational Safety and Health Administration](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/occupational-safety-and-health-administration/](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/) | [RSS Feed](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/feed/)

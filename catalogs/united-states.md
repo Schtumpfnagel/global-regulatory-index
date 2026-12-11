@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,232` across `259` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,234` across `259` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-11 04:00 UTC`
+**Last Automated Sync:** `2026-12-11 04:10 UTC`
 
 ---
 
@@ -18,7 +18,7 @@
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,192` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`920` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`535` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`478` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`480` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`319` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
 - **[Energy Department](https://www.indexdata.org/united-states/energy-department/)** (`261` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/energy-department/) | [RSS Feed](https://www.indexdata.org/united-states/energy-department/feed/)
@@ -275,7 +275,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,232)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,234)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -330,6 +330,8 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-
 - `[`US-BILLS-119hr1493enr`]` **[H.R. 1493 (ENR) - Dennis John Benigno Traumatic Brain Injury Program Reauthorization Act of 2026](https://www.indexdata.org/h-r-1493-enr-dennis-john-benigno-traumatic-brain-injury-program-reauthorization-act-of-2026/)** — `2026-12-01` | `4 Pages`
 - `[`US-BILLS-119hr1493eas`]` **[H.R. 1493 (EAS) - Dennis John Benigno Traumatic Brain Injury Program Reauthorization Act of 2026](https://www.indexdata.org/h-r-1493-eas-dennis-john-benigno-traumatic-brain-injury-program-reauthorization-act-of-2026/)** — `2026-12-01` | `12 Pages`
 - `[`US-BILLS-119hr11293ih`]` **[H.R. 11293 (IH) - EXIM Sanctions Risk Mitigation Act](https://www.indexdata.org/h-r-11293-ih-exim-sanctions-risk-mitigation-act/)** — `2026-12-01` | `2 Pages`
+- `[`US-BILLS-119hr11282ih`]` **[H.R. 11282 (IH) - CTEP Reauthorization and PPE Act](https://www.indexdata.org/h-r-11282-ih-ctep-reauthorization-and-ppe-act/)** — `2026-12-01` | `2 Pages`
+- `[`US-BILLS-119hr11281ih`]` **[H.R. 11281 (IH) - EXIM Speed for Small Business Act](https://www.indexdata.org/h-r-11281-ih-exim-speed-for-small-business-act/)** — `2026-12-01` | `2 Pages`
 - `[`US-BILLS-119hr11277ih`]` **[H.R. 11277 (IH) - EXIM Small- and Medium-Sized Business Inclusion Act](https://www.indexdata.org/h-r-11277-ih-exim-small-and-medium-sized-business-inclusion-act/)** — `2026-12-01` | `2 Pages`
 - `[`US-BILLS-119hr11273ih`]` **[H.R. 11273 (IH) - EXIM Independent Accountability Act](https://www.indexdata.org/h-r-11273-ih-exim-independent-accountability-act/)** — `2026-12-01` | `2 Pages`
 - `[`US-BILLS-119hr11272ih`]` **[H.R. 11272 (IH) - EXIM China Imports Oversight Act](https://www.indexdata.org/h-r-11272-ih-exim-china-imports-oversight-act/)** — `2026-12-01` | `4 Pages`
@@ -1051,7 +1053,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-av
 - `[`US-DOT-ROSAP-94170`]` **[Report to the FAA on the Airliner Cabin Environment](https://www.indexdata.org/report-to-the-faa-on-the-airliner-cabin-environment/)** — `2026-10-29` | `111 Pages`
 - `[`US-DOT-ROSAP-94169`]` **[Bleed-Air Sensing: Wireless Sensor Networks in Mock-up Cabin](https://www.indexdata.org/bleed-air-sensing-wireless-sensor-networks-in-mock-up-cabin/)** — `2026-10-29` | `19 Pages`
 - `[`US-DOT-ROSAP-94168`]` **[Bleed Air Contaminant Particulate Measurements &#91;Presentation&#93;](https://www.indexdata.org/bleed-air-contaminant-particulate-measurements-presentation/)** — `2026-10-29` | `17 Pages`
-- `[`US-DOT-ROSAP-58420`]` **[Field Evaluation of Whole Airliner Decontamination Technologies - Wide-Body Aircraft with Dual-Use Application for Railcars](https://www.indexdata.org/field-evaluation-of-whole-airliner-decontamination-technologies-wide-body-aircraft-with-dual-use-application-for-railcars/)** — `2026-10-29` | `20 Pages`
 
 ### [National Aeronautics and Space Administration (NASA)](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/) | [RSS Feed](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/feed/)
@@ -1349,7 +1350,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-hi
 - `[`US-DOT-ROSAP-94222`]` **[Effect of Carbon-Negative Carbon Black on Concrete Properties &#91;Research Project Brief&#93;](https://www.indexdata.org/effect-of-carbon-negative-carbon-black-on-concrete-properties-research-project-brief/)** — `2026-11-03` | `2 Pages`
 - `[`US-DOT-ROSAP-94221`]` **[Effect of Carbon-Negative Carbon Black on Concrete Properties](https://www.indexdata.org/effect-of-carbon-negative-carbon-black-on-concrete-properties/)** — `2026-11-03` | `33 Pages`
 - `[`US-DOT-ROSAP-94173`]` **[Central Building Information Modeling (BIM) Transportation Library - Proof of Concept and Deployment Plan](https://www.indexdata.org/central-building-information-modeling-bim-transportation-library-proof-of-concept-and-deployment-plan/)** — `2026-10-29` | `60 Pages`
-- `[`US-DOT-ROSAP-86424`]` **[Towards a Centralized BIM Transportation Library](https://www.indexdata.org/towards-a-centralized-bim-transportation-library/)** — `2026-10-29` | `113 Pages`
 
 ### [Congressional Research Service (CRS)](https://www.indexdata.org/united-states/congressional-research-service-crs/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/congressional-research-service-crs/](https://www.indexdata.org/united-states/congressional-research-service-crs/) | [RSS Feed](https://www.indexdata.org/united-states/congressional-research-service-crs/feed/)
