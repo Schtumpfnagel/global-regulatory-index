@@ -4,16 +4,16 @@
 **Canonical Jurisdiction Archive Hub:** [https://www.indexdata.org/international/](https://www.indexdata.org/international/)  
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/international/feed/](https://www.indexdata.org/international/feed/)  
 **Governing Open-Government Framework:** *WB OA Policy / CC BY 3.0 IGO & CC BY 4.0*  
-**Total Indexed Dossiers in International:** `1,655` across `30` issuing authorities  
+**Total Indexed Dossiers in International:** `1,660` across `30` issuing authorities  
 **Catalog Volumes:** [Part 1](international.md) | **[Part 2 (Current)]**  
-**Last Automated Sync:** `2026-12-11 18:58 UTC`
+**Last Automated Sync:** `2026-12-11 19:59 UTC`
 
 ---
 
 ## Issuing Authorities in International (30 Authorities)
 
 - **[European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)** (`316` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/) | [Wikidata `Q1377617`](https://www.wikidata.org/wiki/Q1377617)
-- **[World Bank](https://www.indexdata.org/international/world-bank/)** (`291` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/) | [Wikidata `Q7164`](https://www.wikidata.org/wiki/Q7164)
+- **[World Bank](https://www.indexdata.org/international/world-bank/)** (`296` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/) | [Wikidata `Q7164`](https://www.wikidata.org/wiki/Q7164)
 - **[Food and Agriculture Organization (FAO)](https://www.indexdata.org/international/food-and-agriculture-organization-fao/)** (`271` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao/feed/) | [Wikidata `Q82151`](https://www.wikidata.org/wiki/Q82151)
 - **[European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)** (`151` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/) | [Wikidata `Q899683`](https://www.wikidata.org/wiki/Q899683)
 - **[European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/)** (`135` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/feed/) | [Wikidata `Q806640`](https://www.wikidata.org/wiki/Q806640)
@@ -45,11 +45,13 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–1,655 of 1,655)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–1,660 of 1,660)
 
 ### [European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-food-safety-authority-efsa/](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/)
 
+- `[`EFSA-OA-W4392806884`]` **[Determination of in vitro immunotoxic potencies of a series of perfluoralkylsubstances (PFASs) in human Namalwa B lymphocyte and human Jurkat T lymphocyte cells](https://www.indexdata.org/determination-of-in-vitro-immunotoxic-potencies-of-a-series-of-perfluoralkylsubstances-pfass-in-human-namalwa-b-lymphocyte-and-human-jurkat-t-lymphocyte-cells/)** — `2024-03-14` | `15 Pages`
+- `[`EFSA-CELLAR-A7F30937-D6A3-11EE-B9D9-01AA75ED71A1`]` **[Statement of revenue and expenditure for the 2024 financial year – European Food Safety Authority (EFSA)](https://www.indexdata.org/statement-of-revenue-and-expenditure-for-the-2024-financial-year-european-food-safety-authority-efsa/)** — `2024-02-29` | `7 Pages`
 - `[`EFSA-OA-W4391945199`]` **[Research gaps and future needs for allergen prediction in food safety](https://www.indexdata.org/research-gaps-and-future-needs-for-allergen-prediction-in-food-safety/)** — `2024-02-19` | `7 Pages`
 - `[`EFSA-CELLAR-B53DDBD9-CBD0-11EE-B9D9-01AA75ED71A1`]` **[The European food risk assessment fellowship programme. Series 6, 2022-2023.](https://www.indexdata.org/the-european-food-risk-assessment-fellowship-programme-series-6-2022-2023/)** — `2024-02-14` | `172 Pages`
 - `[`EFSA-CELLAR-A475CFD5-CA2C-11EE-95D9-01AA75ED71A1`]` **[Programming document 2024-2026 : science, safe food, sustainability.](https://www.indexdata.org/programming-document-2024-2026-science-safe-food-sustainability/)** — `2024-02-09` | `152 Pages`
@@ -155,6 +157,8 @@ Canonical Authority Archive: [https://www.indexdata.org/international/european-i
 ### [European Banking Authority (EBA)](https://www.indexdata.org/international/european-banking-authority-eba/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-banking-authority-eba/](https://www.indexdata.org/international/european-banking-authority-eba/) | [RSS Feed](https://www.indexdata.org/international/european-banking-authority-eba/feed/)
 
+- `[`EBA-CELLAR-8EC42FDF-E800-11EE-9EA8-01AA75ED71A1`]` **[EUCLID : the platform for banking and financial data.](https://www.indexdata.org/euclid-the-platform-for-banking-and-financial-data/)** — `2024-03-15` | `2 Pages`
+- `[`EBA-CELLAR-E1264EEF-E4E2-11EE-8B2B-01AA75ED71A1`]` **[The EBA’s approach to monitoring the functioning of AML/CFT colleges.](https://www.indexdata.org/the-ebas-approach-to-monitoring-the-functioning-of-aml-cft-colleges/)** — `2024-03-07` | `3 Pages`
 - `[`EBA-CELLAR-19766D02-CBB3-11EE-95D9-01AA75ED71A1`]` **[Executive summary of the annual report 2022.](https://www.indexdata.org/executive-summary-of-the-annual-report-2022/)** — `2024-02-14` | `26 Pages`
 - `[`EBA-CELLAR-8824EA15-C4D6-11EE-95D9-01AA75ED71A1`]` **[Towards an enhanced DPM Standard.](https://www.indexdata.org/towards-an-enhanced-dpm-standard/)** — `2024-02-05` | `2 Pages`
 - `[`EBA-CELLAR-1F512086-C187-11EE-B164-01AA75ED71A1`]` **[IFRS 9 implementation by EU institutions : 2023 monitoring report.](https://www.indexdata.org/ifrs-9-implementation-by-eu-institutions-2023-monitoring-report/)** — `2024-02-01` | `66 Pages`
@@ -211,6 +215,14 @@ Canonical Authority Archive: [https://www.indexdata.org/international/internatio
 - `[`ILO-OAIRE-dedup_wf_002-038de15a24359b4aff5d08ce7b9c7a20`]` **[The Motherhood Pay Gap: A Review of the Issues, Theory and International Evidence](https://www.indexdata.org/the-motherhood-pay-gap-a-review-of-the-issues-theory-and-international-evidence/)** — `2015-01-01` | `82 Pages`
 - `[`ILO-OAIRE-dedup_wf_002-618a8c7d97a0077ffc7b1b521bcec069`]` **[Social Dialogue during the Financial and Economic Crisis: Results from the ILO/World Bank Inventory Using a Boolean Analysis on 44 Countries](https://www.indexdata.org/social-dialogue-during-the-financial-and-economic-crisis-results-from-the-ilo-world-bank-inventory-using-a-boolean-analysis-on-44-countries/)** — `2011-01-01` | `46 Pages`
 
+### [Food and Agriculture Organization (FAO)](https://www.indexdata.org/international/food-and-agriculture-organization-fao/)
+Canonical Authority Archive: [https://www.indexdata.org/international/food-and-agriculture-organization-fao/](https://www.indexdata.org/international/food-and-agriculture-organization-fao/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao/feed/)
+
+- `[`FAO-BB879E`]` **[Ministry of Agriculture, Nature and Food Quality of the Netherlands](https://www.indexdata.org/ministry-of-agriculture-nature-and-food-quality-of-the-netherlands/)** — `2024-03-15` | `2 Pages`
+- `[`FAO-BM985E`]` **[An Extension Service in the West Australian Crayfishery](https://www.indexdata.org/an-extension-service-in-the-west-australian-crayfishery/)** — `2023-05-09` | `10 Pages`
+- `[`FAO-L7327E`]` **[Land system classification. A case history: Jordan](https://www.indexdata.org/land-system-classification-a-case-history-jordan/)** — `2023-05-05` | `132 Pages`
+- `[`FAO-AS652E`]` **[FAO Viet Nam Newsletter : August - November 2013](https://www.indexdata.org/fao-viet-nam-newsletter-august-november-2013/)** — `2023-05-05` | `4 Pages`
+
 ### [World Bank — International Bank for Reconstruction and Development (IBRD)](https://www.indexdata.org/international/world-bank-international-bank-for-reconstruction-and-development-ibrd/)
 Canonical Authority Archive: [https://www.indexdata.org/international/world-bank-international-bank-for-reconstruction-and-development-ibrd/](https://www.indexdata.org/international/world-bank-international-bank-for-reconstruction-and-development-ibrd/) | [RSS Feed](https://www.indexdata.org/international/world-bank-international-bank-for-reconstruction-and-development-ibrd/feed/)
 
@@ -218,13 +230,6 @@ Canonical Authority Archive: [https://www.indexdata.org/international/world-bank
 - `[`WB-OA-W4389207873`]` **[Where Is Poverty Concentrated?: New Evidence Based on Internationally Consistent Urban and Poverty Measurements](https://www.indexdata.org/where-is-poverty-concentrated-new-evidence-based-on-internationally-consistent-urban-and-poverty-measurements/)** — `2023-11-29` | `96 Pages`
 - `[`WB-OA-W4313212742`]` **[Revisiting Entrepreneurial Ecosystems](https://www.indexdata.org/revisiting-entrepreneurial-ecosystems/)** — `2022-11-01` | `28 Pages`
 - `[`WB-OA-W4295885868`]` **[Turning COVID-19 Vaccines into Vaccinations: New Evidence from Sub-Saharan Africa](https://www.indexdata.org/turning-covid-19-vaccines-into-vaccinations-new-evidence-from-sub-saharan-africa/)** — `2022-08-01` | `30 Pages`
-
-### [Food and Agriculture Organization (FAO)](https://www.indexdata.org/international/food-and-agriculture-organization-fao/)
-Canonical Authority Archive: [https://www.indexdata.org/international/food-and-agriculture-organization-fao/](https://www.indexdata.org/international/food-and-agriculture-organization-fao/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao/feed/)
-
-- `[`FAO-BM985E`]` **[An Extension Service in the West Australian Crayfishery](https://www.indexdata.org/an-extension-service-in-the-west-australian-crayfishery/)** — `2023-05-09` | `10 Pages`
-- `[`FAO-L7327E`]` **[Land system classification. A case history: Jordan](https://www.indexdata.org/land-system-classification-a-case-history-jordan/)** — `2023-05-05` | `132 Pages`
-- `[`FAO-AS652E`]` **[FAO Viet Nam Newsletter : August - November 2013](https://www.indexdata.org/fao-viet-nam-newsletter-august-november-2013/)** — `2023-05-05` | `4 Pages`
 
 ### [European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/feed/)
