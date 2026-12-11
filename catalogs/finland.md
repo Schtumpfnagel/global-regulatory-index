@@ -5,15 +5,15 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/finland/feed/](https://www.indexdata.org/finland/feed/)  
 **Wikidata Sovereign Entity:** [`Q33`](https://www.wikidata.org/wiki/Q33)  
 **Governing Open-Government Framework:** *Copyright Act (404/1961) § 9 & Act on the Openness of Government Activities (621/1999) / CC BY 4.0*  
-**Total Indexed Dossiers in Finland:** `82` across `14` issuing authorities  
-**Last Automated Sync:** `2026-12-11 12:18 UTC`
+**Total Indexed Dossiers in Finland:** `83` across `14` issuing authorities  
+**Last Automated Sync:** `2026-12-11 12:58 UTC`
 
 ---
 
 ## Issuing Authorities in Finland (14 Authorities)
 
 - **[National Audit Office of Finland (VTV)](https://www.indexdata.org/finland/national-audit-office-of-finland-vtv/)** (`36` dossiers) — [Authority Archive](https://www.indexdata.org/finland/national-audit-office-of-finland-vtv/) | [RSS Feed](https://www.indexdata.org/finland/national-audit-office-of-finland-vtv/feed/)
-- **[Natural Resources Institute Finland (Luke)](https://www.indexdata.org/finland/natural-resources-institute-finland-luke/)** (`13` dossiers) — [Authority Archive](https://www.indexdata.org/finland/natural-resources-institute-finland-luke/) | [RSS Feed](https://www.indexdata.org/finland/natural-resources-institute-finland-luke/feed/)
+- **[Natural Resources Institute Finland (Luke)](https://www.indexdata.org/finland/natural-resources-institute-finland-luke/)** (`14` dossiers) — [Authority Archive](https://www.indexdata.org/finland/natural-resources-institute-finland-luke/) | [RSS Feed](https://www.indexdata.org/finland/natural-resources-institute-finland-luke/feed/)
 - **[Sitra (The Finnish Innovation Fund)](https://www.indexdata.org/finland/sitra-the-finnish-innovation-fund/)** (`9` dossiers) — [Authority Archive](https://www.indexdata.org/finland/sitra-the-finnish-innovation-fund/) | [RSS Feed](https://www.indexdata.org/finland/sitra-the-finnish-innovation-fund/feed/)
 - **[Finnish Environment Institute (SYKE)](https://www.indexdata.org/finland/finnish-environment-institute-syke/)** (`6` dossiers) — [Authority Archive](https://www.indexdata.org/finland/finnish-environment-institute-syke/) | [RSS Feed](https://www.indexdata.org/finland/finnish-environment-institute-syke/feed/)
 - **[Finnish Government (Valtioneuvosto)](https://www.indexdata.org/finland/finnish-government-valtioneuvosto/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/finland/finnish-government-valtioneuvosto/) | [RSS Feed](https://www.indexdata.org/finland/finnish-government-valtioneuvosto/feed/)
@@ -29,7 +29,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–82 of 82)
+## Indexed Statutory & Regulatory Dossiers (Records 1–83 of 83)
 
 ### [National Audit Office of Finland (VTV)](https://www.indexdata.org/finland/national-audit-office-of-finland-vtv/)
 Canonical Authority Archive: [https://www.indexdata.org/finland/national-audit-office-of-finland-vtv/](https://www.indexdata.org/finland/national-audit-office-of-finland-vtv/) | [RSS Feed](https://www.indexdata.org/finland/national-audit-office-of-finland-vtv/feed/)
@@ -74,6 +74,7 @@ Canonical Authority Archive: [https://www.indexdata.org/finland/national-audit-o
 ### [Natural Resources Institute Finland (Luke)](https://www.indexdata.org/finland/natural-resources-institute-finland-luke/)
 Canonical Authority Archive: [https://www.indexdata.org/finland/natural-resources-institute-finland-luke/](https://www.indexdata.org/finland/natural-resources-institute-finland-luke/) | [RSS Feed](https://www.indexdata.org/finland/natural-resources-institute-finland-luke/feed/)
 
+- `[`FI-LUKE-104634`]` **[Fragmented regulation, uneven evidence : A scoping review of EU forest-related policy instruments with Finland as a nested case](https://www.indexdata.org/fragmented-regulation-uneven-evidence-a-scoping-review-of-eu-forest-related-policy-instruments-with-finland-as-a-nested-case/)** — `2026-12-11` | `16 Pages`
 - `[`FI-LUKE-104618`]` **[Estimating litterfall from stand properties in European forests: A harmonized approach using long-term forest monitoring data](https://www.indexdata.org/estimating-litterfall-from-stand-properties-in-european-forests-a-harmonized-approach-using-long-term-forest-monitoring-data/)** — `2026-12-08` | `14 Pages`
 - `[`FI-LUKE-104585`]` **[Effects of light period manipulation on rainbow trout growth and its hormonal control in RAS and brackish water cages](https://www.indexdata.org/effects-of-light-period-manipulation-on-rainbow-trout-growth-and-its-hormonal-control-in-ras-and-brackish-water-cages/)** — `2026-12-03` | `13 Pages`
 - `[`FI-LUKE-104569`]` **[Life cycle assessment of orchard floor management in Southwest China: Environmental–economic trade-offs in plum production](https://www.indexdata.org/life-cycle-assessment-of-orchard-floor-management-in-southwest-china-environmental-economic-trade-offs-in-plum-production/)** — `2026-12-01` | `13 Pages`

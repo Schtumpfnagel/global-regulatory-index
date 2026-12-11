@@ -5,16 +5,16 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `4,118` across `121` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `4,123` across `121` issuing authorities  
 **Catalog Volumes:** [Part 1](united-kingdom.md) | **[Part 2 (Current)]** | [Part 3](united-kingdom-part-3.md)  
-**Last Automated Sync:** `2026-12-11 12:18 UTC`
+**Last Automated Sync:** `2026-12-11 12:58 UTC`
 
 ---
 
 ## Issuing Authorities in United Kingdom (121 Authorities)
 
 - **[HM Government Legislation](https://www.indexdata.org/united-kingdom/hm-government-legislation/)** (`501` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-government-legislation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government-legislation/feed/)
-- **[HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)** (`372` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
+- **[HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)** (`376` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
 - **[HM Treasury](https://www.indexdata.org/united-kingdom/hm-treasury/)** (`313` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-treasury/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-treasury/feed/)
 - **[Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)** (`226` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
 - **[Ministry of Housing, Communities and Local Government](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/)** (`213` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/feed/)
@@ -70,13 +70,13 @@
 - **[Northern Ireland Office](https://www.indexdata.org/united-kingdom/northern-ireland-office/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/northern-ireland-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/northern-ireland-office/feed/)
 - **[Office for Veterans' Affairs](https://www.indexdata.org/united-kingdom/office-for-veterans-affairs/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/office-for-veterans-affairs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/office-for-veterans-affairs/feed/)
 - **[Office of Communications (OFCOM)](https://www.indexdata.org/united-kingdom/office-of-communications-ofcom/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/office-of-communications-ofcom/) | [RSS Feed](https://www.indexdata.org/united-kingdom/office-of-communications-ofcom/feed/)
+- **[Privy Council](https://www.indexdata.org/united-kingdom/privy-council/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/privy-council/) | [RSS Feed](https://www.indexdata.org/united-kingdom/privy-council/feed/)
 - **[Regulator of Social Housing](https://www.indexdata.org/united-kingdom/regulator-of-social-housing/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/regulator-of-social-housing/) | [RSS Feed](https://www.indexdata.org/united-kingdom/regulator-of-social-housing/feed/)
 - **[Serious Fraud Office](https://www.indexdata.org/united-kingdom/serious-fraud-office/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/serious-fraud-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/serious-fraud-office/feed/)
 - **[Teaching Regulation Agency](https://www.indexdata.org/united-kingdom/teaching-regulation-agency/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/teaching-regulation-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/teaching-regulation-agency/feed/)
 - **[UK Parliament — Central Arbitration Committee](https://www.indexdata.org/united-kingdom/uk-parliament-central-arbitration-committee/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/uk-parliament-central-arbitration-committee/) | [RSS Feed](https://www.indexdata.org/united-kingdom/uk-parliament-central-arbitration-committee/feed/)
 - **[Gov Facility Services Limited](https://www.indexdata.org/united-kingdom/gov-facility-services-limited/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/gov-facility-services-limited/) | [RSS Feed](https://www.indexdata.org/united-kingdom/gov-facility-services-limited/feed/)
 - **[Legal Aid Agency](https://www.indexdata.org/united-kingdom/legal-aid-agency/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/legal-aid-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/legal-aid-agency/feed/)
-- **[Privy Council](https://www.indexdata.org/united-kingdom/privy-council/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/privy-council/) | [RSS Feed](https://www.indexdata.org/united-kingdom/privy-council/feed/)
 - **[Secretary of State](https://www.indexdata.org/united-kingdom/secretary-of-state/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/secretary-of-state/) | [RSS Feed](https://www.indexdata.org/united-kingdom/secretary-of-state/feed/)
 - **[UK Health Security Agency](https://www.indexdata.org/united-kingdom/uk-health-security-agency/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/uk-health-security-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/uk-health-security-agency/feed/)
 - **[UK Parliament — Regulatory Policy Committee](https://www.indexdata.org/united-kingdom/uk-parliament-regulatory-policy-committee/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/uk-parliament-regulatory-policy-committee/) | [RSS Feed](https://www.indexdata.org/united-kingdom/uk-parliament-regulatory-policy-committee/feed/)
@@ -137,7 +137,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 4,118)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 4,123)
 
 ### [HM Government Legislation](https://www.indexdata.org/united-kingdom/hm-government-legislation/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-government-legislation/](https://www.indexdata.org/united-kingdom/hm-government-legislation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government-legislation/feed/)
@@ -365,10 +365,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-govern
 - `[`UKSI-2025-1213`]` **[The Data (Use and Access) Act 2025 (Commencement No. 4) Regulations 2025](https://www.indexdata.org/the-data-use-and-access-act-2025-commencement-no-4-regulations-2025/)** — `2025-11-19` | `4 Pages`
 - `[`UKSI-2025-1204`]` **[The Online Safety Act 2023 (Fees) (Threshold Figure) Regulations 2025](https://www.indexdata.org/the-online-safety-act-2023-fees-threshold-figure-regulations-2025/)** — `2025-11-18` | `4 Pages`
 - `[`UKSI-2025-1200`]` **[The Procurement Act 2023 (Threshold Amounts) (Amendment) Regulations 2025](https://www.indexdata.org/the-procurement-act-2023-threshold-amounts-amendment-regulations-2025/)** — `2025-11-18` | `4 Pages`
-- `[`UKSI-2025-1191`]` **[The Charities Act 2022 (Commencement No. 4 and Saving Provision) Regulations 2025](https://www.indexdata.org/the-charities-act-2022-commencement-no-4-and-saving-provision-regulations-2025/)** — `2025-11-14` | `8 Pages`
-- `[`UKSI-2025-1201`]` **[The Private International Law (Implementation of Agreements) Act 2020 (Extension of Operative Period) Regulations 2025](https://www.indexdata.org/the-private-international-law-implementation-of-agreements-act-2020-extension-of-operative-period-regulations-2025/)** — `2025-11-13` | `2 Pages`
-- `[`UKSI-2025-1190`]` **[The Trade Act 2021 (Power to Implement International Trade Agreements) (Extension to Expiry) Regulations 2025](https://www.indexdata.org/the-trade-act-2021-power-to-implement-international-trade-agreements-extension-to-expiry-regulations-2025/)** — `2025-11-13` | `2 Pages`
-- `[`UKSI-2025-1186`]` **[The A1 in Northumberland: Morpeth to Ellingham Development Consent (Revocation) Order 2025](https://www.indexdata.org/the-a1-in-northumberland-morpeth-to-ellingham-development-consent-revocation-order-2025/)** — `2025-11-13` | `2 Pages`
 
 ### [HM Treasury](https://www.indexdata.org/united-kingdom/hm-treasury/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-treasury/](https://www.indexdata.org/united-kingdom/hm-treasury/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-treasury/feed/)
@@ -1016,7 +1012,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 - `[`UKSI-2025-1311`]` **[The Designation of Schools Having a Religious Character (Independent Schools) (England) (No.2) Order 2025](https://www.indexdata.org/the-designation-of-schools-having-a-religious-character-independent-schools-england-no-2-order-2025/)** — `2025-12-12` | `4 Pages`
 - `[`UKSI-2025-1304`]` **[The Education (Chief Inspector of Education and Training in Wales) Order 2025](https://www.indexdata.org/the-education-chief-inspector-of-education-and-training-in-wales-order-2025/)** — `2025-12-10` | `2 Pages`
 - `[`UKSI-2025-1232`]` **[The Power to Award Degrees etc. (Blackpool and The Fylde College) Order 2025](https://www.indexdata.org/the-power-to-award-degrees-etc-blackpool-and-the-fylde-college-order-2025/)** — `2025-11-24` | `2 Pages`
-- `[`UKSI-2025-1245`]` **[The Power to Award Degrees etc. (ESCP Europe Business School) (Amendment) Order 2025](https://www.indexdata.org/the-power-to-award-degrees-etc-escp-europe-business-school-amendment-order-2025/)** — `2025-11-14` | `2 Pages`
 
 ### [Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
@@ -1538,6 +1533,11 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/marine-ma
 ### [Natural History Museum](https://www.indexdata.org/united-kingdom/natural-history-museum/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/natural-history-museum/](https://www.indexdata.org/united-kingdom/natural-history-museum/) | [RSS Feed](https://www.indexdata.org/united-kingdom/natural-history-museum/feed/)
 
+- `[`UK-DGOV-b584179f-692-e5d37a04-798`]` **[The Natural History Museum expenditure over £25,000 — FOI report: expenditure >£500, May 2015](https://www.indexdata.org/the-natural-history-museum-expenditure-over-25000-foi-report-expenditure-500-may-2015/)** — `2026-11-11` | `62 Pages`
+- `[`UK-DGOV-b584179f-692-deaf797f-6c7`]` **[The Natural History Museum expenditure over £25,000 — FOI report: expenditure >£500, September 2016](https://www.indexdata.org/the-natural-history-museum-expenditure-over-25000-foi-report-expenditure-500-september-2016/)** — `2026-11-11` | `103 Pages`
+- `[`UK-DGOV-b584179f-692-d3170e68-8a2`]` **[The Natural History Museum expenditure over £25,000 — FOI report: expenditure >£500, July 2016](https://www.indexdata.org/the-natural-history-museum-expenditure-over-25000-foi-report-expenditure-500-july-2016/)** — `2026-11-11` | `84 Pages`
+- `[`UK-DGOV-b584179f-692-c4f8c2b3-8c0`]` **[The Natural History Museum expenditure over £25,000 — FOI report: expenditure >£500, February 2017](https://www.indexdata.org/the-natural-history-museum-expenditure-over-25000-foi-report-expenditure-500-february-2017/)** — `2026-11-11` | `84 Pages`
+- `[`UK-DGOV-b584179f-692-c195ede8-349`]` **[The Natural History Museum expenditure over £25,000 — FOI report: expenditure >£500, November 2015](https://www.indexdata.org/the-natural-history-museum-expenditure-over-25000-foi-report-expenditure-500-november-2015/)** — `2026-11-11` | `67 Pages`
 - `[`UK-DGOV-b584179f-692-babff249-8c8`]` **[The Natural History Museum expenditure over £25,000 — FOI report: expenditure >£500, April 2016](https://www.indexdata.org/the-natural-history-museum-expenditure-over-25000-foi-report-expenditure-500-april-2016/)** — `2026-11-11` | `71 Pages`
 - `[`UK-DGOV-b584179f-692-ad0f80ee-2af`]` **[The Natural History Museum expenditure over £25,000 — FOI report: expenditure >£500, May 2016](https://www.indexdata.org/the-natural-history-museum-expenditure-over-25000-foi-report-expenditure-500-may-2016/)** — `2026-11-11` | `85 Pages`
 - `[`UK-DGOV-b584179f-692-a364852c-aa8`]` **[The Natural History Museum expenditure over £25,000 — FOI report: expenditure >£500, December 2016](https://www.indexdata.org/the-natural-history-museum-expenditure-over-25000-foi-report-expenditure-500-december-2016/)** — `2026-11-11` | `89 Pages`
