@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,288` across `261` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,289` across `261` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | **[Part 8 (Current)]** | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-11 19:59 UTC`
+**Last Automated Sync:** `2026-12-11 20:56 UTC`
 
 ---
 
@@ -53,7 +53,7 @@
 - **[U.S. Department of Energy (DOE)](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/)** (`81` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/feed/)
 - **[Land Management Bureau](https://www.indexdata.org/united-states/land-management-bureau/)** (`80` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/land-management-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/land-management-bureau/feed/)
 - **[State Department](https://www.indexdata.org/united-states/state-department/)** (`80` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/state-department/) | [RSS Feed](https://www.indexdata.org/united-states/state-department/feed/)
-- **[State of Hawaii — Department of Land and Natural Resources](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/)** (`76` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/) | [RSS Feed](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/feed/)
+- **[State of Hawaii — Department of Land and Natural Resources](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/)** (`77` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/) | [RSS Feed](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/feed/)
 - **[Federal Trade Commission](https://www.indexdata.org/united-states/federal-trade-commission/)** (`67` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-trade-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-trade-commission/feed/)
 - **[Occupational Safety and Health Administration](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/)** (`66` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/) | [RSS Feed](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/feed/)
 - **[United States Congress](https://www.indexdata.org/united-states/united-states-congress/)** (`65` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-congress/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-congress/feed/)
@@ -277,7 +277,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 10,501–12,000 of 16,288)
+## Indexed Statutory & Regulatory Dossiers (Records 10,501–12,000 of 16,289)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
@@ -596,7 +596,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-av
 - `[`2024-09573`]` **[Airworthiness Directives; Bell Textron Inc., Helicopters](https://www.indexdata.org/airworthiness-directives-bell-textron-inc-helicopters-3/)** — `2024-05-08` | `6 Pages`
 - `[`2024-09572`]` **[Airworthiness Directives; Bell Textron Inc., Helicopters](https://www.indexdata.org/airworthiness-directives-bell-textron-inc-helicopters-4/)** — `2024-05-08` | `7 Pages`
 - `[`2024-09904`]` **[Control of Non-Volatile Particulate Matter From Aircraft Engines: Emission Standards and Test Procedures; Correction](https://www.indexdata.org/control-of-non-volatile-particulate-matter-from-aircraft-engines-emission-standards-and-test-procedures-correction/)** — `2024-05-07` | `2 Pages`
-- `[`2024-09825`]` **[Special Conditions: Airbus Helicopters Model H160-B Helicopter; Extended Duration of Flight After Loss of Main Gearbox Lubrication](https://www.indexdata.org/special-conditions-airbus-helicopters-model-h160-b-helicopter-extended-duration-of-flight-after-loss-of-main-gearbox-lubrication/)** — `2024-05-07` | `3 Pages`
 
 ### [Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/environmental-protection-agency/](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
@@ -1156,6 +1155,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-co
 ### [Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/food-and-drug-administration/](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 
+- `[`2024-20248`]` **[Medical Devices; Gastroenterology-Urology Devices; Classification of the Endoscopic Pancreatic Debridement Device](https://www.indexdata.org/medical-devices-gastroenterology-urology-devices-classification-of-the-endoscopic-pancreatic-debridement-device/)** — `2024-09-09` | `3 Pages`
 - `[`2024-20081`]` **[Medical Devices; Gastroenterology-Urology Devices; Classification of the Hemodialyzer With Expanded Solute Removal Profile](https://www.indexdata.org/medical-devices-gastroenterology-urology-devices-classification-of-the-hemodialyzer-with-expanded-solute-removal-profile/)** — `2024-09-06` | `3 Pages`
 - `[`2024-19882`]` **[Medical Devices; Ophthalmic Devices; Classification of the Hydrophilic Re-Coating Solution](https://www.indexdata.org/medical-devices-ophthalmic-devices-classification-of-the-hydrophilic-re-coating-solution/)** — `2024-09-05` | `2 Pages`
 - `[`2024-19868`]` **[Medical Devices; Dental Devices; Classification of the Radiofrequency Toothbrush](https://www.indexdata.org/medical-devices-dental-devices-classification-of-the-radiofrequency-toothbrush/)** — `2024-09-05` | `2 Pages`
