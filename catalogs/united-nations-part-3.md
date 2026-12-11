@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,107` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,110` across `171` issuing authorities  
 **Catalog Volumes:** [Part 1](united-nations.md) | [Part 2](united-nations-part-2.md) | **[Part 3 (Current)]** | [Part 4](united-nations-part-4.md) | [Part 5](united-nations-part-5.md)  
-**Last Automated Sync:** `2026-12-11 14:01 UTC`
+**Last Automated Sync:** `2026-12-11 15:04 UTC`
 
 ---
 
@@ -16,7 +16,7 @@
 - **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,028` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 - **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`550` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
 - **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`514` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
-- **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`508` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
+- **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`511` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
 - **[UN General Assembly (UNGA)](https://www.indexdata.org/united-nations/un-general-assembly-unga/)** (`462` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-general-assembly-unga/) | [RSS Feed](https://www.indexdata.org/united-nations/un-general-assembly-unga/feed/)
 - **[UN Security Council (UNSC)](https://www.indexdata.org/united-nations/un-security-council-unsc/)** (`348` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-security-council-unsc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-security-council-unsc/feed/)
 - **[UN Human Rights Council & Treaty Bodies](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/)** (`270` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/feed/)
@@ -187,11 +187,14 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 7,107)
+## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 7,110)
 
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 
+- `[`UN-A-HRC-WGAD-2026-7`]` **[Opinions adopted by the Working Group on Arbitrary Detention at its 105th session, 23 March-1 April 2026 — Opinion No. 7/2026 concerning Walter José Balmaceda Ruiz, José Ricardo Cortez Dávila, José Olivar Meza Raudez, Eddy Antonio Gutiérrez Delgadillo, Zacarías Cano Angulo, Rosendo Antonio Huerta González, Leonel Antonio Poveda Palacios, Wilfredo Balmaceda Castrillo and Jairo Alberto Obando Delgadillo (Nicaragua)](https://www.indexdata.org/a-hrc-wgad-2026-7-opinions-adopted-by-the-working-group-on-arbitrary-detention-at-its-105th-session-23-march-1-april-2026-opinion-no-7-2026-concerning-walter-jose-balmaceda-ruiz-jose-ri/)** — `2026-04-23` | `16 Pages`
+- `[`UN-A-HRC-WGAD-2026-11`]` **[Opinions adopted by the Working Group on Arbitrary Detention at its 105th session, 23 March-1 April 2026 — Opinion No. 11/2026 concerning Hasta Bahadur Rai and Chaturman Tamang (Bhutan)](https://www.indexdata.org/a-hrc-wgad-2026-11-opinions-adopted-by-the-working-group-on-arbitrary-detention-at-its-105th-session-23-march-1-april-2026-opinion-no-11-2026-concerning-hasta-bahadur-rai-and-chaturman-t/)** — `2026-04-23` | `12 Pages`
+- `[`UN-A-HRC-62-66`]` **[Health as an enabler of dignity — report of the Special Rapporteur on the Right of Everyone to the Enjoyment of the Highest Attainable Standard of Physical and Mental Health](https://www.indexdata.org/a-hrc-62-66-health-as-an-enabler-of-dignity-report-of-the-special-rapporteur-on-the-right-of-everyone-to-the-enjoyment-of-the-highest-attainable-standard-of-physical-and-mental-health/)** — `2026-04-23` | `22 Pages`
 - `[`UN-A-81-83`]` **[Responsibility of international organizations : compilation of decisions of international courts and tribunals — report of the Secretary-General](https://www.indexdata.org/a-81-83-responsibility-of-international-organizations-compilation-of-decisions-of-international-courts-and-tribunals-report-of-the-secretary-general/)** — `2026-04-23` | `2 Pages`
 - `[`UN-A-81-6-Sect.-17`]` **[Proposed programme budget for 2027 — Part 4, — International cooperation for development — Section 17, — UN-Women — Programme 14, — Gender equality and the empowerment of women](https://www.indexdata.org/a-81-6-sect-17-proposed-programme-budget-for-2027-part-4-international-cooperation-for-development-section-17-un-women-programme-14/)** — `2026-04-23` | `32 Pages`
 - `[`UN-A-80-716`]` **[Sustained implementation of the responsibility to protect at the national, regional and multilateral levels — report of the Secretary-General](https://www.indexdata.org/a-80-716-sustained-implementation-of-the-responsibility-to-protect-at-the-national-regional-and-multilateral-levels-report-of-the-secretary-general/)** — `2026-04-23` | `12 Pages`
@@ -1568,9 +1571,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/programme
 - `[`UN-DP-FPA-2026-7`]` **[United Nations Population Fund — report of the Ethics Office 2025](https://www.indexdata.org/dp-fpa-2026-7-united-nations-population-fund-report-of-the-ethics-office-2025/)** — `2026-03-16` | `12 Pages`
 - `[`UN-DP-2026-12`]` **[Decisions adopted by the Executive Board at its 1st regular session 2026 — Executive Board of the United Nations Development Programme, the United Nations Population Fund and the United Nations Office for Project Services](https://www.indexdata.org/dp-2026-12-decisions-adopted-by-the-executive-board-at-its-1st-regular-session-2026-executive-board-of-the-united-nations-development-programme-the-united-nations-population-fund-and-the/)** — `2026-02-20` | `10 Pages`
 - `[`UN-DP-FPA-CPD-URY-5`]` **[United Nations Population Fund — Country programme document for Uruguay](https://www.indexdata.org/dp-fpa-cpd-ury-5-united-nations-population-fund-country-programme-document-for-uruguay/)** — `2026-01-22` | `11 Pages`
-- `[`UN-DP-FPA-CPD-PAN-5`]` **[United Nations Population Fund — Country programme document for Panama](https://www.indexdata.org/dp-fpa-cpd-pan-5-united-nations-population-fund-country-programme-document-for-panama/)** — `2026-01-22` | `10 Pages`
-- `[`UN-DP-FPA-CPD-MEX-8`]` **[United Nations Population Fund — country programme document for Mexico](https://www.indexdata.org/dp-fpa-cpd-mex-8-united-nations-population-fund-country-programme-document-for-mexico/)** — `2026-01-22` | `11 Pages`
-- `[`UN-DP-FPA-CPD-CUB-10`]` **[United Nations Population Fund — Country programme document for Cuba](https://www.indexdata.org/dp-fpa-cpd-cub-10-united-nations-population-fund-country-programme-document-for-cuba/)** — `2026-01-22` | `12 Pages`
 
 ### [2026 Review Conference of the Parties to the Treaty on the Non-Proliferation of Nuclear Weapons](https://www.indexdata.org/united-nations/2026-review-conference-of-the-parties-to-the-treaty-on-the-non-proliferation-of-nuclear-weapons/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/2026-review-conference-of-the-parties-to-the-treaty-on-the-non-proliferation-of-nuclear-weapons/](https://www.indexdata.org/united-nations/2026-review-conference-of-the-parties-to-the-treaty-on-the-non-proliferation-of-nuclear-weapons/) | [RSS Feed](https://www.indexdata.org/united-nations/2026-review-conference-of-the-parties-to-the-treaty-on-the-non-proliferation-of-nuclear-weapons/feed/)
