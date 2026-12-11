@@ -5,8 +5,8 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/portugal/feed/](https://www.indexdata.org/portugal/feed/)  
 **Wikidata Sovereign Entity:** [`Q45`](https://www.wikidata.org/wiki/Q45)  
 **Governing Open-Government Framework:** *Lei n.º 68/2021*  
-**Total Indexed Dossiers in Portugal:** `60` across `6` issuing authorities  
-**Last Automated Sync:** `2026-12-11 16:30 UTC`
+**Total Indexed Dossiers in Portugal:** `61` across `6` issuing authorities  
+**Last Automated Sync:** `2026-12-11 17:04 UTC`
 
 ---
 
@@ -14,14 +14,14 @@
 
 - **[Institute for Mobility and Transport (IMT)](https://www.indexdata.org/portugal/institute-for-mobility-and-transport-imt/)** (`22` dossiers) — [Authority Archive](https://www.indexdata.org/portugal/institute-for-mobility-and-transport-imt/) | [RSS Feed](https://www.indexdata.org/portugal/institute-for-mobility-and-transport-imt/feed/)
 - **[High Council for the Judiciary (CSM)](https://www.indexdata.org/portugal/high-council-for-the-judiciary-csm/)** (`21` dossiers) — [Authority Archive](https://www.indexdata.org/portugal/high-council-for-the-judiciary-csm/) | [RSS Feed](https://www.indexdata.org/portugal/high-council-for-the-judiciary-csm/feed/)
-- **[National Institute of Health Doutor Ricardo Jorge (INSA)](https://www.indexdata.org/portugal/national-institute-of-health-doutor-ricardo-jorge-insa/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/portugal/national-institute-of-health-doutor-ricardo-jorge-insa/) | [RSS Feed](https://www.indexdata.org/portugal/national-institute-of-health-doutor-ricardo-jorge-insa/feed/)
+- **[National Institute of Health Doutor Ricardo Jorge (INSA)](https://www.indexdata.org/portugal/national-institute-of-health-doutor-ricardo-jorge-insa/)** (`11` dossiers) — [Authority Archive](https://www.indexdata.org/portugal/national-institute-of-health-doutor-ricardo-jorge-insa/) | [RSS Feed](https://www.indexdata.org/portugal/national-institute-of-health-doutor-ricardo-jorge-insa/feed/)
 - **[Regional Directorate for the Sea — Madeira (DRM)](https://www.indexdata.org/portugal/regional-directorate-for-the-sea-madeira-drm/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/portugal/regional-directorate-for-the-sea-madeira-drm/) | [RSS Feed](https://www.indexdata.org/portugal/regional-directorate-for-the-sea-madeira-drm/feed/)
 - **[National Laboratory of Energy and Geology (LNEG)](https://www.indexdata.org/portugal/national-laboratory-of-energy-and-geology-lneg/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/portugal/national-laboratory-of-energy-and-geology-lneg/) | [RSS Feed](https://www.indexdata.org/portugal/national-laboratory-of-energy-and-geology-lneg/feed/)
 - **[Agency for Administrative Modernization (AMA)](https://www.indexdata.org/portugal/agency-for-administrative-modernization-ama/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/portugal/agency-for-administrative-modernization-ama/) | [RSS Feed](https://www.indexdata.org/portugal/agency-for-administrative-modernization-ama/feed/)
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–60 of 60)
+## Indexed Statutory & Regulatory Dossiers (Records 1–61 of 61)
 
 ### [Institute for Mobility and Transport (IMT)](https://www.indexdata.org/portugal/institute-for-mobility-and-transport-imt/)
 Canonical Authority Archive: [https://www.indexdata.org/portugal/institute-for-mobility-and-transport-imt/](https://www.indexdata.org/portugal/institute-for-mobility-and-transport-imt/) | [RSS Feed](https://www.indexdata.org/portugal/institute-for-mobility-and-transport-imt/feed/)
@@ -77,6 +77,7 @@ Canonical Authority Archive: [https://www.indexdata.org/portugal/high-council-fo
 ### [National Institute of Health Doutor Ricardo Jorge (INSA)](https://www.indexdata.org/portugal/national-institute-of-health-doutor-ricardo-jorge-insa/)
 Canonical Authority Archive: [https://www.indexdata.org/portugal/national-institute-of-health-doutor-ricardo-jorge-insa/](https://www.indexdata.org/portugal/national-institute-of-health-doutor-ricardo-jorge-insa/) | [RSS Feed](https://www.indexdata.org/portugal/national-institute-of-health-doutor-ricardo-jorge-insa/feed/)
 
+- `[`PT-OA-W7249819254`]` **[What is known about the diversity and composition of environmental microbial communities and antimicrobial resistance across habitats of urban public and recreational parks worldwide?](https://www.indexdata.org/what-is-known-about-the-diversity-and-composition-of-environmental-microbial-communities-and-antimicrobial-resistance-across-habitats-of-urban-public-and-recreational-parks-worldwide/)** — `2026-11-13` | `8 Pages`
 - `[`PT-OA-W7223687117`]` **[Metabolomic signatures associated with muscle dysfunction during the SIRIUS-21 space analog mission](https://www.indexdata.org/metabolomic-signatures-associated-with-muscle-dysfunction-during-the-sirius-21-space-analog-mission/)** — `2026-10-26` | `14 Pages`
 - `[`PT-OA-W7170529045`]` **[A call for sharing phenotypic antimicrobial susceptibility data alongside bacterial genome sequence data in public archives](https://www.indexdata.org/a-call-for-sharing-phenotypic-antimicrobial-susceptibility-data-alongside-bacterial-genome-sequence-data-in-public-archives/)** — `2026-10-13` | `9 Pages`
 - `[`PT-OA-W4362738244`]` **[D-JRP17-WP2-Del1: Set-up of a human brucellosis network](https://www.indexdata.org/d-jrp17-wp2-del1-set-up-of-a-human-brucellosis-network/)** — `2023-04-10` | `3 Pages`
