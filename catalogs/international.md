@@ -4,9 +4,9 @@
 **Canonical Jurisdiction Archive Hub:** [https://www.indexdata.org/international/](https://www.indexdata.org/international/)  
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/international/feed/](https://www.indexdata.org/international/feed/)  
 **Governing Open-Government Framework:** *WB OA Policy / CC BY 3.0 IGO & CC BY 4.0*  
-**Total Indexed Dossiers in International:** `1,663` across `30` issuing authorities  
+**Total Indexed Dossiers in International:** `1,665` across `30` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](international-part-2.md)  
-**Last Automated Sync:** `2026-12-12 02:00 UTC`
+**Last Automated Sync:** `2026-12-12 02:58 UTC`
 
 ---
 
@@ -14,7 +14,7 @@
 
 - **[European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)** (`316` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/) | [Wikidata `Q1377617`](https://www.wikidata.org/wiki/Q1377617)
 - **[World Bank](https://www.indexdata.org/international/world-bank/)** (`299` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/) | [Wikidata `Q7164`](https://www.wikidata.org/wiki/Q7164)
-- **[Food and Agriculture Organization (FAO)](https://www.indexdata.org/international/food-and-agriculture-organization-fao/)** (`271` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao/feed/) | [Wikidata `Q82151`](https://www.wikidata.org/wiki/Q82151)
+- **[Food and Agriculture Organization (FAO)](https://www.indexdata.org/international/food-and-agriculture-organization-fao/)** (`273` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao/feed/) | [Wikidata `Q82151`](https://www.wikidata.org/wiki/Q82151)
 - **[European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)** (`151` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/) | [Wikidata `Q899683`](https://www.wikidata.org/wiki/Q899683)
 - **[European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/)** (`135` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/feed/) | [Wikidata `Q806640`](https://www.wikidata.org/wiki/Q806640)
 - **[Organisation for Economic Co-operation and Development (OECD)](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/)** (`116` dossiers) — [Authority Archive](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/) | [RSS Feed](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/feed/) | [Wikidata `Q41550`](https://www.wikidata.org/wiki/Q41550)
@@ -45,7 +45,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 1,663)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 1,665)
 
 ### [European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-securities-and-markets-authority-esma/](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/)
@@ -656,6 +656,8 @@ Canonical Authority Archive: [https://www.indexdata.org/international/world-bank
 ### [Food and Agriculture Organization (FAO)](https://www.indexdata.org/international/food-and-agriculture-organization-fao/)
 Canonical Authority Archive: [https://www.indexdata.org/international/food-and-agriculture-organization-fao/](https://www.indexdata.org/international/food-and-agriculture-organization-fao/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao/feed/)
 
+- `[`FAO-CE2940EN`]` **[AFR100 Support Programme – Kenya](https://www.indexdata.org/afr100-support-programme-kenya/)** — `2026-12-11` | `2 Pages`
+- `[`FAO-CE2921EN`]` **[GLOBEFISH Quarterly Small Pelagics Analysis - October 2026](https://www.indexdata.org/globefish-quarterly-small-pelagics-analysis-october-2026/)** — `2026-12-11` | `9 Pages`
 - `[`FAO-CE2964EN`]` **[Additional meetings of the Friends of the Chairperson Group – Review of the Second Global Plan of Action Priority activities 1–12 Revised text](https://www.indexdata.org/additional-meetings-of-the-friends-of-the-chairperson-group-review-of-the-second-global-plan-of-action-priority-activities-1-12-revised-text/)** — `2026-12-10` | `37 Pages`
 - `[`FAO-CE1999EN`]` **[Agrifood systems in National Biodiversity Strategies and Action Plans](https://www.indexdata.org/agrifood-systems-in-national-biodiversity-strategies-and-action-plans/)** — `2026-12-10` | `198 Pages`
 - `[`FAO-CD9388EN`]` **[Standard operating procedure for total nitrogen determination in fertilizers](https://www.indexdata.org/standard-operating-procedure-for-total-nitrogen-determination-in-fertilizers/)** — `2026-12-10` | `31 Pages`
@@ -918,8 +920,6 @@ Canonical Authority Archive: [https://www.indexdata.org/international/food-and-a
 - `[`FAO-AK653E`]` **[CL 110/PV](https://www.indexdata.org/cl-110-pv/)** — `2025-12-08` | `90 Pages`
 - `[`FAO-AE418E`]` **[Maputo/Gaza Pilot Livestock Development Project - BANKABLE INVESTMENT PROJECT PROFILE](https://www.indexdata.org/maputo-gaza-pilot-livestock-development-project-bankable-investment-project-profile/)** — `2025-12-08` | `22 Pages`
 - `[`FAO-A1149E`]` **[Models for an ecosystem approach to fisheries](https://www.indexdata.org/models-for-an-ecosystem-approach-to-fisheries/)** — `2025-12-08` | `126 Pages`
-- `[`FAO-I4774E`]` **[Global Animal Disease Intelligence Report: Issue No. 01 (January – March 2015)](https://www.indexdata.org/global-animal-disease-intelligence-report-issue-no-01-january-march-2015/)** — `2024-03-16` | `16 Pages`
-- `[`FAO-CC7628EN`]` **[Social protection and anticipatory action to protect agricultural livelihoods](https://www.indexdata.org/social-protection-and-anticipatory-action-to-protect-agricultural-livelihoods/)** — `2024-03-16` | `114 Pages`
 
 ### [European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/feed/)
