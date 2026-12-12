@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,324` across `261` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,325` across `261` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-12 16:02 UTC`
+**Last Automated Sync:** `2026-12-12 17:02 UTC`
 
 ---
 
@@ -18,7 +18,7 @@
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,195` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`920` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`537` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`503` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`504` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`319` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
 - **[Energy Department](https://www.indexdata.org/united-states/energy-department/)** (`261` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/energy-department/) | [RSS Feed](https://www.indexdata.org/united-states/energy-department/feed/)
@@ -277,7 +277,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,324)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,325)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -320,6 +320,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-
 - `[`US-BILLS-119hres1677ih`]` **[H. Res. 1677 (IH) - Supporting the goals and ideals of "Eye Donation Month".](https://www.indexdata.org/h-res-1677-ih-supporting-the-goals-and-ideals-of-eye-donation-month/)** — `2026-12-01` | `3 Pages`
 - `[`US-BILLS-119hres1676ih`]` **[H. Res. 1676 (IH) - Supporting the designation of November 2026 as "National Homeless Children and Youth Awareness Month".](https://www.indexdata.org/h-res-1676-ih-supporting-the-designation-of-november-2026-as-national-homeless-children-and-youth-awareness-month/)** — `2026-12-01` | `4 Pages`
 - `[`US-BILLS-119hr8495rh`]` **[H.R. 8495 (RH) - Financial Services and General Government Appropriations Act, 2027](https://www.indexdata.org/h-r-8495-rh-financial-services-and-general-government-appropriations-act-2027/)** — `2026-12-01` | `200 Pages`
+- `[`US-BILLS-119hr8463enr`]` **[H.R. 8463 (ENR) - Pre-Payment Fraud Prevention and Treasury Data Access Act](https://www.indexdata.org/h-r-8463-enr-pre-payment-fraud-prevention-and-treasury-data-access-act/)** — `2026-12-01` | `14 Pages`
 - `[`US-BILLS-119hr8463eas`]` **[H.R. 8463 (EAS) - Pre-Payment Fraud Prevention and Treasury Data Access Act](https://www.indexdata.org/h-r-8463-eas-pre-payment-fraud-prevention-and-treasury-data-access-act/)** — `2026-12-01` | `38 Pages`
 - `[`US-BILLS-119hr8419eh`]` **[H.R. 8419 (EH) - An Act To designate the facility of the United States Postal Service located at 3255 Northwest 94th Avenue in Coral Springs, Florida, as the "Nancy Metayer Post Office Building".](https://www.indexdata.org/h-r-8419-eh-an-act-to-designate-the-facility-of-the-united-states-postal-service-located-at-3255-northwest-94th-avenue-in-coral-springs-florida-as-the-nancy-metayer-post-office-building/)** — `2026-12-01` | `4 Pages`
 - `[`US-BILLS-119hr7495rh`]` **[H.R. 7495 (RH) - To authorize the establishment of memorials to the Wisconsin infantry officers and enlisted men who fought in the Battle of Antietam and the Second Battle of Bull Run, and for other purposes.](https://www.indexdata.org/h-r-7495-rh-to-authorize-the-establishment-of-memorials-to-the-wisconsin-infantry-officers-and-enlisted-men-who-fought-in-the-battle-of-antietam-and-the-second-battle-of-bull-run-and-for-other-p/)** — `2026-12-01` | `6 Pages`
@@ -1190,7 +1191,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/national-o
 - `[`US-DOC-NOAA-77488`]` **[Market development for the commercial sucker fishery of Saginaw Bay, Lake Huron](https://www.indexdata.org/market-development-for-the-commercial-sucker-fishery-of-saginaw-bay-lake-huron/)** — `2026-11-06` | `30 Pages`
 - `[`US-DOC-NOAA-76547`]` **[Results of the acoustic-trawl survey of walleye pollock (Gadus chalcogrammus) in Shelikof Strait, Chirikof Shelfbreak, and Marmot Bay March 2025 (DY25-03)](https://www.indexdata.org/results-of-the-acoustic-trawl-survey-of-walleye-pollock-gadus-chalcogrammus-in-shelikof-strait-chirikof-shelfbreak-and-marmot-bay-march-2025-dy25-03/)** — `2026-11-02` | `88 Pages`
 - `[`US-DOC-NOAA-77448`]` **[Genetic Diversity and Structure Analysis of Wild Oysters ( Crassostrea virginica ) Within and Between River Systems Reveals Spatial Genetic Structure and Salinity‐Adaptive Variation Across the Canadian Maritimes](https://www.indexdata.org/genetic-diversity-and-structure-analysis-of-wild-oysters-crassostrea-virginica-within-and-between-river-systems-reveals-spatial-genetic-structure-and-salinity%e2%80%90adaptive-variation-across-the/)** — `2026-10-30` | `19 Pages`
-- `[`US-DOC-NOAA-77447`]` **[Distribution, temporal variation, and treatment of per- and polyfluoroalkyl substances (PFAS) in urban stormwater runoff](https://www.indexdata.org/distribution-temporal-variation-and-treatment-of-per-and-polyfluoroalkyl-substances-pfas-in-urban-stormwater-runoff/)** — `2026-10-30` | `11 Pages`
 
 ### [Executive Office of the President (The White House)](https://www.indexdata.org/united-states/executive-office-of-the-president-the-white-house/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/executive-office-of-the-president-the-white-house/](https://www.indexdata.org/united-states/executive-office-of-the-president-the-white-house/) | [RSS Feed](https://www.indexdata.org/united-states/executive-office-of-the-president-the-white-house/feed/)
