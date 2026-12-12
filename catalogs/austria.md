@@ -5,14 +5,14 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/austria/feed/](https://www.indexdata.org/austria/feed/)  
 **Wikidata Sovereign Entity:** [`Q40`](https://www.wikidata.org/wiki/Q40)  
 **Governing Open-Government Framework:** *UrhG § 7 / IWG 2022 / CC BY 4.0*  
-**Total Indexed Dossiers in Austria:** `239` across `27` issuing authorities  
-**Last Automated Sync:** `2026-12-12 08:58 UTC`
+**Total Indexed Dossiers in Austria:** `241` across `27` issuing authorities  
+**Last Automated Sync:** `2026-12-12 09:57 UTC`
 
 ---
 
 ## Issuing Authorities in Austria (27 Authorities)
 
-- **[Austrian Academy of Sciences (Österreichische Akademie der Wissenschaften - ÖAW)](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/)** (`92` dossiers) — [Authority Archive](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/) | [RSS Feed](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/feed/)
+- **[Austrian Academy of Sciences (Österreichische Akademie der Wissenschaften - ÖAW)](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/)** (`94` dossiers) — [Authority Archive](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/) | [RSS Feed](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/feed/)
 - **[Federal Chancellery of Austria (Bundeskanzleramt)](https://www.indexdata.org/austria/federal-chancellery-of-austria-bundeskanzleramt/)** (`48` dossiers) — [Authority Archive](https://www.indexdata.org/austria/federal-chancellery-of-austria-bundeskanzleramt/) | [RSS Feed](https://www.indexdata.org/austria/federal-chancellery-of-austria-bundeskanzleramt/feed/)
 - **[Austrian National Public Health Institute (Gesundheit Österreich GmbH - GÖG)](https://www.indexdata.org/austria/austrian-national-public-health-institute-gesundheit-sterreich-gmbh-g-g/)** (`32` dossiers) — [Authority Archive](https://www.indexdata.org/austria/austrian-national-public-health-institute-gesundheit-sterreich-gmbh-g-g/) | [RSS Feed](https://www.indexdata.org/austria/austrian-national-public-health-institute-gesundheit-sterreich-gmbh-g-g/feed/)
 - **[Oesterreichische Nationalbank (OeNB)](https://www.indexdata.org/austria/oesterreichische-nationalbank-oenb/)** (`23` dossiers) — [Authority Archive](https://www.indexdata.org/austria/oesterreichische-nationalbank-oenb/) | [RSS Feed](https://www.indexdata.org/austria/oesterreichische-nationalbank-oenb/feed/)
@@ -42,11 +42,13 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–239 of 239)
+## Indexed Statutory & Regulatory Dossiers (Records 1–241 of 241)
 
 ### [Austrian Academy of Sciences (Österreichische Akademie der Wissenschaften - ÖAW)](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/)
 Canonical Authority Archive: [https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/) | [RSS Feed](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/feed/)
 
+- `[`AT-STAT-OEAW-W7165671473`]` **[The structure of a 2-MDa chloroplast RNA polymerase reveals unexpected evolutionary complexity](https://www.indexdata.org/the-structure-of-a-2-mda-chloroplast-rna-polymerase-reveals-unexpected-evolutionary-complexity/)** — `2026-12-11` | `36 Pages`
+- `[`AT-STAT-OEAW-W7250251052`]` **[AI facial phenotyping informs variant classification in syndromic inborn errors of immunity](https://www.indexdata.org/ai-facial-phenotyping-informs-variant-classification-in-syndromic-inborn-errors-of-immunity/)** — `2026-12-10` | `18 Pages`
 - `[`AT-STAT-OEAW-W4415928593`]` **[Infrared safety of particle processes in a gravitational-wave background](https://www.indexdata.org/infrared-safety-of-particle-processes-in-a-gravitational-wave-background/)** — `2026-12-10` | `9 Pages`
 - `[`AT-STAT-OEAW-W7250264425`]` **[Sub-Solar $^{12}$CO/$^{13}$CO ratio detected in the atmosphere of YSES 1 b with GRAVITY at VLTI](https://www.indexdata.org/sub-solar-12co-13co-ratio-detected-in-the-atmosphere-of-yses-1-b-with-gravity-at-vlti/)** — `2026-12-09` | `11 Pages`
 - `[`AT-STAT-OEAW-W7250262444`]` **[Linking Nanoscale Interlayer Structure to Macroscopic Adhesion for Metal-Polymer Interface Design](https://www.indexdata.org/linking-nanoscale-interlayer-structure-to-macroscopic-adhesion-for-metal-polymer-interface-design/)** — `2026-12-09` | `64 Pages`
