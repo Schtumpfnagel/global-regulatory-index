@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,296` across `261` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,298` across `261` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-12 05:57 UTC`
+**Last Automated Sync:** `2026-12-12 06:58 UTC`
 
 ---
 
@@ -18,7 +18,7 @@
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,193` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`920` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`537` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`500` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`502` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`319` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
 - **[Energy Department](https://www.indexdata.org/united-states/energy-department/)** (`261` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/energy-department/) | [RSS Feed](https://www.indexdata.org/united-states/energy-department/feed/)
@@ -277,7 +277,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,296)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,298)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -333,6 +333,8 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-
 - `[`US-BILLS-119hr1669eh`]` **[H.R. 1669 (EH) - An Act To amend the Public Health Service Act to reauthorize the Stop, Observe, Ask, and Respond to Health and Wellness Training Program.](https://www.indexdata.org/h-r-1669-eh-an-act-to-amend-the-public-health-service-act-to-reauthorize-the-stop-observe-ask-and-respond-to-health-and-wellness-training-program/)** — `2026-12-01` | `4 Pages`
 - `[`US-BILLS-119hr1493enr`]` **[H.R. 1493 (ENR) - Dennis John Benigno Traumatic Brain Injury Program Reauthorization Act of 2026](https://www.indexdata.org/h-r-1493-enr-dennis-john-benigno-traumatic-brain-injury-program-reauthorization-act-of-2026/)** — `2026-12-01` | `4 Pages`
 - `[`US-BILLS-119hr1493eas`]` **[H.R. 1493 (EAS) - Dennis John Benigno Traumatic Brain Injury Program Reauthorization Act of 2026](https://www.indexdata.org/h-r-1493-eas-dennis-john-benigno-traumatic-brain-injury-program-reauthorization-act-of-2026/)** — `2026-12-01` | `12 Pages`
+- `[`US-BILLS-119hr11384ih`]` **[H.R. 11384 (IH) - To amend the Toxic Substances Control Act to extend the fee authority, and for other purposes.](https://www.indexdata.org/h-r-11384-ih-to-amend-the-toxic-substances-control-act-to-extend-the-fee-authority-and-for-other-purposes/)** — `2026-12-01` | `2 Pages`
+- `[`US-BILLS-119hr11377ih`]` **[H.R. 11377 (IH) - FCC Enforcement Reform Act of 2026](https://www.indexdata.org/h-r-11377-ih-fcc-enforcement-reform-act-of-2026/)** — `2026-12-01` | `30 Pages`
 - `[`US-BILLS-119hr11373ih`]` **[H.R. 11373 (IH) - SECURE 2.0 Technical Corrections Act of 2026](https://www.indexdata.org/h-r-11373-ih-secure-2-0-technical-corrections-act-of-2026/)** — `2026-12-01` | `22 Pages`
 - `[`US-BILLS-119hr11333ih`]` **[H.R. 11333 (IH) - Registration Review of Glyphosate Act of 2026](https://www.indexdata.org/h-r-11333-ih-registration-review-of-glyphosate-act-of-2026/)** — `2026-12-01` | `2 Pages`
 - `[`US-BILLS-119hr11331ih`]` **[H.R. 11331 (IH) - Federal Public Defense Commission Act of 2026](https://www.indexdata.org/h-r-11331-ih-federal-public-defense-commission-act-of-2026/)** — `2026-12-01` | `45 Pages`
@@ -584,8 +586,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-
 - `[`US-BILLS-119hr10919ih`]` **[H.R. 10919 (IH) - Safety Net Provider Drug Pricing Protection Act](https://www.indexdata.org/h-r-10919-ih-safety-net-provider-drug-pricing-protection-act/)** — `2026-10-31` | `4 Pages`
 - `[`US-BILLS-119hr10918ih`]` **[H.R. 10918 (IH) - Natural Gas Dominance Act](https://www.indexdata.org/h-r-10918-ih-natural-gas-dominance-act/)** — `2026-10-31` | `4 Pages`
 - `[`US-CRPT-119hrpt828`]` **[H. Rept. 119-828](https://www.indexdata.org/h-rept-119-828/)** — `2026-10-30` | `5 Pages`
-- `[`US-CRPT-119hrpt827`]` **[H. Rept. 119-827](https://www.indexdata.org/h-rept-119-827/)** — `2026-10-30` | `7 Pages`
-- `[`US-CRPT-119hrpt822`]` **[H. Rept. 119-822](https://www.indexdata.org/h-rept-119-822/)** — `2026-10-30` | `10 Pages`
 
 ### [United States Senate](https://www.indexdata.org/united-states/united-states-senate/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/united-states-senate/](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
