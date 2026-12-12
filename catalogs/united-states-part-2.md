@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,323` across `261` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,324` across `261` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | **[Part 2 (Current)]** | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-12 14:02 UTC`
+**Last Automated Sync:** `2026-12-12 15:00 UTC`
 
 ---
 
@@ -28,7 +28,7 @@
 - **[Centers for Medicare & Medicaid Services](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/)** (`181` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/) | [RSS Feed](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/feed/)
 - **[Office of the Secretary](https://www.indexdata.org/united-states/office-of-the-secretary/)** (`176` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/office-of-the-secretary/) | [RSS Feed](https://www.indexdata.org/united-states/office-of-the-secretary/feed/)
 - **[Pipeline and Hazardous Materials Safety Administration](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/)** (`164` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/) | [RSS Feed](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/feed/)
-- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`141` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
+- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`142` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
 - **[Education Department](https://www.indexdata.org/united-states/education-department/)** (`134` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/education-department/) | [RSS Feed](https://www.indexdata.org/united-states/education-department/feed/)
 - **[Foreign Assets Control Office](https://www.indexdata.org/united-states/foreign-assets-control-office/)** (`131` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/foreign-assets-control-office/) | [RSS Feed](https://www.indexdata.org/united-states/foreign-assets-control-office/feed/)
 - **[Drug Enforcement Administration](https://www.indexdata.org/united-states/drug-enforcement-administration/)** (`124` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/drug-enforcement-administration/) | [RSS Feed](https://www.indexdata.org/united-states/drug-enforcement-administration/feed/)
@@ -277,7 +277,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 16,323)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 16,324)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
@@ -1439,6 +1439,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/centers-fo
 ### [National Oceanic and Atmospheric Administration (NOAA)](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration-noaa/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration-noaa/](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration-noaa/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration-noaa/feed/)
 
+- `[`US-DOC-NOAA-77446`]` **[Limited biodegradation of cellulose-based water-soluble polymers through interactions with cellulolytic bacteria](https://www.indexdata.org/limited-biodegradation-of-cellulose-based-water-soluble-polymers-through-interactions-with-cellulolytic-bacteria/)** — `2026-10-30` | `9 Pages`
 - `[`US-DOC-NOAA-77445`]` **[The Potential of Marine Collagen Peptides (MCPs) as Natural Cryoprotective Agents for Frozen Food Applications](https://www.indexdata.org/the-potential-of-marine-collagen-peptides-mcps-as-natural-cryoprotective-agents-for-frozen-food-applications/)** — `2026-10-30` | `34 Pages`
 - `[`US-DOC-NOAA-77444`]` **[Modeling the dynamic heat inactivation of Vibrio parahaemolyticus in oyster digestive diverticula](https://www.indexdata.org/modeling-the-dynamic-heat-inactivation-of-vibrio-parahaemolyticus-in-oyster-digestive-diverticula/)** — `2026-10-30` | `13 Pages`
 - `[`US-DOC-NOAA-77443`]` **[Prevalence of the oyster parasite MSX in the Damariscotta River estuary, Maine, USA, in 2019 as measured by PCR'](https://www.indexdata.org/prevalence-of-the-oyster-parasite-msx-in-the-damariscotta-river-estuary-maine-usa-in-2019-as-measured-by-pcr/)** — `2026-10-30` | `13 Pages`
@@ -1981,12 +1982,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-depart
 - `[`US-VA-VHA-3150`]` **[RIO Contact List](https://www.indexdata.org/rio-contact-list/)** — `2026-10-01` | `28 Pages`
 - `[`US-VA-VHA-3145`]` **[CBIAR-Direct-Post-FY27-508 FINAL](https://www.indexdata.org/cbiar-direct-post-fy27-508-final/)** — `2026-09-01` | `2 Pages`
 
-### [Agriculture Department](https://www.indexdata.org/united-states/agriculture-department/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/agriculture-department/](https://www.indexdata.org/united-states/agriculture-department/) | [RSS Feed](https://www.indexdata.org/united-states/agriculture-department/feed/)
-
-- `[`2026-18531`]` **[Modernization of Regulations Under 9 CFR Parts 101-118 and 123-124](https://www.indexdata.org/modernization-of-regulations-under-9-cfr-parts-101-118-and-123-124/)** — `2026-09-11` | `2 Pages`
-- `[`2026-15284`]` **[Highly Erodible Land and Wetland Conservation](https://www.indexdata.org/highly-erodible-land-and-wetland-conservation/)** — `2026-07-29` | `8 Pages`
-
 ### [Architectural and Transportation Barriers Compliance Board](https://www.indexdata.org/united-states/architectural-and-transportation-barriers-compliance-board/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/architectural-and-transportation-barriers-compliance-board/](https://www.indexdata.org/united-states/architectural-and-transportation-barriers-compliance-board/) | [RSS Feed](https://www.indexdata.org/united-states/architectural-and-transportation-barriers-compliance-board/feed/)
 
@@ -2112,6 +2107,11 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/surface-tr
 
 - `[`2026-20889`]` **[Fees for Services Performed in Connection With Licensing and Related Services-2026 Update](https://www.indexdata.org/fees-for-services-performed-in-connection-with-licensing-and-related-services-2026-update/)** — `2026-10-13` | `4 Pages`
 - `[`2026-16828`]` **[Changes to Delegations](https://www.indexdata.org/changes-to-delegations/)** — `2026-08-18` | `6 Pages`
+
+### [Agriculture Department](https://www.indexdata.org/united-states/agriculture-department/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/agriculture-department/](https://www.indexdata.org/united-states/agriculture-department/) | [RSS Feed](https://www.indexdata.org/united-states/agriculture-department/feed/)
+
+- `[`2026-18531`]` **[Modernization of Regulations Under 9 CFR Parts 101-118 and 123-124](https://www.indexdata.org/modernization-of-regulations-under-9-cfr-parts-101-118-and-123-124/)** — `2026-09-11` | `2 Pages`
 
 ### [Census Bureau](https://www.indexdata.org/united-states/census-bureau/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/census-bureau/](https://www.indexdata.org/united-states/census-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/census-bureau/feed/)

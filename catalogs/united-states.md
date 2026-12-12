@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,323` across `261` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,324` across `261` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-12 14:02 UTC`
+**Last Automated Sync:** `2026-12-12 15:00 UTC`
 
 ---
 
@@ -28,7 +28,7 @@
 - **[Centers for Medicare & Medicaid Services](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/)** (`181` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/) | [RSS Feed](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/feed/)
 - **[Office of the Secretary](https://www.indexdata.org/united-states/office-of-the-secretary/)** (`176` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/office-of-the-secretary/) | [RSS Feed](https://www.indexdata.org/united-states/office-of-the-secretary/feed/)
 - **[Pipeline and Hazardous Materials Safety Administration](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/)** (`164` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/) | [RSS Feed](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/feed/)
-- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`141` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
+- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`142` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
 - **[Education Department](https://www.indexdata.org/united-states/education-department/)** (`134` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/education-department/) | [RSS Feed](https://www.indexdata.org/united-states/education-department/feed/)
 - **[Foreign Assets Control Office](https://www.indexdata.org/united-states/foreign-assets-control-office/)** (`131` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/foreign-assets-control-office/) | [RSS Feed](https://www.indexdata.org/united-states/foreign-assets-control-office/feed/)
 - **[Drug Enforcement Administration](https://www.indexdata.org/united-states/drug-enforcement-administration/)** (`124` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/drug-enforcement-administration/) | [RSS Feed](https://www.indexdata.org/united-states/drug-enforcement-administration/feed/)
@@ -277,7 +277,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,323)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,324)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -591,6 +591,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-
 Canonical Authority Archive: [https://www.indexdata.org/united-states/united-states-senate/](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
 
 - `[`US-CRPT-119srpt180`]` **[S. Rept. 119-180](https://www.indexdata.org/s-rept-119-180/)** — `2026-12-01` | `12 Pages`
+- `[`US-CRPT-119srpt179`]` **[S. Rept. 119-179](https://www.indexdata.org/s-rept-119-179/)** — `2026-12-01` | `9 Pages`
 - `[`US-CRPT-119srpt178`]` **[S. Rept. 119-178](https://www.indexdata.org/s-rept-119-178/)** — `2026-12-01` | `10 Pages`
 - `[`US-CRPT-119srpt177`]` **[S. Rept. 119-177](https://www.indexdata.org/s-rept-119-177/)** — `2026-12-01` | `12 Pages`
 - `[`US-CRPT-119srpt176`]` **[S. Rept. 119-176](https://www.indexdata.org/s-rept-119-176/)** — `2026-12-01` | `12 Pages`
@@ -1190,7 +1191,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/national-o
 - `[`US-DOC-NOAA-76547`]` **[Results of the acoustic-trawl survey of walleye pollock (Gadus chalcogrammus) in Shelikof Strait, Chirikof Shelfbreak, and Marmot Bay March 2025 (DY25-03)](https://www.indexdata.org/results-of-the-acoustic-trawl-survey-of-walleye-pollock-gadus-chalcogrammus-in-shelikof-strait-chirikof-shelfbreak-and-marmot-bay-march-2025-dy25-03/)** — `2026-11-02` | `88 Pages`
 - `[`US-DOC-NOAA-77448`]` **[Genetic Diversity and Structure Analysis of Wild Oysters ( Crassostrea virginica ) Within and Between River Systems Reveals Spatial Genetic Structure and Salinity‐Adaptive Variation Across the Canadian Maritimes](https://www.indexdata.org/genetic-diversity-and-structure-analysis-of-wild-oysters-crassostrea-virginica-within-and-between-river-systems-reveals-spatial-genetic-structure-and-salinity%e2%80%90adaptive-variation-across-the/)** — `2026-10-30` | `19 Pages`
 - `[`US-DOC-NOAA-77447`]` **[Distribution, temporal variation, and treatment of per- and polyfluoroalkyl substances (PFAS) in urban stormwater runoff](https://www.indexdata.org/distribution-temporal-variation-and-treatment-of-per-and-polyfluoroalkyl-substances-pfas-in-urban-stormwater-runoff/)** — `2026-10-30` | `11 Pages`
-- `[`US-DOC-NOAA-77446`]` **[Limited biodegradation of cellulose-based water-soluble polymers through interactions with cellulolytic bacteria](https://www.indexdata.org/limited-biodegradation-of-cellulose-based-water-soluble-polymers-through-interactions-with-cellulolytic-bacteria/)** — `2026-10-30` | `9 Pages`
 
 ### [Executive Office of the President (The White House)](https://www.indexdata.org/united-states/executive-office-of-the-president-the-white-house/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/executive-office-of-the-president-the-white-house/](https://www.indexdata.org/united-states/executive-office-of-the-president-the-white-house/) | [RSS Feed](https://www.indexdata.org/united-states/executive-office-of-the-president-the-white-house/feed/)
