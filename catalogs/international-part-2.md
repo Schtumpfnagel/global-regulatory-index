@@ -4,15 +4,15 @@
 **Canonical Jurisdiction Archive Hub:** [https://www.indexdata.org/international/](https://www.indexdata.org/international/)  
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/international/feed/](https://www.indexdata.org/international/feed/)  
 **Governing Open-Government Framework:** *WB OA Policy / CC BY 3.0 IGO & CC BY 4.0*  
-**Total Indexed Dossiers in International:** `1,665` across `30` issuing authorities  
+**Total Indexed Dossiers in International:** `1,673` across `30` issuing authorities  
 **Catalog Volumes:** [Part 1](international.md) | **[Part 2 (Current)]**  
-**Last Automated Sync:** `2026-12-12 02:58 UTC`
+**Last Automated Sync:** `2026-12-12 04:00 UTC`
 
 ---
 
 ## Issuing Authorities in International (30 Authorities)
 
-- **[European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)** (`316` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/) | [Wikidata `Q1377617`](https://www.wikidata.org/wiki/Q1377617)
+- **[European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)** (`324` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/) | [Wikidata `Q1377617`](https://www.wikidata.org/wiki/Q1377617)
 - **[World Bank](https://www.indexdata.org/international/world-bank/)** (`299` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/) | [Wikidata `Q7164`](https://www.wikidata.org/wiki/Q7164)
 - **[Food and Agriculture Organization (FAO)](https://www.indexdata.org/international/food-and-agriculture-organization-fao/)** (`273` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao/feed/) | [Wikidata `Q82151`](https://www.wikidata.org/wiki/Q82151)
 - **[European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)** (`151` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/) | [Wikidata `Q899683`](https://www.wikidata.org/wiki/Q899683)
@@ -45,11 +45,15 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–1,665 of 1,665)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–1,673 of 1,673)
 
 ### [European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-food-safety-authority-efsa/](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/)
 
+- `[`EFSA-OA-W4398223276`]` **[Azithromycin resistance in Escherichia coli and Salmonella from food-producing animals and meat in Europe](https://www.indexdata.org/azithromycin-resistance-in-escherichia-coli-and-salmonella-from-food-producing-animals-and-meat-in-europe/)** — `2024-05-09` | `11 Pages`
+- `[`EFSA-OA-W4396609676`]` **[Novel foods, food enzymes, and food additives derived from food by-products of plant or animal origin: principles and overview of the EFSA safety assessment](https://www.indexdata.org/novel-foods-food-enzymes-and-food-additives-derived-from-food-by-products-of-plant-or-animal-origin-principles-and-overview-of-the-efsa-safety-assessment/)** — `2024-05-03` | `16 Pages`
+- `[`EFSA-CELLAR-9A9C93E8-068E-11EF-A251-01AA75ED71A1`]` **[Statement of revenue and expenditure for the 2024 financial year – European Food Safety Authority (EFSA) – amending budget No 1](https://www.indexdata.org/statement-of-revenue-and-expenditure-for-the-2024-financial-year-european-food-safety-authority-efsa-amending-budget-no-1/)** — `2024-04-30` | `7 Pages`
+- `[`EFSA-KJ-8389037`]` **[EFSA Climate Suitability Analysis of Retithrips syriacus](https://www.indexdata.org/efsa-climate-suitability-analysis-of-retithrips-syriacus/)** — `2024-04-29` | `16 Pages`
 - `[`EFSA-OA-W4392806884`]` **[Determination of in vitro immunotoxic potencies of a series of perfluoralkylsubstances (PFASs) in human Namalwa B lymphocyte and human Jurkat T lymphocyte cells](https://www.indexdata.org/determination-of-in-vitro-immunotoxic-potencies-of-a-series-of-perfluoralkylsubstances-pfass-in-human-namalwa-b-lymphocyte-and-human-jurkat-t-lymphocyte-cells/)** — `2024-03-14` | `15 Pages`
 - `[`EFSA-CELLAR-A7F30937-D6A3-11EE-B9D9-01AA75ED71A1`]` **[Statement of revenue and expenditure for the 2024 financial year – European Food Safety Authority (EFSA)](https://www.indexdata.org/statement-of-revenue-and-expenditure-for-the-2024-financial-year-european-food-safety-authority-efsa/)** — `2024-02-29` | `7 Pages`
 - `[`EFSA-OA-W4391945199`]` **[Research gaps and future needs for allergen prediction in food safety](https://www.indexdata.org/research-gaps-and-future-needs-for-allergen-prediction-in-food-safety/)** — `2024-02-19` | `7 Pages`
@@ -157,6 +161,9 @@ Canonical Authority Archive: [https://www.indexdata.org/international/european-i
 ### [European Banking Authority (EBA)](https://www.indexdata.org/international/european-banking-authority-eba/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-banking-authority-eba/](https://www.indexdata.org/international/european-banking-authority-eba/) | [RSS Feed](https://www.indexdata.org/international/european-banking-authority-eba/feed/)
 
+- `[`EBA-CELLAR-0B851B37-FD44-11EE-A251-01AA75ED71A1`]` **[The EBA'S work on de-risking.](https://www.indexdata.org/the-ebas-work-on-de-risking/)** — `2024-04-17` | `2 Pages`
+- `[`EBA-CELLAR-B1A0A7ED-F1B3-11EE-8E14-01AA75ED71A1`]` **[Risk assessment of the European banking system. December 2023.](https://www.indexdata.org/risk-assessment-of-the-european-banking-system-december-2023/)** — `2024-04-02` | `124 Pages`
+- `[`EBA-CELLAR-AF38B588-EA4B-11EE-BF53-01AA75ED71A1`]` **[Statement of revenue and expenditure for the 2024 financial year – European Banking Authority (EBA)](https://www.indexdata.org/statement-of-revenue-and-expenditure-for-the-2024-financial-year-european-banking-authority-eba/)** — `2024-03-25` | `6 Pages`
 - `[`EBA-CELLAR-8EC42FDF-E800-11EE-9EA8-01AA75ED71A1`]` **[EUCLID : the platform for banking and financial data.](https://www.indexdata.org/euclid-the-platform-for-banking-and-financial-data/)** — `2024-03-15` | `2 Pages`
 - `[`EBA-CELLAR-E1264EEF-E4E2-11EE-8B2B-01AA75ED71A1`]` **[The EBA’s approach to monitoring the functioning of AML/CFT colleges.](https://www.indexdata.org/the-ebas-approach-to-monitoring-the-functioning-of-aml-cft-colleges/)** — `2024-03-07` | `3 Pages`
 - `[`EBA-CELLAR-19766D02-CBB3-11EE-95D9-01AA75ED71A1`]` **[Executive summary of the annual report 2022.](https://www.indexdata.org/executive-summary-of-the-annual-report-2022/)** — `2024-02-14` | `26 Pages`
@@ -239,6 +246,7 @@ Canonical Authority Archive: [https://www.indexdata.org/international/world-bank
 ### [European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/feed/)
 
+- `[`ECDC-DOC-ALL-ANNUAL-EPIDEMIOLOGICAL-REPORTS`]` **[Annual Epidemiological Reports (AERs)](https://www.indexdata.org/annual-epidemiological-reports-aers/)** — `2024-05-13` | `5 Pages`
 - `[`ECDC-DOC-DATA-PROTECTION-NOTICE-TESSY`]` **[Data protection notice for TESSy](https://www.indexdata.org/data-protection-notice-for-tessy/)** — `2023-10-19` | `3 Pages`
 - `[`ECDC-DOC-POLICY-DATA-SUBMISSION-ACCESS-AND-USE-DATA-WITHI`]` **[Policy on data submission, access and the use of data within TESSy, 2015](https://www.indexdata.org/policy-on-data-submission-access-and-the-use-of-data-within-tessy-2015/)** — `2023-08-16` | `8 Pages`
 

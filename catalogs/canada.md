@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/canada/feed/](https://www.indexdata.org/canada/feed/)  
 **Wikidata Sovereign Entity:** [`Q16`](https://www.wikidata.org/wiki/Q16)  
 **Governing Open-Government Framework:** *Reproduction of Federal Law Order (SI/97-5)*  
-**Total Indexed Dossiers in Canada:** `5,421` across `37` issuing authorities  
+**Total Indexed Dossiers in Canada:** `5,422` across `37` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](canada-part-2.md) | [Part 3](canada-part-3.md) | [Part 4](canada-part-4.md)  
-**Last Automated Sync:** `2026-12-12 02:58 UTC`
+**Last Automated Sync:** `2026-12-12 04:00 UTC`
 
 ---
 
@@ -17,7 +17,7 @@
 - **[Transport Canada](https://www.indexdata.org/canada/transport-canada/)** (`639` dossiers) — [Authority Archive](https://www.indexdata.org/canada/transport-canada/) | [RSS Feed](https://www.indexdata.org/canada/transport-canada/feed/)
 - **[Department of Finance Canada](https://www.indexdata.org/canada/department-of-finance-canada/)** (`360` dossiers) — [Authority Archive](https://www.indexdata.org/canada/department-of-finance-canada/) | [RSS Feed](https://www.indexdata.org/canada/department-of-finance-canada/feed/)
 - **[Crown-Indigenous Relations and Northern Affairs Canada](https://www.indexdata.org/canada/crown-indigenous-relations-and-northern-affairs-canada/)** (`156` dossiers) — [Authority Archive](https://www.indexdata.org/canada/crown-indigenous-relations-and-northern-affairs-canada/) | [RSS Feed](https://www.indexdata.org/canada/crown-indigenous-relations-and-northern-affairs-canada/feed/)
-- **[Natural Resources Canada](https://www.indexdata.org/canada/natural-resources-canada/)** (`144` dossiers) — [Authority Archive](https://www.indexdata.org/canada/natural-resources-canada/) | [RSS Feed](https://www.indexdata.org/canada/natural-resources-canada/feed/)
+- **[Natural Resources Canada](https://www.indexdata.org/canada/natural-resources-canada/)** (`145` dossiers) — [Authority Archive](https://www.indexdata.org/canada/natural-resources-canada/) | [RSS Feed](https://www.indexdata.org/canada/natural-resources-canada/feed/)
 - **[Health Canada](https://www.indexdata.org/canada/health-canada/)** (`84` dossiers) — [Authority Archive](https://www.indexdata.org/canada/health-canada/) | [RSS Feed](https://www.indexdata.org/canada/health-canada/feed/)
 - **[Innovation, Science and Economic Development Canada](https://www.indexdata.org/canada/innovation-science-and-economic-development-canada/)** (`81` dossiers) — [Authority Archive](https://www.indexdata.org/canada/innovation-science-and-economic-development-canada/) | [RSS Feed](https://www.indexdata.org/canada/innovation-science-and-economic-development-canada/feed/)
 - **[Environment and Climate Change Canada](https://www.indexdata.org/canada/environment-and-climate-change-canada/)** (`72` dossiers) — [Authority Archive](https://www.indexdata.org/canada/environment-and-climate-change-canada/) | [RSS Feed](https://www.indexdata.org/canada/environment-and-climate-change-canada/feed/)
@@ -53,7 +53,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 5,421)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 5,422)
 
 ### [Department of Justice Canada](https://www.indexdata.org/canada/department-of-justice-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-justice-canada/](https://www.indexdata.org/canada/department-of-justice-canada/) | [RSS Feed](https://www.indexdata.org/canada/department-of-justice-canada/feed/)
@@ -940,7 +940,6 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-jus
 - `[`SOR-79-108`]` **[Wheat Stabilization 1977 Regulations](https://www.indexdata.org/wheat-stabilization-1977-regulations/)** — `2026-09-30` | `3 Pages`
 - `[`SOR-79-101`]` **[Specification 112 and 114 Tank Cars Regulations](https://www.indexdata.org/specification-112-and-114-tank-cars-regulations/)** — `2026-09-30` | `3 Pages`
 - `[`SOR-78-860`]` **[Ontario Vegetable Growers’ Marketing-for-Processing Order](https://www.indexdata.org/ontario-vegetable-growers-marketing-for-processing-order/)** — `2026-09-30` | `6 Pages`
-- `[`SOR-78-859`]` **[Ontario Asparagus Growers’ Marketing-for-Processing Order](https://www.indexdata.org/ontario-asparagus-growers-marketing-for-processing-order/)** — `2026-09-30` | `6 Pages`
 
 ### [Transport Canada](https://www.indexdata.org/canada/transport-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/transport-canada/](https://www.indexdata.org/canada/transport-canada/) | [RSS Feed](https://www.indexdata.org/canada/transport-canada/feed/)
@@ -1305,6 +1304,7 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-fin
 ### [Natural Resources Canada](https://www.indexdata.org/canada/natural-resources-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/natural-resources-canada/](https://www.indexdata.org/canada/natural-resources-canada/) | [RSS Feed](https://www.indexdata.org/canada/natural-resources-canada/feed/)
 
+- `[`CA-FOSRC-1845-352500`]` **[Hydrocarbon resource assessment of south-central Canadian Arctic Islands](https://www.indexdata.org/hydrocarbon-resource-assessment-of-south-central-canadian-arctic-islands/)** — `2026-12-11` | `44 Pages`
 - `[`CA-FOSRC-1845-352496`]` **[Phytophthora root rot: A threat to Christmas trees?](https://www.indexdata.org/phytophthora-root-rot-a-threat-to-christmas-trees/)** — `2026-12-09` | `2 Pages`
 - `[`CA-FOSRC-1845-352236`]` **[Three-dimensional data management current practices, data risk assessment, and recommendations for geoscience data management](https://www.indexdata.org/three-dimensional-data-management-current-practices-data-risk-assessment-and-recommendations-for-geoscience-data-management/)** — `2026-12-08` | `67 Pages`
 - `[`CA-FOSRC-1845-352208`]` **[Results of a Participatory Workshop on Social Science Research Needs Related to Wildfires in Eastern Canada](https://www.indexdata.org/results-of-a-participatory-workshop-on-social-science-research-needs-related-to-wildfires-in-eastern-canada/)** — `2026-12-08` | `58 Pages`
