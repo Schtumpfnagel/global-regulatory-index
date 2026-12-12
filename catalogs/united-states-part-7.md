@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,292` across `261` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,296` across `261` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | **[Part 7 (Current)]** | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-12 04:56 UTC`
+**Last Automated Sync:** `2026-12-12 05:57 UTC`
 
 ---
 
@@ -18,7 +18,7 @@
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,193` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`920` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`537` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`497` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`500` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`319` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
 - **[Energy Department](https://www.indexdata.org/united-states/energy-department/)** (`261` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/energy-department/) | [RSS Feed](https://www.indexdata.org/united-states/energy-department/feed/)
@@ -28,7 +28,7 @@
 - **[Centers for Medicare & Medicaid Services](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/)** (`181` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/) | [RSS Feed](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/feed/)
 - **[Office of the Secretary](https://www.indexdata.org/united-states/office-of-the-secretary/)** (`176` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/office-of-the-secretary/) | [RSS Feed](https://www.indexdata.org/united-states/office-of-the-secretary/feed/)
 - **[Pipeline and Hazardous Materials Safety Administration](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/)** (`164` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/) | [RSS Feed](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/feed/)
-- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`137` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
+- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`138` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
 - **[Education Department](https://www.indexdata.org/united-states/education-department/)** (`134` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/education-department/) | [RSS Feed](https://www.indexdata.org/united-states/education-department/feed/)
 - **[Foreign Assets Control Office](https://www.indexdata.org/united-states/foreign-assets-control-office/)** (`131` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/foreign-assets-control-office/) | [RSS Feed](https://www.indexdata.org/united-states/foreign-assets-control-office/feed/)
 - **[Drug Enforcement Administration](https://www.indexdata.org/united-states/drug-enforcement-administration/)** (`124` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/drug-enforcement-administration/) | [RSS Feed](https://www.indexdata.org/united-states/drug-enforcement-administration/feed/)
@@ -277,11 +277,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 9,001–10,500 of 16,292)
+## Indexed Statutory & Regulatory Dossiers (Records 9,001–10,500 of 16,296)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
 
+- `[`2024-31637`]` **[Establishment of Class E Airspace; Ashley, ND](https://www.indexdata.org/establishment-of-class-e-airspace-ashley-nd/)** — `2025-01-06` | `2 Pages`
 - `[`2024-31635`]` **[Establishment of Class E Airspace; Redfield, SD](https://www.indexdata.org/establishment-of-class-e-airspace-redfield-sd/)** — `2025-01-06` | `2 Pages`
 - `[`2024-31624`]` **[Airworthiness Directives; Bombardier, Inc., Airplanes](https://www.indexdata.org/airworthiness-directives-bombardier-inc-airplanes-46/)** — `2025-01-06` | `4 Pages`
 - `[`2024-31555`]` **[Extension of Compliance Date To Designate a U.S. Agent for Service for Individuals With Foreign Addresses Who Apply for Certain Certificates, Ratings, or Authorizations](https://www.indexdata.org/extension-of-compliance-date-to-designate-a-u-s-agent-for-service-for-individuals-with-foreign-addresses-who-apply-for-certain-certificates-ratings-or-authorizations/)** — `2025-01-03` | `3 Pages`
@@ -1101,7 +1102,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-co
 - `[`2024-20979`]` **[Establishing a 5G Fund for Rural America](https://www.indexdata.org/establishing-a-5g-fund-for-rural-america-3/)** — `2024-09-17` | `5 Pages`
 - `[`2024-20176`]` **[Improving the Effectiveness of the Robocall Mitigation Database; Amendment of CORES Registration System](https://www.indexdata.org/improving-the-effectiveness-of-the-robocall-mitigation-database-amendment-of-cores-registration-system/)** — `2024-09-12` | `16 Pages`
 - `[`2024-20535`]` **[Process Reform for Executive Branch Review of Certain FCC Applications and Petitions Involving Foreign Ownership](https://www.indexdata.org/process-reform-for-executive-branch-review-of-certain-fcc-applications-and-petitions-involving-foreign-ownership/)** — `2024-09-11` | `2 Pages`
-- `[`2024-19028`]` **[Implications of Artificial Intelligence Technologies on Protecting Consumers From Unwanted Robocalls and Robotexts](https://www.indexdata.org/implications-of-artificial-intelligence-technologies-on-protecting-consumers-from-unwanted-robocalls-and-robotexts/)** — `2024-09-10` | `10 Pages`
 
 ### [Internal Revenue Service](https://www.indexdata.org/united-states/internal-revenue-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/internal-revenue-service/](https://www.indexdata.org/united-states/internal-revenue-service/) | [RSS Feed](https://www.indexdata.org/united-states/internal-revenue-service/feed/)
@@ -1149,6 +1149,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/internal-r
 ### [Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/fish-and-wildlife-service/](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
 
+- `[`2024-30380`]` **[Endangered and Threatened Wildlife and Plants; Removal of Ute Ladies'-Tresses From the List of Endangered and Threatened Plants](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-removal-of-ute-ladies-tresses-from-the-list-of-endangered-and-threatened-plants/)** — `2025-01-07` | `25 Pages`
 - `[`2024-31015`]` **[Regulatory Authorizations for Migratory Bird and Eagle Possession by the General Public, Educators, and Government Agencies](https://www.indexdata.org/regulatory-authorizations-for-migratory-bird-and-eagle-possession-by-the-general-public-educators-and-government-agencies/)** — `2024-12-31` | `18 Pages`
 - `[`2024-30381`]` **[Endangered and Threatened Wildlife and Plants; Significant Portion of the Range for the Northern Distinct Population Segment of the Southern Subspecies of Scarlet Macaw](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-significant-portion-of-the-range-for-the-northern-distinct-population-segment-of-the-southern-subspecies-of-scarlet-macaw/)** — `2024-12-26` | `3 Pages`
 - `[`2024-30376`]` **[Endangered and Threatened Wildlife and Plants; Endangered Species Status for the Blue Tree Monitor](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-endangered-species-status-for-the-blue-tree-monitor-2/)** — `2024-12-26` | `8 Pages`
@@ -1186,6 +1187,36 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/fish-and-w
 - `[`2024-20314`]` **[Endangered and Threatened Wildlife and Plants; Technical Corrections for Seven Species on the List of Endangered and Threatened Wildlife and Six Species on the List of Endangered and Threatened Plants](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-technical-corrections-for-seven-species-on-the-list-of-endangered-and-threatened-wildlife-and-six-species-on-the-list-of-endangered-and-threatened-plants/)** — `2024-09-10` | `4 Pages`
 - `[`2024-20158`]` **[Endangered and Threatened Wildlife and Plants; Endangered Species Status for the Alabama Hickorynut and Threatened Status With Section 4(d) Rule for Obovaria cf. unicolor](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-endangered-species-status-for-the-alabama-hickorynut-and-threatened-status-with-section-4d-rule-for-obovaria-cf-unicolor/)** — `2024-09-10` | `20 Pages`
 - `[`2024-20106`]` **[Endangered and Threatened Wildlife and Plants; Endangered Species Status for Black Creek Crayfish and Designation of Critical Habitat](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-endangered-species-status-for-black-creek-crayfish-and-designation-of-critical-habitat/)** — `2024-09-10` | `43 Pages`
+
+### [Energy Department](https://www.indexdata.org/united-states/energy-department/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/energy-department/](https://www.indexdata.org/united-states/energy-department/) | [RSS Feed](https://www.indexdata.org/united-states/energy-department/feed/)
+
+- `[`2024-30852`]` **[Energy Conservation Program: Test Procedure for Central Air Conditioners and Heat Pumps](https://www.indexdata.org/energy-conservation-program-test-procedure-for-central-air-conditioners-and-heat-pumps-3/)** — `2025-01-07` | `62 Pages`
+- `[`2024-30636`]` **[Update and Relocation of the Department of Energy Technology Investment Agreement Regulations](https://www.indexdata.org/update-and-relocation-of-the-department-of-energy-technology-investment-agreement-regulations/)** — `2025-01-03` | `11 Pages`
+- `[`2024-30797`]` **[Energy Conservation Program: Energy Conservation Standards for Dishwashers, Residential Clothes Washers, and Consumer Clothes Dryers](https://www.indexdata.org/energy-conservation-program-energy-conservation-standards-for-dishwashers-residential-clothes-washers-and-consumer-clothes-dryers/)** — `2024-12-27` | `22 Pages`
+- `[`2024-30697`]` **[Inflation Adjustment of Civil Monetary Penalties](https://www.indexdata.org/inflation-adjustment-of-civil-monetary-penalties-5/)** — `2024-12-27` | `6 Pages`
+- `[`2024-30369`]` **[Energy Conservation Program: Energy Conservation Standards for Consumer Gas-fired Instantaneous Water Heaters](https://www.indexdata.org/energy-conservation-program-energy-conservation-standards-for-consumer-gas-fired-instantaneous-water-heaters-2/)** — `2024-12-26` | `98 Pages`
+- `[`2024-30274`]` **[Energy Conservation Program: Commercial Warm Air Furnaces; Notification of Tentative Determination and Request for Comment](https://www.indexdata.org/energy-conservation-program-commercial-warm-air-furnaces-notification-of-tentative-determination-and-request-for-comment/)** — `2024-12-26` | `7 Pages`
+- `[`2024-28474`]` **[Energy Conservation Program: Energy Conservation Standards for Walk-In Coolers and Walk-In Freezers](https://www.indexdata.org/energy-conservation-program-energy-conservation-standards-for-walk-in-coolers-and-walk-in-freezers-4/)** — `2024-12-23` | `240 Pages`
+- `[`2024-29666`]` **[Privacy Act of 1974: Implementation of Exemptions](https://www.indexdata.org/privacy-act-of-1974-implementation-of-exemptions/)** — `2024-12-17` | `5 Pages`
+- `[`2024-29664`]` **[Privacy Act of 1974: Implementation of Exemptions](https://www.indexdata.org/privacy-act-of-1974-implementation-of-exemptions-2/)** — `2024-12-17` | `5 Pages`
+- `[`2024-29566`]` **[Energy Conservation Program for Consumer Products](https://www.indexdata.org/energy-conservation-program-for-consumer-products/)** — `2024-12-13` | `2 Pages`
+- `[`2024-29062`]` **[Mandatory Transmission and Distribution Planning Support Activities](https://www.indexdata.org/mandatory-transmission-and-distribution-planning-support-activities/)** — `2024-12-12` | `2 Pages`
+- `[`2024-26693`]` **[Energy Conservation Program: Test Procedure for General Service Lamps](https://www.indexdata.org/energy-conservation-program-test-procedure-for-general-service-lamps-3/)** — `2024-11-25` | `14 Pages`
+- `[`2024-23817`]` **[Department of Energy Acquisition Regulation (DEAR)](https://www.indexdata.org/department-of-energy-acquisition-regulation-dear/)** — `2024-11-13` | `111 Pages`
+- `[`2024-25617`]` **[Energy Conservation Program: Energy Conservation Standards for Dishwashers, Residential Clothes Washers, and Consumer Clothes Dryers](https://www.indexdata.org/energy-conservation-program-energy-conservation-standards-for-dishwashers-residential-clothes-washers-and-consumer-clothes-dryers-2/)** — `2024-11-08` | `20 Pages`
+- `[`2024-25480`]` **[Energy Conservation Program: Test Procedures for Residential and Commercial Clothes Washers and Consumer Clothes Dryers](https://www.indexdata.org/energy-conservation-program-test-procedures-for-residential-and-commercial-clothes-washers-and-consumer-clothes-dryers-3/)** — `2024-11-05` | `19 Pages`
+- `[`2024-24158`]` **[Energy Conservation Program: Energy Conservation Standards for Consumer Conventional Cooking Products](https://www.indexdata.org/energy-conservation-program-energy-conservation-standards-for-consumer-conventional-cooking-products/)** — `2024-10-21` | `2 Pages`
+- `[`2024-24154`]` **[Energy Conservation Program: Energy Conservation Standards for Residential Clothes Washers](https://www.indexdata.org/energy-conservation-program-energy-conservation-standards-for-residential-clothes-washers-2/)** — `2024-10-21` | `12 Pages`
+- `[`2024-23907`]` **[Energy Conservation Program: Energy Conservation Standards for Consumer Furnace Fans](https://www.indexdata.org/energy-conservation-program-energy-conservation-standards-for-consumer-furnace-fans-2/)** — `2024-10-18` | `37 Pages`
+- `[`2024-23906`]` **[Energy Conservation Program: Energy Conservation Standards for Oil, Electric, and Weatherized Gas Consumer Furnaces](https://www.indexdata.org/energy-conservation-program-energy-conservation-standards-for-oil-electric-and-weatherized-gas-consumer-furnaces/)** — `2024-10-18` | `36 Pages`
+- `[`2024-23908`]` **[Energy Conservation Program: Energy Conservation Standards for Dishwashers](https://www.indexdata.org/energy-conservation-program-energy-conservation-standards-for-dishwashers/)** — `2024-10-17` | `7 Pages`
+- `[`2024-21950`]` **[Energy Conservation Program for Appliance Standards: Certification Requirements, Labeling Requirements, and Enforcement Provisions for Certain Consumer Products and Commercial Equipment](https://www.indexdata.org/energy-conservation-program-for-appliance-standards-certification-requirements-labeling-requirements-and-enforcement-provisions-for-certain-consumer-products-and-commercial-equipment-2/)** — `2024-10-09` | `78 Pages`
+- `[`2024-23257`]` **[Energy Conservation Program: Energy Conservation Standards for Consumer Clothes Dryers](https://www.indexdata.org/energy-conservation-program-energy-conservation-standards-for-consumer-clothes-dryers/)** — `2024-10-08` | `11 Pages`
+- `[`2024-22131`]` **[Energy Conservation Program: Energy Conservation Standards for Miscellaneous Refrigeration Products](https://www.indexdata.org/energy-conservation-program-energy-conservation-standards-for-miscellaneous-refrigeration-products/)** — `2024-09-30` | `5 Pages`
+- `[`2024-22081`]` **[Energy Conservation Program: Energy Conservation Standards for Air-Cooled Commercial Package Air Conditioners and Heat Pumps](https://www.indexdata.org/energy-conservation-program-energy-conservation-standards-for-air-cooled-commercial-package-air-conditioners-and-heat-pumps/)** — `2024-09-30` | `7 Pages`
+- `[`2024-20838`]` **[Privacy Act of 1974: Implementation of Exemptions](https://www.indexdata.org/privacy-act-of-1974-implementation-of-exemptions-4/)** — `2024-09-20` | `6 Pages`
+- `[`2024-20152`]` **[Privacy Act of 1974: Implementation of Exemptions](https://www.indexdata.org/privacy-act-of-1974-implementation-of-exemptions-5/)** — `2024-09-10` | `5 Pages`
 
 ### [Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/food-and-drug-administration/](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
@@ -1276,35 +1307,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/office-of-
 - `[`2024-22632`]` **[Family Seating in Air Transportation](https://www.indexdata.org/family-seating-in-air-transportation/)** — `2024-10-03` | `2 Pages`
 - `[`2024-22571`]` **[Delegations of Authority](https://www.indexdata.org/delegations-of-authority-3/)** — `2024-10-02` | `3 Pages`
 - `[`2024-22584`]` **[Medical Billing for Healthcare Services Provided by Department of Defense Military Medical Treatment Facilities to Civilian Non-Beneficiaries](https://www.indexdata.org/medical-billing-for-healthcare-services-provided-by-department-of-defense-military-medical-treatment-facilities-to-civilian-non-beneficiaries-2/)** — `2024-10-01` | `12 Pages`
-
-### [Energy Department](https://www.indexdata.org/united-states/energy-department/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/energy-department/](https://www.indexdata.org/united-states/energy-department/) | [RSS Feed](https://www.indexdata.org/united-states/energy-department/feed/)
-
-- `[`2024-30636`]` **[Update and Relocation of the Department of Energy Technology Investment Agreement Regulations](https://www.indexdata.org/update-and-relocation-of-the-department-of-energy-technology-investment-agreement-regulations/)** — `2025-01-03` | `11 Pages`
-- `[`2024-30797`]` **[Energy Conservation Program: Energy Conservation Standards for Dishwashers, Residential Clothes Washers, and Consumer Clothes Dryers](https://www.indexdata.org/energy-conservation-program-energy-conservation-standards-for-dishwashers-residential-clothes-washers-and-consumer-clothes-dryers/)** — `2024-12-27` | `22 Pages`
-- `[`2024-30697`]` **[Inflation Adjustment of Civil Monetary Penalties](https://www.indexdata.org/inflation-adjustment-of-civil-monetary-penalties-5/)** — `2024-12-27` | `6 Pages`
-- `[`2024-30369`]` **[Energy Conservation Program: Energy Conservation Standards for Consumer Gas-fired Instantaneous Water Heaters](https://www.indexdata.org/energy-conservation-program-energy-conservation-standards-for-consumer-gas-fired-instantaneous-water-heaters-2/)** — `2024-12-26` | `98 Pages`
-- `[`2024-30274`]` **[Energy Conservation Program: Commercial Warm Air Furnaces; Notification of Tentative Determination and Request for Comment](https://www.indexdata.org/energy-conservation-program-commercial-warm-air-furnaces-notification-of-tentative-determination-and-request-for-comment/)** — `2024-12-26` | `7 Pages`
-- `[`2024-28474`]` **[Energy Conservation Program: Energy Conservation Standards for Walk-In Coolers and Walk-In Freezers](https://www.indexdata.org/energy-conservation-program-energy-conservation-standards-for-walk-in-coolers-and-walk-in-freezers-4/)** — `2024-12-23` | `240 Pages`
-- `[`2024-29666`]` **[Privacy Act of 1974: Implementation of Exemptions](https://www.indexdata.org/privacy-act-of-1974-implementation-of-exemptions/)** — `2024-12-17` | `5 Pages`
-- `[`2024-29664`]` **[Privacy Act of 1974: Implementation of Exemptions](https://www.indexdata.org/privacy-act-of-1974-implementation-of-exemptions-2/)** — `2024-12-17` | `5 Pages`
-- `[`2024-29566`]` **[Energy Conservation Program for Consumer Products](https://www.indexdata.org/energy-conservation-program-for-consumer-products/)** — `2024-12-13` | `2 Pages`
-- `[`2024-29062`]` **[Mandatory Transmission and Distribution Planning Support Activities](https://www.indexdata.org/mandatory-transmission-and-distribution-planning-support-activities/)** — `2024-12-12` | `2 Pages`
-- `[`2024-26693`]` **[Energy Conservation Program: Test Procedure for General Service Lamps](https://www.indexdata.org/energy-conservation-program-test-procedure-for-general-service-lamps-3/)** — `2024-11-25` | `14 Pages`
-- `[`2024-23817`]` **[Department of Energy Acquisition Regulation (DEAR)](https://www.indexdata.org/department-of-energy-acquisition-regulation-dear/)** — `2024-11-13` | `111 Pages`
-- `[`2024-25617`]` **[Energy Conservation Program: Energy Conservation Standards for Dishwashers, Residential Clothes Washers, and Consumer Clothes Dryers](https://www.indexdata.org/energy-conservation-program-energy-conservation-standards-for-dishwashers-residential-clothes-washers-and-consumer-clothes-dryers-2/)** — `2024-11-08` | `20 Pages`
-- `[`2024-25480`]` **[Energy Conservation Program: Test Procedures for Residential and Commercial Clothes Washers and Consumer Clothes Dryers](https://www.indexdata.org/energy-conservation-program-test-procedures-for-residential-and-commercial-clothes-washers-and-consumer-clothes-dryers-3/)** — `2024-11-05` | `19 Pages`
-- `[`2024-24158`]` **[Energy Conservation Program: Energy Conservation Standards for Consumer Conventional Cooking Products](https://www.indexdata.org/energy-conservation-program-energy-conservation-standards-for-consumer-conventional-cooking-products/)** — `2024-10-21` | `2 Pages`
-- `[`2024-24154`]` **[Energy Conservation Program: Energy Conservation Standards for Residential Clothes Washers](https://www.indexdata.org/energy-conservation-program-energy-conservation-standards-for-residential-clothes-washers-2/)** — `2024-10-21` | `12 Pages`
-- `[`2024-23907`]` **[Energy Conservation Program: Energy Conservation Standards for Consumer Furnace Fans](https://www.indexdata.org/energy-conservation-program-energy-conservation-standards-for-consumer-furnace-fans-2/)** — `2024-10-18` | `37 Pages`
-- `[`2024-23906`]` **[Energy Conservation Program: Energy Conservation Standards for Oil, Electric, and Weatherized Gas Consumer Furnaces](https://www.indexdata.org/energy-conservation-program-energy-conservation-standards-for-oil-electric-and-weatherized-gas-consumer-furnaces/)** — `2024-10-18` | `36 Pages`
-- `[`2024-23908`]` **[Energy Conservation Program: Energy Conservation Standards for Dishwashers](https://www.indexdata.org/energy-conservation-program-energy-conservation-standards-for-dishwashers/)** — `2024-10-17` | `7 Pages`
-- `[`2024-21950`]` **[Energy Conservation Program for Appliance Standards: Certification Requirements, Labeling Requirements, and Enforcement Provisions for Certain Consumer Products and Commercial Equipment](https://www.indexdata.org/energy-conservation-program-for-appliance-standards-certification-requirements-labeling-requirements-and-enforcement-provisions-for-certain-consumer-products-and-commercial-equipment-2/)** — `2024-10-09` | `78 Pages`
-- `[`2024-23257`]` **[Energy Conservation Program: Energy Conservation Standards for Consumer Clothes Dryers](https://www.indexdata.org/energy-conservation-program-energy-conservation-standards-for-consumer-clothes-dryers/)** — `2024-10-08` | `11 Pages`
-- `[`2024-22131`]` **[Energy Conservation Program: Energy Conservation Standards for Miscellaneous Refrigeration Products](https://www.indexdata.org/energy-conservation-program-energy-conservation-standards-for-miscellaneous-refrigeration-products/)** — `2024-09-30` | `5 Pages`
-- `[`2024-22081`]` **[Energy Conservation Program: Energy Conservation Standards for Air-Cooled Commercial Package Air Conditioners and Heat Pumps](https://www.indexdata.org/energy-conservation-program-energy-conservation-standards-for-air-cooled-commercial-package-air-conditioners-and-heat-pumps/)** — `2024-09-30` | `7 Pages`
-- `[`2024-20838`]` **[Privacy Act of 1974: Implementation of Exemptions](https://www.indexdata.org/privacy-act-of-1974-implementation-of-exemptions-4/)** — `2024-09-20` | `6 Pages`
-- `[`2024-20152`]` **[Privacy Act of 1974: Implementation of Exemptions](https://www.indexdata.org/privacy-act-of-1974-implementation-of-exemptions-5/)** — `2024-09-10` | `5 Pages`
 
 ### [Centers for Medicare & Medicaid Services](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/) | [RSS Feed](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/feed/)
@@ -1523,6 +1525,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/housing-an
 ### [National Highway Traffic Safety Administration](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-highway-traffic-safety-administration/](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration/feed/)
 
+- `[`2024-31142`]` **[Federal Motor Vehicle Safety Standards; Child Restraint Systems, Child Restraint Anchorage Systems, Incorporation by Reference](https://www.indexdata.org/federal-motor-vehicle-safety-standards-child-restraint-systems-child-restraint-anchorage-systems-incorporation-by-reference/)** — `2025-01-07` | `66 Pages`
 - `[`2024-30985`]` **[Anthropomorphic Test Devices, HIII 5TH Percentile Female Test Dummy; Incorporation by Reference](https://www.indexdata.org/anthropomorphic-test-devices-hiii-5th-percentile-female-test-dummy-incorporation-by-reference-2/)** — `2025-01-03` | `16 Pages`
 - `[`2024-30340`]` **[Federal Motor Vehicle Safety Standards; Occupant Crash Protection, Seat Belt Reminder Systems, Controls and Displays](https://www.indexdata.org/federal-motor-vehicle-safety-standards-occupant-crash-protection-seat-belt-reminder-systems-controls-and-displays-2/)** — `2025-01-03` | `79 Pages`
 - `[`2024-31141`]` **[Federal Motor Vehicle Safety Standards; Lamps, Reflective Devices, and Associated Equipment, Adaptive Driving Beam Headlamps](https://www.indexdata.org/federal-motor-vehicle-safety-standards-lamps-reflective-devices-and-associated-equipment-adaptive-driving-beam-headlamps/)** — `2024-12-30` | `10 Pages`
@@ -1554,22 +1557,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/nuclear-re
 - `[`2024-20936`]` **[Returning a Decommissioning Plant to Operating Status](https://www.indexdata.org/returning-a-decommissioning-plant-to-operating-status/)** — `2024-09-19` | `2 Pages`
 - `[`2024-20353`]` **[Regulatory Guide: Physical Security Event Notifications, Reports, and Records](https://www.indexdata.org/regulatory-guide-physical-security-event-notifications-reports-and-records/)** — `2024-09-10` | `2 Pages`
 
-### [Consumer Product Safety Commission](https://www.indexdata.org/united-states/consumer-product-safety-commission/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/consumer-product-safety-commission/](https://www.indexdata.org/united-states/consumer-product-safety-commission/) | [RSS Feed](https://www.indexdata.org/united-states/consumer-product-safety-commission/feed/)
-
-- `[`2024-28042`]` **[Safety Standard for Toys: Requirements for Water Beads; Extension of Comment Period; Correction](https://www.indexdata.org/safety-standard-for-toys-requirements-for-water-beads-extension-of-comment-period-correction/)** — `2024-11-29` | `2 Pages`
-- `[`2024-27042`]` **[Safety Standard for Soft Infant and Toddler Carriers](https://www.indexdata.org/safety-standard-for-soft-infant-and-toddler-carriers/)** — `2024-11-20` | `7 Pages`
-- `[`2024-25446`]` **[Mandatory Toy Safety Standards: Requirements for Neck Floats](https://www.indexdata.org/mandatory-toy-safety-standards-requirements-for-neck-floats-2/)** — `2024-11-20` | `32 Pages`
-- `[`2024-25876`]` **[Notice of Proposed Rulemaking: Safety Standard for Toys: Requirements for Water Beads; Extension of Comment Period](https://www.indexdata.org/notice-of-proposed-rulemaking-safety-standard-for-toys-requirements-for-water-beads-extension-of-comment-period/)** — `2024-11-08` | `2 Pages`
-- `[`2024-25181`]` **[Safety Standard for Infant Support Cushions](https://www.indexdata.org/safety-standard-for-infant-support-cushions/)** — `2024-11-04` | `32 Pages`
-- `[`2024-24403`]` **[Safety Standard for Nursing Pillows](https://www.indexdata.org/safety-standard-for-nursing-pillows/)** — `2024-10-25` | `33 Pages`
-- `[`2024-24130`]` **[Revision to the Voluntary Standard for Non-Full-Size Baby Cribs and Play Yards](https://www.indexdata.org/revision-to-the-voluntary-standard-for-non-full-size-baby-cribs-and-play-yards/)** — `2024-10-25` | `2 Pages`
-- `[`2024-23211`]` **[Safety Standard for Infant Bath Seats](https://www.indexdata.org/safety-standard-for-infant-bath-seats/)** — `2024-10-09` | `5 Pages`
-- `[`2024-22906`]` **[Notice of Availability and Request for Comment: Data Regarding Debris Penetration Hazards for Recreational Off-Highway Vehicles and Utility Task/Terrain Vehicles](https://www.indexdata.org/notice-of-availability-and-request-for-comment-data-regarding-debris-penetration-hazards-for-recreational-off-highway-vehicles-and-utility-task-terrain-vehicles/)** — `2024-10-04` | `3 Pages`
-- `[`2024-22062`]` **[Safety Standard for Infant and Infant/Toddler Rockers; Supplemental Information; Notice of Availability and Request for Comment; Reopening of Comment Period](https://www.indexdata.org/safety-standard-for-infant-and-infant-toddler-rockers-supplemental-information-notice-of-availability-and-request-for-comment-reopening-of-comment-period/)** — `2024-10-02` | `2 Pages`
-- `[`2024-22063`]` **[Notice of Proposed Rulemaking: Safety Standard for Toys: Requirements for Toys Containing Button Cell or Coin Cell Batteries; Extension of Comment Period](https://www.indexdata.org/notice-of-proposed-rulemaking-safety-standard-for-toys-requirements-for-toys-containing-button-cell-or-coin-cell-batteries-extension-of-comment-period/)** — `2024-09-30` | `2 Pages`
-- `[`2024-20066`]` **[Revision to the Voluntary Standard for Soft Infant and Toddler Carriers](https://www.indexdata.org/revision-to-the-voluntary-standard-for-soft-infant-and-toddler-carriers/)** — `2024-09-10` | `2 Pages`
-
 ### [Rural Housing Service](https://www.indexdata.org/united-states/rural-housing-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/rural-housing-service/](https://www.indexdata.org/united-states/rural-housing-service/) | [RSS Feed](https://www.indexdata.org/united-states/rural-housing-service/feed/)
 
@@ -1585,6 +1572,21 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/rural-hous
 - `[`2024-24742`]` **[Updates to the Off-Farm Labor Housing (Off-FLH), Loan and Grant Rates and Terms; Clarification of Grant Agreement Terms](https://www.indexdata.org/updates-to-the-off-farm-labor-housing-off-flh-loan-and-grant-rates-and-terms-clarification-of-grant-agreement-terms/)** — `2024-10-25` | `3 Pages`
 - `[`2024-23506`]` **[Single Family Housing Section 502 Direct and Guaranteed Manufactured Housing Pilots](https://www.indexdata.org/single-family-housing-section-502-direct-and-guaranteed-manufactured-housing-pilots/)** — `2024-10-11` | `3 Pages`
 - `[`2024-21404`]` **[Single Family Housing Guaranteed Loan Program](https://www.indexdata.org/single-family-housing-guaranteed-loan-program-2/)** — `2024-09-19` | `5 Pages`
+
+### [Consumer Product Safety Commission](https://www.indexdata.org/united-states/consumer-product-safety-commission/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/consumer-product-safety-commission/](https://www.indexdata.org/united-states/consumer-product-safety-commission/) | [RSS Feed](https://www.indexdata.org/united-states/consumer-product-safety-commission/feed/)
+
+- `[`2024-28042`]` **[Safety Standard for Toys: Requirements for Water Beads; Extension of Comment Period; Correction](https://www.indexdata.org/safety-standard-for-toys-requirements-for-water-beads-extension-of-comment-period-correction/)** — `2024-11-29` | `2 Pages`
+- `[`2024-27042`]` **[Safety Standard for Soft Infant and Toddler Carriers](https://www.indexdata.org/safety-standard-for-soft-infant-and-toddler-carriers/)** — `2024-11-20` | `7 Pages`
+- `[`2024-25446`]` **[Mandatory Toy Safety Standards: Requirements for Neck Floats](https://www.indexdata.org/mandatory-toy-safety-standards-requirements-for-neck-floats-2/)** — `2024-11-20` | `32 Pages`
+- `[`2024-25876`]` **[Notice of Proposed Rulemaking: Safety Standard for Toys: Requirements for Water Beads; Extension of Comment Period](https://www.indexdata.org/notice-of-proposed-rulemaking-safety-standard-for-toys-requirements-for-water-beads-extension-of-comment-period/)** — `2024-11-08` | `2 Pages`
+- `[`2024-25181`]` **[Safety Standard for Infant Support Cushions](https://www.indexdata.org/safety-standard-for-infant-support-cushions/)** — `2024-11-04` | `32 Pages`
+- `[`2024-24403`]` **[Safety Standard for Nursing Pillows](https://www.indexdata.org/safety-standard-for-nursing-pillows/)** — `2024-10-25` | `33 Pages`
+- `[`2024-24130`]` **[Revision to the Voluntary Standard for Non-Full-Size Baby Cribs and Play Yards](https://www.indexdata.org/revision-to-the-voluntary-standard-for-non-full-size-baby-cribs-and-play-yards/)** — `2024-10-25` | `2 Pages`
+- `[`2024-23211`]` **[Safety Standard for Infant Bath Seats](https://www.indexdata.org/safety-standard-for-infant-bath-seats/)** — `2024-10-09` | `5 Pages`
+- `[`2024-22906`]` **[Notice of Availability and Request for Comment: Data Regarding Debris Penetration Hazards for Recreational Off-Highway Vehicles and Utility Task/Terrain Vehicles](https://www.indexdata.org/notice-of-availability-and-request-for-comment-data-regarding-debris-penetration-hazards-for-recreational-off-highway-vehicles-and-utility-task-terrain-vehicles/)** — `2024-10-04` | `3 Pages`
+- `[`2024-22062`]` **[Safety Standard for Infant and Infant/Toddler Rockers; Supplemental Information; Notice of Availability and Request for Comment; Reopening of Comment Period](https://www.indexdata.org/safety-standard-for-infant-and-infant-toddler-rockers-supplemental-information-notice-of-availability-and-request-for-comment-reopening-of-comment-period/)** — `2024-10-02` | `2 Pages`
+- `[`2024-22063`]` **[Notice of Proposed Rulemaking: Safety Standard for Toys: Requirements for Toys Containing Button Cell or Coin Cell Batteries; Extension of Comment Period](https://www.indexdata.org/notice-of-proposed-rulemaking-safety-standard-for-toys-requirements-for-toys-containing-button-cell-or-coin-cell-batteries-extension-of-comment-period/)** — `2024-09-30` | `2 Pages`
 
 ### [Homeland Security Department](https://www.indexdata.org/united-states/homeland-security-department/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/homeland-security-department/](https://www.indexdata.org/united-states/homeland-security-department/) | [RSS Feed](https://www.indexdata.org/united-states/homeland-security-department/feed/)
@@ -1934,13 +1936,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/financial-
 - `[`2024-23430`]` **[Imposition of Special Measure Prohibiting the Transmittal of Funds Involving PM2BTC](https://www.indexdata.org/imposition-of-special-measure-prohibiting-the-transmittal-of-funds-involving-pm2btc/)** — `2024-10-11` | `8 Pages`
 - `[`2024-22299`]` **[Proposal of Special Measure Against ABLV Bank, AS as a Financial Institution of Primary Money Laundering Concern; Withdrawal](https://www.indexdata.org/proposal-of-special-measure-against-ablv-bank-as-as-a-financial-institution-of-primary-money-laundering-concern-withdrawal/)** — `2024-09-27` | `3 Pages`
 
-### [Food Safety and Inspection Service](https://www.indexdata.org/united-states/food-safety-and-inspection-service/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/food-safety-and-inspection-service/](https://www.indexdata.org/united-states/food-safety-and-inspection-service/) | [RSS Feed](https://www.indexdata.org/united-states/food-safety-and-inspection-service/feed/)
-
-- `[`2024-27864`]` **[Uniform Compliance Date for Food Labeling Regulations](https://www.indexdata.org/uniform-compliance-date-for-food-labeling-regulations-2/)** — `2024-11-27` | `2 Pages`
-- `[`2024-27280`]` **[Salmonella Framework for Raw Poultry Products](https://www.indexdata.org/salmonella-framework-for-raw-poultry-products-2/)** — `2024-11-22` | `2 Pages`
-- `[`2024-19696`]` **[Availability of FSIS Guideline on Substantiating Animal-Raising or Environment-Related Labeling Claims](https://www.indexdata.org/availability-of-fsis-guideline-on-substantiating-animal-raising-or-environment-related-labeling-claims/)** — `2024-09-10` | `5 Pages`
-
 ### [Forest Service](https://www.indexdata.org/united-states/forest-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/forest-service/](https://www.indexdata.org/united-states/forest-service/) | [RSS Feed](https://www.indexdata.org/united-states/forest-service/feed/)
 
@@ -2041,6 +2036,12 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-tr
 - `[`2024-25042`]` **[Rail Transit Roadway Worker Protection](https://www.indexdata.org/rail-transit-roadway-worker-protection-3/)** — `2024-10-31` | `60 Pages`
 - `[`2024-23866`]` **[State Safety Oversight](https://www.indexdata.org/state-safety-oversight/)** — `2024-10-18` | `32 Pages`
 
+### [Food Safety and Inspection Service](https://www.indexdata.org/united-states/food-safety-and-inspection-service/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/food-safety-and-inspection-service/](https://www.indexdata.org/united-states/food-safety-and-inspection-service/) | [RSS Feed](https://www.indexdata.org/united-states/food-safety-and-inspection-service/feed/)
+
+- `[`2024-27864`]` **[Uniform Compliance Date for Food Labeling Regulations](https://www.indexdata.org/uniform-compliance-date-for-food-labeling-regulations-2/)** — `2024-11-27` | `2 Pages`
+- `[`2024-27280`]` **[Salmonella Framework for Raw Poultry Products](https://www.indexdata.org/salmonella-framework-for-raw-poultry-products-2/)** — `2024-11-22` | `2 Pages`
+
 ### [Indian Affairs Bureau](https://www.indexdata.org/united-states/indian-affairs-bureau/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/indian-affairs-bureau/](https://www.indexdata.org/united-states/indian-affairs-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/indian-affairs-bureau/feed/)
 
@@ -2108,11 +2109,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/committee-
 Canonical Authority Archive: [https://www.indexdata.org/united-states/council-on-environmental-quality/](https://www.indexdata.org/united-states/council-on-environmental-quality/) | [RSS Feed](https://www.indexdata.org/united-states/council-on-environmental-quality/feed/)
 
 - `[`2024-28871`]` **[Freedom of Information Act and Privacy Act Regulations](https://www.indexdata.org/freedom-of-information-act-and-privacy-act-regulations-2/)** — `2024-12-11` | `11 Pages`
-
-### [Defense Nuclear Facilities Safety Board](https://www.indexdata.org/united-states/defense-nuclear-facilities-safety-board/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/defense-nuclear-facilities-safety-board/](https://www.indexdata.org/united-states/defense-nuclear-facilities-safety-board/) | [RSS Feed](https://www.indexdata.org/united-states/defense-nuclear-facilities-safety-board/feed/)
-
-- `[`2024-19527`]` **[Freedom of Information Act: Revised Fee Schedule](https://www.indexdata.org/freedom-of-information-act-revised-fee-schedule/)** — `2024-09-10` | `3 Pages`
 
 ### [Engineers Corps](https://www.indexdata.org/united-states/engineers-corps/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/engineers-corps/](https://www.indexdata.org/united-states/engineers-corps/) | [RSS Feed](https://www.indexdata.org/united-states/engineers-corps/feed/)

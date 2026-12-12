@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,292` across `261` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,296` across `261` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-12 04:56 UTC`
+**Last Automated Sync:** `2026-12-12 05:57 UTC`
 
 ---
 
@@ -18,7 +18,7 @@
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,193` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`920` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`537` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`497` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`500` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`319` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
 - **[Energy Department](https://www.indexdata.org/united-states/energy-department/)** (`261` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/energy-department/) | [RSS Feed](https://www.indexdata.org/united-states/energy-department/feed/)
@@ -28,7 +28,7 @@
 - **[Centers for Medicare & Medicaid Services](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/)** (`181` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/) | [RSS Feed](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/feed/)
 - **[Office of the Secretary](https://www.indexdata.org/united-states/office-of-the-secretary/)** (`176` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/office-of-the-secretary/) | [RSS Feed](https://www.indexdata.org/united-states/office-of-the-secretary/feed/)
 - **[Pipeline and Hazardous Materials Safety Administration](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/)** (`164` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/) | [RSS Feed](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/feed/)
-- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`137` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
+- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`138` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
 - **[Education Department](https://www.indexdata.org/united-states/education-department/)** (`134` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/education-department/) | [RSS Feed](https://www.indexdata.org/united-states/education-department/feed/)
 - **[Foreign Assets Control Office](https://www.indexdata.org/united-states/foreign-assets-control-office/)** (`131` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/foreign-assets-control-office/) | [RSS Feed](https://www.indexdata.org/united-states/foreign-assets-control-office/feed/)
 - **[Drug Enforcement Administration](https://www.indexdata.org/united-states/drug-enforcement-administration/)** (`124` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/drug-enforcement-administration/) | [RSS Feed](https://www.indexdata.org/united-states/drug-enforcement-administration/feed/)
@@ -277,7 +277,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,292)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,296)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -333,6 +333,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-
 - `[`US-BILLS-119hr1669eh`]` **[H.R. 1669 (EH) - An Act To amend the Public Health Service Act to reauthorize the Stop, Observe, Ask, and Respond to Health and Wellness Training Program.](https://www.indexdata.org/h-r-1669-eh-an-act-to-amend-the-public-health-service-act-to-reauthorize-the-stop-observe-ask-and-respond-to-health-and-wellness-training-program/)** — `2026-12-01` | `4 Pages`
 - `[`US-BILLS-119hr1493enr`]` **[H.R. 1493 (ENR) - Dennis John Benigno Traumatic Brain Injury Program Reauthorization Act of 2026](https://www.indexdata.org/h-r-1493-enr-dennis-john-benigno-traumatic-brain-injury-program-reauthorization-act-of-2026/)** — `2026-12-01` | `4 Pages`
 - `[`US-BILLS-119hr1493eas`]` **[H.R. 1493 (EAS) - Dennis John Benigno Traumatic Brain Injury Program Reauthorization Act of 2026](https://www.indexdata.org/h-r-1493-eas-dennis-john-benigno-traumatic-brain-injury-program-reauthorization-act-of-2026/)** — `2026-12-01` | `12 Pages`
+- `[`US-BILLS-119hr11373ih`]` **[H.R. 11373 (IH) - SECURE 2.0 Technical Corrections Act of 2026](https://www.indexdata.org/h-r-11373-ih-secure-2-0-technical-corrections-act-of-2026/)** — `2026-12-01` | `22 Pages`
 - `[`US-BILLS-119hr11333ih`]` **[H.R. 11333 (IH) - Registration Review of Glyphosate Act of 2026](https://www.indexdata.org/h-r-11333-ih-registration-review-of-glyphosate-act-of-2026/)** — `2026-12-01` | `2 Pages`
 - `[`US-BILLS-119hr11331ih`]` **[H.R. 11331 (IH) - Federal Public Defense Commission Act of 2026](https://www.indexdata.org/h-r-11331-ih-federal-public-defense-commission-act-of-2026/)** — `2026-12-01` | `45 Pages`
 - `[`US-BILLS-119hr11321ih`]` **[H.R. 11321 (IH) - Health Care Extenders and Improvement Act](https://www.indexdata.org/h-r-11321-ih-health-care-extenders-and-improvement-act/)** — `2026-12-01` | `370 Pages`
@@ -346,6 +347,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-
 - `[`US-BILLS-119hr11288ih`]` **[H.R. 11288 (IH) - EXIM Fraud Risk Management Act](https://www.indexdata.org/h-r-11288-ih-exim-fraud-risk-management-act/)** — `2026-12-01` | `4 Pages`
 - `[`US-BILLS-119hr11286ih`]` **[H.R. 11286 (IH) - EXIM Critical Skills Act](https://www.indexdata.org/h-r-11286-ih-exim-critical-skills-act/)** — `2026-12-01` | `3 Pages`
 - `[`US-BILLS-119hr11285ih`]` **[H.R. 11285 (IH) - CTEP Reauthorization and Advanced Technologies Act](https://www.indexdata.org/h-r-11285-ih-ctep-reauthorization-and-advanced-technologies-act/)** — `2026-12-01` | `2 Pages`
+- `[`US-BILLS-119hr11284ih`]` **[H.R. 11284 (IH) - Scaling Community Lenders Act of 2026](https://www.indexdata.org/h-r-11284-ih-scaling-community-lenders-act-of-2026/)** — `2026-12-01` | `7 Pages`
 - `[`US-BILLS-119hr11282ih`]` **[H.R. 11282 (IH) - CTEP Reauthorization and PPE Act](https://www.indexdata.org/h-r-11282-ih-ctep-reauthorization-and-ppe-act/)** — `2026-12-01` | `2 Pages`
 - `[`US-BILLS-119hr11281ih`]` **[H.R. 11281 (IH) - EXIM Speed for Small Business Act](https://www.indexdata.org/h-r-11281-ih-exim-speed-for-small-business-act/)** — `2026-12-01` | `2 Pages`
 - `[`US-BILLS-119hr11277ih`]` **[H.R. 11277 (IH) - EXIM Small- and Medium-Sized Business Inclusion Act](https://www.indexdata.org/h-r-11277-ih-exim-small-and-medium-sized-business-inclusion-act/)** — `2026-12-01` | `2 Pages`
@@ -384,6 +386,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-
 - `[`US-BILLS-119hr11092ih`]` **[H.R. 11092 (IH) - Policing Insider Trading in Prediction Markets Act of 2026](https://www.indexdata.org/h-r-11092-ih-policing-insider-trading-in-prediction-markets-act-of-2026/)** — `2026-12-01` | `10 Pages`
 - `[`US-BILLS-119hr11090ih`]` **[H.R. 11090 (IH) - Bolstering Long-term Understanding and Exploration of the Great Lakes, Oceans, Bays, and Estuaries Act](https://www.indexdata.org/h-r-11090-ih-bolstering-long-term-understanding-and-exploration-of-the-great-lakes-oceans-bays-and-estuaries-act/)** — `2026-12-01` | `80 Pages`
 - `[`US-BILLS-119hr10305rh`]` **[H.R. 10305 (RH) - Strengthening Oversight in Public Buildings Act of 2026](https://www.indexdata.org/h-r-10305-rh-strengthening-oversight-in-public-buildings-act-of-2026/)** — `2026-12-01` | `8 Pages`
+- `[`US-BILLS-119hconres128eh`]` **[H. Con. Res. 128 (EH) - Providing for corrections in the enrollment of H.R. 1520.](https://www.indexdata.org/h-con-res-128-eh-providing-for-corrections-in-the-enrollment-of-h-r-1520/)** — `2026-12-01` | `4 Pages`
 - `[`US-BILLS-119hconres127ih`]` **[H. Con. Res. 127 (IH) - Directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran and Ukraine.](https://www.indexdata.org/h-con-res-127-ih-directing-the-president-pursuant-to-section-5c-of-the-war-powers-resolution-to-remove-united-states-armed-forces-from-hostilities-with-iran-and-ukraine/)** — `2026-12-01` | `3 Pages`
 - `[`US-BILLS-119hr10959ih`]` **[H.R. 10959 (IH) - Right to Re-Enroll Act of 2026](https://www.indexdata.org/h-r-10959-ih-right-to-re-enroll-act-of-2026/)** — `2026-11-07` | `5 Pages`
 - `[`US-BILLS-119hr10958ih`]` **[H.R. 10958 (IH) - Clothing Microplastic Transparency Act of 2026](https://www.indexdata.org/h-r-10958-ih-clothing-microplastic-transparency-act-of-2026/)** — `2026-11-07` | `3 Pages`
@@ -583,10 +586,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-
 - `[`US-CRPT-119hrpt828`]` **[H. Rept. 119-828](https://www.indexdata.org/h-rept-119-828/)** — `2026-10-30` | `5 Pages`
 - `[`US-CRPT-119hrpt827`]` **[H. Rept. 119-827](https://www.indexdata.org/h-rept-119-827/)** — `2026-10-30` | `7 Pages`
 - `[`US-CRPT-119hrpt822`]` **[H. Rept. 119-822](https://www.indexdata.org/h-rept-119-822/)** — `2026-10-30` | `10 Pages`
-- `[`US-CRPT-119hrpt821`]` **[H. Rept. 119-821](https://www.indexdata.org/h-rept-119-821/)** — `2026-10-30` | `7 Pages`
-- `[`US-CRPT-119hrpt817`]` **[H. Rept. 119-817](https://www.indexdata.org/h-rept-119-817/)** — `2026-10-30` | `7 Pages`
-- `[`US-CRPT-119hrpt815`]` **[H. Rept. 119-815](https://www.indexdata.org/h-rept-119-815/)** — `2026-10-30` | `16 Pages`
-- `[`US-CRPT-119hrpt814`]` **[H. Rept. 119-814](https://www.indexdata.org/h-rept-119-814/)** — `2026-10-30` | `26 Pages`
 
 ### [United States Senate](https://www.indexdata.org/united-states/united-states-senate/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/united-states-senate/](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
@@ -616,6 +615,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/united-sta
 - `[`US-BILLS-119s921eah`]` **[S. 921 (EAH) - Tyler’s Law](https://www.indexdata.org/s-921-eah-tylers-law/)** — `2026-12-01` | `6 Pages`
 - `[`US-BILLS-119s900es`]` **[S. 900 (ES) - Make American Flags in America Act of 2025](https://www.indexdata.org/s-900-es-make-american-flags-in-america-act-of-2025/)** — `2026-12-01` | `6 Pages`
 - `[`US-BILLS-119s791rs`]` **[S. 791 (RS) - Justice Thurgood Marshall School Affiliated Area Establishment Act of 2026](https://www.indexdata.org/s-791-rs-justice-thurgood-marshall-school-affiliated-area-establishment-act-of-2026/)** — `2026-12-01` | `10 Pages`
+- `[`US-BILLS-119s5868is`]` **[S. 5868 (IS) - Terry Technical Correction Act](https://www.indexdata.org/s-5868-is-terry-technical-correction-act/)** — `2026-12-01` | `4 Pages`
 - `[`US-BILLS-119s5848es`]` **[S. 5848 (ES) - An Act To make technical changes to the Bipartisan American Affordability and Jobs Act of 2026 and the amendments made by that Act, and for other purposes.](https://www.indexdata.org/s-5848-es-an-act-to-make-technical-changes-to-the-bipartisan-american-affordability-and-jobs-act-of-2026-and-the-amendments-made-by-that-act-and-for-other-purposes/)** — `2026-12-01` | `14 Pages`
 - `[`US-BILLS-119s5836is`]` **[S. 5836 (IS) - Agricultural Biotechnology Advancement Act of 2026](https://www.indexdata.org/s-5836-is-agricultural-biotechnology-advancement-act-of-2026/)** — `2026-12-01` | `5 Pages`
 - `[`US-BILLS-119s5831is`]` **[S. 5831 (IS) - Mental Health Workforce and Language Access Act of 2026](https://www.indexdata.org/s-5831-is-mental-health-workforce-and-language-access-act-of-2026/)** — `2026-12-01` | `6 Pages`
