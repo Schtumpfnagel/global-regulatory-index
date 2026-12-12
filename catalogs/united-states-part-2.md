@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,313` across `261` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,317` across `261` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | **[Part 2 (Current)]** | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-12 11:38 UTC`
+**Last Automated Sync:** `2026-12-12 12:53 UTC`
 
 ---
 
@@ -18,7 +18,7 @@
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,195` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`920` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`537` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`502` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`503` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`319` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
 - **[Energy Department](https://www.indexdata.org/united-states/energy-department/)** (`261` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/energy-department/) | [RSS Feed](https://www.indexdata.org/united-states/energy-department/feed/)
@@ -28,7 +28,7 @@
 - **[Centers for Medicare & Medicaid Services](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/)** (`181` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/) | [RSS Feed](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/feed/)
 - **[Office of the Secretary](https://www.indexdata.org/united-states/office-of-the-secretary/)** (`176` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/office-of-the-secretary/) | [RSS Feed](https://www.indexdata.org/united-states/office-of-the-secretary/feed/)
 - **[Pipeline and Hazardous Materials Safety Administration](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/)** (`164` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/) | [RSS Feed](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/feed/)
-- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`138` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
+- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`141` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
 - **[Education Department](https://www.indexdata.org/united-states/education-department/)** (`134` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/education-department/) | [RSS Feed](https://www.indexdata.org/united-states/education-department/feed/)
 - **[Foreign Assets Control Office](https://www.indexdata.org/united-states/foreign-assets-control-office/)** (`131` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/foreign-assets-control-office/) | [RSS Feed](https://www.indexdata.org/united-states/foreign-assets-control-office/feed/)
 - **[Drug Enforcement Administration](https://www.indexdata.org/united-states/drug-enforcement-administration/)** (`124` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/drug-enforcement-administration/) | [RSS Feed](https://www.indexdata.org/united-states/drug-enforcement-administration/feed/)
@@ -277,7 +277,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 16,313)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 16,317)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
@@ -946,7 +946,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guar
 - `[`2026-15756`]` **[Safety Zone; Ohio River; River, Aurora, IN](https://www.indexdata.org/safety-zone-ohio-river-river-aurora-in/)** — `2026-08-04` | `2 Pages`
 - `[`2026-15535`]` **[Safety Zone; Fireworks Display, Ohio River, Follansbee, WV](https://www.indexdata.org/safety-zone-fireworks-display-ohio-river-follansbee-wv/)** — `2026-07-31` | `2 Pages`
 - `[`2026-15300`]` **[Safety Zone; Lake Ontario, Olcott, NY](https://www.indexdata.org/safety-zone-lake-ontario-olcott-ny/)** — `2026-07-29` | `2 Pages`
-- `[`2026-15212`]` **[2026 Quarterly Listings; Second Quarter; Safety Zones, Security Zones, and Special Local Regulations](https://www.indexdata.org/2026-quarterly-listings-second-quarter-safety-zones-security-zones-and-special-local-regulations/)** — `2026-07-28` | `2 Pages`
 
 ### [National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
@@ -1013,7 +1012,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/national-o
 - `[`2026-15878`]` **[Atlantic Highly Migratory Species; Atlantic Bluefin Tuna Fisheries; Closure of the Angling Category Gulf of Maine Area Trophy Fishery for 2026](https://www.indexdata.org/atlantic-highly-migratory-species-atlantic-bluefin-tuna-fisheries-closure-of-the-angling-category-gulf-of-maine-area-trophy-fishery-for-2026/)** — `2026-08-05` | `2 Pages`
 - `[`2026-15784`]` **[Magnuson-Stevens Fishery Conservation and Management Act Provisions; Fisheries of the Northeastern United States; Northeast Multispecies Fishery; Framework Adjustment 72](https://www.indexdata.org/magnuson-stevens-fishery-conservation-and-management-act-provisions-fisheries-of-the-northeastern-united-states-northeast-multispecies-fishery-framework-adjustment-72/)** — `2026-08-04` | `14 Pages`
 - `[`2026-15294`]` **[Implementation of Fish and Fish Product Import Provisions of the Marine Mammal Protection Act](https://www.indexdata.org/implementation-of-fish-and-fish-product-import-provisions-of-the-marine-mammal-protection-act/)** — `2026-07-29` | `4 Pages`
-- `[`2026-15206`]` **[Takes of Marine Mammals Incidental to Specified Activities; Taking Marine Mammals Incidental to U.S. Navy Operations of Surveillance Towed Array Sensor System Low Frequency Active Sonar in the Western and Central North Pacific Ocean and Eastern Indian Ocean](https://www.indexdata.org/takes-of-marine-mammals-incidental-to-specified-activities-taking-marine-mammals-incidental-to-u-s-navy-operations-of-surveillance-towed-array-sensor-system-low-frequency-active-sonar-in-the-western/)** — `2026-07-28` | `48 Pages`
 
 ### [United States Congress](https://www.indexdata.org/united-states/united-states-congress/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/united-states-congress/](https://www.indexdata.org/united-states/united-states-congress/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-congress/feed/)
@@ -1637,6 +1635,19 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/fish-and-w
 - `[`2026-17733`]` **[Process for Authorizing Seasonal Migratory Game Bird Hunting](https://www.indexdata.org/process-for-authorizing-seasonal-migratory-game-bird-hunting/)** — `2026-08-31` | `22 Pages`
 - `[`2026-15299`]` **[Endangered and Threatened Wildlife and Plants; Endangered Species Status for Florida Keys Mole Skink; Correction](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-endangered-species-status-for-florida-keys-mole-skink-correction/)** — `2026-07-29` | `2 Pages`
 
+### [National Oceanic and Atmospheric Administration (NOAA)](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration-noaa/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration-noaa/](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration-noaa/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration-noaa/feed/)
+
+- `[`US-DOC-NOAA-77439`]` **[Physiological stress response and post-release mortality of male Atlantic sharpnose sharks (Rhizoprionodon terraenovae) following catch-and-release fishing in the southeastern USA](https://www.indexdata.org/physiological-stress-response-and-post-release-mortality-of-male-atlantic-sharpnose-sharks-rhizoprionodon-terraenovae-following-catch-and-release-fishing-in-the-southeastern-usa/)** — `2026-10-30` | `18 Pages`
+- `[`US-DOC-NOAA-77438`]` **[Community asset identification for natural hazards research: A view from the Pacific Northwest](https://www.indexdata.org/community-asset-identification-for-natural-hazards-research-a-view-from-the-pacific-northwest/)** — `2026-10-30` | `22 Pages`
+- `[`US-DOC-NOAA-77437`]` **[Estimating Survival, Growth, and Morphometric Relationships of Blue Crab (Callinectes sapidus) in North Carolina Using Mark-Recapture and Bayesian Approaches](https://www.indexdata.org/estimating-survival-growth-and-morphometric-relationships-of-blue-crab-callinectes-sapidus-in-north-carolina-using-mark-recapture-and-bayesian-approaches/)** — `2026-10-30` | `20 Pages`
+- `[`US-DOC-NOAA-77436`]` **[Linkages among foraging movements, prey provisioning, and reproduction in a central place foraging seabird](https://www.indexdata.org/linkages-among-foraging-movements-prey-provisioning-and-reproduction-in-a-central-place-foraging-seabird/)** — `2026-10-30` | `14 Pages`
+- `[`US-DOC-NOAA-77435`]` **[Enhanced Environmental Hydroxylamine Detection: A Chromatographic Adaptation to the Indooxine Approach](https://www.indexdata.org/enhanced-environmental-hydroxylamine-detection-a-chromatographic-adaptation-to-the-indooxine-approach/)** — `2026-10-30` | `7 Pages`
+- `[`US-DOC-NOAA-77434`]` **[Innovating saltwater intrusion monitoring: Deep Learning-driven sensor fusion for soil salinity and moisture measurement](https://www.indexdata.org/innovating-saltwater-intrusion-monitoring-deep-learning-driven-sensor-fusion-for-soil-salinity-and-moisture-measurement/)** — `2026-10-30` | `16 Pages`
+- `[`US-DOC-NOAA-77433`]` **[In Sandy Substrates, Tidal Inundation Stimulates Plant Biomass Production Across Species: Implications for Wetland Restoration](https://www.indexdata.org/in-sandy-substrates-tidal-inundation-stimulates-plant-biomass-production-across-species-implications-for-wetland-restoration/)** — `2026-10-30` | `12 Pages`
+- `[`US-DOC-NOAA-77432`]` **[Evaluating spatial and temporal dynamics of cold- and warm-adapted fish in a changing Long Island Sound](https://www.indexdata.org/evaluating-spatial-and-temporal-dynamics-of-cold-and-warm-adapted-fish-in-a-changing-long-island-sound/)** — `2026-10-30` | `13 Pages`
+- `[`US-DOC-NOAA-77431`]` **[Evaluating species at risk in data‐limited fisheries: A productivity-susceptibility analysis for marine aquarium fish](https://www.indexdata.org/evaluating-species-at-risk-in-data%e2%80%90limited-fisheries-a-productivity-susceptibility-analysis-for-marine-aquarium-fish/)** — `2026-10-30` | `18 Pages`
+
 ### [National Park Service](https://www.indexdata.org/united-states/national-park-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-park-service/](https://www.indexdata.org/united-states/national-park-service/) | [RSS Feed](https://www.indexdata.org/united-states/national-park-service/feed/)
 
@@ -1676,18 +1687,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-geolog
 - `[`US-DOI-USGS-dr1233`]` **[Terrain-based map of mélange and intact rock at the junction of Coastal and Central Belt rocks of the Franciscan Complex between Gualala and Ukiah, northern California Coast Ranges](https://www.indexdata.org/terrain-based-map-of-melange-and-intact-rock-at-the-junction-of-coastal-and-central-belt-rocks-of-the-franciscan-complex-between-gualala-and-ukiah-northern-california-coast-ranges/)** — `2026-10-14` | `28 Pages`
 - `[`US-DOI-USGS-dr1234`]` **[Range-wide population trend analysis for greater sage-grouse ( Centrocercus urophasianus )—Updated 1960–2025](https://www.indexdata.org/range-wide-population-trend-analysis-for-greater-sage-grouse-centrocercus-urophasianus-updated-1960-2025/)** — `2026-10-09` | `56 Pages`
 
-### [Energy Department](https://www.indexdata.org/united-states/energy-department/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/energy-department/](https://www.indexdata.org/united-states/energy-department/) | [RSS Feed](https://www.indexdata.org/united-states/energy-department/feed/)
-
-- `[`2026-20517`]` **[Energy Conservation Program: Test Procedures for Commercial Warm Air Furnaces](https://www.indexdata.org/energy-conservation-program-test-procedures-for-commercial-warm-air-furnaces/)** — `2026-10-07` | `10 Pages`
-- `[`2026-19332`]` **[Revisions to the Office of Hearings and Appeals Procedural Regulations for the DOE Contractor Employee Protection Program](https://www.indexdata.org/revisions-to-the-office-of-hearings-and-appeals-procedural-regulations-for-the-doe-contractor-employee-protection-program/)** — `2026-09-22` | `12 Pages`
-- `[`2026-17979`]` **[Repeal of Fossil Fuel Restrictions for New Federal Buildings and Major Renovations of Federal Buildings](https://www.indexdata.org/repeal-of-fossil-fuel-restrictions-for-new-federal-buildings-and-major-renovations-of-federal-buildings/)** — `2026-09-02` | `2 Pages`
-- `[`2026-17872`]` **[Rescission of Production Incentives for Cellulosic Biofuels](https://www.indexdata.org/rescission-of-production-incentives-for-cellulosic-biofuels/)** — `2026-09-01` | `4 Pages`
-- `[`2026-17381`]` **[Rescinding Regulations for Loans for Minority Business Enterprises Seeking DOE Contracts and Assistance](https://www.indexdata.org/rescinding-regulations-for-loans-for-minority-business-enterprises-seeking-doe-contracts-and-assistance/)** — `2026-08-26` | `2 Pages`
-- `[`2026-17108`]` **[Withdrawal of International Airport Designation of Chalk Seaplane Base](https://www.indexdata.org/withdrawal-of-international-airport-designation-of-chalk-seaplane-base/)** — `2026-08-21` | `4 Pages`
-- `[`2026-16425`]` **[Rescission of DOE's Procedures for Traffic Control on the Nevada Test Site](https://www.indexdata.org/rescission-of-does-procedures-for-traffic-control-on-the-nevada-test-site/)** — `2026-08-12` | `4 Pages`
-- `[`2026-15211`]` **[Energy Conservation Program: Procedures, Interpretations, and Policies for Consideration of New or Revised Energy Conservation Standards and Test Procedures for Consumer Products and Certain Commercial/Industrial Equipment; Extension of Public Comment Period](https://www.indexdata.org/energy-conservation-program-procedures-interpretations-and-policies-for-consideration-of-new-or-revised-energy-conservation-standards-and-test-procedures-for-consumer-products-and-certain-commercia/)** — `2026-07-28` | `2 Pages`
-
 ### [Federal Reserve System](https://www.indexdata.org/united-states/federal-reserve-system/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-reserve-system/](https://www.indexdata.org/united-states/federal-reserve-system/) | [RSS Feed](https://www.indexdata.org/united-states/federal-reserve-system/feed/)
 
@@ -1710,6 +1709,17 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/education-
 - `[`2026-17239`]` **[Education Department General Administrative Regulations](https://www.indexdata.org/education-department-general-administrative-regulations/)** — `2026-08-24` | `18 Pages`
 - `[`2026-17006`]` **[Final Waiver and Extension of the Project Period With Funding for Arts in Education National Program](https://www.indexdata.org/final-waiver-and-extension-of-the-project-period-with-funding-for-arts-in-education-national-program/)** — `2026-08-20` | `2 Pages`
 - `[`2026-17001`]` **[Accreditation, Innovation, and Modernization: The Secretary's Recognition of Accrediting Agencies: Institutional Eligibility Under the Higher Education Act of 1965, as Amended, Student Assistance General Provisions](https://www.indexdata.org/accreditation-innovation-and-modernization-the-secretarys-recognition-of-accrediting-agencies-institutional-eligibility-under-the-higher-education-act-of-1965-as-amended-student-assistance-gen/)** — `2026-08-20` | `82 Pages`
+
+### [Energy Department](https://www.indexdata.org/united-states/energy-department/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/energy-department/](https://www.indexdata.org/united-states/energy-department/) | [RSS Feed](https://www.indexdata.org/united-states/energy-department/feed/)
+
+- `[`2026-20517`]` **[Energy Conservation Program: Test Procedures for Commercial Warm Air Furnaces](https://www.indexdata.org/energy-conservation-program-test-procedures-for-commercial-warm-air-furnaces/)** — `2026-10-07` | `10 Pages`
+- `[`2026-19332`]` **[Revisions to the Office of Hearings and Appeals Procedural Regulations for the DOE Contractor Employee Protection Program](https://www.indexdata.org/revisions-to-the-office-of-hearings-and-appeals-procedural-regulations-for-the-doe-contractor-employee-protection-program/)** — `2026-09-22` | `12 Pages`
+- `[`2026-17979`]` **[Repeal of Fossil Fuel Restrictions for New Federal Buildings and Major Renovations of Federal Buildings](https://www.indexdata.org/repeal-of-fossil-fuel-restrictions-for-new-federal-buildings-and-major-renovations-of-federal-buildings/)** — `2026-09-02` | `2 Pages`
+- `[`2026-17872`]` **[Rescission of Production Incentives for Cellulosic Biofuels](https://www.indexdata.org/rescission-of-production-incentives-for-cellulosic-biofuels/)** — `2026-09-01` | `4 Pages`
+- `[`2026-17381`]` **[Rescinding Regulations for Loans for Minority Business Enterprises Seeking DOE Contracts and Assistance](https://www.indexdata.org/rescinding-regulations-for-loans-for-minority-business-enterprises-seeking-doe-contracts-and-assistance/)** — `2026-08-26` | `2 Pages`
+- `[`2026-17108`]` **[Withdrawal of International Airport Designation of Chalk Seaplane Base](https://www.indexdata.org/withdrawal-of-international-airport-designation-of-chalk-seaplane-base/)** — `2026-08-21` | `4 Pages`
+- `[`2026-16425`]` **[Rescission of DOE's Procedures for Traffic Control on the Nevada Test Site](https://www.indexdata.org/rescission-of-does-procedures-for-traffic-control-on-the-nevada-test-site/)** — `2026-08-12` | `4 Pages`
 
 ### [Federal Highway Administration (FHWA)](https://www.indexdata.org/united-states/federal-highway-administration-fhwa/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-highway-administration-fhwa/](https://www.indexdata.org/united-states/federal-highway-administration-fhwa/) | [RSS Feed](https://www.indexdata.org/united-states/federal-highway-administration-fhwa/feed/)
@@ -1841,15 +1851,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/animal-and
 - `[`2026-19532`]` **[Amendments To Import Requirements for Highly Pathogenic Avian Influenza](https://www.indexdata.org/amendments-to-import-requirements-for-highly-pathogenic-avian-influenza/)** — `2026-09-24` | `4 Pages`
 - `[`2026-15857`]` **[Importation of Coffee Into Hawaii and Puerto Rico](https://www.indexdata.org/importation-of-coffee-into-hawaii-and-puerto-rico/)** — `2026-08-05` | `4 Pages`
 - `[`2026-15845`]` **[National Poultry Improvement Plan and Auxiliary Provisions](https://www.indexdata.org/national-poultry-improvement-plan-and-auxiliary-provisions/)** — `2026-08-05` | `9 Pages`
-
-### [National Oceanic and Atmospheric Administration (NOAA)](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration-noaa/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration-noaa/](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration-noaa/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration-noaa/feed/)
-
-- `[`US-DOC-NOAA-77435`]` **[Enhanced Environmental Hydroxylamine Detection: A Chromatographic Adaptation to the Indooxine Approach](https://www.indexdata.org/enhanced-environmental-hydroxylamine-detection-a-chromatographic-adaptation-to-the-indooxine-approach/)** — `2026-10-30` | `7 Pages`
-- `[`US-DOC-NOAA-77434`]` **[Innovating saltwater intrusion monitoring: Deep Learning-driven sensor fusion for soil salinity and moisture measurement](https://www.indexdata.org/innovating-saltwater-intrusion-monitoring-deep-learning-driven-sensor-fusion-for-soil-salinity-and-moisture-measurement/)** — `2026-10-30` | `16 Pages`
-- `[`US-DOC-NOAA-77433`]` **[In Sandy Substrates, Tidal Inundation Stimulates Plant Biomass Production Across Species: Implications for Wetland Restoration](https://www.indexdata.org/in-sandy-substrates-tidal-inundation-stimulates-plant-biomass-production-across-species-implications-for-wetland-restoration/)** — `2026-10-30` | `12 Pages`
-- `[`US-DOC-NOAA-77432`]` **[Evaluating spatial and temporal dynamics of cold- and warm-adapted fish in a changing Long Island Sound](https://www.indexdata.org/evaluating-spatial-and-temporal-dynamics-of-cold-and-warm-adapted-fish-in-a-changing-long-island-sound/)** — `2026-10-30` | `13 Pages`
-- `[`US-DOC-NOAA-77431`]` **[Evaluating species at risk in data‐limited fisheries: A productivity-susceptibility analysis for marine aquarium fish](https://www.indexdata.org/evaluating-species-at-risk-in-data%e2%80%90limited-fisheries-a-productivity-susceptibility-analysis-for-marine-aquarium-fish/)** — `2026-10-30` | `18 Pages`
 
 ### [Treasury Department](https://www.indexdata.org/united-states/treasury-department/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/treasury-department/](https://www.indexdata.org/united-states/treasury-department/) | [RSS Feed](https://www.indexdata.org/united-states/treasury-department/feed/)
@@ -2240,11 +2241,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/safety-and
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-customs-and-border-protection/](https://www.indexdata.org/united-states/u-s-customs-and-border-protection/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-customs-and-border-protection/feed/)
 
 - `[`2026-17354`]` **[Establishment of Four Customs-Enforcement Areas](https://www.indexdata.org/establishment-of-four-customs-enforcement-areas/)** — `2026-08-25` | `4 Pages`
-
-### [Veterans Affairs Department](https://www.indexdata.org/united-states/veterans-affairs-department/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/veterans-affairs-department/](https://www.indexdata.org/united-states/veterans-affairs-department/) | [RSS Feed](https://www.indexdata.org/united-states/veterans-affairs-department/feed/)
-
-- `[`2026-15210`]` **[Rescission of Outdated Veterans Choice Program Regulations](https://www.indexdata.org/rescission-of-outdated-veterans-choice-program-regulations/)** — `2026-07-28` | `3 Pages`
 
 ### [Workers' Compensation Programs Office](https://www.indexdata.org/united-states/workers-compensation-programs-office/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/workers-compensation-programs-office/](https://www.indexdata.org/united-states/workers-compensation-programs-office/) | [RSS Feed](https://www.indexdata.org/united-states/workers-compensation-programs-office/feed/)
