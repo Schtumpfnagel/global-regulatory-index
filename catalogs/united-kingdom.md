@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `4,171` across `122` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `4,173` across `122` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-kingdom-part-2.md) | [Part 3](united-kingdom-part-3.md)  
-**Last Automated Sync:** `2026-12-12 18:00 UTC`
+**Last Automated Sync:** `2026-12-12 18:59 UTC`
 
 ---
 
@@ -31,8 +31,8 @@
 - **[Ministry of Defence](https://www.indexdata.org/united-kingdom/ministry-of-defence/)** (`97` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ministry-of-defence/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-defence/feed/)
 - **[Traffic Commissioners for Great Britain](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/)** (`97` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/) | [RSS Feed](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/feed/)
 - **[Department for Work and Pensions](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/)** (`85` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/feed/)
+- **[Department for Environment, Food & Rural Affairs](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/)** (`60` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/feed/)
 - **[Animal and Plant Health Agency](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/)** (`59` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/feed/)
-- **[Department for Environment, Food & Rural Affairs](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/)** (`58` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/feed/)
 - **[Marine Management Organisation](https://www.indexdata.org/united-kingdom/marine-management-organisation/)** (`48` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/marine-management-organisation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/marine-management-organisation/feed/)
 - **[Intellectual Property Office](https://www.indexdata.org/united-kingdom/intellectual-property-office/)** (`43` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/intellectual-property-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/intellectual-property-office/feed/)
 - **[Foreign, Commonwealth & Development Office](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/)** (`36` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/feed/)
@@ -138,7 +138,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 4,171)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 4,173)
 
 ### [HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
@@ -388,8 +388,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts
 - `[`UK-GOV-17a80c91-145c-4cb8-8fe6-b736cb94ce60-1`]` **[Mr R Evans v Millfield School: 6034517/2026 — Mr R Evans v Millfield School: 6034517/2026 - Judgment with Reasons](https://www.indexdata.org/mr-r-evans-v-millfield-school-6034517-2026-mr-r-evans-v-millfield-school-6034517-2026-judgment-with-reasons/)** — `2026-11-12` | `9 Pages`
 - `[`UK-GOV-ffac9ea3-96f8-4e45-ba99-6f14a5b6875c-1`]` **[S Main v Rebel Energy Supply Ltd (in administration): 3303476/2025 — S Main v Rebel Energy Supply Ltd (in administration): 3303476/2025 - Judgment](https://www.indexdata.org/s-main-v-rebel-energy-supply-ltd-in-administration-3303476-2025-s-main-v-rebel-energy-supply-ltd-in-administration-3303476-2025-judgment/)** — `2026-11-11` | `2 Pages`
 - `[`UK-GOV-f80476ff-e2ab-458b-8d89-de7364d518e0-1`]` **[Flat A, 3 Inglethorpe Street London SW6 6NS: LON/00AN/MRA/2026/0383 - Revised — SW6 6NS_LON/00AN/MRA/2026/0383_Decision](https://www.indexdata.org/flat-a-3-inglethorpe-street-london-sw6-6ns-lon-00an-mra-2026-0383-revised-sw6-6ns_lon-00an-mra-2026-0383_decision/)** — `2026-11-11` | `5 Pages`
-- `[`UK-GOV-f674c84e-9825-4e9e-aaa5-3cb09961a251-1`]` **[10A Chapel Street, Barwell, LE9 8DD: BIR/31UE/LSC/2026/0023](https://www.indexdata.org/10a-chapel-street-barwell-le9-8dd-bir-31ue-lsc-2026-0023/)** — `2026-11-11` | `20 Pages`
-- `[`UK-GOV-f5046cec-4552-4f59-8915-62c101f6ac77-5`]` **[M Da Silva v Staffline and BMW: 6009502/2025 — M Da Silva v Staffline Recruitment Ltd and BMW (UK) Manufacturing Ltd: 6009502/2025 - Full Reasons](https://www.indexdata.org/m-da-silva-v-staffline-and-bmw-6009502-2025-m-da-silva-v-staffline-recruitment-ltd-and-bmw-uk-manufacturing-ltd-6009502-2025-full-reasons/)** — `2026-11-11` | `8 Pages`
 
 ### [Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
@@ -879,6 +877,8 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/traffic-c
 ### [Department for Environment, Food & Rural Affairs](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/feed/)
 
+- `[`UK-GOV-bb294664-cabc-4216-9d66-8f2791bcb0f0-1`]` **[Bird flu: sixth premises near Driffield, East Riding of Yorkshire, East Riding of Yorkshire (AIV2026/46) — Download the declaration of an avian influenza protection zone and surveillance zone](https://www.indexdata.org/bird-flu-sixth-premises-near-driffield-east-riding-of-yorkshire-east-riding-of-yorkshire-aiv2026-46-download-the-declaration-of-an-avian-influenza-protection-zone-and-surveillance-zone/)** — `2026-12-12` | `18 Pages`
+- `[`UK-GOV-53fcc963-e8b6-4828-a645-d8929938c877-2`]` **[Bird flu: near Pocklington, East Riding of Yorkshire, East Riding of Yorkshire (AIV 2026/25) — Declaration of the ending of a protection zone](https://www.indexdata.org/bird-flu-near-pocklington-east-riding-of-yorkshire-east-riding-of-yorkshire-aiv-2026-25-declaration-of-the-ending-of-a-protection-zone/)** — `2026-12-12` | `8 Pages`
 - `[`UK-GOV-b4a1e97a-1ec2-429f-b933-5630d548543d-1`]` **[Bird flu: fifth premises near Driffield, East Riding of Yorkshire, East Riding of Yorkshire (AIV2026/44) — Download the declaration of an avian influenza protection zone and surveillance zone (PDF)](https://www.indexdata.org/bird-flu-fifth-premises-near-driffield-east-riding-of-yorkshire-east-riding-of-yorkshire-aiv2026-44-download-the-declaration-of-an-avian-influenza-protection-zone-and-surveillance-zone/)** — `2026-12-11` | `16 Pages`
 - `[`UK-GOV-60e72778-b172-43c2-b873-429e3f8c28de-2`]` **[Bird flu: near Garstang, Wyre, Lancashire (AIV 2026/24) — Download the declaration of the ending of a protection zone (PDF)](https://www.indexdata.org/bird-flu-near-garstang-wyre-lancashire-aiv-2026-24-download-the-declaration-of-the-ending-of-a-protection-zone-pdf/)** — `2026-12-11` | `8 Pages`
 - `[`UK-GOV-18c1ec54-c60d-46f3-92c9-ab7e7c89f83d-1`]` **[Bird flu: near Billinghay, North Kesteven, Lincolnshire (AIV2026/45) — Download the declaration of an avian influenza protection zone and surveillance zone (PDF)](https://www.indexdata.org/bird-flu-near-billinghay-north-kesteven-lincolnshire-aiv2026-45-download-the-declaration-of-an-avian-influenza-protection-zone-and-surveillance-zone-pdf/)** — `2026-12-11` | `16 Pages`

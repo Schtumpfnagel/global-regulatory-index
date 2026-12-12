@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `4,171` across `122` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `4,173` across `122` issuing authorities  
 **Catalog Volumes:** [Part 1](united-kingdom.md) | **[Part 2 (Current)]** | [Part 3](united-kingdom-part-3.md)  
-**Last Automated Sync:** `2026-12-12 18:00 UTC`
+**Last Automated Sync:** `2026-12-12 18:59 UTC`
 
 ---
 
@@ -31,8 +31,8 @@
 - **[Ministry of Defence](https://www.indexdata.org/united-kingdom/ministry-of-defence/)** (`97` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ministry-of-defence/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-defence/feed/)
 - **[Traffic Commissioners for Great Britain](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/)** (`97` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/) | [RSS Feed](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/feed/)
 - **[Department for Work and Pensions](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/)** (`85` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/feed/)
+- **[Department for Environment, Food & Rural Affairs](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/)** (`60` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/feed/)
 - **[Animal and Plant Health Agency](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/)** (`59` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/feed/)
-- **[Department for Environment, Food & Rural Affairs](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/)** (`58` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/feed/)
 - **[Marine Management Organisation](https://www.indexdata.org/united-kingdom/marine-management-organisation/)** (`48` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/marine-management-organisation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/marine-management-organisation/feed/)
 - **[Intellectual Property Office](https://www.indexdata.org/united-kingdom/intellectual-property-office/)** (`43` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/intellectual-property-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/intellectual-property-office/feed/)
 - **[Foreign, Commonwealth & Development Office](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/)** (`36` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/feed/)
@@ -138,7 +138,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 4,171)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 4,173)
 
 ### [HM Government Legislation](https://www.indexdata.org/united-kingdom/hm-government-legislation/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-government-legislation/](https://www.indexdata.org/united-kingdom/hm-government-legislation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government-legislation/feed/)
@@ -354,12 +354,12 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-govern
 - `[`UKSI-2025-1297`]` **[The Government of Wales Act 2006 (Devolved Welsh Authorities) (Amendment) Order 2025](https://www.indexdata.org/the-government-of-wales-act-2006-devolved-welsh-authorities-amendment-order-2025/)** — `2025-12-10` | `4 Pages`
 - `[`UKSI-2025-1316`]` **[The Procurement Act 2023 (Commencement No. 4) Regulations 2025](https://www.indexdata.org/the-procurement-act-2023-commencement-no-4-regulations-2025/)** — `2025-12-09` | `4 Pages`
 - `[`UKPGA-2025-30`]` **[Animal Welfare (Import of Dogs, Cats and Ferrets) Act 2025](https://www.indexdata.org/animal-welfare-import-of-dogs-cats-and-ferrets-act-2025/)** — `2025-12-02` | `16 Pages`
-- `[`UKPGA-2025-29`]` **[Property (Digital Assets etc) Act 2025](https://www.indexdata.org/property-digital-assets-etc-act-2025/)** — `2025-12-02` | `6 Pages`
-- `[`UKPGA-2025-28`]` **[Public Authorities (Fraud, Error and Recovery) Act 2025](https://www.indexdata.org/public-authorities-fraud-error-and-recovery-act-2025/)** — `2025-12-02` | `140 Pages`
 
 ### [HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
 
+- `[`UK-GOV-f674c84e-9825-4e9e-aaa5-3cb09961a251-1`]` **[10A Chapel Street, Barwell, LE9 8DD: BIR/31UE/LSC/2026/0023](https://www.indexdata.org/10a-chapel-street-barwell-le9-8dd-bir-31ue-lsc-2026-0023/)** — `2026-11-11` | `20 Pages`
+- `[`UK-GOV-f5046cec-4552-4f59-8915-62c101f6ac77-5`]` **[M Da Silva v Staffline and BMW: 6009502/2025 — M Da Silva v Staffline Recruitment Ltd and BMW (UK) Manufacturing Ltd: 6009502/2025 - Full Reasons](https://www.indexdata.org/m-da-silva-v-staffline-and-bmw-6009502-2025-m-da-silva-v-staffline-recruitment-ltd-and-bmw-uk-manufacturing-ltd-6009502-2025-full-reasons/)** — `2026-11-11` | `8 Pages`
 - `[`UK-GOV-f5046cec-4552-4f59-8915-62c101f6ac77-4`]` **[M Da Silva v Staffline and BMW: 6009502/2025 — M Da Silva v Staffline Recruitment Ltd and BMW (UK) Manufacturing Ltd: 6009502/2025 - Strike Out](https://www.indexdata.org/m-da-silva-v-staffline-and-bmw-6009502-2025-m-da-silva-v-staffline-recruitment-ltd-and-bmw-uk-manufacturing-ltd-6009502-2025-strike-out/)** — `2026-11-11` | `2 Pages`
 - `[`UK-GOV-f28099a0-f522-40b9-b591-512f77c807aa-1`]` **[M Coulson v Rebel Energy Supply Ltd (in administration): 3304032/2025 — M Coulson v Rebel Energy Supply Ltd (in administration): 3304032/2025 - Judgment](https://www.indexdata.org/m-coulson-v-rebel-energy-supply-ltd-in-administration-3304032-2025-m-coulson-v-rebel-energy-supply-ltd-in-administration-3304032-2025-judgment/)** — `2026-11-11` | `2 Pages`
 - `[`UK-GOV-df009e3d-0894-444c-8cac-d68bc1eb9dba-1`]` **[Barlow v The Commissioners of His Majesty's Revenue and Customs &#91;2026&#93; UKUT 00442 (TCC) — Barlow v HMRC - PTA Oral Decision](https://www.indexdata.org/barlow-v-the-commissioners-of-his-majestys-revenue-and-customs-2026-ukut-00442-tcc-barlow-v-hmrc-pta-oral-decision/)** — `2026-11-11` | `6 Pages`
