@@ -5,8 +5,8 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/sweden/feed/](https://www.indexdata.org/sweden/feed/)  
 **Wikidata Sovereign Entity:** [`Q34`](https://www.wikidata.org/wiki/Q34)  
 **Governing Open-Government Framework:** *URL 9 § (1960:729) / SFS 2022:818 / CC BY 4.0*  
-**Total Indexed Dossiers in Sweden:** `52` across `9` issuing authorities  
-**Last Automated Sync:** `2026-12-13 00:59 UTC`
+**Total Indexed Dossiers in Sweden:** `53` across `9` issuing authorities  
+**Last Automated Sync:** `2026-12-13 01:58 UTC`
 
 ---
 
@@ -16,15 +16,15 @@
 - **[Swedish Meteorological and Hydrological Institute (SMHI)](https://www.indexdata.org/sweden/swedish-meteorological-and-hydrological-institute-smhi/)** (`6` dossiers) — [Authority Archive](https://www.indexdata.org/sweden/swedish-meteorological-and-hydrological-institute-smhi/) | [RSS Feed](https://www.indexdata.org/sweden/swedish-meteorological-and-hydrological-institute-smhi/feed/)
 - **[Research Institutes of Sweden (RISE)](https://www.indexdata.org/sweden/research-institutes-of-sweden-rise/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/sweden/research-institutes-of-sweden-rise/) | [RSS Feed](https://www.indexdata.org/sweden/research-institutes-of-sweden-rise/feed/)
 - **[Swedish Parliament (Sveriges Riksdag)](https://www.indexdata.org/sweden/swedish-parliament-sveriges-riksdag/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/sweden/swedish-parliament-sveriges-riksdag/) | [RSS Feed](https://www.indexdata.org/sweden/swedish-parliament-sveriges-riksdag/feed/)
+- **[Swedish National Road and Transport Research Institute (VTI)](https://www.indexdata.org/sweden/swedish-national-road-and-transport-research-institute-vti/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/sweden/swedish-national-road-and-transport-research-institute-vti/) | [RSS Feed](https://www.indexdata.org/sweden/swedish-national-road-and-transport-research-institute-vti/feed/)
 - **[Government Offices of Sweden (Departementsserien)](https://www.indexdata.org/sweden/government-offices-of-sweden-departementsserien/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/sweden/government-offices-of-sweden-departementsserien/) | [RSS Feed](https://www.indexdata.org/sweden/government-offices-of-sweden-departementsserien/feed/)
 - **[Statistics Sweden (SCB)](https://www.indexdata.org/sweden/statistics-sweden-scb/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/sweden/statistics-sweden-scb/) | [RSS Feed](https://www.indexdata.org/sweden/statistics-sweden-scb/feed/)
-- **[Swedish National Road and Transport Research Institute (VTI)](https://www.indexdata.org/sweden/swedish-national-road-and-transport-research-institute-vti/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/sweden/swedish-national-road-and-transport-research-institute-vti/) | [RSS Feed](https://www.indexdata.org/sweden/swedish-national-road-and-transport-research-institute-vti/feed/)
 - **[Nordic Council of Ministers — Swedish & Nordic Cooperation Reports](https://www.indexdata.org/sweden/nordic-council-of-ministers-swedish-nordic-cooperation-reports/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/sweden/nordic-council-of-ministers-swedish-nordic-cooperation-reports/) | [RSS Feed](https://www.indexdata.org/sweden/nordic-council-of-ministers-swedish-nordic-cooperation-reports/feed/)
 - **[Sweden's Innovation Agency (Vinnova)](https://www.indexdata.org/sweden/sweden-s-innovation-agency-vinnova/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/sweden/sweden-s-innovation-agency-vinnova/) | [RSS Feed](https://www.indexdata.org/sweden/sweden-s-innovation-agency-vinnova/feed/)
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–52 of 52)
+## Indexed Statutory & Regulatory Dossiers (Records 1–53 of 53)
 
 ### [Swedish Transport Administration (Trafikverket)](https://www.indexdata.org/sweden/swedish-transport-administration-trafikverket/)
 Canonical Authority Archive: [https://www.indexdata.org/sweden/swedish-transport-administration-trafikverket/](https://www.indexdata.org/sweden/swedish-transport-administration-trafikverket/) | [RSS Feed](https://www.indexdata.org/sweden/swedish-transport-administration-trafikverket/feed/)
@@ -86,6 +86,13 @@ Canonical Authority Archive: [https://www.indexdata.org/sweden/swedish-parliamen
 - `[`SE-RD-HC0WRFR13EN`]` **[Sweden's monetary policy 2024 (Rapport från riksdagen 2024/25:RFR13)](https://www.indexdata.org/swedens-monetary-policy-2024-rapport-fran-riksdagen-2024-25rfr13/)** — `2025-01-01` | `68 Pages`
 - `[`SE-RD-H90WRFR5`]` **[Evaluation of the Riksbank's Monetary Policy 2015-2020 (Rapport från riksdagen 2021/22:RFR5)](https://www.indexdata.org/evaluation-of-the-riksbanks-monetary-policy-2015-2020-rapport-fran-riksdagen-2021-22rfr5/)** — `2022-03-31` | `98 Pages`
 
+### [Swedish National Road and Transport Research Institute (VTI)](https://www.indexdata.org/sweden/swedish-national-road-and-transport-research-institute-vti/)
+Canonical Authority Archive: [https://www.indexdata.org/sweden/swedish-national-road-and-transport-research-institute-vti/](https://www.indexdata.org/sweden/swedish-national-road-and-transport-research-institute-vti/) | [RSS Feed](https://www.indexdata.org/sweden/swedish-national-road-and-transport-research-institute-vti/feed/)
+
+- `[`SE-VTI-1983562`]` **[Pilot 3B: An efficient and automated process for intelligent access](https://www.indexdata.org/pilot-3b-an-efficient-and-automated-process-for-intelligent-access/)** — `2025-01-01` | `28 Pages`
+- `[`SE-VTI-1983540`]` **[Summary of interviews in pilot 1 in Gothenburg](https://www.indexdata.org/summary-of-interviews-in-pilot-1-in-gothenburg/)** — `2025-01-01` | `8 Pages`
+- `[`SE-VTI-1983364`]` **[Pilot 2: Safe and secure shared urban spaces](https://www.indexdata.org/pilot-2-safe-and-secure-shared-urban-spaces/)** — `2025-01-01` | `40 Pages`
+
 ### [Government Offices of Sweden (Departementsserien)](https://www.indexdata.org/sweden/government-offices-of-sweden-departementsserien/)
 Canonical Authority Archive: [https://www.indexdata.org/sweden/government-offices-of-sweden-departementsserien/](https://www.indexdata.org/sweden/government-offices-of-sweden-departementsserien/) | [RSS Feed](https://www.indexdata.org/sweden/government-offices-of-sweden-departementsserien/feed/)
 
@@ -97,12 +104,6 @@ Canonical Authority Archive: [https://www.indexdata.org/sweden/statistics-sweden
 
 - `[`SE-OA-SCB-W7235938030`]` **[Predation effects of seals and cormorants on fish populations: Protocol for an evidence synthesis project](https://www.indexdata.org/predation-effects-of-seals-and-cormorants-on-fish-populations-protocol-for-an-evidence-synthesis-project/)** — `2026-11-18` | `38 Pages`
 - `[`SE-OA-SCB-W7134855399`]` **[How are environmental contaminants taken up by plants when sewage sludge is used in agriculture?](https://www.indexdata.org/how-are-environmental-contaminants-taken-up-by-plants-when-sewage-sludge-is-used-in-agriculture/)** — `2026-01-26` | `6 Pages`
-
-### [Swedish National Road and Transport Research Institute (VTI)](https://www.indexdata.org/sweden/swedish-national-road-and-transport-research-institute-vti/)
-Canonical Authority Archive: [https://www.indexdata.org/sweden/swedish-national-road-and-transport-research-institute-vti/](https://www.indexdata.org/sweden/swedish-national-road-and-transport-research-institute-vti/) | [RSS Feed](https://www.indexdata.org/sweden/swedish-national-road-and-transport-research-institute-vti/feed/)
-
-- `[`SE-VTI-1983562`]` **[Pilot 3B: An efficient and automated process for intelligent access](https://www.indexdata.org/pilot-3b-an-efficient-and-automated-process-for-intelligent-access/)** — `2025-01-01` | `28 Pages`
-- `[`SE-VTI-1983540`]` **[Summary of interviews in pilot 1 in Gothenburg](https://www.indexdata.org/summary-of-interviews-in-pilot-1-in-gothenburg/)** — `2025-01-01` | `8 Pages`
 
 ### [Nordic Council of Ministers — Swedish & Nordic Cooperation Reports](https://www.indexdata.org/sweden/nordic-council-of-ministers-swedish-nordic-cooperation-reports/)
 Canonical Authority Archive: [https://www.indexdata.org/sweden/nordic-council-of-ministers-swedish-nordic-cooperation-reports/](https://www.indexdata.org/sweden/nordic-council-of-ministers-swedish-nordic-cooperation-reports/) | [RSS Feed](https://www.indexdata.org/sweden/nordic-council-of-ministers-swedish-nordic-cooperation-reports/feed/)

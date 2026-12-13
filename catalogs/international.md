@@ -4,9 +4,9 @@
 **Canonical Jurisdiction Archive Hub:** [https://www.indexdata.org/international/](https://www.indexdata.org/international/)  
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/international/feed/](https://www.indexdata.org/international/feed/)  
 **Governing Open-Government Framework:** *WB OA Policy / CC BY 3.0 IGO & CC BY 4.0*  
-**Total Indexed Dossiers in International:** `1,673` across `30` issuing authorities  
+**Total Indexed Dossiers in International:** `1,675` across `30` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](international-part-2.md)  
-**Last Automated Sync:** `2026-12-13 00:59 UTC`
+**Last Automated Sync:** `2026-12-13 01:58 UTC`
 
 ---
 
@@ -16,7 +16,7 @@
 - **[World Bank](https://www.indexdata.org/international/world-bank/)** (`299` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/) | [Wikidata `Q7164`](https://www.wikidata.org/wiki/Q7164)
 - **[Food and Agriculture Organization (FAO)](https://www.indexdata.org/international/food-and-agriculture-organization-fao/)** (`273` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao/feed/) | [Wikidata `Q82151`](https://www.wikidata.org/wiki/Q82151)
 - **[European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)** (`151` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/) | [Wikidata `Q899683`](https://www.wikidata.org/wiki/Q899683)
-- **[European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/)** (`135` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/feed/) | [Wikidata `Q806640`](https://www.wikidata.org/wiki/Q806640)
+- **[European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/)** (`137` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/feed/) | [Wikidata `Q806640`](https://www.wikidata.org/wiki/Q806640)
 - **[Organisation for Economic Co-operation and Development (OECD)](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/)** (`116` dossiers) — [Authority Archive](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/) | [RSS Feed](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/feed/) | [Wikidata `Q41550`](https://www.wikidata.org/wiki/Q41550)
 - **[European Court of Auditors (ECA)](https://www.indexdata.org/international/european-court-of-auditors-eca/)** (`86` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-court-of-auditors-eca/) | [RSS Feed](https://www.indexdata.org/international/european-court-of-auditors-eca/feed/) | [Wikidata `Q8919`](https://www.wikidata.org/wiki/Q8919)
 - **[European Insurance and Occupational Pensions Authority (EIOPA)](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/)** (`86` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/) | [RSS Feed](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/feed/) | [Wikidata `Q1377613`](https://www.wikidata.org/wiki/Q1377613)
@@ -45,7 +45,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 1,673)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 1,675)
 
 ### [European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-securities-and-markets-authority-esma/](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/)
@@ -932,6 +932,7 @@ Canonical Authority Archive: [https://www.indexdata.org/international/food-and-a
 ### [European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/feed/)
 
+- `[`ECDC-DOC-AVIAN-INFLUENZA-OVERVIEW-SEPTEMBER-NOVEMBER-2026`]` **[Avian influenza overview September–November 2026](https://www.indexdata.org/avian-influenza-overview-september-november-2026/)** — `2026-12-08` | `69 Pages`
 - `[`ECDC-CELLAR-D5CAAD2F-F44B-11F1-A9C0-01AA75ED71A1`]` **[Surveillance and targeted testing for the early detection of zoonotic influenza in humans during the winter period in the EU/EEA : November 2026](https://www.indexdata.org/surveillance-and-targeted-testing-for-the-early-detection-of-zoonotic-influenza-in-humans-during-the-winter-period-in-the-eu-eea-november-2026/)** — `2026-12-08` | `12 Pages`
 - `[`ECDC-CELLAR-1D6FE4C4-F44C-11F1-A9C0-01AA75ED71A1`]` **[HIV/AIDS surveillance in Europe 2026 : 2025 data](https://www.indexdata.org/hiv-aids-surveillance-in-europe-2026-2025-data/)** — `2026-12-08` | `76 Pages`
 - `[`ECDC-DOC-RSV-IMMUNISATION-RAPID-REVIEW-POPULATION-LEVEL-I`]` **[Rapid review of population-level impact and real-world effectiveness of respiratory syncytial virus immunisation strategies](https://www.indexdata.org/rapid-review-of-population-level-impact-and-real-world-effectiveness-of-respiratory-syncytial-virus-immunisation-strategies/)** — `2026-12-07` | `57 Pages`
@@ -999,6 +1000,7 @@ Canonical Authority Archive: [https://www.indexdata.org/international/european-c
 - `[`ECDC-DOC-COMMUNICABLE-DISEASE-THREATS-REPORT-19-25-SEPTEM`]` **[Communicable disease threats report, 19-25 September 2026, week 39](https://www.indexdata.org/communicable-disease-threats-report-19-25-september-2026-week-39/)** — `2026-09-25` | `19 Pages`
 - `[`ECDC-DOC-AUDIT-STANDARDS-CARE-HIV-TESTING`]` **[Audit of standards of care for HIV testing](https://www.indexdata.org/audit-of-standards-of-care-for-hiv-testing-2/)** — `2026-09-25` | `32 Pages`
 - `[`ECDC-OA-W7214194559`]` **[Widespread European outbreaks of Salmonella Enteritidis related to chicken meat from Poland, 2023](https://www.indexdata.org/widespread-european-outbreaks-of-salmonella-enteritidis-related-to-chicken-meat-from-poland-2023/)** — `2026-09-24` | `9 Pages`
+- `[`ECDC-DOC-EUROPEAN-STANDARDS-PREVENTION-AND-CARE-MODULE-AN`]` **[European standards of prevention and care: Module on antenatal screening for HIV, hepatitis B and syphilis](https://www.indexdata.org/european-standards-of-prevention-and-care-module-on-antenatal-screening-for-hiv-hepatitis-b-and-syphilis-2/)** — `2026-09-24` | `25 Pages`
 - `[`ECDC-CELLAR-30878E7D-BB1A-11F1-81DE-01AA75ED71A1`]` **[European standards of prevention and care : module on antenatal screening for HIV, hepatitis B and syphilis](https://www.indexdata.org/european-standards-of-prevention-and-care-module-on-antenatal-screening-for-hiv-hepatitis-b-and-syphilis/)** — `2026-09-24` | `25 Pages`
 - `[`ECDC-CELLAR-4D36640D-B7C0-11F1-81DE-01AA75ED71A1`]` **[Overview of the provision of prevention and testing for HIV and sexually transmitted infections for sex workers in the European Union and European Economic Area](https://www.indexdata.org/overview-of-the-provision-of-prevention-and-testing-for-hiv-and-sexually-transmitted-infections-for-sex-workers-in-the-european-union-and-european-economic-area/)** — `2026-09-22` | `14 Pages`
 - `[`ECDC-CELLAR-29789C4C-B7C0-11F1-81DE-01AA75ED71A1`]` **[Doxycycline prophylaxis for bacterial sexually transmitted infections : a guide for data collection in the EU/EEA](https://www.indexdata.org/doxycycline-prophylaxis-for-bacterial-sexually-transmitted-infections-a-guide-for-data-collection-in-the-eu-eea/)** — `2026-09-22` | `61 Pages`
@@ -1356,8 +1358,6 @@ Canonical Authority Archive: [https://www.indexdata.org/international/european-f
 - `[`EFSA-KJ-10693980`]` **[EFSA Climate Suitability Analysis of Phlyctinus callosus](https://www.indexdata.org/efsa-climate-suitability-analysis-of-phlyctinus-callosus/)** — `2024-07-05` | `18 Pages`
 - `[`EFSA-CELLAR-F343F06B-3A82-11EF-A1CB-01AA75ED71A1`]` **[EFSA consolidated annual activity report 2023.](https://www.indexdata.org/efsa-consolidated-annual-activity-report-2023/)** — `2024-07-04` | `124 Pages`
 - `[`EFSA-OA-W4400132735`]` **[African swine fever virus DNA is present in non-biting flies collected from outbreak farms in Romania](https://www.indexdata.org/african-swine-fever-virus-dna-is-present-in-non-biting-flies-collected-from-outbreak-farms-in-romania/)** — `2024-06-28` | `10 Pages`
-- `[`EFSA-OA-W4399221595`]` **[A Guide to the Clinical Management of Vipera Snakebite in Italy](https://www.indexdata.org/a-guide-to-the-clinical-management-of-vipera-snakebite-in-italy/)** — `2024-05-31` | `24 Pages`
-- `[`EFSA-OA-W4398762800`]` **[Substituting red meat with insects in burgers: Estimating the public health impact using risk-benefit assessment](https://www.indexdata.org/substituting-red-meat-with-insects-in-burgers-estimating-the-public-health-impact-using-risk-benefit-assessment/)** — `2024-05-24` | `16 Pages`
 
 ### [European Insurance and Occupational Pensions Authority (EIOPA)](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/) | [RSS Feed](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/feed/)
