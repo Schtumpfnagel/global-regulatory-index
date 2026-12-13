@@ -5,22 +5,22 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/japan/feed/](https://www.indexdata.org/japan/feed/)  
 **Wikidata Sovereign Entity:** [`Q17`](https://www.wikidata.org/wiki/Q17)  
 **Governing Open-Government Framework:** *Copyright Act, Act No. 48 of 1970, Article 13*  
-**Total Indexed Dossiers in Japan:** `138` across `13` issuing authorities  
-**Last Automated Sync:** `2026-12-13 13:59 UTC`
+**Total Indexed Dossiers in Japan:** `143` across `13` issuing authorities  
+**Last Automated Sync:** `2026-12-13 15:03 UTC`
 
 ---
 
 ## Issuing Authorities in Japan (13 Authorities)
 
-- **[Fukuoka City](https://www.indexdata.org/japan/fukuoka-city/)** (`46` dossiers) — [Authority Archive](https://www.indexdata.org/japan/fukuoka-city/) | [RSS Feed](https://www.indexdata.org/japan/fukuoka-city/feed/)
+- **[Fukuoka City](https://www.indexdata.org/japan/fukuoka-city/)** (`50` dossiers) — [Authority Archive](https://www.indexdata.org/japan/fukuoka-city/) | [RSS Feed](https://www.indexdata.org/japan/fukuoka-city/feed/)
 - **[National Agriculture and Food Research Organization (NARO)](https://www.indexdata.org/japan/national-agriculture-and-food-research-organization-naro/)** (`24` dossiers) — [Authority Archive](https://www.indexdata.org/japan/national-agriculture-and-food-research-organization-naro/) | [RSS Feed](https://www.indexdata.org/japan/national-agriculture-and-food-research-organization-naro/feed/)
 - **[Forestry and Forest Products Research Institute (FFPRI)](https://www.indexdata.org/japan/forestry-and-forest-products-research-institute-ffpri/)** (`16` dossiers) — [Authority Archive](https://www.indexdata.org/japan/forestry-and-forest-products-research-institute-ffpri/) | [RSS Feed](https://www.indexdata.org/japan/forestry-and-forest-products-research-institute-ffpri/feed/)
 - **[Ministry of Justice of Japan (MOJ)](https://www.indexdata.org/japan/ministry-of-justice-of-japan-moj/)** (`12` dossiers) — [Authority Archive](https://www.indexdata.org/japan/ministry-of-justice-of-japan-moj/) | [RSS Feed](https://www.indexdata.org/japan/ministry-of-justice-of-japan-moj/feed/)
 - **[Personal Information Protection Commission of Japan (PPC)](https://www.indexdata.org/japan/personal-information-protection-commission-of-japan-ppc/)** (`11` dossiers) — [Authority Archive](https://www.indexdata.org/japan/personal-information-protection-commission-of-japan-ppc/) | [RSS Feed](https://www.indexdata.org/japan/personal-information-protection-commission-of-japan-ppc/feed/)
 - **[Ministry of Health, Labour and Welfare of Japan (MHLW)](https://www.indexdata.org/japan/ministry-of-health-labour-and-welfare-of-japan-mhlw/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/japan/ministry-of-health-labour-and-welfare-of-japan-mhlw/) | [RSS Feed](https://www.indexdata.org/japan/ministry-of-health-labour-and-welfare-of-japan-mhlw/feed/)
+- **[Shizuoka City](https://www.indexdata.org/japan/shizuoka-city/)** (`6` dossiers) — [Authority Archive](https://www.indexdata.org/japan/shizuoka-city/) | [RSS Feed](https://www.indexdata.org/japan/shizuoka-city/feed/)
 - **[Ministry of Land, Infrastructure, Transport and Tourism of Japan (MLIT)](https://www.indexdata.org/japan/ministry-of-land-infrastructure-transport-and-tourism-of-japan-mlit/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/japan/ministry-of-land-infrastructure-transport-and-tourism-of-japan-mlit/) | [RSS Feed](https://www.indexdata.org/japan/ministry-of-land-infrastructure-transport-and-tourism-of-japan-mlit/feed/)
 - **[Ministry of the Environment of Japan (MOE)](https://www.indexdata.org/japan/ministry-of-the-environment-of-japan-moe/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/japan/ministry-of-the-environment-of-japan-moe/) | [RSS Feed](https://www.indexdata.org/japan/ministry-of-the-environment-of-japan-moe/feed/)
-- **[Shizuoka City](https://www.indexdata.org/japan/shizuoka-city/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/japan/shizuoka-city/) | [RSS Feed](https://www.indexdata.org/japan/shizuoka-city/feed/)
 - **[Digital Agency of Japan](https://www.indexdata.org/japan/digital-agency-of-japan/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/japan/digital-agency-of-japan/) | [RSS Feed](https://www.indexdata.org/japan/digital-agency-of-japan/feed/)
 - **[Imperial Household Agency](https://www.indexdata.org/japan/imperial-household-agency/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/japan/imperial-household-agency/) | [RSS Feed](https://www.indexdata.org/japan/imperial-household-agency/feed/)
 - **[Ministry of Agriculture, Forestry and Fisheries of Japan (MAFF)](https://www.indexdata.org/japan/ministry-of-agriculture-forestry-and-fisheries-of-japan-maff/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/japan/ministry-of-agriculture-forestry-and-fisheries-of-japan-maff/) | [RSS Feed](https://www.indexdata.org/japan/ministry-of-agriculture-forestry-and-fisheries-of-japan-maff/feed/)
@@ -28,13 +28,14 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–138 of 138)
+## Indexed Statutory & Regulatory Dossiers (Records 1–143 of 143)
 
 ### [Fukuoka City](https://www.indexdata.org/japan/fukuoka-city/)
 Canonical Authority Archive: [https://www.indexdata.org/japan/fukuoka-city/](https://www.indexdata.org/japan/fukuoka-city/) | [RSS Feed](https://www.indexdata.org/japan/fukuoka-city/feed/)
 
 - `[`JP-EGOV-FC562BDD`]` **[Fukuoka City — 20240520Zennsiitiran (2025-01-20)](https://www.indexdata.org/fukuoka-city-20240520zennsiitiran-2025-01-20/)** — `2026-10-15` | `2 Pages`
 - `[`JP-EGOV-FC325BA2`]` **[Fukuoka City — H22 Gaiyou (2025-01-24)](https://www.indexdata.org/fukuoka-city-h22-gaiyou-2025-01-24/)** — `2026-10-15` | `7 Pages`
+- `[`JP-EGOV-F0CEC75C`]` **[Fukuoka City — Official Regulatory Document (2025-01-07)](https://www.indexdata.org/fukuoka-city-official-regulatory-document-2025-01-07-3/)** — `2026-10-15` | `2 Pages`
 - `[`JP-EGOV-E9677846`]` **[Fukuoka City — Taiki23 (2025-01-07)](https://www.indexdata.org/fukuoka-city-taiki23-2025-01-07/)** — `2026-10-15` | `162 Pages`
 - `[`JP-EGOV-DE56D678`]` **[Fukuoka City — Official Regulatory Document (2025-01-07)](https://www.indexdata.org/fukuoka-city-official-regulatory-document-2025-01-07/)** — `2026-10-15` | `2 Pages`
 - `[`JP-EGOV-D6909A83`]` **[Fukuoka City — Data Definition (2026-11-30)](https://www.indexdata.org/fukuoka-city-data-definition-2026-11-30/)** — `2026-10-15` | `3 Pages`
@@ -54,9 +55,12 @@ Canonical Authority Archive: [https://www.indexdata.org/japan/fukuoka-city/](htt
 - `[`JP-EGOV-94879CFD`]` **[Fukuoka City — Data Definition (2025-01-07)](https://www.indexdata.org/fukuoka-city-data-definition-2025-01-07/)** — `2026-10-15` | `2 Pages`
 - `[`JP-EGOV-8DB0629C`]` **[Fukuoka City — Suishitsu2008 (2025-01-07)](https://www.indexdata.org/fukuoka-city-suishitsu2008-2025-01-07/)** — `2026-10-15` | `326 Pages`
 - `[`JP-EGOV-8BAD3F39`]` **[Fukuoka City — R2 Zeimutoukei (2025-01-07)](https://www.indexdata.org/fukuoka-city-r2-zeimutoukei-2025-01-07/)** — `2026-10-15` | `154 Pages`
+- `[`JP-EGOV-8948B0A9`]` **[Fukuoka City — H27 Gaiyou (2025-01-23)](https://www.indexdata.org/fukuoka-city-h27-gaiyou-2025-01-23/)** — `2026-10-15` | `7 Pages`
+- `[`JP-EGOV-879B5B7A`]` **[Fukuoka City — Sangyou Gaiyou (2025-01-24)](https://www.indexdata.org/fukuoka-city-sangyou-gaiyou-2025-01-24/)** — `2026-10-15` | `9 Pages`
 - `[`JP-EGOV-82DC769C`]` **[Fukuoka City — Suishitsu2015 (2025-01-07)](https://www.indexdata.org/fukuoka-city-suishitsu2015-2025-01-07/)** — `2026-10-15` | `234 Pages`
 - `[`JP-EGOV-80A010BE`]` **[Fukuoka City — All Seika Nenpo 30 (2025-01-07)](https://www.indexdata.org/fukuoka-city-all-seika-nenpo-30-2025-01-07/)** — `2026-10-15` | `80 Pages`
 - `[`JP-EGOV-7BFA6303`]` **[Fukuoka City — 01 Nenpou 2024 (2025-09-04)](https://www.indexdata.org/fukuoka-city-01-nenpou-2024-2025-09-04/)** — `2026-10-15` | `16 Pages`
+- `[`JP-EGOV-74D14294`]` **[Fukuoka City — 01 Nenpou 2025 (2026-09-11)](https://www.indexdata.org/fukuoka-city-01-nenpou-2025-2026-09-11/)** — `2026-10-15` | `16 Pages`
 - `[`JP-EGOV-6C9E0FE9`]` **[Fukuoka City — Suishitsu2011 (2025-01-07)](https://www.indexdata.org/fukuoka-city-suishitsu2011-2025-01-07/)** — `2026-10-15` | `237 Pages`
 - `[`JP-EGOV-6C1E15E6`]` **[Fukuoka City — Official Regulatory Document (2025-01-07)](https://www.indexdata.org/fukuoka-city-official-regulatory-document-2025-01-07-2/)** — `2026-10-15` | `2 Pages`
 - `[`JP-EGOV-668D0590`]` **[Fukuoka City — 2026Kazeijyoukyoushirabe2 (2026-11-18)](https://www.indexdata.org/fukuoka-city-2026kazeijyoukyoushirabe2-2026-11-18/)** — `2026-10-15` | `115 Pages`
@@ -173,6 +177,16 @@ Canonical Authority Archive: [https://www.indexdata.org/japan/ministry-of-health
 - `[`JP-EGOV-974BB682`]` **[Annual Health, Labour and Welfare Report 2011-2012 (Summary)](https://www.indexdata.org/annual-health-labour-and-welfare-report-2011-2012-summary/)** — `2013-03-31` | `12 Pages`
 - `[`JP-EGOV-95ACDA9D`]` **[Annual Health, Labour and Welfare Report 2010-2011 (Summary)](https://www.indexdata.org/annual-health-labour-and-welfare-report-2010-2011-summary/)** — `2012-03-31` | `65 Pages`
 
+### [Shizuoka City](https://www.indexdata.org/japan/shizuoka-city/)
+Canonical Authority Archive: [https://www.indexdata.org/japan/shizuoka-city/](https://www.indexdata.org/japan/shizuoka-city/) | [RSS Feed](https://www.indexdata.org/japan/shizuoka-city/feed/)
+
+- `[`JP-EGOV-CEA21320`]` **[Shizuoka City — Official Regulatory Document (2026-12-09)](https://www.indexdata.org/shizuoka-city-official-regulatory-document-2026-12-09/)** — `2026-12-13` | `76 Pages`
+- `[`JP-EGOV-FCF9DD24`]` **[Shizuoka City — R8Tokkann Sanpai Syuuunn (2026-08-27)](https://www.indexdata.org/shizuoka-city-r8tokkann-sanpai-syuuunn-2026-08-27/)** — `2026-10-15` | `2 Pages`
+- `[`JP-EGOV-E5DFF538`]` **[Shizuoka City — R8Tokkann Sanpai Syobun (2026-08-27)](https://www.indexdata.org/shizuoka-city-r8tokkann-sanpai-syobun-2026-08-27/)** — `2026-10-15` | `3 Pages`
+- `[`JP-EGOV-E59D6A3B`]` **[Shizuoka City — Iseki (2025-06-13)](https://www.indexdata.org/shizuoka-city-iseki-2025-06-13/)** — `2026-10-15` | `130 Pages`
+- `[`JP-EGOV-CCA40BB9`]` **[Shizuoka City — Official Regulatory Document (2025-11-19)](https://www.indexdata.org/shizuoka-city-official-regulatory-document-2025-11-19/)** — `2026-10-15` | `84 Pages`
+- `[`JP-EGOV-B862D43F`]` **[Shizuoka City — R8Sanpai Syuun (2026-08-27)](https://www.indexdata.org/shizuoka-city-r8sanpai-syuun-2026-08-27/)** — `2026-10-15` | `9 Pages`
+
 ### [Ministry of Land, Infrastructure, Transport and Tourism of Japan (MLIT)](https://www.indexdata.org/japan/ministry-of-land-infrastructure-transport-and-tourism-of-japan-mlit/)
 Canonical Authority Archive: [https://www.indexdata.org/japan/ministry-of-land-infrastructure-transport-and-tourism-of-japan-mlit/](https://www.indexdata.org/japan/ministry-of-land-infrastructure-transport-and-tourism-of-japan-mlit/) | [RSS Feed](https://www.indexdata.org/japan/ministry-of-land-infrastructure-transport-and-tourism-of-japan-mlit/feed/)
 
@@ -190,15 +204,6 @@ Canonical Authority Archive: [https://www.indexdata.org/japan/ministry-of-the-en
 - `[`JP-EGOV-B341C5A1`]` **[Front page/Foreword: Message from the Minister of the Environment/Front and Back Cover photos/Marks of Ministry of the Environment on the back cover page/Back page](https://www.indexdata.org/front-page-foreword-message-from-the-minister-of-the-environment-front-and-back-cover-photos-marks-of-ministry-of-the-environment-on-the-back-cover-page-back-page/)** — `2026-06-15` | `5 Pages`
 - `[`JP-EGOV-A934DBE9`]` **[Front page/Foreword: Message from the Minister of the Environment/Cover photos/Back page](https://www.indexdata.org/front-page-foreword-message-from-the-minister-of-the-environment-cover-photos-back-page/)** — `2026-06-15` | `4 Pages`
 - `[`JP-EGOV-A86AD2A8`]` **[Full text](https://www.indexdata.org/full-text/)** — `2026-06-15` | `42 Pages`
-
-### [Shizuoka City](https://www.indexdata.org/japan/shizuoka-city/)
-Canonical Authority Archive: [https://www.indexdata.org/japan/shizuoka-city/](https://www.indexdata.org/japan/shizuoka-city/) | [RSS Feed](https://www.indexdata.org/japan/shizuoka-city/feed/)
-
-- `[`JP-EGOV-CEA21320`]` **[Shizuoka City — Official Regulatory Document (2026-12-09)](https://www.indexdata.org/shizuoka-city-official-regulatory-document-2026-12-09/)** — `2026-12-13` | `76 Pages`
-- `[`JP-EGOV-E5DFF538`]` **[Shizuoka City — R8Tokkann Sanpai Syobun (2026-08-27)](https://www.indexdata.org/shizuoka-city-r8tokkann-sanpai-syobun-2026-08-27/)** — `2026-10-15` | `3 Pages`
-- `[`JP-EGOV-E59D6A3B`]` **[Shizuoka City — Iseki (2025-06-13)](https://www.indexdata.org/shizuoka-city-iseki-2025-06-13/)** — `2026-10-15` | `130 Pages`
-- `[`JP-EGOV-CCA40BB9`]` **[Shizuoka City — Official Regulatory Document (2025-11-19)](https://www.indexdata.org/shizuoka-city-official-regulatory-document-2025-11-19/)** — `2026-10-15` | `84 Pages`
-- `[`JP-EGOV-B862D43F`]` **[Shizuoka City — R8Sanpai Syuun (2026-08-27)](https://www.indexdata.org/shizuoka-city-r8sanpai-syuun-2026-08-27/)** — `2026-10-15` | `9 Pages`
 
 ### [Digital Agency of Japan](https://www.indexdata.org/japan/digital-agency-of-japan/)
 Canonical Authority Archive: [https://www.indexdata.org/japan/digital-agency-of-japan/](https://www.indexdata.org/japan/digital-agency-of-japan/) | [RSS Feed](https://www.indexdata.org/japan/digital-agency-of-japan/feed/)
