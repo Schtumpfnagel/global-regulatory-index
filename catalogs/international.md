@@ -4,16 +4,16 @@
 **Canonical Jurisdiction Archive Hub:** [https://www.indexdata.org/international/](https://www.indexdata.org/international/)  
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/international/feed/](https://www.indexdata.org/international/feed/)  
 **Governing Open-Government Framework:** *WB OA Policy / CC BY 3.0 IGO & CC BY 4.0*  
-**Total Indexed Dossiers in International:** `1,683` across `30` issuing authorities  
+**Total Indexed Dossiers in International:** `1,684` across `30` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](international-part-2.md)  
-**Last Automated Sync:** `2026-12-14 23:26 UTC`
+**Last Automated Sync:** `2026-12-14 23:47 UTC`
 
 ---
 
 ## Issuing Authorities in International (30 Authorities)
 
 - **[European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)** (`324` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/) | [Wikidata `Q1377617`](https://www.wikidata.org/wiki/Q1377617)
-- **[World Bank](https://www.indexdata.org/international/world-bank/)** (`303` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/) | [Wikidata `Q7164`](https://www.wikidata.org/wiki/Q7164)
+- **[World Bank](https://www.indexdata.org/international/world-bank/)** (`304` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/) | [Wikidata `Q7164`](https://www.wikidata.org/wiki/Q7164)
 - **[Food and Agriculture Organization (FAO)](https://www.indexdata.org/international/food-and-agriculture-organization-fao/)** (`273` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao/feed/) | [Wikidata `Q82151`](https://www.wikidata.org/wiki/Q82151)
 - **[European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)** (`151` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/) | [Wikidata `Q899683`](https://www.wikidata.org/wiki/Q899683)
 - **[European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/)** (`137` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/feed/) | [Wikidata `Q806640`](https://www.wikidata.org/wiki/Q806640)
@@ -45,7 +45,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 1,683)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 1,684)
 
 ### [European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-securities-and-markets-authority-esma/](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/)
@@ -378,6 +378,7 @@ Canonical Authority Archive: [https://www.indexdata.org/international/european-s
 ### [World Bank](https://www.indexdata.org/international/world-bank/)
 Canonical Authority Archive: [https://www.indexdata.org/international/world-bank/](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/)
 
+- `[`WB-WPS-11522`]` **[Poland in the Age of Artificial Intelligence : Is the Workforce Ready?](https://www.indexdata.org/poland-in-the-age-of-artificial-intelligence-is-the-workforce-ready/)** — `2026-12-14` | `42 Pages`
 - `[`WB-WPS-11521`]` **[Leveraging the Agrifood System for Jobs in a Conflict-Affected Economy : A Nutrition- and Employment-Augmented Social Accounting Matrix Analysis for the Republic of Yemen](https://www.indexdata.org/leveraging-the-agrifood-system-for-jobs-in-a-conflict-affected-economy-a-nutrition-and-employment-augmented-social-accounting-matrix-analysis-for-the-republic-of-yemen/)** — `2026-12-14` | `24 Pages`
 - `[`WB-WDS-218275`]` **[Waste : Waste Accounting in Guatemala](https://www.indexdata.org/waste-waste-accounting-in-guatemala/)** — `2026-12-14` | `8 Pages`
 - `[`WB-WDS-218270`]` **[Small Governments, Big Ambitions : Fiscal Policy in East Asia and Pacific](https://www.indexdata.org/small-governments-big-ambitions-fiscal-policy-in-east-asia-and-pacific/)** — `2026-12-14` | `19 Pages`
@@ -1548,7 +1549,6 @@ Canonical Authority Archive: [https://www.indexdata.org/international/european-b
 - `[`EBA-CELLAR-F0949A6B-9CBC-11EF-85F0-01AA75ED71A1`]` **[Working together for EU financial stability : join us to deliver on our mission!](https://www.indexdata.org/working-together-for-eu-financial-stability-join-us-to-deliver-on-our-mission/)** — `2024-11-06` | `6 Pages`
 - `[`EBA-CELLAR-BAB5B485-8521-11EF-A67D-01AA75ED71A1`]` **[Green-supporting factors, brown-penalising factors and the prudential framework : a theoretical approach.](https://www.indexdata.org/green-supporting-factors-brown-penalising-factors-and-the-prudential-framework-a-theoretical-approach/)** — `2024-10-07` | `29 Pages`
 - `[`EBA-CELLAR-45118FCA-666A-11EF-A8BA-01AA75ED71A1`]` **[Statement of revenue and expenditure for the 2024 financial year – European Banking Authority (EBA) – amending budget No 1](https://www.indexdata.org/statement-of-revenue-and-expenditure-for-the-2024-financial-year-european-banking-authority-eba-amending-budget-no-1/)** — `2024-08-30` | `5 Pages`
-- `[`EBA-CELLAR-D4D761EE-64E8-11EF-A8BA-01AA75ED71A1`]` **[Runs, transparency and regulation : on the optimal design of stablecoin frameworks.](https://www.indexdata.org/runs-transparency-and-regulation-on-the-optimal-design-of-stablecoin-frameworks/)** — `2024-08-27` | `14 Pages`
 
 ### [World Bank — Energy Sector Management Assistance Program (ESMAP)](https://www.indexdata.org/international/world-bank-energy-sector-management-assistance-program-esmap/)
 Canonical Authority Archive: [https://www.indexdata.org/international/world-bank-energy-sector-management-assistance-program-esmap/](https://www.indexdata.org/international/world-bank-energy-sector-management-assistance-program-esmap/) | [RSS Feed](https://www.indexdata.org/international/world-bank-energy-sector-management-assistance-program-esmap/feed/)

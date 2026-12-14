@@ -5,14 +5,14 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/philippines/feed/](https://www.indexdata.org/philippines/feed/)  
 **Wikidata Sovereign Entity:** [`Q928`](https://www.wikidata.org/wiki/Q928)  
 **Governing Open-Government Framework:** *R.A. 8293 § 176.1 & Open Data Philippines Policy*  
-**Total Indexed Dossiers in Philippines:** `832` across `13` issuing authorities  
-**Last Automated Sync:** `2026-12-14 23:26 UTC`
+**Total Indexed Dossiers in Philippines:** `837` across `13` issuing authorities  
+**Last Automated Sync:** `2026-12-14 23:47 UTC`
 
 ---
 
 ## Issuing Authorities in Philippines (13 Authorities)
 
-- **[Department of Agriculture](https://www.indexdata.org/philippines/department-of-agriculture/)** (`335` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/department-of-agriculture/) | [RSS Feed](https://www.indexdata.org/philippines/department-of-agriculture/feed/)
+- **[Department of Agriculture](https://www.indexdata.org/philippines/department-of-agriculture/)** (`340` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/department-of-agriculture/) | [RSS Feed](https://www.indexdata.org/philippines/department-of-agriculture/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/philippines/food-and-drug-administration/)** (`121` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/philippines/food-and-drug-administration/feed/)
 - **[National Privacy Commission](https://www.indexdata.org/philippines/national-privacy-commission/)** (`89` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/national-privacy-commission/) | [RSS Feed](https://www.indexdata.org/philippines/national-privacy-commission/feed/)
 - **[Maritime Industry Authority](https://www.indexdata.org/philippines/maritime-industry-authority/)** (`82` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/maritime-industry-authority/) | [RSS Feed](https://www.indexdata.org/philippines/maritime-industry-authority/feed/)
@@ -28,7 +28,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–832 of 832)
+## Indexed Statutory & Regulatory Dossiers (Records 1–837 of 837)
 
 ### [Department of Agriculture](https://www.indexdata.org/philippines/department-of-agriculture/)
 Canonical Authority Archive: [https://www.indexdata.org/philippines/department-of-agriculture/](https://www.indexdata.org/philippines/department-of-agriculture/) | [RSS Feed](https://www.indexdata.org/philippines/department-of-agriculture/feed/)
@@ -39,6 +39,11 @@ Canonical Authority Archive: [https://www.indexdata.org/philippines/department-o
 - `[`PH-DA-115134`]` **[dc73 s2026](https://www.indexdata.org/dc73-s2026/)** — `2026-12-14` | `3 Pages`
 - `[`PH-DA-115132`]` **[dc71 s2026](https://www.indexdata.org/dc71-s2026/)** — `2026-12-14` | `2 Pages`
 - `[`PH-DA-115131`]` **[dc69 s2026](https://www.indexdata.org/dc69-s2026/)** — `2026-12-14` | `38 Pages`
+- `[`PH-DA-115130`]` **[dc68 s2026](https://www.indexdata.org/dc68-s2026/)** — `2026-12-14` | `2 Pages`
+- `[`PH-DA-115128`]` **[Clippings for December 13, 2026](https://www.indexdata.org/clippings-for-december-13-2026/)** — `2026-12-14` | `14 Pages`
+- `[`PH-DA-115127`]` **[Clippings for December 12, 2026](https://www.indexdata.org/clippings-for-december-12-2026/)** — `2026-12-14` | `21 Pages`
+- `[`PH-DA-115124`]` **[Daily Cigarette Price Monitoring December 14, 2026](https://www.indexdata.org/daily-cigarette-price-monitoring-december-14-2026/)** — `2026-12-14` | `15 Pages`
+- `[`PH-DA-115123`]` **[Daily Price Index December 14, 2026](https://www.indexdata.org/daily-price-index-december-14-2026/)** — `2026-12-14` | `12 Pages`
 - `[`PH-DA-115118`]` **[December-14-2026-Cigarette-Prevailing-Retail-Prices-in-NCR](https://www.indexdata.org/december-14-2026-cigarette-prevailing-retail-prices-in-ncr/)** — `2026-12-14` | `15 Pages`
 - `[`PH-DA-115113`]` **[December 14, 2026 DPI AFC](https://www.indexdata.org/december-14-2026-dpi-afc/)** — `2026-12-14` | `12 Pages`
 - `[`PH-DA-115108`]` **[Clippings for December 14, 2026](https://www.indexdata.org/clippings-for-december-14-2026/)** — `2026-12-14` | `22 Pages`
