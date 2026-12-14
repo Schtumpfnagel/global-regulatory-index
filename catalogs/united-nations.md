@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,111` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,112` across `171` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-nations-part-2.md) | [Part 3](united-nations-part-3.md) | [Part 4](united-nations-part-4.md) | [Part 5](united-nations-part-5.md)  
-**Last Automated Sync:** `2026-12-14 12:01 UTC`
+**Last Automated Sync:** `2026-12-14 13:04 UTC`
 
 ---
 
@@ -15,7 +15,7 @@
 
 - **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,028` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 - **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`551` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
-- **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`514` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
+- **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`515` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
 - **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`511` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
 - **[UN General Assembly (UNGA)](https://www.indexdata.org/united-nations/un-general-assembly-unga/)** (`462` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-general-assembly-unga/) | [RSS Feed](https://www.indexdata.org/united-nations/un-general-assembly-unga/feed/)
 - **[UN Security Council (UNSC)](https://www.indexdata.org/united-nations/un-security-council-unsc/)** (`348` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-security-council-unsc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-security-council-unsc/feed/)
@@ -187,7 +187,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 7,111)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 7,112)
 
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
@@ -1143,11 +1143,11 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-a
 - `[`UN-A-HRC-RES-62-13`]` **[Elimination of all forms of discrimination against women and girls in care and support systems — resolution](https://www.indexdata.org/a-hrc-res-62-13-elimination-of-all-forms-of-discrimination-against-women-and-girls-in-care-and-support-systems-resolution/)** — `2026-07-08` | `8 Pages`
 - `[`UN-A-HRC-RES-62-12`]` **[Independence and impartiality of the judiciary, jurors and assessors, and the independence of lawyers — mandate of Special Rapporteur on the Independence of Judges and Lawyers : resolution](https://www.indexdata.org/a-hrc-res-62-12-independence-and-impartiality-of-the-judiciary-jurors-and-assessors-and-the-independence-of-lawyers-mandate-of-special-rapporteur-on-the-independence-of-judges-and-lawyer/)** — `2026-07-08` | `6 Pages`
 - `[`UN-A-HRC-RES-62-11`]` **[Freedom of opinion and expression — resolution](https://www.indexdata.org/a-hrc-res-62-11-freedom-of-opinion-and-expression-resolution/)** — `2026-07-08` | `11 Pages`
-- `[`UN-A-HRC-RES-62-10`]` **[Mandate of Special Rapporteur on Extrajudicial, Summary or Arbitrary Executions — resolution](https://www.indexdata.org/a-hrc-res-62-10-mandate-of-special-rapporteur-on-extrajudicial-summary-or-arbitrary-executions-resolution/)** — `2026-07-08` | `3 Pages`
 
 ### [Security Council](https://www.indexdata.org/united-nations/security-council/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/security-council/](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
 
+- `[`UN-S-PV.10284`]` **[Security Council, 81st year — 10284th meeting Monday, 7 December 2026, New York](https://www.indexdata.org/s-pv-10284-security-council-81st-year-10284th-meeting-monday-7-december-2026-new-york/)** — `2026-12-14` | `12 Pages`
 - `[`UN-S-RES-2840-2026`]` **[Resolution 2840 (2026)](https://www.indexdata.org/s-res-2840-2026-resolution-2840-2026/)** — `2026-12-07` | `5 Pages`
 - `[`UN-S-2026-953`]` **[Draft resolution](https://www.indexdata.org/s-2026-953-draft-resolution/)** — `2026-12-07` | `5 Pages`
 - `[`UN-S-RES-2839-2026`]` **[Resolution 2839 (2026)](https://www.indexdata.org/s-res-2839-2026-resolution-2839-2026/)** — `2026-11-30` | `12 Pages`

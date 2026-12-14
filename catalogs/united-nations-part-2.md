@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,111` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,112` across `171` issuing authorities  
 **Catalog Volumes:** [Part 1](united-nations.md) | **[Part 2 (Current)]** | [Part 3](united-nations-part-3.md) | [Part 4](united-nations-part-4.md) | [Part 5](united-nations-part-5.md)  
-**Last Automated Sync:** `2026-12-14 12:01 UTC`
+**Last Automated Sync:** `2026-12-14 13:04 UTC`
 
 ---
 
@@ -15,7 +15,7 @@
 
 - **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,028` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 - **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`551` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
-- **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`514` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
+- **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`515` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
 - **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`511` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
 - **[UN General Assembly (UNGA)](https://www.indexdata.org/united-nations/un-general-assembly-unga/)** (`462` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-general-assembly-unga/) | [RSS Feed](https://www.indexdata.org/united-nations/un-general-assembly-unga/feed/)
 - **[UN Security Council (UNSC)](https://www.indexdata.org/united-nations/un-security-council-unsc/)** (`348` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-security-council-unsc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-security-council-unsc/feed/)
@@ -187,11 +187,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 7,111)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 7,112)
 
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 
+- `[`UN-A-HRC-RES-62-10`]` **[Mandate of Special Rapporteur on Extrajudicial, Summary or Arbitrary Executions — resolution](https://www.indexdata.org/a-hrc-res-62-10-mandate-of-special-rapporteur-on-extrajudicial-summary-or-arbitrary-executions-resolution/)** — `2026-07-08` | `3 Pages`
 - `[`UN-A-HRC-RES-62-1`]` **[Human rights situation in and around El Obeid, in the context of the ongoing conflict in the Sudan — resolution](https://www.indexdata.org/a-hrc-res-62-1-human-rights-situation-in-and-around-el-obeid-in-the-context-of-the-ongoing-conflict-in-the-sudan-resolution/)** — `2026-07-08` | `5 Pages`
 - `[`UN-A-HRC-63-6`]` **[Report of the Working Group on the Universal Periodic Review — Mozambique](https://www.indexdata.org/a-hrc-63-6-report-of-the-working-group-on-the-universal-periodic-review-mozambique/)** — `2026-07-08` | `24 Pages`
 - `[`UN-A-HRC-63-40`]` **[Artificial intelligence, cultural rights and the right to development — thematic study](https://www.indexdata.org/a-hrc-63-40-artificial-intelligence-cultural-rights-and-the-right-to-development-thematic-study/)** — `2026-07-08` | `20 Pages`
@@ -999,7 +1000,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/human-rig
 - `[`UN-CCPR-C-145-D-3250-2018`]` **[Views adopted by the Committee under the Optional Protocol, concerning Communication No. 3250/2018 — Human Rights Committee](https://www.indexdata.org/ccpr-c-145-d-3250-2018-views-adopted-by-the-committee-under-the-optional-protocol-concerning-communication-no-3250-2018-human-rights-committee/)** — `2026-04-24` | `20 Pages`
 - `[`UN-CAT-C-SR.2236`]` **[Summary record (partial) of the 2236th meeting, held at the Palais Wilson, Geneva, on Monday, 13 April 2026 — Committee against Torture, 84th session](https://www.indexdata.org/cat-c-sr-2236-summary-record-partial-of-the-2236th-meeting-held-at-the-palais-wilson-geneva-on-monday-13-april-2026-committee-against-torture-84th-session/)** — `2026-04-24` | `3 Pages`
 - `[`UN-CED-C-SR.575`]` **[Summary record (partial) of the 575th meeting, held at the Palais Wilson, Geneva, on Thursday, 19 March 2026 — Committee on Enforced Disappearances, 30th session](https://www.indexdata.org/ced-c-sr-575-summary-record-partial-of-the-575th-meeting-held-at-the-palais-wilson-geneva-on-thursday-19-march-2026-committee-on-enforced-disappearances-30th-session/)** — `2026-04-23` | `3 Pages`
-- `[`UN-CED-C-SR.558`]` **[Summary record (partial) of the 558th meeting, held at the Palais Wilson, Geneva, on Monday, 9 March 2026 — Committee on Enforced Disappearances, 30th session](https://www.indexdata.org/ced-c-sr-558-summary-record-partial-of-the-558th-meeting-held-at-the-palais-wilson-geneva-on-monday-9-march-2026-committee-on-enforced-disappearances-30th-session/)** — `2026-04-23` | `5 Pages`
 
 ### [Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/economic-and-social-council/](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
