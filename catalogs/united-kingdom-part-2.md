@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `4,173` across `122` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `4,174` across `122` issuing authorities  
 **Catalog Volumes:** [Part 1](united-kingdom.md) | **[Part 2 (Current)]** | [Part 3](united-kingdom-part-3.md)  
-**Last Automated Sync:** `2026-12-13 23:58 UTC`
+**Last Automated Sync:** `2026-12-14 00:59 UTC`
 
 ---
 
@@ -79,6 +79,7 @@
 - **[UK Parliament — Committee on Toxicity of Chemicals in Food, Consumer Products and the Environment](https://www.indexdata.org/united-kingdom/uk-parliament-committee-on-toxicity-of-chemicals-in-food-consumer-products-and-the-environment/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/uk-parliament-committee-on-toxicity-of-chemicals-in-food-consumer-products-and-the-environment/) | [RSS Feed](https://www.indexdata.org/united-kingdom/uk-parliament-committee-on-toxicity-of-chemicals-in-food-consumer-products-and-the-environment/feed/)
 - **[Foreign, Commonwealth and Development Office](https://www.indexdata.org/united-kingdom/foreign-commonwealth-and-development-office/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/foreign-commonwealth-and-development-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/foreign-commonwealth-and-development-office/feed/)
 - **[Gov Facility Services Limited](https://www.indexdata.org/united-kingdom/gov-facility-services-limited/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/gov-facility-services-limited/) | [RSS Feed](https://www.indexdata.org/united-kingdom/gov-facility-services-limited/feed/)
+- **[Homes England](https://www.indexdata.org/united-kingdom/homes-england/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/homes-england/) | [RSS Feed](https://www.indexdata.org/united-kingdom/homes-england/feed/)
 - **[Legal Aid Agency](https://www.indexdata.org/united-kingdom/legal-aid-agency/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/legal-aid-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/legal-aid-agency/feed/)
 - **[UK Health Security Agency](https://www.indexdata.org/united-kingdom/uk-health-security-agency/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/uk-health-security-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/uk-health-security-agency/feed/)
 - **[UK Parliament — Regulatory Policy Committee](https://www.indexdata.org/united-kingdom/uk-parliament-regulatory-policy-committee/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/uk-parliament-regulatory-policy-committee/) | [RSS Feed](https://www.indexdata.org/united-kingdom/uk-parliament-regulatory-policy-committee/feed/)
@@ -86,7 +87,6 @@
 - **[Border Force](https://www.indexdata.org/united-kingdom/border-force/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/border-force/) | [RSS Feed](https://www.indexdata.org/united-kingdom/border-force/feed/)
 - **[Building Safety Regulator](https://www.indexdata.org/united-kingdom/building-safety-regulator/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/building-safety-regulator/) | [RSS Feed](https://www.indexdata.org/united-kingdom/building-safety-regulator/feed/)
 - **[Government Commercial Function](https://www.indexdata.org/united-kingdom/government-commercial-function/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/government-commercial-function/) | [RSS Feed](https://www.indexdata.org/united-kingdom/government-commercial-function/feed/)
-- **[Homes England](https://www.indexdata.org/united-kingdom/homes-england/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/homes-england/) | [RSS Feed](https://www.indexdata.org/united-kingdom/homes-england/feed/)
 - **[Marine Accident Investigation Branch](https://www.indexdata.org/united-kingdom/marine-accident-investigation-branch/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/marine-accident-investigation-branch/) | [RSS Feed](https://www.indexdata.org/united-kingdom/marine-accident-investigation-branch/feed/)
 - **[Secretary of State for Transport](https://www.indexdata.org/united-kingdom/secretary-of-state-for-transport/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/secretary-of-state-for-transport/) | [RSS Feed](https://www.indexdata.org/united-kingdom/secretary-of-state-for-transport/feed/)
 - **[Transport for Greater Manchester](https://www.indexdata.org/united-kingdom/transport-for-greater-manchester/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/transport-for-greater-manchester/) | [RSS Feed](https://www.indexdata.org/united-kingdom/transport-for-greater-manchester/feed/)
@@ -138,7 +138,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 4,173)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 4,174)
 
 ### [HM Government Legislation](https://www.indexdata.org/united-kingdom/hm-government-legislation/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-government-legislation/](https://www.indexdata.org/united-kingdom/hm-government-legislation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government-legislation/feed/)
@@ -353,11 +353,11 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-govern
 - `[`UKSI-2025-1310`]` **[The Atom Valley Northern Gateway Mayoral Development Corporation (Establishment) Order 2025](https://www.indexdata.org/the-atom-valley-northern-gateway-mayoral-development-corporation-establishment-order-2025/)** — `2025-12-11` | `2 Pages`
 - `[`UKSI-2025-1297`]` **[The Government of Wales Act 2006 (Devolved Welsh Authorities) (Amendment) Order 2025](https://www.indexdata.org/the-government-of-wales-act-2006-devolved-welsh-authorities-amendment-order-2025/)** — `2025-12-10` | `4 Pages`
 - `[`UKSI-2025-1316`]` **[The Procurement Act 2023 (Commencement No. 4) Regulations 2025](https://www.indexdata.org/the-procurement-act-2023-commencement-no-4-regulations-2025/)** — `2025-12-09` | `4 Pages`
-- `[`UKPGA-2025-30`]` **[Animal Welfare (Import of Dogs, Cats and Ferrets) Act 2025](https://www.indexdata.org/animal-welfare-import-of-dogs-cats-and-ferrets-act-2025/)** — `2025-12-02` | `16 Pages`
 
 ### [HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
 
+- `[`UK-GOV-f80476ff-e2ab-458b-8d89-de7364d518e0-1`]` **[Flat A, 3 Inglethorpe Street London SW6 6NS: LON/00AN/MRA/2026/0383 - Revised — SW6 6NS_LON/00AN/MRA/2026/0383_Decision](https://www.indexdata.org/flat-a-3-inglethorpe-street-london-sw6-6ns-lon-00an-mra-2026-0383-revised-sw6-6ns_lon-00an-mra-2026-0383_decision/)** — `2026-11-11` | `5 Pages`
 - `[`UK-GOV-f674c84e-9825-4e9e-aaa5-3cb09961a251-1`]` **[10A Chapel Street, Barwell, LE9 8DD: BIR/31UE/LSC/2026/0023](https://www.indexdata.org/10a-chapel-street-barwell-le9-8dd-bir-31ue-lsc-2026-0023/)** — `2026-11-11` | `20 Pages`
 - `[`UK-GOV-f5046cec-4552-4f59-8915-62c101f6ac77-5`]` **[M Da Silva v Staffline and BMW: 6009502/2025 — M Da Silva v Staffline Recruitment Ltd and BMW (UK) Manufacturing Ltd: 6009502/2025 - Full Reasons](https://www.indexdata.org/m-da-silva-v-staffline-and-bmw-6009502-2025-m-da-silva-v-staffline-recruitment-ltd-and-bmw-uk-manufacturing-ltd-6009502-2025-full-reasons/)** — `2026-11-11` | `8 Pages`
 - `[`UK-GOV-f5046cec-4552-4f59-8915-62c101f6ac77-4`]` **[M Da Silva v Staffline and BMW: 6009502/2025 — M Da Silva v Staffline Recruitment Ltd and BMW (UK) Manufacturing Ltd: 6009502/2025 - Strike Out](https://www.indexdata.org/m-da-silva-v-staffline-and-bmw-6009502-2025-m-da-silva-v-staffline-recruitment-ltd-and-bmw-uk-manufacturing-ltd-6009502-2025-strike-out/)** — `2026-11-11` | `2 Pages`

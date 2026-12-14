@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `4,173` across `122` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `4,174` across `122` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-kingdom-part-2.md) | [Part 3](united-kingdom-part-3.md)  
-**Last Automated Sync:** `2026-12-13 23:58 UTC`
+**Last Automated Sync:** `2026-12-14 00:59 UTC`
 
 ---
 
@@ -79,6 +79,7 @@
 - **[UK Parliament — Committee on Toxicity of Chemicals in Food, Consumer Products and the Environment](https://www.indexdata.org/united-kingdom/uk-parliament-committee-on-toxicity-of-chemicals-in-food-consumer-products-and-the-environment/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/uk-parliament-committee-on-toxicity-of-chemicals-in-food-consumer-products-and-the-environment/) | [RSS Feed](https://www.indexdata.org/united-kingdom/uk-parliament-committee-on-toxicity-of-chemicals-in-food-consumer-products-and-the-environment/feed/)
 - **[Foreign, Commonwealth and Development Office](https://www.indexdata.org/united-kingdom/foreign-commonwealth-and-development-office/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/foreign-commonwealth-and-development-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/foreign-commonwealth-and-development-office/feed/)
 - **[Gov Facility Services Limited](https://www.indexdata.org/united-kingdom/gov-facility-services-limited/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/gov-facility-services-limited/) | [RSS Feed](https://www.indexdata.org/united-kingdom/gov-facility-services-limited/feed/)
+- **[Homes England](https://www.indexdata.org/united-kingdom/homes-england/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/homes-england/) | [RSS Feed](https://www.indexdata.org/united-kingdom/homes-england/feed/)
 - **[Legal Aid Agency](https://www.indexdata.org/united-kingdom/legal-aid-agency/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/legal-aid-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/legal-aid-agency/feed/)
 - **[UK Health Security Agency](https://www.indexdata.org/united-kingdom/uk-health-security-agency/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/uk-health-security-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/uk-health-security-agency/feed/)
 - **[UK Parliament — Regulatory Policy Committee](https://www.indexdata.org/united-kingdom/uk-parliament-regulatory-policy-committee/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/uk-parliament-regulatory-policy-committee/) | [RSS Feed](https://www.indexdata.org/united-kingdom/uk-parliament-regulatory-policy-committee/feed/)
@@ -86,7 +87,6 @@
 - **[Border Force](https://www.indexdata.org/united-kingdom/border-force/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/border-force/) | [RSS Feed](https://www.indexdata.org/united-kingdom/border-force/feed/)
 - **[Building Safety Regulator](https://www.indexdata.org/united-kingdom/building-safety-regulator/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/building-safety-regulator/) | [RSS Feed](https://www.indexdata.org/united-kingdom/building-safety-regulator/feed/)
 - **[Government Commercial Function](https://www.indexdata.org/united-kingdom/government-commercial-function/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/government-commercial-function/) | [RSS Feed](https://www.indexdata.org/united-kingdom/government-commercial-function/feed/)
-- **[Homes England](https://www.indexdata.org/united-kingdom/homes-england/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/homes-england/) | [RSS Feed](https://www.indexdata.org/united-kingdom/homes-england/feed/)
 - **[Marine Accident Investigation Branch](https://www.indexdata.org/united-kingdom/marine-accident-investigation-branch/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/marine-accident-investigation-branch/) | [RSS Feed](https://www.indexdata.org/united-kingdom/marine-accident-investigation-branch/feed/)
 - **[Secretary of State for Transport](https://www.indexdata.org/united-kingdom/secretary-of-state-for-transport/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/secretary-of-state-for-transport/) | [RSS Feed](https://www.indexdata.org/united-kingdom/secretary-of-state-for-transport/feed/)
 - **[Transport for Greater Manchester](https://www.indexdata.org/united-kingdom/transport-for-greater-manchester/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/transport-for-greater-manchester/) | [RSS Feed](https://www.indexdata.org/united-kingdom/transport-for-greater-manchester/feed/)
@@ -138,7 +138,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 4,173)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 4,174)
 
 ### [HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
@@ -387,7 +387,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts
 - `[`UK-GOV-2180f8df-4b97-4394-82af-8bdd823b55ca-1`]` **[71 Kensington Way, Borehamwood, WD6 1LQ: CAM/26UE/MRA/2026/0044 — WD6 1LQ_CAM/26UE/MRA/2026/0044_Decision](https://www.indexdata.org/71-kensington-way-borehamwood-wd6-1lq-cam-26ue-mra-2026-0044-wd6-1lq_cam-26ue-mra-2026-0044_decision/)** — `2026-11-12` | `11 Pages`
 - `[`UK-GOV-17a80c91-145c-4cb8-8fe6-b736cb94ce60-1`]` **[Mr R Evans v Millfield School: 6034517/2026 — Mr R Evans v Millfield School: 6034517/2026 - Judgment with Reasons](https://www.indexdata.org/mr-r-evans-v-millfield-school-6034517-2026-mr-r-evans-v-millfield-school-6034517-2026-judgment-with-reasons/)** — `2026-11-12` | `9 Pages`
 - `[`UK-GOV-ffac9ea3-96f8-4e45-ba99-6f14a5b6875c-1`]` **[S Main v Rebel Energy Supply Ltd (in administration): 3303476/2025 — S Main v Rebel Energy Supply Ltd (in administration): 3303476/2025 - Judgment](https://www.indexdata.org/s-main-v-rebel-energy-supply-ltd-in-administration-3303476-2025-s-main-v-rebel-energy-supply-ltd-in-administration-3303476-2025-judgment/)** — `2026-11-11` | `2 Pages`
-- `[`UK-GOV-f80476ff-e2ab-458b-8d89-de7364d518e0-1`]` **[Flat A, 3 Inglethorpe Street London SW6 6NS: LON/00AN/MRA/2026/0383 - Revised — SW6 6NS_LON/00AN/MRA/2026/0383_Decision](https://www.indexdata.org/flat-a-3-inglethorpe-street-london-sw6-6ns-lon-00an-mra-2026-0383-revised-sw6-6ns_lon-00an-mra-2026-0383_decision/)** — `2026-11-11` | `5 Pages`
 
 ### [Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
@@ -1756,6 +1755,14 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/gov-facil
 - `[`UK-GOV-ed54ea21-ecc0-468a-8e04-40cf5f988258-2`]` **[GFSL board and sub-committees terms of reference — Health, safety and sustainability committee terms of reference](https://www.indexdata.org/gfsl-board-and-sub-committees-terms-of-reference-health-safety-and-sustainability-committee-terms-of-reference/)** — `2026-11-17` | `4 Pages`
 - `[`UK-GOV-ed54ea21-ecc0-468a-8e04-40cf5f988258-1`]` **[GFSL board and sub-committees terms of reference — Remuneration committee terms of reference](https://www.indexdata.org/gfsl-board-and-sub-committees-terms-of-reference-remuneration-committee-terms-of-reference/)** — `2026-11-17` | `6 Pages`
 
+### [Homes England](https://www.indexdata.org/united-kingdom/homes-england/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/homes-england/](https://www.indexdata.org/united-kingdom/homes-england/) | [RSS Feed](https://www.indexdata.org/united-kingdom/homes-england/feed/)
+
+- `[`UK-GOV-dcd24b93-9c2e-4893-b939-0083e3d159c7-1`]` **[Homes England gender, ethnicity and disability pay gap report — 1 April 2025 to 31 March 2026 — Homes England gender, ethnicity and disability pay gap report 2025 and 2026](https://www.indexdata.org/homes-england-gender-ethnicity-and-disability-pay-gap-report-1-april-2025-to-31-march-2026-homes-england-gender-ethnicity-and-disability-pay-gap-report-2025-and-2026/)** — `2026-12-14` | `25 Pages`
+- `[`UK-GOV-40b0aa0a-43cb-43e0-9d7b-0bcc45bca744-1`]` **[Legacy — Download a checklist to use when exploring stewardship of a garden community](https://www.indexdata.org/legacy-download-a-checklist-to-use-when-exploring-stewardship-of-a-garden-community/)** — `2026-11-19` | `4 Pages`
+- `[`UK-GOV-17828e0b-76c4-4125-8d6b-1954616795a0-2`]` **[Masterplanning and design — Download a garden community masterplan checklist](https://www.indexdata.org/masterplanning-and-design-download-a-garden-community-masterplan-checklist/)** — `2026-11-19` | `3 Pages`
+- `[`UK-GOV-17828e0b-76c4-4125-8d6b-1954616795a0-1`]` **[Masterplanning and design — Download information about the level of masterplan detail you can expect at each stage (PDF)](https://www.indexdata.org/masterplanning-and-design-download-information-about-the-level-of-masterplan-detail-you-can-expect-at-each-stage-pdf/)** — `2026-11-19` | `3 Pages`
+
 ### [Northern Ireland Office](https://www.indexdata.org/united-kingdom/northern-ireland-office/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/northern-ireland-office/](https://www.indexdata.org/united-kingdom/northern-ireland-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/northern-ireland-office/feed/)
 
@@ -1815,13 +1822,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/forestry-
 - `[`UK-DGOV-b12e468a-c33-a0f93880-464`]` **[NFI+ People Pressure NCEA — NFI People Pressure Research Report 2024-26.pdf](https://www.indexdata.org/nfi-people-pressure-ncea-nfi-people-pressure-research-report-2024-26-pdf/)** — `2026-11-27` | `34 Pages`
 - `[`UK-DGOV-5aab3da3-607-279b73e8-672`]` **[National Woodland Bat Survey - Verified Bat Activity — National Woodland Bat Survey Evidence Pack 2021-24.pdf](https://www.indexdata.org/national-woodland-bat-survey-verified-bat-activity-national-woodland-bat-survey-evidence-pack-2021-24-pdf/)** — `2026-11-27` | `31 Pages`
 - `[`UK-DGOV-fe2894f3-322-ca0433ae-158`]` **[National Trees Outside Woodland Map - Version 2 — Trees_Outside_Woodland_v2_Report.pdf](https://www.indexdata.org/national-trees-outside-woodland-map-version-2-trees_outside_woodland_v2_report-pdf/)** — `2026-11-25` | `30 Pages`
-
-### [Homes England](https://www.indexdata.org/united-kingdom/homes-england/)
-Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/homes-england/](https://www.indexdata.org/united-kingdom/homes-england/) | [RSS Feed](https://www.indexdata.org/united-kingdom/homes-england/feed/)
-
-- `[`UK-GOV-40b0aa0a-43cb-43e0-9d7b-0bcc45bca744-1`]` **[Legacy — Download a checklist to use when exploring stewardship of a garden community](https://www.indexdata.org/legacy-download-a-checklist-to-use-when-exploring-stewardship-of-a-garden-community/)** — `2026-11-19` | `4 Pages`
-- `[`UK-GOV-17828e0b-76c4-4125-8d6b-1954616795a0-2`]` **[Masterplanning and design — Download a garden community masterplan checklist](https://www.indexdata.org/masterplanning-and-design-download-a-garden-community-masterplan-checklist/)** — `2026-11-19` | `3 Pages`
-- `[`UK-GOV-17828e0b-76c4-4125-8d6b-1954616795a0-1`]` **[Masterplanning and design — Download information about the level of masterplan detail you can expect at each stage (PDF)](https://www.indexdata.org/masterplanning-and-design-download-information-about-the-level-of-masterplan-detail-you-can-expect-at-each-stage-pdf/)** — `2026-11-19` | `3 Pages`
 
 ### [Marine Accident Investigation Branch](https://www.indexdata.org/united-kingdom/marine-accident-investigation-branch/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/marine-accident-investigation-branch/](https://www.indexdata.org/united-kingdom/marine-accident-investigation-branch/) | [RSS Feed](https://www.indexdata.org/united-kingdom/marine-accident-investigation-branch/feed/)
