@@ -5,8 +5,8 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/philippines/feed/](https://www.indexdata.org/philippines/feed/)  
 **Wikidata Sovereign Entity:** [`Q928`](https://www.wikidata.org/wiki/Q928)  
 **Governing Open-Government Framework:** *R.A. 8293 § 176.1 & Open Data Philippines Policy*  
-**Total Indexed Dossiers in Philippines:** `820` across `13` issuing authorities  
-**Last Automated Sync:** `2026-12-14 01:58 UTC`
+**Total Indexed Dossiers in Philippines:** `823` across `13` issuing authorities  
+**Last Automated Sync:** `2026-12-14 03:03 UTC`
 
 ---
 
@@ -14,7 +14,7 @@
 
 - **[Department of Agriculture](https://www.indexdata.org/philippines/department-of-agriculture/)** (`327` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/department-of-agriculture/) | [RSS Feed](https://www.indexdata.org/philippines/department-of-agriculture/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/philippines/food-and-drug-administration/)** (`121` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/philippines/food-and-drug-administration/feed/)
-- **[National Privacy Commission](https://www.indexdata.org/philippines/national-privacy-commission/)** (`86` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/national-privacy-commission/) | [RSS Feed](https://www.indexdata.org/philippines/national-privacy-commission/feed/)
+- **[National Privacy Commission](https://www.indexdata.org/philippines/national-privacy-commission/)** (`89` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/national-privacy-commission/) | [RSS Feed](https://www.indexdata.org/philippines/national-privacy-commission/feed/)
 - **[Maritime Industry Authority](https://www.indexdata.org/philippines/maritime-industry-authority/)** (`82` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/maritime-industry-authority/) | [RSS Feed](https://www.indexdata.org/philippines/maritime-industry-authority/feed/)
 - **[Board of Investments](https://www.indexdata.org/philippines/board-of-investments/)** (`56` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/board-of-investments/) | [RSS Feed](https://www.indexdata.org/philippines/board-of-investments/feed/)
 - **[Commission on Human Rights](https://www.indexdata.org/philippines/commission-on-human-rights/)** (`54` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/commission-on-human-rights/) | [RSS Feed](https://www.indexdata.org/philippines/commission-on-human-rights/feed/)
@@ -28,7 +28,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–820 of 820)
+## Indexed Statutory & Regulatory Dossiers (Records 1–823 of 823)
 
 ### [Department of Agriculture](https://www.indexdata.org/philippines/department-of-agriculture/)
 Canonical Authority Archive: [https://www.indexdata.org/philippines/department-of-agriculture/](https://www.indexdata.org/philippines/department-of-agriculture/) | [RSS Feed](https://www.indexdata.org/philippines/department-of-agriculture/feed/)
@@ -489,6 +489,9 @@ Canonical Authority Archive: [https://www.indexdata.org/philippines/food-and-dru
 ### [National Privacy Commission](https://www.indexdata.org/philippines/national-privacy-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/philippines/national-privacy-commission/](https://www.indexdata.org/philippines/national-privacy-commission/) | [RSS Feed](https://www.indexdata.org/philippines/national-privacy-commission/feed/)
 
+- `[`PH-NPC-54456`]` **[NPC Advisory Opinion No. 2026-013 redacted](https://www.indexdata.org/npc-advisory-opinion-no-2026-013-redacted-2/)** — `2026-12-14` | `7 Pages`
+- `[`PH-NPC-54450`]` **[2026-075 18-Day Campaign to End Violence Against Womens and Children - Advocacy Tokens](https://www.indexdata.org/2026-075-18-day-campaign-to-end-violence-against-womens-and-children-advocacy-tokens/)** — `2026-12-14` | `6 Pages`
+- `[`PH-NPC-54447`]` **[2026-049 Forensic Laboratory Equipment](https://www.indexdata.org/2026-049-forensic-laboratory-equipment/)** — `2026-12-14` | `9 Pages`
 - `[`PH-NPC-54440`]` **[Security Services](https://www.indexdata.org/security-services/)** — `2026-12-04` | `2 Pages`
 - `[`PH-NPC-54439`]` **[Janitorial Services](https://www.indexdata.org/janitorial-services/)** — `2026-12-04` | `2 Pages`
 - `[`PH-NPC-54438`]` **[Advance Data Management Process Analytics Digital Platform (DaMPA) Phase 2](https://www.indexdata.org/advance-data-management-process-analytics-digital-platform-dampa-phase-2/)** — `2026-12-04` | `2 Pages`
