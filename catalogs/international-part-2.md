@@ -4,16 +4,16 @@
 **Canonical Jurisdiction Archive Hub:** [https://www.indexdata.org/international/](https://www.indexdata.org/international/)  
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/international/feed/](https://www.indexdata.org/international/feed/)  
 **Governing Open-Government Framework:** *WB OA Policy / CC BY 3.0 IGO & CC BY 4.0*  
-**Total Indexed Dossiers in International:** `1,675` across `30` issuing authorities  
+**Total Indexed Dossiers in International:** `1,677` across `30` issuing authorities  
 **Catalog Volumes:** [Part 1](international.md) | **[Part 2 (Current)]**  
-**Last Automated Sync:** `2026-12-14 09:42 UTC`
+**Last Automated Sync:** `2026-12-14 10:55 UTC`
 
 ---
 
 ## Issuing Authorities in International (30 Authorities)
 
 - **[European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)** (`324` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/) | [Wikidata `Q1377617`](https://www.wikidata.org/wiki/Q1377617)
-- **[World Bank](https://www.indexdata.org/international/world-bank/)** (`299` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/) | [Wikidata `Q7164`](https://www.wikidata.org/wiki/Q7164)
+- **[World Bank](https://www.indexdata.org/international/world-bank/)** (`301` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/) | [Wikidata `Q7164`](https://www.wikidata.org/wiki/Q7164)
 - **[Food and Agriculture Organization (FAO)](https://www.indexdata.org/international/food-and-agriculture-organization-fao/)** (`273` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao/feed/) | [Wikidata `Q82151`](https://www.wikidata.org/wiki/Q82151)
 - **[European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)** (`151` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/) | [Wikidata `Q899683`](https://www.wikidata.org/wiki/Q899683)
 - **[European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/)** (`137` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/feed/) | [Wikidata `Q806640`](https://www.wikidata.org/wiki/Q806640)
@@ -45,11 +45,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–1,675 of 1,675)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–1,677 of 1,677)
 
 ### [European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-food-safety-authority-efsa/](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/)
 
+- `[`EFSA-OA-W4400132735`]` **[African swine fever virus DNA is present in non-biting flies collected from outbreak farms in Romania](https://www.indexdata.org/african-swine-fever-virus-dna-is-present-in-non-biting-flies-collected-from-outbreak-farms-in-romania/)** — `2024-06-28` | `10 Pages`
 - `[`EFSA-OA-W4399221595`]` **[A Guide to the Clinical Management of Vipera Snakebite in Italy](https://www.indexdata.org/a-guide-to-the-clinical-management-of-vipera-snakebite-in-italy/)** — `2024-05-31` | `24 Pages`
 - `[`EFSA-OA-W4398762800`]` **[Substituting red meat with insects in burgers: Estimating the public health impact using risk-benefit assessment](https://www.indexdata.org/substituting-red-meat-with-insects-in-burgers-estimating-the-public-health-impact-using-risk-benefit-assessment/)** — `2024-05-24` | `16 Pages`
 - `[`EFSA-OA-W4398223276`]` **[Azithromycin resistance in Escherichia coli and Salmonella from food-producing animals and meat in Europe](https://www.indexdata.org/azithromycin-resistance-in-escherichia-coli-and-salmonella-from-food-producing-animals-and-meat-in-europe/)** — `2024-05-09` | `11 Pages`
@@ -125,6 +126,7 @@ Canonical Authority Archive: [https://www.indexdata.org/international/european-f
 ### [European Insurance and Occupational Pensions Authority (EIOPA)](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/) | [RSS Feed](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/feed/)
 
+- `[`EIOPA-CELLAR-3BE9C0D3-2C52-11EF-A61B-01AA75ED71A1`]` **[Annual report 2023.](https://www.indexdata.org/annual-report-2023/)** — `2024-06-14` | `80 Pages`
 - `[`EIOPA-CELLAR-1653F3EF-C17C-11EE-B164-01AA75ED71A1`]` **[Heat map of the key findings of the 2022 consumer trends report.](https://www.indexdata.org/heat-map-of-the-key-findings-of-the-2022-consumer-trends-report/)** — `2024-02-01` | `2 Pages`
 - `[`EIOPA-CELLAR-C8244FEB-BFDB-11EE-B164-01AA75ED71A1`]` **[Statement of revenue and expenditure for the 2023 financial year – European Insurance and Occupational Pensions Authority (EIOPA) – amending budget No 3](https://www.indexdata.org/statement-of-revenue-and-expenditure-for-the-2023-financial-year-european-insurance-and-occupational-pensions-authority-eiopa-amending-budget-no-3/)** — `2024-01-31` | `6 Pages`
 - `[`EIOPA-CELLAR-8B9A876E-C0C3-11EE-B164-01AA75ED71A1`]` **[Consumer trends report 2022.](https://www.indexdata.org/consumer-trends-report-2022/)** — `2024-01-31` | `59 Pages`
