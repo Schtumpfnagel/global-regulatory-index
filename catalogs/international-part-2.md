@@ -4,9 +4,9 @@
 **Canonical Jurisdiction Archive Hub:** [https://www.indexdata.org/international/](https://www.indexdata.org/international/)  
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/international/feed/](https://www.indexdata.org/international/feed/)  
 **Governing Open-Government Framework:** *WB OA Policy / CC BY 3.0 IGO & CC BY 4.0*  
-**Total Indexed Dossiers in International:** `1,678` across `30` issuing authorities  
+**Total Indexed Dossiers in International:** `1,682` across `30` issuing authorities  
 **Catalog Volumes:** [Part 1](international.md) | **[Part 2 (Current)]**  
-**Last Automated Sync:** `2026-12-14 17:09 UTC`
+**Last Automated Sync:** `2026-12-14 18:15 UTC`
 
 ---
 
@@ -18,8 +18,8 @@
 - **[European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)** (`151` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/) | [Wikidata `Q899683`](https://www.wikidata.org/wiki/Q899683)
 - **[European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/)** (`137` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/feed/) | [Wikidata `Q806640`](https://www.wikidata.org/wiki/Q806640)
 - **[Organisation for Economic Co-operation and Development (OECD)](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/)** (`116` dossiers) — [Authority Archive](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/) | [RSS Feed](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/feed/) | [Wikidata `Q41550`](https://www.wikidata.org/wiki/Q41550)
+- **[European Insurance and Occupational Pensions Authority (EIOPA)](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/)** (`90` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/) | [RSS Feed](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/feed/) | [Wikidata `Q1377613`](https://www.wikidata.org/wiki/Q1377613)
 - **[European Court of Auditors (ECA)](https://www.indexdata.org/international/european-court-of-auditors-eca/)** (`86` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-court-of-auditors-eca/) | [RSS Feed](https://www.indexdata.org/international/european-court-of-auditors-eca/feed/) | [Wikidata `Q8919`](https://www.wikidata.org/wiki/Q8919)
-- **[European Insurance and Occupational Pensions Authority (EIOPA)](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/)** (`86` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/) | [RSS Feed](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/feed/) | [Wikidata `Q1377613`](https://www.wikidata.org/wiki/Q1377613)
 - **[European Banking Authority (EBA)](https://www.indexdata.org/international/european-banking-authority-eba/)** (`51` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-banking-authority-eba/) | [RSS Feed](https://www.indexdata.org/international/european-banking-authority-eba/feed/) | [Wikidata `Q1377610`](https://www.wikidata.org/wiki/Q1377610)
 - **[European Central Bank (ECB)](https://www.indexdata.org/international/european-central-bank-ecb/)** (`49` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-central-bank-ecb/) | [RSS Feed](https://www.indexdata.org/international/european-central-bank-ecb/feed/) | [Wikidata `Q8901`](https://www.wikidata.org/wiki/Q8901)
 - **[Food and Agriculture Organization (FAO) — FAO Council](https://www.indexdata.org/international/food-and-agriculture-organization-fao-fao-council/)** (`24` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao-fao-council/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao-fao-council/feed/)
@@ -45,11 +45,14 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–1,678 of 1,678)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–1,682 of 1,682)
 
 ### [European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-food-safety-authority-efsa/](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/)
 
+- `[`EFSA-OA-W4400822668`]` **[Retrospective Detection of Ophidiomyces ophidiicola from Snake Moults Collected in Bieszczady Mountains, Poland](https://www.indexdata.org/retrospective-detection-of-ophidiomyces-ophidiicola-from-snake-moults-collected-in-bieszczady-mountains-poland/)** — `2024-07-19` | `17 Pages`
+- `[`EFSA-KJ-10693980`]` **[EFSA Climate Suitability Analysis of Phlyctinus callosus](https://www.indexdata.org/efsa-climate-suitability-analysis-of-phlyctinus-callosus/)** — `2024-07-05` | `18 Pages`
+- `[`EFSA-CELLAR-F343F06B-3A82-11EF-A1CB-01AA75ED71A1`]` **[EFSA consolidated annual activity report 2023.](https://www.indexdata.org/efsa-consolidated-annual-activity-report-2023/)** — `2024-07-04` | `124 Pages`
 - `[`EFSA-OA-W4400132735`]` **[African swine fever virus DNA is present in non-biting flies collected from outbreak farms in Romania](https://www.indexdata.org/african-swine-fever-virus-dna-is-present-in-non-biting-flies-collected-from-outbreak-farms-in-romania/)** — `2024-06-28` | `10 Pages`
 - `[`EFSA-OA-W4399221595`]` **[A Guide to the Clinical Management of Vipera Snakebite in Italy](https://www.indexdata.org/a-guide-to-the-clinical-management-of-vipera-snakebite-in-italy/)** — `2024-05-31` | `24 Pages`
 - `[`EFSA-OA-W4398762800`]` **[Substituting red meat with insects in burgers: Estimating the public health impact using risk-benefit assessment](https://www.indexdata.org/substituting-red-meat-with-insects-in-burgers-estimating-the-public-health-impact-using-risk-benefit-assessment/)** — `2024-05-24` | `16 Pages`
@@ -166,6 +169,7 @@ Canonical Authority Archive: [https://www.indexdata.org/international/european-i
 ### [European Banking Authority (EBA)](https://www.indexdata.org/international/european-banking-authority-eba/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-banking-authority-eba/](https://www.indexdata.org/international/european-banking-authority-eba/) | [RSS Feed](https://www.indexdata.org/international/european-banking-authority-eba/feed/)
 
+- `[`EBA-CELLAR-948846A5-44AB-11EF-865A-01AA75ED71A1`]` **[Stacking orders and capital buffers reflections on management buffer practices in the EU, 15 July 2024.](https://www.indexdata.org/stacking-orders-and-capital-buffers-reflections-on-management-buffer-practices-in-the-eu-15-july-2024/)** — `2024-07-17` | `40 Pages`
 - `[`EBA-CELLAR-0B851B37-FD44-11EE-A251-01AA75ED71A1`]` **[The EBA'S work on de-risking.](https://www.indexdata.org/the-ebas-work-on-de-risking/)** — `2024-04-17` | `2 Pages`
 - `[`EBA-CELLAR-B1A0A7ED-F1B3-11EE-8E14-01AA75ED71A1`]` **[Risk assessment of the European banking system. December 2023.](https://www.indexdata.org/risk-assessment-of-the-european-banking-system-december-2023/)** — `2024-04-02` | `124 Pages`
 - `[`EBA-CELLAR-AF38B588-EA4B-11EE-BF53-01AA75ED71A1`]` **[Statement of revenue and expenditure for the 2024 financial year – European Banking Authority (EBA)](https://www.indexdata.org/statement-of-revenue-and-expenditure-for-the-2024-financial-year-european-banking-authority-eba/)** — `2024-03-25` | `6 Pages`
