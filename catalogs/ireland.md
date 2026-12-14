@@ -5,8 +5,8 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/ireland/feed/](https://www.indexdata.org/ireland/feed/)  
 **Wikidata Sovereign Entity:** [`Q27`](https://www.wikidata.org/wiki/Q27)  
 **Governing Open-Government Framework:** *PSI License / CC BY 4.0 / Oireachtas Open Data PSI Licence (S.I. No. 279/2005, S.I. No. 525/2015 & S.I. No. 376/2021)*  
-**Total Indexed Dossiers in Ireland:** `283` across `42` issuing authorities  
-**Last Automated Sync:** `2026-12-14 13:04 UTC`
+**Total Indexed Dossiers in Ireland:** `284` across `42` issuing authorities  
+**Last Automated Sync:** `2026-12-14 14:04 UTC`
 
 ---
 
@@ -17,7 +17,7 @@
 - **[Economic and Social Research Institute (ESRI)](https://www.indexdata.org/ireland/economic-and-social-research-institute-esri/)** (`21` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/economic-and-social-research-institute-esri/) | [RSS Feed](https://www.indexdata.org/ireland/economic-and-social-research-institute-esri/feed/)
 - **[Revenue Commissioners](https://www.indexdata.org/ireland/revenue-commissioners/)** (`20` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/revenue-commissioners/) | [RSS Feed](https://www.indexdata.org/ireland/revenue-commissioners/feed/)
 - **[Health Research Board (HRB)](https://www.indexdata.org/ireland/health-research-board-hrb/)** (`19` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/health-research-board-hrb/) | [RSS Feed](https://www.indexdata.org/ireland/health-research-board-hrb/feed/)
-- **[Minister for Justice, Home Affairs and Migration](https://www.indexdata.org/ireland/minister-for-justice-home-affairs-and-migration/)** (`12` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/minister-for-justice-home-affairs-and-migration/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-justice-home-affairs-and-migration/feed/)
+- **[Minister for Justice, Home Affairs and Migration](https://www.indexdata.org/ireland/minister-for-justice-home-affairs-and-migration/)** (`13` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/minister-for-justice-home-affairs-and-migration/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-justice-home-affairs-and-migration/feed/)
 - **[Department of Housing, Local Government and Heritage](https://www.indexdata.org/ireland/department-of-housing-local-government-and-heritage/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/department-of-housing-local-government-and-heritage/) | [RSS Feed](https://www.indexdata.org/ireland/department-of-housing-local-government-and-heritage/feed/)
 - **[Irish Fiscal Advisory Council](https://www.indexdata.org/ireland/irish-fiscal-advisory-council/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/irish-fiscal-advisory-council/) | [RSS Feed](https://www.indexdata.org/ireland/irish-fiscal-advisory-council/feed/)
 - **[Marine Institute](https://www.indexdata.org/ireland/marine-institute/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/marine-institute/) | [RSS Feed](https://www.indexdata.org/ireland/marine-institute/feed/)
@@ -57,7 +57,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–283 of 283)
+## Indexed Statutory & Regulatory Dossiers (Records 1–284 of 284)
 
 ### [Dáil Éireann](https://www.indexdata.org/ireland/d-il-ireann/)
 Canonical Authority Archive: [https://www.indexdata.org/ireland/d-il-ireann/](https://www.indexdata.org/ireland/d-il-ireann/) | [RSS Feed](https://www.indexdata.org/ireland/d-il-ireann/feed/)
@@ -200,6 +200,7 @@ Canonical Authority Archive: [https://www.indexdata.org/ireland/minister-for-jus
 
 - `[`IE-BILL-2026-122`]` **[Irish Nationality and Citizenship (Amendment) Bill 2026](https://www.indexdata.org/irish-nationality-and-citizenship-amendment-bill-2026/)** — `2026-12-14` | `14 Pages`
 - `[`IE-BILL-2026-120`]` **[National Cyber Security Bill 2026](https://www.indexdata.org/national-cyber-security-bill-2026/)** — `2026-12-11` | `144 Pages`
+- `[`IE-ACT-2026-42`]` **[Strategic Lawsuits against Public Participation Act 2026](https://www.indexdata.org/strategic-lawsuits-against-public-participation-act-2026/)** — `2026-12-08` | `22 Pages`
 - `[`IE-ACT-2026-34`]` **[Criminal Law, Civil Law and Defence (Miscellaneous Provisions) Act 2026](https://www.indexdata.org/criminal-law-civil-law-and-defence-miscellaneous-provisions-act-2026/)** — `2026-07-23` | `131 Pages`
 - `[`IE-ACT-2026-30`]` **[Guardianship of Infants and Child Care (Amendment) Act 2026](https://www.indexdata.org/guardianship-of-infants-and-child-care-amendment-act-2026/)** — `2026-07-21` | `17 Pages`
 - `[`IE-ACT-2026-29`]` **[Domestic Violence Judgments Register Act 2026](https://www.indexdata.org/domestic-violence-judgments-register-act-2026/)** — `2026-07-21` | `9 Pages`
