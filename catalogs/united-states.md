@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,332` across `262` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,333` across `262` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-14 19:34 UTC`
+**Last Automated Sync:** `2026-12-14 20:50 UTC`
 
 ---
 
@@ -67,7 +67,7 @@
 - **[Congressional Research Service (CRS)](https://www.indexdata.org/united-states/congressional-research-service-crs/)** (`56` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/congressional-research-service-crs/) | [RSS Feed](https://www.indexdata.org/united-states/congressional-research-service-crs/feed/)
 - **[U.S. Customs and Border Protection](https://www.indexdata.org/united-states/u-s-customs-and-border-protection/)** (`56` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-customs-and-border-protection/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-customs-and-border-protection/feed/)
 - **[Federal Reserve System](https://www.indexdata.org/united-states/federal-reserve-system/)** (`55` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-reserve-system/) | [RSS Feed](https://www.indexdata.org/united-states/federal-reserve-system/feed/)
-- **[National Aeronautics and Space Administration (NASA)](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/)** (`52` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/) | [RSS Feed](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/feed/)
+- **[National Aeronautics and Space Administration (NASA)](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/)** (`53` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/) | [RSS Feed](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/feed/)
 - **[Federal Highway Administration](https://www.indexdata.org/united-states/federal-highway-administration/)** (`51` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-highway-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-highway-administration/feed/)
 - **[Justice Department](https://www.indexdata.org/united-states/justice-department/)** (`51` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/justice-department/) | [RSS Feed](https://www.indexdata.org/united-states/justice-department/feed/)
 - **[National Oceanic and Atmospheric Administration (NOAA)](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration-noaa/)** (`51` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration-noaa/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration-noaa/feed/)
@@ -278,7 +278,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,332)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,333)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -932,7 +932,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/centers-fo
 - `[`US-HHS-CDC-262667`]` **[Candida auris, screening (Week 42) Weekly cases* of notifiable diseases, United States, U.S. Territories, and Non-U.S. Residents week ending October 24, 2026](https://www.indexdata.org/candida-auris-screening-week-42-weekly-cases-of-notifiable-diseases-united-states-u-s-territories-and-non-u-s-residents-week-ending-october-24-2026/)** — `2026-10-30` | `3 Pages`
 - `[`US-HHS-CDC-262666`]` **[Candida auris, clinical (Week 42) Weekly cases* of notifiable diseases, United States, U.S. Territories, and Non-U.S. Residents week ending October 24, 2026](https://www.indexdata.org/candida-auris-clinical-week-42-weekly-cases-of-notifiable-diseases-united-states-u-s-territories-and-non-u-s-residents-week-ending-october-24-2026/)** — `2026-10-30` | `3 Pages`
 - `[`US-HHS-CDC-262665`]` **[Arboviral diseases, Western equine encephalitis virus disease (Week 42) Weekly cases* of notifiable diseases, United States, U.S. Territories, and Non-U.S. Residents week ending October 24, 2026](https://www.indexdata.org/arboviral-diseases-western-equine-encephalitis-virus-disease-week-42-weekly-cases-of-notifiable-diseases-united-states-u-s-territories-and-non-u-s-residents-week-ending-october-24-2026/)** — `2026-10-30` | `3 Pages`
-- `[`US-HHS-CDC-262664`]` **[Arboviral diseases, West Nile virus disease (Week 42) Weekly cases* of notifiable diseases, United States, U.S. Territories, and Non-U.S. Residents week ending October 24, 2026](https://www.indexdata.org/arboviral-diseases-west-nile-virus-disease-week-42-weekly-cases-of-notifiable-diseases-united-states-u-s-territories-and-non-u-s-residents-week-ending-october-24-2026/)** — `2026-10-30` | `3 Pages`
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
@@ -999,6 +998,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/national-a
 
 - `[`US-FRPI-2026-24828`]` **[Agency Information Collection Activities; Proposals, Submissions, and Approvals: Generic Clearance for Improving Customer Experience](https://www.indexdata.org/agency-information-collection-activities-proposals-submissions-and-approvals-generic-clearance-for-improving-customer-experience/)** — `2026-12-07` | `4 Pages`
 - `[`US-NASA-NTRS-20260011227`]` **[Cryo-Characterization and Mechanical Results of Yarn Candidates for Spacesuits and Softgoods in the Lunar Environment](https://www.indexdata.org/cryo-characterization-and-mechanical-results-of-yarn-candidates-for-spacesuits-and-softgoods-in-the-lunar-environment/)** — `2026-12-04` | `11 Pages`
+- `[`US-NASA-SCI-1537735`]` **[JointPAG ASTRA Pitches](https://www.indexdata.org/jointpag-astra-pitches/)** — `2026-12-01` | `134 Pages`
 - `[`US-NASA-SCI-1537111`]` **[ProbeWhitePaper Draft Posted 20261211](https://www.indexdata.org/probewhitepaper-draft-posted-20261211/)** — `2026-12-01` | `64 Pages`
 - `[`US-NASA-SCI-1537055`]` **[ProbeWhitePaper2026 Dec10](https://www.indexdata.org/probewhitepaper2026-dec10/)** — `2026-12-01` | `64 Pages`
 - `[`US-NASA-SCI-1536308`]` **[ProbeWhitePaper Draft Posted 20261210](https://www.indexdata.org/probewhitepaper-draft-posted-20261210/)** — `2026-12-01` | `64 Pages`
