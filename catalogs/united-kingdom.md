@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `4,174` across `122` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `4,177` across `122` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-kingdom-part-2.md) | [Part 3](united-kingdom-part-3.md)  
-**Last Automated Sync:** `2026-12-14 06:01 UTC`
+**Last Automated Sync:** `2026-12-14 07:00 UTC`
 
 ---
 
@@ -35,7 +35,7 @@
 - **[Animal and Plant Health Agency](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/)** (`59` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/feed/)
 - **[Marine Management Organisation](https://www.indexdata.org/united-kingdom/marine-management-organisation/)** (`48` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/marine-management-organisation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/marine-management-organisation/feed/)
 - **[Intellectual Property Office](https://www.indexdata.org/united-kingdom/intellectual-property-office/)** (`43` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/intellectual-property-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/intellectual-property-office/feed/)
-- **[Foreign, Commonwealth & Development Office](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/)** (`36` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/feed/)
+- **[Foreign, Commonwealth & Development Office](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/)** (`39` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/feed/)
 - **[British Geological Survey](https://www.indexdata.org/united-kingdom/british-geological-survey/)** (`35` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/british-geological-survey/) | [RSS Feed](https://www.indexdata.org/united-kingdom/british-geological-survey/feed/)
 - **[Offshore Petroleum Regulator for Environment and Decommissioning](https://www.indexdata.org/united-kingdom/offshore-petroleum-regulator-for-environment-and-decommissioning/)** (`33` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/offshore-petroleum-regulator-for-environment-and-decommissioning/) | [RSS Feed](https://www.indexdata.org/united-kingdom/offshore-petroleum-regulator-for-environment-and-decommissioning/feed/)
 - **[HM Land Registry](https://www.indexdata.org/united-kingdom/hm-land-registry/)** (`24` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-land-registry/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-land-registry/feed/)
@@ -138,7 +138,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 4,174)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 4,177)
 
 ### [HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
@@ -386,7 +386,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts
 - `[`UK-GOV-2ae39946-e027-4ae8-a53f-888169226bf6-1`]` **[Mr J Clinton v Secretary of State for Justice: 6030051/2025 — Mr J Clinton v Secretary of State for Justice: 6030051/2025 - Judgment](https://www.indexdata.org/mr-j-clinton-v-secretary-of-state-for-justice-6030051-2025-mr-j-clinton-v-secretary-of-state-for-justice-6030051-2025-judgment/)** — `2026-11-12` | `2 Pages`
 - `[`UK-GOV-2180f8df-4b97-4394-82af-8bdd823b55ca-1`]` **[71 Kensington Way, Borehamwood, WD6 1LQ: CAM/26UE/MRA/2026/0044 — WD6 1LQ_CAM/26UE/MRA/2026/0044_Decision](https://www.indexdata.org/71-kensington-way-borehamwood-wd6-1lq-cam-26ue-mra-2026-0044-wd6-1lq_cam-26ue-mra-2026-0044_decision/)** — `2026-11-12` | `11 Pages`
 - `[`UK-GOV-17a80c91-145c-4cb8-8fe6-b736cb94ce60-1`]` **[Mr R Evans v Millfield School: 6034517/2026 — Mr R Evans v Millfield School: 6034517/2026 - Judgment with Reasons](https://www.indexdata.org/mr-r-evans-v-millfield-school-6034517-2026-mr-r-evans-v-millfield-school-6034517-2026-judgment-with-reasons/)** — `2026-11-12` | `9 Pages`
-- `[`UK-GOV-ffac9ea3-96f8-4e45-ba99-6f14a5b6875c-1`]` **[S Main v Rebel Energy Supply Ltd (in administration): 3303476/2025 — S Main v Rebel Energy Supply Ltd (in administration): 3303476/2025 - Judgment](https://www.indexdata.org/s-main-v-rebel-energy-supply-ltd-in-administration-3303476-2025-s-main-v-rebel-energy-supply-ltd-in-administration-3303476-2025-judgment/)** — `2026-11-11` | `2 Pages`
 
 ### [Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
@@ -562,7 +561,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/courts-an
 - `[`UK-JUD-133171`]` **[Courts and Tribunals Judiciary: ashton-TSEMalta-KB-2024-1178- judgment- 13 Nov26](https://www.indexdata.org/courts-and-tribunals-judiciary-ashton-tsemalta-kb-2024-1178-judgment-13-nov26/)** — `2026-11-13` | `32 Pages`
 - `[`UK-JUD-133169`]` **[Courts and Tribunals Judiciary: Judgment on interest R v Pabon Final](https://www.indexdata.org/courts-and-tribunals-judiciary-judgment-on-interest-r-v-pabon-final/)** — `2026-11-13` | `14 Pages`
 - `[`UK-JUD-132989`]` **[Courts and Tribunals Judiciary: Approved Judgment – G (A Child) – CA2026002574_](https://www.indexdata.org/courts-and-tribunals-judiciary-approved-judgment-g-a-child-ca2026002574_/)** — `2026-11-11` | `13 Pages`
-- `[`UK-JUD-132985`]` **[Courts and Tribunals Judiciary: Donaldson sentencing remarks](https://www.indexdata.org/courts-and-tribunals-judiciary-donaldson-sentencing-remarks-2/)** — `2026-11-11` | `13 Pages`
 
 ### [HM Government](https://www.indexdata.org/united-kingdom/hm-government/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-government/](https://www.indexdata.org/united-kingdom/hm-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government/feed/)
@@ -1011,6 +1009,9 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 ### [Foreign, Commonwealth & Development Office](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/feed/)
 
+- `[`UK-GOV-cfb30196-7cef-4742-b9f6-f5f8eb206121-2`]` **[Cyber: list of designations and sanctions notices — Sanctions Notice, Cyber: 14 December 2026](https://www.indexdata.org/cyber-list-of-designations-and-sanctions-notices-sanctions-notice-cyber-14-december-2026/)** — `2026-12-14` | `4 Pages`
+- `[`UK-GOV-cfb30196-7cef-4742-b9f6-f5f8eb206121-1`]` **[Cyber: list of designations and sanctions notices — Sanctions Notice, Cyber, 13 July 2026](https://www.indexdata.org/cyber-list-of-designations-and-sanctions-notices-sanctions-notice-cyber-13-july-2026/)** — `2026-12-14` | `12 Pages`
+- `[`UK-GOV-0f379d0c-0a9c-4ac4-918c-5248e1facb85-1`]` **[The UK Sanctions List — PDF format UK Sanctions List](https://www.indexdata.org/the-uk-sanctions-list-pdf-format-uk-sanctions-list/)** — `2026-12-14` | `1648 Pages`
 - `[`UK-GOV-604eb20d-3552-4f0c-ae0b-42e2f0b427ae-9`]` **[Global Human Rights and International Humanitarian Law: list of designations and sanctions notices — Sanctions Notice,Global Human Rights and International Humanitarian Law, 23 November 2026](https://www.indexdata.org/global-human-rights-and-international-humanitarian-law-list-of-designations-and-sanctions-notices-sanctions-noticeglobal-human-rights-and-international-humanitarian-law-23-november-2026/)** — `2026-12-07` | `3 Pages`
 - `[`UK-GOV-604eb20d-3552-4f0c-ae0b-42e2f0b427ae-8`]` **[Global Human Rights and International Humanitarian Law: list of designations and sanctions notices — Sanctions Notice, Global Human Rights and International Humanitarian Law, 17 Novemeber 2026](https://www.indexdata.org/global-human-rights-and-international-humanitarian-law-list-of-designations-and-sanctions-notices-sanctions-notice-global-human-rights-and-international-humanitarian-law-17-novemeber-2026/)** — `2026-12-07` | `12 Pages`
 - `[`UK-GOV-afa320c6-4d57-4b3e-add0-47ef39af8011-44`]` **[Russia: list of designations and sanctions notices — Sanctions Notice, Russia: 2 December 2026](https://www.indexdata.org/russia-list-of-designations-and-sanctions-notices-sanctions-notice-russia-2-december-2026/)** — `2026-12-02` | `22 Pages`
@@ -1809,13 +1810,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/border-fo
 - `[`UK-GOV-5dc53c03-7631-11e4-a3cb-005056011aef-2`]` **[Providing information about international general aviation flights — Authority to carry scheme](https://www.indexdata.org/providing-information-about-international-general-aviation-flights-authority-to-carry-scheme/)** — `2026-11-19` | `26 Pages`
 - `[`UK-GOV-5dc53c03-7631-11e4-a3cb-005056011aef-1`]` **[Providing information about international general aviation flights — General aviation guidance](https://www.indexdata.org/providing-information-about-international-general-aviation-flights-general-aviation-guidance/)** — `2026-11-19` | `26 Pages`
 
-### [Building Safety Regulator](https://www.indexdata.org/united-kingdom/building-safety-regulator/)
-Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/building-safety-regulator/](https://www.indexdata.org/united-kingdom/building-safety-regulator/) | [RSS Feed](https://www.indexdata.org/united-kingdom/building-safety-regulator/feed/)
-
-- `[`UK-GOV-fa55d031-ca9e-47e8-8f40-993c4ae40d16-1`]` **[Approved Documents insight research — Approved Document insight research June 2026](https://www.indexdata.org/approved-documents-insight-research-approved-document-insight-research-june-2026/)** — `2026-12-08` | `36 Pages`
-- `[`UK-GOV-94110042-d20d-41a9-a294-8422290ed69c-1`]` **[Building Safety Regulator Building control approval application data: September to December 2026 — Building Safety Regulator building control approval application data September to December 2026](https://www.indexdata.org/building-safety-regulator-building-control-approval-application-data-september-to-december-2026-building-safety-regulator-building-control-approval-application-data-september-to-december-20/)** — `2026-12-08` | `30 Pages`
-- `[`UK-GOV-fca48bbd-e981-4fdb-8b0f-7fadf0579b2e-1`]` **[Building Safety Regulator building control approval application data August to October 2026](https://www.indexdata.org/building-safety-regulator-building-control-approval-application-data-august-to-october-2026/)** — `2026-11-11` | `28 Pages`
-
 ### [Forestry Commission](https://www.indexdata.org/united-kingdom/forestry-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/forestry-commission/](https://www.indexdata.org/united-kingdom/forestry-commission/) | [RSS Feed](https://www.indexdata.org/united-kingdom/forestry-commission/feed/)
 
@@ -1850,6 +1844,12 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/uk-health
 - `[`UK-GOV-5f54c4a2-7631-11e4-a3cb-005056011aef-1`]` **[Complete routine immunisation schedule — Complete routine immunisation schedule from 1 September 2026 (print version)](https://www.indexdata.org/complete-routine-immunisation-schedule-complete-routine-immunisation-schedule-from-1-september-2026-print-version/)** — `2026-11-30` | `2 Pages`
 - `[`UK-GOV-d446c753-58da-49a4-bdfc-4dfc01d72d12-1`]` **[Vaccinations for older adults — Guide to vaccinations for adults over 65](https://www.indexdata.org/vaccinations-for-older-adults-guide-to-vaccinations-for-adults-over-65/)** — `2026-11-19` | `20 Pages`
 - `[`UK-GOV-d91e113f-f694-476e-9aab-6b5222169394-1`]` **[UK Field Epidemiology Training Programme (UKFETP) — UK Field Epidemiology Training Programme Prospectus 2027](https://www.indexdata.org/uk-field-epidemiology-training-programme-ukfetp-uk-field-epidemiology-training-programme-prospectus-2027/)** — `2026-11-17` | `24 Pages`
+
+### [Building Safety Regulator](https://www.indexdata.org/united-kingdom/building-safety-regulator/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/building-safety-regulator/](https://www.indexdata.org/united-kingdom/building-safety-regulator/) | [RSS Feed](https://www.indexdata.org/united-kingdom/building-safety-regulator/feed/)
+
+- `[`UK-GOV-fa55d031-ca9e-47e8-8f40-993c4ae40d16-1`]` **[Approved Documents insight research — Approved Document insight research June 2026](https://www.indexdata.org/approved-documents-insight-research-approved-document-insight-research-june-2026/)** — `2026-12-08` | `36 Pages`
+- `[`UK-GOV-94110042-d20d-41a9-a294-8422290ed69c-1`]` **[Building Safety Regulator Building control approval application data: September to December 2026 — Building Safety Regulator building control approval application data September to December 2026](https://www.indexdata.org/building-safety-regulator-building-control-approval-application-data-september-to-december-2026-building-safety-regulator-building-control-approval-application-data-september-to-december-20/)** — `2026-12-08` | `30 Pages`
 
 ### [Companies House](https://www.indexdata.org/united-kingdom/companies-house/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/companies-house/](https://www.indexdata.org/united-kingdom/companies-house/) | [RSS Feed](https://www.indexdata.org/united-kingdom/companies-house/feed/)
