@@ -5,14 +5,14 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/italy/feed/](https://www.indexdata.org/italy/feed/)  
 **Wikidata Sovereign Entity:** [`Q38`](https://www.wikidata.org/wiki/Q38)  
 **Governing Open-Government Framework:** *Decreto Legislativo n. 36/2006 & Legge n. 633/1941 art. 5*  
-**Total Indexed Dossiers in Italy:** `95` across `5` issuing authorities  
-**Last Automated Sync:** `2026-12-14 08:02 UTC`
+**Total Indexed Dossiers in Italy:** `96` across `5` issuing authorities  
+**Last Automated Sync:** `2026-12-14 08:29 UTC`
 
 ---
 
 ## Issuing Authorities in Italy (5 Authorities)
 
-- **[National Institute for Public Policy Analysis (INAPP)](https://www.indexdata.org/italy/national-institute-for-public-policy-analysis-inapp/)** (`42` dossiers) — [Authority Archive](https://www.indexdata.org/italy/national-institute-for-public-policy-analysis-inapp/) | [RSS Feed](https://www.indexdata.org/italy/national-institute-for-public-policy-analysis-inapp/feed/)
+- **[National Institute for Public Policy Analysis (INAPP)](https://www.indexdata.org/italy/national-institute-for-public-policy-analysis-inapp/)** (`43` dossiers) — [Authority Archive](https://www.indexdata.org/italy/national-institute-for-public-policy-analysis-inapp/) | [RSS Feed](https://www.indexdata.org/italy/national-institute-for-public-policy-analysis-inapp/feed/)
 - **[Italian Civil Aviation Authority (ENAC)](https://www.indexdata.org/italy/italian-civil-aviation-authority-enac/)** (`26` dossiers) — [Authority Archive](https://www.indexdata.org/italy/italian-civil-aviation-authority-enac/) | [RSS Feed](https://www.indexdata.org/italy/italian-civil-aviation-authority-enac/feed/)
 - **[National Research Council of Italy (CNR)](https://www.indexdata.org/italy/national-research-council-of-italy-cnr/)** (`17` dossiers) — [Authority Archive](https://www.indexdata.org/italy/national-research-council-of-italy-cnr/) | [RSS Feed](https://www.indexdata.org/italy/national-research-council-of-italy-cnr/feed/)
 - **[Italian National Institute of Statistics (ISTAT)](https://www.indexdata.org/italy/italian-national-institute-of-statistics-istat/)** (`7` dossiers) — [Authority Archive](https://www.indexdata.org/italy/italian-national-institute-of-statistics-istat/) | [RSS Feed](https://www.indexdata.org/italy/italian-national-institute-of-statistics-istat/feed/)
@@ -20,11 +20,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–95 of 95)
+## Indexed Statutory & Regulatory Dossiers (Records 1–96 of 96)
 
 ### [National Institute for Public Policy Analysis (INAPP)](https://www.indexdata.org/italy/national-institute-for-public-policy-analysis-inapp/)
 Canonical Authority Archive: [https://www.indexdata.org/italy/national-institute-for-public-policy-analysis-inapp/](https://www.indexdata.org/italy/national-institute-for-public-policy-analysis-inapp/) | [RSS Feed](https://www.indexdata.org/italy/national-institute-for-public-policy-analysis-inapp/feed/)
 
+- `[`IT-INAPP-7215`]` **[The EU level: upcoming developments for the Europass portal](https://www.indexdata.org/the-eu-level-upcoming-developments-for-the-europass-portal/)** — `2026-12-03` | `21 Pages`
 - `[`IT-INAPP-7172`]` **[The territorial dimension of VET: multilevel governance and spatial disparities in four european countries](https://www.indexdata.org/the-territorial-dimension-of-vet-multilevel-governance-and-spatial-disparities-in-four-european-countries/)** — `2026-11-24` | `15 Pages`
 - `[`IT-INAPP-7171`]` **[Network-conditioned multi-directional. Composite Indicator for youth labour-market integration in european regions](https://www.indexdata.org/network-conditioned-multi-directional-composite-indicator-for-youth-labour-market-integration-in-european-regions/)** — `2026-11-24` | `16 Pages`
 - `[`IT-INAPP-7137`]` **[From OPAC to knowledge graph IN.LOD and the semantic enrichment of institutional library ecosystems](https://www.indexdata.org/from-opac-to-knowledge-graph-in-lod-and-the-semantic-enrichment-of-institutional-library-ecosystems/)** — `2026-11-18` | `25 Pages`
