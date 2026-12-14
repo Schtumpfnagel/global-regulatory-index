@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,333` across `262` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,334` across `262` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | **[Part 6 (Current)]** | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-14 22:07 UTC`
+**Last Automated Sync:** `2026-12-14 23:26 UTC`
 
 ---
 
@@ -133,6 +133,7 @@
 - **[Securities And Exchange Commission](https://www.indexdata.org/united-states/securities-and-exchange-commission/)** (`11` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/securities-and-exchange-commission/) | [RSS Feed](https://www.indexdata.org/united-states/securities-and-exchange-commission/feed/)
 - **[Transportation Security Administration](https://www.indexdata.org/united-states/transportation-security-administration/)** (`11` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/transportation-security-administration/) | [RSS Feed](https://www.indexdata.org/united-states/transportation-security-administration/feed/)
 - **[Agriculture Department](https://www.indexdata.org/united-states/agriculture-department/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/agriculture-department/) | [RSS Feed](https://www.indexdata.org/united-states/agriculture-department/feed/)
+- **[Federal Communications Commission (FCC)](https://www.indexdata.org/united-states/federal-communications-commission-fcc/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission-fcc/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission-fcc/feed/)
 - **[Federal Crop Insurance Corporation](https://www.indexdata.org/united-states/federal-crop-insurance-corporation/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-crop-insurance-corporation/) | [RSS Feed](https://www.indexdata.org/united-states/federal-crop-insurance-corporation/feed/)
 - **[Federal Emergency Management Agency](https://www.indexdata.org/united-states/federal-emergency-management-agency/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-emergency-management-agency/) | [RSS Feed](https://www.indexdata.org/united-states/federal-emergency-management-agency/feed/)
 - **[Food And Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
@@ -149,7 +150,6 @@
 - **[Centers For Medicare Medicaid Services](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/)** (`9` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/) | [RSS Feed](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/feed/)
 - **[Centers for Medicare & Medicaid Services (CMS)](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services-cms/)** (`9` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services-cms/) | [RSS Feed](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services-cms/feed/)
 - **[Comptroller Of The Currency](https://www.indexdata.org/united-states/comptroller-of-the-currency/)** (`9` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/comptroller-of-the-currency/) | [RSS Feed](https://www.indexdata.org/united-states/comptroller-of-the-currency/feed/)
-- **[Federal Communications Commission (FCC)](https://www.indexdata.org/united-states/federal-communications-commission-fcc/)** (`9` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission-fcc/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission-fcc/feed/)
 - **[Industry And Security Bureau](https://www.indexdata.org/united-states/industry-and-security-bureau/)** (`9` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/industry-and-security-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/industry-and-security-bureau/feed/)
 - **[National Labor Relations Board](https://www.indexdata.org/united-states/national-labor-relations-board/)** (`9` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-labor-relations-board/) | [RSS Feed](https://www.indexdata.org/united-states/national-labor-relations-board/feed/)
 - **[Prisons Bureau](https://www.indexdata.org/united-states/prisons-bureau/)** (`9` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/prisons-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/prisons-bureau/feed/)
@@ -278,7 +278,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 7,501–9,000 of 16,333)
+## Indexed Statutory & Regulatory Dossiers (Records 7,501–9,000 of 16,334)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
@@ -757,6 +757,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-av
 ### [Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/environmental-protection-agency/](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
 
+- `[`2025-11283`]` **[Determination To Defer Sanctions; California; Eastern Kern Air Pollution Control District; Stationary Combustion Turbines](https://www.indexdata.org/determination-to-defer-sanctions-california-eastern-kern-air-pollution-control-district-stationary-combustion-turbines/)** — `2025-06-20` | `3 Pages`
 - `[`2025-11281`]` **[Air Plan Approval; California; Eastern Kern Air Pollution Control District; Stationary Combustion Turbines](https://www.indexdata.org/air-plan-approval-california-eastern-kern-air-pollution-control-district-stationary-combustion-turbines-2/)** — `2025-06-20` | `4 Pages`
 - `[`2025-11265`]` **[National Emission Standards for Hazardous Air Pollutants; Delegation of Authority to Oklahoma](https://www.indexdata.org/national-emission-standards-for-hazardous-air-pollutants-delegation-of-authority-to-oklahoma-3/)** — `2025-06-20` | `9 Pages`
 - `[`2025-11270`]` **[Air Plan Approval; Texas; Interstate Transport Requirements for the 2010 SO2 NAAQS](https://www.indexdata.org/air-plan-approval-texas-interstate-transport-requirements-for-the-2010-so2-naaqs-2/)** — `2025-06-18` | `7 Pages`
@@ -1482,27 +1483,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/agricultur
 - `[`2025-00508`]` **[Poultry Grower Payment Systems and Capital Improvement Systems](https://www.indexdata.org/poultry-grower-payment-systems-and-capital-improvement-systems/)** — `2025-01-16` | `73 Pages`
 - `[`2025-00193`]` **[Oranges and Grapefruit Grown in Lower Rio Grande Valley in Texas; Increased Assessment Rate](https://www.indexdata.org/oranges-and-grapefruit-grown-in-lower-rio-grande-valley-in-texas-increased-assessment-rate-3/)** — `2025-01-15` | `4 Pages`
 
-### [Consumer Financial Protection Bureau](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/consumer-financial-protection-bureau/](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/feed/)
-
-- `[`2025-11248`]` **[Consumer Financial Civil Penalty Fund Rule Amendment](https://www.indexdata.org/consumer-financial-civil-penalty-fund-rule-amendment/)** — `2025-06-18` | `3 Pages`
-- `[`2025-11244`]` **[Small Business Lending Under the Equal Credit Opportunity Act (Regulation B); Extension of Compliance Dates](https://www.indexdata.org/small-business-lending-under-the-equal-credit-opportunity-act-regulation-b-extension-of-compliance-dates-2/)** — `2025-06-18` | `10 Pages`
-- `[`2025-11241`]` **[Procedure Relating to Rulemaking; Rescission](https://www.indexdata.org/procedure-relating-to-rulemaking-rescission/)** — `2025-06-18` | `2 Pages`
-- `[`2025-08640`]` **[Rescission of State Official Notification Rules](https://www.indexdata.org/rescission-of-state-official-notification-rules/)** — `2025-05-21` | `2 Pages`
-- `[`2025-08643`]` **[Protections for Borrowers Affected by the COVID-19 Emergency Under the Real Estate Settlement Procedures Act (RESPA), Regulation X; Rescission](https://www.indexdata.org/protections-for-borrowers-affected-by-the-covid-19-emergency-under-the-real-estate-settlement-procedures-act-respa-regulation-x-rescission/)** — `2025-05-16` | `5 Pages`
-- `[`2025-08644`]` **[Protecting Americans From Harmful Data Broker Practices (Regulation V); Withdrawal of Proposed Rule](https://www.indexdata.org/protecting-americans-from-harmful-data-broker-practices-regulation-v-withdrawal-of-proposed-rule/)** — `2025-05-15` | `2 Pages`
-- `[`2025-08641`]` **[Authority of States To Enforce the Consumer Financial Protection Act of 2010; Rescission](https://www.indexdata.org/authority-of-states-to-enforce-the-consumer-financial-protection-act-of-2010-rescission/)** — `2025-05-15` | `3 Pages`
-- `[`2025-08347`]` **[Procedures for Supervisory Designation Proceedings](https://www.indexdata.org/procedures-for-supervisory-designation-proceedings-2/)** — `2025-05-14` | `6 Pages`
-- `[`2025-08345`]` **[Registry of Nonbank Covered Persons Subject to Certain Agency and Court Orders; Proposed Rescission](https://www.indexdata.org/registry-of-nonbank-covered-persons-subject-to-certain-agency-and-court-orders-proposed-rescission/)** — `2025-05-14` | `3 Pages`
-- `[`2025-08344`]` **[Rules of Practice for Adjudication Proceedings; Rescission](https://www.indexdata.org/rules-of-practice-for-adjudication-proceedings-rescission/)** — `2025-05-13` | `21 Pages`
-- `[`2025-08286`]` **[Interpretive Rules, Policy Statements, and Advisory Opinions; Withdrawal](https://www.indexdata.org/interpretive-rules-policy-statements-and-advisory-opinions-withdrawal/)** — `2025-05-12` | `4 Pages`
-- `[`2025-00565`]` **[Electronic Fund Transfers Through Accounts Established Primarily for Personal, Family, or Household Purposes Using Emerging Payment Mechanisms](https://www.indexdata.org/electronic-fund-transfers-through-accounts-established-primarily-for-personal-family-or-household-purposes-using-emerging-payment-mechanisms/)** — `2025-01-15` | `5 Pages`
-- `[`2025-00381`]` **[Truth in Lending (Regulation Z); Consumer Credit Offered to Borrowers in Advance of Expected Receipt of Compensation for Work](https://www.indexdata.org/truth-in-lending-regulation-z-consumer-credit-offered-to-borrowers-in-advance-of-expected-receipt-of-compensation-for-work/)** — `2025-01-15` | `3 Pages`
-- `[`2025-00633`]` **[Prohibited Terms and Conditions in Agreements for Consumer Financial Products or Services (Regulation AA)](https://www.indexdata.org/prohibited-terms-and-conditions-in-agreements-for-consumer-financial-products-or-services-regulation-aa/)** — `2025-01-14` | `31 Pages`
-- `[`2024-31385`]` **[Fees for Instantaneously Declined Transactions; Withdrawal of Proposed Rule](https://www.indexdata.org/fees-for-instantaneously-declined-transactions-withdrawal-of-proposed-rule/)** — `2025-01-14` | `3 Pages`
-- `[`2024-30824`]` **[Prohibition on Creditors and Consumer Reporting Agencies Concerning Medical Information (Regulation V)](https://www.indexdata.org/prohibition-on-creditors-and-consumer-reporting-agencies-concerning-medical-information-regulation-v/)** — `2025-01-14` | `99 Pages`
-- `[`2024-30628`]` **[Residential Property Assessed Clean Energy Financing (Regulation Z)](https://www.indexdata.org/residential-property-assessed-clean-energy-financing-regulation-z/)** — `2025-01-10` | `115 Pages`
-
 ### [Postal Service](https://www.indexdata.org/united-states/postal-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/postal-service/](https://www.indexdata.org/united-states/postal-service/) | [RSS Feed](https://www.indexdata.org/united-states/postal-service/feed/)
 
@@ -1523,6 +1503,26 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/postal-ser
 - `[`2025-01938`]` **[International Competitive Services and Price Changes](https://www.indexdata.org/international-competitive-services-and-price-changes/)** — `2025-01-30` | `3 Pages`
 - `[`2025-01618`]` **[New Mailing Standards for Hazardous Materials Outer Packaging and Nonregulated Toxic Materials](https://www.indexdata.org/new-mailing-standards-for-hazardous-materials-outer-packaging-and-nonregulated-toxic-materials/)** — `2025-01-27` | `6 Pages`
 - `[`2025-01062`]` **[Inspection Service Authority; Civil Monetary Penalty Inflation Adjustment](https://www.indexdata.org/inspection-service-authority-civil-monetary-penalty-inflation-adjustment/)** — `2025-01-17` | `3 Pages`
+
+### [Consumer Financial Protection Bureau](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/consumer-financial-protection-bureau/](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/feed/)
+
+- `[`2025-11248`]` **[Consumer Financial Civil Penalty Fund Rule Amendment](https://www.indexdata.org/consumer-financial-civil-penalty-fund-rule-amendment/)** — `2025-06-18` | `3 Pages`
+- `[`2025-11244`]` **[Small Business Lending Under the Equal Credit Opportunity Act (Regulation B); Extension of Compliance Dates](https://www.indexdata.org/small-business-lending-under-the-equal-credit-opportunity-act-regulation-b-extension-of-compliance-dates-2/)** — `2025-06-18` | `10 Pages`
+- `[`2025-11241`]` **[Procedure Relating to Rulemaking; Rescission](https://www.indexdata.org/procedure-relating-to-rulemaking-rescission/)** — `2025-06-18` | `2 Pages`
+- `[`2025-08640`]` **[Rescission of State Official Notification Rules](https://www.indexdata.org/rescission-of-state-official-notification-rules/)** — `2025-05-21` | `2 Pages`
+- `[`2025-08643`]` **[Protections for Borrowers Affected by the COVID-19 Emergency Under the Real Estate Settlement Procedures Act (RESPA), Regulation X; Rescission](https://www.indexdata.org/protections-for-borrowers-affected-by-the-covid-19-emergency-under-the-real-estate-settlement-procedures-act-respa-regulation-x-rescission/)** — `2025-05-16` | `5 Pages`
+- `[`2025-08644`]` **[Protecting Americans From Harmful Data Broker Practices (Regulation V); Withdrawal of Proposed Rule](https://www.indexdata.org/protecting-americans-from-harmful-data-broker-practices-regulation-v-withdrawal-of-proposed-rule/)** — `2025-05-15` | `2 Pages`
+- `[`2025-08641`]` **[Authority of States To Enforce the Consumer Financial Protection Act of 2010; Rescission](https://www.indexdata.org/authority-of-states-to-enforce-the-consumer-financial-protection-act-of-2010-rescission/)** — `2025-05-15` | `3 Pages`
+- `[`2025-08347`]` **[Procedures for Supervisory Designation Proceedings](https://www.indexdata.org/procedures-for-supervisory-designation-proceedings-2/)** — `2025-05-14` | `6 Pages`
+- `[`2025-08345`]` **[Registry of Nonbank Covered Persons Subject to Certain Agency and Court Orders; Proposed Rescission](https://www.indexdata.org/registry-of-nonbank-covered-persons-subject-to-certain-agency-and-court-orders-proposed-rescission/)** — `2025-05-14` | `3 Pages`
+- `[`2025-08344`]` **[Rules of Practice for Adjudication Proceedings; Rescission](https://www.indexdata.org/rules-of-practice-for-adjudication-proceedings-rescission/)** — `2025-05-13` | `21 Pages`
+- `[`2025-08286`]` **[Interpretive Rules, Policy Statements, and Advisory Opinions; Withdrawal](https://www.indexdata.org/interpretive-rules-policy-statements-and-advisory-opinions-withdrawal/)** — `2025-05-12` | `4 Pages`
+- `[`2025-00565`]` **[Electronic Fund Transfers Through Accounts Established Primarily for Personal, Family, or Household Purposes Using Emerging Payment Mechanisms](https://www.indexdata.org/electronic-fund-transfers-through-accounts-established-primarily-for-personal-family-or-household-purposes-using-emerging-payment-mechanisms/)** — `2025-01-15` | `5 Pages`
+- `[`2025-00381`]` **[Truth in Lending (Regulation Z); Consumer Credit Offered to Borrowers in Advance of Expected Receipt of Compensation for Work](https://www.indexdata.org/truth-in-lending-regulation-z-consumer-credit-offered-to-borrowers-in-advance-of-expected-receipt-of-compensation-for-work/)** — `2025-01-15` | `3 Pages`
+- `[`2025-00633`]` **[Prohibited Terms and Conditions in Agreements for Consumer Financial Products or Services (Regulation AA)](https://www.indexdata.org/prohibited-terms-and-conditions-in-agreements-for-consumer-financial-products-or-services-regulation-aa/)** — `2025-01-14` | `31 Pages`
+- `[`2024-31385`]` **[Fees for Instantaneously Declined Transactions; Withdrawal of Proposed Rule](https://www.indexdata.org/fees-for-instantaneously-declined-transactions-withdrawal-of-proposed-rule/)** — `2025-01-14` | `3 Pages`
+- `[`2024-30824`]` **[Prohibition on Creditors and Consumer Reporting Agencies Concerning Medical Information (Regulation V)](https://www.indexdata.org/prohibition-on-creditors-and-consumer-reporting-agencies-concerning-medical-information-regulation-v/)** — `2025-01-14` | `99 Pages`
 
 ### [Office of the Secretary](https://www.indexdata.org/united-states/office-of-the-secretary/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/office-of-the-secretary/](https://www.indexdata.org/united-states/office-of-the-secretary/) | [RSS Feed](https://www.indexdata.org/united-states/office-of-the-secretary/feed/)

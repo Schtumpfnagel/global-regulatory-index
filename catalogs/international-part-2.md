@@ -4,16 +4,16 @@
 **Canonical Jurisdiction Archive Hub:** [https://www.indexdata.org/international/](https://www.indexdata.org/international/)  
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/international/feed/](https://www.indexdata.org/international/feed/)  
 **Governing Open-Government Framework:** *WB OA Policy / CC BY 3.0 IGO & CC BY 4.0*  
-**Total Indexed Dossiers in International:** `1,682` across `30` issuing authorities  
+**Total Indexed Dossiers in International:** `1,683` across `30` issuing authorities  
 **Catalog Volumes:** [Part 1](international.md) | **[Part 2 (Current)]**  
-**Last Automated Sync:** `2026-12-14 22:07 UTC`
+**Last Automated Sync:** `2026-12-14 23:26 UTC`
 
 ---
 
 ## Issuing Authorities in International (30 Authorities)
 
 - **[European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)** (`324` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/) | [Wikidata `Q1377617`](https://www.wikidata.org/wiki/Q1377617)
-- **[World Bank](https://www.indexdata.org/international/world-bank/)** (`302` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/) | [Wikidata `Q7164`](https://www.wikidata.org/wiki/Q7164)
+- **[World Bank](https://www.indexdata.org/international/world-bank/)** (`303` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/) | [Wikidata `Q7164`](https://www.wikidata.org/wiki/Q7164)
 - **[Food and Agriculture Organization (FAO)](https://www.indexdata.org/international/food-and-agriculture-organization-fao/)** (`273` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao/feed/) | [Wikidata `Q82151`](https://www.wikidata.org/wiki/Q82151)
 - **[European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)** (`151` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/) | [Wikidata `Q899683`](https://www.wikidata.org/wiki/Q899683)
 - **[European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/)** (`137` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/feed/) | [Wikidata `Q806640`](https://www.wikidata.org/wiki/Q806640)
@@ -45,11 +45,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–1,682 of 1,682)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–1,683 of 1,683)
 
 ### [European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-food-safety-authority-efsa/](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/)
 
+- `[`EFSA-OA-W4401758697`]` **[Optimized methods for measuring competitive binding of chemical substances to thyroid hormone distributor proteins transthyretin and thyroxine binding globulin](https://www.indexdata.org/optimized-methods-for-measuring-competitive-binding-of-chemical-substances-to-thyroid-hormone-distributor-proteins-transthyretin-and-thyroxine-binding-globulin/)** — `2024-08-21` | `13 Pages`
 - `[`EFSA-OA-W4400822668`]` **[Retrospective Detection of Ophidiomyces ophidiicola from Snake Moults Collected in Bieszczady Mountains, Poland](https://www.indexdata.org/retrospective-detection-of-ophidiomyces-ophidiicola-from-snake-moults-collected-in-bieszczady-mountains-poland/)** — `2024-07-19` | `17 Pages`
 - `[`EFSA-KJ-10693980`]` **[EFSA Climate Suitability Analysis of Phlyctinus callosus](https://www.indexdata.org/efsa-climate-suitability-analysis-of-phlyctinus-callosus/)** — `2024-07-05` | `18 Pages`
 - `[`EFSA-CELLAR-F343F06B-3A82-11EF-A1CB-01AA75ED71A1`]` **[EFSA consolidated annual activity report 2023.](https://www.indexdata.org/efsa-consolidated-annual-activity-report-2023/)** — `2024-07-04` | `124 Pages`
