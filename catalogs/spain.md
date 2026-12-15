@@ -5,16 +5,16 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/spain/feed/](https://www.indexdata.org/spain/feed/)  
 **Wikidata Sovereign Entity:** [`Q29`](https://www.wikidata.org/wiki/Q29)  
 **Governing Open-Government Framework:** *Art. 13 TRLPI (RDL 1/1996) & Law 37/2007 on Re-use of Public Sector Information (RD 1495/2011)*  
-**Total Indexed Dossiers in Spain:** `53` across `10` issuing authorities  
-**Last Automated Sync:** `2026-12-15 12:02 UTC`
+**Total Indexed Dossiers in Spain:** `58` across `10` issuing authorities  
+**Last Automated Sync:** `2026-12-15 12:58 UTC`
 
 ---
 
 ## Issuing Authorities in Spain (10 Authorities)
 
+- **[Government of Spain (Datos.gob.es)](https://www.indexdata.org/spain/government-of-spain-datos-gob-es/)** (`13` dossiers) — [Authority Archive](https://www.indexdata.org/spain/government-of-spain-datos-gob-es/) | [RSS Feed](https://www.indexdata.org/spain/government-of-spain-datos-gob-es/feed/)
 - **[Center for Energy, Environmental and Technological Research (CIEMAT)](https://www.indexdata.org/spain/center-for-energy-environmental-and-technological-research-ciemat/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/spain/center-for-energy-environmental-and-technological-research-ciemat/) | [RSS Feed](https://www.indexdata.org/spain/center-for-energy-environmental-and-technological-research-ciemat/feed/)
 - **[Ombudsman of Spain (Defensor del Pueblo)](https://www.indexdata.org/spain/ombudsman-of-spain-defensor-del-pueblo/)** (`9` dossiers) — [Authority Archive](https://www.indexdata.org/spain/ombudsman-of-spain-defensor-del-pueblo/) | [RSS Feed](https://www.indexdata.org/spain/ombudsman-of-spain-defensor-del-pueblo/feed/)
-- **[Government of Spain (Datos.gob.es)](https://www.indexdata.org/spain/government-of-spain-datos-gob-es/)** (`8` dossiers) — [Authority Archive](https://www.indexdata.org/spain/government-of-spain-datos-gob-es/) | [RSS Feed](https://www.indexdata.org/spain/government-of-spain-datos-gob-es/feed/)
 - **[National Institute of Aerospace Technology (Instituto Nacional de Técnica Aeroespacial - INTA)](https://www.indexdata.org/spain/national-institute-of-aerospace-technology-instituto-nacional-de-t-cnica-aeroespacial-inta/)** (`8` dossiers) — [Authority Archive](https://www.indexdata.org/spain/national-institute-of-aerospace-technology-instituto-nacional-de-t-cnica-aeroespacial-inta/) | [RSS Feed](https://www.indexdata.org/spain/national-institute-of-aerospace-technology-instituto-nacional-de-t-cnica-aeroespacial-inta/feed/)
 - **[Spanish National Research Council (CSIC)](https://www.indexdata.org/spain/spanish-national-research-council-csic/)** (`8` dossiers) — [Authority Archive](https://www.indexdata.org/spain/spanish-national-research-council-csic/) | [RSS Feed](https://www.indexdata.org/spain/spanish-national-research-council-csic/feed/)
 - **[Spanish National Center for Cardiovascular Research (CNIC)](https://www.indexdata.org/spain/spanish-national-center-for-cardiovascular-research-cnic/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/spain/spanish-national-center-for-cardiovascular-research-cnic/) | [RSS Feed](https://www.indexdata.org/spain/spanish-national-center-for-cardiovascular-research-cnic/feed/)
@@ -25,7 +25,24 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–53 of 53)
+## Indexed Statutory & Regulatory Dossiers (Records 1–58 of 58)
+
+### [Government of Spain (Datos.gob.es)](https://www.indexdata.org/spain/government-of-spain-datos-gob-es/)
+Canonical Authority Archive: [https://www.indexdata.org/spain/government-of-spain-datos-gob-es/](https://www.indexdata.org/spain/government-of-spain-datos-gob-es/) | [RSS Feed](https://www.indexdata.org/spain/government-of-spain-datos-gob-es/feed/)
+
+- `[`ES-EUODP-https-datos-madrid-es-dataset-300621-0-lista-espera-may`]` **[Waiting list of municipal residence for elderly people with physical deterioration](https://www.indexdata.org/waiting-list-of-municipal-residence-for-elderly-people-with-physical-deterioration/)** — `2026-12-11` | `2 Pages`
+- `[`ES-EUODP-https-datos-madrid-es-dataset-300620-0-lista-espera-may`]` **[Municipal residence waiting list for seniors with Alzheimer's type cognitive impairment or other dementias](https://www.indexdata.org/municipal-residence-waiting-list-for-seniors-with-alzheimers-type-cognitive-impairment-or-other-dementias/)** — `2026-12-11` | `2 Pages`
+- `[`ES-EUODP-https-datos-madrid-es-dataset-300619-0-lista-espera-apa`]` **[Waiting list of municipal apartments for the elderly](https://www.indexdata.org/waiting-list-of-municipal-apartments-for-the-elderly/)** — `2026-12-11` | `2 Pages`
+- `[`ES-EUODP-https-datos-madrid-es-dataset-212411-0-madrid-avisa`]` **[Citizens’ notices](https://www.indexdata.org/citizens-notices/)** — `2026-12-11` | `3 Pages`
+- `[`ES-EUODP-https-datos-madrid-es-dataset-208862-7650046-ocio_salas`]` **[Artistic showrooms: theatres, cinemas, film theatres, auditoriums and concert halls](https://www.indexdata.org/artistic-showrooms-theatres-cinemas-film-theatres-auditoriums-and-concert-halls/)** — `2026-12-11` | `2 Pages`
+- `[`ES-EUODP-https-datos-madrid-es-dataset-209426-0-templos-catolica`]` **[Catholic temples and churches](https://www.indexdata.org/catholic-temples-and-churches/)** — `2026-11-06` | `2 Pages`
+- `[`ES-EUODP-https-datos-madrid-es-dataset-300623-0-lista-espera-cen`]` **[Waiting list of day centres for the physically impaired elderly](https://www.indexdata.org/waiting-list-of-day-centres-for-the-physically-impaired-elderly/)** — `2026-10-24` | `2 Pages`
+- `[`ES-EUODP-https-datos-madrid-es-dataset-300622-0-lista-espera-cen`]` **[Waiting list of day centers for elderly people with Alzheimer's](https://www.indexdata.org/waiting-list-of-day-centers-for-elderly-people-with-alzheimers/)** — `2026-10-24` | `2 Pages`
+- `[`ES-EUODP-https-datos-madrid-es-dataset-300322-0-oficinas-contrib`]` **[Offices of Integral Attention to the Taxpayer (OAIC)](https://www.indexdata.org/offices-of-integral-attention-to-the-taxpayer-oaic/)** — `2026-10-24` | `4 Pages`
+- `[`ES-EUODP-https-datos-madrid-es-dataset-300261-0-agenda-proximas`]` **[Upcoming Urban Careers](https://www.indexdata.org/upcoming-urban-careers/)** — `2026-10-24` | `3 Pages`
+- `[`ES-EUODP-https-datos-madrid-es-dataset-217921-0-salas-estudio`]` **[Study and reading rooms](https://www.indexdata.org/study-and-reading-rooms/)** — `2026-10-24` | `2 Pages`
+- `[`ES-EUODP-https-datos-madrid-es-dataset-212904-0-centros-ensenanz`]` **[Headquarters. Schools](https://www.indexdata.org/headquarters-schools/)** — `2026-10-24` | `2 Pages`
+- `[`ES-EUODP-https-datos-madrid-es-dataset-232993-0-normativa-munici`]` **[Municipal regulations](https://www.indexdata.org/municipal-regulations/)** — `2026-10-17` | `3 Pages`
 
 ### [Center for Energy, Environmental and Technological Research (CIEMAT)](https://www.indexdata.org/spain/center-for-energy-environmental-and-technological-research-ciemat/)
 Canonical Authority Archive: [https://www.indexdata.org/spain/center-for-energy-environmental-and-technological-research-ciemat/](https://www.indexdata.org/spain/center-for-energy-environmental-and-technological-research-ciemat/) | [RSS Feed](https://www.indexdata.org/spain/center-for-energy-environmental-and-technological-research-ciemat/feed/)
@@ -53,18 +70,6 @@ Canonical Authority Archive: [https://www.indexdata.org/spain/ombudsman-of-spain
 - `[`ES-DEFENSOR-5291`]` **[Resumen MNP 2021_ingles](https://www.indexdata.org/resumen-mnp-2021_ingles/)** — `2022-09-22` | `99 Pages`
 - `[`ES-DEFENSOR-5181`]` **[Executive Summary 2021 Annual Report](https://www.indexdata.org/executive-summary-2021-annual-report/)** — `2022-05-03` | `10 Pages`
 - `[`ES-DEFENSOR-5179`]` **[Executive Summary 2020 Annual Report](https://www.indexdata.org/executive-summary-2020-annual-report/)** — `2022-05-03` | `22 Pages`
-
-### [Government of Spain (Datos.gob.es)](https://www.indexdata.org/spain/government-of-spain-datos-gob-es/)
-Canonical Authority Archive: [https://www.indexdata.org/spain/government-of-spain-datos-gob-es/](https://www.indexdata.org/spain/government-of-spain-datos-gob-es/) | [RSS Feed](https://www.indexdata.org/spain/government-of-spain-datos-gob-es/feed/)
-
-- `[`ES-EUODP-https-datos-madrid-es-dataset-209426-0-templos-catolica`]` **[Catholic temples and churches](https://www.indexdata.org/catholic-temples-and-churches/)** — `2026-11-06` | `2 Pages`
-- `[`ES-EUODP-https-datos-madrid-es-dataset-300623-0-lista-espera-cen`]` **[Waiting list of day centres for the physically impaired elderly](https://www.indexdata.org/waiting-list-of-day-centres-for-the-physically-impaired-elderly/)** — `2026-10-24` | `2 Pages`
-- `[`ES-EUODP-https-datos-madrid-es-dataset-300622-0-lista-espera-cen`]` **[Waiting list of day centers for elderly people with Alzheimer's](https://www.indexdata.org/waiting-list-of-day-centers-for-elderly-people-with-alzheimers/)** — `2026-10-24` | `2 Pages`
-- `[`ES-EUODP-https-datos-madrid-es-dataset-300322-0-oficinas-contrib`]` **[Offices of Integral Attention to the Taxpayer (OAIC)](https://www.indexdata.org/offices-of-integral-attention-to-the-taxpayer-oaic/)** — `2026-10-24` | `4 Pages`
-- `[`ES-EUODP-https-datos-madrid-es-dataset-300261-0-agenda-proximas`]` **[Upcoming Urban Careers](https://www.indexdata.org/upcoming-urban-careers/)** — `2026-10-24` | `3 Pages`
-- `[`ES-EUODP-https-datos-madrid-es-dataset-217921-0-salas-estudio`]` **[Study and reading rooms](https://www.indexdata.org/study-and-reading-rooms/)** — `2026-10-24` | `2 Pages`
-- `[`ES-EUODP-https-datos-madrid-es-dataset-212904-0-centros-ensenanz`]` **[Headquarters. Schools](https://www.indexdata.org/headquarters-schools/)** — `2026-10-24` | `2 Pages`
-- `[`ES-EUODP-https-datos-madrid-es-dataset-232993-0-normativa-munici`]` **[Municipal regulations](https://www.indexdata.org/municipal-regulations/)** — `2026-10-17` | `3 Pages`
 
 ### [National Institute of Aerospace Technology (Instituto Nacional de Técnica Aeroespacial - INTA)](https://www.indexdata.org/spain/national-institute-of-aerospace-technology-instituto-nacional-de-t-cnica-aeroespacial-inta/)
 Canonical Authority Archive: [https://www.indexdata.org/spain/national-institute-of-aerospace-technology-instituto-nacional-de-t-cnica-aeroespacial-inta/](https://www.indexdata.org/spain/national-institute-of-aerospace-technology-instituto-nacional-de-t-cnica-aeroespacial-inta/) | [RSS Feed](https://www.indexdata.org/spain/national-institute-of-aerospace-technology-instituto-nacional-de-t-cnica-aeroespacial-inta/feed/)

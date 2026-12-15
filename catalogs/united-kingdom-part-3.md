@@ -5,16 +5,16 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `4,322` across `126` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `4,329` across `126` issuing authorities  
 **Catalog Volumes:** [Part 1](united-kingdom.md) | [Part 2](united-kingdom-part-2.md) | **[Part 3 (Current)]**  
-**Last Automated Sync:** `2026-12-15 12:02 UTC`
+**Last Automated Sync:** `2026-12-15 12:58 UTC`
 
 ---
 
 ## Issuing Authorities in United Kingdom (126 Authorities)
 
 - **[HM Government Legislation](https://www.indexdata.org/united-kingdom/hm-government-legislation/)** (`501` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-government-legislation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government-legislation/feed/)
-- **[HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)** (`413` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
+- **[HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)** (`420` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
 - **[HM Treasury](https://www.indexdata.org/united-kingdom/hm-treasury/)** (`314` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-treasury/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-treasury/feed/)
 - **[Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)** (`240` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
 - **[Ministry of Housing, Communities and Local Government](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/)** (`217` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/feed/)
@@ -142,11 +142,14 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,322 of 4,322)
+## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,329 of 4,329)
 
 ### [HM Government Legislation](https://www.indexdata.org/united-kingdom/hm-government-legislation/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-government-legislation/](https://www.indexdata.org/united-kingdom/hm-government-legislation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government-legislation/feed/)
 
+- `[`UKSI-2026-107`]` **[The Power to Award Degrees etc. (Point Blank Limited) Order 2026](https://www.indexdata.org/the-power-to-award-degrees-etc-point-blank-limited-order-2026/)** — `2026-02-09` | `2 Pages`
+- `[`UKSI-2026-198`]` **[The Church Representation Rules (Amendment) Resolution 2026](https://www.indexdata.org/the-church-representation-rules-amendment-resolution-2026/)** — `2026-02-08` | `2 Pages`
+- `[`UKSI-2026-131`]` **[The Stonestreet Green Solar (Correction) Order 2026](https://www.indexdata.org/the-stonestreet-green-solar-correction-order-2026/)** — `2026-02-05` | `4 Pages`
 - `[`UKSI-2026-111`]` **[The Compulsory Purchase of Land (Prescribed Forms) (Ministers) (Amendment) Regulations 2026](https://www.indexdata.org/the-compulsory-purchase-of-land-prescribed-forms-ministers-amendment-regulations-2026/)** — `2026-02-05` | `44 Pages`
 - `[`UKSI-2026-537`]` **[The A46 Coventry Junctions (Walsgrave) Development Consent Order 2026](https://www.indexdata.org/the-a46-coventry-junctions-walsgrave-development-consent-order-2026/)** — `2026-02-04` | `76 Pages`
 - `[`UKSI-2026-104`]` **[The Communications (Television Licensing) (Amendment) Regulations 2026](https://www.indexdata.org/the-communications-television-licensing-amendment-regulations-2026/)** — `2026-02-04` | `12 Pages`
@@ -482,6 +485,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-govern
 ### [HM Treasury](https://www.indexdata.org/united-kingdom/hm-treasury/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-treasury/](https://www.indexdata.org/united-kingdom/hm-treasury/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-treasury/feed/)
 
+- `[`UKSI-2026-117`]` **[The Police and Criminal Evidence (Northern Ireland) Order 1989 (Application to Immigration Officers and Designated Customs Officials in Northern Ireland) and Consequential Amendments Regulations 2026](https://www.indexdata.org/the-police-and-criminal-evidence-northern-ireland-order-1989-application-to-immigration-officers-and-designated-customs-officials-in-northern-ireland-and-consequential-amendments-regulations-2026/)** — `2026-02-09` | `20 Pages`
 - `[`UKSI-2026-102`]` **[The Financial Services and Markets Act 2000 (Cryptoassets) Regulations 2026](https://www.indexdata.org/the-financial-services-and-markets-act-2000-cryptoassets-regulations-2026/)** — `2026-02-04` | `68 Pages`
 - `[`UKSI-2026-93`]` **[The Income Tax (Tax Treatment of Scottish Carer Supplement and Exemption of Carer Additional Person Payment) Regulations 2026](https://www.indexdata.org/the-income-tax-tax-treatment-of-scottish-carer-supplement-and-exemption-of-carer-additional-person-payment-regulations-2026/)** — `2026-02-03` | `2 Pages`
 - `[`UKSI-2026-92`]` **[The Designation of Special Tax Sites (Glasgow City Region Investment Zone) Regulations 2026](https://www.indexdata.org/the-designation-of-special-tax-sites-glasgow-city-region-investment-zone-regulations-2026/)** — `2026-02-03` | `2 Pages`
@@ -1007,6 +1011,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 ### [Home Office](https://www.indexdata.org/united-kingdom/home-office/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/home-office/](https://www.indexdata.org/united-kingdom/home-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/home-office/feed/)
 
+- `[`UKSI-2026-118`]` **[The Firearms (Revocation, Consequential Amendment and Saving Provision) Regulations 2026](https://www.indexdata.org/the-firearms-revocation-consequential-amendment-and-saving-provision-regulations-2026/)** — `2026-02-09` | `4 Pages`
 - `[`UKSI-2026-112`]` **[The Public Order Act 2023 (Interference With Use or Operation of Key National Infrastructure) Regulations 2026](https://www.indexdata.org/the-public-order-act-2023-interference-with-use-or-operation-of-key-national-infrastructure-regulations-2026/)** — `2026-02-05` | `2 Pages`
 - `[`UKSI-2026-98`]` **[The Immigration (Isle of Man) (Amendment) Order 2026](https://www.indexdata.org/the-immigration-isle-of-man-amendment-order-2026/)** — `2026-02-03` | `4 Pages`
 - `[`UKSI-2026-95`]` **[The Immigration (Certificate of Entitlement to Right of Abode in the United Kingdom) (Amendment) Regulations 2026](https://www.indexdata.org/the-immigration-certificate-of-entitlement-to-right-of-abode-in-the-united-kingdom-amendment-regulations-2026/)** — `2026-02-03` | `4 Pages`
@@ -1188,6 +1193,8 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 ### [Department for Business and Trade](https://www.indexdata.org/united-kingdom/department-for-business-and-trade/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-business-and-trade/](https://www.indexdata.org/united-kingdom/department-for-business-and-trade/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-business-and-trade/feed/)
 
+- `[`UKSI-2026-113`]` **[The Universal Credit and Employment and Support Allowance (Rates of Allowances) (Amendment) Regulations 2026](https://www.indexdata.org/the-universal-credit-and-employment-and-support-allowance-rates-of-allowances-amendment-regulations-2026/)** — `2026-02-06` | `12 Pages`
+- `[`UKSI-2026-115`]` **[The Tribunal Procedure and Employment Tribunal Procedure (Amendment) Rules 2026](https://www.indexdata.org/the-tribunal-procedure-and-employment-tribunal-procedure-amendment-rules-2026/)** — `2026-02-05` | `12 Pages`
 - `[`UKSI-2026-114`]` **[The Employment Appeal Tribunal (Amendment) Rules 2026](https://www.indexdata.org/the-employment-appeal-tribunal-amendment-rules-2026/)** — `2026-02-05` | `4 Pages`
 - `[`UKSI-2026-109`]` **[The Cosmetic Products Regulation (EC) No 1223/2009 (Restriction of Chemical Substances) (Amendment and Transitional Provisions) (No. 2) Regulations 2026](https://www.indexdata.org/the-cosmetic-products-regulation-ec-no-1223-2009-restriction-of-chemical-substances-amendment-and-transitional-provisions-no-2-regulations-2026/)** — `2026-02-04` | `8 Pages`
 - `[`UKSI-2026-57`]` **[The Economic Crime and Corporate Transparency Act 2023 (Commencement No. 7) Regulations 2026](https://www.indexdata.org/the-economic-crime-and-corporate-transparency-act-2023-commencement-no-7-regulations-2026/)** — `2026-01-23` | `8 Pages`
