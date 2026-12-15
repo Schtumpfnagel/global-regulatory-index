@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,382` across `263` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,383` across `263` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | **[Part 6 (Current)]** | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-15 17:00 UTC`
+**Last Automated Sync:** `2026-12-15 18:03 UTC`
 
 ---
 
@@ -47,7 +47,7 @@
 - **[National Aeronautics and Space Administration](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration/)** (`87` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration/feed/)
 - **[Housing and Urban Development Department](https://www.indexdata.org/united-states/housing-and-urban-development-department/)** (`85` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/housing-and-urban-development-department/) | [RSS Feed](https://www.indexdata.org/united-states/housing-and-urban-development-department/feed/)
 - **[Defense Acquisition Regulations System](https://www.indexdata.org/united-states/defense-acquisition-regulations-system/)** (`84` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/defense-acquisition-regulations-system/) | [RSS Feed](https://www.indexdata.org/united-states/defense-acquisition-regulations-system/feed/)
-- **[U.S. Department of Energy (DOE)](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/)** (`83` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/feed/)
+- **[U.S. Department of Energy (DOE)](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/)** (`84` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/feed/)
 - **[Federal Motor Carrier Safety Administration](https://www.indexdata.org/united-states/federal-motor-carrier-safety-administration/)** (`82` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-motor-carrier-safety-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-motor-carrier-safety-administration/feed/)
 - **[National Credit Union Administration](https://www.indexdata.org/united-states/national-credit-union-administration/)** (`82` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-credit-union-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-credit-union-administration/feed/)
 - **[Commodity Futures Trading Commission](https://www.indexdata.org/united-states/commodity-futures-trading-commission/)** (`81` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/commodity-futures-trading-commission/) | [RSS Feed](https://www.indexdata.org/united-states/commodity-futures-trading-commission/feed/)
@@ -279,7 +279,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 7,501–9,000 of 16,382)
+## Indexed Statutory & Regulatory Dossiers (Records 7,501–9,000 of 16,383)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
@@ -1063,6 +1063,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guar
 ### [National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
 
+- `[`2025-11711`]` **[Magnuson-Stevens Act Provisions; Fisheries of the Northeastern United States; Fisheries of the Northeastern United States; 2025-2027 Atlantic Herring Fishery Specifications](https://www.indexdata.org/magnuson-stevens-act-provisions-fisheries-of-the-northeastern-united-states-fisheries-of-the-northeastern-united-states-2025-2027-atlantic-herring-fishery-specifications-2/)** — `2025-06-25` | `7 Pages`
 - `[`2025-11654`]` **[Pacific Halibut Fisheries of the West Coast; Management Measures for the Area 2A Pacific Halibut Directed Commercial Fishery](https://www.indexdata.org/pacific-halibut-fisheries-of-the-west-coast-management-measures-for-the-area-2a-pacific-halibut-directed-commercial-fishery/)** — `2025-06-25` | `4 Pages`
 - `[`2025-11554`]` **[Fisheries Off West Coast States; Modification of the West Coast Salmon Fisheries; Inseason Action #20](https://www.indexdata.org/fisheries-off-west-coast-states-modification-of-the-west-coast-salmon-fisheries-inseason-action-20/)** — `2025-06-24` | `2 Pages`
 - `[`2025-11159`]` **[Fisheries of the Exclusive Economic Zone off Alaska; Cook Inlet; Final 2025 Harvest Specifications for Salmon](https://www.indexdata.org/fisheries-of-the-exclusive-economic-zone-off-alaska-cook-inlet-final-2025-harvest-specifications-for-salmon/)** — `2025-06-17` | `9 Pages`
@@ -1501,26 +1502,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/postal-ser
 - `[`2025-01618`]` **[New Mailing Standards for Hazardous Materials Outer Packaging and Nonregulated Toxic Materials](https://www.indexdata.org/new-mailing-standards-for-hazardous-materials-outer-packaging-and-nonregulated-toxic-materials/)** — `2025-01-27` | `6 Pages`
 - `[`2025-01062`]` **[Inspection Service Authority; Civil Monetary Penalty Inflation Adjustment](https://www.indexdata.org/inspection-service-authority-civil-monetary-penalty-inflation-adjustment/)** — `2025-01-17` | `3 Pages`
 
-### [Internal Revenue Service](https://www.indexdata.org/united-states/internal-revenue-service/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/internal-revenue-service/](https://www.indexdata.org/united-states/internal-revenue-service/) | [RSS Feed](https://www.indexdata.org/united-states/internal-revenue-service/feed/)
-
-- `[`2025-09981`]` **[Source of Income From Cloud Transactions; Hearing](https://www.indexdata.org/source-of-income-from-cloud-transactions-hearing/)** — `2025-06-03` | `2 Pages`
-- `[`2025-09858`]` **[Request for Information Regarding the Prescription Drug Machine-Readable File Requirement in the Transparency in Coverage Final Rule](https://www.indexdata.org/request-for-information-regarding-the-prescription-drug-machine-readable-file-requirement-in-the-transparency-in-coverage-final-rule/)** — `2025-06-02` | `6 Pages`
-- `[`2025-08929`]` **[Estate Tax Closing Letter User Fee Update](https://www.indexdata.org/estate-tax-closing-letter-user-fee-update-4/)** — `2025-05-20` | `3 Pages`
-- `[`2025-08928`]` **[Estate Tax Closing Letter User Fee Update](https://www.indexdata.org/estate-tax-closing-letter-user-fee-update-5/)** — `2025-05-20` | `4 Pages`
-- `[`2025-04757`]` **[Guidance Regarding Certain Matters Relating to Nonrecognition of Gain or Loss in Corporate Separations, Incorporations, and Reorganizations; Technical Correction](https://www.indexdata.org/guidance-regarding-certain-matters-relating-to-nonrecognition-of-gain-or-loss-in-corporate-separations-incorporations-and-reorganizations-technical-correction/)** — `2025-03-24` | `2 Pages`
-- `[`2025-01248`]` **[Taxable Income or Loss and Currency Gain or Loss With Respect to a Qualified Business Unit; Correction](https://www.indexdata.org/taxable-income-or-loss-and-currency-gain-or-loss-with-respect-to-a-qualified-business-unit-correction/)** — `2025-01-17` | `2 Pages`
-- `[`2025-00728`]` **[Certain Employee Remuneration in Excess of $1,000,000 Under Internal Revenue Code Section 162(m)](https://www.indexdata.org/certain-employee-remuneration-in-excess-of-1000000-under-internal-revenue-code-section-162m/)** — `2025-01-16` | `9 Pages`
-- `[`2025-00321`]` **[Guidance Regarding Certain Matters Relating to Nonrecognition of Gain or Loss in Corporate Separations, Incorporations, and Reorganizations](https://www.indexdata.org/guidance-regarding-certain-matters-relating-to-nonrecognition-of-gain-or-loss-in-corporate-separations-incorporations-and-reorganizations/)** — `2025-01-16` | `76 Pages`
-- `[`2025-00312`]` **[Multi-Year Reporting Requirements for Corporate Separations and Related Transactions](https://www.indexdata.org/multi-year-reporting-requirements-for-corporate-separations-and-related-transactions/)** — `2025-01-16` | `5 Pages`
-- `[`2025-00774`]` **[Enhancing Coverage of Preventive Services Under the Affordable Care Act](https://www.indexdata.org/enhancing-coverage-of-preventive-services-under-the-affordable-care-act/)** — `2025-01-15` | `2 Pages`
-- `[`2025-00426`]` **[Resolution of Federal Tax Controversies by the Independent Office of Appeals](https://www.indexdata.org/resolution-of-federal-tax-controversies-by-the-independent-office-of-appeals/)** — `2025-01-15` | `21 Pages`
-- `[`2025-00196`]` **[Section 45Y Clean Electricity Production Credit and Section 48E Clean Electricity Investment Credit](https://www.indexdata.org/section-45y-clean-electricity-production-credit-and-section-48e-clean-electricity-investment-credit/)** — `2025-01-15` | `122 Pages`
-- `[`2025-00501`]` **[Automatic Enrollment Requirements Under Section 414A](https://www.indexdata.org/automatic-enrollment-requirements-under-section-414a/)** — `2025-01-14` | `16 Pages`
-- `[`2025-00393`]` **[Micro-Captive Listed Transactions and Micro-Captive Transactions of Interest](https://www.indexdata.org/micro-captive-listed-transactions-and-micro-captive-transactions-of-interest/)** — `2025-01-14` | `30 Pages`
-- `[`2025-00324`]` **[Certain Partnership Related-Party Basis Adjustment Transactions as Transactions of Interest](https://www.indexdata.org/certain-partnership-related-party-basis-adjustment-transactions-as-transactions-of-interest/)** — `2025-01-14` | `20 Pages`
-- `[`2025-00318`]` **[Rules Regarding Certain Disregarded Payments and Dual Consolidated Losses](https://www.indexdata.org/rules-regarding-certain-disregarded-payments-and-dual-consolidated-losses/)** — `2025-01-14` | `19 Pages`
-
 ### [Securities and Exchange Commission](https://www.indexdata.org/united-states/securities-and-exchange-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/securities-and-exchange-commission/](https://www.indexdata.org/united-states/securities-and-exchange-commission/) | [RSS Feed](https://www.indexdata.org/united-states/securities-and-exchange-commission/feed/)
 
@@ -1540,6 +1521,25 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/securities
 - `[`2025-01923`]` **[Adoption of Updated EDGAR Filer Manual](https://www.indexdata.org/adoption-of-updated-edgar-filer-manual-5/)** — `2025-01-30` | `3 Pages`
 - `[`2025-01864`]` **[Staff Accounting Bulletin No. 122](https://www.indexdata.org/staff-accounting-bulletin-no-122/)** — `2025-01-30` | `2 Pages`
 - `[`2024-30433`]` **[Electronic Submission of Certain Materials Under the Securities Exchange Act of 1934; Amendments Regarding the FOCUS Report](https://www.indexdata.org/electronic-submission-of-certain-materials-under-the-securities-exchange-act-of-1934-amendments-regarding-the-focus-report/)** — `2025-01-21` | `177 Pages`
+
+### [Internal Revenue Service](https://www.indexdata.org/united-states/internal-revenue-service/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/internal-revenue-service/](https://www.indexdata.org/united-states/internal-revenue-service/) | [RSS Feed](https://www.indexdata.org/united-states/internal-revenue-service/feed/)
+
+- `[`2025-09981`]` **[Source of Income From Cloud Transactions; Hearing](https://www.indexdata.org/source-of-income-from-cloud-transactions-hearing/)** — `2025-06-03` | `2 Pages`
+- `[`2025-09858`]` **[Request for Information Regarding the Prescription Drug Machine-Readable File Requirement in the Transparency in Coverage Final Rule](https://www.indexdata.org/request-for-information-regarding-the-prescription-drug-machine-readable-file-requirement-in-the-transparency-in-coverage-final-rule/)** — `2025-06-02` | `6 Pages`
+- `[`2025-08929`]` **[Estate Tax Closing Letter User Fee Update](https://www.indexdata.org/estate-tax-closing-letter-user-fee-update-4/)** — `2025-05-20` | `3 Pages`
+- `[`2025-08928`]` **[Estate Tax Closing Letter User Fee Update](https://www.indexdata.org/estate-tax-closing-letter-user-fee-update-5/)** — `2025-05-20` | `4 Pages`
+- `[`2025-04757`]` **[Guidance Regarding Certain Matters Relating to Nonrecognition of Gain or Loss in Corporate Separations, Incorporations, and Reorganizations; Technical Correction](https://www.indexdata.org/guidance-regarding-certain-matters-relating-to-nonrecognition-of-gain-or-loss-in-corporate-separations-incorporations-and-reorganizations-technical-correction/)** — `2025-03-24` | `2 Pages`
+- `[`2025-01248`]` **[Taxable Income or Loss and Currency Gain or Loss With Respect to a Qualified Business Unit; Correction](https://www.indexdata.org/taxable-income-or-loss-and-currency-gain-or-loss-with-respect-to-a-qualified-business-unit-correction/)** — `2025-01-17` | `2 Pages`
+- `[`2025-00728`]` **[Certain Employee Remuneration in Excess of $1,000,000 Under Internal Revenue Code Section 162(m)](https://www.indexdata.org/certain-employee-remuneration-in-excess-of-1000000-under-internal-revenue-code-section-162m/)** — `2025-01-16` | `9 Pages`
+- `[`2025-00321`]` **[Guidance Regarding Certain Matters Relating to Nonrecognition of Gain or Loss in Corporate Separations, Incorporations, and Reorganizations](https://www.indexdata.org/guidance-regarding-certain-matters-relating-to-nonrecognition-of-gain-or-loss-in-corporate-separations-incorporations-and-reorganizations/)** — `2025-01-16` | `76 Pages`
+- `[`2025-00312`]` **[Multi-Year Reporting Requirements for Corporate Separations and Related Transactions](https://www.indexdata.org/multi-year-reporting-requirements-for-corporate-separations-and-related-transactions/)** — `2025-01-16` | `5 Pages`
+- `[`2025-00774`]` **[Enhancing Coverage of Preventive Services Under the Affordable Care Act](https://www.indexdata.org/enhancing-coverage-of-preventive-services-under-the-affordable-care-act/)** — `2025-01-15` | `2 Pages`
+- `[`2025-00426`]` **[Resolution of Federal Tax Controversies by the Independent Office of Appeals](https://www.indexdata.org/resolution-of-federal-tax-controversies-by-the-independent-office-of-appeals/)** — `2025-01-15` | `21 Pages`
+- `[`2025-00196`]` **[Section 45Y Clean Electricity Production Credit and Section 48E Clean Electricity Investment Credit](https://www.indexdata.org/section-45y-clean-electricity-production-credit-and-section-48e-clean-electricity-investment-credit/)** — `2025-01-15` | `122 Pages`
+- `[`2025-00501`]` **[Automatic Enrollment Requirements Under Section 414A](https://www.indexdata.org/automatic-enrollment-requirements-under-section-414a/)** — `2025-01-14` | `16 Pages`
+- `[`2025-00393`]` **[Micro-Captive Listed Transactions and Micro-Captive Transactions of Interest](https://www.indexdata.org/micro-captive-listed-transactions-and-micro-captive-transactions-of-interest/)** — `2025-01-14` | `30 Pages`
+- `[`2025-00324`]` **[Certain Partnership Related-Party Basis Adjustment Transactions as Transactions of Interest](https://www.indexdata.org/certain-partnership-related-party-basis-adjustment-transactions-as-transactions-of-interest/)** — `2025-01-14` | `20 Pages`
 
 ### [Consumer Financial Protection Bureau](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/consumer-financial-protection-bureau/](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/feed/)

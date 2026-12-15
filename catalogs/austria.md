@@ -5,14 +5,14 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/austria/feed/](https://www.indexdata.org/austria/feed/)  
 **Wikidata Sovereign Entity:** [`Q40`](https://www.wikidata.org/wiki/Q40)  
 **Governing Open-Government Framework:** *UrhG § 7 / IWG 2022 / CC BY 4.0*  
-**Total Indexed Dossiers in Austria:** `242` across `27` issuing authorities  
-**Last Automated Sync:** `2026-12-15 17:00 UTC`
+**Total Indexed Dossiers in Austria:** `245` across `27` issuing authorities  
+**Last Automated Sync:** `2026-12-15 18:03 UTC`
 
 ---
 
 ## Issuing Authorities in Austria (27 Authorities)
 
-- **[Austrian Academy of Sciences (Österreichische Akademie der Wissenschaften - ÖAW)](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/)** (`95` dossiers) — [Authority Archive](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/) | [RSS Feed](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/feed/)
+- **[Austrian Academy of Sciences (Österreichische Akademie der Wissenschaften - ÖAW)](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/)** (`98` dossiers) — [Authority Archive](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/) | [RSS Feed](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/feed/)
 - **[Federal Chancellery of Austria (Bundeskanzleramt)](https://www.indexdata.org/austria/federal-chancellery-of-austria-bundeskanzleramt/)** (`48` dossiers) — [Authority Archive](https://www.indexdata.org/austria/federal-chancellery-of-austria-bundeskanzleramt/) | [RSS Feed](https://www.indexdata.org/austria/federal-chancellery-of-austria-bundeskanzleramt/feed/)
 - **[Austrian National Public Health Institute (Gesundheit Österreich GmbH - GÖG)](https://www.indexdata.org/austria/austrian-national-public-health-institute-gesundheit-sterreich-gmbh-g-g/)** (`32` dossiers) — [Authority Archive](https://www.indexdata.org/austria/austrian-national-public-health-institute-gesundheit-sterreich-gmbh-g-g/) | [RSS Feed](https://www.indexdata.org/austria/austrian-national-public-health-institute-gesundheit-sterreich-gmbh-g-g/feed/)
 - **[Oesterreichische Nationalbank (OeNB)](https://www.indexdata.org/austria/oesterreichische-nationalbank-oenb/)** (`23` dossiers) — [Authority Archive](https://www.indexdata.org/austria/oesterreichische-nationalbank-oenb/) | [RSS Feed](https://www.indexdata.org/austria/oesterreichische-nationalbank-oenb/feed/)
@@ -42,11 +42,13 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–242 of 242)
+## Indexed Statutory & Regulatory Dossiers (Records 1–245 of 245)
 
 ### [Austrian Academy of Sciences (Österreichische Akademie der Wissenschaften - ÖAW)](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/)
 Canonical Authority Archive: [https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/) | [RSS Feed](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/feed/)
 
+- `[`AT-STAT-OEAW-W7239868327`]` **[Per- and polyfluoroalkyl substances (PFAS)-free water-based, scalable inorganic–organic sol–gel coatings for hydrophobic and stain-resistant textiles](https://www.indexdata.org/per-and-polyfluoroalkyl-substances-pfas-free-water-based-scalable-inorganic-organic-sol-gel-coatings-for-hydrophobic-and-stain-resistant-textiles/)** — `2026-12-15` | `21 Pages`
+- `[`AT-STAT-OEAW-W7251801073`]` **[OBELIX: from sensor design to integration in the Belle II vertex detector upgrade](https://www.indexdata.org/obelix-from-sensor-design-to-integration-in-the-belle-ii-vertex-detector-upgrade/)** — `2026-12-11` | `9 Pages`
 - `[`AT-STAT-OEAW-W7165671473`]` **[The structure of a 2-MDa chloroplast RNA polymerase reveals unexpected evolutionary complexity](https://www.indexdata.org/the-structure-of-a-2-mda-chloroplast-rna-polymerase-reveals-unexpected-evolutionary-complexity/)** — `2026-12-11` | `36 Pages`
 - `[`AT-STAT-OEAW-W7160230907`]` **[Rptor/mTORC1 controls cortical size and promotes postnatal cell-type-specific neuronal survival](https://www.indexdata.org/rptor-mtorc1-controls-cortical-size-and-promotes-postnatal-cell-type-specific-neuronal-survival/)** — `2026-12-11` | `22 Pages`
 - `[`AT-STAT-OEAW-W7250251052`]` **[AI facial phenotyping informs variant classification in syndromic inborn errors of immunity](https://www.indexdata.org/ai-facial-phenotyping-informs-variant-classification-in-syndromic-inborn-errors-of-immunity/)** — `2026-12-10` | `18 Pages`
@@ -75,6 +77,7 @@ Canonical Authority Archive: [https://www.indexdata.org/austria/austrian-academy
 - `[`AT-STAT-OEAW-W7241959658`]` **[From gray platelet syndrome to CTLA-4 immune-dysregulation: first experience with abatacept in NBEAL2 deficiency](https://www.indexdata.org/from-gray-platelet-syndrome-to-ctla-4-immune-dysregulation-first-experience-with-abatacept-in-nbeal2-deficiency/)** — `2026-12-01` | `15 Pages`
 - `[`AT-STAT-OEAW-W7163877609`]` **[Spatial and hierarchical strain partitioning across the mouse Achilles tendon enthesis](https://www.indexdata.org/spatial-and-hierarchical-strain-partitioning-across-the-mouse-achilles-tendon-enthesis/)** — `2026-12-01` | `37 Pages`
 - `[`AT-STAT-OEAW-W7241984012`]` **[Between Semantic Vision and Archaeological Practice: Institutional Conditions for Sustainable Semantic Integration – Evidence from the Austrian Archaeological Institute](https://www.indexdata.org/between-semantic-vision-and-archaeological-practice-institutional-conditions-for-sustainable-semantic-integration-evidence-from-the-austrian-archaeological-institute/)** — `2026-11-30` | `15 Pages`
+- `[`AT-STAT-OEAW-W7241570785`]` **[Glacier area and volume changes and their climatic drivers in Austria since the Little Ice Age](https://www.indexdata.org/glacier-area-and-volume-changes-and-their-climatic-drivers-in-austria-since-the-little-ice-age/)** — `2026-11-30` | `42 Pages`
 - `[`AT-STAT-OEAW-W7165667758`]` **[Collective Enhancement in Sideband Cooling of Ion Crystals](https://www.indexdata.org/collective-enhancement-in-sideband-cooling-of-ion-crystals/)** — `2026-11-30` | `12 Pages`
 - `[`AT-STAT-OEAW-W7240263577`]` **[Master Narratives of the Antes: The Historian’s Craft between Imperial Rhetoric, Marxism, Nation Building, and Eurasianism](https://www.indexdata.org/master-narratives-of-the-antes-the-historians-craft-between-imperial-rhetoric-marxism-nation-building-and-eurasianism/)** — `2026-11-27` | `20 Pages`
 - `[`AT-STAT-OEAW-W7241610684`]` **[Characterization and Kinematic Equivalence of Bennett 5-Spaces](https://www.indexdata.org/characterization-and-kinematic-equivalence-of-bennett-5-spaces/)** — `2026-11-26` | `27 Pages`
