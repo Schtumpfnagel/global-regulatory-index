@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,361` across `263` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,362` across `263` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-15 09:07 UTC`
+**Last Automated Sync:** `2026-12-15 10:05 UTC`
 
 ---
 
@@ -18,7 +18,7 @@
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,195` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`920` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`537` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`518` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`519` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`319` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
 - **[Energy Department](https://www.indexdata.org/united-states/energy-department/)** (`261` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/energy-department/) | [RSS Feed](https://www.indexdata.org/united-states/energy-department/feed/)
@@ -279,7 +279,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,361)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,362)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -314,6 +314,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-
 - `[`US-CDOC-119hdoc212`]` **[H. Doc. 119-212 - CONTINUATION OF THE NATIONAL EMERGENCY WITH RESPECT TO GLOBAL ILLICIT DRUG TRAFFICKING](https://www.indexdata.org/h-doc-119-212-continuation-of-the-national-emergency-with-respect-to-global-illicit-drug-trafficking/)** — `2026-12-01` | `5 Pages`
 - `[`US-BILLS-119hres1700rh`]` **[H. Res. 1700 (RH) - Providing for consideration of the bill (H.R. 11245) to reauthorize title VII of the Foreign Intelligence Surveillance Act of 1978, and for other purposes; and for other purposes.](https://www.indexdata.org/h-res-1700-rh-providing-for-consideration-of-the-bill-h-r-11245-to-reauthorize-title-vii-of-the-foreign-intelligence-surveillance-act-of-1978-and-for-other-purposes-and-for-other-purposes/)** — `2026-12-01` | `4 Pages`
 - `[`US-BILLS-119hres1699rh`]` **[H. Res. 1699 (RH) - Providing for consideration of the bill (H.R. 11244) to authorize appropriations for fiscal year 2027 for military activities of the Department of Defense, for military construction, and for defense activities of the Department of Energy, to prescribe military personnel strengths for such fiscal year, and for other purposes, and providing for disposition of the Senate amendment to the bill (H.R. 2306) to reauthorize the Adams Memorial Commission, and for other purposes.](https://www.indexdata.org/h-res-1699-rh-providing-for-consideration-of-the-bill-h-r-11244-to-authorize-appropriations-for-fiscal-year-2027-for-military-activities-of-the-department-of-defense-for-military-constructio/)** — `2026-12-01` | `4 Pages`
+- `[`US-BILLS-119hres1698rh`]` **[H. Res. 1698 (RH) - Providing for consideration of the bill (S. 4668) to protect the name, image, and likeness rights of, and provide protections for, student athletes and to promote fair competition among intercollegiate athletics, and for other purposes.](https://www.indexdata.org/h-res-1698-rh-providing-for-consideration-of-the-bill-s-4668-to-protect-the-name-image-and-likeness-rights-of-and-provide-protections-for-student-athletes-and-to-promote-fair-competition/)** — `2026-12-01` | `4 Pages`
 - `[`US-BILLS-119hres1694ih`]` **[H. Res. 1694 (IH) - Expressing the sense of the House of Representatives that the taxpayers of the United States must not be responsible for the bailout of artificial intelligence companies, their executives, or their investors, and that Congress must address the warning signs of systemic financial risk.](https://www.indexdata.org/h-res-1694-ih-expressing-the-sense-of-the-house-of-representatives-that-the-taxpayers-of-the-united-states-must-not-be-responsible-for-the-bailout-of-artificial-intelligence-companies-their-exe/)** — `2026-12-01` | `4 Pages`
 - `[`US-BILLS-119hres1693rh`]` **[H. Res. 1693 (RH) - Providing for consideration of the bill (H.R. 11270) to provide for the reform and continuation of agricultural and other programs of the Department of Agriculture through fiscal year 2031, and for other purposes.](https://www.indexdata.org/h-res-1693-rh-providing-for-consideration-of-the-bill-h-r-11270-to-provide-for-the-reform-and-continuation-of-agricultural-and-other-programs-of-the-department-of-agriculture-through-fiscal-y/)** — `2026-12-01` | `4 Pages`
 - `[`US-BILLS-119hres1692rh`]` **[H. Res. 1692 (RH) - Providing for consideration of the bill (S. 4668) to protect the name, image, and likeness rights of, and provide protections for, student athletes and to promote fair competition among intercollegiate athletics, and for other purposes.](https://www.indexdata.org/h-res-1692-rh-providing-for-consideration-of-the-bill-s-4668-to-protect-the-name-image-and-likeness-rights-of-and-provide-protections-for-student-athletes-and-to-promote-fair-competition/)** — `2026-12-01` | `4 Pages`
@@ -597,7 +598,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-
 - `[`US-BILLS-119hr10930ih`]` **[H.R. 10930 (IH) - Childhood Offenders Rehabilitation and Safety Act of 2026](https://www.indexdata.org/h-r-10930-ih-childhood-offenders-rehabilitation-and-safety-act-of-2026/)** — `2026-10-31` | `21 Pages`
 - `[`US-BILLS-119hr10929ih`]` **[H.R. 10929 (IH) - Protecting American Hemp Farmers Act](https://www.indexdata.org/h-r-10929-ih-protecting-american-hemp-farmers-act/)** — `2026-10-31` | `6 Pages`
 - `[`US-BILLS-119hr10928ih`]` **[H.R. 10928 (IH) - Farmer Recovery Opportunity and Support for Temperatures Relief Act](https://www.indexdata.org/h-r-10928-ih-farmer-recovery-opportunity-and-support-for-temperatures-relief-act/)** — `2026-10-31` | `3 Pages`
-- `[`US-BILLS-119hr10926ih`]` **[H.R. 10926 (IH) - Election Worker and Polling Place Protection Act](https://www.indexdata.org/h-r-10926-ih-election-worker-and-polling-place-protection-act/)** — `2026-10-31` | `4 Pages`
 
 ### [United States Senate](https://www.indexdata.org/united-states/united-states-senate/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/united-states-senate/](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
