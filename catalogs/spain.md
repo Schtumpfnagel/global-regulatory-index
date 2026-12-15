@@ -5,8 +5,8 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/spain/feed/](https://www.indexdata.org/spain/feed/)  
 **Wikidata Sovereign Entity:** [`Q29`](https://www.wikidata.org/wiki/Q29)  
 **Governing Open-Government Framework:** *Art. 13 TRLPI (RDL 1/1996) & Law 37/2007 on Re-use of Public Sector Information (RD 1495/2011)*  
-**Total Indexed Dossiers in Spain:** `52` across `10` issuing authorities  
-**Last Automated Sync:** `2026-12-15 10:05 UTC`
+**Total Indexed Dossiers in Spain:** `53` across `10` issuing authorities  
+**Last Automated Sync:** `2026-12-15 11:00 UTC`
 
 ---
 
@@ -17,15 +17,15 @@
 - **[Government of Spain (Datos.gob.es)](https://www.indexdata.org/spain/government-of-spain-datos-gob-es/)** (`8` dossiers) — [Authority Archive](https://www.indexdata.org/spain/government-of-spain-datos-gob-es/) | [RSS Feed](https://www.indexdata.org/spain/government-of-spain-datos-gob-es/feed/)
 - **[National Institute of Aerospace Technology (Instituto Nacional de Técnica Aeroespacial - INTA)](https://www.indexdata.org/spain/national-institute-of-aerospace-technology-instituto-nacional-de-t-cnica-aeroespacial-inta/)** (`8` dossiers) — [Authority Archive](https://www.indexdata.org/spain/national-institute-of-aerospace-technology-instituto-nacional-de-t-cnica-aeroespacial-inta/) | [RSS Feed](https://www.indexdata.org/spain/national-institute-of-aerospace-technology-instituto-nacional-de-t-cnica-aeroespacial-inta/feed/)
 - **[Spanish National Research Council (CSIC)](https://www.indexdata.org/spain/spanish-national-research-council-csic/)** (`8` dossiers) — [Authority Archive](https://www.indexdata.org/spain/spanish-national-research-council-csic/) | [RSS Feed](https://www.indexdata.org/spain/spanish-national-research-council-csic/feed/)
+- **[Spanish National Center for Cardiovascular Research (CNIC)](https://www.indexdata.org/spain/spanish-national-center-for-cardiovascular-research-cnic/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/spain/spanish-national-center-for-cardiovascular-research-cnic/) | [RSS Feed](https://www.indexdata.org/spain/spanish-national-center-for-cardiovascular-research-cnic/feed/)
 - **[National Institute for Aerospace Technology (Instituto Nacional de Técnica Aeroespacial - INTA)](https://www.indexdata.org/spain/national-institute-for-aerospace-technology-instituto-nacional-de-t-cnica-aeroespacial-inta/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/spain/national-institute-for-aerospace-technology-instituto-nacional-de-t-cnica-aeroespacial-inta/) | [RSS Feed](https://www.indexdata.org/spain/national-institute-for-aerospace-technology-instituto-nacional-de-t-cnica-aeroespacial-inta/feed/)
-- **[Spanish National Center for Cardiovascular Research (CNIC)](https://www.indexdata.org/spain/spanish-national-center-for-cardiovascular-research-cnic/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/spain/spanish-national-center-for-cardiovascular-research-cnic/) | [RSS Feed](https://www.indexdata.org/spain/spanish-national-center-for-cardiovascular-research-cnic/feed/)
 - **[Ministry of Culture (Ministerio de Cultura)](https://www.indexdata.org/spain/ministry-of-culture-ministerio-de-cultura/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/spain/ministry-of-culture-ministerio-de-cultura/) | [RSS Feed](https://www.indexdata.org/spain/ministry-of-culture-ministerio-de-cultura/feed/)
 - **[National Center for Microbiology (ISCIII - CNM)](https://www.indexdata.org/spain/national-center-for-microbiology-isciii-cnm/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/spain/national-center-for-microbiology-isciii-cnm/) | [RSS Feed](https://www.indexdata.org/spain/national-center-for-microbiology-isciii-cnm/feed/)
 - **[Spanish National Cancer Research Centre (CNIO)](https://www.indexdata.org/spain/spanish-national-cancer-research-centre-cnio/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/spain/spanish-national-cancer-research-centre-cnio/) | [RSS Feed](https://www.indexdata.org/spain/spanish-national-cancer-research-centre-cnio/feed/)
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–52 of 52)
+## Indexed Statutory & Regulatory Dossiers (Records 1–53 of 53)
 
 ### [Center for Energy, Environmental and Technological Research (CIEMAT)](https://www.indexdata.org/spain/center-for-energy-environmental-and-technological-research-ciemat/)
 Canonical Authority Archive: [https://www.indexdata.org/spain/center-for-energy-environmental-and-technological-research-ciemat/](https://www.indexdata.org/spain/center-for-energy-environmental-and-technological-research-ciemat/) | [RSS Feed](https://www.indexdata.org/spain/center-for-energy-environmental-and-technological-research-ciemat/feed/)
@@ -90,19 +90,20 @@ Canonical Authority Archive: [https://www.indexdata.org/spain/spanish-national-r
 - `[`ES-OA-W7126257288`]` **[Geo‑INQUIRE Horizon Europe project. D4.3 WP4 Status of Research Infrastructures at M18](https://www.indexdata.org/geo-inquire-horizon-europe-project-d4-3-wp4-status-of-research-infrastructures-at-m18/)** — `2024-03-28` | `27 Pages`
 - `[`ES-OA-W7134033008`]` **[Geo‑INQUIRE Horizon Europe project. D4.4 WP4 Research infrastructures coordination progress report with access and KPI monitoring](https://www.indexdata.org/geo-inquire-horizon-europe-project-d4-4-wp4-research-infrastructures-coordination-progress-report-with-access-and-kpi-monitoring/)** — `2024-01-01` | `25 Pages`
 
+### [Spanish National Center for Cardiovascular Research (CNIC)](https://www.indexdata.org/spain/spanish-national-center-for-cardiovascular-research-cnic/)
+Canonical Authority Archive: [https://www.indexdata.org/spain/spanish-national-center-for-cardiovascular-research-cnic/](https://www.indexdata.org/spain/spanish-national-center-for-cardiovascular-research-cnic/) | [RSS Feed](https://www.indexdata.org/spain/spanish-national-center-for-cardiovascular-research-cnic/feed/)
+
+- `[`ES-ISCIII-20.500.12105-27907`]` **[Dynamic Risk Assessment of Severe Ventricular Arrhythmia in Patients With Implantable Defibrillators and Reduced Left Ventricular Ejection Fraction.](https://www.indexdata.org/dynamic-risk-assessment-of-severe-ventricular-arrhythmia-in-patients-with-implantable-defibrillators-and-reduced-left-ventricular-ejection-fraction/)** — `2026-11-20` | `15 Pages`
+- `[`ES-ISCIII-20.500.12105-27878`]` **[Oxygen-dependent constraint of glycolysis through the mitochondrial electron transport chain.](https://www.indexdata.org/oxygen-dependent-constraint-of-glycolysis-through-the-mitochondrial-electron-transport-chain/)** — `2026-10-30` | `16 Pages`
+- `[`ES-ISCIII-20.500.12105-27802`]` **[Developmental restriction of the jaw skeletal muscle cardiogenic potential](https://www.indexdata.org/developmental-restriction-of-the-jaw-skeletal-muscle-cardiogenic-potential/)** — `2026-10-30` | `12 Pages`
+- `[`ES-ISCIII-20.500.12105-27806`]` **[Calpain-Dependent Protein Degradation Contributes to CASQ2-R33Q CPVT](https://www.indexdata.org/calpain-dependent-protein-degradation-contributes-to-casq2-r33q-cpvt/)** — `2026-10-23` | `15 Pages`
+
 ### [National Institute for Aerospace Technology (Instituto Nacional de Técnica Aeroespacial - INTA)](https://www.indexdata.org/spain/national-institute-for-aerospace-technology-instituto-nacional-de-t-cnica-aeroespacial-inta/)
 Canonical Authority Archive: [https://www.indexdata.org/spain/national-institute-for-aerospace-technology-instituto-nacional-de-t-cnica-aeroespacial-inta/](https://www.indexdata.org/spain/national-institute-for-aerospace-technology-instituto-nacional-de-t-cnica-aeroespacial-inta/) | [RSS Feed](https://www.indexdata.org/spain/national-institute-for-aerospace-technology-instituto-nacional-de-t-cnica-aeroespacial-inta/feed/)
 
 - `[`ES-INTA-20.500.12666-1910`]` **[Detection of a four-carbon sugar in interstellar space](https://www.indexdata.org/detection-of-a-four-carbon-sugar-in-interstellar-space/)** — `2026-07-13` | `13 Pages`
 - `[`ES-INTA-20.500.12666-1874`]` **[Two neighbours of the ultra-short-period Earth-sized planet K2-157 b in the warm Neptunian savanna](https://www.indexdata.org/two-neighbours-of-the-ultra-short-period-earth-sized-planet-k2-157-b-in-the-warm-neptunian-savanna/)** — `2025-07-22` | `30 Pages`
 - `[`ES-INTA-20.500.12666-1864`]` **[A transiting rocky super-Earth and a non-transiting sub-Neptune orbiting the M dwarf TOI-771](https://www.indexdata.org/a-transiting-rocky-super-earth-and-a-non-transiting-sub-neptune-orbiting-the-m-dwarf-toi-771/)** — `2025-06-20` | `19 Pages`
-
-### [Spanish National Center for Cardiovascular Research (CNIC)](https://www.indexdata.org/spain/spanish-national-center-for-cardiovascular-research-cnic/)
-Canonical Authority Archive: [https://www.indexdata.org/spain/spanish-national-center-for-cardiovascular-research-cnic/](https://www.indexdata.org/spain/spanish-national-center-for-cardiovascular-research-cnic/) | [RSS Feed](https://www.indexdata.org/spain/spanish-national-center-for-cardiovascular-research-cnic/feed/)
-
-- `[`ES-ISCIII-20.500.12105-27878`]` **[Oxygen-dependent constraint of glycolysis through the mitochondrial electron transport chain.](https://www.indexdata.org/oxygen-dependent-constraint-of-glycolysis-through-the-mitochondrial-electron-transport-chain/)** — `2026-10-30` | `16 Pages`
-- `[`ES-ISCIII-20.500.12105-27802`]` **[Developmental restriction of the jaw skeletal muscle cardiogenic potential](https://www.indexdata.org/developmental-restriction-of-the-jaw-skeletal-muscle-cardiogenic-potential/)** — `2026-10-30` | `12 Pages`
-- `[`ES-ISCIII-20.500.12105-27806`]` **[Calpain-Dependent Protein Degradation Contributes to CASQ2-R33Q CPVT](https://www.indexdata.org/calpain-dependent-protein-degradation-contributes-to-casq2-r33q-cpvt/)** — `2026-10-23` | `15 Pages`
 
 ### [Ministry of Culture (Ministerio de Cultura)](https://www.indexdata.org/spain/ministry-of-culture-ministerio-de-cultura/)
 Canonical Authority Archive: [https://www.indexdata.org/spain/ministry-of-culture-ministerio-de-cultura/](https://www.indexdata.org/spain/ministry-of-culture-ministerio-de-cultura/) | [RSS Feed](https://www.indexdata.org/spain/ministry-of-culture-ministerio-de-cultura/feed/)
