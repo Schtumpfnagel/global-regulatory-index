@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,116` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,121` across `171` issuing authorities  
 **Catalog Volumes:** [Part 1](united-nations.md) | **[Part 2 (Current)]** | [Part 3](united-nations-part-3.md) | [Part 4](united-nations-part-4.md) | [Part 5](united-nations-part-5.md)  
-**Last Automated Sync:** `2026-12-15 14:01 UTC`
+**Last Automated Sync:** `2026-12-15 15:08 UTC`
 
 ---
 
@@ -15,12 +15,12 @@
 
 - **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,028` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 - **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`551` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
-- **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`515` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
+- **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`516` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
 - **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`511` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
 - **[UN General Assembly (UNGA)](https://www.indexdata.org/united-nations/un-general-assembly-unga/)** (`462` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-general-assembly-unga/) | [RSS Feed](https://www.indexdata.org/united-nations/un-general-assembly-unga/feed/)
 - **[UN Security Council (UNSC)](https://www.indexdata.org/united-nations/un-security-council-unsc/)** (`348` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-security-council-unsc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-security-council-unsc/feed/)
 - **[UN Human Rights Council & Treaty Bodies](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/)** (`270` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/feed/)
-- **[UN Development Programme (UNDP)](https://www.indexdata.org/united-nations/un-development-programme-undp/)** (`252` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-development-programme-undp/) | [RSS Feed](https://www.indexdata.org/united-nations/un-development-programme-undp/feed/) | [Wikidata `Q161718`](https://www.wikidata.org/wiki/Q161718)
+- **[UN Development Programme (UNDP)](https://www.indexdata.org/united-nations/un-development-programme-undp/)** (`256` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-development-programme-undp/) | [RSS Feed](https://www.indexdata.org/united-nations/un-development-programme-undp/feed/) | [Wikidata `Q161718`](https://www.wikidata.org/wiki/Q161718)
 - **[UN High Commissioner for Refugees (UNHCR)](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/)** (`222` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/) | [RSS Feed](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/feed/) | [Wikidata `Q132551`](https://www.wikidata.org/wiki/Q132551)
 - **[United Nations Secretariat](https://www.indexdata.org/united-nations/united-nations-secretariat/)** (`197` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/united-nations-secretariat/) | [RSS Feed](https://www.indexdata.org/united-nations/united-nations-secretariat/feed/)
 - **[UN Economic and Social Council (ECOSOC)](https://www.indexdata.org/united-nations/un-economic-and-social-council-ecosoc/)** (`100` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-economic-and-social-council-ecosoc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-economic-and-social-council-ecosoc/feed/)
@@ -187,11 +187,14 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 7,116)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 7,121)
 
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 
+- `[`UN-A-HRC-RES-62-13`]` **[Elimination of all forms of discrimination against women and girls in care and support systems — resolution](https://www.indexdata.org/a-hrc-res-62-13-elimination-of-all-forms-of-discrimination-against-women-and-girls-in-care-and-support-systems-resolution/)** — `2026-07-08` | `8 Pages`
+- `[`UN-A-HRC-RES-62-12`]` **[Independence and impartiality of the judiciary, jurors and assessors, and the independence of lawyers — mandate of Special Rapporteur on the Independence of Judges and Lawyers : resolution](https://www.indexdata.org/a-hrc-res-62-12-independence-and-impartiality-of-the-judiciary-jurors-and-assessors-and-the-independence-of-lawyers-mandate-of-special-rapporteur-on-the-independence-of-judges-and-lawyer/)** — `2026-07-08` | `6 Pages`
+- `[`UN-A-HRC-RES-62-11`]` **[Freedom of opinion and expression — resolution](https://www.indexdata.org/a-hrc-res-62-11-freedom-of-opinion-and-expression-resolution/)** — `2026-07-08` | `11 Pages`
 - `[`UN-A-HRC-RES-62-10`]` **[Mandate of Special Rapporteur on Extrajudicial, Summary or Arbitrary Executions — resolution](https://www.indexdata.org/a-hrc-res-62-10-mandate-of-special-rapporteur-on-extrajudicial-summary-or-arbitrary-executions-resolution/)** — `2026-07-08` | `3 Pages`
 - `[`UN-A-HRC-RES-62-1`]` **[Human rights situation in and around El Obeid, in the context of the ongoing conflict in the Sudan — resolution](https://www.indexdata.org/a-hrc-res-62-1-human-rights-situation-in-and-around-el-obeid-in-the-context-of-the-ongoing-conflict-in-the-sudan-resolution/)** — `2026-07-08` | `5 Pages`
 - `[`UN-A-HRC-63-6`]` **[Report of the Working Group on the Universal Periodic Review — Mozambique](https://www.indexdata.org/a-hrc-63-6-report-of-the-working-group-on-the-universal-periodic-review-mozambique/)** — `2026-07-08` | `24 Pages`
@@ -999,7 +1002,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/human-rig
 - `[`UN-CCPR-C-145-D-3708-2020`]` **[Decision adopted by the Committee under the Optional Protocol, concerning communication No. 3708/2020 — Human Rights Committee](https://www.indexdata.org/ccpr-c-145-d-3708-2020-decision-adopted-by-the-committee-under-the-optional-protocol-concerning-communication-no-3708-2020-human-rights-committee/)** — `2026-04-24` | `8 Pages`
 - `[`UN-CCPR-C-145-D-3250-2018`]` **[Views adopted by the Committee under the Optional Protocol, concerning Communication No. 3250/2018 — Human Rights Committee](https://www.indexdata.org/ccpr-c-145-d-3250-2018-views-adopted-by-the-committee-under-the-optional-protocol-concerning-communication-no-3250-2018-human-rights-committee/)** — `2026-04-24` | `20 Pages`
 - `[`UN-CAT-C-SR.2236`]` **[Summary record (partial) of the 2236th meeting, held at the Palais Wilson, Geneva, on Monday, 13 April 2026 — Committee against Torture, 84th session](https://www.indexdata.org/cat-c-sr-2236-summary-record-partial-of-the-2236th-meeting-held-at-the-palais-wilson-geneva-on-monday-13-april-2026-committee-against-torture-84th-session/)** — `2026-04-24` | `3 Pages`
-- `[`UN-CED-C-SR.575`]` **[Summary record (partial) of the 575th meeting, held at the Palais Wilson, Geneva, on Thursday, 19 March 2026 — Committee on Enforced Disappearances, 30th session](https://www.indexdata.org/ced-c-sr-575-summary-record-partial-of-the-575th-meeting-held-at-the-palais-wilson-geneva-on-thursday-19-march-2026-committee-on-enforced-disappearances-30th-session/)** — `2026-04-23` | `3 Pages`
 
 ### [Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/economic-and-social-council/](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
@@ -1147,8 +1149,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/economic-
 - `[`UN-E-C.12-SWE-FCO-7`]` **[Information received from Sweden on follow-up to the concluding observations on its 7th periodic report — Committee on Economic, Social and Cultural Rights](https://www.indexdata.org/e-c-12-swe-fco-7-information-received-from-sweden-on-follow-up-to-the-concluding-observations-on-its-7th-periodic-report-committee-on-economic-social-and-cultural-rights/)** — `2026-04-24` | `5 Pages`
 - `[`UN-E-2026-60`]` **[Progress report on the 10-year Framework of Programmes on Sustainable Consumption and Production Patterns — note](https://www.indexdata.org/e-2026-60-progress-report-on-the-10-year-framework-of-programmes-on-sustainable-consumption-and-production-patterns-note/)** — `2026-04-24` | `13 Pages`
 - `[`UN-E-HLPF-2026-4`]` **[Synthesis of submissions by functional commissions of the Economic and Social Council and other intergovernmental bodies and forums — High-Level Political Forum on Sustainable Development : note](https://www.indexdata.org/e-hlpf-2026-4-synthesis-of-submissions-by-functional-commissions-of-the-economic-and-social-council-and-other-intergovernmental-bodies-and-forums-high-level-political-forum-on-sustainable/)** — `2026-04-23` | `2 Pages`
-- `[`UN-E-HLPF-2026-2`]` **[Discussion papers on the theme of the High-Level Political Forum on Sustainable Development, submitted by major groups and other stakeholders — note](https://www.indexdata.org/e-hlpf-2026-2-discussion-papers-on-the-theme-of-the-high-level-political-forum-on-sustainable-development-submitted-by-major-groups-and-other-stakeholders-note/)** — `2026-04-23` | `18 Pages`
-- `[`UN-E-2026-59`]` **[Report of the Ad Hoc Advisory Group on Haiti](https://www.indexdata.org/e-2026-59-report-of-the-ad-hoc-advisory-group-on-haiti/)** — `2026-04-23` | `15 Pages`
 
 ### [Security Council](https://www.indexdata.org/united-nations/security-council/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/security-council/](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)

@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `4,336` across `126` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `4,337` across `126` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-kingdom-part-2.md) | [Part 3](united-kingdom-part-3.md)  
-**Last Automated Sync:** `2026-12-15 14:01 UTC`
+**Last Automated Sync:** `2026-12-15 15:08 UTC`
 
 ---
 
@@ -21,7 +21,7 @@
 - **[Department for Transport](https://www.indexdata.org/united-kingdom/department-for-transport/)** (`207` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-transport/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-transport/feed/)
 - **[Department for Education](https://www.indexdata.org/united-kingdom/department-for-education/)** (`187` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-education/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-education/feed/)
 - **[Home Office](https://www.indexdata.org/united-kingdom/home-office/)** (`160` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/home-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/home-office/feed/)
-- **[Ministry of Justice](https://www.indexdata.org/united-kingdom/ministry-of-justice/)** (`156` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ministry-of-justice/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-justice/feed/)
+- **[Ministry of Justice](https://www.indexdata.org/united-kingdom/ministry-of-justice/)** (`157` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ministry-of-justice/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-justice/feed/)
 - **[Department for Environment, Food and Rural Affairs](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/)** (`149` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/feed/)
 - **[Department for Energy Security and Net Zero](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/)** (`134` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/feed/)
 - **[HM Government](https://www.indexdata.org/united-kingdom/hm-government/)** (`134` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government/feed/)
@@ -142,7 +142,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 4,336)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 4,337)
 
 ### [HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
@@ -405,7 +405,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts
 - `[`UK-GOV-c8f4d856-1635-44f7-acd4-65e4b8962f9d-1`]` **[206, Shaftesbury Avenue, Harrow, HA2 0AW: LON/00AQ/MRA/2026/0133 — HA2 0AW_LON/00AQ/MRA/2026/0133_Decision](https://www.indexdata.org/206-shaftesbury-avenue-harrow-ha2-0aw-lon-00aq-mra-2026-0133-ha2-0aw_lon-00aq-mra-2026-0133_decision/)** — `2026-11-13` | `6 Pages`
 - `[`UK-GOV-c4f64d89-e1ff-43a7-97e4-24d8f3977c2c-1`]` **[Flats 1-11 Clipper Quay, Trinity Way, Minehead, Somerset, TA24 6GJ : HAV/40UG/LDC/2026/0063 — TA24 6GJ_HAV/40UG/LDC/2026/0063_Decision](https://www.indexdata.org/flats-1-11-clipper-quay-trinity-way-minehead-somerset-ta24-6gj-hav-40ug-ldc-2026-0063-ta24-6gj_hav-40ug-ldc-2026-0063_decision/)** — `2026-11-13` | `6 Pages`
 - `[`UK-GOV-b8fd140f-d095-4a53-9cbe-f2f2f43cc74b-1`]` **[Flat 5, 22-24 Lincoln Road, Enfield, EN1 2RX: LON/00AK/MNR/2025/0694](https://www.indexdata.org/flat-5-22-24-lincoln-road-enfield-en1-2rx-lon-00ak-mnr-2025-0694/)** — `2026-11-13` | `5 Pages`
-- `[`UK-GOV-b8ad5919-7ba9-4cdd-b805-17f46d6d2f77-1`]` **[Ms Y Dozie v (1) Moorfields Eye Hospital NHS Foundation Trust (2) Venn Group Ltd: &#91;2026&#93; EAT 172](https://www.indexdata.org/ms-y-dozie-v-1-moorfields-eye-hospital-nhs-foundation-trust-2-venn-group-ltd-2026-eat-172/)** — `2026-11-13` | `17 Pages`
 
 ### [Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
@@ -691,6 +690,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-govern
 ### [Ministry of Justice](https://www.indexdata.org/united-kingdom/ministry-of-justice/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/ministry-of-justice/](https://www.indexdata.org/united-kingdom/ministry-of-justice/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-justice/feed/)
 
+- `[`UKSI-2026-1347`]` **[The Crime and Policing Act 2026 (Commencement No. 7) Regulations 2026](https://www.indexdata.org/the-crime-and-policing-act-2026-commencement-no-7-regulations-2026/)** — `2026-12-15` | `4 Pages`
 - `[`UKSI-2026-1336`]` **[The Magistrates’ Courts (Recording and Broadcasting) Order 2026](https://www.indexdata.org/the-magistrates-courts-recording-and-broadcasting-order-2026/)** — `2026-12-15` | `3 Pages`
 - `[`UKSI-2026-1335`]` **[The Administrative Court (Recording and Broadcasting) and Court of Appeal (Recording and Broadcasting) (Amendment) Order 2026](https://www.indexdata.org/the-administrative-court-recording-and-broadcasting-and-court-of-appeal-recording-and-broadcasting-amendment-order-2026/)** — `2026-12-15` | `5 Pages`
 - `[`UK-GOV-4a1dc784-84c8-4c0b-9d2f-5cffdc9fd7a5-3`]` **[Revisions to the Criminal Procedure and Investigations Act 1996 section 23(1) Code of Practice — Equalities Statement](https://www.indexdata.org/revisions-to-the-criminal-procedure-and-investigations-act-1996-section-231-code-of-practice-equalities-statement/)** — `2026-12-15` | `8 Pages`

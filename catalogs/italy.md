@@ -5,22 +5,22 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/italy/feed/](https://www.indexdata.org/italy/feed/)  
 **Wikidata Sovereign Entity:** [`Q38`](https://www.wikidata.org/wiki/Q38)  
 **Governing Open-Government Framework:** *Decreto Legislativo n. 36/2006 & Legge n. 633/1941 art. 5*  
-**Total Indexed Dossiers in Italy:** `96` across `5` issuing authorities  
-**Last Automated Sync:** `2026-12-15 14:01 UTC`
+**Total Indexed Dossiers in Italy:** `98` across `5` issuing authorities  
+**Last Automated Sync:** `2026-12-15 15:08 UTC`
 
 ---
 
 ## Issuing Authorities in Italy (5 Authorities)
 
 - **[National Institute for Public Policy Analysis (INAPP)](https://www.indexdata.org/italy/national-institute-for-public-policy-analysis-inapp/)** (`43` dossiers) — [Authority Archive](https://www.indexdata.org/italy/national-institute-for-public-policy-analysis-inapp/) | [RSS Feed](https://www.indexdata.org/italy/national-institute-for-public-policy-analysis-inapp/feed/)
-- **[Italian Civil Aviation Authority (ENAC)](https://www.indexdata.org/italy/italian-civil-aviation-authority-enac/)** (`26` dossiers) — [Authority Archive](https://www.indexdata.org/italy/italian-civil-aviation-authority-enac/) | [RSS Feed](https://www.indexdata.org/italy/italian-civil-aviation-authority-enac/feed/)
+- **[Italian Civil Aviation Authority (ENAC)](https://www.indexdata.org/italy/italian-civil-aviation-authority-enac/)** (`28` dossiers) — [Authority Archive](https://www.indexdata.org/italy/italian-civil-aviation-authority-enac/) | [RSS Feed](https://www.indexdata.org/italy/italian-civil-aviation-authority-enac/feed/)
 - **[National Research Council of Italy (CNR)](https://www.indexdata.org/italy/national-research-council-of-italy-cnr/)** (`17` dossiers) — [Authority Archive](https://www.indexdata.org/italy/national-research-council-of-italy-cnr/) | [RSS Feed](https://www.indexdata.org/italy/national-research-council-of-italy-cnr/feed/)
 - **[Italian National Institute of Statistics (ISTAT)](https://www.indexdata.org/italy/italian-national-institute-of-statistics-istat/)** (`7` dossiers) — [Authority Archive](https://www.indexdata.org/italy/italian-national-institute-of-statistics-istat/) | [RSS Feed](https://www.indexdata.org/italy/italian-national-institute-of-statistics-istat/feed/)
 - **[National Institute for Astrophysics (INAF)](https://www.indexdata.org/italy/national-institute-for-astrophysics-inaf/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/italy/national-institute-for-astrophysics-inaf/) | [RSS Feed](https://www.indexdata.org/italy/national-institute-for-astrophysics-inaf/feed/)
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–96 of 96)
+## Indexed Statutory & Regulatory Dossiers (Records 1–98 of 98)
 
 ### [National Institute for Public Policy Analysis (INAPP)](https://www.indexdata.org/italy/national-institute-for-public-policy-analysis-inapp/)
 Canonical Authority Archive: [https://www.indexdata.org/italy/national-institute-for-public-policy-analysis-inapp/](https://www.indexdata.org/italy/national-institute-for-public-policy-analysis-inapp/) | [RSS Feed](https://www.indexdata.org/italy/national-institute-for-public-policy-analysis-inapp/feed/)
@@ -72,6 +72,8 @@ Canonical Authority Archive: [https://www.indexdata.org/italy/national-institute
 ### [Italian Civil Aviation Authority (ENAC)](https://www.indexdata.org/italy/italian-civil-aviation-authority-enac/)
 Canonical Authority Archive: [https://www.indexdata.org/italy/italian-civil-aviation-authority-enac/](https://www.indexdata.org/italy/italian-civil-aviation-authority-enac/) | [RSS Feed](https://www.indexdata.org/italy/italian-civil-aviation-authority-enac/feed/)
 
+- `[`IT-ENAC-84718`]` **[commenti Consultazione normativa](https://www.indexdata.org/commenti-consultazione-normativa/)** — `2026-12-15` | `13 Pages`
+- `[`IT-ENAC-84716`]` **[Reg. traffico di esseri umani finale](https://www.indexdata.org/reg-traffico-di-esseri-umani-finale/)** — `2026-12-15` | `10 Pages`
 - `[`IT-ENAC-84616`]` **[Istruzioni compilazione ENAC Form domanda PDRA G01 G02 S01 – Ed. dicembre 2026](https://www.indexdata.org/istruzioni-compilazione-enac-form-domanda-pdra-g01-g02-s01-ed-dicembre-2026/)** — `2026-12-11` | `2 Pages`
 - `[`IT-ENAC-84609`]` **[ITO 2026 05 UAS Ed.1 del 11 dicembre 2026](https://www.indexdata.org/ito-2026-05-uas-ed-1-del-11-dicembre-2026/)** — `2026-12-11` | `5 Pages`
 - `[`IT-ENAC-84303`]` **[Modello FACTOR 1 2026](https://www.indexdata.org/modello-factor-1-2026/)** — `2026-12-02` | `2 Pages`

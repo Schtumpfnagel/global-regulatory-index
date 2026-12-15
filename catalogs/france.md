@@ -5,8 +5,8 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/france/feed/](https://www.indexdata.org/france/feed/)  
 **Wikidata Sovereign Entity:** [`Q142`](https://www.wikidata.org/wiki/Q142)  
 **Governing Open-Government Framework:** *CRPA Art. L321-1 to L323-7 / Loi n° 2016-1321*  
-**Total Indexed Dossiers in France:** `1,013` across `21` issuing authorities  
-**Last Automated Sync:** `2026-12-15 14:01 UTC`
+**Total Indexed Dossiers in France:** `1,014` across `21` issuing authorities  
+**Last Automated Sync:** `2026-12-15 15:08 UTC`
 
 ---
 
@@ -14,7 +14,7 @@
 
 - **[Financial Markets Authority (Autorité des marchés financiers - AMF)](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/)** (`648` dossiers) — [Authority Archive](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/) | [RSS Feed](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/feed/)
 - **[French Agricultural Research Centre for International Development (CIRAD)](https://www.indexdata.org/france/french-agricultural-research-centre-for-international-development-cirad/)** (`85` dossiers) — [Authority Archive](https://www.indexdata.org/france/french-agricultural-research-centre-for-international-development-cirad/) | [RSS Feed](https://www.indexdata.org/france/french-agricultural-research-centre-for-international-development-cirad/feed/)
-- **[Ministry of Higher Education and Research — Recherche Data Gouv](https://www.indexdata.org/france/ministry-of-higher-education-and-research-recherche-data-gouv/)** (`40` dossiers) — [Authority Archive](https://www.indexdata.org/france/ministry-of-higher-education-and-research-recherche-data-gouv/) | [RSS Feed](https://www.indexdata.org/france/ministry-of-higher-education-and-research-recherche-data-gouv/feed/)
+- **[Ministry of Higher Education and Research — Recherche Data Gouv](https://www.indexdata.org/france/ministry-of-higher-education-and-research-recherche-data-gouv/)** (`41` dossiers) — [Authority Archive](https://www.indexdata.org/france/ministry-of-higher-education-and-research-recherche-data-gouv/) | [RSS Feed](https://www.indexdata.org/france/ministry-of-higher-education-and-research-recherche-data-gouv/feed/)
 - **[Banque de France](https://www.indexdata.org/france/banque-de-france/)** (`35` dossiers) — [Authority Archive](https://www.indexdata.org/france/banque-de-france/) | [RSS Feed](https://www.indexdata.org/france/banque-de-france/feed/)
 - **[National Institute of Statistics and Economic Studies (INSEE)](https://www.indexdata.org/france/national-institute-of-statistics-and-economic-studies-insee/)** (`34` dossiers) — [Authority Archive](https://www.indexdata.org/france/national-institute-of-statistics-and-economic-studies-insee/) | [RSS Feed](https://www.indexdata.org/france/national-institute-of-statistics-and-economic-studies-insee/feed/)
 - **[Bretagne Développement Innovation (BDI)](https://www.indexdata.org/france/bretagne-d-veloppement-innovation-bdi/)** (`29` dossiers) — [Authority Archive](https://www.indexdata.org/france/bretagne-d-veloppement-innovation-bdi/) | [RSS Feed](https://www.indexdata.org/france/bretagne-d-veloppement-innovation-bdi/feed/)
@@ -36,7 +36,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,013 of 1,013)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,014 of 1,014)
 
 ### [Financial Markets Authority (Autorité des marchés financiers - AMF)](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/)
 Canonical Authority Archive: [https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/) | [RSS Feed](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/feed/)
@@ -783,6 +783,7 @@ Canonical Authority Archive: [https://www.indexdata.org/france/french-agricultur
 Canonical Authority Archive: [https://www.indexdata.org/france/ministry-of-higher-education-and-research-recherche-data-gouv/](https://www.indexdata.org/france/ministry-of-higher-education-and-research-recherche-data-gouv/) | [RSS Feed](https://www.indexdata.org/france/ministry-of-higher-education-and-research-recherche-data-gouv/feed/)
 
 - `[`FR-RDG-792404`]` **[Supplementary Data, codes and scripts associated with "Genome-wide association study of compositional data: error rate control and pleiotropic variant detection" — Pawula et al supplementary information.pdf](https://www.indexdata.org/supplementary-data-codes-and-scripts-associated-with-genome-wide-association-study-of-compositional-data-error-rate-control-and-pleiotropic-variant-detection-pawula-et-al-supplementary-2/)** — `2026-12-15` | `17 Pages`
+- `[`FR-RDG-791224`]` **[Replication data for: Impact of culture medium on linezolid pharmacokinetic/pharmacodynamic activity against Staphylococcus aureus in a hollow-fiber infection model simulating cerebrospinal fluid exposure — Metadata Dataset HF TKC LNZ](https://www.indexdata.org/replication-data-for-impact-of-culture-medium-on-linezolid-pharmacokinetic-pharmacodynamic-activity-against-staphylococcus-aureus-in-a-hollow-fiber-infection-model-simulating-cerebrospinal-fluid-expo/)** — `2026-12-15` | `4 Pages`
 - `[`FR-RDG-790778`]` **[Triggering Social Bias Through Virtual Reality Avatar Appearance to Raise Awarness About Disabilities — Experimental protocol](https://www.indexdata.org/triggering-social-bias-through-virtual-reality-avatar-appearance-to-raise-awarness-about-disabilities-experimental-protocol/)** — `2026-12-14` | `15 Pages`
 - `[`FR-RDG-788851`]` **[Supplementary Data, codes and scripts associated with "Genome-wide association study of compositional data: error rate control and pleiotropic variant detection" — Pawula et al supplementary information](https://www.indexdata.org/supplementary-data-codes-and-scripts-associated-with-genome-wide-association-study-of-compositional-data-error-rate-control-and-pleiotropic-variant-detection-pawula-et-al-supplementary/)** — `2026-12-14` | `16 Pages`
 - `[`FR-RDG-791128`]` **[Data of article Understanding Long-Term Hydration in Low-pH Cementitious Materials through Lessons from Roman Hydraulic Mortars. — roc-art2 Figure Compendium](https://www.indexdata.org/data-of-article-understanding-long-term-hydration-in-low-ph-cementitious-materials-through-lessons-from-roman-hydraulic-mortars-roc-art2-figure-compendium/)** — `2026-12-10` | `9 Pages`
@@ -1109,7 +1110,7 @@ Canonical Authority Archive: [https://www.indexdata.org/france/international-cen
 ### [Directorate of Legal and Administrative Information (Direction de l'information légale et administrative - DILA)](https://www.indexdata.org/france/directorate-of-legal-and-administrative-information-direction-de-l-information-l-gale-et-administrative-dila/)
 Canonical Authority Archive: [https://www.indexdata.org/france/directorate-of-legal-and-administrative-information-direction-de-l-information-l-gale-et-administrative-dila/](https://www.indexdata.org/france/directorate-of-legal-and-administrative-information-direction-de-l-information-l-gale-et-administrative-dila/) | [RSS Feed](https://www.indexdata.org/france/directorate-of-legal-and-administrative-information-direction-de-l-information-l-gale-et-administrative-dila/feed/)
 
-- `[`FR-DILA-ANN-api-lannuaire-administration-locale-competence-geographique-documentation_technique_api_annuaire_administration_competence_geographique_pdf`]` **[api-lannuaire-administration-locale-competence-geographique — Documentation-technique-API-Annuaire-administration-competence-geographique](https://www.indexdata.org/api-lannuaire-administration-locale-competence-geographique-documentation-technique-api-annuaire-administration-competence-geographique-795/)** — `2024-03-26` | `7 Pages`
+- `[`FR-DILA-ANN-api-lannuaire-administration-locale-competence-geographique-documentation_technique_api_annuaire_administration_competence_geographique_pdf`]` **[api-lannuaire-administration-locale-competence-geographique — Documentation-technique-API-Annuaire-administration-competence-geographique](https://www.indexdata.org/api-lannuaire-administration-locale-competence-geographique-documentation-technique-api-annuaire-administration-competence-geographique-796/)** — `2024-03-26` | `7 Pages`
 - `[`FR-DILA-ANN-api-lannuaire-administration-documentation_technique_api_annuaire_de_l_administration_pdf`]` **[api-lannuaire-administration — Documentation-technique-API-Annuaire-de-l-administration](https://www.indexdata.org/api-lannuaire-administration-documentation-technique-api-annuaire-de-l-administration/)** — `2023-12-11` | `9 Pages`
 
 ### [French Agency for Ecological Transition (Agence de la transition écologique - ADEME)](https://www.indexdata.org/france/french-agency-for-ecological-transition-agence-de-la-transition-cologique-ademe/)

@@ -4,9 +4,9 @@
 **Canonical Jurisdiction Archive Hub:** [https://www.indexdata.org/international/](https://www.indexdata.org/international/)  
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/international/feed/](https://www.indexdata.org/international/feed/)  
 **Governing Open-Government Framework:** *WB OA Policy / CC BY 3.0 IGO & CC BY 4.0*  
-**Total Indexed Dossiers in International:** `1,700` across `30` issuing authorities  
+**Total Indexed Dossiers in International:** `1,704` across `30` issuing authorities  
 **Catalog Volumes:** [Part 1](international.md) | **[Part 2 (Current)]**  
-**Last Automated Sync:** `2026-12-15 14:01 UTC`
+**Last Automated Sync:** `2026-12-15 15:08 UTC`
 
 ---
 
@@ -18,7 +18,7 @@
 - **[European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)** (`151` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/) | [Wikidata `Q899683`](https://www.wikidata.org/wiki/Q899683)
 - **[European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/)** (`137` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/feed/) | [Wikidata `Q806640`](https://www.wikidata.org/wiki/Q806640)
 - **[Organisation for Economic Co-operation and Development (OECD)](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/)** (`116` dossiers) — [Authority Archive](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/) | [RSS Feed](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/feed/) | [Wikidata `Q41550`](https://www.wikidata.org/wiki/Q41550)
-- **[European Insurance and Occupational Pensions Authority (EIOPA)](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/)** (`90` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/) | [RSS Feed](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/feed/) | [Wikidata `Q1377613`](https://www.wikidata.org/wiki/Q1377613)
+- **[European Insurance and Occupational Pensions Authority (EIOPA)](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/)** (`94` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/) | [RSS Feed](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/feed/) | [Wikidata `Q1377613`](https://www.wikidata.org/wiki/Q1377613)
 - **[European Court of Auditors (ECA)](https://www.indexdata.org/international/european-court-of-auditors-eca/)** (`86` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-court-of-auditors-eca/) | [RSS Feed](https://www.indexdata.org/international/european-court-of-auditors-eca/feed/) | [Wikidata `Q8919`](https://www.wikidata.org/wiki/Q8919)
 - **[European Central Bank (ECB)](https://www.indexdata.org/international/european-central-bank-ecb/)** (`53` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-central-bank-ecb/) | [RSS Feed](https://www.indexdata.org/international/european-central-bank-ecb/feed/) | [Wikidata `Q8901`](https://www.wikidata.org/wiki/Q8901)
 - **[European Banking Authority (EBA)](https://www.indexdata.org/international/european-banking-authority-eba/)** (`51` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-banking-authority-eba/) | [RSS Feed](https://www.indexdata.org/international/european-banking-authority-eba/feed/) | [Wikidata `Q1377610`](https://www.wikidata.org/wiki/Q1377610)
@@ -45,11 +45,14 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–1,700 of 1,700)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–1,704 of 1,704)
 
 ### [European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-food-safety-authority-efsa/](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/)
 
+- `[`EFSA-OA-W4406478669`]` **[The long way from raw data to NAM-based information: Overview on data layers and processing steps](https://www.indexdata.org/the-long-way-from-raw-data-to-nam-based-information-overview-on-data-layers-and-processing-steps/)** — `2025-01-01` | `15 Pages`
+- `[`EFSA-KJ-14507721`]` **[Monthly report November 2024 SENTINEL Wild Birds](https://www.indexdata.org/monthly-report-november-2024-sentinel-wild-birds/)** — `2024-12-17` | `8 Pages`
+- `[`EFSA-KJ-14505405`]` **[Summary Report of Zoonoses, Alimentary and Water-borne Infections in the Slovak Republic in 2023](https://www.indexdata.org/summary-report-of-zoonoses-alimentary-and-water-borne-infections-in-the-slovak-republic-in-2023/)** — `2024-12-17` | `32 Pages`
 - `[`EFSA-OA-W4405429149`]` **[Associations between dietary mycotoxins exposures and risk of hepatocellular carcinoma in a European cohort](https://www.indexdata.org/associations-between-dietary-mycotoxins-exposures-and-risk-of-hepatocellular-carcinoma-in-a-european-cohort/)** — `2024-12-16` | `18 Pages`
 - `[`EFSA-KJ-14326159`]` **[Webinar on NoBa Land Cover Retriever 2024](https://www.indexdata.org/webinar-on-noba-land-cover-retriever-2024/)** — `2024-12-09` | `18 Pages`
 - `[`EFSA-OA-W4405096878`]` **[Neuroprotective effect of mealworm protein hydrolysate-derived bioactive peptides in human microglial cells](https://www.indexdata.org/neuroprotective-effect-of-mealworm-protein-hydrolysate-derived-bioactive-peptides-in-human-microglial-cells/)** — `2024-12-06` | `17 Pages`
@@ -139,6 +142,7 @@ Canonical Authority Archive: [https://www.indexdata.org/international/european-f
 ### [European Insurance and Occupational Pensions Authority (EIOPA)](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/) | [RSS Feed](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/feed/)
 
+- `[`EIOPA-CELLAR-1B40E415-BE85-11EF-91ED-01AA75ED71A1`]` **[Towards a European system for natural catastrophe risk management : the possible role of European solutions in reducing the impact of natural catastrophes stemming from climate change.](https://www.indexdata.org/towards-a-european-system-for-natural-catastrophe-risk-management-the-possible-role-of-european-solutions-in-reducing-the-impact-of-natural-catastrophes-stemming-from-climate-change/)** — `2024-12-19` | `44 Pages`
 - `[`EIOPA-CELLAR-EE01ED32-34EA-11EF-B441-01AA75ED71A1`]` **[Statement of revenue and expenditure for the 2024 financial year – European Insurance and Occupational Pensions Authority (EIOPA) – amending budget No 1](https://www.indexdata.org/statement-of-revenue-and-expenditure-for-the-2024-financial-year-european-insurance-and-occupational-pensions-authority-eiopa-amending-budget-no-1/)** — `2024-06-28` | `6 Pages`
 - `[`EIOPA-CELLAR-3BE9C0D3-2C52-11EF-A61B-01AA75ED71A1`]` **[Annual report 2023.](https://www.indexdata.org/annual-report-2023/)** — `2024-06-14` | `80 Pages`
 - `[`EIOPA-CELLAR-1653F3EF-C17C-11EE-B164-01AA75ED71A1`]` **[Heat map of the key findings of the 2022 consumer trends report.](https://www.indexdata.org/heat-map-of-the-key-findings-of-the-2022-consumer-trends-report/)** — `2024-02-01` | `2 Pages`

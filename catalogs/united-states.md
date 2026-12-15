@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,370` across `263` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,373` across `263` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-15 14:01 UTC`
+**Last Automated Sync:** `2026-12-15 15:08 UTC`
 
 ---
 
@@ -18,7 +18,7 @@
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,195` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`920` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`537` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`521` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`523` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`319` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
 - **[Energy Department](https://www.indexdata.org/united-states/energy-department/)** (`261` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/energy-department/) | [RSS Feed](https://www.indexdata.org/united-states/energy-department/feed/)
@@ -28,7 +28,7 @@
 - **[Centers for Medicare & Medicaid Services](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/)** (`181` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/) | [RSS Feed](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/feed/)
 - **[Office of the Secretary](https://www.indexdata.org/united-states/office-of-the-secretary/)** (`176` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/office-of-the-secretary/) | [RSS Feed](https://www.indexdata.org/united-states/office-of-the-secretary/feed/)
 - **[Pipeline and Hazardous Materials Safety Administration](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/)** (`164` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/) | [RSS Feed](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/feed/)
-- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`142` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
+- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`143` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
 - **[Education Department](https://www.indexdata.org/united-states/education-department/)** (`135` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/education-department/) | [RSS Feed](https://www.indexdata.org/united-states/education-department/feed/)
 - **[Foreign Assets Control Office](https://www.indexdata.org/united-states/foreign-assets-control-office/)** (`131` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/foreign-assets-control-office/) | [RSS Feed](https://www.indexdata.org/united-states/foreign-assets-control-office/feed/)
 - **[Drug Enforcement Administration](https://www.indexdata.org/united-states/drug-enforcement-administration/)** (`124` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/drug-enforcement-administration/) | [RSS Feed](https://www.indexdata.org/united-states/drug-enforcement-administration/feed/)
@@ -279,11 +279,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,370)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,373)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 
+- `[`US-CRPT-119hrpt933`]` **[H. Rept. 119-933](https://www.indexdata.org/h-rept-119-933/)** — `2026-12-01` | `3 Pages`
 - `[`US-CRPT-119hrpt932`]` **[H. Rept. 119-932](https://www.indexdata.org/h-rept-119-932/)** — `2026-12-01` | `3 Pages`
 - `[`US-CRPT-119hrpt931`]` **[H. Rept. 119-931](https://www.indexdata.org/h-rept-119-931/)** — `2026-12-01` | `22 Pages`
 - `[`US-CRPT-119hrpt928`]` **[U.S. House of Representatives Committee Report 119-928](https://www.indexdata.org/u-s-house-of-representatives-committee-report-119-928/)** — `2026-12-01` | `2 Pages`
@@ -304,6 +305,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-
 - `[`US-CRPT-119hrpt885`]` **[H. Rept. 119-885](https://www.indexdata.org/h-rept-119-885/)** — `2026-12-01` | `27 Pages`
 - `[`US-CPRT-119HPRT66014`]` **[CP-2 - MODERNIZATION EFFORTS IN THE U.S. HOUSE OF REPRESENTATIVES: A SUBCOMMITTEE ON MODERNIZATION AN INNOVATION PRINT FOR THE 119TH CONGRESS](https://www.indexdata.org/cp-2-modernization-efforts-in-the-u-s-house-of-representatives-a-subcommittee-on-modernization-an-innovation-print-for-the-119th-congress/)** — `2026-12-01` | `97 Pages`
 - `[`US-CHRG-119hhrg65761`]` **[House Hearing, 119th Congress - COMMERCE, JUSTICE, SCIENCE, AND RELATED AGENCIES APPROPRIATIONS FOR 2027](https://www.indexdata.org/house-hearing-119th-congress-commerce-justice-science-and-related-agencies-appropriations-for-2027/)** — `2026-12-01` | `55 Pages`
+- `[`US-CHRG-119hhrg65760`]` **[House Hearing, 119th Congress - COMMERCE, JUSTICE, SCIENCE, AND RELATED AGENCIES APPROPRIATIONS FOR 2027](https://www.indexdata.org/house-hearing-119th-congress-commerce-justice-science-and-related-agencies-appropriations-for-2027-2/)** — `2026-12-01` | `61 Pages`
 - `[`US-CHRG-119hhrg64594`]` **[Serial No. 119-84 - RESTORING ELECTION INTEGRITY: OVERSIGHT OF VOTER FRAUD IN NEW JERSEY](https://www.indexdata.org/serial-no-119-84-restoring-election-integrity-oversight-of-voter-fraud-in-new-jersey/)** — `2026-12-01` | `66 Pages`
 - `[`US-CHRG-119hhrg64566`]` **[Serial No. 119-61 - MEMORIALIZING OUR VETERANS: OUTREACH, UPKEEP, AND COMMUNITY PARTNERSHIPS AT VETERANS CEMETERIES](https://www.indexdata.org/serial-no-119-61-memorializing-our-veterans-outreach-upkeep-and-community-partnerships-at-veterans-cemeteries/)** — `2026-12-01` | `70 Pages`
 - `[`US-CHRG-119hhrg64476`]` **[Serial No. 119-78 - SANCTUARY POLICIES, TRAGIC CONSEQUENCES](https://www.indexdata.org/serial-no-119-78-sanctuary-policies-tragic-consequences/)** — `2026-12-01` | `104 Pages`
@@ -589,9 +591,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-
 - `[`US-BILLS-119hr10954ih`]` **[H.R. 10954 (IH) - Don’t Flush Babies Act](https://www.indexdata.org/h-r-10954-ih-dont-flush-babies-act/)** — `2026-11-01` | `9 Pages`
 - `[`US-BILLS-119hr10508ih`]` **[H.R. 10508 (IH) - Revitalize Rural America Act](https://www.indexdata.org/h-r-10508-ih-revitalize-rural-america-act/)** — `2026-11-01` | `95 Pages`
 - `[`US-BILLS-119hr10353rfs`]` **[H.R. 10353 (RFS) - SBIC Reporting Modernization Act of 2026](https://www.indexdata.org/h-r-10353-rfs-sbic-reporting-modernization-act-of-2026/)** — `2026-11-01` | `3 Pages`
-- `[`US-BILLS-119hr10329rfs`]` **[H.R. 10329 (RFS) - Combating Foreign Threats to Main Street Act of 2026](https://www.indexdata.org/h-r-10329-rfs-combating-foreign-threats-to-main-street-act-of-2026/)** — `2026-11-01` | `6 Pages`
-- `[`US-BILLS-119hr10238rfs`]` **[H.R. 10238 (RFS) - Cybersecurity for Small Businesses Act of 2026](https://www.indexdata.org/h-r-10238-rfs-cybersecurity-for-small-businesses-act-of-2026/)** — `2026-11-01` | `4 Pages`
-- `[`US-BILLS-119hr1013rfs`]` **[H.R. 1013 (RFS) - Retirement Fairness for Charities and Educational Institutions Act of 2025](https://www.indexdata.org/h-r-1013-rfs-retirement-fairness-for-charities-and-educational-institutions-act-of-2025/)** — `2026-11-01` | `7 Pages`
 
 ### [United States Senate](https://www.indexdata.org/united-states/united-states-senate/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/united-states-senate/](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
@@ -614,6 +613,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/united-sta
 - `[`US-CHRG-119shrg65876`]` **[S. Hrg. 119-556 - HEARING ON THE NOMINATION OF JUSTIN SCHWAB TO BE ASSISTANT ADMINISTRATOR FOR THE OFFICE OF AIR AND RADIATION OF THE ENVIRONMENTAL PROTECTION AGENCY](https://www.indexdata.org/s-hrg-119-556-hearing-on-the-nomination-of-justin-schwab-to-be-assistant-administrator-for-the-office-of-air-and-radiation-of-the-environmental-protection-agency/)** — `2026-12-01` | `44 Pages`
 - `[`US-CHRG-119shrg65553`]` **[S. Hrg. 119-546 - LEVELING THE PLAYING FIELD: RESTORING AMERICA'S EDGE IN GENERIC DRUG MANUFACTURING](https://www.indexdata.org/s-hrg-119-546-leveling-the-playing-field-restoring-americas-edge-in-generic-drug-manufacturing/)** — `2026-12-01` | `97 Pages`
 - `[`US-CHRG-119shrg64456`]` **[S. Hrg. 119-514 - LEGISLATIVE HEARING TO RECEIVE TESTIMONY ON S. 2098, S. 1055 AND S. 699](https://www.indexdata.org/s-hrg-119-514-legislative-hearing-to-receive-testimony-on-s-2098-s-1055-and-s-699/)** — `2026-12-01` | `60 Pages`
+- `[`US-CHRG-119shrg64064`]` **[S. Hrg. 119-451 - IMPEACHMENT: HOLDING ROGUE JUDGES ACCOUNTABLE](https://www.indexdata.org/s-hrg-119-451-impeachment-holding-rogue-judges-accountable/)** — `2026-12-01` | `77 Pages`
 - `[`US-CHRG-119shrg62689`]` **[S. Hrg. 119-278 - BUILDING A 21ST CENTURY VA HEALTH CARE SYSTEM: ASSESSING EFFORTS TO RESTRUCTURE THE VETERANS HEALTH ADMINISTRATION](https://www.indexdata.org/s-hrg-119-278-building-a-21st-century-va-health-care-system-assessing-efforts-to-restructure-the-veterans-health-administration/)** — `2026-12-01` | `93 Pages`
 - `[`US-BILLS-119sres979pcs`]` **[S. Res. 979 (PCS) - Authorizing the en bloc consideration in Executive Session of certain nominations on the Executive Calendar.](https://www.indexdata.org/s-res-979-pcs-authorizing-the-en-bloc-consideration-in-executive-session-of-certain-nominations-on-the-executive-calendar/)** — `2026-12-01` | `20 Pages`
 - `[`US-BILLS-119sres716is`]` **[S. Res. 716 (IS) - Expressing the sense of the Senate regarding critical elements of the United States policy towards the People's Republic of China.](https://www.indexdata.org/s-res-716-is-expressing-the-sense-of-the-senate-regarding-critical-elements-of-the-united-states-policy-towards-the-peoples-republic-of-china/)** — `2026-12-01` | `8 Pages`

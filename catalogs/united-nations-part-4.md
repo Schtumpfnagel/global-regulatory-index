@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,116` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,121` across `171` issuing authorities  
 **Catalog Volumes:** [Part 1](united-nations.md) | [Part 2](united-nations-part-2.md) | [Part 3](united-nations-part-3.md) | **[Part 4 (Current)]** | [Part 5](united-nations-part-5.md)  
-**Last Automated Sync:** `2026-12-15 14:01 UTC`
+**Last Automated Sync:** `2026-12-15 15:08 UTC`
 
 ---
 
@@ -15,12 +15,12 @@
 
 - **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,028` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 - **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`551` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
-- **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`515` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
+- **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`516` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
 - **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`511` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
 - **[UN General Assembly (UNGA)](https://www.indexdata.org/united-nations/un-general-assembly-unga/)** (`462` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-general-assembly-unga/) | [RSS Feed](https://www.indexdata.org/united-nations/un-general-assembly-unga/feed/)
 - **[UN Security Council (UNSC)](https://www.indexdata.org/united-nations/un-security-council-unsc/)** (`348` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-security-council-unsc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-security-council-unsc/feed/)
 - **[UN Human Rights Council & Treaty Bodies](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/)** (`270` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/feed/)
-- **[UN Development Programme (UNDP)](https://www.indexdata.org/united-nations/un-development-programme-undp/)** (`252` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-development-programme-undp/) | [RSS Feed](https://www.indexdata.org/united-nations/un-development-programme-undp/feed/) | [Wikidata `Q161718`](https://www.wikidata.org/wiki/Q161718)
+- **[UN Development Programme (UNDP)](https://www.indexdata.org/united-nations/un-development-programme-undp/)** (`256` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-development-programme-undp/) | [RSS Feed](https://www.indexdata.org/united-nations/un-development-programme-undp/feed/) | [Wikidata `Q161718`](https://www.wikidata.org/wiki/Q161718)
 - **[UN High Commissioner for Refugees (UNHCR)](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/)** (`222` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/) | [RSS Feed](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/feed/) | [Wikidata `Q132551`](https://www.wikidata.org/wiki/Q132551)
 - **[United Nations Secretariat](https://www.indexdata.org/united-nations/united-nations-secretariat/)** (`197` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/united-nations-secretariat/) | [RSS Feed](https://www.indexdata.org/united-nations/united-nations-secretariat/feed/)
 - **[UN Economic and Social Council (ECOSOC)](https://www.indexdata.org/united-nations/un-economic-and-social-council-ecosoc/)** (`100` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-economic-and-social-council-ecosoc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-economic-and-social-council-ecosoc/feed/)
@@ -187,7 +187,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 4,501–6,000 of 7,116)
+## Indexed Statutory & Regulatory Dossiers (Records 4,501–6,000 of 7,121)
 
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
@@ -1220,15 +1220,15 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-human-
 - `[`UN-CRPD-C-TTO-1`]` **[Initial report submitted by Trinidad and Tobago under article 35 of the Convention, due in 2017 — Convention on the Rights of Persons with Disabilities](https://www.indexdata.org/crpd-c-tto-1-initial-report-submitted-by-trinidad-and-tobago-under-article-35-of-the-convention-due-in-2017-convention-on-the-rights-of-persons-with-disabilities/)** — `2024-12-31` | `22 Pages`
 - `[`UN-CRPD-C-IRL-1`]` **[Initial report submitted by Ireland under article 35 of the Convention, due in 2020 — Convention on the Rights of Persons with Disabilities](https://www.indexdata.org/crpd-c-irl-1-initial-report-submitted-by-ireland-under-article-35-of-the-convention-due-in-2020-convention-on-the-rights-of-persons-with-disabilities/)** — `2024-12-31` | `63 Pages`
 - `[`UN-CERD-C-KEN-CO-8-9`]` **[Concluding observations on the combined 8th and 9th periodic reports of Kenya — Committee on the Elimination of Racial Discrimination](https://www.indexdata.org/cerd-c-ken-co-8-9-concluding-observations-on-the-combined-8th-and-9th-periodic-reports-of-kenya-committee-on-the-elimination-of-racial-discrimination/)** — `2024-12-31` | `11 Pages`
-- `[`UN-A-HRC-58-59`]` **[The ocean and human rights — Report of the Special Rapporteur on the Human Right to a Clean, Healthy and Sustainable Environment, Astrid Puentes Riaño](https://www.indexdata.org/a-hrc-58-59-the-ocean-and-human-rights-report-of-the-special-rapporteur-on-the-human-right-to-a-clean-healthy-and-sustainable-environment-astrid-puentes-riano/)** — `2024-12-31` | `22 Pages`
-- `[`UN-A-HRC-58-35`]` **[Intersessional workshop on cultural rights and the protection of cultural heritage — Report of the United Nations High Commissioner for Human Rights](https://www.indexdata.org/a-hrc-58-35-intersessional-workshop-on-cultural-rights-and-the-protection-of-cultural-heritage-report-of-the-united-nations-high-commissioner-for-human-rights/)** — `2024-12-31` | `15 Pages`
-- `[`UN-A-HRC-58-32`]` **[Special Fund Established by the Optional Protocol to the Convention against Torture and Other Cruel, Inhuman or Degrading Treatment or Punishment — Report of the Secretary-General](https://www.indexdata.org/a-hrc-58-32-special-fund-established-by-the-optional-protocol-to-the-convention-against-torture-and-other-cruel-inhuman-or-degrading-treatment-or-punishment-report-of-the-secretary-genera/)** — `2024-12-31` | `23 Pages`
-- `[`UN-A-HRC-58-20`]` **[Conclusions and recommendations of special procedures — Human Rights Council : report of the Secretary-General](https://www.indexdata.org/a-hrc-58-20-conclusions-and-recommendations-of-special-procedures-human-rights-council-report-of-the-secretary-general/)** — `2024-12-31` | `21 Pages`
-- `[`UN-A-HRC-57-70`]` **[Fulfilling the economic, social and cultural rights of people of African descent in the age of digitalization, artificial intelligence and new and emerging technologies — Report of the Working Group of Experts on People of African Descent](https://www.indexdata.org/a-hrc-57-70-fulfilling-the-economic-social-and-cultural-rights-of-people-of-african-descent-in-the-age-of-digitalization-artificial-intelligence-and-new-and-emerging-technologies-report/)** — `2024-12-31` | `19 Pages`
 
 ### [Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/economic-and-social-council/](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
 
+- `[`UN-E-CN.9-2026-NGO-15`]` **[Statement](https://www.indexdata.org/e-cn-9-2026-ngo-15-statement/)** — `2026-01-22` | `4 Pages`
+- `[`UN-E-CN.9-2026-NGO-14`]` **[Statement](https://www.indexdata.org/e-cn-9-2026-ngo-14-statement/)** — `2026-01-22` | `3 Pages`
+- `[`UN-E-CN.9-2026-NGO-13`]` **[Statement](https://www.indexdata.org/e-cn-9-2026-ngo-13-statement/)** — `2026-01-22` | `3 Pages`
+- `[`UN-E-CN.9-2026-NGO-12`]` **[Statement](https://www.indexdata.org/e-cn-9-2026-ngo-12-statement/)** — `2026-01-22` | `4 Pages`
+- `[`UN-E-CN.9-2026-NGO-11`]` **[Statement](https://www.indexdata.org/e-cn-9-2026-ngo-11-statement/)** — `2026-01-22` | `4 Pages`
 - `[`UN-E-CN.9-2026-NGO-10`]` **[Statement](https://www.indexdata.org/e-cn-9-2026-ngo-10-statement/)** — `2026-01-22` | `3 Pages`
 - `[`UN-E-CN.9-2026-NGO-7`]` **[Statement — submitted by Asian-Pacific Resource and Research Centre for Women](https://www.indexdata.org/e-cn-9-2026-ngo-7-statement-submitted-by-asian-pacific-resource-and-research-centre-for-women/)** — `2026-01-21` | `4 Pages`
 - `[`UN-E-CN.9-2026-NGO-6`]` **[Statement — submitted by African Cultural Promotions Inc, Association of Women Professional Financial Managers, Chibuzor Human Resource Development Organization, Civil Society Legislative Advocacy Centre, Divine Mercy Foundation for Helpless and Vulnerable Persons, Heal the Land Initiative in Nigeria, i-Smile International, Irene Menakaya School Onitsha, Law Explorer Development & Assistance Initiative, Leah Charity Foundation, Naval Officers Wives Association of Nigeria, Tabernacle Worship and Prayer Ministry Inc., and Women and Child Watch Initiatives](https://www.indexdata.org/e-cn-9-2026-ngo-6-statement-submitted-by-african-cultural-promotions-inc-association-of-women-professional-financial-managers-chibuzor-human-resource-development-organization-civil-soci/)** — `2026-01-21` | `3 Pages`

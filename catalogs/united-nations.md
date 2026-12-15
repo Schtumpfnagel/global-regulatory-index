@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,116` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,121` across `171` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-nations-part-2.md) | [Part 3](united-nations-part-3.md) | [Part 4](united-nations-part-4.md) | [Part 5](united-nations-part-5.md)  
-**Last Automated Sync:** `2026-12-15 14:01 UTC`
+**Last Automated Sync:** `2026-12-15 15:08 UTC`
 
 ---
 
@@ -15,12 +15,12 @@
 
 - **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,028` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 - **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`551` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
-- **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`515` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
+- **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`516` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
 - **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`511` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
 - **[UN General Assembly (UNGA)](https://www.indexdata.org/united-nations/un-general-assembly-unga/)** (`462` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-general-assembly-unga/) | [RSS Feed](https://www.indexdata.org/united-nations/un-general-assembly-unga/feed/)
 - **[UN Security Council (UNSC)](https://www.indexdata.org/united-nations/un-security-council-unsc/)** (`348` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-security-council-unsc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-security-council-unsc/feed/)
 - **[UN Human Rights Council & Treaty Bodies](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/)** (`270` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/feed/)
-- **[UN Development Programme (UNDP)](https://www.indexdata.org/united-nations/un-development-programme-undp/)** (`252` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-development-programme-undp/) | [RSS Feed](https://www.indexdata.org/united-nations/un-development-programme-undp/feed/) | [Wikidata `Q161718`](https://www.wikidata.org/wiki/Q161718)
+- **[UN Development Programme (UNDP)](https://www.indexdata.org/united-nations/un-development-programme-undp/)** (`256` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-development-programme-undp/) | [RSS Feed](https://www.indexdata.org/united-nations/un-development-programme-undp/feed/) | [Wikidata `Q161718`](https://www.wikidata.org/wiki/Q161718)
 - **[UN High Commissioner for Refugees (UNHCR)](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/)** (`222` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/) | [RSS Feed](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/feed/) | [Wikidata `Q132551`](https://www.wikidata.org/wiki/Q132551)
 - **[United Nations Secretariat](https://www.indexdata.org/united-nations/united-nations-secretariat/)** (`197` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/united-nations-secretariat/) | [RSS Feed](https://www.indexdata.org/united-nations/united-nations-secretariat/feed/)
 - **[UN Economic and Social Council (ECOSOC)](https://www.indexdata.org/united-nations/un-economic-and-social-council-ecosoc/)** (`100` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-economic-and-social-council-ecosoc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-economic-and-social-council-ecosoc/feed/)
@@ -187,7 +187,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 7,116)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 7,121)
 
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
@@ -1140,14 +1140,12 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-a
 - `[`UN-A-HRC-RES-62-16`]` **[Mandate of Independent Expert on Human Rights and International Solidarity — resolution](https://www.indexdata.org/a-hrc-res-62-16-mandate-of-independent-expert-on-human-rights-and-international-solidarity-resolution/)** — `2026-07-08` | `3 Pages`
 - `[`UN-A-HRC-RES-62-15`]` **[Elimination of discrimination against persons affected by leprosy/Hansen's disease and their family members — resolution](https://www.indexdata.org/a-hrc-res-62-15-elimination-of-discrimination-against-persons-affected-by-leprosy-hansens-disease-and-their-family-members-resolution/)** — `2026-07-08` | `3 Pages`
 - `[`UN-A-HRC-RES-62-14`]` **[Human rights and climate change — resolution](https://www.indexdata.org/a-hrc-res-62-14-human-rights-and-climate-change-resolution/)** — `2026-07-08` | `8 Pages`
-- `[`UN-A-HRC-RES-62-13`]` **[Elimination of all forms of discrimination against women and girls in care and support systems — resolution](https://www.indexdata.org/a-hrc-res-62-13-elimination-of-all-forms-of-discrimination-against-women-and-girls-in-care-and-support-systems-resolution/)** — `2026-07-08` | `8 Pages`
-- `[`UN-A-HRC-RES-62-12`]` **[Independence and impartiality of the judiciary, jurors and assessors, and the independence of lawyers — mandate of Special Rapporteur on the Independence of Judges and Lawyers : resolution](https://www.indexdata.org/a-hrc-res-62-12-independence-and-impartiality-of-the-judiciary-jurors-and-assessors-and-the-independence-of-lawyers-mandate-of-special-rapporteur-on-the-independence-of-judges-and-lawyer/)** — `2026-07-08` | `6 Pages`
-- `[`UN-A-HRC-RES-62-11`]` **[Freedom of opinion and expression — resolution](https://www.indexdata.org/a-hrc-res-62-11-freedom-of-opinion-and-expression-resolution/)** — `2026-07-08` | `11 Pages`
 
 ### [Security Council](https://www.indexdata.org/united-nations/security-council/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/security-council/](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
 
 - `[`UN-S-PV.10284`]` **[Security Council, 81st year — 10284th meeting Monday, 7 December 2026, New York](https://www.indexdata.org/s-pv-10284-security-council-81st-year-10284th-meeting-monday-7-december-2026-new-york/)** — `2026-12-14` | `12 Pages`
+- `[`UN-S-2026-976`]` **[Letter dated 9 December 2026 from the Permanent Representative of Liberia to the United Nations addressed to the Secretary-General](https://www.indexdata.org/s-2026-976-letter-dated-9-december-2026-from-the-permanent-representative-of-liberia-to-the-united-nations-addressed-to-the-secretary-general/)** — `2026-12-10` | `4 Pages`
 - `[`UN-S-RES-2840-2026`]` **[Resolution 2840 (2026)](https://www.indexdata.org/s-res-2840-2026-resolution-2840-2026/)** — `2026-12-07` | `5 Pages`
 - `[`UN-S-2026-953`]` **[Draft resolution](https://www.indexdata.org/s-2026-953-draft-resolution/)** — `2026-12-07` | `5 Pages`
 - `[`UN-S-RES-2839-2026`]` **[Resolution 2839 (2026)](https://www.indexdata.org/s-res-2839-2026-resolution-2839-2026/)** — `2026-11-30` | `12 Pages`
@@ -1694,6 +1692,8 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-securi
 ### [UN Development Programme (UNDP)](https://www.indexdata.org/united-nations/un-development-programme-undp/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-development-programme-undp/](https://www.indexdata.org/united-nations/un-development-programme-undp/) | [RSS Feed](https://www.indexdata.org/united-nations/un-development-programme-undp/feed/)
 
+- `[`UNDP-UNDL-4135919`]` **[&#91;DP/2027/L.1&#93; Provisional agenda, annotations, list of documents and workplan : Executive Board of the United Nations Development Programme, the United Nations Population Fund and the United Nations Office for Project Services, 1st regular session, 2 to 5 February 2026, New York : note](https://www.indexdata.org/dp-2027-l-1-provisional-agenda-annotations-list-of-documents-and-workplan-executive-board-of-the-united-nations-development-programme-the-united-nations-population-fund-and-the-united-nations-o/)** — `2026-11-20` | `11 Pages`
+- `[`UNDP-UNDL-4135918`]` **[&#91;DP/2027/5&#93; UNDP Report on Addressing Racism and Racial Discrimination](https://www.indexdata.org/dp-2027-5-undp-report-on-addressing-racism-and-racial-discrimination/)** — `2026-11-16` | `14 Pages`
 - `[`UNDP-UNDL-4135117`]` **[&#91;DP/2027/4&#93; UNCDF: Report on the implementation of the recommendations of the United Nations Board of Auditors, 2025](https://www.indexdata.org/dp-2027-4-uncdf-report-on-the-implementation-of-the-recommendations-of-the-united-nations-board-of-auditors-2025/)** — `2026-11-11` | `7 Pages`
 - `[`UNDP-UNDL-4131203`]` **[&#91;DP/2027/1&#93; Report of the 2nd regular session 2026 (24 to 27 August 2026, New York) : Executive Board of the United Nations Development Programme, the United Nations Population Fund and the United Nations Office for Project Services](https://www.indexdata.org/dp-2027-1-report-of-the-2nd-regular-session-2026-24-to-27-august-2026-new-york-executive-board-of-the-united-nations-development-programme-the-united-nations-population-fund-and-the-united-nat/)** — `2026-10-01` | `16 Pages`
 - `[`UNDP-UNDL-4129940`]` **[&#91;DP/2027/2&#93; Decisions adopted by the Executive Board in 2026 : Executive Board of the United Nations Development Programme, the United Nations Population Fund and the United Nations Office for Project Services](https://www.indexdata.org/dp-2027-2-decisions-adopted-by-the-executive-board-in-2026-executive-board-of-the-united-nations-development-programme-the-united-nations-population-fund-and-the-united-nations-office-for-project/)** — `2026-09-14` | `32 Pages`
