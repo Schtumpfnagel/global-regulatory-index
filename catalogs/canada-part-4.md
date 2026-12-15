@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/canada/feed/](https://www.indexdata.org/canada/feed/)  
 **Wikidata Sovereign Entity:** [`Q16`](https://www.wikidata.org/wiki/Q16)  
 **Governing Open-Government Framework:** *Reproduction of Federal Law Order (SI/97-5)*  
-**Total Indexed Dossiers in Canada:** `5,425` across `37` issuing authorities  
+**Total Indexed Dossiers in Canada:** `5,427` across `37` issuing authorities  
 **Catalog Volumes:** [Part 1](canada.md) | [Part 2](canada-part-2.md) | [Part 3](canada-part-3.md) | **[Part 4 (Current)]**  
-**Last Automated Sync:** `2026-12-15 20:04 UTC`
+**Last Automated Sync:** `2026-12-15 21:00 UTC`
 
 ---
 
@@ -38,6 +38,7 @@
 - **[Government of Alberta](https://www.indexdata.org/canada/government-of-alberta/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-alberta/) | [RSS Feed](https://www.indexdata.org/canada/government-of-alberta/feed/)
 - **[Government of British Columbia](https://www.indexdata.org/canada/government-of-british-columbia/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-british-columbia/) | [RSS Feed](https://www.indexdata.org/canada/government-of-british-columbia/feed/)
 - **[Government of Ontario](https://www.indexdata.org/canada/government-of-ontario/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-ontario/) | [RSS Feed](https://www.indexdata.org/canada/government-of-ontario/feed/)
+- **[Office of the Superintendent of Financial Institutions Canada](https://www.indexdata.org/canada/office-of-the-superintendent-of-financial-institutions-canada/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/canada/office-of-the-superintendent-of-financial-institutions-canada/) | [RSS Feed](https://www.indexdata.org/canada/office-of-the-superintendent-of-financial-institutions-canada/feed/)
 - **[Canada Economic Development for Quebec Regions](https://www.indexdata.org/canada/canada-economic-development-for-quebec-regions/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/canada/canada-economic-development-for-quebec-regions/) | [RSS Feed](https://www.indexdata.org/canada/canada-economic-development-for-quebec-regions/feed/)
 - **[Canada Revenue Agency](https://www.indexdata.org/canada/canada-revenue-agency/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/canada/canada-revenue-agency/) | [RSS Feed](https://www.indexdata.org/canada/canada-revenue-agency/feed/)
 - **[Defence Construction Canada](https://www.indexdata.org/canada/defence-construction-canada/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/canada/defence-construction-canada/) | [RSS Feed](https://www.indexdata.org/canada/defence-construction-canada/feed/)
@@ -48,12 +49,11 @@
 - **[Government of Quebec — Ministry of Ministère des Ressources naturelles et des Forêts](https://www.indexdata.org/canada/government-of-quebec-ministry-of-minist-re-des-ressources-naturelles-et-des-for-ts/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-quebec-ministry-of-minist-re-des-ressources-naturelles-et-des-for-ts/) | [RSS Feed](https://www.indexdata.org/canada/government-of-quebec-ministry-of-minist-re-des-ressources-naturelles-et-des-for-ts/feed/)
 - **[Minister of Veterans Affairs](https://www.indexdata.org/canada/minister-of-veterans-affairs/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/canada/minister-of-veterans-affairs/) | [RSS Feed](https://www.indexdata.org/canada/minister-of-veterans-affairs/feed/)
 - **[Office of the Superintendent of Financial Institutions](https://www.indexdata.org/canada/office-of-the-superintendent-of-financial-institutions/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/canada/office-of-the-superintendent-of-financial-institutions/) | [RSS Feed](https://www.indexdata.org/canada/office-of-the-superintendent-of-financial-institutions/feed/)
-- **[Office of the Superintendent of Financial Institutions Canada](https://www.indexdata.org/canada/office-of-the-superintendent-of-financial-institutions-canada/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/canada/office-of-the-superintendent-of-financial-institutions-canada/) | [RSS Feed](https://www.indexdata.org/canada/office-of-the-superintendent-of-financial-institutions-canada/feed/)
 - **[Public Service Commission of Canada](https://www.indexdata.org/canada/public-service-commission-of-canada/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/canada/public-service-commission-of-canada/) | [RSS Feed](https://www.indexdata.org/canada/public-service-commission-of-canada/feed/)
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 4,501–5,425 of 5,425)
+## Indexed Statutory & Regulatory Dossiers (Records 4,501–5,427 of 5,427)
 
 ### [Department of Justice Canada](https://www.indexdata.org/canada/department-of-justice-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-justice-canada/](https://www.indexdata.org/canada/department-of-justice-canada/) | [RSS Feed](https://www.indexdata.org/canada/department-of-justice-canada/feed/)
@@ -1033,6 +1033,13 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/global-affairs-ca
 - `[`E-22`]` **[Department of Foreign Affairs and International Trade Act](https://www.indexdata.org/department-of-foreign-affairs-and-international-trade-act/)** — `2026-09-30` | `3 Pages`
 - `[`D-2`]` **[Diplomatic Service (Special) Superannuation Act](https://www.indexdata.org/diplomatic-service-special-superannuation-act/)** — `2026-09-30` | `21 Pages`
 
+### [Office of the Superintendent of Financial Institutions Canada](https://www.indexdata.org/canada/office-of-the-superintendent-of-financial-institutions-canada/)
+Canonical Authority Archive: [https://www.indexdata.org/canada/office-of-the-superintendent-of-financial-institutions-canada/](https://www.indexdata.org/canada/office-of-the-superintendent-of-financial-institutions-canada/) | [RSS Feed](https://www.indexdata.org/canada/office-of-the-superintendent-of-financial-institutions-canada/feed/)
+
+- `[`CA-OPEN-c6879faf-2bc7-4c84-999c`]` **[Foreign bank branches — Foreign Bank Branches - User manual](https://www.indexdata.org/foreign-bank-branches-foreign-bank-branches-user-manual/)** — `2026-06-01` | `10 Pages`
+- `[`CA-OPEN-79c99c29-deff-4093-9c55`]` **[Loan companies — Step by Step Guide on how to use reporting tools such as Power BI and Excel to access Open Government API sources](https://www.indexdata.org/loan-companies-step-by-step-guide-on-how-to-use-reporting-tools-such-as-power-bi-and-excel-to-access-open-government-api-sources/)** — `2026-06-01` | `19 Pages`
+- `[`CA-OPEN-203bb08d-fdff-46f6-93ec`]` **[Trust companies — Step by Step Guide on how to use reporting tools such as Power BI and Excel to access Open Government API sources](https://www.indexdata.org/trust-companies-step-by-step-guide-on-how-to-use-reporting-tools-such-as-power-bi-and-excel-to-access-open-government-api-sources/)** — `2026-06-01` | `19 Pages`
+
 ### [Department of National Defence](https://www.indexdata.org/canada/department-of-national-defence/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-national-defence/](https://www.indexdata.org/canada/department-of-national-defence/) | [RSS Feed](https://www.indexdata.org/canada/department-of-national-defence/feed/)
 
@@ -1069,11 +1076,6 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/government-of-nor
 Canonical Authority Archive: [https://www.indexdata.org/canada/office-of-the-superintendent-of-financial-institutions/](https://www.indexdata.org/canada/office-of-the-superintendent-of-financial-institutions/) | [RSS Feed](https://www.indexdata.org/canada/office-of-the-superintendent-of-financial-institutions/feed/)
 
 - `[`CA-OPEN-91ed76b4-a1a2-4f87-9c4c`]` **[Banks — Step by Step Guide on how to use reporting tools such as Power BI and Excel to access Open Government API sources](https://www.indexdata.org/banks-step-by-step-guide-on-how-to-use-reporting-tools-such-as-power-bi-and-excel-to-access-open-government-api-sources/)** — `2026-06-01` | `19 Pages`
-
-### [Office of the Superintendent of Financial Institutions Canada](https://www.indexdata.org/canada/office-of-the-superintendent-of-financial-institutions-canada/)
-Canonical Authority Archive: [https://www.indexdata.org/canada/office-of-the-superintendent-of-financial-institutions-canada/](https://www.indexdata.org/canada/office-of-the-superintendent-of-financial-institutions-canada/) | [RSS Feed](https://www.indexdata.org/canada/office-of-the-superintendent-of-financial-institutions-canada/feed/)
-
-- `[`CA-OPEN-c6879faf-2bc7-4c84-999c`]` **[Foreign bank branches — Foreign Bank Branches - User manual](https://www.indexdata.org/foreign-bank-branches-foreign-bank-branches-user-manual/)** — `2026-06-01` | `10 Pages`
 
 ### [Public Service Commission of Canada](https://www.indexdata.org/canada/public-service-commission-of-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/public-service-commission-of-canada/](https://www.indexdata.org/canada/public-service-commission-of-canada/) | [RSS Feed](https://www.indexdata.org/canada/public-service-commission-of-canada/feed/)
