@@ -4,15 +4,15 @@
 **Canonical Jurisdiction Archive Hub:** [https://www.indexdata.org/international/](https://www.indexdata.org/international/)  
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/international/feed/](https://www.indexdata.org/international/feed/)  
 **Governing Open-Government Framework:** *WB OA Policy / CC BY 3.0 IGO & CC BY 4.0*  
-**Total Indexed Dossiers in International:** `1,692` across `30` issuing authorities  
+**Total Indexed Dossiers in International:** `1,694` across `30` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](international-part-2.md)  
-**Last Automated Sync:** `2026-12-15 03:05 UTC`
+**Last Automated Sync:** `2026-12-15 04:02 UTC`
 
 ---
 
 ## Issuing Authorities in International (30 Authorities)
 
-- **[European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)** (`324` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/) | [Wikidata `Q1377617`](https://www.wikidata.org/wiki/Q1377617)
+- **[European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)** (`326` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/) | [Wikidata `Q1377617`](https://www.wikidata.org/wiki/Q1377617)
 - **[World Bank](https://www.indexdata.org/international/world-bank/)** (`304` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/) | [Wikidata `Q7164`](https://www.wikidata.org/wiki/Q7164)
 - **[Food and Agriculture Organization (FAO)](https://www.indexdata.org/international/food-and-agriculture-organization-fao/)** (`276` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao/feed/) | [Wikidata `Q82151`](https://www.wikidata.org/wiki/Q82151)
 - **[European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)** (`151` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/) | [Wikidata `Q899683`](https://www.wikidata.org/wiki/Q899683)
@@ -45,11 +45,13 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 1,692)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 1,694)
 
 ### [European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-securities-and-markets-authority-esma/](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/)
 
+- `[`ESMA-PRIII-49185596`]` **[ESMA Prospectus Register: CHANNEL LINK ENTERPRISES FINANCE PLC - 213800BYHTDDUJYTT475 — Standalone prospectus &#91;ISIN XS3586875711 &#124; Ref. DOC01052522 &#124; Ireland&#93;](https://www.indexdata.org/esma-prospectus-register-channel-link-enterprises-finance-plc-213800byhtddujytt475-standalone-prospectus-isin-xs3586875711-ref-doc01052522-ireland/)** — `2026-12-14` | `254 Pages`
+- `[`ESMA-PRIII-49185337`]` **[ESMA Prospectus Register: DEUTSCHE BANK AKTIENGESELLSCHAFT - 7LTWFZYICNSX8D621K86 — Securities note — (Base Prospectus) &#91;Ref. C-033380-SctiesNt &#124; Luxembourg&#93;](https://www.indexdata.org/esma-prospectus-register-deutsche-bank-aktiengesellschaft-7ltwfzyicnsx8d621k86-securities-note-base-prospectus-ref-c-033380-sctiesnt-luxembourg/)** — `2026-12-14` | `297 Pages`
 - `[`ESMA-PRIII-49151283`]` **[ESMA Prospectus Register: ΕΘΝΙΚΗ ΤΡΑΠΕΖΑ ΤΗΣ ΕΛΛΑΔΟΣ Α.Ε. - 5UMCZOEYKCVFAW8ZLO05 — Base prospectus without Final terms &#91;Ref. C-033449 &#124; Luxembourg&#93;](https://www.indexdata.org/esma-prospectus-register-%ce%b5%ce%b8%ce%bd%ce%b9%ce%ba%ce%b7-%cf%84%cf%81%ce%b1%cf%80%ce%b5%ce%b6%ce%b1-%cf%84%ce%b7%cf%82-%ce%b5%ce%bb%ce%bb%ce%b1%ce%b4%ce%bf%cf%82-%ce%b1-%ce%b5-5umczoeykcvfaw8/)** — `2026-12-11` | `260 Pages`
 - `[`ESMA-PRIII-49151046`]` **[ESMA Prospectus Register: SIEMENS FINANCIERINGSMAATSCHAPPIJ N.V. - TAFO772JB70PDRN5VS48, Siemens Aktiengesellschaft - W38RGI023J3WT1HWRP32 — Base prospectus without Final terms &#91;Ref. C-033447 &#124; Luxembourg&#93;](https://www.indexdata.org/esma-prospectus-register-siemens-financieringsmaatschappij-n-v-tafo772jb70pdrn5vs48-siemens-aktiengesellschaft-w38rgi023j3wt1hwrp32-base-prospectus-without-final-terms-ref-c-033447/)** — `2026-12-11` | `202 Pages`
 - `[`ESMA-PRIII-49150910`]` **[ESMA Prospectus Register: AVINOR AS - 5967007LIEEXZX8ZW078 — Base prospectus without Final terms &#91;Ref. C-033427 &#124; Luxembourg&#93;](https://www.indexdata.org/esma-prospectus-register-avinor-as-5967007lieexzx8zw078-base-prospectus-without-final-terms-ref-c-033427-luxembourg/)** — `2026-12-11` | `147 Pages`
@@ -1072,7 +1074,6 @@ Canonical Authority Archive: [https://www.indexdata.org/international/european-c
 - `[`ECDC-DOC-TOOLS-AND-METHODS-PROMOTING-VACCINATION-ACCEPTAN`]` **[Tools and methods for promoting vaccination acceptance and uptake: a social and behavioural science approach](https://www.indexdata.org/tools-and-methods-for-promoting-vaccination-acceptance-and-uptake-a-social-and-behavioural-science-approach-2/)** — `2025-04-28` | `40 Pages`
 - `[`ECDC-DOC-GIARDIASIS-ANNUAL-EPIDEMIOLOGICAL-REPORT-2021`]` **[Giardiasis - Annual Epidemiological Report for 2021](https://www.indexdata.org/giardiasis-annual-epidemiological-report-for-2021/)** — `2024-12-17` | `5 Pages`
 - `[`ECDC-DOC-GIARDIASIS-ANNUAL-EPIDEMIOLOGICAL-REPORT-2020`]` **[Giardiasis - Annual Epidemiological Report for 2020](https://www.indexdata.org/giardiasis-annual-epidemiological-report-for-2020/)** — `2024-12-16` | `5 Pages`
-- `[`ECDC-DOC-SURVEILLANCE-AND-TARGETED-TESTING-EARLY-DETECTIO`]` **[Surveillance and targeted testing for the early detection of zoonotic influenza in humans during the winter period in the EU/EEA](https://www.indexdata.org/surveillance-and-targeted-testing-for-the-early-detection-of-zoonotic-influenza-in-humans-during-the-winter-period-in-the-eu-eea/)** — `2024-10-29` | `12 Pages`
 
 ### [Organisation for Economic Co-operation and Development (OECD)](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/)
 Canonical Authority Archive: [https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/) | [RSS Feed](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/feed/)
@@ -1545,7 +1546,6 @@ Canonical Authority Archive: [https://www.indexdata.org/international/european-b
 - `[`EBA-CELLAR-C8282815-DF74-11EF-BE2A-01AA75ED71A1`]` **[Statement of revenue and expenditure for the 2024 financial year – European Banking Authority (EBA) – amending budget No 2](https://www.indexdata.org/statement-of-revenue-and-expenditure-for-the-2024-financial-year-european-banking-authority-eba-amending-budget-no-2/)** — `2025-01-31` | `5 Pages`
 - `[`EBA-CELLAR-0511ACA6-DED1-11EF-BE2A-01AA75ED71A1`]` **[Predicting bank distress in Europe : using machine learning and a novel definition of distress.](https://www.indexdata.org/predicting-bank-distress-in-europe-using-machine-learning-and-a-novel-definition-of-distress/)** — `2025-01-29` | `50 Pages`
 - `[`EBA-CELLAR-89C78C9A-CF0F-11EF-BE2A-01AA75ED71A1`]` **[Financing the transition? : taking the temperature of European banks’ corporate loan books.](https://www.indexdata.org/financing-the-transition-taking-the-temperature-of-european-banks-corporate-loan-books/)** — `2025-01-09` | `29 Pages`
-- `[`EBA-CELLAR-F0949A6B-9CBC-11EF-85F0-01AA75ED71A1`]` **[Working together for EU financial stability : join us to deliver on our mission!](https://www.indexdata.org/working-together-for-eu-financial-stability-join-us-to-deliver-on-our-mission/)** — `2024-11-06` | `6 Pages`
 
 ### [World Bank — Energy Sector Management Assistance Program (ESMAP)](https://www.indexdata.org/international/world-bank-energy-sector-management-assistance-program-esmap/)
 Canonical Authority Archive: [https://www.indexdata.org/international/world-bank-energy-sector-management-assistance-program-esmap/](https://www.indexdata.org/international/world-bank-energy-sector-management-assistance-program-esmap/) | [RSS Feed](https://www.indexdata.org/international/world-bank-energy-sector-management-assistance-program-esmap/feed/)
