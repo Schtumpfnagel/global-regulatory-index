@@ -5,15 +5,15 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/european-union/feed/](https://www.indexdata.org/european-union/feed/)  
 **Wikidata Sovereign Entity:** [`Q458`](https://www.wikidata.org/wiki/Q458)  
 **Governing Open-Government Framework:** *Commission Decision 2011/833/EU*  
-**Total Indexed Dossiers in European Union:** `5,567` across `29` issuing authorities  
+**Total Indexed Dossiers in European Union:** `5,568` across `29` issuing authorities  
 **Catalog Volumes:** [Part 1](european-union.md) | **[Part 2 (Current)]** | [Part 3](european-union-part-3.md) | [Part 4](european-union-part-4.md)  
-**Last Automated Sync:** `2026-12-15 16:02 UTC`
+**Last Automated Sync:** `2026-12-15 17:00 UTC`
 
 ---
 
 ## Issuing Authorities in European Union (29 Authorities)
 
-- **[European Investment Bank (EIB)](https://www.indexdata.org/european-union/european-investment-bank-eib/)** (`2,560` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-investment-bank-eib/) | [RSS Feed](https://www.indexdata.org/european-union/european-investment-bank-eib/feed/) | [Wikidata `Q192247`](https://www.wikidata.org/wiki/Q192247)
+- **[European Investment Bank (EIB)](https://www.indexdata.org/european-union/european-investment-bank-eib/)** (`2,561` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-investment-bank-eib/) | [RSS Feed](https://www.indexdata.org/european-union/european-investment-bank-eib/feed/) | [Wikidata `Q192247`](https://www.wikidata.org/wiki/Q192247)
 - **[European Commission](https://www.indexdata.org/european-union/european-commission/)** (`1,066` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-commission/) | [RSS Feed](https://www.indexdata.org/european-union/european-commission/feed/)
 - **[European Parliament and Council of the EU](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-eu/)** (`646` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-eu/) | [RSS Feed](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-eu/feed/)
 - **[Council of the European Union](https://www.indexdata.org/european-union/council-of-the-european-union/)** (`638` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/council-of-the-european-union/) | [RSS Feed](https://www.indexdata.org/european-union/council-of-the-european-union/feed/)
@@ -45,7 +45,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 5,567)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 5,568)
 
 ### [European Commission](https://www.indexdata.org/european-union/european-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/european-union/european-commission/](https://www.indexdata.org/european-union/european-commission/) | [RSS Feed](https://www.indexdata.org/european-union/european-commission/feed/)
@@ -536,6 +536,7 @@ Canonical Authority Archive: [https://www.indexdata.org/european-union/european-
 ### [European Parliament and Council of the EU](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-eu/)
 Canonical Authority Archive: [https://www.indexdata.org/european-union/european-parliament-and-council-of-the-eu/](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-eu/) | [RSS Feed](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-eu/feed/)
 
+- `[`CELEX-32026R0718`]` **[Commission Implementing Regulation (EU) 2026/718 of 20 March 2026 laying down rules for the application of Regulation (EU) 2024/1735 of the European Parliament and of the Council as regards minimum environmental sustainability requirements for public procurement procedures involving certain net-zero technologies](https://www.indexdata.org/commission-implementing-regulation-eu-2026-718-of-20-march-2026-laying-down-rules-for-the-application-of-regulation-eu-2024-1735-of-the-european-parliament-and-of-the-council-as-regards/)** — `2026-03-20` | `4 Pages`
 - `[`CELEX-32026R0727`]` **[Commission Implementing Regulation (EU) 2026/727 of 19 March 2026 on the approval of a Union amendment to the product specification of the protected designation of origin Savennières Coulée de Serrant pursuant to of Regulation (EU) 2024/1143 of the European Parliament and of the Council](https://www.indexdata.org/commission-implementing-regulation-eu-2026-727-of-19-march-2026-on-the-approval-of-a-union-amendment-to-the-product-specification-of-the-protected-designation-of-origin-savennieres-coulee-de-se/)** — `2026-03-19` | `2 Pages`
 - `[`CELEX-32026D0620`]` **[Commission Implementing Decision (EU) 2026/620 of 19 March 2026 rejecting an application for protection of a geographical indication in accordance with Article 21(1) of Regulation (EU) 2024/1143 of the European Parliament and of the Council Piešťanské bahno (PDO) (notified under document C(2026) 1792)](https://www.indexdata.org/commission-implementing-decision-eu-2026-620-of-19-march-2026-rejecting-an-application-for-protection-of-a-geographical-indication-in-accordance-with-article-211-of-regulation-eu/)** — `2026-03-19` | `2 Pages`
 - `[`CELEX-32026D0619`]` **[Commission Implementing Decision (EU) 2026/619 of 19 March 2026 postponing the expiry date of the approval of copper (II) oxide for use in biocidal products of product-type 8 in accordance with Regulation (EU) No 528/2012 of the European Parliament and of the Council](https://www.indexdata.org/commission-implementing-decision-eu-2026-619-of-19-march-2026-postponing-the-expiry-date-of-the-approval-of-copper-ii-oxide-for-use-in-biocidal-products-of-product-type-8-in-accordance-with-r/)** — `2026-03-19` | `2 Pages`
@@ -1211,7 +1212,6 @@ Canonical Authority Archive: [https://www.indexdata.org/european-union/european-
 - `[`EIB-PIPE-20080462_esia_en`]` **[EIB Project Environmental Assessment: 20080462 Environmental and Social Impact Assessment (ESIA)](https://www.indexdata.org/eib-project-environmental-assessment-20080462-environmental-and-social-impact-assessment-esia/)** — `2025-04-15` | `233 Pages`
 - `[`EIB-PIPE-20080462_esia4_en`]` **[EIB Project Environmental Assessment: 20080462 Esia4](https://www.indexdata.org/eib-project-environmental-assessment-20080462-esia4/)** — `2025-04-15` | `198 Pages`
 - `[`EIB-PIPE-20080462_esia3_en`]` **[EIB Project Environmental Assessment: 20080462 Esia3](https://www.indexdata.org/eib-project-environmental-assessment-20080462-esia3/)** — `2025-04-15` | `121 Pages`
-- `[`EIB-PIPE-20080462_esia2_en`]` **[EIB Project Environmental Assessment: 20080462 Esia2](https://www.indexdata.org/eib-project-environmental-assessment-20080462-esia2/)** — `2025-04-15` | `106 Pages`
 
 ### [Council of the European Union](https://www.indexdata.org/european-union/council-of-the-european-union/)
 Canonical Authority Archive: [https://www.indexdata.org/european-union/council-of-the-european-union/](https://www.indexdata.org/european-union/council-of-the-european-union/) | [RSS Feed](https://www.indexdata.org/european-union/council-of-the-european-union/feed/)

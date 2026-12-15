@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,380` across `263` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,382` across `263` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-15 16:02 UTC`
+**Last Automated Sync:** `2026-12-15 17:00 UTC`
 
 ---
 
@@ -85,9 +85,9 @@
 - **[National Park Service](https://www.indexdata.org/united-states/national-park-service/)** (`38` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-park-service/) | [RSS Feed](https://www.indexdata.org/united-states/national-park-service/feed/)
 - **[Mine Safety and Health Administration](https://www.indexdata.org/united-states/mine-safety-and-health-administration/)** (`37` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/mine-safety-and-health-administration/) | [RSS Feed](https://www.indexdata.org/united-states/mine-safety-and-health-administration/feed/)
 - **[U.S. Government Accountability Office (GAO)](https://www.indexdata.org/united-states/u-s-government-accountability-office-gao/)** (`35` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-government-accountability-office-gao/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-government-accountability-office-gao/feed/)
+- **[Executive Office of the President (The White House)](https://www.indexdata.org/united-states/executive-office-of-the-president-the-white-house/)** (`34` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/executive-office-of-the-president-the-white-house/) | [RSS Feed](https://www.indexdata.org/united-states/executive-office-of-the-president-the-white-house/feed/)
 - **[Pension Benefit Guaranty Corporation](https://www.indexdata.org/united-states/pension-benefit-guaranty-corporation/)** (`34` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/pension-benefit-guaranty-corporation/) | [RSS Feed](https://www.indexdata.org/united-states/pension-benefit-guaranty-corporation/feed/)
 - **[U.S. Geological Survey (USGS)](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/)** (`34` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/feed/)
-- **[Executive Office of the President (The White House)](https://www.indexdata.org/united-states/executive-office-of-the-president-the-white-house/)** (`32` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/executive-office-of-the-president-the-white-house/) | [RSS Feed](https://www.indexdata.org/united-states/executive-office-of-the-president-the-white-house/feed/)
 - **[Employee Benefits Security Administration](https://www.indexdata.org/united-states/employee-benefits-security-administration/)** (`31` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/employee-benefits-security-administration/) | [RSS Feed](https://www.indexdata.org/united-states/employee-benefits-security-administration/feed/)
 - **[Federal Highway Administration (FHWA)](https://www.indexdata.org/united-states/federal-highway-administration-fhwa/)** (`31` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-highway-administration-fhwa/) | [RSS Feed](https://www.indexdata.org/united-states/federal-highway-administration-fhwa/feed/)
 - **[Commerce Department](https://www.indexdata.org/united-states/commerce-department/)** (`29` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/commerce-department/) | [RSS Feed](https://www.indexdata.org/united-states/commerce-department/feed/)
@@ -279,7 +279,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,380)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,382)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -582,8 +582,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-
 - `[`US-BILLS-119hr10980ih`]` **[H.R. 10980 (IH) - Promoting Resilient Buildings Act](https://www.indexdata.org/h-r-10980-ih-promoting-resilient-buildings-act/)** — `2026-11-01` | `2 Pages`
 - `[`US-BILLS-119hr10979ih`]` **[H.R. 10979 (IH) - Defend American Manufacturing Act 2.0](https://www.indexdata.org/h-r-10979-ih-defend-american-manufacturing-act-2-0/)** — `2026-11-01` | `5 Pages`
 - `[`US-BILLS-119hr10978ih`]` **[H.R. 10978 (IH) - Cutting Red Tape for Small Businesses Act](https://www.indexdata.org/h-r-10978-ih-cutting-red-tape-for-small-businesses-act/)** — `2026-11-01` | `2 Pages`
-- `[`US-BILLS-119hr10976ih`]` **[H.R. 10976 (IH) - Community Control of Data Centers Act](https://www.indexdata.org/h-r-10976-ih-community-control-of-data-centers-act/)** — `2026-11-01` | `2 Pages`
-- `[`US-BILLS-119hr10975ih`]` **[H.R. 10975 (IH) - Fair Manufactured Housing Lending Act](https://www.indexdata.org/h-r-10975-ih-fair-manufactured-housing-lending-act/)** — `2026-11-01` | `2 Pages`
 
 ### [United States Senate](https://www.indexdata.org/united-states/united-states-senate/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/united-states-senate/](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
@@ -1141,6 +1139,43 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/centers-fo
 - `[`US-HHS-CDC-252993`]` **[Ebola Vaccine: What You Need to Know &#91;2025&#93;](https://www.indexdata.org/ebola-vaccine-what-you-need-to-know-2025/)** — `2026-11-05` | `2 Pages`
 - `[`US-HHS-CDC-118795`]` **[Ebola Vaccine: What You Need to Know &#91;2022&#93;](https://www.indexdata.org/ebola-vaccine-what-you-need-to-know-2022/)** — `2026-11-05` | `2 Pages`
 
+### [Executive Office of the President (The White House)](https://www.indexdata.org/united-states/executive-office-of-the-president-the-white-house/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/executive-office-of-the-president-the-white-house/](https://www.indexdata.org/united-states/executive-office-of-the-president-the-white-house/) | [RSS Feed](https://www.indexdata.org/united-states/executive-office-of-the-president-the-white-house/feed/)
+
+- `[`US-FRPI-2026-25681`]` **[General Services Administration; Authorization To Construct, Maintain, and Operate Douglas Commercial Land Port of Entry (Presidential Permit of December 11, 2026)](https://www.indexdata.org/general-services-administration-authorization-to-construct-maintain-and-operate-douglas-commercial-land-port-of-entry-presidential-permit-of-december-11-2026/)** — `2026-12-15` | `4 Pages`
+- `[`US-FRPI-2026-25680`]` **[Violent Crime, National Compact To Defeat; Establishment (EO 14443)](https://www.indexdata.org/violent-crime-national-compact-to-defeat-establishment-eo-14443/)** — `2026-12-15` | `5 Pages`
+- `[`US-FR-2026-25588`]` **[Protecting Americans From Foreign Extremism](https://www.indexdata.org/protecting-americans-from-foreign-extremism/)** — `2026-12-15` | `2 Pages`
+- `[`US-FRPI-2026-25588`]` **[Foreign Extremism; Efforts To Protect U.S. (EO 14442)](https://www.indexdata.org/foreign-extremism-efforts-to-protect-u-s-eo-14442/)** — `2026-12-14` | `4 Pages`
+- `[`US-FR-2026-25444`]` **[Providing an Order of Succession Within the Department of Justice](https://www.indexdata.org/providing-an-order-of-succession-within-the-department-of-justice/)** — `2026-12-12` | `2 Pages`
+- `[`US-FRPI-2026-25444`]` **[Government Agencies and Employees: Department of Justice; Providing an Order of Succession (EO 14441)](https://www.indexdata.org/government-agencies-and-employees-department-of-justice-providing-an-order-of-succession-eo-14441/)** — `2026-12-11` | `3 Pages`
+- `[`US-FR-2026-25042`]` **[Renaming Geographic Features in the State of California To Preserve the Legacy of American Icon John Wayne](https://www.indexdata.org/renaming-geographic-features-in-the-state-of-california-to-preserve-the-legacy-of-american-icon-john-wayne/)** — `2026-12-09` | `2 Pages`
+- `[`US-FR-2026-25041`]` **[National Pearl Harbor Remembrance Day, 2026](https://www.indexdata.org/national-pearl-harbor-remembrance-day-2026/)** — `2026-12-09` | `2 Pages`
+- `[`US-FRPI-2026-25042`]` **[John Wayne, Legacy; Renaming Geographic Features in California To Preserve (EO 14440)](https://www.indexdata.org/john-wayne-legacy-renaming-geographic-features-in-california-to-preserve-eo-14440/)** — `2026-12-08` | `2 Pages`
+- `[`US-FRPI-2026-25041`]` **[Special Observances: National Pearl Harbor Remembrance Day (Proc. 11085)](https://www.indexdata.org/special-observances-national-pearl-harbor-remembrance-day-proc-11085/)** — `2026-12-08` | `3 Pages`
+- `[`US-FR-2026-24997`]` **[Granting Pardon to Joe Louis](https://www.indexdata.org/granting-pardon-to-joe-louis/)** — `2026-12-08` | `2 Pages`
+- `[`US-FRPI-2026-24997`]` **[Joe Louis; Granting Pardon (Proc. 11084)](https://www.indexdata.org/joe-louis-granting-pardon-proc-11084/)** — `2026-12-07` | `2 Pages`
+- `[`US-FRPI-2026-24970`]` **[FREEDOM Support Act; Presidential Determination Pursuant to Section 907 (Presidential Determination No. 2027-06 of December 1, 2026)](https://www.indexdata.org/freedom-support-act-presidential-determination-pursuant-to-section-907-presidential-determination-no-2027-06-of-december-1-2026/)** — `2026-12-07` | `3 Pages`
+- `[`US-FR-2026-24615`]` **[Continuation of the National Emergency With Respect to the Global Illicit Drug Trade](https://www.indexdata.org/continuation-of-the-national-emergency-with-respect-to-the-global-illicit-drug-trade/)** — `2026-12-03` | `2 Pages`
+- `[`US-FRPI-2026-24615`]` **[Global Illicit Drug Trade; Continuation of National Emergency (Notice of November 30, 2026)](https://www.indexdata.org/global-illicit-drug-trade-continuation-of-national-emergency-notice-of-november-30-2026/)** — `2026-12-02` | `2 Pages`
+- `[`US-FRPI-2026-24614`]` **[Serious Human Rights Abuse and Corruption; Continuation of National Emergency (Notice of November 30, 2026)](https://www.indexdata.org/serious-human-rights-abuse-and-corruption-continuation-of-national-emergency-notice-of-november-30-2026/)** — `2026-12-02` | `2 Pages`
+- `[`US-FR-2026-24500`]` **[Thanksgiving Day, 2026](https://www.indexdata.org/thanksgiving-day-2026/)** — `2026-12-02` | `2 Pages`
+- `[`US-FR-2026-24498`]` **[Presidential Determination With Respect to the Efforts of Foreign Governments Regarding Trafficking in Persons](https://www.indexdata.org/presidential-determination-with-respect-to-the-efforts-of-foreign-governments-regarding-trafficking-in-persons/)** — `2026-12-02` | `27 Pages`
+- `[`US-FRPI-2026-24500`]` **[Special Observances: Thanksgiving Day (Proc. 11083)](https://www.indexdata.org/special-observances-thanksgiving-day-proc-11083/)** — `2026-12-01` | `3 Pages`
+- `[`US-FRPI-2026-24498`]` **[Trafficking in Persons; Presidential Determination With Respect to Foreign Government Efforts (Presidential Determination No. 2027-04 of November 20, 2026)](https://www.indexdata.org/trafficking-in-persons-presidential-determination-with-respect-to-foreign-government-efforts-presidential-determination-no-2027-04-of-november-20-2026/)** — `2026-12-01` | `27 Pages`
+- `[`US-FR-2026-24236`]` **[Expeditious Enforcement of Capital Sentences and the Pursuit of Justice for Victims of Heinous Crimes](https://www.indexdata.org/expeditious-enforcement-of-capital-sentences-and-the-pursuit-of-justice-for-victims-of-heinous-crimes/)** — `2026-11-26` | `2 Pages`
+- `[`US-FRPI-2026-24236`]` **[Capital Sentence Enforcement and Pursuit of Justice for Victims of Heinous Crimes; Efforts To Expedite (Memorandum of November 23, 2026)](https://www.indexdata.org/capital-sentence-enforcement-and-pursuit-of-justice-for-victims-of-heinous-crimes-efforts-to-expedite-memorandum-of-november-23-2026/)** — `2026-11-25` | `2 Pages`
+- `[`US-FR-2026-24114`]` **[Protecting the Executive's Privileges and Enhancing Efficiencies in Federal Contracting](https://www.indexdata.org/protecting-the-executives-privileges-and-enhancing-efficiencies-in-federal-contracting/)** — `2026-11-25` | `3 Pages`
+- `[`US-FR-2026-24113`]` **[National Adoption Month, 2026](https://www.indexdata.org/national-adoption-month-2026/)** — `2026-11-25` | `2 Pages`
+- `[`US-FR-2026-23349`]` **[Presidential Determination Concerning Wildfire Suppression Activities in the United States](https://www.indexdata.org/presidential-determination-concerning-wildfire-suppression-activities-in-the-united-states/)** — `2026-11-14` | `2 Pages`
+- `[`US-FR-2026-23348`]` **[Veterans Day, 2026](https://www.indexdata.org/veterans-day-2026/)** — `2026-11-14` | `2 Pages`
+- `[`US-FRPI-2026-23349`]` **[Wildfire Suppression Activities, U.S.; Presidential Determination (Presidential Determination No. 2027-03 of November 10, 2026)](https://www.indexdata.org/wildfire-suppression-activities-u-s-presidential-determination-presidential-determination-no-2027-03-of-november-10-2026/)** — `2026-11-13` | `2 Pages`
+- `[`US-FRPI-2026-23348`]` **[Special Observances: Veterans Day (Proc. 11081)](https://www.indexdata.org/special-observances-veterans-day-proc-11081/)** — `2026-11-13` | `3 Pages`
+- `[`US-FR-2026-23113`]` **[Establishment of the Oval Office National Monument](https://www.indexdata.org/establishment-of-the-oval-office-national-monument/)** — `2026-11-11` | `2 Pages`
+- `[`US-FRPI-2026-23113`]` **[Oval Office National Monument; Establishment (Proc. 11080)](https://www.indexdata.org/oval-office-national-monument-establishment-proc-11080/)** — `2026-11-10` | `3 Pages`
+- `[`US-EOP-WH-2026ModifyingAuto338.prc_.AnnexI-3`]` **[2026ModifyingAuto338.prc .AnnexI-3](https://www.indexdata.org/2026modifyingauto338-prc-annexi-3/)** — `2026-11-07` | `6 Pages`
+- `[`US-FR-2026-22789`]` **[The American Declaration of Freedom in Space](https://www.indexdata.org/the-american-declaration-of-freedom-in-space/)** — `2026-11-06` | `2 Pages`
+- `[`US-FR-2026-22787`]` **[Anti-Communism Week, 2026](https://www.indexdata.org/anti-communism-week-2026/)** — `2026-11-06` | `2 Pages`
+
 ### [National Oceanic and Atmospheric Administration (NOAA)](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration-noaa/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration-noaa/](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration-noaa/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration-noaa/feed/)
 
@@ -1177,41 +1212,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/national-o
 - `[`US-FRPI-2026-23475`]` **[Pacific Island Fisheries: Longline Retention Prohibition; Striped Marlin in the Western and Central Pacific Ocean North of the Equator](https://www.indexdata.org/pacific-island-fisheries-longline-retention-prohibition-striped-marlin-in-the-western-and-central-pacific-ocean-north-of-the-equator/)** — `2026-11-16` | `4 Pages`
 - `[`US-DOC-NOAA-77488`]` **[Market development for the commercial sucker fishery of Saginaw Bay, Lake Huron](https://www.indexdata.org/market-development-for-the-commercial-sucker-fishery-of-saginaw-bay-lake-huron/)** — `2026-11-06` | `30 Pages`
 - `[`US-DOC-NOAA-76547`]` **[Results of the acoustic-trawl survey of walleye pollock (Gadus chalcogrammus) in Shelikof Strait, Chirikof Shelfbreak, and Marmot Bay March 2025 (DY25-03)](https://www.indexdata.org/results-of-the-acoustic-trawl-survey-of-walleye-pollock-gadus-chalcogrammus-in-shelikof-strait-chirikof-shelfbreak-and-marmot-bay-march-2025-dy25-03/)** — `2026-11-02` | `88 Pages`
-
-### [Executive Office of the President (The White House)](https://www.indexdata.org/united-states/executive-office-of-the-president-the-white-house/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/executive-office-of-the-president-the-white-house/](https://www.indexdata.org/united-states/executive-office-of-the-president-the-white-house/) | [RSS Feed](https://www.indexdata.org/united-states/executive-office-of-the-president-the-white-house/feed/)
-
-- `[`US-FR-2026-25588`]` **[Protecting Americans From Foreign Extremism](https://www.indexdata.org/protecting-americans-from-foreign-extremism/)** — `2026-12-15` | `2 Pages`
-- `[`US-FRPI-2026-25588`]` **[Foreign Extremism; Efforts To Protect U.S. (EO 14442)](https://www.indexdata.org/foreign-extremism-efforts-to-protect-u-s-eo-14442/)** — `2026-12-14` | `4 Pages`
-- `[`US-FR-2026-25444`]` **[Providing an Order of Succession Within the Department of Justice](https://www.indexdata.org/providing-an-order-of-succession-within-the-department-of-justice/)** — `2026-12-12` | `2 Pages`
-- `[`US-FRPI-2026-25444`]` **[Government Agencies and Employees: Department of Justice; Providing an Order of Succession (EO 14441)](https://www.indexdata.org/government-agencies-and-employees-department-of-justice-providing-an-order-of-succession-eo-14441/)** — `2026-12-11` | `3 Pages`
-- `[`US-FR-2026-25042`]` **[Renaming Geographic Features in the State of California To Preserve the Legacy of American Icon John Wayne](https://www.indexdata.org/renaming-geographic-features-in-the-state-of-california-to-preserve-the-legacy-of-american-icon-john-wayne/)** — `2026-12-09` | `2 Pages`
-- `[`US-FR-2026-25041`]` **[National Pearl Harbor Remembrance Day, 2026](https://www.indexdata.org/national-pearl-harbor-remembrance-day-2026/)** — `2026-12-09` | `2 Pages`
-- `[`US-FRPI-2026-25042`]` **[John Wayne, Legacy; Renaming Geographic Features in California To Preserve (EO 14440)](https://www.indexdata.org/john-wayne-legacy-renaming-geographic-features-in-california-to-preserve-eo-14440/)** — `2026-12-08` | `2 Pages`
-- `[`US-FRPI-2026-25041`]` **[Special Observances: National Pearl Harbor Remembrance Day (Proc. 11085)](https://www.indexdata.org/special-observances-national-pearl-harbor-remembrance-day-proc-11085/)** — `2026-12-08` | `3 Pages`
-- `[`US-FR-2026-24997`]` **[Granting Pardon to Joe Louis](https://www.indexdata.org/granting-pardon-to-joe-louis/)** — `2026-12-08` | `2 Pages`
-- `[`US-FRPI-2026-24997`]` **[Joe Louis; Granting Pardon (Proc. 11084)](https://www.indexdata.org/joe-louis-granting-pardon-proc-11084/)** — `2026-12-07` | `2 Pages`
-- `[`US-FRPI-2026-24970`]` **[FREEDOM Support Act; Presidential Determination Pursuant to Section 907 (Presidential Determination No. 2027-06 of December 1, 2026)](https://www.indexdata.org/freedom-support-act-presidential-determination-pursuant-to-section-907-presidential-determination-no-2027-06-of-december-1-2026/)** — `2026-12-07` | `3 Pages`
-- `[`US-FR-2026-24615`]` **[Continuation of the National Emergency With Respect to the Global Illicit Drug Trade](https://www.indexdata.org/continuation-of-the-national-emergency-with-respect-to-the-global-illicit-drug-trade/)** — `2026-12-03` | `2 Pages`
-- `[`US-FRPI-2026-24615`]` **[Global Illicit Drug Trade; Continuation of National Emergency (Notice of November 30, 2026)](https://www.indexdata.org/global-illicit-drug-trade-continuation-of-national-emergency-notice-of-november-30-2026/)** — `2026-12-02` | `2 Pages`
-- `[`US-FRPI-2026-24614`]` **[Serious Human Rights Abuse and Corruption; Continuation of National Emergency (Notice of November 30, 2026)](https://www.indexdata.org/serious-human-rights-abuse-and-corruption-continuation-of-national-emergency-notice-of-november-30-2026/)** — `2026-12-02` | `2 Pages`
-- `[`US-FR-2026-24500`]` **[Thanksgiving Day, 2026](https://www.indexdata.org/thanksgiving-day-2026/)** — `2026-12-02` | `2 Pages`
-- `[`US-FR-2026-24498`]` **[Presidential Determination With Respect to the Efforts of Foreign Governments Regarding Trafficking in Persons](https://www.indexdata.org/presidential-determination-with-respect-to-the-efforts-of-foreign-governments-regarding-trafficking-in-persons/)** — `2026-12-02` | `27 Pages`
-- `[`US-FRPI-2026-24500`]` **[Special Observances: Thanksgiving Day (Proc. 11083)](https://www.indexdata.org/special-observances-thanksgiving-day-proc-11083/)** — `2026-12-01` | `3 Pages`
-- `[`US-FRPI-2026-24498`]` **[Trafficking in Persons; Presidential Determination With Respect to Foreign Government Efforts (Presidential Determination No. 2027-04 of November 20, 2026)](https://www.indexdata.org/trafficking-in-persons-presidential-determination-with-respect-to-foreign-government-efforts-presidential-determination-no-2027-04-of-november-20-2026/)** — `2026-12-01` | `27 Pages`
-- `[`US-FR-2026-24236`]` **[Expeditious Enforcement of Capital Sentences and the Pursuit of Justice for Victims of Heinous Crimes](https://www.indexdata.org/expeditious-enforcement-of-capital-sentences-and-the-pursuit-of-justice-for-victims-of-heinous-crimes/)** — `2026-11-26` | `2 Pages`
-- `[`US-FRPI-2026-24236`]` **[Capital Sentence Enforcement and Pursuit of Justice for Victims of Heinous Crimes; Efforts To Expedite (Memorandum of November 23, 2026)](https://www.indexdata.org/capital-sentence-enforcement-and-pursuit-of-justice-for-victims-of-heinous-crimes-efforts-to-expedite-memorandum-of-november-23-2026/)** — `2026-11-25` | `2 Pages`
-- `[`US-FR-2026-24114`]` **[Protecting the Executive's Privileges and Enhancing Efficiencies in Federal Contracting](https://www.indexdata.org/protecting-the-executives-privileges-and-enhancing-efficiencies-in-federal-contracting/)** — `2026-11-25` | `3 Pages`
-- `[`US-FR-2026-24113`]` **[National Adoption Month, 2026](https://www.indexdata.org/national-adoption-month-2026/)** — `2026-11-25` | `2 Pages`
-- `[`US-FR-2026-23349`]` **[Presidential Determination Concerning Wildfire Suppression Activities in the United States](https://www.indexdata.org/presidential-determination-concerning-wildfire-suppression-activities-in-the-united-states/)** — `2026-11-14` | `2 Pages`
-- `[`US-FR-2026-23348`]` **[Veterans Day, 2026](https://www.indexdata.org/veterans-day-2026/)** — `2026-11-14` | `2 Pages`
-- `[`US-FRPI-2026-23349`]` **[Wildfire Suppression Activities, U.S.; Presidential Determination (Presidential Determination No. 2027-03 of November 10, 2026)](https://www.indexdata.org/wildfire-suppression-activities-u-s-presidential-determination-presidential-determination-no-2027-03-of-november-10-2026/)** — `2026-11-13` | `2 Pages`
-- `[`US-FRPI-2026-23348`]` **[Special Observances: Veterans Day (Proc. 11081)](https://www.indexdata.org/special-observances-veterans-day-proc-11081/)** — `2026-11-13` | `3 Pages`
-- `[`US-FR-2026-23113`]` **[Establishment of the Oval Office National Monument](https://www.indexdata.org/establishment-of-the-oval-office-national-monument/)** — `2026-11-11` | `2 Pages`
-- `[`US-FRPI-2026-23113`]` **[Oval Office National Monument; Establishment (Proc. 11080)](https://www.indexdata.org/oval-office-national-monument-establishment-proc-11080/)** — `2026-11-10` | `3 Pages`
-- `[`US-EOP-WH-2026ModifyingAuto338.prc_.AnnexI-3`]` **[2026ModifyingAuto338.prc .AnnexI-3](https://www.indexdata.org/2026modifyingauto338-prc-annexi-3/)** — `2026-11-07` | `6 Pages`
-- `[`US-FR-2026-22789`]` **[The American Declaration of Freedom in Space](https://www.indexdata.org/the-american-declaration-of-freedom-in-space/)** — `2026-11-06` | `2 Pages`
-- `[`US-FR-2026-22787`]` **[Anti-Communism Week, 2026](https://www.indexdata.org/anti-communism-week-2026/)** — `2026-11-06` | `2 Pages`
 
 ### [U.S. Department of Transportation (USDOT)](https://www.indexdata.org/united-states/u-s-department-of-transportation-usdot/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-department-of-transportation-usdot/](https://www.indexdata.org/united-states/u-s-department-of-transportation-usdot/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-department-of-transportation-usdot/feed/)

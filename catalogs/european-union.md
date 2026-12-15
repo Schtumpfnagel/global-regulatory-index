@@ -5,15 +5,15 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/european-union/feed/](https://www.indexdata.org/european-union/feed/)  
 **Wikidata Sovereign Entity:** [`Q458`](https://www.wikidata.org/wiki/Q458)  
 **Governing Open-Government Framework:** *Commission Decision 2011/833/EU*  
-**Total Indexed Dossiers in European Union:** `5,567` across `29` issuing authorities  
+**Total Indexed Dossiers in European Union:** `5,568` across `29` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](european-union-part-2.md) | [Part 3](european-union-part-3.md) | [Part 4](european-union-part-4.md)  
-**Last Automated Sync:** `2026-12-15 16:02 UTC`
+**Last Automated Sync:** `2026-12-15 17:00 UTC`
 
 ---
 
 ## Issuing Authorities in European Union (29 Authorities)
 
-- **[European Investment Bank (EIB)](https://www.indexdata.org/european-union/european-investment-bank-eib/)** (`2,560` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-investment-bank-eib/) | [RSS Feed](https://www.indexdata.org/european-union/european-investment-bank-eib/feed/) | [Wikidata `Q192247`](https://www.wikidata.org/wiki/Q192247)
+- **[European Investment Bank (EIB)](https://www.indexdata.org/european-union/european-investment-bank-eib/)** (`2,561` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-investment-bank-eib/) | [RSS Feed](https://www.indexdata.org/european-union/european-investment-bank-eib/feed/) | [Wikidata `Q192247`](https://www.wikidata.org/wiki/Q192247)
 - **[European Commission](https://www.indexdata.org/european-union/european-commission/)** (`1,066` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-commission/) | [RSS Feed](https://www.indexdata.org/european-union/european-commission/feed/)
 - **[European Parliament and Council of the EU](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-eu/)** (`646` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-eu/) | [RSS Feed](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-eu/feed/)
 - **[Council of the European Union](https://www.indexdata.org/european-union/council-of-the-european-union/)** (`638` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/council-of-the-european-union/) | [RSS Feed](https://www.indexdata.org/european-union/council-of-the-european-union/feed/)
@@ -45,7 +45,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 5,567)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 5,568)
 
 ### [European Commission](https://www.indexdata.org/european-union/european-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/european-union/european-commission/](https://www.indexdata.org/european-union/european-commission/) | [RSS Feed](https://www.indexdata.org/european-union/european-commission/feed/)
@@ -1290,7 +1290,6 @@ Canonical Authority Archive: [https://www.indexdata.org/european-union/european-
 - `[`CELEX-32026R1451`]` **[Commission Delegated Regulation (EU) 2026/1451 of 20 March 2026 amending Regulation (EU) 2017/745 of the European Parliament and of the Council as regards the list of implantable devices and class III devices exempted from the obligation to perform clinical investigations](https://www.indexdata.org/commission-delegated-regulation-eu-2026-1451-of-20-march-2026-amending-regulation-eu-2017-745-of-the-european-parliament-and-of-the-council-as-regards-the-list-of-implantable-devices-and/)** — `2026-03-20` | `2 Pages`
 - `[`CELEX-32026R1359`]` **[Commission Delegated Regulation (EU) 2026/1359 of 20 March 2026 amending Regulation (EU) 2017/745 of the European Parliament and of the Council as regards the list of class IIb implantable devices exempted from the obligation to perform an assessment of the technical documentation for every device](https://www.indexdata.org/commission-delegated-regulation-eu-2026-1359-of-20-march-2026-amending-regulation-eu-2017-745-of-the-european-parliament-and-of-the-council-as-regards-the-list-of-class-iib-implantable-d/)** — `2026-03-20` | `2 Pages`
 - `[`CELEX-32026R0736`]` **[Commission Implementing Regulation (EU) 2026/736 of 20 March 2026 entering the geographical indication Erbazzone Reggiano (PGI) in the Union register of geographical indications pursuant to Regulation (EU) 2024/1143 of the European Parliament and of the Council](https://www.indexdata.org/commission-implementing-regulation-eu-2026-736-of-20-march-2026-entering-the-geographical-indication-erbazzone-reggiano-pgi-in-the-union-register-of-geographical-indications-pursuant-to-regul/)** — `2026-03-20` | `2 Pages`
-- `[`CELEX-32026R0718`]` **[Commission Implementing Regulation (EU) 2026/718 of 20 March 2026 laying down rules for the application of Regulation (EU) 2024/1735 of the European Parliament and of the Council as regards minimum environmental sustainability requirements for public procurement procedures involving certain net-zero technologies](https://www.indexdata.org/commission-implementing-regulation-eu-2026-718-of-20-march-2026-laying-down-rules-for-the-application-of-regulation-eu-2024-1735-of-the-european-parliament-and-of-the-council-as-regards/)** — `2026-03-20` | `4 Pages`
 
 ### [European Medicines Agency (EMA)](https://www.indexdata.org/european-union/european-medicines-agency-ema/)
 Canonical Authority Archive: [https://www.indexdata.org/european-union/european-medicines-agency-ema/](https://www.indexdata.org/european-union/european-medicines-agency-ema/) | [RSS Feed](https://www.indexdata.org/european-union/european-medicines-agency-ema/feed/)
@@ -1492,6 +1491,7 @@ Canonical Authority Archive: [https://www.indexdata.org/european-union/european-
 ### [European Investment Bank (EIB)](https://www.indexdata.org/european-union/european-investment-bank-eib/)
 Canonical Authority Archive: [https://www.indexdata.org/european-union/european-investment-bank-eib/](https://www.indexdata.org/european-union/european-investment-bank-eib/) | [RSS Feed](https://www.indexdata.org/european-union/european-investment-bank-eib/feed/)
 
+- `[`EIB-EMN-15852-ac26_conferencetk`]` **[EIB Institute & European Microfinance: Ac26 Conferencetk](https://www.indexdata.org/eib-institute-european-microfinance-ac26-conferencetk/)** — `2026-12-15` | `27 Pages`
 - `[`EIB-EMN-15831-takeaway-document_ac26`]` **[EIB Institute & European Microfinance: Takeaway Document Ac26](https://www.indexdata.org/eib-institute-european-microfinance-takeaway-document-ac26/)** — `2026-12-09` | `27 Pages`
 - `[`EIB-EMN-15780-2-2-r4w_ia_greece_36-2-2`]` **[EIB Institute & European Microfinance: 2.2 r4w ia Greece 36 2 1](https://www.indexdata.org/eib-institute-european-microfinance-2-2-r4w-ia-greece-36-2-1/)** — `2026-11-17` | `91 Pages`
 - `[`EIB-EMN-15779-1-2-r4w_ia_spain_34-2`]` **[EIB Institute & European Microfinance: 1.2 r4w ia Spain 34 1](https://www.indexdata.org/eib-institute-european-microfinance-1-2-r4w-ia-spain-34-1/)** — `2026-11-17` | `83 Pages`
