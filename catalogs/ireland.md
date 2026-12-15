@@ -5,15 +5,15 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/ireland/feed/](https://www.indexdata.org/ireland/feed/)  
 **Wikidata Sovereign Entity:** [`Q27`](https://www.wikidata.org/wiki/Q27)  
 **Governing Open-Government Framework:** *PSI License / CC BY 4.0 / Oireachtas Open Data PSI Licence (S.I. No. 279/2005, S.I. No. 525/2015 & S.I. No. 376/2021)*  
-**Total Indexed Dossiers in Ireland:** `286` across `42` issuing authorities  
-**Last Automated Sync:** `2026-12-15 15:08 UTC`
+**Total Indexed Dossiers in Ireland:** `288` across `42` issuing authorities  
+**Last Automated Sync:** `2026-12-15 16:02 UTC`
 
 ---
 
 ## Issuing Authorities in Ireland (42 Authorities)
 
 - **[Dáil Éireann](https://www.indexdata.org/ireland/d-il-ireann/)** (`33` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/d-il-ireann/) | [RSS Feed](https://www.indexdata.org/ireland/d-il-ireann/feed/)
-- **[The Arts Council](https://www.indexdata.org/ireland/the-arts-council/)** (`24` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/the-arts-council/) | [RSS Feed](https://www.indexdata.org/ireland/the-arts-council/feed/)
+- **[The Arts Council](https://www.indexdata.org/ireland/the-arts-council/)** (`26` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/the-arts-council/) | [RSS Feed](https://www.indexdata.org/ireland/the-arts-council/feed/)
 - **[Economic and Social Research Institute (ESRI)](https://www.indexdata.org/ireland/economic-and-social-research-institute-esri/)** (`21` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/economic-and-social-research-institute-esri/) | [RSS Feed](https://www.indexdata.org/ireland/economic-and-social-research-institute-esri/feed/)
 - **[Health Research Board (HRB)](https://www.indexdata.org/ireland/health-research-board-hrb/)** (`20` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/health-research-board-hrb/) | [RSS Feed](https://www.indexdata.org/ireland/health-research-board-hrb/feed/)
 - **[Revenue Commissioners](https://www.indexdata.org/ireland/revenue-commissioners/)** (`20` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/revenue-commissioners/) | [RSS Feed](https://www.indexdata.org/ireland/revenue-commissioners/feed/)
@@ -57,7 +57,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–286 of 286)
+## Indexed Statutory & Regulatory Dossiers (Records 1–288 of 288)
 
 ### [Dáil Éireann](https://www.indexdata.org/ireland/d-il-ireann/)
 Canonical Authority Archive: [https://www.indexdata.org/ireland/d-il-ireann/](https://www.indexdata.org/ireland/d-il-ireann/) | [RSS Feed](https://www.indexdata.org/ireland/d-il-ireann/feed/)
@@ -99,6 +99,8 @@ Canonical Authority Archive: [https://www.indexdata.org/ireland/d-il-ireann/](ht
 ### [The Arts Council](https://www.indexdata.org/ireland/the-arts-council/)
 Canonical Authority Archive: [https://www.indexdata.org/ireland/the-arts-council/](https://www.indexdata.org/ireland/the-arts-council/) | [RSS Feed](https://www.indexdata.org/ireland/the-arts-council/feed/)
 
+- `[`IE-AC-37503`]` **[2027 Mol Léiriúcháin Píolótach Amharclann Chorcaí Treoirlínte](https://www.indexdata.org/2027-mol-leiriuchain-piolotach-amharclann-chorcai-treoirlinte/)** — `2026-12-15` | `50 Pages`
+- `[`IE-AC-37499`]` **[Dámhachtain Coimisiún – Féilte 2027-2028 Treoirlínte](https://www.indexdata.org/damhachtain-coimisiun-feilte-2027-2028-treoirlinte/)** — `2026-12-15` | `62 Pages`
 - `[`IE-AC-37492`]` **[2027 Festival Commissions Award Guidelines](https://www.indexdata.org/2027-festival-commissions-award-guidelines/)** — `2026-12-15` | `56 Pages`
 - `[`IE-AC-37471`]` **[2027 Cork Theatre Producing Hub Pilot Guidelines](https://www.indexdata.org/2027-cork-theatre-producing-hub-pilot-guidelines/)** — `2026-12-11` | `46 Pages`
 - `[`IE-AC-37458`]` **[Digital Arts Mentorship Scheme 2026-27 Guidelines](https://www.indexdata.org/digital-arts-mentorship-scheme-2026-27-guidelines/)** — `2026-12-09` | `6 Pages`
