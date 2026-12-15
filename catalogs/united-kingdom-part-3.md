@@ -5,23 +5,23 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `4,313` across `125` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `4,322` across `126` issuing authorities  
 **Catalog Volumes:** [Part 1](united-kingdom.md) | [Part 2](united-kingdom-part-2.md) | **[Part 3 (Current)]**  
-**Last Automated Sync:** `2026-12-15 11:00 UTC`
+**Last Automated Sync:** `2026-12-15 12:02 UTC`
 
 ---
 
-## Issuing Authorities in United Kingdom (125 Authorities)
+## Issuing Authorities in United Kingdom (126 Authorities)
 
 - **[HM Government Legislation](https://www.indexdata.org/united-kingdom/hm-government-legislation/)** (`501` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-government-legislation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government-legislation/feed/)
-- **[HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)** (`408` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
+- **[HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)** (`413` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
 - **[HM Treasury](https://www.indexdata.org/united-kingdom/hm-treasury/)** (`314` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-treasury/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-treasury/feed/)
-- **[Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)** (`239` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
+- **[Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)** (`240` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
 - **[Ministry of Housing, Communities and Local Government](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/)** (`217` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/feed/)
 - **[Department for Transport](https://www.indexdata.org/united-kingdom/department-for-transport/)** (`207` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-transport/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-transport/feed/)
 - **[Department for Education](https://www.indexdata.org/united-kingdom/department-for-education/)** (`187` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-education/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-education/feed/)
 - **[Home Office](https://www.indexdata.org/united-kingdom/home-office/)** (`160` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/home-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/home-office/feed/)
-- **[Ministry of Justice](https://www.indexdata.org/united-kingdom/ministry-of-justice/)** (`154` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ministry-of-justice/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-justice/feed/)
+- **[Ministry of Justice](https://www.indexdata.org/united-kingdom/ministry-of-justice/)** (`156` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ministry-of-justice/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-justice/feed/)
 - **[Department for Environment, Food and Rural Affairs](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/)** (`149` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/feed/)
 - **[Department for Energy Security and Net Zero](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/)** (`134` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/feed/)
 - **[HM Government](https://www.indexdata.org/united-kingdom/hm-government/)** (`130` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government/feed/)
@@ -126,6 +126,7 @@
 - **[Privy Council of the United Kingdom](https://www.indexdata.org/united-kingdom/privy-council-of-the-united-kingdom/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/privy-council-of-the-united-kingdom/) | [RSS Feed](https://www.indexdata.org/united-kingdom/privy-council-of-the-united-kingdom/feed/)
 - **[Registrar General for England and Wales](https://www.indexdata.org/united-kingdom/registrar-general-for-england-and-wales/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/registrar-general-for-england-and-wales/) | [RSS Feed](https://www.indexdata.org/united-kingdom/registrar-general-for-england-and-wales/feed/)
 - **[Reserve Forces' and Cadets' Associations](https://www.indexdata.org/united-kingdom/reserve-forces-and-cadets-associations/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/reserve-forces-and-cadets-associations/) | [RSS Feed](https://www.indexdata.org/united-kingdom/reserve-forces-and-cadets-associations/feed/)
+- **[Scotland Office](https://www.indexdata.org/united-kingdom/scotland-office/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/scotland-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/scotland-office/feed/)
 - **[Secretary of State and the Lord Chancellor](https://www.indexdata.org/united-kingdom/secretary-of-state-and-the-lord-chancellor/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/secretary-of-state-and-the-lord-chancellor/) | [RSS Feed](https://www.indexdata.org/united-kingdom/secretary-of-state-and-the-lord-chancellor/feed/)
 - **[Secretary of State for Education](https://www.indexdata.org/united-kingdom/secretary-of-state-for-education/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/secretary-of-state-for-education/) | [RSS Feed](https://www.indexdata.org/united-kingdom/secretary-of-state-for-education/feed/)
 - **[Secretary of State for Energy Security and Net Zero](https://www.indexdata.org/united-kingdom/secretary-of-state-for-energy-security-and-net-zero/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/secretary-of-state-for-energy-security-and-net-zero/) | [RSS Feed](https://www.indexdata.org/united-kingdom/secretary-of-state-for-energy-security-and-net-zero/feed/)
@@ -141,11 +142,13 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,313 of 4,313)
+## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,322 of 4,322)
 
 ### [HM Government Legislation](https://www.indexdata.org/united-kingdom/hm-government-legislation/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-government-legislation/](https://www.indexdata.org/united-kingdom/hm-government-legislation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government-legislation/feed/)
 
+- `[`UKSI-2026-111`]` **[The Compulsory Purchase of Land (Prescribed Forms) (Ministers) (Amendment) Regulations 2026](https://www.indexdata.org/the-compulsory-purchase-of-land-prescribed-forms-ministers-amendment-regulations-2026/)** — `2026-02-05` | `44 Pages`
+- `[`UKSI-2026-537`]` **[The A46 Coventry Junctions (Walsgrave) Development Consent Order 2026](https://www.indexdata.org/the-a46-coventry-junctions-walsgrave-development-consent-order-2026/)** — `2026-02-04` | `76 Pages`
 - `[`UKSI-2026-104`]` **[The Communications (Television Licensing) (Amendment) Regulations 2026](https://www.indexdata.org/the-communications-television-licensing-amendment-regulations-2026/)** — `2026-02-04` | `12 Pages`
 - `[`UKSI-2026-103`]` **[The Copyright and Performances (Application to Other Countries) (Amendment) Order 2026](https://www.indexdata.org/the-copyright-and-performances-application-to-other-countries-amendment-order-2026/)** — `2026-02-03` | `4 Pages`
 - `[`UKSI-2026-100`]` **[The Virgin Islands Constitution (Interim Amendment) (Revocation) Order 2026](https://www.indexdata.org/the-virgin-islands-constitution-interim-amendment-revocation-order-2026/)** — `2026-02-03` | `2 Pages`
@@ -797,6 +800,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 ### [Ministry of Housing, Communities and Local Government](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/feed/)
 
+- `[`UKSI-2026-108`]` **[The Local Government Finance Act 1988 (Calculation of Non-Domestic Rating High-Value Multiplier) (England) Regulations 2026](https://www.indexdata.org/the-local-government-finance-act-1988-calculation-of-non-domestic-rating-high-value-multiplier-england-regulations-2026/)** — `2026-02-05` | `4 Pages`
 - `[`UKSI-2026-96`]` **[The Local Authorities (Changes to Years of Ordinary Elections) (England) Order 2026 (revoked)](https://www.indexdata.org/the-local-authorities-changes-to-years-of-ordinary-elections-england-order-2026-revoked/)** — `2026-02-03` | `8 Pages`
 - `[`UKSI-2026-94`]` **[The Local Government (Exclusion of Non-commercial Considerations) (England) Order 2026](https://www.indexdata.org/the-local-government-exclusion-of-non-commercial-considerations-england-order-2026/)** — `2026-02-03` | `4 Pages`
 - `[`UKSI-2026-81`]` **[The Non-Domestic Rating (Chargeable Amounts) (England) Regulations 2026](https://www.indexdata.org/the-non-domestic-rating-chargeable-amounts-england-regulations-2026/)** — `2026-01-29` | `36 Pages`
@@ -1003,6 +1007,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 ### [Home Office](https://www.indexdata.org/united-kingdom/home-office/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/home-office/](https://www.indexdata.org/united-kingdom/home-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/home-office/feed/)
 
+- `[`UKSI-2026-112`]` **[The Public Order Act 2023 (Interference With Use or Operation of Key National Infrastructure) Regulations 2026](https://www.indexdata.org/the-public-order-act-2023-interference-with-use-or-operation-of-key-national-infrastructure-regulations-2026/)** — `2026-02-05` | `2 Pages`
 - `[`UKSI-2026-98`]` **[The Immigration (Isle of Man) (Amendment) Order 2026](https://www.indexdata.org/the-immigration-isle-of-man-amendment-order-2026/)** — `2026-02-03` | `4 Pages`
 - `[`UKSI-2026-95`]` **[The Immigration (Certificate of Entitlement to Right of Abode in the United Kingdom) (Amendment) Regulations 2026](https://www.indexdata.org/the-immigration-certificate-of-entitlement-to-right-of-abode-in-the-united-kingdom-amendment-regulations-2026/)** — `2026-02-03` | `4 Pages`
 - `[`UKSI-2026-87`]` **[The Immigration (Electronic Travel Authorisations and the Islands) Regulations 2026](https://www.indexdata.org/the-immigration-electronic-travel-authorisations-and-the-islands-regulations-2026/)** — `2026-02-02` | `4 Pages`
@@ -1183,6 +1188,8 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 ### [Department for Business and Trade](https://www.indexdata.org/united-kingdom/department-for-business-and-trade/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-business-and-trade/](https://www.indexdata.org/united-kingdom/department-for-business-and-trade/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-business-and-trade/feed/)
 
+- `[`UKSI-2026-114`]` **[The Employment Appeal Tribunal (Amendment) Rules 2026](https://www.indexdata.org/the-employment-appeal-tribunal-amendment-rules-2026/)** — `2026-02-05` | `4 Pages`
+- `[`UKSI-2026-109`]` **[The Cosmetic Products Regulation (EC) No 1223/2009 (Restriction of Chemical Substances) (Amendment and Transitional Provisions) (No. 2) Regulations 2026](https://www.indexdata.org/the-cosmetic-products-regulation-ec-no-1223-2009-restriction-of-chemical-substances-amendment-and-transitional-provisions-no-2-regulations-2026/)** — `2026-02-04` | `8 Pages`
 - `[`UKSI-2026-57`]` **[The Economic Crime and Corporate Transparency Act 2023 (Commencement No. 7) Regulations 2026](https://www.indexdata.org/the-economic-crime-and-corporate-transparency-act-2023-commencement-no-7-regulations-2026/)** — `2026-01-23` | `8 Pages`
 - `[`UKSI-2026-42`]` **[The Employment Rights Act 2025 (Minimum Service Levels) (Consequential Revocation) Regulations 2026](https://www.indexdata.org/the-employment-rights-act-2025-minimum-service-levels-consequential-revocation-regulations-2026/)** — `2026-01-19` | `2 Pages`
 - `[`UKSI-2026-40`]` **[The Treatment of Conformity Assessment Bodies (Comprehensive Economic and Trade Agreement between the Government of Great Britain and Northern Ireland and the Government of the Republic of India) Regulations 2026](https://www.indexdata.org/the-treatment-of-conformity-assessment-bodies-comprehensive-economic-and-trade-agreement-between-the-government-of-great-britain-and-northern-ireland-and-the-government-of-the-republic-of-india-regu/)** — `2026-01-19` | `8 Pages`
@@ -1262,6 +1269,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 ### [Department for Environment, Food and Rural Affairs](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/feed/)
 
+- `[`UKSI-2026-105`]` **[The Sea Fisheries (Amendment) Regulations 2026](https://www.indexdata.org/the-sea-fisheries-amendment-regulations-2026/)** — `2026-02-05` | `4 Pages`
 - `[`UKSI-2026-61`]` **[The Upper Ouse Water Management Board Order 2026](https://www.indexdata.org/the-upper-ouse-water-management-board-order-2026/)** — `2026-01-27` | `8 Pages`
 - `[`UKSI-2025-1370`]` **[The Levelling-up and Regeneration Act 2023 (Commencement No. 9) and Planning and Infrastructure Act 2025 (Commencement No. 1 and Transitional Provisions) Regulations 2025](https://www.indexdata.org/the-levelling-up-and-regeneration-act-2023-commencement-no-9-and-planning-and-infrastructure-act-2025-commencement-no-1-and-transitional-provisions-regulations-2025/)** — `2025-12-18` | `8 Pages`
 - `[`UKSI-2025-1369`]` **[The Producer Responsibility Obligations (Packaging and Packaging Waste) (Amendment) Regulations 2025](https://www.indexdata.org/the-producer-responsibility-obligations-packaging-and-packaging-waste-amendment-regulations-2025/)** — `2025-12-17` | `28 Pages`
@@ -1333,6 +1341,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 ### [Department of Health and Social Care](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/feed/)
 
+- `[`UKSI-2026-110`]` **[The Human Medicines (Authorisation by Pharmacists and Supervision by Pharmacy Technicians) Order 2025 (Commencement) Order of Council 2026](https://www.indexdata.org/the-human-medicines-authorisation-by-pharmacists-and-supervision-by-pharmacy-technicians-order-2025-commencement-order-of-council-2026/)** — `2026-02-04` | `2 Pages`
 - `[`UKPGA-2025-33`]` **[Mental Health Act 2025](https://www.indexdata.org/mental-health-act-2025/)** — `2025-12-18` | `101 Pages`
 - `[`UKSI-2025-1312`]` **[The Health and Care Act 2022 (Consequential Amendments) Regulations 2025](https://www.indexdata.org/the-health-and-care-act-2022-consequential-amendments-regulations-2025/)** — `2025-12-11` | `2 Pages`
 - `[`UKSI-2025-1249`]` **[The Human Medicines (Authorisation by Pharmacists and Supervision by Pharmacy Technicians) Order 2025](https://www.indexdata.org/the-human-medicines-authorisation-by-pharmacists-and-supervision-by-pharmacy-technicians-order-2025/)** — `2025-12-10` | `16 Pages`
@@ -1399,6 +1408,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 ### [Ministry of Justice](https://www.indexdata.org/united-kingdom/ministry-of-justice/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/ministry-of-justice/](https://www.indexdata.org/united-kingdom/ministry-of-justice/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-justice/feed/)
 
+- `[`UKSI-2026-106`]` **[The Criminal Legal Aid (Remuneration) (Amendment) Regulations 2026](https://www.indexdata.org/the-criminal-legal-aid-remuneration-amendment-regulations-2026/)** — `2026-02-05` | `16 Pages`
 - `[`UKSI-2026-97`]` **[The Civil Procedure (Amendment) Rules 2026](https://www.indexdata.org/the-civil-procedure-amendment-rules-2026/)** — `2026-02-02` | `8 Pages`
 - `[`UKSI-2026-47`]` **[The Criminal Procedure (Amendment) Rules 2026](https://www.indexdata.org/the-criminal-procedure-amendment-rules-2026/)** — `2026-01-19` | `12 Pages`
 - `[`UKSI-2025-1251`]` **[The Criminal Legal Aid (General and Remuneration) (Amendment) Regulations 2025](https://www.indexdata.org/the-criminal-legal-aid-general-and-remuneration-amendment-regulations-2025/)** — `2025-11-27` | `12 Pages`

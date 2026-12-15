@@ -5,14 +5,14 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/switzerland/feed/](https://www.indexdata.org/switzerland/feed/)  
 **Wikidata Sovereign Entity:** [`Q39`](https://www.wikidata.org/wiki/Q39)  
 **Governing Open-Government Framework:** *Swiss Federal Copyright Act (CopA, SR 231.1), Art. 5 & Federal Act on OGD (EMBAG, Art. 10)*  
-**Total Indexed Dossiers in Switzerland:** `210` across `8` issuing authorities  
-**Last Automated Sync:** `2026-12-15 11:00 UTC`
+**Total Indexed Dossiers in Switzerland:** `211` across `8` issuing authorities  
+**Last Automated Sync:** `2026-12-15 12:02 UTC`
 
 ---
 
 ## Issuing Authorities in Switzerland (8 Authorities)
 
-- **[Federal Statistical Office (FSO)](https://www.indexdata.org/switzerland/federal-statistical-office-fso/)** (`129` dossiers) — [Authority Archive](https://www.indexdata.org/switzerland/federal-statistical-office-fso/) | [RSS Feed](https://www.indexdata.org/switzerland/federal-statistical-office-fso/feed/)
+- **[Federal Statistical Office (FSO)](https://www.indexdata.org/switzerland/federal-statistical-office-fso/)** (`130` dossiers) — [Authority Archive](https://www.indexdata.org/switzerland/federal-statistical-office-fso/) | [RSS Feed](https://www.indexdata.org/switzerland/federal-statistical-office-fso/feed/)
 - **[Federal Department of Justice and Police (FDJP)](https://www.indexdata.org/switzerland/federal-department-of-justice-and-police-fdjp/)** (`42` dossiers) — [Authority Archive](https://www.indexdata.org/switzerland/federal-department-of-justice-and-police-fdjp/) | [RSS Feed](https://www.indexdata.org/switzerland/federal-department-of-justice-and-police-fdjp/feed/)
 - **[EnviDat: the Environmental Data Portal](https://www.indexdata.org/switzerland/envidat-the-environmental-data-portal/)** (`26` dossiers) — [Authority Archive](https://www.indexdata.org/switzerland/envidat-the-environmental-data-portal/) | [RSS Feed](https://www.indexdata.org/switzerland/envidat-the-environmental-data-portal/feed/)
 - **[Federal Department of Economic Affairs, Education and Research (EAER)](https://www.indexdata.org/switzerland/federal-department-of-economic-affairs-education-and-research-eaer/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/switzerland/federal-department-of-economic-affairs-education-and-research-eaer/) | [RSS Feed](https://www.indexdata.org/switzerland/federal-department-of-economic-affairs-education-and-research-eaer/feed/)
@@ -23,7 +23,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–210 of 210)
+## Indexed Statutory & Regulatory Dossiers (Records 1–211 of 211)
 
 ### [Federal Statistical Office (FSO)](https://www.indexdata.org/switzerland/federal-statistical-office-fso/)
 Canonical Authority Archive: [https://www.indexdata.org/switzerland/federal-statistical-office-fso/](https://www.indexdata.org/switzerland/federal-statistical-office-fso/) | [RSS Feed](https://www.indexdata.org/switzerland/federal-statistical-office-fso/feed/)
@@ -90,6 +90,7 @@ Canonical Authority Archive: [https://www.indexdata.org/switzerland/federal-stat
 - `[`CH-OGD-bda1f1c9-2d1f-46`]` **[Swiss tourism statistics 2020](https://www.indexdata.org/swiss-tourism-statistics-2020/)** — `2022-02-10` | `48 Pages`
 - `[`CH-OGD-96c1cd18-48c2-48`]` **[Agglomeration portraits 2021](https://www.indexdata.org/agglomeration-portraits-2021/)** — `2022-01-25` | `23 Pages`
 - `[`CH-OGD-83018287-aec7-40`]` **[City Portraits 2021](https://www.indexdata.org/city-portraits-2021/)** — `2022-01-25` | `23 Pages`
+- `[`CH-OGD-284ec1ae-c6a2-47`]` **[City Statistics - Quality of life in the cities](https://www.indexdata.org/city-statistics-quality-of-life-in-the-cities-4/)** — `2022-01-25` | `16 Pages`
 - `[`CH-OGD-cceadc95-0985-42`]` **[Switzerland in 23 infographics](https://www.indexdata.org/switzerland-in-23-infographics-7/)** — `2021-10-08` | `28 Pages`
 - `[`CH-OGD-3c55c536-2b85-49`]` **[Labour market indicators for 2021](https://www.indexdata.org/labour-market-indicators-for-2021/)** — `2021-08-10` | `16 Pages`
 - `[`CH-OGD-e2158a05-09d8-4b`]` **[Mobility and Transport](https://www.indexdata.org/mobility-and-transport-6/)** — `2021-08-05` | `10 Pages`
