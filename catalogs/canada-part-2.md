@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/canada/feed/](https://www.indexdata.org/canada/feed/)  
 **Wikidata Sovereign Entity:** [`Q16`](https://www.wikidata.org/wiki/Q16)  
 **Governing Open-Government Framework:** *Reproduction of Federal Law Order (SI/97-5)*  
-**Total Indexed Dossiers in Canada:** `5,424` across `37` issuing authorities  
+**Total Indexed Dossiers in Canada:** `5,425` across `37` issuing authorities  
 **Catalog Volumes:** [Part 1](canada.md) | **[Part 2 (Current)]** | [Part 3](canada-part-3.md) | [Part 4](canada-part-4.md)  
-**Last Automated Sync:** `2026-12-15 12:58 UTC`
+**Last Automated Sync:** `2026-12-15 14:01 UTC`
 
 ---
 
@@ -27,7 +27,7 @@
 - **[Agriculture and Agri-Food Canada](https://www.indexdata.org/canada/agriculture-and-agri-food-canada/)** (`46` dossiers) — [Authority Archive](https://www.indexdata.org/canada/agriculture-and-agri-food-canada/) | [RSS Feed](https://www.indexdata.org/canada/agriculture-and-agri-food-canada/feed/)
 - **[Employment and Social Development Canada](https://www.indexdata.org/canada/employment-and-social-development-canada/)** (`37` dossiers) — [Authority Archive](https://www.indexdata.org/canada/employment-and-social-development-canada/) | [RSS Feed](https://www.indexdata.org/canada/employment-and-social-development-canada/feed/)
 - **[Immigration, Refugees and Citizenship Canada](https://www.indexdata.org/canada/immigration-refugees-and-citizenship-canada/)** (`33` dossiers) — [Authority Archive](https://www.indexdata.org/canada/immigration-refugees-and-citizenship-canada/) | [RSS Feed](https://www.indexdata.org/canada/immigration-refugees-and-citizenship-canada/feed/)
-- **[Fisheries and Oceans Canada](https://www.indexdata.org/canada/fisheries-and-oceans-canada/)** (`31` dossiers) — [Authority Archive](https://www.indexdata.org/canada/fisheries-and-oceans-canada/) | [RSS Feed](https://www.indexdata.org/canada/fisheries-and-oceans-canada/feed/)
+- **[Fisheries and Oceans Canada](https://www.indexdata.org/canada/fisheries-and-oceans-canada/)** (`32` dossiers) — [Authority Archive](https://www.indexdata.org/canada/fisheries-and-oceans-canada/) | [RSS Feed](https://www.indexdata.org/canada/fisheries-and-oceans-canada/feed/)
 - **[Governor General in Council](https://www.indexdata.org/canada/governor-general-in-council/)** (`31` dossiers) — [Authority Archive](https://www.indexdata.org/canada/governor-general-in-council/) | [RSS Feed](https://www.indexdata.org/canada/governor-general-in-council/feed/)
 - **[Government of Yukon](https://www.indexdata.org/canada/government-of-yukon/)** (`30` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-yukon/) | [RSS Feed](https://www.indexdata.org/canada/government-of-yukon/feed/)
 - **[International Development Research Centre](https://www.indexdata.org/canada/international-development-research-centre/)** (`28` dossiers) — [Authority Archive](https://www.indexdata.org/canada/international-development-research-centre/) | [RSS Feed](https://www.indexdata.org/canada/international-development-research-centre/feed/)
@@ -53,11 +53,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 5,424)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 5,425)
 
 ### [Department of Justice Canada](https://www.indexdata.org/canada/department-of-justice-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-justice-canada/](https://www.indexdata.org/canada/department-of-justice-canada/) | [RSS Feed](https://www.indexdata.org/canada/department-of-justice-canada/feed/)
 
+- `[`SOR-79-108`]` **[Wheat Stabilization 1977 Regulations](https://www.indexdata.org/wheat-stabilization-1977-regulations/)** — `2026-09-30` | `3 Pages`
 - `[`SOR-79-101`]` **[Specification 112 and 114 Tank Cars Regulations](https://www.indexdata.org/specification-112-and-114-tank-cars-regulations/)** — `2026-09-30` | `3 Pages`
 - `[`SOR-78-860`]` **[Ontario Vegetable Growers’ Marketing-for-Processing Order](https://www.indexdata.org/ontario-vegetable-growers-marketing-for-processing-order/)** — `2026-09-30` | `6 Pages`
 - `[`SOR-78-859`]` **[Ontario Asparagus Growers’ Marketing-for-Processing Order](https://www.indexdata.org/ontario-asparagus-growers-marketing-for-processing-order/)** — `2026-09-30` | `6 Pages`
@@ -1475,7 +1476,6 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/natural-resources
 - `[`SOR-2006-254`]` **[First Nations Oil and Gas and Moneys Management Voting Regulations](https://www.indexdata.org/first-nations-oil-and-gas-and-moneys-management-voting-regulations/)** — `2026-09-30` | `22 Pages`
 - `[`SOR-2003-39`]` **[Canadian Energy Regulator Processing Plant Regulations](https://www.indexdata.org/canadian-energy-regulator-processing-plant-regulations/)** — `2026-09-30` | `18 Pages`
 - `[`SOR-2003-212`]` **[Canadian Nuclear Safety Commission Cost Recovery Fees Regulations](https://www.indexdata.org/canadian-nuclear-safety-commission-cost-recovery-fees-regulations/)** — `2026-09-30` | `24 Pages`
-- `[`SOR-2002-222`]` **[Metal and Diamond Mining Effluent Regulations](https://www.indexdata.org/metal-and-diamond-mining-effluent-regulations/)** — `2026-09-30` | `94 Pages`
 
 ### [Crown-Indigenous Relations and Northern Affairs Canada](https://www.indexdata.org/canada/crown-indigenous-relations-and-northern-affairs-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/crown-indigenous-relations-and-northern-affairs-canada/](https://www.indexdata.org/canada/crown-indigenous-relations-and-northern-affairs-canada/) | [RSS Feed](https://www.indexdata.org/canada/crown-indigenous-relations-and-northern-affairs-canada/feed/)

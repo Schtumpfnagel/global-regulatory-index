@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,362` across `263` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,370` across `263` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-15 12:58 UTC`
+**Last Automated Sync:** `2026-12-15 14:01 UTC`
 
 ---
 
@@ -18,7 +18,7 @@
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,195` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`920` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`537` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`519` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`521` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`319` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
 - **[Energy Department](https://www.indexdata.org/united-states/energy-department/)** (`261` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/energy-department/) | [RSS Feed](https://www.indexdata.org/united-states/energy-department/feed/)
@@ -102,6 +102,7 @@
 - **[U.S. Nuclear Regulatory Commission (NRC)](https://www.indexdata.org/united-states/u-s-nuclear-regulatory-commission-nrc/)** (`24` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-nuclear-regulatory-commission-nrc/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-nuclear-regulatory-commission-nrc/feed/)
 - **[Federal Housing Finance Agency](https://www.indexdata.org/united-states/federal-housing-finance-agency/)** (`22` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-housing-finance-agency/) | [RSS Feed](https://www.indexdata.org/united-states/federal-housing-finance-agency/feed/)
 - **[Federal Election Commission](https://www.indexdata.org/united-states/federal-election-commission/)** (`21` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-election-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-election-commission/feed/)
+- **[National Park Service (NPS)](https://www.indexdata.org/united-states/national-park-service-nps/)** (`21` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-park-service-nps/) | [RSS Feed](https://www.indexdata.org/united-states/national-park-service-nps/feed/)
 - **[Social Security Administration](https://www.indexdata.org/united-states/social-security-administration/)** (`21` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/social-security-administration/) | [RSS Feed](https://www.indexdata.org/united-states/social-security-administration/feed/)
 - **[Ocean Energy Management Bureau](https://www.indexdata.org/united-states/ocean-energy-management-bureau/)** (`20` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/ocean-energy-management-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/ocean-energy-management-bureau/feed/)
 - **[U.S. Securities and Exchange Commission (SEC)](https://www.indexdata.org/united-states/u-s-securities-and-exchange-commission-sec/)** (`20` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-securities-and-exchange-commission-sec/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-securities-and-exchange-commission-sec/feed/)
@@ -120,7 +121,6 @@
 - **[Executive Office for Immigration Review](https://www.indexdata.org/united-states/executive-office-for-immigration-review/)** (`16` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/executive-office-for-immigration-review/) | [RSS Feed](https://www.indexdata.org/united-states/executive-office-for-immigration-review/feed/)
 - **[Farm Credit Administration](https://www.indexdata.org/united-states/farm-credit-administration/)** (`15` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/farm-credit-administration/) | [RSS Feed](https://www.indexdata.org/united-states/farm-credit-administration/feed/)
 - **[Maritime Administration](https://www.indexdata.org/united-states/maritime-administration/)** (`15` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/maritime-administration/) | [RSS Feed](https://www.indexdata.org/united-states/maritime-administration/feed/)
-- **[National Park Service (NPS)](https://www.indexdata.org/united-states/national-park-service-nps/)** (`15` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-park-service-nps/) | [RSS Feed](https://www.indexdata.org/united-states/national-park-service-nps/feed/)
 - **[Corporation for National and Community Service](https://www.indexdata.org/united-states/corporation-for-national-and-community-service/)** (`14` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/corporation-for-national-and-community-service/) | [RSS Feed](https://www.indexdata.org/united-states/corporation-for-national-and-community-service/feed/)
 - **[Legal Services Corporation](https://www.indexdata.org/united-states/legal-services-corporation/)** (`14` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/legal-services-corporation/) | [RSS Feed](https://www.indexdata.org/united-states/legal-services-corporation/feed/)
 - **[Farm Service Agency](https://www.indexdata.org/united-states/farm-service-agency/)** (`13` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/farm-service-agency/) | [RSS Feed](https://www.indexdata.org/united-states/farm-service-agency/feed/)
@@ -279,11 +279,13 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,362)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,370)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 
+- `[`US-CRPT-119hrpt932`]` **[H. Rept. 119-932](https://www.indexdata.org/h-rept-119-932/)** — `2026-12-01` | `3 Pages`
+- `[`US-CRPT-119hrpt931`]` **[H. Rept. 119-931](https://www.indexdata.org/h-rept-119-931/)** — `2026-12-01` | `22 Pages`
 - `[`US-CRPT-119hrpt928`]` **[U.S. House of Representatives Committee Report 119-928](https://www.indexdata.org/u-s-house-of-representatives-committee-report-119-928/)** — `2026-12-01` | `2 Pages`
 - `[`US-CRPT-119hrpt927`]` **[H. Rept. 119-927](https://www.indexdata.org/h-rept-119-927/)** — `2026-12-01` | `2 Pages`
 - `[`US-CRPT-119hrpt926`]` **[H. Rept. 119-926](https://www.indexdata.org/h-rept-119-926/)** — `2026-12-01` | `4 Pages`
@@ -590,14 +592,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-
 - `[`US-BILLS-119hr10329rfs`]` **[H.R. 10329 (RFS) - Combating Foreign Threats to Main Street Act of 2026](https://www.indexdata.org/h-r-10329-rfs-combating-foreign-threats-to-main-street-act-of-2026/)** — `2026-11-01` | `6 Pages`
 - `[`US-BILLS-119hr10238rfs`]` **[H.R. 10238 (RFS) - Cybersecurity for Small Businesses Act of 2026](https://www.indexdata.org/h-r-10238-rfs-cybersecurity-for-small-businesses-act-of-2026/)** — `2026-11-01` | `4 Pages`
 - `[`US-BILLS-119hr1013rfs`]` **[H.R. 1013 (RFS) - Retirement Fairness for Charities and Educational Institutions Act of 2025](https://www.indexdata.org/h-r-1013-rfs-retirement-fairness-for-charities-and-educational-institutions-act-of-2025/)** — `2026-11-01` | `7 Pages`
-- `[`US-BILLS-119hjres222ih`]` **[H.J. Res. 222 (IH) - Proposing an amendment to the Constitution of the United States to prohibit any person who has citizenship of a country other than the United States from serving as a Representative or Senator in Congress.](https://www.indexdata.org/h-j-res-222-ih-proposing-an-amendment-to-the-constitution-of-the-united-states-to-prohibit-any-person-who-has-citizenship-of-a-country-other-than-the-united-states-from-serving-as-a-representati/)** — `2026-11-01` | `2 Pages`
-- `[`US-BILLS-119hconres126ih`]` **[H. Con. Res. 126 (IH) - Directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran.](https://www.indexdata.org/h-con-res-126-ih-directing-the-president-pursuant-to-section-5c-of-the-war-powers-resolution-to-remove-united-states-armed-forces-from-hostilities-with-iran/)** — `2026-11-01` | `2 Pages`
-- `[`US-CRPT-119hrpt856`]` **[H. Rept. 119-856](https://www.indexdata.org/h-rept-119-856/)** — `2026-10-31` | `4 Pages`
-- `[`US-BILLS-119hr10933ih`]` **[H.R. 10933 (IH) - EMS Supporting Personnel, Operations, Upgrades, Resources, and Training Act of 2026](https://www.indexdata.org/h-r-10933-ih-ems-supporting-personnel-operations-upgrades-resources-and-training-act-of-2026/)** — `2026-10-31` | `12 Pages`
-- `[`US-BILLS-119hr10931ih`]` **[H.R. 10931 (IH) - Library Construction and Modernization Act of 2026](https://www.indexdata.org/h-r-10931-ih-library-construction-and-modernization-act-of-2026/)** — `2026-10-31` | `4 Pages`
-- `[`US-BILLS-119hr10930ih`]` **[H.R. 10930 (IH) - Childhood Offenders Rehabilitation and Safety Act of 2026](https://www.indexdata.org/h-r-10930-ih-childhood-offenders-rehabilitation-and-safety-act-of-2026/)** — `2026-10-31` | `21 Pages`
-- `[`US-BILLS-119hr10929ih`]` **[H.R. 10929 (IH) - Protecting American Hemp Farmers Act](https://www.indexdata.org/h-r-10929-ih-protecting-american-hemp-farmers-act/)** — `2026-10-31` | `6 Pages`
-- `[`US-BILLS-119hr10928ih`]` **[H.R. 10928 (IH) - Farmer Recovery Opportunity and Support for Temperatures Relief Act](https://www.indexdata.org/h-r-10928-ih-farmer-recovery-opportunity-and-support-for-temperatures-relief-act/)** — `2026-10-31` | `3 Pages`
 
 ### [United States Senate](https://www.indexdata.org/united-states/united-states-senate/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/united-states-senate/](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
@@ -1335,6 +1329,31 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-hi
 - `[`US-DOT-ROSAP-94222`]` **[Effect of Carbon-Negative Carbon Black on Concrete Properties &#91;Research Project Brief&#93;](https://www.indexdata.org/effect-of-carbon-negative-carbon-black-on-concrete-properties-research-project-brief/)** — `2026-11-03` | `2 Pages`
 - `[`US-DOT-ROSAP-94221`]` **[Effect of Carbon-Negative Carbon Black on Concrete Properties](https://www.indexdata.org/effect-of-carbon-negative-carbon-black-on-concrete-properties/)** — `2026-11-03` | `33 Pages`
 
+### [National Park Service (NPS)](https://www.indexdata.org/united-states/national-park-service-nps/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/national-park-service-nps/](https://www.indexdata.org/united-states/national-park-service-nps/) | [RSS Feed](https://www.indexdata.org/united-states/national-park-service-nps/feed/)
+
+- `[`US-FRPI-2026-25574`]` **[Inventory Completion: Michigan Department of Natural Resources, Lansing, MI](https://www.indexdata.org/inventory-completion-michigan-department-of-natural-resources-lansing-mi/)** — `2026-12-15` | `4 Pages`
+- `[`US-FRPI-2026-25573`]` **[Inventory Completion: University of Tennessee, Office of Repatriation, Knoxville, TN](https://www.indexdata.org/inventory-completion-university-of-tennessee-office-of-repatriation-knoxville-tn/)** — `2026-12-15` | `3 Pages`
+- `[`US-FRPI-2026-25572`]` **[Inventory Completion: American Museum of Natural History, New York, NY](https://www.indexdata.org/inventory-completion-american-museum-of-natural-history-new-york-ny/)** — `2026-12-15` | `3 Pages`
+- `[`US-FRPI-2026-25571`]` **[Inventory Completion: University of Illinois Urbana-Champaign, Champaign, IL](https://www.indexdata.org/inventory-completion-university-of-illinois-urbana-champaign-champaign-il/)** — `2026-12-15` | `4 Pages`
+- `[`US-FRPI-2026-25570`]` **[Inventory Completion: Research Laboratories of Archaeology, University of North Carolina at Chapel Hill, Chapel Hill, NC](https://www.indexdata.org/inventory-completion-research-laboratories-of-archaeology-university-of-north-carolina-at-chapel-hill-chapel-hill-nc/)** — `2026-12-15` | `4 Pages`
+- `[`US-FRPI-2026-25569`]` **[Repatriation of Cultural Items: Research Laboratories of Archaeology, University of North Carolina at Chapel Hill, Chapel Hill, NC](https://www.indexdata.org/repatriation-of-cultural-items-research-laboratories-of-archaeology-university-of-north-carolina-at-chapel-hill-chapel-hill-nc/)** — `2026-12-15` | `3 Pages`
+- `[`US-FRPI-2026-24936`]` **[Repatriation of Cultural Items: University of California, Davis, Davis, CA](https://www.indexdata.org/repatriation-of-cultural-items-university-of-california-davis-davis-ca/)** — `2026-12-08` | `3 Pages`
+- `[`US-FRPI-2026-24935`]` **[Inventory Completion: University of California, Davis, Davis, CA](https://www.indexdata.org/inventory-completion-university-of-california-davis-davis-ca/)** — `2026-12-08` | `7 Pages`
+- `[`US-FRPI-2026-24934`]` **[Intended Repatriation: Dayton Society of Natural History, Dayton, OH](https://www.indexdata.org/intended-repatriation-dayton-society-of-natural-history-dayton-oh/)** — `2026-12-08` | `2 Pages`
+- `[`US-FRPI-2026-24933`]` **[Repatriation of Cultural Items: Newark Museum of Art, Newark, NJ](https://www.indexdata.org/repatriation-of-cultural-items-newark-museum-of-art-newark-nj/)** — `2026-12-08` | `4 Pages`
+- `[`US-FRPI-2026-24932`]` **[Inventory Completion: Pennsylvania Historical and Museum Commission, State Museum of Pennsylvania, Harrisburg, PA](https://www.indexdata.org/inventory-completion-pennsylvania-historical-and-museum-commission-state-museum-of-pennsylvania-harrisburg-pa/)** — `2026-12-08` | `3 Pages`
+- `[`US-FRPI-2026-24931`]` **[Repatriation of Cultural Items: Haffenreffer Museum of Anthropology, Brown University, Bristol, RI](https://www.indexdata.org/repatriation-of-cultural-items-haffenreffer-museum-of-anthropology-brown-university-bristol-ri/)** — `2026-12-08` | `4 Pages`
+- `[`US-FRPI-2026-24483`]` **[National Register of Historic Places: Pending Nominations and Related Actions](https://www.indexdata.org/national-register-of-historic-places-pending-nominations-and-related-actions/)** — `2026-12-02` | `4 Pages`
+- `[`US-FR-2026-24323`]` **[Notice of Inventory Completion: University of Cincinnati, Cincinnati, OH](https://www.indexdata.org/notice-of-inventory-completion-university-of-cincinnati-cincinnati-oh/)** — `2026-11-28` | `2 Pages`
+- `[`US-FR-2026-24322`]` **[Notice of Inventory Completion: University of Cincinnati, Cincinnati, OH](https://www.indexdata.org/notice-of-inventory-completion-university-of-cincinnati-cincinnati-oh-2/)** — `2026-11-28` | `2 Pages`
+- `[`US-FRPI-2026-23563`]` **[Mammoth Cave National Park; Bicycling and Horses](https://www.indexdata.org/mammoth-cave-national-park-bicycling-and-horses-2/)** — `2026-11-18` | `20 Pages`
+- `[`US-FRPI-2026-22988`]` **[Repatriation of Cultural Items: University of Illinois Urbana-Champaign, Champaign, IL](https://www.indexdata.org/repatriation-of-cultural-items-university-of-illinois-urbana-champaign-champaign-il/)** — `2026-11-10` | `3 Pages`
+- `[`US-FRPI-2026-22987`]` **[Inventory Completion: San Bernardino County Museum, Redlands, CA](https://www.indexdata.org/inventory-completion-san-bernardino-county-museum-redlands-ca/)** — `2026-11-10` | `3 Pages`
+- `[`US-FRPI-2026-22986`]` **[Repatriation of Cultural Items: Longyear Museum of Anthropology, Colgate University, Hamilton, NY](https://www.indexdata.org/repatriation-of-cultural-items-longyear-museum-of-anthropology-colgate-university-hamilton-ny/)** — `2026-11-10` | `4 Pages`
+- `[`US-FRPI-2026-22985`]` **[Inventory Completion: Verde Valley Archaeology Center and Museum, Camp Verde, AZ](https://www.indexdata.org/inventory-completion-verde-valley-archaeology-center-and-museum-camp-verde-az/)** — `2026-11-10` | `3 Pages`
+- `[`US-FRPI-2026-22984`]` **[Inventory Completion: U.S. Department of Agriculture, Forest Service, Fremont-Winema National Forest, Lakeview, OR](https://www.indexdata.org/inventory-completion-u-s-department-of-agriculture-forest-service-fremont-winema-national-forest-lakeview-or/)** — `2026-11-10` | `3 Pages`
+
 ### [U.S. Securities and Exchange Commission (SEC)](https://www.indexdata.org/united-states/u-s-securities-and-exchange-commission-sec/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-securities-and-exchange-commission-sec/](https://www.indexdata.org/united-states/u-s-securities-and-exchange-commission-sec/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-securities-and-exchange-commission-sec/feed/)
 
@@ -1440,25 +1459,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/environmen
 - `[`2026-23235`]` **[Air Plan Approval; AK; Fairbanks PM2.5 Boundary Redesignation and Clean Data Determination](https://www.indexdata.org/air-plan-approval-ak-fairbanks-pm2-5-boundary-redesignation-and-clean-data-determination/)** — `2026-11-14` | `5 Pages`
 - `[`2026-22647`]` **[Air Plan Revisions; Arizona; Maricopa County Air Quality Department; New Source Review; Emission Reduction Credits](https://www.indexdata.org/air-plan-revisions-arizona-maricopa-county-air-quality-department-new-source-review-emission-reduction-credits-2/)** — `2026-11-05` | `8 Pages`
 - `[`2026-22404`]` **[National Emission Standards for Hazardous Air Pollutants: Lime Manufacturing Plants Technology Review; Correction](https://www.indexdata.org/national-emission-standards-for-hazardous-air-pollutants-lime-manufacturing-plants-technology-review-correction-2/)** — `2026-11-03` | `2 Pages`
-
-### [National Park Service (NPS)](https://www.indexdata.org/united-states/national-park-service-nps/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/national-park-service-nps/](https://www.indexdata.org/united-states/national-park-service-nps/) | [RSS Feed](https://www.indexdata.org/united-states/national-park-service-nps/feed/)
-
-- `[`US-FRPI-2026-24936`]` **[Repatriation of Cultural Items: University of California, Davis, Davis, CA](https://www.indexdata.org/repatriation-of-cultural-items-university-of-california-davis-davis-ca/)** — `2026-12-08` | `3 Pages`
-- `[`US-FRPI-2026-24935`]` **[Inventory Completion: University of California, Davis, Davis, CA](https://www.indexdata.org/inventory-completion-university-of-california-davis-davis-ca/)** — `2026-12-08` | `7 Pages`
-- `[`US-FRPI-2026-24934`]` **[Intended Repatriation: Dayton Society of Natural History, Dayton, OH](https://www.indexdata.org/intended-repatriation-dayton-society-of-natural-history-dayton-oh/)** — `2026-12-08` | `2 Pages`
-- `[`US-FRPI-2026-24933`]` **[Repatriation of Cultural Items: Newark Museum of Art, Newark, NJ](https://www.indexdata.org/repatriation-of-cultural-items-newark-museum-of-art-newark-nj/)** — `2026-12-08` | `4 Pages`
-- `[`US-FRPI-2026-24932`]` **[Inventory Completion: Pennsylvania Historical and Museum Commission, State Museum of Pennsylvania, Harrisburg, PA](https://www.indexdata.org/inventory-completion-pennsylvania-historical-and-museum-commission-state-museum-of-pennsylvania-harrisburg-pa/)** — `2026-12-08` | `3 Pages`
-- `[`US-FRPI-2026-24931`]` **[Repatriation of Cultural Items: Haffenreffer Museum of Anthropology, Brown University, Bristol, RI](https://www.indexdata.org/repatriation-of-cultural-items-haffenreffer-museum-of-anthropology-brown-university-bristol-ri/)** — `2026-12-08` | `4 Pages`
-- `[`US-FRPI-2026-24483`]` **[National Register of Historic Places: Pending Nominations and Related Actions](https://www.indexdata.org/national-register-of-historic-places-pending-nominations-and-related-actions/)** — `2026-12-02` | `4 Pages`
-- `[`US-FR-2026-24323`]` **[Notice of Inventory Completion: University of Cincinnati, Cincinnati, OH](https://www.indexdata.org/notice-of-inventory-completion-university-of-cincinnati-cincinnati-oh/)** — `2026-11-28` | `2 Pages`
-- `[`US-FR-2026-24322`]` **[Notice of Inventory Completion: University of Cincinnati, Cincinnati, OH](https://www.indexdata.org/notice-of-inventory-completion-university-of-cincinnati-cincinnati-oh-2/)** — `2026-11-28` | `2 Pages`
-- `[`US-FRPI-2026-23563`]` **[Mammoth Cave National Park; Bicycling and Horses](https://www.indexdata.org/mammoth-cave-national-park-bicycling-and-horses-2/)** — `2026-11-18` | `20 Pages`
-- `[`US-FRPI-2026-22988`]` **[Repatriation of Cultural Items: University of Illinois Urbana-Champaign, Champaign, IL](https://www.indexdata.org/repatriation-of-cultural-items-university-of-illinois-urbana-champaign-champaign-il/)** — `2026-11-10` | `3 Pages`
-- `[`US-FRPI-2026-22987`]` **[Inventory Completion: San Bernardino County Museum, Redlands, CA](https://www.indexdata.org/inventory-completion-san-bernardino-county-museum-redlands-ca/)** — `2026-11-10` | `3 Pages`
-- `[`US-FRPI-2026-22986`]` **[Repatriation of Cultural Items: Longyear Museum of Anthropology, Colgate University, Hamilton, NY](https://www.indexdata.org/repatriation-of-cultural-items-longyear-museum-of-anthropology-colgate-university-hamilton-ny/)** — `2026-11-10` | `4 Pages`
-- `[`US-FRPI-2026-22985`]` **[Inventory Completion: Verde Valley Archaeology Center and Museum, Camp Verde, AZ](https://www.indexdata.org/inventory-completion-verde-valley-archaeology-center-and-museum-camp-verde-az/)** — `2026-11-10` | `3 Pages`
-- `[`US-FRPI-2026-22984`]` **[Inventory Completion: U.S. Department of Agriculture, Forest Service, Fremont-Winema National Forest, Lakeview, OR](https://www.indexdata.org/inventory-completion-u-s-department-of-agriculture-forest-service-fremont-winema-national-forest-lakeview-or/)** — `2026-11-10` | `3 Pages`
 
 ### [Coast Guard](https://www.indexdata.org/united-states/coast-guard/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guard/](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)

@@ -5,20 +5,20 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/russia/feed/](https://www.indexdata.org/russia/feed/)  
 **Wikidata Sovereign Entity:** [`Q159`](https://www.wikidata.org/wiki/Q159)  
 **Governing Open-Government Framework:** *Civil Code Art. 1259(6) / Federal Law No. 8-FZ / Open Data Standard v3.0*  
-**Total Indexed Dossiers in Russia:** `37` across `3` issuing authorities  
-**Last Automated Sync:** `2026-12-15 12:58 UTC`
+**Total Indexed Dossiers in Russia:** `38` across `3` issuing authorities  
+**Last Automated Sync:** `2026-12-15 14:01 UTC`
 
 ---
 
 ## Issuing Authorities in Russia (3 Authorities)
 
 - **[Russian Academy of Sciences](https://www.indexdata.org/russia/russian-academy-of-sciences/)** (`16` dossiers) — [Authority Archive](https://www.indexdata.org/russia/russian-academy-of-sciences/) | [RSS Feed](https://www.indexdata.org/russia/russian-academy-of-sciences/feed/)
-- **[Ministry of Finance of the Russian Federation](https://www.indexdata.org/russia/ministry-of-finance-of-the-russian-federation/)** (`13` dossiers) — [Authority Archive](https://www.indexdata.org/russia/ministry-of-finance-of-the-russian-federation/) | [RSS Feed](https://www.indexdata.org/russia/ministry-of-finance-of-the-russian-federation/feed/)
+- **[Ministry of Finance of the Russian Federation](https://www.indexdata.org/russia/ministry-of-finance-of-the-russian-federation/)** (`14` dossiers) — [Authority Archive](https://www.indexdata.org/russia/ministry-of-finance-of-the-russian-federation/) | [RSS Feed](https://www.indexdata.org/russia/ministry-of-finance-of-the-russian-federation/feed/)
 - **[Ministry of Health of the Russian Federation](https://www.indexdata.org/russia/ministry-of-health-of-the-russian-federation/)** (`8` dossiers) — [Authority Archive](https://www.indexdata.org/russia/ministry-of-health-of-the-russian-federation/) | [RSS Feed](https://www.indexdata.org/russia/ministry-of-health-of-the-russian-federation/feed/)
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–37 of 37)
+## Indexed Statutory & Regulatory Dossiers (Records 1–38 of 38)
 
 ### [Russian Academy of Sciences](https://www.indexdata.org/russia/russian-academy-of-sciences/)
 Canonical Authority Archive: [https://www.indexdata.org/russia/russian-academy-of-sciences/](https://www.indexdata.org/russia/russian-academy-of-sciences/) | [RSS Feed](https://www.indexdata.org/russia/russian-academy-of-sciences/feed/)
@@ -43,6 +43,7 @@ Canonical Authority Archive: [https://www.indexdata.org/russia/russian-academy-o
 ### [Ministry of Finance of the Russian Federation](https://www.indexdata.org/russia/ministry-of-finance-of-the-russian-federation/)
 Canonical Authority Archive: [https://www.indexdata.org/russia/ministry-of-finance-of-the-russian-federation/](https://www.indexdata.org/russia/ministry-of-finance-of-the-russian-federation/) | [RSS Feed](https://www.indexdata.org/russia/ministry-of-finance-of-the-russian-federation/feed/)
 
+- `[`RU-MINFIN-conditions`]` **[Ministry of Finance of the Russian Federation — conditions](https://www.indexdata.org/ministry-of-finance-of-the-russian-federation-conditions/)** — `2026-12-15` | `4 Pages`
 - `[`RU-MINFIN-protn38ot180407`]` **[Ministry of Finance of the Russian Federation — protn38ot180407](https://www.indexdata.org/ministry-of-finance-of-the-russian-federation-protn38ot180407/)** — `2026-12-07` | `4 Pages`
 - `[`RU-MINFIN-met_vk`]` **[Ministry of Finance of the Russian Federation — met vk](https://www.indexdata.org/ministry-of-finance-of-the-russian-federation-met-vk/)** — `2026-12-07` | `2 Pages`
 - `[`RU-MINFIN-Prikaz_Minfina_Rossii_ot_30.11.2026_N_380`]` **[Ministry of Finance of the Russian Federation — Prikaz Minfina Rossii ot 30.11.2026 N 380](https://www.indexdata.org/ministry-of-finance-of-the-russian-federation-prikaz-minfina-rossii-ot-30-11-2026-n-380/)** — `2026-12-03` | `5 Pages`

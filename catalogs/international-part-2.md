@@ -4,16 +4,16 @@
 **Canonical Jurisdiction Archive Hub:** [https://www.indexdata.org/international/](https://www.indexdata.org/international/)  
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/international/feed/](https://www.indexdata.org/international/feed/)  
 **Governing Open-Government Framework:** *WB OA Policy / CC BY 3.0 IGO & CC BY 4.0*  
-**Total Indexed Dossiers in International:** `1,698` across `30` issuing authorities  
+**Total Indexed Dossiers in International:** `1,700` across `30` issuing authorities  
 **Catalog Volumes:** [Part 1](international.md) | **[Part 2 (Current)]**  
-**Last Automated Sync:** `2026-12-15 12:58 UTC`
+**Last Automated Sync:** `2026-12-15 14:01 UTC`
 
 ---
 
 ## Issuing Authorities in International (30 Authorities)
 
 - **[European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)** (`326` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/) | [Wikidata `Q1377617`](https://www.wikidata.org/wiki/Q1377617)
-- **[World Bank](https://www.indexdata.org/international/world-bank/)** (`306` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/) | [Wikidata `Q7164`](https://www.wikidata.org/wiki/Q7164)
+- **[World Bank](https://www.indexdata.org/international/world-bank/)** (`308` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/) | [Wikidata `Q7164`](https://www.wikidata.org/wiki/Q7164)
 - **[Food and Agriculture Organization (FAO)](https://www.indexdata.org/international/food-and-agriculture-organization-fao/)** (`276` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao/feed/) | [Wikidata `Q82151`](https://www.wikidata.org/wiki/Q82151)
 - **[European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)** (`151` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/) | [Wikidata `Q899683`](https://www.wikidata.org/wiki/Q899683)
 - **[European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/)** (`137` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/feed/) | [Wikidata `Q806640`](https://www.wikidata.org/wiki/Q806640)
@@ -45,11 +45,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–1,698 of 1,698)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–1,700 of 1,700)
 
 ### [European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-food-safety-authority-efsa/](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/)
 
+- `[`EFSA-OA-W4405429149`]` **[Associations between dietary mycotoxins exposures and risk of hepatocellular carcinoma in a European cohort](https://www.indexdata.org/associations-between-dietary-mycotoxins-exposures-and-risk-of-hepatocellular-carcinoma-in-a-european-cohort/)** — `2024-12-16` | `18 Pages`
 - `[`EFSA-KJ-14326159`]` **[Webinar on NoBa Land Cover Retriever 2024](https://www.indexdata.org/webinar-on-noba-land-cover-retriever-2024/)** — `2024-12-09` | `18 Pages`
 - `[`EFSA-OA-W4405096878`]` **[Neuroprotective effect of mealworm protein hydrolysate-derived bioactive peptides in human microglial cells](https://www.indexdata.org/neuroprotective-effect-of-mealworm-protein-hydrolysate-derived-bioactive-peptides-in-human-microglial-cells/)** — `2024-12-06` | `17 Pages`
 - `[`EFSA-OA-W4404928589`]` **[Systematic mapping of antibiotic cross-resistance and collateral sensitivity with chemical genetics](https://www.indexdata.org/systematic-mapping-of-antibiotic-cross-resistance-and-collateral-sensitivity-with-chemical-genetics/)** — `2024-12-02` | `34 Pages`
@@ -261,6 +262,7 @@ Canonical Authority Archive: [https://www.indexdata.org/international/internatio
 ### [European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/feed/)
 
+- `[`ECDC-DOC-GIARDIASIS-ANNUAL-EPIDEMIOLOGICAL-REPORT-2021`]` **[Giardiasis - Annual Epidemiological Report for 2021](https://www.indexdata.org/giardiasis-annual-epidemiological-report-for-2021/)** — `2024-12-17` | `5 Pages`
 - `[`ECDC-DOC-GIARDIASIS-ANNUAL-EPIDEMIOLOGICAL-REPORT-2020`]` **[Giardiasis - Annual Epidemiological Report for 2020](https://www.indexdata.org/giardiasis-annual-epidemiological-report-for-2020/)** — `2024-12-16` | `5 Pages`
 - `[`ECDC-DOC-SURVEILLANCE-AND-TARGETED-TESTING-EARLY-DETECTIO`]` **[Surveillance and targeted testing for the early detection of zoonotic influenza in humans during the winter period in the EU/EEA](https://www.indexdata.org/surveillance-and-targeted-testing-for-the-early-detection-of-zoonotic-influenza-in-humans-during-the-winter-period-in-the-eu-eea/)** — `2024-10-29` | `12 Pages`
 - `[`ECDC-DOC-ALL-ANNUAL-EPIDEMIOLOGICAL-REPORTS`]` **[Annual Epidemiological Reports (AERs)](https://www.indexdata.org/annual-epidemiological-reports-aers/)** — `2024-05-13` | `5 Pages`
