@@ -4,9 +4,9 @@
 **Canonical Jurisdiction Archive Hub:** [https://www.indexdata.org/international/](https://www.indexdata.org/international/)  
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/international/feed/](https://www.indexdata.org/international/feed/)  
 **Governing Open-Government Framework:** *WB OA Policy / CC BY 3.0 IGO & CC BY 4.0*  
-**Total Indexed Dossiers in International:** `1,684` across `30` issuing authorities  
+**Total Indexed Dossiers in International:** `1,686` across `30` issuing authorities  
 **Catalog Volumes:** [Part 1](international.md) | **[Part 2 (Current)]**  
-**Last Automated Sync:** `2026-12-15 01:04 UTC`
+**Last Automated Sync:** `2026-12-15 02:01 UTC`
 
 ---
 
@@ -21,7 +21,7 @@
 - **[European Insurance and Occupational Pensions Authority (EIOPA)](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/)** (`90` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/) | [RSS Feed](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/feed/) | [Wikidata `Q1377613`](https://www.wikidata.org/wiki/Q1377613)
 - **[European Court of Auditors (ECA)](https://www.indexdata.org/international/european-court-of-auditors-eca/)** (`86` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-court-of-auditors-eca/) | [RSS Feed](https://www.indexdata.org/international/european-court-of-auditors-eca/feed/) | [Wikidata `Q8919`](https://www.wikidata.org/wiki/Q8919)
 - **[European Banking Authority (EBA)](https://www.indexdata.org/international/european-banking-authority-eba/)** (`51` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-banking-authority-eba/) | [RSS Feed](https://www.indexdata.org/international/european-banking-authority-eba/feed/) | [Wikidata `Q1377610`](https://www.wikidata.org/wiki/Q1377610)
-- **[European Central Bank (ECB)](https://www.indexdata.org/international/european-central-bank-ecb/)** (`49` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-central-bank-ecb/) | [RSS Feed](https://www.indexdata.org/international/european-central-bank-ecb/feed/) | [Wikidata `Q8901`](https://www.wikidata.org/wiki/Q8901)
+- **[European Central Bank (ECB)](https://www.indexdata.org/international/european-central-bank-ecb/)** (`51` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-central-bank-ecb/) | [RSS Feed](https://www.indexdata.org/international/european-central-bank-ecb/feed/) | [Wikidata `Q8901`](https://www.wikidata.org/wiki/Q8901)
 - **[Food and Agriculture Organization (FAO) — FAO Council](https://www.indexdata.org/international/food-and-agriculture-organization-fao-fao-council/)** (`24` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao-fao-council/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao-fao-council/feed/)
 - **[World Intellectual Property Organization (WIPO)](https://www.indexdata.org/international/world-intellectual-property-organization-wipo/)** (`23` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-intellectual-property-organization-wipo/) | [RSS Feed](https://www.indexdata.org/international/world-intellectual-property-organization-wipo/feed/) | [Wikidata `Q177773`](https://www.wikidata.org/wiki/Q177773)
 - **[World Bank — Energy Sector Management Assistance Program (ESMAP)](https://www.indexdata.org/international/world-bank-energy-sector-management-assistance-program-esmap/)** (`9` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank-energy-sector-management-assistance-program-esmap/) | [RSS Feed](https://www.indexdata.org/international/world-bank-energy-sector-management-assistance-program-esmap/feed/)
@@ -45,11 +45,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–1,684 of 1,684)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–1,686 of 1,686)
 
 ### [European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-food-safety-authority-efsa/](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/)
 
+- `[`EFSA-CELLAR-5AB1C17E-666A-11EF-A8BA-01AA75ED71A1`]` **[Statement of revenue and expenditure for the 2024 financial year – European Food Safety Authority (EFSA) – amending budget No 2](https://www.indexdata.org/statement-of-revenue-and-expenditure-for-the-2024-financial-year-european-food-safety-authority-efsa-amending-budget-no-2/)** — `2024-08-30` | `7 Pages`
 - `[`EFSA-OA-W4401758697`]` **[Optimized methods for measuring competitive binding of chemical substances to thyroid hormone distributor proteins transthyretin and thyroxine binding globulin](https://www.indexdata.org/optimized-methods-for-measuring-competitive-binding-of-chemical-substances-to-thyroid-hormone-distributor-proteins-transthyretin-and-thyroxine-binding-globulin/)** — `2024-08-21` | `13 Pages`
 - `[`EFSA-OA-W4400822668`]` **[Retrospective Detection of Ophidiomyces ophidiicola from Snake Moults Collected in Bieszczady Mountains, Poland](https://www.indexdata.org/retrospective-detection-of-ophidiomyces-ophidiicola-from-snake-moults-collected-in-bieszczady-mountains-poland/)** — `2024-07-19` | `17 Pages`
 - `[`EFSA-KJ-10693980`]` **[EFSA Climate Suitability Analysis of Phlyctinus callosus](https://www.indexdata.org/efsa-climate-suitability-analysis-of-phlyctinus-callosus/)** — `2024-07-05` | `18 Pages`
@@ -170,6 +171,7 @@ Canonical Authority Archive: [https://www.indexdata.org/international/european-i
 ### [European Banking Authority (EBA)](https://www.indexdata.org/international/european-banking-authority-eba/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-banking-authority-eba/](https://www.indexdata.org/international/european-banking-authority-eba/) | [RSS Feed](https://www.indexdata.org/international/european-banking-authority-eba/feed/)
 
+- `[`EBA-CELLAR-45118FCA-666A-11EF-A8BA-01AA75ED71A1`]` **[Statement of revenue and expenditure for the 2024 financial year – European Banking Authority (EBA) – amending budget No 1](https://www.indexdata.org/statement-of-revenue-and-expenditure-for-the-2024-financial-year-european-banking-authority-eba-amending-budget-no-1/)** — `2024-08-30` | `5 Pages`
 - `[`EBA-CELLAR-D4D761EE-64E8-11EF-A8BA-01AA75ED71A1`]` **[Runs, transparency and regulation : on the optimal design of stablecoin frameworks.](https://www.indexdata.org/runs-transparency-and-regulation-on-the-optimal-design-of-stablecoin-frameworks/)** — `2024-08-27` | `14 Pages`
 - `[`EBA-CELLAR-948846A5-44AB-11EF-865A-01AA75ED71A1`]` **[Stacking orders and capital buffers reflections on management buffer practices in the EU, 15 July 2024.](https://www.indexdata.org/stacking-orders-and-capital-buffers-reflections-on-management-buffer-practices-in-the-eu-15-july-2024/)** — `2024-07-17` | `40 Pages`
 - `[`EBA-CELLAR-0B851B37-FD44-11EE-A251-01AA75ED71A1`]` **[The EBA'S work on de-risking.](https://www.indexdata.org/the-ebas-work-on-de-risking/)** — `2024-04-17` | `2 Pages`
