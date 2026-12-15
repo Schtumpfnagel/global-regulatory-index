@@ -4,9 +4,9 @@
 **Canonical Jurisdiction Archive Hub:** [https://www.indexdata.org/international/](https://www.indexdata.org/international/)  
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/international/feed/](https://www.indexdata.org/international/feed/)  
 **Governing Open-Government Framework:** *WB OA Policy / CC BY 3.0 IGO & CC BY 4.0*  
-**Total Indexed Dossiers in International:** `1,694` across `30` issuing authorities  
+**Total Indexed Dossiers in International:** `1,696` across `30` issuing authorities  
 **Catalog Volumes:** [Part 1](international.md) | **[Part 2 (Current)]**  
-**Last Automated Sync:** `2026-12-15 07:07 UTC`
+**Last Automated Sync:** `2026-12-15 08:05 UTC`
 
 ---
 
@@ -20,8 +20,8 @@
 - **[Organisation for Economic Co-operation and Development (OECD)](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/)** (`116` dossiers) — [Authority Archive](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/) | [RSS Feed](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/feed/) | [Wikidata `Q41550`](https://www.wikidata.org/wiki/Q41550)
 - **[European Insurance and Occupational Pensions Authority (EIOPA)](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/)** (`90` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/) | [RSS Feed](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/feed/) | [Wikidata `Q1377613`](https://www.wikidata.org/wiki/Q1377613)
 - **[European Court of Auditors (ECA)](https://www.indexdata.org/international/european-court-of-auditors-eca/)** (`86` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-court-of-auditors-eca/) | [RSS Feed](https://www.indexdata.org/international/european-court-of-auditors-eca/feed/) | [Wikidata `Q8919`](https://www.wikidata.org/wiki/Q8919)
+- **[European Central Bank (ECB)](https://www.indexdata.org/international/european-central-bank-ecb/)** (`53` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-central-bank-ecb/) | [RSS Feed](https://www.indexdata.org/international/european-central-bank-ecb/feed/) | [Wikidata `Q8901`](https://www.wikidata.org/wiki/Q8901)
 - **[European Banking Authority (EBA)](https://www.indexdata.org/international/european-banking-authority-eba/)** (`51` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-banking-authority-eba/) | [RSS Feed](https://www.indexdata.org/international/european-banking-authority-eba/feed/) | [Wikidata `Q1377610`](https://www.wikidata.org/wiki/Q1377610)
-- **[European Central Bank (ECB)](https://www.indexdata.org/international/european-central-bank-ecb/)** (`51` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-central-bank-ecb/) | [RSS Feed](https://www.indexdata.org/international/european-central-bank-ecb/feed/) | [Wikidata `Q8901`](https://www.wikidata.org/wiki/Q8901)
 - **[Food and Agriculture Organization (FAO) — FAO Council](https://www.indexdata.org/international/food-and-agriculture-organization-fao-fao-council/)** (`24` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao-fao-council/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao-fao-council/feed/)
 - **[World Intellectual Property Organization (WIPO)](https://www.indexdata.org/international/world-intellectual-property-organization-wipo/)** (`23` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-intellectual-property-organization-wipo/) | [RSS Feed](https://www.indexdata.org/international/world-intellectual-property-organization-wipo/feed/) | [Wikidata `Q177773`](https://www.wikidata.org/wiki/Q177773)
 - **[World Bank — Energy Sector Management Assistance Program (ESMAP)](https://www.indexdata.org/international/world-bank-energy-sector-management-assistance-program-esmap/)** (`9` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank-energy-sector-management-assistance-program-esmap/) | [RSS Feed](https://www.indexdata.org/international/world-bank-energy-sector-management-assistance-program-esmap/feed/)
@@ -45,11 +45,13 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–1,694 of 1,694)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–1,696 of 1,696)
 
 ### [European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-food-safety-authority-efsa/](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/)
 
+- `[`EFSA-OA-W4405096878`]` **[Neuroprotective effect of mealworm protein hydrolysate-derived bioactive peptides in human microglial cells](https://www.indexdata.org/neuroprotective-effect-of-mealworm-protein-hydrolysate-derived-bioactive-peptides-in-human-microglial-cells/)** — `2024-12-06` | `17 Pages`
+- `[`EFSA-OA-W4404928589`]` **[Systematic mapping of antibiotic cross-resistance and collateral sensitivity with chemical genetics](https://www.indexdata.org/systematic-mapping-of-antibiotic-cross-resistance-and-collateral-sensitivity-with-chemical-genetics/)** — `2024-12-02` | `34 Pages`
 - `[`EFSA-KJ-13939336`]` **[Report of the First International Workshop on Horizon Scanning for Plant Health](https://www.indexdata.org/report-of-the-first-international-workshop-on-horizon-scanning-for-plant-health/)** — `2024-10-16` | `26 Pages`
 - `[`EFSA-OA-W4403104824`]` **[Relevance of gut microbiome research in food safety assessment](https://www.indexdata.org/relevance-of-gut-microbiome-research-in-food-safety-assessment/)** — `2024-10-03` | `27 Pages`
 - `[`EFSA-OA-W4402469717`]` **[Adherence to a healthful plant-based diet and risk of mortality among individuals with chronic kidney disease: A prospective cohort study](https://www.indexdata.org/adherence-to-a-healthful-plant-based-diet-and-risk-of-mortality-among-individuals-with-chronic-kidney-disease-a-prospective-cohort-study/)** — `2024-09-12` | `36 Pages`

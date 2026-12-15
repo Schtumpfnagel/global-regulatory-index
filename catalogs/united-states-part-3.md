@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,342` across `262` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,345` across `262` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | **[Part 3 (Current)]** | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-15 07:07 UTC`
+**Last Automated Sync:** `2026-12-15 08:05 UTC`
 
 ---
 
@@ -18,7 +18,7 @@
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,195` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`920` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`537` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`511` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`514` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`319` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
 - **[Energy Department](https://www.indexdata.org/united-states/energy-department/)** (`261` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/energy-department/) | [RSS Feed](https://www.indexdata.org/united-states/energy-department/feed/)
@@ -278,11 +278,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 16,342)
+## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 16,345)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
 
+- `[`2026-15374`]` **[Airworthiness Directives; Airbus Helicopters Deutschland GmbH (AHD) Helicopters](https://www.indexdata.org/airworthiness-directives-airbus-helicopters-deutschland-gmbh-ahd-helicopters-6/)** — `2026-07-30` | `4 Pages`
 - `[`2026-15370`]` **[Airworthiness Directives; Leonardo S.p.a. Helicopters](https://www.indexdata.org/airworthiness-directives-leonardo-s-p-a-helicopters-8/)** — `2026-07-30` | `3 Pages`
 - `[`2026-15369`]` **[Airworthiness Directives; Safran Helicopter Engines, S.A. (Type Certificate Previously Held by Turbomeca, S.A.) Engines](https://www.indexdata.org/airworthiness-directives-safran-helicopter-engines-s-a-type-certificate-previously-held-by-turbomeca-s-a-engines/)** — `2026-07-30` | `5 Pages`
 - `[`2026-15365`]` **[Airworthiness Directives; Bell Textron Canada Limited Helicopters](https://www.indexdata.org/airworthiness-directives-bell-textron-canada-limited-helicopters-8/)** — `2026-07-30` | `4 Pages`
@@ -794,6 +795,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guar
 ### [Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/environmental-protection-agency/](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
 
+- `[`2026-15377`]` **[Air Plan Approval; California; San Joaquin Valley Air Pollution Control District](https://www.indexdata.org/air-plan-approval-california-san-joaquin-valley-air-pollution-control-district/)** — `2026-07-30` | `4 Pages`
 - `[`2026-15372`]` **[Air Plan Approval; Pennsylvania; Redesignation of the Warren County Nonattainment Area to Attainment and Approval of the Area's Maintenance Plan for the 2010 1-Hour Primary Sulfur Dioxide National Ambient Air Quality Standard](https://www.indexdata.org/air-plan-approval-pennsylvania-redesignation-of-the-warren-county-nonattainment-area-to-attainment-and-approval-of-the-areas-maintenance-plan-for-the-2010-1-hour-primary-sulfur-dioxide-national-am/)** — `2026-07-30` | `9 Pages`
 - `[`2026-15371`]` **[Air Plan Approval; Missouri; Construction Permit Exemptions](https://www.indexdata.org/air-plan-approval-missouri-construction-permit-exemptions-2/)** — `2026-07-30` | `2 Pages`
 - `[`2026-15363`]` **[Operating Permit Program Approval; New Hampshire; Revised Definitions](https://www.indexdata.org/operating-permit-program-approval-new-hampshire-revised-definitions/)** — `2026-07-30` | `2 Pages`
@@ -1333,7 +1335,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/internal-r
 - `[`2026-07681`]` **[Enrolled Agent Special Enrollment Examination User Fee Update](https://www.indexdata.org/enrolled-agent-special-enrollment-examination-user-fee-update-2/)** — `2026-04-20` | `4 Pages`
 - `[`2026-07519`]` **[Increase in Threshold for Requiring Information Reporting With Respect to Certain Payees; Extension and Modification of Limitation on Wagering Losses](https://www.indexdata.org/increase-in-threshold-for-requiring-information-reporting-with-respect-to-certain-payees-extension-and-modification-of-limitation-on-wagering-losses/)** — `2026-04-17` | `9 Pages`
 - `[`2026-07104`]` **[Occupations That Customarily and Regularly Received Tips; Definition of Qualified Tips](https://www.indexdata.org/occupations-that-customarily-and-regularly-received-tips-definition-of-qualified-tips/)** — `2026-04-13` | `31 Pages`
-- `[`2026-07085`]` **[Excise Tax on Remittance Transfers](https://www.indexdata.org/excise-tax-on-remittance-transfers/)** — `2026-04-13` | `13 Pages`
 
 ### [Drug Enforcement Administration](https://www.indexdata.org/united-states/drug-enforcement-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/drug-enforcement-administration/](https://www.indexdata.org/united-states/drug-enforcement-administration/) | [RSS Feed](https://www.indexdata.org/united-states/drug-enforcement-administration/feed/)
@@ -1404,27 +1405,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/national-h
 - `[`2026-11068`]` **[Federal Motor Vehicle Safety Standards No. 216; Roof Crush Resistance, Federal Motor Vehicle Safety Standard No. 216a; Roof Crush Resistance; Upgraded Standard](https://www.indexdata.org/federal-motor-vehicle-safety-standards-no-216-roof-crush-resistance-federal-motor-vehicle-safety-standard-no-216a-roof-crush-resistance-upgraded-standard/)** — `2026-06-03` | `4 Pages`
 - `[`2026-09849`]` **[Event Data Recorders](https://www.indexdata.org/event-data-recorders/)** — `2026-05-18` | `12 Pages`
 
-### [Education Department](https://www.indexdata.org/united-states/education-department/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/education-department/](https://www.indexdata.org/united-states/education-department/) | [RSS Feed](https://www.indexdata.org/united-states/education-department/feed/)
-
-- `[`2026-15019`]` **[Rescinding Portions of the Department of Education Title VI Regulations To Align With the Statutory Text and Conform to Executive Order 14281](https://www.indexdata.org/rescinding-portions-of-the-department-of-education-title-vi-regulations-to-align-with-the-statutory-text-and-conform-to-executive-order-14281/)** — `2026-07-24` | `10 Pages`
-- `[`2026-15009`]` **[Final Waivers and Extensions of the Project Periods With Funding for the Native American Career and Technical Education Program (NACTEP)](https://www.indexdata.org/final-waivers-and-extensions-of-the-project-periods-with-funding-for-the-native-american-career-and-technical-education-program-nactep/)** — `2026-07-24` | `2 Pages`
-- `[`2026-14892`]` **[Rescinding Guidelines for Eliminating Discrimination and Denial of Services on the Basis of Race, Color, National Origin, Sex, and Handicap in Vocational Education Programs](https://www.indexdata.org/rescinding-guidelines-for-eliminating-discrimination-and-denial-of-services-on-the-basis-of-race-color-national-origin-sex-and-handicap-in-vocational-education-programs/)** — `2026-07-23` | `10 Pages`
-- `[`2026-13967`]` **[Final Waiver and Extension of the Project Period With Funding-Title I, Part C Consortium Incentive Grant Program](https://www.indexdata.org/final-waiver-and-extension-of-the-project-period-with-funding-title-i-part-c-consortium-incentive-grant-program/)** — `2026-07-10` | `2 Pages`
-- `[`2026-13286`]` **[Accountability in Higher Education and Access Through Demand- Driven Workforce Pell: Student Tuition and Transparency System (STATS) and Earnings Accountability](https://www.indexdata.org/accountability-in-higher-education-and-access-through-demand-driven-workforce-pell-student-tuition-and-transparency-system-stats-and-earnings-accountability/)** — `2026-07-01` | `152 Pages`
-- `[`2026-13248`]` **[International Education Programs and Fulbright-Hays Program; Recission of Regulations](https://www.indexdata.org/international-education-programs-and-fulbright-hays-program-recission-of-regulations/)** — `2026-07-01` | `4 Pages`
-- `[`2026-12861`]` **[Rescinding the Equity Assistance Center Program Regulations](https://www.indexdata.org/rescinding-the-equity-assistance-center-program-regulations/)** — `2026-06-25` | `6 Pages`
-- `[`2026-12376`]` **[Final Waivers and Extensions of the Project Periods With Funding for the American Indian Vocational Rehabilitation Services Program and the American Indian Vocational Rehabilitation Training and Technical Assistance Center](https://www.indexdata.org/final-waivers-and-extensions-of-the-project-periods-with-funding-for-the-american-indian-vocational-rehabilitation-services-program-and-the-american-indian-vocational-rehabilitation-training-and-techn/)** — `2026-06-18` | `3 Pages`
-- `[`2026-11366`]` **[Proposed Waiver and Extension of the Project Period With Funding-Elementary and Secondary Education Act of 1965, as Amended, Title VI, Part B, Native Hawaiian Education](https://www.indexdata.org/proposed-waiver-and-extension-of-the-project-period-with-funding-elementary-and-secondary-education-act-of-1965-as-amended-title-vi-part-b-native-hawaiian-education/)** — `2026-06-05` | `3 Pages`
-- `[`2026-10620`]` **[Proposed Waiver and Extension of the Project Period With Funding for Arts in Education National Program](https://www.indexdata.org/proposed-waiver-and-extension-of-the-project-period-with-funding-for-arts-in-education-national-program/)** — `2026-05-28` | `2 Pages`
-- `[`2026-10013`]` **[Accountability in Higher Education and Access Through Demand-Driven Workforce Pell: Pell Grant Exclusion Relating to Other Grant Aid; and Workforce Pell Grants](https://www.indexdata.org/accountability-in-higher-education-and-access-through-demand-driven-workforce-pell-pell-grant-exclusion-relating-to-other-grant-aid-and-workforce-pell-grants/)** — `2026-05-19` | `85 Pages`
-- `[`2026-09111`]` **[Proposed Waiver and Extension of the Project Period With Funding for Native American Career and Technical Education Program (NACTEP)](https://www.indexdata.org/proposed-waiver-and-extension-of-the-project-period-with-funding-for-native-american-career-and-technical-education-program-nactep/)** — `2026-05-07` | `3 Pages`
-- `[`2026-08556`]` **[Reimagining and Improving Student Education-Federal Student Loan Program Final Regulations](https://www.indexdata.org/reimagining-and-improving-student-education-federal-student-loan-program-final-regulations/)** — `2026-05-01` | `134 Pages`
-- `[`2026-07666`]` **[Accountability in Higher Education and Access Through Demand-Driven Workforce Pell: Student Tuition and Transparency System (STATS) and Earnings Accountability](https://www.indexdata.org/accountability-in-higher-education-and-access-through-demand-driven-workforce-pell-student-tuition-and-transparency-system-stats-and-earnings-accountability-2/)** — `2026-04-20` | `118 Pages`
-- `[`2026-07504`]` **[Proposed Waiver and Extension of the Project Period With Funding-Title I, Part C Consortium Incentive Grant Program](https://www.indexdata.org/proposed-waiver-and-extension-of-the-project-period-with-funding-title-i-part-c-consortium-incentive-grant-program/)** — `2026-04-17` | `4 Pages`
-- `[`2026-07087`]` **[Final Priority and Definitions-Secretary's Supplemental Priority and Definitions on Advancing Artificial Intelligence in Education](https://www.indexdata.org/final-priority-and-definitions-secretarys-supplemental-priority-and-definitions-on-advancing-artificial-intelligence-in-education/)** — `2026-04-13` | `7 Pages`
-- `[`2026-07084`]` **[Final Priority and Definitions-Secretary's Supplemental Priority and Definitions on Career Pathways and Workforce Readiness](https://www.indexdata.org/final-priority-and-definitions-secretarys-supplemental-priority-and-definitions-on-career-pathways-and-workforce-readiness/)** — `2026-04-13` | `7 Pages`
-
 ### [Commodity Futures Trading Commission](https://www.indexdata.org/united-states/commodity-futures-trading-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/commodity-futures-trading-commission/](https://www.indexdata.org/united-states/commodity-futures-trading-commission/) | [RSS Feed](https://www.indexdata.org/united-states/commodity-futures-trading-commission/feed/)
 
@@ -1443,6 +1423,25 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/commodity-
 - `[`2026-09327`]` **[Official Seal](https://www.indexdata.org/official-seal/)** — `2026-05-11` | `4 Pages`
 - `[`2026-08979`]` **[Privacy Act Regulations](https://www.indexdata.org/privacy-act-regulations/)** — `2026-05-06` | `3 Pages`
 - `[`2026-07643`]` **[Order Providing Exemptive Relief To Facilitate Cross-Margining of Customer Positions Cleared at Chicago Mercantile Exchange, Inc. and Fixed Income Clearing Corporation](https://www.indexdata.org/order-providing-exemptive-relief-to-facilitate-cross-margining-of-customer-positions-cleared-at-chicago-mercantile-exchange-inc-and-fixed-income-clearing-corporation/)** — `2026-04-20` | `18 Pages`
+
+### [Education Department](https://www.indexdata.org/united-states/education-department/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/education-department/](https://www.indexdata.org/united-states/education-department/) | [RSS Feed](https://www.indexdata.org/united-states/education-department/feed/)
+
+- `[`2026-15019`]` **[Rescinding Portions of the Department of Education Title VI Regulations To Align With the Statutory Text and Conform to Executive Order 14281](https://www.indexdata.org/rescinding-portions-of-the-department-of-education-title-vi-regulations-to-align-with-the-statutory-text-and-conform-to-executive-order-14281/)** — `2026-07-24` | `10 Pages`
+- `[`2026-15009`]` **[Final Waivers and Extensions of the Project Periods With Funding for the Native American Career and Technical Education Program (NACTEP)](https://www.indexdata.org/final-waivers-and-extensions-of-the-project-periods-with-funding-for-the-native-american-career-and-technical-education-program-nactep/)** — `2026-07-24` | `2 Pages`
+- `[`2026-14892`]` **[Rescinding Guidelines for Eliminating Discrimination and Denial of Services on the Basis of Race, Color, National Origin, Sex, and Handicap in Vocational Education Programs](https://www.indexdata.org/rescinding-guidelines-for-eliminating-discrimination-and-denial-of-services-on-the-basis-of-race-color-national-origin-sex-and-handicap-in-vocational-education-programs/)** — `2026-07-23` | `10 Pages`
+- `[`2026-13967`]` **[Final Waiver and Extension of the Project Period With Funding-Title I, Part C Consortium Incentive Grant Program](https://www.indexdata.org/final-waiver-and-extension-of-the-project-period-with-funding-title-i-part-c-consortium-incentive-grant-program/)** — `2026-07-10` | `2 Pages`
+- `[`2026-13286`]` **[Accountability in Higher Education and Access Through Demand- Driven Workforce Pell: Student Tuition and Transparency System (STATS) and Earnings Accountability](https://www.indexdata.org/accountability-in-higher-education-and-access-through-demand-driven-workforce-pell-student-tuition-and-transparency-system-stats-and-earnings-accountability/)** — `2026-07-01` | `152 Pages`
+- `[`2026-13248`]` **[International Education Programs and Fulbright-Hays Program; Recission of Regulations](https://www.indexdata.org/international-education-programs-and-fulbright-hays-program-recission-of-regulations/)** — `2026-07-01` | `4 Pages`
+- `[`2026-12861`]` **[Rescinding the Equity Assistance Center Program Regulations](https://www.indexdata.org/rescinding-the-equity-assistance-center-program-regulations/)** — `2026-06-25` | `6 Pages`
+- `[`2026-12376`]` **[Final Waivers and Extensions of the Project Periods With Funding for the American Indian Vocational Rehabilitation Services Program and the American Indian Vocational Rehabilitation Training and Technical Assistance Center](https://www.indexdata.org/final-waivers-and-extensions-of-the-project-periods-with-funding-for-the-american-indian-vocational-rehabilitation-services-program-and-the-american-indian-vocational-rehabilitation-training-and-techn/)** — `2026-06-18` | `3 Pages`
+- `[`2026-11366`]` **[Proposed Waiver and Extension of the Project Period With Funding-Elementary and Secondary Education Act of 1965, as Amended, Title VI, Part B, Native Hawaiian Education](https://www.indexdata.org/proposed-waiver-and-extension-of-the-project-period-with-funding-elementary-and-secondary-education-act-of-1965-as-amended-title-vi-part-b-native-hawaiian-education/)** — `2026-06-05` | `3 Pages`
+- `[`2026-10620`]` **[Proposed Waiver and Extension of the Project Period With Funding for Arts in Education National Program](https://www.indexdata.org/proposed-waiver-and-extension-of-the-project-period-with-funding-for-arts-in-education-national-program/)** — `2026-05-28` | `2 Pages`
+- `[`2026-10013`]` **[Accountability in Higher Education and Access Through Demand-Driven Workforce Pell: Pell Grant Exclusion Relating to Other Grant Aid; and Workforce Pell Grants](https://www.indexdata.org/accountability-in-higher-education-and-access-through-demand-driven-workforce-pell-pell-grant-exclusion-relating-to-other-grant-aid-and-workforce-pell-grants/)** — `2026-05-19` | `85 Pages`
+- `[`2026-09111`]` **[Proposed Waiver and Extension of the Project Period With Funding for Native American Career and Technical Education Program (NACTEP)](https://www.indexdata.org/proposed-waiver-and-extension-of-the-project-period-with-funding-for-native-american-career-and-technical-education-program-nactep/)** — `2026-05-07` | `3 Pages`
+- `[`2026-08556`]` **[Reimagining and Improving Student Education-Federal Student Loan Program Final Regulations](https://www.indexdata.org/reimagining-and-improving-student-education-federal-student-loan-program-final-regulations/)** — `2026-05-01` | `134 Pages`
+- `[`2026-07666`]` **[Accountability in Higher Education and Access Through Demand-Driven Workforce Pell: Student Tuition and Transparency System (STATS) and Earnings Accountability](https://www.indexdata.org/accountability-in-higher-education-and-access-through-demand-driven-workforce-pell-student-tuition-and-transparency-system-stats-and-earnings-accountability-2/)** — `2026-04-20` | `118 Pages`
+- `[`2026-07504`]` **[Proposed Waiver and Extension of the Project Period With Funding-Title I, Part C Consortium Incentive Grant Program](https://www.indexdata.org/proposed-waiver-and-extension-of-the-project-period-with-funding-title-i-part-c-consortium-incentive-grant-program/)** — `2026-04-17` | `4 Pages`
 
 ### [Personnel Management Office](https://www.indexdata.org/united-states/personnel-management-office/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/personnel-management-office/](https://www.indexdata.org/united-states/personnel-management-office/) | [RSS Feed](https://www.indexdata.org/united-states/personnel-management-office/feed/)
@@ -2059,6 +2058,12 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/national-a
 - `[`2026-13624`]` **[Nondiscrimination in Federally Assisted Programs of NASA-Effectuation of Title VI of the Civil Rights Act of 1964](https://www.indexdata.org/nondiscrimination-in-federally-assisted-programs-of-nasa-effectuation-of-title-vi-of-the-civil-rights-act-of-1964/)** — `2026-07-06` | `8 Pages`
 - `[`2026-13245`]` **[Procedures for Implementing the National Environmental Policy Act](https://www.indexdata.org/procedures-for-implementing-the-national-environmental-policy-act/)** — `2026-07-01` | `17 Pages`
 
+### [National Park Service](https://www.indexdata.org/united-states/national-park-service/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/national-park-service/](https://www.indexdata.org/united-states/national-park-service/) | [RSS Feed](https://www.indexdata.org/united-states/national-park-service/feed/)
+
+- `[`2026-15406`]` **[First State National Historical Park; Bicycling](https://www.indexdata.org/first-state-national-historical-park-bicycling/)** — `2026-07-30` | `5 Pages`
+- `[`2026-09876`]` **[Denali National Park and Preserve; Vehicle Use](https://www.indexdata.org/denali-national-park-and-preserve-vehicle-use-2/)** — `2026-05-18` | `3 Pages`
+
 ### [Social Security Administration](https://www.indexdata.org/united-states/social-security-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/social-security-administration/](https://www.indexdata.org/united-states/social-security-administration/) | [RSS Feed](https://www.indexdata.org/united-states/social-security-administration/feed/)
 
@@ -2208,11 +2213,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/national-e
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-institute-of-standards-and-technology/](https://www.indexdata.org/united-states/national-institute-of-standards-and-technology/) | [RSS Feed](https://www.indexdata.org/united-states/national-institute-of-standards-and-technology/feed/)
 
 - `[`2026-08018`]` **[Eliminating Regulations Establishing Fellowships in Laboratory Standardization and Testing for Foreign Citizens](https://www.indexdata.org/eliminating-regulations-establishing-fellowships-in-laboratory-standardization-and-testing-for-foreign-citizens/)** — `2026-04-24` | `2 Pages`
-
-### [National Park Service](https://www.indexdata.org/united-states/national-park-service/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/national-park-service/](https://www.indexdata.org/united-states/national-park-service/) | [RSS Feed](https://www.indexdata.org/united-states/national-park-service/feed/)
-
-- `[`2026-09876`]` **[Denali National Park and Preserve; Vehicle Use](https://www.indexdata.org/denali-national-park-and-preserve-vehicle-use-2/)** — `2026-05-18` | `3 Pages`
 
 ### [Natural Resources Revenue Office](https://www.indexdata.org/united-states/natural-resources-revenue-office/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/natural-resources-revenue-office/](https://www.indexdata.org/united-states/natural-resources-revenue-office/) | [RSS Feed](https://www.indexdata.org/united-states/natural-resources-revenue-office/feed/)
