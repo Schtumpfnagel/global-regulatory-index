@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,462` across `263` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,463` across `263` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | **[Part 6 (Current)]** | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-16 18:17 UTC`
+**Last Automated Sync:** `2026-12-16 19:34 UTC`
 
 ---
 
@@ -17,7 +17,7 @@
 - **[Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)** (`1,891` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,198` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`920` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`541` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`542` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`537` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`319` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
@@ -279,7 +279,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 7,501–9,000 of 16,462)
+## Indexed Statutory & Regulatory Dossiers (Records 7,501–9,000 of 16,463)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
@@ -1570,6 +1570,22 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/education-
 - `[`2025-01337`]` **[Rehabilitation Training Program-National Vocational Rehabilitation Technical Assistance Center](https://www.indexdata.org/rehabilitation-training-program-national-vocational-rehabilitation-technical-assistance-center/)** — `2025-01-17` | `9 Pages`
 - `[`2025-01317`]` **[Indian Education Discretionary Grant Programs; Professional Development Program](https://www.indexdata.org/indian-education-discretionary-grant-programs-professional-development-program/)** — `2025-01-17` | `6 Pages`
 
+### [Mine Safety and Health Administration](https://www.indexdata.org/united-states/mine-safety-and-health-administration/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/mine-safety-and-health-administration/](https://www.indexdata.org/united-states/mine-safety-and-health-administration/) | [RSS Feed](https://www.indexdata.org/united-states/mine-safety-and-health-administration/feed/)
+
+- `[`2025-11648`]` **[Improving and Eliminating Regulations; Approved Conveyor Belts in Underground Coal Mines](https://www.indexdata.org/improving-and-eliminating-regulations-approved-conveyor-belts-in-underground-coal-mines-2/)** — `2025-07-01` | `3 Pages`
+- `[`2025-11647`]` **[Improving and Eliminating Regulations; Diesel Particulate Matter Emission Limits in Underground Coal Mines](https://www.indexdata.org/improving-and-eliminating-regulations-diesel-particulate-matter-emission-limits-in-underground-coal-mines-2/)** — `2025-07-01` | `4 Pages`
+- `[`2025-11646`]` **[Improving and Eliminating Regulations; Use of Permissible Flame Safety Lamps in Underground Coal Mines](https://www.indexdata.org/improving-and-eliminating-regulations-use-of-permissible-flame-safety-lamps-in-underground-coal-mines-2/)** — `2025-07-01` | `3 Pages`
+- `[`2025-11623`]` **[Photometers](https://www.indexdata.org/photometers/)** — `2025-07-01` | `4 Pages`
+- `[`2025-11622`]` **[Electrical Equipment for Coal Seams Above the Water Table](https://www.indexdata.org/electrical-equipment-for-coal-seams-above-the-water-table/)** — `2025-07-01` | `4 Pages`
+- `[`2025-11621`]` **[Drilling](https://www.indexdata.org/drilling/)** — `2025-07-01` | `4 Pages`
+- `[`2025-11620`]` **[Aerial Tramways](https://www.indexdata.org/aerial-tramways/)** — `2025-07-01` | `3 Pages`
+- `[`2025-11619`]` **[Improving and Eliminating Regulations; Limit on Exposure to Diesel Particulate Matter in Underground Metal and Nonmetal Mines](https://www.indexdata.org/improving-and-eliminating-regulations-limit-on-exposure-to-diesel-particulate-matter-in-underground-metal-and-nonmetal-mines/)** — `2025-07-01` | `3 Pages`
+- `[`2025-11618`]` **[Improving and Eliminating Regulations; Permissible Lamps in Underground Coal Mines](https://www.indexdata.org/improving-and-eliminating-regulations-permissible-lamps-in-underground-coal-mines/)** — `2025-07-01` | `3 Pages`
+- `[`2025-11617`]` **[Improving and Eliminating Regulations; Hazardous Communication](https://www.indexdata.org/improving-and-eliminating-regulations-hazardous-communication/)** — `2025-07-01` | `9 Pages`
+- `[`2025-11616`]` **[Improving and Eliminating Regulations; Blacksmith Shops](https://www.indexdata.org/improving-and-eliminating-regulations-blacksmith-shops-2/)** — `2025-07-01` | `4 Pages`
+- `[`2025-11739`]` **[Improving and Eliminating Regulations; Installation of Foam Generator Systems in Underground Coal Mines](https://www.indexdata.org/improving-and-eliminating-regulations-installation-of-foam-generator-systems-in-underground-coal-mines/)** — `2025-06-30` | `4 Pages`
+
 ### [Office of the Secretary](https://www.indexdata.org/united-states/office-of-the-secretary/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/office-of-the-secretary/](https://www.indexdata.org/united-states/office-of-the-secretary/) | [RSS Feed](https://www.indexdata.org/united-states/office-of-the-secretary/feed/)
 
@@ -1616,21 +1632,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/drug-enfor
 - `[`2025-01049`]` **[Expansion of Buprenorphine Treatment via Telemedicine Encounter](https://www.indexdata.org/expansion-of-buprenorphine-treatment-via-telemedicine-encounter/)** — `2025-01-17` | `20 Pages`
 - `[`2025-01044`]` **[Continuity of Care via Telemedicine for Veterans Affairs Patients](https://www.indexdata.org/continuity-of-care-via-telemedicine-for-veterans-affairs-patients/)** — `2025-01-17` | `18 Pages`
 
-### [Mine Safety and Health Administration](https://www.indexdata.org/united-states/mine-safety-and-health-administration/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/mine-safety-and-health-administration/](https://www.indexdata.org/united-states/mine-safety-and-health-administration/) | [RSS Feed](https://www.indexdata.org/united-states/mine-safety-and-health-administration/feed/)
-
-- `[`2025-11647`]` **[Improving and Eliminating Regulations; Diesel Particulate Matter Emission Limits in Underground Coal Mines](https://www.indexdata.org/improving-and-eliminating-regulations-diesel-particulate-matter-emission-limits-in-underground-coal-mines-2/)** — `2025-07-01` | `4 Pages`
-- `[`2025-11646`]` **[Improving and Eliminating Regulations; Use of Permissible Flame Safety Lamps in Underground Coal Mines](https://www.indexdata.org/improving-and-eliminating-regulations-use-of-permissible-flame-safety-lamps-in-underground-coal-mines-2/)** — `2025-07-01` | `3 Pages`
-- `[`2025-11623`]` **[Photometers](https://www.indexdata.org/photometers/)** — `2025-07-01` | `4 Pages`
-- `[`2025-11622`]` **[Electrical Equipment for Coal Seams Above the Water Table](https://www.indexdata.org/electrical-equipment-for-coal-seams-above-the-water-table/)** — `2025-07-01` | `4 Pages`
-- `[`2025-11621`]` **[Drilling](https://www.indexdata.org/drilling/)** — `2025-07-01` | `4 Pages`
-- `[`2025-11620`]` **[Aerial Tramways](https://www.indexdata.org/aerial-tramways/)** — `2025-07-01` | `3 Pages`
-- `[`2025-11619`]` **[Improving and Eliminating Regulations; Limit on Exposure to Diesel Particulate Matter in Underground Metal and Nonmetal Mines](https://www.indexdata.org/improving-and-eliminating-regulations-limit-on-exposure-to-diesel-particulate-matter-in-underground-metal-and-nonmetal-mines/)** — `2025-07-01` | `3 Pages`
-- `[`2025-11618`]` **[Improving and Eliminating Regulations; Permissible Lamps in Underground Coal Mines](https://www.indexdata.org/improving-and-eliminating-regulations-permissible-lamps-in-underground-coal-mines/)** — `2025-07-01` | `3 Pages`
-- `[`2025-11617`]` **[Improving and Eliminating Regulations; Hazardous Communication](https://www.indexdata.org/improving-and-eliminating-regulations-hazardous-communication/)** — `2025-07-01` | `9 Pages`
-- `[`2025-11616`]` **[Improving and Eliminating Regulations; Blacksmith Shops](https://www.indexdata.org/improving-and-eliminating-regulations-blacksmith-shops-2/)** — `2025-07-01` | `4 Pages`
-- `[`2025-11739`]` **[Improving and Eliminating Regulations; Installation of Foam Generator Systems in Underground Coal Mines](https://www.indexdata.org/improving-and-eliminating-regulations-installation-of-foam-generator-systems-in-underground-coal-mines/)** — `2025-06-30` | `4 Pages`
-
 ### [Centers for Medicare & Medicaid Services](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/) | [RSS Feed](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/feed/)
 
@@ -1657,19 +1658,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/housing-an
 - `[`2025-01300`]` **[Strengthening the Section 184 Indian Housing Loan Guarantee Program; Extension of Compliance Date](https://www.indexdata.org/strengthening-the-section-184-indian-housing-loan-guarantee-program-extension-of-compliance-date-2/)** — `2025-01-17` | `2 Pages`
 - `[`2025-00981`]` **[Affirmatively Furthering Fair Housing; Withdrawal](https://www.indexdata.org/affirmatively-furthering-fair-housing-withdrawal/)** — `2025-01-16` | `2 Pages`
 
-### [Industry and Security Bureau](https://www.indexdata.org/united-states/industry-and-security-bureau/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/industry-and-security-bureau/](https://www.indexdata.org/united-states/industry-and-security-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/industry-and-security-bureau/feed/)
-
-- `[`2025-07185`]` **[Revisions to the Unverified List](https://www.indexdata.org/revisions-to-the-unverified-list/)** — `2025-04-25` | `4 Pages`
-- `[`2025-05427`]` **[Additions to the Entity List](https://www.indexdata.org/additions-to-the-entity-list-2/)** — `2025-03-28` | `7 Pages`
-- `[`2025-05426`]` **[Additions and Modifications to the Entity List](https://www.indexdata.org/additions-and-modifications-to-the-entity-list/)** — `2025-03-28` | `15 Pages`
-- `[`2025-02655`]` **[Implementation of Additional Due Diligence Measures for Advanced Computing Integrated Circuits; Amendments and Clarifications; and Extension of Comment Period; Correction](https://www.indexdata.org/implementation-of-additional-due-diligence-measures-for-advanced-computing-integrated-circuits-amendments-and-clarifications-and-extension-of-comment-period-correction/)** — `2025-02-14` | `4 Pages`
-- `[`2025-00723`]` **[Controls on Certain Laboratory Equipment and Related Technology To Address Dual Use Concerns About Biotechnology](https://www.indexdata.org/controls-on-certain-laboratory-equipment-and-related-technology-to-address-dual-use-concerns-about-biotechnology/)** — `2025-01-16` | `6 Pages`
-- `[`2025-00711`]` **[Implementation of Additional Due Diligence Measures for Advanced Computing Integrated Circuits; Amendments and Clarifications; and Extension of Comment Period](https://www.indexdata.org/implementation-of-additional-due-diligence-measures-for-advanced-computing-integrated-circuits-amendments-and-clarifications-and-extension-of-comment-period/)** — `2025-01-16` | `24 Pages`
-- `[`2025-00704`]` **[Addition of Entities to and Revision of Entry on the Entity List](https://www.indexdata.org/addition-of-entities-to-and-revision-of-entry-on-the-entity-list/)** — `2025-01-16` | `4 Pages`
-- `[`2025-00592`]` **[Securing the Information and Communications Technology and Services Supply Chain: Connected Vehicles](https://www.indexdata.org/securing-the-information-and-communications-technology-and-services-supply-chain-connected-vehicles/)** — `2025-01-16` | `65 Pages`
-- `[`2025-00480`]` **[Additions to the Entity List](https://www.indexdata.org/additions-to-the-entity-list-3/)** — `2025-01-16` | `4 Pages`
-
 ### [Federal Energy Regulatory Commission](https://www.indexdata.org/united-states/federal-energy-regulatory-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-energy-regulatory-commission/](https://www.indexdata.org/united-states/federal-energy-regulatory-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-energy-regulatory-commission/feed/)
 
@@ -1681,6 +1669,18 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-en
 - `[`2025-01975`]` **[Annual Update of Filing Fees](https://www.indexdata.org/annual-update-of-filing-fees-2/)** — `2025-01-30` | `2 Pages`
 - `[`2025-00263`]` **[Reliability Standards for Frequency and Voltage Protection Settings and Ride-Through for Inverter-Based Resources](https://www.indexdata.org/reliability-standards-for-frequency-and-voltage-protection-settings-and-ride-through-for-inverter-based-resources-2/)** — `2025-01-21` | `8 Pages`
 - `[`2025-00888`]` **[Continuity of Operations Plan](https://www.indexdata.org/continuity-of-operations-plan/)** — `2025-01-16` | `3 Pages`
+
+### [Industry and Security Bureau](https://www.indexdata.org/united-states/industry-and-security-bureau/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/industry-and-security-bureau/](https://www.indexdata.org/united-states/industry-and-security-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/industry-and-security-bureau/feed/)
+
+- `[`2025-07185`]` **[Revisions to the Unverified List](https://www.indexdata.org/revisions-to-the-unverified-list/)** — `2025-04-25` | `4 Pages`
+- `[`2025-05427`]` **[Additions to the Entity List](https://www.indexdata.org/additions-to-the-entity-list-2/)** — `2025-03-28` | `7 Pages`
+- `[`2025-05426`]` **[Additions and Modifications to the Entity List](https://www.indexdata.org/additions-and-modifications-to-the-entity-list/)** — `2025-03-28` | `15 Pages`
+- `[`2025-02655`]` **[Implementation of Additional Due Diligence Measures for Advanced Computing Integrated Circuits; Amendments and Clarifications; and Extension of Comment Period; Correction](https://www.indexdata.org/implementation-of-additional-due-diligence-measures-for-advanced-computing-integrated-circuits-amendments-and-clarifications-and-extension-of-comment-period-correction/)** — `2025-02-14` | `4 Pages`
+- `[`2025-00723`]` **[Controls on Certain Laboratory Equipment and Related Technology To Address Dual Use Concerns About Biotechnology](https://www.indexdata.org/controls-on-certain-laboratory-equipment-and-related-technology-to-address-dual-use-concerns-about-biotechnology/)** — `2025-01-16` | `6 Pages`
+- `[`2025-00711`]` **[Implementation of Additional Due Diligence Measures for Advanced Computing Integrated Circuits; Amendments and Clarifications; and Extension of Comment Period](https://www.indexdata.org/implementation-of-additional-due-diligence-measures-for-advanced-computing-integrated-circuits-amendments-and-clarifications-and-extension-of-comment-period/)** — `2025-01-16` | `24 Pages`
+- `[`2025-00704`]` **[Addition of Entities to and Revision of Entry on the Entity List](https://www.indexdata.org/addition-of-entities-to-and-revision-of-entry-on-the-entity-list/)** — `2025-01-16` | `4 Pages`
+- `[`2025-00592`]` **[Securing the Information and Communications Technology and Services Supply Chain: Connected Vehicles](https://www.indexdata.org/securing-the-information-and-communications-technology-and-services-supply-chain-connected-vehicles/)** — `2025-01-16` | `65 Pages`
 
 ### [Personnel Management Office](https://www.indexdata.org/united-states/personnel-management-office/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/personnel-management-office/](https://www.indexdata.org/united-states/personnel-management-office/) | [RSS Feed](https://www.indexdata.org/united-states/personnel-management-office/feed/)
