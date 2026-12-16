@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,401` across `263` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,405` across `263` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-16 05:58 UTC`
+**Last Automated Sync:** `2026-12-16 07:02 UTC`
 
 ---
 
@@ -18,7 +18,7 @@
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,195` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`920` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`537` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`526` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`529` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`319` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
 - **[Energy Department](https://www.indexdata.org/united-states/energy-department/)** (`261` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/energy-department/) | [RSS Feed](https://www.indexdata.org/united-states/energy-department/feed/)
@@ -28,7 +28,7 @@
 - **[Centers for Medicare & Medicaid Services](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/)** (`181` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/) | [RSS Feed](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/feed/)
 - **[Office of the Secretary](https://www.indexdata.org/united-states/office-of-the-secretary/)** (`176` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/office-of-the-secretary/) | [RSS Feed](https://www.indexdata.org/united-states/office-of-the-secretary/feed/)
 - **[Pipeline and Hazardous Materials Safety Administration](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/)** (`164` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/) | [RSS Feed](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/feed/)
-- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`146` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
+- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`147` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
 - **[Education Department](https://www.indexdata.org/united-states/education-department/)** (`135` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/education-department/) | [RSS Feed](https://www.indexdata.org/united-states/education-department/feed/)
 - **[Foreign Assets Control Office](https://www.indexdata.org/united-states/foreign-assets-control-office/)** (`131` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/foreign-assets-control-office/) | [RSS Feed](https://www.indexdata.org/united-states/foreign-assets-control-office/feed/)
 - **[Drug Enforcement Administration](https://www.indexdata.org/united-states/drug-enforcement-administration/)** (`124` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/drug-enforcement-administration/) | [RSS Feed](https://www.indexdata.org/united-states/drug-enforcement-administration/feed/)
@@ -279,7 +279,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,401)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,405)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -364,6 +364,9 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-
 - `[`US-BILLS-119hr11333ih`]` **[H.R. 11333 (IH) - Registration Review of Glyphosate Act of 2026](https://www.indexdata.org/h-r-11333-ih-registration-review-of-glyphosate-act-of-2026/)** — `2026-12-01` | `2 Pages`
 - `[`US-BILLS-119hr11331ih`]` **[H.R. 11331 (IH) - Federal Public Defense Commission Act of 2026](https://www.indexdata.org/h-r-11331-ih-federal-public-defense-commission-act-of-2026/)** — `2026-12-01` | `45 Pages`
 - `[`US-BILLS-119hr11321ih`]` **[H.R. 11321 (IH) - Health Care Extenders and Improvement Act](https://www.indexdata.org/h-r-11321-ih-health-care-extenders-and-improvement-act/)** — `2026-12-01` | `370 Pages`
+- `[`US-BILLS-119hr11309ih`]` **[H.R. 11309 (IH) - Resilient Supply Chains for Troops Act](https://www.indexdata.org/h-r-11309-ih-resilient-supply-chains-for-troops-act/)** — `2026-12-01` | `2 Pages`
+- `[`US-BILLS-119hr11308ih`]` **[H.R. 11308 (IH) - To require the Comptroller General of the United States to conduct a study and determine the impacts of the event certification process and the amount of time allowed for such process under the Terrorism Risk Insurance Act of 2002 on the claims payment process for losses incurred by policyholders, and for other purposes.](https://www.indexdata.org/h-r-11308-ih-to-require-the-comptroller-general-of-the-united-states-to-conduct-a-study-and-determine-the-impacts-of-the-event-certification-process-and-the-amount-of-time-allowed-for-such-proces/)** — `2026-12-01` | `3 Pages`
+- `[`US-BILLS-119hr11306ih`]` **[H.R. 11306 (IH) - Artificial Light At Night Act](https://www.indexdata.org/h-r-11306-ih-artificial-light-at-night-act/)** — `2026-12-01` | `4 Pages`
 - `[`US-BILLS-119hr11299ih`]` **[H.R. 11299 (IH) - Better Bench Act](https://www.indexdata.org/h-r-11299-ih-better-bench-act/)** — `2026-12-01` | `4 Pages`
 - `[`US-BILLS-119hr11298ih`]` **[H.R. 11298 (IH) - Working Families Living Wage Act](https://www.indexdata.org/h-r-11298-ih-working-families-living-wage-act/)** — `2026-12-01` | `4 Pages`
 - `[`US-BILLS-119hr11296ih`]` **[H.R. 11296 (IH) - Protect Our Tribal Law Enforcement Officers Act](https://www.indexdata.org/h-r-11296-ih-protect-our-tribal-law-enforcement-officers-act/)** — `2026-12-01` | `7 Pages`
@@ -562,10 +565,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-
 - `[`US-BILLS-119hr11057ih`]` **[H.R. 11057 (IH) - Student Food Security Act of 2026](https://www.indexdata.org/h-r-11057-ih-student-food-security-act-of-2026/)** — `2026-11-01` | `43 Pages`
 - `[`US-BILLS-119hr11053ih`]` **[H.R. 11053 (IH) - To amend the Federal Water Pollution Control Act to provide grants to upgrade or convert small-capacity cesspools for households in the State of Hawaii.](https://www.indexdata.org/h-r-11053-ih-to-amend-the-federal-water-pollution-control-act-to-provide-grants-to-upgrade-or-convert-small-capacity-cesspools-for-households-in-the-state-of-hawaii/)** — `2026-11-01` | `4 Pages`
 - `[`US-BILLS-119hr11052ih`]` **[H.R. 11052 (IH) - To amend the Federal Water Pollution Control Act to establish a Hawaiian Islands Program, and for other purposes.](https://www.indexdata.org/h-r-11052-ih-to-amend-the-federal-water-pollution-control-act-to-establish-a-hawaiian-islands-program-and-for-other-purposes/)** — `2026-11-01` | `8 Pages`
-- `[`US-BILLS-119hr11050ih`]` **[H.R. 11050 (IH) - Support Through Loss Act](https://www.indexdata.org/h-r-11050-ih-support-through-loss-act/)** — `2026-11-01` | `32 Pages`
-- `[`US-BILLS-119hr11037ih`]` **[H.R. 11037 (IH) - Public Archives Resiliency Act](https://www.indexdata.org/h-r-11037-ih-public-archives-resiliency-act/)** — `2026-11-01` | `7 Pages`
-- `[`US-BILLS-119hr11035ih`]` **[H.R. 11035 (IH) - Closing the Substance Use Care Gap Act of 2026](https://www.indexdata.org/h-r-11035-ih-closing-the-substance-use-care-gap-act-of-2026/)** — `2026-11-01` | `7 Pages`
-- `[`US-BILLS-119hr11027ih`]` **[H.R. 11027 (IH) - Enhancing Competition in Contracting Orders Act](https://www.indexdata.org/h-r-11027-ih-enhancing-competition-in-contracting-orders-act/)** — `2026-11-01` | `2 Pages`
 
 ### [United States Senate](https://www.indexdata.org/united-states/united-states-senate/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/united-states-senate/](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
@@ -625,6 +624,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/united-sta
 - `[`US-BILLS-119s3175es`]` **[S. 3175 (ES) - Community Involvement and Partnership in Zone Improvement Plans Act of 2025](https://www.indexdata.org/s-3175-es-community-involvement-and-partnership-in-zone-improvement-plans-act-of-2025/)** — `2026-12-01` | `10 Pages`
 - `[`US-BILLS-119s2807rs`]` **[S. 2807 (RS) - Restoring the Sanctity of Public Entombments, Cemeteries, and Tributes Act of 2026](https://www.indexdata.org/s-2807-rs-restoring-the-sanctity-of-public-entombments-cemeteries-and-tributes-act-of-2026/)** — `2026-12-01` | `6 Pages`
 - `[`US-BILLS-119s2682enr`]` **[S. 2682 (ENR) - Captain Paul W. 'Bud' Bucha VA Medical Center Act of 2025](https://www.indexdata.org/s-2682-enr-captain-paul-w-bud-bucha-va-medical-center-act-of-2025/)** — `2026-12-01` | `3 Pages`
+- `[`US-BILLS-119s1350es`]` **[S. 1350 (ES) - An Act To modify the boundaries of the Talladega National Forest, and for other purposes.](https://www.indexdata.org/s-1350-es-an-act-to-modify-the-boundaries-of-the-talladega-national-forest-and-for-other-purposes/)** — `2026-12-01` | `4 Pages`
 - `[`US-BILLS-119s1262es`]` **[S. 1262 (ES) - An Act To require the Secretary of Agriculture to release a reversionary interest in certain land in the Black River State Forest in Millston, Wisconsin, and for other purposes.](https://www.indexdata.org/s-1262-es-an-act-to-require-the-secretary-of-agriculture-to-release-a-reversionary-interest-in-certain-land-in-the-black-river-state-forest-in-millston-wisconsin-and-for-other-purposes/)** — `2026-12-01` | `8 Pages`
 - `[`US-CHRG-119shrg65604`]` **[S. Hrg. 119-550 - THE DEPARTMENT'S CYBER FORCE GENERATION PLAN AND THE ASSOCIATED IMPLEMENTATION PLAN](https://www.indexdata.org/s-hrg-119-550-the-departments-cyber-force-generation-plan-and-the-associated-implementation-plan/)** — `2026-11-05` | `42 Pages`
 - `[`US-CHRG-119shrg65595`]` **[S. Hrg. 119-548 - THE NEED FOR SPEED: HOW TECHNOLOGICAL ADVANCES ARE DRIVING TRANSPORTATION INNOVATION](https://www.indexdata.org/s-hrg-119-548-the-need-for-speed-how-technological-advances-are-driving-transportation-innovation/)** — `2026-11-05` | `140 Pages`

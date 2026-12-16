@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,401` across `263` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,405` across `263` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | **[Part 4 (Current)]** | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-16 05:58 UTC`
+**Last Automated Sync:** `2026-12-16 07:02 UTC`
 
 ---
 
@@ -18,7 +18,7 @@
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,195` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`920` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`537` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`526` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`529` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`319` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
 - **[Energy Department](https://www.indexdata.org/united-states/energy-department/)** (`261` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/energy-department/) | [RSS Feed](https://www.indexdata.org/united-states/energy-department/feed/)
@@ -28,7 +28,7 @@
 - **[Centers for Medicare & Medicaid Services](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/)** (`181` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/) | [RSS Feed](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/feed/)
 - **[Office of the Secretary](https://www.indexdata.org/united-states/office-of-the-secretary/)** (`176` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/office-of-the-secretary/) | [RSS Feed](https://www.indexdata.org/united-states/office-of-the-secretary/feed/)
 - **[Pipeline and Hazardous Materials Safety Administration](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/)** (`164` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/) | [RSS Feed](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/feed/)
-- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`146` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
+- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`147` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
 - **[Education Department](https://www.indexdata.org/united-states/education-department/)** (`135` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/education-department/) | [RSS Feed](https://www.indexdata.org/united-states/education-department/feed/)
 - **[Foreign Assets Control Office](https://www.indexdata.org/united-states/foreign-assets-control-office/)** (`131` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/foreign-assets-control-office/) | [RSS Feed](https://www.indexdata.org/united-states/foreign-assets-control-office/feed/)
 - **[Drug Enforcement Administration](https://www.indexdata.org/united-states/drug-enforcement-administration/)** (`124` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/drug-enforcement-administration/) | [RSS Feed](https://www.indexdata.org/united-states/drug-enforcement-administration/feed/)
@@ -279,7 +279,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 4,501–6,000 of 16,401)
+## Indexed Statutory & Regulatory Dossiers (Records 4,501–6,000 of 16,405)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
@@ -669,6 +669,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-av
 ### [Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/environmental-protection-agency/](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
 
+- `[`2026-07527`]` **[Air Plan Approval; Virginia; Amendment to the State Operating Permit for GP Big Island, LLC](https://www.indexdata.org/air-plan-approval-virginia-amendment-to-the-state-operating-permit-for-gp-big-island-llc/)** — `2026-04-17` | `3 Pages`
 - `[`2026-07405`]` **[Air Plan Revisions; Arizona; Maricopa County Air Quality Department; New Source Review; Emission Reduction Credits](https://www.indexdata.org/air-plan-revisions-arizona-maricopa-county-air-quality-department-new-source-review-emission-reduction-credits/)** — `2026-04-16` | `4 Pages`
 - `[`2026-07400`]` **[Air Plan Approval; Arizona; Interstate Transport Requirements for the 2012 Fine Particulate Matter National Ambient Air Quality Standards](https://www.indexdata.org/air-plan-approval-arizona-interstate-transport-requirements-for-the-2012-fine-particulate-matter-national-ambient-air-quality-standards/)** — `2026-04-16` | `4 Pages`
 - `[`2026-07399`]` **[Air Plan Approval; Pennsylvania; Redesignation Request for the Allegheny County Area for the 2012 Annual Fine Particulate Matter Standard](https://www.indexdata.org/air-plan-approval-pennsylvania-redesignation-request-for-the-allegheny-county-area-for-the-2012-annual-fine-particulate-matter-standard/)** — `2026-04-16` | `4 Pages`
@@ -877,12 +878,12 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/environmen
 - `[`2025-21597`]` **[Hazardous and Solid Waste Management System: Disposal of Coal Combustion Residuals From Electric Utilities; Extension of an Alternative Closure Requirement Deadline](https://www.indexdata.org/hazardous-and-solid-waste-management-system-disposal-of-coal-combustion-residuals-from-electric-utilities-extension-of-an-alternative-closure-requirement-deadline/)** — `2025-11-28` | `9 Pages`
 - `[`2025-21557`]` **[Air Plan Approval; Virginia; Repeal of Existing Stationary Source Regulations](https://www.indexdata.org/air-plan-approval-virginia-repeal-of-existing-stationary-source-regulations-2/)** — `2025-11-28` | `3 Pages`
 - `[`2025-21413`]` **[Air Plan Approval; Connecticut; New Source Review Permit Program State Plan Revision](https://www.indexdata.org/air-plan-approval-connecticut-new-source-review-permit-program-state-plan-revision-2/)** — `2025-11-28` | `3 Pages`
-- `[`2025-21346`]` **[Air Plan Approval; Missouri; Reporting Emission Data, Emission Fees, and Process Information](https://www.indexdata.org/air-plan-approval-missouri-reporting-emission-data-emission-fees-and-process-information-2/)** — `2025-11-28` | `3 Pages`
-- `[`2025-21340`]` **[Air Plan Approval; Montana; Regional Haze Plan for the Second Implementation Period](https://www.indexdata.org/air-plan-approval-montana-regional-haze-plan-for-the-second-implementation-period/)** — `2025-11-28` | `3 Pages`
 
 ### [National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
 
+- `[`2026-07536`]` **[Taking and Importing Marine Mammals; Taking Marine Mammals Incidental to Geophysical Surveys in the Gulf of America](https://www.indexdata.org/taking-and-importing-marine-mammals-taking-marine-mammals-incidental-to-geophysical-surveys-in-the-gulf-of-america/)** — `2026-04-17` | `75 Pages`
+- `[`2026-07532`]` **[Atlantic Highly Migratory Species; Pelagic and Demersal Indicator Species Regulations](https://www.indexdata.org/atlantic-highly-migratory-species-pelagic-and-demersal-indicator-species-regulations/)** — `2026-04-17` | `5 Pages`
 - `[`2026-07294`]` **[Endangered and Threatened Species; Notice of 12-Month Findings on a Petition To List the Tope Shark as Threatened or Endangered Under the Endangered Species Act and Proposed Listing of Two Distinct Population Segments of Tope Shark as Threatened](https://www.indexdata.org/endangered-and-threatened-species-notice-of-12-month-findings-on-a-petition-to-list-the-tope-shark-as-threatened-or-endangered-under-the-endangered-species-act-and-proposed-listing-of-two-distinct-po/)** — `2026-04-15` | `56 Pages`
 - `[`2026-07292`]` **[Fisheries of the Exclusive Economic Zone Off Alaska; Cook Inlet; Proposed 2026 Harvest Specifications for Salmon](https://www.indexdata.org/fisheries-of-the-exclusive-economic-zone-off-alaska-cook-inlet-proposed-2026-harvest-specifications-for-salmon/)** — `2026-04-15` | `5 Pages`
 - `[`2026-07250`]` **[Schedule of Fees for Access to NOAA Environmental Data, Information, and Related Products and Services](https://www.indexdata.org/schedule-of-fees-for-access-to-noaa-environmental-data-information-and-related-products-and-services/)** — `2026-04-14` | `2 Pages`
@@ -1122,8 +1123,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-co
 - `[`2025-21807`]` **[Empowering Broadband Consumers Through Transparency; Delete, Delete, Delete](https://www.indexdata.org/empowering-broadband-consumers-through-transparency-delete-delete-delete/)** — `2025-12-03` | `4 Pages`
 - `[`2025-21805`]` **[Facilitating More Intensive Use of Upper Microwave Spectrum](https://www.indexdata.org/facilitating-more-intensive-use-of-upper-microwave-spectrum/)** — `2025-12-03` | `12 Pages`
 - `[`2025-21620`]` **[Build America: Eliminating Barriers to Wireless Deployments](https://www.indexdata.org/build-america-eliminating-barriers-to-wireless-deployments/)** — `2025-12-01` | `18 Pages`
-- `[`2025-21325`]` **[Promoting Technological Solutions To Combat Contraband Wireless Device Use in Correctional Facilities](https://www.indexdata.org/promoting-technological-solutions-to-combat-contraband-wireless-device-use-in-correctional-facilities/)** — `2025-11-26` | `19 Pages`
-- `[`2025-21324`]` **[Advancing IP Interconnection](https://www.indexdata.org/advancing-ip-interconnection/)** — `2025-11-26` | `16 Pages`
 
 ### [National Credit Union Administration](https://www.indexdata.org/united-states/national-credit-union-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-credit-union-administration/](https://www.indexdata.org/united-states/national-credit-union-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-credit-union-administration/feed/)
@@ -1398,6 +1397,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/office-of-
 ### [Commerce Department](https://www.indexdata.org/united-states/commerce-department/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/commerce-department/](https://www.indexdata.org/united-states/commerce-department/) | [RSS Feed](https://www.indexdata.org/united-states/commerce-department/feed/)
 
+- `[`2026-07535`]` **[Eliminating Outdated Regulation Related to Reports on Exports of Technology](https://www.indexdata.org/eliminating-outdated-regulation-related-to-reports-on-exports-of-technology/)** — `2026-04-17` | `2 Pages`
 - `[`2026-07477`]` **[Rescinding Portions of Department of Commerce Title VI Regulations To Conform More Closely With the Statutory Text and To Implement Executive Order 14281](https://www.indexdata.org/rescinding-portions-of-department-of-commerce-title-vi-regulations-to-conform-more-closely-with-the-statutory-text-and-to-implement-executive-order-14281/)** — `2026-04-16` | `8 Pages`
 - `[`2026-07431`]` **[Removing Redundant, Obsolete, and Inefficient Provisions From the Regulations Governing Restrictions on Lobbying](https://www.indexdata.org/removing-redundant-obsolete-and-inefficient-provisions-from-the-regulations-governing-restrictions-on-lobbying/)** — `2026-04-16` | `2 Pages`
 - `[`2026-07427`]` **[Removing Outdated Language From Regulatory Definitions of “United States”](https://www.indexdata.org/removing-outdated-language-from-regulatory-definitions-of-united-states/)** — `2026-04-16` | `2 Pages`

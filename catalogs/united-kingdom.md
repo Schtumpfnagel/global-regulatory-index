@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `4,355` across `127` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `4,358` across `127` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-kingdom-part-2.md) | [Part 3](united-kingdom-part-3.md)  
-**Last Automated Sync:** `2026-12-16 05:58 UTC`
+**Last Automated Sync:** `2026-12-16 07:02 UTC`
 
 ---
 
@@ -47,11 +47,11 @@
 - **[Government Legal Department](https://www.indexdata.org/united-kingdom/government-legal-department/)** (`17` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/government-legal-department/) | [RSS Feed](https://www.indexdata.org/united-kingdom/government-legal-department/feed/)
 - **[Medicines and Healthcare products Regulatory Agency](https://www.indexdata.org/united-kingdom/medicines-and-healthcare-products-regulatory-agency/)** (`16` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/medicines-and-healthcare-products-regulatory-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/medicines-and-healthcare-products-regulatory-agency/feed/)
 - **[Office for Product Safety and Standards](https://www.indexdata.org/united-kingdom/office-for-product-safety-and-standards/)** (`16` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/office-for-product-safety-and-standards/) | [RSS Feed](https://www.indexdata.org/united-kingdom/office-for-product-safety-and-standards/feed/)
+- **[Department for Digital, Culture, Media and Sport](https://www.indexdata.org/united-kingdom/department-for-digital-culture-media-and-sport/)** (`15` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-digital-culture-media-and-sport/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-digital-culture-media-and-sport/feed/)
 - **[Maritime and Coastguard Agency](https://www.indexdata.org/united-kingdom/maritime-and-coastguard-agency/)** (`15` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/maritime-and-coastguard-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/maritime-and-coastguard-agency/feed/)
+- **[Natural England](https://www.indexdata.org/united-kingdom/natural-england/)** (`15` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/natural-england/) | [RSS Feed](https://www.indexdata.org/united-kingdom/natural-england/feed/)
 - **[UK Parliament — Family Procedure Rule Committee](https://www.indexdata.org/united-kingdom/uk-parliament-family-procedure-rule-committee/)** (`15` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/uk-parliament-family-procedure-rule-committee/) | [RSS Feed](https://www.indexdata.org/united-kingdom/uk-parliament-family-procedure-rule-committee/feed/)
 - **[HM Prison and Probation Service](https://www.indexdata.org/united-kingdom/hm-prison-and-probation-service/)** (`14` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-prison-and-probation-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-prison-and-probation-service/feed/)
-- **[Natural England](https://www.indexdata.org/united-kingdom/natural-england/)** (`14` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/natural-england/) | [RSS Feed](https://www.indexdata.org/united-kingdom/natural-england/feed/)
-- **[Department for Digital, Culture, Media and Sport](https://www.indexdata.org/united-kingdom/department-for-digital-culture-media-and-sport/)** (`13` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-digital-culture-media-and-sport/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-digital-culture-media-and-sport/feed/)
 - **[HM Revenue & Customs](https://www.indexdata.org/united-kingdom/hm-revenue-customs/)** (`13` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-revenue-customs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-revenue-customs/feed/)
 - **[Veterinary Medicines Directorate](https://www.indexdata.org/united-kingdom/veterinary-medicines-directorate/)** (`12` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/veterinary-medicines-directorate/) | [RSS Feed](https://www.indexdata.org/united-kingdom/veterinary-medicines-directorate/feed/)
 - **[Driver and Vehicle Standards Agency](https://www.indexdata.org/united-kingdom/driver-and-vehicle-standards-agency/)** (`11` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/driver-and-vehicle-standards-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/driver-and-vehicle-standards-agency/feed/)
@@ -143,7 +143,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 4,355)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 4,358)
 
 ### [HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
@@ -397,8 +397,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts
 - `[`UK-GOV-05967952-c483-4788-ad79-7f363fc93f94-1`]` **[8 WOOLSTONE ROAD, FOREST HILL SE23 2SG : LON/00AZ/HMF/2025/0926 — Woolstone Road Determination 25 August 2026](https://www.indexdata.org/8-woolstone-road-forest-hill-se23-2sg-lon-00az-hmf-2025-0926-woolstone-road-determination-25-august-2026/)** — `2026-11-15` | `10 Pages`
 - `[`UK-GOV-0251ddc9-c282-43d0-a4c9-bae0592d9302-2`]` **[67 Rushdene, London, SE2 9RP: LON/00AD/MNR/2025/1026 — Summary Reasons Market Rent 67 Rushdene](https://www.indexdata.org/67-rushdene-london-se2-9rp-lon-00ad-mnr-2025-1026-summary-reasons-market-rent-67-rushdene/)** — `2026-11-15` | `3 Pages`
 - `[`UK-GOV-ffb00494-01b1-4448-ae79-cfce271858d4-1`]` **[Sunhill Apartments, 19 Alta Vista Road, Paignton, TQ4 6DA:HAV/00HH/LVM/2025/0006 — TQ4 6DA_HAV/00HH/LVM/2025/0006 _decision](https://www.indexdata.org/sunhill-apartments-19-alta-vista-road-paignton-tq4-6dahav-00hh-lvm-2025-0006-tq4-6da_hav-00hh-lvm-2025-0006-_decision/)** — `2026-11-13` | `19 Pages`
-- `[`UK-GOV-f9d956cf-193c-4c7a-8ed7-f6cf2807410e-2`]` **[Flat 3, 135 Willoughby Lane, London N17 0RT: LON/00AP/MNR/2026/0077](https://www.indexdata.org/flat-3-135-willoughby-lane-london-n17-0rt-lon-00ap-mnr-2026-0077/)** — `2026-11-13` | `3 Pages`
-- `[`UK-GOV-f9d956cf-193c-4c7a-8ed7-f6cf2807410e-1`]` **[Flat 3, 135 Willoughby Lane, London N17 0RT: LON/00AP/MNR/2026/0077](https://www.indexdata.org/flat-3-135-willoughby-lane-london-n17-0rt-lon-00ap-mnr-2026-0077-2/)** — `2026-11-13` | `2 Pages`
 
 ### [Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
@@ -1454,6 +1452,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/uk-parlia
 ### [Natural England](https://www.indexdata.org/united-kingdom/natural-england/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/natural-england/](https://www.indexdata.org/united-kingdom/natural-england/) | [RSS Feed](https://www.indexdata.org/united-kingdom/natural-england/feed/)
 
+- `[`UK-GOV-575e6435-61c1-4f3b-8b2b-f3945f788f60-1`]` **[North Chilterns National Nature Reserve — Declaration and maps: North Chilterns NNR](https://www.indexdata.org/north-chilterns-national-nature-reserve-declaration-and-maps-north-chilterns-nnr/)** — `2026-12-16` | `22 Pages`
 - `[`UK-DGOV-8f709382-e4b-0d8d206a-91a`]` **[King Charles III England Coast Path Coastal Margin — King_Charles_III_England_Coast_Path_Margin_Spatial_Metadata.pdf](https://www.indexdata.org/king-charles-iii-england-coast-path-coastal-margin-king_charles_iii_england_coast_path_margin_spatial_metadata-pdf/)** — `2026-12-03` | `5 Pages`
 - `[`UK-DGOV-9461f463-c36-1ae012b9-4bc`]` **[Ancient Woodland (England) — Ancient_Woodland_England-Spatial_Metadata.pdf](https://www.indexdata.org/ancient-woodland-england-ancient_woodland_england-spatial_metadata-pdf/)** — `2026-11-26` | `3 Pages`
 - `[`UK-DGOV-8f709382-e4b-837d1696-5b2`]` **[King Charles III England Coast Path Coastal Margin — Dataset_Metadata_King_Charles_III_England_Coast_Path_Coastal_Margin.pdf](https://www.indexdata.org/king-charles-iii-england-coast-path-coastal-margin-dataset_metadata_king_charles_iii_england_coast_path_coastal_margin-pdf/)** — `2026-11-26` | `3 Pages`
@@ -1573,20 +1572,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-land-r
 - `[`UK-GOV-5fa922bc-7631-11e4-a3cb-005056011aef-1`]` **[Change the register (AP1)](https://www.indexdata.org/change-the-register-ap1/)** — `2026-11-23` | `7 Pages`
 - `[`UK-GOV-5fa92136-7631-11e4-a3cb-005056011aef-1`]` **[Whole of registered title: assent (AS1)](https://www.indexdata.org/whole-of-registered-title-assent-as1/)** — `2026-11-23` | `4 Pages`
 
-### [NHS England](https://www.indexdata.org/united-kingdom/nhs-england/)
-Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/nhs-england/](https://www.indexdata.org/united-kingdom/nhs-england/) | [RSS Feed](https://www.indexdata.org/united-kingdom/nhs-england/feed/)
-
-- `[`UK-GOV-fa0d7da0-d7b6-460b-814b-5d0fd314dcd6-9`]` **[Cervical screening: colposcopy — Cervical screening: having a colposcopy (Portuguese)](https://www.indexdata.org/cervical-screening-colposcopy-cervical-screening-having-a-colposcopy-portuguese/)** — `2026-11-13` | `12 Pages`
-- `[`UK-GOV-fa0d7da0-d7b6-460b-814b-5d0fd314dcd6-8`]` **[Cervical screening: colposcopy — Cervical screening: having a colposcopy (Polish)](https://www.indexdata.org/cervical-screening-colposcopy-cervical-screening-having-a-colposcopy-polish/)** — `2026-11-13` | `12 Pages`
-- `[`UK-GOV-fa0d7da0-d7b6-460b-814b-5d0fd314dcd6-7`]` **[Cervical screening: colposcopy — Cervical screening: having a colposcopy (Gujarati)](https://www.indexdata.org/cervical-screening-colposcopy-cervical-screening-having-a-colposcopy-gujarati/)** — `2026-11-13` | `12 Pages`
-- `[`UK-GOV-fa0d7da0-d7b6-460b-814b-5d0fd314dcd6-6`]` **[Cervical screening: colposcopy — Cervical screening: having a colposcopy (French)](https://www.indexdata.org/cervical-screening-colposcopy-cervical-screening-having-a-colposcopy-french/)** — `2026-11-13` | `12 Pages`
-- `[`UK-GOV-fa0d7da0-d7b6-460b-814b-5d0fd314dcd6-5`]` **[Cervical screening: colposcopy — Cervical screening: having a colposcopy (Traditional Chinese)](https://www.indexdata.org/cervical-screening-colposcopy-cervical-screening-having-a-colposcopy-traditional-chinese/)** — `2026-11-13` | `12 Pages`
-- `[`UK-GOV-fa0d7da0-d7b6-460b-814b-5d0fd314dcd6-4`]` **[Cervical screening: colposcopy — Cervical screening: having a colposcopy (Simplified Chinese)](https://www.indexdata.org/cervical-screening-colposcopy-cervical-screening-having-a-colposcopy-simplified-chinese/)** — `2026-11-13` | `12 Pages`
-- `[`UK-GOV-fa0d7da0-d7b6-460b-814b-5d0fd314dcd6-3`]` **[Cervical screening: colposcopy — Cervical screening: having a colposcopy (Bengali)](https://www.indexdata.org/cervical-screening-colposcopy-cervical-screening-having-a-colposcopy-bengali/)** — `2026-11-13` | `12 Pages`
-- `[`UK-GOV-fa0d7da0-d7b6-460b-814b-5d0fd314dcd6-2`]` **[Cervical screening: colposcopy — Cervical screening: having a colposcopy (Arabic)](https://www.indexdata.org/cervical-screening-colposcopy-cervical-screening-having-a-colposcopy-arabic/)** — `2026-11-13` | `12 Pages`
-- `[`UK-GOV-fa0d7da0-d7b6-460b-814b-5d0fd314dcd6-11`]` **[Cervical screening: colposcopy — Cervical screening: having a colposcopy (Urdu)](https://www.indexdata.org/cervical-screening-colposcopy-cervical-screening-having-a-colposcopy-urdu/)** — `2026-11-13` | `12 Pages`
-- `[`UK-GOV-fa0d7da0-d7b6-460b-814b-5d0fd314dcd6-10`]` **[Cervical screening: colposcopy — Cervical screening: having a colposcopy (Punjabi)](https://www.indexdata.org/cervical-screening-colposcopy-cervical-screening-having-a-colposcopy-punjabi/)** — `2026-11-13` | `12 Pages`
-
 ### [HM Revenue & Customs](https://www.indexdata.org/united-kingdom/hm-revenue-customs/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-revenue-customs/](https://www.indexdata.org/united-kingdom/hm-revenue-customs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-revenue-customs/feed/)
 
@@ -1599,6 +1584,31 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-revenu
 - `[`UK-GOV-d1ca5988-7276-46ec-ba35-f93f8e41daf3-2`]` **[Transfer Pricing: International Controlled Transactions Schedule — International Controlled Transactions Schedule Notice November 2026](https://www.indexdata.org/transfer-pricing-international-controlled-transactions-schedule-international-controlled-transactions-schedule-notice-november-2026/)** — `2026-11-26` | `79 Pages`
 - `[`UK-GOV-d1ca5988-7276-46ec-ba35-f93f8e41daf3-1`]` **[Transfer Pricing: International Controlled Transactions Schedule — Draft legislation](https://www.indexdata.org/transfer-pricing-international-controlled-transactions-schedule-draft-legislation/)** — `2026-11-26` | `9 Pages`
 - `[`UK-GOV-67894958-f176-43de-9427-c199400a3ad2-1`]` **[Individual Savings Accounts (ISAs) compliance package — Draft legislation](https://www.indexdata.org/individual-savings-accounts-isas-compliance-package-draft-legislation/)** — `2026-11-17` | `2 Pages`
+
+### [NHS England](https://www.indexdata.org/united-kingdom/nhs-england/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/nhs-england/](https://www.indexdata.org/united-kingdom/nhs-england/) | [RSS Feed](https://www.indexdata.org/united-kingdom/nhs-england/feed/)
+
+- `[`UK-GOV-fa0d7da0-d7b6-460b-814b-5d0fd314dcd6-9`]` **[Cervical screening: colposcopy — Cervical screening: having a colposcopy (Portuguese)](https://www.indexdata.org/cervical-screening-colposcopy-cervical-screening-having-a-colposcopy-portuguese/)** — `2026-11-13` | `12 Pages`
+- `[`UK-GOV-fa0d7da0-d7b6-460b-814b-5d0fd314dcd6-8`]` **[Cervical screening: colposcopy — Cervical screening: having a colposcopy (Polish)](https://www.indexdata.org/cervical-screening-colposcopy-cervical-screening-having-a-colposcopy-polish/)** — `2026-11-13` | `12 Pages`
+- `[`UK-GOV-fa0d7da0-d7b6-460b-814b-5d0fd314dcd6-7`]` **[Cervical screening: colposcopy — Cervical screening: having a colposcopy (Gujarati)](https://www.indexdata.org/cervical-screening-colposcopy-cervical-screening-having-a-colposcopy-gujarati/)** — `2026-11-13` | `12 Pages`
+- `[`UK-GOV-fa0d7da0-d7b6-460b-814b-5d0fd314dcd6-6`]` **[Cervical screening: colposcopy — Cervical screening: having a colposcopy (French)](https://www.indexdata.org/cervical-screening-colposcopy-cervical-screening-having-a-colposcopy-french/)** — `2026-11-13` | `12 Pages`
+- `[`UK-GOV-fa0d7da0-d7b6-460b-814b-5d0fd314dcd6-5`]` **[Cervical screening: colposcopy — Cervical screening: having a colposcopy (Traditional Chinese)](https://www.indexdata.org/cervical-screening-colposcopy-cervical-screening-having-a-colposcopy-traditional-chinese/)** — `2026-11-13` | `12 Pages`
+- `[`UK-GOV-fa0d7da0-d7b6-460b-814b-5d0fd314dcd6-4`]` **[Cervical screening: colposcopy — Cervical screening: having a colposcopy (Simplified Chinese)](https://www.indexdata.org/cervical-screening-colposcopy-cervical-screening-having-a-colposcopy-simplified-chinese/)** — `2026-11-13` | `12 Pages`
+- `[`UK-GOV-fa0d7da0-d7b6-460b-814b-5d0fd314dcd6-3`]` **[Cervical screening: colposcopy — Cervical screening: having a colposcopy (Bengali)](https://www.indexdata.org/cervical-screening-colposcopy-cervical-screening-having-a-colposcopy-bengali/)** — `2026-11-13` | `12 Pages`
+- `[`UK-GOV-fa0d7da0-d7b6-460b-814b-5d0fd314dcd6-2`]` **[Cervical screening: colposcopy — Cervical screening: having a colposcopy (Arabic)](https://www.indexdata.org/cervical-screening-colposcopy-cervical-screening-having-a-colposcopy-arabic/)** — `2026-11-13` | `12 Pages`
+- `[`UK-GOV-fa0d7da0-d7b6-460b-814b-5d0fd314dcd6-11`]` **[Cervical screening: colposcopy — Cervical screening: having a colposcopy (Urdu)](https://www.indexdata.org/cervical-screening-colposcopy-cervical-screening-having-a-colposcopy-urdu/)** — `2026-11-13` | `12 Pages`
+
+### [Department for Digital, Culture, Media and Sport](https://www.indexdata.org/united-kingdom/department-for-digital-culture-media-and-sport/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-digital-culture-media-and-sport/](https://www.indexdata.org/united-kingdom/department-for-digital-culture-media-and-sport/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-digital-culture-media-and-sport/feed/)
+
+- `[`UK-GOV-ebd48925-dac1-472d-8f08-092bb3f64f92-2`]` **[BT acquisition of TalkTalk: Secretary of State's s45 Enterprise Act 2002 decision and CMA report — Letter: Acquisition of the business of TalkTalk Telecom Group Ltd by BT Group plc: decision not to refer under section 45 of the Enterprise Act 2002](https://www.indexdata.org/bt-acquisition-of-talktalk-secretary-of-states-s45-enterprise-act-2002-decision-and-cma-report-letter-acquisition-of-the-business-of-talktalk-telecom-group-ltd-by-bt-group-plc-decision/)** — `2026-12-16` | `7 Pages`
+- `[`UK-GOV-ebd48925-dac1-472d-8f08-092bb3f64f92-1`]` **[BT acquisition of TalkTalk: Secretary of State's s45 Enterprise Act 2002 decision and CMA report — Report: Completed acquisition by British Telecommunications Limited of TalkTalk Telecommunications Limited and Platformx Communications Limited](https://www.indexdata.org/bt-acquisition-of-talktalk-secretary-of-states-s45-enterprise-act-2002-decision-and-cma-report-report-completed-acquisition-by-british-telecommunications-limited-of-talktalk-telecommunic/)** — `2026-12-16` | `32 Pages`
+- `[`UKSI-2026-1334`]` **[The Online Safety Act 2023 (Data Preservation Notices) Regulations 2026](https://www.indexdata.org/the-online-safety-act-2023-data-preservation-notices-regulations-2026/)** — `2026-12-14` | `4 Pages`
+- `[`UKSI-2026-1328`]` **[The Enterprise Act 2002 (Amendment of Section 58 Considerations) Order 2026](https://www.indexdata.org/the-enterprise-act-2002-amendment-of-section-58-considerations-order-2026/)** — `2026-12-14` | `4 Pages`
+- `[`UK-GOV-e1362f87-6074-4ea7-b6fe-01bed07736b0-1`]` **[Raising the age of access to social media: explanatory memorandum — Raising the age of access to social media: explanatory memorandum (PDF)](https://www.indexdata.org/raising-the-age-of-access-to-social-media-explanatory-memorandum-raising-the-age-of-access-to-social-media-explanatory-memorandum-pdf/)** — `2026-12-08` | `9 Pages`
+- `[`UKSI-2026-1272`]` **[The Data (Use and Access) Act 2025 (Commencement No. 11) Regulations 2026](https://www.indexdata.org/the-data-use-and-access-act-2025-commencement-no-11-regulations-2026/)** — `2026-12-03` | `4 Pages`
+- `[`UK-GOV-8bfb73db-a696-4b3b-8fea-fa4d47d4e0b4-1`]` **[Share the Essential Digital Skills Framework — Essential Digital Skills Framework - Partner pack](https://www.indexdata.org/share-the-essential-digital-skills-framework-essential-digital-skills-framework-partner-pack/)** — `2026-11-30` | `12 Pages`
+- `[`UK-GOV-5b277e8e-dad0-4302-8d4c-d3068089ab79-1`]` **[Telecoms Minister Ian Murray writes to telecoms bosses — Minister Murrary letter to telecoms CEOs](https://www.indexdata.org/telecoms-minister-ian-murray-writes-to-telecoms-bosses-minister-murrary-letter-to-telecoms-ceos/)** — `2026-11-30` | `2 Pages`
 
 ### [Planning Inspectorate](https://www.indexdata.org/united-kingdom/planning-inspectorate/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/planning-inspectorate/](https://www.indexdata.org/united-kingdom/planning-inspectorate/) | [RSS Feed](https://www.indexdata.org/united-kingdom/planning-inspectorate/feed/)
@@ -1666,16 +1676,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/building-
 - `[`UK-GOV-a2cf3e7a-e9e6-45a0-8ba5-32c057afd949-4`]` **[Resources for communications network providers — 30 June 2020: Market Engagement Event Slide Deck](https://www.indexdata.org/resources-for-communications-network-providers-30-june-2020-market-engagement-event-slide-deck/)** — `2026-11-18` | `49 Pages`
 - `[`UK-GOV-a2cf3e7a-e9e6-45a0-8ba5-32c057afd949-2`]` **[Resources for communications network providers — 23 June 2020: Market Engagement Event Slide Deck](https://www.indexdata.org/resources-for-communications-network-providers-23-june-2020-market-engagement-event-slide-deck/)** — `2026-11-18` | `41 Pages`
 - `[`UK-GOV-a2cf3e7a-e9e6-45a0-8ba5-32c057afd949-1`]` **[Resources for communications network providers — February 2020: Market engagement presentation](https://www.indexdata.org/resources-for-communications-network-providers-february-2020-market-engagement-presentation/)** — `2026-11-18` | `37 Pages`
-
-### [Department for Digital, Culture, Media and Sport](https://www.indexdata.org/united-kingdom/department-for-digital-culture-media-and-sport/)
-Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-digital-culture-media-and-sport/](https://www.indexdata.org/united-kingdom/department-for-digital-culture-media-and-sport/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-digital-culture-media-and-sport/feed/)
-
-- `[`UKSI-2026-1334`]` **[The Online Safety Act 2023 (Data Preservation Notices) Regulations 2026](https://www.indexdata.org/the-online-safety-act-2023-data-preservation-notices-regulations-2026/)** — `2026-12-14` | `4 Pages`
-- `[`UKSI-2026-1328`]` **[The Enterprise Act 2002 (Amendment of Section 58 Considerations) Order 2026](https://www.indexdata.org/the-enterprise-act-2002-amendment-of-section-58-considerations-order-2026/)** — `2026-12-14` | `4 Pages`
-- `[`UK-GOV-e1362f87-6074-4ea7-b6fe-01bed07736b0-1`]` **[Raising the age of access to social media: explanatory memorandum — Raising the age of access to social media: explanatory memorandum (PDF)](https://www.indexdata.org/raising-the-age-of-access-to-social-media-explanatory-memorandum-raising-the-age-of-access-to-social-media-explanatory-memorandum-pdf/)** — `2026-12-08` | `9 Pages`
-- `[`UKSI-2026-1272`]` **[The Data (Use and Access) Act 2025 (Commencement No. 11) Regulations 2026](https://www.indexdata.org/the-data-use-and-access-act-2025-commencement-no-11-regulations-2026/)** — `2026-12-03` | `4 Pages`
-- `[`UK-GOV-8bfb73db-a696-4b3b-8fea-fa4d47d4e0b4-1`]` **[Share the Essential Digital Skills Framework — Essential Digital Skills Framework - Partner pack](https://www.indexdata.org/share-the-essential-digital-skills-framework-essential-digital-skills-framework-partner-pack/)** — `2026-11-30` | `12 Pages`
-- `[`UK-GOV-5b277e8e-dad0-4302-8d4c-d3068089ab79-1`]` **[Telecoms Minister Ian Murray writes to telecoms bosses — Minister Murrary letter to telecoms CEOs](https://www.indexdata.org/telecoms-minister-ian-murray-writes-to-telecoms-bosses-minister-murrary-letter-to-telecoms-ceos/)** — `2026-11-30` | `2 Pages`
 
 ### [Civil Nuclear Police Authority](https://www.indexdata.org/united-kingdom/civil-nuclear-police-authority/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/civil-nuclear-police-authority/](https://www.indexdata.org/united-kingdom/civil-nuclear-police-authority/) | [RSS Feed](https://www.indexdata.org/united-kingdom/civil-nuclear-police-authority/feed/)

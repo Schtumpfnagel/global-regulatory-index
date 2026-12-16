@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,123` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,126` across `171` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-nations-part-2.md) | [Part 3](united-nations-part-3.md) | [Part 4](united-nations-part-4.md) | [Part 5](united-nations-part-5.md)  
-**Last Automated Sync:** `2026-12-16 05:58 UTC`
+**Last Automated Sync:** `2026-12-16 07:02 UTC`
 
 ---
 
@@ -16,7 +16,7 @@
 - **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,028` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 - **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`551` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
 - **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`516` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
-- **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`511` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
+- **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`514` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
 - **[UN General Assembly (UNGA)](https://www.indexdata.org/united-nations/un-general-assembly-unga/)** (`462` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-general-assembly-unga/) | [RSS Feed](https://www.indexdata.org/united-nations/un-general-assembly-unga/feed/)
 - **[UN Security Council (UNSC)](https://www.indexdata.org/united-nations/un-security-council-unsc/)** (`348` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-security-council-unsc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-security-council-unsc/feed/)
 - **[UN Human Rights Council & Treaty Bodies](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/)** (`270` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/feed/)
@@ -187,7 +187,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 7,123)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 7,126)
 
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
@@ -1137,9 +1137,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-a
 - `[`UN-A-HRC-RES-62-19`]` **[Child, early and forced marriage — resolution](https://www.indexdata.org/a-hrc-res-62-19-child-early-and-forced-marriage-resolution/)** — `2026-07-08` | `6 Pages`
 - `[`UN-A-HRC-RES-62-18`]` **[Promoting, protecting and respecting women's and girls' full enjoyment of human rights in humanitarian situations — resolution](https://www.indexdata.org/a-hrc-res-62-18-promoting-protecting-and-respecting-womens-and-girls-full-enjoyment-of-human-rights-in-humanitarian-situations-resolution/)** — `2026-07-08` | `7 Pages`
 - `[`UN-A-HRC-RES-62-17`]` **[Human rights and the civilian acquisition, possession and use of firearms — resolution](https://www.indexdata.org/a-hrc-res-62-17-human-rights-and-the-civilian-acquisition-possession-and-use-of-firearms-resolution/)** — `2026-07-08` | `5 Pages`
-- `[`UN-A-HRC-RES-62-16`]` **[Mandate of Independent Expert on Human Rights and International Solidarity — resolution](https://www.indexdata.org/a-hrc-res-62-16-mandate-of-independent-expert-on-human-rights-and-international-solidarity-resolution/)** — `2026-07-08` | `3 Pages`
-- `[`UN-A-HRC-RES-62-15`]` **[Elimination of discrimination against persons affected by leprosy/Hansen's disease and their family members — resolution](https://www.indexdata.org/a-hrc-res-62-15-elimination-of-discrimination-against-persons-affected-by-leprosy-hansens-disease-and-their-family-members-resolution/)** — `2026-07-08` | `3 Pages`
-- `[`UN-A-HRC-RES-62-14`]` **[Human rights and climate change — resolution](https://www.indexdata.org/a-hrc-res-62-14-human-rights-and-climate-change-resolution/)** — `2026-07-08` | `8 Pages`
 
 ### [Security Council](https://www.indexdata.org/united-nations/security-council/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/security-council/](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
@@ -1318,8 +1315,11 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/security-
 ### [Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/human-rights-bodies/](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
 
+- `[`UN-CCPR-C-146-D-4109-2022`]` **[Decision adopted by the Committee under the Optional Protocol, concerning communication No. 4109/2022 — Human Rights Committee](https://www.indexdata.org/ccpr-c-146-d-4109-2022-decision-adopted-by-the-committee-under-the-optional-protocol-concerning-communication-no-4109-2022-human-rights-committee/)** — `2026-12-14` | `9 Pages`
 - `[`UN-CCPR-C-WSM-1`]` **[Initial report submitted by Samoa under article 40 of the Covenant, due in 2026 — International Covenant on Civil and Political Rights](https://www.indexdata.org/ccpr-c-wsm-1-initial-report-submitted-by-samoa-under-article-40-of-the-covenant-due-in-2026-international-covenant-on-civil-and-political-rights/)** — `2026-12-11` | `30 Pages`
 - `[`UN-CCPR-C-THA-QPR-3`]` **[List of issues prior to submission of the third periodic report of Thailand — Human Rights Committee](https://www.indexdata.org/ccpr-c-tha-qpr-3-list-of-issues-prior-to-submission-of-the-third-periodic-report-of-thailand-human-rights-committee/)** — `2026-12-11` | `6 Pages`
+- `[`UN-CCPR-C-146-D-4370-2023`]` **[Views adopted by the Committee under the Optional Protocol, concerning communication No. 4370/2023 — Human Rights Committee](https://www.indexdata.org/ccpr-c-146-d-4370-2023-views-adopted-by-the-committee-under-the-optional-protocol-concerning-communication-no-4370-2023-human-rights-committee/)** — `2026-12-11` | `9 Pages`
+- `[`UN-CAT-OP-3-Rev.4`]` **[Rules of procedure — Subcommittee on Prevention of Torture and Other Cruel, Inhuman or Degrading Treatment or Punishment](https://www.indexdata.org/cat-op-3-rev-4-rules-of-procedure-subcommittee-on-prevention-of-torture-and-other-cruel-inhuman-or-degrading-treatment-or-punishment/)** — `2026-12-11` | `15 Pages`
 - `[`UN-CCPR-C-LTU-QPR-5`]` **[List of issues prior to submission of the 5th periodic report of Lithuania — Human Rights Committee](https://www.indexdata.org/ccpr-c-ltu-qpr-5-list-of-issues-prior-to-submission-of-the-5th-periodic-report-of-lithuania-human-rights-committee/)** — `2026-12-10` | `5 Pages`
 - `[`UN-CCPR-C-146-D-3309-2019`]` **[Views adopted by the Committee under the Optional Protocol, concerning communication No. 3309/2019 — Human Rights Committee](https://www.indexdata.org/ccpr-c-146-d-3309-2019-views-adopted-by-the-committee-under-the-optional-protocol-concerning-communication-no-3309-2019-human-rights-committee/)** — `2026-12-10` | `7 Pages`
 - `[`UN-CCPR-C-UZB-QPR-6`]` **[List of issues prior to submission of the 6th periodic report of Uzbekistan — Human Rights Committee](https://www.indexdata.org/ccpr-c-uzb-qpr-6-list-of-issues-prior-to-submission-of-the-6th-periodic-report-of-uzbekistan-human-rights-committee/)** — `2026-12-09` | `8 Pages`

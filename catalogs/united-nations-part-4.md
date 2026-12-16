@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,123` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,126` across `171` issuing authorities  
 **Catalog Volumes:** [Part 1](united-nations.md) | [Part 2](united-nations-part-2.md) | [Part 3](united-nations-part-3.md) | **[Part 4 (Current)]** | [Part 5](united-nations-part-5.md)  
-**Last Automated Sync:** `2026-12-16 05:58 UTC`
+**Last Automated Sync:** `2026-12-16 07:02 UTC`
 
 ---
 
@@ -16,7 +16,7 @@
 - **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,028` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 - **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`551` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
 - **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`516` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
-- **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`511` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
+- **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`514` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
 - **[UN General Assembly (UNGA)](https://www.indexdata.org/united-nations/un-general-assembly-unga/)** (`462` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-general-assembly-unga/) | [RSS Feed](https://www.indexdata.org/united-nations/un-general-assembly-unga/feed/)
 - **[UN Security Council (UNSC)](https://www.indexdata.org/united-nations/un-security-council-unsc/)** (`348` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-security-council-unsc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-security-council-unsc/feed/)
 - **[UN Human Rights Council & Treaty Bodies](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/)** (`270` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/feed/)
@@ -187,7 +187,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 4,501–6,000 of 7,123)
+## Indexed Statutory & Regulatory Dossiers (Records 4,501–6,000 of 7,126)
 
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
@@ -904,9 +904,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-genera
 - `[`UN-A-RES-79-239`]` **[Artificial intelligence in the military domain and its implications for international peace and security](https://www.indexdata.org/a-res-79-239-artificial-intelligence-in-the-military-domain-and-its-implications-for-international-peace-and-security/)** — `2024-12-31` | `4 Pages`
 - `[`UN-A-RES-79-238`]` **[Nuclear war effects and scientific research](https://www.indexdata.org/a-res-79-238-nuclear-war-effects-and-scientific-research/)** — `2024-12-31` | `3 Pages`
 - `[`UN-A-RES-79-237`]` **[Open-ended Working Group on Security of and in the Use of Information and Communications Technologies 2021-2025 established pursuant to General Assembly resolution 75/240](https://www.indexdata.org/a-res-79-237-open-ended-working-group-on-security-of-and-in-the-use-of-information-and-communications-technologies-2021-2025-established-pursuant-to-general-assembly-resolution-75-240/)** — `2024-12-31` | `2 Pages`
-- `[`UN-A-RES-79-236`]` **[South-South cooperation](https://www.indexdata.org/a-res-79-236-south-south-cooperation/)** — `2024-12-31` | `8 Pages`
-- `[`UN-A-RES-79-235`]` **[Promotion of inclusive and effective international tax cooperation at the United Nations](https://www.indexdata.org/a-res-79-235-promotion-of-inclusive-and-effective-international-tax-cooperation-at-the-united-nations/)** — `2024-12-31` | `3 Pages`
-- `[`UN-A-RES-79-234`]` **[Promotion of international cooperation to combat illicit financial flows and strengthen good practices on assets return to foster sustainable development](https://www.indexdata.org/a-res-79-234-promotion-of-international-cooperation-to-combat-illicit-financial-flows-and-strengthen-good-practices-on-assets-return-to-foster-sustainable-development/)** — `2024-12-31` | `11 Pages`
 
 ### [UN Security Council (UNSC)](https://www.indexdata.org/united-nations/un-security-council-unsc/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-security-council-unsc/](https://www.indexdata.org/united-nations/un-security-council-unsc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-security-council-unsc/feed/)
@@ -1224,6 +1221,9 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-human-
 ### [Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/economic-and-social-council/](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
 
+- `[`UN-E-CN.9-2026-NGO-18`]` **[Statement](https://www.indexdata.org/e-cn-9-2026-ngo-18-statement/)** — `2026-01-22` | `5 Pages`
+- `[`UN-E-CN.9-2026-NGO-17`]` **[Statement](https://www.indexdata.org/e-cn-9-2026-ngo-17-statement/)** — `2026-01-22` | `3 Pages`
+- `[`UN-E-CN.9-2026-NGO-16`]` **[Statement](https://www.indexdata.org/e-cn-9-2026-ngo-16-statement/)** — `2026-01-22` | `5 Pages`
 - `[`UN-E-CN.9-2026-NGO-15`]` **[Statement](https://www.indexdata.org/e-cn-9-2026-ngo-15-statement/)** — `2026-01-22` | `4 Pages`
 - `[`UN-E-CN.9-2026-NGO-14`]` **[Statement](https://www.indexdata.org/e-cn-9-2026-ngo-14-statement/)** — `2026-01-22` | `3 Pages`
 - `[`UN-E-CN.9-2026-NGO-13`]` **[Statement](https://www.indexdata.org/e-cn-9-2026-ngo-13-statement/)** — `2026-01-22` | `3 Pages`

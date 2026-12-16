@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,123` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,126` across `171` issuing authorities  
 **Catalog Volumes:** [Part 1](united-nations.md) | [Part 2](united-nations-part-2.md) | **[Part 3 (Current)]** | [Part 4](united-nations-part-4.md) | [Part 5](united-nations-part-5.md)  
-**Last Automated Sync:** `2026-12-16 05:58 UTC`
+**Last Automated Sync:** `2026-12-16 07:02 UTC`
 
 ---
 
@@ -16,7 +16,7 @@
 - **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,028` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 - **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`551` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
 - **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`516` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
-- **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`511` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
+- **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`514` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
 - **[UN General Assembly (UNGA)](https://www.indexdata.org/united-nations/un-general-assembly-unga/)** (`462` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-general-assembly-unga/) | [RSS Feed](https://www.indexdata.org/united-nations/un-general-assembly-unga/feed/)
 - **[UN Security Council (UNSC)](https://www.indexdata.org/united-nations/un-security-council-unsc/)** (`348` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-security-council-unsc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-security-council-unsc/feed/)
 - **[UN Human Rights Council & Treaty Bodies](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/)** (`270` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/feed/)
@@ -187,7 +187,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 7,123)
+## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 7,126)
 
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
@@ -1423,6 +1423,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/human-rig
 ### [Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/economic-and-social-council/](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
 
+- `[`UN-E-HLPF-2026-4`]` **[Synthesis of submissions by functional commissions of the Economic and Social Council and other intergovernmental bodies and forums — High-Level Political Forum on Sustainable Development : note](https://www.indexdata.org/e-hlpf-2026-4-synthesis-of-submissions-by-functional-commissions-of-the-economic-and-social-council-and-other-intergovernmental-bodies-and-forums-high-level-political-forum-on-sustainable/)** — `2026-04-23` | `2 Pages`
 - `[`UN-E-HLPF-2026-2`]` **[Discussion papers on the theme of the High-Level Political Forum on Sustainable Development, submitted by major groups and other stakeholders — note](https://www.indexdata.org/e-hlpf-2026-2-discussion-papers-on-the-theme-of-the-high-level-political-forum-on-sustainable-development-submitted-by-major-groups-and-other-stakeholders-note/)** — `2026-04-23` | `18 Pages`
 - `[`UN-E-2026-59`]` **[Report of the Ad Hoc Advisory Group on Haiti](https://www.indexdata.org/e-2026-59-report-of-the-ad-hoc-advisory-group-on-haiti/)** — `2026-04-23` | `15 Pages`
 - `[`UN-E-ICEF-2026-AB-L.5`]` **[Private Fundraising and Partnerships: Financial report for the year ended 31 December 2025 — United Nations Children's Fund](https://www.indexdata.org/e-icef-2026-ab-l-5-private-fundraising-and-partnerships-financial-report-for-the-year-ended-31-december-2025-united-nations-childrens-fund/)** — `2026-04-20` | `17 Pages`
@@ -1538,9 +1539,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/economic-
 - `[`UN-E-CN.9-2026-NGO-9`]` **[Statement](https://www.indexdata.org/e-cn-9-2026-ngo-9-statement/)** — `2026-01-22` | `2 Pages`
 - `[`UN-E-CN.9-2026-NGO-8`]` **[Statement](https://www.indexdata.org/e-cn-9-2026-ngo-8-statement/)** — `2026-01-22` | `5 Pages`
 - `[`UN-E-CN.9-2026-NGO-20`]` **[Statement](https://www.indexdata.org/e-cn-9-2026-ngo-20-statement/)** — `2026-01-22` | `4 Pages`
-- `[`UN-E-CN.9-2026-NGO-18`]` **[Statement](https://www.indexdata.org/e-cn-9-2026-ngo-18-statement/)** — `2026-01-22` | `5 Pages`
-- `[`UN-E-CN.9-2026-NGO-17`]` **[Statement](https://www.indexdata.org/e-cn-9-2026-ngo-17-statement/)** — `2026-01-22` | `3 Pages`
-- `[`UN-E-CN.9-2026-NGO-16`]` **[Statement](https://www.indexdata.org/e-cn-9-2026-ngo-16-statement/)** — `2026-01-22` | `5 Pages`
 
 ### [Programmes and Funds](https://www.indexdata.org/united-nations/programmes-and-funds/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/programmes-and-funds/](https://www.indexdata.org/united-nations/programmes-and-funds/) | [RSS Feed](https://www.indexdata.org/united-nations/programmes-and-funds/feed/)
@@ -1786,6 +1784,11 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/governmen
 
 - `[`UN-NPT-CONF.2026-13`]` **[Implementation of the conclusions and recommendations for follow-on actions of the 2010 Review Conference of the Parties to the Treaty on the Non-Proliferation of Nuclear Weapons — report](https://www.indexdata.org/npt-conf-2026-13-implementation-of-the-conclusions-and-recommendations-for-follow-on-actions-of-the-2010-review-conference-of-the-parties-to-the-treaty-on-the-non-proliferation-of-nuclear-weapons/)** — `2026-03-02` | `8 Pages`
 
+### [Government of Italy](https://www.indexdata.org/united-nations/government-of-italy/)
+Canonical Authority Archive: [https://www.indexdata.org/united-nations/government-of-italy/](https://www.indexdata.org/united-nations/government-of-italy/) | [RSS Feed](https://www.indexdata.org/united-nations/government-of-italy/feed/)
+
+- `[`UN-NPT-CONF.2026-38`]` **[Implementation of the action plan of the 2010 Review Conference of the Parties to the Treaty on the Non-Proliferation of Nuclear Weapons and previous Review Conference outcomes — report](https://www.indexdata.org/npt-conf-2026-38-implementation-of-the-action-plan-of-the-2010-review-conference-of-the-parties-to-the-treaty-on-the-non-proliferation-of-nuclear-weapons-and-previous-review-conference-outcomes/)** — `2026-04-23` | `8 Pages`
+
 ### [Government of Japan](https://www.indexdata.org/united-nations/government-of-japan/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/government-of-japan/](https://www.indexdata.org/united-nations/government-of-japan/) | [RSS Feed](https://www.indexdata.org/united-nations/government-of-japan/feed/)
 
@@ -1885,6 +1888,11 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/people-s-
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/permanent-mission-of-algeria-to-the-united-nations/](https://www.indexdata.org/united-nations/permanent-mission-of-algeria-to-the-united-nations/) | [RSS Feed](https://www.indexdata.org/united-nations/permanent-mission-of-algeria-to-the-united-nations/feed/)
 
 - `[`UN-NPT-CONF.2026-WP.24`]` **[Security assurances against the use or threat of use of nuclear weapons — working paper](https://www.indexdata.org/npt-conf-2026-wp-24-security-assurances-against-the-use-or-threat-of-use-of-nuclear-weapons-working-paper/)** — `2026-03-25` | `3 Pages`
+
+### [Portuguese Republic](https://www.indexdata.org/united-nations/portuguese-republic/)
+Canonical Authority Archive: [https://www.indexdata.org/united-nations/portuguese-republic/](https://www.indexdata.org/united-nations/portuguese-republic/) | [RSS Feed](https://www.indexdata.org/united-nations/portuguese-republic/feed/)
+
+- `[`UN-NPT-CONF.2026-39`]` **[Implementation of the action plan of the 2010 Review Conference of the Parties to the Treaty on the Non-Proliferation of Nuclear Weapons and previous Review Conference outcomes — report](https://www.indexdata.org/npt-conf-2026-39-implementation-of-the-action-plan-of-the-2010-review-conference-of-the-parties-to-the-treaty-on-the-non-proliferation-of-nuclear-weapons-and-previous-review-conference-outcomes/)** — `2026-04-23` | `6 Pages`
 
 ### [President of the General Assembly](https://www.indexdata.org/united-nations/president-of-the-general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/president-of-the-general-assembly/](https://www.indexdata.org/united-nations/president-of-the-general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/president-of-the-general-assembly/feed/)
