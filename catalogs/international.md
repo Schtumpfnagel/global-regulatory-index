@@ -4,9 +4,9 @@
 **Canonical Jurisdiction Archive Hub:** [https://www.indexdata.org/international/](https://www.indexdata.org/international/)  
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/international/feed/](https://www.indexdata.org/international/feed/)  
 **Governing Open-Government Framework:** *WB OA Policy / CC BY 3.0 IGO & CC BY 4.0*  
-**Total Indexed Dossiers in International:** `1,722` across `30` issuing authorities  
+**Total Indexed Dossiers in International:** `1,723` across `30` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](international-part-2.md)  
-**Last Automated Sync:** `2026-12-16 10:05 UTC`
+**Last Automated Sync:** `2026-12-16 11:06 UTC`
 
 ---
 
@@ -19,7 +19,7 @@
 - **[European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/)** (`137` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/feed/) | [Wikidata `Q806640`](https://www.wikidata.org/wiki/Q806640)
 - **[Organisation for Economic Co-operation and Development (OECD)](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/)** (`116` dossiers) — [Authority Archive](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/) | [RSS Feed](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/feed/) | [Wikidata `Q41550`](https://www.wikidata.org/wiki/Q41550)
 - **[European Insurance and Occupational Pensions Authority (EIOPA)](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/)** (`94` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/) | [RSS Feed](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/feed/) | [Wikidata `Q1377613`](https://www.wikidata.org/wiki/Q1377613)
-- **[European Court of Auditors (ECA)](https://www.indexdata.org/international/european-court-of-auditors-eca/)** (`86` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-court-of-auditors-eca/) | [RSS Feed](https://www.indexdata.org/international/european-court-of-auditors-eca/feed/) | [Wikidata `Q8919`](https://www.wikidata.org/wiki/Q8919)
+- **[European Court of Auditors (ECA)](https://www.indexdata.org/international/european-court-of-auditors-eca/)** (`87` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-court-of-auditors-eca/) | [RSS Feed](https://www.indexdata.org/international/european-court-of-auditors-eca/feed/) | [Wikidata `Q8919`](https://www.wikidata.org/wiki/Q8919)
 - **[European Central Bank (ECB)](https://www.indexdata.org/international/european-central-bank-ecb/)** (`53` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-central-bank-ecb/) | [RSS Feed](https://www.indexdata.org/international/european-central-bank-ecb/feed/) | [Wikidata `Q8901`](https://www.wikidata.org/wiki/Q8901)
 - **[European Banking Authority (EBA)](https://www.indexdata.org/international/european-banking-authority-eba/)** (`51` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-banking-authority-eba/) | [RSS Feed](https://www.indexdata.org/international/european-banking-authority-eba/feed/) | [Wikidata `Q1377610`](https://www.wikidata.org/wiki/Q1377610)
 - **[Food and Agriculture Organization (FAO) — FAO Council](https://www.indexdata.org/international/food-and-agriculture-organization-fao-fao-council/)** (`24` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao-fao-council/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao-fao-council/feed/)
@@ -45,7 +45,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 1,722)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 1,723)
 
 ### [European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-securities-and-markets-authority-esma/](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/)
@@ -1207,6 +1207,7 @@ Canonical Authority Archive: [https://www.indexdata.org/international/organisati
 ### [European Court of Auditors (ECA)](https://www.indexdata.org/international/european-court-of-auditors-eca/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-court-of-auditors-eca/](https://www.indexdata.org/international/european-court-of-auditors-eca/) | [RSS Feed](https://www.indexdata.org/international/european-court-of-auditors-eca/feed/)
 
+- `[`ECA-SP-1122E1B1-1184`]` **[ECA Content Pages Documents — Data protection statement Personal file and time management sysper](https://www.indexdata.org/eca-content-pages-documents-data-protection-statement-personal-file-and-time-management-sysper/)** — `2026-12-16` | `8 Pages`
 - `[`ECA-SP-1122E1B1-1183`]` **[ECA Content Pages Documents — 2025 Ethics annual report](https://www.indexdata.org/eca-content-pages-documents-2025-ethics-annual-report/)** — `2026-12-04` | `8 Pages`
 - `[`ECA-CELLAR-0F39EBE1-EEC8-11F1-A9C0-01AA75ED71A1`]` **[EU budget decommitments : well-established procedures affected by inconsistent practices, delays and reporting weaknesses. Special report 32/2026](https://www.indexdata.org/eu-budget-decommitments-well-established-procedures-affected-by-inconsistent-practices-delays-and-reporting-weaknesses-special-report-32-2026/)** — `2026-12-02` | `60 Pages`
 - `[`ECA-CELLAR-4667469C-EE00-11F1-A9C0-01AA75ED71A1`]` **[2027+ work programme](https://www.indexdata.org/2027-work-programme/)** — `2026-12-01` | `22 Pages`
@@ -1355,7 +1356,6 @@ Canonical Authority Archive: [https://www.indexdata.org/international/european-f
 - `[`EFSA-CELLAR-130013E1-E765-11EF-B5E9-01AA75ED71A1`]` **[Draft Programming Document 2026-2028 : science, safe food, sustainability.](https://www.indexdata.org/draft-programming-document-2026-2028-science-safe-food-sustainability/)** — `2025-02-06` | `120 Pages`
 - `[`EFSA-OA-W4407181974`]` **[Translating data into policy informing decisions: current and future perspectives from the European Food Safety Authority (EFSA)](https://www.indexdata.org/translating-data-into-policy-informing-decisions-current-and-future-perspectives-from-the-european-food-safety-authority-efsa/)** — `2025-02-05` | `9 Pages`
 - `[`EFSA-CELLAR-AB251D1D-E508-11EF-BC1C-01AA75ED71A1`]` **[Coordinated One Health investigation and management of outbreaks in humans and animals caused by zoonotic avian influenza viruses.](https://www.indexdata.org/coordinated-one-health-investigation-and-management-of-outbreaks-in-humans-and-animals-caused-by-zoonotic-avian-influenza-viruses/)** — `2025-02-05` | `34 Pages`
-- `[`EFSA-CELLAR-A06F1167-E507-11EF-BC1C-01AA75ED71A1`]` **[EC/ECDC/EFSA country visit to North Macedonia to advance One Health responses against antimicrobial resistance : 29 January–2 February 2024.](https://www.indexdata.org/ec-ecdc-efsa-country-visit-to-north-macedonia-to-advance-one-health-responses-against-antimicrobial-resistance-29-january-2-february-2024/)** — `2025-02-05` | `39 Pages`
 
 ### [European Insurance and Occupational Pensions Authority (EIOPA)](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/) | [RSS Feed](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/feed/)

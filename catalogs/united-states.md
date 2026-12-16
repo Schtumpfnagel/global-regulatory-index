@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,436` across `263` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,438` across `263` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-16 10:05 UTC`
+**Last Automated Sync:** `2026-12-16 11:06 UTC`
 
 ---
 
@@ -17,7 +17,7 @@
 - **[Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)** (`1,891` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,198` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`920` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`539` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`541` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`537` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`319` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
@@ -279,7 +279,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,436)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,438)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -356,8 +356,10 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-
 - `[`US-BILLS-119hr1493enr`]` **[H.R. 1493 (ENR) - Dennis John Benigno Traumatic Brain Injury Program Reauthorization Act of 2026](https://www.indexdata.org/h-r-1493-enr-dennis-john-benigno-traumatic-brain-injury-program-reauthorization-act-of-2026/)** — `2026-12-01` | `4 Pages`
 - `[`US-BILLS-119hr1493eas`]` **[H.R. 1493 (EAS) - Dennis John Benigno Traumatic Brain Injury Program Reauthorization Act of 2026](https://www.indexdata.org/h-r-1493-eas-dennis-john-benigno-traumatic-brain-injury-program-reauthorization-act-of-2026/)** — `2026-12-01` | `12 Pages`
 - `[`US-BILLS-119hr11460ih`]` **[H.R. 11460 (IH) - Connecting Our Neighbors to Networks and Ensuring Competitive Telecommunications Act of 2026](https://www.indexdata.org/h-r-11460-ih-connecting-our-neighbors-to-networks-and-ensuring-competitive-telecommunications-act-of-2026/)** — `2026-12-01` | `16 Pages`
+- `[`US-BILLS-119hr11454ih`]` **[H.R. 11454 (IH) - Local Solutions to End Homelessness Act of 2026](https://www.indexdata.org/h-r-11454-ih-local-solutions-to-end-homelessness-act-of-2026/)** — `2026-12-01` | `3 Pages`
 - `[`US-BILLS-119hr11444ih`]` **[H.R. 11444 (IH) - Keeping Guns from High-Risk Individuals Act](https://www.indexdata.org/h-r-11444-ih-keeping-guns-from-high-risk-individuals-act/)** — `2026-12-01` | `3 Pages`
 - `[`US-BILLS-119hr11435ih`]` **[H.R. 11435 (IH) - Private Loan Disability Discharge Act of 2026](https://www.indexdata.org/h-r-11435-ih-private-loan-disability-discharge-act-of-2026/)** — `2026-12-01` | `4 Pages`
+- `[`US-BILLS-119hr11434ih`]` **[H.R. 11434 (IH) - Student Loan Deferment for Sex-Based Harassment Survivors Act](https://www.indexdata.org/h-r-11434-ih-student-loan-deferment-for-sex-based-harassment-survivors-act/)** — `2026-12-01` | `5 Pages`
 - `[`US-BILLS-119hr11424ih`]` **[H.R. 11424 (IH) - Sam Graves Water Resources Development Act of 2026](https://www.indexdata.org/h-r-11424-ih-sam-graves-water-resources-development-act-of-2026/)** — `2026-12-01` | `580 Pages`
 - `[`US-BILLS-119hr11413ih`]` **[H.R. 11413 (IH) - Contracting Integrity Act](https://www.indexdata.org/h-r-11413-ih-contracting-integrity-act/)** — `2026-12-01` | `29 Pages`
 - `[`US-BILLS-119hr11410ih`]` **[H.R. 11410 (IH) - Bolstering Our Electronics Act of 2026](https://www.indexdata.org/h-r-11410-ih-bolstering-our-electronics-act-of-2026/)** — `2026-12-01` | `5 Pages`
@@ -542,8 +544,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-
 - `[`US-BILLS-119hres1652ih`]` **[H. Res. 1652 (IH) - Expressing support for the designation of the week beginning on November 9, 2026, as "National School Psychology Week".](https://www.indexdata.org/h-res-1652-ih-expressing-support-for-the-designation-of-the-week-beginning-on-november-9-2026-as-national-school-psychology-week/)** — `2026-11-01` | `3 Pages`
 - `[`US-BILLS-119hres1651ih`]` **[H. Res. 1651 (IH) - Supporting the goals and ideals of "National Veterans Small Business Week".](https://www.indexdata.org/h-res-1651-ih-supporting-the-goals-and-ideals-of-national-veterans-small-business-week/)** — `2026-11-01` | `3 Pages`
 - `[`US-BILLS-119hres1650rh`]` **[H. Res. 1650 (RH) - Providing for consideration of the bill (H.R. 1013) to amend the Federal securities laws to enhance 403(b) plans, and for other purposes.](https://www.indexdata.org/h-res-1650-rh-providing-for-consideration-of-the-bill-h-r-1013-to-amend-the-federal-securities-laws-to-enhance-403b-plans-and-for-other-purposes/)** — `2026-11-01` | `4 Pages`
-- `[`US-BILLS-119hres1494ih`]` **[H. Res. 1494 (IH) - Original Resolution Honoring Congresswoman Sheila Jackson Lee](https://www.indexdata.org/h-res-1494-ih-original-resolution-honoring-congresswoman-sheila-jackson-lee/)** — `2026-11-01` | `2 Pages`
-- `[`US-BILLS-119hres1247eh`]` **[H. Res. 1247 (EH) - Providing for consideration of the bill (H.R. 2102) to amend title 10, United States Code, to provide for concurrent receipt of veterans’ disability compensation and retired pay for disability retirees with combat-related disabilities, and for other purposes.](https://www.indexdata.org/h-res-1247-eh-providing-for-consideration-of-the-bill-h-r-2102-to-amend-title-10-united-states-code-to-provide-for-concurrent-receipt-of-veterans-disability-compensation-and-retire/)** — `2026-11-01` | `4 Pages`
 
 ### [United States Senate](https://www.indexdata.org/united-states/united-states-senate/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/united-states-senate/](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
