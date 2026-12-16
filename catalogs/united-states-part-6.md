@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,451` across `263` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,454` across `263` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | **[Part 6 (Current)]** | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-16 16:11 UTC`
+**Last Automated Sync:** `2026-12-16 17:13 UTC`
 
 ---
 
@@ -83,11 +83,11 @@
 - **[Employment and Training Administration](https://www.indexdata.org/united-states/employment-and-training-administration/)** (`39` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/employment-and-training-administration/) | [RSS Feed](https://www.indexdata.org/united-states/employment-and-training-administration/feed/)
 - **[Patent and Trademark Office](https://www.indexdata.org/united-states/patent-and-trademark-office/)** (`39` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/patent-and-trademark-office/) | [RSS Feed](https://www.indexdata.org/united-states/patent-and-trademark-office/feed/)
 - **[National Park Service](https://www.indexdata.org/united-states/national-park-service/)** (`38` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-park-service/) | [RSS Feed](https://www.indexdata.org/united-states/national-park-service/feed/)
+- **[Executive Office of the President (The White House)](https://www.indexdata.org/united-states/executive-office-of-the-president-the-white-house/)** (`37` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/executive-office-of-the-president-the-white-house/) | [RSS Feed](https://www.indexdata.org/united-states/executive-office-of-the-president-the-white-house/feed/)
 - **[Mine Safety and Health Administration](https://www.indexdata.org/united-states/mine-safety-and-health-administration/)** (`37` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/mine-safety-and-health-administration/) | [RSS Feed](https://www.indexdata.org/united-states/mine-safety-and-health-administration/feed/)
-- **[Executive Office of the President (The White House)](https://www.indexdata.org/united-states/executive-office-of-the-president-the-white-house/)** (`36` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/executive-office-of-the-president-the-white-house/) | [RSS Feed](https://www.indexdata.org/united-states/executive-office-of-the-president-the-white-house/feed/)
+- **[U.S. Geological Survey (USGS)](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/)** (`35` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/feed/)
 - **[U.S. Government Accountability Office (GAO)](https://www.indexdata.org/united-states/u-s-government-accountability-office-gao/)** (`35` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-government-accountability-office-gao/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-government-accountability-office-gao/feed/)
 - **[Pension Benefit Guaranty Corporation](https://www.indexdata.org/united-states/pension-benefit-guaranty-corporation/)** (`34` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/pension-benefit-guaranty-corporation/) | [RSS Feed](https://www.indexdata.org/united-states/pension-benefit-guaranty-corporation/feed/)
-- **[U.S. Geological Survey (USGS)](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/)** (`34` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/feed/)
 - **[Employee Benefits Security Administration](https://www.indexdata.org/united-states/employee-benefits-security-administration/)** (`31` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/employee-benefits-security-administration/) | [RSS Feed](https://www.indexdata.org/united-states/employee-benefits-security-administration/feed/)
 - **[Federal Highway Administration (FHWA)](https://www.indexdata.org/united-states/federal-highway-administration-fhwa/)** (`31` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-highway-administration-fhwa/) | [RSS Feed](https://www.indexdata.org/united-states/federal-highway-administration-fhwa/feed/)
 - **[Commerce Department](https://www.indexdata.org/united-states/commerce-department/)** (`29` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/commerce-department/) | [RSS Feed](https://www.indexdata.org/united-states/commerce-department/feed/)
@@ -199,6 +199,7 @@
 - **[National Institutes of Health (NIH)](https://www.indexdata.org/united-states/national-institutes-of-health-nih/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-institutes-of-health-nih/) | [RSS Feed](https://www.indexdata.org/united-states/national-institutes-of-health-nih/feed/)
 - **[Peace Corps](https://www.indexdata.org/united-states/peace-corps/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/peace-corps/) | [RSS Feed](https://www.indexdata.org/united-states/peace-corps/feed/)
 - **[Regulatory Information Service Center](https://www.indexdata.org/united-states/regulatory-information-service-center/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/regulatory-information-service-center/) | [RSS Feed](https://www.indexdata.org/united-states/regulatory-information-service-center/feed/)
+- **[U.S. Citizenship and Immigration Services](https://www.indexdata.org/united-states/u-s-citizenship-and-immigration-services/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-citizenship-and-immigration-services/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-citizenship-and-immigration-services/feed/)
 - **[U.S. Department of the Treasury](https://www.indexdata.org/united-states/u-s-department-of-the-treasury/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-department-of-the-treasury/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-department-of-the-treasury/feed/)
 - **[U.S. Fish and Wildlife Service (USFWS)](https://www.indexdata.org/united-states/u-s-fish-and-wildlife-service-usfws/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-fish-and-wildlife-service-usfws/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-fish-and-wildlife-service-usfws/feed/)
 - **[U.S. Immigration and Customs Enforcement](https://www.indexdata.org/united-states/u-s-immigration-and-customs-enforcement/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-immigration-and-customs-enforcement/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-immigration-and-customs-enforcement/feed/)
@@ -225,7 +226,6 @@
 - **[Navy Department](https://www.indexdata.org/united-states/navy-department/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/navy-department/) | [RSS Feed](https://www.indexdata.org/united-states/navy-department/feed/)
 - **[Office of the Secretary of the Treasury](https://www.indexdata.org/united-states/office-of-the-secretary-of-the-treasury/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/office-of-the-secretary-of-the-treasury/) | [RSS Feed](https://www.indexdata.org/united-states/office-of-the-secretary-of-the-treasury/feed/)
 - **[Susquehanna River Basin Commission](https://www.indexdata.org/united-states/susquehanna-river-basin-commission/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/susquehanna-river-basin-commission/) | [RSS Feed](https://www.indexdata.org/united-states/susquehanna-river-basin-commission/feed/)
-- **[U.S. Citizenship and Immigration Services](https://www.indexdata.org/united-states/u-s-citizenship-and-immigration-services/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-citizenship-and-immigration-services/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-citizenship-and-immigration-services/feed/)
 - **[U.S. Department of Health and Human Services (HHS)](https://www.indexdata.org/united-states/u-s-department-of-health-and-human-services-hhs/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-department-of-health-and-human-services-hhs/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-department-of-health-and-human-services-hhs/feed/)
 - **[U.S. Department of Housing and Urban Development (HUD)](https://www.indexdata.org/united-states/u-s-department-of-housing-and-urban-development-hud/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-department-of-housing-and-urban-development-hud/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-department-of-housing-and-urban-development-hud/feed/)
 - **[U.S. International Development Finance Corporation](https://www.indexdata.org/united-states/u-s-international-development-finance-corporation/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-international-development-finance-corporation/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-international-development-finance-corporation/feed/)
@@ -279,7 +279,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 7,501–9,000 of 16,451)
+## Indexed Statutory & Regulatory Dossiers (Records 7,501–9,000 of 16,454)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
@@ -953,7 +953,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/environmen
 - `[`2025-00648`]` **[Standards of Performance for New Stationary Sources and Emission Guidelines for Existing Sources: Large Municipal Waste Combustors Voluntary Remand Response and 5-Year Review; Reopening of Comment Period](https://www.indexdata.org/standards-of-performance-for-new-stationary-sources-and-emission-guidelines-for-existing-sources-large-municipal-waste-combustors-voluntary-remand-response-and-5-year-review-reopening-of-comment-per/)** — `2025-01-16` | `3 Pages`
 - `[`2025-00464`]` **[Expedited Approval of Alternative Test Procedures for the Analysis of Contaminants Under the Safe Drinking Water Act; Analysis and Sampling Procedures](https://www.indexdata.org/expedited-approval-of-alternative-test-procedures-for-the-analysis-of-contaminants-under-the-safe-drinking-water-act-analysis-and-sampling-procedures/)** — `2025-01-16` | `5 Pages`
 - `[`2025-00380`]` **[Air Plan Approval; Montana; Missoula, Montana Oxygenated Fuels Program Removal, Carbon Monoxide, Limited Maintenance Plan](https://www.indexdata.org/air-plan-approval-montana-missoula-montana-oxygenated-fuels-program-removal-carbon-monoxide-limited-maintenance-plan/)** — `2025-01-16` | `4 Pages`
-- `[`2024-31701`]` **[Air Plan Approval; Arizona; Maricopa County Air Quality Department](https://www.indexdata.org/air-plan-approval-arizona-maricopa-county-air-quality-department/)** — `2025-01-16` | `4 Pages`
 
 ### [Coast Guard](https://www.indexdata.org/united-states/coast-guard/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guard/](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
@@ -1337,34 +1336,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/food-and-d
 - `[`2025-00778`]` **[Food Labeling: Front-of-Package Nutrition Information](https://www.indexdata.org/food-labeling-front-of-package-nutrition-information/)** — `2025-01-16` | `38 Pages`
 - `[`2025-00397`]` **[Tobacco Product Standard for Nicotine Yield of Cigarettes and Certain Other Combusted Tobacco Products](https://www.indexdata.org/tobacco-product-standard-for-nicotine-yield-of-cigarettes-and-certain-other-combusted-tobacco-products/)** — `2025-01-16` | `113 Pages`
 
-### [Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/fish-and-wildlife-service/](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
-
-- `[`2025-11778`]` **[Marine Mammals; Incidental Take of Polar Bears During Specified Activities; North Slope, Alaska](https://www.indexdata.org/marine-mammals-incidental-take-of-polar-bears-during-specified-activities-north-slope-alaska/)** — `2025-06-26` | `35 Pages`
-- `[`2025-11499`]` **[Marine Mammals; Incidental Take of Northern Sea Otters During Specified Activities; Seward, Sitka, and Kodiak, Alaska](https://www.indexdata.org/marine-mammals-incidental-take-of-northern-sea-otters-during-specified-activities-seward-sitka-and-kodiak-alaska-2/)** — `2025-06-23` | `35 Pages`
-- `[`2025-10785`]` **[Endangered and Threatened Wildlife and Plants; Removal of Gila Chub From the List of Endangered and Threatened Wildlife](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-removal-of-gila-chub-from-the-list-of-endangered-and-threatened-wildlife-2/)** — `2025-06-17` | `8 Pages`
-- `[`2025-10777`]` **[Endangered and Threatened Wildlife and Plants; Three Species Not Warranted for Listing as Endangered or Threatened Species](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-three-species-not-warranted-for-listing-as-endangered-or-threatened-species/)** — `2025-06-17` | `6 Pages`
-- `[`2025-10288`]` **[Endangered and Threatened Wildlife and Plants; Endangered Species Status for Seven Species of Pangolin](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-endangered-species-status-for-seven-species-of-pangolin/)** — `2025-06-17` | `19 Pages`
-- `[`2025-10294`]` **[Endangered and Threatened Wildlife and Plants; Two Species Not Warranted for Listing as Endangered or Threatened Species](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-two-species-not-warranted-for-listing-as-endangered-or-threatened-species-2/)** — `2025-06-10` | `4 Pages`
-- `[`2025-10191`]` **[Endangered and Threatened Wildlife and Plants; Endangered Species Status for Ghost Orchid](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-endangered-species-status-for-ghost-orchid/)** — `2025-06-05` | `15 Pages`
-- `[`2025-09857`]` **[Endangered and Threatened Wildlife and Plants; Significant Portion of Its Range Analysis for the Northern Distinct Population Segment of the Southern Subspecies of Scarlet Macaw](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-significant-portion-of-its-range-analysis-for-the-northern-distinct-population-segment-of-the-southern-subspecies-of-scarlet-macaw/)** — `2025-06-03` | `12 Pages`
-- `[`2025-09692`]` **[Endangered and Threatened Wildlife and Plants; Removal of Colorado Hookless Cactus From the List of Endangered and Threatened Plants](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-removal-of-colorado-hookless-cactus-from-the-list-of-endangered-and-threatened-plants/)** — `2025-05-29` | `21 Pages`
-- `[`2025-09352`]` **[Endangered and Threatened Wildlife and Plants; Designation of Critical Habitat for Four Distinct Population Segments of the Foothill Yellow-Legged Frog; Reopening of the Comment Period](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-designation-of-critical-habitat-for-four-distinct-population-segments-of-the-foothill-yellow-legged-frog-reopening-of-the-comment-period/)** — `2025-05-27` | `2 Pages`
-- `[`2025-09127`]` **[Endangered and Threatened Wildlife and Plants; Endangered Species Status for Fish Lake Valley Tui Chub](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-endangered-species-status-for-fish-lake-valley-tui-chub-2/)** — `2025-05-21` | `16 Pages`
-- `[`2025-08621`]` **[National Wildlife Refuge System; 2025-2026 Station-Specific Hunting and Sport Fishing Regulations](https://www.indexdata.org/national-wildlife-refuge-system-2025-2026-station-specific-hunting-and-sport-fishing-regulations-2/)** — `2025-05-15` | `19 Pages`
-- `[`2025-06893`]` **[Migratory Bird Hunting; Proposed 2025-26 Frameworks for Migratory Bird Hunting Regulations](https://www.indexdata.org/migratory-bird-hunting-proposed-2025-26-frameworks-for-migratory-bird-hunting-regulations/)** — `2025-04-24` | `34 Pages`
-- `[`2025-06746`]` **[Rescinding the Definition of “Harm” Under the Endangered Species Act](https://www.indexdata.org/rescinding-the-definition-of-harm-under-the-endangered-species-act-2/)** — `2025-04-17` | `4 Pages`
-- `[`2025-05689`]` **[Migratory Bird Subsistence Harvest in Alaska](https://www.indexdata.org/migratory-bird-subsistence-harvest-in-alaska-3/)** — `2025-04-02` | `6 Pages`
-- `[`2025-04443`]` **[Endangered and Threatened Wildlife and Plants; Reopening Comment Periods for Three Proposed Rules; Announcement of a Public Hearing for One Proposed Rule](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-reopening-comment-periods-for-three-proposed-rules-announcement-of-a-public-hearing-for-one-proposed-rule/)** — `2025-03-19` | `2 Pages`
-- `[`2025-04269`]` **[Endangered and Threatened Wildlife and Plants; Grizzly Bear Listing on the List of Endangered and Threatened Wildlife With a Revised Section 4(d) Rule; Extension of Comment Period](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-grizzly-bear-listing-on-the-list-of-endangered-and-threatened-wildlife-with-a-revised-section-4d-rule-extension-of-comment-period/)** — `2025-03-17` | `2 Pages`
-- `[`2025-03818`]` **[Endangered and Threatened Wildlife and Plants; Similarity of Appearance Explanation for the Northern Distinct Population Segment of the Southern Subspecies of Scarlet Macaw](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-similarity-of-appearance-explanation-for-the-northern-distinct-population-segment-of-the-southern-subspecies-of-scarlet-macaw-2/)** — `2025-03-11` | `5 Pages`
-- `[`2025-03671`]` **[Endangered and Threatened Wildlife and Plants; 12-Month Not-Warranted Finding for the Spinytail Crayfish](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-12-month-not-warranted-finding-for-the-spinytail-crayfish/)** — `2025-03-11` | `3 Pages`
-- `[`2025-01319`]` **[Migratory Bird Hunting; Proposed 2025-26 Migratory Game Bird Hunting Regulations (Preliminary)](https://www.indexdata.org/migratory-bird-hunting-proposed-2025-26-migratory-game-bird-hunting-regulations-preliminary/)** — `2025-01-21` | `11 Pages`
-- `[`2025-01118`]` **[Endangered and Threatened Wildlife and Plants; 90-Day Findings for Eight Species](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-90-day-findings-for-eight-species/)** — `2025-01-21` | `6 Pages`
-- `[`2025-01117`]` **[Endangered and Threatened Wildlife and Plants; Endangered Species Status for Big Red Sage](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-endangered-species-status-for-big-red-sage/)** — `2025-01-21` | `14 Pages`
-- `[`2025-00512`]` **[Migratory Bird Subsistence Harvest in Alaska](https://www.indexdata.org/migratory-bird-subsistence-harvest-in-alaska-4/)** — `2025-01-21` | `5 Pages`
-- `[`2024-31756`]` **[Endangered and Threatened Wildlife and Plants; Threatened Species Status With Section 4(d) Rule for Clear Lake Hitch](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-threatened-species-status-with-section-4d-rule-for-clear-lake-hitch/)** — `2025-01-16` | `26 Pages`
-
 ### [Federal Motor Carrier Safety Administration](https://www.indexdata.org/united-states/federal-motor-carrier-safety-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-motor-carrier-safety-administration/](https://www.indexdata.org/united-states/federal-motor-carrier-safety-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-motor-carrier-safety-administration/feed/)
 
@@ -1391,6 +1362,33 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-mo
 - `[`2025-09703`]` **[Civil Penalties Schedule Update](https://www.indexdata.org/civil-penalties-schedule-update/)** — `2025-05-30` | `4 Pages`
 - `[`2025-02968`]` **[Federal Motor Carrier Safety Regulations; Correction](https://www.indexdata.org/federal-motor-carrier-safety-regulations-correction/)** — `2025-02-24` | `2 Pages`
 - `[`2025-02707`]` **[Transparency in Property Broker Transactions](https://www.indexdata.org/transparency-in-property-broker-transactions/)** — `2025-02-18` | `2 Pages`
+
+### [Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/fish-and-wildlife-service/](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
+
+- `[`2025-11778`]` **[Marine Mammals; Incidental Take of Polar Bears During Specified Activities; North Slope, Alaska](https://www.indexdata.org/marine-mammals-incidental-take-of-polar-bears-during-specified-activities-north-slope-alaska/)** — `2025-06-26` | `35 Pages`
+- `[`2025-11499`]` **[Marine Mammals; Incidental Take of Northern Sea Otters During Specified Activities; Seward, Sitka, and Kodiak, Alaska](https://www.indexdata.org/marine-mammals-incidental-take-of-northern-sea-otters-during-specified-activities-seward-sitka-and-kodiak-alaska-2/)** — `2025-06-23` | `35 Pages`
+- `[`2025-10785`]` **[Endangered and Threatened Wildlife and Plants; Removal of Gila Chub From the List of Endangered and Threatened Wildlife](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-removal-of-gila-chub-from-the-list-of-endangered-and-threatened-wildlife-2/)** — `2025-06-17` | `8 Pages`
+- `[`2025-10777`]` **[Endangered and Threatened Wildlife and Plants; Three Species Not Warranted for Listing as Endangered or Threatened Species](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-three-species-not-warranted-for-listing-as-endangered-or-threatened-species/)** — `2025-06-17` | `6 Pages`
+- `[`2025-10288`]` **[Endangered and Threatened Wildlife and Plants; Endangered Species Status for Seven Species of Pangolin](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-endangered-species-status-for-seven-species-of-pangolin/)** — `2025-06-17` | `19 Pages`
+- `[`2025-10294`]` **[Endangered and Threatened Wildlife and Plants; Two Species Not Warranted for Listing as Endangered or Threatened Species](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-two-species-not-warranted-for-listing-as-endangered-or-threatened-species-2/)** — `2025-06-10` | `4 Pages`
+- `[`2025-10191`]` **[Endangered and Threatened Wildlife and Plants; Endangered Species Status for Ghost Orchid](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-endangered-species-status-for-ghost-orchid/)** — `2025-06-05` | `15 Pages`
+- `[`2025-09857`]` **[Endangered and Threatened Wildlife and Plants; Significant Portion of Its Range Analysis for the Northern Distinct Population Segment of the Southern Subspecies of Scarlet Macaw](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-significant-portion-of-its-range-analysis-for-the-northern-distinct-population-segment-of-the-southern-subspecies-of-scarlet-macaw/)** — `2025-06-03` | `12 Pages`
+- `[`2025-09692`]` **[Endangered and Threatened Wildlife and Plants; Removal of Colorado Hookless Cactus From the List of Endangered and Threatened Plants](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-removal-of-colorado-hookless-cactus-from-the-list-of-endangered-and-threatened-plants/)** — `2025-05-29` | `21 Pages`
+- `[`2025-09352`]` **[Endangered and Threatened Wildlife and Plants; Designation of Critical Habitat for Four Distinct Population Segments of the Foothill Yellow-Legged Frog; Reopening of the Comment Period](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-designation-of-critical-habitat-for-four-distinct-population-segments-of-the-foothill-yellow-legged-frog-reopening-of-the-comment-period/)** — `2025-05-27` | `2 Pages`
+- `[`2025-09127`]` **[Endangered and Threatened Wildlife and Plants; Endangered Species Status for Fish Lake Valley Tui Chub](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-endangered-species-status-for-fish-lake-valley-tui-chub-2/)** — `2025-05-21` | `16 Pages`
+- `[`2025-08621`]` **[National Wildlife Refuge System; 2025-2026 Station-Specific Hunting and Sport Fishing Regulations](https://www.indexdata.org/national-wildlife-refuge-system-2025-2026-station-specific-hunting-and-sport-fishing-regulations-2/)** — `2025-05-15` | `19 Pages`
+- `[`2025-06893`]` **[Migratory Bird Hunting; Proposed 2025-26 Frameworks for Migratory Bird Hunting Regulations](https://www.indexdata.org/migratory-bird-hunting-proposed-2025-26-frameworks-for-migratory-bird-hunting-regulations/)** — `2025-04-24` | `34 Pages`
+- `[`2025-06746`]` **[Rescinding the Definition of “Harm” Under the Endangered Species Act](https://www.indexdata.org/rescinding-the-definition-of-harm-under-the-endangered-species-act-2/)** — `2025-04-17` | `4 Pages`
+- `[`2025-05689`]` **[Migratory Bird Subsistence Harvest in Alaska](https://www.indexdata.org/migratory-bird-subsistence-harvest-in-alaska-3/)** — `2025-04-02` | `6 Pages`
+- `[`2025-04443`]` **[Endangered and Threatened Wildlife and Plants; Reopening Comment Periods for Three Proposed Rules; Announcement of a Public Hearing for One Proposed Rule](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-reopening-comment-periods-for-three-proposed-rules-announcement-of-a-public-hearing-for-one-proposed-rule/)** — `2025-03-19` | `2 Pages`
+- `[`2025-04269`]` **[Endangered and Threatened Wildlife and Plants; Grizzly Bear Listing on the List of Endangered and Threatened Wildlife With a Revised Section 4(d) Rule; Extension of Comment Period](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-grizzly-bear-listing-on-the-list-of-endangered-and-threatened-wildlife-with-a-revised-section-4d-rule-extension-of-comment-period/)** — `2025-03-17` | `2 Pages`
+- `[`2025-03818`]` **[Endangered and Threatened Wildlife and Plants; Similarity of Appearance Explanation for the Northern Distinct Population Segment of the Southern Subspecies of Scarlet Macaw](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-similarity-of-appearance-explanation-for-the-northern-distinct-population-segment-of-the-southern-subspecies-of-scarlet-macaw-2/)** — `2025-03-11` | `5 Pages`
+- `[`2025-03671`]` **[Endangered and Threatened Wildlife and Plants; 12-Month Not-Warranted Finding for the Spinytail Crayfish](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-12-month-not-warranted-finding-for-the-spinytail-crayfish/)** — `2025-03-11` | `3 Pages`
+- `[`2025-01319`]` **[Migratory Bird Hunting; Proposed 2025-26 Migratory Game Bird Hunting Regulations (Preliminary)](https://www.indexdata.org/migratory-bird-hunting-proposed-2025-26-migratory-game-bird-hunting-regulations-preliminary/)** — `2025-01-21` | `11 Pages`
+- `[`2025-01118`]` **[Endangered and Threatened Wildlife and Plants; 90-Day Findings for Eight Species](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-90-day-findings-for-eight-species/)** — `2025-01-21` | `6 Pages`
+- `[`2025-01117`]` **[Endangered and Threatened Wildlife and Plants; Endangered Species Status for Big Red Sage](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-endangered-species-status-for-big-red-sage/)** — `2025-01-21` | `14 Pages`
+- `[`2025-00512`]` **[Migratory Bird Subsistence Harvest in Alaska](https://www.indexdata.org/migratory-bird-subsistence-harvest-in-alaska-4/)** — `2025-01-21` | `5 Pages`
 
 ### [National Highway Traffic Safety Administration](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-highway-traffic-safety-administration/](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration/feed/)
@@ -1513,6 +1511,26 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/agricultur
 - `[`2025-00760`]` **[Plant Records To Include Grade Label Butterfat Testing](https://www.indexdata.org/plant-records-to-include-grade-label-butterfat-testing/)** — `2025-01-16` | `3 Pages`
 - `[`2025-00508`]` **[Poultry Grower Payment Systems and Capital Improvement Systems](https://www.indexdata.org/poultry-grower-payment-systems-and-capital-improvement-systems/)** — `2025-01-16` | `73 Pages`
 
+### [Occupational Safety and Health Administration](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/occupational-safety-and-health-administration/](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/) | [RSS Feed](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/feed/)
+
+- `[`2025-11639`]` **[Formaldehyde](https://www.indexdata.org/formaldehyde-2/)** — `2025-07-01` | `6 Pages`
+- `[`2025-11638`]` **[Ethylene Oxide](https://www.indexdata.org/ethylene-oxide-3/)** — `2025-07-01` | `5 Pages`
+- `[`2025-11637`]` **[Cotton Dust](https://www.indexdata.org/cotton-dust/)** — `2025-07-01` | `6 Pages`
+- `[`2025-11636`]` **[Coke Oven Emissions](https://www.indexdata.org/coke-oven-emissions/)** — `2025-07-01` | `5 Pages`
+- `[`2025-11635`]` **[Cadmium](https://www.indexdata.org/cadmium-3/)** — `2025-07-01` | `6 Pages`
+- `[`2025-11634`]` **[Benzene](https://www.indexdata.org/benzene/)** — `2025-07-01` | `5 Pages`
+- `[`2025-11633`]` **[Asbestos](https://www.indexdata.org/asbestos-3/)** — `2025-07-01` | `8 Pages`
+- `[`2025-11632`]` **[Acrylonitrile](https://www.indexdata.org/acrylonitrile-2/)** — `2025-07-01` | `5 Pages`
+- `[`2025-11631`]` **[13 Carcinogens (4-Nitrobiphenyl, etc.)](https://www.indexdata.org/13-carcinogens-4-nitrobiphenyl-etc-3/)** — `2025-07-01` | `5 Pages`
+- `[`2025-11630`]` **[TITLE: 1,3-Butadiene](https://www.indexdata.org/title-13-butadiene/)** — `2025-07-01` | `6 Pages`
+- `[`2025-11629`]` **[1,2-dibromo-3-chloropropane](https://www.indexdata.org/12-dibromo-3-chloropropane-2/)** — `2025-07-01` | `6 Pages`
+- `[`2025-11628`]` **[House Falls in Marine Terminals](https://www.indexdata.org/house-falls-in-marine-terminals-2/)** — `2025-07-01` | `5 Pages`
+- `[`2025-11627`]` **[Open Fires in Marine Terminals](https://www.indexdata.org/open-fires-in-marine-terminals-2/)** — `2025-07-01` | `5 Pages`
+- `[`2025-11626`]` **[Safety Color Code for Marking Physical Hazards; Textiles; Sawmills; Safety Color Code for Marking Physical Hazards for Shipyard Employment](https://www.indexdata.org/safety-color-code-for-marking-physical-hazards-textiles-sawmills-safety-color-code-for-marking-physical-hazards-for-shipyard-employment/)** — `2025-07-01` | `5 Pages`
+- `[`2025-11625`]` **[Occupational Exposure to COVID-19 in Healthcare Settings](https://www.indexdata.org/occupational-exposure-to-covid-19-in-healthcare-settings-2/)** — `2025-07-01` | `14 Pages`
+- `[`2025-11624`]` **[Occupational Injury and Illness Recording and Reporting Requirements; Withdrawal](https://www.indexdata.org/occupational-injury-and-illness-recording-and-reporting-requirements-withdrawal/)** — `2025-07-01` | `7 Pages`
+
 ### [Securities and Exchange Commission](https://www.indexdata.org/united-states/securities-and-exchange-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/securities-and-exchange-commission/](https://www.indexdata.org/united-states/securities-and-exchange-commission/) | [RSS Feed](https://www.indexdata.org/united-states/securities-and-exchange-commission/feed/)
 
@@ -1550,23 +1568,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/education-
 - `[`2025-00268`]` **[Rehabilitation Long-Term Training Program](https://www.indexdata.org/rehabilitation-long-term-training-program/)** — `2025-01-21` | `6 Pages`
 - `[`2025-01337`]` **[Rehabilitation Training Program-National Vocational Rehabilitation Technical Assistance Center](https://www.indexdata.org/rehabilitation-training-program-national-vocational-rehabilitation-technical-assistance-center/)** — `2025-01-17` | `9 Pages`
 - `[`2025-01317`]` **[Indian Education Discretionary Grant Programs; Professional Development Program](https://www.indexdata.org/indian-education-discretionary-grant-programs-professional-development-program/)** — `2025-01-17` | `6 Pages`
-
-### [Occupational Safety and Health Administration](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/occupational-safety-and-health-administration/](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/) | [RSS Feed](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/feed/)
-
-- `[`2025-11636`]` **[Coke Oven Emissions](https://www.indexdata.org/coke-oven-emissions/)** — `2025-07-01` | `5 Pages`
-- `[`2025-11635`]` **[Cadmium](https://www.indexdata.org/cadmium-3/)** — `2025-07-01` | `6 Pages`
-- `[`2025-11634`]` **[Benzene](https://www.indexdata.org/benzene/)** — `2025-07-01` | `5 Pages`
-- `[`2025-11633`]` **[Asbestos](https://www.indexdata.org/asbestos-3/)** — `2025-07-01` | `8 Pages`
-- `[`2025-11632`]` **[Acrylonitrile](https://www.indexdata.org/acrylonitrile-2/)** — `2025-07-01` | `5 Pages`
-- `[`2025-11631`]` **[13 Carcinogens (4-Nitrobiphenyl, etc.)](https://www.indexdata.org/13-carcinogens-4-nitrobiphenyl-etc-3/)** — `2025-07-01` | `5 Pages`
-- `[`2025-11630`]` **[TITLE: 1,3-Butadiene](https://www.indexdata.org/title-13-butadiene/)** — `2025-07-01` | `6 Pages`
-- `[`2025-11629`]` **[1,2-dibromo-3-chloropropane](https://www.indexdata.org/12-dibromo-3-chloropropane-2/)** — `2025-07-01` | `6 Pages`
-- `[`2025-11628`]` **[House Falls in Marine Terminals](https://www.indexdata.org/house-falls-in-marine-terminals-2/)** — `2025-07-01` | `5 Pages`
-- `[`2025-11627`]` **[Open Fires in Marine Terminals](https://www.indexdata.org/open-fires-in-marine-terminals-2/)** — `2025-07-01` | `5 Pages`
-- `[`2025-11626`]` **[Safety Color Code for Marking Physical Hazards; Textiles; Sawmills; Safety Color Code for Marking Physical Hazards for Shipyard Employment](https://www.indexdata.org/safety-color-code-for-marking-physical-hazards-textiles-sawmills-safety-color-code-for-marking-physical-hazards-for-shipyard-employment/)** — `2025-07-01` | `5 Pages`
-- `[`2025-11625`]` **[Occupational Exposure to COVID-19 in Healthcare Settings](https://www.indexdata.org/occupational-exposure-to-covid-19-in-healthcare-settings-2/)** — `2025-07-01` | `14 Pages`
-- `[`2025-11624`]` **[Occupational Injury and Illness Recording and Reporting Requirements; Withdrawal](https://www.indexdata.org/occupational-injury-and-illness-recording-and-reporting-requirements-withdrawal/)** — `2025-07-01` | `7 Pages`
 
 ### [Office of the Secretary](https://www.indexdata.org/united-states/office-of-the-secretary/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/office-of-the-secretary/](https://www.indexdata.org/united-states/office-of-the-secretary/) | [RSS Feed](https://www.indexdata.org/united-states/office-of-the-secretary/feed/)
@@ -1714,17 +1715,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/financial-
 - `[`2025-04099`]` **[Issuance of a Geographic Targeting Order Imposing Additional Recordkeeping and Reporting Requirements on Certain Money Services Businesses Along the Southwest Border](https://www.indexdata.org/issuance-of-a-geographic-targeting-order-imposing-additional-recordkeeping-and-reporting-requirements-on-certain-money-services-businesses-along-the-southwest-border/)** — `2025-03-14` | `3 Pages`
 - `[`2025-01374`]` **[Financial Crimes Enforcement Network; Inflation Adjustment of Civil Monetary Penalties](https://www.indexdata.org/financial-crimes-enforcement-network-inflation-adjustment-of-civil-monetary-penalties/)** — `2025-01-17` | `2 Pages`
 
-### [National Park Service](https://www.indexdata.org/united-states/national-park-service/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/national-park-service/](https://www.indexdata.org/united-states/national-park-service/) | [RSS Feed](https://www.indexdata.org/united-states/national-park-service/feed/)
-
-- `[`2025-11155`]` **[National Capital Region; America250 Events](https://www.indexdata.org/national-capital-region-america250-events/)** — `2025-06-17` | `4 Pages`
-- `[`2025-04129`]` **[Glen Canyon National Recreation Area; Motor Vehicles; Postponement of Effective Date](https://www.indexdata.org/glen-canyon-national-recreation-area-motor-vehicles-postponement-of-effective-date/)** — `2025-03-14` | `2 Pages`
-- `[`2025-02868`]` **[Visitor Experience Improvements Authority Contracts; Delay of Effective Date](https://www.indexdata.org/visitor-experience-improvements-authority-contracts-delay-of-effective-date/)** — `2025-02-20` | `2 Pages`
-- `[`2025-02659`]` **[Glen Canyon National Recreation Area; Motor Vehicles; Delay of Effective Date](https://www.indexdata.org/glen-canyon-national-recreation-area-motor-vehicles-delay-of-effective-date/)** — `2025-02-13` | `2 Pages`
-- `[`2025-01210`]` **[Assateague Island National Seashore; Oversand Vehicles](https://www.indexdata.org/assateague-island-national-seashore-oversand-vehicles-2/)** — `2025-01-17` | `5 Pages`
-- `[`2025-01206`]` **[Visitor Experience Improvements Authority Contracts](https://www.indexdata.org/visitor-experience-improvements-authority-contracts/)** — `2025-01-17` | `11 Pages`
-- `[`2024-31578`]` **[Powered Micromobility Devices](https://www.indexdata.org/powered-micromobility-devices-2/)** — `2025-01-16` | `7 Pages`
-
 ### [Pipeline and Hazardous Materials Safety Administration](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/) | [RSS Feed](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/feed/)
 
@@ -1766,6 +1756,16 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/health-and
 - `[`2025-02810`]` **[Privacy Act; Implementation](https://www.indexdata.org/privacy-act-implementation/)** — `2025-02-19` | `2 Pages`
 - `[`2025-00670`]` **[Privacy Act; Implementation](https://www.indexdata.org/privacy-act-implementation-2/)** — `2025-01-16` | `5 Pages`
 - `[`2025-00425`]` **[Mandatory Guidelines for Federal Workplace Drug Testing Programs-Authorized Testing Panels](https://www.indexdata.org/mandatory-guidelines-for-federal-workplace-drug-testing-programs-authorized-testing-panels-2/)** — `2025-01-16` | `7 Pages`
+
+### [National Park Service](https://www.indexdata.org/united-states/national-park-service/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/national-park-service/](https://www.indexdata.org/united-states/national-park-service/) | [RSS Feed](https://www.indexdata.org/united-states/national-park-service/feed/)
+
+- `[`2025-11155`]` **[National Capital Region; America250 Events](https://www.indexdata.org/national-capital-region-america250-events/)** — `2025-06-17` | `4 Pages`
+- `[`2025-04129`]` **[Glen Canyon National Recreation Area; Motor Vehicles; Postponement of Effective Date](https://www.indexdata.org/glen-canyon-national-recreation-area-motor-vehicles-postponement-of-effective-date/)** — `2025-03-14` | `2 Pages`
+- `[`2025-02868`]` **[Visitor Experience Improvements Authority Contracts; Delay of Effective Date](https://www.indexdata.org/visitor-experience-improvements-authority-contracts-delay-of-effective-date/)** — `2025-02-20` | `2 Pages`
+- `[`2025-02659`]` **[Glen Canyon National Recreation Area; Motor Vehicles; Delay of Effective Date](https://www.indexdata.org/glen-canyon-national-recreation-area-motor-vehicles-delay-of-effective-date/)** — `2025-02-13` | `2 Pages`
+- `[`2025-01210`]` **[Assateague Island National Seashore; Oversand Vehicles](https://www.indexdata.org/assateague-island-national-seashore-oversand-vehicles-2/)** — `2025-01-17` | `5 Pages`
+- `[`2025-01206`]` **[Visitor Experience Improvements Authority Contracts](https://www.indexdata.org/visitor-experience-improvements-authority-contracts/)** — `2025-01-17` | `11 Pages`
 
 ### [Animal and Plant Health Inspection Service](https://www.indexdata.org/united-states/animal-and-plant-health-inspection-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/animal-and-plant-health-inspection-service/](https://www.indexdata.org/united-states/animal-and-plant-health-inspection-service/) | [RSS Feed](https://www.indexdata.org/united-states/animal-and-plant-health-inspection-service/feed/)

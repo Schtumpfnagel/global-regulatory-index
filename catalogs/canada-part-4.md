@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/canada/feed/](https://www.indexdata.org/canada/feed/)  
 **Wikidata Sovereign Entity:** [`Q16`](https://www.wikidata.org/wiki/Q16)  
 **Governing Open-Government Framework:** *Reproduction of Federal Law Order (SI/97-5)*  
-**Total Indexed Dossiers in Canada:** `5,428` across `37` issuing authorities  
+**Total Indexed Dossiers in Canada:** `5,435` across `37` issuing authorities  
 **Catalog Volumes:** [Part 1](canada.md) | [Part 2](canada-part-2.md) | [Part 3](canada-part-3.md) | **[Part 4 (Current)]**  
-**Last Automated Sync:** `2026-12-16 16:11 UTC`
+**Last Automated Sync:** `2026-12-16 17:13 UTC`
 
 ---
 
@@ -26,10 +26,10 @@
 - **[Public Safety Canada](https://www.indexdata.org/canada/public-safety-canada/)** (`48` dossiers) — [Authority Archive](https://www.indexdata.org/canada/public-safety-canada/) | [RSS Feed](https://www.indexdata.org/canada/public-safety-canada/feed/)
 - **[Agriculture and Agri-Food Canada](https://www.indexdata.org/canada/agriculture-and-agri-food-canada/)** (`46` dossiers) — [Authority Archive](https://www.indexdata.org/canada/agriculture-and-agri-food-canada/) | [RSS Feed](https://www.indexdata.org/canada/agriculture-and-agri-food-canada/feed/)
 - **[Employment and Social Development Canada](https://www.indexdata.org/canada/employment-and-social-development-canada/)** (`37` dossiers) — [Authority Archive](https://www.indexdata.org/canada/employment-and-social-development-canada/) | [RSS Feed](https://www.indexdata.org/canada/employment-and-social-development-canada/feed/)
+- **[Government of Yukon](https://www.indexdata.org/canada/government-of-yukon/)** (`37` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-yukon/) | [RSS Feed](https://www.indexdata.org/canada/government-of-yukon/feed/)
 - **[Immigration, Refugees and Citizenship Canada](https://www.indexdata.org/canada/immigration-refugees-and-citizenship-canada/)** (`33` dossiers) — [Authority Archive](https://www.indexdata.org/canada/immigration-refugees-and-citizenship-canada/) | [RSS Feed](https://www.indexdata.org/canada/immigration-refugees-and-citizenship-canada/feed/)
 - **[Fisheries and Oceans Canada](https://www.indexdata.org/canada/fisheries-and-oceans-canada/)** (`32` dossiers) — [Authority Archive](https://www.indexdata.org/canada/fisheries-and-oceans-canada/) | [RSS Feed](https://www.indexdata.org/canada/fisheries-and-oceans-canada/feed/)
 - **[Governor General in Council](https://www.indexdata.org/canada/governor-general-in-council/)** (`31` dossiers) — [Authority Archive](https://www.indexdata.org/canada/governor-general-in-council/) | [RSS Feed](https://www.indexdata.org/canada/governor-general-in-council/feed/)
-- **[Government of Yukon](https://www.indexdata.org/canada/government-of-yukon/)** (`30` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-yukon/) | [RSS Feed](https://www.indexdata.org/canada/government-of-yukon/feed/)
 - **[International Development Research Centre](https://www.indexdata.org/canada/international-development-research-centre/)** (`28` dossiers) — [Authority Archive](https://www.indexdata.org/canada/international-development-research-centre/) | [RSS Feed](https://www.indexdata.org/canada/international-development-research-centre/feed/)
 - **[Department of National Defence](https://www.indexdata.org/canada/department-of-national-defence/)** (`17` dossiers) — [Authority Archive](https://www.indexdata.org/canada/department-of-national-defence/) | [RSS Feed](https://www.indexdata.org/canada/department-of-national-defence/feed/)
 - **[Government of Northwest Territories](https://www.indexdata.org/canada/government-of-northwest-territories/)** (`12` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-northwest-territories/) | [RSS Feed](https://www.indexdata.org/canada/government-of-northwest-territories/feed/)
@@ -53,11 +53,16 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 4,501–5,428 of 5,428)
+## Indexed Statutory & Regulatory Dossiers (Records 4,501–5,435 of 5,435)
 
 ### [Department of Justice Canada](https://www.indexdata.org/canada/department-of-justice-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-justice-canada/](https://www.indexdata.org/canada/department-of-justice-canada/) | [RSS Feed](https://www.indexdata.org/canada/department-of-justice-canada/feed/)
 
+- `[`S-14.3`]` **[An Act to grant access to records of the Special Committee on the Defence of Canada Regulations](https://www.indexdata.org/an-act-to-grant-access-to-records-of-the-special-committee-on-the-defence-of-canada-regulations/)** — `2026-09-30` | `4 Pages`
+- `[`S-14`]` **[Special Areas Act](https://www.indexdata.org/special-areas-act/)** — `2026-09-30` | `8 Pages`
+- `[`S-13.5`]` **[Songhees Indian Reserve Act](https://www.indexdata.org/songhees-indian-reserve-act/)** — `2026-09-30` | `6 Pages`
+- `[`S-13`]` **[Department of the Solicitor General Act](https://www.indexdata.org/department-of-the-solicitor-general-act/)** — `2026-09-30` | `3 Pages`
+- `[`S-12.8`]` **[Soldier Settlement Act](https://www.indexdata.org/soldier-settlement-act/)** — `2026-09-30` | `67 Pages`
 - `[`S-12`]` **[Social Sciences and Humanities Research Council Act](https://www.indexdata.org/social-sciences-and-humanities-research-council-act/)** — `2026-09-30` | `10 Pages`
 - `[`S-11.5`]` **[Department of Social Development Act](https://www.indexdata.org/department-of-social-development-act/)** — `2026-09-30` | `3 Pages`
 - `[`S-10.9`]` **[Small Business Investment Grants Act](https://www.indexdata.org/small-business-investment-grants-act/)** — `2026-09-30` | `6 Pages`
@@ -770,6 +775,7 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/government-and-mu
 ### [Transport Canada](https://www.indexdata.org/canada/transport-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/transport-canada/](https://www.indexdata.org/canada/transport-canada/) | [RSS Feed](https://www.indexdata.org/canada/transport-canada/feed/)
 
+- `[`S-12.55`]` **[Softwood Lumber Products Export Charge Act, 2006](https://www.indexdata.org/softwood-lumber-products-export-charge-act-2006/)** — `2026-09-30` | `98 Pages`
 - `[`S-1.3`]` **[Saguenay-St. Lawrence Marine Park Act](https://www.indexdata.org/saguenay-st-lawrence-marine-park-act/)** — `2026-09-30` | `38 Pages`
 - `[`R-5.3`]` **[An Act respecting regulations made pursuant to section 4 of the Aeronautics Act](https://www.indexdata.org/an-act-respecting-regulations-made-pursuant-to-section-4-of-the-aeronautics-act/)** — `2026-09-30` | `6 Pages`
 - `[`R-4.2`]` **[Railway Safety Act](https://www.indexdata.org/railway-safety-act/)** — `2026-09-30` | `95 Pages`
@@ -1030,6 +1036,7 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/immigration-refug
 ### [Global Affairs Canada](https://www.indexdata.org/canada/global-affairs-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/global-affairs-canada/](https://www.indexdata.org/canada/global-affairs-canada/) | [RSS Feed](https://www.indexdata.org/canada/global-affairs-canada/feed/)
 
+- `[`S-14.5`]` **[Special Economic Measures Act](https://www.indexdata.org/special-economic-measures-act/)** — `2026-09-30` | `22 Pages`
 - `[`F-27.5`]` **[Department of Foreign Affairs, Trade and Development Act](https://www.indexdata.org/department-of-foreign-affairs-trade-and-development-act/)** — `2026-09-30` | `11 Pages`
 - `[`E-22`]` **[Department of Foreign Affairs and International Trade Act](https://www.indexdata.org/department-of-foreign-affairs-and-international-trade-act/)** — `2026-09-30` | `3 Pages`
 - `[`D-2`]` **[Diplomatic Service (Special) Superannuation Act](https://www.indexdata.org/diplomatic-service-special-superannuation-act/)** — `2026-09-30` | `21 Pages`

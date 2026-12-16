@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/canada/feed/](https://www.indexdata.org/canada/feed/)  
 **Wikidata Sovereign Entity:** [`Q16`](https://www.wikidata.org/wiki/Q16)  
 **Governing Open-Government Framework:** *Reproduction of Federal Law Order (SI/97-5)*  
-**Total Indexed Dossiers in Canada:** `5,428` across `37` issuing authorities  
+**Total Indexed Dossiers in Canada:** `5,435` across `37` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](canada-part-2.md) | [Part 3](canada-part-3.md) | [Part 4](canada-part-4.md)  
-**Last Automated Sync:** `2026-12-16 16:11 UTC`
+**Last Automated Sync:** `2026-12-16 17:13 UTC`
 
 ---
 
@@ -26,10 +26,10 @@
 - **[Public Safety Canada](https://www.indexdata.org/canada/public-safety-canada/)** (`48` dossiers) — [Authority Archive](https://www.indexdata.org/canada/public-safety-canada/) | [RSS Feed](https://www.indexdata.org/canada/public-safety-canada/feed/)
 - **[Agriculture and Agri-Food Canada](https://www.indexdata.org/canada/agriculture-and-agri-food-canada/)** (`46` dossiers) — [Authority Archive](https://www.indexdata.org/canada/agriculture-and-agri-food-canada/) | [RSS Feed](https://www.indexdata.org/canada/agriculture-and-agri-food-canada/feed/)
 - **[Employment and Social Development Canada](https://www.indexdata.org/canada/employment-and-social-development-canada/)** (`37` dossiers) — [Authority Archive](https://www.indexdata.org/canada/employment-and-social-development-canada/) | [RSS Feed](https://www.indexdata.org/canada/employment-and-social-development-canada/feed/)
+- **[Government of Yukon](https://www.indexdata.org/canada/government-of-yukon/)** (`37` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-yukon/) | [RSS Feed](https://www.indexdata.org/canada/government-of-yukon/feed/)
 - **[Immigration, Refugees and Citizenship Canada](https://www.indexdata.org/canada/immigration-refugees-and-citizenship-canada/)** (`33` dossiers) — [Authority Archive](https://www.indexdata.org/canada/immigration-refugees-and-citizenship-canada/) | [RSS Feed](https://www.indexdata.org/canada/immigration-refugees-and-citizenship-canada/feed/)
 - **[Fisheries and Oceans Canada](https://www.indexdata.org/canada/fisheries-and-oceans-canada/)** (`32` dossiers) — [Authority Archive](https://www.indexdata.org/canada/fisheries-and-oceans-canada/) | [RSS Feed](https://www.indexdata.org/canada/fisheries-and-oceans-canada/feed/)
 - **[Governor General in Council](https://www.indexdata.org/canada/governor-general-in-council/)** (`31` dossiers) — [Authority Archive](https://www.indexdata.org/canada/governor-general-in-council/) | [RSS Feed](https://www.indexdata.org/canada/governor-general-in-council/feed/)
-- **[Government of Yukon](https://www.indexdata.org/canada/government-of-yukon/)** (`30` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-yukon/) | [RSS Feed](https://www.indexdata.org/canada/government-of-yukon/feed/)
 - **[International Development Research Centre](https://www.indexdata.org/canada/international-development-research-centre/)** (`28` dossiers) — [Authority Archive](https://www.indexdata.org/canada/international-development-research-centre/) | [RSS Feed](https://www.indexdata.org/canada/international-development-research-centre/feed/)
 - **[Department of National Defence](https://www.indexdata.org/canada/department-of-national-defence/)** (`17` dossiers) — [Authority Archive](https://www.indexdata.org/canada/department-of-national-defence/) | [RSS Feed](https://www.indexdata.org/canada/department-of-national-defence/feed/)
 - **[Government of Northwest Territories](https://www.indexdata.org/canada/government-of-northwest-territories/)** (`12` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-northwest-territories/) | [RSS Feed](https://www.indexdata.org/canada/government-of-northwest-territories/feed/)
@@ -53,7 +53,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 5,428)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 5,435)
 
 ### [Department of Justice Canada](https://www.indexdata.org/canada/department-of-justice-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-justice-canada/](https://www.indexdata.org/canada/department-of-justice-canada/) | [RSS Feed](https://www.indexdata.org/canada/department-of-justice-canada/feed/)
@@ -932,10 +932,6 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-jus
 - `[`SOR-79-418`]` **[Ontario Pork Producers’ Marketing Order](https://www.indexdata.org/ontario-pork-producers-marketing-order/)** — `2026-09-30` | `6 Pages`
 - `[`SOR-79-416`]` **[Foreign Ownership of Land Regulations](https://www.indexdata.org/foreign-ownership-of-land-regulations/)** — `2026-09-30` | `49 Pages`
 - `[`SOR-79-398`]` **[National Parks of Canada Cottages Regulations](https://www.indexdata.org/national-parks-of-canada-cottages-regulations/)** — `2026-09-30` | `3 Pages`
-- `[`SOR-79-379`]` **[Sugar Beet Stabilization Regulations, 1977](https://www.indexdata.org/sugar-beet-stabilization-regulations-1977/)** — `2026-09-30` | `3 Pages`
-- `[`SOR-79-319`]` **[Toll Information Regulations](https://www.indexdata.org/toll-information-regulations/)** — `2026-09-30` | `6 Pages`
-- `[`SOR-79-276`]` **[Yellow Seed Onion Stabilization 1977 Regulations](https://www.indexdata.org/yellow-seed-onion-stabilization-1977-regulations/)** — `2026-09-30` | `3 Pages`
-- `[`SOR-79-158`]` **[Chicken Farmers of Canada Proclamation](https://www.indexdata.org/chicken-farmers-of-canada-proclamation/)** — `2026-09-30` | `16 Pages`
 
 ### [Transport Canada](https://www.indexdata.org/canada/transport-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/transport-canada/](https://www.indexdata.org/canada/transport-canada/) | [RSS Feed](https://www.indexdata.org/canada/transport-canada/feed/)
@@ -1203,8 +1199,6 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/transport-canada/
 - `[`SOR-80-175`]` **[Ontario Asparagus Pricing (Interprovincial and Export) Regulations](https://www.indexdata.org/ontario-asparagus-pricing-interprovincial-and-export-regulations/)** — `2026-09-30` | `6 Pages`
 - `[`SOR-79-72`]` **[Import of Chickens Permit](https://www.indexdata.org/import-of-chickens-permit/)** — `2026-09-30` | `5 Pages`
 - `[`SOR-79-5`]` **[Import Permits Regulations](https://www.indexdata.org/import-permits-regulations/)** — `2026-09-30` | `8 Pages`
-- `[`SOR-79-373`]` **[Government Airport Concession Operations Regulations](https://www.indexdata.org/government-airport-concession-operations-regulations/)** — `2026-09-30` | `15 Pages`
-- `[`SOR-79-154`]` **[Port Wardens Tariff](https://www.indexdata.org/port-wardens-tariff/)** — `2026-09-30` | `3 Pages`
 
 ### [Department of Finance Canada](https://www.indexdata.org/canada/department-of-finance-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-finance-canada/](https://www.indexdata.org/canada/department-of-finance-canada/) | [RSS Feed](https://www.indexdata.org/canada/department-of-finance-canada/feed/)
@@ -1362,7 +1356,6 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/natural-resources
 - `[`SOR-80-957`]` **[Determining that Telesat Canada Need Not Apply for a Certificate of Continuance Under the Act](https://www.indexdata.org/determining-that-telesat-canada-need-not-apply-for-a-certificate-of-continuance-under-the-act/)** — `2026-09-30` | `3 Pages`
 - `[`SOR-80-629`]` **[Determining that the Canada Development Corporation Need Not Apply for a Certificate of Continuance Under the Act](https://www.indexdata.org/determining-that-the-canada-development-corporation-need-not-apply-for-a-certificate-of-continuance-under-the-act/)** — `2026-09-30` | `3 Pages`
 - `[`SOR-79-82`]` **[Canada Oil and Gas Drilling Regulations](https://www.indexdata.org/canada-oil-and-gas-drilling-regulations/)** — `2026-09-30` | `3 Pages`
-- `[`SOR-79-15`]` **[Handling of Carloads of Explosives on Railway Trackage Regulations](https://www.indexdata.org/handling-of-carloads-of-explosives-on-railway-trackage-regulations/)** — `2026-09-30` | `3 Pages`
 
 ### [International Development Research Centre](https://www.indexdata.org/canada/international-development-research-centre/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/international-development-research-centre/](https://www.indexdata.org/canada/international-development-research-centre/) | [RSS Feed](https://www.indexdata.org/canada/international-development-research-centre/feed/)
@@ -1580,6 +1573,17 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/agriculture-and-a
 - `[`SOR-94-789`]` **[Scientific or Technical Assistance Fees Order (Research Branch — Agriculture)](https://www.indexdata.org/scientific-or-technical-assistance-fees-order-research-branch-agriculture/)** — `2026-09-30` | `3 Pages`
 - `[`SOR-90-288`]` **[Meat Inspection Regulations, 1990](https://www.indexdata.org/meat-inspection-regulations-1990/)** — `2026-09-30` | `3 Pages`
 - `[`SOR-83-593`]` **[Feeds Regulations, 1983](https://www.indexdata.org/feeds-regulations-1983/)** — `2026-09-30` | `3 Pages`
+
+### [Government of Yukon](https://www.indexdata.org/canada/government-of-yukon/)
+Canonical Authority Archive: [https://www.indexdata.org/canada/government-of-yukon/](https://www.indexdata.org/canada/government-of-yukon/) | [RSS Feed](https://www.indexdata.org/canada/government-of-yukon/feed/)
+
+- `[`CA-OPEN-ea588a3a-e094-48c6-87ee`]` **[Old Crow flood hazard maps - bathymetric data — Old Crow technical report](https://www.indexdata.org/old-crow-flood-hazard-maps-bathymetric-data-old-crow-technical-report/)** — `2026-12-01` | `242 Pages`
+- `[`CA-OPEN-cd21f1a3-c90b-4305-a384`]` **[Teslin flood hazard maps — Brooks Brook AEP 5% with climate change flood hazard maps](https://www.indexdata.org/teslin-flood-hazard-maps-brooks-brook-aep-5-with-climate-change-flood-hazard-maps/)** — `2026-12-01` | `2 Pages`
+- `[`CA-OPEN-cc82eabd-c572-4af5-8615`]` **[Southern Lakes flood hazard maps - bathymetric data — Southern Lakes technical report](https://www.indexdata.org/southern-lakes-flood-hazard-maps-bathymetric-data-southern-lakes-technical-report/)** — `2026-12-01` | `191 Pages`
+- `[`CA-OPEN-9edaacbd-88a4-48ab-baa8`]` **[Upper Liard flood hazard maps - bathymetric data — Upper Liard technical report](https://www.indexdata.org/upper-liard-flood-hazard-maps-bathymetric-data-upper-liard-technical-report/)** — `2026-12-01` | `207 Pages`
+- `[`CA-OPEN-696ea9dd-0172-4434-b608`]` **[Dawson City/Klondike Valley flood hazard maps — Dawson City/Klondike Valley project summary](https://www.indexdata.org/dawson-city-klondike-valley-flood-hazard-maps-dawson-city-klondike-valley-project-summary/)** — `2026-12-01` | `5 Pages`
+- `[`CA-OPEN-1ba1bf92-2b25-424d-aa41`]` **[Upper Liard flood hazard maps — Upper Liard technical report](https://www.indexdata.org/upper-liard-flood-hazard-maps-upper-liard-technical-report/)** — `2026-12-01` | `87 Pages`
+- `[`CA-OPEN-1ad09367-d26e-455c-ba1e`]` **[Teslin flood hazard maps - bathymetric data — Teslin technical report](https://www.indexdata.org/teslin-flood-hazard-maps-bathymetric-data-teslin-technical-report/)** — `2026-12-01` | `435 Pages`
 
 ### [Telefilm Canada](https://www.indexdata.org/canada/telefilm-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/telefilm-canada/](https://www.indexdata.org/canada/telefilm-canada/) | [RSS Feed](https://www.indexdata.org/canada/telefilm-canada/feed/)

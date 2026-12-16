@@ -5,8 +5,8 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/france/feed/](https://www.indexdata.org/france/feed/)  
 **Wikidata Sovereign Entity:** [`Q142`](https://www.wikidata.org/wiki/Q142)  
 **Governing Open-Government Framework:** *CRPA Art. L321-1 to L323-7 / Loi n° 2016-1321*  
-**Total Indexed Dossiers in France:** `1,043` across `21` issuing authorities  
-**Last Automated Sync:** `2026-12-16 16:11 UTC`
+**Total Indexed Dossiers in France:** `1,044` across `21` issuing authorities  
+**Last Automated Sync:** `2026-12-16 17:13 UTC`
 
 ---
 
@@ -20,7 +20,7 @@
 - **[Bretagne Développement Innovation (BDI)](https://www.indexdata.org/france/bretagne-d-veloppement-innovation-bdi/)** (`29` dossiers) — [Authority Archive](https://www.indexdata.org/france/bretagne-d-veloppement-innovation-bdi/) | [RSS Feed](https://www.indexdata.org/france/bretagne-d-veloppement-innovation-bdi/feed/)
 - **[French National Centre for Scientific Research (CNRS)](https://www.indexdata.org/france/french-national-centre-for-scientific-research-cnrs/)** (`28` dossiers) — [Authority Archive](https://www.indexdata.org/france/french-national-centre-for-scientific-research-cnrs/) | [RSS Feed](https://www.indexdata.org/france/french-national-centre-for-scientific-research-cnrs/feed/)
 - **[French Institute of Oriental Archaeology (IFAO)](https://www.indexdata.org/france/french-institute-of-oriental-archaeology-ifao/)** (`23` dossiers) — [Authority Archive](https://www.indexdata.org/france/french-institute-of-oriental-archaeology-ifao/) | [RSS Feed](https://www.indexdata.org/france/french-institute-of-oriental-archaeology-ifao/feed/)
-- **[Interministerial Digital Directorate (Direction interministérielle du numérique - DINUM)](https://www.indexdata.org/france/interministerial-digital-directorate-direction-interminist-rielle-du-num-rique-dinum/)** (`22` dossiers) — [Authority Archive](https://www.indexdata.org/france/interministerial-digital-directorate-direction-interminist-rielle-du-num-rique-dinum/) | [RSS Feed](https://www.indexdata.org/france/interministerial-digital-directorate-direction-interminist-rielle-du-num-rique-dinum/feed/)
+- **[Interministerial Digital Directorate (Direction interministérielle du numérique - DINUM)](https://www.indexdata.org/france/interministerial-digital-directorate-direction-interminist-rielle-du-num-rique-dinum/)** (`23` dossiers) — [Authority Archive](https://www.indexdata.org/france/interministerial-digital-directorate-direction-interminist-rielle-du-num-rique-dinum/) | [RSS Feed](https://www.indexdata.org/france/interministerial-digital-directorate-direction-interminist-rielle-du-num-rique-dinum/feed/)
 - **[French Polar Institute Paul-Émile Victor (Institut polaire français Paul-Émile Victor - IPEV)](https://www.indexdata.org/france/french-polar-institute-paul-mile-victor-institut-polaire-fran-ais-paul-mile-victor-ipev/)** (`16` dossiers) — [Authority Archive](https://www.indexdata.org/france/french-polar-institute-paul-mile-victor-institut-polaire-fran-ais-paul-mile-victor-ipev/) | [RSS Feed](https://www.indexdata.org/france/french-polar-institute-paul-mile-victor-institut-polaire-fran-ais-paul-mile-victor-ipev/feed/)
 - **[National Cybersecurity Agency of France (Agence nationale de la sécurité des systèmes d'information - ANSSI)](https://www.indexdata.org/france/national-cybersecurity-agency-of-france-agence-nationale-de-la-s-curit-des-syst-mes-d-information-anssi/)** (`13` dossiers) — [Authority Archive](https://www.indexdata.org/france/national-cybersecurity-agency-of-france-agence-nationale-de-la-s-curit-des-syst-mes-d-information-anssi/) | [RSS Feed](https://www.indexdata.org/france/national-cybersecurity-agency-of-france-agence-nationale-de-la-s-curit-des-syst-mes-d-information-anssi/feed/)
 - **[French Alternative Energies and Atomic Energy Commission (CEA — Cité des Énergies)](https://www.indexdata.org/france/french-alternative-energies-and-atomic-energy-commission-cea-cit-des-nergies/)** (`12` dossiers) — [Authority Archive](https://www.indexdata.org/france/french-alternative-energies-and-atomic-energy-commission-cea-cit-des-nergies/) | [RSS Feed](https://www.indexdata.org/france/french-alternative-energies-and-atomic-energy-commission-cea-cit-des-nergies/feed/)
@@ -36,7 +36,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,043 of 1,043)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,044 of 1,044)
 
 ### [Financial Markets Authority (Autorité des marchés financiers - AMF)](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/)
 Canonical Authority Archive: [https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/) | [RSS Feed](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/feed/)
@@ -1024,6 +1024,7 @@ Canonical Authority Archive: [https://www.indexdata.org/france/french-institute-
 ### [Interministerial Digital Directorate (Direction interministérielle du numérique - DINUM)](https://www.indexdata.org/france/interministerial-digital-directorate-direction-interminist-rielle-du-num-rique-dinum/)
 Canonical Authority Archive: [https://www.indexdata.org/france/interministerial-digital-directorate-direction-interminist-rielle-du-num-rique-dinum/](https://www.indexdata.org/france/interministerial-digital-directorate-direction-interminist-rielle-du-num-rique-dinum/) | [RSS Feed](https://www.indexdata.org/france/interministerial-digital-directorate-direction-interminist-rielle-du-num-rique-dinum/feed/)
 
+- `[`FR-DATAGOUV-7011757b-f8a3-4dad-9388-925aa0bfcbb4`]` **[Réexposition de la liste des entreprises de l'ESS — FAQ - Publication liste LDDS.pdf](https://www.indexdata.org/reexposition-de-la-liste-des-entreprises-de-less-faq-publication-liste-ldds-pdf/)** — `2026-12-16` | `8 Pages`
 - `[`FR-DATAGOUV-62d8458b-22c5-42d1-9167-348a523e90d8`]` **[Table IDCC-OPCO — Dictionnaire données Table NICO_v1 151226.pdf](https://www.indexdata.org/table-idcc-opco-dictionnaire-donnees-table-nico_v1-151226-pdf/)** — `2026-12-16` | `7 Pages`
 - `[`FR-DATAGOUV-508b569f-5459-4ad5-af3e-d3669849cf4a`]` **[Bulletin Climatique Mensuel — Dernier BCM disponible sur Hexagone (2026-10)](https://www.indexdata.org/bulletin-climatique-mensuel-dernier-bcm-disponible-sur-hexagone-2026-10/)** — `2026-12-03` | `10 Pages`
 - `[`FR-DATAGOUV-0b31a0c3-acef-47fa-915a-203a02287784`]` **[Zones de Mouillage et d'Equipements Légers — Dictionnaire de champs](https://www.indexdata.org/zones-de-mouillage-et-dequipements-legers-dictionnaire-de-champs/)** — `2026-12-03` | `2 Pages`
@@ -1139,7 +1140,7 @@ Canonical Authority Archive: [https://www.indexdata.org/france/international-cen
 ### [Directorate of Legal and Administrative Information (Direction de l'information légale et administrative - DILA)](https://www.indexdata.org/france/directorate-of-legal-and-administrative-information-direction-de-l-information-l-gale-et-administrative-dila/)
 Canonical Authority Archive: [https://www.indexdata.org/france/directorate-of-legal-and-administrative-information-direction-de-l-information-l-gale-et-administrative-dila/](https://www.indexdata.org/france/directorate-of-legal-and-administrative-information-direction-de-l-information-l-gale-et-administrative-dila/) | [RSS Feed](https://www.indexdata.org/france/directorate-of-legal-and-administrative-information-direction-de-l-information-l-gale-et-administrative-dila/feed/)
 
-- `[`FR-DILA-ANN-api-lannuaire-administration-locale-competence-geographique-documentation_technique_api_annuaire_administration_competence_geographique_pdf`]` **[api-lannuaire-administration-locale-competence-geographique — Documentation-technique-API-Annuaire-administration-competence-geographique](https://www.indexdata.org/api-lannuaire-administration-locale-competence-geographique-documentation-technique-api-annuaire-administration-competence-geographique-821/)** — `2024-03-26` | `7 Pages`
+- `[`FR-DILA-ANN-api-lannuaire-administration-locale-competence-geographique-documentation_technique_api_annuaire_administration_competence_geographique_pdf`]` **[api-lannuaire-administration-locale-competence-geographique — Documentation-technique-API-Annuaire-administration-competence-geographique](https://www.indexdata.org/api-lannuaire-administration-locale-competence-geographique-documentation-technique-api-annuaire-administration-competence-geographique-822/)** — `2024-03-26` | `7 Pages`
 - `[`FR-DILA-ANN-api-lannuaire-administration-documentation_technique_api_annuaire_de_l_administration_pdf`]` **[api-lannuaire-administration — Documentation-technique-API-Annuaire-de-l-administration](https://www.indexdata.org/api-lannuaire-administration-documentation-technique-api-annuaire-de-l-administration/)** — `2023-12-11` | `9 Pages`
 
 ### [French Agency for Ecological Transition (Agence de la transition écologique - ADEME)](https://www.indexdata.org/france/french-agency-for-ecological-transition-agence-de-la-transition-cologique-ademe/)

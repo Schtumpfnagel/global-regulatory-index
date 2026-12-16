@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/canada/feed/](https://www.indexdata.org/canada/feed/)  
 **Wikidata Sovereign Entity:** [`Q16`](https://www.wikidata.org/wiki/Q16)  
 **Governing Open-Government Framework:** *Reproduction of Federal Law Order (SI/97-5)*  
-**Total Indexed Dossiers in Canada:** `5,428` across `37` issuing authorities  
+**Total Indexed Dossiers in Canada:** `5,435` across `37` issuing authorities  
 **Catalog Volumes:** [Part 1](canada.md) | [Part 2](canada-part-2.md) | **[Part 3 (Current)]** | [Part 4](canada-part-4.md)  
-**Last Automated Sync:** `2026-12-16 16:11 UTC`
+**Last Automated Sync:** `2026-12-16 17:13 UTC`
 
 ---
 
@@ -26,10 +26,10 @@
 - **[Public Safety Canada](https://www.indexdata.org/canada/public-safety-canada/)** (`48` dossiers) — [Authority Archive](https://www.indexdata.org/canada/public-safety-canada/) | [RSS Feed](https://www.indexdata.org/canada/public-safety-canada/feed/)
 - **[Agriculture and Agri-Food Canada](https://www.indexdata.org/canada/agriculture-and-agri-food-canada/)** (`46` dossiers) — [Authority Archive](https://www.indexdata.org/canada/agriculture-and-agri-food-canada/) | [RSS Feed](https://www.indexdata.org/canada/agriculture-and-agri-food-canada/feed/)
 - **[Employment and Social Development Canada](https://www.indexdata.org/canada/employment-and-social-development-canada/)** (`37` dossiers) — [Authority Archive](https://www.indexdata.org/canada/employment-and-social-development-canada/) | [RSS Feed](https://www.indexdata.org/canada/employment-and-social-development-canada/feed/)
+- **[Government of Yukon](https://www.indexdata.org/canada/government-of-yukon/)** (`37` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-yukon/) | [RSS Feed](https://www.indexdata.org/canada/government-of-yukon/feed/)
 - **[Immigration, Refugees and Citizenship Canada](https://www.indexdata.org/canada/immigration-refugees-and-citizenship-canada/)** (`33` dossiers) — [Authority Archive](https://www.indexdata.org/canada/immigration-refugees-and-citizenship-canada/) | [RSS Feed](https://www.indexdata.org/canada/immigration-refugees-and-citizenship-canada/feed/)
 - **[Fisheries and Oceans Canada](https://www.indexdata.org/canada/fisheries-and-oceans-canada/)** (`32` dossiers) — [Authority Archive](https://www.indexdata.org/canada/fisheries-and-oceans-canada/) | [RSS Feed](https://www.indexdata.org/canada/fisheries-and-oceans-canada/feed/)
 - **[Governor General in Council](https://www.indexdata.org/canada/governor-general-in-council/)** (`31` dossiers) — [Authority Archive](https://www.indexdata.org/canada/governor-general-in-council/) | [RSS Feed](https://www.indexdata.org/canada/governor-general-in-council/feed/)
-- **[Government of Yukon](https://www.indexdata.org/canada/government-of-yukon/)** (`30` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-yukon/) | [RSS Feed](https://www.indexdata.org/canada/government-of-yukon/feed/)
 - **[International Development Research Centre](https://www.indexdata.org/canada/international-development-research-centre/)** (`28` dossiers) — [Authority Archive](https://www.indexdata.org/canada/international-development-research-centre/) | [RSS Feed](https://www.indexdata.org/canada/international-development-research-centre/feed/)
 - **[Department of National Defence](https://www.indexdata.org/canada/department-of-national-defence/)** (`17` dossiers) — [Authority Archive](https://www.indexdata.org/canada/department-of-national-defence/) | [RSS Feed](https://www.indexdata.org/canada/department-of-national-defence/feed/)
 - **[Government of Northwest Territories](https://www.indexdata.org/canada/government-of-northwest-territories/)** (`12` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-northwest-territories/) | [RSS Feed](https://www.indexdata.org/canada/government-of-northwest-territories/feed/)
@@ -53,11 +53,14 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 5,428)
+## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 5,435)
 
 ### [Department of Justice Canada](https://www.indexdata.org/canada/department-of-justice-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-justice-canada/](https://www.indexdata.org/canada/department-of-justice-canada/) | [RSS Feed](https://www.indexdata.org/canada/department-of-justice-canada/feed/)
 
+- `[`SOR-2002-230`]` **[Immigration Appeal Division Rules](https://www.indexdata.org/immigration-appeal-division-rules/)** — `2026-09-30` | `3 Pages`
+- `[`SOR-2002-229`]` **[Immigration Division Rules](https://www.indexdata.org/immigration-division-rules/)** — `2026-09-30` | `27 Pages`
+- `[`SOR-2002-228`]` **[Refugee Protection Division Rules](https://www.indexdata.org/refugee-protection-division-rules-2/)** — `2026-09-30` | `3 Pages`
 - `[`SOR-2002-22`]` **[Canadian Chicken Licensing Regulations](https://www.indexdata.org/canadian-chicken-licensing-regulations/)** — `2026-09-30` | `27 Pages`
 - `[`SOR-2002-216`]` **[Retail Association Regulations](https://www.indexdata.org/retail-association-regulations/)** — `2026-09-30` | `5 Pages`
 - `[`SOR-2002-215`]` **[Canadian Payments Association Election of Directors Regulations](https://www.indexdata.org/canadian-payments-association-election-of-directors-regulations-2/)** — `2026-09-30` | `3 Pages`
@@ -1044,11 +1047,6 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-jus
 - `[`S-15.36`]` **[Specific Claims Tribunal Act](https://www.indexdata.org/specific-claims-tribunal-act/)** — `2026-09-30` | `27 Pages`
 - `[`S-15.34`]` **[Specific Claims Resolution Act](https://www.indexdata.org/specific-claims-resolution-act/)** — `2026-09-30` | `3 Pages`
 - `[`S-15.2`]` **[Special Retirement Arrangements Act](https://www.indexdata.org/special-retirement-arrangements-act/)** — `2026-09-30` | `20 Pages`
-- `[`S-14.3`]` **[An Act to grant access to records of the Special Committee on the Defence of Canada Regulations](https://www.indexdata.org/an-act-to-grant-access-to-records-of-the-special-committee-on-the-defence-of-canada-regulations/)** — `2026-09-30` | `4 Pages`
-- `[`S-14`]` **[Special Areas Act](https://www.indexdata.org/special-areas-act/)** — `2026-09-30` | `8 Pages`
-- `[`S-13.5`]` **[Songhees Indian Reserve Act](https://www.indexdata.org/songhees-indian-reserve-act/)** — `2026-09-30` | `6 Pages`
-- `[`S-13`]` **[Department of the Solicitor General Act](https://www.indexdata.org/department-of-the-solicitor-general-act/)** — `2026-09-30` | `3 Pages`
-- `[`S-12.8`]` **[Soldier Settlement Act](https://www.indexdata.org/soldier-settlement-act/)** — `2026-09-30` | `67 Pages`
 
 ### [Transport Canada](https://www.indexdata.org/canada/transport-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/transport-canada/](https://www.indexdata.org/canada/transport-canada/) | [RSS Feed](https://www.indexdata.org/canada/transport-canada/feed/)
@@ -1221,7 +1219,6 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/transport-canada/
 - `[`S-25.5`]` **[Supporting Vulnerable Seniors and Strengthening Canada’s Economy Act](https://www.indexdata.org/supporting-vulnerable-seniors-and-strengthening-canadas-economy-act/)** — `2026-09-30` | `11 Pages`
 - `[`S-15.8`]` **[Sports Pool and Loto Canada Winding-Up Act](https://www.indexdata.org/sports-pool-and-loto-canada-winding-up-act/)** — `2026-09-30` | `5 Pages`
 - `[`S-15`]` **[Special Import Measures Act](https://www.indexdata.org/special-import-measures-act/)** — `2026-09-30` | `168 Pages`
-- `[`S-12.55`]` **[Softwood Lumber Products Export Charge Act, 2006](https://www.indexdata.org/softwood-lumber-products-export-charge-act-2006/)** — `2026-09-30` | `98 Pages`
 
 ### [Department of Finance Canada](https://www.indexdata.org/canada/department-of-finance-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-finance-canada/](https://www.indexdata.org/canada/department-of-finance-canada/) | [RSS Feed](https://www.indexdata.org/canada/department-of-finance-canada/feed/)
@@ -1498,6 +1495,8 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/environment-and-c
 ### [Immigration, Refugees and Citizenship Canada](https://www.indexdata.org/canada/immigration-refugees-and-citizenship-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/immigration-refugees-and-citizenship-canada/](https://www.indexdata.org/canada/immigration-refugees-and-citizenship-canada/) | [RSS Feed](https://www.indexdata.org/canada/immigration-refugees-and-citizenship-canada/feed/)
 
+- `[`SOR-2002-231`]` **[Oath or Solemn Affirmation of Office Rules (Immigration and Refugee Board)](https://www.indexdata.org/oath-or-solemn-affirmation-of-office-rules-immigration-and-refugee-board-2/)** — `2026-09-30` | `3 Pages`
+- `[`SOR-2002-227`]` **[Immigration and Refugee Protection Regulations](https://www.indexdata.org/immigration-and-refugee-protection-regulations/)** — `2026-09-30` | `417 Pages`
 - `[`SI-93-200`]` **[Order Transferring to the Minister of Communications and to the Minister of Multiculturalism and Citizenship Certain Powers, Duties and Functions of the Secretary of State of Canada and De-amalgamating the Departments of the Secretary of State of Canada, Multiculturalism and Citizenship and Communications](https://www.indexdata.org/order-transferring-to-the-minister-of-communications-and-to-the-minister-of-multiculturalism-and-citizenship-certain-powers-duties-and-functions-of-the-secretary-of-state-of-canada-and-de-amalgamatin/)** — `2026-09-30` | `4 Pages`
 - `[`SI-85-108`]` **[Remission of Application Fee for Certificate of Citizenship Order](https://www.indexdata.org/remission-of-application-fee-for-certificate-of-citizenship-order/)** — `2026-09-30` | `5 Pages`
 - `[`SI-2025-130`]` **[Adjustment of Certain Costs Paid or Payable Under the Immigration and Refugee Protection Regulations (April 1, 2019 to October 31, 2024) Remission Order](https://www.indexdata.org/adjustment-of-certain-costs-paid-or-payable-under-the-immigration-and-refugee-protection-regulations-april-1-2019-to-october-31-2024-remission-order/)** — `2026-09-30` | `4 Pages`
@@ -1560,11 +1559,11 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/global-affairs-ca
 - `[`SI-2011-48`]` **[Order Designating the Minister of Foreign Affairs for the Purposes of the National Capital Act](https://www.indexdata.org/order-designating-the-minister-of-foreign-affairs-for-the-purposes-of-the-national-capital-act/)** — `2026-09-30` | `3 Pages`
 - `[`SI-2006-11`]` **[Order Amalgamating and Combining the Department of International Trade and the Department of Foreign Affairs and International Trade under the Minister and the Deputy Minister of Foreign Affairs](https://www.indexdata.org/order-amalgamating-and-combining-the-department-of-international-trade-and-the-department-of-foreign-affairs-and-international-trade-under-the-minister-and-the-deputy-minister-of-foreign-affairs/)** — `2026-09-30` | `4 Pages`
 - `[`SI-2003-208`]` **[Order Transferring from the Minister of Foreign Affairs to the Minister of International Trade the Control and Supervision of the Department of International Trade](https://www.indexdata.org/order-transferring-from-the-minister-of-foreign-affairs-to-the-minister-of-international-trade-the-control-and-supervision-of-the-department-of-international-trade/)** — `2026-09-30` | `4 Pages`
-- `[`S-14.5`]` **[Special Economic Measures Act](https://www.indexdata.org/special-economic-measures-act/)** — `2026-09-30` | `22 Pages`
 
 ### [Innovation, Science and Economic Development Canada](https://www.indexdata.org/canada/innovation-science-and-economic-development-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/innovation-science-and-economic-development-canada/](https://www.indexdata.org/canada/innovation-science-and-economic-development-canada/) | [RSS Feed](https://www.indexdata.org/canada/innovation-science-and-economic-development-canada/feed/)
 
+- `[`SOR-2002-224`]` **[Radiocommunication Act (Subsection 4(1) and Paragraph 9(1)(b)) Exemption Order (Security and Safety, International Relations and National Defence), No. 2002-2](https://www.indexdata.org/radiocommunication-act-subsection-41-and-paragraph-91b-exemption-order-security-and-safety-international-relations-and-national-defence-no-2002-2/)** — `2026-09-30` | `6 Pages`
 - `[`SOR-2002-223`]` **[Radiocommunication Act (Subsection 4(1) and Paragraph 9(1)(b)) Exemption Order (Security and Safety, International Relations and National Defence), No. 2002-1](https://www.indexdata.org/radiocommunication-act-subsection-41-and-paragraph-91b-exemption-order-security-and-safety-international-relations-and-national-defence-no-2002-1/)** — `2026-09-30` | `6 Pages`
 - `[`SOR-2002-16`]` **[Radiocommunication Act (Paragraph 9(1)(c)) Exemption Order (National Defence and Security)](https://www.indexdata.org/radiocommunication-act-paragraph-91c-exemption-order-national-defence-and-security/)** — `2026-09-30` | `5 Pages`
 - `[`SOR-2001-532`]` **[Telecommunications Apparatus Regulations](https://www.indexdata.org/telecommunications-apparatus-regulations/)** — `2026-09-30` | `3 Pages`
@@ -1574,6 +1573,17 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/innovation-scienc
 - `[`SI-93-138`]` **[Order Transferring to the Department of Supply and Services the Control and Supervision of the Government Telecommunications Agency and the Translation Bureau and Transferring to the Minister of Supply and Services the Powers, Duties and Functions of the Minister of Public Works and Amalgamating and Combining the Department of Supply and Services and the Department of Public Works Under the Minister of Supply and Services](https://www.indexdata.org/order-transferring-to-the-department-of-supply-and-services-the-control-and-supervision-of-the-government-telecommunications-agency-and-the-translation-bureau-and-transferring-to-the-minister-of-suppl/)** — `2026-09-30` | `5 Pages`
 - `[`SI-86-216`]` **[Order Designating the Registrar of the Competition Tribunal as Deputy Head with Respect to the Registry of the Competition Tribunal](https://www.indexdata.org/order-designating-the-registrar-of-the-competition-tribunal-as-deputy-head-with-respect-to-the-registry-of-the-competition-tribunal/)** — `2026-09-30` | `3 Pages`
 - `[`SI-2022-11`]` **[Remission Order for Certain Fees Under the Bankruptcy and Insolvency General Rules from March 31 to August 31, 2020](https://www.indexdata.org/remission-order-for-certain-fees-under-the-bankruptcy-and-insolvency-general-rules-from-march-31-to-august-31-2020/)** — `2026-09-30` | `4 Pages`
+
+### [Department of National Defence](https://www.indexdata.org/canada/department-of-national-defence/)
+Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-national-defence/](https://www.indexdata.org/canada/department-of-national-defence/) | [RSS Feed](https://www.indexdata.org/canada/department-of-national-defence/feed/)
+
+- `[`SOR-2002-241`]` **[Rules of Procedure for Hearings Before the Military Police Complaints Commission](https://www.indexdata.org/rules-of-procedure-for-hearings-before-the-military-police-complaints-commission/)** — `2026-09-30` | `3 Pages`
+- `[`SOR-2000-14`]` **[Military Police Professional Code of Conduct](https://www.indexdata.org/military-police-professional-code-of-conduct/)** — `2026-09-30` | `7 Pages`
+- `[`SI-93-76`]` **[Proclamation Designating Certain Countries as States Eligible to Participate in the Military Training Assistance Program](https://www.indexdata.org/proclamation-designating-certain-countries-as-states-eligible-to-participate-in-the-military-training-assistance-program/)** — `2026-09-30` | `5 Pages`
+- `[`SI-2013-51`]` **[Order Renaming the Canadian Armed Forces Naval Jack as the Canadian Naval Ensign and Approving its use by the Canadian Forces](https://www.indexdata.org/order-renaming-the-canadian-armed-forces-naval-jack-as-the-canadian-naval-ensign-and-approving-its-use-by-the-canadian-forces/)** — `2026-09-30` | `4 Pages`
+- `[`SI-2007-87`]` **[Testing of Unregistered US Military Herbicides, including Agent Orange, at CFB Gagetown Ex Gratia Payments Order](https://www.indexdata.org/testing-of-unregistered-us-military-herbicides-including-agent-orange-at-cfb-gagetown-ex-gratia-payments-order/)** — `2026-09-30` | `7 Pages`
+- `[`SI-2006-4`]` **[Order Designating the Position of Deputy Minister of National Defence to the Position of Deputy Head in Respect of the Communications Security Establishment](https://www.indexdata.org/order-designating-the-position-of-deputy-minister-of-national-defence-to-the-position-of-deputy-head-in-respect-of-the-communications-security-establishment/)** — `2026-09-30` | `3 Pages`
+- `[`SI-2003-93`]` **[Order Authorizing the Minister of the Environment to Exercise, with the Concurrence of the Minister of National Defence, the Administration of Certain Public Lands](https://www.indexdata.org/order-authorizing-the-minister-of-the-environment-to-exercise-with-the-concurrence-of-the-minister-of-national-defence-the-administration-of-certain-public-lands/)** — `2026-09-30` | `5 Pages`
 
 ### [Employment and Social Development Canada](https://www.indexdata.org/canada/employment-and-social-development-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/employment-and-social-development-canada/](https://www.indexdata.org/canada/employment-and-social-development-canada/) | [RSS Feed](https://www.indexdata.org/canada/employment-and-social-development-canada/feed/)
@@ -1585,16 +1595,6 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/employment-and-so
 - `[`SI-2021-19`]` **[Canada Emergency Response Benefit and Employment Insurance Emergency Response Benefit Remission Order](https://www.indexdata.org/canada-emergency-response-benefit-and-employment-insurance-emergency-response-benefit-remission-order/)** — `2026-09-30` | `6 Pages`
 - `[`SI-2002-60`]` **[Remission Order Concerning Interest Accruing on Certain Unemployment Insurance Overpayments](https://www.indexdata.org/remission-order-concerning-interest-accruing-on-certain-unemployment-insurance-overpayments/)** — `2026-09-30` | `5 Pages`
 - `[`S-23`]` **[Canada Student Loans Act](https://www.indexdata.org/canada-student-loans-act/)** — `2026-09-30` | `32 Pages`
-
-### [Department of National Defence](https://www.indexdata.org/canada/department-of-national-defence/)
-Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-national-defence/](https://www.indexdata.org/canada/department-of-national-defence/) | [RSS Feed](https://www.indexdata.org/canada/department-of-national-defence/feed/)
-
-- `[`SOR-2000-14`]` **[Military Police Professional Code of Conduct](https://www.indexdata.org/military-police-professional-code-of-conduct/)** — `2026-09-30` | `7 Pages`
-- `[`SI-93-76`]` **[Proclamation Designating Certain Countries as States Eligible to Participate in the Military Training Assistance Program](https://www.indexdata.org/proclamation-designating-certain-countries-as-states-eligible-to-participate-in-the-military-training-assistance-program/)** — `2026-09-30` | `5 Pages`
-- `[`SI-2013-51`]` **[Order Renaming the Canadian Armed Forces Naval Jack as the Canadian Naval Ensign and Approving its use by the Canadian Forces](https://www.indexdata.org/order-renaming-the-canadian-armed-forces-naval-jack-as-the-canadian-naval-ensign-and-approving-its-use-by-the-canadian-forces/)** — `2026-09-30` | `4 Pages`
-- `[`SI-2007-87`]` **[Testing of Unregistered US Military Herbicides, including Agent Orange, at CFB Gagetown Ex Gratia Payments Order](https://www.indexdata.org/testing-of-unregistered-us-military-herbicides-including-agent-orange-at-cfb-gagetown-ex-gratia-payments-order/)** — `2026-09-30` | `7 Pages`
-- `[`SI-2006-4`]` **[Order Designating the Position of Deputy Minister of National Defence to the Position of Deputy Head in Respect of the Communications Security Establishment](https://www.indexdata.org/order-designating-the-position-of-deputy-minister-of-national-defence-to-the-position-of-deputy-head-in-respect-of-the-communications-security-establishment/)** — `2026-09-30` | `3 Pages`
-- `[`SI-2003-93`]` **[Order Authorizing the Minister of the Environment to Exercise, with the Concurrence of the Minister of National Defence, the Administration of Certain Public Lands](https://www.indexdata.org/order-authorizing-the-minister-of-the-environment-to-exercise-with-the-concurrence-of-the-minister-of-national-defence-the-administration-of-certain-public-lands/)** — `2026-09-30` | `5 Pages`
 
 ### [Public Safety Canada](https://www.indexdata.org/canada/public-safety-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/public-safety-canada/](https://www.indexdata.org/canada/public-safety-canada/) | [RSS Feed](https://www.indexdata.org/canada/public-safety-canada/feed/)

@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/canada/feed/](https://www.indexdata.org/canada/feed/)  
 **Wikidata Sovereign Entity:** [`Q16`](https://www.wikidata.org/wiki/Q16)  
 **Governing Open-Government Framework:** *Reproduction of Federal Law Order (SI/97-5)*  
-**Total Indexed Dossiers in Canada:** `5,428` across `37` issuing authorities  
+**Total Indexed Dossiers in Canada:** `5,435` across `37` issuing authorities  
 **Catalog Volumes:** [Part 1](canada.md) | **[Part 2 (Current)]** | [Part 3](canada-part-3.md) | [Part 4](canada-part-4.md)  
-**Last Automated Sync:** `2026-12-16 16:11 UTC`
+**Last Automated Sync:** `2026-12-16 17:13 UTC`
 
 ---
 
@@ -26,10 +26,10 @@
 - **[Public Safety Canada](https://www.indexdata.org/canada/public-safety-canada/)** (`48` dossiers) — [Authority Archive](https://www.indexdata.org/canada/public-safety-canada/) | [RSS Feed](https://www.indexdata.org/canada/public-safety-canada/feed/)
 - **[Agriculture and Agri-Food Canada](https://www.indexdata.org/canada/agriculture-and-agri-food-canada/)** (`46` dossiers) — [Authority Archive](https://www.indexdata.org/canada/agriculture-and-agri-food-canada/) | [RSS Feed](https://www.indexdata.org/canada/agriculture-and-agri-food-canada/feed/)
 - **[Employment and Social Development Canada](https://www.indexdata.org/canada/employment-and-social-development-canada/)** (`37` dossiers) — [Authority Archive](https://www.indexdata.org/canada/employment-and-social-development-canada/) | [RSS Feed](https://www.indexdata.org/canada/employment-and-social-development-canada/feed/)
+- **[Government of Yukon](https://www.indexdata.org/canada/government-of-yukon/)** (`37` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-yukon/) | [RSS Feed](https://www.indexdata.org/canada/government-of-yukon/feed/)
 - **[Immigration, Refugees and Citizenship Canada](https://www.indexdata.org/canada/immigration-refugees-and-citizenship-canada/)** (`33` dossiers) — [Authority Archive](https://www.indexdata.org/canada/immigration-refugees-and-citizenship-canada/) | [RSS Feed](https://www.indexdata.org/canada/immigration-refugees-and-citizenship-canada/feed/)
 - **[Fisheries and Oceans Canada](https://www.indexdata.org/canada/fisheries-and-oceans-canada/)** (`32` dossiers) — [Authority Archive](https://www.indexdata.org/canada/fisheries-and-oceans-canada/) | [RSS Feed](https://www.indexdata.org/canada/fisheries-and-oceans-canada/feed/)
 - **[Governor General in Council](https://www.indexdata.org/canada/governor-general-in-council/)** (`31` dossiers) — [Authority Archive](https://www.indexdata.org/canada/governor-general-in-council/) | [RSS Feed](https://www.indexdata.org/canada/governor-general-in-council/feed/)
-- **[Government of Yukon](https://www.indexdata.org/canada/government-of-yukon/)** (`30` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-yukon/) | [RSS Feed](https://www.indexdata.org/canada/government-of-yukon/feed/)
 - **[International Development Research Centre](https://www.indexdata.org/canada/international-development-research-centre/)** (`28` dossiers) — [Authority Archive](https://www.indexdata.org/canada/international-development-research-centre/) | [RSS Feed](https://www.indexdata.org/canada/international-development-research-centre/feed/)
 - **[Department of National Defence](https://www.indexdata.org/canada/department-of-national-defence/)** (`17` dossiers) — [Authority Archive](https://www.indexdata.org/canada/department-of-national-defence/) | [RSS Feed](https://www.indexdata.org/canada/department-of-national-defence/feed/)
 - **[Government of Northwest Territories](https://www.indexdata.org/canada/government-of-northwest-territories/)** (`12` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-northwest-territories/) | [RSS Feed](https://www.indexdata.org/canada/government-of-northwest-territories/feed/)
@@ -53,11 +53,15 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 5,428)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 5,435)
 
 ### [Department of Justice Canada](https://www.indexdata.org/canada/department-of-justice-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-justice-canada/](https://www.indexdata.org/canada/department-of-justice-canada/) | [RSS Feed](https://www.indexdata.org/canada/department-of-justice-canada/feed/)
 
+- `[`SOR-79-379`]` **[Sugar Beet Stabilization Regulations, 1977](https://www.indexdata.org/sugar-beet-stabilization-regulations-1977/)** — `2026-09-30` | `3 Pages`
+- `[`SOR-79-319`]` **[Toll Information Regulations](https://www.indexdata.org/toll-information-regulations/)** — `2026-09-30` | `6 Pages`
+- `[`SOR-79-276`]` **[Yellow Seed Onion Stabilization 1977 Regulations](https://www.indexdata.org/yellow-seed-onion-stabilization-1977-regulations/)** — `2026-09-30` | `3 Pages`
+- `[`SOR-79-158`]` **[Chicken Farmers of Canada Proclamation](https://www.indexdata.org/chicken-farmers-of-canada-proclamation/)** — `2026-09-30` | `16 Pages`
 - `[`SOR-79-143`]` **[Apple Stabilization 1977 Regulations](https://www.indexdata.org/apple-stabilization-1977-regulations/)** — `2026-09-30` | `3 Pages`
 - `[`SOR-79-108`]` **[Wheat Stabilization 1977 Regulations](https://www.indexdata.org/wheat-stabilization-1977-regulations/)** — `2026-09-30` | `3 Pages`
 - `[`SOR-79-101`]` **[Specification 112 and 114 Tank Cars Regulations](https://www.indexdata.org/specification-112-and-114-tank-cars-regulations/)** — `2026-09-30` | `3 Pages`
@@ -1040,13 +1044,12 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-jus
 - `[`SOR-2002-259`]` **[Woven Fabrics and Shells of Woven Fabrics Remission Order](https://www.indexdata.org/woven-fabrics-and-shells-of-woven-fabrics-remission-order/)** — `2026-09-30` | `3 Pages`
 - `[`SOR-2002-254`]` **[Sulphur in Diesel Fuel Regulations](https://www.indexdata.org/sulphur-in-diesel-fuel-regulations/)** — `2026-09-30` | `22 Pages`
 - `[`SOR-2002-25`]` **[Regulation Adapting the Canada Elections Act for the Purposes of a Referendum](https://www.indexdata.org/regulation-adapting-the-canada-elections-act-for-the-purposes-of-a-referendum-2/)** — `2026-09-30` | `3 Pages`
-- `[`SOR-2002-230`]` **[Immigration Appeal Division Rules](https://www.indexdata.org/immigration-appeal-division-rules/)** — `2026-09-30` | `3 Pages`
-- `[`SOR-2002-229`]` **[Immigration Division Rules](https://www.indexdata.org/immigration-division-rules/)** — `2026-09-30` | `27 Pages`
-- `[`SOR-2002-228`]` **[Refugee Protection Division Rules](https://www.indexdata.org/refugee-protection-division-rules-2/)** — `2026-09-30` | `3 Pages`
 
 ### [Transport Canada](https://www.indexdata.org/canada/transport-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/transport-canada/](https://www.indexdata.org/canada/transport-canada/) | [RSS Feed](https://www.indexdata.org/canada/transport-canada/feed/)
 
+- `[`SOR-79-373`]` **[Government Airport Concession Operations Regulations](https://www.indexdata.org/government-airport-concession-operations-regulations/)** — `2026-09-30` | `15 Pages`
+- `[`SOR-79-154`]` **[Port Wardens Tariff](https://www.indexdata.org/port-wardens-tariff/)** — `2026-09-30` | `3 Pages`
 - `[`SOR-78-771`]` **[Charlo Airport Zoning Regulations](https://www.indexdata.org/charlo-airport-zoning-regulations/)** — `2026-09-30` | `8 Pages`
 - `[`SOR-78-73`]` **[Canada Shipping Act Gold Franc Conversion Regulations](https://www.indexdata.org/canada-shipping-act-gold-franc-conversion-regulations/)** — `2026-09-30` | `5 Pages`
 - `[`SOR-78-657`]` **[Sept-Iles Airport Zoning Regulations](https://www.indexdata.org/sept-iles-airport-zoning-regulations/)** — `2026-09-30` | `22 Pages`
@@ -1399,7 +1402,6 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/innovation-scienc
 - `[`SOR-2006-355`]` **[Order Issuing a Direction to the CRTC on Implementing the Canadian Telecommunications Policy Objectives](https://www.indexdata.org/order-issuing-a-direction-to-the-crtc-on-implementing-the-canadian-telecommunications-policy-objectives/)** — `2026-09-30` | `3 Pages`
 - `[`SOR-2005-143`]` **[Use of Patented Products for International Humanitarian Purposes Regulations](https://www.indexdata.org/use-of-patented-products-for-international-humanitarian-purposes-regulations/)** — `2026-09-30` | `27 Pages`
 - `[`SOR-2004-284`]` **[Radiocommunication Act (Subsection 4(1) and Paragraph 9(1)(b)) Exemption Order (Security, Safety and International Relations), No. 2004-1](https://www.indexdata.org/radiocommunication-act-subsection-41-and-paragraph-91b-exemption-order-security-safety-and-international-relations-no-2004-1/)** — `2026-09-30` | `6 Pages`
-- `[`SOR-2002-224`]` **[Radiocommunication Act (Subsection 4(1) and Paragraph 9(1)(b)) Exemption Order (Security and Safety, International Relations and National Defence), No. 2002-2](https://www.indexdata.org/radiocommunication-act-subsection-41-and-paragraph-91b-exemption-order-security-and-safety-international-relations-and-national-defence-no-2002-2/)** — `2026-09-30` | `6 Pages`
 
 ### [Health Canada](https://www.indexdata.org/canada/health-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/health-canada/](https://www.indexdata.org/canada/health-canada/) | [RSS Feed](https://www.indexdata.org/canada/health-canada/feed/)
@@ -1443,6 +1445,7 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/health-canada/](h
 ### [Natural Resources Canada](https://www.indexdata.org/canada/natural-resources-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/natural-resources-canada/](https://www.indexdata.org/canada/natural-resources-canada/) | [RSS Feed](https://www.indexdata.org/canada/natural-resources-canada/feed/)
 
+- `[`SOR-79-15`]` **[Handling of Carloads of Explosives on Railway Trackage Regulations](https://www.indexdata.org/handling-of-carloads-of-explosives-on-railway-trackage-regulations/)** — `2026-09-30` | `3 Pages`
 - `[`SOR-2025-37`]` **[Order Declaring that the Regulations Respecting Reduction in the Release of Methane and Certain Volatile Organic Compounds (Upstream Oil and Gas Sector) Do Not Apply in British Columbia, 2025](https://www.indexdata.org/order-declaring-that-the-regulations-respecting-reduction-in-the-release-of-methane-and-certain-volatile-organic-compounds-upstream-oil-and-gas-sector-do-not-apply-in-british-columbia-2025/)** — `2026-09-30` | `6 Pages`
 - `[`SOR-2025-219`]` **[Nuclear Security Regulations](https://www.indexdata.org/nuclear-security-regulations/)** — `2026-09-30` | `72 Pages`
 - `[`SOR-2025-213`]` **[Order Declaring that the Regulations Respecting Reduction in the Release of Methane and Certain Volatile Organic Compounds (Upstream Oil and Gas Sector) Do Not Apply in Alberta, 2025](https://www.indexdata.org/order-declaring-that-the-regulations-respecting-reduction-in-the-release-of-methane-and-certain-volatile-organic-compounds-upstream-oil-and-gas-sector-do-not-apply-in-alberta-2025/)** — `2026-09-30` | `6 Pages`
@@ -1560,19 +1563,6 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/agriculture-and-a
 - `[`SOR-2013-243`]` **[Ontario Grain Order](https://www.indexdata.org/ontario-grain-order/)** — `2026-09-30` | `6 Pages`
 - `[`SOR-2005-220`]` **[Weed Seeds Order, 2005](https://www.indexdata.org/weed-seeds-order-2005/)** — `2026-09-30` | `3 Pages`
 
-### [Immigration, Refugees and Citizenship Canada](https://www.indexdata.org/canada/immigration-refugees-and-citizenship-canada/)
-Canonical Authority Archive: [https://www.indexdata.org/canada/immigration-refugees-and-citizenship-canada/](https://www.indexdata.org/canada/immigration-refugees-and-citizenship-canada/) | [RSS Feed](https://www.indexdata.org/canada/immigration-refugees-and-citizenship-canada/feed/)
-
-- `[`SOR-2026-68`]` **[College of Immigration and Citizenship Consultants Regulations](https://www.indexdata.org/college-of-immigration-and-citizenship-consultants-regulations/)** — `2026-09-30` | `33 Pages`
-- `[`SOR-2022-128`]` **[Code of Professional Conduct for College of Immigration and Citizenship Consultants Licensees](https://www.indexdata.org/code-of-professional-conduct-for-college-of-immigration-and-citizenship-consultants-licensees/)** — `2026-09-30` | `31 Pages`
-- `[`SOR-2021-25`]` **[Cross-border Movement of Hazardous Waste and Hazardous Recyclable Material Regulations](https://www.indexdata.org/cross-border-movement-of-hazardous-waste-and-hazardous-recyclable-material-regulations/)** — `2026-09-30` | `238 Pages`
-- `[`SOR-2015-124`]` **[Citizenship Regulations, No. 2](https://www.indexdata.org/citizenship-regulations-no-2/)** — `2026-09-30` | `25 Pages`
-- `[`SOR-2012-255`]` **[Oath or Solemn Affirmation of Office Rules (Immigration and Refugee Board)](https://www.indexdata.org/oath-or-solemn-affirmation-of-office-rules-immigration-and-refugee-board/)** — `2026-09-30` | `5 Pages`
-- `[`SOR-2011-142`]` **[Regulations Designating a Body for the Purposes of Paragraph 91(2)(c) of the Immigration and Refugee Protection Act](https://www.indexdata.org/regulations-designating-a-body-for-the-purposes-of-paragraph-912c-of-the-immigration-and-refugee-protection-act/)** — `2026-09-30` | `6 Pages`
-- `[`SOR-2004-99`]` **[Tax Court of Canada Rules of Procedure Respecting the Customs Act (Informal Procedure)](https://www.indexdata.org/tax-court-of-canada-rules-of-procedure-respecting-the-customs-act-informal-procedure/)** — `2026-09-30` | `26 Pages`
-- `[`SOR-2002-231`]` **[Oath or Solemn Affirmation of Office Rules (Immigration and Refugee Board)](https://www.indexdata.org/oath-or-solemn-affirmation-of-office-rules-immigration-and-refugee-board-2/)** — `2026-09-30` | `3 Pages`
-- `[`SOR-2002-227`]` **[Immigration and Refugee Protection Regulations](https://www.indexdata.org/immigration-and-refugee-protection-regulations/)** — `2026-09-30` | `417 Pages`
-
 ### [Public Safety Canada](https://www.indexdata.org/canada/public-safety-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/public-safety-canada/](https://www.indexdata.org/canada/public-safety-canada/) | [RSS Feed](https://www.indexdata.org/canada/public-safety-canada/feed/)
 
@@ -1597,14 +1587,16 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/employment-and-so
 - `[`SOR-2008-222`]` **[Wage Earner Protection Program Regulations](https://www.indexdata.org/wage-earner-protection-program-regulations/)** — `2026-09-30` | `14 Pages`
 - `[`SOR-2008-115`]` **[Electronic Alternatives Regulations for the Purposes of Subsection 254(1) of the Canada Labour Code](https://www.indexdata.org/electronic-alternatives-regulations-for-the-purposes-of-subsection-2541-of-the-canada-labour-code/)** — `2026-09-30` | `6 Pages`
 
-### [Department of National Defence](https://www.indexdata.org/canada/department-of-national-defence/)
-Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-national-defence/](https://www.indexdata.org/canada/department-of-national-defence/) | [RSS Feed](https://www.indexdata.org/canada/department-of-national-defence/feed/)
+### [Immigration, Refugees and Citizenship Canada](https://www.indexdata.org/canada/immigration-refugees-and-citizenship-canada/)
+Canonical Authority Archive: [https://www.indexdata.org/canada/immigration-refugees-and-citizenship-canada/](https://www.indexdata.org/canada/immigration-refugees-and-citizenship-canada/) | [RSS Feed](https://www.indexdata.org/canada/immigration-refugees-and-citizenship-canada/feed/)
 
-- `[`SOR-2025-46`]` **[Rules of Practice and Procedure of the Chief Military Judge](https://www.indexdata.org/rules-of-practice-and-procedure-of-the-chief-military-judge/)** — `2026-09-30` | `37 Pages`
-- `[`SOR-2022-9`]` **[Rules of Procedure for Hearings Before the Military Police Complaints Commission, 2022](https://www.indexdata.org/rules-of-procedure-for-hearings-before-the-military-police-complaints-commission-2022/)** — `2026-09-30` | `41 Pages`
-- `[`SOR-2018-217`]` **[Military Airworthiness Investigation Regulations](https://www.indexdata.org/military-airworthiness-investigation-regulations/)** — `2026-09-30` | `27 Pages`
-- `[`SOR-2011-254`]` **[Transfer of the Communications Security Establishment in the Department of National Defence Regulations](https://www.indexdata.org/transfer-of-the-communications-security-establishment-in-the-department-of-national-defence-regulations/)** — `2026-09-30` | `5 Pages`
-- `[`SOR-2002-241`]` **[Rules of Procedure for Hearings Before the Military Police Complaints Commission](https://www.indexdata.org/rules-of-procedure-for-hearings-before-the-military-police-complaints-commission/)** — `2026-09-30` | `3 Pages`
+- `[`SOR-2026-68`]` **[College of Immigration and Citizenship Consultants Regulations](https://www.indexdata.org/college-of-immigration-and-citizenship-consultants-regulations/)** — `2026-09-30` | `33 Pages`
+- `[`SOR-2022-128`]` **[Code of Professional Conduct for College of Immigration and Citizenship Consultants Licensees](https://www.indexdata.org/code-of-professional-conduct-for-college-of-immigration-and-citizenship-consultants-licensees/)** — `2026-09-30` | `31 Pages`
+- `[`SOR-2021-25`]` **[Cross-border Movement of Hazardous Waste and Hazardous Recyclable Material Regulations](https://www.indexdata.org/cross-border-movement-of-hazardous-waste-and-hazardous-recyclable-material-regulations/)** — `2026-09-30` | `238 Pages`
+- `[`SOR-2015-124`]` **[Citizenship Regulations, No. 2](https://www.indexdata.org/citizenship-regulations-no-2/)** — `2026-09-30` | `25 Pages`
+- `[`SOR-2012-255`]` **[Oath or Solemn Affirmation of Office Rules (Immigration and Refugee Board)](https://www.indexdata.org/oath-or-solemn-affirmation-of-office-rules-immigration-and-refugee-board/)** — `2026-09-30` | `5 Pages`
+- `[`SOR-2011-142`]` **[Regulations Designating a Body for the Purposes of Paragraph 91(2)(c) of the Immigration and Refugee Protection Act](https://www.indexdata.org/regulations-designating-a-body-for-the-purposes-of-paragraph-912c-of-the-immigration-and-refugee-protection-act/)** — `2026-09-30` | `6 Pages`
+- `[`SOR-2004-99`]` **[Tax Court of Canada Rules of Procedure Respecting the Customs Act (Informal Procedure)](https://www.indexdata.org/tax-court-of-canada-rules-of-procedure-respecting-the-customs-act-informal-procedure/)** — `2026-09-30` | `26 Pages`
 
 ### [Fisheries and Oceans Canada](https://www.indexdata.org/canada/fisheries-and-oceans-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/fisheries-and-oceans-canada/](https://www.indexdata.org/canada/fisheries-and-oceans-canada/) | [RSS Feed](https://www.indexdata.org/canada/fisheries-and-oceans-canada/feed/)
@@ -1614,6 +1606,14 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/fisheries-and-oce
 - `[`SOR-2014-91`]` **[Regulations Establishing Conditions for Making Regulations Under Subsection 36(5.2) of the Fisheries Act](https://www.indexdata.org/regulations-establishing-conditions-for-making-regulations-under-subsection-365-2-of-the-fisheries-act/)** — `2026-09-30` | `8 Pages`
 - `[`SOR-2013-191`]` **[Applications for Authorization under Paragraph 35(2)(b) of the Fisheries Act Regulations](https://www.indexdata.org/applications-for-authorization-under-paragraph-352b-of-the-fisheries-act-regulations/)** — `2026-09-30` | `3 Pages`
 - `[`SOR-2010-270`]` **[Pacific Aquaculture Regulations](https://www.indexdata.org/pacific-aquaculture-regulations/)** — `2026-09-30` | `11 Pages`
+
+### [Department of National Defence](https://www.indexdata.org/canada/department-of-national-defence/)
+Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-national-defence/](https://www.indexdata.org/canada/department-of-national-defence/) | [RSS Feed](https://www.indexdata.org/canada/department-of-national-defence/feed/)
+
+- `[`SOR-2025-46`]` **[Rules of Practice and Procedure of the Chief Military Judge](https://www.indexdata.org/rules-of-practice-and-procedure-of-the-chief-military-judge/)** — `2026-09-30` | `37 Pages`
+- `[`SOR-2022-9`]` **[Rules of Procedure for Hearings Before the Military Police Complaints Commission, 2022](https://www.indexdata.org/rules-of-procedure-for-hearings-before-the-military-police-complaints-commission-2022/)** — `2026-09-30` | `41 Pages`
+- `[`SOR-2018-217`]` **[Military Airworthiness Investigation Regulations](https://www.indexdata.org/military-airworthiness-investigation-regulations/)** — `2026-09-30` | `27 Pages`
+- `[`SOR-2011-254`]` **[Transfer of the Communications Security Establishment in the Department of National Defence Regulations](https://www.indexdata.org/transfer-of-the-communications-security-establishment-in-the-department-of-national-defence-regulations/)** — `2026-09-30` | `5 Pages`
 
 ---
 

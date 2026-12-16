@@ -5,15 +5,15 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/european-union/feed/](https://www.indexdata.org/european-union/feed/)  
 **Wikidata Sovereign Entity:** [`Q458`](https://www.wikidata.org/wiki/Q458)  
 **Governing Open-Government Framework:** *Commission Decision 2011/833/EU*  
-**Total Indexed Dossiers in European Union:** `5,577` across `30` issuing authorities  
+**Total Indexed Dossiers in European Union:** `5,579` across `30` issuing authorities  
 **Catalog Volumes:** [Part 1](european-union.md) | [Part 2](european-union-part-2.md) | **[Part 3 (Current)]** | [Part 4](european-union-part-4.md)  
-**Last Automated Sync:** `2026-12-16 16:11 UTC`
+**Last Automated Sync:** `2026-12-16 17:13 UTC`
 
 ---
 
 ## Issuing Authorities in European Union (30 Authorities)
 
-- **[European Investment Bank (EIB)](https://www.indexdata.org/european-union/european-investment-bank-eib/)** (`2,561` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-investment-bank-eib/) | [RSS Feed](https://www.indexdata.org/european-union/european-investment-bank-eib/feed/) | [Wikidata `Q192247`](https://www.wikidata.org/wiki/Q192247)
+- **[European Investment Bank (EIB)](https://www.indexdata.org/european-union/european-investment-bank-eib/)** (`2,563` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-investment-bank-eib/) | [RSS Feed](https://www.indexdata.org/european-union/european-investment-bank-eib/feed/) | [Wikidata `Q192247`](https://www.wikidata.org/wiki/Q192247)
 - **[European Commission](https://www.indexdata.org/european-union/european-commission/)** (`1,070` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-commission/) | [RSS Feed](https://www.indexdata.org/european-union/european-commission/feed/)
 - **[European Parliament and Council of the EU](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-eu/)** (`646` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-eu/) | [RSS Feed](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-eu/feed/)
 - **[Council of the European Union](https://www.indexdata.org/european-union/council-of-the-european-union/)** (`642` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/council-of-the-european-union/) | [RSS Feed](https://www.indexdata.org/european-union/council-of-the-european-union/feed/)
@@ -46,11 +46,13 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 5,577)
+## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 5,579)
 
 ### [European Investment Bank (EIB)](https://www.indexdata.org/european-union/european-investment-bank-eib/)
 Canonical Authority Archive: [https://www.indexdata.org/european-union/european-investment-bank-eib/](https://www.indexdata.org/european-union/european-investment-bank-eib/) | [RSS Feed](https://www.indexdata.org/european-union/european-investment-bank-eib/feed/)
 
+- `[`EIB-PIPE-20080549_esia1_en`]` **[EIB Project Environmental Assessment: 20080549 Esia1](https://www.indexdata.org/eib-project-environmental-assessment-20080549-esia1/)** — `2025-04-15` | `151 Pages`
+- `[`EIB-PIPE-20080546_eis_en`]` **[EIB Project Environmental Assessment: 20080546 eis](https://www.indexdata.org/eib-project-environmental-assessment-20080546-eis/)** — `2025-04-15` | `141 Pages`
 - `[`EIB-PIPE-20080519_nts_en`]` **[EIB Project Environmental Assessment: 20080519 Non-Technical Summary (NTS)](https://www.indexdata.org/eib-project-environmental-assessment-20080519-non-technical-summary-nts/)** — `2025-04-15` | `4 Pages`
 - `[`EIB-PIPE-20080491_eia_en`]` **[EIB Project Environmental Assessment: 20080491 Environmental Impact Assessment (EIA)](https://www.indexdata.org/eib-project-environmental-assessment-20080491-environmental-impact-assessment-eia/)** — `2025-04-15` | `271 Pages`
 - `[`EIB-PIPE-20080466_nts_en`]` **[EIB Project Environmental Assessment: 20080466 Non-Technical Summary (NTS)](https://www.indexdata.org/eib-project-environmental-assessment-20080466-non-technical-summary-nts/)** — `2025-04-15` | `16 Pages`
@@ -1549,8 +1551,6 @@ Canonical Authority Archive: [https://www.indexdata.org/european-union/european-
 - `[`EIB-EFS-eibis_2017_hungary_en`]` **[EIB Investment Survey (EIBIS) 2017 Hungary](https://www.indexdata.org/eib-investment-survey-eibis-2017-hungary/)** — `2025-04-14` | `24 Pages`
 - `[`EIB-EFS-eibis_2017_greece_en`]` **[EIB Investment Survey (EIBIS) 2017 Greece](https://www.indexdata.org/eib-investment-survey-eibis-2017-greece/)** — `2025-04-14` | `24 Pages`
 - `[`EIB-EFS-eibis_2017_germany_en`]` **[EIB Investment Survey (EIBIS) 2017 Germany](https://www.indexdata.org/eib-investment-survey-eibis-2017-germany/)** — `2025-04-14` | `24 Pages`
-- `[`EIB-EFS-eibis_2017_france_en`]` **[EIB Investment Survey (EIBIS) 2017 France](https://www.indexdata.org/eib-investment-survey-eibis-2017-france/)** — `2025-04-14` | `24 Pages`
-- `[`EIB-EFS-eibis_2017_finland_en`]` **[EIB Investment Survey (EIBIS) 2017 Finland](https://www.indexdata.org/eib-investment-survey-eibis-2017-finland/)** — `2025-04-14` | `24 Pages`
 
 ---
 

@@ -5,15 +5,15 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/european-union/feed/](https://www.indexdata.org/european-union/feed/)  
 **Wikidata Sovereign Entity:** [`Q458`](https://www.wikidata.org/wiki/Q458)  
 **Governing Open-Government Framework:** *Commission Decision 2011/833/EU*  
-**Total Indexed Dossiers in European Union:** `5,577` across `30` issuing authorities  
+**Total Indexed Dossiers in European Union:** `5,579` across `30` issuing authorities  
 **Catalog Volumes:** [Part 1](european-union.md) | **[Part 2 (Current)]** | [Part 3](european-union-part-3.md) | [Part 4](european-union-part-4.md)  
-**Last Automated Sync:** `2026-12-16 16:11 UTC`
+**Last Automated Sync:** `2026-12-16 17:13 UTC`
 
 ---
 
 ## Issuing Authorities in European Union (30 Authorities)
 
-- **[European Investment Bank (EIB)](https://www.indexdata.org/european-union/european-investment-bank-eib/)** (`2,561` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-investment-bank-eib/) | [RSS Feed](https://www.indexdata.org/european-union/european-investment-bank-eib/feed/) | [Wikidata `Q192247`](https://www.wikidata.org/wiki/Q192247)
+- **[European Investment Bank (EIB)](https://www.indexdata.org/european-union/european-investment-bank-eib/)** (`2,563` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-investment-bank-eib/) | [RSS Feed](https://www.indexdata.org/european-union/european-investment-bank-eib/feed/) | [Wikidata `Q192247`](https://www.wikidata.org/wiki/Q192247)
 - **[European Commission](https://www.indexdata.org/european-union/european-commission/)** (`1,070` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-commission/) | [RSS Feed](https://www.indexdata.org/european-union/european-commission/feed/)
 - **[European Parliament and Council of the EU](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-eu/)** (`646` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-eu/) | [RSS Feed](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-eu/feed/)
 - **[Council of the European Union](https://www.indexdata.org/european-union/council-of-the-european-union/)** (`642` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/council-of-the-european-union/) | [RSS Feed](https://www.indexdata.org/european-union/council-of-the-european-union/feed/)
@@ -46,7 +46,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 5,577)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 5,579)
 
 ### [European Commission](https://www.indexdata.org/european-union/european-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/european-union/european-commission/](https://www.indexdata.org/european-union/european-commission/) | [RSS Feed](https://www.indexdata.org/european-union/european-commission/feed/)
@@ -541,6 +541,8 @@ Canonical Authority Archive: [https://www.indexdata.org/european-union/european-
 ### [European Parliament and Council of the EU](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-eu/)
 Canonical Authority Archive: [https://www.indexdata.org/european-union/european-parliament-and-council-of-the-eu/](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-eu/) | [RSS Feed](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-eu/feed/)
 
+- `[`CELEX-32026D0712`]` **[Commission Implementing Decision (EU) 2026/712 of 24 March 2026 authorising Belgium to derogate from technical requirements of Annexes II and V to Directive (EU) 2016/1629 of the European Parliament and of the Council for a tugboat HAVENSLEEPBOOT 21 (notified under document C(2026) 1910)](https://www.indexdata.org/commission-implementing-decision-eu-2026-712-of-24-march-2026-authorising-belgium-to-derogate-from-technical-requirements-of-annexes-ii-and-v-to-directive-eu-2016-1629-of-the-europe/)** — `2026-03-24` | `5 Pages`
+- `[`CELEX-32026R1188`]` **[Commission Delegated Regulation (EU) 2026/1188 of 23 March 2026 amending Annex II to Regulation (EU) 2018/858 of the European Parliament and of the Council as regards the environmental performance and emission requirements for vehicles produced in unlimited series and for special purpose vehicles, the automated valet parking for vehicles produced in unlimited series, the electric safety and advanced driver distraction warning requirements for vehicles produced in small series and special purpose vehicles and updating the list of alternative UN Regulations in Part II of that Annex](https://www.indexdata.org/commission-delegated-regulation-eu-2026-1188-of-23-march-2026-amending-annex-ii-to-regulation-eu-2018-858-of-the-european-parliament-and-of-the-council-as-regards-the-environmental/)** — `2026-03-23` | `42 Pages`
 - `[`CELEX-32026R0702`]` **[Commission Implementing Regulation (EU) 2026/702 of 23 March 2026 amending Commission Implementing Regulation (EU) 2021/1266 imposing a definitive anti-dumping duty on imports of biodiesel originating in the United States of America following an expiry review pursuant to Article 11(2) of Regulation (EU) 2016/1036 of the European Parliament and of the Council and Commission Implementing Regulation (EU) 2021/1267 imposing definitive countervailing duties on imports of biodiesel originating in the United States of America following an expiry review pursuant to Article 18 of Regulation (EU) 2016/1037 of the European Parliament and of the Council](https://www.indexdata.org/commission-implementing-regulation-eu-2026-702-of-23-march-2026-amending-commission-implementing-regulation-eu-2021-1266-imposing-a-definitive-anti-dumping-duty-on-imports-of-biodiesel-o/)** — `2026-03-23` | `2 Pages`
 - `[`CELEX-32026R0699`]` **[Commission Delegated Regulation (EU) 2026/699 of 23 March 2026 amending Regulation (EU) 2018/858 of the European Parliament and of the Council as regards the standardised access to vehicle on-board diagnostics information and repair and maintenance information, and the requirements and procedures for secure access to on-board diagnostic information](https://www.indexdata.org/commission-delegated-regulation-eu-2026-699-of-23-march-2026-amending-regulation-eu-2018-858-of-the-european-parliament-and-of-the-council-as-regards-the-standardised-access-to-vehicle-o/)** — `2026-03-23` | `18 Pages`
 - `[`CELEX-32026R1451`]` **[Commission Delegated Regulation (EU) 2026/1451 of 20 March 2026 amending Regulation (EU) 2017/745 of the European Parliament and of the Council as regards the list of implantable devices and class III devices exempted from the obligation to perform clinical investigations](https://www.indexdata.org/commission-delegated-regulation-eu-2026-1451-of-20-march-2026-amending-regulation-eu-2017-745-of-the-european-parliament-and-of-the-council-as-regards-the-list-of-implantable-devices-and/)** — `2026-03-20` | `2 Pages`
@@ -1211,8 +1213,6 @@ Canonical Authority Archive: [https://www.indexdata.org/european-union/european-
 - `[`EIB-PIPE-20080665_eia1_en`]` **[EIB Project Environmental Assessment: 20080665 Eia1](https://www.indexdata.org/eib-project-environmental-assessment-20080665-eia1/)** — `2025-04-15` | `57 Pages`
 - `[`EIB-PIPE-20080654_nts2_en`]` **[EIB Project Environmental Assessment: 20080654 Nts2](https://www.indexdata.org/eib-project-environmental-assessment-20080654-nts2/)** — `2025-04-15` | `25 Pages`
 - `[`EIB-PIPE-20080549_esia_en`]` **[EIB Project Environmental Assessment: 20080549 Environmental and Social Impact Assessment (ESIA)](https://www.indexdata.org/eib-project-environmental-assessment-20080549-environmental-and-social-impact-assessment-esia/)** — `2025-04-15` | `149 Pages`
-- `[`EIB-PIPE-20080549_esia1_en`]` **[EIB Project Environmental Assessment: 20080549 Esia1](https://www.indexdata.org/eib-project-environmental-assessment-20080549-esia1/)** — `2025-04-15` | `151 Pages`
-- `[`EIB-PIPE-20080546_eis_en`]` **[EIB Project Environmental Assessment: 20080546 eis](https://www.indexdata.org/eib-project-environmental-assessment-20080546-eis/)** — `2025-04-15` | `141 Pages`
 
 ### [Council of the European Union](https://www.indexdata.org/european-union/council-of-the-european-union/)
 Canonical Authority Archive: [https://www.indexdata.org/european-union/council-of-the-european-union/](https://www.indexdata.org/european-union/council-of-the-european-union/) | [RSS Feed](https://www.indexdata.org/european-union/council-of-the-european-union/feed/)

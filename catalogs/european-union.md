@@ -5,15 +5,15 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/european-union/feed/](https://www.indexdata.org/european-union/feed/)  
 **Wikidata Sovereign Entity:** [`Q458`](https://www.wikidata.org/wiki/Q458)  
 **Governing Open-Government Framework:** *Commission Decision 2011/833/EU*  
-**Total Indexed Dossiers in European Union:** `5,577` across `30` issuing authorities  
+**Total Indexed Dossiers in European Union:** `5,579` across `30` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](european-union-part-2.md) | [Part 3](european-union-part-3.md) | [Part 4](european-union-part-4.md)  
-**Last Automated Sync:** `2026-12-16 16:11 UTC`
+**Last Automated Sync:** `2026-12-16 17:13 UTC`
 
 ---
 
 ## Issuing Authorities in European Union (30 Authorities)
 
-- **[European Investment Bank (EIB)](https://www.indexdata.org/european-union/european-investment-bank-eib/)** (`2,561` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-investment-bank-eib/) | [RSS Feed](https://www.indexdata.org/european-union/european-investment-bank-eib/feed/) | [Wikidata `Q192247`](https://www.wikidata.org/wiki/Q192247)
+- **[European Investment Bank (EIB)](https://www.indexdata.org/european-union/european-investment-bank-eib/)** (`2,563` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-investment-bank-eib/) | [RSS Feed](https://www.indexdata.org/european-union/european-investment-bank-eib/feed/) | [Wikidata `Q192247`](https://www.wikidata.org/wiki/Q192247)
 - **[European Commission](https://www.indexdata.org/european-union/european-commission/)** (`1,070` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-commission/) | [RSS Feed](https://www.indexdata.org/european-union/european-commission/feed/)
 - **[European Parliament and Council of the EU](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-eu/)** (`646` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-eu/) | [RSS Feed](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-eu/feed/)
 - **[Council of the European Union](https://www.indexdata.org/european-union/council-of-the-european-union/)** (`642` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/council-of-the-european-union/) | [RSS Feed](https://www.indexdata.org/european-union/council-of-the-european-union/feed/)
@@ -46,7 +46,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 5,577)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 5,579)
 
 ### [European Commission](https://www.indexdata.org/european-union/european-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/european-union/european-commission/](https://www.indexdata.org/european-union/european-commission/) | [RSS Feed](https://www.indexdata.org/european-union/european-commission/feed/)
@@ -1288,8 +1288,6 @@ Canonical Authority Archive: [https://www.indexdata.org/european-union/european-
 - `[`CELEX-32026D0850`]` **[Decision (EU) 2026/850 of the European Parliament and of the Council of 26 March 2026 on the mobilisation of the European Globalisation Adjustment Fund for Displaced Workers following an application from Austria – EGF/2025/005 AT/KTM](https://www.indexdata.org/decision-eu-2026-850-of-the-european-parliament-and-of-the-council-of-26-march-2026-on-the-mobilisation-of-the-european-globalisation-adjustment-fund-for-displaced-workers-following-an-application-f/)** — `2026-03-26` | `2 Pages`
 - `[`CELEX-32026D0800`]` **[Decision (EU) 2026/800 of the European Parliament and of the Council of 25 March 2026 appointing the European Chief Prosecutor of the European Public Prosecutor’s Office](https://www.indexdata.org/decision-eu-2026-800-of-the-european-parliament-and-of-the-council-of-25-march-2026-appointing-the-european-chief-prosecutor-of-the-european-public-prosecutors-office/)** — `2026-03-25` | `2 Pages`
 - `[`CELEX-32026D0770`]` **[Commission Implementing Decision (EU) 2026/770 of 25 March 2026 on the request for registration, pursuant to Regulation (EU) 2019/788 of the European Parliament and of the Council, of the European citizens’ initiative entitled Fast, convenient, affordable, and above all climate-friendly transportation for all Europeans (notified under document C(2026) 2014)](https://www.indexdata.org/commission-implementing-decision-eu-2026-770-of-25-march-2026-on-the-request-for-registration-pursuant-to-regulation-eu-2019-788-of-the-european-parliament-and-of-the-council-of-the-eu/)** — `2026-03-25` | `2 Pages`
-- `[`CELEX-32026D0712`]` **[Commission Implementing Decision (EU) 2026/712 of 24 March 2026 authorising Belgium to derogate from technical requirements of Annexes II and V to Directive (EU) 2016/1629 of the European Parliament and of the Council for a tugboat HAVENSLEEPBOOT 21 (notified under document C(2026) 1910)](https://www.indexdata.org/commission-implementing-decision-eu-2026-712-of-24-march-2026-authorising-belgium-to-derogate-from-technical-requirements-of-annexes-ii-and-v-to-directive-eu-2016-1629-of-the-europe/)** — `2026-03-24` | `5 Pages`
-- `[`CELEX-32026R1188`]` **[Commission Delegated Regulation (EU) 2026/1188 of 23 March 2026 amending Annex II to Regulation (EU) 2018/858 of the European Parliament and of the Council as regards the environmental performance and emission requirements for vehicles produced in unlimited series and for special purpose vehicles, the automated valet parking for vehicles produced in unlimited series, the electric safety and advanced driver distraction warning requirements for vehicles produced in small series and special purpose vehicles and updating the list of alternative UN Regulations in Part II of that Annex](https://www.indexdata.org/commission-delegated-regulation-eu-2026-1188-of-23-march-2026-amending-annex-ii-to-regulation-eu-2018-858-of-the-european-parliament-and-of-the-council-as-regards-the-environmental/)** — `2026-03-23` | `42 Pages`
 
 ### [European Medicines Agency (EMA)](https://www.indexdata.org/european-union/european-medicines-agency-ema/)
 Canonical Authority Archive: [https://www.indexdata.org/european-union/european-medicines-agency-ema/](https://www.indexdata.org/european-union/european-medicines-agency-ema/) | [RSS Feed](https://www.indexdata.org/european-union/european-medicines-agency-ema/feed/)
@@ -1491,6 +1489,8 @@ Canonical Authority Archive: [https://www.indexdata.org/european-union/european-
 ### [European Investment Bank (EIB)](https://www.indexdata.org/european-union/european-investment-bank-eib/)
 Canonical Authority Archive: [https://www.indexdata.org/european-union/european-investment-bank-eib/](https://www.indexdata.org/european-union/european-investment-bank-eib/) | [RSS Feed](https://www.indexdata.org/european-union/european-investment-bank-eib/feed/)
 
+- `[`EIB-EMN-15861-policy-paper-1`]` **[EIB Institute & European Microfinance: Policy paper (1)](https://www.indexdata.org/eib-institute-european-microfinance-policy-paper-1/)** — `2026-12-16` | `4 Pages`
+- `[`EIB-EMN-15855-microfinance-advocacy-committee-investeu-paper-final-1`]` **[Microfinance Advocacy Committee &#8211; InvestEU paper &#8211; FINAL 1](https://www.indexdata.org/microfinance-advocacy-committee-investeu-paper-final-1/)** — `2026-12-16` | `7 Pages`
 - `[`EIB-EMN-15852-ac26_conferencetk`]` **[EIB Institute & European Microfinance: Ac26 Conferencetk](https://www.indexdata.org/eib-institute-european-microfinance-ac26-conferencetk/)** — `2026-12-15` | `27 Pages`
 - `[`EIB-EMN-15831-takeaway-document_ac26`]` **[EIB Institute & European Microfinance: Takeaway Document Ac26](https://www.indexdata.org/eib-institute-european-microfinance-takeaway-document-ac26/)** — `2026-12-09` | `27 Pages`
 - `[`EIB-EMN-15780-2-2-r4w_ia_greece_36-2-2`]` **[EIB Institute & European Microfinance: 2.2 r4w ia Greece 36 2 1](https://www.indexdata.org/eib-institute-european-microfinance-2-2-r4w-ia-greece-36-2-1/)** — `2026-11-17` | `91 Pages`
