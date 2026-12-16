@@ -4,16 +4,16 @@
 **Canonical Jurisdiction Archive Hub:** [https://www.indexdata.org/international/](https://www.indexdata.org/international/)  
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/international/feed/](https://www.indexdata.org/international/feed/)  
 **Governing Open-Government Framework:** *WB OA Policy / CC BY 3.0 IGO & CC BY 4.0*  
-**Total Indexed Dossiers in International:** `1,727` across `30` issuing authorities  
+**Total Indexed Dossiers in International:** `1,728` across `30` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](international-part-2.md)  
-**Last Automated Sync:** `2026-12-16 19:34 UTC`
+**Last Automated Sync:** `2026-12-16 20:51 UTC`
 
 ---
 
 ## Issuing Authorities in International (30 Authorities)
 
 - **[European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)** (`328` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/) | [Wikidata `Q1377617`](https://www.wikidata.org/wiki/Q1377617)
-- **[World Bank](https://www.indexdata.org/international/world-bank/)** (`319` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/) | [Wikidata `Q7164`](https://www.wikidata.org/wiki/Q7164)
+- **[World Bank](https://www.indexdata.org/international/world-bank/)** (`320` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/) | [Wikidata `Q7164`](https://www.wikidata.org/wiki/Q7164)
 - **[Food and Agriculture Organization (FAO)](https://www.indexdata.org/international/food-and-agriculture-organization-fao/)** (`285` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao/feed/) | [Wikidata `Q82151`](https://www.wikidata.org/wiki/Q82151)
 - **[European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)** (`151` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/) | [Wikidata `Q899683`](https://www.wikidata.org/wiki/Q899683)
 - **[European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/)** (`137` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/feed/) | [Wikidata `Q806640`](https://www.wikidata.org/wiki/Q806640)
@@ -45,7 +45,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 1,727)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 1,728)
 
 ### [European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-securities-and-markets-authority-esma/](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/)
@@ -382,6 +382,7 @@ Canonical Authority Archive: [https://www.indexdata.org/international/european-s
 ### [World Bank](https://www.indexdata.org/international/world-bank/)
 Canonical Authority Archive: [https://www.indexdata.org/international/world-bank/](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/)
 
+- `[`WB-WDS-218401`]` **[Peru - Harnessing the gender dividend for growth (Executive Summary)](https://www.indexdata.org/peru-harnessing-the-gender-dividend-for-growth-executive-summary/)** — `2026-12-16` | `10 Pages`
 - `[`WB-WDS-218395`]` **[Can AI and Digital Technology to Create Better Jobs for Informal Workers in Mozambique? : IE Design - Technical Note](https://www.indexdata.org/can-ai-and-digital-technology-to-create-better-jobs-for-informal-workers-in-mozambique-ie-design-technical-note/)** — `2026-12-16` | `2 Pages`
 - `[`WB-WDS-218387`]` **[Liberia - Climate and Health Vulnerability Assessment](https://www.indexdata.org/liberia-climate-and-health-vulnerability-assessment/)** — `2026-12-16` | `140 Pages`
 - `[`WB-WDS-218386`]` **[Policy, Notable Initiatives, and Gaps in Kenya ’s Maternity Protection Landscape](https://www.indexdata.org/policy-notable-initiatives-and-gaps-in-kenya-s-maternity-protection-landscape/)** — `2026-12-16` | `27 Pages`
@@ -1355,7 +1356,6 @@ Canonical Authority Archive: [https://www.indexdata.org/international/european-f
 - `[`EFSA-CELLAR-33558768-0485-11F0-9503-01AA75ED71A1`]` **[Prolonged cross-border multi-serovar Salmonella outbreak linked to consumption of sprouted seeds.](https://www.indexdata.org/prolonged-cross-border-multi-serovar-salmonella-outbreak-linked-to-consumption-of-sprouted-seeds/)** — `2025-03-18` | `25 Pages`
 - `[`EFSA-CELLAR-DC56CEF4-F575-11EF-B7DB-01AA75ED71A1`]` **[Statement of revenue and expenditure for the 2025 financial year – European Food Safety Authority (EFSA)](https://www.indexdata.org/statement-of-revenue-and-expenditure-for-the-2025-financial-year-european-food-safety-authority-efsa/)** — `2025-02-28` | `7 Pages`
 - `[`EFSA-CELLAR-57B197EC-F575-11EF-B7DB-01AA75ED71A1`]` **[Statement of revenue and expenditure for the 2024 financial year – European Food Safety Authority (EFSA) – amending budget No 3](https://www.indexdata.org/statement-of-revenue-and-expenditure-for-the-2024-financial-year-european-food-safety-authority-efsa-amending-budget-no-3/)** — `2025-02-28` | `5 Pages`
-- `[`EFSA-CELLAR-3C7B3CE9-E764-11EF-B5E9-01AA75ED71A1`]` **[The European food risk assessment fellowship programme. Series 7, 2023-2024.](https://www.indexdata.org/the-european-food-risk-assessment-fellowship-programme-series-7-2023-2024/)** — `2025-02-07` | `138 Pages`
 
 ### [European Insurance and Occupational Pensions Authority (EIOPA)](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/) | [RSS Feed](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/feed/)
