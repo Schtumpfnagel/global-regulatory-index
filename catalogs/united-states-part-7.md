@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,392` across `263` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,395` across `263` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | **[Part 7 (Current)]** | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-16 01:57 UTC`
+**Last Automated Sync:** `2026-12-16 02:19 UTC`
 
 ---
 
@@ -59,10 +59,10 @@
 - **[United States Congress](https://www.indexdata.org/united-states/united-states-congress/)** (`65` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-congress/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-congress/feed/)
 - **[Small Business Administration](https://www.indexdata.org/united-states/small-business-administration/)** (`64` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/small-business-administration/) | [RSS Feed](https://www.indexdata.org/united-states/small-business-administration/feed/)
 - **[Health and Human Services Department](https://www.indexdata.org/united-states/health-and-human-services-department/)** (`63` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/health-and-human-services-department/) | [RSS Feed](https://www.indexdata.org/united-states/health-and-human-services-department/feed/)
+- **[National Aeronautics and Space Administration (NASA)](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/)** (`63` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/) | [RSS Feed](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/feed/)
 - **[Centers for Disease Control and Prevention (CDC)](https://www.indexdata.org/united-states/centers-for-disease-control-and-prevention-cdc/)** (`62` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/centers-for-disease-control-and-prevention-cdc/) | [RSS Feed](https://www.indexdata.org/united-states/centers-for-disease-control-and-prevention-cdc/feed/)
 - **[General Services Administration](https://www.indexdata.org/united-states/general-services-administration/)** (`62` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/general-services-administration/) | [RSS Feed](https://www.indexdata.org/united-states/general-services-administration/feed/)
 - **[Children and Families Administration](https://www.indexdata.org/united-states/children-and-families-administration/)** (`60` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/children-and-families-administration/) | [RSS Feed](https://www.indexdata.org/united-states/children-and-families-administration/feed/)
-- **[National Aeronautics and Space Administration (NASA)](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/)** (`60` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/) | [RSS Feed](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/feed/)
 - **[Comptroller of the Currency](https://www.indexdata.org/united-states/comptroller-of-the-currency/)** (`57` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/comptroller-of-the-currency/) | [RSS Feed](https://www.indexdata.org/united-states/comptroller-of-the-currency/feed/)
 - **[Federal Aviation Administration (FAA)](https://www.indexdata.org/united-states/federal-aviation-administration-faa/)** (`57` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-aviation-administration-faa/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration-faa/feed/)
 - **[Congressional Research Service (CRS)](https://www.indexdata.org/united-states/congressional-research-service-crs/)** (`56` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/congressional-research-service-crs/) | [RSS Feed](https://www.indexdata.org/united-states/congressional-research-service-crs/feed/)
@@ -279,7 +279,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 9,001–10,500 of 16,392)
+## Indexed Statutory & Regulatory Dossiers (Records 9,001–10,500 of 16,395)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
@@ -613,7 +613,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-av
 - `[`2024-21178`]` **[Airworthiness Directives; ATR-GIE Avions de Transport Régional Airplanes](https://www.indexdata.org/airworthiness-directives-atr-gie-avions-de-transport-regional-airplanes-43/)** — `2024-09-18` | `3 Pages`
 - `[`2024-21177`]` **[Airworthiness Directives; Embraer S.A. Airplanes](https://www.indexdata.org/airworthiness-directives-embraer-s-a-airplanes-14/)** — `2024-09-18` | `4 Pages`
 - `[`2024-21176`]` **[Airworthiness Directives; MHI RJ Aviation ULC (Type Certificate Previously Held by Bombardier, Inc.) Airplanes](https://www.indexdata.org/airworthiness-directives-mhi-rj-aviation-ulc-type-certificate-previously-held-by-bombardier-inc-airplanes-19/)** — `2024-09-18` | `3 Pages`
-- `[`2024-21144`]` **[Airworthiness Directives; The Boeing Company Airplanes](https://www.indexdata.org/airworthiness-directives-the-boeing-company-airplanes-194/)** — `2024-09-18` | `4 Pages`
 
 ### [Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/environmental-protection-agency/](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
@@ -947,11 +946,11 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guar
 - `[`2024-21116`]` **[Safety Zone; Severe Weather, Natural and Other Disasters in Southeast Texas](https://www.indexdata.org/safety-zone-severe-weather-natural-and-other-disasters-in-southeast-texas/)** — `2024-09-19` | `4 Pages`
 - `[`2024-21230`]` **[Special Local Regulations; Clearwater Offshore Nationals; Gulf of Mexico; Clearwater, FL](https://www.indexdata.org/special-local-regulations-clearwater-offshore-nationals-gulf-of-mexico-clearwater-fl/)** — `2024-09-18` | `2 Pages`
 - `[`2024-21158`]` **[Safety Zone: Chelsea Day Fireworks, Boston Inner Harbor, Mystic River, Chelsea MA](https://www.indexdata.org/safety-zone-chelsea-day-fireworks-boston-inner-harbor-mystic-river-chelsea-ma/)** — `2024-09-18` | `3 Pages`
-- `[`2024-21157`]` **[Safety Zone; Christina River, Delaware River, Wilmington, DE](https://www.indexdata.org/safety-zone-christina-river-delaware-river-wilmington-de/)** — `2024-09-18` | `3 Pages`
 
 ### [National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
 
+- `[`2025-00552`]` **[Fisheries of the Caribbean, Gulf of Mexico, and South Atlantic; Snapper-Grouper Fishery of the South Atlantic; Amendment 59](https://www.indexdata.org/fisheries-of-the-caribbean-gulf-of-mexico-and-south-atlantic-snapper-grouper-fishery-of-the-south-atlantic-amendment-59/)** — `2025-01-14` | `11 Pages`
 - `[`2025-00625`]` **[Atlantic Highly Migratory Species; Atlantic Bluefin Tuna Fisheries; General Category January Through March Quota Transfer](https://www.indexdata.org/atlantic-highly-migratory-species-atlantic-bluefin-tuna-fisheries-general-category-january-through-march-quota-transfer-2/)** — `2025-01-13` | `3 Pages`
 - `[`2025-00536`]` **[Fisheries of the Northeastern United States; Atlantic Herring Fishery; 2025 Management Area 1B Possession Limit Adjustment](https://www.indexdata.org/fisheries-of-the-northeastern-united-states-atlantic-herring-fishery-2025-management-area-1b-possession-limit-adjustment/)** — `2025-01-13` | `2 Pages`
 - `[`2024-31315`]` **[International Fisheries; Pacific Tuna Fisheries; 2025-2026 Commercial Fishing Restrictions for Pacific Bluefin Tuna in the Eastern Pacific Ocean](https://www.indexdata.org/international-fisheries-pacific-tuna-fisheries-2025-2026-commercial-fishing-restrictions-for-pacific-bluefin-tuna-in-the-eastern-pacific-ocean-2/)** — `2024-12-30` | `6 Pages`
@@ -1523,6 +1522,22 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/consumer-p
 - `[`2024-22062`]` **[Safety Standard for Infant and Infant/Toddler Rockers; Supplemental Information; Notice of Availability and Request for Comment; Reopening of Comment Period](https://www.indexdata.org/safety-standard-for-infant-and-infant-toddler-rockers-supplemental-information-notice-of-availability-and-request-for-comment-reopening-of-comment-period/)** — `2024-10-02` | `2 Pages`
 - `[`2024-22063`]` **[Notice of Proposed Rulemaking: Safety Standard for Toys: Requirements for Toys Containing Button Cell or Coin Cell Batteries; Extension of Comment Period](https://www.indexdata.org/notice-of-proposed-rulemaking-safety-standard-for-toys-requirements-for-toys-containing-button-cell-or-coin-cell-batteries-extension-of-comment-period/)** — `2024-09-30` | `2 Pages`
 
+### [Homeland Security Department](https://www.indexdata.org/united-states/homeland-security-department/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/homeland-security-department/](https://www.indexdata.org/united-states/homeland-security-department/) | [RSS Feed](https://www.indexdata.org/united-states/homeland-security-department/feed/)
+
+- `[`2025-00553`]` **[Classification for Victims of Severe Forms of Trafficking in Persons; Eligibility for “T” Nonimmigrant Status; Correction](https://www.indexdata.org/classification-for-victims-of-severe-forms-of-trafficking-in-persons-eligibility-for-t-nonimmigrant-status-correction/)** — `2025-01-14` | `2 Pages`
+- `[`2024-31358`]` **[Immigration Bond Notifications](https://www.indexdata.org/immigration-bond-notifications/)** — `2025-01-06` | `23 Pages`
+- `[`2024-31210`]` **[Update to Procedures for Listing Designated Countries and Location of List](https://www.indexdata.org/update-to-procedures-for-listing-designated-countries-and-location-of-list/)** — `2024-12-27` | `2 Pages`
+- `[`2024-29617`]` **[Application of Certain Mandatory Bars in Fear Screenings](https://www.indexdata.org/application-of-certain-mandatory-bars-in-fear-screenings/)** — `2024-12-18` | `45 Pages`
+- `[`2024-29354`]` **[Modernizing H-1B Requirements, Providing Flexibility in the F-1 Program, and Program Improvements Affecting Other Nonimmigrant Workers](https://www.indexdata.org/modernizing-h-1b-requirements-providing-flexibility-in-the-f-1-program-and-program-improvements-affecting-other-nonimmigrant-workers/)** — `2024-12-18` | `147 Pages`
+- `[`2024-29353`]` **[Modernizing H-2 Program Requirements, Oversight, and Worker Protections](https://www.indexdata.org/modernizing-h-2-program-requirements-oversight-and-worker-protections/)** — `2024-12-18` | `134 Pages`
+- `[`2024-28584`]` **[Increase of the Automatic Extension Period of Employment Authorization and Documentation for Certain Employment Authorization Document Renewal Applicants](https://www.indexdata.org/increase-of-the-automatic-extension-period-of-employment-authorization-and-documentation-for-certain-employment-authorization-document-renewal-applicants/)** — `2024-12-13` | `60 Pages`
+- `[`2024-27631`]` **[Homeland Security Acquisition Regulation, Rescinding Reserve Officer Training Corps and Military Recruiting on Campus Clause (HSAR Case 2024-001)](https://www.indexdata.org/homeland-security-acquisition-regulation-rescinding-reserve-officer-training-corps-and-military-recruiting-on-campus-clause-hsar-case-2024-001/)** — `2024-11-25` | `3 Pages`
+- `[`2024-27456`]` **[Homeland Security Acquisition Regulation, Restrictions on Foreign Acquisition Update (HSAR Case 2024-002)](https://www.indexdata.org/homeland-security-acquisition-regulation-restrictions-on-foreign-acquisition-update-hsar-case-2024-002/)** — `2024-11-25` | `4 Pages`
+- `[`2024-23881`]` **[Minimum Standards for Driver's Licenses and Identification Cards Acceptable by Federal Agencies for Official Purposes; Waiver for Mobile Driver's Licenses](https://www.indexdata.org/minimum-standards-for-drivers-licenses-and-identification-cards-acceptable-by-federal-agencies-for-official-purposes-waiver-for-mobile-drivers-licenses/)** — `2024-10-25` | `47 Pages`
+- `[`2024-22303`]` **[Homeland Security Acquisition Regulation, Make Personal Protective Equipment in America Act Restrictions on Foreign Acquisition (HSAR Case 2024-003)](https://www.indexdata.org/homeland-security-acquisition-regulation-make-personal-protective-equipment-in-america-act-restrictions-on-foreign-acquisition-hsar-case-2024-003-2/)** — `2024-10-01` | `6 Pages`
+- `[`2024-22050`]` **[Designation of Qatar for the Visa Waiver Program](https://www.indexdata.org/designation-of-qatar-for-the-visa-waiver-program/)** — `2024-09-26` | `3 Pages`
+
 ### [Housing and Urban Development Department](https://www.indexdata.org/united-states/housing-and-urban-development-department/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/housing-and-urban-development-department/](https://www.indexdata.org/united-states/housing-and-urban-development-department/) | [RSS Feed](https://www.indexdata.org/united-states/housing-and-urban-development-department/feed/)
 
@@ -1570,21 +1585,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/rural-hous
 - `[`2024-24742`]` **[Updates to the Off-Farm Labor Housing (Off-FLH), Loan and Grant Rates and Terms; Clarification of Grant Agreement Terms](https://www.indexdata.org/updates-to-the-off-farm-labor-housing-off-flh-loan-and-grant-rates-and-terms-clarification-of-grant-agreement-terms/)** — `2024-10-25` | `3 Pages`
 - `[`2024-23506`]` **[Single Family Housing Section 502 Direct and Guaranteed Manufactured Housing Pilots](https://www.indexdata.org/single-family-housing-section-502-direct-and-guaranteed-manufactured-housing-pilots/)** — `2024-10-11` | `3 Pages`
 - `[`2024-21404`]` **[Single Family Housing Guaranteed Loan Program](https://www.indexdata.org/single-family-housing-guaranteed-loan-program-2/)** — `2024-09-19` | `5 Pages`
-
-### [Homeland Security Department](https://www.indexdata.org/united-states/homeland-security-department/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/homeland-security-department/](https://www.indexdata.org/united-states/homeland-security-department/) | [RSS Feed](https://www.indexdata.org/united-states/homeland-security-department/feed/)
-
-- `[`2024-31358`]` **[Immigration Bond Notifications](https://www.indexdata.org/immigration-bond-notifications/)** — `2025-01-06` | `23 Pages`
-- `[`2024-31210`]` **[Update to Procedures for Listing Designated Countries and Location of List](https://www.indexdata.org/update-to-procedures-for-listing-designated-countries-and-location-of-list/)** — `2024-12-27` | `2 Pages`
-- `[`2024-29617`]` **[Application of Certain Mandatory Bars in Fear Screenings](https://www.indexdata.org/application-of-certain-mandatory-bars-in-fear-screenings/)** — `2024-12-18` | `45 Pages`
-- `[`2024-29354`]` **[Modernizing H-1B Requirements, Providing Flexibility in the F-1 Program, and Program Improvements Affecting Other Nonimmigrant Workers](https://www.indexdata.org/modernizing-h-1b-requirements-providing-flexibility-in-the-f-1-program-and-program-improvements-affecting-other-nonimmigrant-workers/)** — `2024-12-18` | `147 Pages`
-- `[`2024-29353`]` **[Modernizing H-2 Program Requirements, Oversight, and Worker Protections](https://www.indexdata.org/modernizing-h-2-program-requirements-oversight-and-worker-protections/)** — `2024-12-18` | `134 Pages`
-- `[`2024-28584`]` **[Increase of the Automatic Extension Period of Employment Authorization and Documentation for Certain Employment Authorization Document Renewal Applicants](https://www.indexdata.org/increase-of-the-automatic-extension-period-of-employment-authorization-and-documentation-for-certain-employment-authorization-document-renewal-applicants/)** — `2024-12-13` | `60 Pages`
-- `[`2024-27631`]` **[Homeland Security Acquisition Regulation, Rescinding Reserve Officer Training Corps and Military Recruiting on Campus Clause (HSAR Case 2024-001)](https://www.indexdata.org/homeland-security-acquisition-regulation-rescinding-reserve-officer-training-corps-and-military-recruiting-on-campus-clause-hsar-case-2024-001/)** — `2024-11-25` | `3 Pages`
-- `[`2024-27456`]` **[Homeland Security Acquisition Regulation, Restrictions on Foreign Acquisition Update (HSAR Case 2024-002)](https://www.indexdata.org/homeland-security-acquisition-regulation-restrictions-on-foreign-acquisition-update-hsar-case-2024-002/)** — `2024-11-25` | `4 Pages`
-- `[`2024-23881`]` **[Minimum Standards for Driver's Licenses and Identification Cards Acceptable by Federal Agencies for Official Purposes; Waiver for Mobile Driver's Licenses](https://www.indexdata.org/minimum-standards-for-drivers-licenses-and-identification-cards-acceptable-by-federal-agencies-for-official-purposes-waiver-for-mobile-drivers-licenses/)** — `2024-10-25` | `47 Pages`
-- `[`2024-22303`]` **[Homeland Security Acquisition Regulation, Make Personal Protective Equipment in America Act Restrictions on Foreign Acquisition (HSAR Case 2024-003)](https://www.indexdata.org/homeland-security-acquisition-regulation-make-personal-protective-equipment-in-america-act-restrictions-on-foreign-acquisition-hsar-case-2024-003-2/)** — `2024-10-01` | `6 Pages`
-- `[`2024-22050`]` **[Designation of Qatar for the Visa Waiver Program](https://www.indexdata.org/designation-of-qatar-for-the-visa-waiver-program/)** — `2024-09-26` | `3 Pages`
 
 ### [Issuing Authority](https://www.indexdata.org/united-states/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/](https://www.indexdata.org/united-states/) | [RSS Feed](https://www.indexdata.org/united-states/feed/)
@@ -1667,18 +1667,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/food-and-n
 - `[`2024-24966`]` **[Food Distribution Programs: Improving Access and Parity](https://www.indexdata.org/food-distribution-programs-improving-access-and-parity-2/)** — `2024-10-31` | `31 Pages`
 - `[`2024-22096`]` **[Supplemental Nutrition Assistance Program (SNAP): Disaster Supplemental Nutrition Assistance Program (D-SNAP); Withdrawal](https://www.indexdata.org/supplemental-nutrition-assistance-program-snap-disaster-supplemental-nutrition-assistance-program-d-snap-withdrawal/)** — `2024-09-27` | `2 Pages`
 
-### [Patent and Trademark Office](https://www.indexdata.org/united-states/patent-and-trademark-office/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/patent-and-trademark-office/](https://www.indexdata.org/united-states/patent-and-trademark-office/) | [RSS Feed](https://www.indexdata.org/united-states/patent-and-trademark-office/feed/)
-
-- `[`2025-00274`]` **[Setting and Adjusting Trademark Fees During Fiscal Year 2025](https://www.indexdata.org/setting-and-adjusting-trademark-fees-during-fiscal-year-2025/)** — `2025-01-14` | `2 Pages`
-- `[`2025-00273`]` **[Setting and Adjusting Patent Fees During Fiscal Year 2025](https://www.indexdata.org/setting-and-adjusting-patent-fees-during-fiscal-year-2025/)** — `2025-01-14` | `2 Pages`
-- `[`2024-26821`]` **[Setting and Adjusting Patent Fees During Fiscal Year 2025](https://www.indexdata.org/setting-and-adjusting-patent-fees-during-fiscal-year-2025-2/)** — `2024-11-20` | `114 Pages`
-- `[`2024-26644`]` **[Setting and Adjusting Trademark Fees During Fiscal Year 2025](https://www.indexdata.org/setting-and-adjusting-trademark-fees-during-fiscal-year-2025-2/)** — `2024-11-18` | `30 Pages`
-- `[`2024-24755`]` **[Changes in Post-Registration Audit Selection for Affidavits or Declarations of Use, Continued Use, or Excusable Nonuse in Trademark Cases](https://www.indexdata.org/changes-in-post-registration-audit-selection-for-affidavits-or-declarations-of-use-continued-use-or-excusable-nonuse-in-trademark-cases/)** — `2024-10-28` | `3 Pages`
-- `[`2024-23319`]` **[Expanding Opportunities To Appear Before the Patent Trial and Appeal Board](https://www.indexdata.org/expanding-opportunities-to-appear-before-the-patent-trial-and-appeal-board/)** — `2024-10-10` | `8 Pages`
-- `[`2024-22194`]` **[Rules Governing Director Review of Patent Trial and Appeal Board Decisions](https://www.indexdata.org/rules-governing-director-review-of-patent-trial-and-appeal-board-decisions/)** — `2024-10-01` | `9 Pages`
-- `[`2024-21134`]` **[Rules Governing Motion To Amend Practice and Procedures in Trial Proceedings Under the America Invents Act Before the Patent Trial and Appeal Board](https://www.indexdata.org/rules-governing-motion-to-amend-practice-and-procedures-in-trial-proceedings-under-the-america-invents-act-before-the-patent-trial-and-appeal-board/)** — `2024-09-18` | `11 Pages`
-
 ### [Alcohol and Tobacco Tax and Trade Bureau](https://www.indexdata.org/united-states/alcohol-and-tobacco-tax-and-trade-bureau/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/alcohol-and-tobacco-tax-and-trade-bureau/](https://www.indexdata.org/united-states/alcohol-and-tobacco-tax-and-trade-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/alcohol-and-tobacco-tax-and-trade-bureau/feed/)
 
@@ -1722,6 +1710,17 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-re
 - `[`2024-26091`]` **[Federal Reserve Bank Capital Stock](https://www.indexdata.org/federal-reserve-bank-capital-stock-2/)** — `2024-11-12` | `2 Pages`
 - `[`2024-21909`]` **[Regulation D: Reserve Requirements of Depository Institutions](https://www.indexdata.org/regulation-d-reserve-requirements-of-depository-institutions-9/)** — `2024-09-25` | `2 Pages`
 - `[`2024-21908`]` **[Regulation A: Extensions of Credit by Federal Reserve Banks](https://www.indexdata.org/regulation-a-extensions-of-credit-by-federal-reserve-banks-8/)** — `2024-09-25` | `2 Pages`
+
+### [Patent and Trademark Office](https://www.indexdata.org/united-states/patent-and-trademark-office/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/patent-and-trademark-office/](https://www.indexdata.org/united-states/patent-and-trademark-office/) | [RSS Feed](https://www.indexdata.org/united-states/patent-and-trademark-office/feed/)
+
+- `[`2025-00274`]` **[Setting and Adjusting Trademark Fees During Fiscal Year 2025](https://www.indexdata.org/setting-and-adjusting-trademark-fees-during-fiscal-year-2025/)** — `2025-01-14` | `2 Pages`
+- `[`2025-00273`]` **[Setting and Adjusting Patent Fees During Fiscal Year 2025](https://www.indexdata.org/setting-and-adjusting-patent-fees-during-fiscal-year-2025/)** — `2025-01-14` | `2 Pages`
+- `[`2024-26821`]` **[Setting and Adjusting Patent Fees During Fiscal Year 2025](https://www.indexdata.org/setting-and-adjusting-patent-fees-during-fiscal-year-2025-2/)** — `2024-11-20` | `114 Pages`
+- `[`2024-26644`]` **[Setting and Adjusting Trademark Fees During Fiscal Year 2025](https://www.indexdata.org/setting-and-adjusting-trademark-fees-during-fiscal-year-2025-2/)** — `2024-11-18` | `30 Pages`
+- `[`2024-24755`]` **[Changes in Post-Registration Audit Selection for Affidavits or Declarations of Use, Continued Use, or Excusable Nonuse in Trademark Cases](https://www.indexdata.org/changes-in-post-registration-audit-selection-for-affidavits-or-declarations-of-use-continued-use-or-excusable-nonuse-in-trademark-cases/)** — `2024-10-28` | `3 Pages`
+- `[`2024-23319`]` **[Expanding Opportunities To Appear Before the Patent Trial and Appeal Board](https://www.indexdata.org/expanding-opportunities-to-appear-before-the-patent-trial-and-appeal-board/)** — `2024-10-10` | `8 Pages`
+- `[`2024-22194`]` **[Rules Governing Director Review of Patent Trial and Appeal Board Decisions](https://www.indexdata.org/rules-governing-director-review-of-patent-trial-and-appeal-board-decisions/)** — `2024-10-01` | `9 Pages`
 
 ### [Personnel Management Office](https://www.indexdata.org/united-states/personnel-management-office/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/personnel-management-office/](https://www.indexdata.org/united-states/personnel-management-office/) | [RSS Feed](https://www.indexdata.org/united-states/personnel-management-office/feed/)
@@ -2009,6 +2008,13 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/surface-mi
 - `[`2024-26781`]` **[Montana Regulatory Program/Reclamation Plan](https://www.indexdata.org/montana-regulatory-program-reclamation-plan/)** — `2024-11-19` | `5 Pages`
 - `[`2024-22327`]` **[Ohio Abandoned Mine Land Reclamation Plan](https://www.indexdata.org/ohio-abandoned-mine-land-reclamation-plan/)** — `2024-09-30` | `6 Pages`
 
+### [U.S. Customs and Border Protection](https://www.indexdata.org/united-states/u-s-customs-and-border-protection/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-customs-and-border-protection/](https://www.indexdata.org/united-states/u-s-customs-and-border-protection/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-customs-and-border-protection/feed/)
+
+- `[`2025-00551`]` **[Entry of Low-Value Shipments](https://www.indexdata.org/entry-of-low-value-shipments/)** — `2025-01-14` | `28 Pages`
+- `[`2024-31331`]` **[Automated Commercial Environment (ACE) Electronic Export Manifest for Rail Cargo](https://www.indexdata.org/automated-commercial-environment-ace-electronic-export-manifest-for-rail-cargo-2/)** — `2025-01-13` | `46 Pages`
+- `[`2024-31204`]` **[Civil Monetary Penalty Adjustments for Inflation](https://www.indexdata.org/civil-monetary-penalty-adjustments-for-inflation-2/)** — `2025-01-02` | `14 Pages`
+
 ### [Commerce Department](https://www.indexdata.org/united-states/commerce-department/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/commerce-department/](https://www.indexdata.org/united-states/commerce-department/) | [RSS Feed](https://www.indexdata.org/united-states/commerce-department/feed/)
 
@@ -2080,12 +2086,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/transporta
 
 - `[`2025-00484`]` **[Minimum Standards for Driver's Licenses and Identification Cards Acceptable by Federal Agencies for Official Purposes; Phased Approach for Card-Based Enforcement](https://www.indexdata.org/minimum-standards-for-drivers-licenses-and-identification-cards-acceptable-by-federal-agencies-for-official-purposes-phased-approach-for-card-based-enforcement/)** — `2025-01-14` | `32 Pages`
 - `[`2024-24704`]` **[Enhancing Surface Cyber Risk Management](https://www.indexdata.org/enhancing-surface-cyber-risk-management/)** — `2024-11-07` | `105 Pages`
-
-### [U.S. Customs and Border Protection](https://www.indexdata.org/united-states/u-s-customs-and-border-protection/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-customs-and-border-protection/](https://www.indexdata.org/united-states/u-s-customs-and-border-protection/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-customs-and-border-protection/feed/)
-
-- `[`2024-31331`]` **[Automated Commercial Environment (ACE) Electronic Export Manifest for Rail Cargo](https://www.indexdata.org/automated-commercial-environment-ace-electronic-export-manifest-for-rail-cargo-2/)** — `2025-01-13` | `46 Pages`
-- `[`2024-31204`]` **[Civil Monetary Penalty Adjustments for Inflation](https://www.indexdata.org/civil-monetary-penalty-adjustments-for-inflation-2/)** — `2025-01-02` | `14 Pages`
 
 ### [Wage and Hour Division](https://www.indexdata.org/united-states/wage-and-hour-division/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/wage-and-hour-division/](https://www.indexdata.org/united-states/wage-and-hour-division/) | [RSS Feed](https://www.indexdata.org/united-states/wage-and-hour-division/feed/)

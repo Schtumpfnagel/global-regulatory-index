@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,392` across `263` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,395` across `263` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | **[Part 5 (Current)]** | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-16 01:57 UTC`
+**Last Automated Sync:** `2026-12-16 02:19 UTC`
 
 ---
 
@@ -59,10 +59,10 @@
 - **[United States Congress](https://www.indexdata.org/united-states/united-states-congress/)** (`65` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-congress/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-congress/feed/)
 - **[Small Business Administration](https://www.indexdata.org/united-states/small-business-administration/)** (`64` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/small-business-administration/) | [RSS Feed](https://www.indexdata.org/united-states/small-business-administration/feed/)
 - **[Health and Human Services Department](https://www.indexdata.org/united-states/health-and-human-services-department/)** (`63` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/health-and-human-services-department/) | [RSS Feed](https://www.indexdata.org/united-states/health-and-human-services-department/feed/)
+- **[National Aeronautics and Space Administration (NASA)](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/)** (`63` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/) | [RSS Feed](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/feed/)
 - **[Centers for Disease Control and Prevention (CDC)](https://www.indexdata.org/united-states/centers-for-disease-control-and-prevention-cdc/)** (`62` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/centers-for-disease-control-and-prevention-cdc/) | [RSS Feed](https://www.indexdata.org/united-states/centers-for-disease-control-and-prevention-cdc/feed/)
 - **[General Services Administration](https://www.indexdata.org/united-states/general-services-administration/)** (`62` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/general-services-administration/) | [RSS Feed](https://www.indexdata.org/united-states/general-services-administration/feed/)
 - **[Children and Families Administration](https://www.indexdata.org/united-states/children-and-families-administration/)** (`60` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/children-and-families-administration/) | [RSS Feed](https://www.indexdata.org/united-states/children-and-families-administration/feed/)
-- **[National Aeronautics and Space Administration (NASA)](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/)** (`60` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/) | [RSS Feed](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/feed/)
 - **[Comptroller of the Currency](https://www.indexdata.org/united-states/comptroller-of-the-currency/)** (`57` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/comptroller-of-the-currency/) | [RSS Feed](https://www.indexdata.org/united-states/comptroller-of-the-currency/feed/)
 - **[Federal Aviation Administration (FAA)](https://www.indexdata.org/united-states/federal-aviation-administration-faa/)** (`57` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-aviation-administration-faa/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration-faa/feed/)
 - **[Congressional Research Service (CRS)](https://www.indexdata.org/united-states/congressional-research-service-crs/)** (`56` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/congressional-research-service-crs/) | [RSS Feed](https://www.indexdata.org/united-states/congressional-research-service-crs/feed/)
@@ -279,7 +279,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 6,001–7,500 of 16,392)
+## Indexed Statutory & Regulatory Dossiers (Records 6,001–7,500 of 16,395)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
@@ -1019,7 +1019,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/national-o
 - `[`2025-12558`]` **[Fisheries of the Exclusive Economic Zone Off Alaska; Pacific Halibut Recreational Quota Entity Program Fee Collection](https://www.indexdata.org/fisheries-of-the-exclusive-economic-zone-off-alaska-pacific-halibut-recreational-quota-entity-program-fee-collection/)** — `2025-07-07` | `19 Pages`
 - `[`2025-12513`]` **[Deep Seabed Mining: Revisions to Regulations for Exploration License and Commercial Recovery Permit Applications](https://www.indexdata.org/deep-seabed-mining-revisions-to-regulations-for-exploration-license-and-commercial-recovery-permit-applications-2/)** — `2025-07-07` | `12 Pages`
 - `[`2025-11867`]` **[Fisheries of the Exclusive Economic Zone Off Alaska; Several Groundfish Species in the Bering Sea and Aleutian Islands Management Area](https://www.indexdata.org/fisheries-of-the-exclusive-economic-zone-off-alaska-several-groundfish-species-in-the-bering-sea-and-aleutian-islands-management-area-2/)** — `2025-06-27` | `2 Pages`
-- `[`2025-11748`]` **[Takes of Marine Mammals Incidental to Specified Activities; Taking Marine Mammals Incidental to Rocky Intertidal Monitoring Surveys Along the Oregon and California Coasts](https://www.indexdata.org/takes-of-marine-mammals-incidental-to-specified-activities-taking-marine-mammals-incidental-to-rocky-intertidal-monitoring-surveys-along-the-oregon-and-california-coasts/)** — `2025-06-26` | `10 Pages`
 
 ### [Federal Railroad Administration](https://www.indexdata.org/united-states/federal-railroad-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-railroad-administration/](https://www.indexdata.org/united-states/federal-railroad-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-railroad-administration/feed/)
@@ -1241,6 +1240,8 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/occupation
 ### [Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/food-and-drug-administration/](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 
+- `[`2025-21218`]` **[Medical Devices; Neurological Devices; Classification of Field Generator Positioning Device](https://www.indexdata.org/medical-devices-neurological-devices-classification-of-field-generator-positioning-device/)** — `2025-11-26` | `3 Pages`
+- `[`2025-21217`]` **[Medical Devices; Gastroenterology-Urology Devices; Classification of the Anchored Esophageal Sheath](https://www.indexdata.org/medical-devices-gastroenterology-urology-devices-classification-of-the-anchored-esophageal-sheath/)** — `2025-11-26` | `3 Pages`
 - `[`2025-21071`]` **[Immunology and Microbiology Devices; Reclassification of Nucleic Acid-Based Test Systems for Use With a Corresponding Approved Oncology Therapeutic Product; Proposed Amendment; Proposed Order; Request for Comments](https://www.indexdata.org/immunology-and-microbiology-devices-reclassification-of-nucleic-acid-based-test-systems-for-use-with-a-corresponding-approved-oncology-therapeutic-product-proposed-amendment-proposed-order-request/)** — `2025-11-25` | `14 Pages`
 - `[`2025-18655`]` **[Prior Notice: Adding Requirement To Submit Mail Tracking Number for Articles of Food Arriving by International Mail and Timeframe for Post-Refusal and Post-Hold Submissions](https://www.indexdata.org/prior-notice-adding-requirement-to-submit-mail-tracking-number-for-articles-of-food-arriving-by-international-mail-and-timeframe-for-post-refusal-and-post-hold-submissions/)** — `2025-09-25` | `12 Pages`
 - `[`2025-18239`]` **[Regulation Identification Number 0910-AJ05 Medical Devices; Laboratory Developed Tests; Implementation of Vacatur](https://www.indexdata.org/regulation-identification-number-0910-aj05-medical-devices-laboratory-developed-tests-implementation-of-vacatur/)** — `2025-09-19` | `3 Pages`
@@ -1276,7 +1277,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/food-and-d
 - `[`2025-11794`]` **[Medical Devices; Immunology and Microbiology Devices; Classification of the Herpes Simplex Virus Nucleic Acid-Based Assay for Central Nervous System Infections](https://www.indexdata.org/medical-devices-immunology-and-microbiology-devices-classification-of-the-herpes-simplex-virus-nucleic-acid-based-assay-for-central-nervous-system-infections/)** — `2025-06-26` | `3 Pages`
 - `[`2025-11793`]` **[Medical Devices; Hematology and Pathology Devices; Classification of the Fluorescence In Situ Hybridization-Based Detection of Chromosomal Abnormalities From Patients With Hematologic Malignancies](https://www.indexdata.org/medical-devices-hematology-and-pathology-devices-classification-of-the-fluorescence-in-situ-hybridization-based-detection-of-chromosomal-abnormalities-from-patients-with-hematologic-malignancies/)** — `2025-06-26` | `4 Pages`
 - `[`2025-11791`]` **[Medical Devices; Radiology Devices; Classification of the Cream for X-Ray Attenuation](https://www.indexdata.org/medical-devices-radiology-devices-classification-of-the-cream-for-x-ray-attenuation/)** — `2025-06-26` | `3 Pages`
-- `[`2025-11781`]` **[Medical Devices; Clinical Chemistry and Clinical Toxicology Devices; Classification of the Lysosomal Storage Disorder Newborn Screening Test System](https://www.indexdata.org/medical-devices-clinical-chemistry-and-clinical-toxicology-devices-classification-of-the-lysosomal-storage-disorder-newborn-screening-test-system/)** — `2025-06-26` | `3 Pages`
 
 ### [Land Management Bureau](https://www.indexdata.org/united-states/land-management-bureau/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/land-management-bureau/](https://www.indexdata.org/united-states/land-management-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/land-management-bureau/feed/)
@@ -1341,7 +1341,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/fish-and-w
 - `[`2025-11539`]` **[Endangered and Threatened Wildlife and Plants; Endangered Species Status for the Blue Tree Monitor](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-endangered-species-status-for-the-blue-tree-monitor/)** — `2025-07-16` | `3 Pages`
 - `[`2025-12196`]` **[Endangered and Threatened Wildlife and Plants; Removal of the Dwarf-flowered Heartleaf From the List of Endangered and Threatened Plants](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-removal-of-the-dwarf-flowered-heartleaf-from-the-list-of-endangered-and-threatened-plants/)** — `2025-07-08` | `15 Pages`
 - `[`2025-12009`]` **[Endangered and Threatened Wildlife and Plants; Endangered Species Status for Barrens Darter](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-endangered-species-status-for-barrens-darter/)** — `2025-07-01` | `15 Pages`
-- `[`2025-11778`]` **[Marine Mammals; Incidental Take of Polar Bears During Specified Activities; North Slope, Alaska](https://www.indexdata.org/marine-mammals-incidental-take-of-polar-bears-during-specified-activities-north-slope-alaska/)** — `2025-06-26` | `35 Pages`
 
 ### [Mine Safety and Health Administration](https://www.indexdata.org/united-states/mine-safety-and-health-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/mine-safety-and-health-administration/](https://www.indexdata.org/united-states/mine-safety-and-health-administration/) | [RSS Feed](https://www.indexdata.org/united-states/mine-safety-and-health-administration/feed/)
@@ -2096,6 +2095,11 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/bureau-of-
 Canonical Authority Archive: [https://www.indexdata.org/united-states/census-bureau/](https://www.indexdata.org/united-states/census-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/census-bureau/feed/)
 
 - `[`2025-16389`]` **[Foreign Trade Regulations (FTR): Clarification of Filing Requirements Regarding In-Transit Shipments and Other FTR Provisions; Correction](https://www.indexdata.org/foreign-trade-regulations-ftr-clarification-of-filing-requirements-regarding-in-transit-shipments-and-other-ftr-provisions-correction-2/)** — `2025-08-27` | `2 Pages`
+
+### [Chemical Safety and Hazard Investigation Board](https://www.indexdata.org/united-states/chemical-safety-and-hazard-investigation-board/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/chemical-safety-and-hazard-investigation-board/](https://www.indexdata.org/united-states/chemical-safety-and-hazard-investigation-board/) | [RSS Feed](https://www.indexdata.org/united-states/chemical-safety-and-hazard-investigation-board/feed/)
+
+- `[`2025-21215`]` **[Internal Governance](https://www.indexdata.org/internal-governance/)** — `2025-11-26` | `3 Pages`
 
 ### [Commerce Department](https://www.indexdata.org/united-states/commerce-department/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/commerce-department/](https://www.indexdata.org/united-states/commerce-department/) | [RSS Feed](https://www.indexdata.org/united-states/commerce-department/feed/)

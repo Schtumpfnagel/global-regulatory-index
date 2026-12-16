@@ -4,9 +4,9 @@
 **Canonical Jurisdiction Archive Hub:** [https://www.indexdata.org/international/](https://www.indexdata.org/international/)  
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/international/feed/](https://www.indexdata.org/international/feed/)  
 **Governing Open-Government Framework:** *WB OA Policy / CC BY 3.0 IGO & CC BY 4.0*  
-**Total Indexed Dossiers in International:** `1,712` across `30` issuing authorities  
+**Total Indexed Dossiers in International:** `1,719` across `30` issuing authorities  
 **Catalog Volumes:** [Part 1](international.md) | **[Part 2 (Current)]**  
-**Last Automated Sync:** `2026-12-16 01:57 UTC`
+**Last Automated Sync:** `2026-12-16 02:19 UTC`
 
 ---
 
@@ -14,7 +14,7 @@
 
 - **[European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)** (`326` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/) | [Wikidata `Q1377617`](https://www.wikidata.org/wiki/Q1377617)
 - **[World Bank](https://www.indexdata.org/international/world-bank/)** (`314` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/) | [Wikidata `Q7164`](https://www.wikidata.org/wiki/Q7164)
-- **[Food and Agriculture Organization (FAO)](https://www.indexdata.org/international/food-and-agriculture-organization-fao/)** (`278` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao/feed/) | [Wikidata `Q82151`](https://www.wikidata.org/wiki/Q82151)
+- **[Food and Agriculture Organization (FAO)](https://www.indexdata.org/international/food-and-agriculture-organization-fao/)** (`285` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao/feed/) | [Wikidata `Q82151`](https://www.wikidata.org/wiki/Q82151)
 - **[European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)** (`151` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/) | [Wikidata `Q899683`](https://www.wikidata.org/wiki/Q899683)
 - **[European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/)** (`137` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/feed/) | [Wikidata `Q806640`](https://www.wikidata.org/wiki/Q806640)
 - **[Organisation for Economic Co-operation and Development (OECD)](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/)** (`116` dossiers) — [Authority Archive](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/) | [RSS Feed](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/feed/) | [Wikidata `Q41550`](https://www.wikidata.org/wiki/Q41550)
@@ -45,7 +45,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–1,712 of 1,712)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–1,719 of 1,719)
 
 ### [European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-food-safety-authority-efsa/](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/)
@@ -185,6 +185,8 @@ Canonical Authority Archive: [https://www.indexdata.org/international/european-i
 ### [European Banking Authority (EBA)](https://www.indexdata.org/international/european-banking-authority-eba/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-banking-authority-eba/](https://www.indexdata.org/international/european-banking-authority-eba/) | [RSS Feed](https://www.indexdata.org/international/european-banking-authority-eba/feed/)
 
+- `[`EBA-CELLAR-0511ACA6-DED1-11EF-BE2A-01AA75ED71A1`]` **[Predicting bank distress in Europe : using machine learning and a novel definition of distress.](https://www.indexdata.org/predicting-bank-distress-in-europe-using-machine-learning-and-a-novel-definition-of-distress/)** — `2025-01-29` | `50 Pages`
+- `[`EBA-CELLAR-89C78C9A-CF0F-11EF-BE2A-01AA75ED71A1`]` **[Financing the transition? : taking the temperature of European banks’ corporate loan books.](https://www.indexdata.org/financing-the-transition-taking-the-temperature-of-european-banks-corporate-loan-books/)** — `2025-01-09` | `29 Pages`
 - `[`EBA-CELLAR-F0949A6B-9CBC-11EF-85F0-01AA75ED71A1`]` **[Working together for EU financial stability : join us to deliver on our mission!](https://www.indexdata.org/working-together-for-eu-financial-stability-join-us-to-deliver-on-our-mission/)** — `2024-11-06` | `6 Pages`
 - `[`EBA-CELLAR-BAB5B485-8521-11EF-A67D-01AA75ED71A1`]` **[Green-supporting factors, brown-penalising factors and the prudential framework : a theoretical approach.](https://www.indexdata.org/green-supporting-factors-brown-penalising-factors-and-the-prudential-framework-a-theoretical-approach/)** — `2024-10-07` | `29 Pages`
 - `[`EBA-CELLAR-45118FCA-666A-11EF-A8BA-01AA75ED71A1`]` **[Statement of revenue and expenditure for the 2024 financial year – European Banking Authority (EBA) – amending budget No 1](https://www.indexdata.org/statement-of-revenue-and-expenditure-for-the-2024-financial-year-european-banking-authority-eba-amending-budget-no-1/)** — `2024-08-30` | `5 Pages`
@@ -222,6 +224,11 @@ Canonical Authority Archive: [https://www.indexdata.org/international/european-b
 ### [World Bank](https://www.indexdata.org/international/world-bank/)
 Canonical Authority Archive: [https://www.indexdata.org/international/world-bank/](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/)
 
+- `[`WB-34442755`]` **[Agreement for Advance No. V5320-ML](https://www.indexdata.org/agreement-for-advance-no-v5320-ml/)** — `2025-01-03` | `8 Pages`
+- `[`WB-34442754`]` **[Disbursement and Financial Information Letter for V5320-ML](https://www.indexdata.org/disbursement-and-financial-information-letter-for-v5320-ml/)** — `2025-01-03` | `9 Pages`
+- `[`WB-34442495`]` **[Loan Agreement for Loan 9718-AO](https://www.indexdata.org/loan-agreement-for-loan-9718-ao/)** — `2025-01-02` | `28 Pages`
+- `[`WB-34442297`]` **[Disbursement and Financial Information Letter for Loan 9619-BR](https://www.indexdata.org/disbursement-and-financial-information-letter-for-loan-9619-br/)** — `2025-01-01` | `10 Pages`
+- `[`WB-34442296`]` **[Second Amendment to the Loan Agreement for Loan 9580-TR](https://www.indexdata.org/second-amendment-to-the-loan-agreement-for-loan-9580-tr/)** — `2025-01-01` | `4 Pages`
 - `[`WB-34442293`]` **[Second Amendment to the Loan Agreement for Loan 8955-GE](https://www.indexdata.org/second-amendment-to-the-loan-agreement-for-loan-8955-ge/)** — `2025-01-01` | `2 Pages`
 - `[`WB-34442292`]` **[Loan Agreement for Loan 9619-BR](https://www.indexdata.org/loan-agreement-for-loan-9619-br/)** — `2025-01-01` | `14 Pages`
 - `[`WB-34442285`]` **[Amendment No. 2 to the GPE Grant Agreement for Grant TF0B0846](https://www.indexdata.org/amendment-no-2-to-the-gpe-grant-agreement-for-grant-tf0b0846/)** — `2025-01-01` | `23 Pages`

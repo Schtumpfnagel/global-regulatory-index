@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,392` across `263` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,395` across `263` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-16 01:57 UTC`
+**Last Automated Sync:** `2026-12-16 02:19 UTC`
 
 ---
 
@@ -59,10 +59,10 @@
 - **[United States Congress](https://www.indexdata.org/united-states/united-states-congress/)** (`65` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-congress/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-congress/feed/)
 - **[Small Business Administration](https://www.indexdata.org/united-states/small-business-administration/)** (`64` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/small-business-administration/) | [RSS Feed](https://www.indexdata.org/united-states/small-business-administration/feed/)
 - **[Health and Human Services Department](https://www.indexdata.org/united-states/health-and-human-services-department/)** (`63` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/health-and-human-services-department/) | [RSS Feed](https://www.indexdata.org/united-states/health-and-human-services-department/feed/)
+- **[National Aeronautics and Space Administration (NASA)](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/)** (`63` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/) | [RSS Feed](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/feed/)
 - **[Centers for Disease Control and Prevention (CDC)](https://www.indexdata.org/united-states/centers-for-disease-control-and-prevention-cdc/)** (`62` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/centers-for-disease-control-and-prevention-cdc/) | [RSS Feed](https://www.indexdata.org/united-states/centers-for-disease-control-and-prevention-cdc/feed/)
 - **[General Services Administration](https://www.indexdata.org/united-states/general-services-administration/)** (`62` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/general-services-administration/) | [RSS Feed](https://www.indexdata.org/united-states/general-services-administration/feed/)
 - **[Children and Families Administration](https://www.indexdata.org/united-states/children-and-families-administration/)** (`60` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/children-and-families-administration/) | [RSS Feed](https://www.indexdata.org/united-states/children-and-families-administration/feed/)
-- **[National Aeronautics and Space Administration (NASA)](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/)** (`60` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/) | [RSS Feed](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/feed/)
 - **[Comptroller of the Currency](https://www.indexdata.org/united-states/comptroller-of-the-currency/)** (`57` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/comptroller-of-the-currency/) | [RSS Feed](https://www.indexdata.org/united-states/comptroller-of-the-currency/feed/)
 - **[Federal Aviation Administration (FAA)](https://www.indexdata.org/united-states/federal-aviation-administration-faa/)** (`57` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-aviation-administration-faa/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration-faa/feed/)
 - **[Congressional Research Service (CRS)](https://www.indexdata.org/united-states/congressional-research-service-crs/)** (`56` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/congressional-research-service-crs/) | [RSS Feed](https://www.indexdata.org/united-states/congressional-research-service-crs/feed/)
@@ -279,7 +279,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,392)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,395)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -569,9 +569,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-
 - `[`US-BILLS-119hr11012ih`]` **[H.R. 11012 (IH) - Optimizing Networks for Distributed Energy Management and New Demand Act](https://www.indexdata.org/h-r-11012-ih-optimizing-networks-for-distributed-energy-management-and-new-demand-act/)** — `2026-11-01` | `24 Pages`
 - `[`US-BILLS-119hr11010ih`]` **[H.R. 11010 (IH) - Protect Our Seniors’ Security and Income by Balancing Loan Exemptions Act](https://www.indexdata.org/h-r-11010-ih-protect-our-seniors-security-and-income-by-balancing-loan-exemptions-act/)** — `2026-11-01` | `3 Pages`
 - `[`US-BILLS-119hr10997ih`]` **[H.R. 10997 (IH) - Connecting Rural Stakeholders Act](https://www.indexdata.org/h-r-10997-ih-connecting-rural-stakeholders-act/)** — `2026-11-01` | `2 Pages`
-- `[`US-BILLS-119hr10996ih`]` **[H.R. 10996 (IH) - Streamlining Government Programs for Rural Businesses Act](https://www.indexdata.org/h-r-10996-ih-streamlining-government-programs-for-rural-businesses-act/)** — `2026-11-01` | `2 Pages`
-- `[`US-BILLS-119hr10993ih`]` **[H.R. 10993 (IH) - Solid Waste Management Improvement Act](https://www.indexdata.org/h-r-10993-ih-solid-waste-management-improvement-act/)** — `2026-11-01` | `2 Pages`
-- `[`US-BILLS-119hr10990ih`]` **[H.R. 10990 (IH) - For the relief of Paula Valentina Albornoz Hernández, Eliana Karina Hernández Peranquive, Nicole Alejandra Albornoz Hernández, and Leonardo Albornoz Rodríguez.](https://www.indexdata.org/h-r-10990-ih-for-the-relief-of-paula-valentina-albornoz-hernandez-eliana-karina-hernandez-peranquive-nicole-alejandra-albornoz-hernandez-and-leonardo-albornoz-rodriguez/)** — `2026-11-01` | `5 Pages`
 
 ### [United States Senate](https://www.indexdata.org/united-states/united-states-senate/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/united-states-senate/](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
@@ -868,6 +865,9 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/national-a
 
 - `[`US-FRPI-2026-24828`]` **[Agency Information Collection Activities; Proposals, Submissions, and Approvals: Generic Clearance for Improving Customer Experience](https://www.indexdata.org/agency-information-collection-activities-proposals-submissions-and-approvals-generic-clearance-for-improving-customer-experience/)** — `2026-12-07` | `4 Pages`
 - `[`US-NASA-NTRS-20260011227`]` **[Cryo-Characterization and Mechanical Results of Yarn Candidates for Spacesuits and Softgoods in the Lunar Environment](https://www.indexdata.org/cryo-characterization-and-mechanical-results-of-yarn-candidates-for-spacesuits-and-softgoods-in-the-lunar-environment/)** — `2026-12-04` | `11 Pages`
+- `[`US-NASA-SCI-1538361`]` **[SOFAR: Utilizing Observations to Improve Forecasts (SWOT Meeting, Dec 7–8, 2023)](https://www.indexdata.org/sofar-utilizing-observations-to-improve-forecasts-swot-meeting-dec-7-8-2023/)** — `2026-12-01` | `22 Pages`
+- `[`US-NASA-SCI-1538359`]` **[USGS Satellite River Gaging (SatRSQ) and SWOT (10th SWOT Applications Meeting, Dec 7–8, 2023)](https://www.indexdata.org/usgs-satellite-river-gaging-satrsq-and-swot-10th-swot-applications-meeting-dec-7-8-2023/)** — `2026-12-01` | `9 Pages`
+- `[`US-NASA-SCI-1538356`]` **[Using SWOT Data to Improve FM Global’s Worldwide Flood Hazard Model](https://www.indexdata.org/using-swot-data-to-improve-fm-globals-worldwide-flood-hazard-model/)** — `2026-12-01` | `13 Pages`
 - `[`US-NASA-SCI-1538355`]` **[Features of KaRIn Data that Users Should be Aware of (SWOT Science Team Meeting, Sep 19–22, 2023)](https://www.indexdata.org/features-of-karin-data-that-users-should-be-aware-of-swot-science-team-meeting-sep-19-22-2023/)** — `2026-12-01` | `35 Pages`
 - `[`US-NASA-SCI-1538353`]` **[SWOT Products Status and Plans Presentation](https://www.indexdata.org/swot-products-status-and-plans-presentation/)** — `2026-12-01` | `11 Pages`
 - `[`US-NASA-SCI-1538352`]` **[Agenda for SWOT Data Access from NASA PO.DAAC Overview Meeting](https://www.indexdata.org/agenda-for-swot-data-access-from-nasa-po-daac-overview-meeting/)** — `2026-12-01` | `13 Pages`

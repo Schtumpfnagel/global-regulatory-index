@@ -4,9 +4,9 @@
 **Canonical Jurisdiction Archive Hub:** [https://www.indexdata.org/international/](https://www.indexdata.org/international/)  
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/international/feed/](https://www.indexdata.org/international/feed/)  
 **Governing Open-Government Framework:** *WB OA Policy / CC BY 3.0 IGO & CC BY 4.0*  
-**Total Indexed Dossiers in International:** `1,712` across `30` issuing authorities  
+**Total Indexed Dossiers in International:** `1,719` across `30` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](international-part-2.md)  
-**Last Automated Sync:** `2026-12-16 01:57 UTC`
+**Last Automated Sync:** `2026-12-16 02:19 UTC`
 
 ---
 
@@ -14,7 +14,7 @@
 
 - **[European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)** (`326` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/) | [Wikidata `Q1377617`](https://www.wikidata.org/wiki/Q1377617)
 - **[World Bank](https://www.indexdata.org/international/world-bank/)** (`314` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/) | [Wikidata `Q7164`](https://www.wikidata.org/wiki/Q7164)
-- **[Food and Agriculture Organization (FAO)](https://www.indexdata.org/international/food-and-agriculture-organization-fao/)** (`278` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao/feed/) | [Wikidata `Q82151`](https://www.wikidata.org/wiki/Q82151)
+- **[Food and Agriculture Organization (FAO)](https://www.indexdata.org/international/food-and-agriculture-organization-fao/)** (`285` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao/feed/) | [Wikidata `Q82151`](https://www.wikidata.org/wiki/Q82151)
 - **[European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)** (`151` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/) | [Wikidata `Q899683`](https://www.wikidata.org/wiki/Q899683)
 - **[European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/)** (`137` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/feed/) | [Wikidata `Q806640`](https://www.wikidata.org/wiki/Q806640)
 - **[Organisation for Economic Co-operation and Development (OECD)](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/)** (`116` dossiers) — [Authority Archive](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/) | [RSS Feed](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/feed/) | [Wikidata `Q41550`](https://www.wikidata.org/wiki/Q41550)
@@ -45,7 +45,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 1,712)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 1,719)
 
 ### [European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-securities-and-markets-authority-esma/](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/)
@@ -665,15 +665,17 @@ Canonical Authority Archive: [https://www.indexdata.org/international/world-bank
 - `[`WB-34466067`]` **[Environmental and Social Impact Assessment Accelerating Transport and Trade Connectivity in Eastern South Asia Phase 2 - Bhutan Project (P181278)](https://www.indexdata.org/environmental-and-social-impact-assessment-accelerating-transport-and-trade-connectivity-in-eastern-south-asia-phase-2-bhutan-project-p181278/)** — `2025-03-10` | `31 Pages`
 - `[`WB-34465954`]` **[Revised Resettlement Framework Mindanao Transport Connectivity Improvement Project (P177017)](https://www.indexdata.org/revised-resettlement-framework-mindanao-transport-connectivity-improvement-project-p177017/)** — `2025-03-10` | `57 Pages`
 - `[`WB-197591`]` **[Lao PDR - Third Public Financial Management Reform Program Project : Improving Budget Preparation, Public Expenditure Management and Oversight Mission - March 13-22, 2024](https://www.indexdata.org/lao-pdr-third-public-financial-management-reform-program-project-improving-budget-preparation-public-expenditure-management-and-oversight-mission-march-13-22-2024/)** — `2025-03-04` | `22 Pages`
-- `[`WB-34442755`]` **[Agreement for Advance No. V5320-ML](https://www.indexdata.org/agreement-for-advance-no-v5320-ml/)** — `2025-01-03` | `8 Pages`
-- `[`WB-34442754`]` **[Disbursement and Financial Information Letter for V5320-ML](https://www.indexdata.org/disbursement-and-financial-information-letter-for-v5320-ml/)** — `2025-01-03` | `9 Pages`
-- `[`WB-34442495`]` **[Loan Agreement for Loan 9718-AO](https://www.indexdata.org/loan-agreement-for-loan-9718-ao/)** — `2025-01-02` | `28 Pages`
-- `[`WB-34442297`]` **[Disbursement and Financial Information Letter for Loan 9619-BR](https://www.indexdata.org/disbursement-and-financial-information-letter-for-loan-9619-br/)** — `2025-01-01` | `10 Pages`
-- `[`WB-34442296`]` **[Second Amendment to the Loan Agreement for Loan 9580-TR](https://www.indexdata.org/second-amendment-to-the-loan-agreement-for-loan-9580-tr/)** — `2025-01-01` | `4 Pages`
 
 ### [Food and Agriculture Organization (FAO)](https://www.indexdata.org/international/food-and-agriculture-organization-fao/)
 Canonical Authority Archive: [https://www.indexdata.org/international/food-and-agriculture-organization-fao/](https://www.indexdata.org/international/food-and-agriculture-organization-fao/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao/feed/)
 
+- `[`FAO-CE2960EN`]` **[Sudan: Emergency and Resilience Plan 2026–2028, 2027 update](https://www.indexdata.org/sudan-emergency-and-resilience-plan-2026-2028-2027-update/)** — `2026-12-16` | `4 Pages`
+- `[`FAO-CE2998EN`]` **[Standard operating procedure for determination of gypsum in soils – Acetone method](https://www.indexdata.org/standard-operating-procedure-for-determination-of-gypsum-in-soils-acetone-method/)** — `2026-12-15` | `34 Pages`
+- `[`FAO-CE2874EN`]` **[Building Climate-Resilience for Food and Nutrition Security of Small Holder Farming Households in Teso Sub-Region in Uganda - GCP/UGA/067/NOR](https://www.indexdata.org/building-climate-resilience-for-food-and-nutrition-security-of-small-holder-farming-households-in-teso-sub-region-in-uganda-gcp-uga-067-nor/)** — `2026-12-15` | `2 Pages`
+- `[`FAO-CE2866EN`]` **[Pesticide Risk Reduction in Bangladesh - GCP/BGD/060/GFF](https://www.indexdata.org/pesticide-risk-reduction-in-bangladesh-gcp-bgd-060-gff/)** — `2026-12-15` | `2 Pages`
+- `[`FAO-CE2840EN`]` **[Unlocking opportunities for agriculture and forestry sectors development and transformation - TCP/ZAM/4001](https://www.indexdata.org/unlocking-opportunities-for-agriculture-and-forestry-sectors-development-and-transformation-tcp-zam-4001/)** — `2026-12-15` | `13 Pages`
+- `[`FAO-CE2836EN`]` **[Development Of A Mobile Application Dedicated To Informing Agricultural Stakeholders On Input Supply In West Africa - TCP/SFW/3903](https://www.indexdata.org/development-of-a-mobile-application-dedicated-to-informing-agricultural-stakeholders-on-input-supply-in-west-africa-tcp-sfw-3903/)** — `2026-12-15` | `7 Pages`
+- `[`FAO-CE2831EN`]` **[Enhancement Of Resilience Of Pastoral Livelihoods And Reduction Of Vulnerability To Future Disasters In Mongolia - TCP/MON/4002](https://www.indexdata.org/enhancement-of-resilience-of-pastoral-livelihoods-and-reduction-of-vulnerability-to-future-disasters-in-mongolia-tcp-mon-4002/)** — `2026-12-15` | `13 Pages`
 - `[`FAO-CE3004EN`]` **[Monthly price update. Oilseeds, Oils and Meals, No. 209 &#124; Dec 2026](https://www.indexdata.org/monthly-price-update-oilseeds-oils-and-meals-no-209-dec-2026/)** — `2026-12-14` | `3 Pages`
 - `[`FAO-CE2907EN`]` **[Development flows to agriculture 2015–2024](https://www.indexdata.org/development-flows-to-agriculture-2015-2024/)** — `2026-12-14` | `12 Pages`
 - `[`FAO-CE2555EN`]` **[Namibia: Project highlights – OSRO/NAM/024/JPN](https://www.indexdata.org/namibia-project-highlights-osro-nam-024-jpn/)** — `2026-12-14` | `2 Pages`
@@ -1544,8 +1546,6 @@ Canonical Authority Archive: [https://www.indexdata.org/international/european-b
 - `[`EBA-CELLAR-4840F455-FA3D-11EF-B7DB-01AA75ED71A1`]` **[Measuring economic distress using the contingent claims approach.](https://www.indexdata.org/measuring-economic-distress-using-the-contingent-claims-approach/)** — `2025-03-05` | `30 Pages`
 - `[`EBA-CELLAR-DC6F38F5-F575-11EF-B7DB-01AA75ED71A1`]` **[Statement of revenue and expenditure for the 2025 financial year – European Banking Authority (EBA)](https://www.indexdata.org/statement-of-revenue-and-expenditure-for-the-2025-financial-year-european-banking-authority-eba/)** — `2025-02-28` | `5 Pages`
 - `[`EBA-CELLAR-C8282815-DF74-11EF-BE2A-01AA75ED71A1`]` **[Statement of revenue and expenditure for the 2024 financial year – European Banking Authority (EBA) – amending budget No 2](https://www.indexdata.org/statement-of-revenue-and-expenditure-for-the-2024-financial-year-european-banking-authority-eba-amending-budget-no-2/)** — `2025-01-31` | `5 Pages`
-- `[`EBA-CELLAR-0511ACA6-DED1-11EF-BE2A-01AA75ED71A1`]` **[Predicting bank distress in Europe : using machine learning and a novel definition of distress.](https://www.indexdata.org/predicting-bank-distress-in-europe-using-machine-learning-and-a-novel-definition-of-distress/)** — `2025-01-29` | `50 Pages`
-- `[`EBA-CELLAR-89C78C9A-CF0F-11EF-BE2A-01AA75ED71A1`]` **[Financing the transition? : taking the temperature of European banks’ corporate loan books.](https://www.indexdata.org/financing-the-transition-taking-the-temperature-of-european-banks-corporate-loan-books/)** — `2025-01-09` | `29 Pages`
 
 ### [World Bank — Energy Sector Management Assistance Program (ESMAP)](https://www.indexdata.org/international/world-bank-energy-sector-management-assistance-program-esmap/)
 Canonical Authority Archive: [https://www.indexdata.org/international/world-bank-energy-sector-management-assistance-program-esmap/](https://www.indexdata.org/international/world-bank-energy-sector-management-assistance-program-esmap/) | [RSS Feed](https://www.indexdata.org/international/world-bank-energy-sector-management-assistance-program-esmap/feed/)
