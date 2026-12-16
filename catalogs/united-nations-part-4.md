@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,127` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,131` across `171` issuing authorities  
 **Catalog Volumes:** [Part 1](united-nations.md) | [Part 2](united-nations-part-2.md) | [Part 3](united-nations-part-3.md) | **[Part 4 (Current)]** | [Part 5](united-nations-part-5.md)  
-**Last Automated Sync:** `2026-12-16 14:51 UTC`
+**Last Automated Sync:** `2026-12-16 16:11 UTC`
 
 ---
 
@@ -15,8 +15,8 @@
 
 - **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,028` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 - **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`551` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
+- **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`518` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
 - **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`516` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
-- **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`515` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
 - **[UN General Assembly (UNGA)](https://www.indexdata.org/united-nations/un-general-assembly-unga/)** (`462` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-general-assembly-unga/) | [RSS Feed](https://www.indexdata.org/united-nations/un-general-assembly-unga/feed/)
 - **[UN Security Council (UNSC)](https://www.indexdata.org/united-nations/un-security-council-unsc/)** (`348` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-security-council-unsc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-security-council-unsc/feed/)
 - **[UN Human Rights Council & Treaty Bodies](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/)** (`270` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/feed/)
@@ -30,7 +30,7 @@
 - **[United Nations General Assembly](https://www.indexdata.org/united-nations/united-nations-general-assembly/)** (`44` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/united-nations-general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/united-nations-general-assembly/feed/)
 - **[United Nations](https://www.indexdata.org/united-nations/united-nations/)** (`34` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/united-nations/) | [RSS Feed](https://www.indexdata.org/united-nations/united-nations/feed/)
 - **[2026 Review Conference of the Parties to the Treaty on the Non-Proliferation of Nuclear Weapons](https://www.indexdata.org/united-nations/2026-review-conference-of-the-parties-to-the-treaty-on-the-non-proliferation-of-nuclear-weapons/)** (`30` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/2026-review-conference-of-the-parties-to-the-treaty-on-the-non-proliferation-of-nuclear-weapons/) | [RSS Feed](https://www.indexdata.org/united-nations/2026-review-conference-of-the-parties-to-the-treaty-on-the-non-proliferation-of-nuclear-weapons/feed/)
-- **[Other UN Bodies and Entities](https://www.indexdata.org/united-nations/other-un-bodies-and-entities/)** (`25` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/other-un-bodies-and-entities/) | [RSS Feed](https://www.indexdata.org/united-nations/other-un-bodies-and-entities/feed/)
+- **[Other UN Bodies and Entities](https://www.indexdata.org/united-nations/other-un-bodies-and-entities/)** (`26` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/other-un-bodies-and-entities/) | [RSS Feed](https://www.indexdata.org/united-nations/other-un-bodies-and-entities/feed/)
 - **[Economic and Social Commission for Asia and the Pacific](https://www.indexdata.org/united-nations/economic-and-social-commission-for-asia-and-the-pacific/)** (`16` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-commission-for-asia-and-the-pacific/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-commission-for-asia-and-the-pacific/feed/)
 - **[Economic and Social Commission for Asia and the Pacific (ESCAP)](https://www.indexdata.org/united-nations/economic-and-social-commission-for-asia-and-the-pacific-escap/)** (`13` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-commission-for-asia-and-the-pacific-escap/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-commission-for-asia-and-the-pacific-escap/feed/)
 - **[United Nations Office for Disarmament Affairs](https://www.indexdata.org/united-nations/united-nations-office-for-disarmament-affairs/)** (`12` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/united-nations-office-for-disarmament-affairs/) | [RSS Feed](https://www.indexdata.org/united-nations/united-nations-office-for-disarmament-affairs/feed/)
@@ -187,11 +187,13 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 4,501–6,000 of 7,127)
+## Indexed Statutory & Regulatory Dossiers (Records 4,501–6,000 of 7,131)
 
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 
+- `[`UN-A-80-597`]` **[Results of the survey to support the review of the standard rate of reimbursement to troop- and police-contributing countries — report of the Secretary-General](https://www.indexdata.org/a-80-597-results-of-the-survey-to-support-the-review-of-the-standard-rate-of-reimbursement-to-troop-and-police-contributing-countries-report-of-the-secretary-general/)** — `2026-01-23` | `11 Pages`
+- `[`UN-A-80-596`]` **[Budget performance for the period from 1 July 2024 to 30 June 2025 and budget for the period from 1 July 2026 to 30 June 2027 for the United Nations Disengagement Observer Force — report of the Secretary-General](https://www.indexdata.org/a-80-596-budget-performance-for-the-period-from-1-july-2024-to-30-june-2025-and-budget-for-the-period-from-1-july-2026-to-30-june-2027-for-the-united-nations-disengagement-observer-force-r/)** — `2026-01-23` | `24 Pages`
 - `[`UN-A-HRC-WG.6-52-SOM-3`]` **[Summary of stakeholders' submissions on Somalia — &#91;Universal Periodic Review&#93; : report of the Office of the United Nations High Commissioner for Human Rights](https://www.indexdata.org/a-hrc-wg-6-52-som-3-summary-of-stakeholders-submissions-on-somalia-universal-periodic-review-report-of-the-office-of-the-united-nations-high-commissioner-for-human-rights/)** — `2026-01-22` | `13 Pages`
 - `[`UN-A-HRC-61-44`]` **[International assistance and cooperation — report of the Independent Expert on the Effects of Foreign Debt and Other Related International Financial Obligations of States on the Full Enjoyment of All Human Rights, particularly Economic, Social and Cultural Rights, Attiya Waris](https://www.indexdata.org/a-hrc-61-44-international-assistance-and-cooperation-report-of-the-independent-expert-on-the-effects-of-foreign-debt-and-other-related-international-financial-obligations-of-states-on-the/)** — `2026-01-22` | `20 Pages`
 - `[`UN-A-81-63`]` **[Information from Non-Self-Governing Territories transmitted under Article 73 e of the Charter of the United Nations — report of the Secretary-General](https://www.indexdata.org/a-81-63-information-from-non-self-governing-territories-transmitted-under-article-73-e-of-the-charter-of-the-united-nations-report-of-the-secretary-general/)** — `2026-01-22` | `4 Pages`
@@ -899,10 +901,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-genera
 - `[`UN-A-RES-79-244`]` **[Investigation into the conditions and circumstances resulting in the tragic death of Dag Hammarskjöld and of the members of the party accompanying him](https://www.indexdata.org/a-res-79-244-investigation-into-the-conditions-and-circumstances-resulting-in-the-tragic-death-of-dag-hammarskjold-and-of-the-members-of-the-party-accompanying-him/)** — `2024-12-31` | `2 Pages`
 - `[`UN-A-RES-79-243`]` **[United Nations Convention against Cybercrime; Strengthening International Cooperation for Combating Certain Crimes Committed by Means of Information and Communications Technology Systems and for the Sharing of Evidence in Electronic Form of Serious Crimes](https://www.indexdata.org/a-res-79-243-united-nations-convention-against-cybercrime-strengthening-international-cooperation-for-combating-certain-crimes-committed-by-means-of-information-and-communications-technology-system/)** — `2024-12-31` | `46 Pages`
 - `[`UN-A-RES-79-242`]` **[United Nations African Institute for the Prevention of Crime and the Treatment of Offenders](https://www.indexdata.org/a-res-79-242-united-nations-african-institute-for-the-prevention-of-crime-and-the-treatment-of-offenders/)** — `2024-12-31` | `6 Pages`
-- `[`UN-A-RES-79-241`]` **[Comprehensive study of the question of nuclear-weapon-free zones in all its aspects](https://www.indexdata.org/a-res-79-241-comprehensive-study-of-the-question-of-nuclear-weapon-free-zones-in-all-its-aspects/)** — `2024-12-31` | `3 Pages`
-- `[`UN-A-RES-79-240`]` **[Group of Scientific and Technical Experts on Nuclear Disarmament Verification](https://www.indexdata.org/a-res-79-240-group-of-scientific-and-technical-experts-on-nuclear-disarmament-verification/)** — `2024-12-31` | `4 Pages`
-- `[`UN-A-RES-79-239`]` **[Artificial intelligence in the military domain and its implications for international peace and security](https://www.indexdata.org/a-res-79-239-artificial-intelligence-in-the-military-domain-and-its-implications-for-international-peace-and-security/)** — `2024-12-31` | `4 Pages`
-- `[`UN-A-RES-79-238`]` **[Nuclear war effects and scientific research](https://www.indexdata.org/a-res-79-238-nuclear-war-effects-and-scientific-research/)** — `2024-12-31` | `3 Pages`
 
 ### [UN Security Council (UNSC)](https://www.indexdata.org/united-nations/un-security-council-unsc/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-security-council-unsc/](https://www.indexdata.org/united-nations/un-security-council-unsc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-security-council-unsc/feed/)
@@ -1220,6 +1218,8 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-human-
 ### [Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/economic-and-social-council/](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
 
+- `[`UN-E-CN.9-2026-NGO-9`]` **[Statement](https://www.indexdata.org/e-cn-9-2026-ngo-9-statement/)** — `2026-01-22` | `2 Pages`
+- `[`UN-E-CN.9-2026-NGO-8`]` **[Statement](https://www.indexdata.org/e-cn-9-2026-ngo-8-statement/)** — `2026-01-22` | `5 Pages`
 - `[`UN-E-CN.9-2026-NGO-20`]` **[Statement](https://www.indexdata.org/e-cn-9-2026-ngo-20-statement/)** — `2026-01-22` | `4 Pages`
 - `[`UN-E-CN.9-2026-NGO-18`]` **[Statement](https://www.indexdata.org/e-cn-9-2026-ngo-18-statement/)** — `2026-01-22` | `5 Pages`
 - `[`UN-E-CN.9-2026-NGO-17`]` **[Statement](https://www.indexdata.org/e-cn-9-2026-ngo-17-statement/)** — `2026-01-22` | `3 Pages`
