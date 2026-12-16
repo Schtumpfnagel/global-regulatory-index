@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,383` across `263` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,386` across `263` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-16 00:03 UTC`
+**Last Automated Sync:** `2026-12-16 01:07 UTC`
 
 ---
 
@@ -51,9 +51,9 @@
 - **[Federal Motor Carrier Safety Administration](https://www.indexdata.org/united-states/federal-motor-carrier-safety-administration/)** (`82` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-motor-carrier-safety-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-motor-carrier-safety-administration/feed/)
 - **[National Credit Union Administration](https://www.indexdata.org/united-states/national-credit-union-administration/)** (`82` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-credit-union-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-credit-union-administration/feed/)
 - **[Commodity Futures Trading Commission](https://www.indexdata.org/united-states/commodity-futures-trading-commission/)** (`81` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/commodity-futures-trading-commission/) | [RSS Feed](https://www.indexdata.org/united-states/commodity-futures-trading-commission/feed/)
+- **[State of Hawaii — Department of Land and Natural Resources](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/)** (`81` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/) | [RSS Feed](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/feed/)
 - **[Land Management Bureau](https://www.indexdata.org/united-states/land-management-bureau/)** (`80` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/land-management-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/land-management-bureau/feed/)
 - **[State Department](https://www.indexdata.org/united-states/state-department/)** (`80` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/state-department/) | [RSS Feed](https://www.indexdata.org/united-states/state-department/feed/)
-- **[State of Hawaii — Department of Land and Natural Resources](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/)** (`78` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/) | [RSS Feed](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/feed/)
 - **[Federal Trade Commission](https://www.indexdata.org/united-states/federal-trade-commission/)** (`67` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-trade-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-trade-commission/feed/)
 - **[Occupational Safety and Health Administration](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/)** (`66` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/) | [RSS Feed](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/feed/)
 - **[United States Congress](https://www.indexdata.org/united-states/united-states-congress/)** (`65` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-congress/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-congress/feed/)
@@ -279,7 +279,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,383)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,386)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -578,9 +578,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-
 - `[`US-BILLS-119hr10986ih`]` **[H.R. 10986 (IH) - Lebanon TPS Act](https://www.indexdata.org/h-r-10986-ih-lebanon-tps-act/)** — `2026-11-01` | `2 Pages`
 - `[`US-BILLS-119hr10985ih`]` **[H.R. 10985 (IH) - Waste Incineration Protection, Exposure Oversight, and Updated Tracking of Burn Pits Act](https://www.indexdata.org/h-r-10985-ih-waste-incineration-protection-exposure-oversight-and-updated-tracking-of-burn-pits-act/)** — `2026-11-01` | `9 Pages`
 - `[`US-BILLS-119hr10983ih`]` **[H.R. 10983 (IH) - No Gambling for Medicaid Act](https://www.indexdata.org/h-r-10983-ih-no-gambling-for-medicaid-act/)** — `2026-11-01` | `3 Pages`
-- `[`US-BILLS-119hr10981ih`]` **[H.R. 10981 (IH) - American AI Security Act](https://www.indexdata.org/h-r-10981-ih-american-ai-security-act/)** — `2026-11-01` | `18 Pages`
-- `[`US-BILLS-119hr10980ih`]` **[H.R. 10980 (IH) - Promoting Resilient Buildings Act](https://www.indexdata.org/h-r-10980-ih-promoting-resilient-buildings-act/)** — `2026-11-01` | `2 Pages`
-- `[`US-BILLS-119hr10979ih`]` **[H.R. 10979 (IH) - Defend American Manufacturing Act 2.0](https://www.indexdata.org/h-r-10979-ih-defend-american-manufacturing-act-2-0/)** — `2026-11-01` | `5 Pages`
 
 ### [United States Senate](https://www.indexdata.org/united-states/united-states-senate/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/united-states-senate/](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
@@ -789,6 +786,9 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-depart
 ### [State of Hawaii — Department of Land and Natural Resources](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/) | [RSS Feed](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/feed/)
 
+- `[`US-HI-DLNR-41071`]` **[V-AT-12-10-26](https://www.indexdata.org/v-at-12-10-26/)** — `2026-12-01` | `5 Pages`
+- `[`US-HI-DLNR-41070`]` **[VIII-AT-12-10-26](https://www.indexdata.org/viii-at-12-10-26/)** — `2026-12-01` | `3 Pages`
+- `[`US-HI-DLNR-41069`]` **[VI-AT-12-10-26](https://www.indexdata.org/vi-at-12-10-26/)** — `2026-12-01` | `4 Pages`
 - `[`US-HI-DLNR-41047`]` **[Minutes-261113](https://www.indexdata.org/minutes-261113/)** — `2026-12-01` | `11 Pages`
 - `[`US-HI-DLNR-41038`]` **[D-8T-12-11-26](https://www.indexdata.org/d-8t-12-11-26/)** — `2026-12-01` | `5 Pages`
 - `[`US-HI-DLNR-41031`]` **[C-1T-12-11-26](https://www.indexdata.org/c-1t-12-11-26/)** — `2026-12-01` | `2 Pages`
