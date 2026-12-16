@@ -5,13 +5,13 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `4,352` across `126` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `4,355` across `127` issuing authorities  
 **Catalog Volumes:** [Part 1](united-kingdom.md) | [Part 2](united-kingdom-part-2.md) | **[Part 3 (Current)]**  
-**Last Automated Sync:** `2026-12-16 02:19 UTC`
+**Last Automated Sync:** `2026-12-16 03:36 UTC`
 
 ---
 
-## Issuing Authorities in United Kingdom (126 Authorities)
+## Issuing Authorities in United Kingdom (127 Authorities)
 
 - **[HM Government Legislation](https://www.indexdata.org/united-kingdom/hm-government-legislation/)** (`501` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-government-legislation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government-legislation/feed/)
 - **[HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)** (`422` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
@@ -83,6 +83,7 @@
 - **[Gov Facility Services Limited](https://www.indexdata.org/united-kingdom/gov-facility-services-limited/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/gov-facility-services-limited/) | [RSS Feed](https://www.indexdata.org/united-kingdom/gov-facility-services-limited/feed/)
 - **[Homes England](https://www.indexdata.org/united-kingdom/homes-england/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/homes-england/) | [RSS Feed](https://www.indexdata.org/united-kingdom/homes-england/feed/)
 - **[Legal Aid Agency](https://www.indexdata.org/united-kingdom/legal-aid-agency/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/legal-aid-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/legal-aid-agency/feed/)
+- **[Local Government Boundary Commission for England](https://www.indexdata.org/united-kingdom/local-government-boundary-commission-for-england/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/local-government-boundary-commission-for-england/) | [RSS Feed](https://www.indexdata.org/united-kingdom/local-government-boundary-commission-for-england/feed/)
 - **[UK Health Security Agency](https://www.indexdata.org/united-kingdom/uk-health-security-agency/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/uk-health-security-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/uk-health-security-agency/feed/)
 - **[UK Parliament — Regulatory Policy Committee](https://www.indexdata.org/united-kingdom/uk-parliament-regulatory-policy-committee/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/uk-parliament-regulatory-policy-committee/) | [RSS Feed](https://www.indexdata.org/united-kingdom/uk-parliament-regulatory-policy-committee/feed/)
 - **[Advisory Council on the Misuse of Drugs](https://www.indexdata.org/united-kingdom/advisory-council-on-the-misuse-of-drugs/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/advisory-council-on-the-misuse-of-drugs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/advisory-council-on-the-misuse-of-drugs/feed/)
@@ -97,7 +98,6 @@
 - **[Education and Skills Funding Agency](https://www.indexdata.org/united-kingdom/education-and-skills-funding-agency/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/education-and-skills-funding-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/education-and-skills-funding-agency/feed/)
 - **[High Speed Two (HS2) Limited](https://www.indexdata.org/united-kingdom/high-speed-two-hs2-limited/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/high-speed-two-hs2-limited/) | [RSS Feed](https://www.indexdata.org/united-kingdom/high-speed-two-hs2-limited/feed/)
 - **[Independent Chief Inspector of Borders and Immigration](https://www.indexdata.org/united-kingdom/independent-chief-inspector-of-borders-and-immigration/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/independent-chief-inspector-of-borders-and-immigration/) | [RSS Feed](https://www.indexdata.org/united-kingdom/independent-chief-inspector-of-borders-and-immigration/feed/)
-- **[Local Government Boundary Commission for England](https://www.indexdata.org/united-kingdom/local-government-boundary-commission-for-england/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/local-government-boundary-commission-for-england/) | [RSS Feed](https://www.indexdata.org/united-kingdom/local-government-boundary-commission-for-england/feed/)
 - **[Ofqual](https://www.indexdata.org/united-kingdom/ofqual/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ofqual/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ofqual/feed/)
 - **[OpenDataNI](https://www.indexdata.org/united-kingdom/opendatani/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/opendatani/) | [RSS Feed](https://www.indexdata.org/united-kingdom/opendatani/feed/)
 - **[Rail Accident Investigation Branch](https://www.indexdata.org/united-kingdom/rail-accident-investigation-branch/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/rail-accident-investigation-branch/) | [RSS Feed](https://www.indexdata.org/united-kingdom/rail-accident-investigation-branch/feed/)
@@ -107,6 +107,7 @@
 - **[Department for Infrastructure](https://www.indexdata.org/united-kingdom/department-for-infrastructure/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-infrastructure/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-infrastructure/feed/)
 - **[Department for Levelling Up, Housing and Communities](https://www.indexdata.org/united-kingdom/department-for-levelling-up-housing-and-communities/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-levelling-up-housing-and-communities/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-levelling-up-housing-and-communities/feed/)
 - **[Family Procedure Rule Committee](https://www.indexdata.org/united-kingdom/family-procedure-rule-committee/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/family-procedure-rule-committee/) | [RSS Feed](https://www.indexdata.org/united-kingdom/family-procedure-rule-committee/feed/)
+- **[Gas and Electricity Markets Authority](https://www.indexdata.org/united-kingdom/gas-and-electricity-markets-authority/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/gas-and-electricity-markets-authority/) | [RSS Feed](https://www.indexdata.org/united-kingdom/gas-and-electricity-markets-authority/feed/)
 - **[Government Actuary's Department](https://www.indexdata.org/united-kingdom/government-actuary-s-department/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/government-actuary-s-department/) | [RSS Feed](https://www.indexdata.org/united-kingdom/government-actuary-s-department/feed/)
 - **[Government Chemist](https://www.indexdata.org/united-kingdom/government-chemist/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/government-chemist/) | [RSS Feed](https://www.indexdata.org/united-kingdom/government-chemist/feed/)
 - **[Government Internal Audit Agency](https://www.indexdata.org/united-kingdom/government-internal-audit-agency/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/government-internal-audit-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/government-internal-audit-agency/feed/)
@@ -142,7 +143,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,352 of 4,352)
+## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,355 of 4,355)
 
 ### [HM Government Legislation](https://www.indexdata.org/united-kingdom/hm-government-legislation/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-government-legislation/](https://www.indexdata.org/united-kingdom/hm-government-legislation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government-legislation/feed/)
@@ -493,6 +494,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-govern
 ### [HM Treasury](https://www.indexdata.org/united-kingdom/hm-treasury/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-treasury/](https://www.indexdata.org/united-kingdom/hm-treasury/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-treasury/feed/)
 
+- `[`UKSI-2026-196`]` **[The Corporation Tax (Treatment of Unrelieved Surplus Advance Corporation Tax) (Amendment) Regulations 2026](https://www.indexdata.org/the-corporation-tax-treatment-of-unrelieved-surplus-advance-corporation-tax-amendment-regulations-2026/)** — `2026-03-02` | `4 Pages`
 - `[`UKSI-2026-189`]` **[The Income Tax (Pay As You Earn) (Amendment) Regulations 2026](https://www.indexdata.org/the-income-tax-pay-as-you-earn-amendment-regulations-2026/)** — `2026-02-27` | `2 Pages`
 - `[`UKSI-2026-133`]` **[The Guaranteed Minimum Pensions Increase Order 2026](https://www.indexdata.org/the-guaranteed-minimum-pensions-increase-order-2026/)** — `2026-02-16` | `2 Pages`
 - `[`UKSI-2026-124`]` **[The Financial Services (Designated Consumer Body and Designated Representative Body) Order 2026](https://www.indexdata.org/the-financial-services-designated-consumer-body-and-designated-representative-body-order-2026/)** — `2026-02-11` | `4 Pages`
@@ -1368,6 +1370,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 ### [Department of Health and Social Care](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/feed/)
 
+- `[`UKSI-2026-202`]` **[The National Institute for Health and Care Excellence (Amendment) Regulations 2026](https://www.indexdata.org/the-national-institute-for-health-and-care-excellence-amendment-regulations-2026/)** — `2026-03-02` | `4 Pages`
 - `[`UKSI-2026-197`]` **[The Medical Devices (Fees Amendment) Regulations 2026](https://www.indexdata.org/the-medical-devices-fees-amendment-regulations-2026/)** — `2026-02-25` | `8 Pages`
 - `[`UKSI-2026-110`]` **[The Human Medicines (Authorisation by Pharmacists and Supervision by Pharmacy Technicians) Order 2025 (Commencement) Order of Council 2026](https://www.indexdata.org/the-human-medicines-authorisation-by-pharmacists-and-supervision-by-pharmacy-technicians-order-2025-commencement-order-of-council-2026/)** — `2026-02-04` | `2 Pages`
 - `[`UKPGA-2025-33`]` **[Mental Health Act 2025](https://www.indexdata.org/mental-health-act-2025/)** — `2025-12-18` | `101 Pages`
@@ -1487,6 +1490,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/ministry-
 ### [Department for Work and Pensions](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/feed/)
 
+- `[`UKSI-2026-201`]` **[The Social Security and Statutory Maternity Pay (Evidence of Pregnancy and Compensation of Employers) (Amendment) Regulations 2026](https://www.indexdata.org/the-social-security-and-statutory-maternity-pay-evidence-of-pregnancy-and-compensation-of-employers-amendment-regulations-2026/)** — `2026-03-02` | `8 Pages`
 - `[`UKSI-2026-191`]` **[The Social Security (Contributions) (Amendment) Regulations 2026](https://www.indexdata.org/the-social-security-contributions-amendment-regulations-2026/)** — `2026-02-27` | `2 Pages`
 - `[`UKSI-2026-6`]` **[The Universal Credit (Transitional Provisions) (Amendment) Regulations 2026](https://www.indexdata.org/the-universal-credit-transitional-provisions-amendment-regulations-2026/)** — `2026-01-06` | `4 Pages`
 - `[`UKSI-2025-1220`]` **[The State Pension Debits and Credits (Revaluation) Order 2025](https://www.indexdata.org/the-state-pension-debits-and-credits-revaluation-order-2025/)** — `2025-11-25` | `4 Pages`

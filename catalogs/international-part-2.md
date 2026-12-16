@@ -6,7 +6,7 @@
 **Governing Open-Government Framework:** *WB OA Policy / CC BY 3.0 IGO & CC BY 4.0*  
 **Total Indexed Dossiers in International:** `1,719` across `30` issuing authorities  
 **Catalog Volumes:** [Part 1](international.md) | **[Part 2 (Current)]**  
-**Last Automated Sync:** `2026-12-16 02:19 UTC`
+**Last Automated Sync:** `2026-12-16 03:36 UTC`
 
 ---
 

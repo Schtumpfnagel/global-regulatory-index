@@ -5,13 +5,13 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `4,352` across `126` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `4,355` across `127` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-kingdom-part-2.md) | [Part 3](united-kingdom-part-3.md)  
-**Last Automated Sync:** `2026-12-16 02:19 UTC`
+**Last Automated Sync:** `2026-12-16 03:36 UTC`
 
 ---
 
-## Issuing Authorities in United Kingdom (126 Authorities)
+## Issuing Authorities in United Kingdom (127 Authorities)
 
 - **[HM Government Legislation](https://www.indexdata.org/united-kingdom/hm-government-legislation/)** (`501` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-government-legislation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government-legislation/feed/)
 - **[HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)** (`422` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
@@ -83,6 +83,7 @@
 - **[Gov Facility Services Limited](https://www.indexdata.org/united-kingdom/gov-facility-services-limited/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/gov-facility-services-limited/) | [RSS Feed](https://www.indexdata.org/united-kingdom/gov-facility-services-limited/feed/)
 - **[Homes England](https://www.indexdata.org/united-kingdom/homes-england/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/homes-england/) | [RSS Feed](https://www.indexdata.org/united-kingdom/homes-england/feed/)
 - **[Legal Aid Agency](https://www.indexdata.org/united-kingdom/legal-aid-agency/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/legal-aid-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/legal-aid-agency/feed/)
+- **[Local Government Boundary Commission for England](https://www.indexdata.org/united-kingdom/local-government-boundary-commission-for-england/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/local-government-boundary-commission-for-england/) | [RSS Feed](https://www.indexdata.org/united-kingdom/local-government-boundary-commission-for-england/feed/)
 - **[UK Health Security Agency](https://www.indexdata.org/united-kingdom/uk-health-security-agency/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/uk-health-security-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/uk-health-security-agency/feed/)
 - **[UK Parliament — Regulatory Policy Committee](https://www.indexdata.org/united-kingdom/uk-parliament-regulatory-policy-committee/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/uk-parliament-regulatory-policy-committee/) | [RSS Feed](https://www.indexdata.org/united-kingdom/uk-parliament-regulatory-policy-committee/feed/)
 - **[Advisory Council on the Misuse of Drugs](https://www.indexdata.org/united-kingdom/advisory-council-on-the-misuse-of-drugs/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/advisory-council-on-the-misuse-of-drugs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/advisory-council-on-the-misuse-of-drugs/feed/)
@@ -97,7 +98,6 @@
 - **[Education and Skills Funding Agency](https://www.indexdata.org/united-kingdom/education-and-skills-funding-agency/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/education-and-skills-funding-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/education-and-skills-funding-agency/feed/)
 - **[High Speed Two (HS2) Limited](https://www.indexdata.org/united-kingdom/high-speed-two-hs2-limited/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/high-speed-two-hs2-limited/) | [RSS Feed](https://www.indexdata.org/united-kingdom/high-speed-two-hs2-limited/feed/)
 - **[Independent Chief Inspector of Borders and Immigration](https://www.indexdata.org/united-kingdom/independent-chief-inspector-of-borders-and-immigration/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/independent-chief-inspector-of-borders-and-immigration/) | [RSS Feed](https://www.indexdata.org/united-kingdom/independent-chief-inspector-of-borders-and-immigration/feed/)
-- **[Local Government Boundary Commission for England](https://www.indexdata.org/united-kingdom/local-government-boundary-commission-for-england/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/local-government-boundary-commission-for-england/) | [RSS Feed](https://www.indexdata.org/united-kingdom/local-government-boundary-commission-for-england/feed/)
 - **[Ofqual](https://www.indexdata.org/united-kingdom/ofqual/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ofqual/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ofqual/feed/)
 - **[OpenDataNI](https://www.indexdata.org/united-kingdom/opendatani/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/opendatani/) | [RSS Feed](https://www.indexdata.org/united-kingdom/opendatani/feed/)
 - **[Rail Accident Investigation Branch](https://www.indexdata.org/united-kingdom/rail-accident-investigation-branch/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/rail-accident-investigation-branch/) | [RSS Feed](https://www.indexdata.org/united-kingdom/rail-accident-investigation-branch/feed/)
@@ -107,6 +107,7 @@
 - **[Department for Infrastructure](https://www.indexdata.org/united-kingdom/department-for-infrastructure/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-infrastructure/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-infrastructure/feed/)
 - **[Department for Levelling Up, Housing and Communities](https://www.indexdata.org/united-kingdom/department-for-levelling-up-housing-and-communities/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-levelling-up-housing-and-communities/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-levelling-up-housing-and-communities/feed/)
 - **[Family Procedure Rule Committee](https://www.indexdata.org/united-kingdom/family-procedure-rule-committee/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/family-procedure-rule-committee/) | [RSS Feed](https://www.indexdata.org/united-kingdom/family-procedure-rule-committee/feed/)
+- **[Gas and Electricity Markets Authority](https://www.indexdata.org/united-kingdom/gas-and-electricity-markets-authority/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/gas-and-electricity-markets-authority/) | [RSS Feed](https://www.indexdata.org/united-kingdom/gas-and-electricity-markets-authority/feed/)
 - **[Government Actuary's Department](https://www.indexdata.org/united-kingdom/government-actuary-s-department/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/government-actuary-s-department/) | [RSS Feed](https://www.indexdata.org/united-kingdom/government-actuary-s-department/feed/)
 - **[Government Chemist](https://www.indexdata.org/united-kingdom/government-chemist/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/government-chemist/) | [RSS Feed](https://www.indexdata.org/united-kingdom/government-chemist/feed/)
 - **[Government Internal Audit Agency](https://www.indexdata.org/united-kingdom/government-internal-audit-agency/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/government-internal-audit-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/government-internal-audit-agency/feed/)
@@ -142,7 +143,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 4,352)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 4,355)
 
 ### [HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
@@ -398,7 +399,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts
 - `[`UK-GOV-ffb00494-01b1-4448-ae79-cfce271858d4-1`]` **[Sunhill Apartments, 19 Alta Vista Road, Paignton, TQ4 6DA:HAV/00HH/LVM/2025/0006 — TQ4 6DA_HAV/00HH/LVM/2025/0006 _decision](https://www.indexdata.org/sunhill-apartments-19-alta-vista-road-paignton-tq4-6dahav-00hh-lvm-2025-0006-tq4-6da_hav-00hh-lvm-2025-0006-_decision/)** — `2026-11-13` | `19 Pages`
 - `[`UK-GOV-f9d956cf-193c-4c7a-8ed7-f6cf2807410e-2`]` **[Flat 3, 135 Willoughby Lane, London N17 0RT: LON/00AP/MNR/2026/0077](https://www.indexdata.org/flat-3-135-willoughby-lane-london-n17-0rt-lon-00ap-mnr-2026-0077/)** — `2026-11-13` | `3 Pages`
 - `[`UK-GOV-f9d956cf-193c-4c7a-8ed7-f6cf2807410e-1`]` **[Flat 3, 135 Willoughby Lane, London N17 0RT: LON/00AP/MNR/2026/0077](https://www.indexdata.org/flat-3-135-willoughby-lane-london-n17-0rt-lon-00ap-mnr-2026-0077-2/)** — `2026-11-13` | `2 Pages`
-- `[`UK-GOV-f513cc64-f876-452e-b70d-f1f18cfb52e3-1`]` **[68 Brookside Park, Hawley Lane, Farnborough, GU14 9BA: HAV/24UL/PHI/2026/0303 — GU14 9BA_HAV/24UL/PHI/2026/0303_decision](https://www.indexdata.org/68-brookside-park-hawley-lane-farnborough-gu14-9ba-hav-24ul-phi-2026-0303-gu14-9ba_hav-24ul-phi-2026-0303_decision/)** — `2026-11-13` | `6 Pages`
 
 ### [Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
@@ -1839,13 +1839,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/office-of
 - `[`UKSI-2026-1283`]` **[The Wireless Telegraphy (Mobile Spectrum Trading) (Amendment) Regulations 2026](https://www.indexdata.org/the-wireless-telegraphy-mobile-spectrum-trading-amendment-regulations-2026/)** — `2026-12-03` | `2 Pages`
 - `[`UKSI-2026-1256`]` **[The Wireless Telegraphy (Licence Award) Regulations 2026](https://www.indexdata.org/the-wireless-telegraphy-licence-award-regulations-2026/)** — `2026-11-26` | `20 Pages`
 
-### [Teaching Regulation Agency](https://www.indexdata.org/united-kingdom/teaching-regulation-agency/)
-Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/teaching-regulation-agency/](https://www.indexdata.org/united-kingdom/teaching-regulation-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/teaching-regulation-agency/feed/)
-
-- `[`UK-GOV-3d6a62c5-31ed-4153-b0f9-0db23166e060-1`]` **[Teacher misconduct panel outcome: Mr Daniel David Jackson — Prohibition order: Mr Daniel David Jackson](https://www.indexdata.org/teacher-misconduct-panel-outcome-mr-daniel-david-jackson-prohibition-order-mr-daniel-david-jackson/)** — `2026-12-07` | `21 Pages`
-- `[`UK-GOV-f51752fa-2a39-4b0f-b69d-6584e50c00fe-1`]` **[Teacher misconduct panel outcome: Mr Elliot Wilson — Prohibition order: Mr Elliot Wilson](https://www.indexdata.org/teacher-misconduct-panel-outcome-mr-elliot-wilson-prohibition-order-mr-elliot-wilson/)** — `2026-11-13` | `17 Pages`
-- `[`UK-GOV-e7e80a0d-319c-4162-bbbb-ace93367bd08-1`]` **[Teacher misconduct panel outcome: Ms Amanda Rogers — No order made: Ms Amanda Rogers](https://www.indexdata.org/teacher-misconduct-panel-outcome-ms-amanda-rogers-no-order-made-ms-amanda-rogers/)** — `2026-11-13` | `15 Pages`
-
 ### [UK Health Security Agency](https://www.indexdata.org/united-kingdom/uk-health-security-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/uk-health-security-agency/](https://www.indexdata.org/united-kingdom/uk-health-security-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/uk-health-security-agency/feed/)
 
@@ -1878,6 +1871,12 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/high-spee
 - `[`UK-GOV-8523e387-0638-4ada-8d89-71c1b0ac532e-3`]` **[Department for Transport Leeds Station Enhancements — Developer and Local Planning Authority Safeguarding Q&A](https://www.indexdata.org/department-for-transport-leeds-station-enhancements-developer-and-local-planning-authority-safeguarding-qa/)** — `2026-12-11` | `6 Pages`
 - `[`UK-GOV-d476ea44-4c8e-4a01-bc97-57d801c00e7b-1`]` **[HS2 Phase One planning forum: heritage subgroup meeting minutes 2026 — HS2 Phase One planning forum heritage subgroup minutes: 17 November 2026](https://www.indexdata.org/hs2-phase-one-planning-forum-heritage-subgroup-meeting-minutes-2026-hs2-phase-one-planning-forum-heritage-subgroup-minutes-17-november-2026/)** — `2026-12-08` | `4 Pages`
 
+### [Local Government Boundary Commission for England](https://www.indexdata.org/united-kingdom/local-government-boundary-commission-for-england/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/local-government-boundary-commission-for-england/](https://www.indexdata.org/united-kingdom/local-government-boundary-commission-for-england/) | [RSS Feed](https://www.indexdata.org/united-kingdom/local-government-boundary-commission-for-england/feed/)
+
+- `[`UKSI-2026-1341`]` **[The Herefordshire (Electoral Changes) Order 2026](https://www.indexdata.org/the-herefordshire-electoral-changes-order-2026/)** — `2026-12-10` | `8 Pages`
+- `[`UKSI-2026-1340`]` **[The Darlington (Electoral Changes) Order 2026](https://www.indexdata.org/the-darlington-electoral-changes-order-2026/)** — `2026-12-10` | `8 Pages`
+
 ### [Office of the Schools Adjudicator](https://www.indexdata.org/united-kingdom/office-of-the-schools-adjudicator/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/office-of-the-schools-adjudicator/](https://www.indexdata.org/united-kingdom/office-of-the-schools-adjudicator/) | [RSS Feed](https://www.indexdata.org/united-kingdom/office-of-the-schools-adjudicator/feed/)
 
@@ -1906,6 +1905,11 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/secretary
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-business-and-trade/](https://www.indexdata.org/united-kingdom/department-for-business-and-trade/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-business-and-trade/feed/)
 
 - `[`UK-GOV-1e0f9a1c-1826-4778-a7b4-7e2515460461-2`]` **[Assurance of sustainability reporting — Developing an oversight regime for assurance of sustainability-related financial disclosures: government response to consultation (PDF version)](https://www.indexdata.org/assurance-of-sustainability-reporting-developing-an-oversight-regime-for-assurance-of-sustainability-related-financial-disclosures-government-response-to-consultation-pdf-version/)** — `2026-11-27` | `37 Pages`
+
+### [Gas and Electricity Markets Authority](https://www.indexdata.org/united-kingdom/gas-and-electricity-markets-authority/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/gas-and-electricity-markets-authority/](https://www.indexdata.org/united-kingdom/gas-and-electricity-markets-authority/) | [RSS Feed](https://www.indexdata.org/united-kingdom/gas-and-electricity-markets-authority/feed/)
+
+- `[`UKSI-2026-1337`]` **[The Heat Networks (Applications for Authorisation) Regulations 2026](https://www.indexdata.org/the-heat-networks-applications-for-authorisation-regulations-2026/)** — `2026-12-09` | `8 Pages`
 
 ### [Government Actuary's Department](https://www.indexdata.org/united-kingdom/government-actuary-s-department/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/government-actuary-s-department/](https://www.indexdata.org/united-kingdom/government-actuary-s-department/) | [RSS Feed](https://www.indexdata.org/united-kingdom/government-actuary-s-department/feed/)
@@ -2011,6 +2015,11 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/security-
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/sir-john-soane-s-museum/](https://www.indexdata.org/united-kingdom/sir-john-soane-s-museum/) | [RSS Feed](https://www.indexdata.org/united-kingdom/sir-john-soane-s-museum/feed/)
 
 - `[`UK-GOV-3980054d-472b-4e44-8505-0c0a2520e9ff-1`]` **[Sir John Soane's Museum Annual Report and Accounts 2025 to 2026](https://www.indexdata.org/sir-john-soanes-museum-annual-report-and-accounts-2025-to-2026/)** — `2026-12-09` | `70 Pages`
+
+### [Teaching Regulation Agency](https://www.indexdata.org/united-kingdom/teaching-regulation-agency/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/teaching-regulation-agency/](https://www.indexdata.org/united-kingdom/teaching-regulation-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/teaching-regulation-agency/feed/)
+
+- `[`UK-GOV-3d6a62c5-31ed-4153-b0f9-0db23166e060-1`]` **[Teacher misconduct panel outcome: Mr Daniel David Jackson — Prohibition order: Mr Daniel David Jackson](https://www.indexdata.org/teacher-misconduct-panel-outcome-mr-daniel-david-jackson-prohibition-order-mr-daniel-david-jackson/)** — `2026-12-07` | `21 Pages`
 
 ### [The Lady Chief Justice](https://www.indexdata.org/united-kingdom/the-lady-chief-justice/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/the-lady-chief-justice/](https://www.indexdata.org/united-kingdom/the-lady-chief-justice/) | [RSS Feed](https://www.indexdata.org/united-kingdom/the-lady-chief-justice/feed/)
