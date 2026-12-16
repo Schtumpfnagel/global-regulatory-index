@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,463` across `263` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,465` across `263` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | **[Part 2 (Current)]** | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-16 20:51 UTC`
+**Last Automated Sync:** `2026-12-16 22:10 UTC`
 
 ---
 
@@ -85,7 +85,7 @@
 - **[National Park Service](https://www.indexdata.org/united-states/national-park-service/)** (`38` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-park-service/) | [RSS Feed](https://www.indexdata.org/united-states/national-park-service/feed/)
 - **[Executive Office of the President (The White House)](https://www.indexdata.org/united-states/executive-office-of-the-president-the-white-house/)** (`37` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/executive-office-of-the-president-the-white-house/) | [RSS Feed](https://www.indexdata.org/united-states/executive-office-of-the-president-the-white-house/feed/)
 - **[Mine Safety and Health Administration](https://www.indexdata.org/united-states/mine-safety-and-health-administration/)** (`37` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/mine-safety-and-health-administration/) | [RSS Feed](https://www.indexdata.org/united-states/mine-safety-and-health-administration/feed/)
-- **[U.S. Geological Survey (USGS)](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/)** (`35` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/feed/)
+- **[U.S. Geological Survey (USGS)](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/)** (`37` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/feed/)
 - **[U.S. Government Accountability Office (GAO)](https://www.indexdata.org/united-states/u-s-government-accountability-office-gao/)** (`35` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-government-accountability-office-gao/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-government-accountability-office-gao/feed/)
 - **[Pension Benefit Guaranty Corporation](https://www.indexdata.org/united-states/pension-benefit-guaranty-corporation/)** (`34` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/pension-benefit-guaranty-corporation/) | [RSS Feed](https://www.indexdata.org/united-states/pension-benefit-guaranty-corporation/feed/)
 - **[Employee Benefits Security Administration](https://www.indexdata.org/united-states/employee-benefits-security-administration/)** (`31` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/employee-benefits-security-administration/) | [RSS Feed](https://www.indexdata.org/united-states/employee-benefits-security-administration/feed/)
@@ -279,7 +279,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 16,463)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 16,465)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -1173,6 +1173,8 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/congressio
 ### [United States Senate](https://www.indexdata.org/united-states/united-states-senate/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/united-states-senate/](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
 
+- `[`US-BILLS-119s5696is`]` **[S. 5696 (IS) - New PACT for Iran Veterans Act](https://www.indexdata.org/s-5696-is-new-pact-for-iran-veterans-act/)** — `2026-11-01` | `5 Pages`
+- `[`US-BILLS-119s5691is`]` **[S. 5691 (IS) - Memorializing Peace Corps Service Act](https://www.indexdata.org/s-5691-is-memorializing-peace-corps-service-act/)** — `2026-11-01` | `2 Pages`
 - `[`US-BILLS-119s5594is`]` **[S. 5594 (IS) - Data Protection Act of 2026](https://www.indexdata.org/s-5594-is-data-protection-act-of-2026/)** — `2026-11-01` | `102 Pages`
 - `[`US-BILLS-119s3923es`]` **[S. 3923 (ES) - Weather Research and Forecasting Innovation Reauthorization Act of 2026](https://www.indexdata.org/s-3923-es-weather-research-and-forecasting-innovation-reauthorization-act-of-2026/)** — `2026-11-01` | `380 Pages`
 - `[`US-BILLS-119s3720es`]` **[S. 3720 (ES) - Bay Area Ridge National Scenic Trail Feasibility Study Act](https://www.indexdata.org/s-3720-es-bay-area-ridge-national-scenic-trail-feasibility-study-act/)** — `2026-11-01` | `4 Pages`
@@ -1455,25 +1457,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/nuclear-re
 - `[`2026-16374`]` **[NRC Modernization: Rulemaking Procedure, Federal Advisory Committee Act Alignment, Access, and Security](https://www.indexdata.org/nrc-modernization-rulemaking-procedure-federal-advisory-committee-act-alignment-access-and-security/)** — `2026-08-11` | `14 Pages`
 - `[`2026-16373`]` **[NRC Modernization: Rulemaking Procedure, Federal Advisory Committee Act Alignment, Access, and Security](https://www.indexdata.org/nrc-modernization-rulemaking-procedure-federal-advisory-committee-act-alignment-access-and-security-2/)** — `2026-08-11` | `3 Pages`
 
-### [National Credit Union Administration](https://www.indexdata.org/united-states/national-credit-union-administration/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/national-credit-union-administration/](https://www.indexdata.org/united-states/national-credit-union-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-credit-union-administration/feed/)
-
-- `[`2026-21512`]` **[Notification to Members/Shareholders](https://www.indexdata.org/notification-to-members-shareholders/)** — `2026-10-21` | `3 Pages`
-- `[`2026-21509`]` **[Nonconforming Investment Special Reserve](https://www.indexdata.org/nonconforming-investment-special-reserve/)** — `2026-10-21` | `3 Pages`
-- `[`2026-21508`]` **[Conversion to State-Chartered Credit Union](https://www.indexdata.org/conversion-to-state-chartered-credit-union/)** — `2026-10-21` | `4 Pages`
-- `[`2026-21089`]` **[Central Liquidity Facility](https://www.indexdata.org/central-liquidity-facility/)** — `2026-10-15` | `9 Pages`
-- `[`2026-21088`]` **[Powers of Federal Credit Unions](https://www.indexdata.org/powers-of-federal-credit-unions/)** — `2026-10-15` | `3 Pages`
-- `[`2026-21087`]` **[Corporate Credit Unions; Fidelity Bond and Insurance Coverage for Federally Insured Credit Unions](https://www.indexdata.org/corporate-credit-unions-fidelity-bond-and-insurance-coverage-for-federally-insured-credit-unions/)** — `2026-10-15` | `4 Pages`
-- `[`2026-16035`]` **[Limits on Loans to Other Credit Unions](https://www.indexdata.org/limits-on-loans-to-other-credit-unions/)** — `2026-08-06` | `3 Pages`
-- `[`2026-16031`]` **[Chartering and Field of Membership for Federal Credit Unions-Interpretive Ruling and Policy Statement 08-2](https://www.indexdata.org/chartering-and-field-of-membership-for-federal-credit-unions-interpretive-ruling-and-policy-statement-08-2/)** — `2026-08-06` | `4 Pages`
-- `[`2026-16030`]` **[Purchase, Sale, and Pledge Of Eligible Obligations](https://www.indexdata.org/purchase-sale-and-pledge-of-eligible-obligations/)** — `2026-08-06` | `5 Pages`
-- `[`2026-16029`]` **[Third-Party Servicing of Indirect Vehicle Loans](https://www.indexdata.org/third-party-servicing-of-indirect-vehicle-loans/)** — `2026-08-06` | `4 Pages`
-- `[`2026-16028`]` **[Chartering and Field of Membership for Federal Credit Unions-Interpretive Ruling and Policy Statement 06-1](https://www.indexdata.org/chartering-and-field-of-membership-for-federal-credit-unions-interpretive-ruling-and-policy-statement-06-1/)** — `2026-08-06` | `4 Pages`
-- `[`2026-16027`]` **[Suretyship and Guaranty; Segregated Deposit and Collateral](https://www.indexdata.org/suretyship-and-guaranty-segregated-deposit-and-collateral/)** — `2026-08-06` | `4 Pages`
-- `[`2026-16026`]` **[Termination of Excess Insurance Coverage](https://www.indexdata.org/termination-of-excess-insurance-coverage/)** — `2026-08-06` | `4 Pages`
-- `[`2026-16024`]` **[Chartering and Field of Membership for Federal Credit Unions-Interpretive Ruling and Policy Statement 10-1](https://www.indexdata.org/chartering-and-field-of-membership-for-federal-credit-unions-interpretive-ruling-and-policy-statement-10-1/)** — `2026-08-06` | `3 Pages`
-- `[`2026-16023`]` **[Requirements for Insurance](https://www.indexdata.org/requirements-for-insurance/)** — `2026-08-06` | `3 Pages`
-
 ### [Personnel Management Office](https://www.indexdata.org/united-states/personnel-management-office/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/personnel-management-office/](https://www.indexdata.org/united-states/personnel-management-office/) | [RSS Feed](https://www.indexdata.org/united-states/personnel-management-office/feed/)
 
@@ -1509,6 +1492,23 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/drug-enfor
 - `[`2026-17429`]` **[Schedules of Controlled Substances: Temporary Placement of Mitragynine Pseudoindoxyl, MGM-15, and MGM-16 in Schedule I](https://www.indexdata.org/schedules-of-controlled-substances-temporary-placement-of-mitragynine-pseudoindoxyl-mgm-15-and-mgm-16-in-schedule-i/)** — `2026-08-26` | `9 Pages`
 - `[`2026-16413`]` **[Schedules of Controlled Substances: Temporary Placement of O-Desmethyltramadol in Schedule I](https://www.indexdata.org/schedules-of-controlled-substances-temporary-placement-of-o-desmethyltramadol-in-schedule-i/)** — `2026-08-12` | `6 Pages`
 - `[`2026-16375`]` **[Schedules of Controlled Substances: Rescheduling of Suvorexant, Lemborexant, and Daridorexant From Schedule IV Into Schedule V](https://www.indexdata.org/schedules-of-controlled-substances-rescheduling-of-suvorexant-lemborexant-and-daridorexant-from-schedule-iv-into-schedule-v/)** — `2026-08-11` | `6 Pages`
+
+### [National Credit Union Administration](https://www.indexdata.org/united-states/national-credit-union-administration/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/national-credit-union-administration/](https://www.indexdata.org/united-states/national-credit-union-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-credit-union-administration/feed/)
+
+- `[`2026-21512`]` **[Notification to Members/Shareholders](https://www.indexdata.org/notification-to-members-shareholders/)** — `2026-10-21` | `3 Pages`
+- `[`2026-21509`]` **[Nonconforming Investment Special Reserve](https://www.indexdata.org/nonconforming-investment-special-reserve/)** — `2026-10-21` | `3 Pages`
+- `[`2026-21508`]` **[Conversion to State-Chartered Credit Union](https://www.indexdata.org/conversion-to-state-chartered-credit-union/)** — `2026-10-21` | `4 Pages`
+- `[`2026-21089`]` **[Central Liquidity Facility](https://www.indexdata.org/central-liquidity-facility/)** — `2026-10-15` | `9 Pages`
+- `[`2026-21088`]` **[Powers of Federal Credit Unions](https://www.indexdata.org/powers-of-federal-credit-unions/)** — `2026-10-15` | `3 Pages`
+- `[`2026-21087`]` **[Corporate Credit Unions; Fidelity Bond and Insurance Coverage for Federally Insured Credit Unions](https://www.indexdata.org/corporate-credit-unions-fidelity-bond-and-insurance-coverage-for-federally-insured-credit-unions/)** — `2026-10-15` | `4 Pages`
+- `[`2026-16035`]` **[Limits on Loans to Other Credit Unions](https://www.indexdata.org/limits-on-loans-to-other-credit-unions/)** — `2026-08-06` | `3 Pages`
+- `[`2026-16031`]` **[Chartering and Field of Membership for Federal Credit Unions-Interpretive Ruling and Policy Statement 08-2](https://www.indexdata.org/chartering-and-field-of-membership-for-federal-credit-unions-interpretive-ruling-and-policy-statement-08-2/)** — `2026-08-06` | `4 Pages`
+- `[`2026-16030`]` **[Purchase, Sale, and Pledge Of Eligible Obligations](https://www.indexdata.org/purchase-sale-and-pledge-of-eligible-obligations/)** — `2026-08-06` | `5 Pages`
+- `[`2026-16029`]` **[Third-Party Servicing of Indirect Vehicle Loans](https://www.indexdata.org/third-party-servicing-of-indirect-vehicle-loans/)** — `2026-08-06` | `4 Pages`
+- `[`2026-16028`]` **[Chartering and Field of Membership for Federal Credit Unions-Interpretive Ruling and Policy Statement 06-1](https://www.indexdata.org/chartering-and-field-of-membership-for-federal-credit-unions-interpretive-ruling-and-policy-statement-06-1/)** — `2026-08-06` | `4 Pages`
+- `[`2026-16027`]` **[Suretyship and Guaranty; Segregated Deposit and Collateral](https://www.indexdata.org/suretyship-and-guaranty-segregated-deposit-and-collateral/)** — `2026-08-06` | `4 Pages`
+- `[`2026-16026`]` **[Termination of Excess Insurance Coverage](https://www.indexdata.org/termination-of-excess-insurance-coverage/)** — `2026-08-06` | `4 Pages`
 
 ### [Centers for Medicare & Medicaid Services](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/) | [RSS Feed](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/feed/)

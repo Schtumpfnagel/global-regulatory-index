@@ -5,14 +5,14 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/france/feed/](https://www.indexdata.org/france/feed/)  
 **Wikidata Sovereign Entity:** [`Q142`](https://www.wikidata.org/wiki/Q142)  
 **Governing Open-Government Framework:** *CRPA Art. L321-1 to L323-7 / Loi n° 2016-1321*  
-**Total Indexed Dossiers in France:** `1,055` across `21` issuing authorities  
-**Last Automated Sync:** `2026-12-16 20:51 UTC`
+**Total Indexed Dossiers in France:** `1,057` across `21` issuing authorities  
+**Last Automated Sync:** `2026-12-16 22:10 UTC`
 
 ---
 
 ## Issuing Authorities in France (21 Authorities)
 
-- **[Financial Markets Authority (Autorité des marchés financiers - AMF)](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/)** (`679` dossiers) — [Authority Archive](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/) | [RSS Feed](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/feed/)
+- **[Financial Markets Authority (Autorité des marchés financiers - AMF)](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/)** (`681` dossiers) — [Authority Archive](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/) | [RSS Feed](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/feed/)
 - **[French Agricultural Research Centre for International Development (CIRAD)](https://www.indexdata.org/france/french-agricultural-research-centre-for-international-development-cirad/)** (`89` dossiers) — [Authority Archive](https://www.indexdata.org/france/french-agricultural-research-centre-for-international-development-cirad/) | [RSS Feed](https://www.indexdata.org/france/french-agricultural-research-centre-for-international-development-cirad/feed/)
 - **[Ministry of Higher Education and Research — Recherche Data Gouv](https://www.indexdata.org/france/ministry-of-higher-education-and-research-recherche-data-gouv/)** (`45` dossiers) — [Authority Archive](https://www.indexdata.org/france/ministry-of-higher-education-and-research-recherche-data-gouv/) | [RSS Feed](https://www.indexdata.org/france/ministry-of-higher-education-and-research-recherche-data-gouv/feed/)
 - **[Banque de France](https://www.indexdata.org/france/banque-de-france/)** (`35` dossiers) — [Authority Archive](https://www.indexdata.org/france/banque-de-france/) | [RSS Feed](https://www.indexdata.org/france/banque-de-france/feed/)
@@ -36,7 +36,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,055 of 1,055)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,057 of 1,057)
 
 ### [Financial Markets Authority (Autorité des marchés financiers - AMF)](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/)
 Canonical Authority Archive: [https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/) | [RSS Feed](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/feed/)
@@ -48,6 +48,7 @@ Canonical Authority Archive: [https://www.indexdata.org/france/financial-markets
 - `[`FR-INFOFI-118571_20261216`]` **[Lenovo renews and expands European PC repair contract with Solutions30 — Inside Information](https://www.indexdata.org/lenovo-renews-and-expands-european-pc-repair-contract-with-solutions30-inside-information/)** — `2026-12-16` | `2 Pages`
 - `[`FR-INFOFI-118560_20261216`]` **[EssilorLuxottica and Armani Group extend their partnership through 2042 — Inside Information](https://www.indexdata.org/essilorluxottica-and-armani-group-extend-their-partnership-through-2042-inside-information/)** — `2026-12-16` | `2 Pages`
 - `[`FR-INFOFI-118550_20261216`]` **[ROBERTET LAYS THE FOUNDATION STONE FOR ITS FUTURE GLOBAL INNOVATION CENTER DEDICATED TO FLAVORS IN GRASSE — Inside Information](https://www.indexdata.org/robertet-lays-the-foundation-stone-for-its-future-global-innovation-center-dedicated-to-flavors-in-grasse-inside-information/)** — `2026-12-16` | `3 Pages`
+- `[`FR-INFOFI-118531_20261216`]` **[ARGAN provides an update on the progress of its merger with WDP: exit right, support from its banking partners, €500 million bridge loan and governance — Inside Information](https://www.indexdata.org/argan-provides-an-update-on-the-progress-of-its-merger-with-wdp-exit-right-support-from-its-banking-partners-e500-million-bridge-loan-and-governance-inside-information/)** — `2026-12-16` | `3 Pages`
 - `[`FR-INFOFI-118438_20261216`]` **[STMicroelectronics further expands strategic engagement with Amazon Web Services to supply lasers at scale for cloud optical interconnect deployment in AI data centers — Inside Information](https://www.indexdata.org/stmicroelectronics-further-expands-strategic-engagement-with-amazon-web-services-to-supply-lasers-at-scale-for-cloud-optical-interconnect-deployment-in-ai-data-centers-inside-information/)** — `2026-12-16` | `2 Pages`
 - `[`FR-INFOFI-118437_20261216`]` **[STMicroelectronics acquires laser capabilities from Almae and unveils ST Lumiere, the industry’s most comprehensive semiconductor technology platform, to tackle the AI infrastructure connectivity bottleneck — Inside Information](https://www.indexdata.org/stmicroelectronics-acquires-laser-capabilities-from-almae-and-unveils-st-lumiere-the-industrys-most-comprehensive-semiconductor-technology-platform-to-tackle-the-ai-infrastructure-connectiv/)** — `2026-12-16` | `4 Pages`
 - `[`FR-INFOFI-118409_20261216`]` **[Solutions30 announces the signing of an agreement to amend its bank credit lines — Inside Information](https://www.indexdata.org/solutions30-announces-the-signing-of-an-agreement-to-amend-its-bank-credit-lines-inside-information/)** — `2026-12-16` | `2 Pages`
@@ -57,6 +58,7 @@ Canonical Authority Archive: [https://www.indexdata.org/france/financial-markets
 - `[`FR-INFOFI-118278_20261216`]` **[Viridien Extends Long-Standing Exclusive Multi-Client Agreement with Gabon — Inside Information](https://www.indexdata.org/viridien-extends-long-standing-exclusive-multi-client-agreement-with-gabon-inside-information/)** — `2026-12-16` | `2 Pages`
 - `[`FR-INFOFI-117523_20261216`]` **[PRESS RELEASE: NACON: HALF-YEAR RESULTS 2026-2027 — Inside Information](https://www.indexdata.org/press-release-nacon-half-year-results-2026-2027-inside-information/)** — `2026-12-16` | `3 Pages`
 - `[`FR-INFOFI-116983_20261216`]` **[SEALSQ Announces $150.0 Million Registered Direct Offering — Inside Information](https://www.indexdata.org/sealsq-announces-150-0-million-registered-direct-offering-inside-information/)** — `2026-12-16` | `3 Pages`
+- `[`FR-INFOFI-082724_20261216`]` **[PULLUP ENTERTAINMENT REPORTS ITS 2026/27 FIRST-HALF EARNINGS — Inside Information](https://www.indexdata.org/pullup-entertainment-reports-its-2026-27-first-half-earnings-inside-information/)** — `2026-12-16` | `8 Pages`
 - `[`FR-INFOFI-082722_20261216`]` **[UPDATE ON THE FINANCIAL POSITION — Inside Information](https://www.indexdata.org/update-on-the-financial-position-inside-information/)** — `2026-12-16` | `2 Pages`
 - `[`FR-INFOFI-009027_20261216`]` **[Carvolix Advances DRY Pivotal Study of ARTUS® and Expands into Western Europe, Building Clinical Evidence for Partnering. — Inside Information](https://www.indexdata.org/carvolix-advances-dry-pivotal-study-of-artus-and-expands-into-western-europe-building-clinical-evidence-for-partnering-inside-information/)** — `2026-12-16` | `3 Pages`
 - `[`FR-INFOFI-170617_20261215`]` **[Inside Information / Other news releases](https://www.indexdata.org/inside-information-other-news-releases-104/)** — `2026-12-15` | `2 Pages`
@@ -1151,7 +1153,7 @@ Canonical Authority Archive: [https://www.indexdata.org/france/international-cen
 ### [Directorate of Legal and Administrative Information (Direction de l'information légale et administrative - DILA)](https://www.indexdata.org/france/directorate-of-legal-and-administrative-information-direction-de-l-information-l-gale-et-administrative-dila/)
 Canonical Authority Archive: [https://www.indexdata.org/france/directorate-of-legal-and-administrative-information-direction-de-l-information-l-gale-et-administrative-dila/](https://www.indexdata.org/france/directorate-of-legal-and-administrative-information-direction-de-l-information-l-gale-et-administrative-dila/) | [RSS Feed](https://www.indexdata.org/france/directorate-of-legal-and-administrative-information-direction-de-l-information-l-gale-et-administrative-dila/feed/)
 
-- `[`FR-DILA-ANN-api-lannuaire-administration-locale-competence-geographique-documentation_technique_api_annuaire_administration_competence_geographique_pdf`]` **[api-lannuaire-administration-locale-competence-geographique — Documentation-technique-API-Annuaire-administration-competence-geographique](https://www.indexdata.org/api-lannuaire-administration-locale-competence-geographique-documentation-technique-api-annuaire-administration-competence-geographique-825/)** — `2024-03-26` | `7 Pages`
+- `[`FR-DILA-ANN-api-lannuaire-administration-locale-competence-geographique-documentation_technique_api_annuaire_administration_competence_geographique_pdf`]` **[api-lannuaire-administration-locale-competence-geographique — Documentation-technique-API-Annuaire-administration-competence-geographique](https://www.indexdata.org/api-lannuaire-administration-locale-competence-geographique-documentation-technique-api-annuaire-administration-competence-geographique-826/)** — `2024-03-26` | `7 Pages`
 - `[`FR-DILA-ANN-api-lannuaire-administration-documentation_technique_api_annuaire_de_l_administration_pdf`]` **[api-lannuaire-administration — Documentation-technique-API-Annuaire-de-l-administration](https://www.indexdata.org/api-lannuaire-administration-documentation-technique-api-annuaire-de-l-administration/)** — `2023-12-11` | `9 Pages`
 
 ### [French Agency for Ecological Transition (Agence de la transition écologique - ADEME)](https://www.indexdata.org/france/french-agency-for-ecological-transition-agence-de-la-transition-cologique-ademe/)
