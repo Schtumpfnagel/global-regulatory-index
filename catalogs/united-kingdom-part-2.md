@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `4,364` across `127` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `4,367` across `127` issuing authorities  
 **Catalog Volumes:** [Part 1](united-kingdom.md) | **[Part 2 (Current)]** | [Part 3](united-kingdom-part-3.md)  
-**Last Automated Sync:** `2026-12-16 08:22 UTC`
+**Last Automated Sync:** `2026-12-16 09:05 UTC`
 
 ---
 
@@ -31,7 +31,7 @@
 - **[Department of Health and Social Care](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/)** (`105` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/feed/)
 - **[Traffic Commissioners for Great Britain](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/)** (`101` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/) | [RSS Feed](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/feed/)
 - **[Department for Work and Pensions](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/)** (`85` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/feed/)
-- **[Department for Environment, Food & Rural Affairs](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/)** (`66` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/feed/)
+- **[Department for Environment, Food & Rural Affairs](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/)** (`69` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/feed/)
 - **[Animal and Plant Health Agency](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/)** (`60` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/feed/)
 - **[Marine Management Organisation](https://www.indexdata.org/united-kingdom/marine-management-organisation/)** (`48` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/marine-management-organisation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/marine-management-organisation/feed/)
 - **[Intellectual Property Office](https://www.indexdata.org/united-kingdom/intellectual-property-office/)** (`43` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/intellectual-property-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/intellectual-property-office/feed/)
@@ -143,7 +143,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 4,364)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 4,367)
 
 ### [HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
@@ -940,7 +940,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 - `[`UKSI-2026-251`]` **[The Humber Bridge Act 1959 (Amendment) Order 2026](https://www.indexdata.org/the-humber-bridge-act-1959-amendment-order-2026/)** — `2026-03-09` | `2 Pages`
 - `[`UKSI-2026-245`]` **[The Merchant Shipping (Monitoring, Reporting and Verification of Carbon Dioxide Emissions) (Revocation) Regulations 2026](https://www.indexdata.org/the-merchant-shipping-monitoring-reporting-and-verification-of-carbon-dioxide-emissions-revocation-regulations-2026/)** — `2026-03-09` | `2 Pages`
 - `[`UKSI-2026-244`]` **[The Seafarers’ Wages (Amendment) Regulations 2026](https://www.indexdata.org/the-seafarers-wages-amendment-regulations-2026/)** — `2026-03-04` | `2 Pages`
-- `[`UKSI-2026-194`]` **[The Merchant Shipping (International Safety Management (ISM) Code) Regulations 2026](https://www.indexdata.org/the-merchant-shipping-international-safety-management-ism-code-regulations-2026/)** — `2026-03-04` | `32 Pages`
 
 ### [Environment Agency](https://www.indexdata.org/united-kingdom/environment-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/environment-agency/](https://www.indexdata.org/united-kingdom/environment-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/environment-agency/feed/)
@@ -1374,8 +1373,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 - `[`UKSI-2026-287`]` **[The Guardian’s Allowance Up-rating Regulations 2026](https://www.indexdata.org/the-guardians-allowance-up-rating-regulations-2026/)** — `2026-03-12` | `4 Pages`
 - `[`UKSI-2026-283`]` **[The Social Security (Contributions) (Re-rating) Consequential Amendment Regulations 2026](https://www.indexdata.org/the-social-security-contributions-re-rating-consequential-amendment-regulations-2026/)** — `2026-03-11` | `4 Pages`
 - `[`UKSI-2026-274`]` **[The Social Security (Contributions) (Republic of India) Order 2026](https://www.indexdata.org/the-social-security-contributions-republic-of-india-order-2026/)** — `2026-03-10` | `20 Pages`
-- `[`UKSI-2026-246`]` **[The Social Security (Scotland) Act 2018 (Carer’s Assistance) (Consequential Modifications) Order 2026](https://www.indexdata.org/the-social-security-scotland-act-2018-carers-assistance-consequential-modifications-order-2026/)** — `2026-03-03` | `20 Pages`
-- `[`UKSI-2026-212`]` **[The Social Security Revaluation of Earnings Factors Order 2026](https://www.indexdata.org/the-social-security-revaluation-of-earnings-factors-order-2026/)** — `2026-03-03` | `8 Pages`
 
 ### [Ministry of Justice](https://www.indexdata.org/united-kingdom/ministry-of-justice/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/ministry-of-justice/](https://www.indexdata.org/united-kingdom/ministry-of-justice/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-justice/feed/)
@@ -1606,6 +1603,20 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-passpo
 - `[`UK-GOV-5e16d17e-7631-11e4-a3cb-005056011aef-1`]` **[Application form to correct details on a death registration](https://www.indexdata.org/application-form-to-correct-details-on-a-death-registration/)** — `2026-11-09` | `4 Pages`
 - `[`UK-GOV-5e16d134-7631-11e4-a3cb-005056011aef-1`]` **[Application form to remove the wrong father's details from a birth registration](https://www.indexdata.org/application-form-to-remove-the-wrong-fathers-details-from-a-birth-registration/)** — `2026-11-09` | `4 Pages`
 
+### [NHS England](https://www.indexdata.org/united-kingdom/nhs-england/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/nhs-england/](https://www.indexdata.org/united-kingdom/nhs-england/) | [RSS Feed](https://www.indexdata.org/united-kingdom/nhs-england/feed/)
+
+- `[`UK-GOV-fa0d7da0-d7b6-460b-814b-5d0fd314dcd6-9`]` **[Cervical screening: colposcopy — Cervical screening: having a colposcopy (Portuguese)](https://www.indexdata.org/cervical-screening-colposcopy-cervical-screening-having-a-colposcopy-portuguese/)** — `2026-11-13` | `12 Pages`
+- `[`UK-GOV-fa0d7da0-d7b6-460b-814b-5d0fd314dcd6-8`]` **[Cervical screening: colposcopy — Cervical screening: having a colposcopy (Polish)](https://www.indexdata.org/cervical-screening-colposcopy-cervical-screening-having-a-colposcopy-polish/)** — `2026-11-13` | `12 Pages`
+- `[`UK-GOV-fa0d7da0-d7b6-460b-814b-5d0fd314dcd6-7`]` **[Cervical screening: colposcopy — Cervical screening: having a colposcopy (Gujarati)](https://www.indexdata.org/cervical-screening-colposcopy-cervical-screening-having-a-colposcopy-gujarati/)** — `2026-11-13` | `12 Pages`
+- `[`UK-GOV-fa0d7da0-d7b6-460b-814b-5d0fd314dcd6-6`]` **[Cervical screening: colposcopy — Cervical screening: having a colposcopy (French)](https://www.indexdata.org/cervical-screening-colposcopy-cervical-screening-having-a-colposcopy-french/)** — `2026-11-13` | `12 Pages`
+- `[`UK-GOV-fa0d7da0-d7b6-460b-814b-5d0fd314dcd6-5`]` **[Cervical screening: colposcopy — Cervical screening: having a colposcopy (Traditional Chinese)](https://www.indexdata.org/cervical-screening-colposcopy-cervical-screening-having-a-colposcopy-traditional-chinese/)** — `2026-11-13` | `12 Pages`
+- `[`UK-GOV-fa0d7da0-d7b6-460b-814b-5d0fd314dcd6-4`]` **[Cervical screening: colposcopy — Cervical screening: having a colposcopy (Simplified Chinese)](https://www.indexdata.org/cervical-screening-colposcopy-cervical-screening-having-a-colposcopy-simplified-chinese/)** — `2026-11-13` | `12 Pages`
+- `[`UK-GOV-fa0d7da0-d7b6-460b-814b-5d0fd314dcd6-3`]` **[Cervical screening: colposcopy — Cervical screening: having a colposcopy (Bengali)](https://www.indexdata.org/cervical-screening-colposcopy-cervical-screening-having-a-colposcopy-bengali/)** — `2026-11-13` | `12 Pages`
+- `[`UK-GOV-fa0d7da0-d7b6-460b-814b-5d0fd314dcd6-2`]` **[Cervical screening: colposcopy — Cervical screening: having a colposcopy (Arabic)](https://www.indexdata.org/cervical-screening-colposcopy-cervical-screening-having-a-colposcopy-arabic/)** — `2026-11-13` | `12 Pages`
+- `[`UK-GOV-fa0d7da0-d7b6-460b-814b-5d0fd314dcd6-11`]` **[Cervical screening: colposcopy — Cervical screening: having a colposcopy (Urdu)](https://www.indexdata.org/cervical-screening-colposcopy-cervical-screening-having-a-colposcopy-urdu/)** — `2026-11-13` | `12 Pages`
+- `[`UK-GOV-fa0d7da0-d7b6-460b-814b-5d0fd314dcd6-10`]` **[Cervical screening: colposcopy — Cervical screening: having a colposcopy (Punjabi)](https://www.indexdata.org/cervical-screening-colposcopy-cervical-screening-having-a-colposcopy-punjabi/)** — `2026-11-13` | `12 Pages`
+
 ### [Rochdale Borough Council](https://www.indexdata.org/united-kingdom/rochdale-borough-council/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/rochdale-borough-council/](https://www.indexdata.org/united-kingdom/rochdale-borough-council/) | [RSS Feed](https://www.indexdata.org/united-kingdom/rochdale-borough-council/feed/)
 
@@ -1663,17 +1674,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-prison
 - `[`UK-GOV-a88038b0-ca1c-4c5f-98d5-a450abaf0260-5`]` **[Probation Service public protection inspection action plans — National Action plan for HMI Probation dynamic inspection of Public Protection - Nov 2026](https://www.indexdata.org/probation-service-public-protection-inspection-action-plans-national-action-plan-for-hmi-probation-dynamic-inspection-of-public-protection-nov-2026/)** — `2026-11-10` | `14 Pages`
 - `[`UK-GOV-a88038b0-ca1c-4c5f-98d5-a450abaf0260-4`]` **[Probation Service public protection inspection action plans — London Probation region public protection action plan - Aug 2026](https://www.indexdata.org/probation-service-public-protection-inspection-action-plans-london-probation-region-public-protection-action-plan-aug-2026/)** — `2026-11-10` | `9 Pages`
 - `[`UK-GOV-a88038b0-ca1c-4c5f-98d5-a450abaf0260-3`]` **[Probation Service public protection inspection action plans — Kent, Surrey and Sussex Probation - Public protection action plan - Feb 2026](https://www.indexdata.org/probation-service-public-protection-inspection-action-plans-kent-surrey-and-sussex-probation-public-protection-action-plan-feb-2026/)** — `2026-11-10` | `7 Pages`
-
-### [NHS England](https://www.indexdata.org/united-kingdom/nhs-england/)
-Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/nhs-england/](https://www.indexdata.org/united-kingdom/nhs-england/) | [RSS Feed](https://www.indexdata.org/united-kingdom/nhs-england/feed/)
-
-- `[`UK-GOV-fa0d7da0-d7b6-460b-814b-5d0fd314dcd6-6`]` **[Cervical screening: colposcopy — Cervical screening: having a colposcopy (French)](https://www.indexdata.org/cervical-screening-colposcopy-cervical-screening-having-a-colposcopy-french/)** — `2026-11-13` | `12 Pages`
-- `[`UK-GOV-fa0d7da0-d7b6-460b-814b-5d0fd314dcd6-5`]` **[Cervical screening: colposcopy — Cervical screening: having a colposcopy (Traditional Chinese)](https://www.indexdata.org/cervical-screening-colposcopy-cervical-screening-having-a-colposcopy-traditional-chinese/)** — `2026-11-13` | `12 Pages`
-- `[`UK-GOV-fa0d7da0-d7b6-460b-814b-5d0fd314dcd6-4`]` **[Cervical screening: colposcopy — Cervical screening: having a colposcopy (Simplified Chinese)](https://www.indexdata.org/cervical-screening-colposcopy-cervical-screening-having-a-colposcopy-simplified-chinese/)** — `2026-11-13` | `12 Pages`
-- `[`UK-GOV-fa0d7da0-d7b6-460b-814b-5d0fd314dcd6-3`]` **[Cervical screening: colposcopy — Cervical screening: having a colposcopy (Bengali)](https://www.indexdata.org/cervical-screening-colposcopy-cervical-screening-having-a-colposcopy-bengali/)** — `2026-11-13` | `12 Pages`
-- `[`UK-GOV-fa0d7da0-d7b6-460b-814b-5d0fd314dcd6-2`]` **[Cervical screening: colposcopy — Cervical screening: having a colposcopy (Arabic)](https://www.indexdata.org/cervical-screening-colposcopy-cervical-screening-having-a-colposcopy-arabic/)** — `2026-11-13` | `12 Pages`
-- `[`UK-GOV-fa0d7da0-d7b6-460b-814b-5d0fd314dcd6-11`]` **[Cervical screening: colposcopy — Cervical screening: having a colposcopy (Urdu)](https://www.indexdata.org/cervical-screening-colposcopy-cervical-screening-having-a-colposcopy-urdu/)** — `2026-11-13` | `12 Pages`
-- `[`UK-GOV-fa0d7da0-d7b6-460b-814b-5d0fd314dcd6-10`]` **[Cervical screening: colposcopy — Cervical screening: having a colposcopy (Punjabi)](https://www.indexdata.org/cervical-screening-colposcopy-cervical-screening-having-a-colposcopy-punjabi/)** — `2026-11-13` | `12 Pages`
 
 ### [National Audit Office](https://www.indexdata.org/united-kingdom/national-audit-office/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/national-audit-office/](https://www.indexdata.org/united-kingdom/national-audit-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/national-audit-office/feed/)

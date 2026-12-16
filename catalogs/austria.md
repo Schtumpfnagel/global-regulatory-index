@@ -5,14 +5,14 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/austria/feed/](https://www.indexdata.org/austria/feed/)  
 **Wikidata Sovereign Entity:** [`Q40`](https://www.wikidata.org/wiki/Q40)  
 **Governing Open-Government Framework:** *UrhG § 7 / IWG 2022 / CC BY 4.0*  
-**Total Indexed Dossiers in Austria:** `245` across `27` issuing authorities  
-**Last Automated Sync:** `2026-12-16 08:22 UTC`
+**Total Indexed Dossiers in Austria:** `250` across `27` issuing authorities  
+**Last Automated Sync:** `2026-12-16 09:05 UTC`
 
 ---
 
 ## Issuing Authorities in Austria (27 Authorities)
 
-- **[Austrian Academy of Sciences (Österreichische Akademie der Wissenschaften - ÖAW)](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/)** (`98` dossiers) — [Authority Archive](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/) | [RSS Feed](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/feed/)
+- **[Austrian Academy of Sciences (Österreichische Akademie der Wissenschaften - ÖAW)](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/)** (`103` dossiers) — [Authority Archive](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/) | [RSS Feed](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/feed/)
 - **[Federal Chancellery of Austria (Bundeskanzleramt)](https://www.indexdata.org/austria/federal-chancellery-of-austria-bundeskanzleramt/)** (`48` dossiers) — [Authority Archive](https://www.indexdata.org/austria/federal-chancellery-of-austria-bundeskanzleramt/) | [RSS Feed](https://www.indexdata.org/austria/federal-chancellery-of-austria-bundeskanzleramt/feed/)
 - **[Austrian National Public Health Institute (Gesundheit Österreich GmbH - GÖG)](https://www.indexdata.org/austria/austrian-national-public-health-institute-gesundheit-sterreich-gmbh-g-g/)** (`32` dossiers) — [Authority Archive](https://www.indexdata.org/austria/austrian-national-public-health-institute-gesundheit-sterreich-gmbh-g-g/) | [RSS Feed](https://www.indexdata.org/austria/austrian-national-public-health-institute-gesundheit-sterreich-gmbh-g-g/feed/)
 - **[Oesterreichische Nationalbank (OeNB)](https://www.indexdata.org/austria/oesterreichische-nationalbank-oenb/)** (`23` dossiers) — [Authority Archive](https://www.indexdata.org/austria/oesterreichische-nationalbank-oenb/) | [RSS Feed](https://www.indexdata.org/austria/oesterreichische-nationalbank-oenb/feed/)
@@ -42,12 +42,17 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–245 of 245)
+## Indexed Statutory & Regulatory Dossiers (Records 1–250 of 250)
 
 ### [Austrian Academy of Sciences (Österreichische Akademie der Wissenschaften - ÖAW)](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/)
 Canonical Authority Archive: [https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/) | [RSS Feed](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/feed/)
 
 - `[`AT-STAT-OEAW-W7239868327`]` **[Per- and polyfluoroalkyl substances (PFAS)-free water-based, scalable inorganic–organic sol–gel coatings for hydrophobic and stain-resistant textiles](https://www.indexdata.org/per-and-polyfluoroalkyl-substances-pfas-free-water-based-scalable-inorganic-organic-sol-gel-coatings-for-hydrophobic-and-stain-resistant-textiles/)** — `2026-12-15` | `21 Pages`
+- `[`AT-STAT-OEAW-W7252398718`]` **[Graph Neural Networks for Explainable and Uncertainty-Aware Design of Permanent-Magnet Microstructures](https://www.indexdata.org/graph-neural-networks-for-explainable-and-uncertainty-aware-design-of-permanent-magnet-microstructures/)** — `2026-12-14` | `22 Pages`
+- `[`AT-STAT-OEAW-W7252008570`]` **[Connecting Dots Without the Drama: Usable CIDOC CRM in OpenAtlas](https://www.indexdata.org/connecting-dots-without-the-drama-usable-cidoc-crm-in-openatlas/)** — `2026-12-14` | `11 Pages`
+- `[`AT-STAT-OEAW-W7251692298`]` **[Multimodal dissection of the γ-globin promoters identifies mechanisms of fetal hemoglobin reactivation](https://www.indexdata.org/multimodal-dissection-of-the-%ce%b3-globin-promoters-identifies-mechanisms-of-fetal-hemoglobin-reactivation/)** — `2026-12-14` | `27 Pages`
+- `[`AT-STAT-OEAW-W7130310661`]` **[In-flight diagnosis and recovery operations of the Strofio mass spectrometer following the D5 electrode anomaly during BepiColombo cruise phase](https://www.indexdata.org/in-flight-diagnosis-and-recovery-operations-of-the-strofio-mass-spectrometer-following-the-d5-electrode-anomaly-during-bepicolombo-cruise-phase/)** — `2026-12-14` | `27 Pages`
+- `[`AT-STAT-OEAW-W7252420207`]` **[Cosmic axion Background Search with a Tunable Spin-Based Sensor](https://www.indexdata.org/cosmic-axion-background-search-with-a-tunable-spin-based-sensor/)** — `2026-12-13` | `6 Pages`
 - `[`AT-STAT-OEAW-W7251801073`]` **[OBELIX: from sensor design to integration in the Belle II vertex detector upgrade](https://www.indexdata.org/obelix-from-sensor-design-to-integration-in-the-belle-ii-vertex-detector-upgrade/)** — `2026-12-11` | `9 Pages`
 - `[`AT-STAT-OEAW-W7165671473`]` **[The structure of a 2-MDa chloroplast RNA polymerase reveals unexpected evolutionary complexity](https://www.indexdata.org/the-structure-of-a-2-mda-chloroplast-rna-polymerase-reveals-unexpected-evolutionary-complexity/)** — `2026-12-11` | `36 Pages`
 - `[`AT-STAT-OEAW-W7160230907`]` **[Rptor/mTORC1 controls cortical size and promotes postnatal cell-type-specific neuronal survival](https://www.indexdata.org/rptor-mtorc1-controls-cortical-size-and-promotes-postnatal-cell-type-specific-neuronal-survival/)** — `2026-12-11` | `22 Pages`
