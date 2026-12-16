@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,454` across `263` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,462` across `263` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | **[Part 6 (Current)]** | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-16 17:13 UTC`
+**Last Automated Sync:** `2026-12-16 18:17 UTC`
 
 ---
 
@@ -45,19 +45,19 @@
 - **[Surface Mining Reclamation and Enforcement Office](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/)** (`90` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/) | [RSS Feed](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/feed/)
 - **[Consumer Product Safety Commission](https://www.indexdata.org/united-states/consumer-product-safety-commission/)** (`88` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/consumer-product-safety-commission/) | [RSS Feed](https://www.indexdata.org/united-states/consumer-product-safety-commission/feed/)
 - **[National Aeronautics and Space Administration](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration/)** (`87` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration/feed/)
+- **[U.S. Department of Energy (DOE)](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/)** (`86` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/feed/)
 - **[Housing and Urban Development Department](https://www.indexdata.org/united-states/housing-and-urban-development-department/)** (`85` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/housing-and-urban-development-department/) | [RSS Feed](https://www.indexdata.org/united-states/housing-and-urban-development-department/feed/)
 - **[Defense Acquisition Regulations System](https://www.indexdata.org/united-states/defense-acquisition-regulations-system/)** (`84` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/defense-acquisition-regulations-system/) | [RSS Feed](https://www.indexdata.org/united-states/defense-acquisition-regulations-system/feed/)
-- **[U.S. Department of Energy (DOE)](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/)** (`84` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/feed/)
 - **[Federal Motor Carrier Safety Administration](https://www.indexdata.org/united-states/federal-motor-carrier-safety-administration/)** (`82` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-motor-carrier-safety-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-motor-carrier-safety-administration/feed/)
 - **[National Credit Union Administration](https://www.indexdata.org/united-states/national-credit-union-administration/)** (`82` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-credit-union-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-credit-union-administration/feed/)
 - **[State of Hawaii — Department of Land and Natural Resources](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/)** (`82` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/) | [RSS Feed](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/feed/)
 - **[Commodity Futures Trading Commission](https://www.indexdata.org/united-states/commodity-futures-trading-commission/)** (`81` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/commodity-futures-trading-commission/) | [RSS Feed](https://www.indexdata.org/united-states/commodity-futures-trading-commission/feed/)
 - **[Land Management Bureau](https://www.indexdata.org/united-states/land-management-bureau/)** (`80` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/land-management-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/land-management-bureau/feed/)
 - **[State Department](https://www.indexdata.org/united-states/state-department/)** (`80` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/state-department/) | [RSS Feed](https://www.indexdata.org/united-states/state-department/feed/)
+- **[National Aeronautics and Space Administration (NASA)](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/)** (`70` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/) | [RSS Feed](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/feed/)
 - **[Federal Trade Commission](https://www.indexdata.org/united-states/federal-trade-commission/)** (`67` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-trade-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-trade-commission/feed/)
 - **[Occupational Safety and Health Administration](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/)** (`66` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/) | [RSS Feed](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/feed/)
 - **[United States Congress](https://www.indexdata.org/united-states/united-states-congress/)** (`65` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-congress/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-congress/feed/)
-- **[National Aeronautics and Space Administration (NASA)](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/)** (`64` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/) | [RSS Feed](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/feed/)
 - **[Small Business Administration](https://www.indexdata.org/united-states/small-business-administration/)** (`64` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/small-business-administration/) | [RSS Feed](https://www.indexdata.org/united-states/small-business-administration/feed/)
 - **[Health and Human Services Department](https://www.indexdata.org/united-states/health-and-human-services-department/)** (`63` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/health-and-human-services-department/) | [RSS Feed](https://www.indexdata.org/united-states/health-and-human-services-department/feed/)
 - **[Centers for Disease Control and Prevention (CDC)](https://www.indexdata.org/united-states/centers-for-disease-control-and-prevention-cdc/)** (`62` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/centers-for-disease-control-and-prevention-cdc/) | [RSS Feed](https://www.indexdata.org/united-states/centers-for-disease-control-and-prevention-cdc/feed/)
@@ -279,7 +279,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 7,501–9,000 of 16,454)
+## Indexed Statutory & Regulatory Dossiers (Records 7,501–9,000 of 16,462)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
@@ -770,7 +770,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-av
 - `[`2025-00822`]` **[Establishment of Class E Airspace; Brevard, NC](https://www.indexdata.org/establishment-of-class-e-airspace-brevard-nc/)** — `2025-01-16` | `2 Pages`
 - `[`2025-00629`]` **[Establishment of Class E Airspace; North Conway, NH](https://www.indexdata.org/establishment-of-class-e-airspace-north-conway-nh-2/)** — `2025-01-16` | `3 Pages`
 - `[`2025-00503`]` **[Establishment of Class E Airspace; Sunbury, NC](https://www.indexdata.org/establishment-of-class-e-airspace-sunbury-nc-2/)** — `2025-01-16` | `3 Pages`
-- `[`2025-00113`]` **[Modification & Establishment of Class E Airspace; Cortez Municipal Airport, Cortez, CO](https://www.indexdata.org/modification-cortez-municipal-airport-cortez-co-2/)** — `2025-01-16` | `3 Pages`
 
 ### [Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/environmental-protection-agency/](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
@@ -951,8 +950,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/environmen
 - `[`2025-00847`]` **[Hazardous and Solid Waste Management System: Disposal of Coal Combustion Residuals From Electric Utilities; Legacy CCR Surface Impoundments; Correction](https://www.indexdata.org/hazardous-and-solid-waste-management-system-disposal-of-coal-combustion-residuals-from-electric-utilities-legacy-ccr-surface-impoundments-correction-2/)** — `2025-01-16` | `2 Pages`
 - `[`2025-00651`]` **[Clean Air Act Operating Permit Program; Notice of Issuance of Title V Federal Operating Permit to Deseret Generation and Transmission Co-operative](https://www.indexdata.org/clean-air-act-operating-permit-program-notice-of-issuance-of-title-v-federal-operating-permit-to-deseret-generation-and-transmission-co-operative/)** — `2025-01-16` | `2 Pages`
 - `[`2025-00648`]` **[Standards of Performance for New Stationary Sources and Emission Guidelines for Existing Sources: Large Municipal Waste Combustors Voluntary Remand Response and 5-Year Review; Reopening of Comment Period](https://www.indexdata.org/standards-of-performance-for-new-stationary-sources-and-emission-guidelines-for-existing-sources-large-municipal-waste-combustors-voluntary-remand-response-and-5-year-review-reopening-of-comment-per/)** — `2025-01-16` | `3 Pages`
-- `[`2025-00464`]` **[Expedited Approval of Alternative Test Procedures for the Analysis of Contaminants Under the Safe Drinking Water Act; Analysis and Sampling Procedures](https://www.indexdata.org/expedited-approval-of-alternative-test-procedures-for-the-analysis-of-contaminants-under-the-safe-drinking-water-act-analysis-and-sampling-procedures/)** — `2025-01-16` | `5 Pages`
-- `[`2025-00380`]` **[Air Plan Approval; Montana; Missoula, Montana Oxygenated Fuels Program Removal, Carbon Monoxide, Limited Maintenance Plan](https://www.indexdata.org/air-plan-approval-montana-missoula-montana-oxygenated-fuels-program-removal-carbon-monoxide-limited-maintenance-plan/)** — `2025-01-16` | `4 Pages`
 
 ### [Coast Guard](https://www.indexdata.org/united-states/coast-guard/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guard/](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
@@ -1063,7 +1060,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guar
 - `[`2025-00693`]` **[Special Local Regulations & Safety Zones; USCG Sector Eastern Great Lakes](https://www.indexdata.org/special-local-regulations-uscg-sector-eastern-great-lakes-2/)** — `2025-01-21` | `8 Pages`
 - `[`2025-00708`]` **[Cybersecurity in the Marine Transportation System](https://www.indexdata.org/cybersecurity-in-the-marine-transportation-system/)** — `2025-01-17` | `156 Pages`
 - `[`2025-00573`]` **[Drawbridge Operation Regulation; Umpqua River, Reedsport, OR](https://www.indexdata.org/drawbridge-operation-regulation-umpqua-river-reedsport-or/)** — `2025-01-17` | `3 Pages`
-- `[`2025-00398`]` **[Safety Zone; San Pedro Bay, Los Angeles and Long Beach, CA](https://www.indexdata.org/safety-zone-san-pedro-bay-los-angeles-and-long-beach-ca/)** — `2025-01-16` | `3 Pages`
 
 ### [National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
@@ -1334,7 +1330,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/food-and-d
 - `[`2025-01239`]` **[Listing of Color Additives Exempt From Certification; Myoglobin](https://www.indexdata.org/listing-of-color-additives-exempt-from-certification-myoglobin/)** — `2025-01-17` | `5 Pages`
 - `[`2025-00830`]` **[Color Additive Petition From Center for Science in the Public Interest, et al.; Request To Revoke Color Additive Listing for Use of FD&C Red No. 3 in Food and Ingested Drugs](https://www.indexdata.org/color-additive-petition-from-center-for-science-in-the-public-interest-et-al-request-to-revoke-color-additive-listing-for-use-of-fdc-red-no-3-in-food-and-ingested-drugs/)** — `2025-01-16` | `7 Pages`
 - `[`2025-00778`]` **[Food Labeling: Front-of-Package Nutrition Information](https://www.indexdata.org/food-labeling-front-of-package-nutrition-information/)** — `2025-01-16` | `38 Pages`
-- `[`2025-00397`]` **[Tobacco Product Standard for Nicotine Yield of Cigarettes and Certain Other Combusted Tobacco Products](https://www.indexdata.org/tobacco-product-standard-for-nicotine-yield-of-cigarettes-and-certain-other-combusted-tobacco-products/)** — `2025-01-16` | `113 Pages`
 
 ### [Federal Motor Carrier Safety Administration](https://www.indexdata.org/united-states/federal-motor-carrier-safety-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-motor-carrier-safety-administration/](https://www.indexdata.org/united-states/federal-motor-carrier-safety-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-motor-carrier-safety-administration/feed/)
@@ -1443,6 +1438,32 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/nuclear-re
 - `[`2025-02065`]` **[Regulatory Guides: Criteria for Power Systems for Nuclear Power Plants and Criteria for the Protection of Class 1E Power Systems and Equipment for Nuclear Power Plants](https://www.indexdata.org/regulatory-guides-criteria-for-power-systems-for-nuclear-power-plants-and-criteria-for-the-protection-of-class-1e-power-systems-and-equipment-for-nuclear-power-plants/)** — `2025-01-31` | `2 Pages`
 - `[`2025-00974`]` **[Law Enforcement Response in Power Reactor Physical Protection Programs](https://www.indexdata.org/law-enforcement-response-in-power-reactor-physical-protection-programs/)** — `2025-01-17` | `4 Pages`
 
+### [Occupational Safety and Health Administration](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/occupational-safety-and-health-administration/](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/) | [RSS Feed](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/feed/)
+
+- `[`2025-11645`]` **[Construction Illumination](https://www.indexdata.org/construction-illumination-2/)** — `2025-07-01` | `5 Pages`
+- `[`2025-11644`]` **[Vinyl Chloride](https://www.indexdata.org/vinyl-chloride-3/)** — `2025-07-01` | `5 Pages`
+- `[`2025-11643`]` **[Methylenedianiline](https://www.indexdata.org/methylenedianiline-3/)** — `2025-07-01` | `6 Pages`
+- `[`2025-11642`]` **[Methylene Chloride](https://www.indexdata.org/methylene-chloride-3/)** — `2025-07-01` | `6 Pages`
+- `[`2025-11641`]` **[Lead](https://www.indexdata.org/lead-2/)** — `2025-07-01` | `6 Pages`
+- `[`2025-11640`]` **[Inorganic Arsenic](https://www.indexdata.org/inorganic-arsenic-3/)** — `2025-07-01` | `6 Pages`
+- `[`2025-11639`]` **[Formaldehyde](https://www.indexdata.org/formaldehyde-2/)** — `2025-07-01` | `6 Pages`
+- `[`2025-11638`]` **[Ethylene Oxide](https://www.indexdata.org/ethylene-oxide-3/)** — `2025-07-01` | `5 Pages`
+- `[`2025-11637`]` **[Cotton Dust](https://www.indexdata.org/cotton-dust/)** — `2025-07-01` | `6 Pages`
+- `[`2025-11636`]` **[Coke Oven Emissions](https://www.indexdata.org/coke-oven-emissions/)** — `2025-07-01` | `5 Pages`
+- `[`2025-11635`]` **[Cadmium](https://www.indexdata.org/cadmium-3/)** — `2025-07-01` | `6 Pages`
+- `[`2025-11634`]` **[Benzene](https://www.indexdata.org/benzene/)** — `2025-07-01` | `5 Pages`
+- `[`2025-11633`]` **[Asbestos](https://www.indexdata.org/asbestos-3/)** — `2025-07-01` | `8 Pages`
+- `[`2025-11632`]` **[Acrylonitrile](https://www.indexdata.org/acrylonitrile-2/)** — `2025-07-01` | `5 Pages`
+- `[`2025-11631`]` **[13 Carcinogens (4-Nitrobiphenyl, etc.)](https://www.indexdata.org/13-carcinogens-4-nitrobiphenyl-etc-3/)** — `2025-07-01` | `5 Pages`
+- `[`2025-11630`]` **[TITLE: 1,3-Butadiene](https://www.indexdata.org/title-13-butadiene/)** — `2025-07-01` | `6 Pages`
+- `[`2025-11629`]` **[1,2-dibromo-3-chloropropane](https://www.indexdata.org/12-dibromo-3-chloropropane-2/)** — `2025-07-01` | `6 Pages`
+- `[`2025-11628`]` **[House Falls in Marine Terminals](https://www.indexdata.org/house-falls-in-marine-terminals-2/)** — `2025-07-01` | `5 Pages`
+- `[`2025-11627`]` **[Open Fires in Marine Terminals](https://www.indexdata.org/open-fires-in-marine-terminals-2/)** — `2025-07-01` | `5 Pages`
+- `[`2025-11626`]` **[Safety Color Code for Marking Physical Hazards; Textiles; Sawmills; Safety Color Code for Marking Physical Hazards for Shipyard Employment](https://www.indexdata.org/safety-color-code-for-marking-physical-hazards-textiles-sawmills-safety-color-code-for-marking-physical-hazards-for-shipyard-employment/)** — `2025-07-01` | `5 Pages`
+- `[`2025-11625`]` **[Occupational Exposure to COVID-19 in Healthcare Settings](https://www.indexdata.org/occupational-exposure-to-covid-19-in-healthcare-settings-2/)** — `2025-07-01` | `14 Pages`
+- `[`2025-11624`]` **[Occupational Injury and Illness Recording and Reporting Requirements; Withdrawal](https://www.indexdata.org/occupational-injury-and-illness-recording-and-reporting-requirements-withdrawal/)** — `2025-07-01` | `7 Pages`
+
 ### [Federal Highway Administration](https://www.indexdata.org/united-states/federal-highway-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-highway-administration/](https://www.indexdata.org/united-states/federal-highway-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-highway-administration/feed/)
 
@@ -1510,26 +1531,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/agricultur
 - `[`2025-00563`]` **[Milk in the Northeast and Other Marketing Areas; Uniform Pricing Formula Provisions](https://www.indexdata.org/milk-in-the-northeast-and-other-marketing-areas-uniform-pricing-formula-provisions/)** — `2025-01-17` | `53 Pages`
 - `[`2025-00760`]` **[Plant Records To Include Grade Label Butterfat Testing](https://www.indexdata.org/plant-records-to-include-grade-label-butterfat-testing/)** — `2025-01-16` | `3 Pages`
 - `[`2025-00508`]` **[Poultry Grower Payment Systems and Capital Improvement Systems](https://www.indexdata.org/poultry-grower-payment-systems-and-capital-improvement-systems/)** — `2025-01-16` | `73 Pages`
-
-### [Occupational Safety and Health Administration](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/occupational-safety-and-health-administration/](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/) | [RSS Feed](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/feed/)
-
-- `[`2025-11639`]` **[Formaldehyde](https://www.indexdata.org/formaldehyde-2/)** — `2025-07-01` | `6 Pages`
-- `[`2025-11638`]` **[Ethylene Oxide](https://www.indexdata.org/ethylene-oxide-3/)** — `2025-07-01` | `5 Pages`
-- `[`2025-11637`]` **[Cotton Dust](https://www.indexdata.org/cotton-dust/)** — `2025-07-01` | `6 Pages`
-- `[`2025-11636`]` **[Coke Oven Emissions](https://www.indexdata.org/coke-oven-emissions/)** — `2025-07-01` | `5 Pages`
-- `[`2025-11635`]` **[Cadmium](https://www.indexdata.org/cadmium-3/)** — `2025-07-01` | `6 Pages`
-- `[`2025-11634`]` **[Benzene](https://www.indexdata.org/benzene/)** — `2025-07-01` | `5 Pages`
-- `[`2025-11633`]` **[Asbestos](https://www.indexdata.org/asbestos-3/)** — `2025-07-01` | `8 Pages`
-- `[`2025-11632`]` **[Acrylonitrile](https://www.indexdata.org/acrylonitrile-2/)** — `2025-07-01` | `5 Pages`
-- `[`2025-11631`]` **[13 Carcinogens (4-Nitrobiphenyl, etc.)](https://www.indexdata.org/13-carcinogens-4-nitrobiphenyl-etc-3/)** — `2025-07-01` | `5 Pages`
-- `[`2025-11630`]` **[TITLE: 1,3-Butadiene](https://www.indexdata.org/title-13-butadiene/)** — `2025-07-01` | `6 Pages`
-- `[`2025-11629`]` **[1,2-dibromo-3-chloropropane](https://www.indexdata.org/12-dibromo-3-chloropropane-2/)** — `2025-07-01` | `6 Pages`
-- `[`2025-11628`]` **[House Falls in Marine Terminals](https://www.indexdata.org/house-falls-in-marine-terminals-2/)** — `2025-07-01` | `5 Pages`
-- `[`2025-11627`]` **[Open Fires in Marine Terminals](https://www.indexdata.org/open-fires-in-marine-terminals-2/)** — `2025-07-01` | `5 Pages`
-- `[`2025-11626`]` **[Safety Color Code for Marking Physical Hazards; Textiles; Sawmills; Safety Color Code for Marking Physical Hazards for Shipyard Employment](https://www.indexdata.org/safety-color-code-for-marking-physical-hazards-textiles-sawmills-safety-color-code-for-marking-physical-hazards-for-shipyard-employment/)** — `2025-07-01` | `5 Pages`
-- `[`2025-11625`]` **[Occupational Exposure to COVID-19 in Healthcare Settings](https://www.indexdata.org/occupational-exposure-to-covid-19-in-healthcare-settings-2/)** — `2025-07-01` | `14 Pages`
-- `[`2025-11624`]` **[Occupational Injury and Illness Recording and Reporting Requirements; Withdrawal](https://www.indexdata.org/occupational-injury-and-illness-recording-and-reporting-requirements-withdrawal/)** — `2025-07-01` | `7 Pages`
 
 ### [Securities and Exchange Commission](https://www.indexdata.org/united-states/securities-and-exchange-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/securities-and-exchange-commission/](https://www.indexdata.org/united-states/securities-and-exchange-commission/) | [RSS Feed](https://www.indexdata.org/united-states/securities-and-exchange-commission/feed/)
@@ -1615,6 +1616,21 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/drug-enfor
 - `[`2025-01049`]` **[Expansion of Buprenorphine Treatment via Telemedicine Encounter](https://www.indexdata.org/expansion-of-buprenorphine-treatment-via-telemedicine-encounter/)** — `2025-01-17` | `20 Pages`
 - `[`2025-01044`]` **[Continuity of Care via Telemedicine for Veterans Affairs Patients](https://www.indexdata.org/continuity-of-care-via-telemedicine-for-veterans-affairs-patients/)** — `2025-01-17` | `18 Pages`
 
+### [Mine Safety and Health Administration](https://www.indexdata.org/united-states/mine-safety-and-health-administration/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/mine-safety-and-health-administration/](https://www.indexdata.org/united-states/mine-safety-and-health-administration/) | [RSS Feed](https://www.indexdata.org/united-states/mine-safety-and-health-administration/feed/)
+
+- `[`2025-11647`]` **[Improving and Eliminating Regulations; Diesel Particulate Matter Emission Limits in Underground Coal Mines](https://www.indexdata.org/improving-and-eliminating-regulations-diesel-particulate-matter-emission-limits-in-underground-coal-mines-2/)** — `2025-07-01` | `4 Pages`
+- `[`2025-11646`]` **[Improving and Eliminating Regulations; Use of Permissible Flame Safety Lamps in Underground Coal Mines](https://www.indexdata.org/improving-and-eliminating-regulations-use-of-permissible-flame-safety-lamps-in-underground-coal-mines-2/)** — `2025-07-01` | `3 Pages`
+- `[`2025-11623`]` **[Photometers](https://www.indexdata.org/photometers/)** — `2025-07-01` | `4 Pages`
+- `[`2025-11622`]` **[Electrical Equipment for Coal Seams Above the Water Table](https://www.indexdata.org/electrical-equipment-for-coal-seams-above-the-water-table/)** — `2025-07-01` | `4 Pages`
+- `[`2025-11621`]` **[Drilling](https://www.indexdata.org/drilling/)** — `2025-07-01` | `4 Pages`
+- `[`2025-11620`]` **[Aerial Tramways](https://www.indexdata.org/aerial-tramways/)** — `2025-07-01` | `3 Pages`
+- `[`2025-11619`]` **[Improving and Eliminating Regulations; Limit on Exposure to Diesel Particulate Matter in Underground Metal and Nonmetal Mines](https://www.indexdata.org/improving-and-eliminating-regulations-limit-on-exposure-to-diesel-particulate-matter-in-underground-metal-and-nonmetal-mines/)** — `2025-07-01` | `3 Pages`
+- `[`2025-11618`]` **[Improving and Eliminating Regulations; Permissible Lamps in Underground Coal Mines](https://www.indexdata.org/improving-and-eliminating-regulations-permissible-lamps-in-underground-coal-mines/)** — `2025-07-01` | `3 Pages`
+- `[`2025-11617`]` **[Improving and Eliminating Regulations; Hazardous Communication](https://www.indexdata.org/improving-and-eliminating-regulations-hazardous-communication/)** — `2025-07-01` | `9 Pages`
+- `[`2025-11616`]` **[Improving and Eliminating Regulations; Blacksmith Shops](https://www.indexdata.org/improving-and-eliminating-regulations-blacksmith-shops-2/)** — `2025-07-01` | `4 Pages`
+- `[`2025-11739`]` **[Improving and Eliminating Regulations; Installation of Foam Generator Systems in Underground Coal Mines](https://www.indexdata.org/improving-and-eliminating-regulations-installation-of-foam-generator-systems-in-underground-coal-mines/)** — `2025-06-30` | `4 Pages`
+
 ### [Centers for Medicare & Medicaid Services](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/) | [RSS Feed](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/feed/)
 
@@ -1654,32 +1670,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/industry-a
 - `[`2025-00592`]` **[Securing the Information and Communications Technology and Services Supply Chain: Connected Vehicles](https://www.indexdata.org/securing-the-information-and-communications-technology-and-services-supply-chain-connected-vehicles/)** — `2025-01-16` | `65 Pages`
 - `[`2025-00480`]` **[Additions to the Entity List](https://www.indexdata.org/additions-to-the-entity-list-3/)** — `2025-01-16` | `4 Pages`
 
-### [Internal Revenue Service](https://www.indexdata.org/united-states/internal-revenue-service/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/internal-revenue-service/](https://www.indexdata.org/united-states/internal-revenue-service/) | [RSS Feed](https://www.indexdata.org/united-states/internal-revenue-service/feed/)
-
-- `[`2025-09981`]` **[Source of Income From Cloud Transactions; Hearing](https://www.indexdata.org/source-of-income-from-cloud-transactions-hearing/)** — `2025-06-03` | `2 Pages`
-- `[`2025-09858`]` **[Request for Information Regarding the Prescription Drug Machine-Readable File Requirement in the Transparency in Coverage Final Rule](https://www.indexdata.org/request-for-information-regarding-the-prescription-drug-machine-readable-file-requirement-in-the-transparency-in-coverage-final-rule/)** — `2025-06-02` | `6 Pages`
-- `[`2025-08929`]` **[Estate Tax Closing Letter User Fee Update](https://www.indexdata.org/estate-tax-closing-letter-user-fee-update-4/)** — `2025-05-20` | `3 Pages`
-- `[`2025-08928`]` **[Estate Tax Closing Letter User Fee Update](https://www.indexdata.org/estate-tax-closing-letter-user-fee-update-5/)** — `2025-05-20` | `4 Pages`
-- `[`2025-04757`]` **[Guidance Regarding Certain Matters Relating to Nonrecognition of Gain or Loss in Corporate Separations, Incorporations, and Reorganizations; Technical Correction](https://www.indexdata.org/guidance-regarding-certain-matters-relating-to-nonrecognition-of-gain-or-loss-in-corporate-separations-incorporations-and-reorganizations-technical-correction/)** — `2025-03-24` | `2 Pages`
-- `[`2025-01248`]` **[Taxable Income or Loss and Currency Gain or Loss With Respect to a Qualified Business Unit; Correction](https://www.indexdata.org/taxable-income-or-loss-and-currency-gain-or-loss-with-respect-to-a-qualified-business-unit-correction/)** — `2025-01-17` | `2 Pages`
-- `[`2025-00728`]` **[Certain Employee Remuneration in Excess of $1,000,000 Under Internal Revenue Code Section 162(m)](https://www.indexdata.org/certain-employee-remuneration-in-excess-of-1000000-under-internal-revenue-code-section-162m/)** — `2025-01-16` | `9 Pages`
-- `[`2025-00321`]` **[Guidance Regarding Certain Matters Relating to Nonrecognition of Gain or Loss in Corporate Separations, Incorporations, and Reorganizations](https://www.indexdata.org/guidance-regarding-certain-matters-relating-to-nonrecognition-of-gain-or-loss-in-corporate-separations-incorporations-and-reorganizations/)** — `2025-01-16` | `76 Pages`
-- `[`2025-00312`]` **[Multi-Year Reporting Requirements for Corporate Separations and Related Transactions](https://www.indexdata.org/multi-year-reporting-requirements-for-corporate-separations-and-related-transactions/)** — `2025-01-16` | `5 Pages`
-
-### [Mine Safety and Health Administration](https://www.indexdata.org/united-states/mine-safety-and-health-administration/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/mine-safety-and-health-administration/](https://www.indexdata.org/united-states/mine-safety-and-health-administration/) | [RSS Feed](https://www.indexdata.org/united-states/mine-safety-and-health-administration/feed/)
-
-- `[`2025-11623`]` **[Photometers](https://www.indexdata.org/photometers/)** — `2025-07-01` | `4 Pages`
-- `[`2025-11622`]` **[Electrical Equipment for Coal Seams Above the Water Table](https://www.indexdata.org/electrical-equipment-for-coal-seams-above-the-water-table/)** — `2025-07-01` | `4 Pages`
-- `[`2025-11621`]` **[Drilling](https://www.indexdata.org/drilling/)** — `2025-07-01` | `4 Pages`
-- `[`2025-11620`]` **[Aerial Tramways](https://www.indexdata.org/aerial-tramways/)** — `2025-07-01` | `3 Pages`
-- `[`2025-11619`]` **[Improving and Eliminating Regulations; Limit on Exposure to Diesel Particulate Matter in Underground Metal and Nonmetal Mines](https://www.indexdata.org/improving-and-eliminating-regulations-limit-on-exposure-to-diesel-particulate-matter-in-underground-metal-and-nonmetal-mines/)** — `2025-07-01` | `3 Pages`
-- `[`2025-11618`]` **[Improving and Eliminating Regulations; Permissible Lamps in Underground Coal Mines](https://www.indexdata.org/improving-and-eliminating-regulations-permissible-lamps-in-underground-coal-mines/)** — `2025-07-01` | `3 Pages`
-- `[`2025-11617`]` **[Improving and Eliminating Regulations; Hazardous Communication](https://www.indexdata.org/improving-and-eliminating-regulations-hazardous-communication/)** — `2025-07-01` | `9 Pages`
-- `[`2025-11616`]` **[Improving and Eliminating Regulations; Blacksmith Shops](https://www.indexdata.org/improving-and-eliminating-regulations-blacksmith-shops-2/)** — `2025-07-01` | `4 Pages`
-- `[`2025-11739`]` **[Improving and Eliminating Regulations; Installation of Foam Generator Systems in Underground Coal Mines](https://www.indexdata.org/improving-and-eliminating-regulations-installation-of-foam-generator-systems-in-underground-coal-mines/)** — `2025-06-30` | `4 Pages`
-
 ### [Federal Energy Regulatory Commission](https://www.indexdata.org/united-states/federal-energy-regulatory-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-energy-regulatory-commission/](https://www.indexdata.org/united-states/federal-energy-regulatory-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-energy-regulatory-commission/feed/)
 
@@ -1715,6 +1705,17 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/financial-
 - `[`2025-04099`]` **[Issuance of a Geographic Targeting Order Imposing Additional Recordkeeping and Reporting Requirements on Certain Money Services Businesses Along the Southwest Border](https://www.indexdata.org/issuance-of-a-geographic-targeting-order-imposing-additional-recordkeeping-and-reporting-requirements-on-certain-money-services-businesses-along-the-southwest-border/)** — `2025-03-14` | `3 Pages`
 - `[`2025-01374`]` **[Financial Crimes Enforcement Network; Inflation Adjustment of Civil Monetary Penalties](https://www.indexdata.org/financial-crimes-enforcement-network-inflation-adjustment-of-civil-monetary-penalties/)** — `2025-01-17` | `2 Pages`
 
+### [Internal Revenue Service](https://www.indexdata.org/united-states/internal-revenue-service/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/internal-revenue-service/](https://www.indexdata.org/united-states/internal-revenue-service/) | [RSS Feed](https://www.indexdata.org/united-states/internal-revenue-service/feed/)
+
+- `[`2025-09981`]` **[Source of Income From Cloud Transactions; Hearing](https://www.indexdata.org/source-of-income-from-cloud-transactions-hearing/)** — `2025-06-03` | `2 Pages`
+- `[`2025-09858`]` **[Request for Information Regarding the Prescription Drug Machine-Readable File Requirement in the Transparency in Coverage Final Rule](https://www.indexdata.org/request-for-information-regarding-the-prescription-drug-machine-readable-file-requirement-in-the-transparency-in-coverage-final-rule/)** — `2025-06-02` | `6 Pages`
+- `[`2025-08929`]` **[Estate Tax Closing Letter User Fee Update](https://www.indexdata.org/estate-tax-closing-letter-user-fee-update-4/)** — `2025-05-20` | `3 Pages`
+- `[`2025-08928`]` **[Estate Tax Closing Letter User Fee Update](https://www.indexdata.org/estate-tax-closing-letter-user-fee-update-5/)** — `2025-05-20` | `4 Pages`
+- `[`2025-04757`]` **[Guidance Regarding Certain Matters Relating to Nonrecognition of Gain or Loss in Corporate Separations, Incorporations, and Reorganizations; Technical Correction](https://www.indexdata.org/guidance-regarding-certain-matters-relating-to-nonrecognition-of-gain-or-loss-in-corporate-separations-incorporations-and-reorganizations-technical-correction/)** — `2025-03-24` | `2 Pages`
+- `[`2025-01248`]` **[Taxable Income or Loss and Currency Gain or Loss With Respect to a Qualified Business Unit; Correction](https://www.indexdata.org/taxable-income-or-loss-and-currency-gain-or-loss-with-respect-to-a-qualified-business-unit-correction/)** — `2025-01-17` | `2 Pages`
+- `[`2025-00728`]` **[Certain Employee Remuneration in Excess of $1,000,000 Under Internal Revenue Code Section 162(m)](https://www.indexdata.org/certain-employee-remuneration-in-excess-of-1000000-under-internal-revenue-code-section-162m/)** — `2025-01-16` | `9 Pages`
+
 ### [Pipeline and Hazardous Materials Safety Administration](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/) | [RSS Feed](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/feed/)
 
@@ -1746,16 +1747,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/general-se
 - `[`2025-06181`]` **[Federal Management Regulation; Soliciting Union Memberships Among Contractors in GSA-Controlled Buildings; Planned Rescission](https://www.indexdata.org/federal-management-regulation-soliciting-union-memberships-among-contractors-in-gsa-controlled-buildings-planned-rescission/)** — `2025-04-16` | `2 Pages`
 - `[`2025-06180`]` **[Federal Management Regulation; Federal Advisory Committee Management; Planned Revision](https://www.indexdata.org/federal-management-regulation-federal-advisory-committee-management-planned-revision/)** — `2025-04-16` | `2 Pages`
 - `[`2025-01979`]` **[General Services Administration Acquisition Regulation (GSAR); Update to OMB Approval Table](https://www.indexdata.org/general-services-administration-acquisition-regulation-gsar-update-to-omb-approval-table/)** — `2025-01-31` | `2 Pages`
-
-### [Health and Human Services Department](https://www.indexdata.org/united-states/health-and-human-services-department/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/health-and-human-services-department/](https://www.indexdata.org/united-states/health-and-human-services-department/) | [RSS Feed](https://www.indexdata.org/united-states/health-and-human-services-department/feed/)
-
-- `[`2025-11606`]` **[Patient Protection and Affordable Care Act; Marketplace Integrity and Affordability](https://www.indexdata.org/patient-protection-and-affordable-care-act-marketplace-integrity-and-affordability/)** — `2025-06-25` | `151 Pages`
-- `[`2025-09411`]` **[World Trade Center (WTC) Health Program; Expanded Eligibility for Pentagon and Shanksville, Pennsylvania Responders](https://www.indexdata.org/world-trade-center-wtc-health-program-expanded-eligibility-for-pentagon-and-shanksville-pennsylvania-responders/)** — `2025-05-27` | `3 Pages`
-- `[`2025-04083`]` **[Patient Protection and Affordable Care Act; Marketplace Integrity and Affordability](https://www.indexdata.org/patient-protection-and-affordable-care-act-marketplace-integrity-and-affordability-2/)** — `2025-03-19` | `91 Pages`
-- `[`2025-02810`]` **[Privacy Act; Implementation](https://www.indexdata.org/privacy-act-implementation/)** — `2025-02-19` | `2 Pages`
-- `[`2025-00670`]` **[Privacy Act; Implementation](https://www.indexdata.org/privacy-act-implementation-2/)** — `2025-01-16` | `5 Pages`
-- `[`2025-00425`]` **[Mandatory Guidelines for Federal Workplace Drug Testing Programs-Authorized Testing Panels](https://www.indexdata.org/mandatory-guidelines-for-federal-workplace-drug-testing-programs-authorized-testing-panels-2/)** — `2025-01-16` | `7 Pages`
 
 ### [National Park Service](https://www.indexdata.org/united-states/national-park-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-park-service/](https://www.indexdata.org/united-states/national-park-service/) | [RSS Feed](https://www.indexdata.org/united-states/national-park-service/feed/)
@@ -1811,6 +1802,15 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/food-and-n
 - `[`2025-10340`]` **[National School Lunch Program and School Breakfast Program: Elimination of the State Ameliorative Action Reporting Requirement for School Meals Eligibility Verification](https://www.indexdata.org/national-school-lunch-program-and-school-breakfast-program-elimination-of-the-state-ameliorative-action-reporting-requirement-for-school-meals-eligibility-verification/)** — `2025-06-06` | `2 Pages`
 - `[`2025-08797`]` **[Supplemental Nutrition Assistance Program: Rescission of Changes to Civil Rights Data Collection Methods](https://www.indexdata.org/supplemental-nutrition-assistance-program-rescission-of-changes-to-civil-rights-data-collection-methods/)** — `2025-05-16` | `2 Pages`
 - `[`2025-08160`]` **[Child and Adult Care Food Program: Rescission of Obsolete Data Collection Requirements](https://www.indexdata.org/child-and-adult-care-food-program-rescission-of-obsolete-data-collection-requirements/)** — `2025-05-12` | `2 Pages`
+
+### [Health and Human Services Department](https://www.indexdata.org/united-states/health-and-human-services-department/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/health-and-human-services-department/](https://www.indexdata.org/united-states/health-and-human-services-department/) | [RSS Feed](https://www.indexdata.org/united-states/health-and-human-services-department/feed/)
+
+- `[`2025-11606`]` **[Patient Protection and Affordable Care Act; Marketplace Integrity and Affordability](https://www.indexdata.org/patient-protection-and-affordable-care-act-marketplace-integrity-and-affordability/)** — `2025-06-25` | `151 Pages`
+- `[`2025-09411`]` **[World Trade Center (WTC) Health Program; Expanded Eligibility for Pentagon and Shanksville, Pennsylvania Responders](https://www.indexdata.org/world-trade-center-wtc-health-program-expanded-eligibility-for-pentagon-and-shanksville-pennsylvania-responders/)** — `2025-05-27` | `3 Pages`
+- `[`2025-04083`]` **[Patient Protection and Affordable Care Act; Marketplace Integrity and Affordability](https://www.indexdata.org/patient-protection-and-affordable-care-act-marketplace-integrity-and-affordability-2/)** — `2025-03-19` | `91 Pages`
+- `[`2025-02810`]` **[Privacy Act; Implementation](https://www.indexdata.org/privacy-act-implementation/)** — `2025-02-19` | `2 Pages`
+- `[`2025-00670`]` **[Privacy Act; Implementation](https://www.indexdata.org/privacy-act-implementation-2/)** — `2025-01-16` | `5 Pages`
 
 ### [Homeland Security Department](https://www.indexdata.org/united-states/homeland-security-department/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/homeland-security-department/](https://www.indexdata.org/united-states/homeland-security-department/) | [RSS Feed](https://www.indexdata.org/united-states/homeland-security-department/feed/)

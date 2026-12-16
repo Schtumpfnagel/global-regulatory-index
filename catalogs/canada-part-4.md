@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/canada/feed/](https://www.indexdata.org/canada/feed/)  
 **Wikidata Sovereign Entity:** [`Q16`](https://www.wikidata.org/wiki/Q16)  
 **Governing Open-Government Framework:** *Reproduction of Federal Law Order (SI/97-5)*  
-**Total Indexed Dossiers in Canada:** `5,435` across `37` issuing authorities  
+**Total Indexed Dossiers in Canada:** `5,436` across `37` issuing authorities  
 **Catalog Volumes:** [Part 1](canada.md) | [Part 2](canada-part-2.md) | [Part 3](canada-part-3.md) | **[Part 4 (Current)]**  
-**Last Automated Sync:** `2026-12-16 17:13 UTC`
+**Last Automated Sync:** `2026-12-16 18:17 UTC`
 
 ---
 
@@ -25,8 +25,8 @@
 - **[Government and Municipalities of Québec](https://www.indexdata.org/canada/government-and-municipalities-of-qu-bec/)** (`55` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-and-municipalities-of-qu-bec/) | [RSS Feed](https://www.indexdata.org/canada/government-and-municipalities-of-qu-bec/feed/)
 - **[Public Safety Canada](https://www.indexdata.org/canada/public-safety-canada/)** (`48` dossiers) — [Authority Archive](https://www.indexdata.org/canada/public-safety-canada/) | [RSS Feed](https://www.indexdata.org/canada/public-safety-canada/feed/)
 - **[Agriculture and Agri-Food Canada](https://www.indexdata.org/canada/agriculture-and-agri-food-canada/)** (`46` dossiers) — [Authority Archive](https://www.indexdata.org/canada/agriculture-and-agri-food-canada/) | [RSS Feed](https://www.indexdata.org/canada/agriculture-and-agri-food-canada/feed/)
+- **[Government of Yukon](https://www.indexdata.org/canada/government-of-yukon/)** (`38` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-yukon/) | [RSS Feed](https://www.indexdata.org/canada/government-of-yukon/feed/)
 - **[Employment and Social Development Canada](https://www.indexdata.org/canada/employment-and-social-development-canada/)** (`37` dossiers) — [Authority Archive](https://www.indexdata.org/canada/employment-and-social-development-canada/) | [RSS Feed](https://www.indexdata.org/canada/employment-and-social-development-canada/feed/)
-- **[Government of Yukon](https://www.indexdata.org/canada/government-of-yukon/)** (`37` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-yukon/) | [RSS Feed](https://www.indexdata.org/canada/government-of-yukon/feed/)
 - **[Immigration, Refugees and Citizenship Canada](https://www.indexdata.org/canada/immigration-refugees-and-citizenship-canada/)** (`33` dossiers) — [Authority Archive](https://www.indexdata.org/canada/immigration-refugees-and-citizenship-canada/) | [RSS Feed](https://www.indexdata.org/canada/immigration-refugees-and-citizenship-canada/feed/)
 - **[Fisheries and Oceans Canada](https://www.indexdata.org/canada/fisheries-and-oceans-canada/)** (`32` dossiers) — [Authority Archive](https://www.indexdata.org/canada/fisheries-and-oceans-canada/) | [RSS Feed](https://www.indexdata.org/canada/fisheries-and-oceans-canada/feed/)
 - **[Governor General in Council](https://www.indexdata.org/canada/governor-general-in-council/)** (`31` dossiers) — [Authority Archive](https://www.indexdata.org/canada/governor-general-in-council/) | [RSS Feed](https://www.indexdata.org/canada/governor-general-in-council/feed/)
@@ -53,7 +53,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 4,501–5,435 of 5,435)
+## Indexed Statutory & Regulatory Dossiers (Records 4,501–5,436 of 5,436)
 
 ### [Department of Justice Canada](https://www.indexdata.org/canada/department-of-justice-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-justice-canada/](https://www.indexdata.org/canada/department-of-justice-canada/) | [RSS Feed](https://www.indexdata.org/canada/department-of-justice-canada/feed/)
@@ -775,6 +775,7 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/government-and-mu
 ### [Transport Canada](https://www.indexdata.org/canada/transport-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/transport-canada/](https://www.indexdata.org/canada/transport-canada/) | [RSS Feed](https://www.indexdata.org/canada/transport-canada/feed/)
 
+- `[`S-15`]` **[Special Import Measures Act](https://www.indexdata.org/special-import-measures-act/)** — `2026-09-30` | `168 Pages`
 - `[`S-12.55`]` **[Softwood Lumber Products Export Charge Act, 2006](https://www.indexdata.org/softwood-lumber-products-export-charge-act-2006/)** — `2026-09-30` | `98 Pages`
 - `[`S-1.3`]` **[Saguenay-St. Lawrence Marine Park Act](https://www.indexdata.org/saguenay-st-lawrence-marine-park-act/)** — `2026-09-30` | `38 Pages`
 - `[`R-5.3`]` **[An Act respecting regulations made pursuant to section 4 of the Aeronautics Act](https://www.indexdata.org/an-act-respecting-regulations-made-pursuant-to-section-4-of-the-aeronautics-act/)** — `2026-09-30` | `6 Pages`

@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,131` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,132` across `171` issuing authorities  
 **Catalog Volumes:** [Part 1](united-nations.md) | [Part 2](united-nations-part-2.md) | **[Part 3 (Current)]** | [Part 4](united-nations-part-4.md) | [Part 5](united-nations-part-5.md)  
-**Last Automated Sync:** `2026-12-16 17:13 UTC`
+**Last Automated Sync:** `2026-12-16 18:17 UTC`
 
 ---
 
@@ -20,7 +20,7 @@
 - **[UN General Assembly (UNGA)](https://www.indexdata.org/united-nations/un-general-assembly-unga/)** (`462` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-general-assembly-unga/) | [RSS Feed](https://www.indexdata.org/united-nations/un-general-assembly-unga/feed/)
 - **[UN Security Council (UNSC)](https://www.indexdata.org/united-nations/un-security-council-unsc/)** (`348` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-security-council-unsc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-security-council-unsc/feed/)
 - **[UN Human Rights Council & Treaty Bodies](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/)** (`270` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/feed/)
-- **[UN Development Programme (UNDP)](https://www.indexdata.org/united-nations/un-development-programme-undp/)** (`256` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-development-programme-undp/) | [RSS Feed](https://www.indexdata.org/united-nations/un-development-programme-undp/feed/) | [Wikidata `Q161718`](https://www.wikidata.org/wiki/Q161718)
+- **[UN Development Programme (UNDP)](https://www.indexdata.org/united-nations/un-development-programme-undp/)** (`257` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-development-programme-undp/) | [RSS Feed](https://www.indexdata.org/united-nations/un-development-programme-undp/feed/) | [Wikidata `Q161718`](https://www.wikidata.org/wiki/Q161718)
 - **[UN High Commissioner for Refugees (UNHCR)](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/)** (`224` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/) | [RSS Feed](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/feed/) | [Wikidata `Q132551`](https://www.wikidata.org/wiki/Q132551)
 - **[United Nations Secretariat](https://www.indexdata.org/united-nations/united-nations-secretariat/)** (`197` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/united-nations-secretariat/) | [RSS Feed](https://www.indexdata.org/united-nations/united-nations-secretariat/feed/)
 - **[UN Economic and Social Council (ECOSOC)](https://www.indexdata.org/united-nations/un-economic-and-social-council-ecosoc/)** (`100` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-economic-and-social-council-ecosoc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-economic-and-social-council-ecosoc/feed/)
@@ -187,7 +187,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 7,131)
+## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 7,132)
 
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
@@ -1078,7 +1078,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-a
 - `[`UN-A-AC.109-2026-14`]` **[Tokelau — working paper](https://www.indexdata.org/a-ac-109-2026-14-tokelau-working-paper/)** — `2026-01-26` | `13 Pages`
 - `[`UN-A-80-600`]` **[Budget performance for the period from 1 July 2024 to 30 June 2025 and budget for the period from 1 July 2026 to 30 June 2027 for the United Nations Mission for the Referendum in Western Sahara — report of the Secretary-General](https://www.indexdata.org/a-80-600-budget-performance-for-the-period-from-1-july-2024-to-30-june-2025-and-budget-for-the-period-from-1-july-2026-to-30-june-2027-for-the-united-nations-mission-for-the-referendum-in-western-sa/)** — `2026-01-26` | `35 Pages`
 - `[`UN-A-80-599`]` **[Identical letters dated 26 January 2026 from the Permanent Representative of Lebanon to the United Nations addressed to the Secretary-General and the President of the Security Council](https://www.indexdata.org/a-80-599-identical-letters-dated-26-january-2026-from-the-permanent-representative-of-lebanon-to-the-united-nations-addressed-to-the-secretary-general-and-the-president-of-the-security-council/)** — `2026-01-26` | `5 Pages`
-- `[`UN-A-HRC-WG.6-52-MOZ-3`]` **[Summary of stakeholders' submissions on Mozambique — &#91;Universal Periodic Review&#93; : report of the Office of the United Nations High Commissioner for Human Rights](https://www.indexdata.org/a-hrc-wg-6-52-moz-3-summary-of-stakeholders-submissions-on-mozambique-universal-periodic-review-report-of-the-office-of-the-united-nations-high-commissioner-for-human-rights/)** — `2026-01-23` | `14 Pages`
 
 ### [Security Council](https://www.indexdata.org/united-nations/security-council/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/security-council/](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
@@ -1608,6 +1607,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-develo
 - `[`UNDP-UNDL-4111893`]` **[&#91;DP/2026/19&#93; Evaluation of UNDP support to electoral capacities and institutional processes](https://www.indexdata.org/dp-2026-19-evaluation-of-undp-support-to-electoral-capacities-and-institutional-processes-2/)** — `2026-04-08` | `14 Pages`
 - `[`UNDP-UNDL-4111886`]` **[&#91;DP/2026/18&#93; Annual report on evaluation 2025 : Executive Board of the United Nations Development Programme, the United Nations Population Fund and the United Nations Office for Project Services](https://www.indexdata.org/dp-2026-18-annual-report-on-evaluation-2025-executive-board-of-the-united-nations-development-programme-the-united-nations-population-fund-and-the-united-nations-office-for-project-services/)** — `2026-04-08` | `17 Pages`
 - `[`UNDP-UNDL-4111882`]` **[&#91;DP/2026/16&#93; UNDP Gender Equality Strategy, 2026-2029](https://www.indexdata.org/dp-2026-16-undp-gender-equality-strategy-2026-2029-2/)** — `2026-04-08` | `16 Pages`
+- `[`UNDP-EB-4112335`]` **[&#91;DP/2026/17&#93; Annual report of the Administrator on the implementation of the UNDP Gender Equality Strategy in 2025](https://www.indexdata.org/dp-2026-17-annual-report-of-the-administrator-on-the-implementation-of-the-undp-gender-equality-strategy-in-2025-3/)** — `2026-04-08` | `17 Pages`
 - `[`UNDP-EB-4111893`]` **[&#91;DP/2026/19&#93; Evaluation of UNDP support to electoral capacities and institutional processes](https://www.indexdata.org/dp-2026-19-evaluation-of-undp-support-to-electoral-capacities-and-institutional-processes-3/)** — `2026-04-08` | `14 Pages`
 - `[`UNDP-EB-4111886`]` **[&#91;DP/2026/18&#93; Annual report on evaluation 2025 : Executive Board of the United Nations Development Programme, the United Nations Population Fund and the United Nations Office for Project Services](https://www.indexdata.org/dp-2026-18-annual-report-on-evaluation-2025-executive-board-of-the-united-nations-development-programme-the-united-nations-population-fund-and-the-united-nations-office-for-project-services-2/)** — `2026-04-08` | `17 Pages`
 - `[`UNDP-EB-4111882`]` **[&#91;DP/2026/16&#93; UNDP Gender Equality Strategy, 2026-2029](https://www.indexdata.org/dp-2026-16-undp-gender-equality-strategy-2026-2029-3/)** — `2026-04-08` | `16 Pages`
