@@ -5,18 +5,18 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `4,358` across `127` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `4,364` across `127` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-kingdom-part-2.md) | [Part 3](united-kingdom-part-3.md)  
-**Last Automated Sync:** `2026-12-16 07:02 UTC`
+**Last Automated Sync:** `2026-12-16 08:22 UTC`
 
 ---
 
 ## Issuing Authorities in United Kingdom (127 Authorities)
 
 - **[HM Government Legislation](https://www.indexdata.org/united-kingdom/hm-government-legislation/)** (`501` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-government-legislation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government-legislation/feed/)
-- **[HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)** (`422` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
+- **[HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)** (`423` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
 - **[HM Treasury](https://www.indexdata.org/united-kingdom/hm-treasury/)** (`317` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-treasury/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-treasury/feed/)
-- **[Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)** (`250` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
+- **[Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)** (`253` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
 - **[Ministry of Housing, Communities and Local Government](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/)** (`217` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/feed/)
 - **[Department for Transport](https://www.indexdata.org/united-kingdom/department-for-transport/)** (`208` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-transport/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-transport/feed/)
 - **[Department for Education](https://www.indexdata.org/united-kingdom/department-for-education/)** (`187` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-education/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-education/feed/)
@@ -56,9 +56,9 @@
 - **[Veterinary Medicines Directorate](https://www.indexdata.org/united-kingdom/veterinary-medicines-directorate/)** (`12` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/veterinary-medicines-directorate/) | [RSS Feed](https://www.indexdata.org/united-kingdom/veterinary-medicines-directorate/feed/)
 - **[Driver and Vehicle Standards Agency](https://www.indexdata.org/united-kingdom/driver-and-vehicle-standards-agency/)** (`11` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/driver-and-vehicle-standards-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/driver-and-vehicle-standards-agency/feed/)
 - **[HM Passport Office](https://www.indexdata.org/united-kingdom/hm-passport-office/)** (`11` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-passport-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-passport-office/feed/)
+- **[Rochdale Borough Council](https://www.indexdata.org/united-kingdom/rochdale-borough-council/)** (`11` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/rochdale-borough-council/) | [RSS Feed](https://www.indexdata.org/united-kingdom/rochdale-borough-council/feed/)
 - **[Food Standards Agency](https://www.indexdata.org/united-kingdom/food-standards-agency/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/food-standards-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/food-standards-agency/feed/)
 - **[NHS England](https://www.indexdata.org/united-kingdom/nhs-england/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/nhs-england/) | [RSS Feed](https://www.indexdata.org/united-kingdom/nhs-england/feed/)
-- **[Rochdale Borough Council](https://www.indexdata.org/united-kingdom/rochdale-borough-council/)** (`9` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/rochdale-borough-council/) | [RSS Feed](https://www.indexdata.org/united-kingdom/rochdale-borough-council/feed/)
 - **[Planning Inspectorate](https://www.indexdata.org/united-kingdom/planning-inspectorate/)** (`8` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/planning-inspectorate/) | [RSS Feed](https://www.indexdata.org/united-kingdom/planning-inspectorate/feed/)
 - **[UK Parliament — Committee on Fuel Poverty](https://www.indexdata.org/united-kingdom/uk-parliament-committee-on-fuel-poverty/)** (`8` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/uk-parliament-committee-on-fuel-poverty/) | [RSS Feed](https://www.indexdata.org/united-kingdom/uk-parliament-committee-on-fuel-poverty/feed/)
 - **[Building Digital UK](https://www.indexdata.org/united-kingdom/building-digital-uk/)** (`6` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/building-digital-uk/) | [RSS Feed](https://www.indexdata.org/united-kingdom/building-digital-uk/feed/)
@@ -143,11 +143,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 4,358)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 4,364)
 
 ### [HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
 
+- `[`UK-GOV-84232b06-205d-418e-b471-de815c39cd24-1`]` **[River Gardens Develoment, Greenwich Wharf, London, SE10 0YP: LON/00AL/LSC/2024/0239 (Costs) — River Gardens Develoment, Greenwich Wharf, London, SE10 0YP: LON/00AL/LSC/2024/0239 (Rule 13 Costs)](https://www.indexdata.org/river-gardens-develoment-greenwich-wharf-london-se10-0yp-lon-00al-lsc-2024-0239-costs-river-gardens-develoment-greenwich-wharf-london-se10-0yp-lon-00al-lsc-2024-0239-rule-13-costs/)** — `2026-12-16` | `14 Pages`
 - `[`UK-GOV-ffcf4fad-da46-4e2d-8c21-66d2ccb03328-1`]` **[R Pheasey v Alps Sourcing Ltd and A Sidana: 6030297/2025 — R Pheasey v Alps Sourcing Ltd and A Sidana: 6030297/2025 - Judgment](https://www.indexdata.org/r-pheasey-v-alps-sourcing-ltd-and-a-sidana-6030297-2025-r-pheasey-v-alps-sourcing-ltd-and-a-sidana-6030297-2025-judgment/)** — `2026-12-15` | `3 Pages`
 - `[`UK-GOV-fc952b62-b99a-47dd-a698-6014745b36ef-2`]` **[Ms V Loughlin v DPD Group UK Ltd: 1306383/2024 — Ms V Loughlin v DPD Group UK Ltd: 1306383/2024 - Judgment with Reasons](https://www.indexdata.org/ms-v-loughlin-v-dpd-group-uk-ltd-1306383-2024-ms-v-loughlin-v-dpd-group-uk-ltd-1306383-2024-judgment-with-reasons/)** — `2026-12-15` | `4 Pages`
 - `[`UK-GOV-fc952b62-b99a-47dd-a698-6014745b36ef-1`]` **[Ms V Loughlin v DPD Group UK Ltd: 1306383/2024 — Ms V Loughlin v DPD Group UK Ltd: 1306383/2024 - Judgment](https://www.indexdata.org/ms-v-loughlin-v-dpd-group-uk-ltd-1306383-2024-ms-v-loughlin-v-dpd-group-uk-ltd-1306383-2024-judgment/)** — `2026-12-15` | `3 Pages`
@@ -411,6 +412,9 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/courts-an
 - `[`UK-JUD-134591`]` **[Courts and Tribunals Judiciary: Rebecca Howlett- Prevention of Future Deaths Report- 2026-0495](https://www.indexdata.org/courts-and-tribunals-judiciary-rebecca-howlett-prevention-of-future-deaths-report-2026-0495/)** — `2026-12-15` | `4 Pages`
 - `[`UK-JUD-134585`]` **[Courts and Tribunals Judiciary: 2026-0494- Response from AMDEA](https://www.indexdata.org/courts-and-tribunals-judiciary-2026-0494-response-from-amdea/)** — `2026-12-15` | `6 Pages`
 - `[`UK-JUD-134584`]` **[Courts and Tribunals Judiciary: Muhammed Malik (2) – Prevention of Future Deaths Report-2026-0494](https://www.indexdata.org/courts-and-tribunals-judiciary-muhammed-malik-2-prevention-of-future-deaths-report-2026-0494/)** — `2026-12-15` | `4 Pages`
+- `[`UK-JUD-134577`]` **[Courts and Tribunals Judiciary: 2026-0493- Response from Haier Smart Home UK & I Limited](https://www.indexdata.org/courts-and-tribunals-judiciary-2026-0493-response-from-haier-smart-home-uk-i-limited/)** — `2026-12-15` | `8 Pages`
+- `[`UK-JUD-134576`]` **[Courts and Tribunals Judiciary: 2026-0493- Response from AMDEA](https://www.indexdata.org/courts-and-tribunals-judiciary-2026-0493-response-from-amdea/)** — `2026-12-15` | `6 Pages`
+- `[`UK-JUD-134575`]` **[Courts and Tribunals Judiciary: Muhammed Malik (1) – Prevention of Future Deaths Report- 2026-0493](https://www.indexdata.org/courts-and-tribunals-judiciary-muhammed-malik-1-prevention-of-future-deaths-report-2026-0493/)** — `2026-12-15` | `5 Pages`
 - `[`UK-JUD-134566`]` **[Courts and Tribunals Judiciary: easyGroup v EasyExit Judgment Reasons 15 December 2026](https://www.indexdata.org/courts-and-tribunals-judiciary-easygroup-v-easyexit-judgment-reasons-15-december-2026/)** — `2026-12-15` | `51 Pages`
 - `[`UK-JUD-134558`]` **[Courts and Tribunals Judiciary: NUG minutes ET – 30 September 2026](https://www.indexdata.org/courts-and-tribunals-judiciary-nug-minutes-et-30-september-2026/)** — `2026-12-14` | `15 Pages`
 - `[`UK-JUD-134554`]` **[Courts and Tribunals Judiciary: Amec Foster Wheeler Grp Ltd v Cementation Skanska Ltd &#91;2026&#93; EWHC 3275 (TCC)](https://www.indexdata.org/courts-and-tribunals-judiciary-amec-foster-wheeler-grp-ltd-v-cementation-skanska-ltd-2026-ewhc-3275-tcc/)** — `2026-12-14` | `13 Pages`
@@ -1585,19 +1589,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-revenu
 - `[`UK-GOV-d1ca5988-7276-46ec-ba35-f93f8e41daf3-1`]` **[Transfer Pricing: International Controlled Transactions Schedule — Draft legislation](https://www.indexdata.org/transfer-pricing-international-controlled-transactions-schedule-draft-legislation/)** — `2026-11-26` | `9 Pages`
 - `[`UK-GOV-67894958-f176-43de-9427-c199400a3ad2-1`]` **[Individual Savings Accounts (ISAs) compliance package — Draft legislation](https://www.indexdata.org/individual-savings-accounts-isas-compliance-package-draft-legislation/)** — `2026-11-17` | `2 Pages`
 
-### [NHS England](https://www.indexdata.org/united-kingdom/nhs-england/)
-Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/nhs-england/](https://www.indexdata.org/united-kingdom/nhs-england/) | [RSS Feed](https://www.indexdata.org/united-kingdom/nhs-england/feed/)
-
-- `[`UK-GOV-fa0d7da0-d7b6-460b-814b-5d0fd314dcd6-9`]` **[Cervical screening: colposcopy — Cervical screening: having a colposcopy (Portuguese)](https://www.indexdata.org/cervical-screening-colposcopy-cervical-screening-having-a-colposcopy-portuguese/)** — `2026-11-13` | `12 Pages`
-- `[`UK-GOV-fa0d7da0-d7b6-460b-814b-5d0fd314dcd6-8`]` **[Cervical screening: colposcopy — Cervical screening: having a colposcopy (Polish)](https://www.indexdata.org/cervical-screening-colposcopy-cervical-screening-having-a-colposcopy-polish/)** — `2026-11-13` | `12 Pages`
-- `[`UK-GOV-fa0d7da0-d7b6-460b-814b-5d0fd314dcd6-7`]` **[Cervical screening: colposcopy — Cervical screening: having a colposcopy (Gujarati)](https://www.indexdata.org/cervical-screening-colposcopy-cervical-screening-having-a-colposcopy-gujarati/)** — `2026-11-13` | `12 Pages`
-- `[`UK-GOV-fa0d7da0-d7b6-460b-814b-5d0fd314dcd6-6`]` **[Cervical screening: colposcopy — Cervical screening: having a colposcopy (French)](https://www.indexdata.org/cervical-screening-colposcopy-cervical-screening-having-a-colposcopy-french/)** — `2026-11-13` | `12 Pages`
-- `[`UK-GOV-fa0d7da0-d7b6-460b-814b-5d0fd314dcd6-5`]` **[Cervical screening: colposcopy — Cervical screening: having a colposcopy (Traditional Chinese)](https://www.indexdata.org/cervical-screening-colposcopy-cervical-screening-having-a-colposcopy-traditional-chinese/)** — `2026-11-13` | `12 Pages`
-- `[`UK-GOV-fa0d7da0-d7b6-460b-814b-5d0fd314dcd6-4`]` **[Cervical screening: colposcopy — Cervical screening: having a colposcopy (Simplified Chinese)](https://www.indexdata.org/cervical-screening-colposcopy-cervical-screening-having-a-colposcopy-simplified-chinese/)** — `2026-11-13` | `12 Pages`
-- `[`UK-GOV-fa0d7da0-d7b6-460b-814b-5d0fd314dcd6-3`]` **[Cervical screening: colposcopy — Cervical screening: having a colposcopy (Bengali)](https://www.indexdata.org/cervical-screening-colposcopy-cervical-screening-having-a-colposcopy-bengali/)** — `2026-11-13` | `12 Pages`
-- `[`UK-GOV-fa0d7da0-d7b6-460b-814b-5d0fd314dcd6-2`]` **[Cervical screening: colposcopy — Cervical screening: having a colposcopy (Arabic)](https://www.indexdata.org/cervical-screening-colposcopy-cervical-screening-having-a-colposcopy-arabic/)** — `2026-11-13` | `12 Pages`
-- `[`UK-GOV-fa0d7da0-d7b6-460b-814b-5d0fd314dcd6-11`]` **[Cervical screening: colposcopy — Cervical screening: having a colposcopy (Urdu)](https://www.indexdata.org/cervical-screening-colposcopy-cervical-screening-having-a-colposcopy-urdu/)** — `2026-11-13` | `12 Pages`
-
 ### [Department for Digital, Culture, Media and Sport](https://www.indexdata.org/united-kingdom/department-for-digital-culture-media-and-sport/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-digital-culture-media-and-sport/](https://www.indexdata.org/united-kingdom/department-for-digital-culture-media-and-sport/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-digital-culture-media-and-sport/feed/)
 
@@ -1832,6 +1823,13 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/medicines
 - `[`UK-GOV-dffa7f45-186c-4834-aeaf-da180ca587c7-21`]` **[Marketing authorisations granted in 2026 — Marketing authorisations granted 1 to 14 January](https://www.indexdata.org/marketing-authorisations-granted-in-2026-marketing-authorisations-granted-1-to-14-january-2/)** — `2026-11-17` | `2 Pages`
 - `[`UK-GOV-dffa7f45-186c-4834-aeaf-da180ca587c7-2`]` **[Marketing authorisations granted in 2026 — Marketing authorisations granted 15 October to 31 October 2026](https://www.indexdata.org/marketing-authorisations-granted-in-2026-marketing-authorisations-granted-15-october-to-31-october-2026/)** — `2026-11-17` | `2 Pages`
 
+### [NHS England](https://www.indexdata.org/united-kingdom/nhs-england/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/nhs-england/](https://www.indexdata.org/united-kingdom/nhs-england/) | [RSS Feed](https://www.indexdata.org/united-kingdom/nhs-england/feed/)
+
+- `[`UK-GOV-fa0d7da0-d7b6-460b-814b-5d0fd314dcd6-9`]` **[Cervical screening: colposcopy — Cervical screening: having a colposcopy (Portuguese)](https://www.indexdata.org/cervical-screening-colposcopy-cervical-screening-having-a-colposcopy-portuguese/)** — `2026-11-13` | `12 Pages`
+- `[`UK-GOV-fa0d7da0-d7b6-460b-814b-5d0fd314dcd6-8`]` **[Cervical screening: colposcopy — Cervical screening: having a colposcopy (Polish)](https://www.indexdata.org/cervical-screening-colposcopy-cervical-screening-having-a-colposcopy-polish/)** — `2026-11-13` | `12 Pages`
+- `[`UK-GOV-fa0d7da0-d7b6-460b-814b-5d0fd314dcd6-7`]` **[Cervical screening: colposcopy — Cervical screening: having a colposcopy (Gujarati)](https://www.indexdata.org/cervical-screening-colposcopy-cervical-screening-having-a-colposcopy-gujarati/)** — `2026-11-13` | `12 Pages`
+
 ### [Office of Communications (OFCOM)](https://www.indexdata.org/united-kingdom/office-of-communications-ofcom/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/office-of-communications-ofcom/](https://www.indexdata.org/united-kingdom/office-of-communications-ofcom/) | [RSS Feed](https://www.indexdata.org/united-kingdom/office-of-communications-ofcom/feed/)
 
@@ -1894,6 +1892,12 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/rail-acci
 
 - `[`UK-GOV-bfdbf551-baf8-4863-b76e-2f9f0fcc4fc2-1`]` **[Report 15/2026: Derailment of a passenger train at Shap — R152026_261207_Shap](https://www.indexdata.org/report-15-2026-derailment-of-a-passenger-train-at-shap-r152026_261207_shap/)** — `2026-12-07` | `45 Pages`
 - `[`UK-GOV-7ce94500-ffdc-4e58-a536-5f53cc785f42-1`]` **[Report 15/2026: Derailment of a passenger train at Shap — R152026_261207_Shap](https://www.indexdata.org/report-15-2026-derailment-of-a-passenger-train-at-shap-r152026_261207_shap-2/)** — `2026-12-07` | `45 Pages`
+
+### [Rochdale Borough Council](https://www.indexdata.org/united-kingdom/rochdale-borough-council/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/rochdale-borough-council/](https://www.indexdata.org/united-kingdom/rochdale-borough-council/) | [RSS Feed](https://www.indexdata.org/united-kingdom/rochdale-borough-council/feed/)
+
+- `[`UK-DGOV-b7e5bb16-dc4-ffbf1014-2b8`]` **[Council Spending — July 2024 Council Spend (pdf)](https://www.indexdata.org/council-spending-july-2024-council-spend-pdf/)** — `2026-12-15` | `373 Pages`
+- `[`UK-DGOV-b7e5bb16-dc4-ff1137b4-f38`]` **[Council Spending — November 2018 Council Spend over £500 (pdf)](https://www.indexdata.org/council-spending-november-2018-council-spend-over-500-pdf/)** — `2026-12-15` | `476 Pages`
 
 ### [Secretary of State for Transport](https://www.indexdata.org/united-kingdom/secretary-of-state-for-transport/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/secretary-of-state-for-transport/](https://www.indexdata.org/united-kingdom/secretary-of-state-for-transport/) | [RSS Feed](https://www.indexdata.org/united-kingdom/secretary-of-state-for-transport/feed/)
