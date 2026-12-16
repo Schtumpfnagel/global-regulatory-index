@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,126` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,127` across `171` issuing authorities  
 **Catalog Volumes:** [Part 1](united-nations.md) | **[Part 2 (Current)]** | [Part 3](united-nations-part-3.md) | [Part 4](united-nations-part-4.md) | [Part 5](united-nations-part-5.md)  
-**Last Automated Sync:** `2026-12-16 13:29 UTC`
+**Last Automated Sync:** `2026-12-16 14:51 UTC`
 
 ---
 
@@ -16,7 +16,7 @@
 - **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,028` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 - **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`551` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
 - **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`516` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
-- **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`514` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
+- **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`515` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
 - **[UN General Assembly (UNGA)](https://www.indexdata.org/united-nations/un-general-assembly-unga/)** (`462` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-general-assembly-unga/) | [RSS Feed](https://www.indexdata.org/united-nations/un-general-assembly-unga/feed/)
 - **[UN Security Council (UNSC)](https://www.indexdata.org/united-nations/un-security-council-unsc/)** (`348` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-security-council-unsc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-security-council-unsc/feed/)
 - **[UN Human Rights Council & Treaty Bodies](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/)** (`270` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/feed/)
@@ -187,11 +187,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 7,126)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 7,127)
 
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 
+- `[`UN-A-HRC-RES-62-17`]` **[Human rights and the civilian acquisition, possession and use of firearms — resolution](https://www.indexdata.org/a-hrc-res-62-17-human-rights-and-the-civilian-acquisition-possession-and-use-of-firearms-resolution/)** — `2026-07-08` | `5 Pages`
 - `[`UN-A-HRC-RES-62-16`]` **[Mandate of Independent Expert on Human Rights and International Solidarity — resolution](https://www.indexdata.org/a-hrc-res-62-16-mandate-of-independent-expert-on-human-rights-and-international-solidarity-resolution/)** — `2026-07-08` | `3 Pages`
 - `[`UN-A-HRC-RES-62-15`]` **[Elimination of discrimination against persons affected by leprosy/Hansen's disease and their family members — resolution](https://www.indexdata.org/a-hrc-res-62-15-elimination-of-discrimination-against-persons-affected-by-leprosy-hansens-disease-and-their-family-members-resolution/)** — `2026-07-08` | `3 Pages`
 - `[`UN-A-HRC-RES-62-14`]` **[Human rights and climate change — resolution](https://www.indexdata.org/a-hrc-res-62-14-human-rights-and-climate-change-resolution/)** — `2026-07-08` | `8 Pages`
@@ -1628,7 +1629,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/united-na
 - `[`UN-NV-2026-15`]` **[Diplomatic relations between Republic of Moldova and Seychelles as of 28 April 2026](https://www.indexdata.org/nv-2026-15-diplomatic-relations-between-republic-of-moldova-and-seychelles-as-of-28-april-2026/)** — `2026-04-28` | `4 Pages`
 - `[`UN-NPT-CONF.2026-INF-4`]` **[Draft proposed programme of work — 2026 Review Conference of the Parties to the Treaty on the Non-Proliferation of Nuclear Weapons, New York, 27 April-22 May 2026](https://www.indexdata.org/npt-conf-2026-inf-4-draft-proposed-programme-of-work-2026-review-conference-of-the-parties-to-the-treaty-on-the-non-proliferation-of-nuclear-weapons-new-york-27-april-22-may-2026/)** — `2026-04-27` | `2 Pages`
 - `[`UN-NPT-CONF.2026-INF-5`]` **[List of non-governmental organizations — 2026 Review Conference of the Parties to the Treaty on the Non-Proliferation of Nuclear Weapons, New York, 27 April–22 May 2026](https://www.indexdata.org/npt-conf-2026-inf-5-list-of-non-governmental-organizations-2026-review-conference-of-the-parties-to-the-treaty-on-the-non-proliferation-of-nuclear-weapons-new-york-27-april-22-ma/)** — `2026-04-24` | `5 Pages`
-- `[`UN-NV-2026-14`]` **[Diplomatic relations between Côte d'Ivoire and Guyana as of 23 April 2026](https://www.indexdata.org/nv-2026-14-diplomatic-relations-between-cote-divoire-and-guyana-as-of-23-april-2026/)** — `2026-04-23` | `5 Pages`
 
 ### [2026 Review Conference of the Parties to the Treaty on the Non-Proliferation of Nuclear Weapons](https://www.indexdata.org/united-nations/2026-review-conference-of-the-parties-to-the-treaty-on-the-non-proliferation-of-nuclear-weapons/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/2026-review-conference-of-the-parties-to-the-treaty-on-the-non-proliferation-of-nuclear-weapons/](https://www.indexdata.org/united-nations/2026-review-conference-of-the-parties-to-the-treaty-on-the-non-proliferation-of-nuclear-weapons/) | [RSS Feed](https://www.indexdata.org/united-nations/2026-review-conference-of-the-parties-to-the-treaty-on-the-non-proliferation-of-nuclear-weapons/feed/)

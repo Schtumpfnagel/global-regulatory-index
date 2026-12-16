@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,126` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,127` across `171` issuing authorities  
 **Catalog Volumes:** [Part 1](united-nations.md) | [Part 2](united-nations-part-2.md) | **[Part 3 (Current)]** | [Part 4](united-nations-part-4.md) | [Part 5](united-nations-part-5.md)  
-**Last Automated Sync:** `2026-12-16 13:29 UTC`
+**Last Automated Sync:** `2026-12-16 14:51 UTC`
 
 ---
 
@@ -16,7 +16,7 @@
 - **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,028` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 - **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`551` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
 - **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`516` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
-- **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`514` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
+- **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`515` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
 - **[UN General Assembly (UNGA)](https://www.indexdata.org/united-nations/un-general-assembly-unga/)** (`462` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-general-assembly-unga/) | [RSS Feed](https://www.indexdata.org/united-nations/un-general-assembly-unga/feed/)
 - **[UN Security Council (UNSC)](https://www.indexdata.org/united-nations/un-security-council-unsc/)** (`348` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-security-council-unsc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-security-council-unsc/feed/)
 - **[UN Human Rights Council & Treaty Bodies](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/)** (`270` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/feed/)
@@ -187,7 +187,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 7,126)
+## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 7,127)
 
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
@@ -1538,7 +1538,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/economic-
 - `[`UN-E-CN.9-2026-4`]` **[Flow of financial resources for assisting in the further implementation of the Programme of Action of the International Conference on Population and Development — report of the Secretary-General](https://www.indexdata.org/e-cn-9-2026-4-flow-of-financial-resources-for-assisting-in-the-further-implementation-of-the-programme-of-action-of-the-international-conference-on-population-and-development-report-of-the/)** — `2026-01-23` | `21 Pages`
 - `[`UN-E-CN.9-2026-NGO-9`]` **[Statement](https://www.indexdata.org/e-cn-9-2026-ngo-9-statement/)** — `2026-01-22` | `2 Pages`
 - `[`UN-E-CN.9-2026-NGO-8`]` **[Statement](https://www.indexdata.org/e-cn-9-2026-ngo-8-statement/)** — `2026-01-22` | `5 Pages`
-- `[`UN-E-CN.9-2026-NGO-20`]` **[Statement](https://www.indexdata.org/e-cn-9-2026-ngo-20-statement/)** — `2026-01-22` | `4 Pages`
 
 ### [Programmes and Funds](https://www.indexdata.org/united-nations/programmes-and-funds/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/programmes-and-funds/](https://www.indexdata.org/united-nations/programmes-and-funds/) | [RSS Feed](https://www.indexdata.org/united-nations/programmes-and-funds/feed/)
@@ -1568,6 +1567,23 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/programme
 - `[`UN-DP-FPA-2026-7`]` **[United Nations Population Fund — report of the Ethics Office 2025](https://www.indexdata.org/dp-fpa-2026-7-united-nations-population-fund-report-of-the-ethics-office-2025/)** — `2026-03-16` | `12 Pages`
 - `[`UN-DP-2026-12`]` **[Decisions adopted by the Executive Board at its 1st regular session 2026 — Executive Board of the United Nations Development Programme, the United Nations Population Fund and the United Nations Office for Project Services](https://www.indexdata.org/dp-2026-12-decisions-adopted-by-the-executive-board-at-its-1st-regular-session-2026-executive-board-of-the-united-nations-development-programme-the-united-nations-population-fund-and-the/)** — `2026-02-20` | `10 Pages`
 
+### [United Nations Secretariat](https://www.indexdata.org/united-nations/united-nations-secretariat/)
+Canonical Authority Archive: [https://www.indexdata.org/united-nations/united-nations-secretariat/](https://www.indexdata.org/united-nations/united-nations-secretariat/) | [RSS Feed](https://www.indexdata.org/united-nations/united-nations-secretariat/feed/)
+
+- `[`UN-NV-2026-14`]` **[Diplomatic relations between Côte d'Ivoire and Guyana as of 23 April 2026](https://www.indexdata.org/nv-2026-14-diplomatic-relations-between-cote-divoire-and-guyana-as-of-23-april-2026/)** — `2026-04-23` | `5 Pages`
+- `[`UN-NV-2026-13`]` **[Diplomatic relations between Guinea-Bissau and Uzbekistan as of 22 April 2026](https://www.indexdata.org/nv-2026-13-diplomatic-relations-between-guinea-bissau-and-uzbekistan-as-of-22-april-2026/)** — `2026-04-22` | `6 Pages`
+- `[`UN-NPT-CONF.2026-30`]` **[Financial report — 2026 Review Conference of the Parties to the Treaty on the Non-Proliferation of Nuclear Weapons, New York, 27 April–22 May 2026](https://www.indexdata.org/npt-conf-2026-30-financial-report-2026-review-conference-of-the-parties-to-the-treaty-on-the-non-proliferation-of-nuclear-weapons-new-york-27-april-22-may-2026/)** — `2026-04-07` | `6 Pages`
+- `[`UN-NV-2026-11`]` **[Diplomatic relations between Republic of Moldova and Federated States of Micronesia as of 2 April 2026](https://www.indexdata.org/nv-2026-11-diplomatic-relations-between-republic-of-moldova-and-federated-states-of-micronesia-as-of-2-april-2026/)** — `2026-04-02` | `4 Pages`
+- `[`UN-NPT-CONF.2026-31`]` **[Implementation of the resolution on the Middle East adopted by the 1995 Review and Extension Conference of the Parties to the Treaty on the Non-Proliferation of Nuclear Weapons — background paper](https://www.indexdata.org/npt-conf-2026-31-implementation-of-the-resolution-on-the-middle-east-adopted-by-the-1995-review-and-extension-conference-of-the-parties-to-the-treaty-on-the-non-proliferation-of-nuclear-weapons/)** — `2026-04-02` | `19 Pages`
+- `[`UN-NV-2026-9`]` **[Diplomatic relations between Republic of Moldova and Lesotho as of 27 March 2026](https://www.indexdata.org/nv-2026-9-diplomatic-relations-between-republic-of-moldova-and-lesotho-as-of-27-march-2026/)** — `2026-03-27` | `4 Pages`
+- `[`UN-NV-2026-12`]` **[Diplomatic relations between Lesotho and Uzbekistan as of 27 March 2026](https://www.indexdata.org/nv-2026-12-diplomatic-relations-between-lesotho-and-uzbekistan-as-of-27-march-2026/)** — `2026-03-27` | `5 Pages`
+- `[`UN-NV-2026-10`]` **[Diplomatic relations between Uzbekistan and Lesotho as of 27 Mar. 2026](https://www.indexdata.org/nv-2026-10-diplomatic-relations-between-uzbekistan-and-lesotho-as-of-27-mar-2026/)** — `2026-03-27` | `4 Pages`
+- `[`UN-NV-2026-8`]` **[Diplomatic relations between El Salvador and Botswana as of 25 March 2026](https://www.indexdata.org/nv-2026-8-diplomatic-relations-between-el-salvador-and-botswana-as-of-25-march-2026/)** — `2026-03-25` | `4 Pages`
+- `[`UN-NV-2026-7`]` **[Diplomatic relations between Republic of Moldova and Botswana as of 25 March 2026](https://www.indexdata.org/nv-2026-7-diplomatic-relations-between-republic-of-moldova-and-botswana-as-of-25-march-2026/)** — `2026-03-25` | `4 Pages`
+- `[`UN-NV-2026-6`]` **[Diplomatic relations between Republic of Moldova and Guinea-Bissau as of 17 March 2026](https://www.indexdata.org/nv-2026-6-diplomatic-relations-between-republic-of-moldova-and-guinea-bissau-as-of-17-march-2026/)** — `2026-03-17` | `5 Pages`
+- `[`UN-NV-2026-5`]` **[Diplomatic relations between Armenia and Samoa as of 5 March 2026](https://www.indexdata.org/nv-2026-5-diplomatic-relations-between-armenia-and-samoa-as-of-5-march-2026/)** — `2026-03-05` | `4 Pages`
+- `[`UN-NV-2026-4`]` **[Diplomatic relations between Gambia and El Salvador as of 24 February 2026](https://www.indexdata.org/nv-2026-4-diplomatic-relations-between-gambia-and-el-salvador-as-of-24-february-2026/)** — `2026-02-24` | `4 Pages`
+
 ### [2026 Review Conference of the Parties to the Treaty on the Non-Proliferation of Nuclear Weapons](https://www.indexdata.org/united-nations/2026-review-conference-of-the-parties-to-the-treaty-on-the-non-proliferation-of-nuclear-weapons/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/2026-review-conference-of-the-parties-to-the-treaty-on-the-non-proliferation-of-nuclear-weapons/](https://www.indexdata.org/united-nations/2026-review-conference-of-the-parties-to-the-treaty-on-the-non-proliferation-of-nuclear-weapons/) | [RSS Feed](https://www.indexdata.org/united-nations/2026-review-conference-of-the-parties-to-the-treaty-on-the-non-proliferation-of-nuclear-weapons/feed/)
 
@@ -1583,22 +1599,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/2026-revi
 - `[`UN-NPT-CONF.2026-WP.3`]` **[Towards a treaty banning the production of fissile material for nuclear weapons or other nuclear explosive devices: advancing the objective of stopping fissile material production for nuclear weapons or other nuclear explosive devices — working paper](https://www.indexdata.org/npt-conf-2026-wp-3-towards-a-treaty-banning-the-production-of-fissile-material-for-nuclear-weapons-or-other-nuclear-explosive-devices-advancing-the-objective-of-stopping-fissile-material-production/)** — `2026-02-26` | `4 Pages`
 - `[`UN-NPT-CONF.2026-WP.2`]` **[Comprehensive Nuclear-Test-Ban Treaty — working paper](https://www.indexdata.org/npt-conf-2026-wp-2-comprehensive-nuclear-test-ban-treaty-working-paper/)** — `2026-02-26` | `6 Pages`
 - `[`UN-NPT-CONF.2026-WP.1`]` **[A path towards enhanced transparency and accountability within the review process of the Treaty on the Non-Proliferation of Nuclear Weapons — working paper](https://www.indexdata.org/npt-conf-2026-wp-1-a-path-towards-enhanced-transparency-and-accountability-within-the-review-process-of-the-treaty-on-the-non-proliferation-of-nuclear-weapons-working-paper/)** — `2026-02-26` | `3 Pages`
-
-### [United Nations Secretariat](https://www.indexdata.org/united-nations/united-nations-secretariat/)
-Canonical Authority Archive: [https://www.indexdata.org/united-nations/united-nations-secretariat/](https://www.indexdata.org/united-nations/united-nations-secretariat/) | [RSS Feed](https://www.indexdata.org/united-nations/united-nations-secretariat/feed/)
-
-- `[`UN-NV-2026-13`]` **[Diplomatic relations between Guinea-Bissau and Uzbekistan as of 22 April 2026](https://www.indexdata.org/nv-2026-13-diplomatic-relations-between-guinea-bissau-and-uzbekistan-as-of-22-april-2026/)** — `2026-04-22` | `6 Pages`
-- `[`UN-NPT-CONF.2026-30`]` **[Financial report — 2026 Review Conference of the Parties to the Treaty on the Non-Proliferation of Nuclear Weapons, New York, 27 April–22 May 2026](https://www.indexdata.org/npt-conf-2026-30-financial-report-2026-review-conference-of-the-parties-to-the-treaty-on-the-non-proliferation-of-nuclear-weapons-new-york-27-april-22-may-2026/)** — `2026-04-07` | `6 Pages`
-- `[`UN-NV-2026-11`]` **[Diplomatic relations between Republic of Moldova and Federated States of Micronesia as of 2 April 2026](https://www.indexdata.org/nv-2026-11-diplomatic-relations-between-republic-of-moldova-and-federated-states-of-micronesia-as-of-2-april-2026/)** — `2026-04-02` | `4 Pages`
-- `[`UN-NPT-CONF.2026-31`]` **[Implementation of the resolution on the Middle East adopted by the 1995 Review and Extension Conference of the Parties to the Treaty on the Non-Proliferation of Nuclear Weapons — background paper](https://www.indexdata.org/npt-conf-2026-31-implementation-of-the-resolution-on-the-middle-east-adopted-by-the-1995-review-and-extension-conference-of-the-parties-to-the-treaty-on-the-non-proliferation-of-nuclear-weapons/)** — `2026-04-02` | `19 Pages`
-- `[`UN-NV-2026-9`]` **[Diplomatic relations between Republic of Moldova and Lesotho as of 27 March 2026](https://www.indexdata.org/nv-2026-9-diplomatic-relations-between-republic-of-moldova-and-lesotho-as-of-27-march-2026/)** — `2026-03-27` | `4 Pages`
-- `[`UN-NV-2026-12`]` **[Diplomatic relations between Lesotho and Uzbekistan as of 27 March 2026](https://www.indexdata.org/nv-2026-12-diplomatic-relations-between-lesotho-and-uzbekistan-as-of-27-march-2026/)** — `2026-03-27` | `5 Pages`
-- `[`UN-NV-2026-10`]` **[Diplomatic relations between Uzbekistan and Lesotho as of 27 Mar. 2026](https://www.indexdata.org/nv-2026-10-diplomatic-relations-between-uzbekistan-and-lesotho-as-of-27-mar-2026/)** — `2026-03-27` | `4 Pages`
-- `[`UN-NV-2026-8`]` **[Diplomatic relations between El Salvador and Botswana as of 25 March 2026](https://www.indexdata.org/nv-2026-8-diplomatic-relations-between-el-salvador-and-botswana-as-of-25-march-2026/)** — `2026-03-25` | `4 Pages`
-- `[`UN-NV-2026-7`]` **[Diplomatic relations between Republic of Moldova and Botswana as of 25 March 2026](https://www.indexdata.org/nv-2026-7-diplomatic-relations-between-republic-of-moldova-and-botswana-as-of-25-march-2026/)** — `2026-03-25` | `4 Pages`
-- `[`UN-NV-2026-6`]` **[Diplomatic relations between Republic of Moldova and Guinea-Bissau as of 17 March 2026](https://www.indexdata.org/nv-2026-6-diplomatic-relations-between-republic-of-moldova-and-guinea-bissau-as-of-17-march-2026/)** — `2026-03-17` | `5 Pages`
-- `[`UN-NV-2026-5`]` **[Diplomatic relations between Armenia and Samoa as of 5 March 2026](https://www.indexdata.org/nv-2026-5-diplomatic-relations-between-armenia-and-samoa-as-of-5-march-2026/)** — `2026-03-05` | `4 Pages`
-- `[`UN-NV-2026-4`]` **[Diplomatic relations between Gambia and El Salvador as of 24 February 2026](https://www.indexdata.org/nv-2026-4-diplomatic-relations-between-gambia-and-el-salvador-as-of-24-february-2026/)** — `2026-02-24` | `4 Pages`
 
 ### [UN Development Programme (UNDP)](https://www.indexdata.org/united-nations/un-development-programme-undp/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-development-programme-undp/](https://www.indexdata.org/united-nations/un-development-programme-undp/) | [RSS Feed](https://www.indexdata.org/united-nations/un-development-programme-undp/feed/)
