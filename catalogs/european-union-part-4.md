@@ -5,18 +5,18 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/european-union/feed/](https://www.indexdata.org/european-union/feed/)  
 **Wikidata Sovereign Entity:** [`Q458`](https://www.wikidata.org/wiki/Q458)  
 **Governing Open-Government Framework:** *Commission Decision 2011/833/EU*  
-**Total Indexed Dossiers in European Union:** `5,568` across `29` issuing authorities  
+**Total Indexed Dossiers in European Union:** `5,577` across `30` issuing authorities  
 **Catalog Volumes:** [Part 1](european-union.md) | [Part 2](european-union-part-2.md) | [Part 3](european-union-part-3.md) | **[Part 4 (Current)]**  
-**Last Automated Sync:** `2026-12-16 01:07 UTC`
+**Last Automated Sync:** `2026-12-16 01:57 UTC`
 
 ---
 
-## Issuing Authorities in European Union (29 Authorities)
+## Issuing Authorities in European Union (30 Authorities)
 
 - **[European Investment Bank (EIB)](https://www.indexdata.org/european-union/european-investment-bank-eib/)** (`2,561` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-investment-bank-eib/) | [RSS Feed](https://www.indexdata.org/european-union/european-investment-bank-eib/feed/) | [Wikidata `Q192247`](https://www.wikidata.org/wiki/Q192247)
-- **[European Commission](https://www.indexdata.org/european-union/european-commission/)** (`1,066` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-commission/) | [RSS Feed](https://www.indexdata.org/european-union/european-commission/feed/)
+- **[European Commission](https://www.indexdata.org/european-union/european-commission/)** (`1,070` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-commission/) | [RSS Feed](https://www.indexdata.org/european-union/european-commission/feed/)
 - **[European Parliament and Council of the EU](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-eu/)** (`646` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-eu/) | [RSS Feed](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-eu/feed/)
-- **[Council of the European Union](https://www.indexdata.org/european-union/council-of-the-european-union/)** (`638` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/council-of-the-european-union/) | [RSS Feed](https://www.indexdata.org/european-union/council-of-the-european-union/feed/)
+- **[Council of the European Union](https://www.indexdata.org/european-union/council-of-the-european-union/)** (`642` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/council-of-the-european-union/) | [RSS Feed](https://www.indexdata.org/european-union/council-of-the-european-union/feed/)
 - **[European Investment Fund (EIF)](https://www.indexdata.org/european-union/european-investment-fund-eif/)** (`447` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-investment-fund-eif/) | [RSS Feed](https://www.indexdata.org/european-union/european-investment-fund-eif/feed/)
 - **[European Medicines Agency (EMA)](https://www.indexdata.org/european-union/european-medicines-agency-ema/)** (`133` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-medicines-agency-ema/) | [RSS Feed](https://www.indexdata.org/european-union/european-medicines-agency-ema/feed/) | [Wikidata `Q130146`](https://www.wikidata.org/wiki/Q130146)
 - **[European Central Bank (ECB)](https://www.indexdata.org/european-union/european-central-bank-ecb/)** (`25` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-central-bank-ecb/) | [RSS Feed](https://www.indexdata.org/european-union/european-central-bank-ecb/feed/) | [Wikidata `Q8901`](https://www.wikidata.org/wiki/Q8901)
@@ -41,15 +41,25 @@
 - **[International Olive Council](https://www.indexdata.org/european-union/international-olive-council/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/international-olive-council/) | [RSS Feed](https://www.indexdata.org/european-union/international-olive-council/feed/)
 - **[Ministry of the Environment and Energy Security](https://www.indexdata.org/european-union/ministry-of-the-environment-and-energy-security/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/ministry-of-the-environment-and-energy-security/) | [RSS Feed](https://www.indexdata.org/european-union/ministry-of-the-environment-and-energy-security/feed/)
 - **[Ministry of the Environment and Energy Security of the Italian Republic](https://www.indexdata.org/european-union/ministry-of-the-environment-and-energy-security-of-the-italian-republic/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/ministry-of-the-environment-and-energy-security-of-the-italian-republic/) | [RSS Feed](https://www.indexdata.org/european-union/ministry-of-the-environment-and-energy-security-of-the-italian-republic/feed/)
+- **[Political and Security Committee](https://www.indexdata.org/european-union/political-and-security-committee/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/political-and-security-committee/) | [RSS Feed](https://www.indexdata.org/european-union/political-and-security-committee/feed/)
 - **[Regulator for Energy and Water Services](https://www.indexdata.org/european-union/regulator-for-energy-and-water-services/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/regulator-for-energy-and-water-services/) | [RSS Feed](https://www.indexdata.org/european-union/regulator-for-energy-and-water-services/feed/)
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 4,501–5,568 of 5,568)
+## Indexed Statutory & Regulatory Dossiers (Records 4,501–5,577 of 5,577)
 
 ### [European Investment Bank (EIB)](https://www.indexdata.org/european-union/european-investment-bank-eib/)
 Canonical Authority Archive: [https://www.indexdata.org/european-union/european-investment-bank-eib/](https://www.indexdata.org/european-union/european-investment-bank-eib/) | [RSS Feed](https://www.indexdata.org/european-union/european-investment-bank-eib/feed/)
 
+- `[`EIB-EFS-eibis_2017_european_union_en`]` **[EIB Investment Survey (EIBIS) 2017 European Union](https://www.indexdata.org/eib-investment-survey-eibis-2017-european-union/)** — `2025-04-14` | `36 Pages`
+- `[`EIB-EFS-eibis_2017_estonia_en`]` **[EIB Investment Survey (EIBIS) 2017 Estonia](https://www.indexdata.org/eib-investment-survey-eibis-2017-estonia/)** — `2025-04-14` | `24 Pages`
+- `[`EIB-EFS-eibis_2017_denmark_en`]` **[EIB Investment Survey (EIBIS) 2017 Denmark](https://www.indexdata.org/eib-investment-survey-eibis-2017-denmark/)** — `2025-04-14` | `24 Pages`
+- `[`EIB-EFS-eibis_2017_czech_republic_en`]` **[EIB Investment Survey (EIBIS) 2017 Czech Republic](https://www.indexdata.org/eib-investment-survey-eibis-2017-czech-republic/)** — `2025-04-14` | `24 Pages`
+- `[`EIB-EFS-eibis_2017_cyprus_en`]` **[EIB Investment Survey (EIBIS) 2017 Cyprus](https://www.indexdata.org/eib-investment-survey-eibis-2017-cyprus/)** — `2025-04-14` | `24 Pages`
+- `[`EIB-EFS-eibis_2017_croatia_en`]` **[EIB Investment Survey (EIBIS) 2017 Croatia](https://www.indexdata.org/eib-investment-survey-eibis-2017-croatia/)** — `2025-04-14` | `24 Pages`
+- `[`EIB-EFS-eibis_2017_cesee_en`]` **[EIB Investment Survey (EIBIS) 2017 CESEE](https://www.indexdata.org/eib-investment-survey-eibis-2017-cesee/)** — `2025-04-14` | `36 Pages`
+- `[`EIB-EFS-eibis_2017_bulgaria_en`]` **[EIB Investment Survey (EIBIS) 2017 Bulgaria](https://www.indexdata.org/eib-investment-survey-eibis-2017-bulgaria/)** — `2025-04-14` | `24 Pages`
+- `[`EIB-EFS-eibis_2017_belgium_en`]` **[EIB Investment Survey (EIBIS) 2017 Belgium](https://www.indexdata.org/eib-investment-survey-eibis-2017-belgium/)** — `2025-04-14` | `24 Pages`
 - `[`EIB-EFS-eibis_2017_austria_en`]` **[EIB Investment Survey (EIBIS) 2017 Austria](https://www.indexdata.org/eib-investment-survey-eibis-2017-austria/)** — `2025-04-14` | `24 Pages`
 - `[`EIB-EFS-eibis_2016_united_kingdom_en`]` **[EIB Investment Survey (EIBIS) 2016 United Kingdom](https://www.indexdata.org/eib-investment-survey-eibis-2016-united-kingdom/)** — `2025-04-14` | `20 Pages`
 - `[`EIB-EFS-eibis_2016_ue_en`]` **[EIB Investment Survey (EIBIS) 2016 ue](https://www.indexdata.org/eib-investment-survey-eibis-2016-ue/)** — `2025-04-14` | `28 Pages`
@@ -1061,7 +1071,7 @@ Canonical Authority Archive: [https://www.indexdata.org/european-union/european-
 - `[`EIF-REC-annex-ib-existing-intermediaries-expression-of-interest`]` **[EIF Corporate Record: Annex ib Existing Intermediaries Expression of Interest](https://www.indexdata.org/eif-corporate-record-annex-ib-existing-intermediaries-expression-of-interest/)** — `2024-10-01` | `6 Pages`
 - `[`EIF-REC-annex-ia-new-intermediaries-expression-of-interest-for-new-applicants`]` **[EIF Corporate Record: Annex ia new Intermediaries Expression of Interest for new Applicants](https://www.indexdata.org/eif-corporate-record-annex-ia-new-intermediaries-expression-of-interest-for-new-applicants/)** — `2024-10-01` | `10 Pages`
 - `[`EIF-REC-annex-i-ceoi-eere-malta`]` **[EIF Corporate Record: Annex i Call for Expression of Interest Eere Malta](https://www.indexdata.org/eif-corporate-record-annex-i-call-for-expression-of-interest-eere-malta/)** — `2024-10-01` | `12 Pages`
-- `[`EIF-REC-annex-III-terms-of-confidentiality`]` **[EIF Corporate Record: Annex iii Terms of Confidentiality](https://www.indexdata.org/eif-corporate-record-annex-iii-terms-of-confidentiality-631/)** — `2024-10-01` | `2 Pages`
+- `[`EIF-REC-annex-III-terms-of-confidentiality`]` **[EIF Corporate Record: Annex iii Terms of Confidentiality](https://www.indexdata.org/eif-corporate-record-annex-iii-terms-of-confidentiality-632/)** — `2024-10-01` | `2 Pages`
 - `[`EIF-REC-annex-3-to-the-call-for-expression-of-interest-no-jer`]` **[EIF Corporate Record: Annex 3 to the Call for Expression of Interest no jer](https://www.indexdata.org/eif-corporate-record-annex-3-to-the-call-for-expression-of-interest-no-jer/)** — `2024-10-01` | `10 Pages`
 - `[`EIF-REC-annex-2_final_-to-the-call-for-expression-of-interest-no-jer`]` **[EIF Corporate Record: Annex 2 Final to the Call for Expression of Interest no jer](https://www.indexdata.org/eif-corporate-record-annex-2-final-to-the-call-for-expression-of-interest-no-jer/)** — `2024-10-01` | `11 Pages`
 - `[`EIF-REC-annex-2-to-the-call-for-expression-of-interest-no-jer009-2`]` **[EIF Corporate Record: Annex 2 to the Call for Expression of Interest no Jer009 2](https://www.indexdata.org/eif-corporate-record-annex-2-to-the-call-for-expression-of-interest-no-jer009-2/)** — `2024-10-01` | `13 Pages`
@@ -1082,8 +1092,8 @@ Canonical Authority Archive: [https://www.indexdata.org/european-union/european-
 - `[`EIF-REC-Estfund_Expansion_Capital_Fund_termsheet`]` **[EIF Corporate Record: Estfund Expansion Capital Fund Termsheet](https://www.indexdata.org/eif-corporate-record-estfund-expansion-capital-fund-termsheet/)** — `2024-10-01` | `10 Pages`
 - `[`EIF-REC-EIF_Statutes_Annexes`]` **[EIF Statutes Annexes](https://www.indexdata.org/eif-statutes-annexes/)** — `2024-10-01` | `4 Pages`
 - `[`EIF-REC-Corporate_Operational_Plan_2008_2010`]` **[EIF Corporate Record: Corporate Operational Plan 2008 2010](https://www.indexdata.org/eif-corporate-record-corporate-operational-plan-2008-2010/)** — `2024-10-01` | `23 Pages`
-- `[`EIF-REC-Call_for_expression_of_interest`]` **[EIF Corporate Record: Call for Expression of Interest](https://www.indexdata.org/eif-corporate-record-call-for-expression-of-interest-1185/)** — `2024-10-01` | `5 Pages`
-- `[`EIF-REC-Call_for_Expression_of_Interest`]` **[EIF Corporate Record: Call for Expression of Interest](https://www.indexdata.org/eif-corporate-record-call-for-expression-of-interest-1184/)** — `2024-10-01` | `16 Pages`
+- `[`EIF-REC-Call_for_expression_of_interest`]` **[EIF Corporate Record: Call for Expression of Interest](https://www.indexdata.org/eif-corporate-record-call-for-expression-of-interest-1186/)** — `2024-10-01` | `5 Pages`
+- `[`EIF-REC-Call_for_Expression_of_Interest`]` **[EIF Corporate Record: Call for Expression of Interest](https://www.indexdata.org/eif-corporate-record-call-for-expression-of-interest-1187/)** — `2024-10-01` | `16 Pages`
 - `[`EIF-REC-Annex_III_Investment_guidelines_for_the_Early_Stage_window`]` **[EIF Corporate Record: Annex iii Investment Guidelines for the Early Stage Window](https://www.indexdata.org/eif-corporate-record-annex-iii-investment-guidelines-for-the-early-stage-window/)** — `2024-10-01` | `16 Pages`
 - `[`EIF-REC-Annex_II`]` **[EIF Corporate Record — Annex ii](https://www.indexdata.org/eif-corporate-record-annex-ii/)** — `2024-10-01` | `25 Pages`
 - `[`EIF-REC-Annex_I-Expression_of_interest_with_representations`]` **[EIF Corporate Record: Annex i Expression of Interest With Representations](https://www.indexdata.org/eif-corporate-record-annex-i-expression-of-interest-with-representations/)** — `2024-10-01` | `5 Pages`
