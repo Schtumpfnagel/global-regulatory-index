@@ -4,16 +4,16 @@
 **Canonical Jurisdiction Archive Hub:** [https://www.indexdata.org/international/](https://www.indexdata.org/international/)  
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/international/feed/](https://www.indexdata.org/international/feed/)  
 **Governing Open-Government Framework:** *WB OA Policy / CC BY 3.0 IGO & CC BY 4.0*  
-**Total Indexed Dossiers in International:** `1,724` across `30` issuing authorities  
+**Total Indexed Dossiers in International:** `1,726` across `30` issuing authorities  
 **Catalog Volumes:** [Part 1](international.md) | **[Part 2 (Current)]**  
-**Last Automated Sync:** `2026-12-16 12:10 UTC`
+**Last Automated Sync:** `2026-12-16 13:11 UTC`
 
 ---
 
 ## Issuing Authorities in International (30 Authorities)
 
 - **[European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)** (`328` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/) | [Wikidata `Q1377617`](https://www.wikidata.org/wiki/Q1377617)
-- **[World Bank](https://www.indexdata.org/international/world-bank/)** (`316` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/) | [Wikidata `Q7164`](https://www.wikidata.org/wiki/Q7164)
+- **[World Bank](https://www.indexdata.org/international/world-bank/)** (`318` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/) | [Wikidata `Q7164`](https://www.wikidata.org/wiki/Q7164)
 - **[Food and Agriculture Organization (FAO)](https://www.indexdata.org/international/food-and-agriculture-organization-fao/)** (`285` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao/feed/) | [Wikidata `Q82151`](https://www.wikidata.org/wiki/Q82151)
 - **[European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)** (`151` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/) | [Wikidata `Q899683`](https://www.wikidata.org/wiki/Q899683)
 - **[European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/)** (`137` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/feed/) | [Wikidata `Q806640`](https://www.wikidata.org/wiki/Q806640)
@@ -45,11 +45,13 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–1,724 of 1,724)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–1,726 of 1,726)
 
 ### [European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-food-safety-authority-efsa/](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/)
 
+- `[`EFSA-CELLAR-130013E1-E765-11EF-B5E9-01AA75ED71A1`]` **[Draft Programming Document 2026-2028 : science, safe food, sustainability.](https://www.indexdata.org/draft-programming-document-2026-2028-science-safe-food-sustainability/)** — `2025-02-06` | `120 Pages`
+- `[`EFSA-OA-W4407181974`]` **[Translating data into policy informing decisions: current and future perspectives from the European Food Safety Authority (EFSA)](https://www.indexdata.org/translating-data-into-policy-informing-decisions-current-and-future-perspectives-from-the-european-food-safety-authority-efsa/)** — `2025-02-05` | `9 Pages`
 - `[`EFSA-CELLAR-AB251D1D-E508-11EF-BC1C-01AA75ED71A1`]` **[Coordinated One Health investigation and management of outbreaks in humans and animals caused by zoonotic avian influenza viruses.](https://www.indexdata.org/coordinated-one-health-investigation-and-management-of-outbreaks-in-humans-and-animals-caused-by-zoonotic-avian-influenza-viruses/)** — `2025-02-05` | `34 Pages`
 - `[`EFSA-CELLAR-A06F1167-E507-11EF-BC1C-01AA75ED71A1`]` **[EC/ECDC/EFSA country visit to North Macedonia to advance One Health responses against antimicrobial resistance : 29 January–2 February 2024.](https://www.indexdata.org/ec-ecdc-efsa-country-visit-to-north-macedonia-to-advance-one-health-responses-against-antimicrobial-resistance-29-january-2-february-2024/)** — `2025-02-05` | `39 Pages`
 - `[`EFSA-OA-W4412157153`]` **[Chemical selection for the Thyroid Validation Study coordinated by EURL ECVAM and involving EU-NETVAL laboratories](https://www.indexdata.org/chemical-selection-for-the-thyroid-validation-study-coordinated-by-eurl-ecvam-and-involving-eu-netval-laboratories/)** — `2025-01-01` | `25 Pages`

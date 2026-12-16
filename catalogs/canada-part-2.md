@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/canada/feed/](https://www.indexdata.org/canada/feed/)  
 **Wikidata Sovereign Entity:** [`Q16`](https://www.wikidata.org/wiki/Q16)  
 **Governing Open-Government Framework:** *Reproduction of Federal Law Order (SI/97-5)*  
-**Total Indexed Dossiers in Canada:** `5,427` across `37` issuing authorities  
+**Total Indexed Dossiers in Canada:** `5,428` across `37` issuing authorities  
 **Catalog Volumes:** [Part 1](canada.md) | **[Part 2 (Current)]** | [Part 3](canada-part-3.md) | [Part 4](canada-part-4.md)  
-**Last Automated Sync:** `2026-12-16 12:10 UTC`
+**Last Automated Sync:** `2026-12-16 13:11 UTC`
 
 ---
 
@@ -36,8 +36,8 @@
 - **[Governor in Council](https://www.indexdata.org/canada/governor-in-council/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/canada/governor-in-council/) | [RSS Feed](https://www.indexdata.org/canada/governor-in-council/feed/)
 - **[Telefilm Canada](https://www.indexdata.org/canada/telefilm-canada/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/canada/telefilm-canada/) | [RSS Feed](https://www.indexdata.org/canada/telefilm-canada/feed/)
 - **[Government of Alberta](https://www.indexdata.org/canada/government-of-alberta/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-alberta/) | [RSS Feed](https://www.indexdata.org/canada/government-of-alberta/feed/)
+- **[Government of Ontario](https://www.indexdata.org/canada/government-of-ontario/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-ontario/) | [RSS Feed](https://www.indexdata.org/canada/government-of-ontario/feed/)
 - **[Government of British Columbia](https://www.indexdata.org/canada/government-of-british-columbia/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-british-columbia/) | [RSS Feed](https://www.indexdata.org/canada/government-of-british-columbia/feed/)
-- **[Government of Ontario](https://www.indexdata.org/canada/government-of-ontario/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-ontario/) | [RSS Feed](https://www.indexdata.org/canada/government-of-ontario/feed/)
 - **[Office of the Superintendent of Financial Institutions Canada](https://www.indexdata.org/canada/office-of-the-superintendent-of-financial-institutions-canada/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/canada/office-of-the-superintendent-of-financial-institutions-canada/) | [RSS Feed](https://www.indexdata.org/canada/office-of-the-superintendent-of-financial-institutions-canada/feed/)
 - **[Canada Economic Development for Quebec Regions](https://www.indexdata.org/canada/canada-economic-development-for-quebec-regions/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/canada/canada-economic-development-for-quebec-regions/) | [RSS Feed](https://www.indexdata.org/canada/canada-economic-development-for-quebec-regions/feed/)
 - **[Canada Revenue Agency](https://www.indexdata.org/canada/canada-revenue-agency/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/canada/canada-revenue-agency/) | [RSS Feed](https://www.indexdata.org/canada/canada-revenue-agency/feed/)
@@ -53,11 +53,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 5,427)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 5,428)
 
 ### [Department of Justice Canada](https://www.indexdata.org/canada/department-of-justice-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-justice-canada/](https://www.indexdata.org/canada/department-of-justice-canada/) | [RSS Feed](https://www.indexdata.org/canada/department-of-justice-canada/feed/)
 
+- `[`SOR-79-143`]` **[Apple Stabilization 1977 Regulations](https://www.indexdata.org/apple-stabilization-1977-regulations/)** — `2026-09-30` | `3 Pages`
 - `[`SOR-79-108`]` **[Wheat Stabilization 1977 Regulations](https://www.indexdata.org/wheat-stabilization-1977-regulations/)** — `2026-09-30` | `3 Pages`
 - `[`SOR-79-101`]` **[Specification 112 and 114 Tank Cars Regulations](https://www.indexdata.org/specification-112-and-114-tank-cars-regulations/)** — `2026-09-30` | `3 Pages`
 - `[`SOR-78-860`]` **[Ontario Vegetable Growers’ Marketing-for-Processing Order](https://www.indexdata.org/ontario-vegetable-growers-marketing-for-processing-order/)** — `2026-09-30` | `6 Pages`
@@ -1399,7 +1400,6 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/innovation-scienc
 - `[`SOR-2005-143`]` **[Use of Patented Products for International Humanitarian Purposes Regulations](https://www.indexdata.org/use-of-patented-products-for-international-humanitarian-purposes-regulations/)** — `2026-09-30` | `27 Pages`
 - `[`SOR-2004-284`]` **[Radiocommunication Act (Subsection 4(1) and Paragraph 9(1)(b)) Exemption Order (Security, Safety and International Relations), No. 2004-1](https://www.indexdata.org/radiocommunication-act-subsection-41-and-paragraph-91b-exemption-order-security-safety-and-international-relations-no-2004-1/)** — `2026-09-30` | `6 Pages`
 - `[`SOR-2002-224`]` **[Radiocommunication Act (Subsection 4(1) and Paragraph 9(1)(b)) Exemption Order (Security and Safety, International Relations and National Defence), No. 2002-2](https://www.indexdata.org/radiocommunication-act-subsection-41-and-paragraph-91b-exemption-order-security-and-safety-international-relations-and-national-defence-no-2002-2/)** — `2026-09-30` | `6 Pages`
-- `[`SOR-2002-223`]` **[Radiocommunication Act (Subsection 4(1) and Paragraph 9(1)(b)) Exemption Order (Security and Safety, International Relations and National Defence), No. 2002-1](https://www.indexdata.org/radiocommunication-act-subsection-41-and-paragraph-91b-exemption-order-security-and-safety-international-relations-and-national-defence-no-2002-1/)** — `2026-09-30` | `6 Pages`
 
 ### [Health Canada](https://www.indexdata.org/canada/health-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/health-canada/](https://www.indexdata.org/canada/health-canada/) | [RSS Feed](https://www.indexdata.org/canada/health-canada/feed/)
