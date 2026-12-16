@@ -4,16 +4,16 @@
 **Canonical Jurisdiction Archive Hub:** [https://www.indexdata.org/international/](https://www.indexdata.org/international/)  
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/international/feed/](https://www.indexdata.org/international/feed/)  
 **Governing Open-Government Framework:** *WB OA Policy / CC BY 3.0 IGO & CC BY 4.0*  
-**Total Indexed Dossiers in International:** `1,719` across `30` issuing authorities  
+**Total Indexed Dossiers in International:** `1,722` across `30` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](international-part-2.md)  
-**Last Automated Sync:** `2026-12-16 03:36 UTC`
+**Last Automated Sync:** `2026-12-16 04:45 UTC`
 
 ---
 
 ## Issuing Authorities in International (30 Authorities)
 
-- **[European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)** (`326` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/) | [Wikidata `Q1377617`](https://www.wikidata.org/wiki/Q1377617)
-- **[World Bank](https://www.indexdata.org/international/world-bank/)** (`314` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/) | [Wikidata `Q7164`](https://www.wikidata.org/wiki/Q7164)
+- **[European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)** (`328` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/) | [Wikidata `Q1377617`](https://www.wikidata.org/wiki/Q1377617)
+- **[World Bank](https://www.indexdata.org/international/world-bank/)** (`315` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/) | [Wikidata `Q7164`](https://www.wikidata.org/wiki/Q7164)
 - **[Food and Agriculture Organization (FAO)](https://www.indexdata.org/international/food-and-agriculture-organization-fao/)** (`285` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao/feed/) | [Wikidata `Q82151`](https://www.wikidata.org/wiki/Q82151)
 - **[European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)** (`151` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/) | [Wikidata `Q899683`](https://www.wikidata.org/wiki/Q899683)
 - **[European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/)** (`137` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/feed/) | [Wikidata `Q806640`](https://www.wikidata.org/wiki/Q806640)
@@ -45,11 +45,13 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 1,719)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 1,722)
 
 ### [European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-securities-and-markets-authority-esma/](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/)
 
+- `[`ESMA-PRIII-49216927`]` **[ESMA Prospectus Register: NATURGY FINANCE IBERIA, S.A. - 2138005FTXOJUBQ5J563 — Base prospectus without Final terms &#91;Ref. C-033398 &#124; Luxembourg&#93;](https://www.indexdata.org/esma-prospectus-register-naturgy-finance-iberia-s-a-2138005ftxojubq5j563-base-prospectus-without-final-terms-ref-c-033398-luxembourg/)** — `2026-12-15` | `129 Pages`
+- `[`ESMA-PRIII-49216697`]` **[ESMA Prospectus Register: Landsbankinn hf. - 549300TLZPT6JELDWM92 — Base prospectus without Final terms &#91;Ref. DOC01053623 &#124; Ireland&#93;](https://www.indexdata.org/esma-prospectus-register-landsbankinn-hf-549300tlzpt6jeldwm92-base-prospectus-without-final-terms-ref-doc01053623-ireland/)** — `2026-12-15` | `232 Pages`
 - `[`ESMA-PRIII-49185596`]` **[ESMA Prospectus Register: CHANNEL LINK ENTERPRISES FINANCE PLC - 213800BYHTDDUJYTT475 — Standalone prospectus &#91;ISIN XS3586875711 &#124; Ref. DOC01052522 &#124; Ireland&#93;](https://www.indexdata.org/esma-prospectus-register-channel-link-enterprises-finance-plc-213800byhtddujytt475-standalone-prospectus-isin-xs3586875711-ref-doc01052522-ireland/)** — `2026-12-14` | `254 Pages`
 - `[`ESMA-PRIII-49185337`]` **[ESMA Prospectus Register: DEUTSCHE BANK AKTIENGESELLSCHAFT - 7LTWFZYICNSX8D621K86 — Securities note — (Base Prospectus) &#91;Ref. C-033380-SctiesNt &#124; Luxembourg&#93;](https://www.indexdata.org/esma-prospectus-register-deutsche-bank-aktiengesellschaft-7ltwfzyicnsx8d621k86-securities-note-base-prospectus-ref-c-033380-sctiesnt-luxembourg/)** — `2026-12-14` | `297 Pages`
 - `[`ESMA-PRIII-49151283`]` **[ESMA Prospectus Register: ΕΘΝΙΚΗ ΤΡΑΠΕΖΑ ΤΗΣ ΕΛΛΑΔΟΣ Α.Ε. - 5UMCZOEYKCVFAW8ZLO05 — Base prospectus without Final terms &#91;Ref. C-033449 &#124; Luxembourg&#93;](https://www.indexdata.org/esma-prospectus-register-%ce%b5%ce%b8%ce%bd%ce%b9%ce%ba%ce%b7-%cf%84%cf%81%ce%b1%cf%80%ce%b5%ce%b6%ce%b1-%cf%84%ce%b7%cf%82-%ce%b5%ce%bb%ce%bb%ce%b1%ce%b4%ce%bf%cf%82-%ce%b1-%ce%b5-5umczoeykcvfaw8/)** — `2026-12-11` | `260 Pages`
@@ -380,6 +382,7 @@ Canonical Authority Archive: [https://www.indexdata.org/international/european-s
 ### [World Bank](https://www.indexdata.org/international/world-bank/)
 Canonical Authority Archive: [https://www.indexdata.org/international/world-bank/](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/)
 
+- `[`WB-WDS-218260`]` **[Tajikistan Economic Update : Focusing on Tajikistan's AgriFood System Transformation](https://www.indexdata.org/tajikistan-economic-update-focusing-on-tajikistans-agrifood-system-transformation/)** — `2026-12-16` | `45 Pages`
 - `[`WB-WPS-11523`]` **[Priced at the Border : Quantifying EU CBAM Exposure, Costs, and Opportunities](https://www.indexdata.org/priced-at-the-border-quantifying-eu-cbam-exposure-costs-and-opportunities/)** — `2026-12-15` | `76 Pages`
 - `[`WB-WDS-218357`]` **[ID Risk Framework : Assessing and Mitigating the Risks of Engagement](https://www.indexdata.org/id-risk-framework-assessing-and-mitigating-the-risks-of-engagement/)** — `2026-12-15` | `78 Pages`
 - `[`WB-WDS-218354`]` **[Afghanistan – Building Resilient Food Systems : Background report to the Afghanistan Climate-Smart Agriculture Action Plan (CSAAP)](https://www.indexdata.org/afghanistan-building-resilient-food-systems-background-report-to-the-afghanistan-climate-smart-agriculture-action-plan-csaap/)** — `2026-12-15` | `98 Pages`
@@ -1412,8 +1415,6 @@ Canonical Authority Archive: [https://www.indexdata.org/international/european-i
 - `[`EIOPA-CELLAR-D3A013A6-B5FA-11F0-B37F-01AA75ED71A1`]` **[Statement of revenue and expenditure for the 2025 financial year – European Insurance and Occupational Pensions Authority (EIOPA) – amending budget No 1](https://www.indexdata.org/statement-of-revenue-and-expenditure-for-the-2025-financial-year-european-insurance-and-occupational-pensions-authority-eiopa-amending-budget-no-1/)** — `2025-10-31` | `4 Pages`
 - `[`EIOPA-CELLAR-41D6BB25-4815-11F0-85BA-01AA75ED71A1`]` **[Annual report 2024.](https://www.indexdata.org/annual-report-2024/)** — `2025-06-13` | `86 Pages`
 - `[`EIOPA-CELLAR-A13A9FF8-4015-11F0-B9F2-01AA75ED71A1`]` **[Vacancy notice – Executive Director of EIOPA (Ref. 202514TAAD14)](https://www.indexdata.org/vacancy-notice-executive-director-of-eiopa-ref-202514taad14/)** — `2025-06-03` | `8 Pages`
-- `[`EIOPA-CELLAR-6AB56E39-DF74-11EF-BE2A-01AA75ED71A1`]` **[Statement of revenue and expenditure for the 2024 financial year – European Insurance and Occupational Pensions Authority (EIOPA) – amending budget No 2](https://www.indexdata.org/statement-of-revenue-and-expenditure-for-the-2024-financial-year-european-insurance-and-occupational-pensions-authority-eiopa-amending-budget-no-2/)** — `2025-01-31` | `6 Pages`
-- `[`EIOPA-CELLAR-14ED2C08-DF75-11EF-BE2A-01AA75ED71A1`]` **[Statement of revenue and expenditure for the 2025 financial year – European Insurance and Occupational Pensions Authority (EIOPA)](https://www.indexdata.org/statement-of-revenue-and-expenditure-for-the-2025-financial-year-european-insurance-and-occupational-pensions-authority-eiopa/)** — `2025-01-31` | `6 Pages`
 
 ### [European Central Bank (ECB)](https://www.indexdata.org/international/european-central-bank-ecb/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-central-bank-ecb/](https://www.indexdata.org/international/european-central-bank-ecb/) | [RSS Feed](https://www.indexdata.org/international/european-central-bank-ecb/feed/)
@@ -1545,7 +1546,6 @@ Canonical Authority Archive: [https://www.indexdata.org/international/european-b
 - `[`EBA-CELLAR-69688119-98EE-11F0-97C8-01AA75ED71A1`]` **[EBA advice on the review of the EU covered bond framework : response to the Commission’s call for advice of July 2023.](https://www.indexdata.org/eba-advice-on-the-review-of-the-eu-covered-bond-framework-response-to-the-commissions-call-for-advice-of-july-2023/)** — `2025-09-23` | `198 Pages`
 - `[`EBA-CELLAR-4840F455-FA3D-11EF-B7DB-01AA75ED71A1`]` **[Measuring economic distress using the contingent claims approach.](https://www.indexdata.org/measuring-economic-distress-using-the-contingent-claims-approach/)** — `2025-03-05` | `30 Pages`
 - `[`EBA-CELLAR-DC6F38F5-F575-11EF-B7DB-01AA75ED71A1`]` **[Statement of revenue and expenditure for the 2025 financial year – European Banking Authority (EBA)](https://www.indexdata.org/statement-of-revenue-and-expenditure-for-the-2025-financial-year-european-banking-authority-eba/)** — `2025-02-28` | `5 Pages`
-- `[`EBA-CELLAR-C8282815-DF74-11EF-BE2A-01AA75ED71A1`]` **[Statement of revenue and expenditure for the 2024 financial year – European Banking Authority (EBA) – amending budget No 2](https://www.indexdata.org/statement-of-revenue-and-expenditure-for-the-2024-financial-year-european-banking-authority-eba-amending-budget-no-2/)** — `2025-01-31` | `5 Pages`
 
 ### [World Bank — Energy Sector Management Assistance Program (ESMAP)](https://www.indexdata.org/international/world-bank-energy-sector-management-assistance-program-esmap/)
 Canonical Authority Archive: [https://www.indexdata.org/international/world-bank-energy-sector-management-assistance-program-esmap/](https://www.indexdata.org/international/world-bank-energy-sector-management-assistance-program-esmap/) | [RSS Feed](https://www.indexdata.org/international/world-bank-energy-sector-management-assistance-program-esmap/feed/)
