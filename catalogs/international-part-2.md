@@ -4,16 +4,16 @@
 **Canonical Jurisdiction Archive Hub:** [https://www.indexdata.org/international/](https://www.indexdata.org/international/)  
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/international/feed/](https://www.indexdata.org/international/feed/)  
 **Governing Open-Government Framework:** *WB OA Policy / CC BY 3.0 IGO & CC BY 4.0*  
-**Total Indexed Dossiers in International:** `1,748` across `30` issuing authorities  
+**Total Indexed Dossiers in International:** `1,749` across `30` issuing authorities  
 **Catalog Volumes:** [Part 1](international.md) | **[Part 2 (Current)]**  
-**Last Automated Sync:** `2026-12-17 06:21 UTC`
+**Last Automated Sync:** `2026-12-17 07:46 UTC`
 
 ---
 
 ## Issuing Authorities in International (30 Authorities)
 
 - **[European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)** (`341` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/) | [Wikidata `Q1377617`](https://www.wikidata.org/wiki/Q1377617)
-- **[World Bank](https://www.indexdata.org/international/world-bank/)** (`321` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/) | [Wikidata `Q7164`](https://www.wikidata.org/wiki/Q7164)
+- **[World Bank](https://www.indexdata.org/international/world-bank/)** (`322` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/) | [Wikidata `Q7164`](https://www.wikidata.org/wiki/Q7164)
 - **[Food and Agriculture Organization (FAO)](https://www.indexdata.org/international/food-and-agriculture-organization-fao/)** (`287` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao/feed/) | [Wikidata `Q82151`](https://www.wikidata.org/wiki/Q82151)
 - **[European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)** (`152` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/) | [Wikidata `Q899683`](https://www.wikidata.org/wiki/Q899683)
 - **[European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/)** (`137` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/feed/) | [Wikidata `Q806640`](https://www.wikidata.org/wiki/Q806640)
@@ -45,7 +45,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–1,748 of 1,748)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–1,749 of 1,749)
 
 ### [European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-food-safety-authority-efsa/](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/)
@@ -152,6 +152,7 @@ Canonical Authority Archive: [https://www.indexdata.org/international/european-f
 ### [World Bank](https://www.indexdata.org/international/world-bank/)
 Canonical Authority Archive: [https://www.indexdata.org/international/world-bank/](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/)
 
+- `[`WB-STEP110258`]` **[Malawi - EASTERN AND SOUTHERN AFRICA- P174329- Malawi Education Reform Program Project - Procurement Plan](https://www.indexdata.org/malawi-eastern-and-southern-africa-p174329-malawi-education-reform-program-project-procurement-plan/)** — `2025-03-10` | `11 Pages`
 - `[`WB-STEP110257`]` **[Turkiye - EUROPE AND CENTRAL ASIA- P171543- Agricultural Employment Support for Refugees and Turkish Citizens through Enhanced Market Linkages - Procurement Plan](https://www.indexdata.org/turkiye-europe-and-central-asia-p171543-agricultural-employment-support-for-refugees-and-turkish-citizens-through-enhanced-market-linkages-procurement-plan/)** — `2025-03-10` | `8 Pages`
 - `[`WB-STEP110252`]` **[Liberia - WESTERN AND CENTRAL AFRICA- P149683- Liberia Renewable Energy Access Project - Procurement Plan](https://www.indexdata.org/liberia-western-and-central-africa-p149683-liberia-renewable-energy-access-project-procurement-plan/)** — `2025-03-10` | `7 Pages`
 - `[`WB-STEP110244`]` **[World - OTHER- P178041- Monitoring and Evaluation Capacity Building in Pakistan and Central Asia - Procurement Plan](https://www.indexdata.org/world-other-p178041-monitoring-and-evaluation-capacity-building-in-pakistan-and-central-asia-procurement-plan/)** — `2025-03-10` | `5 Pages`

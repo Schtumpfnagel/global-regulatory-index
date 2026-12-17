@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,469` across `263` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,471` across `263` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | **[Part 2 (Current)]** | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-17 06:21 UTC`
+**Last Automated Sync:** `2026-12-17 07:46 UTC`
 
 ---
 
@@ -17,7 +17,7 @@
 - **[Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)** (`1,891` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,198` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`920` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`546` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`548` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`537` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`319` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
@@ -279,7 +279,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 16,469)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 16,471)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -1121,6 +1121,55 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/national-o
 - `[`2026-16156`]` **[Fisheries of the Exclusive Economic Zone Off Alaska; Reapportionment of Halibut Prohibited Species Catch Limits in the Bering Sea and Aleutian Islands Management Area](https://www.indexdata.org/fisheries-of-the-exclusive-economic-zone-off-alaska-reapportionment-of-halibut-prohibited-species-catch-limits-in-the-bering-sea-and-aleutian-islands-management-area/)** — `2026-08-07` | `2 Pages`
 - `[`2026-16077`]` **[Pacific Halibut Fisheries of the West Coast; Inseason Action for the 2026 Area 2A Pacific Halibut Directed Commercial Fishery](https://www.indexdata.org/pacific-halibut-fisheries-of-the-west-coast-inseason-action-for-the-2026-area-2a-pacific-halibut-directed-commercial-fishery-3/)** — `2026-08-06` | `3 Pages`
 
+### [United States Senate](https://www.indexdata.org/united-states/united-states-senate/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/united-states-senate/](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
+
+- `[`US-BILLS-119s5718is`]` **[S. 5718 (IS) - Trucker Bathroom Access Act](https://www.indexdata.org/s-5718-is-trucker-bathroom-access-act/)** — `2026-11-01` | `5 Pages`
+- `[`US-BILLS-119s5715is`]` **[S. 5715 (IS) - End Veteran Homelessness Act of 2026](https://www.indexdata.org/s-5715-is-end-veteran-homelessness-act-of-2026/)** — `2026-11-01` | `10 Pages`
+- `[`US-BILLS-119s5714is`]` **[S. 5714 (IS) - Competition in Professional Baseball Act](https://www.indexdata.org/s-5714-is-competition-in-professional-baseball-act/)** — `2026-11-01` | `2 Pages`
+- `[`US-BILLS-119s5708is`]` **[S. 5708 (IS) - Master Sergeant Roy P. Benavidez VA Clinic Act of 2026](https://www.indexdata.org/s-5708-is-master-sergeant-roy-p-benavidez-va-clinic-act-of-2026/)** — `2026-11-01` | `9 Pages`
+- `[`US-BILLS-119s5704is`]` **[S. 5704 (IS) - Helping Emergency Responders Overcome Act](https://www.indexdata.org/s-5704-is-helping-emergency-responders-overcome-act/)** — `2026-11-01` | `13 Pages`
+- `[`US-BILLS-119s5701is`]` **[S. 5701 (IS) - Law Enforcement Officers Equity Act](https://www.indexdata.org/s-5701-is-law-enforcement-officers-equity-act/)** — `2026-11-01` | `10 Pages`
+- `[`US-BILLS-119s5696is`]` **[S. 5696 (IS) - New PACT for Iran Veterans Act](https://www.indexdata.org/s-5696-is-new-pact-for-iran-veterans-act/)** — `2026-11-01` | `5 Pages`
+- `[`US-BILLS-119s5691is`]` **[S. 5691 (IS) - Memorializing Peace Corps Service Act](https://www.indexdata.org/s-5691-is-memorializing-peace-corps-service-act/)** — `2026-11-01` | `2 Pages`
+- `[`US-BILLS-119s5594is`]` **[S. 5594 (IS) - Data Protection Act of 2026](https://www.indexdata.org/s-5594-is-data-protection-act-of-2026/)** — `2026-11-01` | `102 Pages`
+- `[`US-BILLS-119s3923es`]` **[S. 3923 (ES) - Weather Research and Forecasting Innovation Reauthorization Act of 2026](https://www.indexdata.org/s-3923-es-weather-research-and-forecasting-innovation-reauthorization-act-of-2026/)** — `2026-11-01` | `380 Pages`
+- `[`US-BILLS-119s3720es`]` **[S. 3720 (ES) - Bay Area Ridge National Scenic Trail Feasibility Study Act](https://www.indexdata.org/s-3720-es-bay-area-ridge-national-scenic-trail-feasibility-study-act/)** — `2026-11-01` | `4 Pages`
+- `[`US-BILLS-119s3589es`]` **[S. 3589 (ES) - Respond, Innovate, Succeed, and Empower Act](https://www.indexdata.org/s-3589-es-respond-innovate-succeed-and-empower-act/)** — `2026-11-01` | `10 Pages`
+- `[`US-BILLS-119s2887es`]` **[S. 2887 (ES) - Route 66 National Historic Trail Designation Act](https://www.indexdata.org/s-2887-es-route-66-national-historic-trail-designation-act/)** — `2026-11-01` | `10 Pages`
+- `[`US-BILLS-119s2434es`]` **[S. 2434 (ES) - An Act To amend the Dayton Aviation Heritage Preservation Act of 1992 to adjust the boundary of the Dayton Aviation Heritage National Historical Park, and for other purposes.](https://www.indexdata.org/s-2434-es-an-act-to-amend-the-dayton-aviation-heritage-preservation-act-of-1992-to-adjust-the-boundary-of-the-dayton-aviation-heritage-national-historical-park-and-for-other-purposes/)** — `2026-11-01` | `4 Pages`
+- `[`US-BILLS-119s1254rs`]` **[S. 1254 (RS) - To amend the Aquifer Recharge Flexibility Act to clarify a provision relating to conveyances for aquifer recharge purposes.](https://www.indexdata.org/s-1254-rs-to-amend-the-aquifer-recharge-flexibility-act-to-clarify-a-provision-relating-to-conveyances-for-aquifer-recharge-purposes/)** — `2026-11-01` | `10 Pages`
+- `[`US-CRPT-119srpt142`]` **[S. Rept. 119-142](https://www.indexdata.org/s-rept-119-142/)** — `2026-10-30` | `7 Pages`
+- `[`US-CHRG-119shrg64622`]` **[S. Hrg. 119-526 - PROTECTING COLLEGE SPORTS: SUPPORTING STUDENT ATHLETES, RESTORING FAIR COMPETITION, AND SAVING THE GAMES FANS LOVE](https://www.indexdata.org/s-hrg-119-526-protecting-college-sports-supporting-student-athletes-restoring-fair-competition-and-saving-the-games-fans-love/)** — `2026-10-30` | `117 Pages`
+- `[`US-CHRG-119shrg64619`]` **[S. Hrg. 119-525 - NOMINATION TO THE NATIONAL AERONAUTICS AND SPACE ADMINISTRATION AND THE NATIONAL INSTITUTE OF STANDARDS AND TECHNOLOGY](https://www.indexdata.org/s-hrg-119-525-nomination-to-the-national-aeronautics-and-space-administration-and-the-national-institute-of-standards-and-technology/)** — `2026-10-30` | `160 Pages`
+- `[`US-CHRG-119shrg64617`]` **[S. Hrg. 119-524 - CLOSE CALLS: IMPROVING SAFETY ACROSS THE NATIONAL AIRSPACE SYSTEM](https://www.indexdata.org/s-hrg-119-524-close-calls-improving-safety-across-the-national-airspace-system/)** — `2026-10-30` | `88 Pages`
+- `[`US-CHRG-119shrg64582`]` **[S. Hrg. 119-521 - ARCTIC SECURITY INFRASTRUCTURE IMPERATIVE: ALIGNING U.S. MARITIME INVESTMENTS WITH NATIONAL SECURITY NEEDS](https://www.indexdata.org/s-hrg-119-521-arctic-security-infrastructure-imperative-aligning-u-s-maritime-investments-with-national-security-needs/)** — `2026-10-30` | `47 Pages`
+- `[`US-CHRG-119shrg64451`]` **[S. Hrg. 119-513 - THE AI DECEPTION MACHINE: DEEPFAKES, CHATBOTS, AND THE NEW FRONTIER OF SENIOR FRAUD](https://www.indexdata.org/s-hrg-119-513-the-ai-deception-machine-deepfakes-chatbots-and-the-new-frontier-of-senior-fraud/)** — `2026-10-30` | `156 Pages`
+- `[`US-BILLS-119s675rh`]` **[S. 675 (RH) - Theodore Roosevelt Presidential Library Act](https://www.indexdata.org/s-675-rh-theodore-roosevelt-presidential-library-act/)** — `2026-10-30` | `6 Pages`
+- `[`US-BILLS-119s5677is`]` **[S. 5677 (IS) - Lone Star Coastal National Recreation Area Act](https://www.indexdata.org/s-5677-is-lone-star-coastal-national-recreation-area-act/)** — `2026-10-30` | `29 Pages`
+- `[`US-CHRG-119shrg65583`]` **[S. Hrg. 119-497 - &#91;ERRATA&#93; HIT THE ROAD, MAC: THE FUTURE OF SELF-DRIVING CARS](https://www.indexdata.org/s-hrg-119-497-errata-hit-the-road-mac-the-future-of-self-driving-cars/)** — `2026-10-29` | `2 Pages`
+- `[`US-CHRG-119shrg63365`]` **[S. Hrg. 119-352 - SUNSHINE WEEK: BRINGING SECRET GOVERNMENT SPENDING TO LIGHT](https://www.indexdata.org/s-hrg-119-352-sunshine-week-bringing-secret-government-spending-to-light/)** — `2026-10-29` | `84 Pages`
+- `[`US-CHRG-119shrg63969`]` **[S. Hrg. 119-430 - AMERICAN ENTREPRENEURSHIP FOR 250 YEARS: DRIVING INNOVATION, GROWTH, AND OPPORTUNITY](https://www.indexdata.org/s-hrg-119-430-american-entrepreneurship-for-250-years-driving-innovation-growth-and-opportunity/)** — `2026-10-26` | `134 Pages`
+- `[`US-CHRG-119shrg63367`]` **[S. Hrg. 119-354 - FUELING INNOVATION: THE ROLE OF SMALL BUSINESSES IN AMERICA'S BIOECONOMY](https://www.indexdata.org/s-hrg-119-354-fueling-innovation-the-role-of-small-businesses-in-americas-bioeconomy/)** — `2026-10-26` | `73 Pages`
+- `[`US-CHRG-119shrg64090`]` **[S. Hrg. 119-461 - HEARING EXAMINING THE CHALLENGES AND OPPORTUNITIES WITH IMPLEMENTING THE ENDANGERED SPECIES ACT](https://www.indexdata.org/s-hrg-119-461-hearing-examining-the-challenges-and-opportunities-with-implementing-the-endangered-species-act/)** — `2026-10-23` | `84 Pages`
+- `[`US-CHRG-119shrg63970`]` **[S. Hrg. 119-431 - AMERICA 250: INDUSTRIALIZATION AND THE RISE OF SMALL MANUFACTURERS](https://www.indexdata.org/s-hrg-119-431-america-250-industrialization-and-the-rise-of-small-manufacturers/)** — `2026-10-21` | `57 Pages`
+- `[`US-CHRG-119shrg63733`]` **[S. Hrg. 119-406 - A LEGISLATIVE HEARING TO EXAMINE A DISCUSSION DRAFT, S.__, THE TOXIC SUBSTANCES CONTROL ACT FEE REAUTHORIZATION AND IMPROVEMENT ACT OF 2026](https://www.indexdata.org/s-hrg-119-406-a-legislative-hearing-to-examine-a-discussion-draft-s-__-the-toxic-substances-control-act-fee-reauthorization-and-improvement-act-of-2026/)** — `2026-10-21` | `152 Pages`
+- `[`US-CHRG-119shrg62859`]` **[S. Hrg. 119-292 - BUILDING A 21ST CENTURY VA HEALTH CARE SYSTEM: ASSESSING THE NEXT GENERATION OF VA'S COMMUNITY CARE NETWORK](https://www.indexdata.org/s-hrg-119-292-building-a-21st-century-va-health-care-system-assessing-the-next-generation-of-vas-community-care-network/)** — `2026-10-20` | `78 Pages`
+- `[`US-CRPT-119srpt151`]` **[S. Rept. 119-151](https://www.indexdata.org/s-rept-119-151/)** — `2026-10-16` | `30 Pages`
+- `[`US-CHRG-119shrg63971`]` **[S. Hrg. 119-432 - BLOWING THE WHISTLE: INSIDE THE GRIFT THAT KEEPS GIVING](https://www.indexdata.org/s-hrg-119-432-blowing-the-whistle-inside-the-grift-that-keeps-giving/)** — `2026-10-16` | `66 Pages`
+- `[`US-CHRG-119shrg63886`]` **[S. Hrg. 119-424 - THE PRESIDENT'S BUDGET REQUEST FOR THE U.S. FOREST SERVICE FOR FISCAL YEAR 2027](https://www.indexdata.org/s-hrg-119-424-the-presidents-budget-request-for-the-u-s-forest-service-for-fiscal-year-2027/)** — `2026-10-16` | `73 Pages`
+- `[`US-CHRG-119shrg64322`]` **[S. Hrg. 119-494 - OVERSIGHT OF THE FEDERAL ENERGY REGULATORY COMMISSION](https://www.indexdata.org/s-hrg-119-494-oversight-of-the-federal-energy-regulatory-commission/)** — `2026-10-13` | `117 Pages`
+- `[`US-CRPT-119srpt145`]` **[S. Rept. 119-145](https://www.indexdata.org/s-rept-119-145/)** — `2026-10-10` | `116 Pages`
+- `[`US-CRPT-119srpt155`]` **[S. Rept. 119-155](https://www.indexdata.org/s-rept-119-155/)** — `2026-10-09` | `8 Pages`
+- `[`US-CHRG-119shrg65530`]` **[S. Hrg. 119-538 - NOMINATION OF DAVID CUMMINS, NOMINEE TO BE ADMINISTRATOR, TRANSPORTATION SECURITY ADMINISTRATION, DEPARTMENT OF HOMELAND SECURITY](https://www.indexdata.org/s-hrg-119-538-nomination-of-david-cummins-nominee-to-be-administrator-transportation-security-administration-department-of-homeland-security/)** — `2026-10-07` | `53 Pages`
+- `[`US-CHRG-119shrg64381`]` **[S. Hrg. 119-503 - EXPOSING FRAUD IN AMERICA](https://www.indexdata.org/s-hrg-119-503-exposing-fraud-in-america/)** — `2026-10-07` | `167 Pages`
+- `[`US-CRPT-119srpt153`]` **[S. Rept. 119-153](https://www.indexdata.org/s-rept-119-153/)** — `2026-10-06` | `5 Pages`
+- `[`US-CRPT-119srpt148`]` **[S. Rept. 119-148](https://www.indexdata.org/s-rept-119-148/)** — `2026-10-06` | `5 Pages`
+- `[`US-CRPT-119srpt147`]` **[S. Rept. 119-147](https://www.indexdata.org/s-rept-119-147/)** — `2026-10-06` | `5 Pages`
+- `[`US-CRPT-119srpt146`]` **[S. Rept. 119-146](https://www.indexdata.org/s-rept-119-146/)** — `2026-10-06` | `15 Pages`
+- `[`US-CHRG-119shrg64123`]` **[S. Hrg. 119-475 - NOMINATIONS OF HON. JAMES A. CROWELL IV, HON. STUART G. NASH, CHRISTOPHER M. DEBONO, MICHAEL C. DILORENZO, SHARON E. GOODIE, CRAIG E. LEEN, CHRISTINE M. MACEY, AND JOHN B. TIMMER](https://www.indexdata.org/s-hrg-119-475-nominations-of-hon-james-a-crowell-iv-hon-stuart-g-nash-christopher-m-debono-michael-c-dilorenzo-sharon-e-goodie-craig-e-leen-christine-m-macey-and-john-b-timmer/)** — `2026-10-06` | `226 Pages`
+- `[`US-CHRG-119shrg64122`]` **[S. Hrg. 119-474 - NOMINATIONS OF HON. BRADFORD WILSON, HAL DUNCAN, BRIAN CAVANAUGH, DAVID CUMMINS, CAMERON HAMILTON, DON R. BERTHIAUME, JR., CHARLES BALDIS, JAMES WOODRUFF, JEFFREY BRODSKY, WILLIAM GALLO, AND CHARLTON ALLEN](https://www.indexdata.org/s-hrg-119-474-nominations-of-hon-bradford-wilson-hal-duncan-brian-cavanaugh-david-cummins-cameron-hamilton-don-r-berthiaume-jr-charles-baldis-james-woodruff-jeffrey-brodsky-william-ga/)** — `2026-10-06` | `815 Pages`
+
 ### [Congressional Research Service (CRS)](https://www.indexdata.org/united-states/congressional-research-service-crs/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/congressional-research-service-crs/](https://www.indexdata.org/united-states/congressional-research-service-crs/) | [RSS Feed](https://www.indexdata.org/united-states/congressional-research-service-crs/feed/)
 
@@ -1168,53 +1217,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/congressio
 - `[`US-CRS-IN12747`]` **[H-1B Executive Actions in 2026](https://www.indexdata.org/h-1b-executive-actions-in-2026/)** — `2026-10-14` | `3 Pages`
 - `[`US-CRS-IN12746`]` **[The Bipartisan American Affordability and Jobs Act of 2026 and the Federal Energy Regulatory Commission’s Backstop Siting Authority](https://www.indexdata.org/the-bipartisan-american-affordability-and-jobs-act-of-2026-and-the-federal-energy-regulatory-commissions-backstop-siting-authority/)** — `2026-10-14` | `3 Pages`
 - `[`US-CRS-IN12745`]` **[Hurricane Isaias: Brief Overview of FEMA Programs, Resources, and Selected Issues](https://www.indexdata.org/hurricane-isaias-brief-overview-of-fema-programs-resources-and-selected-issues/)** — `2026-10-13` | `4 Pages`
-
-### [United States Senate](https://www.indexdata.org/united-states/united-states-senate/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/united-states-senate/](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
-
-- `[`US-BILLS-119s5714is`]` **[S. 5714 (IS) - Competition in Professional Baseball Act](https://www.indexdata.org/s-5714-is-competition-in-professional-baseball-act/)** — `2026-11-01` | `2 Pages`
-- `[`US-BILLS-119s5708is`]` **[S. 5708 (IS) - Master Sergeant Roy P. Benavidez VA Clinic Act of 2026](https://www.indexdata.org/s-5708-is-master-sergeant-roy-p-benavidez-va-clinic-act-of-2026/)** — `2026-11-01` | `9 Pages`
-- `[`US-BILLS-119s5704is`]` **[S. 5704 (IS) - Helping Emergency Responders Overcome Act](https://www.indexdata.org/s-5704-is-helping-emergency-responders-overcome-act/)** — `2026-11-01` | `13 Pages`
-- `[`US-BILLS-119s5701is`]` **[S. 5701 (IS) - Law Enforcement Officers Equity Act](https://www.indexdata.org/s-5701-is-law-enforcement-officers-equity-act/)** — `2026-11-01` | `10 Pages`
-- `[`US-BILLS-119s5696is`]` **[S. 5696 (IS) - New PACT for Iran Veterans Act](https://www.indexdata.org/s-5696-is-new-pact-for-iran-veterans-act/)** — `2026-11-01` | `5 Pages`
-- `[`US-BILLS-119s5691is`]` **[S. 5691 (IS) - Memorializing Peace Corps Service Act](https://www.indexdata.org/s-5691-is-memorializing-peace-corps-service-act/)** — `2026-11-01` | `2 Pages`
-- `[`US-BILLS-119s5594is`]` **[S. 5594 (IS) - Data Protection Act of 2026](https://www.indexdata.org/s-5594-is-data-protection-act-of-2026/)** — `2026-11-01` | `102 Pages`
-- `[`US-BILLS-119s3923es`]` **[S. 3923 (ES) - Weather Research and Forecasting Innovation Reauthorization Act of 2026](https://www.indexdata.org/s-3923-es-weather-research-and-forecasting-innovation-reauthorization-act-of-2026/)** — `2026-11-01` | `380 Pages`
-- `[`US-BILLS-119s3720es`]` **[S. 3720 (ES) - Bay Area Ridge National Scenic Trail Feasibility Study Act](https://www.indexdata.org/s-3720-es-bay-area-ridge-national-scenic-trail-feasibility-study-act/)** — `2026-11-01` | `4 Pages`
-- `[`US-BILLS-119s3589es`]` **[S. 3589 (ES) - Respond, Innovate, Succeed, and Empower Act](https://www.indexdata.org/s-3589-es-respond-innovate-succeed-and-empower-act/)** — `2026-11-01` | `10 Pages`
-- `[`US-BILLS-119s2887es`]` **[S. 2887 (ES) - Route 66 National Historic Trail Designation Act](https://www.indexdata.org/s-2887-es-route-66-national-historic-trail-designation-act/)** — `2026-11-01` | `10 Pages`
-- `[`US-BILLS-119s2434es`]` **[S. 2434 (ES) - An Act To amend the Dayton Aviation Heritage Preservation Act of 1992 to adjust the boundary of the Dayton Aviation Heritage National Historical Park, and for other purposes.](https://www.indexdata.org/s-2434-es-an-act-to-amend-the-dayton-aviation-heritage-preservation-act-of-1992-to-adjust-the-boundary-of-the-dayton-aviation-heritage-national-historical-park-and-for-other-purposes/)** — `2026-11-01` | `4 Pages`
-- `[`US-BILLS-119s1254rs`]` **[S. 1254 (RS) - To amend the Aquifer Recharge Flexibility Act to clarify a provision relating to conveyances for aquifer recharge purposes.](https://www.indexdata.org/s-1254-rs-to-amend-the-aquifer-recharge-flexibility-act-to-clarify-a-provision-relating-to-conveyances-for-aquifer-recharge-purposes/)** — `2026-11-01` | `10 Pages`
-- `[`US-CRPT-119srpt142`]` **[S. Rept. 119-142](https://www.indexdata.org/s-rept-119-142/)** — `2026-10-30` | `7 Pages`
-- `[`US-CHRG-119shrg64622`]` **[S. Hrg. 119-526 - PROTECTING COLLEGE SPORTS: SUPPORTING STUDENT ATHLETES, RESTORING FAIR COMPETITION, AND SAVING THE GAMES FANS LOVE](https://www.indexdata.org/s-hrg-119-526-protecting-college-sports-supporting-student-athletes-restoring-fair-competition-and-saving-the-games-fans-love/)** — `2026-10-30` | `117 Pages`
-- `[`US-CHRG-119shrg64619`]` **[S. Hrg. 119-525 - NOMINATION TO THE NATIONAL AERONAUTICS AND SPACE ADMINISTRATION AND THE NATIONAL INSTITUTE OF STANDARDS AND TECHNOLOGY](https://www.indexdata.org/s-hrg-119-525-nomination-to-the-national-aeronautics-and-space-administration-and-the-national-institute-of-standards-and-technology/)** — `2026-10-30` | `160 Pages`
-- `[`US-CHRG-119shrg64617`]` **[S. Hrg. 119-524 - CLOSE CALLS: IMPROVING SAFETY ACROSS THE NATIONAL AIRSPACE SYSTEM](https://www.indexdata.org/s-hrg-119-524-close-calls-improving-safety-across-the-national-airspace-system/)** — `2026-10-30` | `88 Pages`
-- `[`US-CHRG-119shrg64582`]` **[S. Hrg. 119-521 - ARCTIC SECURITY INFRASTRUCTURE IMPERATIVE: ALIGNING U.S. MARITIME INVESTMENTS WITH NATIONAL SECURITY NEEDS](https://www.indexdata.org/s-hrg-119-521-arctic-security-infrastructure-imperative-aligning-u-s-maritime-investments-with-national-security-needs/)** — `2026-10-30` | `47 Pages`
-- `[`US-CHRG-119shrg64451`]` **[S. Hrg. 119-513 - THE AI DECEPTION MACHINE: DEEPFAKES, CHATBOTS, AND THE NEW FRONTIER OF SENIOR FRAUD](https://www.indexdata.org/s-hrg-119-513-the-ai-deception-machine-deepfakes-chatbots-and-the-new-frontier-of-senior-fraud/)** — `2026-10-30` | `156 Pages`
-- `[`US-BILLS-119s675rh`]` **[S. 675 (RH) - Theodore Roosevelt Presidential Library Act](https://www.indexdata.org/s-675-rh-theodore-roosevelt-presidential-library-act/)** — `2026-10-30` | `6 Pages`
-- `[`US-BILLS-119s5677is`]` **[S. 5677 (IS) - Lone Star Coastal National Recreation Area Act](https://www.indexdata.org/s-5677-is-lone-star-coastal-national-recreation-area-act/)** — `2026-10-30` | `29 Pages`
-- `[`US-CHRG-119shrg65583`]` **[S. Hrg. 119-497 - &#91;ERRATA&#93; HIT THE ROAD, MAC: THE FUTURE OF SELF-DRIVING CARS](https://www.indexdata.org/s-hrg-119-497-errata-hit-the-road-mac-the-future-of-self-driving-cars/)** — `2026-10-29` | `2 Pages`
-- `[`US-CHRG-119shrg63365`]` **[S. Hrg. 119-352 - SUNSHINE WEEK: BRINGING SECRET GOVERNMENT SPENDING TO LIGHT](https://www.indexdata.org/s-hrg-119-352-sunshine-week-bringing-secret-government-spending-to-light/)** — `2026-10-29` | `84 Pages`
-- `[`US-CHRG-119shrg63969`]` **[S. Hrg. 119-430 - AMERICAN ENTREPRENEURSHIP FOR 250 YEARS: DRIVING INNOVATION, GROWTH, AND OPPORTUNITY](https://www.indexdata.org/s-hrg-119-430-american-entrepreneurship-for-250-years-driving-innovation-growth-and-opportunity/)** — `2026-10-26` | `134 Pages`
-- `[`US-CHRG-119shrg63367`]` **[S. Hrg. 119-354 - FUELING INNOVATION: THE ROLE OF SMALL BUSINESSES IN AMERICA'S BIOECONOMY](https://www.indexdata.org/s-hrg-119-354-fueling-innovation-the-role-of-small-businesses-in-americas-bioeconomy/)** — `2026-10-26` | `73 Pages`
-- `[`US-CHRG-119shrg64090`]` **[S. Hrg. 119-461 - HEARING EXAMINING THE CHALLENGES AND OPPORTUNITIES WITH IMPLEMENTING THE ENDANGERED SPECIES ACT](https://www.indexdata.org/s-hrg-119-461-hearing-examining-the-challenges-and-opportunities-with-implementing-the-endangered-species-act/)** — `2026-10-23` | `84 Pages`
-- `[`US-CHRG-119shrg63970`]` **[S. Hrg. 119-431 - AMERICA 250: INDUSTRIALIZATION AND THE RISE OF SMALL MANUFACTURERS](https://www.indexdata.org/s-hrg-119-431-america-250-industrialization-and-the-rise-of-small-manufacturers/)** — `2026-10-21` | `57 Pages`
-- `[`US-CHRG-119shrg63733`]` **[S. Hrg. 119-406 - A LEGISLATIVE HEARING TO EXAMINE A DISCUSSION DRAFT, S.__, THE TOXIC SUBSTANCES CONTROL ACT FEE REAUTHORIZATION AND IMPROVEMENT ACT OF 2026](https://www.indexdata.org/s-hrg-119-406-a-legislative-hearing-to-examine-a-discussion-draft-s-__-the-toxic-substances-control-act-fee-reauthorization-and-improvement-act-of-2026/)** — `2026-10-21` | `152 Pages`
-- `[`US-CHRG-119shrg62859`]` **[S. Hrg. 119-292 - BUILDING A 21ST CENTURY VA HEALTH CARE SYSTEM: ASSESSING THE NEXT GENERATION OF VA'S COMMUNITY CARE NETWORK](https://www.indexdata.org/s-hrg-119-292-building-a-21st-century-va-health-care-system-assessing-the-next-generation-of-vas-community-care-network/)** — `2026-10-20` | `78 Pages`
-- `[`US-CRPT-119srpt151`]` **[S. Rept. 119-151](https://www.indexdata.org/s-rept-119-151/)** — `2026-10-16` | `30 Pages`
-- `[`US-CHRG-119shrg63971`]` **[S. Hrg. 119-432 - BLOWING THE WHISTLE: INSIDE THE GRIFT THAT KEEPS GIVING](https://www.indexdata.org/s-hrg-119-432-blowing-the-whistle-inside-the-grift-that-keeps-giving/)** — `2026-10-16` | `66 Pages`
-- `[`US-CHRG-119shrg63886`]` **[S. Hrg. 119-424 - THE PRESIDENT'S BUDGET REQUEST FOR THE U.S. FOREST SERVICE FOR FISCAL YEAR 2027](https://www.indexdata.org/s-hrg-119-424-the-presidents-budget-request-for-the-u-s-forest-service-for-fiscal-year-2027/)** — `2026-10-16` | `73 Pages`
-- `[`US-CHRG-119shrg64322`]` **[S. Hrg. 119-494 - OVERSIGHT OF THE FEDERAL ENERGY REGULATORY COMMISSION](https://www.indexdata.org/s-hrg-119-494-oversight-of-the-federal-energy-regulatory-commission/)** — `2026-10-13` | `117 Pages`
-- `[`US-CRPT-119srpt145`]` **[S. Rept. 119-145](https://www.indexdata.org/s-rept-119-145/)** — `2026-10-10` | `116 Pages`
-- `[`US-CRPT-119srpt155`]` **[S. Rept. 119-155](https://www.indexdata.org/s-rept-119-155/)** — `2026-10-09` | `8 Pages`
-- `[`US-CHRG-119shrg65530`]` **[S. Hrg. 119-538 - NOMINATION OF DAVID CUMMINS, NOMINEE TO BE ADMINISTRATOR, TRANSPORTATION SECURITY ADMINISTRATION, DEPARTMENT OF HOMELAND SECURITY](https://www.indexdata.org/s-hrg-119-538-nomination-of-david-cummins-nominee-to-be-administrator-transportation-security-administration-department-of-homeland-security/)** — `2026-10-07` | `53 Pages`
-- `[`US-CHRG-119shrg64381`]` **[S. Hrg. 119-503 - EXPOSING FRAUD IN AMERICA](https://www.indexdata.org/s-hrg-119-503-exposing-fraud-in-america/)** — `2026-10-07` | `167 Pages`
-- `[`US-CRPT-119srpt153`]` **[S. Rept. 119-153](https://www.indexdata.org/s-rept-119-153/)** — `2026-10-06` | `5 Pages`
-- `[`US-CRPT-119srpt148`]` **[S. Rept. 119-148](https://www.indexdata.org/s-rept-119-148/)** — `2026-10-06` | `5 Pages`
-- `[`US-CRPT-119srpt147`]` **[S. Rept. 119-147](https://www.indexdata.org/s-rept-119-147/)** — `2026-10-06` | `5 Pages`
-- `[`US-CRPT-119srpt146`]` **[S. Rept. 119-146](https://www.indexdata.org/s-rept-119-146/)** — `2026-10-06` | `15 Pages`
-- `[`US-CHRG-119shrg64123`]` **[S. Hrg. 119-475 - NOMINATIONS OF HON. JAMES A. CROWELL IV, HON. STUART G. NASH, CHRISTOPHER M. DEBONO, MICHAEL C. DILORENZO, SHARON E. GOODIE, CRAIG E. LEEN, CHRISTINE M. MACEY, AND JOHN B. TIMMER](https://www.indexdata.org/s-hrg-119-475-nominations-of-hon-james-a-crowell-iv-hon-stuart-g-nash-christopher-m-debono-michael-c-dilorenzo-sharon-e-goodie-craig-e-leen-christine-m-macey-and-john-b-timmer/)** — `2026-10-06` | `226 Pages`
-- `[`US-CHRG-119shrg64122`]` **[S. Hrg. 119-474 - NOMINATIONS OF HON. BRADFORD WILSON, HAL DUNCAN, BRIAN CAVANAUGH, DAVID CUMMINS, CAMERON HAMILTON, DON R. BERTHIAUME, JR., CHARLES BALDIS, JAMES WOODRUFF, JEFFREY BRODSKY, WILLIAM GALLO, AND CHARLTON ALLEN](https://www.indexdata.org/s-hrg-119-474-nominations-of-hon-bradford-wilson-hal-duncan-brian-cavanaugh-david-cummins-cameron-hamilton-don-r-berthiaume-jr-charles-baldis-james-woodruff-jeffrey-brodsky-william-ga/)** — `2026-10-06` | `815 Pages`
 
 ### [Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-communications-commission/](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
@@ -1583,20 +1585,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/food-and-d
 - `[`2026-18612`]` **[Medical Devices; Cardiovascular Devices; Classification of the Cardiovascular Machine Learning-Based Notification Software](https://www.indexdata.org/medical-devices-cardiovascular-devices-classification-of-the-cardiovascular-machine-learning-based-notification-software/)** — `2026-09-11` | `3 Pages`
 - `[`2026-18433`]` **[Medical Devices; Cardiovascular Devices; Classification of the Mechanical Deviation Device for Esophageal Protection During Cardiac Ablation Procedures](https://www.indexdata.org/medical-devices-cardiovascular-devices-classification-of-the-mechanical-deviation-device-for-esophageal-protection-during-cardiac-ablation-procedures/)** — `2026-09-10` | `3 Pages`
 
-### [National Credit Union Administration](https://www.indexdata.org/united-states/national-credit-union-administration/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/national-credit-union-administration/](https://www.indexdata.org/united-states/national-credit-union-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-credit-union-administration/feed/)
-
-- `[`2026-21512`]` **[Notification to Members/Shareholders](https://www.indexdata.org/notification-to-members-shareholders/)** — `2026-10-21` | `3 Pages`
-- `[`2026-21509`]` **[Nonconforming Investment Special Reserve](https://www.indexdata.org/nonconforming-investment-special-reserve/)** — `2026-10-21` | `3 Pages`
-- `[`2026-21508`]` **[Conversion to State-Chartered Credit Union](https://www.indexdata.org/conversion-to-state-chartered-credit-union/)** — `2026-10-21` | `4 Pages`
-- `[`2026-21089`]` **[Central Liquidity Facility](https://www.indexdata.org/central-liquidity-facility/)** — `2026-10-15` | `9 Pages`
-- `[`2026-21088`]` **[Powers of Federal Credit Unions](https://www.indexdata.org/powers-of-federal-credit-unions/)** — `2026-10-15` | `3 Pages`
-- `[`2026-21087`]` **[Corporate Credit Unions; Fidelity Bond and Insurance Coverage for Federally Insured Credit Unions](https://www.indexdata.org/corporate-credit-unions-fidelity-bond-and-insurance-coverage-for-federally-insured-credit-unions/)** — `2026-10-15` | `4 Pages`
-- `[`2026-16035`]` **[Limits on Loans to Other Credit Unions](https://www.indexdata.org/limits-on-loans-to-other-credit-unions/)** — `2026-08-06` | `3 Pages`
-- `[`2026-16031`]` **[Chartering and Field of Membership for Federal Credit Unions-Interpretive Ruling and Policy Statement 08-2](https://www.indexdata.org/chartering-and-field-of-membership-for-federal-credit-unions-interpretive-ruling-and-policy-statement-08-2/)** — `2026-08-06` | `4 Pages`
-- `[`2026-16030`]` **[Purchase, Sale, and Pledge Of Eligible Obligations](https://www.indexdata.org/purchase-sale-and-pledge-of-eligible-obligations/)** — `2026-08-06` | `5 Pages`
-- `[`2026-16029`]` **[Third-Party Servicing of Indirect Vehicle Loans](https://www.indexdata.org/third-party-servicing-of-indirect-vehicle-loans/)** — `2026-08-06` | `4 Pages`
-
 ### [State Department](https://www.indexdata.org/united-states/state-department/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/state-department/](https://www.indexdata.org/united-states/state-department/) | [RSS Feed](https://www.indexdata.org/united-states/state-department/feed/)
 
@@ -1673,6 +1661,18 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/fish-and-w
 - `[`2026-18123`]` **[Endangered and Threatened Wildlife and Plants; Nine Species Not Warranted for Listing as Endangered or Threatened Species](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-nine-species-not-warranted-for-listing-as-endangered-or-threatened-species/)** — `2026-09-04` | `15 Pages`
 - `[`2026-17895`]` **[National Wildlife Refuge System; 2026-2027 Station-Specific Hunting and Sport Fishing Regulations](https://www.indexdata.org/national-wildlife-refuge-system-2026-2027-station-specific-hunting-and-sport-fishing-regulations/)** — `2026-09-01` | `77 Pages`
 - `[`2026-17733`]` **[Process for Authorizing Seasonal Migratory Game Bird Hunting](https://www.indexdata.org/process-for-authorizing-seasonal-migratory-game-bird-hunting/)** — `2026-08-31` | `22 Pages`
+
+### [National Credit Union Administration](https://www.indexdata.org/united-states/national-credit-union-administration/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/national-credit-union-administration/](https://www.indexdata.org/united-states/national-credit-union-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-credit-union-administration/feed/)
+
+- `[`2026-21512`]` **[Notification to Members/Shareholders](https://www.indexdata.org/notification-to-members-shareholders/)** — `2026-10-21` | `3 Pages`
+- `[`2026-21509`]` **[Nonconforming Investment Special Reserve](https://www.indexdata.org/nonconforming-investment-special-reserve/)** — `2026-10-21` | `3 Pages`
+- `[`2026-21508`]` **[Conversion to State-Chartered Credit Union](https://www.indexdata.org/conversion-to-state-chartered-credit-union/)** — `2026-10-21` | `4 Pages`
+- `[`2026-21089`]` **[Central Liquidity Facility](https://www.indexdata.org/central-liquidity-facility/)** — `2026-10-15` | `9 Pages`
+- `[`2026-21088`]` **[Powers of Federal Credit Unions](https://www.indexdata.org/powers-of-federal-credit-unions/)** — `2026-10-15` | `3 Pages`
+- `[`2026-21087`]` **[Corporate Credit Unions; Fidelity Bond and Insurance Coverage for Federally Insured Credit Unions](https://www.indexdata.org/corporate-credit-unions-fidelity-bond-and-insurance-coverage-for-federally-insured-credit-unions/)** — `2026-10-15` | `4 Pages`
+- `[`2026-16035`]` **[Limits on Loans to Other Credit Unions](https://www.indexdata.org/limits-on-loans-to-other-credit-unions/)** — `2026-08-06` | `3 Pages`
+- `[`2026-16031`]` **[Chartering and Field of Membership for Federal Credit Unions-Interpretive Ruling and Policy Statement 08-2](https://www.indexdata.org/chartering-and-field-of-membership-for-federal-credit-unions-interpretive-ruling-and-policy-statement-08-2/)** — `2026-08-06` | `4 Pages`
 
 ### [National Park Service](https://www.indexdata.org/united-states/national-park-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-park-service/](https://www.indexdata.org/united-states/national-park-service/) | [RSS Feed](https://www.indexdata.org/united-states/national-park-service/feed/)
