@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,493` across `264` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,494` across `264` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | **[Part 10 (Current)]** | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-17 11:01 UTC`
+**Last Automated Sync:** `2026-12-17 12:11 UTC`
 
 ---
 
@@ -17,7 +17,7 @@
 - **[Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)** (`1,891` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,200` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`920` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`552` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`553` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`539` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`319` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
@@ -280,7 +280,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 13,501–15,000 of 16,493)
+## Indexed Statutory & Regulatory Dossiers (Records 13,501–15,000 of 16,494)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
@@ -804,11 +804,11 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/environmen
 - `[`2023-20523`]` **[Wyoming: Final Authorization of State Hazardous Waste Management Program Revisions and Incorporation by Reference](https://www.indexdata.org/wyoming-final-authorization-of-state-hazardous-waste-management-program-revisions-and-incorporation-by-reference/)** — `2023-09-25` | `6 Pages`
 - `[`2023-20555`]` **[Second 10-Year Maintenance Plan for the 24-Hour PM10 Standards; Sacramento County Planning Area, California](https://www.indexdata.org/second-10-year-maintenance-plan-for-the-24-hour-pm10-standards-sacramento-county-planning-area-california-2/)** — `2023-09-22` | `15 Pages`
 - `[`2023-20273`]` **[Flonicamid; Pesticide Tolerances](https://www.indexdata.org/flonicamid-pesticide-tolerances-2/)** — `2023-09-20` | `5 Pages`
-- `[`2023-20266`]` **[Receipt of a Pesticide Petition Filed for Residues of Pesticide Chemicals in or on Various Commodities (August 2023)](https://www.indexdata.org/receipt-of-a-pesticide-petition-filed-for-residues-of-pesticide-chemicals-in-or-on-various-commodities-august-2023/)** — `2023-09-19` | `2 Pages`
 
 ### [Coast Guard](https://www.indexdata.org/united-states/coast-guard/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guard/](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 
+- `[`2024-01548`]` **[Safety Zone; Atlantic Ocean, Virginia Beach, Virginia](https://www.indexdata.org/safety-zone-atlantic-ocean-virginia-beach-virginia/)** — `2024-01-26` | `3 Pages`
 - `[`2024-01546`]` **[Safety Zone; Coastal Virginia Offshore Wind-Commercial Wind Farm Project Area, Outer Continental Shelf, Lease OCS-A 0483, Offshore Virginia, Atlantic Ocean](https://www.indexdata.org/safety-zone-coastal-virginia-offshore-wind-commercial-wind-farm-project-area-outer-continental-shelf-lease-ocs-a-0483-offshore-virginia-atlantic-ocean-2/)** — `2024-01-26` | `10 Pages`
 - `[`2024-01499`]` **[Safety Zone; Ports of Los Angeles and Long Beach, San Pedro Bay, CA](https://www.indexdata.org/safety-zone-ports-of-los-angeles-and-long-beach-san-pedro-bay-ca/)** — `2024-01-25` | `3 Pages`
 - `[`2024-01497`]` **[Safety Zone; Choctawhatchee Bay, FL](https://www.indexdata.org/safety-zone-choctawhatchee-bay-fl-2/)** — `2024-01-25` | `3 Pages`

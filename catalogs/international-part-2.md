@@ -4,9 +4,9 @@
 **Canonical Jurisdiction Archive Hub:** [https://www.indexdata.org/international/](https://www.indexdata.org/international/)  
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/international/feed/](https://www.indexdata.org/international/feed/)  
 **Governing Open-Government Framework:** *WB OA Policy / CC BY 3.0 IGO & CC BY 4.0*  
-**Total Indexed Dossiers in International:** `1,751` across `30` issuing authorities  
+**Total Indexed Dossiers in International:** `1,752` across `30` issuing authorities  
 **Catalog Volumes:** [Part 1](international.md) | **[Part 2 (Current)]**  
-**Last Automated Sync:** `2026-12-17 11:01 UTC`
+**Last Automated Sync:** `2026-12-17 12:11 UTC`
 
 ---
 
@@ -23,7 +23,7 @@
 - **[European Central Bank (ECB)](https://www.indexdata.org/international/european-central-bank-ecb/)** (`53` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-central-bank-ecb/) | [RSS Feed](https://www.indexdata.org/international/european-central-bank-ecb/feed/) | [Wikidata `Q8901`](https://www.wikidata.org/wiki/Q8901)
 - **[European Banking Authority (EBA)](https://www.indexdata.org/international/european-banking-authority-eba/)** (`51` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-banking-authority-eba/) | [RSS Feed](https://www.indexdata.org/international/european-banking-authority-eba/feed/) | [Wikidata `Q1377610`](https://www.wikidata.org/wiki/Q1377610)
 - **[Food and Agriculture Organization (FAO) — FAO Council](https://www.indexdata.org/international/food-and-agriculture-organization-fao-fao-council/)** (`24` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao-fao-council/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao-fao-council/feed/)
-- **[World Intellectual Property Organization (WIPO)](https://www.indexdata.org/international/world-intellectual-property-organization-wipo/)** (`23` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-intellectual-property-organization-wipo/) | [RSS Feed](https://www.indexdata.org/international/world-intellectual-property-organization-wipo/feed/) | [Wikidata `Q177773`](https://www.wikidata.org/wiki/Q177773)
+- **[World Intellectual Property Organization (WIPO)](https://www.indexdata.org/international/world-intellectual-property-organization-wipo/)** (`24` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-intellectual-property-organization-wipo/) | [RSS Feed](https://www.indexdata.org/international/world-intellectual-property-organization-wipo/feed/) | [Wikidata `Q177773`](https://www.wikidata.org/wiki/Q177773)
 - **[World Bank — Energy Sector Management Assistance Program (ESMAP)](https://www.indexdata.org/international/world-bank-energy-sector-management-assistance-program-esmap/)** (`9` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank-energy-sector-management-assistance-program-esmap/) | [RSS Feed](https://www.indexdata.org/international/world-bank-energy-sector-management-assistance-program-esmap/feed/)
 - **[International Labour Organization (ILO)](https://www.indexdata.org/international/international-labour-organization-ilo/)** (`7` dossiers) — [Authority Archive](https://www.indexdata.org/international/international-labour-organization-ilo/) | [RSS Feed](https://www.indexdata.org/international/international-labour-organization-ilo/feed/) | [Wikidata `Q54129`](https://www.wikidata.org/wiki/Q54129)
 - **[World Bank — International Finance Corporation (IFC)](https://www.indexdata.org/international/world-bank-international-finance-corporation-ifc/)** (`6` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank-international-finance-corporation-ifc/) | [RSS Feed](https://www.indexdata.org/international/world-bank-international-finance-corporation-ifc/feed/)
@@ -45,7 +45,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–1,751 of 1,751)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–1,752 of 1,752)
 
 ### [European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-food-safety-authority-efsa/](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/)
@@ -152,6 +152,7 @@ Canonical Authority Archive: [https://www.indexdata.org/international/european-f
 ### [World Bank](https://www.indexdata.org/international/world-bank/)
 Canonical Authority Archive: [https://www.indexdata.org/international/world-bank/](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/)
 
+- `[`WB-STEP110283`]` **[Bolivia - LATIN AMERICA AND CARIBBEAN- P165861- Bolivia Urban Resilience - Procurement Plan](https://www.indexdata.org/bolivia-latin-america-and-caribbean-p165861-bolivia-urban-resilience-procurement-plan/)** — `2025-03-10` | `8 Pages`
 - `[`WB-STEP110273`]` **[Central African Republic - WESTERN AND CENTRAL AFRICA- P178774- CAR Inclusive and Resilient Cities Project - Procurement Plan](https://www.indexdata.org/central-african-republic-western-and-central-africa-p178774-car-inclusive-and-resilient-cities-project-procurement-plan/)** — `2025-03-10` | `6 Pages`
 - `[`WB-STEP110265`]` **[Romania - EUROPE AND CENTRAL ASIA- P166302- Strengthening Disaster Risk Management Project - Procurement Plan](https://www.indexdata.org/romania-europe-and-central-asia-p166302-strengthening-disaster-risk-management-project-procurement-plan/)** — `2025-03-10` | `10 Pages`
 - `[`WB-STEP110258`]` **[Malawi - EASTERN AND SOUTHERN AFRICA- P174329- Malawi Education Reform Program Project - Procurement Plan](https://www.indexdata.org/malawi-eastern-and-southern-africa-p174329-malawi-education-reform-program-project-procurement-plan/)** — `2025-03-10` | `11 Pages`

@@ -5,8 +5,8 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/spain/feed/](https://www.indexdata.org/spain/feed/)  
 **Wikidata Sovereign Entity:** [`Q29`](https://www.wikidata.org/wiki/Q29)  
 **Governing Open-Government Framework:** *Art. 13 TRLPI (RDL 1/1996) & Law 37/2007 on Re-use of Public Sector Information (RD 1495/2011)*  
-**Total Indexed Dossiers in Spain:** `60` across `10` issuing authorities  
-**Last Automated Sync:** `2026-12-17 11:01 UTC`
+**Total Indexed Dossiers in Spain:** `61` across `10` issuing authorities  
+**Last Automated Sync:** `2026-12-17 12:11 UTC`
 
 ---
 
@@ -17,7 +17,7 @@
 - **[Ombudsman of Spain (Defensor del Pueblo)](https://www.indexdata.org/spain/ombudsman-of-spain-defensor-del-pueblo/)** (`9` dossiers) — [Authority Archive](https://www.indexdata.org/spain/ombudsman-of-spain-defensor-del-pueblo/) | [RSS Feed](https://www.indexdata.org/spain/ombudsman-of-spain-defensor-del-pueblo/feed/)
 - **[National Institute of Aerospace Technology (Instituto Nacional de Técnica Aeroespacial - INTA)](https://www.indexdata.org/spain/national-institute-of-aerospace-technology-instituto-nacional-de-t-cnica-aeroespacial-inta/)** (`8` dossiers) — [Authority Archive](https://www.indexdata.org/spain/national-institute-of-aerospace-technology-instituto-nacional-de-t-cnica-aeroespacial-inta/) | [RSS Feed](https://www.indexdata.org/spain/national-institute-of-aerospace-technology-instituto-nacional-de-t-cnica-aeroespacial-inta/feed/)
 - **[Spanish National Research Council (CSIC)](https://www.indexdata.org/spain/spanish-national-research-council-csic/)** (`8` dossiers) — [Authority Archive](https://www.indexdata.org/spain/spanish-national-research-council-csic/) | [RSS Feed](https://www.indexdata.org/spain/spanish-national-research-council-csic/feed/)
-- **[Spanish National Center for Cardiovascular Research (CNIC)](https://www.indexdata.org/spain/spanish-national-center-for-cardiovascular-research-cnic/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/spain/spanish-national-center-for-cardiovascular-research-cnic/) | [RSS Feed](https://www.indexdata.org/spain/spanish-national-center-for-cardiovascular-research-cnic/feed/)
+- **[Spanish National Center for Cardiovascular Research (CNIC)](https://www.indexdata.org/spain/spanish-national-center-for-cardiovascular-research-cnic/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/spain/spanish-national-center-for-cardiovascular-research-cnic/) | [RSS Feed](https://www.indexdata.org/spain/spanish-national-center-for-cardiovascular-research-cnic/feed/)
 - **[National Institute for Aerospace Technology (Instituto Nacional de Técnica Aeroespacial - INTA)](https://www.indexdata.org/spain/national-institute-for-aerospace-technology-instituto-nacional-de-t-cnica-aeroespacial-inta/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/spain/national-institute-for-aerospace-technology-instituto-nacional-de-t-cnica-aeroespacial-inta/) | [RSS Feed](https://www.indexdata.org/spain/national-institute-for-aerospace-technology-instituto-nacional-de-t-cnica-aeroespacial-inta/feed/)
 - **[Ministry of Culture (Ministerio de Cultura)](https://www.indexdata.org/spain/ministry-of-culture-ministerio-de-cultura/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/spain/ministry-of-culture-ministerio-de-cultura/) | [RSS Feed](https://www.indexdata.org/spain/ministry-of-culture-ministerio-de-cultura/feed/)
 - **[National Center for Microbiology (ISCIII - CNM)](https://www.indexdata.org/spain/national-center-for-microbiology-isciii-cnm/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/spain/national-center-for-microbiology-isciii-cnm/) | [RSS Feed](https://www.indexdata.org/spain/national-center-for-microbiology-isciii-cnm/feed/)
@@ -25,7 +25,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–60 of 60)
+## Indexed Statutory & Regulatory Dossiers (Records 1–61 of 61)
 
 ### [Government of Spain (Datos.gob.es)](https://www.indexdata.org/spain/government-of-spain-datos-gob-es/)
 Canonical Authority Archive: [https://www.indexdata.org/spain/government-of-spain-datos-gob-es/](https://www.indexdata.org/spain/government-of-spain-datos-gob-es/) | [RSS Feed](https://www.indexdata.org/spain/government-of-spain-datos-gob-es/feed/)
@@ -104,6 +104,7 @@ Canonical Authority Archive: [https://www.indexdata.org/spain/spanish-national-c
 - `[`ES-ISCIII-20.500.12105-27878`]` **[Oxygen-dependent constraint of glycolysis through the mitochondrial electron transport chain.](https://www.indexdata.org/oxygen-dependent-constraint-of-glycolysis-through-the-mitochondrial-electron-transport-chain/)** — `2026-10-30` | `16 Pages`
 - `[`ES-ISCIII-20.500.12105-27802`]` **[Developmental restriction of the jaw skeletal muscle cardiogenic potential](https://www.indexdata.org/developmental-restriction-of-the-jaw-skeletal-muscle-cardiogenic-potential/)** — `2026-10-30` | `12 Pages`
 - `[`ES-ISCIII-20.500.12105-27806`]` **[Calpain-Dependent Protein Degradation Contributes to CASQ2-R33Q CPVT](https://www.indexdata.org/calpain-dependent-protein-degradation-contributes-to-casq2-r33q-cpvt/)** — `2026-10-23` | `15 Pages`
+- `[`ES-ISCIII-20.500.12105-27924`]` **[A XAI-based Framework for Frequency Sub-band Characterization of Cough Spectrograms in Chronic Respiratory Disease](https://www.indexdata.org/a-xai-based-framework-for-frequency-sub-band-characterization-of-cough-spectrograms-in-chronic-respiratory-disease/)** — `2026-10-21` | `24 Pages`
 
 ### [National Institute for Aerospace Technology (Instituto Nacional de Técnica Aeroespacial - INTA)](https://www.indexdata.org/spain/national-institute-for-aerospace-technology-instituto-nacional-de-t-cnica-aeroespacial-inta/)
 Canonical Authority Archive: [https://www.indexdata.org/spain/national-institute-for-aerospace-technology-instituto-nacional-de-t-cnica-aeroespacial-inta/](https://www.indexdata.org/spain/national-institute-for-aerospace-technology-instituto-nacional-de-t-cnica-aeroespacial-inta/) | [RSS Feed](https://www.indexdata.org/spain/national-institute-for-aerospace-technology-instituto-nacional-de-t-cnica-aeroespacial-inta/feed/)

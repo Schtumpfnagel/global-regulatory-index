@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,493` across `264` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,494` across `264` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | **[Part 4 (Current)]** | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-17 11:01 UTC`
+**Last Automated Sync:** `2026-12-17 12:11 UTC`
 
 ---
 
@@ -17,7 +17,7 @@
 - **[Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)** (`1,891` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,200` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`920` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`552` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`553` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`539` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`319` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
@@ -280,7 +280,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 4,501–6,000 of 16,493)
+## Indexed Statutory & Regulatory Dossiers (Records 4,501–6,000 of 16,494)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
@@ -666,7 +666,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-av
 - `[`2025-22171`]` **[Amendment of Class E Airspace; Benton Harbor, MI](https://www.indexdata.org/amendment-of-class-e-airspace-benton-harbor-mi-2/)** — `2025-12-08` | `2 Pages`
 - `[`2025-22163`]` **[Special Conditions: Airbus Models A321 neo ACF and A321 neo XLR; Single-Occupant Oblique Seats With Pretensioner Restraint Systems; Correction](https://www.indexdata.org/special-conditions-airbus-models-a321-neo-acf-and-a321-neo-xlr-single-occupant-oblique-seats-with-pretensioner-restraint-systems-correction/)** — `2025-12-08` | `2 Pages`
 - `[`2025-22162`]` **[Airworthiness Directives; Airbus Helicopters](https://www.indexdata.org/airworthiness-directives-airbus-helicopters-76/)** — `2025-12-08` | `3 Pages`
-- `[`2025-22145`]` **[Establishment of Class E Airspace; Zuni, NM](https://www.indexdata.org/establishment-of-class-e-airspace-zuni-nm/)** — `2025-12-08` | `2 Pages`
 
 ### [Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/environmental-protection-agency/](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
@@ -1386,6 +1385,26 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/personnel-
 - `[`2025-22738`]` **[Recruitment and Relocation Incentive Waivers](https://www.indexdata.org/recruitment-and-relocation-incentive-waivers/)** — `2025-12-15` | `12 Pages`
 - `[`2025-22411`]` **[Sunset of the Pathways Presidential Management Fellows Program; Correction](https://www.indexdata.org/sunset-of-the-pathways-presidential-management-fellows-program-correction/)** — `2025-12-10` | `2 Pages`
 
+### [Pipeline and Hazardous Materials Safety Administration](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/) | [RSS Feed](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/feed/)
+
+- `[`2026-08055`]` **[Pipeline Safety: Consent Orders.](https://www.indexdata.org/pipeline-safety-consent-orders/)** — `2026-04-24` | `4 Pages`
+- `[`2026-08054`]` **[Pipeline Safety: Declaratory Order Procedures](https://www.indexdata.org/pipeline-safety-declaratory-order-procedures/)** — `2026-04-24` | `3 Pages`
+- `[`2026-08053`]` **[Pipeline Safety: Standards Update-ASME B31.4](https://www.indexdata.org/pipeline-safety-standards-update-asme-b31-4/)** — `2026-04-24` | `5 Pages`
+- `[`2026-08052`]` **[Pipeline Safety: Standards Update-NACE SP0206](https://www.indexdata.org/pipeline-safety-standards-update-nace-sp0206/)** — `2026-04-24` | `5 Pages`
+- `[`2026-08051`]` **[Pipeline Safety: Standards Update-NACE SP0502](https://www.indexdata.org/pipeline-safety-standards-update-nace-sp0502/)** — `2026-04-24` | `5 Pages`
+- `[`2026-08050`]` **[Pipeline Safety: Standards Update-MSS SP-75](https://www.indexdata.org/pipeline-safety-standards-update-mss-sp-75/)** — `2026-04-24` | `5 Pages`
+- `[`2026-08049`]` **[Pipeline Safety: Standards Update-ASTM F1055](https://www.indexdata.org/pipeline-safety-standards-update-astm-f1055/)** — `2026-04-24` | `5 Pages`
+- `[`2026-08048`]` **[Pipeline Safety: Standards Update-ASTM F1973](https://www.indexdata.org/pipeline-safety-standards-update-astm-f1973/)** — `2026-04-24` | `4 Pages`
+- `[`2026-08047`]` **[Pipeline Safety: Standards Update-ASTM F2767](https://www.indexdata.org/pipeline-safety-standards-update-astm-f2767-2/)** — `2026-04-24` | `4 Pages`
+- `[`2026-08046`]` **[Pipeline Safety: Standards Update-ASTM D2513](https://www.indexdata.org/pipeline-safety-standards-update-astm-d2513/)** — `2026-04-24` | `5 Pages`
+- `[`2026-08045`]` **[Pipeline Safety: Standards Update-ASTM F2620](https://www.indexdata.org/pipeline-safety-standards-update-astm-f2620/)** — `2026-04-24` | `5 Pages`
+- `[`2026-08044`]` **[Pipeline Safety: Standards Update-ASTM A333/A333M](https://www.indexdata.org/pipeline-safety-standards-update-astm-a333-a333m-2/)** — `2026-04-24` | `4 Pages`
+- `[`2026-02575`]` **[Hazardous Materials: Harmonization With International Standards](https://www.indexdata.org/hazardous-materials-harmonization-with-international-standards/)** — `2026-02-10` | `76 Pages`
+- `[`2026-01758`]` **[Hazardous Materials: Modernizing Regulations To Facilitate Transportation of Hazardous Materials Integral to Spacecraft Components and Payloads](https://www.indexdata.org/hazardous-materials-modernizing-regulations-to-facilitate-transportation-of-hazardous-materials-integral-to-spacecraft-components-and-payloads/)** — `2026-01-29` | `3 Pages`
+- `[`2026-00578`]` **[Hazardous Materials: Eliminating Unnecessary Regulatory Burdens on Fuel Transportation](https://www.indexdata.org/hazardous-materials-eliminating-unnecessary-regulatory-burdens-on-fuel-transportation/)** — `2026-01-14` | `15 Pages`
+- `[`2026-00566`]` **[Pipeline Safety: Class Location Change Requirements](https://www.indexdata.org/pipeline-safety-class-location-change-requirements/)** — `2026-01-14` | `48 Pages`
+
 ### [Energy Department](https://www.indexdata.org/united-states/energy-department/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/energy-department/](https://www.indexdata.org/united-states/energy-department/) | [RSS Feed](https://www.indexdata.org/united-states/energy-department/feed/)
 
@@ -1442,25 +1461,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/office-of-
 - `[`2025-23783`]` **[Privacy Act of 1974](https://www.indexdata.org/privacy-act-of-1974/)** — `2025-12-23` | `4 Pages`
 - `[`2025-23484`]` **[Nondiscrimination on the Basis of Disability in Programs or Activities Receiving Federal Financial Assistance](https://www.indexdata.org/nondiscrimination-on-the-basis-of-disability-in-programs-or-activities-receiving-federal-financial-assistance-2/)** — `2025-12-19` | `6 Pages`
 - `[`2025-22415`]` **[Airline Customer Service Commitments for Controllable Flight Disruptions: Unscheduled Maintenance in Response to FAA Airworthiness Directives](https://www.indexdata.org/airline-customer-service-commitments-for-controllable-flight-disruptions-unscheduled-maintenance-in-response-to-faa-airworthiness-directives/)** — `2025-12-10` | `2 Pages`
-
-### [Pipeline and Hazardous Materials Safety Administration](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/) | [RSS Feed](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/feed/)
-
-- `[`2026-08054`]` **[Pipeline Safety: Declaratory Order Procedures](https://www.indexdata.org/pipeline-safety-declaratory-order-procedures/)** — `2026-04-24` | `3 Pages`
-- `[`2026-08053`]` **[Pipeline Safety: Standards Update-ASME B31.4](https://www.indexdata.org/pipeline-safety-standards-update-asme-b31-4/)** — `2026-04-24` | `5 Pages`
-- `[`2026-08052`]` **[Pipeline Safety: Standards Update-NACE SP0206](https://www.indexdata.org/pipeline-safety-standards-update-nace-sp0206/)** — `2026-04-24` | `5 Pages`
-- `[`2026-08051`]` **[Pipeline Safety: Standards Update-NACE SP0502](https://www.indexdata.org/pipeline-safety-standards-update-nace-sp0502/)** — `2026-04-24` | `5 Pages`
-- `[`2026-08050`]` **[Pipeline Safety: Standards Update-MSS SP-75](https://www.indexdata.org/pipeline-safety-standards-update-mss-sp-75/)** — `2026-04-24` | `5 Pages`
-- `[`2026-08049`]` **[Pipeline Safety: Standards Update-ASTM F1055](https://www.indexdata.org/pipeline-safety-standards-update-astm-f1055/)** — `2026-04-24` | `5 Pages`
-- `[`2026-08048`]` **[Pipeline Safety: Standards Update-ASTM F1973](https://www.indexdata.org/pipeline-safety-standards-update-astm-f1973/)** — `2026-04-24` | `4 Pages`
-- `[`2026-08047`]` **[Pipeline Safety: Standards Update-ASTM F2767](https://www.indexdata.org/pipeline-safety-standards-update-astm-f2767-2/)** — `2026-04-24` | `4 Pages`
-- `[`2026-08046`]` **[Pipeline Safety: Standards Update-ASTM D2513](https://www.indexdata.org/pipeline-safety-standards-update-astm-d2513/)** — `2026-04-24` | `5 Pages`
-- `[`2026-08045`]` **[Pipeline Safety: Standards Update-ASTM F2620](https://www.indexdata.org/pipeline-safety-standards-update-astm-f2620/)** — `2026-04-24` | `5 Pages`
-- `[`2026-08044`]` **[Pipeline Safety: Standards Update-ASTM A333/A333M](https://www.indexdata.org/pipeline-safety-standards-update-astm-a333-a333m-2/)** — `2026-04-24` | `4 Pages`
-- `[`2026-02575`]` **[Hazardous Materials: Harmonization With International Standards](https://www.indexdata.org/hazardous-materials-harmonization-with-international-standards/)** — `2026-02-10` | `76 Pages`
-- `[`2026-01758`]` **[Hazardous Materials: Modernizing Regulations To Facilitate Transportation of Hazardous Materials Integral to Spacecraft Components and Payloads](https://www.indexdata.org/hazardous-materials-modernizing-regulations-to-facilitate-transportation-of-hazardous-materials-integral-to-spacecraft-components-and-payloads/)** — `2026-01-29` | `3 Pages`
-- `[`2026-00578`]` **[Hazardous Materials: Eliminating Unnecessary Regulatory Burdens on Fuel Transportation](https://www.indexdata.org/hazardous-materials-eliminating-unnecessary-regulatory-burdens-on-fuel-transportation/)** — `2026-01-14` | `15 Pages`
-- `[`2026-00566`]` **[Pipeline Safety: Class Location Change Requirements](https://www.indexdata.org/pipeline-safety-class-location-change-requirements/)** — `2026-01-14` | `48 Pages`
 
 ### [Securities and Exchange Commission](https://www.indexdata.org/united-states/securities-and-exchange-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/securities-and-exchange-commission/](https://www.indexdata.org/united-states/securities-and-exchange-commission/) | [RSS Feed](https://www.indexdata.org/united-states/securities-and-exchange-commission/feed/)

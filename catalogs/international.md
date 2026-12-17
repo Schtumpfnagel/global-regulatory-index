@@ -4,9 +4,9 @@
 **Canonical Jurisdiction Archive Hub:** [https://www.indexdata.org/international/](https://www.indexdata.org/international/)  
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/international/feed/](https://www.indexdata.org/international/feed/)  
 **Governing Open-Government Framework:** *WB OA Policy / CC BY 3.0 IGO & CC BY 4.0*  
-**Total Indexed Dossiers in International:** `1,751` across `30` issuing authorities  
+**Total Indexed Dossiers in International:** `1,752` across `30` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](international-part-2.md)  
-**Last Automated Sync:** `2026-12-17 11:01 UTC`
+**Last Automated Sync:** `2026-12-17 12:11 UTC`
 
 ---
 
@@ -23,7 +23,7 @@
 - **[European Central Bank (ECB)](https://www.indexdata.org/international/european-central-bank-ecb/)** (`53` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-central-bank-ecb/) | [RSS Feed](https://www.indexdata.org/international/european-central-bank-ecb/feed/) | [Wikidata `Q8901`](https://www.wikidata.org/wiki/Q8901)
 - **[European Banking Authority (EBA)](https://www.indexdata.org/international/european-banking-authority-eba/)** (`51` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-banking-authority-eba/) | [RSS Feed](https://www.indexdata.org/international/european-banking-authority-eba/feed/) | [Wikidata `Q1377610`](https://www.wikidata.org/wiki/Q1377610)
 - **[Food and Agriculture Organization (FAO) — FAO Council](https://www.indexdata.org/international/food-and-agriculture-organization-fao-fao-council/)** (`24` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao-fao-council/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao-fao-council/feed/)
-- **[World Intellectual Property Organization (WIPO)](https://www.indexdata.org/international/world-intellectual-property-organization-wipo/)** (`23` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-intellectual-property-organization-wipo/) | [RSS Feed](https://www.indexdata.org/international/world-intellectual-property-organization-wipo/feed/) | [Wikidata `Q177773`](https://www.wikidata.org/wiki/Q177773)
+- **[World Intellectual Property Organization (WIPO)](https://www.indexdata.org/international/world-intellectual-property-organization-wipo/)** (`24` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-intellectual-property-organization-wipo/) | [RSS Feed](https://www.indexdata.org/international/world-intellectual-property-organization-wipo/feed/) | [Wikidata `Q177773`](https://www.wikidata.org/wiki/Q177773)
 - **[World Bank — Energy Sector Management Assistance Program (ESMAP)](https://www.indexdata.org/international/world-bank-energy-sector-management-assistance-program-esmap/)** (`9` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank-energy-sector-management-assistance-program-esmap/) | [RSS Feed](https://www.indexdata.org/international/world-bank-energy-sector-management-assistance-program-esmap/feed/)
 - **[International Labour Organization (ILO)](https://www.indexdata.org/international/international-labour-organization-ilo/)** (`7` dossiers) — [Authority Archive](https://www.indexdata.org/international/international-labour-organization-ilo/) | [RSS Feed](https://www.indexdata.org/international/international-labour-organization-ilo/feed/) | [Wikidata `Q54129`](https://www.wikidata.org/wiki/Q54129)
 - **[World Bank — International Finance Corporation (IFC)](https://www.indexdata.org/international/world-bank-international-finance-corporation-ifc/)** (`6` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank-international-finance-corporation-ifc/) | [RSS Feed](https://www.indexdata.org/international/world-bank-international-finance-corporation-ifc/feed/)
@@ -45,7 +45,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 1,751)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 1,752)
 
 ### [European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-securities-and-markets-authority-esma/](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/)
@@ -950,7 +950,6 @@ Canonical Authority Archive: [https://www.indexdata.org/international/world-bank
 - `[`WB-197792`]` **[Measuring National ICT Sector Environmental Impact : Arcep Case Study - France](https://www.indexdata.org/measuring-national-ict-sector-environmental-impact-arcep-case-study-france/)** — `2025-03-11` | `27 Pages`
 - `[`WB-STEP110303`]` **[Egypt, Arab Republic of - MIDDLE EAST AND NORTH AFRICA- P172548- Greater Cairo Air Pollution Management and Climate Change Project - Procurement Plan](https://www.indexdata.org/egypt-arab-republic-of-middle-east-and-north-africa-p172548-greater-cairo-air-pollution-management-and-climate-change-project-procurement-plan/)** — `2025-03-10` | `12 Pages`
 - `[`WB-STEP110296`]` **[Malawi - EASTERN AND SOUTHERN AFRICA- P176575- Shire Valley Transformation Program - Phase 2 - Procurement Plan](https://www.indexdata.org/malawi-eastern-and-southern-africa-p176575-shire-valley-transformation-program-phase-2-procurement-plan/)** — `2025-03-10` | `16 Pages`
-- `[`WB-STEP110283`]` **[Bolivia - LATIN AMERICA AND CARIBBEAN- P165861- Bolivia Urban Resilience - Procurement Plan](https://www.indexdata.org/bolivia-latin-america-and-caribbean-p165861-bolivia-urban-resilience-procurement-plan/)** — `2025-03-10` | `8 Pages`
 
 ### [European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/feed/)
@@ -1505,6 +1504,7 @@ Canonical Authority Archive: [https://www.indexdata.org/international/world-inte
 
 - `[`WIPO-60873`]` **[WIPO IP Facts and Figures 2026](https://www.indexdata.org/wipo-ip-facts-and-figures-2026/)** — `2026-11-18` | `44 Pages`
 - `[`WIPO-60797`]` **[Insuring Innovation — A Pocket Guide to IP and Insurance for SMEs](https://www.indexdata.org/insuring-innovation-a-pocket-guide-to-ip-and-insurance-for-smes/)** — `2026-11-03` | `42 Pages`
+- `[`WIPO-60770`]` **[Green Technology Book - Executive Summary 2026](https://www.indexdata.org/green-technology-book-executive-summary-2026/)** — `2026-10-22` | `14 Pages`
 - `[`WIPO-60684`]` **[Green Technology Book — Solutions for Restoring Climate-impacted Ecosystems](https://www.indexdata.org/green-technology-book-solutions-for-restoring-climate-impacted-ecosystems/)** — `2026-10-07` | `270 Pages`
 - `[`WIPO-60683`]` **[Embedded Collective Governance and Firm Strategy — The Case of New Zealand’s Māori Advisory Committee](https://www.indexdata.org/embedded-collective-governance-and-firm-strategy-the-case-of-new-zealands-maori-advisory-committee/)** — `2026-10-05` | `31 Pages`
 - `[`WIPO-60676`]` **[World Intellectual Property Indicators 2026](https://www.indexdata.org/world-intellectual-property-indicators-2026/)** — `2026-10-02` | `192 Pages`
