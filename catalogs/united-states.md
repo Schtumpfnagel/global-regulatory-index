@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,491` across `264` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,493` across `264` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-17 10:39 UTC`
+**Last Automated Sync:** `2026-12-17 11:01 UTC`
 
 ---
 
@@ -28,7 +28,7 @@
 - **[Centers for Medicare & Medicaid Services](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/)** (`181` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/) | [RSS Feed](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/feed/)
 - **[Office of the Secretary](https://www.indexdata.org/united-states/office-of-the-secretary/)** (`177` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/office-of-the-secretary/) | [RSS Feed](https://www.indexdata.org/united-states/office-of-the-secretary/feed/)
 - **[Pipeline and Hazardous Materials Safety Administration](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/)** (`164` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/) | [RSS Feed](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/feed/)
-- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`147` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
+- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`149` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
 - **[Education Department](https://www.indexdata.org/united-states/education-department/)** (`135` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/education-department/) | [RSS Feed](https://www.indexdata.org/united-states/education-department/feed/)
 - **[Foreign Assets Control Office](https://www.indexdata.org/united-states/foreign-assets-control-office/)** (`132` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/foreign-assets-control-office/) | [RSS Feed](https://www.indexdata.org/united-states/foreign-assets-control-office/feed/)
 - **[Drug Enforcement Administration](https://www.indexdata.org/united-states/drug-enforcement-administration/)** (`124` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/drug-enforcement-administration/) | [RSS Feed](https://www.indexdata.org/united-states/drug-enforcement-administration/feed/)
@@ -280,7 +280,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,491)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,493)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -533,8 +533,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-
 - `[`US-CHRG-119hhrg64565`]` **[Serial No. 119-60 - LEGISLATIVE HEARING](https://www.indexdata.org/serial-no-119-60-legislative-hearing/)** — `2026-11-01` | `54 Pages`
 - `[`US-CHRG-119hhrg64564`]` **[Serial No. 119-59 - DELIVERING QUALITY AND MODERN HEALTHCARE TO MICHIGAN'S VETERANS AND SERVICEMEMBERS](https://www.indexdata.org/serial-no-119-59-delivering-quality-and-modern-healthcare-to-michigans-veterans-and-servicemembers/)** — `2026-11-01` | `69 Pages`
 - `[`US-CHRG-119hhrg64516`]` **[Small Business Committee Document Number 119-43 - FUELING THE GOLDEN AGE: FUTURE RESOURCE NEEDS AND SMALL BUSINESS OPPORTUNITY](https://www.indexdata.org/small-business-committee-document-number-119-43-fueling-the-golden-age-future-resource-needs-and-small-business-opportunity/)** — `2026-11-01` | `69 Pages`
-- `[`US-CHRG-119hhrg64510`]` **[Serial No. 119-80 - "SUBJECT TO THE JURISDICTION THEREOF": BIRTHRIGHT CITIZENSHIP AND THE FOURTEENTH AMENDMENT, PART II](https://www.indexdata.org/serial-no-119-80-subject-to-the-jurisdiction-thereof-birthright-citizenship-and-the-fourteenth-amendment-part-ii/)** — `2026-11-01` | `68 Pages`
-- `[`US-CHRG-119hhrg64506`]` **[Serial No. 119-48 - STATE AND LOCAL CYBERSECURITY: ESCALATING THREATS, FEDERAL PARTNERSHIP, AND THE RESILIENCE OF AMERICA'S COMMUNITIES](https://www.indexdata.org/serial-no-119-48-state-and-local-cybersecurity-escalating-threats-federal-partnership-and-the-resilience-of-americas-communities/)** — `2026-11-01` | `88 Pages`
 
 ### [U.S. Department of Energy (DOE)](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-department-of-energy-doe/](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/feed/)
@@ -683,7 +681,9 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/united-sta
 - `[`US-BILLS-119s3296enr`]` **[S. 3296 (ENR) - Improving Access to Workers’ Compensation for Injured Federal Workers Act of 2025](https://www.indexdata.org/s-3296-enr-improving-access-to-workers-compensation-for-injured-federal-workers-act-of-2025/)** — `2026-12-01` | `2 Pages`
 - `[`US-BILLS-119s3175es`]` **[S. 3175 (ES) - Community Involvement and Partnership in Zone Improvement Plans Act of 2025](https://www.indexdata.org/s-3175-es-community-involvement-and-partnership-in-zone-improvement-plans-act-of-2025/)** — `2026-12-01` | `10 Pages`
 - `[`US-BILLS-119s2807rs`]` **[S. 2807 (RS) - Restoring the Sanctity of Public Entombments, Cemeteries, and Tributes Act of 2026](https://www.indexdata.org/s-2807-rs-restoring-the-sanctity-of-public-entombments-cemeteries-and-tributes-act-of-2026/)** — `2026-12-01` | `6 Pages`
+- `[`US-BILLS-119s2807es`]` **[S. 2807 (ES) - Restoring the Sanctity of Public Entombments, Cemeteries, and Tributes Act of 2026](https://www.indexdata.org/s-2807-es-restoring-the-sanctity-of-public-entombments-cemeteries-and-tributes-act-of-2026/)** — `2026-12-01` | `4 Pages`
 - `[`US-BILLS-119s2682enr`]` **[S. 2682 (ENR) - Captain Paul W. 'Bud' Bucha VA Medical Center Act of 2025](https://www.indexdata.org/s-2682-enr-captain-paul-w-bud-bucha-va-medical-center-act-of-2025/)** — `2026-12-01` | `3 Pages`
+- `[`US-BILLS-119s2440es`]` **[S. 2440 (ES) - An Act To direct the Secretary of Agriculture to convey certain National Forest System land located in Franklin County, Mississippi, and for other purposes.](https://www.indexdata.org/s-2440-es-an-act-to-direct-the-secretary-of-agriculture-to-convey-certain-national-forest-system-land-located-in-franklin-county-mississippi-and-for-other-purposes/)** — `2026-12-01` | `8 Pages`
 - `[`US-BILLS-119s1350es`]` **[S. 1350 (ES) - An Act To modify the boundaries of the Talladega National Forest, and for other purposes.](https://www.indexdata.org/s-1350-es-an-act-to-modify-the-boundaries-of-the-talladega-national-forest-and-for-other-purposes/)** — `2026-12-01` | `4 Pages`
 - `[`US-BILLS-119s1262es`]` **[S. 1262 (ES) - An Act To require the Secretary of Agriculture to release a reversionary interest in certain land in the Black River State Forest in Millston, Wisconsin, and for other purposes.](https://www.indexdata.org/s-1262-es-an-act-to-require-the-secretary-of-agriculture-to-release-a-reversionary-interest-in-certain-land-in-the-black-river-state-forest-in-millston-wisconsin-and-for-other-purposes/)** — `2026-12-01` | `8 Pages`
 - `[`US-CHRG-119shrg65604`]` **[S. Hrg. 119-550 - THE DEPARTMENT'S CYBER FORCE GENERATION PLAN AND THE ASSOCIATED IMPLEMENTATION PLAN](https://www.indexdata.org/s-hrg-119-550-the-departments-cyber-force-generation-plan-and-the-associated-implementation-plan/)** — `2026-11-05` | `42 Pages`

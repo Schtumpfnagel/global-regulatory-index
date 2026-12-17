@@ -5,8 +5,8 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/ireland/feed/](https://www.indexdata.org/ireland/feed/)  
 **Wikidata Sovereign Entity:** [`Q27`](https://www.wikidata.org/wiki/Q27)  
 **Governing Open-Government Framework:** *PSI License / CC BY 4.0 / Oireachtas Open Data PSI Licence (S.I. No. 279/2005, S.I. No. 525/2015 & S.I. No. 376/2021)*  
-**Total Indexed Dossiers in Ireland:** `288` across `42` issuing authorities  
-**Last Automated Sync:** `2026-12-17 10:39 UTC`
+**Total Indexed Dossiers in Ireland:** `289` across `42` issuing authorities  
+**Last Automated Sync:** `2026-12-17 11:01 UTC`
 
 ---
 
@@ -20,10 +20,10 @@
 - **[Minister for Justice, Home Affairs and Migration](https://www.indexdata.org/ireland/minister-for-justice-home-affairs-and-migration/)** (`13` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/minister-for-justice-home-affairs-and-migration/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-justice-home-affairs-and-migration/feed/)
 - **[Department of Housing, Local Government and Heritage](https://www.indexdata.org/ireland/department-of-housing-local-government-and-heritage/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/department-of-housing-local-government-and-heritage/) | [RSS Feed](https://www.indexdata.org/ireland/department-of-housing-local-government-and-heritage/feed/)
 - **[Irish Fiscal Advisory Council](https://www.indexdata.org/ireland/irish-fiscal-advisory-council/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/irish-fiscal-advisory-council/) | [RSS Feed](https://www.indexdata.org/ireland/irish-fiscal-advisory-council/feed/)
+- **[Irish Human Rights and Equality Commission (IHREC)](https://www.indexdata.org/ireland/irish-human-rights-and-equality-commission-ihrec/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/irish-human-rights-and-equality-commission-ihrec/) | [RSS Feed](https://www.indexdata.org/ireland/irish-human-rights-and-equality-commission-ihrec/feed/)
 - **[Marine Institute](https://www.indexdata.org/ireland/marine-institute/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/marine-institute/) | [RSS Feed](https://www.indexdata.org/ireland/marine-institute/feed/)
 - **[Seanad Éireann](https://www.indexdata.org/ireland/seanad-ireann/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/seanad-ireann/) | [RSS Feed](https://www.indexdata.org/ireland/seanad-ireann/feed/)
 - **[Health Service Executive (HSE)](https://www.indexdata.org/ireland/health-service-executive-hse/)** (`9` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/health-service-executive-hse/) | [RSS Feed](https://www.indexdata.org/ireland/health-service-executive-hse/feed/)
-- **[Irish Human Rights and Equality Commission (IHREC)](https://www.indexdata.org/ireland/irish-human-rights-and-equality-commission-ihrec/)** (`9` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/irish-human-rights-and-equality-commission-ihrec/) | [RSS Feed](https://www.indexdata.org/ireland/irish-human-rights-and-equality-commission-ihrec/feed/)
 - **[National Treasury Management Agency (NTMA)](https://www.indexdata.org/ireland/national-treasury-management-agency-ntma/)** (`8` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/national-treasury-management-agency-ntma/) | [RSS Feed](https://www.indexdata.org/ireland/national-treasury-management-agency-ntma/feed/)
 - **[Minister for Finance](https://www.indexdata.org/ireland/minister-for-finance/)** (`7` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/minister-for-finance/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-finance/feed/)
 - **[Minister for Health](https://www.indexdata.org/ireland/minister-for-health/)** (`7` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/minister-for-health/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-health/feed/)
@@ -57,7 +57,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–288 of 288)
+## Indexed Statutory & Regulatory Dossiers (Records 1–289 of 289)
 
 ### [Dáil Éireann](https://www.indexdata.org/ireland/d-il-ireann/)
 Canonical Authority Archive: [https://www.indexdata.org/ireland/d-il-ireann/](https://www.indexdata.org/ireland/d-il-ireann/) | [RSS Feed](https://www.indexdata.org/ireland/d-il-ireann/feed/)
@@ -244,6 +244,20 @@ Canonical Authority Archive: [https://www.indexdata.org/ireland/irish-fiscal-adv
 - `[`IE-IFAC-11636`]` **[OECD-review-of-the-Irish-Fiscal-Advisory-Council-2026](https://www.indexdata.org/oecd-review-of-the-irish-fiscal-advisory-council-2026/)** — `2026-09-10` | `37 Pages`
 - `[`IE-IFAC-11627`]` **[Supporting items for Pre-Budget Statement, Budget 2027](https://www.indexdata.org/supporting-items-for-pre-budget-statement-budget-2027/)** — `2026-08-24` | `2 Pages`
 
+### [Irish Human Rights and Equality Commission (IHREC)](https://www.indexdata.org/ireland/irish-human-rights-and-equality-commission-ihrec/)
+Canonical Authority Archive: [https://www.indexdata.org/ireland/irish-human-rights-and-equality-commission-ihrec/](https://www.indexdata.org/ireland/irish-human-rights-and-equality-commission-ihrec/) | [RSS Feed](https://www.indexdata.org/ireland/irish-human-rights-and-equality-commission-ihrec/feed/)
+
+- `[`IE-IHREC-core-concepts-of-opcat`]` **[Core Concepts of OPCAT](https://www.indexdata.org/core-concepts-of-opcat/)** — `2026-12-17` | `71 Pages`
+- `[`IE-IHREC-a-review-of-section-18-of-the-mother-and-b`]` **[A Review of Section 18 of the Mother and Baby Institutions Payment Scheme Act 2023](https://www.indexdata.org/a-review-of-section-18-of-the-mother-and-baby-institutions-payment-scheme-act-2023/)** — `2026-11-11` | `58 Pages`
+- `[`IE-IHREC-ihrec-submission-general-scheme-inca-bill`]` **[IHREC Submission General Scheme INCA Bill 2026 Final 3](https://www.indexdata.org/ihrec-submission-general-scheme-inca-bill-2026-final-3/)** — `2026-10-12` | `26 Pages`
+- `[`IE-IHREC-key-developments-in-human-rights-and-equal`]` **[Key Developments in Human Rights and Equality for Ireland](https://www.indexdata.org/key-developments-in-human-rights-and-equality-for-ireland/)** — `2026-09-30` | `54 Pages`
+- `[`IE-IHREC-policy-statement-on-hate`]` **[Policy Statement on Hate](https://www.indexdata.org/policy-statement-on-hate/)** — `2026-09-03` | `52 Pages`
+- `[`IE-IHREC-violence-against-women`]` **[Violence Against Women](https://www.indexdata.org/violence-against-women/)** — `2026-08-26` | `2 Pages`
+- `[`IE-IHREC-redress`]` **[Redress](https://www.indexdata.org/redress/)** — `2026-08-26` | `2 Pages`
+- `[`IE-IHREC-ihrec-submission-to-the-fourth-universal-p`]` **[IHREC Submission to the Fourth Universal Periodic Review Cycle for Ireland](https://www.indexdata.org/ihrec-submission-to-the-fourth-universal-periodic-review-cycle-for-ireland/)** — `2026-08-24` | `24 Pages`
+- `[`IE-IHREC-ihrec-2025-annual-report-and-appendices-ac`]` **[IHREC 2025 Annual Report and Appendices Accessible](https://www.indexdata.org/ihrec-2025-annual-report-and-appendices-accessible/)** — `2026-07-29` | `146 Pages`
+- `[`IE-IHREC-review-of-the-compliance-of-the-disability`]` **[Review of the compliance of the Disability Act 2005 with the UN Convention on the Rights of Persons with Disabilities](https://www.indexdata.org/review-of-the-compliance-of-the-disability-act-2005-with-the-un-convention-on-the-rights-of-persons-with-disabilities/)** — `2026-06-05` | `61 Pages`
+
 ### [Marine Institute](https://www.indexdata.org/ireland/marine-institute/)
 Canonical Authority Archive: [https://www.indexdata.org/ireland/marine-institute/](https://www.indexdata.org/ireland/marine-institute/) | [RSS Feed](https://www.indexdata.org/ireland/marine-institute/feed/)
 
@@ -284,19 +298,6 @@ Canonical Authority Archive: [https://www.indexdata.org/ireland/health-service-e
 - `[`IE-OA-W7210184691`]` **[COVID-19 Daily Operations Update Acute Hospitals Performance Management and Improvement Unit 2000hrs Tuesday 15th September 2020](https://www.indexdata.org/covid-19-daily-operations-update-acute-hospitals-performance-management-and-improvement-unit-2000hrs-tuesday-15th-september-2020/)** — `2020-11-12` | `18 Pages`
 - `[`IE-OA-W7208982279`]` **[COVID-19 Daily Operations Update Acute Hospitals Performance Management and Improvement Unit 2000hrs Thursday 17th September 2020](https://www.indexdata.org/covid-19-daily-operations-update-acute-hospitals-performance-management-and-improvement-unit-2000hrs-thursday-17th-september-2020/)** — `2020-11-12` | `18 Pages`
 - `[`IE-OA-W7210233650`]` **[COVID-19 Daily Operations Update Acute Hospitals Performance Management and Improvement Unit 2000hrs Wednesday 12th August 2020](https://www.indexdata.org/covid-19-daily-operations-update-acute-hospitals-performance-management-and-improvement-unit-2000hrs-wednesday-12th-august-2020/)** — `2020-09-08` | `17 Pages`
-
-### [Irish Human Rights and Equality Commission (IHREC)](https://www.indexdata.org/ireland/irish-human-rights-and-equality-commission-ihrec/)
-Canonical Authority Archive: [https://www.indexdata.org/ireland/irish-human-rights-and-equality-commission-ihrec/](https://www.indexdata.org/ireland/irish-human-rights-and-equality-commission-ihrec/) | [RSS Feed](https://www.indexdata.org/ireland/irish-human-rights-and-equality-commission-ihrec/feed/)
-
-- `[`IE-IHREC-a-review-of-section-18-of-the-mother-and-b`]` **[A Review of Section 18 of the Mother and Baby Institutions Payment Scheme Act 2023](https://www.indexdata.org/a-review-of-section-18-of-the-mother-and-baby-institutions-payment-scheme-act-2023/)** — `2026-11-11` | `58 Pages`
-- `[`IE-IHREC-ihrec-submission-general-scheme-inca-bill`]` **[IHREC Submission General Scheme INCA Bill 2026 Final 3](https://www.indexdata.org/ihrec-submission-general-scheme-inca-bill-2026-final-3/)** — `2026-10-12` | `26 Pages`
-- `[`IE-IHREC-key-developments-in-human-rights-and-equal`]` **[Key Developments in Human Rights and Equality for Ireland](https://www.indexdata.org/key-developments-in-human-rights-and-equality-for-ireland/)** — `2026-09-30` | `54 Pages`
-- `[`IE-IHREC-policy-statement-on-hate`]` **[Policy Statement on Hate](https://www.indexdata.org/policy-statement-on-hate/)** — `2026-09-03` | `52 Pages`
-- `[`IE-IHREC-violence-against-women`]` **[Violence Against Women](https://www.indexdata.org/violence-against-women/)** — `2026-08-26` | `2 Pages`
-- `[`IE-IHREC-redress`]` **[Redress](https://www.indexdata.org/redress/)** — `2026-08-26` | `2 Pages`
-- `[`IE-IHREC-ihrec-submission-to-the-fourth-universal-p`]` **[IHREC Submission to the Fourth Universal Periodic Review Cycle for Ireland](https://www.indexdata.org/ihrec-submission-to-the-fourth-universal-periodic-review-cycle-for-ireland/)** — `2026-08-24` | `24 Pages`
-- `[`IE-IHREC-ihrec-2025-annual-report-and-appendices-ac`]` **[IHREC 2025 Annual Report and Appendices Accessible](https://www.indexdata.org/ihrec-2025-annual-report-and-appendices-accessible/)** — `2026-07-29` | `146 Pages`
-- `[`IE-IHREC-review-of-the-compliance-of-the-disability`]` **[Review of the compliance of the Disability Act 2005 with the UN Convention on the Rights of Persons with Disabilities](https://www.indexdata.org/review-of-the-compliance-of-the-disability-act-2005-with-the-un-convention-on-the-rights-of-persons-with-disabilities/)** — `2026-06-05` | `61 Pages`
 
 ### [National Treasury Management Agency (NTMA)](https://www.indexdata.org/ireland/national-treasury-management-agency-ntma/)
 Canonical Authority Archive: [https://www.indexdata.org/ireland/national-treasury-management-agency-ntma/](https://www.indexdata.org/ireland/national-treasury-management-agency-ntma/) | [RSS Feed](https://www.indexdata.org/ireland/national-treasury-management-agency-ntma/feed/)
