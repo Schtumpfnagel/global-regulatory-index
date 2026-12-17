@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,510` across `264` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,514` across `264` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | **[Part 11 (Current)]** | [Part 12](united-states-part-12.md)  
-**Last Automated Sync:** `2026-12-17 17:19 UTC`
+**Last Automated Sync:** `2026-12-17 17:42 UTC`
 
 ---
 
@@ -54,7 +54,7 @@
 - **[Commodity Futures Trading Commission](https://www.indexdata.org/united-states/commodity-futures-trading-commission/)** (`81` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/commodity-futures-trading-commission/) | [RSS Feed](https://www.indexdata.org/united-states/commodity-futures-trading-commission/feed/)
 - **[Land Management Bureau](https://www.indexdata.org/united-states/land-management-bureau/)** (`80` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/land-management-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/land-management-bureau/feed/)
 - **[State Department](https://www.indexdata.org/united-states/state-department/)** (`80` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/state-department/) | [RSS Feed](https://www.indexdata.org/united-states/state-department/feed/)
-- **[National Aeronautics and Space Administration (NASA)](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/)** (`70` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/) | [RSS Feed](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/feed/)
+- **[National Aeronautics and Space Administration (NASA)](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/)** (`74` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/) | [RSS Feed](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/feed/)
 - **[Federal Trade Commission](https://www.indexdata.org/united-states/federal-trade-commission/)** (`67` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-trade-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-trade-commission/feed/)
 - **[Centers for Disease Control and Prevention (CDC)](https://www.indexdata.org/united-states/centers-for-disease-control-and-prevention-cdc/)** (`66` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/centers-for-disease-control-and-prevention-cdc/) | [RSS Feed](https://www.indexdata.org/united-states/centers-for-disease-control-and-prevention-cdc/feed/)
 - **[Occupational Safety and Health Administration](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/)** (`66` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/) | [RSS Feed](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/feed/)
@@ -280,11 +280,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 15,001–16,500 of 16,510)
+## Indexed Statutory & Regulatory Dossiers (Records 15,001–16,500 of 16,514)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
 
+- `[`2023-20416`]` **[Staffing-Related Relief Concerning Operations at Ronald Reagan Washington National Airport, John F. Kennedy International Airport, LaGuardia Airport, and Newark Liberty International Airport, October 29, 2023, Through March 30, 2024 (Winter 2023/2024) and March 31, 2024, Through October 26, 2024 (Summer 2024)](https://www.indexdata.org/staffing-related-relief-concerning-operations-at-ronald-reagan-washington-national-airport-john-f-kennedy-international-airport-laguardia-airport-and-newark-liberty-international-airport-october/)** — `2023-09-20` | `3 Pages`
 - `[`2023-20316`]` **[IFR Altitudes; Miscellaneous Amendments](https://www.indexdata.org/ifr-altitudes-miscellaneous-amendments-17/)** — `2023-09-20` | `9 Pages`
 - `[`2023-20188`]` **[Airworthiness Directives; Viking Air Limited (Type Certificated Previously Held by Bombardier Inc. and de Havilland, Inc.) Airplanes](https://www.indexdata.org/airworthiness-directives-viking-air-limited-type-certificated-previously-held-by-bombardier-inc-and-de-havilland-inc-airplanes/)** — `2023-09-19` | `5 Pages`
 - `[`2023-20174`]` **[Airworthiness Directives; Airbus SAS Airplanes](https://www.indexdata.org/airworthiness-directives-airbus-sas-airplanes-306/)** — `2023-09-19` | `4 Pages`
@@ -674,9 +675,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-av
 - `[`2023-11199`]` **[Airworthiness Directives; The Boeing Company Airplanes](https://www.indexdata.org/airworthiness-directives-the-boeing-company-airplanes-305/)** — `2023-05-25` | `3 Pages`
 - `[`2023-11136`]` **[Airworthiness Directives; Sikorsky Aircraft Corporation Helicopters](https://www.indexdata.org/airworthiness-directives-sikorsky-aircraft-corporation-helicopters/)** — `2023-05-25` | `4 Pages`
 - `[`2023-11092`]` **[Amendment and Establishment of Air Traffic Service (ATS) Routes in the Vicinity of Devils Lake, ND](https://www.indexdata.org/amendment-and-establishment-of-air-traffic-service-ats-routes-in-the-vicinity-of-devils-lake-nd/)** — `2023-05-25` | `3 Pages`
-- `[`2023-11091`]` **[Airworthiness Directives; The Boeing Company Airplanes](https://www.indexdata.org/airworthiness-directives-the-boeing-company-airplanes-306/)** — `2023-05-25` | `4 Pages`
-- `[`2023-11085`]` **[Airworthiness Directives; The Boeing Company Airplanes](https://www.indexdata.org/airworthiness-directives-the-boeing-company-airplanes-302/)** — `2023-05-25` | `4 Pages`
-- `[`2023-11064`]` **[Airworthiness Directives; The Boeing Company Airplanes](https://www.indexdata.org/airworthiness-directives-the-boeing-company-airplanes-304/)** — `2023-05-25` | `5 Pages`
 
 ### [Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/environmental-protection-agency/](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
@@ -889,6 +887,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/environmen
 ### [Coast Guard](https://www.indexdata.org/united-states/coast-guard/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guard/](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 
+- `[`2023-20443`]` **[Safety Zone; Pacific Ocean; Santa Catalina Island, California](https://www.indexdata.org/safety-zone-pacific-ocean-santa-catalina-island-california/)** — `2023-09-20` | `3 Pages`
 - `[`2023-20223`]` **[Special Local Regulations; Clearwater Offshore Nationals/Race World Offshore; Gulf of Mexico; Clearwater, FL](https://www.indexdata.org/special-local-regulations-clearwater-offshore-nationals-race-world-offshore-gulf-of-mexico-clearwater-fl/)** — `2023-09-19` | `2 Pages`
 - `[`2023-20100`]` **[Security Zones; Corpus Christi Ship Channel, Corpus Christi, TX](https://www.indexdata.org/security-zones-corpus-christi-ship-channel-corpus-christi-tx/)** — `2023-09-18` | `3 Pages`
 - `[`2023-20099`]` **[Safety Zone; Bay St. Louis, MS](https://www.indexdata.org/safety-zone-bay-st-louis-ms-4/)** — `2023-09-15` | `3 Pages`
@@ -1036,6 +1035,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guar
 ### [National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
 
+- `[`2023-20324`]` **[Fisheries of the Caribbean, Gulf of Mexico, and South Atlantic; Snapper-Grouper Fishery of the South Atlantic; Amendment 53](https://www.indexdata.org/fisheries-of-the-caribbean-gulf-of-mexico-and-south-atlantic-snapper-grouper-fishery-of-the-south-atlantic-amendment-53/)** — `2023-09-21` | `13 Pages`
 - `[`2023-20301`]` **[Atlantic Highly Migratory Species; Adjustments to 2023 North Atlantic Albacore Tuna, North and South Atlantic Swordfish, and Atlantic Bluefin Tuna Reserve Category Quotas](https://www.indexdata.org/atlantic-highly-migratory-species-adjustments-to-2023-north-atlantic-albacore-tuna-north-and-south-atlantic-swordfish-and-atlantic-bluefin-tuna-reserve-category-quotas/)** — `2023-09-20` | `3 Pages`
 - `[`2023-20148`]` **[Atlantic Highly Migratory Species; Atlantic Bluefin Tuna Fisheries; General Category September Time Period Quota Transfer and Closure](https://www.indexdata.org/atlantic-highly-migratory-species-atlantic-bluefin-tuna-fisheries-general-category-september-time-period-quota-transfer-and-closure/)** — `2023-09-19` | `3 Pages`
 - `[`2023-20147`]` **[Taking of Marine Mammals Incidental to Commercial Fishing Operations; Atlantic Large Whale Take Reduction Plan Regulations](https://www.indexdata.org/taking-of-marine-mammals-incidental-to-commercial-fishing-operations-atlantic-large-whale-take-reduction-plan-regulations-2/)** — `2023-09-18` | `12 Pages`
@@ -1139,7 +1139,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/national-o
 - `[`2023-11383`]` **[Atlantic Highly Migratory Species; Atlantic Bluefin Tuna Fisheries; General Category Retention Limit Adjustment](https://www.indexdata.org/atlantic-highly-migratory-species-atlantic-bluefin-tuna-fisheries-general-category-retention-limit-adjustment-2/)** — `2023-05-30` | `3 Pages`
 - `[`2023-11366`]` **[Fisheries of the Caribbean, Gulf of Mexico, and South Atlantic; Snapper-Grouper Fishery of the South Atlantic Region; Amendment 51](https://www.indexdata.org/fisheries-of-the-caribbean-gulf-of-mexico-and-south-atlantic-snapper-grouper-fishery-of-the-south-atlantic-region-amendment-51-2/)** — `2023-05-30` | `6 Pages`
 - `[`2023-11218`]` **[Fisheries of the Caribbean, Gulf of Mexico, and South Atlantic; Snapper-Grouper Resources of the South Atlantic; 2023 Red Snapper Commercial and Recreational Fishing Seasons](https://www.indexdata.org/fisheries-of-the-caribbean-gulf-of-mexico-and-south-atlantic-snapper-grouper-resources-of-the-south-atlantic-2023-red-snapper-commercial-and-recreational-fishing-seasons/)** — `2023-05-25` | `2 Pages`
-- `[`2023-11079`]` **[Atlantic Highly Migratory Species (HMS); Atlantic Tunas General Category Restricted-Fishing Days (RFDs)](https://www.indexdata.org/atlantic-highly-migratory-species-hms-atlantic-tunas-general-category-restricted-fishing-days-rfds/)** — `2023-05-25` | `7 Pages`
 
 ### [Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-communications-commission/](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
@@ -1599,6 +1598,19 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-tr
 - `[`2023-13511`]` **[Premerger Notification; Reporting and Waiting Period Requirements](https://www.indexdata.org/premerger-notification-reporting-and-waiting-period-requirements-4/)** — `2023-06-29` | `41 Pages`
 - `[`2023-12148`]` **[Health Breach Notification Rule](https://www.indexdata.org/health-breach-notification-rule-2/)** — `2023-06-09` | `21 Pages`
 
+### [Surface Mining Reclamation and Enforcement Office](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/) | [RSS Feed](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/feed/)
+
+- `[`2023-20013`]` **[Kentucky Regulatory Program](https://www.indexdata.org/kentucky-regulatory-program-5/)** — `2023-09-21` | `5 Pages`
+- `[`2023-20350`]` **[Montana Regulatory Program](https://www.indexdata.org/montana-regulatory-program-16/)** — `2023-09-20` | `2 Pages`
+- `[`2023-20349`]` **[Montana Regulatory Program](https://www.indexdata.org/montana-regulatory-program-15/)** — `2023-09-20` | `2 Pages`
+- `[`2023-20348`]` **[Ohio Regulatory Program](https://www.indexdata.org/ohio-regulatory-program-4/)** — `2023-09-20` | `4 Pages`
+- `[`2023-20019`]` **[Missouri AML Plan](https://www.indexdata.org/missouri-aml-plan/)** — `2023-09-20` | `4 Pages`
+- `[`2023-20018`]` **[Texas Abandoned Mine Land Reclamation Plan and Regulations](https://www.indexdata.org/texas-abandoned-mine-land-reclamation-plan-and-regulations/)** — `2023-09-20` | `8 Pages`
+- `[`2023-16849`]` **[Montana Regulatory Program](https://www.indexdata.org/montana-regulatory-program-19/)** — `2023-08-07` | `3 Pages`
+- `[`2023-16848`]` **[Montana Regulatory Program](https://www.indexdata.org/montana-regulatory-program-18/)** — `2023-08-07` | `3 Pages`
+- `[`2023-16847`]` **[Montana Regulatory Program](https://www.indexdata.org/montana-regulatory-program-17/)** — `2023-08-07` | `3 Pages`
+
 ### [Consumer Product Safety Commission](https://www.indexdata.org/united-states/consumer-product-safety-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/consumer-product-safety-commission/](https://www.indexdata.org/united-states/consumer-product-safety-commission/) | [RSS Feed](https://www.indexdata.org/united-states/consumer-product-safety-commission/feed/)
 
@@ -1682,18 +1694,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/small-busi
 - `[`2023-13981`]` **[Small Business Investment Company Investment Diversification and Growth](https://www.indexdata.org/small-business-investment-company-investment-diversification-and-growth/)** — `2023-07-18` | `33 Pages`
 - `[`2023-13439`]` **[Veteran-Owned Small Business and Service-Disabled, Veteran-Owned Small Business-Certification; Correction](https://www.indexdata.org/veteran-owned-small-business-and-service-disabled-veteran-owned-small-business-certification-correction/)** — `2023-07-03` | `2 Pages`
 - `[`2023-12779`]` **[Disaster Assistance Loan Program Changes to Maximum Loan Amounts and Miscellaneous Updates](https://www.indexdata.org/disaster-assistance-loan-program-changes-to-maximum-loan-amounts-and-miscellaneous-updates/)** — `2023-06-16` | `7 Pages`
-
-### [Surface Mining Reclamation and Enforcement Office](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/) | [RSS Feed](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/feed/)
-
-- `[`2023-20350`]` **[Montana Regulatory Program](https://www.indexdata.org/montana-regulatory-program-16/)** — `2023-09-20` | `2 Pages`
-- `[`2023-20349`]` **[Montana Regulatory Program](https://www.indexdata.org/montana-regulatory-program-15/)** — `2023-09-20` | `2 Pages`
-- `[`2023-20348`]` **[Ohio Regulatory Program](https://www.indexdata.org/ohio-regulatory-program-4/)** — `2023-09-20` | `4 Pages`
-- `[`2023-20019`]` **[Missouri AML Plan](https://www.indexdata.org/missouri-aml-plan/)** — `2023-09-20` | `4 Pages`
-- `[`2023-20018`]` **[Texas Abandoned Mine Land Reclamation Plan and Regulations](https://www.indexdata.org/texas-abandoned-mine-land-reclamation-plan-and-regulations/)** — `2023-09-20` | `8 Pages`
-- `[`2023-16849`]` **[Montana Regulatory Program](https://www.indexdata.org/montana-regulatory-program-19/)** — `2023-08-07` | `3 Pages`
-- `[`2023-16848`]` **[Montana Regulatory Program](https://www.indexdata.org/montana-regulatory-program-18/)** — `2023-08-07` | `3 Pages`
-- `[`2023-16847`]` **[Montana Regulatory Program](https://www.indexdata.org/montana-regulatory-program-17/)** — `2023-08-07` | `3 Pages`
 
 ### [Copyright Office, Library of Congress](https://www.indexdata.org/united-states/copyright-office-library-of-congress/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/copyright-office-library-of-congress/](https://www.indexdata.org/united-states/copyright-office-library-of-congress/) | [RSS Feed](https://www.indexdata.org/united-states/copyright-office-library-of-congress/feed/)

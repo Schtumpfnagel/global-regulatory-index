@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,510` across `264` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,514` across `264` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | **[Part 3 (Current)]** | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md) | [Part 12](united-states-part-12.md)  
-**Last Automated Sync:** `2026-12-17 17:19 UTC`
+**Last Automated Sync:** `2026-12-17 17:42 UTC`
 
 ---
 
@@ -54,7 +54,7 @@
 - **[Commodity Futures Trading Commission](https://www.indexdata.org/united-states/commodity-futures-trading-commission/)** (`81` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/commodity-futures-trading-commission/) | [RSS Feed](https://www.indexdata.org/united-states/commodity-futures-trading-commission/feed/)
 - **[Land Management Bureau](https://www.indexdata.org/united-states/land-management-bureau/)** (`80` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/land-management-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/land-management-bureau/feed/)
 - **[State Department](https://www.indexdata.org/united-states/state-department/)** (`80` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/state-department/) | [RSS Feed](https://www.indexdata.org/united-states/state-department/feed/)
-- **[National Aeronautics and Space Administration (NASA)](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/)** (`70` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/) | [RSS Feed](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/feed/)
+- **[National Aeronautics and Space Administration (NASA)](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/)** (`74` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/) | [RSS Feed](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/feed/)
 - **[Federal Trade Commission](https://www.indexdata.org/united-states/federal-trade-commission/)** (`67` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-trade-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-trade-commission/feed/)
 - **[Centers for Disease Control and Prevention (CDC)](https://www.indexdata.org/united-states/centers-for-disease-control-and-prevention-cdc/)** (`66` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/centers-for-disease-control-and-prevention-cdc/) | [RSS Feed](https://www.indexdata.org/united-states/centers-for-disease-control-and-prevention-cdc/feed/)
 - **[Occupational Safety and Health Administration](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/)** (`66` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/) | [RSS Feed](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/feed/)
@@ -280,11 +280,13 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 16,510)
+## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 16,514)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
 
+- `[`2026-16274`]` **[Establishment of Class E Airspace; Coleman, TX](https://www.indexdata.org/establishment-of-class-e-airspace-coleman-tx-2/)** — `2026-08-10` | `3 Pages`
+- `[`2026-16272`]` **[Removal of FAA Third-Class Medical Certificate Requirement for Military Pilot Trainees](https://www.indexdata.org/removal-of-faa-third-class-medical-certificate-requirement-for-military-pilot-trainees/)** — `2026-08-10` | `6 Pages`
 - `[`2026-16258`]` **[Establishment of Class E Airspace; Havana, IL](https://www.indexdata.org/establishment-of-class-e-airspace-havana-il-2/)** — `2026-08-10` | `2 Pages`
 - `[`2026-16249`]` **[Amendment of United States Area Navigation Route T-373 in the Vicinity of King Salmon, Alaska](https://www.indexdata.org/amendment-of-united-states-area-navigation-route-t-373-in-the-vicinity-of-king-salmon-alaska/)** — `2026-08-10` | `2 Pages`
 - `[`2026-16159`]` **[Revocation of Class E Airspace; Lake Geneva, WI](https://www.indexdata.org/revocation-of-class-e-airspace-lake-geneva-wi/)** — `2026-08-07` | `2 Pages`
@@ -1149,50 +1151,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-co
 - `[`2026-08433`]` **[Review of the Commission's Rules Governing the 896-901/935-940 MHz Band; Correction](https://www.indexdata.org/review-of-the-commissions-rules-governing-the-896-901-935-940-mhz-band-correction/)** — `2026-04-30` | `2 Pages`
 - `[`2026-08423`]` **[Radio Broadcasting Services; Enterprise, Orderville, and Page, Utah](https://www.indexdata.org/radio-broadcasting-services-enterprise-orderville-and-page-utah/)** — `2026-04-30` | `2 Pages`
 
-### [Pipeline and Hazardous Materials Safety Administration](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/) | [RSS Feed](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/feed/)
-
-- `[`2026-16111`]` **[Hazardous Materials: Allowing Fireworks Certification Agencies (FCAs) To Approve Professional Fireworks](https://www.indexdata.org/hazardous-materials-allowing-fireworks-certification-agencies-fcas-to-approve-professional-fireworks/)** — `2026-08-07` | `7 Pages`
-- `[`2026-15823`]` **[Hazardous Materials: Reducing Burdens on Domestic Companies Using Battery-Powered Equipment in Trades](https://www.indexdata.org/hazardous-materials-reducing-burdens-on-domestic-companies-using-battery-powered-equipment-in-trades/)** — `2026-08-04` | `5 Pages`
-- `[`2026-15820`]` **[Hazardous Materials: Adoption of Department of Transportation Special Permit 21478](https://www.indexdata.org/hazardous-materials-adoption-of-department-of-transportation-special-permit-21478/)** — `2026-08-04` | `6 Pages`
-- `[`2026-15819`]` **[Hazardous Materials: Adoption of Department of Transportation Special Permit 14175](https://www.indexdata.org/hazardous-materials-adoption-of-department-of-transportation-special-permit-14175/)** — `2026-08-04` | `5 Pages`
-- `[`2026-15818`]` **[Hazardous Materials: Adoption of Department of Transportation Special Permit 21379](https://www.indexdata.org/hazardous-materials-adoption-of-department-of-transportation-special-permit-21379/)** — `2026-08-04` | `6 Pages`
-- `[`2026-15817`]` **[Hazardous Materials: Adoption of Department of Transportation Special Permit 21287](https://www.indexdata.org/hazardous-materials-adoption-of-department-of-transportation-special-permit-21287/)** — `2026-08-04` | `6 Pages`
-- `[`2026-15816`]` **[Hazardous Materials: Adoption of Department of Transportation Special Permits 12412 and 11646 Into the Hazardous Materials Regulations](https://www.indexdata.org/hazardous-materials-adoption-of-department-of-transportation-special-permits-12412-and-11646-into-the-hazardous-materials-regulations/)** — `2026-08-04` | `6 Pages`
-- `[`2026-15815`]` **[Hazardous Materials: Removing Burdensome Rail Reporting Requirements](https://www.indexdata.org/hazardous-materials-removing-burdensome-rail-reporting-requirements/)** — `2026-08-04` | `6 Pages`
-- `[`2026-15814`]` **[Hazardous Materials: Reduce Training Burdens for America's Farmers](https://www.indexdata.org/hazardous-materials-reduce-training-burdens-for-americas-farmers/)** — `2026-08-04` | `4 Pages`
-- `[`2026-15813`]` **[Hazardous Materials: Reducing Recordkeeping Requirements for Domestic Carriers](https://www.indexdata.org/hazardous-materials-reducing-recordkeeping-requirements-for-domestic-carriers/)** — `2026-08-04` | `4 Pages`
-- `[`2026-15812`]` **[Hazardous Materials: Modernizing Payments To and From America's Bank Account](https://www.indexdata.org/hazardous-materials-modernizing-payments-to-and-from-americas-bank-account/)** — `2026-08-04` | `4 Pages`
-- `[`2026-15811`]` **[Hazardous Materials: Improving Efficiencies for Special Permits and Approvals Renewals](https://www.indexdata.org/hazardous-materials-improving-efficiencies-for-special-permits-and-approvals-renewals/)** — `2026-08-04` | `5 Pages`
-- `[`2026-15810`]` **[Hazardous Materials: Reducing Burdens by Allowing Continued Use of Department of Transportation Special Permit Packagings](https://www.indexdata.org/hazardous-materials-reducing-burdens-by-allowing-continued-use-of-department-of-transportation-special-permit-packagings/)** — `2026-08-04` | `6 Pages`
-- `[`2026-15809`]` **[Hazardous Materials: Remove Redundant List of U.S. EPA CERCLA Hazardous Substances](https://www.indexdata.org/hazardous-materials-remove-redundant-list-of-u-s-epa-cercla-hazardous-substances/)** — `2026-08-04` | `6 Pages`
-- `[`2026-15808`]` **[Hazardous Materials: Reducing Undue Paperwork Burdens to Domestic Carriers](https://www.indexdata.org/hazardous-materials-reducing-undue-paperwork-burdens-to-domestic-carriers/)** — `2026-08-04` | `5 Pages`
-- `[`2026-15805`]` **[Hazardous Materials: Reducing Costs to Domestic Shippers and Carriers of Limited Quantities](https://www.indexdata.org/hazardous-materials-reducing-costs-to-domestic-shippers-and-carriers-of-limited-quantities/)** — `2026-08-04` | `4 Pages`
-- `[`2026-15803`]` **[Hazardous Materials: Reducing Burdens on Domestic Aerosol Shippers](https://www.indexdata.org/hazardous-materials-reducing-burdens-on-domestic-aerosol-shippers/)** — `2026-08-04` | `5 Pages`
-- `[`2026-15583`]` **[Pipeline Safety: Standards Update-ASTM A333/A333M](https://www.indexdata.org/pipeline-safety-standards-update-astm-a333-a333m/)** — `2026-07-31` | `2 Pages`
-- `[`2026-15581`]` **[Pipeline Safety: Standards Update-ASTM A372/A372M](https://www.indexdata.org/pipeline-safety-standards-update-astm-a372-a372m/)** — `2026-07-31` | `2 Pages`
-- `[`2026-15577`]` **[Pipeline Safety: Standards Update-ASTM F2767](https://www.indexdata.org/pipeline-safety-standards-update-astm-f2767/)** — `2026-07-31` | `2 Pages`
-- `[`2026-15572`]` **[Pipeline Safety: Standards Update-NFPA 59](https://www.indexdata.org/pipeline-safety-standards-update-nfpa-59/)** — `2026-07-31` | `2 Pages`
-- `[`2026-15569`]` **[Pipeline Safety: Electronic Retention of Part 194 Response Plans](https://www.indexdata.org/pipeline-safety-electronic-retention-of-part-194-response-plans/)** — `2026-07-31` | `2 Pages`
-- `[`2026-14193`]` **[Pipeline Safety: Crimson Pipeline LP's Petition for Declaratory Order Regarding the Requirements for Baseline Integrity Assessments](https://www.indexdata.org/pipeline-safety-crimson-pipeline-lps-petition-for-declaratory-order-regarding-the-requirements-for-baseline-integrity-assessments/)** — `2026-07-14` | `2 Pages`
-- `[`2026-13805`]` **[Pipeline Safety: Repair Criteria for Hazardous Liquid and Gas Transmission Pipelines](https://www.indexdata.org/pipeline-safety-repair-criteria-for-hazardous-liquid-and-gas-transmission-pipelines/)** — `2026-07-08` | `35 Pages`
-- `[`2026-10969`]` **[Pipeline Safety: Breakout Tank Inspection Rule](https://www.indexdata.org/pipeline-safety-breakout-tank-inspection-rule/)** — `2026-06-02` | `9 Pages`
-- `[`2026-10962`]` **[Hazardous Materials: Streamlining Requirements for the Approval of Certain Energetic Materials](https://www.indexdata.org/hazardous-materials-streamlining-requirements-for-the-approval-of-certain-energetic-materials/)** — `2026-06-02` | `18 Pages`
-- `[`2026-10782`]` **[Pipeline Safety: Class Location Change Requirements; Correction](https://www.indexdata.org/pipeline-safety-class-location-change-requirements-correction/)** — `2026-05-29` | `3 Pages`
-- `[`2026-08144`]` **[Administrative Rulemaking, Guidance, and Enforcement Procedures](https://www.indexdata.org/administrative-rulemaking-guidance-and-enforcement-procedures/)** — `2026-04-27` | `24 Pages`
-- `[`2026-08083`]` **[Pipeline Safety: Eliminating Limitations on Welders and Welding Operators](https://www.indexdata.org/pipeline-safety-eliminating-limitations-on-welders-and-welding-operators/)** — `2026-04-24` | `4 Pages`
-- `[`2026-08082`]` **[Pipeline Safety: Adjustment to OPID Notifications for Construction](https://www.indexdata.org/pipeline-safety-adjustment-to-opid-notifications-for-construction/)** — `2026-04-24` | `6 Pages`
-- `[`2026-08081`]` **[Pipeline Safety: Adjust Annual Report Deadlines](https://www.indexdata.org/pipeline-safety-adjust-annual-report-deadlines/)** — `2026-04-24` | `5 Pages`
-- `[`2026-08080`]` **[Pipeline Safety: Integration of Innovative Remote Sensing Technologies for Right-of-Way Patrols on Gas and Hazardous Liquid Pipelines](https://www.indexdata.org/pipeline-safety-integration-of-innovative-remote-sensing-technologies-for-right-of-way-patrols-on-gas-and-hazardous-liquid-pipelines/)** — `2026-04-24` | `5 Pages`
-- `[`2026-08079`]` **[Pipeline Safety: Property Damage Definition for Reporting Incidents on Gas Pipelines and Accidents on Hazardous Liquid and Carbon Dioxide Pipelines](https://www.indexdata.org/pipeline-safety-property-damage-definition-for-reporting-incidents-on-gas-pipelines-and-accidents-on-hazardous-liquid-and-carbon-dioxide-pipelines/)** — `2026-04-24` | `5 Pages`
-- `[`2026-08078`]` **[Administrative Rulemaking: Regulatory Procedures](https://www.indexdata.org/administrative-rulemaking-regulatory-procedures/)** — `2026-04-24` | `5 Pages`
-- `[`2026-08077`]` **[Pipeline Safety: Hazardous Liquid Valve Maintenance Schedule](https://www.indexdata.org/pipeline-safety-hazardous-liquid-valve-maintenance-schedule/)** — `2026-04-24` | `4 Pages`
-- `[`2026-08076`]` **[Pipeline Safety: Timeframe To Make RMVs Operational](https://www.indexdata.org/pipeline-safety-timeframe-to-make-rmvs-operational/)** — `2026-04-24` | `5 Pages`
-- `[`2026-08075`]` **[Pipeline Safety: Standards Update-NFPA 59](https://www.indexdata.org/pipeline-safety-standards-update-nfpa-59-2/)** — `2026-04-24` | `4 Pages`
-- `[`2026-08074`]` **[Pipeline Safety: Clarifying Hazardous Liquid Pipeline Integrity Management Guidance](https://www.indexdata.org/pipeline-safety-clarifying-hazardous-liquid-pipeline-integrity-management-guidance/)** — `2026-04-24` | `4 Pages`
-- `[`2026-08073`]` **[Pipeline Safety: Standards Update-ASTM A53/A53M](https://www.indexdata.org/pipeline-safety-standards-update-astm-a53-a53m/)** — `2026-04-24` | `5 Pages`
-- `[`2026-08072`]` **[Pipeline Safety: Standards Update-NFPA 58](https://www.indexdata.org/pipeline-safety-standards-update-nfpa-58/)** — `2026-04-24` | `5 Pages`
-
 ### [Alcohol, Tobacco, Firearms, and Explosives Bureau](https://www.indexdata.org/united-states/alcohol-tobacco-firearms-and-explosives-bureau/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/alcohol-tobacco-firearms-and-explosives-bureau/](https://www.indexdata.org/united-states/alcohol-tobacco-firearms-and-explosives-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/alcohol-tobacco-firearms-and-explosives-bureau/feed/)
 
@@ -1232,6 +1190,46 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/alcohol-to
 - `[`2026-08914`]` **[Importing Training Rounds](https://www.indexdata.org/importing-training-rounds/)** — `2026-05-06` | `9 Pages`
 - `[`2026-08912`]` **[Removing CLEO Notification Under the National Firearms Act](https://www.indexdata.org/removing-cleo-notification-under-the-national-firearms-act/)** — `2026-05-06` | `8 Pages`
 - `[`2026-08911`]` **[Update to Proscribed Countries for Import Restrictions](https://www.indexdata.org/update-to-proscribed-countries-for-import-restrictions/)** — `2026-05-06` | `6 Pages`
+
+### [Pipeline and Hazardous Materials Safety Administration](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/) | [RSS Feed](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/feed/)
+
+- `[`2026-16111`]` **[Hazardous Materials: Allowing Fireworks Certification Agencies (FCAs) To Approve Professional Fireworks](https://www.indexdata.org/hazardous-materials-allowing-fireworks-certification-agencies-fcas-to-approve-professional-fireworks/)** — `2026-08-07` | `7 Pages`
+- `[`2026-15823`]` **[Hazardous Materials: Reducing Burdens on Domestic Companies Using Battery-Powered Equipment in Trades](https://www.indexdata.org/hazardous-materials-reducing-burdens-on-domestic-companies-using-battery-powered-equipment-in-trades/)** — `2026-08-04` | `5 Pages`
+- `[`2026-15820`]` **[Hazardous Materials: Adoption of Department of Transportation Special Permit 21478](https://www.indexdata.org/hazardous-materials-adoption-of-department-of-transportation-special-permit-21478/)** — `2026-08-04` | `6 Pages`
+- `[`2026-15819`]` **[Hazardous Materials: Adoption of Department of Transportation Special Permit 14175](https://www.indexdata.org/hazardous-materials-adoption-of-department-of-transportation-special-permit-14175/)** — `2026-08-04` | `5 Pages`
+- `[`2026-15818`]` **[Hazardous Materials: Adoption of Department of Transportation Special Permit 21379](https://www.indexdata.org/hazardous-materials-adoption-of-department-of-transportation-special-permit-21379/)** — `2026-08-04` | `6 Pages`
+- `[`2026-15817`]` **[Hazardous Materials: Adoption of Department of Transportation Special Permit 21287](https://www.indexdata.org/hazardous-materials-adoption-of-department-of-transportation-special-permit-21287/)** — `2026-08-04` | `6 Pages`
+- `[`2026-15816`]` **[Hazardous Materials: Adoption of Department of Transportation Special Permits 12412 and 11646 Into the Hazardous Materials Regulations](https://www.indexdata.org/hazardous-materials-adoption-of-department-of-transportation-special-permits-12412-and-11646-into-the-hazardous-materials-regulations/)** — `2026-08-04` | `6 Pages`
+- `[`2026-15815`]` **[Hazardous Materials: Removing Burdensome Rail Reporting Requirements](https://www.indexdata.org/hazardous-materials-removing-burdensome-rail-reporting-requirements/)** — `2026-08-04` | `6 Pages`
+- `[`2026-15814`]` **[Hazardous Materials: Reduce Training Burdens for America's Farmers](https://www.indexdata.org/hazardous-materials-reduce-training-burdens-for-americas-farmers/)** — `2026-08-04` | `4 Pages`
+- `[`2026-15813`]` **[Hazardous Materials: Reducing Recordkeeping Requirements for Domestic Carriers](https://www.indexdata.org/hazardous-materials-reducing-recordkeeping-requirements-for-domestic-carriers/)** — `2026-08-04` | `4 Pages`
+- `[`2026-15812`]` **[Hazardous Materials: Modernizing Payments To and From America's Bank Account](https://www.indexdata.org/hazardous-materials-modernizing-payments-to-and-from-americas-bank-account/)** — `2026-08-04` | `4 Pages`
+- `[`2026-15811`]` **[Hazardous Materials: Improving Efficiencies for Special Permits and Approvals Renewals](https://www.indexdata.org/hazardous-materials-improving-efficiencies-for-special-permits-and-approvals-renewals/)** — `2026-08-04` | `5 Pages`
+- `[`2026-15810`]` **[Hazardous Materials: Reducing Burdens by Allowing Continued Use of Department of Transportation Special Permit Packagings](https://www.indexdata.org/hazardous-materials-reducing-burdens-by-allowing-continued-use-of-department-of-transportation-special-permit-packagings/)** — `2026-08-04` | `6 Pages`
+- `[`2026-15809`]` **[Hazardous Materials: Remove Redundant List of U.S. EPA CERCLA Hazardous Substances](https://www.indexdata.org/hazardous-materials-remove-redundant-list-of-u-s-epa-cercla-hazardous-substances/)** — `2026-08-04` | `6 Pages`
+- `[`2026-15808`]` **[Hazardous Materials: Reducing Undue Paperwork Burdens to Domestic Carriers](https://www.indexdata.org/hazardous-materials-reducing-undue-paperwork-burdens-to-domestic-carriers/)** — `2026-08-04` | `5 Pages`
+- `[`2026-15805`]` **[Hazardous Materials: Reducing Costs to Domestic Shippers and Carriers of Limited Quantities](https://www.indexdata.org/hazardous-materials-reducing-costs-to-domestic-shippers-and-carriers-of-limited-quantities/)** — `2026-08-04` | `4 Pages`
+- `[`2026-15803`]` **[Hazardous Materials: Reducing Burdens on Domestic Aerosol Shippers](https://www.indexdata.org/hazardous-materials-reducing-burdens-on-domestic-aerosol-shippers/)** — `2026-08-04` | `5 Pages`
+- `[`2026-15583`]` **[Pipeline Safety: Standards Update-ASTM A333/A333M](https://www.indexdata.org/pipeline-safety-standards-update-astm-a333-a333m/)** — `2026-07-31` | `2 Pages`
+- `[`2026-15581`]` **[Pipeline Safety: Standards Update-ASTM A372/A372M](https://www.indexdata.org/pipeline-safety-standards-update-astm-a372-a372m/)** — `2026-07-31` | `2 Pages`
+- `[`2026-15577`]` **[Pipeline Safety: Standards Update-ASTM F2767](https://www.indexdata.org/pipeline-safety-standards-update-astm-f2767/)** — `2026-07-31` | `2 Pages`
+- `[`2026-15572`]` **[Pipeline Safety: Standards Update-NFPA 59](https://www.indexdata.org/pipeline-safety-standards-update-nfpa-59/)** — `2026-07-31` | `2 Pages`
+- `[`2026-15569`]` **[Pipeline Safety: Electronic Retention of Part 194 Response Plans](https://www.indexdata.org/pipeline-safety-electronic-retention-of-part-194-response-plans/)** — `2026-07-31` | `2 Pages`
+- `[`2026-14193`]` **[Pipeline Safety: Crimson Pipeline LP's Petition for Declaratory Order Regarding the Requirements for Baseline Integrity Assessments](https://www.indexdata.org/pipeline-safety-crimson-pipeline-lps-petition-for-declaratory-order-regarding-the-requirements-for-baseline-integrity-assessments/)** — `2026-07-14` | `2 Pages`
+- `[`2026-13805`]` **[Pipeline Safety: Repair Criteria for Hazardous Liquid and Gas Transmission Pipelines](https://www.indexdata.org/pipeline-safety-repair-criteria-for-hazardous-liquid-and-gas-transmission-pipelines/)** — `2026-07-08` | `35 Pages`
+- `[`2026-10969`]` **[Pipeline Safety: Breakout Tank Inspection Rule](https://www.indexdata.org/pipeline-safety-breakout-tank-inspection-rule/)** — `2026-06-02` | `9 Pages`
+- `[`2026-10962`]` **[Hazardous Materials: Streamlining Requirements for the Approval of Certain Energetic Materials](https://www.indexdata.org/hazardous-materials-streamlining-requirements-for-the-approval-of-certain-energetic-materials/)** — `2026-06-02` | `18 Pages`
+- `[`2026-10782`]` **[Pipeline Safety: Class Location Change Requirements; Correction](https://www.indexdata.org/pipeline-safety-class-location-change-requirements-correction/)** — `2026-05-29` | `3 Pages`
+- `[`2026-08144`]` **[Administrative Rulemaking, Guidance, and Enforcement Procedures](https://www.indexdata.org/administrative-rulemaking-guidance-and-enforcement-procedures/)** — `2026-04-27` | `24 Pages`
+- `[`2026-08083`]` **[Pipeline Safety: Eliminating Limitations on Welders and Welding Operators](https://www.indexdata.org/pipeline-safety-eliminating-limitations-on-welders-and-welding-operators/)** — `2026-04-24` | `4 Pages`
+- `[`2026-08082`]` **[Pipeline Safety: Adjustment to OPID Notifications for Construction](https://www.indexdata.org/pipeline-safety-adjustment-to-opid-notifications-for-construction/)** — `2026-04-24` | `6 Pages`
+- `[`2026-08081`]` **[Pipeline Safety: Adjust Annual Report Deadlines](https://www.indexdata.org/pipeline-safety-adjust-annual-report-deadlines/)** — `2026-04-24` | `5 Pages`
+- `[`2026-08080`]` **[Pipeline Safety: Integration of Innovative Remote Sensing Technologies for Right-of-Way Patrols on Gas and Hazardous Liquid Pipelines](https://www.indexdata.org/pipeline-safety-integration-of-innovative-remote-sensing-technologies-for-right-of-way-patrols-on-gas-and-hazardous-liquid-pipelines/)** — `2026-04-24` | `5 Pages`
+- `[`2026-08079`]` **[Pipeline Safety: Property Damage Definition for Reporting Incidents on Gas Pipelines and Accidents on Hazardous Liquid and Carbon Dioxide Pipelines](https://www.indexdata.org/pipeline-safety-property-damage-definition-for-reporting-incidents-on-gas-pipelines-and-accidents-on-hazardous-liquid-and-carbon-dioxide-pipelines/)** — `2026-04-24` | `5 Pages`
+- `[`2026-08078`]` **[Administrative Rulemaking: Regulatory Procedures](https://www.indexdata.org/administrative-rulemaking-regulatory-procedures/)** — `2026-04-24` | `5 Pages`
+- `[`2026-08077`]` **[Pipeline Safety: Hazardous Liquid Valve Maintenance Schedule](https://www.indexdata.org/pipeline-safety-hazardous-liquid-valve-maintenance-schedule/)** — `2026-04-24` | `4 Pages`
+- `[`2026-08076`]` **[Pipeline Safety: Timeframe To Make RMVs Operational](https://www.indexdata.org/pipeline-safety-timeframe-to-make-rmvs-operational/)** — `2026-04-24` | `5 Pages`
 
 ### [Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/fish-and-wildlife-service/](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
@@ -1339,6 +1337,29 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/drug-enfor
 - `[`2026-08176`]` **[Schedules of Controlled Substances: Rescheduling of Food and Drug Administration Approved Products Containing Marijuana From Schedule I to Schedule III; Corresponding Change to Permit Requirements](https://www.indexdata.org/schedules-of-controlled-substances-rescheduling-of-food-and-drug-administration-approved-products-containing-marijuana-from-schedule-i-to-schedule-iii-corresponding-change-to-permit-requirements/)** — `2026-04-28` | `10 Pages`
 - `[`2026-08104`]` **[Schedules of Controlled Substances: Placement of MDMB-4en-PINACA in Schedule I](https://www.indexdata.org/schedules-of-controlled-substances-placement-of-mdmb-4en-pinaca-in-schedule-i/)** — `2026-04-24` | `6 Pages`
 
+### [Internal Revenue Service](https://www.indexdata.org/united-states/internal-revenue-service/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/internal-revenue-service/](https://www.indexdata.org/united-states/internal-revenue-service/) | [RSS Feed](https://www.indexdata.org/united-states/internal-revenue-service/feed/)
+
+- `[`2026-16269`]` **[Backup Withholding on Third Party Network Transactions](https://www.indexdata.org/backup-withholding-on-third-party-network-transactions/)** — `2026-08-10` | `5 Pages`
+- `[`2026-15614`]` **[Section 898(c) Transition Rule for Allocating Foreign Taxes and Section 960(d)(4) Foreign Tax Credit Disallowance](https://www.indexdata.org/section-898c-transition-rule-for-allocating-foreign-taxes-and-section-960d4-foreign-tax-credit-disallowance/)** — `2026-08-03` | `14 Pages`
+- `[`2026-13925`]` **[Revising Qualified Domestic Trust Regulations Under Section 2056A To Update Outdated References and Procedures](https://www.indexdata.org/revising-qualified-domestic-trust-regulations-under-section-2056a-to-update-outdated-references-and-procedures/)** — `2026-07-10` | `8 Pages`
+- `[`2026-13851`]` **[Charitable Remainder Annuity Trust Listed Transaction](https://www.indexdata.org/charitable-remainder-annuity-trust-listed-transaction/)** — `2026-07-09` | `4 Pages`
+- `[`2026-13830`]` **[Information Reporting and Transfer for Valuable Consideration Rules for Section 1035 Exchanges of Life Insurance and Certain Other Life Insurance Contract Transactions](https://www.indexdata.org/information-reporting-and-transfer-for-valuable-consideration-rules-for-section-1035-exchanges-of-life-insurance-and-certain-other-life-insurance-contract-transactions/)** — `2026-07-09` | `9 Pages`
+- `[`2026-13370`]` **[Increase in Threshold for Requiring Information Reporting With Respect to Certain Payees; Extension and Modification of Limitation on Wagering Losses; Hearing](https://www.indexdata.org/increase-in-threshold-for-requiring-information-reporting-with-respect-to-certain-payees-extension-and-modification-of-limitation-on-wagering-losses-hearing/)** — `2026-07-02` | `2 Pages`
+- `[`2026-11343`]` **[Trump Accounts; Hearing](https://www.indexdata.org/trump-accounts-hearing/)** — `2026-06-05` | `2 Pages`
+- `[`2026-11140`]` **[Federal Independent Dispute Resolution Operations](https://www.indexdata.org/federal-independent-dispute-resolution-operations/)** — `2026-06-04` | `182 Pages`
+- `[`2026-11102`]` **[Guidance on Tax-Exempt Refunding Bonds; Hearing](https://www.indexdata.org/guidance-on-tax-exempt-refunding-bonds-hearing/)** — `2026-06-03` | `2 Pages`
+- `[`2026-10963`]` **[Estate Tax Closing Letter User Fee Update](https://www.indexdata.org/estate-tax-closing-letter-user-fee-update-2/)** — `2026-06-02` | `3 Pages`
+- `[`2026-10841`]` **[Income of Foreign Governments and of International Organizations](https://www.indexdata.org/income-of-foreign-governments-and-of-international-organizations/)** — `2026-06-01` | `4 Pages`
+- `[`2026-10116`]` **[Returns Relating to Sales or Exchanges of Certain Partnership Interests](https://www.indexdata.org/returns-relating-to-sales-or-exchanges-of-certain-partnership-interests/)** — `2026-05-20` | `4 Pages`
+- `[`2026-09941`]` **[Electronic Furnishing of Payee Statements Regarding Digital Asset Sales by Brokers; Hearing](https://www.indexdata.org/electronic-furnishing-of-payee-statements-regarding-digital-asset-sales-by-brokers-hearing/)** — `2026-05-18` | `2 Pages`
+- `[`2026-09479`]` **[Excepted Fertility Benefits](https://www.indexdata.org/excepted-fertility-benefits/)** — `2026-05-13` | `34 Pages`
+- `[`2026-09141`]` **[Section 45Z Clean Fuel Production Credit; Hearing](https://www.indexdata.org/section-45z-clean-fuel-production-credit-hearing/)** — `2026-05-08` | `2 Pages`
+- `[`2026-08613`]` **[Treatment of Income From Indian Fishing Rights-Related Activity as Compensation](https://www.indexdata.org/treatment-of-income-from-indian-fishing-rights-related-activity-as-compensation/)** — `2026-05-04` | `4 Pages`
+- `[`2026-08546`]` **[Section 6435 Payments; Refunds for Previously Taxed Dyed Fuel](https://www.indexdata.org/section-6435-payments-refunds-for-previously-taxed-dyed-fuel/)** — `2026-05-01` | `3 Pages`
+- `[`2026-08545`]` **[Section 6435 Payments; Refunds for Previously Taxed Dyed Fuel](https://www.indexdata.org/section-6435-payments-refunds-for-previously-taxed-dyed-fuel-2/)** — `2026-05-01` | `7 Pages`
+- `[`2026-08344`]` **[Section 45Z Clean Fuel Production Credit; Hearing](https://www.indexdata.org/section-45z-clean-fuel-production-credit-hearing-2/)** — `2026-04-29` | `2 Pages`
+
 ### [Personnel Management Office](https://www.indexdata.org/united-states/personnel-management-office/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/personnel-management-office/](https://www.indexdata.org/united-states/personnel-management-office/) | [RSS Feed](https://www.indexdata.org/united-states/personnel-management-office/feed/)
 
@@ -1361,28 +1382,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/personnel-
 - `[`2026-11182`]` **[Prevailing Rate Systems; Redefinition of the Raven Rock Mountain Complex to the Washington-Baltimore-Arlington Federal Wage System Wage Area](https://www.indexdata.org/prevailing-rate-systems-redefinition-of-the-raven-rock-mountain-complex-to-the-washington-baltimore-arlington-federal-wage-system-wage-area/)** — `2026-06-04` | `6 Pages`
 - `[`2026-11022`]` **[Federal Employees Health Benefits Program: Verification Requirements for Family Member Coverage](https://www.indexdata.org/federal-employees-health-benefits-program-verification-requirements-for-family-member-coverage/)** — `2026-06-02` | `6 Pages`
 - `[`2026-10552`]` **[Elimination of Time-in-Grade](https://www.indexdata.org/elimination-of-time-in-grade-2/)** — `2026-05-28` | `5 Pages`
-
-### [Internal Revenue Service](https://www.indexdata.org/united-states/internal-revenue-service/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/internal-revenue-service/](https://www.indexdata.org/united-states/internal-revenue-service/) | [RSS Feed](https://www.indexdata.org/united-states/internal-revenue-service/feed/)
-
-- `[`2026-15614`]` **[Section 898(c) Transition Rule for Allocating Foreign Taxes and Section 960(d)(4) Foreign Tax Credit Disallowance](https://www.indexdata.org/section-898c-transition-rule-for-allocating-foreign-taxes-and-section-960d4-foreign-tax-credit-disallowance/)** — `2026-08-03` | `14 Pages`
-- `[`2026-13925`]` **[Revising Qualified Domestic Trust Regulations Under Section 2056A To Update Outdated References and Procedures](https://www.indexdata.org/revising-qualified-domestic-trust-regulations-under-section-2056a-to-update-outdated-references-and-procedures/)** — `2026-07-10` | `8 Pages`
-- `[`2026-13851`]` **[Charitable Remainder Annuity Trust Listed Transaction](https://www.indexdata.org/charitable-remainder-annuity-trust-listed-transaction/)** — `2026-07-09` | `4 Pages`
-- `[`2026-13830`]` **[Information Reporting and Transfer for Valuable Consideration Rules for Section 1035 Exchanges of Life Insurance and Certain Other Life Insurance Contract Transactions](https://www.indexdata.org/information-reporting-and-transfer-for-valuable-consideration-rules-for-section-1035-exchanges-of-life-insurance-and-certain-other-life-insurance-contract-transactions/)** — `2026-07-09` | `9 Pages`
-- `[`2026-13370`]` **[Increase in Threshold for Requiring Information Reporting With Respect to Certain Payees; Extension and Modification of Limitation on Wagering Losses; Hearing](https://www.indexdata.org/increase-in-threshold-for-requiring-information-reporting-with-respect-to-certain-payees-extension-and-modification-of-limitation-on-wagering-losses-hearing/)** — `2026-07-02` | `2 Pages`
-- `[`2026-11343`]` **[Trump Accounts; Hearing](https://www.indexdata.org/trump-accounts-hearing/)** — `2026-06-05` | `2 Pages`
-- `[`2026-11140`]` **[Federal Independent Dispute Resolution Operations](https://www.indexdata.org/federal-independent-dispute-resolution-operations/)** — `2026-06-04` | `182 Pages`
-- `[`2026-11102`]` **[Guidance on Tax-Exempt Refunding Bonds; Hearing](https://www.indexdata.org/guidance-on-tax-exempt-refunding-bonds-hearing/)** — `2026-06-03` | `2 Pages`
-- `[`2026-10963`]` **[Estate Tax Closing Letter User Fee Update](https://www.indexdata.org/estate-tax-closing-letter-user-fee-update-2/)** — `2026-06-02` | `3 Pages`
-- `[`2026-10841`]` **[Income of Foreign Governments and of International Organizations](https://www.indexdata.org/income-of-foreign-governments-and-of-international-organizations/)** — `2026-06-01` | `4 Pages`
-- `[`2026-10116`]` **[Returns Relating to Sales or Exchanges of Certain Partnership Interests](https://www.indexdata.org/returns-relating-to-sales-or-exchanges-of-certain-partnership-interests/)** — `2026-05-20` | `4 Pages`
-- `[`2026-09941`]` **[Electronic Furnishing of Payee Statements Regarding Digital Asset Sales by Brokers; Hearing](https://www.indexdata.org/electronic-furnishing-of-payee-statements-regarding-digital-asset-sales-by-brokers-hearing/)** — `2026-05-18` | `2 Pages`
-- `[`2026-09479`]` **[Excepted Fertility Benefits](https://www.indexdata.org/excepted-fertility-benefits/)** — `2026-05-13` | `34 Pages`
-- `[`2026-09141`]` **[Section 45Z Clean Fuel Production Credit; Hearing](https://www.indexdata.org/section-45z-clean-fuel-production-credit-hearing/)** — `2026-05-08` | `2 Pages`
-- `[`2026-08613`]` **[Treatment of Income From Indian Fishing Rights-Related Activity as Compensation](https://www.indexdata.org/treatment-of-income-from-indian-fishing-rights-related-activity-as-compensation/)** — `2026-05-04` | `4 Pages`
-- `[`2026-08546`]` **[Section 6435 Payments; Refunds for Previously Taxed Dyed Fuel](https://www.indexdata.org/section-6435-payments-refunds-for-previously-taxed-dyed-fuel/)** — `2026-05-01` | `3 Pages`
-- `[`2026-08545`]` **[Section 6435 Payments; Refunds for Previously Taxed Dyed Fuel](https://www.indexdata.org/section-6435-payments-refunds-for-previously-taxed-dyed-fuel-2/)** — `2026-05-01` | `7 Pages`
-- `[`2026-08344`]` **[Section 45Z Clean Fuel Production Credit; Hearing](https://www.indexdata.org/section-45z-clean-fuel-production-credit-hearing-2/)** — `2026-04-29` | `2 Pages`
 
 ### [National Credit Union Administration](https://www.indexdata.org/united-states/national-credit-union-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-credit-union-administration/](https://www.indexdata.org/united-states/national-credit-union-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-credit-union-administration/feed/)
@@ -1620,6 +1619,18 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/veterans-a
 - `[`2026-09144`]` **[Updates to Waiver of Charges for Copayments](https://www.indexdata.org/updates-to-waiver-of-charges-for-copayments/)** — `2026-05-08` | `2 Pages`
 - `[`2026-08809`]` **[Veteran Readiness and Employment Program: Improving Development and Delivery of Individualized Rehabilitation Plans](https://www.indexdata.org/veteran-readiness-and-employment-program-improving-development-and-delivery-of-individualized-rehabilitation-plans/)** — `2026-05-06` | `3 Pages`
 
+### [Federal Motor Carrier Safety Administration](https://www.indexdata.org/united-states/federal-motor-carrier-safety-administration/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-motor-carrier-safety-administration/](https://www.indexdata.org/united-states/federal-motor-carrier-safety-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-motor-carrier-safety-administration/feed/)
+
+- `[`2026-16288`]` **[English Language Proficiency; Out of Service Criteria](https://www.indexdata.org/english-language-proficiency-out-of-service-criteria/)** — `2026-08-10` | `10 Pages`
+- `[`2026-14701`]` **[General Technical, Organizational, Conforming, and Correcting Amendments to the Federal Motor Carrier Safety Regulations](https://www.indexdata.org/general-technical-organizational-conforming-and-correcting-amendments-to-the-federal-motor-carrier-safety-regulations/)** — `2026-07-21` | `10 Pages`
+- `[`2026-12450`]` **[Completed Inspection Report Disposition](https://www.indexdata.org/completed-inspection-report-disposition/)** — `2026-06-22` | `4 Pages`
+- `[`2026-12449`]` **[Removal of Self-Reporting Requirement](https://www.indexdata.org/removal-of-self-reporting-requirement/)** — `2026-06-22` | `4 Pages`
+- `[`2026-12448`]` **[Rescinding the Requirement for Electronic Logging Device Operator's Manual Located in Commercial Motor Vehicles](https://www.indexdata.org/rescinding-the-requirement-for-electronic-logging-device-operators-manual-located-in-commercial-motor-vehicles/)** — `2026-06-22` | `4 Pages`
+- `[`2026-09943`]` **[Fees for Commercial Driver's License Information System](https://www.indexdata.org/fees-for-commercial-drivers-license-information-system/)** — `2026-05-18` | `7 Pages`
+- `[`2026-08498`]` **[Fees for the Unified Carrier Registration Plan and Agreement](https://www.indexdata.org/fees-for-the-unified-carrier-registration-plan-and-agreement-2/)** — `2026-05-01` | `2 Pages`
+- `[`2026-08438`]` **[Removal of Obsolete References to “Water Carriers”; Correction](https://www.indexdata.org/removal-of-obsolete-references-to-water-carriers-correction/)** — `2026-04-30` | `2 Pages`
+
 ### [Housing and Urban Development Department](https://www.indexdata.org/united-states/housing-and-urban-development-department/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/housing-and-urban-development-department/](https://www.indexdata.org/united-states/housing-and-urban-development-department/) | [RSS Feed](https://www.indexdata.org/united-states/housing-and-urban-development-department/feed/)
 
@@ -1666,17 +1677,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/comptrolle
 - `[`2026-08328`]` **[National Bank Non-Interest Charges and Fees](https://www.indexdata.org/national-bank-non-interest-charges-and-fees/)** — `2026-04-29` | `7 Pages`
 - `[`2026-08298`]` **[Regulatory Capital Rule: Community Bank Leverage Ratio Framework](https://www.indexdata.org/regulatory-capital-rule-community-bank-leverage-ratio-framework/)** — `2026-04-29` | `17 Pages`
 - `[`2026-08143`]` **[Streamlining Regulations Concerning Public Welfare Investments, Open Market Collateralized Loan Obligations, and Federal Savings Association Nondiscrimination Requirements](https://www.indexdata.org/streamlining-regulations-concerning-public-welfare-investments-open-market-collateralized-loan-obligations-and-federal-savings-association-nondiscrimination-requirements/)** — `2026-04-27` | `5 Pages`
-
-### [Federal Motor Carrier Safety Administration](https://www.indexdata.org/united-states/federal-motor-carrier-safety-administration/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-motor-carrier-safety-administration/](https://www.indexdata.org/united-states/federal-motor-carrier-safety-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-motor-carrier-safety-administration/feed/)
-
-- `[`2026-14701`]` **[General Technical, Organizational, Conforming, and Correcting Amendments to the Federal Motor Carrier Safety Regulations](https://www.indexdata.org/general-technical-organizational-conforming-and-correcting-amendments-to-the-federal-motor-carrier-safety-regulations/)** — `2026-07-21` | `10 Pages`
-- `[`2026-12450`]` **[Completed Inspection Report Disposition](https://www.indexdata.org/completed-inspection-report-disposition/)** — `2026-06-22` | `4 Pages`
-- `[`2026-12449`]` **[Removal of Self-Reporting Requirement](https://www.indexdata.org/removal-of-self-reporting-requirement/)** — `2026-06-22` | `4 Pages`
-- `[`2026-12448`]` **[Rescinding the Requirement for Electronic Logging Device Operator's Manual Located in Commercial Motor Vehicles](https://www.indexdata.org/rescinding-the-requirement-for-electronic-logging-device-operators-manual-located-in-commercial-motor-vehicles/)** — `2026-06-22` | `4 Pages`
-- `[`2026-09943`]` **[Fees for Commercial Driver's License Information System](https://www.indexdata.org/fees-for-commercial-drivers-license-information-system/)** — `2026-05-18` | `7 Pages`
-- `[`2026-08498`]` **[Fees for the Unified Carrier Registration Plan and Agreement](https://www.indexdata.org/fees-for-the-unified-carrier-registration-plan-and-agreement-2/)** — `2026-05-01` | `2 Pages`
-- `[`2026-08438`]` **[Removal of Obsolete References to “Water Carriers”; Correction](https://www.indexdata.org/removal-of-obsolete-references-to-water-carriers-correction/)** — `2026-04-30` | `2 Pages`
 
 ### [Office of the Secretary](https://www.indexdata.org/united-states/office-of-the-secretary/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/office-of-the-secretary/](https://www.indexdata.org/united-states/office-of-the-secretary/) | [RSS Feed](https://www.indexdata.org/united-states/office-of-the-secretary/feed/)

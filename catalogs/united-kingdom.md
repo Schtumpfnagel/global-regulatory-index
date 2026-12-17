@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `4,484` across `129` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `4,486` across `129` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-kingdom-part-2.md) | [Part 3](united-kingdom-part-3.md)  
-**Last Automated Sync:** `2026-12-17 17:19 UTC`
+**Last Automated Sync:** `2026-12-17 17:42 UTC`
 
 ---
 
@@ -68,6 +68,7 @@
 - **[Office of the Schools Adjudicator](https://www.indexdata.org/united-kingdom/office-of-the-schools-adjudicator/)** (`6` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/office-of-the-schools-adjudicator/) | [RSS Feed](https://www.indexdata.org/united-kingdom/office-of-the-schools-adjudicator/feed/)
 - **[Ofsted](https://www.indexdata.org/united-kingdom/ofsted/)** (`6` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ofsted/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ofsted/feed/)
 - **[Secretary of State](https://www.indexdata.org/united-kingdom/secretary-of-state/)** (`6` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/secretary-of-state/) | [RSS Feed](https://www.indexdata.org/united-kingdom/secretary-of-state/feed/)
+- **[UK Health Security Agency](https://www.indexdata.org/united-kingdom/uk-health-security-agency/)** (`6` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/uk-health-security-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/uk-health-security-agency/feed/)
 - **[Cabinet Office](https://www.indexdata.org/united-kingdom/cabinet-office/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/cabinet-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/cabinet-office/feed/)
 - **[Civil Nuclear Police Authority](https://www.indexdata.org/united-kingdom/civil-nuclear-police-authority/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/civil-nuclear-police-authority/) | [RSS Feed](https://www.indexdata.org/united-kingdom/civil-nuclear-police-authority/feed/)
 - **[Forestry Commission](https://www.indexdata.org/united-kingdom/forestry-commission/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/forestry-commission/) | [RSS Feed](https://www.indexdata.org/united-kingdom/forestry-commission/feed/)
@@ -84,7 +85,6 @@
 - **[Gov Facility Services Limited](https://www.indexdata.org/united-kingdom/gov-facility-services-limited/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/gov-facility-services-limited/) | [RSS Feed](https://www.indexdata.org/united-kingdom/gov-facility-services-limited/feed/)
 - **[Homes England](https://www.indexdata.org/united-kingdom/homes-england/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/homes-england/) | [RSS Feed](https://www.indexdata.org/united-kingdom/homes-england/feed/)
 - **[Local Government Boundary Commission for England](https://www.indexdata.org/united-kingdom/local-government-boundary-commission-for-england/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/local-government-boundary-commission-for-england/) | [RSS Feed](https://www.indexdata.org/united-kingdom/local-government-boundary-commission-for-england/feed/)
-- **[UK Health Security Agency](https://www.indexdata.org/united-kingdom/uk-health-security-agency/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/uk-health-security-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/uk-health-security-agency/feed/)
 - **[UK Parliament — Regulatory Policy Committee](https://www.indexdata.org/united-kingdom/uk-parliament-regulatory-policy-committee/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/uk-parliament-regulatory-policy-committee/) | [RSS Feed](https://www.indexdata.org/united-kingdom/uk-parliament-regulatory-policy-committee/feed/)
 - **[Advisory Council on the Misuse of Drugs](https://www.indexdata.org/united-kingdom/advisory-council-on-the-misuse-of-drugs/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/advisory-council-on-the-misuse-of-drugs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/advisory-council-on-the-misuse-of-drugs/feed/)
 - **[Border Force](https://www.indexdata.org/united-kingdom/border-force/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/border-force/) | [RSS Feed](https://www.indexdata.org/united-kingdom/border-force/feed/)
@@ -145,7 +145,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 4,484)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 4,486)
 
 ### [HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
@@ -1293,7 +1293,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-treasu
 - `[`UKSI-2026-1217`]` **[The Value Added Tax (Drugs and Medicines) (Health and Welfare) Order 2026](https://www.indexdata.org/the-value-added-tax-drugs-and-medicines-health-and-welfare-order-2026/)** — `2026-11-19` | `2 Pages`
 - `[`UKSI-2026-1219`]` **[The Financial Services and Markets Act 2000 (Cryptoassets) (Miscellaneous Amendments) Regulations 2026](https://www.indexdata.org/the-financial-services-and-markets-act-2000-cryptoassets-miscellaneous-amendments-regulations-2026/)** — `2026-11-18` | `12 Pages`
 - `[`UKSI-2026-1215`]` **[The Financial Services and Markets Act 2023 (Addition of Relevant Enactments) Regulations 2026](https://www.indexdata.org/the-financial-services-and-markets-act-2023-addition-of-relevant-enactments-regulations-2026/)** — `2026-11-18` | `4 Pages`
-- `[`UKSI-2026-1206`]` **[The Bank Levy (Definitions and Amendments) Regulations 2026](https://www.indexdata.org/the-bank-levy-definitions-and-amendments-regulations-2026/)** — `2026-11-16` | `4 Pages`
 
 ### [Government Legal Department](https://www.indexdata.org/united-kingdom/government-legal-department/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/government-legal-department/](https://www.indexdata.org/united-kingdom/government-legal-department/) | [RSS Feed](https://www.indexdata.org/united-kingdom/government-legal-department/feed/)
@@ -1713,6 +1712,15 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/serious-f
 - `[`UK-GOV-4ef9a2a8-0ae2-4e0f-b656-ba3b0b653187-3`]` **[FOI Log - November 2026 — 2026-088](https://www.indexdata.org/foi-log-november-2026-2026-088/)** — `2026-12-01` | `2 Pages`
 - `[`UK-GOV-4ef9a2a8-0ae2-4e0f-b656-ba3b0b653187-2`]` **[FOI Log - November 2026 — 2026-087](https://www.indexdata.org/foi-log-november-2026-2026-087/)** — `2026-12-01` | `2 Pages`
 
+### [UK Health Security Agency](https://www.indexdata.org/united-kingdom/uk-health-security-agency/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/uk-health-security-agency/](https://www.indexdata.org/united-kingdom/uk-health-security-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/uk-health-security-agency/feed/)
+
+- `[`UK-GOV-db0fa880-6f3b-44fe-875e-68a65351ce02-2`]` **[Environmental monitoring following the Grenfell Tower fire — Environmental monitoring following the Grenfell Tower fire: 29 December 2021 report (including all monitoring data to that date)](https://www.indexdata.org/environmental-monitoring-following-the-grenfell-tower-fire-environmental-monitoring-following-the-grenfell-tower-fire-29-december-2021-report-including-all-monitoring-data-to-that-date/)** — `2026-12-17` | `372 Pages`
+- `[`UK-GOV-db0fa880-6f3b-44fe-875e-68a65351ce02-1`]` **[Environmental monitoring following the Grenfell Tower fire — Environmental monitoring following the Grenfell Tower fire: 17 December 2026](https://www.indexdata.org/environmental-monitoring-following-the-grenfell-tower-fire-environmental-monitoring-following-the-grenfell-tower-fire-17-december-2026/)** — `2026-12-17` | `31 Pages`
+- `[`UK-GOV-5f54c4a2-7631-11e4-a3cb-005056011aef-1`]` **[Complete routine immunisation schedule — Complete routine immunisation schedule from 1 September 2026 (print version)](https://www.indexdata.org/complete-routine-immunisation-schedule-complete-routine-immunisation-schedule-from-1-september-2026-print-version/)** — `2026-11-30` | `2 Pages`
+- `[`UK-GOV-d446c753-58da-49a4-bdfc-4dfc01d72d12-1`]` **[Vaccinations for older adults — Guide to vaccinations for adults over 65](https://www.indexdata.org/vaccinations-for-older-adults-guide-to-vaccinations-for-adults-over-65/)** — `2026-11-19` | `20 Pages`
+- `[`UK-GOV-d91e113f-f694-476e-9aab-6b5222169394-1`]` **[UK Field Epidemiology Training Programme (UKFETP) — UK Field Epidemiology Training Programme Prospectus 2027](https://www.indexdata.org/uk-field-epidemiology-training-programme-ukfetp-uk-field-epidemiology-training-programme-prospectus-2027/)** — `2026-11-17` | `24 Pages`
+
 ### [UK Parliament — Committee on Toxicity of Chemicals in Food, Consumer Products and the Environment](https://www.indexdata.org/united-kingdom/uk-parliament-committee-on-toxicity-of-chemicals-in-food-consumer-products-and-the-environment/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/uk-parliament-committee-on-toxicity-of-chemicals-in-food-consumer-products-and-the-environment/](https://www.indexdata.org/united-kingdom/uk-parliament-committee-on-toxicity-of-chemicals-in-food-consumer-products-and-the-environment/) | [RSS Feed](https://www.indexdata.org/united-kingdom/uk-parliament-committee-on-toxicity-of-chemicals-in-food-consumer-products-and-the-environment/feed/)
 
@@ -1838,13 +1846,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/parliamen
 - `[`UKPGA-2026-30`]` **[Church Appointments (Repeal of Discriminatory Provision) Act 2026](https://www.indexdata.org/church-appointments-repeal-of-discriminatory-provision-act-2026/)** — `2026-12-14` | `7 Pages`
 - `[`UKPGA-2026-29`]` **[Sporting Events Act 2026](https://www.indexdata.org/sporting-events-act-2026/)** — `2026-12-14` | `61 Pages`
 
-### [UK Health Security Agency](https://www.indexdata.org/united-kingdom/uk-health-security-agency/)
-Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/uk-health-security-agency/](https://www.indexdata.org/united-kingdom/uk-health-security-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/uk-health-security-agency/feed/)
-
-- `[`UK-GOV-5f54c4a2-7631-11e4-a3cb-005056011aef-1`]` **[Complete routine immunisation schedule — Complete routine immunisation schedule from 1 September 2026 (print version)](https://www.indexdata.org/complete-routine-immunisation-schedule-complete-routine-immunisation-schedule-from-1-september-2026-print-version/)** — `2026-11-30` | `2 Pages`
-- `[`UK-GOV-d446c753-58da-49a4-bdfc-4dfc01d72d12-1`]` **[Vaccinations for older adults — Guide to vaccinations for adults over 65](https://www.indexdata.org/vaccinations-for-older-adults-guide-to-vaccinations-for-adults-over-65/)** — `2026-11-19` | `20 Pages`
-- `[`UK-GOV-d91e113f-f694-476e-9aab-6b5222169394-1`]` **[UK Field Epidemiology Training Programme (UKFETP) — UK Field Epidemiology Training Programme Prospectus 2027](https://www.indexdata.org/uk-field-epidemiology-training-programme-ukfetp-uk-field-epidemiology-training-programme-prospectus-2027/)** — `2026-11-17` | `24 Pages`
-
 ### [UK Parliament — Regulatory Policy Committee](https://www.indexdata.org/united-kingdom/uk-parliament-regulatory-policy-committee/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/uk-parliament-regulatory-policy-committee/](https://www.indexdata.org/united-kingdom/uk-parliament-regulatory-policy-committee/) | [RSS Feed](https://www.indexdata.org/united-kingdom/uk-parliament-regulatory-policy-committee/feed/)
 
@@ -1940,11 +1941,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-revenu
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-treasury-and-commissioners-for-his-majesty-s-revenue-and-customs/](https://www.indexdata.org/united-kingdom/hm-treasury-and-commissioners-for-his-majesty-s-revenue-and-customs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-treasury-and-commissioners-for-his-majesty-s-revenue-and-customs/feed/)
 
 - `[`UKSI-2026-1330`]` **[The Carbon Border Adjustment Mechanism (Carbon Price Relief and Miscellaneous Amendments) Regulations 2026](https://www.indexdata.org/the-carbon-border-adjustment-mechanism-carbon-price-relief-and-miscellaneous-amendments-regulations-2026/)** — `2026-12-14` | `9 Pages`
-
-### [HM Treasury and His Majesty’s Revenue and Customs](https://www.indexdata.org/united-kingdom/hm-treasury-and-his-majesty-s-revenue-and-customs/)
-Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-treasury-and-his-majesty-s-revenue-and-customs/](https://www.indexdata.org/united-kingdom/hm-treasury-and-his-majesty-s-revenue-and-customs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-treasury-and-his-majesty-s-revenue-and-customs/feed/)
-
-- `[`UKSI-2026-1204`]` **[The Value Added Tax (Distance Selling) (Amendments) Regulations 2026](https://www.indexdata.org/the-value-added-tax-distance-selling-amendments-regulations-2026/)** — `2026-11-16` | `4 Pages`
 
 ### [Local Audit Office](https://www.indexdata.org/united-kingdom/local-audit-office/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/local-audit-office/](https://www.indexdata.org/united-kingdom/local-audit-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/local-audit-office/feed/)

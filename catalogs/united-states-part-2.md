@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,510` across `264` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,514` across `264` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | **[Part 2 (Current)]** | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md) | [Part 12](united-states-part-12.md)  
-**Last Automated Sync:** `2026-12-17 17:19 UTC`
+**Last Automated Sync:** `2026-12-17 17:42 UTC`
 
 ---
 
@@ -54,7 +54,7 @@
 - **[Commodity Futures Trading Commission](https://www.indexdata.org/united-states/commodity-futures-trading-commission/)** (`81` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/commodity-futures-trading-commission/) | [RSS Feed](https://www.indexdata.org/united-states/commodity-futures-trading-commission/feed/)
 - **[Land Management Bureau](https://www.indexdata.org/united-states/land-management-bureau/)** (`80` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/land-management-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/land-management-bureau/feed/)
 - **[State Department](https://www.indexdata.org/united-states/state-department/)** (`80` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/state-department/) | [RSS Feed](https://www.indexdata.org/united-states/state-department/feed/)
-- **[National Aeronautics and Space Administration (NASA)](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/)** (`70` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/) | [RSS Feed](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/feed/)
+- **[National Aeronautics and Space Administration (NASA)](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/)** (`74` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/) | [RSS Feed](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/feed/)
 - **[Federal Trade Commission](https://www.indexdata.org/united-states/federal-trade-commission/)** (`67` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-trade-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-trade-commission/feed/)
 - **[Centers for Disease Control and Prevention (CDC)](https://www.indexdata.org/united-states/centers-for-disease-control-and-prevention-cdc/)** (`66` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/centers-for-disease-control-and-prevention-cdc/) | [RSS Feed](https://www.indexdata.org/united-states/centers-for-disease-control-and-prevention-cdc/feed/)
 - **[Occupational Safety and Health Administration](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/)** (`66` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/) | [RSS Feed](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/feed/)
@@ -280,11 +280,13 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 16,510)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 16,514)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 
+- `[`US-CPRT-119HPRT65999`]` **[House Committee Print 119-34 - TEXT OF H.R. 8884, THE REMOVING BARRIERS TO WORK FOR DISABLED AMERICANS ACT](https://www.indexdata.org/house-committee-print-119-34-text-of-h-r-8884-the-removing-barriers-to-work-for-disabled-americans-act/)** — `2026-11-01` | `3 Pages`
+- `[`US-CPRT-119HPRT65998`]` **[House Committee Print 119-33 - TEXT OF H.R. 8800, THE NATIONAL DEFENSE AUTHORIZATION ACT FOR FISCAL YEAR 2027](https://www.indexdata.org/house-committee-print-119-33-text-of-h-r-8800-the-national-defense-authorization-act-for-fiscal-year-2027/)** — `2026-11-01` | `1642 Pages`
 - `[`US-CHRG-119hhrg65620`]` **[Serial No. 119-43 - FUTURE OF UNITED STATES MARITIME: REVIEW OF FISCAL YEAR 2027 MARITIME ADMINISTRATION AND FEDERAL MARITIME COMMISSION BUDGET REQUESTS](https://www.indexdata.org/serial-no-119-43-future-of-united-states-maritime-review-of-fiscal-year-2027-maritime-administration-and-federal-maritime-commission-budget-requests/)** — `2026-11-01` | `63 Pages`
 - `[`US-CHRG-119hhrg64565`]` **[Serial No. 119-60 - LEGISLATIVE HEARING](https://www.indexdata.org/serial-no-119-60-legislative-hearing/)** — `2026-11-01` | `54 Pages`
 - `[`US-CHRG-119hhrg64564`]` **[Serial No. 119-59 - DELIVERING QUALITY AND MODERN HEALTHCARE TO MICHIGAN'S VETERANS AND SERVICEMEMBERS](https://www.indexdata.org/serial-no-119-59-delivering-quality-and-modern-healthcare-to-michigans-veterans-and-servicemembers/)** — `2026-11-01` | `69 Pages`
@@ -794,8 +796,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-av
 - `[`2026-16333`]` **[Amendment of Class D Airspace and Class E Airspace Over Tri-Cities, TN](https://www.indexdata.org/amendment-of-class-d-airspace-and-class-e-airspace-over-tri-cities-tn/)** — `2026-08-11` | `3 Pages`
 - `[`2026-16292`]` **[Amendment of Class E Airspace; Bedford, IN](https://www.indexdata.org/amendment-of-class-e-airspace-bedford-in/)** — `2026-08-11` | `2 Pages`
 - `[`2026-16289`]` **[Amendment of Class D and Class E Airspace and Revocation of Class E Airspace; Muncie and Alexandria, IN](https://www.indexdata.org/amendment-of-class-d-and-class-e-airspace-and-revocation-of-class-e-airspace-muncie-and-alexandria-in/)** — `2026-08-11` | `3 Pages`
-- `[`2026-16274`]` **[Establishment of Class E Airspace; Coleman, TX](https://www.indexdata.org/establishment-of-class-e-airspace-coleman-tx-2/)** — `2026-08-10` | `3 Pages`
-- `[`2026-16272`]` **[Removal of FAA Third-Class Medical Certificate Requirement for Military Pilot Trainees](https://www.indexdata.org/removal-of-faa-third-class-medical-certificate-requirement-for-military-pilot-trainees/)** — `2026-08-10` | `6 Pages`
 
 ### [Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/environmental-protection-agency/](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
@@ -994,6 +994,8 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guar
 ### [United States Senate](https://www.indexdata.org/united-states/united-states-senate/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/united-states-senate/](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
 
+- `[`US-CHRG-119shrg65667`]` **[S. Hrg. 119-554 - NOMINATION TO THE DEPARTMENT OF TRANSPORTATION, NATIONAL TRANSPORTATION SAFETY BOARD, SURFACE TRANSPORTATION BOARD AND THE CONSUMER PRODUCT SAFETY COMMISSION](https://www.indexdata.org/s-hrg-119-554-nomination-to-the-department-of-transportation-national-transportation-safety-board-surface-transportation-board-and-the-consumer-product-safety-commission/)** — `2026-11-01` | `118 Pages`
+- `[`US-CHRG-119shrg65582`]` **[S. Hrg. 119-547 - ARCTIC FROST ACCOUNTABILITY: OVERSIGHT OF TELECOMMUNICATIONS CARRIERS' RESPONSES TO JACK SMITH'S WITCH HUNT](https://www.indexdata.org/s-hrg-119-547-arctic-frost-accountability-oversight-of-telecommunications-carriers-responses-to-jack-smiths-witch-hunt/)** — `2026-11-01` | `95 Pages`
 - `[`US-CHRG-119shrg65521`]` **[S. Hrg. 119-537 - UPDATING AMERICA'S NUCLEAR WASTE MANAGEMENT POLICY](https://www.indexdata.org/s-hrg-119-537-updating-americas-nuclear-waste-management-policy/)** — `2026-11-01` | `76 Pages`
 - `[`US-CHRG-119shrg64606`]` **[S. Hrg. 119-522 - WHISTLEBLOWER TESTIMONY ON THE COVID COVERUP](https://www.indexdata.org/s-hrg-119-522-whistleblower-testimony-on-the-covid-coverup/)** — `2026-11-01` | `72 Pages`
 - `[`US-CHRG-119shrg64579`]` **[S. Hrg. 119-520 - SABOTAGE IN THE BALTIC SEA, IMPLICATIONS FOR EUROPEAN SECURITY, AND LESSONS FOR THE INDO-PACIFIC](https://www.indexdata.org/s-hrg-119-520-sabotage-in-the-baltic-sea-implications-for-european-security-and-lessons-for-the-indo-pacific/)** — `2026-11-01` | `38 Pages`
@@ -1366,7 +1368,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/internal-r
 - `[`2026-16769`]` **[Proposed Removal of a Reporting Requirement for Trusts Whose Charitable Contribution Deductions Are Solely for Contributions Made by Passthrough Entities](https://www.indexdata.org/proposed-removal-of-a-reporting-requirement-for-trusts-whose-charitable-contribution-deductions-are-solely-for-contributions-made-by-passthrough-entities/)** — `2026-08-17` | `5 Pages`
 - `[`2026-16569`]` **[Foreign Currency Gain or Loss of Controlled Foreign Corporations](https://www.indexdata.org/foreign-currency-gain-or-loss-of-controlled-foreign-corporations/)** — `2026-08-14` | `24 Pages`
 - `[`2026-16314`]` **[Employer Contributions to Trump Accounts and Nondiscrimination Rules for Dependent Care Assistance Programs](https://www.indexdata.org/employer-contributions-to-trump-accounts-and-nondiscrimination-rules-for-dependent-care-assistance-programs/)** — `2026-08-11` | `23 Pages`
-- `[`2026-16269`]` **[Backup Withholding on Third Party Network Transactions](https://www.indexdata.org/backup-withholding-on-third-party-network-transactions/)** — `2026-08-10` | `5 Pages`
 
 ### [Foreign Assets Control Office](https://www.indexdata.org/united-states/foreign-assets-control-office/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/foreign-assets-control-office/](https://www.indexdata.org/united-states/foreign-assets-control-office/) | [RSS Feed](https://www.indexdata.org/united-states/foreign-assets-control-office/feed/)
@@ -1920,13 +1921,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-de
 - `[`2026-19308`]` **[Merger Transactions](https://www.indexdata.org/merger-transactions/)** — `2026-09-22` | `40 Pages`
 - `[`2026-17865`]` **[Reciprocal Deposits: Implementing the 21st Century ROAD to Housing Act](https://www.indexdata.org/reciprocal-deposits-implementing-the-21st-century-road-to-housing-act/)** — `2026-09-01` | `8 Pages`
 
-### [Federal Motor Carrier Safety Administration](https://www.indexdata.org/united-states/federal-motor-carrier-safety-administration/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-motor-carrier-safety-administration/](https://www.indexdata.org/united-states/federal-motor-carrier-safety-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-motor-carrier-safety-administration/feed/)
-
-- `[`2026-20325`]` **[Clarification to the Applicability of Emergency Exemptions; Response to Petitions for Reconsideration](https://www.indexdata.org/clarification-to-the-applicability-of-emergency-exemptions-response-to-petitions-for-reconsideration/)** — `2026-10-05` | `5 Pages`
-- `[`2026-17893`]` **[Fees for the Unified Carrier Registration Plan and Agreement](https://www.indexdata.org/fees-for-the-unified-carrier-registration-plan-and-agreement/)** — `2026-09-01` | `10 Pages`
-- `[`2026-16288`]` **[English Language Proficiency; Out of Service Criteria](https://www.indexdata.org/english-language-proficiency-out-of-service-criteria/)** — `2026-08-10` | `10 Pages`
-
 ### [General Services Administration](https://www.indexdata.org/united-states/general-services-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/general-services-administration/](https://www.indexdata.org/united-states/general-services-administration/) | [RSS Feed](https://www.indexdata.org/united-states/general-services-administration/feed/)
 
@@ -2016,6 +2010,12 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-me
 
 - `[`2026-22083`]` **[Requests for Arbitration Panels](https://www.indexdata.org/requests-for-arbitration-panels-3/)** — `2026-10-29` | `14 Pages`
 - `[`2026-17652`]` **[Requests for Arbitration Panels](https://www.indexdata.org/requests-for-arbitration-panels/)** — `2026-08-28` | `5 Pages`
+
+### [Federal Motor Carrier Safety Administration](https://www.indexdata.org/united-states/federal-motor-carrier-safety-administration/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-motor-carrier-safety-administration/](https://www.indexdata.org/united-states/federal-motor-carrier-safety-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-motor-carrier-safety-administration/feed/)
+
+- `[`2026-20325`]` **[Clarification to the Applicability of Emergency Exemptions; Response to Petitions for Reconsideration](https://www.indexdata.org/clarification-to-the-applicability-of-emergency-exemptions-response-to-petitions-for-reconsideration/)** — `2026-10-05` | `5 Pages`
+- `[`2026-17893`]` **[Fees for the Unified Carrier Registration Plan and Agreement](https://www.indexdata.org/fees-for-the-unified-carrier-registration-plan-and-agreement/)** — `2026-09-01` | `10 Pages`
 
 ### [Food and Nutrition Administration](https://www.indexdata.org/united-states/food-and-nutrition-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/food-and-nutrition-administration/](https://www.indexdata.org/united-states/food-and-nutrition-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-nutrition-administration/feed/)
