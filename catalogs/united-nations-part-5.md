@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,132` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,136` across `171` issuing authorities  
 **Catalog Volumes:** [Part 1](united-nations.md) | [Part 2](united-nations-part-2.md) | [Part 3](united-nations-part-3.md) | [Part 4](united-nations-part-4.md) | **[Part 5 (Current)]**  
-**Last Automated Sync:** `2026-12-17 07:46 UTC`
+**Last Automated Sync:** `2026-12-17 09:18 UTC`
 
 ---
 
@@ -15,7 +15,7 @@
 
 - **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,028` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 - **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`551` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
-- **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`518` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
+- **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`522` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
 - **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`516` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
 - **[UN General Assembly (UNGA)](https://www.indexdata.org/united-nations/un-general-assembly-unga/)** (`462` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-general-assembly-unga/) | [RSS Feed](https://www.indexdata.org/united-nations/un-general-assembly-unga/feed/)
 - **[UN Security Council (UNSC)](https://www.indexdata.org/united-nations/un-security-council-unsc/)** (`348` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-security-council-unsc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-security-council-unsc/feed/)
@@ -187,7 +187,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 6,001–7,132 of 7,132)
+## Indexed Statutory & Regulatory Dossiers (Records 6,001–7,136 of 7,136)
 
 ### [UN Development Programme (UNDP)](https://www.indexdata.org/united-nations/un-development-programme-undp/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-development-programme-undp/](https://www.indexdata.org/united-nations/un-development-programme-undp/) | [RSS Feed](https://www.indexdata.org/united-nations/un-development-programme-undp/feed/)
@@ -808,6 +808,10 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-securi
 ### [UN General Assembly (UNGA)](https://www.indexdata.org/united-nations/un-general-assembly-unga/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-general-assembly-unga/](https://www.indexdata.org/united-nations/un-general-assembly-unga/) | [RSS Feed](https://www.indexdata.org/united-nations/un-general-assembly-unga/feed/)
 
+- `[`UN-A-RES-79-246`]` **[Capital Master Plan](https://www.indexdata.org/a-res-79-246-capital-master-plan/)** — `2024-12-31` | `2 Pages`
+- `[`UN-A-RES-79-245-A`]` **[Financial reports and audited financial statements, and reports of the Board of Auditors](https://www.indexdata.org/a-res-79-245-a-financial-reports-and-audited-financial-statements-and-reports-of-the-board-of-auditors/)** — `2024-12-31` | `4 Pages`
+- `[`UN-A-RES-79-244`]` **[Investigation into the conditions and circumstances resulting in the tragic death of Dag Hammarskjöld and of the members of the party accompanying him](https://www.indexdata.org/a-res-79-244-investigation-into-the-conditions-and-circumstances-resulting-in-the-tragic-death-of-dag-hammarskjold-and-of-the-members-of-the-party-accompanying-him/)** — `2024-12-31` | `2 Pages`
+- `[`UN-A-RES-79-243`]` **[United Nations Convention against Cybercrime; Strengthening International Cooperation for Combating Certain Crimes Committed by Means of Information and Communications Technology Systems and for the Sharing of Evidence in Electronic Form of Serious Crimes](https://www.indexdata.org/a-res-79-243-united-nations-convention-against-cybercrime-strengthening-international-cooperation-for-combating-certain-crimes-committed-by-means-of-information-and-communications-technology-system/)** — `2024-12-31` | `46 Pages`
 - `[`UN-A-RES-79-242`]` **[United Nations African Institute for the Prevention of Crime and the Treatment of Offenders](https://www.indexdata.org/a-res-79-242-united-nations-african-institute-for-the-prevention-of-crime-and-the-treatment-of-offenders/)** — `2024-12-31` | `6 Pages`
 - `[`UN-A-RES-79-241`]` **[Comprehensive study of the question of nuclear-weapon-free zones in all its aspects](https://www.indexdata.org/a-res-79-241-comprehensive-study-of-the-question-of-nuclear-weapon-free-zones-in-all-its-aspects/)** — `2024-12-31` | `3 Pages`
 - `[`UN-A-RES-79-240`]` **[Group of Scientific and Technical Experts on Nuclear Disarmament Verification](https://www.indexdata.org/a-res-79-240-group-of-scientific-and-technical-experts-on-nuclear-disarmament-verification/)** — `2024-12-31` | `4 Pages`

@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,132` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,136` across `171` issuing authorities  
 **Catalog Volumes:** [Part 1](united-nations.md) | **[Part 2 (Current)]** | [Part 3](united-nations-part-3.md) | [Part 4](united-nations-part-4.md) | [Part 5](united-nations-part-5.md)  
-**Last Automated Sync:** `2026-12-17 07:46 UTC`
+**Last Automated Sync:** `2026-12-17 09:18 UTC`
 
 ---
 
@@ -15,7 +15,7 @@
 
 - **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,028` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 - **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`551` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
-- **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`518` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
+- **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`522` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
 - **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`516` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
 - **[UN General Assembly (UNGA)](https://www.indexdata.org/united-nations/un-general-assembly-unga/)** (`462` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-general-assembly-unga/) | [RSS Feed](https://www.indexdata.org/united-nations/un-general-assembly-unga/feed/)
 - **[UN Security Council (UNSC)](https://www.indexdata.org/united-nations/un-security-council-unsc/)** (`348` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-security-council-unsc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-security-council-unsc/feed/)
@@ -187,11 +187,15 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 7,132)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 7,136)
 
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 
+- `[`UN-A-HRC-RES-62-24`]` **[Technical assistance and capacity-building for the States members of the Community of Portuguese-speaking Countries — resolution](https://www.indexdata.org/a-hrc-res-62-24-technical-assistance-and-capacity-building-for-the-states-members-of-the-community-of-portuguese-speaking-countries-resolution/)** — `2026-07-08` | `3 Pages`
+- `[`UN-A-HRC-RES-62-23`]` **[Strengthening the voluntary funds for the Universal Periodic Review Mechanism of the Human Rights Council — resolution](https://www.indexdata.org/a-hrc-res-62-23-strengthening-the-voluntary-funds-for-the-universal-periodic-review-mechanism-of-the-human-rights-council-resolution/)** — `2026-07-08` | `2 Pages`
+- `[`UN-A-HRC-RES-62-22`]` **[The Social Forum — resolution](https://www.indexdata.org/a-hrc-res-62-22-the-social-forum-resolution/)** — `2026-07-08` | `3 Pages`
+- `[`UN-A-HRC-RES-62-21`]` **[Human rights and neglected tropical diseases — resolution](https://www.indexdata.org/a-hrc-res-62-21-human-rights-and-neglected-tropical-diseases-resolution/)** — `2026-07-08` | `4 Pages`
 - `[`UN-A-HRC-RES-62-20`]` **[Protection of healthcare in armed conflict — resolution](https://www.indexdata.org/a-hrc-res-62-20-protection-of-healthcare-in-armed-conflict-resolution/)** — `2026-07-08` | `7 Pages`
 - `[`UN-A-HRC-RES-62-2`]` **[Situation of human rights in Eritrea — resolution](https://www.indexdata.org/a-hrc-res-62-2-situation-of-human-rights-in-eritrea-resolution/)** — `2026-07-08` | `3 Pages`
 - `[`UN-A-HRC-RES-62-19`]` **[Child, early and forced marriage — resolution](https://www.indexdata.org/a-hrc-res-62-19-child-early-and-forced-marriage-resolution/)** — `2026-07-08` | `6 Pages`
@@ -1280,10 +1284,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/security-
 - `[`UN-S-2026-318`]` **[Identical letters dated 10 April 2026 from the Permanent Representative of Saudi Arabia to the United Nations addressed to the Secretary-General and the President of the Security Council](https://www.indexdata.org/s-2026-318-identical-letters-dated-10-april-2026-from-the-permanent-representative-of-saudi-arabia-to-the-united-nations-addressed-to-the-secretary-general-and-the-president-of-the-security-council/)** — `2026-04-28` | `9 Pages`
 - `[`UN-S-2026-366`]` **[Forty-third semi-annual report of the Secretary-General to the Security Council on the implementation of Security Council resolution 1559 (2004)](https://www.indexdata.org/s-2026-366-forty-third-semi-annual-report-of-the-secretary-general-to-the-security-council-on-the-implementation-of-security-council-resolution-1559-2004/)** — `2026-04-27` | `13 Pages`
 - `[`UN-S-2026-359`]` **[Letter dated 15 April 2026 from the Permanent Representatives of Denmark and Sierra Leone to the United Nations addressed to the President of the Security Council](https://www.indexdata.org/s-2026-359-letter-dated-15-april-2026-from-the-permanent-representatives-of-denmark-and-sierra-leone-to-the-united-nations-addressed-to-the-president-of-the-security-council/)** — `2026-04-24` | `10 Pages`
-- `[`UN-S-2026-361`]` **[Identical letters dated 23 April 2026 from the Permanent Representative of Bahrain to the United Nations addressed to the Secretary-General and the President of the Security Council](https://www.indexdata.org/s-2026-361-identical-letters-dated-23-april-2026-from-the-permanent-representative-of-bahrain-to-the-united-nations-addressed-to-the-secretary-general-and-the-president-of-the-security-council/)** — `2026-04-23` | `5 Pages`
-- `[`UN-S-2026-360`]` **[Letter dated 23 April 2026 from the Permanent Representative of the United Arab Emirates to the United Nations addressed to the President of the Security Council](https://www.indexdata.org/s-2026-360-letter-dated-23-april-2026-from-the-permanent-representative-of-the-united-arab-emirates-to-the-united-nations-addressed-to-the-president-of-the-security-council/)** — `2026-04-23` | `2 Pages`
-- `[`UN-S-2026-358`]` **[Letter dated 23 April 2026 from the Permanent Representative of the Islamic Republic of Iran to the United Nations addressed to the Secretary-General and the President of the Security Council](https://www.indexdata.org/s-2026-358-letter-dated-23-april-2026-from-the-permanent-representative-of-the-islamic-republic-of-iran-to-the-united-nations-addressed-to-the-secretary-general-and-the-president-of-the-security-cou/)** — `2026-04-23` | `2 Pages`
-- `[`UN-S-2026-356`]` **[Letter dated 23 April 2026 from the Permanent Representative of Pakistan to the United Nations addressed to the President of the Security Council](https://www.indexdata.org/s-2026-356-letter-dated-23-april-2026-from-the-permanent-representative-of-pakistan-to-the-united-nations-addressed-to-the-president-of-the-security-council/)** — `2026-04-23` | `4 Pages`
 
 ### [UN General Assembly (UNGA)](https://www.indexdata.org/united-nations/un-general-assembly-unga/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-general-assembly-unga/](https://www.indexdata.org/united-nations/un-general-assembly-unga/) | [RSS Feed](https://www.indexdata.org/united-nations/un-general-assembly-unga/feed/)

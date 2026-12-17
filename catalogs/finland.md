@@ -5,14 +5,14 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/finland/feed/](https://www.indexdata.org/finland/feed/)  
 **Wikidata Sovereign Entity:** [`Q33`](https://www.wikidata.org/wiki/Q33)  
 **Governing Open-Government Framework:** *Copyright Act (404/1961) § 9 & Act on the Openness of Government Activities (621/1999) / CC BY 4.0*  
-**Total Indexed Dossiers in Finland:** `85` across `14` issuing authorities  
-**Last Automated Sync:** `2026-12-17 07:46 UTC`
+**Total Indexed Dossiers in Finland:** `86` across `14` issuing authorities  
+**Last Automated Sync:** `2026-12-17 09:18 UTC`
 
 ---
 
 ## Issuing Authorities in Finland (14 Authorities)
 
-- **[National Audit Office of Finland (VTV)](https://www.indexdata.org/finland/national-audit-office-of-finland-vtv/)** (`37` dossiers) — [Authority Archive](https://www.indexdata.org/finland/national-audit-office-of-finland-vtv/) | [RSS Feed](https://www.indexdata.org/finland/national-audit-office-of-finland-vtv/feed/)
+- **[National Audit Office of Finland (VTV)](https://www.indexdata.org/finland/national-audit-office-of-finland-vtv/)** (`38` dossiers) — [Authority Archive](https://www.indexdata.org/finland/national-audit-office-of-finland-vtv/) | [RSS Feed](https://www.indexdata.org/finland/national-audit-office-of-finland-vtv/feed/)
 - **[Natural Resources Institute Finland (Luke)](https://www.indexdata.org/finland/natural-resources-institute-finland-luke/)** (`15` dossiers) — [Authority Archive](https://www.indexdata.org/finland/natural-resources-institute-finland-luke/) | [RSS Feed](https://www.indexdata.org/finland/natural-resources-institute-finland-luke/feed/)
 - **[Sitra (The Finnish Innovation Fund)](https://www.indexdata.org/finland/sitra-the-finnish-innovation-fund/)** (`9` dossiers) — [Authority Archive](https://www.indexdata.org/finland/sitra-the-finnish-innovation-fund/) | [RSS Feed](https://www.indexdata.org/finland/sitra-the-finnish-innovation-fund/feed/)
 - **[Finnish Environment Institute (SYKE)](https://www.indexdata.org/finland/finnish-environment-institute-syke/)** (`6` dossiers) — [Authority Archive](https://www.indexdata.org/finland/finnish-environment-institute-syke/) | [RSS Feed](https://www.indexdata.org/finland/finnish-environment-institute-syke/feed/)
@@ -29,11 +29,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–85 of 85)
+## Indexed Statutory & Regulatory Dossiers (Records 1–86 of 86)
 
 ### [National Audit Office of Finland (VTV)](https://www.indexdata.org/finland/national-audit-office-of-finland-vtv/)
 Canonical Authority Archive: [https://www.indexdata.org/finland/national-audit-office-of-finland-vtv/](https://www.indexdata.org/finland/national-audit-office-of-finland-vtv/) | [RSS Feed](https://www.indexdata.org/finland/national-audit-office-of-finland-vtv/feed/)
 
+- `[`FI-VTV-29345`]` **[The National Audit Office’s report on the audit of the final central government accounts 2025 and the Government’s annual report (7/2026)](https://www.indexdata.org/the-national-audit-offices-report-on-the-audit-of-the-final-central-government-accounts-2025-and-the-governments-annual-report-7-2026/)** — `2026-12-17` | `24 Pages`
 - `[`FI-VTV-29317`]` **[NAOF’s conclusions and recommendations: Development of digitalization in the administrative branch of the Ministry of Justice](https://www.indexdata.org/naofs-conclusions-and-recommendations-development-of-digitalization-in-the-administrative-branch-of-the-ministry-of-justice/)** — `2026-12-14` | `2 Pages`
 - `[`FI-VTV-29121`]` **[NAOF’s conclusions and recommendations: Accumulation of discretionary government grants](https://www.indexdata.org/naofs-conclusions-and-recommendations-accumulation-of-discretionary-government-grants/)** — `2026-12-03` | `2 Pages`
 - `[`FI-VTV-29079`]` **[NAOF’s conclusions and recommendations: Maritime transport subsidies](https://www.indexdata.org/naofs-conclusions-and-recommendations-maritime-transport-subsidies/)** — `2026-12-01` | `3 Pages`

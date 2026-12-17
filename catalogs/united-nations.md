@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,132` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,136` across `171` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-nations-part-2.md) | [Part 3](united-nations-part-3.md) | [Part 4](united-nations-part-4.md) | [Part 5](united-nations-part-5.md)  
-**Last Automated Sync:** `2026-12-17 07:46 UTC`
+**Last Automated Sync:** `2026-12-17 09:18 UTC`
 
 ---
 
@@ -15,7 +15,7 @@
 
 - **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,028` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 - **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`551` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
-- **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`518` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
+- **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`522` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
 - **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`516` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
 - **[UN General Assembly (UNGA)](https://www.indexdata.org/united-nations/un-general-assembly-unga/)** (`462` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-general-assembly-unga/) | [RSS Feed](https://www.indexdata.org/united-nations/un-general-assembly-unga/feed/)
 - **[UN Security Council (UNSC)](https://www.indexdata.org/united-nations/un-security-council-unsc/)** (`348` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-security-council-unsc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-security-council-unsc/feed/)
@@ -187,7 +187,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 7,132)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 7,136)
 
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
@@ -1128,10 +1128,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-a
 - `[`UN-A-HRC-RES-62-28`]` **[Extreme poverty and human rights — resolution](https://www.indexdata.org/a-hrc-res-62-28-extreme-poverty-and-human-rights-resolution/)** — `2026-07-08` | `3 Pages`
 - `[`UN-A-HRC-RES-62-27`]` **[Twentieth anniversary of the Human Rights Council — resolution](https://www.indexdata.org/a-hrc-res-62-27-twentieth-anniversary-of-the-human-rights-council-resolution/)** — `2026-07-08` | `4 Pages`
 - `[`UN-A-HRC-RES-62-26`]` **[Technical assistance and capacity-building for South Sudan — resolution](https://www.indexdata.org/a-hrc-res-62-26-technical-assistance-and-capacity-building-for-south-sudan-resolution/)** — `2026-07-08` | `4 Pages`
-- `[`UN-A-HRC-RES-62-24`]` **[Technical assistance and capacity-building for the States members of the Community of Portuguese-speaking Countries — resolution](https://www.indexdata.org/a-hrc-res-62-24-technical-assistance-and-capacity-building-for-the-states-members-of-the-community-of-portuguese-speaking-countries-resolution/)** — `2026-07-08` | `3 Pages`
-- `[`UN-A-HRC-RES-62-23`]` **[Strengthening the voluntary funds for the Universal Periodic Review Mechanism of the Human Rights Council — resolution](https://www.indexdata.org/a-hrc-res-62-23-strengthening-the-voluntary-funds-for-the-universal-periodic-review-mechanism-of-the-human-rights-council-resolution/)** — `2026-07-08` | `2 Pages`
-- `[`UN-A-HRC-RES-62-22`]` **[The Social Forum — resolution](https://www.indexdata.org/a-hrc-res-62-22-the-social-forum-resolution/)** — `2026-07-08` | `3 Pages`
-- `[`UN-A-HRC-RES-62-21`]` **[Human rights and neglected tropical diseases — resolution](https://www.indexdata.org/a-hrc-res-62-21-human-rights-and-neglected-tropical-diseases-resolution/)** — `2026-07-08` | `4 Pages`
 
 ### [Security Council](https://www.indexdata.org/united-nations/security-council/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/security-council/](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
@@ -1310,6 +1306,10 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/security-
 ### [Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/human-rights-bodies/](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
 
+- `[`UN-CRPD-C-KHM-1`]` **[Initial report submitted by Cambodia under article 35 of the Convention, due in 2015 — Convention on the Rights of Persons with Disabilities](https://www.indexdata.org/crpd-c-khm-1-initial-report-submitted-by-cambodia-under-article-35-of-the-convention-due-in-2015-convention-on-the-rights-of-persons-with-disabilities/)** — `2026-12-15` | `40 Pages`
+- `[`UN-CRC-C-SR.2940`]` **[Summary record (partial) of the 2940th meeting, held at the Palais des Nations, Geneva, on Wednesday, 2 September 2026 — Committee on the Rights of the Child, 101st session](https://www.indexdata.org/crc-c-sr-2940-summary-record-partial-of-the-2940th-meeting-held-at-the-palais-des-nations-geneva-on-wednesday-2-september-2026-committee-on-the-rights-of-the-child-101st-session/)** — `2026-12-15` | `11 Pages`
+- `[`UN-CRC-C-SR.2939`]` **[Summary record of the 2939th meeting, held at the Palais des Nations, Geneva, on Wednesday, 2 September 2026 — Committee on the Rights of the Child, 101st session](https://www.indexdata.org/crc-c-sr-2939-summary-record-of-the-2939th-meeting-held-at-the-palais-des-nations-geneva-on-wednesday-2-september-2026-committee-on-the-rights-of-the-child-101st-session/)** — `2026-12-15` | `12 Pages`
+- `[`UN-CRC-C-SR.2938`]` **[Summary record of the 2938th meeting, held at the Palais des Nations, Geneva, on Tuesday, 1 September 2026 — Committee on the Rights of the Child, 101st session](https://www.indexdata.org/crc-c-sr-2938-summary-record-of-the-2938th-meeting-held-at-the-palais-des-nations-geneva-on-tuesday-1-september-2026-committee-on-the-rights-of-the-child-101st-session/)** — `2026-12-15` | `13 Pages`
 - `[`UN-CCPR-C-NZL-7`]` **[Seventh periodic report submitted by New Zealand under article 40 of the Covenant, due in 2026 — International Covenant on Civil and Political Rights](https://www.indexdata.org/ccpr-c-nzl-7-seventh-periodic-report-submitted-by-new-zealand-under-article-40-of-the-covenant-due-in-2026-international-covenant-on-civil-and-political-rights/)** — `2026-12-15` | `43 Pages`
 - `[`UN-CRPD-C-PRT-FCO-1`]` **[Information received from Portugal on follow-up to the concluding observations on its initial report — Committee on the Rights of Persons with Disabilities](https://www.indexdata.org/crpd-c-prt-fco-1-information-received-from-portugal-on-follow-up-to-the-concluding-observations-on-its-initial-report-committee-on-the-rights-of-persons-with-disabilities/)** — `2026-12-14` | `3 Pages`
 - `[`UN-CMW-C-MWI-QPR-1`]` **[List of issues prior to submission of the initial report of Malawi — Committee on the Protection of the Rights of All Migrant Workers and Members of Their Families](https://www.indexdata.org/cmw-c-mwi-qpr-1-list-of-issues-prior-to-submission-of-the-initial-report-of-malawi-committee-on-the-protection-of-the-rights-of-all-migrant-workers-and-members-of-their-families/)** — `2026-12-14` | `14 Pages`
