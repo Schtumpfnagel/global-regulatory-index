@@ -5,12 +5,12 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/switzerland/feed/](https://www.indexdata.org/switzerland/feed/)  
 **Wikidata Sovereign Entity:** [`Q39`](https://www.wikidata.org/wiki/Q39)  
 **Governing Open-Government Framework:** *Swiss Federal Copyright Act (CopA, SR 231.1), Art. 5 & Federal Act on OGD (EMBAG, Art. 10)*  
-**Total Indexed Dossiers in Switzerland:** `211` across `8` issuing authorities  
-**Last Automated Sync:** `2026-12-17 03:27 UTC`
+**Total Indexed Dossiers in Switzerland:** `212` across `9` issuing authorities  
+**Last Automated Sync:** `2026-12-17 03:57 UTC`
 
 ---
 
-## Issuing Authorities in Switzerland (8 Authorities)
+## Issuing Authorities in Switzerland (9 Authorities)
 
 - **[Federal Statistical Office (FSO)](https://www.indexdata.org/switzerland/federal-statistical-office-fso/)** (`130` dossiers) — [Authority Archive](https://www.indexdata.org/switzerland/federal-statistical-office-fso/) | [RSS Feed](https://www.indexdata.org/switzerland/federal-statistical-office-fso/feed/)
 - **[Federal Department of Justice and Police (FDJP)](https://www.indexdata.org/switzerland/federal-department-of-justice-and-police-fdjp/)** (`42` dossiers) — [Authority Archive](https://www.indexdata.org/switzerland/federal-department-of-justice-and-police-fdjp/) | [RSS Feed](https://www.indexdata.org/switzerland/federal-department-of-justice-and-police-fdjp/feed/)
@@ -18,12 +18,13 @@
 - **[Federal Department of Economic Affairs, Education and Research (EAER)](https://www.indexdata.org/switzerland/federal-department-of-economic-affairs-education-and-research-eaer/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/switzerland/federal-department-of-economic-affairs-education-and-research-eaer/) | [RSS Feed](https://www.indexdata.org/switzerland/federal-department-of-economic-affairs-education-and-research-eaer/feed/)
 - **[Federal Department of Home Affairs (FDHA)](https://www.indexdata.org/switzerland/federal-department-of-home-affairs-fdha/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/switzerland/federal-department-of-home-affairs-fdha/) | [RSS Feed](https://www.indexdata.org/switzerland/federal-department-of-home-affairs-fdha/feed/)
 - **[Swiss Federal Audit Office (SFAO)](https://www.indexdata.org/switzerland/swiss-federal-audit-office-sfao/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/switzerland/swiss-federal-audit-office-sfao/) | [RSS Feed](https://www.indexdata.org/switzerland/swiss-federal-audit-office-sfao/feed/)
+- **[Federal Office of Communications (OFCOM)](https://www.indexdata.org/switzerland/federal-office-of-communications-ofcom/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/switzerland/federal-office-of-communications-ofcom/) | [RSS Feed](https://www.indexdata.org/switzerland/federal-office-of-communications-ofcom/feed/)
 - **[Federal Office of Public Health (FOPH)](https://www.indexdata.org/switzerland/federal-office-of-public-health-foph/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/switzerland/federal-office-of-public-health-foph/) | [RSS Feed](https://www.indexdata.org/switzerland/federal-office-of-public-health-foph/feed/)
 - **[Swiss National Library NL](https://www.indexdata.org/switzerland/swiss-national-library-nl/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/switzerland/swiss-national-library-nl/) | [RSS Feed](https://www.indexdata.org/switzerland/swiss-national-library-nl/feed/)
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–211 of 211)
+## Indexed Statutory & Regulatory Dossiers (Records 1–212 of 212)
 
 ### [Federal Statistical Office (FSO)](https://www.indexdata.org/switzerland/federal-statistical-office-fso/)
 Canonical Authority Archive: [https://www.indexdata.org/switzerland/federal-statistical-office-fso/](https://www.indexdata.org/switzerland/federal-statistical-office-fso/) | [RSS Feed](https://www.indexdata.org/switzerland/federal-statistical-office-fso/feed/)
@@ -257,6 +258,11 @@ Canonical Authority Archive: [https://www.indexdata.org/switzerland/swiss-federa
 - `[`CH-EFK-47319`]` **[25568 Peer review of the SFAO_Resume](https://www.indexdata.org/25568-peer-review-of-the-sfao_resume/)** — `2026-12-01` | `5 Pages`
 - `[`CH-EFK-47315`]` **[25568 Peer review of the Swiss Federal Audit Office](https://www.indexdata.org/25568-peer-review-of-the-swiss-federal-audit-office/)** — `2026-12-01` | `44 Pages`
 - `[`CH-EFK-47311`]` **[25568 Peer review of the SFAO_Zusammenfassung](https://www.indexdata.org/25568-peer-review-of-the-sfao_zusammenfassung/)** — `2026-12-01` | `5 Pages`
+
+### [Federal Office of Communications (OFCOM)](https://www.indexdata.org/switzerland/federal-office-of-communications-ofcom/)
+Canonical Authority Archive: [https://www.indexdata.org/switzerland/federal-office-of-communications-ofcom/](https://www.indexdata.org/switzerland/federal-office-of-communications-ofcom/) | [RSS Feed](https://www.indexdata.org/switzerland/federal-office-of-communications-ofcom/feed/)
+
+- `[`CH-OGD-93840539-634c-43`]` **[Public survey of electronic media (2024 onwards)](https://www.indexdata.org/public-survey-of-electronic-media-2024-onwards/)** — `2026-12-16` | `98 Pages`
 
 ### [Federal Office of Public Health (FOPH)](https://www.indexdata.org/switzerland/federal-office-of-public-health-foph/)
 Canonical Authority Archive: [https://www.indexdata.org/switzerland/federal-office-of-public-health-foph/](https://www.indexdata.org/switzerland/federal-office-of-public-health-foph/) | [RSS Feed](https://www.indexdata.org/switzerland/federal-office-of-public-health-foph/feed/)
