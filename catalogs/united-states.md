@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,523` across `264` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,524` across `264` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md) | [Part 12](united-states-part-12.md)  
-**Last Automated Sync:** `2026-12-17 22:15 UTC`
+**Last Automated Sync:** `2026-12-17 23:31 UTC`
 
 ---
 
@@ -45,7 +45,7 @@
 - **[Surface Mining Reclamation and Enforcement Office](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/)** (`90` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/) | [RSS Feed](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/feed/)
 - **[Consumer Product Safety Commission](https://www.indexdata.org/united-states/consumer-product-safety-commission/)** (`88` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/consumer-product-safety-commission/) | [RSS Feed](https://www.indexdata.org/united-states/consumer-product-safety-commission/feed/)
 - **[National Aeronautics and Space Administration](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration/)** (`87` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration/feed/)
-- **[U.S. Department of Energy (DOE)](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/)** (`86` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/feed/)
+- **[U.S. Department of Energy (DOE)](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/)** (`87` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/feed/)
 - **[Housing and Urban Development Department](https://www.indexdata.org/united-states/housing-and-urban-development-department/)** (`85` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/housing-and-urban-development-department/) | [RSS Feed](https://www.indexdata.org/united-states/housing-and-urban-development-department/feed/)
 - **[Defense Acquisition Regulations System](https://www.indexdata.org/united-states/defense-acquisition-regulations-system/)** (`84` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/defense-acquisition-regulations-system/) | [RSS Feed](https://www.indexdata.org/united-states/defense-acquisition-regulations-system/feed/)
 - **[Federal Motor Carrier Safety Administration](https://www.indexdata.org/united-states/federal-motor-carrier-safety-administration/)** (`82` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-motor-carrier-safety-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-motor-carrier-safety-administration/feed/)
@@ -280,7 +280,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,523)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,524)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -518,11 +518,11 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-
 - `[`US-CRPT-119hrpt877`]` **[H. Rept. 119-877](https://www.indexdata.org/h-rept-119-877/)** — `2026-11-01` | `15 Pages`
 - `[`US-CRPT-119hrpt876`]` **[H. Rept. 119-876](https://www.indexdata.org/h-rept-119-876/)** — `2026-11-01` | `13 Pages`
 - `[`US-CRPT-119hrpt875`]` **[H. Rept. 119-875](https://www.indexdata.org/h-rept-119-875/)** — `2026-11-01` | `12 Pages`
-- `[`US-CRPT-119hrpt874`]` **[H. Rept. 119-874](https://www.indexdata.org/h-rept-119-874/)** — `2026-11-01` | `9 Pages`
 
 ### [U.S. Department of Energy (DOE)](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-department-of-energy-doe/](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/feed/)
 
+- `[`US-DOE-OSTI-17433629`]` **[Bounding Hydrogen Diffusion into Stainless Steel Mini-Canisters During Radiolysis Experiments Using Pretreated Aluminum Surrogate Plates](https://www.indexdata.org/bounding-hydrogen-diffusion-into-stainless-steel-mini-canisters-during-radiolysis-experiments-using-pretreated-aluminum-surrogate-plates/)** — `2026-12-17` | `18 Pages`
 - `[`US-DOE-OSTI-17433313`]` **[Mechanistic insights into the selective ligninolysis of wheat straw by the grass-litter decomposer Agrocybe pediades: A multi-omics and chemical study](https://www.indexdata.org/mechanistic-insights-into-the-selective-ligninolysis-of-wheat-straw-by-the-grass-litter-decomposer-agrocybe-pediades-a-multi-omics-and-chemical-study/)** — `2026-12-16` | `17 Pages`
 - `[`US-DOE-OSTI-17292387`]` **[Physics-informed learning of proprietary inverter models for grid dynamic studies](https://www.indexdata.org/physics-informed-learning-of-proprietary-inverter-models-for-grid-dynamic-studies/)** — `2026-12-16` | `37 Pages`
 - `[`US-DOE-OSTI-17433021`]` **[Production of the bioplastic precursor 2-pyrone-4,6-dicarboxylic acid in sugarcane and sorghum](https://www.indexdata.org/production-of-the-bioplastic-precursor-2-pyrone-46-dicarboxylic-acid-in-sugarcane-and-sorghum/)** — `2026-12-15` | `6 Pages`
