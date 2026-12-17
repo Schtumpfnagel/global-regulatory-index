@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,137` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,140` across `171` issuing authorities  
 **Catalog Volumes:** [Part 1](united-nations.md) | **[Part 2 (Current)]** | [Part 3](united-nations-part-3.md) | [Part 4](united-nations-part-4.md) | [Part 5](united-nations-part-5.md)  
-**Last Automated Sync:** `2026-12-17 13:24 UTC`
+**Last Automated Sync:** `2026-12-17 14:52 UTC`
 
 ---
 
@@ -20,12 +20,12 @@
 - **[UN General Assembly (UNGA)](https://www.indexdata.org/united-nations/un-general-assembly-unga/)** (`462` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-general-assembly-unga/) | [RSS Feed](https://www.indexdata.org/united-nations/un-general-assembly-unga/feed/)
 - **[UN Security Council (UNSC)](https://www.indexdata.org/united-nations/un-security-council-unsc/)** (`348` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-security-council-unsc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-security-council-unsc/feed/)
 - **[UN Human Rights Council & Treaty Bodies](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/)** (`270` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/feed/)
-- **[UN Development Programme (UNDP)](https://www.indexdata.org/united-nations/un-development-programme-undp/)** (`257` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-development-programme-undp/) | [RSS Feed](https://www.indexdata.org/united-nations/un-development-programme-undp/feed/) | [Wikidata `Q161718`](https://www.wikidata.org/wiki/Q161718)
+- **[UN Development Programme (UNDP)](https://www.indexdata.org/united-nations/un-development-programme-undp/)** (`259` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-development-programme-undp/) | [RSS Feed](https://www.indexdata.org/united-nations/un-development-programme-undp/feed/) | [Wikidata `Q161718`](https://www.wikidata.org/wiki/Q161718)
 - **[UN High Commissioner for Refugees (UNHCR)](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/)** (`224` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/) | [RSS Feed](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/feed/) | [Wikidata `Q132551`](https://www.wikidata.org/wiki/Q132551)
 - **[United Nations Secretariat](https://www.indexdata.org/united-nations/united-nations-secretariat/)** (`197` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/united-nations-secretariat/) | [RSS Feed](https://www.indexdata.org/united-nations/united-nations-secretariat/feed/)
 - **[UN Economic and Social Council (ECOSOC)](https://www.indexdata.org/united-nations/un-economic-and-social-council-ecosoc/)** (`100` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-economic-and-social-council-ecosoc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-economic-and-social-council-ecosoc/feed/)
 - **[UN Trade and Development (UNCTAD)](https://www.indexdata.org/united-nations/un-trade-and-development-unctad/)** (`96` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-trade-and-development-unctad/) | [RSS Feed](https://www.indexdata.org/united-nations/un-trade-and-development-unctad/feed/) | [Wikidata `Q182000`](https://www.wikidata.org/wiki/Q182000)
-- **[Programmes and Funds](https://www.indexdata.org/united-nations/programmes-and-funds/)** (`82` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/programmes-and-funds/) | [RSS Feed](https://www.indexdata.org/united-nations/programmes-and-funds/feed/)
+- **[Programmes and Funds](https://www.indexdata.org/united-nations/programmes-and-funds/)** (`83` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/programmes-and-funds/) | [RSS Feed](https://www.indexdata.org/united-nations/programmes-and-funds/feed/)
 - **[Secretariat](https://www.indexdata.org/united-nations/secretariat/)** (`68` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/secretariat/) | [RSS Feed](https://www.indexdata.org/united-nations/secretariat/feed/)
 - **[United Nations General Assembly](https://www.indexdata.org/united-nations/united-nations-general-assembly/)** (`44` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/united-nations-general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/united-nations-general-assembly/feed/)
 - **[United Nations](https://www.indexdata.org/united-nations/united-nations/)** (`34` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/united-nations/) | [RSS Feed](https://www.indexdata.org/united-nations/united-nations/feed/)
@@ -187,11 +187,13 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 7,137)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 7,140)
 
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 
+- `[`UN-A-HRC-RES-62-28`]` **[Extreme poverty and human rights — resolution](https://www.indexdata.org/a-hrc-res-62-28-extreme-poverty-and-human-rights-resolution/)** — `2026-07-08` | `3 Pages`
+- `[`UN-A-HRC-RES-62-27`]` **[Twentieth anniversary of the Human Rights Council — resolution](https://www.indexdata.org/a-hrc-res-62-27-twentieth-anniversary-of-the-human-rights-council-resolution/)** — `2026-07-08` | `4 Pages`
 - `[`UN-A-HRC-RES-62-26`]` **[Technical assistance and capacity-building for South Sudan — resolution](https://www.indexdata.org/a-hrc-res-62-26-technical-assistance-and-capacity-building-for-south-sudan-resolution/)** — `2026-07-08` | `4 Pages`
 - `[`UN-A-HRC-RES-62-24`]` **[Technical assistance and capacity-building for the States members of the Community of Portuguese-speaking Countries — resolution](https://www.indexdata.org/a-hrc-res-62-24-technical-assistance-and-capacity-building-for-the-states-members-of-the-community-of-portuguese-speaking-countries-resolution/)** — `2026-07-08` | `3 Pages`
 - `[`UN-A-HRC-RES-62-23`]` **[Strengthening the voluntary funds for the Universal Periodic Review Mechanism of the Human Rights Council — resolution](https://www.indexdata.org/a-hrc-res-62-23-strengthening-the-voluntary-funds-for-the-universal-periodic-review-mechanism-of-the-human-rights-council-resolution/)** — `2026-07-08` | `2 Pages`
@@ -845,7 +847,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-a
 - `[`UN-A-80-718`]` **[Letter dated 16 March 2026 from the Permanent Representative of the Islamic Republic of Iran to the United Nations addressed to the Secretary-General](https://www.indexdata.org/a-80-718-letter-dated-16-march-2026-from-the-permanent-representative-of-the-islamic-republic-of-iran-to-the-united-nations-addressed-to-the-secretary-general/)** — `2026-04-27` | `20 Pages`
 - `[`UN-A-80-717`]` **[Letter dated 27 February 2026 from the Permanent Representative of the Islamic Republic of Iran to the United Nations addressed to the Secretary-General](https://www.indexdata.org/a-80-717-letter-dated-27-february-2026-from-the-permanent-representative-of-the-islamic-republic-of-iran-to-the-united-nations-addressed-to-the-secretary-general/)** — `2026-04-27` | `47 Pages`
 - `[`UN-A-CN.10-2026-INF-1`]` **[List of participants — Disarmament Commission, substantive session of 2026, New York, 6–24 April 2026](https://www.indexdata.org/a-cn-10-2026-inf-1-list-of-participants-disarmament-commission-substantive-session-of-2026-new-york-6-24-april-2026/)** — `2026-04-26` | `10 Pages`
-- `[`UN-A-CN.10-2026-WP.1`]` **[Approach of the Russian Federation to the methods of work of the Disarmament Commission — working paper](https://www.indexdata.org/a-cn-10-2026-wp-1-approach-of-the-russian-federation-to-the-methods-of-work-of-the-disarmament-commission-working-paper/)** — `2026-04-24` | `3 Pages`
 
 ### [Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/human-rights-bodies/](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
@@ -1013,7 +1014,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/human-rig
 - `[`UN-CCPR-C-145-D-3718-2020`]` **[Decision adopted by the Committee under the Optional Protocol, concerning communication No. 3718/2020 — Human Rights Committee](https://www.indexdata.org/ccpr-c-145-d-3718-2020-decision-adopted-by-the-committee-under-the-optional-protocol-concerning-communication-no-3718-2020-human-rights-committee/)** — `2026-04-24` | `9 Pages`
 - `[`UN-CCPR-C-145-D-3708-2020`]` **[Decision adopted by the Committee under the Optional Protocol, concerning communication No. 3708/2020 — Human Rights Committee](https://www.indexdata.org/ccpr-c-145-d-3708-2020-decision-adopted-by-the-committee-under-the-optional-protocol-concerning-communication-no-3708-2020-human-rights-committee/)** — `2026-04-24` | `8 Pages`
 - `[`UN-CCPR-C-145-D-3250-2018`]` **[Views adopted by the Committee under the Optional Protocol, concerning Communication No. 3250/2018 — Human Rights Committee](https://www.indexdata.org/ccpr-c-145-d-3250-2018-views-adopted-by-the-committee-under-the-optional-protocol-concerning-communication-no-3250-2018-human-rights-committee/)** — `2026-04-24` | `20 Pages`
-- `[`UN-CAT-C-SR.2236`]` **[Summary record (partial) of the 2236th meeting, held at the Palais Wilson, Geneva, on Monday, 13 April 2026 — Committee against Torture, 84th session](https://www.indexdata.org/cat-c-sr-2236-summary-record-partial-of-the-2236th-meeting-held-at-the-palais-wilson-geneva-on-monday-13-april-2026-committee-against-torture-84th-session/)** — `2026-04-24` | `3 Pages`
 
 ### [Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/economic-and-social-council/](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
