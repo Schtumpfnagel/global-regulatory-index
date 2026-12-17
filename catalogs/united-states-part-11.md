@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,518` across `264` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,519` across `264` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | **[Part 11 (Current)]** | [Part 12](united-states-part-12.md)  
-**Last Automated Sync:** `2026-12-17 19:03 UTC`
+**Last Automated Sync:** `2026-12-17 20:10 UTC`
 
 ---
 
@@ -54,7 +54,7 @@
 - **[Commodity Futures Trading Commission](https://www.indexdata.org/united-states/commodity-futures-trading-commission/)** (`81` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/commodity-futures-trading-commission/) | [RSS Feed](https://www.indexdata.org/united-states/commodity-futures-trading-commission/feed/)
 - **[Land Management Bureau](https://www.indexdata.org/united-states/land-management-bureau/)** (`80` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/land-management-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/land-management-bureau/feed/)
 - **[State Department](https://www.indexdata.org/united-states/state-department/)** (`80` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/state-department/) | [RSS Feed](https://www.indexdata.org/united-states/state-department/feed/)
-- **[National Aeronautics and Space Administration (NASA)](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/)** (`75` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/) | [RSS Feed](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/feed/)
+- **[National Aeronautics and Space Administration (NASA)](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/)** (`76` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/) | [RSS Feed](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/feed/)
 - **[Centers for Disease Control and Prevention (CDC)](https://www.indexdata.org/united-states/centers-for-disease-control-and-prevention-cdc/)** (`67` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/centers-for-disease-control-and-prevention-cdc/) | [RSS Feed](https://www.indexdata.org/united-states/centers-for-disease-control-and-prevention-cdc/feed/)
 - **[Federal Trade Commission](https://www.indexdata.org/united-states/federal-trade-commission/)** (`67` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-trade-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-trade-commission/feed/)
 - **[Occupational Safety and Health Administration](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/)** (`66` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/) | [RSS Feed](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/feed/)
@@ -280,7 +280,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 15,001–16,500 of 16,518)
+## Indexed Statutory & Regulatory Dossiers (Records 15,001–16,500 of 16,519)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
@@ -885,6 +885,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/environmen
 ### [Coast Guard](https://www.indexdata.org/united-states/coast-guard/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guard/](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 
+- `[`2023-20396`]` **[Safety Zone, Allegheny River, Mile Markers 15.5 to 16.5, Allegheny County, PA](https://www.indexdata.org/safety-zone-allegheny-river-mile-markers-15-5-to-16-5-allegheny-county-pa/)** — `2023-09-21` | `3 Pages`
 - `[`2023-20443`]` **[Safety Zone; Pacific Ocean; Santa Catalina Island, California](https://www.indexdata.org/safety-zone-pacific-ocean-santa-catalina-island-california/)** — `2023-09-20` | `3 Pages`
 - `[`2023-20223`]` **[Special Local Regulations; Clearwater Offshore Nationals/Race World Offshore; Gulf of Mexico; Clearwater, FL](https://www.indexdata.org/special-local-regulations-clearwater-offshore-nationals-race-world-offshore-gulf-of-mexico-clearwater-fl/)** — `2023-09-19` | `2 Pages`
 - `[`2023-20100`]` **[Security Zones; Corpus Christi Ship Channel, Corpus Christi, TX](https://www.indexdata.org/security-zones-corpus-christi-ship-channel-corpus-christi-tx/)** — `2023-09-18` | `3 Pages`
@@ -1569,20 +1570,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/commodity-
 - `[`2023-13446`]` **[Notice of Proposed Order and Request for Comment on an Application for a Capital Comparability Determination Submitted on Behalf of Nonbank Swap Dealers Domiciled in the French Republic and Federal Republic of Germany and Subject to Capital and Financial Reporting Requirements of the European Union](https://www.indexdata.org/notice-of-proposed-order-and-request-for-comment-on-an-application-for-a-capital-comparability-determination-submitted-on-behalf-of-nonbank-swap-dealers-domiciled-in-the-french-republic-and-federal-re/)** — `2023-06-27` | `40 Pages`
 - `[`2023-12832`]` **[Derivatives Clearing Organization Risk Management Regulations To Account for the Treatment of Separate Accounts by Futures Commission Merchants](https://www.indexdata.org/derivatives-clearing-organization-risk-management-regulations-to-account-for-the-treatment-of-separate-accounts-by-futures-commission-merchants/)** — `2023-06-15` | `2 Pages`
 
-### [Defense Acquisition Regulations System](https://www.indexdata.org/united-states/defense-acquisition-regulations-system/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/defense-acquisition-regulations-system/](https://www.indexdata.org/united-states/defense-acquisition-regulations-system/) | [RSS Feed](https://www.indexdata.org/united-states/defense-acquisition-regulations-system/feed/)
-
-- `[`2023-17557`]` **[Defense Federal Acquisition Regulation Supplement: Defense Commercial Solutions Opening (DFARS Case 2022-D006)](https://www.indexdata.org/defense-federal-acquisition-regulation-supplement-defense-commercial-solutions-opening-dfars-case-2022-d006/)** — `2023-08-17` | `4 Pages`
-- `[`2023-15155`]` **[Defense Federal Acquisition Regulation Supplement: Modification to the National Technology and Industrial Base (DFARS Case 2023-D005)](https://www.indexdata.org/defense-federal-acquisition-regulation-supplement-modification-to-the-national-technology-and-industrial-base-dfars-case-2023-d005/)** — `2023-07-20` | `2 Pages`
-- `[`2023-15154`]` **[Defense Federal Acquisition Regulation Supplement: Restriction on Acquisition of Personal Protective Equipment and Certain Items From Non-Allied Foreign Nations (DFARS Case 2022-D009)](https://www.indexdata.org/defense-federal-acquisition-regulation-supplement-restriction-on-acquisition-of-personal-protective-equipment-and-certain-items-from-non-allied-foreign-nations-dfars-case-2022-d009/)** — `2023-07-20` | `2 Pages`
-- `[`2023-15153`]` **[Defense Federal Acquisition Regulation Supplement: Source Restrictions on Auxiliary Ship Components (DFARS Case 2020-D017)](https://www.indexdata.org/defense-federal-acquisition-regulation-supplement-source-restrictions-on-auxiliary-ship-components-dfars-case-2020-d017/)** — `2023-07-20` | `4 Pages`
-- `[`2023-15152`]` **[Defense Federal Acquisition Regulation Supplement: Repeal of Major Automated Information Systems Provisions (DFARS Case 2017-D028)](https://www.indexdata.org/defense-federal-acquisition-regulation-supplement-repeal-of-major-automated-information-systems-provisions-dfars-case-2017-d028/)** — `2023-07-20` | `2 Pages`
-- `[`2023-12021`]` **[Defense Federal Acquisition Regulation Supplement; Technical Amendments](https://www.indexdata.org/defense-federal-acquisition-regulation-supplement-technical-amendments-9/)** — `2023-06-09` | `2 Pages`
-- `[`2023-12018`]` **[Defense Federal Acquisition Regulation Supplement: Management of the Procurement Technical Assistance Agreement Program (DFARS Case 2020-D022)](https://www.indexdata.org/defense-federal-acquisition-regulation-supplement-management-of-the-procurement-technical-assistance-agreement-program-dfars-case-2020-d022/)** — `2023-06-09` | `2 Pages`
-- `[`2023-11140`]` **[Defense Federal Acquisition Regulation Supplement: Modification of Authority of the Department of Defense To Carry Out Certain Prototype Projects (DFARS Case 2023-D006)](https://www.indexdata.org/defense-federal-acquisition-regulation-supplement-modification-of-authority-of-the-department-of-defense-to-carry-out-certain-prototype-projects-dfars-case-2023-d006/)** — `2023-05-25` | `2 Pages`
-- `[`2023-11139`]` **[Defense Federal Acquisition Regulation Supplement: Undefinitized Contract Actions (DFARS Case 2021-D003)](https://www.indexdata.org/defense-federal-acquisition-regulation-supplement-undefinitized-contract-actions-dfars-case-2021-d003/)** — `2023-05-25` | `4 Pages`
-- `[`2023-11138`]` **[Defense Federal Acquisition Regulation Supplement: Payment Instructions (DFARS Case 2017-D036)](https://www.indexdata.org/defense-federal-acquisition-regulation-supplement-payment-instructions-dfars-case-2017-d036/)** — `2023-05-25` | `4 Pages`
-
 ### [Consumer Product Safety Commission](https://www.indexdata.org/united-states/consumer-product-safety-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/consumer-product-safety-commission/](https://www.indexdata.org/united-states/consumer-product-safety-commission/) | [RSS Feed](https://www.indexdata.org/united-states/consumer-product-safety-commission/feed/)
 
@@ -1595,6 +1582,19 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/consumer-p
 - `[`2023-15189`]` **[Safety Standard for Adult Portable Bed Rails](https://www.indexdata.org/safety-standard-for-adult-portable-bed-rails/)** — `2023-07-21` | `26 Pages`
 - `[`2023-13351`]` **[Notice of Availability of Updated ASTM Standard Under the Portable Fuel Container Safety Act](https://www.indexdata.org/notice-of-availability-of-updated-astm-standard-under-the-portable-fuel-container-safety-act-2/)** — `2023-06-23` | `2 Pages`
 - `[`2023-11983`]` **[Safety Standard for Portable Generators](https://www.indexdata.org/safety-standard-for-portable-generators/)** — `2023-06-07` | `2 Pages`
+
+### [Defense Acquisition Regulations System](https://www.indexdata.org/united-states/defense-acquisition-regulations-system/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/defense-acquisition-regulations-system/](https://www.indexdata.org/united-states/defense-acquisition-regulations-system/) | [RSS Feed](https://www.indexdata.org/united-states/defense-acquisition-regulations-system/feed/)
+
+- `[`2023-17557`]` **[Defense Federal Acquisition Regulation Supplement: Defense Commercial Solutions Opening (DFARS Case 2022-D006)](https://www.indexdata.org/defense-federal-acquisition-regulation-supplement-defense-commercial-solutions-opening-dfars-case-2022-d006/)** — `2023-08-17` | `4 Pages`
+- `[`2023-15155`]` **[Defense Federal Acquisition Regulation Supplement: Modification to the National Technology and Industrial Base (DFARS Case 2023-D005)](https://www.indexdata.org/defense-federal-acquisition-regulation-supplement-modification-to-the-national-technology-and-industrial-base-dfars-case-2023-d005/)** — `2023-07-20` | `2 Pages`
+- `[`2023-15154`]` **[Defense Federal Acquisition Regulation Supplement: Restriction on Acquisition of Personal Protective Equipment and Certain Items From Non-Allied Foreign Nations (DFARS Case 2022-D009)](https://www.indexdata.org/defense-federal-acquisition-regulation-supplement-restriction-on-acquisition-of-personal-protective-equipment-and-certain-items-from-non-allied-foreign-nations-dfars-case-2022-d009/)** — `2023-07-20` | `2 Pages`
+- `[`2023-15153`]` **[Defense Federal Acquisition Regulation Supplement: Source Restrictions on Auxiliary Ship Components (DFARS Case 2020-D017)](https://www.indexdata.org/defense-federal-acquisition-regulation-supplement-source-restrictions-on-auxiliary-ship-components-dfars-case-2020-d017/)** — `2023-07-20` | `4 Pages`
+- `[`2023-15152`]` **[Defense Federal Acquisition Regulation Supplement: Repeal of Major Automated Information Systems Provisions (DFARS Case 2017-D028)](https://www.indexdata.org/defense-federal-acquisition-regulation-supplement-repeal-of-major-automated-information-systems-provisions-dfars-case-2017-d028/)** — `2023-07-20` | `2 Pages`
+- `[`2023-12021`]` **[Defense Federal Acquisition Regulation Supplement; Technical Amendments](https://www.indexdata.org/defense-federal-acquisition-regulation-supplement-technical-amendments-9/)** — `2023-06-09` | `2 Pages`
+- `[`2023-12018`]` **[Defense Federal Acquisition Regulation Supplement: Management of the Procurement Technical Assistance Agreement Program (DFARS Case 2020-D022)](https://www.indexdata.org/defense-federal-acquisition-regulation-supplement-management-of-the-procurement-technical-assistance-agreement-program-dfars-case-2020-d022/)** — `2023-06-09` | `2 Pages`
+- `[`2023-11140`]` **[Defense Federal Acquisition Regulation Supplement: Modification of Authority of the Department of Defense To Carry Out Certain Prototype Projects (DFARS Case 2023-D006)](https://www.indexdata.org/defense-federal-acquisition-regulation-supplement-modification-of-authority-of-the-department-of-defense-to-carry-out-certain-prototype-projects-dfars-case-2023-d006/)** — `2023-05-25` | `2 Pages`
+- `[`2023-11139`]` **[Defense Federal Acquisition Regulation Supplement: Undefinitized Contract Actions (DFARS Case 2021-D003)](https://www.indexdata.org/defense-federal-acquisition-regulation-supplement-undefinitized-contract-actions-dfars-case-2021-d003/)** — `2023-05-25` | `4 Pages`
 
 ### [Federal Trade Commission](https://www.indexdata.org/united-states/federal-trade-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-trade-commission/](https://www.indexdata.org/united-states/federal-trade-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-trade-commission/feed/)
