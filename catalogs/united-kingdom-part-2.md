@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `4,420` across `127` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `4,424` across `127` issuing authorities  
 **Catalog Volumes:** [Part 1](united-kingdom.md) | **[Part 2 (Current)]** | [Part 3](united-kingdom-part-3.md)  
-**Last Automated Sync:** `2026-12-17 03:57 UTC`
+**Last Automated Sync:** `2026-12-17 05:11 UTC`
 
 ---
 
@@ -16,7 +16,7 @@
 - **[HM Government Legislation](https://www.indexdata.org/united-kingdom/hm-government-legislation/)** (`501` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-government-legislation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government-legislation/feed/)
 - **[HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)** (`430` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
 - **[HM Treasury](https://www.indexdata.org/united-kingdom/hm-treasury/)** (`318` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-treasury/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-treasury/feed/)
-- **[Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)** (`267` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
+- **[Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)** (`271` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
 - **[Ministry of Housing, Communities and Local Government](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/)** (`217` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/feed/)
 - **[Department for Transport](https://www.indexdata.org/united-kingdom/department-for-transport/)** (`208` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-transport/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-transport/feed/)
 - **[Department for Education](https://www.indexdata.org/united-kingdom/department-for-education/)** (`189` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-education/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-education/feed/)
@@ -143,7 +143,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 4,420)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 4,424)
 
 ### [HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
@@ -514,6 +514,10 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-govern
 ### [Traffic Commissioners for Great Britain](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/) | [RSS Feed](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/feed/)
 
+- `[`UK-GOV-5e3247d9-7631-11e4-a3cb-005056011aef-24`]` **[PSV notices and proceedings for the West Midlands — NP - 2765 15 June 2026 (objection deadline 06 July 2026)](https://www.indexdata.org/psv-notices-and-proceedings-for-the-west-midlands-np-2765-15-june-2026-objection-deadline-06-july-2026/)** — `2026-11-16` | `15 Pages`
+- `[`UK-GOV-5e3247d9-7631-11e4-a3cb-005056011aef-23`]` **[PSV notices and proceedings for the West Midlands — NP - 2764 08 June 2026 (objection deadline 29 June 2026)](https://www.indexdata.org/psv-notices-and-proceedings-for-the-west-midlands-np-2764-08-june-2026-objection-deadline-29-june-2026/)** — `2026-11-16` | `14 Pages`
+- `[`UK-GOV-5e3247d9-7631-11e4-a3cb-005056011aef-22`]` **[PSV notices and proceedings for the West Midlands — NP - 2763 01 June 2026 (objection deadline 22 June 2026)](https://www.indexdata.org/psv-notices-and-proceedings-for-the-west-midlands-np-2763-01-june-2026-objection-deadline-22-june-2026/)** — `2026-11-16` | `14 Pages`
+- `[`UK-GOV-5e3247d9-7631-11e4-a3cb-005056011aef-21`]` **[PSV notices and proceedings for the West Midlands — NP - 2762 25 May 2026 (objection deadline 15 June 2026)](https://www.indexdata.org/psv-notices-and-proceedings-for-the-west-midlands-np-2762-25-may-2026-objection-deadline-15-june-2026/)** — `2026-11-16` | `16 Pages`
 - `[`UK-GOV-5e3247d9-7631-11e4-a3cb-005056011aef-20`]` **[PSV notices and proceedings for the West Midlands — NP - 2761 18 May 2026 (objection deadline 08 June 2026)](https://www.indexdata.org/psv-notices-and-proceedings-for-the-west-midlands-np-2761-18-may-2026-objection-deadline-08-june-2026/)** — `2026-11-16` | `16 Pages`
 - `[`UK-GOV-5e3247d9-7631-11e4-a3cb-005056011aef-2`]` **[PSV notices and proceedings for the West Midlands — NP - 2743 12 January 2026 (objection deadline 02 February 2026)](https://www.indexdata.org/psv-notices-and-proceedings-for-the-west-midlands-np-2743-12-january-2026-objection-deadline-02-february-2026/)** — `2026-11-16` | `14 Pages`
 - `[`UK-GOV-5e3247d9-7631-11e4-a3cb-005056011aef-19`]` **[PSV notices and proceedings for the West Midlands — NP - 2760 11 May 2026 (objection deadline 01 June 2026)](https://www.indexdata.org/psv-notices-and-proceedings-for-the-west-midlands-np-2760-11-may-2026-objection-deadline-01-june-2026/)** — `2026-11-16` | `16 Pages`
@@ -675,7 +679,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-treasu
 - `[`UKSI-2026-307`]` **[The Value Added Tax (Refund of Tax to Great British Nuclear) Order 2026](https://www.indexdata.org/the-value-added-tax-refund-of-tax-to-great-british-nuclear-order-2026/)** — `2026-03-17` | `2 Pages`
 - `[`UKSI-2026-301`]` **[The Firefighters’ Pension Scheme (England) (Amendment) (No. 2) Order 2026](https://www.indexdata.org/the-firefighters-pension-scheme-england-amendment-no-2-order-2026/)** — `2026-03-17` | `2 Pages`
 - `[`UKSI-2026-289`]` **[The Income Tax (Construction Industry Scheme) (Amendment) Regulations 2026](https://www.indexdata.org/the-income-tax-construction-industry-scheme-amendment-regulations-2026/)** — `2026-03-12` | `2 Pages`
-- `[`UKSI-2026-281`]` **[The Firefighters’ Pension Scheme (England) (Amendment) Order 2026](https://www.indexdata.org/the-firefighters-pension-scheme-england-amendment-order-2026/)** — `2026-03-11` | `12 Pages`
 
 ### [Ministry of Housing, Communities and Local Government](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/feed/)
@@ -1341,8 +1344,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 - `[`UKSI-2026-303`]` **[The Police and Criminal Evidence Act 1984 (Application to Enforcement Officers) Regulations 2026](https://www.indexdata.org/the-police-and-criminal-evidence-act-1984-application-to-enforcement-officers-regulations-2026/)** — `2026-03-16` | `12 Pages`
 - `[`UKSI-2026-302`]` **[The Employment Rights Act 2025 (Enforcement) (Consequential Amendments) Regulations 2026](https://www.indexdata.org/the-employment-rights-act-2025-enforcement-consequential-amendments-regulations-2026/)** — `2026-03-16` | `12 Pages`
 - `[`UKSI-2026-293`]` **[The Digital Markets, Competition and Consumers Act 2024 (Alternative Dispute Resolution) (Information) Regulations 2026](https://www.indexdata.org/the-digital-markets-competition-and-consumers-act-2024-alternative-dispute-resolution-information-regulations-2026/)** — `2026-03-11` | `8 Pages`
-- `[`UKSI-2026-290`]` **[The Digital Markets, Competition and Consumers Act 2024 (Alternative Dispute Resolution) (Fees) Regulations 2026](https://www.indexdata.org/the-digital-markets-competition-and-consumers-act-2024-alternative-dispute-resolution-fees-regulations-2026/)** — `2026-03-11` | `4 Pages`
-- `[`UKSI-2026-284`]` **[The Digital Markets, Competition and Consumers Act 2024 (Commencement No. 3 and Transitional Provisions) Regulations 2026](https://www.indexdata.org/the-digital-markets-competition-and-consumers-act-2024-commencement-no-3-and-transitional-provisions-regulations-2026/)** — `2026-03-11` | `4 Pages`
 
 ### [Ministry of Justice](https://www.indexdata.org/united-kingdom/ministry-of-justice/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/ministry-of-justice/](https://www.indexdata.org/united-kingdom/ministry-of-justice/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-justice/feed/)
@@ -1405,7 +1406,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 - `[`UKPGA-2026-13`]` **[Universal Credit (Removal of Two Child Limit) Act 2026](https://www.indexdata.org/universal-credit-removal-of-two-child-limit-act-2026/)** — `2026-03-18` | `7 Pages`
 - `[`UKSI-2026-294`]` **[The Social Security (Contributions) (Amendment No. 2) Regulations 2026](https://www.indexdata.org/the-social-security-contributions-amendment-no-2-regulations-2026/)** — `2026-03-12` | `8 Pages`
 - `[`UKSI-2026-287`]` **[The Guardian’s Allowance Up-rating Regulations 2026](https://www.indexdata.org/the-guardians-allowance-up-rating-regulations-2026/)** — `2026-03-12` | `4 Pages`
-- `[`UKSI-2026-283`]` **[The Social Security (Contributions) (Re-rating) Consequential Amendment Regulations 2026](https://www.indexdata.org/the-social-security-contributions-re-rating-consequential-amendment-regulations-2026/)** — `2026-03-11` | `4 Pages`
 
 ### [Department of Health and Social Care](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/feed/)
