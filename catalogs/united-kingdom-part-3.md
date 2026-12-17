@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `4,475` across `128` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `4,478` across `128` issuing authorities  
 **Catalog Volumes:** [Part 1](united-kingdom.md) | [Part 2](united-kingdom-part-2.md) | **[Part 3 (Current)]**  
-**Last Automated Sync:** `2026-12-17 14:52 UTC`
+**Last Automated Sync:** `2026-12-17 16:16 UTC`
 
 ---
 
@@ -16,7 +16,7 @@
 - **[HM Government Legislation](https://www.indexdata.org/united-kingdom/hm-government-legislation/)** (`501` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-government-legislation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government-legislation/feed/)
 - **[HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)** (`448` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
 - **[HM Treasury](https://www.indexdata.org/united-kingdom/hm-treasury/)** (`318` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-treasury/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-treasury/feed/)
-- **[Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)** (`280` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
+- **[Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)** (`281` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
 - **[Ministry of Housing, Communities and Local Government](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/)** (`218` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/feed/)
 - **[Department for Transport](https://www.indexdata.org/united-kingdom/department-for-transport/)** (`208` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-transport/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-transport/feed/)
 - **[Department for Education](https://www.indexdata.org/united-kingdom/department-for-education/)** (`190` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-education/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-education/feed/)
@@ -61,8 +61,8 @@
 - **[Rochdale Borough Council](https://www.indexdata.org/united-kingdom/rochdale-borough-council/)** (`11` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/rochdale-borough-council/) | [RSS Feed](https://www.indexdata.org/united-kingdom/rochdale-borough-council/feed/)
 - **[Food Standards Agency](https://www.indexdata.org/united-kingdom/food-standards-agency/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/food-standards-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/food-standards-agency/feed/)
 - **[NHS England](https://www.indexdata.org/united-kingdom/nhs-england/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/nhs-england/) | [RSS Feed](https://www.indexdata.org/united-kingdom/nhs-england/feed/)
+- **[Privy Council](https://www.indexdata.org/united-kingdom/privy-council/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/privy-council/) | [RSS Feed](https://www.indexdata.org/united-kingdom/privy-council/feed/)
 - **[Legal Aid Agency](https://www.indexdata.org/united-kingdom/legal-aid-agency/)** (`9` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/legal-aid-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/legal-aid-agency/feed/)
-- **[Privy Council](https://www.indexdata.org/united-kingdom/privy-council/)** (`8` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/privy-council/) | [RSS Feed](https://www.indexdata.org/united-kingdom/privy-council/feed/)
 - **[UK Parliament — Committee on Fuel Poverty](https://www.indexdata.org/united-kingdom/uk-parliament-committee-on-fuel-poverty/)** (`8` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/uk-parliament-committee-on-fuel-poverty/) | [RSS Feed](https://www.indexdata.org/united-kingdom/uk-parliament-committee-on-fuel-poverty/feed/)
 - **[Building Digital UK](https://www.indexdata.org/united-kingdom/building-digital-uk/)** (`6` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/building-digital-uk/) | [RSS Feed](https://www.indexdata.org/united-kingdom/building-digital-uk/feed/)
 - **[Office of the Schools Adjudicator](https://www.indexdata.org/united-kingdom/office-of-the-schools-adjudicator/)** (`6` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/office-of-the-schools-adjudicator/) | [RSS Feed](https://www.indexdata.org/united-kingdom/office-of-the-schools-adjudicator/feed/)
@@ -144,11 +144,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,475 of 4,475)
+## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,478 of 4,478)
 
 ### [HM Government Legislation](https://www.indexdata.org/united-kingdom/hm-government-legislation/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-government-legislation/](https://www.indexdata.org/united-kingdom/hm-government-legislation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government-legislation/feed/)
 
+- `[`UKSI-2026-379`]` **[The Grants to the Churches Conservation Trust Order 2026](https://www.indexdata.org/the-grants-to-the-churches-conservation-trust-order-2026/)** — `2026-03-25` | `2 Pages`
 - `[`UKSI-2026-366`]` **[The Taking Control of Goods (Miscellaneous Amendments) Regulations 2026](https://www.indexdata.org/the-taking-control-of-goods-miscellaneous-amendments-regulations-2026/)** — `2026-03-24` | `8 Pages`
 - `[`UKSI-2026-365`]` **[The Caribbean Development Bank (Eleventh Replenishment of the Special Development Fund (Unified)) Order 2026](https://www.indexdata.org/the-caribbean-development-bank-eleventh-replenishment-of-the-special-development-fund-unified-order-2026/)** — `2026-03-24` | `4 Pages`
 - `[`UKSI-2026-360`]` **[The Procurement (Amendment) Regulations 2026](https://www.indexdata.org/the-procurement-amendment-regulations-2026/)** — `2026-03-23` | `8 Pages`
@@ -881,6 +882,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 ### [Ministry of Housing, Communities and Local Government](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/feed/)
 
+- `[`UKSI-2026-374`]` **[The Non-Domestic Rating (Rates Retention and Levy and Safety Net: Miscellaneous Amendments) Regulations 2026](https://www.indexdata.org/the-non-domestic-rating-rates-retention-and-levy-and-safety-net-miscellaneous-amendments-regulations-2026/)** — `2026-03-26` | `40 Pages`
 - `[`UKSI-2026-319`]` **[The Financial Penalties (Housing Offences and Breach of Banning Orders) Regulations 2026](https://www.indexdata.org/the-financial-penalties-housing-offences-and-breach-of-banning-orders-regulations-2026/)** — `2026-03-18` | `2 Pages`
 - `[`UKSI-2026-313`]` **[The Town and Country Planning (General Permitted Development etc.) (England) (Amendment) Order 2026](https://www.indexdata.org/the-town-and-country-planning-general-permitted-development-etc-england-amendment-order-2026/)** — `2026-03-17` | `8 Pages`
 - `[`UKSI-2026-299`]` **[The Council Tax and Non-Domestic Rating (Demand Notices) (England) (Amendment) Regulations 2026](https://www.indexdata.org/the-council-tax-and-non-domestic-rating-demand-notices-england-amendment-regulations-2026/)** — `2026-03-16` | `12 Pages`
@@ -1105,6 +1107,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/home-offi
 ### [Department for Business and Trade](https://www.indexdata.org/united-kingdom/department-for-business-and-trade/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-business-and-trade/](https://www.indexdata.org/united-kingdom/department-for-business-and-trade/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-business-and-trade/feed/)
 
+- `[`UKSI-2026-373`]` **[The Employment Rights Act 2025 (Commencement No. 3 and Transitional Provisions) Regulations 2026](https://www.indexdata.org/the-employment-rights-act-2025-commencement-no-3-and-transitional-provisions-regulations-2026/)** — `2026-03-25` | `8 Pages`
 - `[`UKSI-2026-369`]` **[The Competition Act 1998 (Technology Transfer Agreements Block Exemption) Order 2026](https://www.indexdata.org/the-competition-act-1998-technology-transfer-agreements-block-exemption-order-2026/)** — `2026-03-25` | `16 Pages`
 - `[`UKSI-2026-357`]` **[The National Minimum Wage (Amendment) Regulations 2026](https://www.indexdata.org/the-national-minimum-wage-amendment-regulations-2026/)** — `2026-03-19` | `2 Pages`
 - `[`UKSI-2026-310`]` **[The Employment Rights (Increase of Limits) Order 2026](https://www.indexdata.org/the-employment-rights-increase-of-limits-order-2026/)** — `2026-03-16` | `8 Pages`

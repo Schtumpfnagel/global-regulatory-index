@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/canada/feed/](https://www.indexdata.org/canada/feed/)  
 **Wikidata Sovereign Entity:** [`Q16`](https://www.wikidata.org/wiki/Q16)  
 **Governing Open-Government Framework:** *Reproduction of Federal Law Order (SI/97-5)*  
-**Total Indexed Dossiers in Canada:** `5,437` across `37` issuing authorities  
+**Total Indexed Dossiers in Canada:** `5,438` across `37` issuing authorities  
 **Catalog Volumes:** [Part 1](canada.md) | [Part 2](canada-part-2.md) | **[Part 3 (Current)]** | [Part 4](canada-part-4.md)  
-**Last Automated Sync:** `2026-12-17 14:52 UTC`
+**Last Automated Sync:** `2026-12-17 16:16 UTC`
 
 ---
 
@@ -33,9 +33,9 @@
 - **[International Development Research Centre](https://www.indexdata.org/canada/international-development-research-centre/)** (`28` dossiers) — [Authority Archive](https://www.indexdata.org/canada/international-development-research-centre/) | [RSS Feed](https://www.indexdata.org/canada/international-development-research-centre/feed/)
 - **[Department of National Defence](https://www.indexdata.org/canada/department-of-national-defence/)** (`17` dossiers) — [Authority Archive](https://www.indexdata.org/canada/department-of-national-defence/) | [RSS Feed](https://www.indexdata.org/canada/department-of-national-defence/feed/)
 - **[Government of Northwest Territories](https://www.indexdata.org/canada/government-of-northwest-territories/)** (`12` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-northwest-territories/) | [RSS Feed](https://www.indexdata.org/canada/government-of-northwest-territories/feed/)
+- **[Government of Alberta](https://www.indexdata.org/canada/government-of-alberta/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-alberta/) | [RSS Feed](https://www.indexdata.org/canada/government-of-alberta/feed/)
 - **[Governor in Council](https://www.indexdata.org/canada/governor-in-council/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/canada/governor-in-council/) | [RSS Feed](https://www.indexdata.org/canada/governor-in-council/feed/)
 - **[Telefilm Canada](https://www.indexdata.org/canada/telefilm-canada/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/canada/telefilm-canada/) | [RSS Feed](https://www.indexdata.org/canada/telefilm-canada/feed/)
-- **[Government of Alberta](https://www.indexdata.org/canada/government-of-alberta/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-alberta/) | [RSS Feed](https://www.indexdata.org/canada/government-of-alberta/feed/)
 - **[Government of Ontario](https://www.indexdata.org/canada/government-of-ontario/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-ontario/) | [RSS Feed](https://www.indexdata.org/canada/government-of-ontario/feed/)
 - **[Government of British Columbia](https://www.indexdata.org/canada/government-of-british-columbia/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-british-columbia/) | [RSS Feed](https://www.indexdata.org/canada/government-of-british-columbia/feed/)
 - **[Office of the Superintendent of Financial Institutions Canada](https://www.indexdata.org/canada/office-of-the-superintendent-of-financial-institutions-canada/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/canada/office-of-the-superintendent-of-financial-institutions-canada/) | [RSS Feed](https://www.indexdata.org/canada/office-of-the-superintendent-of-financial-institutions-canada/feed/)
@@ -53,11 +53,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 5,437)
+## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 5,438)
 
 ### [Department of Justice Canada](https://www.indexdata.org/canada/department-of-justice-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-justice-canada/](https://www.indexdata.org/canada/department-of-justice-canada/) | [RSS Feed](https://www.indexdata.org/canada/department-of-justice-canada/feed/)
 
+- `[`SOR-2002-254`]` **[Sulphur in Diesel Fuel Regulations](https://www.indexdata.org/sulphur-in-diesel-fuel-regulations/)** — `2026-09-30` | `22 Pages`
 - `[`SOR-2002-25`]` **[Regulation Adapting the Canada Elections Act for the Purposes of a Referendum](https://www.indexdata.org/regulation-adapting-the-canada-elections-act-for-the-purposes-of-a-referendum-2/)** — `2026-09-30` | `3 Pages`
 - `[`SOR-2002-230`]` **[Immigration Appeal Division Rules](https://www.indexdata.org/immigration-appeal-division-rules/)** — `2026-09-30` | `3 Pages`
 - `[`SOR-2002-229`]` **[Immigration Division Rules](https://www.indexdata.org/immigration-division-rules/)** — `2026-09-30` | `27 Pages`
@@ -1490,7 +1491,6 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/environment-and-c
 - `[`SI-2012-45`]` **[List of Wildlife Species at Risk (Decisions Not to Add Certain Species) Order](https://www.indexdata.org/list-of-wildlife-species-at-risk-decisions-not-to-add-certain-species-order-4/)** — `2026-09-30` | `8 Pages`
 - `[`SI-2009-20`]` **[List of Wildlife Species at Risk (Decision Not To Add or Referral Back to COSEWIC) Order](https://www.indexdata.org/list-of-wildlife-species-at-risk-decision-not-to-add-or-referral-back-to-cosewic-order/)** — `2026-09-30` | `6 Pages`
 - `[`SI-2004-48`]` **[Order Acknowledging Receipt of the Assessments Done Pursuant to Subsection 23(1) of the Species at Risk Act](https://www.indexdata.org/order-acknowledging-receipt-of-the-assessments-done-pursuant-to-subsection-231-of-the-species-at-risk-act/)** — `2026-09-30` | `9 Pages`
-- `[`S-15.3`]` **[Species at Risk Act](https://www.indexdata.org/species-at-risk-act/)** — `2026-09-30` | `115 Pages`
 
 ### [Immigration, Refugees and Citizenship Canada](https://www.indexdata.org/canada/immigration-refugees-and-citizenship-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/immigration-refugees-and-citizenship-canada/](https://www.indexdata.org/canada/immigration-refugees-and-citizenship-canada/) | [RSS Feed](https://www.indexdata.org/canada/immigration-refugees-and-citizenship-canada/feed/)

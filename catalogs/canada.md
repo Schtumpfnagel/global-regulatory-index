@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/canada/feed/](https://www.indexdata.org/canada/feed/)  
 **Wikidata Sovereign Entity:** [`Q16`](https://www.wikidata.org/wiki/Q16)  
 **Governing Open-Government Framework:** *Reproduction of Federal Law Order (SI/97-5)*  
-**Total Indexed Dossiers in Canada:** `5,437` across `37` issuing authorities  
+**Total Indexed Dossiers in Canada:** `5,438` across `37` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](canada-part-2.md) | [Part 3](canada-part-3.md) | [Part 4](canada-part-4.md)  
-**Last Automated Sync:** `2026-12-17 14:52 UTC`
+**Last Automated Sync:** `2026-12-17 16:16 UTC`
 
 ---
 
@@ -33,9 +33,9 @@
 - **[International Development Research Centre](https://www.indexdata.org/canada/international-development-research-centre/)** (`28` dossiers) — [Authority Archive](https://www.indexdata.org/canada/international-development-research-centre/) | [RSS Feed](https://www.indexdata.org/canada/international-development-research-centre/feed/)
 - **[Department of National Defence](https://www.indexdata.org/canada/department-of-national-defence/)** (`17` dossiers) — [Authority Archive](https://www.indexdata.org/canada/department-of-national-defence/) | [RSS Feed](https://www.indexdata.org/canada/department-of-national-defence/feed/)
 - **[Government of Northwest Territories](https://www.indexdata.org/canada/government-of-northwest-territories/)** (`12` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-northwest-territories/) | [RSS Feed](https://www.indexdata.org/canada/government-of-northwest-territories/feed/)
+- **[Government of Alberta](https://www.indexdata.org/canada/government-of-alberta/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-alberta/) | [RSS Feed](https://www.indexdata.org/canada/government-of-alberta/feed/)
 - **[Governor in Council](https://www.indexdata.org/canada/governor-in-council/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/canada/governor-in-council/) | [RSS Feed](https://www.indexdata.org/canada/governor-in-council/feed/)
 - **[Telefilm Canada](https://www.indexdata.org/canada/telefilm-canada/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/canada/telefilm-canada/) | [RSS Feed](https://www.indexdata.org/canada/telefilm-canada/feed/)
-- **[Government of Alberta](https://www.indexdata.org/canada/government-of-alberta/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-alberta/) | [RSS Feed](https://www.indexdata.org/canada/government-of-alberta/feed/)
 - **[Government of Ontario](https://www.indexdata.org/canada/government-of-ontario/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-ontario/) | [RSS Feed](https://www.indexdata.org/canada/government-of-ontario/feed/)
 - **[Government of British Columbia](https://www.indexdata.org/canada/government-of-british-columbia/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-british-columbia/) | [RSS Feed](https://www.indexdata.org/canada/government-of-british-columbia/feed/)
 - **[Office of the Superintendent of Financial Institutions Canada](https://www.indexdata.org/canada/office-of-the-superintendent-of-financial-institutions-canada/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/canada/office-of-the-superintendent-of-financial-institutions-canada/) | [RSS Feed](https://www.indexdata.org/canada/office-of-the-superintendent-of-financial-institutions-canada/feed/)
@@ -53,7 +53,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 5,437)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 5,438)
 
 ### [Department of Justice Canada](https://www.indexdata.org/canada/department-of-justice-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-justice-canada/](https://www.indexdata.org/canada/department-of-justice-canada/) | [RSS Feed](https://www.indexdata.org/canada/department-of-justice-canada/feed/)
@@ -929,7 +929,6 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-jus
 - `[`SOR-79-477`]` **[Industrial Milk and Cream Stabilization 1979-80 Regulations](https://www.indexdata.org/industrial-milk-and-cream-stabilization-1979-80-regulations/)** — `2026-09-30` | `3 Pages`
 - `[`SOR-79-476`]` **[Corn Stabilization Regulations, 1977-78](https://www.indexdata.org/corn-stabilization-regulations-1977-78/)** — `2026-09-30` | `3 Pages`
 - `[`SOR-79-430`]` **[Broadcasting Industry Commission Salesmen Hours of Work Regulations](https://www.indexdata.org/broadcasting-industry-commission-salesmen-hours-of-work-regulations/)** — `2026-09-30` | `5 Pages`
-- `[`SOR-79-418`]` **[Ontario Pork Producers’ Marketing Order](https://www.indexdata.org/ontario-pork-producers-marketing-order/)** — `2026-09-30` | `6 Pages`
 
 ### [Transport Canada](https://www.indexdata.org/canada/transport-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/transport-canada/](https://www.indexdata.org/canada/transport-canada/) | [RSS Feed](https://www.indexdata.org/canada/transport-canada/feed/)
@@ -1613,6 +1612,7 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/global-affairs-ca
 ### [Government of Alberta](https://www.indexdata.org/canada/government-of-alberta/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/government-of-alberta/](https://www.indexdata.org/canada/government-of-alberta/) | [RSS Feed](https://www.indexdata.org/canada/government-of-alberta/feed/)
 
+- `[`CA-OPEN-fa665601-a5f3-4cfb-9169`]` **[Alberta Integrated Jurisdictional Boundaries — BusinessRules_IntegratedJurisdictionBoundaries.pdf (From Alberta Geodiscover Portal metadata)](https://www.indexdata.org/alberta-integrated-jurisdictional-boundaries-businessrules_integratedjurisdictionboundaries-pdf-from-alberta-geodiscover-portal-metadata/)** — `2026-12-01` | `4 Pages`
 - `[`CA-OPEN-ee40ba5f-5bbb-431e-86b9`]` **[Natural Regions and Subregions of Alberta — Natural Regions and Subregions of Alberta (PDF) (From Alberta Geodiscover Portal metadata)](https://www.indexdata.org/natural-regions-and-subregions-of-alberta-natural-regions-and-subregions-of-alberta-pdf-from-alberta-geodiscover-portal-metadata/)** — `2026-12-01` | `264 Pages`
 - `[`CA-OPEN-87d33fe5-f892-4775-8fda`]` **[Project Returns for Riparian Area Assessment of the Lower McLeod River Watershed — Riparian Area Assessment Final Report for the Lower McLeod (From Alberta Geodiscover Portal metadata)](https://www.indexdata.org/project-returns-for-riparian-area-assessment-of-the-lower-mcleod-river-watershed-riparian-area-assessment-final-report-for-the-lower-mcleod-from-alberta-geodiscover-portal-metadata/)** — `2026-12-01` | `66 Pages`
 - `[`CA-OPEN-cb4911f1-89d8-47f0-92e1`]` **[National Road Network (NRN) - AB, Alberta — PDF (From Alberta Geodiscover Portal metadata)](https://www.indexdata.org/national-road-network-nrn-ab-alberta-pdf-from-alberta-geodiscover-portal-metadata/)** — `2026-11-01` | `34 Pages`
