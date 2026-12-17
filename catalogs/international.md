@@ -4,15 +4,15 @@
 **Canonical Jurisdiction Archive Hub:** [https://www.indexdata.org/international/](https://www.indexdata.org/international/)  
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/international/feed/](https://www.indexdata.org/international/feed/)  
 **Governing Open-Government Framework:** *WB OA Policy / CC BY 3.0 IGO & CC BY 4.0*  
-**Total Indexed Dossiers in International:** `1,735` across `30` issuing authorities  
+**Total Indexed Dossiers in International:** `1,738` across `30` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](international-part-2.md)  
-**Last Automated Sync:** `2026-12-17 02:06 UTC`
+**Last Automated Sync:** `2026-12-17 03:27 UTC`
 
 ---
 
 ## Issuing Authorities in International (30 Authorities)
 
-- **[European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)** (`328` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/) | [Wikidata `Q1377617`](https://www.wikidata.org/wiki/Q1377617)
+- **[European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)** (`331` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/) | [Wikidata `Q1377617`](https://www.wikidata.org/wiki/Q1377617)
 - **[World Bank](https://www.indexdata.org/international/world-bank/)** (`321` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/) | [Wikidata `Q7164`](https://www.wikidata.org/wiki/Q7164)
 - **[Food and Agriculture Organization (FAO)](https://www.indexdata.org/international/food-and-agriculture-organization-fao/)** (`287` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao/feed/) | [Wikidata `Q82151`](https://www.wikidata.org/wiki/Q82151)
 - **[European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)** (`152` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/) | [Wikidata `Q899683`](https://www.wikidata.org/wiki/Q899683)
@@ -45,11 +45,14 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 1,735)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 1,738)
 
 ### [European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-securities-and-markets-authority-esma/](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/)
 
+- `[`ESMA-PRIII-49246418`]` **[ESMA Prospectus Register: OTALA PUBLIC LIMITED COMPANY - 635400OJ2ZKQXCZWGR42 — Base prospectus without Final terms &#91;Ref. DOC01054577 &#124; Ireland&#93;](https://www.indexdata.org/esma-prospectus-register-otala-public-limited-company-635400oj2zkqxczwgr42-base-prospectus-without-final-terms-ref-doc01054577-ireland/)** — `2026-12-16` | `558 Pages`
+- `[`ESMA-PRIII-49246384`]` **[ESMA Prospectus Register: NATIXIS - KX1WK48MPD4Y2NCUIZ63, Natixis Structured Issuance SA - 549300YZ10WOWPBPDW20 — Base prospectus without Final terms &#91;Ref. C-033429 &#124; Luxembourg&#93;](https://www.indexdata.org/esma-prospectus-register-natixis-kx1wk48mpd4y2ncuiz63-natixis-structured-issuance-sa-549300yz10wowpbpdw20-base-prospectus-without-final-terms-ref-c-033429-luxembourg/)** — `2026-12-16` | `557 Pages`
+- `[`ESMA-PRIII-49245974`]` **[ESMA Prospectus Register: CBQ FINANCE LIMITED - 213800FNEMX56U9OHK56, THE COMMERCIAL BANK (P.S.Q.C.) - 2138004FUUD4I7X8H721 — Base prospectus without Final terms &#91;Ref. DOC01054572 &#124; Ireland&#93;](https://www.indexdata.org/esma-prospectus-register-cbq-finance-limited-213800fnemx56u9ohk56-the-commercial-bank-p-s-q-c-2138004fuud4i7x8h721-base-prospectus-without-final-terms-ref-doc01054572-ireland/)** — `2026-12-16` | `176 Pages`
 - `[`ESMA-PRIII-49216927`]` **[ESMA Prospectus Register: NATURGY FINANCE IBERIA, S.A. - 2138005FTXOJUBQ5J563 — Base prospectus without Final terms &#91;Ref. C-033398 &#124; Luxembourg&#93;](https://www.indexdata.org/esma-prospectus-register-naturgy-finance-iberia-s-a-2138005ftxojubq5j563-base-prospectus-without-final-terms-ref-c-033398-luxembourg/)** — `2026-12-15` | `129 Pages`
 - `[`ESMA-PRIII-49216697`]` **[ESMA Prospectus Register: Landsbankinn hf. - 549300TLZPT6JELDWM92 — Base prospectus without Final terms &#91;Ref. DOC01053623 &#124; Ireland&#93;](https://www.indexdata.org/esma-prospectus-register-landsbankinn-hf-549300tlzpt6jeldwm92-base-prospectus-without-final-terms-ref-doc01053623-ireland/)** — `2026-12-15` | `232 Pages`
 - `[`ESMA-PRIII-49185596`]` **[ESMA Prospectus Register: CHANNEL LINK ENTERPRISES FINANCE PLC - 213800BYHTDDUJYTT475 — Standalone prospectus &#91;ISIN XS3586875711 &#124; Ref. DOC01052522 &#124; Ireland&#93;](https://www.indexdata.org/esma-prospectus-register-channel-link-enterprises-finance-plc-213800byhtddujytt475-standalone-prospectus-isin-xs3586875711-ref-doc01052522-ireland/)** — `2026-12-14` | `254 Pages`
@@ -668,9 +671,6 @@ Canonical Authority Archive: [https://www.indexdata.org/international/world-bank
 - `[`WB-STEP110214`]` **[Kyrgyz Republic - EUROPE AND CENTRAL ASIA- P175587- Second Regional Economic Development Project - Procurement Plan](https://www.indexdata.org/kyrgyz-republic-europe-and-central-asia-p175587-second-regional-economic-development-project-procurement-plan/)** — `2025-03-10` | `7 Pages`
 - `[`WB-RES00793`]` **[Disclosable Restructuring Paper - Ferghana Valley Rural Enterprise Development Project - P166305](https://www.indexdata.org/disclosable-restructuring-paper-ferghana-valley-rural-enterprise-development-project-p166305/)** — `2025-03-10` | `15 Pages`
 - `[`WB-PIDDC01126`]` **[Concept Project Information Document (PID)](https://www.indexdata.org/concept-project-information-document-pid/)** — `2025-03-10` | `12 Pages`
-- `[`WB-ISR03500`]` **[Disclosable Version of the ISR - Agriculture Governance Growth and Resilience Investment Project - P170035 - Sequence No : 4](https://www.indexdata.org/disclosable-version-of-the-isr-agriculture-governance-growth-and-resilience-investment-project-p170035-sequence-no-4/)** — `2025-03-10` | `8 Pages`
-- `[`WB-ISR03469`]` **[Disclosable Version of the ISR - Technical Assistance for Kambarata 1 Hydropower Plant Project - P181086 - Sequence No : 3](https://www.indexdata.org/disclosable-version-of-the-isr-technical-assistance-for-kambarata-1-hydropower-plant-project-p181086-sequence-no-3/)** — `2025-03-10` | `10 Pages`
-- `[`WB-ISR03340`]` **[Disclosable Version of the ISR - Somalia COVID-19 Emergency Vaccination Project - P176956 - Sequence No : 7](https://www.indexdata.org/disclosable-version-of-the-isr-somalia-covid-19-emergency-vaccination-project-p176956-sequence-no-7/)** — `2025-03-10` | `11 Pages`
 
 ### [Food and Agriculture Organization (FAO)](https://www.indexdata.org/international/food-and-agriculture-organization-fao/)
 Canonical Authority Archive: [https://www.indexdata.org/international/food-and-agriculture-organization-fao/](https://www.indexdata.org/international/food-and-agriculture-organization-fao/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao/feed/)

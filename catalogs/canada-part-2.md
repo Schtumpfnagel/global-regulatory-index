@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/canada/feed/](https://www.indexdata.org/canada/feed/)  
 **Wikidata Sovereign Entity:** [`Q16`](https://www.wikidata.org/wiki/Q16)  
 **Governing Open-Government Framework:** *Reproduction of Federal Law Order (SI/97-5)*  
-**Total Indexed Dossiers in Canada:** `5,436` across `37` issuing authorities  
+**Total Indexed Dossiers in Canada:** `5,437` across `37` issuing authorities  
 **Catalog Volumes:** [Part 1](canada.md) | **[Part 2 (Current)]** | [Part 3](canada-part-3.md) | [Part 4](canada-part-4.md)  
-**Last Automated Sync:** `2026-12-17 02:06 UTC`
+**Last Automated Sync:** `2026-12-17 03:27 UTC`
 
 ---
 
@@ -17,7 +17,7 @@
 - **[Transport Canada](https://www.indexdata.org/canada/transport-canada/)** (`639` dossiers) — [Authority Archive](https://www.indexdata.org/canada/transport-canada/) | [RSS Feed](https://www.indexdata.org/canada/transport-canada/feed/)
 - **[Department of Finance Canada](https://www.indexdata.org/canada/department-of-finance-canada/)** (`360` dossiers) — [Authority Archive](https://www.indexdata.org/canada/department-of-finance-canada/) | [RSS Feed](https://www.indexdata.org/canada/department-of-finance-canada/feed/)
 - **[Crown-Indigenous Relations and Northern Affairs Canada](https://www.indexdata.org/canada/crown-indigenous-relations-and-northern-affairs-canada/)** (`156` dossiers) — [Authority Archive](https://www.indexdata.org/canada/crown-indigenous-relations-and-northern-affairs-canada/) | [RSS Feed](https://www.indexdata.org/canada/crown-indigenous-relations-and-northern-affairs-canada/feed/)
-- **[Natural Resources Canada](https://www.indexdata.org/canada/natural-resources-canada/)** (`147` dossiers) — [Authority Archive](https://www.indexdata.org/canada/natural-resources-canada/) | [RSS Feed](https://www.indexdata.org/canada/natural-resources-canada/feed/)
+- **[Natural Resources Canada](https://www.indexdata.org/canada/natural-resources-canada/)** (`148` dossiers) — [Authority Archive](https://www.indexdata.org/canada/natural-resources-canada/) | [RSS Feed](https://www.indexdata.org/canada/natural-resources-canada/feed/)
 - **[Health Canada](https://www.indexdata.org/canada/health-canada/)** (`84` dossiers) — [Authority Archive](https://www.indexdata.org/canada/health-canada/) | [RSS Feed](https://www.indexdata.org/canada/health-canada/feed/)
 - **[Innovation, Science and Economic Development Canada](https://www.indexdata.org/canada/innovation-science-and-economic-development-canada/)** (`81` dossiers) — [Authority Archive](https://www.indexdata.org/canada/innovation-science-and-economic-development-canada/) | [RSS Feed](https://www.indexdata.org/canada/innovation-science-and-economic-development-canada/feed/)
 - **[Environment and Climate Change Canada](https://www.indexdata.org/canada/environment-and-climate-change-canada/)** (`72` dossiers) — [Authority Archive](https://www.indexdata.org/canada/environment-and-climate-change-canada/) | [RSS Feed](https://www.indexdata.org/canada/environment-and-climate-change-canada/feed/)
@@ -53,11 +53,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 5,436)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 5,437)
 
 ### [Department of Justice Canada](https://www.indexdata.org/canada/department-of-justice-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-justice-canada/](https://www.indexdata.org/canada/department-of-justice-canada/) | [RSS Feed](https://www.indexdata.org/canada/department-of-justice-canada/feed/)
 
+- `[`SOR-79-416`]` **[Foreign Ownership of Land Regulations](https://www.indexdata.org/foreign-ownership-of-land-regulations/)** — `2026-09-30` | `49 Pages`
 - `[`SOR-79-398`]` **[National Parks of Canada Cottages Regulations](https://www.indexdata.org/national-parks-of-canada-cottages-regulations/)** — `2026-09-30` | `3 Pages`
 - `[`SOR-79-379`]` **[Sugar Beet Stabilization Regulations, 1977](https://www.indexdata.org/sugar-beet-stabilization-regulations-1977/)** — `2026-09-30` | `3 Pages`
 - `[`SOR-79-319`]` **[Toll Information Regulations](https://www.indexdata.org/toll-information-regulations/)** — `2026-09-30` | `6 Pages`
@@ -1480,41 +1481,6 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/natural-resources
 - `[`SOR-2003-39`]` **[Canadian Energy Regulator Processing Plant Regulations](https://www.indexdata.org/canadian-energy-regulator-processing-plant-regulations/)** — `2026-09-30` | `18 Pages`
 - `[`SOR-2003-212`]` **[Canadian Nuclear Safety Commission Cost Recovery Fees Regulations](https://www.indexdata.org/canadian-nuclear-safety-commission-cost-recovery-fees-regulations/)** — `2026-09-30` | `24 Pages`
 
-### [Crown-Indigenous Relations and Northern Affairs Canada](https://www.indexdata.org/canada/crown-indigenous-relations-and-northern-affairs-canada/)
-Canonical Authority Archive: [https://www.indexdata.org/canada/crown-indigenous-relations-and-northern-affairs-canada/](https://www.indexdata.org/canada/crown-indigenous-relations-and-northern-affairs-canada/) | [RSS Feed](https://www.indexdata.org/canada/crown-indigenous-relations-and-northern-affairs-canada/feed/)
-
-- `[`SOR-2025-207`]` **[First Nations Fiscal Management Act Adaptation Regulations](https://www.indexdata.org/first-nations-fiscal-management-act-adaptation-regulations/)** — `2026-09-30` | `132 Pages`
-- `[`SOR-2024-66`]` **[Approved Screening Devices Order](https://www.indexdata.org/approved-screening-devices-order/)** — `2026-09-30` | `6 Pages`
-- `[`SOR-2023-128`]` **[Order Bringing Individual Agreements with First Nations into Effect](https://www.indexdata.org/order-bringing-individual-agreements-with-first-nations-into-effect/)** — `2026-09-30` | `5 Pages`
-- `[`SOR-2022-158`]` **[Order Bringing Individual Agreements with First Nations into Effect](https://www.indexdata.org/order-bringing-individual-agreements-with-first-nations-into-effect-2/)** — `2026-09-30` | `5 Pages`
-- `[`SOR-2020-84`]` **[First Nations Election Cancellation and Postponement Regulations (Prevention of Diseases)](https://www.indexdata.org/first-nations-election-cancellation-and-postponement-regulations-prevention-of-diseases/)** — `2026-09-30` | `3 Pages`
-- `[`SOR-2020-290`]` **[United Kingdom Trade Continuity Remission Order, 2021](https://www.indexdata.org/united-kingdom-trade-continuity-remission-order-2021/)** — `2026-09-30` | `6 Pages`
-- `[`SOR-2020-28`]` **[Critical Habitat of the Vananda Creek Limnetic Threespine Stickleback (Gasterosteus aculeatus) Order](https://www.indexdata.org/critical-habitat-of-the-vananda-creek-limnetic-threespine-stickleback-gasterosteus-aculeatus-order/)** — `2026-09-30` | `6 Pages`
-- `[`SOR-2020-27`]` **[Critical Habitat of the Vananda Creek Benthic Threespine Stickleback (Gasterosteus aculeatus) Order](https://www.indexdata.org/critical-habitat-of-the-vananda-creek-benthic-threespine-stickleback-gasterosteus-aculeatus-order/)** — `2026-09-30` | `6 Pages`
-- `[`SOR-2019-123`]` **[Critical Habitat of the Western Brook Lamprey (Lampetra richardsoni) Morrison Creek Population Order](https://www.indexdata.org/critical-habitat-of-the-western-brook-lamprey-lampetra-richardsoni-morrison-creek-population-order/)** — `2026-09-30` | `5 Pages`
-- `[`SOR-2018-179`]` **[Approved Drug Screening Equipment Order](https://www.indexdata.org/approved-drug-screening-equipment-order/)** — `2026-09-30` | `5 Pages`
-- `[`SOR-2016-129`]` **[Regulations Identifying the Provisions of the Laws of the Legislature of Yukon Conferring Rights of Access for the Purpose of the Exercise of a Mineral Right](https://www.indexdata.org/regulations-identifying-the-provisions-of-the-laws-of-the-legislature-of-yukon-conferring-rights-of-access-for-the-purpose-of-the-exercise-of-a-mineral-right/)** — `2026-09-30` | `6 Pages`
-- `[`SOR-2015-86`]` **[First Nations Elections Regulations](https://www.indexdata.org/first-nations-elections-regulations/)** — `2026-09-30` | `22 Pages`
-- `[`SOR-2013-69`]` **[Nunavut Waters Regulations](https://www.indexdata.org/nunavut-waters-regulations/)** — `2026-09-30` | `33 Pages`
-- `[`SOR-2013-40`]` **[Nunavut Borrowing Limits Regulations](https://www.indexdata.org/nunavut-borrowing-limits-regulations/)** — `2026-09-30` | `7 Pages`
-- `[`SOR-2013-39`]` **[Northwest Territories Borrowing Limits Regulations](https://www.indexdata.org/northwest-territories-borrowing-limits-regulations/)** — `2026-09-30` | `7 Pages`
-- `[`SOR-2013-38`]` **[Yukon Borrowing Limits Regulations](https://www.indexdata.org/yukon-borrowing-limits-regulations/)** — `2026-09-30` | `6 Pages`
-- `[`SOR-2010-28`]` **[Order Exempting Bands from the Operation of Section 32 of the Indian Act](https://www.indexdata.org/order-exempting-bands-from-the-operation-of-section-32-of-the-indian-act/)** — `2026-09-30` | `3 Pages`
-- `[`SOR-2007-82`]` **[Identity Screening Regulations](https://www.indexdata.org/identity-screening-regulations/)** — `2026-09-30` | `3 Pages`
-- `[`SOR-2007-277`]` **[First Nations Property Assessment and Taxation (Railway Rights-of-Way) Regulations](https://www.indexdata.org/first-nations-property-assessment-and-taxation-railway-rights-of-way-regulations/)** — `2026-09-30` | `18 Pages`
-- `[`SOR-2007-244`]` **[First Nations Rates and Expenditure Laws Timing Regulations](https://www.indexdata.org/first-nations-rates-and-expenditure-laws-timing-regulations/)** — `2026-09-30` | `3 Pages`
-- `[`SOR-2007-243`]` **[First Nations Taxation Enforcement Regulations](https://www.indexdata.org/first-nations-taxation-enforcement-regulations/)** — `2026-09-30` | `13 Pages`
-- `[`SOR-2007-242`]` **[First Nations Assessment Inspection Regulations](https://www.indexdata.org/first-nations-assessment-inspection-regulations/)** — `2026-09-30` | `7 Pages`
-- `[`SOR-2007-241`]` **[First Nations Assessment Appeal Regulations](https://www.indexdata.org/first-nations-assessment-appeal-regulations/)** — `2026-09-30` | `9 Pages`
-- `[`SOR-2007-240`]` **[First Nations Local Revenue Law Review Regulations](https://www.indexdata.org/first-nations-local-revenue-law-review-regulations/)** — `2026-09-30` | `5 Pages`
-- `[`SOR-2007-239`]` **[First Nations Tax Commission Review Procedures Regulations](https://www.indexdata.org/first-nations-tax-commission-review-procedures-regulations/)** — `2026-09-30` | `20 Pages`
-- `[`SOR-2007-231`]` **[First Nations Land Registry Regulations](https://www.indexdata.org/first-nations-land-registry-regulations/)** — `2026-09-30` | `16 Pages`
-- `[`SOR-2006-243`]` **[First Nations Tax Commissioner Appointment Regulations](https://www.indexdata.org/first-nations-tax-commissioner-appointment-regulations/)** — `2026-09-30` | `5 Pages`
-- `[`SOR-2005-43`]` **[Yukon Sex Offender Information Registration Regulations](https://www.indexdata.org/yukon-sex-offender-information-registration-regulations/)** — `2026-09-30` | `6 Pages`
-- `[`SOR-2005-1`]` **[Northwest Territories Sex Offender Information Registration Regulations](https://www.indexdata.org/northwest-territories-sex-offender-information-registration-regulations/)** — `2026-09-30` | `6 Pages`
-- `[`SOR-2004-321`]` **[Nunavut Sex Offender Information Registration Regulations](https://www.indexdata.org/nunavut-sex-offender-information-registration-regulations/)** — `2026-09-30` | `7 Pages`
-- `[`SOR-2002-253`]` **[Application of Regulations made under paragraph 33(1)(m) or (n) of the Northwest Territories Waters Act in Nunavut Order](https://www.indexdata.org/application-of-regulations-made-under-paragraph-331m-or-n-of-the-northwest-territories-waters-act-in-nunavut-order/)** — `2026-09-30` | `5 Pages`
-
 ### [Environment and Climate Change Canada](https://www.indexdata.org/canada/environment-and-climate-change-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/environment-and-climate-change-canada/](https://www.indexdata.org/canada/environment-and-climate-change-canada/) | [RSS Feed](https://www.indexdata.org/canada/environment-and-climate-change-canada/feed/)
 
@@ -1549,6 +1515,40 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/environment-and-c
 - `[`SOR-2006-115`]` **[Order Extending the Time for the Assessment of the Status of Wildlife Species](https://www.indexdata.org/order-extending-the-time-for-the-assessment-of-the-status-of-wildlife-species/)** — `2026-09-30` | `5 Pages`
 - `[`SOR-2003-289`]` **[Federal Halocarbon Regulations, 2003](https://www.indexdata.org/federal-halocarbon-regulations-2003/)** — `2026-09-30` | `3 Pages`
 - `[`SOR-2003-215`]` **[Order Extending the Time for the Assessment of the Status of Wildlife Species](https://www.indexdata.org/order-extending-the-time-for-the-assessment-of-the-status-of-wildlife-species-2/)** — `2026-09-30` | `8 Pages`
+
+### [Crown-Indigenous Relations and Northern Affairs Canada](https://www.indexdata.org/canada/crown-indigenous-relations-and-northern-affairs-canada/)
+Canonical Authority Archive: [https://www.indexdata.org/canada/crown-indigenous-relations-and-northern-affairs-canada/](https://www.indexdata.org/canada/crown-indigenous-relations-and-northern-affairs-canada/) | [RSS Feed](https://www.indexdata.org/canada/crown-indigenous-relations-and-northern-affairs-canada/feed/)
+
+- `[`SOR-2025-207`]` **[First Nations Fiscal Management Act Adaptation Regulations](https://www.indexdata.org/first-nations-fiscal-management-act-adaptation-regulations/)** — `2026-09-30` | `132 Pages`
+- `[`SOR-2024-66`]` **[Approved Screening Devices Order](https://www.indexdata.org/approved-screening-devices-order/)** — `2026-09-30` | `6 Pages`
+- `[`SOR-2023-128`]` **[Order Bringing Individual Agreements with First Nations into Effect](https://www.indexdata.org/order-bringing-individual-agreements-with-first-nations-into-effect/)** — `2026-09-30` | `5 Pages`
+- `[`SOR-2022-158`]` **[Order Bringing Individual Agreements with First Nations into Effect](https://www.indexdata.org/order-bringing-individual-agreements-with-first-nations-into-effect-2/)** — `2026-09-30` | `5 Pages`
+- `[`SOR-2020-84`]` **[First Nations Election Cancellation and Postponement Regulations (Prevention of Diseases)](https://www.indexdata.org/first-nations-election-cancellation-and-postponement-regulations-prevention-of-diseases/)** — `2026-09-30` | `3 Pages`
+- `[`SOR-2020-290`]` **[United Kingdom Trade Continuity Remission Order, 2021](https://www.indexdata.org/united-kingdom-trade-continuity-remission-order-2021/)** — `2026-09-30` | `6 Pages`
+- `[`SOR-2020-28`]` **[Critical Habitat of the Vananda Creek Limnetic Threespine Stickleback (Gasterosteus aculeatus) Order](https://www.indexdata.org/critical-habitat-of-the-vananda-creek-limnetic-threespine-stickleback-gasterosteus-aculeatus-order/)** — `2026-09-30` | `6 Pages`
+- `[`SOR-2020-27`]` **[Critical Habitat of the Vananda Creek Benthic Threespine Stickleback (Gasterosteus aculeatus) Order](https://www.indexdata.org/critical-habitat-of-the-vananda-creek-benthic-threespine-stickleback-gasterosteus-aculeatus-order/)** — `2026-09-30` | `6 Pages`
+- `[`SOR-2019-123`]` **[Critical Habitat of the Western Brook Lamprey (Lampetra richardsoni) Morrison Creek Population Order](https://www.indexdata.org/critical-habitat-of-the-western-brook-lamprey-lampetra-richardsoni-morrison-creek-population-order/)** — `2026-09-30` | `5 Pages`
+- `[`SOR-2018-179`]` **[Approved Drug Screening Equipment Order](https://www.indexdata.org/approved-drug-screening-equipment-order/)** — `2026-09-30` | `5 Pages`
+- `[`SOR-2016-129`]` **[Regulations Identifying the Provisions of the Laws of the Legislature of Yukon Conferring Rights of Access for the Purpose of the Exercise of a Mineral Right](https://www.indexdata.org/regulations-identifying-the-provisions-of-the-laws-of-the-legislature-of-yukon-conferring-rights-of-access-for-the-purpose-of-the-exercise-of-a-mineral-right/)** — `2026-09-30` | `6 Pages`
+- `[`SOR-2015-86`]` **[First Nations Elections Regulations](https://www.indexdata.org/first-nations-elections-regulations/)** — `2026-09-30` | `22 Pages`
+- `[`SOR-2013-69`]` **[Nunavut Waters Regulations](https://www.indexdata.org/nunavut-waters-regulations/)** — `2026-09-30` | `33 Pages`
+- `[`SOR-2013-40`]` **[Nunavut Borrowing Limits Regulations](https://www.indexdata.org/nunavut-borrowing-limits-regulations/)** — `2026-09-30` | `7 Pages`
+- `[`SOR-2013-39`]` **[Northwest Territories Borrowing Limits Regulations](https://www.indexdata.org/northwest-territories-borrowing-limits-regulations/)** — `2026-09-30` | `7 Pages`
+- `[`SOR-2013-38`]` **[Yukon Borrowing Limits Regulations](https://www.indexdata.org/yukon-borrowing-limits-regulations/)** — `2026-09-30` | `6 Pages`
+- `[`SOR-2010-28`]` **[Order Exempting Bands from the Operation of Section 32 of the Indian Act](https://www.indexdata.org/order-exempting-bands-from-the-operation-of-section-32-of-the-indian-act/)** — `2026-09-30` | `3 Pages`
+- `[`SOR-2007-82`]` **[Identity Screening Regulations](https://www.indexdata.org/identity-screening-regulations/)** — `2026-09-30` | `3 Pages`
+- `[`SOR-2007-277`]` **[First Nations Property Assessment and Taxation (Railway Rights-of-Way) Regulations](https://www.indexdata.org/first-nations-property-assessment-and-taxation-railway-rights-of-way-regulations/)** — `2026-09-30` | `18 Pages`
+- `[`SOR-2007-244`]` **[First Nations Rates and Expenditure Laws Timing Regulations](https://www.indexdata.org/first-nations-rates-and-expenditure-laws-timing-regulations/)** — `2026-09-30` | `3 Pages`
+- `[`SOR-2007-243`]` **[First Nations Taxation Enforcement Regulations](https://www.indexdata.org/first-nations-taxation-enforcement-regulations/)** — `2026-09-30` | `13 Pages`
+- `[`SOR-2007-242`]` **[First Nations Assessment Inspection Regulations](https://www.indexdata.org/first-nations-assessment-inspection-regulations/)** — `2026-09-30` | `7 Pages`
+- `[`SOR-2007-241`]` **[First Nations Assessment Appeal Regulations](https://www.indexdata.org/first-nations-assessment-appeal-regulations/)** — `2026-09-30` | `9 Pages`
+- `[`SOR-2007-240`]` **[First Nations Local Revenue Law Review Regulations](https://www.indexdata.org/first-nations-local-revenue-law-review-regulations/)** — `2026-09-30` | `5 Pages`
+- `[`SOR-2007-239`]` **[First Nations Tax Commission Review Procedures Regulations](https://www.indexdata.org/first-nations-tax-commission-review-procedures-regulations/)** — `2026-09-30` | `20 Pages`
+- `[`SOR-2007-231`]` **[First Nations Land Registry Regulations](https://www.indexdata.org/first-nations-land-registry-regulations/)** — `2026-09-30` | `16 Pages`
+- `[`SOR-2006-243`]` **[First Nations Tax Commissioner Appointment Regulations](https://www.indexdata.org/first-nations-tax-commissioner-appointment-regulations/)** — `2026-09-30` | `5 Pages`
+- `[`SOR-2005-43`]` **[Yukon Sex Offender Information Registration Regulations](https://www.indexdata.org/yukon-sex-offender-information-registration-regulations/)** — `2026-09-30` | `6 Pages`
+- `[`SOR-2005-1`]` **[Northwest Territories Sex Offender Information Registration Regulations](https://www.indexdata.org/northwest-territories-sex-offender-information-registration-regulations/)** — `2026-09-30` | `6 Pages`
+- `[`SOR-2004-321`]` **[Nunavut Sex Offender Information Registration Regulations](https://www.indexdata.org/nunavut-sex-offender-information-registration-regulations/)** — `2026-09-30` | `7 Pages`
 
 ### [Agriculture and Agri-Food Canada](https://www.indexdata.org/canada/agriculture-and-agri-food-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/agriculture-and-agri-food-canada/](https://www.indexdata.org/canada/agriculture-and-agri-food-canada/) | [RSS Feed](https://www.indexdata.org/canada/agriculture-and-agri-food-canada/feed/)

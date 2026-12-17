@@ -4,15 +4,15 @@
 **Canonical Jurisdiction Archive Hub:** [https://www.indexdata.org/international/](https://www.indexdata.org/international/)  
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/international/feed/](https://www.indexdata.org/international/feed/)  
 **Governing Open-Government Framework:** *WB OA Policy / CC BY 3.0 IGO & CC BY 4.0*  
-**Total Indexed Dossiers in International:** `1,735` across `30` issuing authorities  
+**Total Indexed Dossiers in International:** `1,738` across `30` issuing authorities  
 **Catalog Volumes:** [Part 1](international.md) | **[Part 2 (Current)]**  
-**Last Automated Sync:** `2026-12-17 02:06 UTC`
+**Last Automated Sync:** `2026-12-17 03:27 UTC`
 
 ---
 
 ## Issuing Authorities in International (30 Authorities)
 
-- **[European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)** (`328` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/) | [Wikidata `Q1377617`](https://www.wikidata.org/wiki/Q1377617)
+- **[European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)** (`331` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/) | [Wikidata `Q1377617`](https://www.wikidata.org/wiki/Q1377617)
 - **[World Bank](https://www.indexdata.org/international/world-bank/)** (`321` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/) | [Wikidata `Q7164`](https://www.wikidata.org/wiki/Q7164)
 - **[Food and Agriculture Organization (FAO)](https://www.indexdata.org/international/food-and-agriculture-organization-fao/)** (`287` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao/feed/) | [Wikidata `Q82151`](https://www.wikidata.org/wiki/Q82151)
 - **[European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)** (`152` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/) | [Wikidata `Q899683`](https://www.wikidata.org/wiki/Q899683)
@@ -45,7 +45,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–1,735 of 1,735)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–1,738 of 1,738)
 
 ### [European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-food-safety-authority-efsa/](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/)
@@ -237,6 +237,9 @@ Canonical Authority Archive: [https://www.indexdata.org/international/european-b
 ### [World Bank](https://www.indexdata.org/international/world-bank/)
 Canonical Authority Archive: [https://www.indexdata.org/international/world-bank/](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/)
 
+- `[`WB-ISR03500`]` **[Disclosable Version of the ISR - Agriculture Governance Growth and Resilience Investment Project - P170035 - Sequence No : 4](https://www.indexdata.org/disclosable-version-of-the-isr-agriculture-governance-growth-and-resilience-investment-project-p170035-sequence-no-4/)** — `2025-03-10` | `8 Pages`
+- `[`WB-ISR03469`]` **[Disclosable Version of the ISR - Technical Assistance for Kambarata 1 Hydropower Plant Project - P181086 - Sequence No : 3](https://www.indexdata.org/disclosable-version-of-the-isr-technical-assistance-for-kambarata-1-hydropower-plant-project-p181086-sequence-no-3/)** — `2025-03-10` | `10 Pages`
+- `[`WB-ISR03340`]` **[Disclosable Version of the ISR - Somalia COVID-19 Emergency Vaccination Project - P176956 - Sequence No : 7](https://www.indexdata.org/disclosable-version-of-the-isr-somalia-covid-19-emergency-vaccination-project-p176956-sequence-no-7/)** — `2025-03-10` | `11 Pages`
 - `[`WB-34466067`]` **[Environmental and Social Impact Assessment Accelerating Transport and Trade Connectivity in Eastern South Asia Phase 2 - Bhutan Project (P181278)](https://www.indexdata.org/environmental-and-social-impact-assessment-accelerating-transport-and-trade-connectivity-in-eastern-south-asia-phase-2-bhutan-project-p181278/)** — `2025-03-10` | `31 Pages`
 - `[`WB-34465954`]` **[Revised Resettlement Framework Mindanao Transport Connectivity Improvement Project (P177017)](https://www.indexdata.org/revised-resettlement-framework-mindanao-transport-connectivity-improvement-project-p177017/)** — `2025-03-10` | `57 Pages`
 - `[`WB-197591`]` **[Lao PDR - Third Public Financial Management Reform Program Project : Improving Budget Preparation, Public Expenditure Management and Oversight Mission - March 13-22, 2024](https://www.indexdata.org/lao-pdr-third-public-financial-management-reform-program-project-improving-budget-preparation-public-expenditure-management-and-oversight-mission-march-13-22-2024/)** — `2025-03-04` | `22 Pages`

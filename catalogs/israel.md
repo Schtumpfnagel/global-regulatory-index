@@ -5,14 +5,14 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/israel/feed/](https://www.indexdata.org/israel/feed/)  
 **Wikidata Sovereign Entity:** [`Q801`](https://www.wikidata.org/wiki/Q801)  
 **Governing Open-Government Framework:** *Israel Copyright Act, 2007*  
-**Total Indexed Dossiers in Israel:** `144` across `16` issuing authorities  
-**Last Automated Sync:** `2026-12-17 02:06 UTC`
+**Total Indexed Dossiers in Israel:** `146` across `16` issuing authorities  
+**Last Automated Sync:** `2026-12-17 03:27 UTC`
 
 ---
 
 ## Issuing Authorities in Israel (16 Authorities)
 
-- **[Israel Innovation Authority (IIA)](https://www.indexdata.org/israel/israel-innovation-authority-iia/)** (`29` dossiers) — [Authority Archive](https://www.indexdata.org/israel/israel-innovation-authority-iia/) | [RSS Feed](https://www.indexdata.org/israel/israel-innovation-authority-iia/feed/)
+- **[Israel Innovation Authority (IIA)](https://www.indexdata.org/israel/israel-innovation-authority-iia/)** (`31` dossiers) — [Authority Archive](https://www.indexdata.org/israel/israel-innovation-authority-iia/) | [RSS Feed](https://www.indexdata.org/israel/israel-innovation-authority-iia/feed/)
 - **[Israel Nature and Parks Authority (INPA)](https://www.indexdata.org/israel/israel-nature-and-parks-authority-inpa/)** (`29` dossiers) — [Authority Archive](https://www.indexdata.org/israel/israel-nature-and-parks-authority-inpa/) | [RSS Feed](https://www.indexdata.org/israel/israel-nature-and-parks-authority-inpa/feed/)
 - **[Central Bureau of Statistics (CBS)](https://www.indexdata.org/israel/central-bureau-of-statistics-cbs/)** (`17` dossiers) — [Authority Archive](https://www.indexdata.org/israel/central-bureau-of-statistics-cbs/) | [RSS Feed](https://www.indexdata.org/israel/central-bureau-of-statistics-cbs/feed/)
 - **[Israel National Institute for Health Policy Research (NIHP)](https://www.indexdata.org/israel/israel-national-institute-for-health-policy-research-nihp/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/israel/israel-national-institute-for-health-policy-research-nihp/) | [RSS Feed](https://www.indexdata.org/israel/israel-national-institute-for-health-policy-research-nihp/feed/)
@@ -31,11 +31,13 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–144 of 144)
+## Indexed Statutory & Regulatory Dossiers (Records 1–146 of 146)
 
 ### [Israel Innovation Authority (IIA)](https://www.indexdata.org/israel/israel-innovation-authority-iia/)
 Canonical Authority Archive: [https://www.indexdata.org/israel/israel-innovation-authority-iia/](https://www.indexdata.org/israel/israel-innovation-authority-iia/) | [RSS Feed](https://www.indexdata.org/israel/israel-innovation-authority-iia/feed/)
 
+- `[`IL-IIA-EN-23813`]` **[Relocation of Entrepreneurs and Company Activities Abroad Report](https://www.indexdata.org/relocation-of-entrepreneurs-and-company-activities-abroad-report/)** — `2026-12-16` | `12 Pages`
+- `[`IL-IIA-65593`]` **[Relocation of Entrepreneurs and Company Activities Abroad report](https://www.indexdata.org/relocation-of-entrepreneurs-and-company-activities-abroad-report-2/)** — `2026-12-16` | `12 Pages`
 - `[`IL-IIA-64881`]` **[Period-Financial-Report-Guidelines_accessible 25.11.26](https://www.indexdata.org/period-financial-report-guidelines_accessible-25-11-26/)** — `2026-12-09` | `19 Pages`
 - `[`IL-IIA-63873`]` **[Webinar with Start2 – 301126](https://www.indexdata.org/webinar-with-start2-301126/)** — `2026-12-03` | `32 Pages`
 - `[`IL-IIA-EN-23395`]` **[Quantum Report 2026](https://www.indexdata.org/quantum-report-2026/)** — `2026-10-26` | `36 Pages`

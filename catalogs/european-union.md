@@ -7,7 +7,7 @@
 **Governing Open-Government Framework:** *Commission Decision 2011/833/EU*  
 **Total Indexed Dossiers in European Union:** `5,583` across `30` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](european-union-part-2.md) | [Part 3](european-union-part-3.md) | [Part 4](european-union-part-4.md)  
-**Last Automated Sync:** `2026-12-17 02:06 UTC`
+**Last Automated Sync:** `2026-12-17 03:27 UTC`
 
 ---
 
@@ -1490,7 +1490,7 @@ Canonical Authority Archive: [https://www.indexdata.org/european-union/european-
 Canonical Authority Archive: [https://www.indexdata.org/european-union/european-investment-bank-eib/](https://www.indexdata.org/european-union/european-investment-bank-eib/) | [RSS Feed](https://www.indexdata.org/european-union/european-investment-bank-eib/feed/)
 
 - `[`EIB-EMN-15861-policy-paper-1`]` **[EIB Institute & European Microfinance: Policy paper (1)](https://www.indexdata.org/eib-institute-european-microfinance-policy-paper-1/)** — `2026-12-16` | `4 Pages`
-- `[`EIB-EMN-15855-microfinance-advocacy-committee-investeu-paper-final-1`]` **[Microfinance Advocacy Committee &#8211; InvestEU paper &#8211; FINAL 1](https://www.indexdata.org/microfinance-advocacy-committee-investeu-paper-final-1/)** — `2026-12-16` | `7 Pages`
+- `[`EIB-EMN-15855-microfinance-advocacy-committee-investeu-paper-final-1`]` **[Microfinance Advocacy Committee – InvestEU paper – FINAL 1](https://www.indexdata.org/microfinance-advocacy-committee-investeu-paper-final-1/)** — `2026-12-16` | `7 Pages`
 - `[`EIB-EMN-15852-ac26_conferencetk`]` **[EIB Institute & European Microfinance: Ac26 Conferencetk](https://www.indexdata.org/eib-institute-european-microfinance-ac26-conferencetk/)** — `2026-12-15` | `27 Pages`
 - `[`EIB-EMN-15831-takeaway-document_ac26`]` **[EIB Institute & European Microfinance: Takeaway Document Ac26](https://www.indexdata.org/eib-institute-european-microfinance-takeaway-document-ac26/)** — `2026-12-09` | `27 Pages`
 - `[`EIB-EMN-15780-2-2-r4w_ia_greece_36-2-2`]` **[EIB Institute & European Microfinance: 2.2 r4w ia Greece 36 2 1](https://www.indexdata.org/eib-institute-european-microfinance-2-2-r4w-ia-greece-36-2-1/)** — `2026-11-17` | `91 Pages`
