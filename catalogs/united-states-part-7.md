@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,465` across `263` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,469` across `263` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | **[Part 7 (Current)]** | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-17 05:11 UTC`
+**Last Automated Sync:** `2026-12-17 06:21 UTC`
 
 ---
 
@@ -17,7 +17,7 @@
 - **[Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)** (`1,891` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,198` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`920` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`542` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`546` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`537` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`319` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
@@ -279,11 +279,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 9,001–10,500 of 16,465)
+## Indexed Statutory & Regulatory Dossiers (Records 9,001–10,500 of 16,469)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
 
+- `[`2025-00629`]` **[Establishment of Class E Airspace; North Conway, NH](https://www.indexdata.org/establishment-of-class-e-airspace-north-conway-nh-2/)** — `2025-01-16` | `3 Pages`
 - `[`2025-00503`]` **[Establishment of Class E Airspace; Sunbury, NC](https://www.indexdata.org/establishment-of-class-e-airspace-sunbury-nc-2/)** — `2025-01-16` | `3 Pages`
 - `[`2025-00113`]` **[Modification & Establishment of Class E Airspace; Cortez Municipal Airport, Cortez, CO](https://www.indexdata.org/modification-cortez-municipal-airport-cortez-co-2/)** — `2025-01-16` | `3 Pages`
 - `[`2025-00588`]` **[Airworthiness Directives; Siam Hiller Holdings, Inc, Helicopters](https://www.indexdata.org/airworthiness-directives-siam-hiller-holdings-inc-helicopters/)** — `2025-01-14` | `3 Pages`
@@ -829,7 +830,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/environmen
 - `[`2024-22114`]` **[Air Plan Approval; Connecticut; New Haven and Fairfield Counties Second 10-Year Limited Maintenance Plan for the 2006 24-Hour PM2.5 Standard](https://www.indexdata.org/air-plan-approval-connecticut-new-haven-and-fairfield-counties-second-10-year-limited-maintenance-plan-for-the-2006-24-hour-pm2-5-standard-2/)** — `2024-09-27` | `7 Pages`
 - `[`2024-22060`]` **[Chemical Data Reporting; Extension of the 2024 Submission Period](https://www.indexdata.org/chemical-data-reporting-extension-of-the-2024-submission-period/)** — `2024-09-27` | `3 Pages`
 - `[`2024-21895`]` **[Determination of Attainment by the Attainment Date; Michigan; St. Clair 2010 Sulfur Dioxide Nonattainment Area](https://www.indexdata.org/determination-of-attainment-by-the-attainment-date-michigan-st-clair-2010-sulfur-dioxide-nonattainment-area-2/)** — `2024-09-26` | `4 Pages`
-- `[`2024-21729`]` **[Air Plan Revisions; California; Sacramento Metropolitan Air Quality Management District](https://www.indexdata.org/air-plan-revisions-california-sacramento-metropolitan-air-quality-management-district/)** — `2024-09-25` | `4 Pages`
 
 ### [Coast Guard](https://www.indexdata.org/united-states/coast-guard/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guard/](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
@@ -1158,6 +1158,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-co
 ### [Office of the Secretary](https://www.indexdata.org/united-states/office-of-the-secretary/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/office-of-the-secretary/](https://www.indexdata.org/united-states/office-of-the-secretary/) | [RSS Feed](https://www.indexdata.org/united-states/office-of-the-secretary/feed/)
 
+- `[`2025-00510`]` **[Joint Policies of the Departments of the Interior and of the Army Relative to Reservoir Project Lands](https://www.indexdata.org/joint-policies-of-the-departments-of-the-interior-and-of-the-army-relative-to-reservoir-project-lands/)** — `2025-01-16` | `3 Pages`
 - `[`2025-00715`]` **[Civil Monetary Penalty Inflation Adjustment](https://www.indexdata.org/civil-monetary-penalty-inflation-adjustment-4/)** — `2025-01-15` | `3 Pages`
 - `[`2025-00640`]` **[Patient Protection and Affordable Care Act; HHS Notice of Benefit and Payment Parameters for 2026; and Basic Health Program](https://www.indexdata.org/patient-protection-and-affordable-care-act-hhs-notice-of-benefit-and-payment-parameters-for-2026-and-basic-health-program/)** — `2025-01-15` | `119 Pages`
 - `[`2024-31357`]` **[Privacy Act of 1974; Implementation](https://www.indexdata.org/privacy-act-of-1974-implementation-12/)** — `2025-01-13` | `3 Pages`
@@ -1193,6 +1194,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/office-of-
 ### [Industry and Security Bureau](https://www.indexdata.org/united-states/industry-and-security-bureau/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/industry-and-security-bureau/](https://www.indexdata.org/united-states/industry-and-security-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/industry-and-security-bureau/feed/)
 
+- `[`2025-00592`]` **[Securing the Information and Communications Technology and Services Supply Chain: Connected Vehicles](https://www.indexdata.org/securing-the-information-and-communications-technology-and-services-supply-chain-connected-vehicles/)** — `2025-01-16` | `65 Pages`
 - `[`2025-00480`]` **[Additions to the Entity List](https://www.indexdata.org/additions-to-the-entity-list-3/)** — `2025-01-16` | `4 Pages`
 - `[`2025-00637`]` **[Public Briefing on Framework for Artificial Intelligence Diffusion](https://www.indexdata.org/public-briefing-on-framework-for-artificial-intelligence-diffusion/)** — `2025-01-15` | `2 Pages`
 - `[`2025-00636`]` **[Framework for Artificial Intelligence Diffusion](https://www.indexdata.org/framework-for-artificial-intelligence-diffusion/)** — `2025-01-15` | `41 Pages`
@@ -1455,7 +1457,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/foreign-as
 - `[`2024-22935`]` **[Publication of Russian Harmful Foreign Activities Sanctions Regulations Web General License 8H](https://www.indexdata.org/publication-of-russian-harmful-foreign-activities-sanctions-regulations-web-general-license-8h/)** — `2024-10-04` | `2 Pages`
 - `[`2024-22934`]` **[Publication of Russian Harmful Foreign Activities Sanctions Regulations Web General Licenses 79 and 80](https://www.indexdata.org/publication-of-russian-harmful-foreign-activities-sanctions-regulations-web-general-licenses-79-and-80/)** — `2024-10-04` | `2 Pages`
 - `[`2024-21798`]` **[Publication of Russian Harmful Foreign Activities Sanctions Regulations Determinations](https://www.indexdata.org/publication-of-russian-harmful-foreign-activities-sanctions-regulations-determinations/)** — `2024-09-25` | `3 Pages`
-- `[`2024-21796`]` **[Publication of Russian Harmful Foreign Activities Sanctions Regulations Web General Licenses 25E, 25F, 108, and 109](https://www.indexdata.org/publication-of-russian-harmful-foreign-activities-sanctions-regulations-web-general-licenses-25e-25f-108-and-109/)** — `2024-09-25` | `3 Pages`
 
 ### [Health and Human Services Department](https://www.indexdata.org/united-states/health-and-human-services-department/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/health-and-human-services-department/](https://www.indexdata.org/united-states/health-and-human-services-department/) | [RSS Feed](https://www.indexdata.org/united-states/health-and-human-services-department/feed/)
@@ -1525,22 +1526,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/consumer-p
 - `[`2024-22062`]` **[Safety Standard for Infant and Infant/Toddler Rockers; Supplemental Information; Notice of Availability and Request for Comment; Reopening of Comment Period](https://www.indexdata.org/safety-standard-for-infant-and-infant-toddler-rockers-supplemental-information-notice-of-availability-and-request-for-comment-reopening-of-comment-period/)** — `2024-10-02` | `2 Pages`
 - `[`2024-22063`]` **[Notice of Proposed Rulemaking: Safety Standard for Toys: Requirements for Toys Containing Button Cell or Coin Cell Batteries; Extension of Comment Period](https://www.indexdata.org/notice-of-proposed-rulemaking-safety-standard-for-toys-requirements-for-toys-containing-button-cell-or-coin-cell-batteries-extension-of-comment-period/)** — `2024-09-30` | `2 Pages`
 
-### [Housing and Urban Development Department](https://www.indexdata.org/united-states/housing-and-urban-development-department/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/housing-and-urban-development-department/](https://www.indexdata.org/united-states/housing-and-urban-development-department/) | [RSS Feed](https://www.indexdata.org/united-states/housing-and-urban-development-department/feed/)
-
-- `[`2024-29824`]` **[HOME Investment Partnerships Program: Program Updates and Streamlining](https://www.indexdata.org/home-investment-partnerships-program-program-updates-and-streamlining/)** — `2025-01-06` | `150 Pages`
-- `[`2024-31401`]` **[Housing Opportunity Through Modernization Act: Implementation of Sections 102, 103, and 104; Extension of Compliance Date and Safe Harbor Implementation](https://www.indexdata.org/housing-opportunity-through-modernization-act-implementation-of-sections-102-103-and-104-extension-of-compliance-date-and-safe-harbor-implementation/)** — `2024-12-31` | `2 Pages`
-- `[`2024-30260`]` **[HUD's Implementation of OMB's Guidance for Federal Financial Assistance](https://www.indexdata.org/huds-implementation-of-ombs-guidance-for-federal-financial-assistance/)** — `2024-12-31` | `28 Pages`
-- `[`2024-29682`]` **[Adoption of 2020 Core Based Statistical Area Standards; Correction](https://www.indexdata.org/adoption-of-2020-core-based-statistical-area-standards-correction/)** — `2024-12-17` | `2 Pages`
-- `[`2024-29390`]` **[Disbursing Multifamily Mortgage Proceeds: Permitting Mortgagees To Disburse Mortgage Proceeds With Mortgagor-Provided Funds](https://www.indexdata.org/disbursing-multifamily-mortgage-proceeds-permitting-mortgagees-to-disburse-mortgage-proceeds-with-mortgagor-provided-funds/)** — `2024-12-13` | `5 Pages`
-- `[`2024-28861`]` **[30-Day Notification Requirement Prior To Termination of Lease for Nonpayment of Rent](https://www.indexdata.org/30-day-notification-requirement-prior-to-termination-of-lease-for-nonpayment-of-rent-2/)** — `2024-12-13` | `35 Pages`
-- `[`2024-28706`]` **[Federal Housing Administration (FHA): Single Family Sale Program](https://www.indexdata.org/federal-housing-administration-fha-single-family-sale-program/)** — `2024-12-11` | `15 Pages`
-- `[`2024-28450`]` **[Adoption of 2020 Core Based Statistical Area Standards](https://www.indexdata.org/adoption-of-2020-core-based-statistical-area-standards/)** — `2024-12-06` | `4 Pages`
-- `[`2024-28297`]` **[Updated Terminology for State Housing Agency Housing Assistance Payments Contracts](https://www.indexdata.org/updated-terminology-for-state-housing-agency-housing-assistance-payments-contracts/)** — `2024-12-04` | `3 Pages`
-- `[`2024-27077`]` **[Modernization of Engagement With Mortgagors in Default: Partial Extension of Compliance Date](https://www.indexdata.org/modernization-of-engagement-with-mortgagors-in-default-partial-extension-of-compliance-date/)** — `2024-11-21` | `2 Pages`
-- `[`2024-25469`]` **[Public Housing Evaluation and Oversight: Changes to the Public Housing Assessment System (PHAS) and Determining and Remedying Performance Deficiencies](https://www.indexdata.org/public-housing-evaluation-and-oversight-changes-to-the-public-housing-assessment-system-phas-and-determining-and-remedying-performance-deficiencies/)** — `2024-11-04` | `15 Pages`
-- `[`2024-21706`]` **[Section 108 Loan Guarantee Program: Announcement of Fee To Cover Credit Subsidy Costs for FY 2025 and Solicitation of Comment](https://www.indexdata.org/section-108-loan-guarantee-program-announcement-of-fee-to-cover-credit-subsidy-costs-for-fy-2025-and-solicitation-of-comment/)** — `2024-09-25` | `3 Pages`
-
 ### [Nuclear Regulatory Commission](https://www.indexdata.org/united-states/nuclear-regulatory-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/nuclear-regulatory-commission/](https://www.indexdata.org/united-states/nuclear-regulatory-commission/) | [RSS Feed](https://www.indexdata.org/united-states/nuclear-regulatory-commission/feed/)
 
@@ -1556,6 +1541,21 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/nuclear-re
 - `[`2024-24059`]` **[List of Approved Spent Fuel Storage Casks: NAC International, Inc. MAGNASTOR® Storage System, Certificate of Compliance No. 1031, Amendment No. 13](https://www.indexdata.org/list-of-approved-spent-fuel-storage-casks-nac-international-inc-magnastor-storage-system-certificate-of-compliance-no-1031-amendment-no-13/)** — `2024-10-18` | `2 Pages`
 - `[`2024-22385`]` **[Generic Environmental Impact Statement for Licensing of New Nuclear Reactors](https://www.indexdata.org/generic-environmental-impact-statement-for-licensing-of-new-nuclear-reactors-2/)** — `2024-10-04` | `31 Pages`
 - `[`2024-22246`]` **[Regulatory Guide: Monitoring of Combustible Gases and Vapors in Plutonium Processing and Fuel Fabrication Plants](https://www.indexdata.org/regulatory-guide-monitoring-of-combustible-gases-and-vapors-in-plutonium-processing-and-fuel-fabrication-plants/)** — `2024-09-30` | `2 Pages`
+
+### [Housing and Urban Development Department](https://www.indexdata.org/united-states/housing-and-urban-development-department/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/housing-and-urban-development-department/](https://www.indexdata.org/united-states/housing-and-urban-development-department/) | [RSS Feed](https://www.indexdata.org/united-states/housing-and-urban-development-department/feed/)
+
+- `[`2024-29824`]` **[HOME Investment Partnerships Program: Program Updates and Streamlining](https://www.indexdata.org/home-investment-partnerships-program-program-updates-and-streamlining/)** — `2025-01-06` | `150 Pages`
+- `[`2024-31401`]` **[Housing Opportunity Through Modernization Act: Implementation of Sections 102, 103, and 104; Extension of Compliance Date and Safe Harbor Implementation](https://www.indexdata.org/housing-opportunity-through-modernization-act-implementation-of-sections-102-103-and-104-extension-of-compliance-date-and-safe-harbor-implementation/)** — `2024-12-31` | `2 Pages`
+- `[`2024-30260`]` **[HUD's Implementation of OMB's Guidance for Federal Financial Assistance](https://www.indexdata.org/huds-implementation-of-ombs-guidance-for-federal-financial-assistance/)** — `2024-12-31` | `28 Pages`
+- `[`2024-29682`]` **[Adoption of 2020 Core Based Statistical Area Standards; Correction](https://www.indexdata.org/adoption-of-2020-core-based-statistical-area-standards-correction/)** — `2024-12-17` | `2 Pages`
+- `[`2024-29390`]` **[Disbursing Multifamily Mortgage Proceeds: Permitting Mortgagees To Disburse Mortgage Proceeds With Mortgagor-Provided Funds](https://www.indexdata.org/disbursing-multifamily-mortgage-proceeds-permitting-mortgagees-to-disburse-mortgage-proceeds-with-mortgagor-provided-funds/)** — `2024-12-13` | `5 Pages`
+- `[`2024-28861`]` **[30-Day Notification Requirement Prior To Termination of Lease for Nonpayment of Rent](https://www.indexdata.org/30-day-notification-requirement-prior-to-termination-of-lease-for-nonpayment-of-rent-2/)** — `2024-12-13` | `35 Pages`
+- `[`2024-28706`]` **[Federal Housing Administration (FHA): Single Family Sale Program](https://www.indexdata.org/federal-housing-administration-fha-single-family-sale-program/)** — `2024-12-11` | `15 Pages`
+- `[`2024-28450`]` **[Adoption of 2020 Core Based Statistical Area Standards](https://www.indexdata.org/adoption-of-2020-core-based-statistical-area-standards/)** — `2024-12-06` | `4 Pages`
+- `[`2024-28297`]` **[Updated Terminology for State Housing Agency Housing Assistance Payments Contracts](https://www.indexdata.org/updated-terminology-for-state-housing-agency-housing-assistance-payments-contracts/)** — `2024-12-04` | `3 Pages`
+- `[`2024-27077`]` **[Modernization of Engagement With Mortgagors in Default: Partial Extension of Compliance Date](https://www.indexdata.org/modernization-of-engagement-with-mortgagors-in-default-partial-extension-of-compliance-date/)** — `2024-11-21` | `2 Pages`
+- `[`2024-25469`]` **[Public Housing Evaluation and Oversight: Changes to the Public Housing Assessment System (PHAS) and Determining and Remedying Performance Deficiencies](https://www.indexdata.org/public-housing-evaluation-and-oversight-changes-to-the-public-housing-assessment-system-phas-and-determining-and-remedying-performance-deficiencies/)** — `2024-11-04` | `15 Pages`
 
 ### [Issuing Authority](https://www.indexdata.org/united-states/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/](https://www.indexdata.org/united-states/) | [RSS Feed](https://www.indexdata.org/united-states/feed/)
@@ -2207,7 +2207,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/office-of-
 ### [Railroad Retirement Board](https://www.indexdata.org/united-states/railroad-retirement-board/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/railroad-retirement-board/](https://www.indexdata.org/united-states/railroad-retirement-board/) | [RSS Feed](https://www.indexdata.org/united-states/railroad-retirement-board/feed/)
 
-- `[`2024-21777`]` **[Evidence of Disability](https://www.indexdata.org/evidence-of-disability-2/)** — `2024-09-25` | `5 Pages`
+- `[`2025-00515`]` **[Evidence of Disability](https://www.indexdata.org/evidence-of-disability/)** — `2025-01-16` | `3 Pages`
 
 ### [Surface Transportation Board](https://www.indexdata.org/united-states/surface-transportation-board/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/surface-transportation-board/](https://www.indexdata.org/united-states/surface-transportation-board/) | [RSS Feed](https://www.indexdata.org/united-states/surface-transportation-board/feed/)

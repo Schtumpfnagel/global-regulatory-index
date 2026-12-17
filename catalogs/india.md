@@ -5,23 +5,25 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/india/feed/](https://www.indexdata.org/india/feed/)  
 **Wikidata Sovereign Entity:** [`Q668`](https://www.wikidata.org/wiki/Q668)  
 **Governing Open-Government Framework:** *Section 52(1)(q) Copyright Act, 1957 & GODL-India*  
-**Total Indexed Dossiers in India:** `17` across `6` issuing authorities  
-**Last Automated Sync:** `2026-12-17 05:11 UTC`
+**Total Indexed Dossiers in India:** `20` across `8` issuing authorities  
+**Last Automated Sync:** `2026-12-17 06:21 UTC`
 
 ---
 
-## Issuing Authorities in India (6 Authorities)
+## Issuing Authorities in India (8 Authorities)
 
 - **[Committee on Agriculture, Animal Husbandry and Food Processing](https://www.indexdata.org/india/committee-on-agriculture-animal-husbandry-and-food-processing/)** (`8` dossiers) — [Authority Archive](https://www.indexdata.org/india/committee-on-agriculture-animal-husbandry-and-food-processing/) | [RSS Feed](https://www.indexdata.org/india/committee-on-agriculture-animal-husbandry-and-food-processing/feed/)
 - **[Central Pollution Control Board (CPCB)](https://www.indexdata.org/india/central-pollution-control-board-cpcb/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/india/central-pollution-control-board-cpcb/) | [RSS Feed](https://www.indexdata.org/india/central-pollution-control-board-cpcb/feed/)
 - **[Committee on Government Assurances](https://www.indexdata.org/india/committee-on-government-assurances/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/india/committee-on-government-assurances/) | [RSS Feed](https://www.indexdata.org/india/committee-on-government-assurances/feed/)
+- **[Committee on Water Resources](https://www.indexdata.org/india/committee-on-water-resources/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/india/committee-on-water-resources/) | [RSS Feed](https://www.indexdata.org/india/committee-on-water-resources/feed/)
 - **[Committee on Coal, Mines and Steel](https://www.indexdata.org/india/committee-on-coal-mines-and-steel/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/india/committee-on-coal-mines-and-steel/) | [RSS Feed](https://www.indexdata.org/india/committee-on-coal-mines-and-steel/feed/)
 - **[Committee on Energy](https://www.indexdata.org/india/committee-on-energy/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/india/committee-on-energy/) | [RSS Feed](https://www.indexdata.org/india/committee-on-energy/feed/)
+- **[Committee on Housing and Urban Affairs](https://www.indexdata.org/india/committee-on-housing-and-urban-affairs/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/india/committee-on-housing-and-urban-affairs/) | [RSS Feed](https://www.indexdata.org/india/committee-on-housing-and-urban-affairs/feed/)
 - **[Estimates Committee](https://www.indexdata.org/india/estimates-committee/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/india/estimates-committee/) | [RSS Feed](https://www.indexdata.org/india/estimates-committee/feed/)
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–17 of 17)
+## Indexed Statutory & Regulatory Dossiers (Records 1–20 of 20)
 
 ### [Committee on Agriculture, Animal Husbandry and Food Processing](https://www.indexdata.org/india/committee-on-agriculture-animal-husbandry-and-food-processing/)
 Canonical Authority Archive: [https://www.indexdata.org/india/committee-on-agriculture-animal-husbandry-and-food-processing/](https://www.indexdata.org/india/committee-on-agriculture-animal-husbandry-and-food-processing/) | [RSS Feed](https://www.indexdata.org/india/committee-on-agriculture-animal-husbandry-and-food-processing/feed/)
@@ -49,6 +51,12 @@ Canonical Authority Archive: [https://www.indexdata.org/india/committee-on-gover
 - `[`IN-SANSAD-1539812`]` **[Eighth Report of Committee on Government Assurances (18th Lok Sabha) on Review of pending Assurances pertaining to the Ministry of Petroleum and Natural Gas](https://www.indexdata.org/eighth-report-of-committee-on-government-assurances-18th-lok-sabha-on-review-of-pending-assurances-pertaining-to-the-ministry-of-petroleum-and-natural-gas/)** — `2026-08-12` | `30 Pages`
 - `[`IN-SANSAD-1539811`]` **[Ninth Report of Committee on Government Assurances (18th Lok Sabha) on Review of Pending Assurances pertaining to the Ministry of New and Renewable Energy](https://www.indexdata.org/ninth-report-of-committee-on-government-assurances-18th-lok-sabha-on-review-of-pending-assurances-pertaining-to-the-ministry-of-new-and-renewable-energy/)** — `2026-08-12` | `37 Pages`
 
+### [Committee on Water Resources](https://www.indexdata.org/india/committee-on-water-resources/)
+Canonical Authority Archive: [https://www.indexdata.org/india/committee-on-water-resources/](https://www.indexdata.org/india/committee-on-water-resources/) | [RSS Feed](https://www.indexdata.org/india/committee-on-water-resources/feed/)
+
+- `[`IN-SANSAD-1544111`]` **[Thirteenth Report of the Standing Committee on Water Resources (18th Lok Sabha) on Action Taken by the Government on the Observations/Recommendations contained in the Eleventh Report on 'Demands for Grants' (2026-27)' of the Ministry of Jal Shakti - Department of Water Resources, River Development and Ganga Rejuvenation.](https://www.indexdata.org/thirteenth-report-of-the-standing-committee-on-water-resources-18th-lok-sabha-on-action-taken-by-the-government-on-the-observations-recommendations-contained-in-the-eleventh-report-on-demands-for/)** — `2026-11-30` | `124 Pages`
+- `[`IN-SANSAD-1544110`]` **[Twelfth Report of the Standing Committee on Water Resources (18th Lok Sabha) on Action Taken by the Government on the Observations/Recommendations contained in the Tenth Report on 'Demands for Grants' (2026-27)' of the Ministry of Jal Shakti - Department of Drinking Water and Sanitation of the Ministry of Jal Shakti (Department of Drinking Water & Sanitation).](https://www.indexdata.org/twelfth-report-of-the-standing-committee-on-water-resources-18th-lok-sabha-on-action-taken-by-the-government-on-the-observations-recommendations-contained-in-the-tenth-report-on-demands-for-grants/)** — `2026-11-30` | `83 Pages`
+
 ### [Committee on Coal, Mines and Steel](https://www.indexdata.org/india/committee-on-coal-mines-and-steel/)
 Canonical Authority Archive: [https://www.indexdata.org/india/committee-on-coal-mines-and-steel/](https://www.indexdata.org/india/committee-on-coal-mines-and-steel/) | [RSS Feed](https://www.indexdata.org/india/committee-on-coal-mines-and-steel/feed/)
 
@@ -58,6 +66,11 @@ Canonical Authority Archive: [https://www.indexdata.org/india/committee-on-coal-
 Canonical Authority Archive: [https://www.indexdata.org/india/committee-on-energy/](https://www.indexdata.org/india/committee-on-energy/) | [RSS Feed](https://www.indexdata.org/india/committee-on-energy/feed/)
 
 - `[`IN-SANSAD-1544109`]` **[Fourteenth Report of the Standing Committee on Energy (18th Lok Sabha) on Action Taken by the Government on Observations/Recommendations contained in the Eleventh Report Demands for Grants (2026-27) of the Ministry of Power of the Ministry of Power.](https://www.indexdata.org/fourteenth-report-of-the-standing-committee-on-energy-18th-lok-sabha-on-action-taken-by-the-government-on-observations-recommendations-contained-in-the-eleventh-report-demands-for-grants-2026-27-o/)** — `2026-12-03` | `93 Pages`
+
+### [Committee on Housing and Urban Affairs](https://www.indexdata.org/india/committee-on-housing-and-urban-affairs/)
+Canonical Authority Archive: [https://www.indexdata.org/india/committee-on-housing-and-urban-affairs/](https://www.indexdata.org/india/committee-on-housing-and-urban-affairs/) | [RSS Feed](https://www.indexdata.org/india/committee-on-housing-and-urban-affairs/feed/)
+
+- `[`IN-SANSAD-1544112`]` **[Thirteenth Report of the Standing Committee on Housing and Urban Affairs (18th Lok Sabha) on the subject 'Census Criteria for Defining Urban Areas' of the Ministry of Housing and Urban Affairs (Ministry of Urban Development).](https://www.indexdata.org/thirteenth-report-of-the-standing-committee-on-housing-and-urban-affairs-18th-lok-sabha-on-the-subject-census-criteria-for-defining-urban-areas-of-the-ministry-of-housing-and-urban-affairs-mini/)** — `2026-12-03` | `71 Pages`
 
 ### [Estimates Committee](https://www.indexdata.org/india/estimates-committee/)
 Canonical Authority Archive: [https://www.indexdata.org/india/estimates-committee/](https://www.indexdata.org/india/estimates-committee/) | [RSS Feed](https://www.indexdata.org/india/estimates-committee/feed/)

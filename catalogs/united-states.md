@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,465` across `263` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,469` across `263` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md)  
-**Last Automated Sync:** `2026-12-17 05:11 UTC`
+**Last Automated Sync:** `2026-12-17 06:21 UTC`
 
 ---
 
@@ -17,7 +17,7 @@
 - **[Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)** (`1,891` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,198` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`920` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`542` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`546` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`537` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`319` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
@@ -279,7 +279,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,465)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,469)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -346,8 +346,11 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-
 - `[`US-BILLS-119hr4624enr`]` **[H.R. 4624 (ENR) - Muhammad Ali American Boxing Revival Act of 2026](https://www.indexdata.org/h-r-4624-enr-muhammad-ali-american-boxing-revival-act-of-2026/)** — `2026-12-01` | `13 Pages`
 - `[`US-BILLS-119hr4382eh`]` **[H.R. 4382 (EH) - America’s Olympic and Paralympic Games Commemorative Coins Act](https://www.indexdata.org/h-r-4382-eh-americas-olympic-and-paralympic-games-commemorative-coins-act/)** — `2026-12-01` | `18 Pages`
 - `[`US-BILLS-119hr3514eh`]` **[H.R. 3514 (EH) - Improving Seniors’ Timely Access to Care Act of 2026](https://www.indexdata.org/h-r-3514-eh-improving-seniors-timely-access-to-care-act-of-2026/)** — `2026-12-01` | `18 Pages`
+- `[`US-BILLS-119hr3307eh`]` **[H.R. 3307 (EH) - Eastern Mediterranean Gateway Act](https://www.indexdata.org/h-r-3307-eh-eastern-mediterranean-gateway-act/)** — `2026-12-01` | `10 Pages`
 - `[`US-BILLS-119hr2916enr`]` **[H.R. 2916 (ENR) - An Act To authorize, ratify, and confirm the Agreement of Settlement and Compromise to Resolve the Akwesasne Mohawk Land Claim in the State of New York, and for other purposes.](https://www.indexdata.org/h-r-2916-enr-an-act-to-authorize-ratify-and-confirm-the-agreement-of-settlement-and-compromise-to-resolve-the-akwesasne-mohawk-land-claim-in-the-state-of-new-york-and-for-other-purposes/)** — `2026-12-01` | `2 Pages`
+- `[`US-BILLS-119hr2785rds`]` **[H.R. 2785 (RDS) - New Mexico Land Grant-Mercedes Historical or Traditional Use Cooperation and Coordination Act](https://www.indexdata.org/h-r-2785-rds-new-mexico-land-grant-mercedes-historical-or-traditional-use-cooperation-and-coordination-act/)** — `2026-12-01` | `17 Pages`
 - `[`US-BILLS-119hr2385rh`]` **[H.R. 2385 (RH) - Creating Resources for Every American To Experiment with Artificial Intelligence Act of 2026](https://www.indexdata.org/h-r-2385-rh-creating-resources-for-every-american-to-experiment-with-artificial-intelligence-act-of-2026/)** — `2026-12-01` | `16 Pages`
+- `[`US-BILLS-119hr2385rfs`]` **[H.R. 2385 (RFS) - Creating Resources for Every American To Experiment with Artificial Intelligence Act of 2026](https://www.indexdata.org/h-r-2385-rfs-creating-resources-for-every-american-to-experiment-with-artificial-intelligence-act-of-2026/)** — `2026-12-01` | `15 Pages`
 - `[`US-BILLS-119hr2317eas`]` **[H.R. 2317 (EAS) - Northern Nevada Economic Development and Conservation Act of 2026](https://www.indexdata.org/h-r-2317-eas-northern-nevada-economic-development-and-conservation-act-of-2026/)** — `2026-12-01` | `162 Pages`
 - `[`US-BILLS-119hr226enr`]` **[H.R. 226 (ENR) - Eastern Band of Cherokee Historic Lands Reacquisition Act](https://www.indexdata.org/h-r-226-enr-eastern-band-of-cherokee-historic-lands-reacquisition-act/)** — `2026-12-01` | `5 Pages`
 - `[`US-BILLS-119hr185eh`]` **[H.R. 185 (EH) - Epstein Files Transparency Act II](https://www.indexdata.org/h-r-185-eh-epstein-files-transparency-act-ii/)** — `2026-12-01` | `20 Pages`
@@ -358,6 +361,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-
 - `[`US-BILLS-119hr1493eas`]` **[H.R. 1493 (EAS) - Dennis John Benigno Traumatic Brain Injury Program Reauthorization Act of 2026](https://www.indexdata.org/h-r-1493-eas-dennis-john-benigno-traumatic-brain-injury-program-reauthorization-act-of-2026/)** — `2026-12-01` | `12 Pages`
 - `[`US-BILLS-119hr11460ih`]` **[H.R. 11460 (IH) - Connecting Our Neighbors to Networks and Ensuring Competitive Telecommunications Act of 2026](https://www.indexdata.org/h-r-11460-ih-connecting-our-neighbors-to-networks-and-ensuring-competitive-telecommunications-act-of-2026/)** — `2026-12-01` | `16 Pages`
 - `[`US-BILLS-119hr11454ih`]` **[H.R. 11454 (IH) - Local Solutions to End Homelessness Act of 2026](https://www.indexdata.org/h-r-11454-ih-local-solutions-to-end-homelessness-act-of-2026/)** — `2026-12-01` | `3 Pages`
+- `[`US-BILLS-119hr11448ih`]` **[H.R. 11448 (IH) - Alabama-Coushatta Tribal Settlement Act](https://www.indexdata.org/h-r-11448-ih-alabama-coushatta-tribal-settlement-act/)** — `2026-12-01` | `5 Pages`
 - `[`US-BILLS-119hr11444ih`]` **[H.R. 11444 (IH) - Keeping Guns from High-Risk Individuals Act](https://www.indexdata.org/h-r-11444-ih-keeping-guns-from-high-risk-individuals-act/)** — `2026-12-01` | `3 Pages`
 - `[`US-BILLS-119hr11435ih`]` **[H.R. 11435 (IH) - Private Loan Disability Discharge Act of 2026](https://www.indexdata.org/h-r-11435-ih-private-loan-disability-discharge-act-of-2026/)** — `2026-12-01` | `4 Pages`
 - `[`US-BILLS-119hr11434ih`]` **[H.R. 11434 (IH) - Student Loan Deferment for Sex-Based Harassment Survivors Act](https://www.indexdata.org/h-r-11434-ih-student-loan-deferment-for-sex-based-harassment-survivors-act/)** — `2026-12-01` | `5 Pages`
@@ -634,10 +638,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/united-sta
 - `[`US-BILLS-119s5721is`]` **[S. 5721 (IS) - IT Acquisition Readiness Act](https://www.indexdata.org/s-5721-is-it-acquisition-readiness-act/)** — `2026-11-01` | `4 Pages`
 - `[`US-BILLS-119s5718is`]` **[S. 5718 (IS) - Trucker Bathroom Access Act](https://www.indexdata.org/s-5718-is-trucker-bathroom-access-act/)** — `2026-11-01` | `5 Pages`
 - `[`US-BILLS-119s5715is`]` **[S. 5715 (IS) - End Veteran Homelessness Act of 2026](https://www.indexdata.org/s-5715-is-end-veteran-homelessness-act-of-2026/)** — `2026-11-01` | `10 Pages`
-- `[`US-BILLS-119s5714is`]` **[S. 5714 (IS) - Competition in Professional Baseball Act](https://www.indexdata.org/s-5714-is-competition-in-professional-baseball-act/)** — `2026-11-01` | `2 Pages`
-- `[`US-BILLS-119s5708is`]` **[S. 5708 (IS) - Master Sergeant Roy P. Benavidez VA Clinic Act of 2026](https://www.indexdata.org/s-5708-is-master-sergeant-roy-p-benavidez-va-clinic-act-of-2026/)** — `2026-11-01` | `9 Pages`
-- `[`US-BILLS-119s5704is`]` **[S. 5704 (IS) - Helping Emergency Responders Overcome Act](https://www.indexdata.org/s-5704-is-helping-emergency-responders-overcome-act/)** — `2026-11-01` | `13 Pages`
-- `[`US-BILLS-119s5701is`]` **[S. 5701 (IS) - Law Enforcement Officers Equity Act](https://www.indexdata.org/s-5701-is-law-enforcement-officers-equity-act/)** — `2026-11-01` | `10 Pages`
 
 ### [U.S. Department of Energy (DOE)](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-department-of-energy-doe/](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/feed/)
