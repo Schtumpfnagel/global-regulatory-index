@@ -4,16 +4,16 @@
 **Canonical Jurisdiction Archive Hub:** [https://www.indexdata.org/international/](https://www.indexdata.org/international/)  
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/international/feed/](https://www.indexdata.org/international/feed/)  
 **Governing Open-Government Framework:** *WB OA Policy / CC BY 3.0 IGO & CC BY 4.0*  
-**Total Indexed Dossiers in International:** `1,758` across `30` issuing authorities  
+**Total Indexed Dossiers in International:** `1,761` across `30` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](international-part-2.md)  
-**Last Automated Sync:** `2026-12-17 17:42 UTC`
+**Last Automated Sync:** `2026-12-17 19:03 UTC`
 
 ---
 
 ## Issuing Authorities in International (30 Authorities)
 
 - **[European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)** (`341` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/) | [Wikidata `Q1377617`](https://www.wikidata.org/wiki/Q1377617)
-- **[World Bank](https://www.indexdata.org/international/world-bank/)** (`324` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/) | [Wikidata `Q7164`](https://www.wikidata.org/wiki/Q7164)
+- **[World Bank](https://www.indexdata.org/international/world-bank/)** (`327` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/) | [Wikidata `Q7164`](https://www.wikidata.org/wiki/Q7164)
 - **[Food and Agriculture Organization (FAO)](https://www.indexdata.org/international/food-and-agriculture-organization-fao/)** (`287` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao/feed/) | [Wikidata `Q82151`](https://www.wikidata.org/wiki/Q82151)
 - **[European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)** (`156` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/) | [Wikidata `Q899683`](https://www.wikidata.org/wiki/Q899683)
 - **[European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/)** (`137` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/feed/) | [Wikidata `Q806640`](https://www.wikidata.org/wiki/Q806640)
@@ -45,7 +45,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 1,758)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 1,761)
 
 ### [European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-securities-and-markets-authority-esma/](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/)
@@ -678,8 +678,11 @@ Canonical Authority Archive: [https://www.indexdata.org/international/food-and-a
 Canonical Authority Archive: [https://www.indexdata.org/international/world-bank/](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/)
 
 - `[`WB-WDS-40146777`]` **[Revised Labor Management Procedures Livable Baku Project (P515029)](https://www.indexdata.org/revised-labor-management-procedures-livable-baku-project-p515029/)** — `2026-12-17` | `70 Pages`
+- `[`WB-WDS-218460`]` **[Romanian National Agency for Fiscal Administration (ANAF) Adoption of the OECD Transfer Pricing Delineation Approach : Taxpayer Guidance](https://www.indexdata.org/romanian-national-agency-for-fiscal-administration-anaf-adoption-of-the-oecd-transfer-pricing-delineation-approach-taxpayer-guidance/)** — `2026-12-17` | `32 Pages`
+- `[`WB-WDS-218459`]` **[Romanian National Agency for Fiscal Administration (ANAF) Expectations for Intra-Group Financing : Taxpayer Guidance](https://www.indexdata.org/romanian-national-agency-for-fiscal-administration-anaf-expectations-for-intra-group-financing-taxpayer-guidance/)** — `2026-12-17` | `12 Pages`
 - `[`WB-WDS-218446`]` **[Natural Capital Accounting : Informing Water Policies](https://www.indexdata.org/natural-capital-accounting-informing-water-policies/)** — `2026-12-17` | `8 Pages`
 - `[`WB-WDS-218432`]` **[Access to Information Appeals Board Decision Case Number AI10145 : Documents Concerning the Pathways to Sustainable Livelihoods Project in Lesotho](https://www.indexdata.org/access-to-information-appeals-board-decision-case-number-ai10145-documents-concerning-the-pathways-to-sustainable-livelihoods-project-in-lesotho/)** — `2026-12-17` | `4 Pages`
+- `[`WB-WDS-211853`]` **[Small Governments, Big Ambitions : Fiscal Policy in East Asia and Pacific](https://www.indexdata.org/small-governments-big-ambitions-fiscal-policy-in-east-asia-and-pacific-2/)** — `2026-12-17` | `302 Pages`
 - `[`WB-WPS-11526`]` **[Trade and Capabilities : How Firms Learn, Upgrade, and Adapt in a Fragmented, AI-Driven Global Economy](https://www.indexdata.org/trade-and-capabilities-how-firms-learn-upgrade-and-adapt-in-a-fragmented-ai-driven-global-economy/)** — `2026-12-16` | `34 Pages`
 - `[`WB-WDS-218401`]` **[Peru - Harnessing the gender dividend for growth (Executive Summary)](https://www.indexdata.org/peru-harnessing-the-gender-dividend-for-growth-executive-summary/)** — `2026-12-16` | `10 Pages`
 - `[`WB-WDS-218395`]` **[Can AI and Digital Technology to Create Better Jobs for Informal Workers in Mozambique? : IE Design - Technical Note](https://www.indexdata.org/can-ai-and-digital-technology-to-create-better-jobs-for-informal-workers-in-mozambique-ie-design-technical-note/)** — `2026-12-16` | `2 Pages`
@@ -947,9 +950,6 @@ Canonical Authority Archive: [https://www.indexdata.org/international/world-bank
 - `[`WB-34466240`]` **[Revised Environmental and Social Impact Assessment KRI Social Safety Net Enhancement Project (P174422)](https://www.indexdata.org/revised-environmental-and-social-impact-assessment-kri-social-safety-net-enhancement-project-p174422/)** — `2025-03-11` | `10 Pages`
 - `[`WB-34466196`]` **[Stakeholder Engagement Plan (SEP) Nile Civil Society for Climate Resilience Project (P505581)](https://www.indexdata.org/stakeholder-engagement-plan-sep-nile-civil-society-for-climate-resilience-project-p505581/)** — `2025-03-11` | `11 Pages`
 - `[`WB-34466175`]` **[Environmental and Social Commitment Plan (ESCP) Iraq Economic Inclusion Pilot (P506073)](https://www.indexdata.org/environmental-and-social-commitment-plan-escp-iraq-economic-inclusion-pilot-p506073/)** — `2025-03-11` | `9 Pages`
-- `[`WB-34466174`]` **[Stakeholder Engagement Plan (SEP) Iraq Economic Inclusion Pilot (P506073)](https://www.indexdata.org/stakeholder-engagement-plan-sep-iraq-economic-inclusion-pilot-p506073/)** — `2025-03-11` | `19 Pages`
-- `[`WB-34466049`]` **[Environmental and Social Commitment Plan (ESCP) Nile Civil Society for Climate Resilience Project (P505581)](https://www.indexdata.org/environmental-and-social-commitment-plan-escp-nile-civil-society-for-climate-resilience-project-p505581/)** — `2025-03-11` | `6 Pages`
-- `[`WB-197792`]` **[Measuring National ICT Sector Environmental Impact : Arcep Case Study - France](https://www.indexdata.org/measuring-national-ict-sector-environmental-impact-arcep-case-study-france/)** — `2025-03-11` | `27 Pages`
 
 ### [European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/feed/)

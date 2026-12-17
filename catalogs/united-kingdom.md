@@ -5,16 +5,16 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `4,486` across `129` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `4,489` across `130` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-kingdom-part-2.md) | [Part 3](united-kingdom-part-3.md)  
-**Last Automated Sync:** `2026-12-17 17:42 UTC`
+**Last Automated Sync:** `2026-12-17 19:03 UTC`
 
 ---
 
-## Issuing Authorities in United Kingdom (129 Authorities)
+## Issuing Authorities in United Kingdom (130 Authorities)
 
 - **[HM Government Legislation](https://www.indexdata.org/united-kingdom/hm-government-legislation/)** (`501` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-government-legislation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government-legislation/feed/)
-- **[HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)** (`448` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
+- **[HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)** (`450` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
 - **[HM Treasury](https://www.indexdata.org/united-kingdom/hm-treasury/)** (`319` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-treasury/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-treasury/feed/)
 - **[Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)** (`284` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
 - **[Ministry of Housing, Communities and Local Government](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/)** (`218` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/feed/)
@@ -119,6 +119,7 @@
 - **[HM Treasury and His Majesty’s Revenue and Customs](https://www.indexdata.org/united-kingdom/hm-treasury-and-his-majesty-s-revenue-and-customs/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-treasury-and-his-majesty-s-revenue-and-customs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-treasury-and-his-majesty-s-revenue-and-customs/feed/)
 - **[His Majesty’s Treasury](https://www.indexdata.org/united-kingdom/his-majesty-s-treasury/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/his-majesty-s-treasury/) | [RSS Feed](https://www.indexdata.org/united-kingdom/his-majesty-s-treasury/feed/)
 - **[Local Audit Office](https://www.indexdata.org/united-kingdom/local-audit-office/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/local-audit-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/local-audit-office/feed/)
+- **[Mining Remediation Authority](https://www.indexdata.org/united-kingdom/mining-remediation-authority/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/mining-remediation-authority/) | [RSS Feed](https://www.indexdata.org/united-kingdom/mining-remediation-authority/feed/)
 - **[National Armaments](https://www.indexdata.org/united-kingdom/national-armaments/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/national-armaments/) | [RSS Feed](https://www.indexdata.org/united-kingdom/national-armaments/feed/)
 - **[National Data Guardian](https://www.indexdata.org/united-kingdom/national-data-guardian/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/national-data-guardian/) | [RSS Feed](https://www.indexdata.org/united-kingdom/national-data-guardian/feed/)
 - **[National Highways](https://www.indexdata.org/united-kingdom/national-highways/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/national-highways/) | [RSS Feed](https://www.indexdata.org/united-kingdom/national-highways/feed/)
@@ -145,7 +146,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 4,486)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 4,489)
 
 ### [HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
@@ -162,9 +163,11 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts
 - `[`UK-GOV-acc198f9-692b-4fd8-af27-7b83978fbf3b-3`]` **[Ms F Thorn v Nationwide Building Society: 1402955/2020 and others — Ms F Thorn v Nationwide Building Society: 1402955/2020 and 1404843/2020 - Reconsideration](https://www.indexdata.org/ms-f-thorn-v-nationwide-building-society-1402955-2020-and-others-ms-f-thorn-v-nationwide-building-society-1402955-2020-and-1404843-2020-reconsideration/)** — `2026-12-17` | `4 Pages`
 - `[`UK-GOV-acc198f9-692b-4fd8-af27-7b83978fbf3b-2`]` **[Ms F Thorn v Nationwide Building Society: 1402955/2020 and others — Ms F Thorn v Nationwide Building Society: 1402955/2020 - Reasons](https://www.indexdata.org/ms-f-thorn-v-nationwide-building-society-1402955-2020-and-others-ms-f-thorn-v-nationwide-building-society-1402955-2020-reasons/)** — `2026-12-17` | `14 Pages`
 - `[`UK-GOV-acc198f9-692b-4fd8-af27-7b83978fbf3b-11`]` **[Ms F Thorn v Nationwide Building Society: 1402955/2020 and others — Ms F Thorn v Nationwide Building Society: 1402955/2020 and others - Reconsideration](https://www.indexdata.org/ms-f-thorn-v-nationwide-building-society-1402955-2020-and-others-ms-f-thorn-v-nationwide-building-society-1402955-2020-and-others-reconsideration-4/)** — `2026-12-17` | `4 Pages`
+- `[`UK-GOV-7323ddfd-5e1c-4031-b7ba-f836ab901fa1-1`]` **[7 Achilles Close London SE1 5HE: LON/00BE/MNR/2026/0278 - Revised — SE1 5HE_LON/00BE/MNR/2026/0278_Decision](https://www.indexdata.org/7-achilles-close-london-se1-5he-lon-00be-mnr-2026-0278-revised-se1-5he_lon-00be-mnr-2026-0278_decision/)** — `2026-12-17` | `9 Pages`
 - `[`UK-GOV-314029e2-e124-449d-9534-555ec785304f-3`]` **[Mr J Ball v Bournemouth Cycleworks Ltd (In Creditors Voluntary Liquidation): 6026850/2025 — Mr J Ball v Bournemouth Cycleworks Ltd (In Creditors Voluntary Liquidation): 6026850/2025 - Reconsideration](https://www.indexdata.org/mr-j-ball-v-bournemouth-cycleworks-ltd-in-creditors-voluntary-liquidation-6026850-2025-mr-j-ball-v-bournemouth-cycleworks-ltd-in-creditors-voluntary-liquidation-6026850-2025-reconsid/)** — `2026-12-17` | `6 Pages`
 - `[`UK-GOV-314029e2-e124-449d-9534-555ec785304f-2`]` **[Mr J Ball v Bournemouth Cycleworks Ltd (In Creditors Voluntary Liquidation): 6026850/2025 — Mr J Ball v Bournemouth Cycleworks Ltd (In Creditors Voluntary Liquidation): 6026850/2025 - Judgment on Liability and Remedy](https://www.indexdata.org/mr-j-ball-v-bournemouth-cycleworks-ltd-in-creditors-voluntary-liquidation-6026850-2025-mr-j-ball-v-bournemouth-cycleworks-ltd-in-creditors-voluntary-liquidation-6026850-2025-judgment/)** — `2026-12-17` | `3 Pages`
 - `[`UK-GOV-314029e2-e124-449d-9534-555ec785304f-1`]` **[Mr J Ball v Bournemouth Cycleworks Ltd (In Creditors Voluntary Liquidation): 6026850/2025 — Mr J Ball v Bournemouth Cycleworks Ltd (In Creditors Voluntary Liquidation): 6026850/2025 - Judgment with Reasons](https://www.indexdata.org/mr-j-ball-v-bournemouth-cycleworks-ltd-in-creditors-voluntary-liquidation-6026850-2025-mr-j-ball-v-bournemouth-cycleworks-ltd-in-creditors-voluntary-liquidation-6026850-2025-judgment-2/)** — `2026-12-17` | `3 Pages`
+- `[`UK-GOV-2aa50517-e4ff-44c5-9e85-098d0e3d3de3-1`]` **[Nicole Carr Thompson v National Westminster Bank PLC: &#91;2026&#93; EAT 200 — Nicole Carr Thompson v National Westminster Bank PLC &#91;2026&#93; EAT 200](https://www.indexdata.org/nicole-carr-thompson-v-national-westminster-bank-plc-2026-eat-200-nicole-carr-thompson-v-national-westminster-bank-plc-2026-eat-200/)** — `2026-12-17` | `13 Pages`
 - `[`UK-GOV-dd828730-8474-42c7-9ad0-c73b5745f6d3-1`]` **[Mr K Balani v St Caspian Care Ltd: 3302139/2024 — Mr K Balani v St Caspian Care Ltd: 3302139/2024 - Dismissal](https://www.indexdata.org/mr-k-balani-v-st-caspian-care-ltd-3302139-2024-mr-k-balani-v-st-caspian-care-ltd-3302139-2024-dismissal/)** — `2026-12-16` | `2 Pages`
 - `[`UK-GOV-cf1e318a-ae16-41c9-bb11-088bca071441-1`]` **[87 Oakdale Drive, Cheadle, SK8 3SN:MAN/00BS/MRA/2026/0197 — SK8 3SN_MAN/00BS/MRA/2026/0197_Decision](https://www.indexdata.org/87-oakdale-drive-cheadle-sk8-3snman-00bs-mra-2026-0197-sk8-3sn_man-00bs-mra-2026-0197_decision/)** — `2026-12-16` | `8 Pages`
 - `[`UK-GOV-cec4c0b5-3564-4d2c-a3c8-cccade53b16b-1`]` **[16 Mount Pleasant Lane, Hatfield, Hertfordshire, AL9 5BY:CAM/26UL/MRA/2026/0071 — AL9 5BY_CAM/26UL/MRA/2026/0071_Decisiom](https://www.indexdata.org/16-mount-pleasant-lane-hatfield-hertfordshire-al9-5bycam-26ul-mra-2026-0071-al9-5by_cam-26ul-mra-2026-0071_decisiom/)** — `2026-12-16` | `8 Pages`
@@ -939,7 +942,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/ministry-
 - `[`UK-GOV-5c9adb9f-7631-11e4-a3cb-005056011aef-7`]` **[Sanctuary magazine — Sanctuary: issue 48, 2019](https://www.indexdata.org/sanctuary-magazine-sanctuary-issue-48-2019/)** — `2026-11-17` | `112 Pages`
 - `[`UK-GOV-5c9adb9f-7631-11e4-a3cb-005056011aef-6`]` **[Sanctuary magazine — Sanctuary: issue 49, 2020](https://www.indexdata.org/sanctuary-magazine-sanctuary-issue-49-2020/)** — `2026-11-17` | `112 Pages`
 - `[`UK-GOV-5c9adb9f-7631-11e4-a3cb-005056011aef-5`]` **[Sanctuary magazine — Sanctuary: issue 50, 2021](https://www.indexdata.org/sanctuary-magazine-sanctuary-issue-50-2021/)** — `2026-11-17` | `108 Pages`
-- `[`UKSI-2026-1209`]` **[The Armed Forces (Amendment of Service Courts Rules) Rules 2026](https://www.indexdata.org/the-armed-forces-amendment-of-service-courts-rules-rules-2026/)** — `2026-11-16` | `4 Pages`
 
 ### [Department for Education](https://www.indexdata.org/united-kingdom/department-for-education/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-education/](https://www.indexdata.org/united-kingdom/department-for-education/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-education/feed/)
@@ -1149,7 +1151,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 - `[`UK-GOV-38049a22-1187-466a-8278-695e5a40581c-2`]` **[DfT major projects: appointment letters for Senior Responsible Owners (SROs) — Midland Main Line programme SRO appointment letter](https://www.indexdata.org/dft-major-projects-appointment-letters-for-senior-responsible-owners-sros-midland-main-line-programme-sro-appointment-letter/)** — `2026-11-17` | `6 Pages`
 - `[`UK-GOV-38049a22-1187-466a-8278-695e5a40581c-10`]` **[DfT major projects: appointment letters for Senior Responsible Owners (SROs) — Thameslink programme SRO appointment letter](https://www.indexdata.org/dft-major-projects-appointment-letters-for-senior-responsible-owners-sros-thameslink-programme-sro-appointment-letter/)** — `2026-11-17` | `5 Pages`
 - `[`UK-GOV-38049a22-1187-466a-8278-695e5a40581c-1`]` **[DfT major projects: appointment letters for Senior Responsible Owners (SROs) — East Coast Main Line enhancement programme SRO appointment letter](https://www.indexdata.org/dft-major-projects-appointment-letters-for-senior-responsible-owners-sros-east-coast-main-line-enhancement-programme-sro-appointment-letter/)** — `2026-11-17` | `6 Pages`
-- `[`UKSI-2026-1208`]` **[The Planning and Infrastructure Act 2025 (Commencement No. 5 and Transitional Provisions) Regulations 2026](https://www.indexdata.org/the-planning-and-infrastructure-act-2025-commencement-no-5-and-transitional-provisions-regulations-2026/)** — `2026-11-16` | `4 Pages`
 
 ### [Home Office](https://www.indexdata.org/united-kingdom/home-office/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/home-office/](https://www.indexdata.org/united-kingdom/home-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/home-office/feed/)
@@ -1540,20 +1541,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/law-commi
 - `[`UK-LAWCOM-5358`]` **[Law Commission: LC Summary of SI Recommendation 67 briefing paper](https://www.indexdata.org/law-commission-lc-summary-of-si-recommendation-67-briefing-paper/)** — `2026-12-08` | `2 Pages`
 - `[`UK-LAWCOM-5356`]` **[Law Commission: Summary of SI Recommendation 67 briefing paper -CY](https://www.indexdata.org/law-commission-summary-of-si-recommendation-67-briefing-paper-cy/)** — `2026-12-08` | `2 Pages`
 
-### [Department for Work and Pensions](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/)
-Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/feed/)
-
-- `[`UK-GOV-5e96dacc-7631-11e4-a3cb-005056011aef-99`]` **[Advice for decision making: staff guide — Chapter C3: Jobseeker's Allowance: International issues](https://www.indexdata.org/advice-for-decision-making-staff-guide-chapter-c3-jobseekers-allowance-international-issues/)** — `2026-12-11` | `39 Pages`
-- `[`UK-GOV-5e96dacc-7631-11e4-a3cb-005056011aef-98`]` **[Advice for decision making: staff guide — Chapter C2: Personal Independence Payment: International issues](https://www.indexdata.org/advice-for-decision-making-staff-guide-chapter-c2-personal-independence-payment-international-issues/)** — `2026-12-11` | `48 Pages`
-- `[`UK-GOV-5e96dacc-7631-11e4-a3cb-005056011aef-97`]` **[Advice for decision making: staff guide — Chapter C1: Universal Credit: International issues](https://www.indexdata.org/advice-for-decision-making-staff-guide-chapter-c1-universal-credit-international-issues/)** — `2026-12-11` | `124 Pages`
-- `[`UK-GOV-5e96dacc-7631-11e4-a3cb-005056011aef-96`]` **[Advice for decision making: staff guide — Chapter B3: Evidence of age and death](https://www.indexdata.org/advice-for-decision-making-staff-guide-chapter-b3-evidence-of-age-and-death/)** — `2026-12-11` | `35 Pages`
-- `[`UKSI-2026-1274`]` **[The Social Security (Persons Detained in Hospital) (Amendment) Regulations 2026](https://www.indexdata.org/the-social-security-persons-detained-in-hospital-amendment-regulations-2026/)** — `2026-12-02` | `16 Pages`
-- `[`UKSI-2026-1243`]` **[The Occupational Pensions (Revaluation) Order 2026](https://www.indexdata.org/the-occupational-pensions-revaluation-order-2026/)** — `2026-11-24` | `4 Pages`
-- `[`UKSI-2026-1238`]` **[The Pension Protection Fund (Pension Compensation) (Amendment) Regulations 2026](https://www.indexdata.org/the-pension-protection-fund-pension-compensation-amendment-regulations-2026/)** — `2026-11-24` | `8 Pages`
-- `[`UKSI-2026-1226`]` **[The State Pension Debits and Credits (Revaluation) Order 2026](https://www.indexdata.org/the-state-pension-debits-and-credits-revaluation-order-2026/)** — `2026-11-23` | `4 Pages`
-- `[`UKSI-2026-1225`]` **[The State Pension Revaluation for Transitional Pensions Order 2026](https://www.indexdata.org/the-state-pension-revaluation-for-transitional-pensions-order-2026/)** — `2026-11-23` | `4 Pages`
-- `[`UKSI-2026-1207`]` **[The Social Security (Non-Benefit Payments) Regulations 2026](https://www.indexdata.org/the-social-security-non-benefit-payments-regulations-2026/)** — `2026-11-16` | `2 Pages`
-
 ### [Driver and Vehicle Standards Agency](https://www.indexdata.org/united-kingdom/driver-and-vehicle-standards-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/driver-and-vehicle-standards-agency/](https://www.indexdata.org/united-kingdom/driver-and-vehicle-standards-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/driver-and-vehicle-standards-agency/feed/)
 
@@ -1581,6 +1568,19 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/food-stan
 - `[`UK-GOV-b35c2286-af01-4410-8a94-cdc2bc5a387c-2`]` **[Charges for controls in meat premises — Charges guide for England and Wales 2026 - 2027](https://www.indexdata.org/charges-for-controls-in-meat-premises-charges-guide-for-england-and-wales-2026-2027/)** — `2026-12-14` | `41 Pages`
 - `[`UK-GOV-b35c2286-af01-4410-8a94-cdc2bc5a387c-1`]` **[Charges for controls in meat premises — Revised Meat Charging cost data 2026-2027 &#91;Revised December 2026&#93;](https://www.indexdata.org/charges-for-controls-in-meat-premises-revised-meat-charging-cost-data-2026-2027-revised-december-2026/)** — `2026-12-14` | `45 Pages`
 - `[`UK-DGOV-2c80e0ce-ee1-d6906cf9-ff5`]` **[Approved Food Establishments in England and Wales — Supporting documentation](https://www.indexdata.org/approved-food-establishments-in-england-and-wales-supporting-documentation/)** — `2026-12-01` | `13 Pages`
+
+### [Department for Work and Pensions](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/feed/)
+
+- `[`UK-GOV-5e96dacc-7631-11e4-a3cb-005056011aef-99`]` **[Advice for decision making: staff guide — Chapter C3: Jobseeker's Allowance: International issues](https://www.indexdata.org/advice-for-decision-making-staff-guide-chapter-c3-jobseekers-allowance-international-issues/)** — `2026-12-11` | `39 Pages`
+- `[`UK-GOV-5e96dacc-7631-11e4-a3cb-005056011aef-98`]` **[Advice for decision making: staff guide — Chapter C2: Personal Independence Payment: International issues](https://www.indexdata.org/advice-for-decision-making-staff-guide-chapter-c2-personal-independence-payment-international-issues/)** — `2026-12-11` | `48 Pages`
+- `[`UK-GOV-5e96dacc-7631-11e4-a3cb-005056011aef-97`]` **[Advice for decision making: staff guide — Chapter C1: Universal Credit: International issues](https://www.indexdata.org/advice-for-decision-making-staff-guide-chapter-c1-universal-credit-international-issues/)** — `2026-12-11` | `124 Pages`
+- `[`UK-GOV-5e96dacc-7631-11e4-a3cb-005056011aef-96`]` **[Advice for decision making: staff guide — Chapter B3: Evidence of age and death](https://www.indexdata.org/advice-for-decision-making-staff-guide-chapter-b3-evidence-of-age-and-death/)** — `2026-12-11` | `35 Pages`
+- `[`UKSI-2026-1274`]` **[The Social Security (Persons Detained in Hospital) (Amendment) Regulations 2026](https://www.indexdata.org/the-social-security-persons-detained-in-hospital-amendment-regulations-2026/)** — `2026-12-02` | `16 Pages`
+- `[`UKSI-2026-1243`]` **[The Occupational Pensions (Revaluation) Order 2026](https://www.indexdata.org/the-occupational-pensions-revaluation-order-2026/)** — `2026-11-24` | `4 Pages`
+- `[`UKSI-2026-1238`]` **[The Pension Protection Fund (Pension Compensation) (Amendment) Regulations 2026](https://www.indexdata.org/the-pension-protection-fund-pension-compensation-amendment-regulations-2026/)** — `2026-11-24` | `8 Pages`
+- `[`UKSI-2026-1226`]` **[The State Pension Debits and Credits (Revaluation) Order 2026](https://www.indexdata.org/the-state-pension-debits-and-credits-revaluation-order-2026/)** — `2026-11-23` | `4 Pages`
+- `[`UKSI-2026-1225`]` **[The State Pension Revaluation for Transitional Pensions Order 2026](https://www.indexdata.org/the-state-pension-revaluation-for-transitional-pensions-order-2026/)** — `2026-11-23` | `4 Pages`
 
 ### [HM Revenue & Customs](https://www.indexdata.org/united-kingdom/hm-revenue-customs/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-revenue-customs/](https://www.indexdata.org/united-kingdom/hm-revenue-customs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-revenue-customs/feed/)
@@ -1951,6 +1951,11 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/local-aud
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/maritime-and-coastguard-agency/](https://www.indexdata.org/united-kingdom/maritime-and-coastguard-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/maritime-and-coastguard-agency/feed/)
 
 - `[`UK-GOV-5d158743-2815-489b-b91b-519bc8e705fe-1`]` **[Marine pollution (MARPOL) annex II surveyors — MEPC 118(52) Annex II MARPOL Amended 14-7-2015](https://www.indexdata.org/marine-pollution-marpol-annex-ii-surveyors-mepc-11852-annex-ii-marpol-amended-14-7-2015/)** — `2026-12-01` | `68 Pages`
+
+### [Mining Remediation Authority](https://www.indexdata.org/united-kingdom/mining-remediation-authority/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/mining-remediation-authority/](https://www.indexdata.org/united-kingdom/mining-remediation-authority/) | [RSS Feed](https://www.indexdata.org/united-kingdom/mining-remediation-authority/feed/)
+
+- `[`UK-DGOV-129a567d-35c-92f02023-4e2`]` **[GB Underground Working Depth Grid — User guide](https://www.indexdata.org/gb-underground-working-depth-grid-user-guide/)** — `2026-12-17` | `11 Pages`
 
 ### [National Armaments](https://www.indexdata.org/united-kingdom/national-armaments/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/national-armaments/](https://www.indexdata.org/united-kingdom/national-armaments/) | [RSS Feed](https://www.indexdata.org/united-kingdom/national-armaments/feed/)
