@@ -5,16 +5,16 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,136` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,137` across `171` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-nations-part-2.md) | [Part 3](united-nations-part-3.md) | [Part 4](united-nations-part-4.md) | [Part 5](united-nations-part-5.md)  
-**Last Automated Sync:** `2026-12-17 09:18 UTC`
+**Last Automated Sync:** `2026-12-17 10:39 UTC`
 
 ---
 
 ## Issuing Authorities in United Nations (171 Authorities)
 
 - **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,028` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
-- **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`551` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
+- **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`552` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
 - **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`522` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
 - **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`516` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
 - **[UN General Assembly (UNGA)](https://www.indexdata.org/united-nations/un-general-assembly-unga/)** (`462` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-general-assembly-unga/) | [RSS Feed](https://www.indexdata.org/united-nations/un-general-assembly-unga/feed/)
@@ -187,7 +187,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 7,136)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 7,137)
 
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
@@ -1127,7 +1127,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-a
 - `[`UN-A-HRC-RES-62-3`]` **[Situation of human rights of Rohingya Muslims and other minorities in Myanmar — resolution](https://www.indexdata.org/a-hrc-res-62-3-situation-of-human-rights-of-rohingya-muslims-and-other-minorities-in-myanmar-resolution/)** — `2026-07-08` | `16 Pages`
 - `[`UN-A-HRC-RES-62-28`]` **[Extreme poverty and human rights — resolution](https://www.indexdata.org/a-hrc-res-62-28-extreme-poverty-and-human-rights-resolution/)** — `2026-07-08` | `3 Pages`
 - `[`UN-A-HRC-RES-62-27`]` **[Twentieth anniversary of the Human Rights Council — resolution](https://www.indexdata.org/a-hrc-res-62-27-twentieth-anniversary-of-the-human-rights-council-resolution/)** — `2026-07-08` | `4 Pages`
-- `[`UN-A-HRC-RES-62-26`]` **[Technical assistance and capacity-building for South Sudan — resolution](https://www.indexdata.org/a-hrc-res-62-26-technical-assistance-and-capacity-building-for-south-sudan-resolution/)** — `2026-07-08` | `4 Pages`
 
 ### [Security Council](https://www.indexdata.org/united-nations/security-council/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/security-council/](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
@@ -1452,6 +1451,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/human-rig
 ### [Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/economic-and-social-council/](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
 
+- `[`UN-E-C.12-81-2`]` **[Status of submission of reports by States parties under articles 16 and 17 of the Covenant — &#91;International Covenant on Economic, Social and Cultural Rights&#93; : note](https://www.indexdata.org/e-c-12-81-2-status-of-submission-of-reports-by-states-parties-under-articles-16-and-17-of-the-covenant-international-covenant-on-economic-social-and-cultural-rights-note/)** — `2026-12-16` | `68 Pages`
 - `[`UN-E-C.12-KOR-RQ-5`]` **[Replies of the Republic of Korea to the list of issues in relation to its 5th periodic report — Committee on Economic, Social and Cultural Rights](https://www.indexdata.org/e-c-12-kor-rq-5-replies-of-the-republic-of-korea-to-the-list-of-issues-in-relation-to-its-5th-periodic-report-committee-on-economic-social-and-cultural-rights/)** — `2026-12-11` | `22 Pages`
 - `[`UN-E-C.12-PAK-CO-2`]` **[Concluding observations on the 2nd periodic report of Pakistan — Committee on Economic, Social and Cultural Rights](https://www.indexdata.org/e-c-12-pak-co-2-concluding-observations-on-the-2nd-periodic-report-of-pakistan-committee-on-economic-social-and-cultural-rights/)** — `2026-12-10` | `16 Pages`
 - `[`UN-E-C.12-ZMB-Q-2`]` **[List of issues in relation to the 2nd periodic report of Zambia — Committee on Economic, Social and Cultural Rights](https://www.indexdata.org/e-c-12-zmb-q-2-list-of-issues-in-relation-to-the-2nd-periodic-report-of-zambia-committee-on-economic-social-and-cultural-rights/)** — `2026-12-09` | `10 Pages`

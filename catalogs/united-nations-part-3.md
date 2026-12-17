@@ -5,16 +5,16 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,136` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,137` across `171` issuing authorities  
 **Catalog Volumes:** [Part 1](united-nations.md) | [Part 2](united-nations-part-2.md) | **[Part 3 (Current)]** | [Part 4](united-nations-part-4.md) | [Part 5](united-nations-part-5.md)  
-**Last Automated Sync:** `2026-12-17 09:18 UTC`
+**Last Automated Sync:** `2026-12-17 10:39 UTC`
 
 ---
 
 ## Issuing Authorities in United Nations (171 Authorities)
 
 - **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,028` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
-- **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`551` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
+- **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`552` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
 - **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`522` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
 - **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`516` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
 - **[UN General Assembly (UNGA)](https://www.indexdata.org/united-nations/un-general-assembly-unga/)** (`462` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-general-assembly-unga/) | [RSS Feed](https://www.indexdata.org/united-nations/un-general-assembly-unga/feed/)
@@ -187,11 +187,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 7,136)
+## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 7,137)
 
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 
+- `[`UN-A-81-6-Sect.-29E`]` **[Proposed programme budget for 2027 — Part 8, — Common support services — Section 29E, — Administration, Geneva — Programme 25, — Management and support services](https://www.indexdata.org/a-81-6-sect-29e-proposed-programme-budget-for-2027-part-8-common-support-services-section-29e-administration-geneva-programme-25-ma/)** — `2026-04-24` | `39 Pages`
 - `[`UN-A-HRC-WGAD-2026-7`]` **[Opinions adopted by the Working Group on Arbitrary Detention at its 105th session, 23 March-1 April 2026 — Opinion No. 7/2026 concerning Walter José Balmaceda Ruiz, José Ricardo Cortez Dávila, José Olivar Meza Raudez, Eddy Antonio Gutiérrez Delgadillo, Zacarías Cano Angulo, Rosendo Antonio Huerta González, Leonel Antonio Poveda Palacios, Wilfredo Balmaceda Castrillo and Jairo Alberto Obando Delgadillo (Nicaragua)](https://www.indexdata.org/a-hrc-wgad-2026-7-opinions-adopted-by-the-working-group-on-arbitrary-detention-at-its-105th-session-23-march-1-april-2026-opinion-no-7-2026-concerning-walter-jose-balmaceda-ruiz-jose-ri/)** — `2026-04-23` | `16 Pages`
 - `[`UN-A-HRC-WGAD-2026-11`]` **[Opinions adopted by the Working Group on Arbitrary Detention at its 105th session, 23 March-1 April 2026 — Opinion No. 11/2026 concerning Hasta Bahadur Rai and Chaturman Tamang (Bhutan)](https://www.indexdata.org/a-hrc-wgad-2026-11-opinions-adopted-by-the-working-group-on-arbitrary-detention-at-its-105th-session-23-march-1-april-2026-opinion-no-11-2026-concerning-hasta-bahadur-rai-and-chaturman-t/)** — `2026-04-23` | `12 Pages`
 - `[`UN-A-HRC-62-66`]` **[Health as an enabler of dignity — report of the Special Rapporteur on the Right of Everyone to the Enjoyment of the Highest Attainable Standard of Physical and Mental Health](https://www.indexdata.org/a-hrc-62-66-health-as-an-enabler-of-dignity-report-of-the-special-rapporteur-on-the-right-of-everyone-to-the-enjoyment-of-the-highest-attainable-standard-of-physical-and-mental-health/)** — `2026-04-23` | `22 Pages`
@@ -1076,7 +1077,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-a
 - `[`UN-A-HRC-WG.6-52-NAM-3`]` **[Summary of stakeholders' submissions on Namibia — &#91;Universal Periodic Review&#93; : report of the Office of the United Nations High Commissioner for Human Rights](https://www.indexdata.org/a-hrc-wg-6-52-nam-3-summary-of-stakeholders-submissions-on-namibia-universal-periodic-review-report-of-the-office-of-the-united-nations-high-commissioner-for-human-rights/)** — `2026-01-26` | `11 Pages`
 - `[`UN-A-HRC-WG.6-52-EST-2`]` **[Estonia — compilation of information : &#91;Universal Periodic Review&#93;](https://www.indexdata.org/a-hrc-wg-6-52-est-2-estonia-compilation-of-information-universal-periodic-review/)** — `2026-01-26` | `13 Pages`
 - `[`UN-A-AC.109-2026-14`]` **[Tokelau — working paper](https://www.indexdata.org/a-ac-109-2026-14-tokelau-working-paper/)** — `2026-01-26` | `13 Pages`
-- `[`UN-A-80-600`]` **[Budget performance for the period from 1 July 2024 to 30 June 2025 and budget for the period from 1 July 2026 to 30 June 2027 for the United Nations Mission for the Referendum in Western Sahara — report of the Secretary-General](https://www.indexdata.org/a-80-600-budget-performance-for-the-period-from-1-july-2024-to-30-june-2025-and-budget-for-the-period-from-1-july-2026-to-30-june-2027-for-the-united-nations-mission-for-the-referendum-in-western-sa/)** — `2026-01-26` | `35 Pages`
 
 ### [Security Council](https://www.indexdata.org/united-nations/security-council/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/security-council/](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)

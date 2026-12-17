@@ -5,16 +5,16 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,136` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,137` across `171` issuing authorities  
 **Catalog Volumes:** [Part 1](united-nations.md) | **[Part 2 (Current)]** | [Part 3](united-nations-part-3.md) | [Part 4](united-nations-part-4.md) | [Part 5](united-nations-part-5.md)  
-**Last Automated Sync:** `2026-12-17 09:18 UTC`
+**Last Automated Sync:** `2026-12-17 10:39 UTC`
 
 ---
 
 ## Issuing Authorities in United Nations (171 Authorities)
 
 - **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,028` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
-- **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`551` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
+- **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`552` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
 - **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`522` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
 - **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`516` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
 - **[UN General Assembly (UNGA)](https://www.indexdata.org/united-nations/un-general-assembly-unga/)** (`462` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-general-assembly-unga/) | [RSS Feed](https://www.indexdata.org/united-nations/un-general-assembly-unga/feed/)
@@ -187,11 +187,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 7,136)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 7,137)
 
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 
+- `[`UN-A-HRC-RES-62-26`]` **[Technical assistance and capacity-building for South Sudan — resolution](https://www.indexdata.org/a-hrc-res-62-26-technical-assistance-and-capacity-building-for-south-sudan-resolution/)** — `2026-07-08` | `4 Pages`
 - `[`UN-A-HRC-RES-62-24`]` **[Technical assistance and capacity-building for the States members of the Community of Portuguese-speaking Countries — resolution](https://www.indexdata.org/a-hrc-res-62-24-technical-assistance-and-capacity-building-for-the-states-members-of-the-community-of-portuguese-speaking-countries-resolution/)** — `2026-07-08` | `3 Pages`
 - `[`UN-A-HRC-RES-62-23`]` **[Strengthening the voluntary funds for the Universal Periodic Review Mechanism of the Human Rights Council — resolution](https://www.indexdata.org/a-hrc-res-62-23-strengthening-the-voluntary-funds-for-the-universal-periodic-review-mechanism-of-the-human-rights-council-resolution/)** — `2026-07-08` | `2 Pages`
 - `[`UN-A-HRC-RES-62-22`]` **[The Social Forum — resolution](https://www.indexdata.org/a-hrc-res-62-22-the-social-forum-resolution/)** — `2026-07-08` | `3 Pages`
@@ -845,7 +846,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-a
 - `[`UN-A-80-717`]` **[Letter dated 27 February 2026 from the Permanent Representative of the Islamic Republic of Iran to the United Nations addressed to the Secretary-General](https://www.indexdata.org/a-80-717-letter-dated-27-february-2026-from-the-permanent-representative-of-the-islamic-republic-of-iran-to-the-united-nations-addressed-to-the-secretary-general/)** — `2026-04-27` | `47 Pages`
 - `[`UN-A-CN.10-2026-INF-1`]` **[List of participants — Disarmament Commission, substantive session of 2026, New York, 6–24 April 2026](https://www.indexdata.org/a-cn-10-2026-inf-1-list-of-participants-disarmament-commission-substantive-session-of-2026-new-york-6-24-april-2026/)** — `2026-04-26` | `10 Pages`
 - `[`UN-A-CN.10-2026-WP.1`]` **[Approach of the Russian Federation to the methods of work of the Disarmament Commission — working paper](https://www.indexdata.org/a-cn-10-2026-wp-1-approach-of-the-russian-federation-to-the-methods-of-work-of-the-disarmament-commission-working-paper/)** — `2026-04-24` | `3 Pages`
-- `[`UN-A-81-6-Sect.-29E`]` **[Proposed programme budget for 2027 — Part 8, — Common support services — Section 29E, — Administration, Geneva — Programme 25, — Management and support services](https://www.indexdata.org/a-81-6-sect-29e-proposed-programme-budget-for-2027-part-8-common-support-services-section-29e-administration-geneva-programme-25-ma/)** — `2026-04-24` | `39 Pages`
 
 ### [Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/human-rights-bodies/](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)

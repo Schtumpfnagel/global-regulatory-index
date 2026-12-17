@@ -5,16 +5,16 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,136` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,137` across `171` issuing authorities  
 **Catalog Volumes:** [Part 1](united-nations.md) | [Part 2](united-nations-part-2.md) | [Part 3](united-nations-part-3.md) | **[Part 4 (Current)]** | [Part 5](united-nations-part-5.md)  
-**Last Automated Sync:** `2026-12-17 09:18 UTC`
+**Last Automated Sync:** `2026-12-17 10:39 UTC`
 
 ---
 
 ## Issuing Authorities in United Nations (171 Authorities)
 
 - **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,028` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
-- **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`551` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
+- **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`552` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
 - **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`522` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
 - **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`516` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
 - **[UN General Assembly (UNGA)](https://www.indexdata.org/united-nations/un-general-assembly-unga/)** (`462` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-general-assembly-unga/) | [RSS Feed](https://www.indexdata.org/united-nations/un-general-assembly-unga/feed/)
@@ -187,11 +187,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 4,501–6,000 of 7,136)
+## Indexed Statutory & Regulatory Dossiers (Records 4,501–6,000 of 7,137)
 
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 
+- `[`UN-A-80-600`]` **[Budget performance for the period from 1 July 2024 to 30 June 2025 and budget for the period from 1 July 2026 to 30 June 2027 for the United Nations Mission for the Referendum in Western Sahara — report of the Secretary-General](https://www.indexdata.org/a-80-600-budget-performance-for-the-period-from-1-july-2024-to-30-june-2025-and-budget-for-the-period-from-1-july-2026-to-30-june-2027-for-the-united-nations-mission-for-the-referendum-in-western-sa/)** — `2026-01-26` | `35 Pages`
 - `[`UN-A-80-599`]` **[Identical letters dated 26 January 2026 from the Permanent Representative of Lebanon to the United Nations addressed to the Secretary-General and the President of the Security Council](https://www.indexdata.org/a-80-599-identical-letters-dated-26-january-2026-from-the-permanent-representative-of-lebanon-to-the-united-nations-addressed-to-the-secretary-general-and-the-president-of-the-security-council/)** — `2026-01-26` | `5 Pages`
 - `[`UN-A-HRC-WG.6-52-MOZ-3`]` **[Summary of stakeholders' submissions on Mozambique — &#91;Universal Periodic Review&#93; : report of the Office of the United Nations High Commissioner for Human Rights](https://www.indexdata.org/a-hrc-wg-6-52-moz-3-summary-of-stakeholders-submissions-on-mozambique-universal-periodic-review-report-of-the-office-of-the-united-nations-high-commissioner-for-human-rights/)** — `2026-01-23` | `14 Pages`
 - `[`UN-A-80-597`]` **[Results of the survey to support the review of the standard rate of reimbursement to troop- and police-contributing countries — report of the Secretary-General](https://www.indexdata.org/a-80-597-results-of-the-survey-to-support-the-review-of-the-standard-rate-of-reimbursement-to-troop-and-police-contributing-countries-report-of-the-secretary-general/)** — `2026-01-23` | `11 Pages`
@@ -897,7 +898,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-genera
 - `[`UN-A-RES-79-250`]` **[Scale of assessments for the apportionment of the expenses of United Nations peacekeeping operations](https://www.indexdata.org/a-res-79-250-scale-of-assessments-for-the-apportionment-of-the-expenses-of-united-nations-peacekeeping-operations/)** — `2024-12-31` | `4 Pages`
 - `[`UN-A-RES-79-249`]` **[Scale of assessments for the apportionment of the expenses of the United Nations](https://www.indexdata.org/a-res-79-249-scale-of-assessments-for-the-apportionment-of-the-expenses-of-the-united-nations/)** — `2024-12-31` | `8 Pages`
 - `[`UN-A-RES-79-248`]` **[Pattern of conferences](https://www.indexdata.org/a-res-79-248-pattern-of-conferences/)** — `2024-12-31` | `14 Pages`
-- `[`UN-A-RES-79-247`]` **[Programme planning](https://www.indexdata.org/a-res-79-247-programme-planning/)** — `2024-12-31` | `3 Pages`
 
 ### [UN Security Council (UNSC)](https://www.indexdata.org/united-nations/un-security-council-unsc/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-security-council-unsc/](https://www.indexdata.org/united-nations/un-security-council-unsc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-security-council-unsc/feed/)
