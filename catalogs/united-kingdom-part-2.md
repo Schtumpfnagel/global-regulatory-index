@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `4,469` across `128` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `4,472` across `128` issuing authorities  
 **Catalog Volumes:** [Part 1](united-kingdom.md) | **[Part 2 (Current)]** | [Part 3](united-kingdom-part-3.md)  
-**Last Automated Sync:** `2026-12-17 12:11 UTC`
+**Last Automated Sync:** `2026-12-17 13:24 UTC`
 
 ---
 
@@ -16,7 +16,7 @@
 - **[HM Government Legislation](https://www.indexdata.org/united-kingdom/hm-government-legislation/)** (`501` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-government-legislation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government-legislation/feed/)
 - **[HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)** (`447` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
 - **[HM Treasury](https://www.indexdata.org/united-kingdom/hm-treasury/)** (`318` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-treasury/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-treasury/feed/)
-- **[Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)** (`277` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
+- **[Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)** (`280` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
 - **[Ministry of Housing, Communities and Local Government](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/)** (`218` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/feed/)
 - **[Department for Transport](https://www.indexdata.org/united-kingdom/department-for-transport/)** (`208` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-transport/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-transport/feed/)
 - **[Department for Education](https://www.indexdata.org/united-kingdom/department-for-education/)** (`190` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-education/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-education/feed/)
@@ -144,11 +144,14 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 4,469)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 4,472)
 
 ### [HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
 
+- `[`UK-GOV-da153036-7ce3-4908-9a43-7818ef8af29b-1`]` **[4 Crabtree Fold, Hebden Bridge, HX7 8SN: MAN/00CY/MNR/2026/0079 — HX7 8SN_MAN/00CY/MNR/2026/0079_Decision](https://www.indexdata.org/4-crabtree-fold-hebden-bridge-hx7-8sn-man-00cy-mnr-2026-0079-hx7-8sn_man-00cy-mnr-2026-0079_decision/)** — `2026-11-16` | `8 Pages`
+- `[`UK-GOV-d8f1af98-161d-40c8-ae2e-ec920df6f4cb-1`]` **[90 Rickmansworth Road, Pinner, London, HA5 3TG: LON/00AQ/MRA/2026/0417 — HA5 3TG_LON/00AQ/MRA/2026/0417_Decision](https://www.indexdata.org/90-rickmansworth-road-pinner-london-ha5-3tg-lon-00aq-mra-2026-0417-ha5-3tg_lon-00aq-mra-2026-0417_decision/)** — `2026-11-16` | `5 Pages`
+- `[`UK-GOV-cf483940-a34c-401c-8d61-b0e096f08963-3`]` **[Mr S T H Shah v Manchester Airport plc: 2400509/2024 — Mr S T H Shah v Manchester Airport plc: 2400509/2024 - Remedy and Costs](https://www.indexdata.org/mr-s-t-h-shah-v-manchester-airport-plc-2400509-2024-mr-s-t-h-shah-v-manchester-airport-plc-2400509-2024-remedy-and-costs/)** — `2026-11-16` | `2 Pages`
 - `[`UK-GOV-cb5752ce-9e9c-46c4-b13c-b2d978a9a63d-1`]` **[Flat 2, 16 Sunningfields Road, London, NW4 4RL: LON/00AC/MRA/2026/0066 — NW4 4RL_LON/00AC/MRA/2026/0066_Decision](https://www.indexdata.org/flat-2-16-sunningfields-road-london-nw4-4rl-lon-00ac-mra-2026-0066-nw4-4rl_lon-00ac-mra-2026-0066_decision/)** — `2026-11-16` | `7 Pages`
 - `[`UK-GOV-c9bc31a2-e39a-4fc7-8ede-df8e196a4770-2`]` **[Mr S Bennett v Travel Up Ltd: 6000839/2025 — Mr S Bennett v Travel Up Ltd: 6000839/2025 - Reasons](https://www.indexdata.org/mr-s-bennett-v-travel-up-ltd-6000839-2025-mr-s-bennett-v-travel-up-ltd-6000839-2025-reasons/)** — `2026-11-16` | `12 Pages`
 - `[`UK-GOV-c9bc31a2-e39a-4fc7-8ede-df8e196a4770-1`]` **[Mr S Bennett v Travel Up Ltd: 6000839/2025 — Mr S Bennett v Travel Up Ltd: 6000839/2025 - Judgment](https://www.indexdata.org/mr-s-bennett-v-travel-up-ltd-6000839-2025-mr-s-bennett-v-travel-up-ltd-6000839-2025-judgment/)** — `2026-11-16` | `2 Pages`
@@ -1130,7 +1133,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 - `[`UKSI-2026-460`]` **[The Aviation Safety (Amendment) Regulations 2026](https://www.indexdata.org/the-aviation-safety-amendment-regulations-2026/)** — `2026-04-27` | `2 Pages`
 - `[`UKSI-2026-437`]` **[The Automated Vehicles Act 2024 (Commencement No. 2) Regulations 2026](https://www.indexdata.org/the-automated-vehicles-act-2024-commencement-no-2-regulations-2026/)** — `2026-04-20` | `2 Pages`
 - `[`UKSI-2026-430`]` **[The Merchant Shipping (Accident Reporting and Investigation) Regulations 2026](https://www.indexdata.org/the-merchant-shipping-accident-reporting-and-investigation-regulations-2026/)** — `2026-04-16` | `24 Pages`
-- `[`UKSI-2026-362`]` **[The Sussex and Brighton Combined County Authority Regulations 2026](https://www.indexdata.org/the-sussex-and-brighton-combined-county-authority-regulations-2026/)** — `2026-03-25` | `12 Pages`
 
 ### [Home Office](https://www.indexdata.org/united-kingdom/home-office/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/home-office/](https://www.indexdata.org/united-kingdom/home-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/home-office/feed/)
@@ -1221,7 +1223,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 - `[`UKSI-2026-452`]` **[The Energy Prices Act 2022 (Extension of Time Limit) Regulations 2026](https://www.indexdata.org/the-energy-prices-act-2022-extension-of-time-limit-regulations-2026/)** — `2026-04-22` | `2 Pages`
 - `[`UKSI-2026-441`]` **[The Morgan Offshore Wind Project Generation Assets (Correction) Order 2026](https://www.indexdata.org/the-morgan-offshore-wind-project-generation-assets-correction-order-2026/)** — `2026-04-08` | `4 Pages`
 - `[`UKSI-2026-380`]` **[The Renewables Obligation (Amendment) Order 2026](https://www.indexdata.org/the-renewables-obligation-amendment-order-2026/)** — `2026-03-26` | `4 Pages`
-- `[`UKSI-2026-361`]` **[The Electricity and Gas (Energy Company Obligation) (Amendment) (Specified Period) Order 2026](https://www.indexdata.org/the-electricity-and-gas-energy-company-obligation-amendment-specified-period-order-2026/)** — `2026-03-25` | `4 Pages`
 
 ### [HM Government](https://www.indexdata.org/united-kingdom/hm-government/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-government/](https://www.indexdata.org/united-kingdom/hm-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government/feed/)
@@ -1419,31 +1420,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/natural-h
 - `[`UK-DGOV-b584179f-692-0e8ae72b-1ed`]` **[The Natural History Museum expenditure over £25,000 — FOI report: expenditure >£500, April 2015](https://www.indexdata.org/the-natural-history-museum-expenditure-over-25000-foi-report-expenditure-500-april-2015/)** — `2026-11-11` | `188 Pages`
 - `[`UK-DGOV-b584179f-692-0369191c-309`]` **[The Natural History Museum expenditure over £25,000 — FOI report: expenditure >£500, October 2016](https://www.indexdata.org/the-natural-history-museum-expenditure-over-25000-foi-report-expenditure-500-october-2016/)** — `2026-11-11` | `83 Pages`
 
-### [Department for Work and Pensions](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/)
-Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/feed/)
-
-- `[`UK-GOV-3c340256-cf14-4096-a468-77a079c338f7-1`]` **[Benefit and pension rates: 2027 to 2028 — Proposed benefit and pension rates 2027 to 2028](https://www.indexdata.org/benefit-and-pension-rates-2027-to-2028-proposed-benefit-and-pension-rates-2027-to-2028/)** — `2026-11-11` | `14 Pages`
-- `[`UK-GOV-f56dbbe8-6317-4575-b6a5-ba189213c3b4-2`]` **[Guided retirement: policy consultation — High level member journey (accessible)](https://www.indexdata.org/guided-retirement-policy-consultation-high-level-member-journey-accessible/)** — `2026-11-03` | `2 Pages`
-- `[`UK-GOV-f56dbbe8-6317-4575-b6a5-ba189213c3b4-1`]` **[Guided retirement: policy consultation — Example non-advised member journey (accessible)](https://www.indexdata.org/guided-retirement-policy-consultation-example-non-advised-member-journey-accessible/)** — `2026-11-03` | `2 Pages`
-- `[`UKSI-2026-1153`]` **[The Control of Asbestos (Amendment etc.) Regulations 2026](https://www.indexdata.org/the-control-of-asbestos-amendment-etc-regulations-2026/)** — `2026-11-02` | `4 Pages`
-- `[`UKSI-2026-1148`]` **[The Mesothelioma Lump Sum Payments (Conditions and Amounts) (Amendment) (No. 2) Regulations 2026](https://www.indexdata.org/the-mesothelioma-lump-sum-payments-conditions-and-amounts-amendment-no-2-regulations-2026/)** — `2026-10-30` | `4 Pages`
-- `[`UKSI-2026-1146`]` **[The Pneumoconiosis etc. (Workers’ Compensation) (Payment of Claims) (Amendment) (No. 2) Regulations 2026](https://www.indexdata.org/the-pneumoconiosis-etc-workers-compensation-payment-of-claims-amendment-no-2-regulations-2026/)** — `2026-10-30` | `4 Pages`
-- `[`UKSI-2026-1079`]` **[The Income-related Benefits (Subsidy to Authorities) Amendment Order 2026](https://www.indexdata.org/the-income-related-benefits-subsidy-to-authorities-amendment-order-2026/)** — `2026-10-13` | `20 Pages`
-- `[`UKSI-2026-1072`]` **[The Social Security (Income and Capital Disregards) (Amendment) Regulations 2026](https://www.indexdata.org/the-social-security-income-and-capital-disregards-amendment-regulations-2026/)** — `2026-10-08` | `8 Pages`
-- `[`UKSI-2026-1069`]` **[The Social Security (Further Methods of Recovery) Regulations 2026](https://www.indexdata.org/the-social-security-further-methods-of-recovery-regulations-2026/)** — `2026-10-06` | `24 Pages`
-- `[`UKSI-2026-1063`]` **[The Social Security (Miscellaneous Amendments) Regulations 2026](https://www.indexdata.org/the-social-security-miscellaneous-amendments-regulations-2026/)** — `2026-10-06` | `12 Pages`
-- `[`UKSI-2026-867`]` **[The Supply of Machinery (Safety) (Amendment etc.) and the EU Machinery Regulation (Enforcement etc. in Northern Ireland) Regulations 2026](https://www.indexdata.org/the-supply-of-machinery-safety-amendment-etc-and-the-eu-machinery-regulation-enforcement-etc-in-northern-ireland-regulations-2026/)** — `2026-07-22` | `16 Pages`
-- `[`UKSI-2026-813`]` **[The Welfare Reform Act 2012 (Commencement No. 30 and Transitory Provisions) (Amendment) (England) Order 2026](https://www.indexdata.org/the-welfare-reform-act-2012-commencement-no-30-and-transitory-provisions-amendment-england-order-2026/)** — `2026-07-13` | `2 Pages`
-- `[`UKSI-2026-795`]` **[The Social Security (Contributions) (Isle of Man) Order 2026](https://www.indexdata.org/the-social-security-contributions-isle-of-man-order-2026/)** — `2026-07-08` | `16 Pages`
-- `[`UKSI-2026-794`]` **[The Social Security (Contributions) (Republic of India) (Amendment) Order 2026](https://www.indexdata.org/the-social-security-contributions-republic-of-india-amendment-order-2026/)** — `2026-07-08` | `2 Pages`
-- `[`UKSI-2026-706`]` **[The Education (Free School Lunches in Maintained Nursery Schools) (Universal Credit) (England) Order 2026](https://www.indexdata.org/the-education-free-school-lunches-in-maintained-nursery-schools-universal-credit-england-order-2026/)** — `2026-06-29` | `2 Pages`
-- `[`UKSI-2026-684`]` **[The Social Security (Contributions) (Amendment No. 4) Regulations 2026](https://www.indexdata.org/the-social-security-contributions-amendment-no-4-regulations-2026/)** — `2026-06-24` | `8 Pages`
-- `[`UKSI-2026-679`]` **[The Social Security (Scotland) Act 2018 (Disability and Carer Benefits) (Consequential Amendments) Order 2026](https://www.indexdata.org/the-social-security-scotland-act-2018-disability-and-carer-benefits-consequential-amendments-order-2026/)** — `2026-06-23` | `12 Pages`
-- `[`UKSI-2026-601`]` **[The Public Authorities (Fraud, Error and Recovery) Act 2025 (Commencement No. 3) Regulations 2026](https://www.indexdata.org/the-public-authorities-fraud-error-and-recovery-act-2025-commencement-no-3-regulations-2026/)** — `2026-06-08` | `4 Pages`
-- `[`UKSI-2026-484`]` **[The Chemicals (Health and Safety) (Amendment, Consequential and Transitional Provision) Regulations 2026](https://www.indexdata.org/the-chemicals-health-and-safety-amendment-consequential-and-transitional-provision-regulations-2026/)** — `2026-04-30` | `12 Pages`
-- `[`UKSI-2026-371`]` **[The Public Authorities (Fraud, Error and Recovery) Act 2025 (Commencement No. 2) Regulations 2026](https://www.indexdata.org/the-public-authorities-fraud-error-and-recovery-act-2025-commencement-no-2-regulations-2026/)** — `2026-03-25` | `4 Pages`
-- `[`UKSI-2026-378`]` **[The Pneumoconiosis etc. (Workers’ Compensation) (Payment of Claims) (Amendment) Regulations 2026](https://www.indexdata.org/the-pneumoconiosis-etc-workers-compensation-payment-of-claims-amendment-regulations-2026/)** — `2026-03-24` | `8 Pages`
-
 ### [Marine Management Organisation](https://www.indexdata.org/united-kingdom/marine-management-organisation/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/marine-management-organisation/](https://www.indexdata.org/united-kingdom/marine-management-organisation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/marine-management-organisation/feed/)
 
@@ -1492,6 +1468,30 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 - `[`UK-GOV-809b4f30-17c6-4bfb-a183-54622bb3bd4f-4`]` **[The Agricultural Supply Chain Adjudicator (ASCA): rules and guidance — Additional Guidance for the Fair Dealing Obligations (Milk) Regulations 2024](https://www.indexdata.org/the-agricultural-supply-chain-adjudicator-asca-rules-and-guidance-additional-guidance-for-the-fair-dealing-obligations-milk-regulations-2024/)** — `2026-11-03` | `18 Pages`
 - `[`UK-GOV-809b4f30-17c6-4bfb-a183-54622bb3bd4f-3`]` **[The Agricultural Supply Chain Adjudicator (ASCA): rules and guidance — Statutory Guidance for the Fair Dealing Obligations (Milk) Regulations 2024](https://www.indexdata.org/the-agricultural-supply-chain-adjudicator-asca-rules-and-guidance-statutory-guidance-for-the-fair-dealing-obligations-milk-regulations-2024/)** — `2026-11-03` | `11 Pages`
 - `[`UK-GOV-809b4f30-17c6-4bfb-a183-54622bb3bd4f-2`]` **[The Agricultural Supply Chain Adjudicator (ASCA): rules and guidance — First annual report: 1 July 2024 to 30 June 2025](https://www.indexdata.org/the-agricultural-supply-chain-adjudicator-asca-rules-and-guidance-first-annual-report-1-july-2024-to-30-june-2025/)** — `2026-11-03` | `19 Pages`
+
+### [Department for Work and Pensions](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/feed/)
+
+- `[`UK-GOV-3c340256-cf14-4096-a468-77a079c338f7-1`]` **[Benefit and pension rates: 2027 to 2028 — Proposed benefit and pension rates 2027 to 2028](https://www.indexdata.org/benefit-and-pension-rates-2027-to-2028-proposed-benefit-and-pension-rates-2027-to-2028/)** — `2026-11-11` | `14 Pages`
+- `[`UK-GOV-f56dbbe8-6317-4575-b6a5-ba189213c3b4-2`]` **[Guided retirement: policy consultation — High level member journey (accessible)](https://www.indexdata.org/guided-retirement-policy-consultation-high-level-member-journey-accessible/)** — `2026-11-03` | `2 Pages`
+- `[`UK-GOV-f56dbbe8-6317-4575-b6a5-ba189213c3b4-1`]` **[Guided retirement: policy consultation — Example non-advised member journey (accessible)](https://www.indexdata.org/guided-retirement-policy-consultation-example-non-advised-member-journey-accessible/)** — `2026-11-03` | `2 Pages`
+- `[`UKSI-2026-1153`]` **[The Control of Asbestos (Amendment etc.) Regulations 2026](https://www.indexdata.org/the-control-of-asbestos-amendment-etc-regulations-2026/)** — `2026-11-02` | `4 Pages`
+- `[`UKSI-2026-1148`]` **[The Mesothelioma Lump Sum Payments (Conditions and Amounts) (Amendment) (No. 2) Regulations 2026](https://www.indexdata.org/the-mesothelioma-lump-sum-payments-conditions-and-amounts-amendment-no-2-regulations-2026/)** — `2026-10-30` | `4 Pages`
+- `[`UKSI-2026-1146`]` **[The Pneumoconiosis etc. (Workers’ Compensation) (Payment of Claims) (Amendment) (No. 2) Regulations 2026](https://www.indexdata.org/the-pneumoconiosis-etc-workers-compensation-payment-of-claims-amendment-no-2-regulations-2026/)** — `2026-10-30` | `4 Pages`
+- `[`UKSI-2026-1079`]` **[The Income-related Benefits (Subsidy to Authorities) Amendment Order 2026](https://www.indexdata.org/the-income-related-benefits-subsidy-to-authorities-amendment-order-2026/)** — `2026-10-13` | `20 Pages`
+- `[`UKSI-2026-1072`]` **[The Social Security (Income and Capital Disregards) (Amendment) Regulations 2026](https://www.indexdata.org/the-social-security-income-and-capital-disregards-amendment-regulations-2026/)** — `2026-10-08` | `8 Pages`
+- `[`UKSI-2026-1069`]` **[The Social Security (Further Methods of Recovery) Regulations 2026](https://www.indexdata.org/the-social-security-further-methods-of-recovery-regulations-2026/)** — `2026-10-06` | `24 Pages`
+- `[`UKSI-2026-1063`]` **[The Social Security (Miscellaneous Amendments) Regulations 2026](https://www.indexdata.org/the-social-security-miscellaneous-amendments-regulations-2026/)** — `2026-10-06` | `12 Pages`
+- `[`UKSI-2026-867`]` **[The Supply of Machinery (Safety) (Amendment etc.) and the EU Machinery Regulation (Enforcement etc. in Northern Ireland) Regulations 2026](https://www.indexdata.org/the-supply-of-machinery-safety-amendment-etc-and-the-eu-machinery-regulation-enforcement-etc-in-northern-ireland-regulations-2026/)** — `2026-07-22` | `16 Pages`
+- `[`UKSI-2026-813`]` **[The Welfare Reform Act 2012 (Commencement No. 30 and Transitory Provisions) (Amendment) (England) Order 2026](https://www.indexdata.org/the-welfare-reform-act-2012-commencement-no-30-and-transitory-provisions-amendment-england-order-2026/)** — `2026-07-13` | `2 Pages`
+- `[`UKSI-2026-795`]` **[The Social Security (Contributions) (Isle of Man) Order 2026](https://www.indexdata.org/the-social-security-contributions-isle-of-man-order-2026/)** — `2026-07-08` | `16 Pages`
+- `[`UKSI-2026-794`]` **[The Social Security (Contributions) (Republic of India) (Amendment) Order 2026](https://www.indexdata.org/the-social-security-contributions-republic-of-india-amendment-order-2026/)** — `2026-07-08` | `2 Pages`
+- `[`UKSI-2026-706`]` **[The Education (Free School Lunches in Maintained Nursery Schools) (Universal Credit) (England) Order 2026](https://www.indexdata.org/the-education-free-school-lunches-in-maintained-nursery-schools-universal-credit-england-order-2026/)** — `2026-06-29` | `2 Pages`
+- `[`UKSI-2026-684`]` **[The Social Security (Contributions) (Amendment No. 4) Regulations 2026](https://www.indexdata.org/the-social-security-contributions-amendment-no-4-regulations-2026/)** — `2026-06-24` | `8 Pages`
+- `[`UKSI-2026-679`]` **[The Social Security (Scotland) Act 2018 (Disability and Carer Benefits) (Consequential Amendments) Order 2026](https://www.indexdata.org/the-social-security-scotland-act-2018-disability-and-carer-benefits-consequential-amendments-order-2026/)** — `2026-06-23` | `12 Pages`
+- `[`UKSI-2026-601`]` **[The Public Authorities (Fraud, Error and Recovery) Act 2025 (Commencement No. 3) Regulations 2026](https://www.indexdata.org/the-public-authorities-fraud-error-and-recovery-act-2025-commencement-no-3-regulations-2026/)** — `2026-06-08` | `4 Pages`
+- `[`UKSI-2026-484`]` **[The Chemicals (Health and Safety) (Amendment, Consequential and Transitional Provision) Regulations 2026](https://www.indexdata.org/the-chemicals-health-and-safety-amendment-consequential-and-transitional-provision-regulations-2026/)** — `2026-04-30` | `12 Pages`
+- `[`UKSI-2026-371`]` **[The Public Authorities (Fraud, Error and Recovery) Act 2025 (Commencement No. 2) Regulations 2026](https://www.indexdata.org/the-public-authorities-fraud-error-and-recovery-act-2025-commencement-no-2-regulations-2026/)** — `2026-03-25` | `4 Pages`
 
 ### [British Geological Survey](https://www.indexdata.org/united-kingdom/british-geological-survey/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/british-geological-survey/](https://www.indexdata.org/united-kingdom/british-geological-survey/) | [RSS Feed](https://www.indexdata.org/united-kingdom/british-geological-survey/feed/)

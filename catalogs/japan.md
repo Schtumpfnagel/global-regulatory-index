@@ -5,8 +5,8 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/japan/feed/](https://www.indexdata.org/japan/feed/)  
 **Wikidata Sovereign Entity:** [`Q17`](https://www.wikidata.org/wiki/Q17)  
 **Governing Open-Government Framework:** *Copyright Act, Act No. 48 of 1970, Article 13*  
-**Total Indexed Dossiers in Japan:** `166` across `15` issuing authorities  
-**Last Automated Sync:** `2026-12-17 12:11 UTC`
+**Total Indexed Dossiers in Japan:** `170` across `15` issuing authorities  
+**Last Automated Sync:** `2026-12-17 13:24 UTC`
 
 ---
 
@@ -15,8 +15,8 @@
 - **[Fukuoka City](https://www.indexdata.org/japan/fukuoka-city/)** (`63` dossiers) — [Authority Archive](https://www.indexdata.org/japan/fukuoka-city/) | [RSS Feed](https://www.indexdata.org/japan/fukuoka-city/feed/)
 - **[National Agriculture and Food Research Organization (NARO)](https://www.indexdata.org/japan/national-agriculture-and-food-research-organization-naro/)** (`24` dossiers) — [Authority Archive](https://www.indexdata.org/japan/national-agriculture-and-food-research-organization-naro/) | [RSS Feed](https://www.indexdata.org/japan/national-agriculture-and-food-research-organization-naro/feed/)
 - **[Forestry and Forest Products Research Institute (FFPRI)](https://www.indexdata.org/japan/forestry-and-forest-products-research-institute-ffpri/)** (`16` dossiers) — [Authority Archive](https://www.indexdata.org/japan/forestry-and-forest-products-research-institute-ffpri/) | [RSS Feed](https://www.indexdata.org/japan/forestry-and-forest-products-research-institute-ffpri/feed/)
+- **[Personal Information Protection Commission of Japan (PPC)](https://www.indexdata.org/japan/personal-information-protection-commission-of-japan-ppc/)** (`15` dossiers) — [Authority Archive](https://www.indexdata.org/japan/personal-information-protection-commission-of-japan-ppc/) | [RSS Feed](https://www.indexdata.org/japan/personal-information-protection-commission-of-japan-ppc/feed/)
 - **[Ministry of Justice of Japan (MOJ)](https://www.indexdata.org/japan/ministry-of-justice-of-japan-moj/)** (`12` dossiers) — [Authority Archive](https://www.indexdata.org/japan/ministry-of-justice-of-japan-moj/) | [RSS Feed](https://www.indexdata.org/japan/ministry-of-justice-of-japan-moj/feed/)
-- **[Personal Information Protection Commission of Japan (PPC)](https://www.indexdata.org/japan/personal-information-protection-commission-of-japan-ppc/)** (`11` dossiers) — [Authority Archive](https://www.indexdata.org/japan/personal-information-protection-commission-of-japan-ppc/) | [RSS Feed](https://www.indexdata.org/japan/personal-information-protection-commission-of-japan-ppc/feed/)
 - **[Ministry of Health, Labour and Welfare of Japan (MHLW)](https://www.indexdata.org/japan/ministry-of-health-labour-and-welfare-of-japan-mhlw/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/japan/ministry-of-health-labour-and-welfare-of-japan-mhlw/) | [RSS Feed](https://www.indexdata.org/japan/ministry-of-health-labour-and-welfare-of-japan-mhlw/feed/)
 - **[Shizuoka City](https://www.indexdata.org/japan/shizuoka-city/)** (`9` dossiers) — [Authority Archive](https://www.indexdata.org/japan/shizuoka-city/) | [RSS Feed](https://www.indexdata.org/japan/shizuoka-city/feed/)
 - **[Ministry of Land, Infrastructure, Transport and Tourism of Japan (MLIT)](https://www.indexdata.org/japan/ministry-of-land-infrastructure-transport-and-tourism-of-japan-mlit/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/japan/ministry-of-land-infrastructure-transport-and-tourism-of-japan-mlit/) | [RSS Feed](https://www.indexdata.org/japan/ministry-of-land-infrastructure-transport-and-tourism-of-japan-mlit/feed/)
@@ -30,7 +30,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–166 of 166)
+## Indexed Statutory & Regulatory Dossiers (Records 1–170 of 170)
 
 ### [Fukuoka City](https://www.indexdata.org/japan/fukuoka-city/)
 Canonical Authority Archive: [https://www.indexdata.org/japan/fukuoka-city/](https://www.indexdata.org/japan/fukuoka-city/) | [RSS Feed](https://www.indexdata.org/japan/fukuoka-city/feed/)
@@ -147,6 +147,25 @@ Canonical Authority Archive: [https://www.indexdata.org/japan/forestry-and-fores
 - `[`JP-FFPRI-2006869`]` **[Phytophthora cinnamomi causes root rot of Larix kaempferi seedlings](https://www.indexdata.org/phytophthora-cinnamomi-causes-root-rot-of-larix-kaempferi-seedlings/)** — `2026-09-29` | `5 Pages`
 - `[`JP-FFPRI-2006867`]` **[Glowing cradles: Hatching larvae of the longhorn beetle Schwarzerium quadricolle remain in fluorescent eggshells](https://www.indexdata.org/glowing-cradles-hatching-larvae-of-the-longhorn-beetle-schwarzerium-quadricolle-remain-in-fluorescent-eggshells/)** — `2026-09-28` | `5 Pages`
 
+### [Personal Information Protection Commission of Japan (PPC)](https://www.indexdata.org/japan/personal-information-protection-commission-of-japan-ppc/)
+Canonical Authority Archive: [https://www.indexdata.org/japan/personal-information-protection-commission-of-japan-ppc/](https://www.indexdata.org/japan/personal-information-protection-commission-of-japan-ppc/) | [RSS Feed](https://www.indexdata.org/japan/personal-information-protection-commission-of-japan-ppc/feed/)
+
+- `[`JP-EGOV-44598DCC`]` **[Personal Information Protection Commission of Japan (PPC) — 261216 Shiryou 1 (2026-12-17)](https://www.indexdata.org/personal-information-protection-commission-of-japan-ppc-261216-shiryou-1-2026-12-17/)** — `2026-12-17` | `19 Pages`
+- `[`JP-EGOV-20245508`]` **[Personal Information Protection Commission of Japan (PPC) — 261209 Shiryou 1 (2026-12-09)](https://www.indexdata.org/personal-information-protection-commission-of-japan-ppc-261209-shiryou-1-2026-12-09/)** — `2026-12-09` | `26 Pages`
+- `[`JP-EGOV-C456D045`]` **[Personal Information Protection Commission of Japan (PPC) — 261202 Shiryou 1 1 (2026-12-02)](https://www.indexdata.org/personal-information-protection-commission-of-japan-ppc-261202-shiryou-1-1-2026-12-02/)** — `2026-12-02` | `2 Pages`
+- `[`JP-EGOV-52A63437`]` **[Personal Information Protection Commission of Japan (PPC) — 261111 Shiryou 1 1 (2026-11-12)](https://www.indexdata.org/personal-information-protection-commission-of-japan-ppc-261111-shiryou-1-1-2026-11-12/)** — `2026-11-12` | `2 Pages`
+- `[`JP-EGOV-E4C0008D`]` **[Personal Information Protection Commission of Japan (PPC) — 261028 Shiryou 1 (2026-10-28)](https://www.indexdata.org/personal-information-protection-commission-of-japan-ppc-261028-shiryou-1-2026-10-28/)** — `2026-10-28` | `2 Pages`
+- `[`JP-EGOV-9B7F695B`]` **[Personal Information Protection Commission of Japan (PPC) — 261021 Shiryou 1 1 (2026-10-21)](https://www.indexdata.org/personal-information-protection-commission-of-japan-ppc-261021-shiryou-1-1-2026-10-21/)** — `2026-10-21` | `6 Pages`
+- `[`JP-EGOV-1B3989CA`]` **[Personal Information Protection Commission of Japan (PPC) — 261014 Shiryou 1 (2026-10-15)](https://www.indexdata.org/personal-information-protection-commission-of-japan-ppc-261014-shiryou-1-2026-10-15/)** — `2026-10-15` | `62 Pages`
+- `[`JP-EGOV-967D376B`]` **[Personal Information Protection Commission of Japan (PPC) — 261007 Shiryou 1 (2026-10-09)](https://www.indexdata.org/personal-information-protection-commission-of-japan-ppc-261007-shiryou-1-2026-10-09/)** — `2026-10-09` | `8 Pages`
+- `[`JP-EGOV-A64BB553`]` **[Personal Information Protection Commission of Japan (PPC) — 261001 Shiryou 1 (2026-10-02)](https://www.indexdata.org/personal-information-protection-commission-of-japan-ppc-261001-shiryou-1-2026-10-02/)** — `2026-10-02` | `53 Pages`
+- `[`JP-EGOV-17F215E6`]` **[Personal Information Protection Commission of Japan (PPC) — 260916 Shiryou 1 (2026-09-17)](https://www.indexdata.org/personal-information-protection-commission-of-japan-ppc-260916-shiryou-1-2026-09-17/)** — `2026-09-17` | `39 Pages`
+- `[`JP-EGOV-33950364`]` **[Personal Information Protection Commission of Japan (PPC) — 260909 Shiryou 1 (2026-09-10)](https://www.indexdata.org/personal-information-protection-commission-of-japan-ppc-260909-shiryou-1-2026-09-10/)** — `2026-09-10` | `4 Pages`
+- `[`JP-EGOV-89531551`]` **[Personal Information Protection Commission of Japan (PPC) — 260902 Shiryou 1 (2026-09-03)](https://www.indexdata.org/personal-information-protection-commission-of-japan-ppc-260902-shiryou-1-2026-09-03/)** — `2026-09-03` | `6 Pages`
+- `[`JP-EGOV-57DDD4E5`]` **[Personal Information Protection Commission of Japan (PPC) — 261201 Koutekibumon Guidelines (2023-03-13)](https://www.indexdata.org/personal-information-protection-commission-of-japan-ppc-261201-koutekibumon-guidelines-2023-03-13/)** — `2022-04-28` | `80 Pages`
+- `[`JP-EGOV-F0864C65`]` **[Personal Information Protection Commission of Japan (PPC) — Personal Development (2020-09-08)](https://www.indexdata.org/personal-information-protection-commission-of-japan-ppc-personal-development-2020-09-08/)** — `2022-04-01` | `5 Pages`
+- `[`JP-EGOV-58D0909F`]` **[Personal Information Protection Commission of Japan (PPC) — 240312 Kinyubunya Gl (2016-07-05)](https://www.indexdata.org/personal-information-protection-commission-of-japan-ppc-240312-kinyubunya-gl-2016-07-05/)** — `2022-03-01` | `20 Pages`
+
 ### [Ministry of Justice of Japan (MOJ)](https://www.indexdata.org/japan/ministry-of-justice-of-japan-moj/)
 Canonical Authority Archive: [https://www.indexdata.org/japan/ministry-of-justice-of-japan-moj/](https://www.indexdata.org/japan/ministry-of-justice-of-japan-moj/) | [RSS Feed](https://www.indexdata.org/japan/ministry-of-justice-of-japan-moj/feed/)
 
@@ -162,21 +181,6 @@ Canonical Authority Archive: [https://www.indexdata.org/japan/ministry-of-justic
 - `[`JP-EGOV-BEC614A2`]` **[Research Concerning Theft Offenders 2017 (Outline)](https://www.indexdata.org/research-concerning-theft-offenders-2017-outline/)** — `2018-03-23` | `6 Pages`
 - `[`JP-EGOV-61E4481A`]` **[Research on Crimes Committed by Elderly or Mentally Disordered Persons and Their Treatment 2017 (Outline)](https://www.indexdata.org/research-on-crimes-committed-by-elderly-or-mentally-disordered-persons-and-their-treatment-2017-outline/)** — `2018-03-23` | `6 Pages`
 - `[`JP-EGOV-5CEC2DE6`]` **[Summary of the white paper on crime 2017](https://www.indexdata.org/summary-of-the-white-paper-on-crime-2017/)** — `2017-11-17` | `6 Pages`
-
-### [Personal Information Protection Commission of Japan (PPC)](https://www.indexdata.org/japan/personal-information-protection-commission-of-japan-ppc/)
-Canonical Authority Archive: [https://www.indexdata.org/japan/personal-information-protection-commission-of-japan-ppc/](https://www.indexdata.org/japan/personal-information-protection-commission-of-japan-ppc/) | [RSS Feed](https://www.indexdata.org/japan/personal-information-protection-commission-of-japan-ppc/feed/)
-
-- `[`JP-EGOV-20245508`]` **[Personal Information Protection Commission of Japan (PPC) — 261209 Shiryou 1 (2026-12-09)](https://www.indexdata.org/personal-information-protection-commission-of-japan-ppc-261209-shiryou-1-2026-12-09/)** — `2026-12-09` | `26 Pages`
-- `[`JP-EGOV-C456D045`]` **[Personal Information Protection Commission of Japan (PPC) — 261202 Shiryou 1 1 (2026-12-02)](https://www.indexdata.org/personal-information-protection-commission-of-japan-ppc-261202-shiryou-1-1-2026-12-02/)** — `2026-12-02` | `2 Pages`
-- `[`JP-EGOV-52A63437`]` **[Personal Information Protection Commission of Japan (PPC) — 261111 Shiryou 1 1 (2026-11-12)](https://www.indexdata.org/personal-information-protection-commission-of-japan-ppc-261111-shiryou-1-1-2026-11-12/)** — `2026-11-12` | `2 Pages`
-- `[`JP-EGOV-E4C0008D`]` **[Personal Information Protection Commission of Japan (PPC) — 261028 Shiryou 1 (2026-10-28)](https://www.indexdata.org/personal-information-protection-commission-of-japan-ppc-261028-shiryou-1-2026-10-28/)** — `2026-10-28` | `2 Pages`
-- `[`JP-EGOV-9B7F695B`]` **[Personal Information Protection Commission of Japan (PPC) — 261021 Shiryou 1 1 (2026-10-21)](https://www.indexdata.org/personal-information-protection-commission-of-japan-ppc-261021-shiryou-1-1-2026-10-21/)** — `2026-10-21` | `6 Pages`
-- `[`JP-EGOV-1B3989CA`]` **[Personal Information Protection Commission of Japan (PPC) — 261014 Shiryou 1 (2026-10-15)](https://www.indexdata.org/personal-information-protection-commission-of-japan-ppc-261014-shiryou-1-2026-10-15/)** — `2026-10-15` | `62 Pages`
-- `[`JP-EGOV-967D376B`]` **[Personal Information Protection Commission of Japan (PPC) — 261007 Shiryou 1 (2026-10-09)](https://www.indexdata.org/personal-information-protection-commission-of-japan-ppc-261007-shiryou-1-2026-10-09/)** — `2026-10-09` | `8 Pages`
-- `[`JP-EGOV-A64BB553`]` **[Personal Information Protection Commission of Japan (PPC) — 261001 Shiryou 1 (2026-10-02)](https://www.indexdata.org/personal-information-protection-commission-of-japan-ppc-261001-shiryou-1-2026-10-02/)** — `2026-10-02` | `53 Pages`
-- `[`JP-EGOV-17F215E6`]` **[Personal Information Protection Commission of Japan (PPC) — 260916 Shiryou 1 (2026-09-17)](https://www.indexdata.org/personal-information-protection-commission-of-japan-ppc-260916-shiryou-1-2026-09-17/)** — `2026-09-17` | `39 Pages`
-- `[`JP-EGOV-33950364`]` **[Personal Information Protection Commission of Japan (PPC) — 260909 Shiryou 1 (2026-09-10)](https://www.indexdata.org/personal-information-protection-commission-of-japan-ppc-260909-shiryou-1-2026-09-10/)** — `2026-09-10` | `4 Pages`
-- `[`JP-EGOV-89531551`]` **[Personal Information Protection Commission of Japan (PPC) — 260902 Shiryou 1 (2026-09-03)](https://www.indexdata.org/personal-information-protection-commission-of-japan-ppc-260902-shiryou-1-2026-09-03/)** — `2026-09-03` | `6 Pages`
 
 ### [Ministry of Health, Labour and Welfare of Japan (MHLW)](https://www.indexdata.org/japan/ministry-of-health-labour-and-welfare-of-japan-mhlw/)
 Canonical Authority Archive: [https://www.indexdata.org/japan/ministry-of-health-labour-and-welfare-of-japan-mhlw/](https://www.indexdata.org/japan/ministry-of-health-labour-and-welfare-of-japan-mhlw/) | [RSS Feed](https://www.indexdata.org/japan/ministry-of-health-labour-and-welfare-of-japan-mhlw/feed/)

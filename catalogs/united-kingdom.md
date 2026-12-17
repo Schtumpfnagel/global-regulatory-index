@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `4,469` across `128` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `4,472` across `128` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-kingdom-part-2.md) | [Part 3](united-kingdom-part-3.md)  
-**Last Automated Sync:** `2026-12-17 12:11 UTC`
+**Last Automated Sync:** `2026-12-17 13:24 UTC`
 
 ---
 
@@ -16,7 +16,7 @@
 - **[HM Government Legislation](https://www.indexdata.org/united-kingdom/hm-government-legislation/)** (`501` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-government-legislation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government-legislation/feed/)
 - **[HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)** (`447` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
 - **[HM Treasury](https://www.indexdata.org/united-kingdom/hm-treasury/)** (`318` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-treasury/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-treasury/feed/)
-- **[Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)** (`277` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
+- **[Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)** (`280` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
 - **[Ministry of Housing, Communities and Local Government](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/)** (`218` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/feed/)
 - **[Department for Transport](https://www.indexdata.org/united-kingdom/department-for-transport/)** (`208` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-transport/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-transport/feed/)
 - **[Department for Education](https://www.indexdata.org/united-kingdom/department-for-education/)** (`190` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-education/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-education/feed/)
@@ -144,7 +144,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 4,469)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 4,472)
 
 ### [HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
@@ -375,16 +375,16 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts
 - `[`UK-GOV-efbe2f5f-df2d-4236-8911-d3a5e6dad7f2-1`]` **[6 Beverley Court, Hounslow, TW4 5JJ: LON/00AT/MRA/2026/0085 - Relisted — TW4 5JJ_LON/00AT/MRA/2026/0085_Decision](https://www.indexdata.org/6-beverley-court-hounslow-tw4-5jj-lon-00at-mra-2026-0085-relisted-tw4-5jj_lon-00at-mra-2026-0085_decision/)** — `2026-11-16` | `8 Pages`
 - `[`UK-GOV-e0423b21-2605-4706-a397-b5340f83dbbb-1`]` **[CAM/00KF/LSC/2025/0613 : Richmond House, 67-71 Victoria Avenue, Southend-on-Sea, SS2 6EB (02)](https://www.indexdata.org/cam-00kf-lsc-2025-0613-richmond-house-67-71-victoria-avenue-southend-on-sea-ss2-6eb-02/)** — `2026-11-16` | `7 Pages`
 - `[`UK-GOV-da5afed6-6ae7-4f26-b9b3-28fd527d7815-4`]` **[Ms C Ferlin v La Salle Education Ltd: 2301720/2025 — Ms C Ferlin v La Salle Education Ltd: 2301720/2025 - Rule 22](https://www.indexdata.org/ms-c-ferlin-v-la-salle-education-ltd-2301720-2025-ms-c-ferlin-v-la-salle-education-ltd-2301720-2025-rule-22/)** — `2026-11-16` | `4 Pages`
-- `[`UK-GOV-da153036-7ce3-4908-9a43-7818ef8af29b-1`]` **[4 Crabtree Fold, Hebden Bridge, HX7 8SN: MAN/00CY/MNR/2026/0079 — HX7 8SN_MAN/00CY/MNR/2026/0079_Decision](https://www.indexdata.org/4-crabtree-fold-hebden-bridge-hx7-8sn-man-00cy-mnr-2026-0079-hx7-8sn_man-00cy-mnr-2026-0079_decision/)** — `2026-11-16` | `8 Pages`
-- `[`UK-GOV-d8f1af98-161d-40c8-ae2e-ec920df6f4cb-1`]` **[90 Rickmansworth Road, Pinner, London, HA5 3TG: LON/00AQ/MRA/2026/0417 — HA5 3TG_LON/00AQ/MRA/2026/0417_Decision](https://www.indexdata.org/90-rickmansworth-road-pinner-london-ha5-3tg-lon-00aq-mra-2026-0417-ha5-3tg_lon-00aq-mra-2026-0417_decision/)** — `2026-11-16` | `5 Pages`
-- `[`UK-GOV-cf483940-a34c-401c-8d61-b0e096f08963-3`]` **[Mr S T H Shah v Manchester Airport plc: 2400509/2024 — Mr S T H Shah v Manchester Airport plc: 2400509/2024 - Remedy and Costs](https://www.indexdata.org/mr-s-t-h-shah-v-manchester-airport-plc-2400509-2024-mr-s-t-h-shah-v-manchester-airport-plc-2400509-2024-remedy-and-costs/)** — `2026-11-16` | `2 Pages`
 
 ### [Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
 
+- `[`UK-JUD-134722`]` **[Courts and Tribunals Judiciary: R v Cavendish-Gordon Sentencing Note](https://www.indexdata.org/courts-and-tribunals-judiciary-r-v-cavendish-gordon-sentencing-note/)** — `2026-12-17` | `5 Pages`
+- `[`UK-JUD-134719`]` **[Courts and Tribunals Judiciary: KGS KWD Approved Judgment](https://www.indexdata.org/courts-and-tribunals-judiciary-kgs-kwd-approved-judgment-2/)** — `2026-12-17` | `34 Pages`
 - `[`UK-JUD-134707`]` **[Courts and Tribunals Judiciary: 2026-0475- Response from Thames Valley ICB](https://www.indexdata.org/courts-and-tribunals-judiciary-2026-0475-response-from-thames-valley-icb/)** — `2026-12-17` | `2 Pages`
 - `[`UK-JUD-134702`]` **[Courts and Tribunals Judiciary: 2026-0222- Response from Kent & Medway NHS Mental Health Trust and NHS England](https://www.indexdata.org/courts-and-tribunals-judiciary-2026-0222-response-from-kent-medway-nhs-mental-health-trust-and-nhs-england/)** — `2026-12-17` | `5 Pages`
 - `[`UK-JUD-134699`]` **[Courts and Tribunals Judiciary: 2026-0197- Response from NHS England & Pathways](https://www.indexdata.org/courts-and-tribunals-judiciary-2026-0197-response-from-nhs-england-pathways/)** — `2026-12-17` | `7 Pages`
+- `[`UK-JUD-134697`]` **[Courts and Tribunals Judiciary: 2026-0367- Response from Nottingham University Hospital NHS Trust](https://www.indexdata.org/courts-and-tribunals-judiciary-2026-0367-response-from-nottingham-university-hospital-nhs-trust/)** — `2026-12-17` | `7 Pages`
 - `[`UK-JUD-134695`]` **[Courts and Tribunals Judiciary: KGS KWD Approved Judgment](https://www.indexdata.org/courts-and-tribunals-judiciary-kgs-kwd-approved-judgment/)** — `2026-12-17` | `32 Pages`
 - `[`UK-JUD-134683`]` **[Courts and Tribunals Judiciary: ILYAS AKHTAR SENTENCING REMARKS 16 DECEMBER 2026 (003)](https://www.indexdata.org/courts-and-tribunals-judiciary-ilyas-akhtar-sentencing-remarks-16-december-2026-003/)** — `2026-12-16` | `13 Pages`
 - `[`UK-JUD-134678`]` **[Courts and Tribunals Judiciary: Woodspeen Training Ltd – PCMO](https://www.indexdata.org/courts-and-tribunals-judiciary-woodspeen-training-ltd-pcmo/)** — `2026-12-16` | `2 Pages`
