@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,527` across `264` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,529` across `264` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | **[Part 6 (Current)]** | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md) | [Part 12](united-states-part-12.md)  
-**Last Automated Sync:** `2026-12-18 01:33 UTC`
+**Last Automated Sync:** `2026-12-18 02:48 UTC`
 
 ---
 
@@ -17,7 +17,7 @@
 - **[Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)** (`1,891` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,200` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`920` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`556` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`558` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`539` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`319` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
@@ -280,7 +280,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 7,501–9,000 of 16,527)
+## Indexed Statutory & Regulatory Dossiers (Records 7,501–9,000 of 16,529)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
@@ -1192,7 +1192,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/energy-dep
 - `[`2024-31214`]` **[Energy Conservation Program: Energy Conservation Standards for Commercial Refrigerators, Freezers, and Refrigerator-Freezers](https://www.indexdata.org/energy-conservation-program-energy-conservation-standards-for-commercial-refrigerators-freezers-and-refrigerator-freezers-2/)** — `2025-01-21` | `185 Pages`
 - `[`2025-01082`]` **[Energy Conservation Program: Commercial Warm Air Furnaces; Final Determination](https://www.indexdata.org/energy-conservation-program-commercial-warm-air-furnaces-final-determination/)** — `2025-01-17` | `7 Pages`
 - `[`2025-01002`]` **[Energy Conservation Program: Test Procedure for Compressors](https://www.indexdata.org/energy-conservation-program-test-procedure-for-compressors/)** — `2025-01-17` | `23 Pages`
-- `[`2025-00986`]` **[Energy Conservation Program: Test Procedures for Residential and Commercial Clothes Washers and Consumer Clothes Dryers](https://www.indexdata.org/energy-conservation-program-test-procedures-for-residential-and-commercial-clothes-washers-and-consumer-clothes-dryers-2/)** — `2025-01-17` | `20 Pages`
 
 ### [Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-communications-commission/](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
@@ -1698,6 +1697,17 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-en
 - `[`2025-01975`]` **[Annual Update of Filing Fees](https://www.indexdata.org/annual-update-of-filing-fees-2/)** — `2025-01-30` | `2 Pages`
 - `[`2025-00263`]` **[Reliability Standards for Frequency and Voltage Protection Settings and Ride-Through for Inverter-Based Resources](https://www.indexdata.org/reliability-standards-for-frequency-and-voltage-protection-settings-and-ride-through-for-inverter-based-resources-2/)** — `2025-01-21` | `8 Pages`
 
+### [Federal Railroad Administration](https://www.indexdata.org/united-states/federal-railroad-administration/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-railroad-administration/](https://www.indexdata.org/united-states/federal-railroad-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-railroad-administration/feed/)
+
+- `[`2025-12120`]` **[Administrative Updates to the Federal Railroad Administration's Railroad Operating Practices Regulations](https://www.indexdata.org/administrative-updates-to-the-federal-railroad-administrations-railroad-operating-practices-regulations/)** — `2025-07-01` | `3 Pages`
+- `[`2025-12111`]` **[Administrative Updates to the Federal Railroad Administration's Control of Alcohol and Drug Use Regulations](https://www.indexdata.org/administrative-updates-to-the-federal-railroad-administrations-control-of-alcohol-and-drug-use-regulations/)** — `2025-07-01` | `3 Pages`
+- `[`2025-12110`]` **[Administrative Updates to the Federal Railroad Administration's Railroad Freight Car Safety Standards](https://www.indexdata.org/administrative-updates-to-the-federal-railroad-administrations-railroad-freight-car-safety-standards/)** — `2025-07-01` | `2 Pages`
+- `[`2025-12105`]` **[Administrative Updates to the Federal Railroad Administration's Special Notice and Emergency Order Procedures: Railroad Track, Locomotive, and Equipment](https://www.indexdata.org/administrative-updates-to-the-federal-railroad-administrations-special-notice-and-emergency-order-procedures-railroad-track-locomotive-and-equipment/)** — `2025-07-01` | `3 Pages`
+- `[`2025-12104`]` **[Repealing Outdated Railroad Workplace Safety Requirements and Making Other Improvements](https://www.indexdata.org/repealing-outdated-railroad-workplace-safety-requirements-and-making-other-improvements-2/)** — `2025-07-01` | `5 Pages`
+- `[`2025-12103`]` **[Administrative Updates to the Federal Railroad Administration's Railroad Workplace Safety Regulations](https://www.indexdata.org/administrative-updates-to-the-federal-railroad-administrations-railroad-workplace-safety-regulations/)** — `2025-07-01` | `3 Pages`
+- `[`2025-00998`]` **[Accident/Incident Investigation Policy for Gathering Information and Consulting With Stakeholders](https://www.indexdata.org/accident-incident-investigation-policy-for-gathering-information-and-consulting-with-stakeholders-2/)** — `2025-01-17` | `3 Pages`
+
 ### [Financial Crimes Enforcement Network](https://www.indexdata.org/united-states/financial-crimes-enforcement-network/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/financial-crimes-enforcement-network/](https://www.indexdata.org/united-states/financial-crimes-enforcement-network/) | [RSS Feed](https://www.indexdata.org/united-states/financial-crimes-enforcement-network/feed/)
 
@@ -1708,16 +1718,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/financial-
 - `[`2025-05199`]` **[Beneficial Ownership Information Reporting Requirement Revision and Deadline Extension](https://www.indexdata.org/beneficial-ownership-information-reporting-requirement-revision-and-deadline-extension/)** — `2025-03-26` | `10 Pages`
 - `[`2025-04099`]` **[Issuance of a Geographic Targeting Order Imposing Additional Recordkeeping and Reporting Requirements on Certain Money Services Businesses Along the Southwest Border](https://www.indexdata.org/issuance-of-a-geographic-targeting-order-imposing-additional-recordkeeping-and-reporting-requirements-on-certain-money-services-businesses-along-the-southwest-border/)** — `2025-03-14` | `3 Pages`
 - `[`2025-01374`]` **[Financial Crimes Enforcement Network; Inflation Adjustment of Civil Monetary Penalties](https://www.indexdata.org/financial-crimes-enforcement-network-inflation-adjustment-of-civil-monetary-penalties/)** — `2025-01-17` | `2 Pages`
-
-### [Federal Railroad Administration](https://www.indexdata.org/united-states/federal-railroad-administration/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-railroad-administration/](https://www.indexdata.org/united-states/federal-railroad-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-railroad-administration/feed/)
-
-- `[`2025-12111`]` **[Administrative Updates to the Federal Railroad Administration's Control of Alcohol and Drug Use Regulations](https://www.indexdata.org/administrative-updates-to-the-federal-railroad-administrations-control-of-alcohol-and-drug-use-regulations/)** — `2025-07-01` | `3 Pages`
-- `[`2025-12110`]` **[Administrative Updates to the Federal Railroad Administration's Railroad Freight Car Safety Standards](https://www.indexdata.org/administrative-updates-to-the-federal-railroad-administrations-railroad-freight-car-safety-standards/)** — `2025-07-01` | `2 Pages`
-- `[`2025-12105`]` **[Administrative Updates to the Federal Railroad Administration's Special Notice and Emergency Order Procedures: Railroad Track, Locomotive, and Equipment](https://www.indexdata.org/administrative-updates-to-the-federal-railroad-administrations-special-notice-and-emergency-order-procedures-railroad-track-locomotive-and-equipment/)** — `2025-07-01` | `3 Pages`
-- `[`2025-12104`]` **[Repealing Outdated Railroad Workplace Safety Requirements and Making Other Improvements](https://www.indexdata.org/repealing-outdated-railroad-workplace-safety-requirements-and-making-other-improvements-2/)** — `2025-07-01` | `5 Pages`
-- `[`2025-12103`]` **[Administrative Updates to the Federal Railroad Administration's Railroad Workplace Safety Regulations](https://www.indexdata.org/administrative-updates-to-the-federal-railroad-administrations-railroad-workplace-safety-regulations/)** — `2025-07-01` | `3 Pages`
-- `[`2025-00998`]` **[Accident/Incident Investigation Policy for Gathering Information and Consulting With Stakeholders](https://www.indexdata.org/accident-incident-investigation-policy-for-gathering-information-and-consulting-with-stakeholders-2/)** — `2025-01-17` | `3 Pages`
 
 ### [General Services Administration](https://www.indexdata.org/united-states/general-services-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/general-services-administration/](https://www.indexdata.org/united-states/general-services-administration/) | [RSS Feed](https://www.indexdata.org/united-states/general-services-administration/feed/)
@@ -1738,6 +1738,16 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/internal-r
 - `[`2025-08928`]` **[Estate Tax Closing Letter User Fee Update](https://www.indexdata.org/estate-tax-closing-letter-user-fee-update-5/)** — `2025-05-20` | `4 Pages`
 - `[`2025-04757`]` **[Guidance Regarding Certain Matters Relating to Nonrecognition of Gain or Loss in Corporate Separations, Incorporations, and Reorganizations; Technical Correction](https://www.indexdata.org/guidance-regarding-certain-matters-relating-to-nonrecognition-of-gain-or-loss-in-corporate-separations-incorporations-and-reorganizations-technical-correction/)** — `2025-03-24` | `2 Pages`
 - `[`2025-01248`]` **[Taxable Income or Loss and Currency Gain or Loss With Respect to a Qualified Business Unit; Correction](https://www.indexdata.org/taxable-income-or-loss-and-currency-gain-or-loss-with-respect-to-a-qualified-business-unit-correction/)** — `2025-01-17` | `2 Pages`
+
+### [Maritime Administration](https://www.indexdata.org/united-states/maritime-administration/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/maritime-administration/](https://www.indexdata.org/united-states/maritime-administration/) | [RSS Feed](https://www.indexdata.org/united-states/maritime-administration/feed/)
+
+- `[`2025-12119`]` **[Deregulatory-Seamen's Claims; Administrative Action and Litigation](https://www.indexdata.org/deregulatory-seamens-claims-administrative-action-and-litigation/)** — `2025-07-01` | `10 Pages`
+- `[`2025-12102`]` **[Deregulatory-Establishing United States Citizenship for MARAD Program Participation; Simplifying the Application Process](https://www.indexdata.org/deregulatory-establishing-united-states-citizenship-for-marad-program-participation-simplifying-the-application-process/)** — `2025-07-01` | `7 Pages`
+- `[`2025-12101`]` **[Deregulatory-Revision; Agency Agreements and Appointment of Agents](https://www.indexdata.org/deregulatory-revision-agency-agreements-and-appointment-of-agents/)** — `2025-07-01` | `4 Pages`
+- `[`2025-12092`]` **[Rescinding Regulations Regarding Priority and Allocation Rules and Port Utilization](https://www.indexdata.org/rescinding-regulations-regarding-priority-and-allocation-rules-and-port-utilization/)** — `2025-07-01` | `4 Pages`
+- `[`2025-12087`]` **[Deregulatory-American Fisheries Act Program Update; Simplifying the Application Process](https://www.indexdata.org/deregulatory-american-fisheries-act-program-update-simplifying-the-application-process/)** — `2025-07-01` | `6 Pages`
+- `[`2025-12086`]` **[Rescinding Regulations Providing Terms for Agency Agreements](https://www.indexdata.org/rescinding-regulations-providing-terms-for-agency-agreements/)** — `2025-07-01` | `3 Pages`
 
 ### [National Park Service](https://www.indexdata.org/united-states/national-park-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-park-service/](https://www.indexdata.org/united-states/national-park-service/) | [RSS Feed](https://www.indexdata.org/united-states/national-park-service/feed/)
@@ -1803,15 +1813,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/justice-de
 - `[`2025-04872`]` **[Withdrawing the Attorney General's Delegation of Authority](https://www.indexdata.org/withdrawing-the-attorney-generals-delegation-of-authority/)** — `2025-03-20` | `5 Pages`
 - `[`2025-01409`]` **[Processes and Procedures for Issuance and Use of Guidance Documents](https://www.indexdata.org/processes-and-procedures-for-issuance-and-use-of-guidance-documents/)** — `2025-01-21` | `3 Pages`
 - `[`2025-01159`]` **[Homicide Victims' Families' Rights Act](https://www.indexdata.org/homicide-victims-families-rights-act/)** — `2025-01-21` | `16 Pages`
-
-### [Maritime Administration](https://www.indexdata.org/united-states/maritime-administration/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/maritime-administration/](https://www.indexdata.org/united-states/maritime-administration/) | [RSS Feed](https://www.indexdata.org/united-states/maritime-administration/feed/)
-
-- `[`2025-12102`]` **[Deregulatory-Establishing United States Citizenship for MARAD Program Participation; Simplifying the Application Process](https://www.indexdata.org/deregulatory-establishing-united-states-citizenship-for-marad-program-participation-simplifying-the-application-process/)** — `2025-07-01` | `7 Pages`
-- `[`2025-12101`]` **[Deregulatory-Revision; Agency Agreements and Appointment of Agents](https://www.indexdata.org/deregulatory-revision-agency-agreements-and-appointment-of-agents/)** — `2025-07-01` | `4 Pages`
-- `[`2025-12092`]` **[Rescinding Regulations Regarding Priority and Allocation Rules and Port Utilization](https://www.indexdata.org/rescinding-regulations-regarding-priority-and-allocation-rules-and-port-utilization/)** — `2025-07-01` | `4 Pages`
-- `[`2025-12087`]` **[Deregulatory-American Fisheries Act Program Update; Simplifying the Application Process](https://www.indexdata.org/deregulatory-american-fisheries-act-program-update-simplifying-the-application-process/)** — `2025-07-01` | `6 Pages`
-- `[`2025-12086`]` **[Rescinding Regulations Providing Terms for Agency Agreements](https://www.indexdata.org/rescinding-regulations-providing-terms-for-agency-agreements/)** — `2025-07-01` | `3 Pages`
 
 ### [Surface Mining Reclamation and Enforcement Office](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/) | [RSS Feed](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/feed/)
@@ -2052,11 +2053,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/alcohol-an
 Canonical Authority Archive: [https://www.indexdata.org/united-states/commodity-credit-corporation/](https://www.indexdata.org/united-states/commodity-credit-corporation/) | [RSS Feed](https://www.indexdata.org/united-states/commodity-credit-corporation/feed/)
 
 - `[`2025-01104`]` **[Supplemental Agricultural Assistance Programs](https://www.indexdata.org/supplemental-agricultural-assistance-programs/)** — `2025-01-17` | `5 Pages`
-
-### [Corporation for National and Community Service](https://www.indexdata.org/united-states/corporation-for-national-and-community-service/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/corporation-for-national-and-community-service/](https://www.indexdata.org/united-states/corporation-for-national-and-community-service/) | [RSS Feed](https://www.indexdata.org/united-states/corporation-for-national-and-community-service/feed/)
-
-- `[`2025-00984`]` **[AmeriCorps State and National Updates](https://www.indexdata.org/americorps-state-and-national-updates/)** — `2025-01-17` | `4 Pages`
 
 ### [Delaware River Basin Commission](https://www.indexdata.org/united-states/delaware-river-basin-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/delaware-river-basin-commission/](https://www.indexdata.org/united-states/delaware-river-basin-commission/) | [RSS Feed](https://www.indexdata.org/united-states/delaware-river-basin-commission/feed/)

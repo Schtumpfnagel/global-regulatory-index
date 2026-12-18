@@ -4,17 +4,17 @@
 **Canonical Jurisdiction Archive Hub:** [https://www.indexdata.org/international/](https://www.indexdata.org/international/)  
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/international/feed/](https://www.indexdata.org/international/feed/)  
 **Governing Open-Government Framework:** *WB OA Policy / CC BY 3.0 IGO & CC BY 4.0*  
-**Total Indexed Dossiers in International:** `1,764` across `30` issuing authorities  
+**Total Indexed Dossiers in International:** `1,767` across `30` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](international-part-2.md)  
-**Last Automated Sync:** `2026-12-18 01:33 UTC`
+**Last Automated Sync:** `2026-12-18 02:48 UTC`
 
 ---
 
 ## Issuing Authorities in International (30 Authorities)
 
 - **[European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)** (`341` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/) | [Wikidata `Q1377617`](https://www.wikidata.org/wiki/Q1377617)
-- **[World Bank](https://www.indexdata.org/international/world-bank/)** (`330` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/) | [Wikidata `Q7164`](https://www.wikidata.org/wiki/Q7164)
-- **[Food and Agriculture Organization (FAO)](https://www.indexdata.org/international/food-and-agriculture-organization-fao/)** (`287` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao/feed/) | [Wikidata `Q82151`](https://www.wikidata.org/wiki/Q82151)
+- **[World Bank](https://www.indexdata.org/international/world-bank/)** (`331` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/) | [Wikidata `Q7164`](https://www.wikidata.org/wiki/Q7164)
+- **[Food and Agriculture Organization (FAO)](https://www.indexdata.org/international/food-and-agriculture-organization-fao/)** (`289` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao/feed/) | [Wikidata `Q82151`](https://www.wikidata.org/wiki/Q82151)
 - **[European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)** (`156` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/) | [Wikidata `Q899683`](https://www.wikidata.org/wiki/Q899683)
 - **[European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/)** (`137` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/feed/) | [Wikidata `Q806640`](https://www.wikidata.org/wiki/Q806640)
 - **[Organisation for Economic Co-operation and Development (OECD)](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/)** (`118` dossiers) — [Authority Archive](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/) | [RSS Feed](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/feed/) | [Wikidata `Q41550`](https://www.wikidata.org/wiki/Q41550)
@@ -45,7 +45,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 1,764)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 1,767)
 
 ### [European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-securities-and-markets-authority-esma/](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/)
@@ -395,6 +395,8 @@ Canonical Authority Archive: [https://www.indexdata.org/international/european-s
 ### [Food and Agriculture Organization (FAO)](https://www.indexdata.org/international/food-and-agriculture-organization-fao/)
 Canonical Authority Archive: [https://www.indexdata.org/international/food-and-agriculture-organization-fao/](https://www.indexdata.org/international/food-and-agriculture-organization-fao/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao/feed/)
 
+- `[`FAO-CE3000EN`]` **[Geopolitical Dynamics, Security Risks and Shipping Disruptions. Implications for Banana Trade](https://www.indexdata.org/geopolitical-dynamics-security-risks-and-shipping-disruptions-implications-for-banana-trade/)** — `2026-12-18` | `6 Pages`
+- `[`FAO-CE2914EN`]` **[Climate-smart irrigation, digital water management and land restoration for the Sahel at glance](https://www.indexdata.org/climate-smart-irrigation-digital-water-management-and-land-restoration-for-the-sahel-at-glance/)** — `2026-12-17` | `2 Pages`
 - `[`FAO-CE3029EN`]` **[Mainstreaming biodiversity in agrifood policies](https://www.indexdata.org/mainstreaming-biodiversity-in-agrifood-policies/)** — `2026-12-16` | `72 Pages`
 - `[`FAO-CE3019EN`]` **[Audit of FAO Cloud Services and Solutions](https://www.indexdata.org/audit-of-fao-cloud-services-and-solutions/)** — `2026-12-16` | `3 Pages`
 - `[`FAO-CE2960EN`]` **[Sudan: Emergency and Resilience Plan 2026–2028, 2027 update](https://www.indexdata.org/sudan-emergency-and-resilience-plan-2026-2028-2027-update/)** — `2026-12-16` | `4 Pages`
@@ -677,6 +679,7 @@ Canonical Authority Archive: [https://www.indexdata.org/international/food-and-a
 ### [World Bank](https://www.indexdata.org/international/world-bank/)
 Canonical Authority Archive: [https://www.indexdata.org/international/world-bank/](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/)
 
+- `[`WB-WPS-11528`]` **[Housing as Economic Infrastructure: Estimating the Housing Sector’s Contribution to Global GDP (With Longitudinal Evidence from the Republic of Korea)](https://www.indexdata.org/housing-as-economic-infrastructure-estimating-the-housing-sectors-contribution-to-global-gdp-with-longitudinal-evidence-from-the-republic-of-korea/)** — `2026-12-18` | `41 Pages`
 - `[`WB-WPS-11527`]` **[Firms' Preferences for Emission Reduction Policies and Measuresv: A Quantitative Analysis for India](https://www.indexdata.org/firms-preferences-for-emission-reduction-policies-and-measuresv-a-quantitative-analysis-for-india/)** — `2026-12-17` | `46 Pages`
 - `[`WB-WDS-40146777`]` **[Revised Labor Management Procedures Livable Baku Project (P515029)](https://www.indexdata.org/revised-labor-management-procedures-livable-baku-project-p515029/)** — `2026-12-17` | `70 Pages`
 - `[`WB-WDS-218478`]` **[From Risk to Resilience : Insights on the Impacts of Climate and Climate Policies on Welfare](https://www.indexdata.org/from-risk-to-resilience-insights-on-the-impacts-of-climate-and-climate-policies-on-welfare/)** — `2026-12-17` | `98 Pages`
@@ -947,9 +950,6 @@ Canonical Authority Archive: [https://www.indexdata.org/international/world-bank
 - `[`WB-ISR03423`]` **[Disclosable Version of the ISR - Supporting the Federal Policy for Enhancing Foundational Literacy - P505179 - Sequence No : 1](https://www.indexdata.org/disclosable-version-of-the-isr-supporting-the-federal-policy-for-enhancing-foundational-literacy-p505179-sequence-no-1/)** — `2025-03-11` | `19 Pages`
 - `[`WB-ISR03052`]` **[Disclosable Version of the ISR - Southern Waterway Corridors and Logistics Development Project - P169954 - Sequence No : 2](https://www.indexdata.org/disclosable-version-of-the-isr-southern-waterway-corridors-and-logistics-development-project-p169954-sequence-no-2/)** — `2025-03-11` | `9 Pages`
 - `[`WB-ISR02712`]` **[Disclosable Version of the ISR - Philippine Fisheries and Coastal Resiliency Project - P174137 - Sequence No : 4](https://www.indexdata.org/disclosable-version-of-the-isr-philippine-fisheries-and-coastal-resiliency-project-p174137-sequence-no-4/)** — `2025-03-11` | `10 Pages`
-- `[`WB-ISR02617`]` **[Disclosable Version of the ISR - Guyana Education Sector Program Project - P174244 - Sequence No : 7](https://www.indexdata.org/disclosable-version-of-the-isr-guyana-education-sector-program-project-p174244-sequence-no-7/)** — `2025-03-11` | `9 Pages`
-- `[`WB-34466315`]` **[Environmental and Social Commitment Plan (ESCP) SAR Capacity Building for Pandemic Prevention Preparedness and Response (PPR) with One Health approach (P181351)](https://www.indexdata.org/environmental-and-social-commitment-plan-escp-sar-capacity-building-for-pandemic-prevention-preparedness-and-response-ppr-with-one-health-approach-p181351/)** — `2025-03-11` | `11 Pages`
-- `[`WB-34466267`]` **[Revised Stakeholder Engagement Plan (SEP) KRI Social Safety Net Enhancement Project (P174422)](https://www.indexdata.org/revised-stakeholder-engagement-plan-sep-kri-social-safety-net-enhancement-project-p174422/)** — `2025-03-11` | `24 Pages`
 
 ### [European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/feed/)

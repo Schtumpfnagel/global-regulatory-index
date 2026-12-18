@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,527` across `264` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,529` across `264` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | **[Part 9 (Current)]** | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md) | [Part 12](united-states-part-12.md)  
-**Last Automated Sync:** `2026-12-18 01:33 UTC`
+**Last Automated Sync:** `2026-12-18 02:48 UTC`
 
 ---
 
@@ -17,7 +17,7 @@
 - **[Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)** (`1,891` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,200` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`920` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`556` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`558` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`539` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`319` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
@@ -280,11 +280,13 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 12,001–13,500 of 16,527)
+## Indexed Statutory & Regulatory Dossiers (Records 12,001–13,500 of 16,529)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
 
+- `[`2024-11434`]` **[Establishment of Class E Airspace; Turlock Municipal Airport, Turlock, CA](https://www.indexdata.org/establishment-of-class-e-airspace-turlock-municipal-airport-turlock-ca/)** — `2024-05-28` | `2 Pages`
+- `[`2024-11433`]` **[Establishment of Class E Airspace; Akiachak Airport, Akiachak, AK](https://www.indexdata.org/establishment-of-class-e-airspace-akiachak-airport-akiachak-ak-2/)** — `2024-05-28` | `2 Pages`
 - `[`2024-11491`]` **[Standard Instrument Approach Procedures, and Takeoff Minimums and Obstacle Departure Procedures; Miscellaneous Amendments](https://www.indexdata.org/standard-instrument-approach-procedures-and-takeoff-minimums-and-obstacle-departure-procedures-miscellaneous-amendments-118/)** — `2024-05-24` | `2 Pages`
 - `[`2024-11490`]` **[Standard Instrument Approach Procedures, and Takeoff Minimums and Obstacle Departure Procedures; Miscellaneous Amendments](https://www.indexdata.org/standard-instrument-approach-procedures-and-takeoff-minimums-and-obstacle-departure-procedures-miscellaneous-amendments-117/)** — `2024-05-24` | `3 Pages`
 - `[`2024-11420`]` **[Airworthiness Directives; Bell Textron Canada Limited Helicopters](https://www.indexdata.org/airworthiness-directives-bell-textron-canada-limited-helicopters-33/)** — `2024-05-24` | `5 Pages`
@@ -821,7 +823,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/environmen
 - `[`2024-02078`]` **[Air Plan Approval; Alabama; Birmingham Limited Maintenance Plan for the 2006 24-Hour PM2.5 NAAQS](https://www.indexdata.org/air-plan-approval-alabama-birmingham-limited-maintenance-plan-for-the-2006-24-hour-pm2-5-naaqs/)** — `2024-02-02` | `3 Pages`
 - `[`2024-01670`]` **[Air Plan Approval; Florida; Revisions to the State Implementation Plan Conformity Rule](https://www.indexdata.org/air-plan-approval-florida-revisions-to-the-state-implementation-plan-conformity-rule/)** — `2024-02-01` | `3 Pages`
 - `[`2024-01937`]` **[Air Plan Approval; New Hampshire; Amendments to Motor Vehicle Inspection and Maintenance Program Regulation](https://www.indexdata.org/air-plan-approval-new-hampshire-amendments-to-motor-vehicle-inspection-and-maintenance-program-regulation-2/)** — `2024-01-31` | `3 Pages`
-- `[`2024-01869`]` **[O-Benzyl-P-Chlorophenol (OBPCP); Exemption From the Requirement of a Pesticide Tolerance](https://www.indexdata.org/o-benzyl-p-chlorophenol-obpcp-exemption-from-the-requirement-of-a-pesticide-tolerance/)** — `2024-01-31` | `4 Pages`
 
 ### [Coast Guard](https://www.indexdata.org/united-states/coast-guard/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guard/](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
@@ -1046,7 +1047,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/national-o
 - `[`2024-02239`]` **[Fisheries of the Northeastern United States; Framework Adjustments to Northeast Multispecies, Atlantic Sea Scallop, Monkfish, Northeast Skate Complex, and Atlantic Herring Fisheries; Southern New England Habitat Area of Particular Concern Designation](https://www.indexdata.org/fisheries-of-the-northeastern-united-states-framework-adjustments-to-northeast-multispecies-atlantic-sea-scallop-monkfish-northeast-skate-complex-and-atlantic-herring-fisheries-southern-new-engl/)** — `2024-02-05` | `3 Pages`
 - `[`2024-02238`]` **[Pacific Island Fisheries; Annual Catch Limits and Accountability Measures for Main Hawaiian Islands Kona Crab for Fishing Years 2024-2026](https://www.indexdata.org/pacific-island-fisheries-annual-catch-limits-and-accountability-measures-for-main-hawaiian-islands-kona-crab-for-fishing-years-2024-2026-2/)** — `2024-02-05` | `3 Pages`
 - `[`2024-01952`]` **[Fisheries of the Exclusive Economic Zone Off Alaska; Amendment 126 to the Fishery Management Plans for Groundfish of the Bering Sea and Aleutian Islands Management Area and Amendment 114 to the Fishery Management Plan for Groundfish of the Gulf of Alaska To Expand Electronic Monitoring To the Pollock Fisheries](https://www.indexdata.org/fisheries-of-the-exclusive-economic-zone-off-alaska-amendment-126-to-the-fishery-management-plans-for-groundfish-of-the-bering-sea-and-aleutian-islands-management-area-and-amendment-114-to-the-fishe-2/)** — `2024-02-05` | `22 Pages`
-- `[`2024-01716`]` **[Fisheries of the Caribbean, Gulf of Mexico, and South Atlantic; Fishery Management Plans of Puerto Rico, St. Croix, and St. Thomas and St. John; Framework Amendment 2](https://www.indexdata.org/fisheries-of-the-caribbean-gulf-of-mexico-and-south-atlantic-fishery-management-plans-of-puerto-rico-st-croix-and-st-thomas-and-st-john-framework-amendment-2-2/)** — `2024-01-31` | `3 Pages`
 
 ### [Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-communications-commission/](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)

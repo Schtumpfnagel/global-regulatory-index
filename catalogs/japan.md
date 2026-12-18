@@ -6,7 +6,7 @@
 **Wikidata Sovereign Entity:** [`Q17`](https://www.wikidata.org/wiki/Q17)  
 **Governing Open-Government Framework:** *Copyright Act, Act No. 48 of 1970, Article 13*  
 **Total Indexed Dossiers in Japan:** `170` across `15` issuing authorities  
-**Last Automated Sync:** `2026-12-18 01:33 UTC`
+**Last Automated Sync:** `2026-12-18 02:48 UTC`
 
 ---
 

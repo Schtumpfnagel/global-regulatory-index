@@ -4,17 +4,17 @@
 **Canonical Jurisdiction Archive Hub:** [https://www.indexdata.org/international/](https://www.indexdata.org/international/)  
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/international/feed/](https://www.indexdata.org/international/feed/)  
 **Governing Open-Government Framework:** *WB OA Policy / CC BY 3.0 IGO & CC BY 4.0*  
-**Total Indexed Dossiers in International:** `1,764` across `30` issuing authorities  
+**Total Indexed Dossiers in International:** `1,767` across `30` issuing authorities  
 **Catalog Volumes:** [Part 1](international.md) | **[Part 2 (Current)]**  
-**Last Automated Sync:** `2026-12-18 01:33 UTC`
+**Last Automated Sync:** `2026-12-18 02:48 UTC`
 
 ---
 
 ## Issuing Authorities in International (30 Authorities)
 
 - **[European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)** (`341` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/) | [Wikidata `Q1377617`](https://www.wikidata.org/wiki/Q1377617)
-- **[World Bank](https://www.indexdata.org/international/world-bank/)** (`330` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/) | [Wikidata `Q7164`](https://www.wikidata.org/wiki/Q7164)
-- **[Food and Agriculture Organization (FAO)](https://www.indexdata.org/international/food-and-agriculture-organization-fao/)** (`287` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao/feed/) | [Wikidata `Q82151`](https://www.wikidata.org/wiki/Q82151)
+- **[World Bank](https://www.indexdata.org/international/world-bank/)** (`331` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/) | [Wikidata `Q7164`](https://www.wikidata.org/wiki/Q7164)
+- **[Food and Agriculture Organization (FAO)](https://www.indexdata.org/international/food-and-agriculture-organization-fao/)** (`289` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao/feed/) | [Wikidata `Q82151`](https://www.wikidata.org/wiki/Q82151)
 - **[European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)** (`156` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/) | [Wikidata `Q899683`](https://www.wikidata.org/wiki/Q899683)
 - **[European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/)** (`137` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/feed/) | [Wikidata `Q806640`](https://www.wikidata.org/wiki/Q806640)
 - **[Organisation for Economic Co-operation and Development (OECD)](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/)** (`118` dossiers) — [Authority Archive](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/) | [RSS Feed](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/feed/) | [Wikidata `Q41550`](https://www.wikidata.org/wiki/Q41550)
@@ -45,7 +45,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–1,764 of 1,764)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–1,767 of 1,767)
 
 ### [European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-food-safety-authority-efsa/](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/)
@@ -156,6 +156,9 @@ Canonical Authority Archive: [https://www.indexdata.org/international/european-f
 ### [World Bank](https://www.indexdata.org/international/world-bank/)
 Canonical Authority Archive: [https://www.indexdata.org/international/world-bank/](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/)
 
+- `[`WB-ISR02617`]` **[Disclosable Version of the ISR - Guyana Education Sector Program Project - P174244 - Sequence No : 7](https://www.indexdata.org/disclosable-version-of-the-isr-guyana-education-sector-program-project-p174244-sequence-no-7/)** — `2025-03-11` | `9 Pages`
+- `[`WB-34466315`]` **[Environmental and Social Commitment Plan (ESCP) SAR Capacity Building for Pandemic Prevention Preparedness and Response (PPR) with One Health approach (P181351)](https://www.indexdata.org/environmental-and-social-commitment-plan-escp-sar-capacity-building-for-pandemic-prevention-preparedness-and-response-ppr-with-one-health-approach-p181351/)** — `2025-03-11` | `11 Pages`
+- `[`WB-34466267`]` **[Revised Stakeholder Engagement Plan (SEP) KRI Social Safety Net Enhancement Project (P174422)](https://www.indexdata.org/revised-stakeholder-engagement-plan-sep-kri-social-safety-net-enhancement-project-p174422/)** — `2025-03-11` | `24 Pages`
 - `[`WB-34466240`]` **[Revised Environmental and Social Impact Assessment KRI Social Safety Net Enhancement Project (P174422)](https://www.indexdata.org/revised-environmental-and-social-impact-assessment-kri-social-safety-net-enhancement-project-p174422/)** — `2025-03-11` | `10 Pages`
 - `[`WB-34466196`]` **[Stakeholder Engagement Plan (SEP) Nile Civil Society for Climate Resilience Project (P505581)](https://www.indexdata.org/stakeholder-engagement-plan-sep-nile-civil-society-for-climate-resilience-project-p505581/)** — `2025-03-11` | `11 Pages`
 - `[`WB-34466175`]` **[Environmental and Social Commitment Plan (ESCP) Iraq Economic Inclusion Pilot (P506073)](https://www.indexdata.org/environmental-and-social-commitment-plan-escp-iraq-economic-inclusion-pilot-p506073/)** — `2025-03-11` | `9 Pages`
