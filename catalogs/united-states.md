@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,524` across `264` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,527` across `264` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md) | [Part 12](united-states-part-12.md)  
-**Last Automated Sync:** `2026-12-18 00:52 UTC`
+**Last Automated Sync:** `2026-12-18 01:33 UTC`
 
 ---
 
@@ -17,7 +17,7 @@
 - **[Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)** (`1,891` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,200` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`920` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`553` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`556` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`539` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`319` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
@@ -280,7 +280,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,524)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,527)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -335,7 +335,9 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-
 - `[`US-BILLS-119hres1679eh`]` **[H. Res. 1679 (EH) - Providing for consideration of the bill (H.R. 11142) to amend chapter 131 of title 5 to require certain restrictions on stocks for Members of Congress and their spouses and dependents, and for other purposes; providing for consideration of the bill (H.R. 3495) to amend the Fair Labor Standards Act of 1938 to clarify the definition of employee as it relates to direct sellers and real estate agents, and for other purposes; providing for consideration of the bill (H.R. 5267) to preserve the franchise business model; and for other purposes.](https://www.indexdata.org/h-res-1679-eh-providing-for-consideration-of-the-bill-h-r-11142-to-amend-chapter-131-of-title-5-to-require-certain-restrictions-on-stocks-for-members-of-congress-and-their-spouses-and-depende/)** — `2026-12-01` | `3 Pages`
 - `[`US-BILLS-119hres1677ih`]` **[H. Res. 1677 (IH) - Supporting the goals and ideals of "Eye Donation Month".](https://www.indexdata.org/h-res-1677-ih-supporting-the-goals-and-ideals-of-eye-donation-month/)** — `2026-12-01` | `3 Pages`
 - `[`US-BILLS-119hres1676ih`]` **[H. Res. 1676 (IH) - Supporting the designation of November 2026 as "National Homeless Children and Youth Awareness Month".](https://www.indexdata.org/h-res-1676-ih-supporting-the-designation-of-november-2026-as-national-homeless-children-and-youth-awareness-month/)** — `2026-12-01` | `4 Pages`
+- `[`US-BILLS-119hr9602rh`]` **[H.R. 9602 (RH) - Less Bureaucracy, Better Foreign Gift Transparency Act](https://www.indexdata.org/h-r-9602-rh-less-bureaucracy-better-foreign-gift-transparency-act/)** — `2026-12-01` | `12 Pages`
 - `[`US-BILLS-119hr9489enr`]` **[H.R. 9489 (ENR) - GRACE for Military Survivors Act](https://www.indexdata.org/h-r-9489-enr-grace-for-military-survivors-act/)** — `2026-12-01` | `2 Pages`
+- `[`US-BILLS-119hr9250rh`]` **[H.R. 9250 (RH) - America the Beautiful Act](https://www.indexdata.org/h-r-9250-rh-america-the-beautiful-act/)** — `2026-12-01` | `34 Pages`
 - `[`US-BILLS-119hr8770eas`]` **[H.R. 8770 (EAS) - Spending Aviation Fees for Equipment, Guaranteeing Upgraded and Advanced Risk Detection and Safety Act of 2026](https://www.indexdata.org/h-r-8770-eas-spending-aviation-fees-for-equipment-guaranteeing-upgraded-and-advanced-risk-detection-and-safety-act-of-2026/)** — `2026-12-01` | `10 Pages`
 - `[`US-BILLS-119hr8495rh`]` **[H.R. 8495 (RH) - Financial Services and General Government Appropriations Act, 2027](https://www.indexdata.org/h-r-8495-rh-financial-services-and-general-government-appropriations-act-2027/)** — `2026-12-01` | `200 Pages`
 - `[`US-BILLS-119hr8463enr`]` **[H.R. 8463 (ENR) - Pre-Payment Fraud Prevention and Treasury Data Access Act](https://www.indexdata.org/h-r-8463-enr-pre-payment-fraud-prevention-and-treasury-data-access-act/)** — `2026-12-01` | `14 Pages`
@@ -343,6 +345,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-
 - `[`US-BILLS-119hr8419eh`]` **[H.R. 8419 (EH) - An Act To designate the facility of the United States Postal Service located at 3255 Northwest 94th Avenue in Coral Springs, Florida, as the "Nancy Metayer Post Office Building".](https://www.indexdata.org/h-r-8419-eh-an-act-to-designate-the-facility-of-the-united-states-postal-service-located-at-3255-northwest-94th-avenue-in-coral-springs-florida-as-the-nancy-metayer-post-office-building/)** — `2026-12-01` | `4 Pages`
 - `[`US-BILLS-119hr7618enr`]` **[H.R. 7618 (ENR) - American Battlefield Protection Program Amendments Act of 2026](https://www.indexdata.org/h-r-7618-enr-american-battlefield-protection-program-amendments-act-of-2026/)** — `2026-12-01` | `3 Pages`
 - `[`US-BILLS-119hr7495rh`]` **[H.R. 7495 (RH) - To authorize the establishment of memorials to the Wisconsin infantry officers and enlisted men who fought in the Battle of Antietam and the Second Battle of Bull Run, and for other purposes.](https://www.indexdata.org/h-r-7495-rh-to-authorize-the-establishment-of-memorials-to-the-wisconsin-infantry-officers-and-enlisted-men-who-fought-in-the-battle-of-antietam-and-the-second-battle-of-bull-run-and-for-other-p/)** — `2026-12-01` | `6 Pages`
+- `[`US-BILLS-119hr7273rh`]` **[H.R. 7273 (RH) - NASA Reauthorization Act of 2026](https://www.indexdata.org/h-r-7273-rh-nasa-reauthorization-act-of-2026/)** — `2026-12-01` | `202 Pages`
 - `[`US-BILLS-119hr6504eas`]` **[H.R. 6504 (EAS) - An Act to extend duty-free treatment provided with respect to imports from Haiti under the Caribbean Basin Economic Recovery Act, and for other purposes.](https://www.indexdata.org/h-r-6504-eas-an-act-to-extend-duty-free-treatment-provided-with-respect-to-imports-from-haiti-under-the-caribbean-basin-economic-recovery-act-and-for-other-purposes/)** — `2026-12-01` | `4 Pages`
 - `[`US-BILLS-119hr5584rh`]` **[H.R. 5584 (RH) - Literacy in Future Technologies Artificial Intelligence Act](https://www.indexdata.org/h-r-5584-rh-literacy-in-future-technologies-artificial-intelligence-act/)** — `2026-12-01` | `8 Pages`
 - `[`US-BILLS-119hr5267eh`]` **[H.R. 5267 (EH) - American Franchise Act](https://www.indexdata.org/h-r-5267-eh-american-franchise-act/)** — `2026-12-01` | `12 Pages`
@@ -515,9 +518,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-
 - `[`US-CRPT-119hrpt880`]` **[H. Rept. 119-880](https://www.indexdata.org/h-rept-119-880/)** — `2026-11-01` | `27 Pages`
 - `[`US-CRPT-119hrpt879`]` **[H. Rept. 119-879](https://www.indexdata.org/h-rept-119-879/)** — `2026-11-01` | `22 Pages`
 - `[`US-CRPT-119hrpt878`]` **[H. Rept. 119-878](https://www.indexdata.org/h-rept-119-878/)** — `2026-11-01` | `2 Pages`
-- `[`US-CRPT-119hrpt877`]` **[H. Rept. 119-877](https://www.indexdata.org/h-rept-119-877/)** — `2026-11-01` | `15 Pages`
-- `[`US-CRPT-119hrpt876`]` **[H. Rept. 119-876](https://www.indexdata.org/h-rept-119-876/)** — `2026-11-01` | `13 Pages`
-- `[`US-CRPT-119hrpt875`]` **[H. Rept. 119-875](https://www.indexdata.org/h-rept-119-875/)** — `2026-11-01` | `12 Pages`
 
 ### [U.S. Department of Energy (DOE)](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-department-of-energy-doe/](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/feed/)

@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,524` across `264` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,527` across `264` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | **[Part 2 (Current)]** | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md) | [Part 12](united-states-part-12.md)  
-**Last Automated Sync:** `2026-12-18 00:52 UTC`
+**Last Automated Sync:** `2026-12-18 01:33 UTC`
 
 ---
 
@@ -17,7 +17,7 @@
 - **[Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)** (`1,891` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,200` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`920` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`553` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`556` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`539` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`319` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
@@ -280,11 +280,14 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 16,524)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 16,527)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 
+- `[`US-CRPT-119hrpt877`]` **[H. Rept. 119-877](https://www.indexdata.org/h-rept-119-877/)** — `2026-11-01` | `15 Pages`
+- `[`US-CRPT-119hrpt876`]` **[H. Rept. 119-876](https://www.indexdata.org/h-rept-119-876/)** — `2026-11-01` | `13 Pages`
+- `[`US-CRPT-119hrpt875`]` **[H. Rept. 119-875](https://www.indexdata.org/h-rept-119-875/)** — `2026-11-01` | `12 Pages`
 - `[`US-CRPT-119hrpt874`]` **[H. Rept. 119-874](https://www.indexdata.org/h-rept-119-874/)** — `2026-11-01` | `9 Pages`
 - `[`US-CRPT-119hrpt873`]` **[H. Rept. 119-873](https://www.indexdata.org/h-rept-119-873/)** — `2026-11-01` | `9 Pages`
 - `[`US-CRPT-119hrpt872`]` **[H. Rept. 119-872](https://www.indexdata.org/h-rept-119-872/)** — `2026-11-01` | `13 Pages`
@@ -803,7 +806,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-av
 - `[`2026-16393`]` **[Amendment of Class E Airspace Over Staunton, VA](https://www.indexdata.org/amendment-of-class-e-airspace-over-staunton-va/)** — `2026-08-12` | `3 Pages`
 - `[`2026-16389`]` **[Airworthiness Directives; The Boeing Company Airplanes](https://www.indexdata.org/airworthiness-directives-the-boeing-company-airplanes-28/)** — `2026-08-12` | `4 Pages`
 - `[`2026-16350`]` **[Establishment of Class E Airspace; Canton, IL](https://www.indexdata.org/establishment-of-class-e-airspace-canton-il/)** — `2026-08-11` | `3 Pages`
-- `[`2026-16333`]` **[Amendment of Class D Airspace and Class E Airspace Over Tri-Cities, TN](https://www.indexdata.org/amendment-of-class-d-airspace-and-class-e-airspace-over-tri-cities-tn/)** — `2026-08-11` | `3 Pages`
 
 ### [Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/environmental-protection-agency/](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
@@ -904,8 +906,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/environmen
 - `[`2026-16510`]` **[Determination of Attainment by the Attainment Date and Clean Data Determination for the 2012 Annual Fine Particulate Standard; Plumas County, California](https://www.indexdata.org/determination-of-attainment-by-the-attainment-date-and-clean-data-determination-for-the-2012-annual-fine-particulate-standard-plumas-county-california/)** — `2026-08-13` | `3 Pages`
 - `[`2026-16335`]` **[Air Quality Plan; Arizona; Maricopa County Air Quality Department; Gasoline Loading](https://www.indexdata.org/air-quality-plan-arizona-maricopa-county-air-quality-department-gasoline-loading/)** — `2026-08-11` | `6 Pages`
 - `[`2026-16334`]` **[Determination To Defer Sanctions; Arizona; Maricopa County Air Quality Department; Gasoline Loading](https://www.indexdata.org/determination-to-defer-sanctions-arizona-maricopa-county-air-quality-department-gasoline-loading/)** — `2026-08-11` | `4 Pages`
-- `[`2026-16331`]` **[Response to Clean Air Act Section 176A Petition From New Hampshire](https://www.indexdata.org/response-to-clean-air-act-section-176a-petition-from-new-hampshire/)** — `2026-08-11` | `13 Pages`
-- `[`2026-16330`]` **[Air Plan Approval; New Hampshire; Repeal of Motor Vehicle Inspection and Maintenance Program](https://www.indexdata.org/air-plan-approval-new-hampshire-repeal-of-motor-vehicle-inspection-and-maintenance-program/)** — `2026-08-11` | `5 Pages`
 
 ### [Coast Guard](https://www.indexdata.org/united-states/coast-guard/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guard/](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)

@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,524` across `264` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,527` across `264` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | **[Part 3 (Current)]** | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md) | [Part 12](united-states-part-12.md)  
-**Last Automated Sync:** `2026-12-18 00:52 UTC`
+**Last Automated Sync:** `2026-12-18 01:33 UTC`
 
 ---
 
@@ -17,7 +17,7 @@
 - **[Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)** (`1,891` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,200` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`920` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`553` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`556` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`539` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`319` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
@@ -280,11 +280,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 16,524)
+## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 16,527)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
 
+- `[`2026-16333`]` **[Amendment of Class D Airspace and Class E Airspace Over Tri-Cities, TN](https://www.indexdata.org/amendment-of-class-d-airspace-and-class-e-airspace-over-tri-cities-tn/)** — `2026-08-11` | `3 Pages`
 - `[`2026-16292`]` **[Amendment of Class E Airspace; Bedford, IN](https://www.indexdata.org/amendment-of-class-e-airspace-bedford-in/)** — `2026-08-11` | `2 Pages`
 - `[`2026-16289`]` **[Amendment of Class D and Class E Airspace and Revocation of Class E Airspace; Muncie and Alexandria, IN](https://www.indexdata.org/amendment-of-class-d-and-class-e-airspace-and-revocation-of-class-e-airspace-muncie-and-alexandria-in/)** — `2026-08-11` | `3 Pages`
 - `[`2026-16274`]` **[Establishment of Class E Airspace; Coleman, TX](https://www.indexdata.org/establishment-of-class-e-airspace-coleman-tx-2/)** — `2026-08-10` | `3 Pages`
@@ -586,7 +587,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-av
 - `[`2026-08225`]` **[Airworthiness Directives; Safran Helicopter Engines, S.A. (Type Certificate Previously Held by Turbomeca, S.A.) Engines](https://www.indexdata.org/airworthiness-directives-safran-helicopter-engines-s-a-type-certificate-previously-held-by-turbomeca-s-a-engines-2/)** — `2026-04-28` | `3 Pages`
 - `[`2026-08191`]` **[Amendment of Class E Airspace; Miami, FL](https://www.indexdata.org/amendment-of-class-e-airspace-miami-fl/)** — `2026-04-28` | `2 Pages`
 - `[`2026-08154`]` **[Airworthiness Directives; The Boeing Company Airplanes](https://www.indexdata.org/airworthiness-directives-the-boeing-company-airplanes-42/)** — `2026-04-27` | `3 Pages`
-- `[`2026-08106`]` **[Airworthiness Directives; Pratt & Whitney Engines](https://www.indexdata.org/airworthiness-directives-pratt-whitney-engines-2/)** — `2026-04-24` | `6 Pages`
 
 ### [Coast Guard](https://www.indexdata.org/united-states/coast-guard/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guard/](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
@@ -800,11 +800,12 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guar
 - `[`2026-08706`]` **[Safety Zone; Straits of Mackinac, Mackinaw City, MI](https://www.indexdata.org/safety-zone-straits-of-mackinac-mackinaw-city-mi-2/)** — `2026-05-05` | `3 Pages`
 - `[`2026-08705`]` **[Safety Zones; Annual Events in the Captain of the Port Detroit Zone](https://www.indexdata.org/safety-zones-annual-events-in-the-captain-of-the-port-detroit-zone-3/)** — `2026-05-05` | `3 Pages`
 - `[`2026-08699`]` **[Shipping Safety Fairways Along the Atlantic Coast](https://www.indexdata.org/shipping-safety-fairways-along-the-atlantic-coast/)** — `2026-05-05` | `2 Pages`
-- `[`2026-08120`]` **[Safety Zone; Cheboygan River, Black River, Indian River, Crooked River, Cheboygan, MI](https://www.indexdata.org/safety-zone-cheboygan-river-black-river-indian-river-crooked-river-cheboygan-mi/)** — `2026-04-27` | `2 Pages`
 
 ### [Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/environmental-protection-agency/](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
 
+- `[`2026-16331`]` **[Response to Clean Air Act Section 176A Petition From New Hampshire](https://www.indexdata.org/response-to-clean-air-act-section-176a-petition-from-new-hampshire/)** — `2026-08-11` | `13 Pages`
+- `[`2026-16330`]` **[Air Plan Approval; New Hampshire; Repeal of Motor Vehicle Inspection and Maintenance Program](https://www.indexdata.org/air-plan-approval-new-hampshire-repeal-of-motor-vehicle-inspection-and-maintenance-program/)** — `2026-08-11` | `5 Pages`
 - `[`2026-16123`]` **[2-Propenoic Acid, 2-Methyl-, Telomer With 1-Dodecanethiol, and 2-Methyloxirane Polymer With Oxirane Monoether With 1,2-Propanediol Mono(2-Methyl-2-Propenoate) in Pesticide Formulations; Exemption From the Requirement for a Tolerance](https://www.indexdata.org/2-propenoic-acid-2-methyl-telomer-with-1-dodecanethiol-and-2-methyloxirane-polymer-with-oxirane-monoether-with-12-propanediol-mono2-methyl-2-propenoate-in-pesticide-formulations-exemption-from/)** — `2026-08-07` | `4 Pages`
 - `[`2026-16120`]` **[Bacillus thuringiensis eCry1Gb.1Ig Protein; Exemption From the Requirement of a Pesticide Tolerance](https://www.indexdata.org/bacillus-thuringiensis-ecry1gb-1ig-protein-exemption-from-the-requirement-of-a-pesticide-tolerance/)** — `2026-08-07` | `4 Pages`
 - `[`2026-16083`]` **[Partial Approval and Partial Disapproval of Air Quality State Implementation Plans; Arizona; Prevention of Significant Deterioration Infrastructure Requirements for the 2012 Fine Particulate Matter National Ambient Air Quality Standard](https://www.indexdata.org/partial-approval-and-partial-disapproval-of-air-quality-state-implementation-plans-arizona-prevention-of-significant-deterioration-infrastructure-requirements-for-the-2012-fine-particulate-matter-na/)** — `2026-08-06` | `5 Pages`
@@ -1836,15 +1837,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/national-i
 - `[`US-NIST-nist.ams.100-78`]` **[Photopolymer additive manufacturing 2025 workshop report — building a unified vision from research to regulation](https://www.indexdata.org/photopolymer-additive-manufacturing-2025-workshop-report-building-a-unified-vision-from-research-to-regulation/)** — `2026-06-10` | `24 Pages`
 - `[`US-NIST-nist.sp.800-126r4`]` **[Technical specification for the security content automation protocol (SCAP) — SCAP version 1.4](https://www.indexdata.org/technical-specification-for-the-security-content-automation-protocol-scap-scap-version-1-4/)** — `2026-06-08` | `71 Pages`
 
-### [Occupational Safety and Health Administration](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/occupational-safety-and-health-administration/](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/) | [RSS Feed](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/feed/)
-
-- `[`2026-14839`]` **[1, 3-Butadiene](https://www.indexdata.org/1-3-butadiene/)** — `2026-07-22` | `2 Pages`
-- `[`2026-11126`]` **[1,2-dibromo-3-chloropropane; 1, 3-Butadiene; 13 Carcinogens (4-Nitrobiphenyl, etc.); Acrylonitrile; Asbestos; Benzene; Cadmium; Coke Oven Emissions; Cotton Dust; Ethylene Oxide; Formaldehyde; Inorganic Arsenic; Lead; Methylene Chloride; Methylenedianiline; Vinyl Chloride; Amending the Medical Evaluation Requirements in the Respiratory Protection Standard for Certain Types of Respirators; Safety Color Code for Marking Physical Hazards; Textiles; Sawmills; Safety Color Code for Marking Physical Hazards for Shipyard Employment; and Walking-Working Surfaces](https://www.indexdata.org/12-dibromo-3-chloropropane-1-3-butadiene-13-carcinogens-4-nitrobiphenyl-etc-acrylonitrile-asbestos-benzene-cadmium-coke-oven-emissions-cotton-dust-ethylene-oxide-formaldehyde-inorgani/)** — `2026-06-03` | `3 Pages`
-- `[`2026-11093`]` **[Amending the Medical Evaluation Requirements in the Respiratory Protection Standard for Certain Types of Respirators](https://www.indexdata.org/amending-the-medical-evaluation-requirements-in-the-respiratory-protection-standard-for-certain-types-of-respirators/)** — `2026-06-03` | `2 Pages`
-- `[`2026-08260`]` **[Open Fires in Marine Terminals](https://www.indexdata.org/open-fires-in-marine-terminals/)** — `2026-04-28` | `5 Pages`
-- `[`2026-08108`]` **[Puerto Rico State Plan; Operational Status Agreement; Change in Level of Federal Enforcement: Private Sector Employment on Federal Properties and Marine Construction Conducted by Private Sector Employees](https://www.indexdata.org/puerto-rico-state-plan-operational-status-agreement-change-in-level-of-federal-enforcement-private-sector-employment-on-federal-properties-and-marine-construction-conducted-by-private-sector-employ/)** — `2026-04-24` | `3 Pages`
-
 ### [Pension Benefit Guaranty Corporation](https://www.indexdata.org/united-states/pension-benefit-guaranty-corporation/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/pension-benefit-guaranty-corporation/](https://www.indexdata.org/united-states/pension-benefit-guaranty-corporation/) | [RSS Feed](https://www.indexdata.org/united-states/pension-benefit-guaranty-corporation/feed/)
 
@@ -1894,6 +1886,14 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/maritime-a
 - `[`2026-11313`]` **[Seamen's Claims; Administrative Action and Litigation](https://www.indexdata.org/seamens-claims-administrative-action-and-litigation/)** — `2026-06-05` | `9 Pages`
 - `[`2026-11269`]` **[Establishing United States Citizenship for MARAD Program Participation; Simplifying the Application Process](https://www.indexdata.org/establishing-united-states-citizenship-for-marad-program-participation-simplifying-the-application-process/)** — `2026-06-04` | `6 Pages`
 - `[`2026-11267`]` **[American Fisheries Act Program Update; Simplifying the Application Process](https://www.indexdata.org/american-fisheries-act-program-update-simplifying-the-application-process/)** — `2026-06-04` | `7 Pages`
+
+### [Occupational Safety and Health Administration](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/occupational-safety-and-health-administration/](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/) | [RSS Feed](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/feed/)
+
+- `[`2026-14839`]` **[1, 3-Butadiene](https://www.indexdata.org/1-3-butadiene/)** — `2026-07-22` | `2 Pages`
+- `[`2026-11126`]` **[1,2-dibromo-3-chloropropane; 1, 3-Butadiene; 13 Carcinogens (4-Nitrobiphenyl, etc.); Acrylonitrile; Asbestos; Benzene; Cadmium; Coke Oven Emissions; Cotton Dust; Ethylene Oxide; Formaldehyde; Inorganic Arsenic; Lead; Methylene Chloride; Methylenedianiline; Vinyl Chloride; Amending the Medical Evaluation Requirements in the Respiratory Protection Standard for Certain Types of Respirators; Safety Color Code for Marking Physical Hazards; Textiles; Sawmills; Safety Color Code for Marking Physical Hazards for Shipyard Employment; and Walking-Working Surfaces](https://www.indexdata.org/12-dibromo-3-chloropropane-1-3-butadiene-13-carcinogens-4-nitrobiphenyl-etc-acrylonitrile-asbestos-benzene-cadmium-coke-oven-emissions-cotton-dust-ethylene-oxide-formaldehyde-inorgani/)** — `2026-06-03` | `3 Pages`
+- `[`2026-11093`]` **[Amending the Medical Evaluation Requirements in the Respiratory Protection Standard for Certain Types of Respirators](https://www.indexdata.org/amending-the-medical-evaluation-requirements-in-the-respiratory-protection-standard-for-certain-types-of-respirators/)** — `2026-06-03` | `2 Pages`
+- `[`2026-08260`]` **[Open Fires in Marine Terminals](https://www.indexdata.org/open-fires-in-marine-terminals/)** — `2026-04-28` | `5 Pages`
 
 ### [Census Bureau](https://www.indexdata.org/united-states/census-bureau/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/census-bureau/](https://www.indexdata.org/united-states/census-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/census-bureau/feed/)
