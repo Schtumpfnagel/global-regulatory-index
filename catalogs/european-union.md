@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/european-union/feed/](https://www.indexdata.org/european-union/feed/)  
 **Wikidata Sovereign Entity:** [`Q458`](https://www.wikidata.org/wiki/Q458)  
 **Governing Open-Government Framework:** *Commission Decision 2011/833/EU*  
-**Total Indexed Dossiers in European Union:** `5,593` across `30` issuing authorities  
+**Total Indexed Dossiers in European Union:** `5,595` across `30` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](european-union-part-2.md) | [Part 3](european-union-part-3.md) | [Part 4](european-union-part-4.md)  
-**Last Automated Sync:** `2026-12-18 07:55 UTC`
+**Last Automated Sync:** `2026-12-18 09:17 UTC`
 
 ---
 
@@ -20,7 +20,7 @@
 - **[European Investment Fund (EIF)](https://www.indexdata.org/european-union/european-investment-fund-eif/)** (`447` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-investment-fund-eif/) | [RSS Feed](https://www.indexdata.org/european-union/european-investment-fund-eif/feed/)
 - **[European Medicines Agency (EMA)](https://www.indexdata.org/european-union/european-medicines-agency-ema/)** (`133` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-medicines-agency-ema/) | [RSS Feed](https://www.indexdata.org/european-union/european-medicines-agency-ema/feed/) | [Wikidata `Q130146`](https://www.wikidata.org/wiki/Q130146)
 - **[European Central Bank (ECB)](https://www.indexdata.org/european-union/european-central-bank-ecb/)** (`25` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-central-bank-ecb/) | [RSS Feed](https://www.indexdata.org/european-union/european-central-bank-ecb/feed/) | [Wikidata `Q8901`](https://www.wikidata.org/wiki/Q8901)
-- **[European Environment Agency (EEA)](https://www.indexdata.org/european-union/european-environment-agency-eea/)** (`21` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-environment-agency-eea/) | [RSS Feed](https://www.indexdata.org/european-union/european-environment-agency-eea/feed/) | [Wikidata `Q693152`](https://www.wikidata.org/wiki/Q693152)
+- **[European Environment Agency (EEA)](https://www.indexdata.org/european-union/european-environment-agency-eea/)** (`23` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-environment-agency-eea/) | [RSS Feed](https://www.indexdata.org/european-union/european-environment-agency-eea/feed/) | [Wikidata `Q693152`](https://www.wikidata.org/wiki/Q693152)
 - **[Court of Justice of the European Union](https://www.indexdata.org/european-union/court-of-justice-of-the-european-union/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/court-of-justice-of-the-european-union/) | [RSS Feed](https://www.indexdata.org/european-union/court-of-justice-of-the-european-union/feed/)
 - **[European Parliament and Council of the European Union](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-european-union/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-european-union/) | [RSS Feed](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-european-union/feed/)
 - **[General Court of the European Union](https://www.indexdata.org/european-union/general-court-of-the-european-union/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/general-court-of-the-european-union/) | [RSS Feed](https://www.indexdata.org/european-union/general-court-of-the-european-union/feed/)
@@ -46,7 +46,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 5,593)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 5,595)
 
 ### [European Commission](https://www.indexdata.org/european-union/european-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/european-union/european-commission/](https://www.indexdata.org/european-union/european-commission/) | [RSS Feed](https://www.indexdata.org/european-union/european-commission/feed/)
@@ -634,8 +634,6 @@ Canonical Authority Archive: [https://www.indexdata.org/european-union/european-
 - `[`CELEX-32026D0782`]` **[Commission Implementing Decision (EU) 2026/782 of 27 March 2026 amending Implementing Decision (EU) 2026/582 concerning certain emergency measures relating to foot and mouth disease in Cyprus (notified under document C(2026) 2171)](https://www.indexdata.org/commission-implementing-decision-eu-2026-782-of-27-march-2026-amending-implementing-decision-eu-2026-582-concerning-certain-emergency-measures-relating-to-foot-and-mouth-disease-in-cypru/)** — `2026-03-27` | `17 Pages`
 - `[`CELEX-32026D0739`]` **[Commission Implementing Decision (EU) 2026/739 of 27 March 2026 revoking the authorisation for the placing on the market of products containing, consisting of or produced from genetically modified maize MON 87419 and repealing Implementing Decision (EU) 2023/2134 (notified under document C(2026) 1997)](https://www.indexdata.org/commission-implementing-decision-eu-2026-739-of-27-march-2026-revoking-the-authorisation-for-the-placing-on-the-market-of-products-containing-consisting-of-or-produced-from-genetically-modifie/)** — `2026-03-27` | `2 Pages`
 - `[`CELEX-32026D0738`]` **[Commission Implementing Decision (EU) 2026/738 of 27 March 2026 revoking the authorisation for the placing on the market of products containing, consisting of or produced from genetically modified maize MON 87403 and repealing Implementing Decision (EU) 2019/1307 (notified under document C(2026) 2001)](https://www.indexdata.org/commission-implementing-decision-eu-2026-738-of-27-march-2026-revoking-the-authorisation-for-the-placing-on-the-market-of-products-containing-consisting-of-or-produced-from-genetically-modifie/)** — `2026-03-27` | `2 Pages`
-- `[`CELEX-32026R0772`]` **[Commission Implementing Regulation (EU) 2026/772 of 26 March 2026 amending Annexes V and XIV to Implementing Regulation (EU) 2021/404 as regards the entries for the United Kingdom and the United States in the lists of third countries, territories, or zones thereof authorised for the entry into the Union of consignments of poultry and germinal products of poultry, and of fresh meat of poultry and game birds](https://www.indexdata.org/commission-implementing-regulation-eu-2026-772-of-26-march-2026-amending-annexes-v-and-xiv-to-implementing-regulation-eu-2021-404-as-regards-the-entries-for-the-united-kingdom-and-t/)** — `2026-03-26` | `7 Pages`
-- `[`CELEX-32026R0767`]` **[Commission Implementing Regulation (EU) 2026/767 of 26 March 2026 amending Annexes I and II to Implementing Regulation (EU) 2023/594 laying down special disease control measures for African swine fever](https://www.indexdata.org/commission-implementing-regulation-eu-2026-767-of-26-march-2026-amending-annexes-i-and-ii-to-implementing-regulation-eu-2023-594-laying-down-special-disease-control-measures-for-afr/)** — `2026-03-26` | `71 Pages`
 
 ### [Council of the European Union](https://www.indexdata.org/european-union/council-of-the-european-union/)
 Canonical Authority Archive: [https://www.indexdata.org/european-union/council-of-the-european-union/](https://www.indexdata.org/european-union/council-of-the-european-union/) | [RSS Feed](https://www.indexdata.org/european-union/council-of-the-european-union/feed/)
@@ -1517,6 +1515,8 @@ Canonical Authority Archive: [https://www.indexdata.org/european-union/european-
 ### [European Environment Agency (EEA)](https://www.indexdata.org/european-union/european-environment-agency-eea/)
 Canonical Authority Archive: [https://www.indexdata.org/european-union/european-environment-agency-eea/](https://www.indexdata.org/european-union/european-environment-agency-eea/) | [RSS Feed](https://www.indexdata.org/european-union/european-environment-agency-eea/feed/)
 
+- `[`EEA-RPT-ESR22025C2BC2C`]` **[EEA Report: Environmental Statement Report 2025](https://www.indexdata.org/eea-report-environmental-statement-report-2025/)** — `2026-12-18` | `55 Pages`
+- `[`EEA-RPT-CRMIPW2D5F4E`]` **[EEA Report: Critical Raw Materials in Products Within Europe's Circular Economy](https://www.indexdata.org/eea-report-critical-raw-materials-in-products-within-europes-circular-economy/)** — `2026-12-18` | `113 Pages`
 - `[`EEA-RPT-SUGBIE02D261`]` **[EEA Report: Scaling Up Green Bonds in Europe](https://www.indexdata.org/eea-report-scaling-up-green-bonds-in-europe/)** — `2026-12-17` | `53 Pages`
 - `[`EEA-RPT-YPPIDF301A95`]` **[EEA Report: Young Peoples Participation in Democracy for Environment and Climate](https://www.indexdata.org/eea-report-young-peoples-participation-in-democracy-for-environment-and-climate/)** — `2026-12-14` | `56 Pages`
 - `[`EEA-RPT-MROPTT820248BBE8`]` **[EEA Report: Monitoring Report on Progress towards the 8th EAP Objectives 2026](https://www.indexdata.org/eea-report-monitoring-report-on-progress-towards-the-8th-eap-objectives-2026/)** — `2026-12-11` | `110 Pages`

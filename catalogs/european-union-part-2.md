@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/european-union/feed/](https://www.indexdata.org/european-union/feed/)  
 **Wikidata Sovereign Entity:** [`Q458`](https://www.wikidata.org/wiki/Q458)  
 **Governing Open-Government Framework:** *Commission Decision 2011/833/EU*  
-**Total Indexed Dossiers in European Union:** `5,593` across `30` issuing authorities  
+**Total Indexed Dossiers in European Union:** `5,595` across `30` issuing authorities  
 **Catalog Volumes:** [Part 1](european-union.md) | **[Part 2 (Current)]** | [Part 3](european-union-part-3.md) | [Part 4](european-union-part-4.md)  
-**Last Automated Sync:** `2026-12-18 07:55 UTC`
+**Last Automated Sync:** `2026-12-18 09:17 UTC`
 
 ---
 
@@ -20,7 +20,7 @@
 - **[European Investment Fund (EIF)](https://www.indexdata.org/european-union/european-investment-fund-eif/)** (`447` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-investment-fund-eif/) | [RSS Feed](https://www.indexdata.org/european-union/european-investment-fund-eif/feed/)
 - **[European Medicines Agency (EMA)](https://www.indexdata.org/european-union/european-medicines-agency-ema/)** (`133` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-medicines-agency-ema/) | [RSS Feed](https://www.indexdata.org/european-union/european-medicines-agency-ema/feed/) | [Wikidata `Q130146`](https://www.wikidata.org/wiki/Q130146)
 - **[European Central Bank (ECB)](https://www.indexdata.org/european-union/european-central-bank-ecb/)** (`25` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-central-bank-ecb/) | [RSS Feed](https://www.indexdata.org/european-union/european-central-bank-ecb/feed/) | [Wikidata `Q8901`](https://www.wikidata.org/wiki/Q8901)
-- **[European Environment Agency (EEA)](https://www.indexdata.org/european-union/european-environment-agency-eea/)** (`21` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-environment-agency-eea/) | [RSS Feed](https://www.indexdata.org/european-union/european-environment-agency-eea/feed/) | [Wikidata `Q693152`](https://www.wikidata.org/wiki/Q693152)
+- **[European Environment Agency (EEA)](https://www.indexdata.org/european-union/european-environment-agency-eea/)** (`23` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-environment-agency-eea/) | [RSS Feed](https://www.indexdata.org/european-union/european-environment-agency-eea/feed/) | [Wikidata `Q693152`](https://www.wikidata.org/wiki/Q693152)
 - **[Court of Justice of the European Union](https://www.indexdata.org/european-union/court-of-justice-of-the-european-union/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/court-of-justice-of-the-european-union/) | [RSS Feed](https://www.indexdata.org/european-union/court-of-justice-of-the-european-union/feed/)
 - **[European Parliament and Council of the European Union](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-european-union/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-european-union/) | [RSS Feed](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-european-union/feed/)
 - **[General Court of the European Union](https://www.indexdata.org/european-union/general-court-of-the-european-union/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/general-court-of-the-european-union/) | [RSS Feed](https://www.indexdata.org/european-union/general-court-of-the-european-union/feed/)
@@ -46,11 +46,13 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 5,593)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 5,595)
 
 ### [European Commission](https://www.indexdata.org/european-union/european-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/european-union/european-commission/](https://www.indexdata.org/european-union/european-commission/) | [RSS Feed](https://www.indexdata.org/european-union/european-commission/feed/)
 
+- `[`CELEX-32026R0772`]` **[Commission Implementing Regulation (EU) 2026/772 of 26 March 2026 amending Annexes V and XIV to Implementing Regulation (EU) 2021/404 as regards the entries for the United Kingdom and the United States in the lists of third countries, territories, or zones thereof authorised for the entry into the Union of consignments of poultry and germinal products of poultry, and of fresh meat of poultry and game birds](https://www.indexdata.org/commission-implementing-regulation-eu-2026-772-of-26-march-2026-amending-annexes-v-and-xiv-to-implementing-regulation-eu-2021-404-as-regards-the-entries-for-the-united-kingdom-and-t/)** — `2026-03-26` | `7 Pages`
+- `[`CELEX-32026R0767`]` **[Commission Implementing Regulation (EU) 2026/767 of 26 March 2026 amending Annexes I and II to Implementing Regulation (EU) 2023/594 laying down special disease control measures for African swine fever](https://www.indexdata.org/commission-implementing-regulation-eu-2026-767-of-26-march-2026-amending-annexes-i-and-ii-to-implementing-regulation-eu-2023-594-laying-down-special-disease-control-measures-for-afr/)** — `2026-03-26` | `71 Pages`
 - `[`CELEX-32026R0734`]` **[Commission Implementing Regulation (EU) 2026/734 of 26 March 2026 imposing a provisional anti-dumping duty on imports of yarns of polyamide originating in the People’s Republic of China](https://www.indexdata.org/commission-implementing-regulation-eu-2026-734-of-26-march-2026-imposing-a-provisional-anti-dumping-duty-on-imports-of-yarns-of-polyamide-originating-in-the-peoples-republic-of-china/)** — `2026-03-26` | `42 Pages`
 - `[`CELEX-32026R0722`]` **[Commission Implementing Regulation (EU) 2026/722 of 26 March 2026 amending the implementing technical standards laid down in Implementing Regulation (EU) 2024/3172 as regards the implementation and use by institutions, other than small and non-complex institutions, of the EBA single access point for their disclosures](https://www.indexdata.org/commission-implementing-regulation-eu-2026-722-of-26-march-2026-amending-the-implementing-technical-standards-laid-down-in-implementing-regulation-eu-2024-3172-as-regards-the-implementat/)** — `2026-03-26` | `4 Pages`
 - `[`CELEX-32026R0716`]` **[Commission Implementing Regulation (EU) 2026/716 of 26 March 2026 correcting Implementing Regulation (EU) 2025/2328 amending Implementing Regulation (EU) 2021/328 imposing a definitive countervailing duty on imports of certain continuous glass fibre products originating in the People’s Republic of China following a partial interim review, limited to injury and correcting Implementing Regulation (EU) 2025/2337 amending Implementing Regulation (EU) 2023/1452 imposing a definitive anti-dumping duty on imports of certain continuous glass fibre products originating in the People’s Republic of China following a full interim review](https://www.indexdata.org/commission-implementing-regulation-eu-2026-716-of-26-march-2026-correcting-implementing-regulation-eu-2025-2328-amending-implementing-regulation-eu-2021-328-imposing-a-definitive/)** — `2026-03-26` | `5 Pages`
@@ -1207,8 +1209,6 @@ Canonical Authority Archive: [https://www.indexdata.org/european-union/european-
 - `[`EIB-PIPE-20090001_eia2_en`]` **[EIB Project Environmental Assessment: 20090001 Eia2](https://www.indexdata.org/eib-project-environmental-assessment-20090001-eia2/)** — `2025-04-15` | `29 Pages`
 - `[`EIB-PIPE-20090001_eia1_en`]` **[EIB Project Environmental Assessment: 20090001 Eia1](https://www.indexdata.org/eib-project-environmental-assessment-20090001-eia1/)** — `2025-04-15` | `29 Pages`
 - `[`EIB-PIPE-20090001_eia12_en`]` **[EIB Project Environmental Assessment: 20090001 Eia12](https://www.indexdata.org/eib-project-environmental-assessment-20090001-eia12/)** — `2025-04-15` | `36 Pages`
-- `[`EIB-PIPE-20090001_eia11_en`]` **[EIB Project Environmental Assessment: 20090001 Eia11](https://www.indexdata.org/eib-project-environmental-assessment-20090001-eia11/)** — `2025-04-15` | `29 Pages`
-- `[`EIB-PIPE-20090001_eia10_en`]` **[EIB Project Environmental Assessment: 20090001 Eia10](https://www.indexdata.org/eib-project-environmental-assessment-20090001-eia10/)** — `2025-04-15` | `13 Pages`
 
 ### [Council of the European Union](https://www.indexdata.org/european-union/council-of-the-european-union/)
 Canonical Authority Archive: [https://www.indexdata.org/european-union/council-of-the-european-union/](https://www.indexdata.org/european-union/council-of-the-european-union/) | [RSS Feed](https://www.indexdata.org/european-union/council-of-the-european-union/feed/)
