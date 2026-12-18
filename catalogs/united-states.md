@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,557` across `264` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,559` across `264` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md) | [Part 12](united-states-part-12.md)  
-**Last Automated Sync:** `2026-12-18 12:15 UTC`
+**Last Automated Sync:** `2026-12-18 13:26 UTC`
 
 ---
 
@@ -17,7 +17,7 @@
 - **[Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)** (`1,892` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,201` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`920` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`566` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`568` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`539` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`319` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
@@ -280,7 +280,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,557)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,559)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -371,6 +371,8 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-
 - `[`US-BILLS-119hr1612enr`]` **[H.R. 1612 (ENR) - Flatside Wilderness Additions Act](https://www.indexdata.org/h-r-1612-enr-flatside-wilderness-additions-act/)** — `2026-12-01` | `2 Pages`
 - `[`US-BILLS-119hr1493enr`]` **[H.R. 1493 (ENR) - Dennis John Benigno Traumatic Brain Injury Program Reauthorization Act of 2026](https://www.indexdata.org/h-r-1493-enr-dennis-john-benigno-traumatic-brain-injury-program-reauthorization-act-of-2026/)** — `2026-12-01` | `4 Pages`
 - `[`US-BILLS-119hr1493eas`]` **[H.R. 1493 (EAS) - Dennis John Benigno Traumatic Brain Injury Program Reauthorization Act of 2026](https://www.indexdata.org/h-r-1493-eas-dennis-john-benigno-traumatic-brain-injury-program-reauthorization-act-of-2026/)** — `2026-12-01` | `12 Pages`
+- `[`US-BILLS-119hr11564ih`]` **[H.R. 11564 (IH) - Panama Canal Zone Veterans Act of 2026](https://www.indexdata.org/h-r-11564-ih-panama-canal-zone-veterans-act-of-2026/)** — `2026-12-01` | `5 Pages`
+- `[`US-BILLS-119hr11556ih`]` **[H.R. 11556 (IH) - Stopping Widespread Illegal Network Deception and Limiting Exploitation Act](https://www.indexdata.org/h-r-11556-ih-stopping-widespread-illegal-network-deception-and-limiting-exploitation-act/)** — `2026-12-01` | `5 Pages`
 - `[`US-BILLS-119hr11555ih`]` **[H.R. 11555 (IH) - Heart Event Avoidance, Research, and Treatment Foundation Act](https://www.indexdata.org/h-r-11555-ih-heart-event-avoidance-research-and-treatment-foundation-act/)** — `2026-12-01` | `9 Pages`
 - `[`US-BILLS-119hr11540ih`]` **[H.R. 11540 (IH) - Creating Access to Residency Education Act of 2026](https://www.indexdata.org/h-r-11540-ih-creating-access-to-residency-education-act-of-2026/)** — `2026-12-01` | `4 Pages`
 - `[`US-BILLS-119hr11477ih`]` **[H.R. 11477 (IH) - Russian Satellite Threat Assessment and Sanctions Act of 2026](https://www.indexdata.org/h-r-11477-ih-russian-satellite-threat-assessment-and-sanctions-act-of-2026/)** — `2026-12-01` | `16 Pages`
@@ -761,8 +763,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-depart
 - `[`US-DOE-OSTI-17426775`]` **[High temperature X-ray sensing by 4H-SiC Schottky diodes](https://www.indexdata.org/high-temperature-x-ray-sensing-by-4h-sic-schottky-diodes/)** — `2026-11-02` | `6 Pages`
 - `[`US-DOE-OSTI-17426077`]` **[Nb3Sn superconducting radiofrequency cavity fabricated by sputter deposition from a stoichiometric target](https://www.indexdata.org/nb3sn-superconducting-radiofrequency-cavity-fabricated-by-sputter-deposition-from-a-stoichiometric-target/)** — `2026-11-02` | `43 Pages`
 - `[`US-DOE-OSTI-3704527`]` **[Calibration and performance of germanium high voltage detectors for SuperCDMS SNOLAB](https://www.indexdata.org/calibration-and-performance-of-germanium-high-voltage-detectors-for-supercdms-snolab/)** — `2026-11-01` | `13 Pages`
-- `[`US-DOE-OSTI-3633837`]` **[Ensemble Kalman filter for data assimilation coupled with low-resolution computations techniques applied in fluid dynamics](https://www.indexdata.org/ensemble-kalman-filter-for-data-assimilation-coupled-with-low-resolution-computations-techniques-applied-in-fluid-dynamics/)** — `2026-11-01` | `34 Pages`
-- `[`US-DOE-OSTI-3520936`]` **[Measuring success: A refined methodology for estimating long-term continuous improvement](https://www.indexdata.org/measuring-success-a-refined-methodology-for-estimating-long-term-continuous-improvement/)** — `2026-11-01` | `24 Pages`
 
 ### [United States Senate](https://www.indexdata.org/united-states/united-states-senate/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/united-states-senate/](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)

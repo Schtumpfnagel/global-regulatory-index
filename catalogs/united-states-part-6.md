@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,557` across `264` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,559` across `264` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | **[Part 6 (Current)]** | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md) | [Part 12](united-states-part-12.md)  
-**Last Automated Sync:** `2026-12-18 12:15 UTC`
+**Last Automated Sync:** `2026-12-18 13:26 UTC`
 
 ---
 
@@ -17,7 +17,7 @@
 - **[Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)** (`1,892` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,201` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`920` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`566` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`568` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`539` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`319` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
@@ -280,7 +280,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 7,501–9,000 of 16,557)
+## Indexed Statutory & Regulatory Dossiers (Records 7,501–9,000 of 16,559)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
@@ -1480,6 +1480,31 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-hi
 - `[`2025-06664`]` **[National Performance Management Measures; Assessing Performance of the National Highway System, Greenhouse Gas Emissions Measure](https://www.indexdata.org/national-performance-management-measures-assessing-performance-of-the-national-highway-system-greenhouse-gas-emissions-measure/)** — `2025-04-18` | `4 Pages`
 - `[`2025-00323`]` **[Asset Management Plans; Management and Monitoring Systems](https://www.indexdata.org/asset-management-plans-management-and-monitoring-systems/)** — `2025-01-21` | `2 Pages`
 
+### [Federal Railroad Administration](https://www.indexdata.org/united-states/federal-railroad-administration/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-railroad-administration/](https://www.indexdata.org/united-states/federal-railroad-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-railroad-administration/feed/)
+
+- `[`2025-12152`]` **[Administrative Updates to the Occupational Safety and Health in the Locomotive Cab Regulations](https://www.indexdata.org/administrative-updates-to-the-occupational-safety-and-health-in-the-locomotive-cab-regulations/)** — `2025-07-01` | `3 Pages`
+- `[`2025-12151`]` **[Administrative Updates to the Railroad Communications Regulations](https://www.indexdata.org/administrative-updates-to-the-railroad-communications-regulations/)** — `2025-07-01` | `3 Pages`
+- `[`2025-12147`]` **[Administrative Updates to the Use of Locomotive Horns at Public Highway-Rail Grade Crossings Regulations](https://www.indexdata.org/administrative-updates-to-the-use-of-locomotive-horns-at-public-highway-rail-grade-crossings-regulations/)** — `2025-07-01` | `4 Pages`
+- `[`2025-12146`]` **[Administrative Updates to the Railroad Locomotive Safety Standards Regulations](https://www.indexdata.org/administrative-updates-to-the-railroad-locomotive-safety-standards-regulations/)** — `2025-07-01` | `2 Pages`
+- `[`2025-12145`]` **[Administrative Updates to the Steam Locomotive Inspection and Maintenance Standards Regulations](https://www.indexdata.org/administrative-updates-to-the-steam-locomotive-inspection-and-maintenance-standards-regulations/)** — `2025-07-01` | `4 Pages`
+- `[`2025-12138`]` **[Administrative Updates to the Safety Glazing Standards Regulations](https://www.indexdata.org/administrative-updates-to-the-safety-glazing-standards-regulations/)** — `2025-07-01` | `3 Pages`
+- `[`2025-12136`]` **[Administrative Updates to the Rear End Marking Device-Passenger, Commuter and Freight Trains Regulations](https://www.indexdata.org/administrative-updates-to-the-rear-end-marking-device-passenger-commuter-and-freight-trains-regulations/)** — `2025-07-01` | `3 Pages`
+- `[`2025-12135`]` **[Administrative Updates to the Railroad Accidents/Incidents: Reports Classification, and Investigations Regulations](https://www.indexdata.org/administrative-updates-to-the-railroad-accidents-incidents-reports-classification-and-investigations-regulations/)** — `2025-07-01` | `3 Pages`
+- `[`2025-12134`]` **[Administrative Updates to the Reflectorization of Rail Freight Rolling Stock Regulations](https://www.indexdata.org/administrative-updates-to-the-reflectorization-of-rail-freight-rolling-stock-regulations/)** — `2025-07-01` | `2 Pages`
+- `[`2025-12133`]` **[Administrative Updates to the Passenger Train Employee Hours of Service; Recordkeeping and Reporting; Sleeping Quarters Regulations](https://www.indexdata.org/administrative-updates-to-the-passenger-train-employee-hours-of-service-recordkeeping-and-reporting-sleeping-quarters-regulations/)** — `2025-07-01` | `2 Pages`
+- `[`2025-12129`]` **[Administrative Updates to the Federal Railroad Administration's State Safety Participation Regulations](https://www.indexdata.org/administrative-updates-to-the-federal-railroad-administrations-state-safety-participation-regulations/)** — `2025-07-01` | `5 Pages`
+- `[`2025-12126`]` **[Administrative Updates to the Federal Railroad Administration's Track Safety Standards](https://www.indexdata.org/administrative-updates-to-the-federal-railroad-administrations-track-safety-standards/)** — `2025-07-01` | `3 Pages`
+- `[`2025-12125`]` **[Administrative Updates to the Federal Railroad Administration's Rules of Practice](https://www.indexdata.org/administrative-updates-to-the-federal-railroad-administrations-rules-of-practice/)** — `2025-07-01` | `2 Pages`
+- `[`2025-12124`]` **[Amendments to the Federal Railroad Administration's Procedures for Service of Documents in Railroad Safety Enforcement Proceedings](https://www.indexdata.org/amendments-to-the-federal-railroad-administrations-procedures-for-service-of-documents-in-railroad-safety-enforcement-proceedings-2/)** — `2025-07-01` | `11 Pages`
+- `[`2025-12123`]` **[Prosecutorial Discretion of Enforcement Attorneys](https://www.indexdata.org/prosecutorial-discretion-of-enforcement-attorneys-2/)** — `2025-07-01` | `4 Pages`
+- `[`2025-12120`]` **[Administrative Updates to the Federal Railroad Administration's Railroad Operating Practices Regulations](https://www.indexdata.org/administrative-updates-to-the-federal-railroad-administrations-railroad-operating-practices-regulations/)** — `2025-07-01` | `3 Pages`
+- `[`2025-12111`]` **[Administrative Updates to the Federal Railroad Administration's Control of Alcohol and Drug Use Regulations](https://www.indexdata.org/administrative-updates-to-the-federal-railroad-administrations-control-of-alcohol-and-drug-use-regulations/)** — `2025-07-01` | `3 Pages`
+- `[`2025-12110`]` **[Administrative Updates to the Federal Railroad Administration's Railroad Freight Car Safety Standards](https://www.indexdata.org/administrative-updates-to-the-federal-railroad-administrations-railroad-freight-car-safety-standards/)** — `2025-07-01` | `2 Pages`
+- `[`2025-12105`]` **[Administrative Updates to the Federal Railroad Administration's Special Notice and Emergency Order Procedures: Railroad Track, Locomotive, and Equipment](https://www.indexdata.org/administrative-updates-to-the-federal-railroad-administrations-special-notice-and-emergency-order-procedures-railroad-track-locomotive-and-equipment/)** — `2025-07-01` | `3 Pages`
+- `[`2025-12104`]` **[Repealing Outdated Railroad Workplace Safety Requirements and Making Other Improvements](https://www.indexdata.org/repealing-outdated-railroad-workplace-safety-requirements-and-making-other-improvements-2/)** — `2025-07-01` | `5 Pages`
+- `[`2025-12103`]` **[Administrative Updates to the Federal Railroad Administration's Railroad Workplace Safety Regulations](https://www.indexdata.org/administrative-updates-to-the-federal-railroad-administrations-railroad-workplace-safety-regulations/)** — `2025-07-01` | `3 Pages`
+
 ### [Nuclear Regulatory Commission](https://www.indexdata.org/united-states/nuclear-regulatory-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/nuclear-regulatory-commission/](https://www.indexdata.org/united-states/nuclear-regulatory-commission/) | [RSS Feed](https://www.indexdata.org/united-states/nuclear-regulatory-commission/feed/)
 
@@ -1504,29 +1529,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/nuclear-re
 - `[`2025-02208`]` **[List of Approved Spent Fuel Storage Casks: Holtec International HI-STORM UMAX Canister Storage System, Certificate of Compliance No. 1040, Revision 1 to Amendment Nos. 0 Through 2](https://www.indexdata.org/list-of-approved-spent-fuel-storage-casks-holtec-international-hi-storm-umax-canister-storage-system-certificate-of-compliance-no-1040-revision-1-to-amendment-nos-0-through-2-2/)** — `2025-02-04` | `5 Pages`
 - `[`2025-02036`]` **[Draft Regulatory Guide: Acceptability of ASME Code, Section III, Division 5, “High Temperature Reactors”](https://www.indexdata.org/draft-regulatory-guide-acceptability-of-asme-code-section-iii-division-5-high-temperature-reactors/)** — `2025-02-03` | `2 Pages`
 - `[`2025-02065`]` **[Regulatory Guides: Criteria for Power Systems for Nuclear Power Plants and Criteria for the Protection of Class 1E Power Systems and Equipment for Nuclear Power Plants](https://www.indexdata.org/regulatory-guides-criteria-for-power-systems-for-nuclear-power-plants-and-criteria-for-the-protection-of-class-1e-power-systems-and-equipment-for-nuclear-power-plants/)** — `2025-01-31` | `2 Pages`
-
-### [Federal Railroad Administration](https://www.indexdata.org/united-states/federal-railroad-administration/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-railroad-administration/](https://www.indexdata.org/united-states/federal-railroad-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-railroad-administration/feed/)
-
-- `[`2025-12147`]` **[Administrative Updates to the Use of Locomotive Horns at Public Highway-Rail Grade Crossings Regulations](https://www.indexdata.org/administrative-updates-to-the-use-of-locomotive-horns-at-public-highway-rail-grade-crossings-regulations/)** — `2025-07-01` | `4 Pages`
-- `[`2025-12146`]` **[Administrative Updates to the Railroad Locomotive Safety Standards Regulations](https://www.indexdata.org/administrative-updates-to-the-railroad-locomotive-safety-standards-regulations/)** — `2025-07-01` | `2 Pages`
-- `[`2025-12145`]` **[Administrative Updates to the Steam Locomotive Inspection and Maintenance Standards Regulations](https://www.indexdata.org/administrative-updates-to-the-steam-locomotive-inspection-and-maintenance-standards-regulations/)** — `2025-07-01` | `4 Pages`
-- `[`2025-12138`]` **[Administrative Updates to the Safety Glazing Standards Regulations](https://www.indexdata.org/administrative-updates-to-the-safety-glazing-standards-regulations/)** — `2025-07-01` | `3 Pages`
-- `[`2025-12136`]` **[Administrative Updates to the Rear End Marking Device-Passenger, Commuter and Freight Trains Regulations](https://www.indexdata.org/administrative-updates-to-the-rear-end-marking-device-passenger-commuter-and-freight-trains-regulations/)** — `2025-07-01` | `3 Pages`
-- `[`2025-12135`]` **[Administrative Updates to the Railroad Accidents/Incidents: Reports Classification, and Investigations Regulations](https://www.indexdata.org/administrative-updates-to-the-railroad-accidents-incidents-reports-classification-and-investigations-regulations/)** — `2025-07-01` | `3 Pages`
-- `[`2025-12134`]` **[Administrative Updates to the Reflectorization of Rail Freight Rolling Stock Regulations](https://www.indexdata.org/administrative-updates-to-the-reflectorization-of-rail-freight-rolling-stock-regulations/)** — `2025-07-01` | `2 Pages`
-- `[`2025-12133`]` **[Administrative Updates to the Passenger Train Employee Hours of Service; Recordkeeping and Reporting; Sleeping Quarters Regulations](https://www.indexdata.org/administrative-updates-to-the-passenger-train-employee-hours-of-service-recordkeeping-and-reporting-sleeping-quarters-regulations/)** — `2025-07-01` | `2 Pages`
-- `[`2025-12129`]` **[Administrative Updates to the Federal Railroad Administration's State Safety Participation Regulations](https://www.indexdata.org/administrative-updates-to-the-federal-railroad-administrations-state-safety-participation-regulations/)** — `2025-07-01` | `5 Pages`
-- `[`2025-12126`]` **[Administrative Updates to the Federal Railroad Administration's Track Safety Standards](https://www.indexdata.org/administrative-updates-to-the-federal-railroad-administrations-track-safety-standards/)** — `2025-07-01` | `3 Pages`
-- `[`2025-12125`]` **[Administrative Updates to the Federal Railroad Administration's Rules of Practice](https://www.indexdata.org/administrative-updates-to-the-federal-railroad-administrations-rules-of-practice/)** — `2025-07-01` | `2 Pages`
-- `[`2025-12124`]` **[Amendments to the Federal Railroad Administration's Procedures for Service of Documents in Railroad Safety Enforcement Proceedings](https://www.indexdata.org/amendments-to-the-federal-railroad-administrations-procedures-for-service-of-documents-in-railroad-safety-enforcement-proceedings-2/)** — `2025-07-01` | `11 Pages`
-- `[`2025-12123`]` **[Prosecutorial Discretion of Enforcement Attorneys](https://www.indexdata.org/prosecutorial-discretion-of-enforcement-attorneys-2/)** — `2025-07-01` | `4 Pages`
-- `[`2025-12120`]` **[Administrative Updates to the Federal Railroad Administration's Railroad Operating Practices Regulations](https://www.indexdata.org/administrative-updates-to-the-federal-railroad-administrations-railroad-operating-practices-regulations/)** — `2025-07-01` | `3 Pages`
-- `[`2025-12111`]` **[Administrative Updates to the Federal Railroad Administration's Control of Alcohol and Drug Use Regulations](https://www.indexdata.org/administrative-updates-to-the-federal-railroad-administrations-control-of-alcohol-and-drug-use-regulations/)** — `2025-07-01` | `3 Pages`
-- `[`2025-12110`]` **[Administrative Updates to the Federal Railroad Administration's Railroad Freight Car Safety Standards](https://www.indexdata.org/administrative-updates-to-the-federal-railroad-administrations-railroad-freight-car-safety-standards/)** — `2025-07-01` | `2 Pages`
-- `[`2025-12105`]` **[Administrative Updates to the Federal Railroad Administration's Special Notice and Emergency Order Procedures: Railroad Track, Locomotive, and Equipment](https://www.indexdata.org/administrative-updates-to-the-federal-railroad-administrations-special-notice-and-emergency-order-procedures-railroad-track-locomotive-and-equipment/)** — `2025-07-01` | `3 Pages`
-- `[`2025-12104`]` **[Repealing Outdated Railroad Workplace Safety Requirements and Making Other Improvements](https://www.indexdata.org/repealing-outdated-railroad-workplace-safety-requirements-and-making-other-improvements-2/)** — `2025-07-01` | `5 Pages`
-- `[`2025-12103`]` **[Administrative Updates to the Federal Railroad Administration's Railroad Workplace Safety Regulations](https://www.indexdata.org/administrative-updates-to-the-federal-railroad-administrations-railroad-workplace-safety-regulations/)** — `2025-07-01` | `3 Pages`
 
 ### [Postal Service](https://www.indexdata.org/united-states/postal-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/postal-service/](https://www.indexdata.org/united-states/postal-service/) | [RSS Feed](https://www.indexdata.org/united-states/postal-service/feed/)
@@ -1782,15 +1784,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/consumer-p
 - `[`2025-01658`]` **[Safety Standard for Play Yards](https://www.indexdata.org/safety-standard-for-play-yards/)** — `2025-01-29` | `7 Pages`
 - `[`2025-01277`]` **[Notice of Availability and Request for Comment: Revision to the Voluntary Standard for Stationary Activity Centers](https://www.indexdata.org/notice-of-availability-and-request-for-comment-revision-to-the-voluntary-standard-for-stationary-activity-centers/)** — `2025-01-21` | `2 Pages`
 
-### [Federal Trade Commission](https://www.indexdata.org/united-states/federal-trade-commission/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-trade-commission/](https://www.indexdata.org/united-states/federal-trade-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-trade-commission/feed/)
-
-- `[`2025-05904`]` **[Children's Online Privacy Protection Rule](https://www.indexdata.org/childrens-online-privacy-protection-rule/)** — `2025-04-22` | `66 Pages`
-- `[`2025-04295`]` **[Petition for Rulemaking of American Apparel & Footwear Association](https://www.indexdata.org/petition-for-rulemaking-of-american-apparel-footwear-association/)** — `2025-03-19` | `2 Pages`
-- `[`2025-02022`]` **[Petition for Rulemaking of Central Office of Reform and Efficiency (Rules of Practice)](https://www.indexdata.org/petition-for-rulemaking-of-central-office-of-reform-and-efficiency-rules-of-practice/)** — `2025-01-31` | `2 Pages`
-- `[`2025-00634`]` **[Petition for Rulemaking of Central Office of Reform and Efficiency (Negative Option Rule)](https://www.indexdata.org/petition-for-rulemaking-of-central-office-of-reform-and-efficiency-negative-option-rule/)** — `2025-01-21` | `2 Pages`
-- `[`2025-01361`]` **[Adjustments to Civil Penalty Amounts](https://www.indexdata.org/adjustments-to-civil-penalty-amounts/)** — `2025-01-17` | `3 Pages`
-
 ### [Food and Nutrition Service](https://www.indexdata.org/united-states/food-and-nutrition-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/food-and-nutrition-service/](https://www.indexdata.org/united-states/food-and-nutrition-service/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-nutrition-service/feed/)
 
@@ -1841,6 +1834,14 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-re
 - `[`2025-08221`]` **[Curing Missed Loan Payments](https://www.indexdata.org/curing-missed-loan-payments-2/)** — `2025-05-12` | `2 Pages`
 - `[`2025-07977`]` **[Method of Correcting Errors Involving Retired Lifecycle Funds](https://www.indexdata.org/method-of-correcting-errors-involving-retired-lifecycle-funds-2/)** — `2025-05-08` | `2 Pages`
 - `[`2025-04913`]` **[Methodology for Calculating Earnings on Court-Ordered Payments](https://www.indexdata.org/methodology-for-calculating-earnings-on-court-ordered-payments/)** — `2025-03-24` | `2 Pages`
+
+### [Federal Trade Commission](https://www.indexdata.org/united-states/federal-trade-commission/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-trade-commission/](https://www.indexdata.org/united-states/federal-trade-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-trade-commission/feed/)
+
+- `[`2025-05904`]` **[Children's Online Privacy Protection Rule](https://www.indexdata.org/childrens-online-privacy-protection-rule/)** — `2025-04-22` | `66 Pages`
+- `[`2025-04295`]` **[Petition for Rulemaking of American Apparel & Footwear Association](https://www.indexdata.org/petition-for-rulemaking-of-american-apparel-footwear-association/)** — `2025-03-19` | `2 Pages`
+- `[`2025-02022`]` **[Petition for Rulemaking of Central Office of Reform and Efficiency (Rules of Practice)](https://www.indexdata.org/petition-for-rulemaking-of-central-office-of-reform-and-efficiency-rules-of-practice/)** — `2025-01-31` | `2 Pages`
+- `[`2025-00634`]` **[Petition for Rulemaking of Central Office of Reform and Efficiency (Negative Option Rule)](https://www.indexdata.org/petition-for-rulemaking-of-central-office-of-reform-and-efficiency-negative-option-rule/)** — `2025-01-21` | `2 Pages`
 
 ### [Health and Human Services Department](https://www.indexdata.org/united-states/health-and-human-services-department/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/health-and-human-services-department/](https://www.indexdata.org/united-states/health-and-human-services-department/) | [RSS Feed](https://www.indexdata.org/united-states/health-and-human-services-department/feed/)
@@ -2126,11 +2127,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/national-r
 Canonical Authority Archive: [https://www.indexdata.org/united-states/office-of-the-assistant-secretary-for-administration-and-management/](https://www.indexdata.org/united-states/office-of-the-assistant-secretary-for-administration-and-management/) | [RSS Feed](https://www.indexdata.org/united-states/office-of-the-assistant-secretary-for-administration-and-management/feed/)
 
 - `[`2025-11847`]` **[Obsolete Grant and Contract Regulations](https://www.indexdata.org/obsolete-grant-and-contract-regulations-2/)** — `2025-07-01` | `3 Pages`
-
-### [Office of the Attorney General](https://www.indexdata.org/united-states/office-of-the-attorney-general/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/office-of-the-attorney-general/](https://www.indexdata.org/united-states/office-of-the-attorney-general/) | [RSS Feed](https://www.indexdata.org/united-states/office-of-the-attorney-general/feed/)
-
-- `[`2025-01339`]` **[Office of Legal Policy](https://www.indexdata.org/office-of-legal-policy/)** — `2025-01-17` | `2 Pages`
 
 ### [Office of the Secretary of the Treasury](https://www.indexdata.org/united-states/office-of-the-secretary-of-the-treasury/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/office-of-the-secretary-of-the-treasury/](https://www.indexdata.org/united-states/office-of-the-secretary-of-the-treasury/) | [RSS Feed](https://www.indexdata.org/united-states/office-of-the-secretary-of-the-treasury/feed/)

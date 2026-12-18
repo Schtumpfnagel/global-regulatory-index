@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `4,515` across `130` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `4,521` across `130` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-kingdom-part-2.md) | [Part 3](united-kingdom-part-3.md) | [Part 4](united-kingdom-part-4.md)  
-**Last Automated Sync:** `2026-12-18 12:15 UTC`
+**Last Automated Sync:** `2026-12-18 13:26 UTC`
 
 ---
 
@@ -16,7 +16,7 @@
 - **[HM Government Legislation](https://www.indexdata.org/united-kingdom/hm-government-legislation/)** (`501` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-government-legislation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government-legislation/feed/)
 - **[HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)** (`461` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
 - **[HM Treasury](https://www.indexdata.org/united-kingdom/hm-treasury/)** (`319` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-treasury/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-treasury/feed/)
-- **[Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)** (`288` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
+- **[Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)** (`294` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
 - **[Ministry of Housing, Communities and Local Government](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/)** (`218` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/feed/)
 - **[Department for Transport](https://www.indexdata.org/united-kingdom/department-for-transport/)** (`208` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-transport/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-transport/feed/)
 - **[Department for Education](https://www.indexdata.org/united-kingdom/department-for-education/)** (`191` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-education/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-education/feed/)
@@ -146,7 +146,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 4,515)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 4,521)
 
 ### [HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
@@ -389,6 +389,12 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts
 ### [Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
 
+- `[`UK-JUD-134792`]` **[Courts and Tribunals Judiciary: Enkeleda Basha- Prevention of Future Deaths Report- 2026-0500](https://www.indexdata.org/courts-and-tribunals-judiciary-enkeleda-basha-prevention-of-future-deaths-report-2026-0500/)** — `2026-12-18` | `8 Pages`
+- `[`UK-JUD-134791`]` **[Courts and Tribunals Judiciary: 2026-0500- Response from Mid and South Essex NHS Foundation Trust](https://www.indexdata.org/courts-and-tribunals-judiciary-2026-0500-response-from-mid-and-south-essex-nhs-foundation-trust/)** — `2026-12-18` | `6 Pages`
+- `[`UK-JUD-134790`]` **[Courts and Tribunals Judiciary: 2026-0500- Response from Essex County Council](https://www.indexdata.org/courts-and-tribunals-judiciary-2026-0500-response-from-essex-county-council/)** — `2026-12-18` | `6 Pages`
+- `[`UK-JUD-134784`]` **[Courts and Tribunals Judiciary: 2026-0470 – Response from UK Health House](https://www.indexdata.org/courts-and-tribunals-judiciary-2026-0470-response-from-uk-health-house/)** — `2026-12-18` | `3 Pages`
+- `[`UK-JUD-134783`]` **[Courts and Tribunals Judiciary: 2026-0470 – Response from Department of Health and Social Care](https://www.indexdata.org/courts-and-tribunals-judiciary-2026-0470-response-from-department-of-health-and-social-care/)** — `2026-12-18` | `3 Pages`
+- `[`UK-JUD-134782`]` **[Courts and Tribunals Judiciary: Joseph Robinson – Prevention of Future Deaths Report – 2026-0470_Published](https://www.indexdata.org/courts-and-tribunals-judiciary-joseph-robinson-prevention-of-future-deaths-report-2026-0470_published/)** — `2026-12-18` | `3 Pages`
 - `[`UK-JUD-134766`]` **[Courts and Tribunals Judiciary: R v Nwankwo 2026 EWCA Crim 1666](https://www.indexdata.org/courts-and-tribunals-judiciary-r-v-nwankwo-2026-ewca-crim-1666/)** — `2026-12-18` | `33 Pages`
 - `[`UK-JUD-134764`]` **[Courts and Tribunals Judiciary: Meta-v-Ofcom 2026 EWHC 3376 (Admin) Judgment Summary](https://www.indexdata.org/courts-and-tribunals-judiciary-meta-v-ofcom-2026-ewhc-3376-admin-judgment-summary/)** — `2026-12-18` | `4 Pages`
 - `[`UK-JUD-134763`]` **[Courts and Tribunals Judiciary: Meta-v-Ofcom 2026 EWHC 3376 (Admin) FINAL](https://www.indexdata.org/courts-and-tribunals-judiciary-meta-v-ofcom-2026-ewhc-3376-admin-final/)** — `2026-12-18` | `67 Pages`
@@ -1566,19 +1572,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 - `[`UKSI-2026-1226`]` **[The State Pension Debits and Credits (Revaluation) Order 2026](https://www.indexdata.org/the-state-pension-debits-and-credits-revaluation-order-2026/)** — `2026-11-23` | `4 Pages`
 - `[`UKSI-2026-1225`]` **[The State Pension Revaluation for Transitional Pensions Order 2026](https://www.indexdata.org/the-state-pension-revaluation-for-transitional-pensions-order-2026/)** — `2026-11-23` | `4 Pages`
 
-### [Department of Health and Social Care](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/)
-Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/feed/)
-
-- `[`UKSI-2026-1268`]` **[The Care and Support (Charging and Assessment of Resources) (Amendment) (No. 3) Regulations 2026](https://www.indexdata.org/the-care-and-support-charging-and-assessment-of-resources-amendment-no-3-regulations-2026/)** — `2026-12-03` | `2 Pages`
-- `[`UKSI-2026-1281`]` **[The Tobacco and Vapes Act 2026 (Display of Tobacco Products) (Consequential Amendments) Regulations 2026](https://www.indexdata.org/the-tobacco-and-vapes-act-2026-display-of-tobacco-products-consequential-amendments-regulations-2026/)** — `2026-12-01` | `2 Pages`
-- `[`UKSI-2026-1278`]` **[The Tobacco and Vapes Act 2026 (Age Verification Defence to Underage Sales) (England and Wales) Regulations 2026](https://www.indexdata.org/the-tobacco-and-vapes-act-2026-age-verification-defence-to-underage-sales-england-and-wales-regulations-2026/)** — `2026-12-01` | `4 Pages`
-- `[`UKSI-2026-1247`]` **[The Sandwell and West Birmingham Hospitals National Health Service Trust (Establishment) and the City Hospital National Health Service Trust and Sandwell Healthcare National Health Service Trust (Dissolution) (Amendment) Order 2026](https://www.indexdata.org/the-sandwell-and-west-birmingham-hospitals-national-health-service-trust-establishment-and-the-city-hospital-national-health-service-trust-and-sandwell-healthcare-national-health-service-trust-diss/)** — `2026-11-23` | `4 Pages`
-- `[`UK-GOV-8b9ebcf2-78a8-415a-9f0f-d0ea14318435-1`]` **[DHSC annual report and accounts: 2025 to 2026 — DHSC annual report and accounts: 2025 to 2026 (print ready)](https://www.indexdata.org/dhsc-annual-report-and-accounts-2025-to-2026-dhsc-annual-report-and-accounts-2025-to-2026-print-ready/)** — `2026-11-17` | `361 Pages`
-- `[`UK-GOV-5f54e968-7631-11e4-a3cb-005056011aef-6`]` **[Working for DHSC — Working group members candidate information pack](https://www.indexdata.org/working-for-dhsc-working-group-members-candidate-information-pack/)** — `2026-11-17` | `16 Pages`
-- `[`UK-GOV-5f54e968-7631-11e4-a3cb-005056011aef-5`]` **[Working for DHSC — Chair of the IAPs for Part IX of the Drug Tariff candidate information pack](https://www.indexdata.org/working-for-dhsc-chair-of-the-iaps-for-part-ix-of-the-drug-tariff-candidate-information-pack/)** — `2026-11-17` | `14 Pages`
-- `[`UK-GOV-5f54e968-7631-11e4-a3cb-005056011aef-4`]` **[Working for DHSC — COMEAP members candidate information pack](https://www.indexdata.org/working-for-dhsc-comeap-members-candidate-information-pack/)** — `2026-11-17` | `17 Pages`
-- `[`UK-GOV-5f54e968-7631-11e4-a3cb-005056011aef-3`]` **[Working for DHSC — UKAP layperson candidate information pack](https://www.indexdata.org/working-for-dhsc-ukap-layperson-candidate-information-pack/)** — `2026-11-17` | `16 Pages`
-
 ### [HM Revenue & Customs](https://www.indexdata.org/united-kingdom/hm-revenue-customs/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-revenue-customs/](https://www.indexdata.org/united-kingdom/hm-revenue-customs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-revenue-customs/feed/)
 
@@ -1673,14 +1666,14 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-prison
 - `[`UK-GOV-a3ad97bb-742c-4553-88e1-6860caeadc7a-2`]` **[Feltham YOI: action plan — HMYOI Feltham A inspection response letter - June 2026](https://www.indexdata.org/feltham-yoi-action-plan-hmyoi-feltham-a-inspection-response-letter-june-2026/)** — `2026-11-17` | `2 Pages`
 - `[`UK-GOV-a3ad97bb-742c-4553-88e1-6860caeadc7a-1`]` **[Feltham YOI: action plan — HMP Feltham B inspection response letter - Nov 2026](https://www.indexdata.org/feltham-yoi-action-plan-hmp-feltham-b-inspection-response-letter-nov-2026/)** — `2026-11-17` | `2 Pages`
 
-### [Civil Nuclear Police Authority](https://www.indexdata.org/united-kingdom/civil-nuclear-police-authority/)
-Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/civil-nuclear-police-authority/](https://www.indexdata.org/united-kingdom/civil-nuclear-police-authority/) | [RSS Feed](https://www.indexdata.org/united-kingdom/civil-nuclear-police-authority/feed/)
+### [Department of Health and Social Care](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/feed/)
 
-- `[`UK-GOV-5f65a883-7631-11e4-a3cb-005056011aef-5`]` **[Our governance - Civil Nuclear Police Authority — CNPA People Committee Terms of Reference](https://www.indexdata.org/our-governance-civil-nuclear-police-authority-cnpa-people-committee-terms-of-reference/)** — `2026-11-17` | `4 Pages`
-- `[`UK-GOV-5f65a883-7631-11e4-a3cb-005056011aef-4`]` **[Our governance - Civil Nuclear Police Authority — Terms of Reference for the Authority](https://www.indexdata.org/our-governance-civil-nuclear-police-authority-terms-of-reference-for-the-authority/)** — `2026-11-17` | `3 Pages`
-- `[`UK-GOV-5f65a883-7631-11e4-a3cb-005056011aef-3`]` **[Our governance - Civil Nuclear Police Authority — Terms of reference for the CNPA Board](https://www.indexdata.org/our-governance-civil-nuclear-police-authority-terms-of-reference-for-the-cnpa-board/)** — `2026-11-17` | `6 Pages`
-- `[`UK-GOV-5f65a883-7631-11e4-a3cb-005056011aef-2`]` **[Our governance - Civil Nuclear Police Authority — Terms of reference for the Audit, Risk and Finance Committee](https://www.indexdata.org/our-governance-civil-nuclear-police-authority-terms-of-reference-for-the-audit-risk-and-finance-committee/)** — `2026-11-17` | `5 Pages`
-- `[`UK-GOV-5f65a883-7631-11e4-a3cb-005056011aef-1`]` **[Our governance - Civil Nuclear Police Authority — Terms of Reference for the Senior Appointments Committee](https://www.indexdata.org/our-governance-civil-nuclear-police-authority-terms-of-reference-for-the-senior-appointments-committee/)** — `2026-11-17` | `4 Pages`
+- `[`UKSI-2026-1268`]` **[The Care and Support (Charging and Assessment of Resources) (Amendment) (No. 3) Regulations 2026](https://www.indexdata.org/the-care-and-support-charging-and-assessment-of-resources-amendment-no-3-regulations-2026/)** — `2026-12-03` | `2 Pages`
+- `[`UKSI-2026-1281`]` **[The Tobacco and Vapes Act 2026 (Display of Tobacco Products) (Consequential Amendments) Regulations 2026](https://www.indexdata.org/the-tobacco-and-vapes-act-2026-display-of-tobacco-products-consequential-amendments-regulations-2026/)** — `2026-12-01` | `2 Pages`
+- `[`UKSI-2026-1278`]` **[The Tobacco and Vapes Act 2026 (Age Verification Defence to Underage Sales) (England and Wales) Regulations 2026](https://www.indexdata.org/the-tobacco-and-vapes-act-2026-age-verification-defence-to-underage-sales-england-and-wales-regulations-2026/)** — `2026-12-01` | `4 Pages`
+- `[`UKSI-2026-1247`]` **[The Sandwell and West Birmingham Hospitals National Health Service Trust (Establishment) and the City Hospital National Health Service Trust and Sandwell Healthcare National Health Service Trust (Dissolution) (Amendment) Order 2026](https://www.indexdata.org/the-sandwell-and-west-birmingham-hospitals-national-health-service-trust-establishment-and-the-city-hospital-national-health-service-trust-and-sandwell-healthcare-national-health-service-trust-diss/)** — `2026-11-23` | `4 Pages`
+- `[`UK-GOV-8b9ebcf2-78a8-415a-9f0f-d0ea14318435-1`]` **[DHSC annual report and accounts: 2025 to 2026 — DHSC annual report and accounts: 2025 to 2026 (print ready)](https://www.indexdata.org/dhsc-annual-report-and-accounts-2025-to-2026-dhsc-annual-report-and-accounts-2025-to-2026-print-ready/)** — `2026-11-17` | `361 Pages`
 
 ### [Legal Aid Agency](https://www.indexdata.org/united-kingdom/legal-aid-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/legal-aid-agency/](https://www.indexdata.org/united-kingdom/legal-aid-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/legal-aid-agency/feed/)
@@ -1814,6 +1807,13 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/border-fo
 - `[`UK-GOV-5dc53c03-7631-11e4-a3cb-005056011aef-3`]` **[Providing information about international general aviation flights — Civil penalties guidance for general aviation](https://www.indexdata.org/providing-information-about-international-general-aviation-flights-civil-penalties-guidance-for-general-aviation/)** — `2026-11-19` | `15 Pages`
 - `[`UK-GOV-5dc53c03-7631-11e4-a3cb-005056011aef-2`]` **[Providing information about international general aviation flights — Authority to carry scheme](https://www.indexdata.org/providing-information-about-international-general-aviation-flights-authority-to-carry-scheme/)** — `2026-11-19` | `26 Pages`
 - `[`UK-GOV-5dc53c03-7631-11e4-a3cb-005056011aef-1`]` **[Providing information about international general aviation flights — General aviation guidance](https://www.indexdata.org/providing-information-about-international-general-aviation-flights-general-aviation-guidance/)** — `2026-11-19` | `26 Pages`
+
+### [Civil Nuclear Police Authority](https://www.indexdata.org/united-kingdom/civil-nuclear-police-authority/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/civil-nuclear-police-authority/](https://www.indexdata.org/united-kingdom/civil-nuclear-police-authority/) | [RSS Feed](https://www.indexdata.org/united-kingdom/civil-nuclear-police-authority/feed/)
+
+- `[`UK-GOV-5f65a883-7631-11e4-a3cb-005056011aef-5`]` **[Our governance - Civil Nuclear Police Authority — CNPA People Committee Terms of Reference](https://www.indexdata.org/our-governance-civil-nuclear-police-authority-cnpa-people-committee-terms-of-reference/)** — `2026-11-17` | `4 Pages`
+- `[`UK-GOV-5f65a883-7631-11e4-a3cb-005056011aef-4`]` **[Our governance - Civil Nuclear Police Authority — Terms of Reference for the Authority](https://www.indexdata.org/our-governance-civil-nuclear-police-authority-terms-of-reference-for-the-authority/)** — `2026-11-17` | `3 Pages`
+- `[`UK-GOV-5f65a883-7631-11e4-a3cb-005056011aef-3`]` **[Our governance - Civil Nuclear Police Authority — Terms of reference for the CNPA Board](https://www.indexdata.org/our-governance-civil-nuclear-police-authority-terms-of-reference-for-the-cnpa-board/)** — `2026-11-17` | `6 Pages`
 
 ### [Forestry Commission](https://www.indexdata.org/united-kingdom/forestry-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/forestry-commission/](https://www.indexdata.org/united-kingdom/forestry-commission/) | [RSS Feed](https://www.indexdata.org/united-kingdom/forestry-commission/feed/)

@@ -5,14 +5,14 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/austria/feed/](https://www.indexdata.org/austria/feed/)  
 **Wikidata Sovereign Entity:** [`Q40`](https://www.wikidata.org/wiki/Q40)  
 **Governing Open-Government Framework:** *UrhG § 7 / IWG 2022 / CC BY 4.0*  
-**Total Indexed Dossiers in Austria:** `255` across `27` issuing authorities  
-**Last Automated Sync:** `2026-12-18 12:15 UTC`
+**Total Indexed Dossiers in Austria:** `256` across `27` issuing authorities  
+**Last Automated Sync:** `2026-12-18 13:26 UTC`
 
 ---
 
 ## Issuing Authorities in Austria (27 Authorities)
 
-- **[Austrian Academy of Sciences (Österreichische Akademie der Wissenschaften - ÖAW)](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/)** (`108` dossiers) — [Authority Archive](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/) | [RSS Feed](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/feed/)
+- **[Austrian Academy of Sciences (Österreichische Akademie der Wissenschaften - ÖAW)](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/)** (`109` dossiers) — [Authority Archive](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/) | [RSS Feed](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/feed/)
 - **[Federal Chancellery of Austria (Bundeskanzleramt)](https://www.indexdata.org/austria/federal-chancellery-of-austria-bundeskanzleramt/)** (`48` dossiers) — [Authority Archive](https://www.indexdata.org/austria/federal-chancellery-of-austria-bundeskanzleramt/) | [RSS Feed](https://www.indexdata.org/austria/federal-chancellery-of-austria-bundeskanzleramt/feed/)
 - **[Austrian National Public Health Institute (Gesundheit Österreich GmbH - GÖG)](https://www.indexdata.org/austria/austrian-national-public-health-institute-gesundheit-sterreich-gmbh-g-g/)** (`32` dossiers) — [Authority Archive](https://www.indexdata.org/austria/austrian-national-public-health-institute-gesundheit-sterreich-gmbh-g-g/) | [RSS Feed](https://www.indexdata.org/austria/austrian-national-public-health-institute-gesundheit-sterreich-gmbh-g-g/feed/)
 - **[Oesterreichische Nationalbank (OeNB)](https://www.indexdata.org/austria/oesterreichische-nationalbank-oenb/)** (`23` dossiers) — [Authority Archive](https://www.indexdata.org/austria/oesterreichische-nationalbank-oenb/) | [RSS Feed](https://www.indexdata.org/austria/oesterreichische-nationalbank-oenb/feed/)
@@ -42,11 +42,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–255 of 255)
+## Indexed Statutory & Regulatory Dossiers (Records 1–256 of 256)
 
 ### [Austrian Academy of Sciences (Österreichische Akademie der Wissenschaften - ÖAW)](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/)
 Canonical Authority Archive: [https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/) | [RSS Feed](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/feed/)
 
+- `[`AT-STAT-OEAW-W7252620649`]` **[Theatre as a Venue and Tool of Social Change in the “Long” 19th Century: Forum Historiae. Journal for History and Related Disciplines, 19, vol. 2 (2025), ISSN 1337-6861, DOI: 10.31577/forhist.2025.19.2.1](https://www.indexdata.org/theatre-as-a-venue-and-tool-of-social-change-in-the-long-19th-century-forum-historiae-journal-for-history-and-related-disciplines-19-vol-2-2025-issn-1337-6861-doi-10-31577/)** — `2026-12-16` | `5 Pages`
 - `[`AT-STAT-OEAW-W7154628993`]` **[Hybrid heterologous immunity against SARS-CoV-2 shapes robust antiviral responses in children minimizing age-related immunological differences](https://www.indexdata.org/hybrid-heterologous-immunity-against-sars-cov-2-shapes-robust-antiviral-responses-in-children-minimizing-age-related-immunological-differences/)** — `2026-12-16` | `17 Pages`
 - `[`AT-STAT-OEAW-W7239868327`]` **[Per- and polyfluoroalkyl substances (PFAS)-free water-based, scalable inorganic–organic sol–gel coatings for hydrophobic and stain-resistant textiles](https://www.indexdata.org/per-and-polyfluoroalkyl-substances-pfas-free-water-based-scalable-inorganic-organic-sol-gel-coatings-for-hydrophobic-and-stain-resistant-textiles/)** — `2026-12-15` | `21 Pages`
 - `[`AT-STAT-OEAW-W7252485031`]` **[Editorial](https://www.indexdata.org/editorial/)** — `2026-12-14` | `7 Pages`

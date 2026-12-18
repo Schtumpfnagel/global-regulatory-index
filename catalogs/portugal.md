@@ -5,14 +5,14 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/portugal/feed/](https://www.indexdata.org/portugal/feed/)  
 **Wikidata Sovereign Entity:** [`Q45`](https://www.wikidata.org/wiki/Q45)  
 **Governing Open-Government Framework:** *Lei n.º 68/2021*  
-**Total Indexed Dossiers in Portugal:** `62` across `6` issuing authorities  
-**Last Automated Sync:** `2026-12-18 12:15 UTC`
+**Total Indexed Dossiers in Portugal:** `63` across `6` issuing authorities  
+**Last Automated Sync:** `2026-12-18 13:26 UTC`
 
 ---
 
 ## Issuing Authorities in Portugal (6 Authorities)
 
-- **[High Council for the Judiciary (CSM)](https://www.indexdata.org/portugal/high-council-for-the-judiciary-csm/)** (`22` dossiers) — [Authority Archive](https://www.indexdata.org/portugal/high-council-for-the-judiciary-csm/) | [RSS Feed](https://www.indexdata.org/portugal/high-council-for-the-judiciary-csm/feed/)
+- **[High Council for the Judiciary (CSM)](https://www.indexdata.org/portugal/high-council-for-the-judiciary-csm/)** (`23` dossiers) — [Authority Archive](https://www.indexdata.org/portugal/high-council-for-the-judiciary-csm/) | [RSS Feed](https://www.indexdata.org/portugal/high-council-for-the-judiciary-csm/feed/)
 - **[Institute for Mobility and Transport (IMT)](https://www.indexdata.org/portugal/institute-for-mobility-and-transport-imt/)** (`22` dossiers) — [Authority Archive](https://www.indexdata.org/portugal/institute-for-mobility-and-transport-imt/) | [RSS Feed](https://www.indexdata.org/portugal/institute-for-mobility-and-transport-imt/feed/)
 - **[National Institute of Health Doutor Ricardo Jorge (INSA)](https://www.indexdata.org/portugal/national-institute-of-health-doutor-ricardo-jorge-insa/)** (`11` dossiers) — [Authority Archive](https://www.indexdata.org/portugal/national-institute-of-health-doutor-ricardo-jorge-insa/) | [RSS Feed](https://www.indexdata.org/portugal/national-institute-of-health-doutor-ricardo-jorge-insa/feed/)
 - **[Regional Directorate for the Sea — Madeira (DRM)](https://www.indexdata.org/portugal/regional-directorate-for-the-sea-madeira-drm/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/portugal/regional-directorate-for-the-sea-madeira-drm/) | [RSS Feed](https://www.indexdata.org/portugal/regional-directorate-for-the-sea-madeira-drm/feed/)
@@ -21,11 +21,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–62 of 62)
+## Indexed Statutory & Regulatory Dossiers (Records 1–63 of 63)
 
 ### [High Council for the Judiciary (CSM)](https://www.indexdata.org/portugal/high-council-for-the-judiciary-csm/)
 Canonical Authority Archive: [https://www.indexdata.org/portugal/high-council-for-the-judiciary-csm/](https://www.indexdata.org/portugal/high-council-for-the-judiciary-csm/) | [RSS Feed](https://www.indexdata.org/portugal/high-council-for-the-judiciary-csm/feed/)
 
+- `[`PT-CSM-WP-55223`]` **[despacho-10955-2026_csm_subdelegacao-poderes-nos-tribunais](https://www.indexdata.org/despacho-10955-2026_csm_subdelegacao-poderes-nos-tribunais/)** — `2026-12-01` | `2 Pages`
 - `[`PT-CSM-WP-55191`]` **[2025_Regulamento_Processo_Eleitoral_csm](https://www.indexdata.org/2025_regulamento_processo_eleitoral_csm/)** — `2026-12-01` | `8 Pages`
 - `[`PT-CSM-WP-55012`]` **[Produtividade Digital, Gestão Documental em Cloud e Copilot no Microsoft 365_21h_CSM](https://www.indexdata.org/produtividade-digital-gestao-documental-em-cloud-e-copilot-no-microsoft-365_21h_csm/)** — `2026-11-01` | `2 Pages`
 - `[`PT-CSM-WP-55011`]` **[Plano formativo – Cibersegurança e Ciber-Higiene](https://www.indexdata.org/plano-formativo-ciberseguranca-e-ciber-higiene/)** — `2026-11-01` | `2 Pages`

@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `4,515` across `130` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `4,521` across `130` issuing authorities  
 **Catalog Volumes:** [Part 1](united-kingdom.md) | **[Part 2 (Current)]** | [Part 3](united-kingdom-part-3.md) | [Part 4](united-kingdom-part-4.md)  
-**Last Automated Sync:** `2026-12-18 12:15 UTC`
+**Last Automated Sync:** `2026-12-18 13:26 UTC`
 
 ---
 
@@ -16,7 +16,7 @@
 - **[HM Government Legislation](https://www.indexdata.org/united-kingdom/hm-government-legislation/)** (`501` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-government-legislation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government-legislation/feed/)
 - **[HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)** (`461` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
 - **[HM Treasury](https://www.indexdata.org/united-kingdom/hm-treasury/)** (`319` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-treasury/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-treasury/feed/)
-- **[Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)** (`288` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
+- **[Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)** (`294` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
 - **[Ministry of Housing, Communities and Local Government](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/)** (`218` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/feed/)
 - **[Department for Transport](https://www.indexdata.org/united-kingdom/department-for-transport/)** (`208` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-transport/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-transport/feed/)
 - **[Department for Education](https://www.indexdata.org/united-kingdom/department-for-education/)** (`191` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-education/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-education/feed/)
@@ -146,7 +146,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 4,515)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 4,521)
 
 ### [HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
@@ -500,9 +500,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-govern
 - `[`UKPGA-2026-22`]` **[Pension Schemes Act 2026](https://www.indexdata.org/pension-schemes-act-2026/)** — `2026-04-29` | `179 Pages`
 - `[`UKPGA-2026-20`]` **[Crime and Policing Act 2026](https://www.indexdata.org/crime-and-policing-act-2026/)** — `2026-04-29` | `580 Pages`
 - `[`UKPGA-2026-19`]` **[Victims and Courts Act 2026](https://www.indexdata.org/victims-and-courts-act-2026/)** — `2026-04-29` | `78 Pages`
-- `[`UKPGA-2026-18`]` **[Tobacco and Vapes Act 2026](https://www.indexdata.org/tobacco-and-vapes-act-2026/)** — `2026-04-29` | `198 Pages`
-- `[`UKPGA-2026-17`]` **[Ministerial Salaries (Amendment) Act 2026](https://www.indexdata.org/ministerial-salaries-amendment-act-2026/)** — `2026-04-29` | `6 Pages`
-- `[`UKPGA-2026-16`]` **[Grenfell Tower Memorial (Expenditure) Act 2026](https://www.indexdata.org/grenfell-tower-memorial-expenditure-act-2026/)** — `2026-04-29` | `6 Pages`
 
 ### [Traffic Commissioners for Great Britain](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/) | [RSS Feed](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/feed/)
@@ -751,7 +748,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-treasu
 - `[`UKSI-2026-491`]` **[The Capital Requirements Regulation (Market Risk Transitional Provision) Regulations 2026](https://www.indexdata.org/the-capital-requirements-regulation-market-risk-transitional-provision-regulations-2026/)** — `2026-04-29` | `4 Pages`
 - `[`UKSI-2026-480`]` **[The Credit Institutions and Investment Firms (Miscellaneous Definitions) (Amendment) Regulations 2026](https://www.indexdata.org/the-credit-institutions-and-investment-firms-miscellaneous-definitions-amendment-regulations-2026/)** — `2026-04-29` | `16 Pages`
 - `[`UKSI-2026-476`]` **[The Major Sporting Events (Income Tax Exemption) (Glasgow 2026 Commonwealth Games) Regulations 2026](https://www.indexdata.org/the-major-sporting-events-income-tax-exemption-glasgow-2026-commonwealth-games-regulations-2026/)** — `2026-04-29` | `4 Pages`
-- `[`UKPGA-2026-15`]` **[National Insurance Contributions (Employer Pensions Contributions) Act 2026](https://www.indexdata.org/national-insurance-contributions-employer-pensions-contributions-act-2026/)** — `2026-04-29` | `9 Pages`
 
 ### [Ministry of Housing, Communities and Local Government](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/feed/)
@@ -892,7 +888,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 - `[`UKSI-2026-518`]` **[The European Communities (Immunities and Privileges of the North Atlantic Salmon Conservation Organization and North-East Atlantic Fisheries Commission) (Revocation) Regulations 2026](https://www.indexdata.org/the-european-communities-immunities-and-privileges-of-the-north-atlantic-salmon-conservation-organization-and-north-east-atlantic-fisheries-commission-revocation-regulations-2026/)** — `2026-05-13` | `4 Pages`
 - `[`UKSI-2026-494`]` **[The Biodiversity Gain Site Register (Amendment) Regulations 2026](https://www.indexdata.org/the-biodiversity-gain-site-register-amendment-regulations-2026/)** — `2026-05-05` | `4 Pages`
 - `[`UKSI-2026-492`]` **[The Environment Act 2021 (Commencement No. 11) Regulations 2026](https://www.indexdata.org/the-environment-act-2021-commencement-no-11-regulations-2026/)** — `2026-05-05` | `4 Pages`
-- `[`UKSI-2026-475`]` **[The Exotic Animal Disease (Amendment) (England) Order 2026](https://www.indexdata.org/the-exotic-animal-disease-amendment-england-order-2026/)** — `2026-04-28` | `48 Pages`
 
 ### [Environment Agency](https://www.indexdata.org/united-kingdom/environment-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/environment-agency/](https://www.indexdata.org/united-kingdom/environment-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/environment-agency/feed/)
@@ -1304,6 +1299,39 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-govern
 - `[`UK-GOV-99208b90-aada-43fa-b185-e10b66bfb79b-1`]` **[Animal Sentience Committee — Animal Sentience Committee’s terms of reference](https://www.indexdata.org/animal-sentience-committee-animal-sentience-committees-terms-of-reference/)** — `2026-11-03` | `24 Pages`
 - `[`UK-GOV-0690cc11-3ca3-481e-81e7-8d4df51fa6dd-5`]` **[National Maternity and Neonatal Taskforce — National Maternity and Neonatal Taskforce: September 2026 meeting note](https://www.indexdata.org/national-maternity-and-neonatal-taskforce-national-maternity-and-neonatal-taskforce-september-2026-meeting-note/)** — `2026-11-03` | `5 Pages`
 
+### [Department of Health and Social Care](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/feed/)
+
+- `[`UK-GOV-5f54e968-7631-11e4-a3cb-005056011aef-6`]` **[Working for DHSC — Working group members candidate information pack](https://www.indexdata.org/working-for-dhsc-working-group-members-candidate-information-pack/)** — `2026-11-17` | `16 Pages`
+- `[`UK-GOV-5f54e968-7631-11e4-a3cb-005056011aef-5`]` **[Working for DHSC — Chair of the IAPs for Part IX of the Drug Tariff candidate information pack](https://www.indexdata.org/working-for-dhsc-chair-of-the-iaps-for-part-ix-of-the-drug-tariff-candidate-information-pack/)** — `2026-11-17` | `14 Pages`
+- `[`UK-GOV-5f54e968-7631-11e4-a3cb-005056011aef-4`]` **[Working for DHSC — COMEAP members candidate information pack](https://www.indexdata.org/working-for-dhsc-comeap-members-candidate-information-pack/)** — `2026-11-17` | `17 Pages`
+- `[`UK-GOV-5f54e968-7631-11e4-a3cb-005056011aef-3`]` **[Working for DHSC — UKAP layperson candidate information pack](https://www.indexdata.org/working-for-dhsc-ukap-layperson-candidate-information-pack/)** — `2026-11-17` | `16 Pages`
+- `[`UK-GOV-5f54e968-7631-11e4-a3cb-005056011aef-2`]` **[Working for DHSC — Monitoring form](https://www.indexdata.org/working-for-dhsc-monitoring-form/)** — `2026-11-17` | `16 Pages`
+- `[`UK-GOV-5f54e968-7631-11e4-a3cb-005056011aef-1`]` **[Working for DHSC — APRHAI members candidate information pack](https://www.indexdata.org/working-for-dhsc-aprhai-members-candidate-information-pack/)** — `2026-11-17` | `17 Pages`
+- `[`UKSI-2026-1184`]` **[The National Health Service (Pharmaceutical and Local Pharmaceutical Services) (Amendment) (No. 3) Regulations 2026](https://www.indexdata.org/the-national-health-service-pharmaceutical-and-local-pharmaceutical-services-amendment-no-3-regulations-2026/)** — `2026-11-11` | `8 Pages`
+- `[`UK-GOV-c1dcb42a-b78b-44da-a00b-cafbf6d11044-1`]` **[Free sugars in processed fruit and vegetables: SACN statement — Free sugars in processed fruit and vegetables: SACN statement - full report](https://www.indexdata.org/free-sugars-in-processed-fruit-and-vegetables-sacn-statement-free-sugars-in-processed-fruit-and-vegetables-sacn-statement-full-report/)** — `2026-11-10` | `63 Pages`
+- `[`UKSI-2026-1092`]` **[The Welfare Food (Amendment) (England and Wales) Regulations 2026](https://www.indexdata.org/the-welfare-food-amendment-england-and-wales-regulations-2026/)** — `2026-10-13` | `8 Pages`
+- `[`UKSI-2026-1028`]` **[The Care and Support (Charging and Assessment of Resources) (Amendment) (No. 2) Regulations 2026](https://www.indexdata.org/the-care-and-support-charging-and-assessment-of-resources-amendment-no-2-regulations-2026/)** — `2026-09-15` | `2 Pages`
+- `[`UKSI-2026-1019`]` **[The Medical Training (Prioritisation for Specialty Training Programmes) Regulations 2026](https://www.indexdata.org/the-medical-training-prioritisation-for-specialty-training-programmes-regulations-2026/)** — `2026-09-10` | `4 Pages`
+- `[`UKSI-2026-996`]` **[The Tobacco and Vapes Act 2026 (Age of Sale Notices and Consequential Amendments) (England) Regulations 2026](https://www.indexdata.org/the-tobacco-and-vapes-act-2026-age-of-sale-notices-and-consequential-amendments-england-regulations-2026/)** — `2026-09-07` | `4 Pages`
+- `[`UKSI-2026-982`]` **[The Care Quality Commission (Additional Functions) (Amendment) Regulations 2026](https://www.indexdata.org/the-care-quality-commission-additional-functions-amendment-regulations-2026/)** — `2026-09-07` | `2 Pages`
+- `[`UKSI-2026-1003`]` **[The Northampton General Hospital NHS Trust (Establishment) (Amendment) Order 2026](https://www.indexdata.org/the-northampton-general-hospital-nhs-trust-establishment-amendment-order-2026/)** — `2026-09-07` | `2 Pages`
+- `[`UKSI-2026-961`]` **[The National Health Service (Pharmaceutical and Local Pharmaceutical Services) (Amendment) (No. 2) Regulations 2026](https://www.indexdata.org/the-national-health-service-pharmaceutical-and-local-pharmaceutical-services-amendment-no-2-regulations-2026/)** — `2026-09-02` | `8 Pages`
+- `[`UKSI-2026-962`]` **[The Personal Injuries (NHS Charges) (Information Provision and Amounts) (Amendment) Regulations 2026](https://www.indexdata.org/the-personal-injuries-nhs-charges-information-provision-and-amounts-amendment-regulations-2026/)** — `2026-09-01` | `4 Pages`
+- `[`UKSI-2026-852`]` **[The Health and Social Care Act 2012 (Commencement No. 12) Order 2026](https://www.indexdata.org/the-health-and-social-care-act-2012-commencement-no-12-order-2026/)** — `2026-07-15` | `8 Pages`
+- `[`UKSI-2026-803`]` **[The Children’s Wellbeing and Schools Act 2026 (Commencement No. 2) (England) Regulations 2026](https://www.indexdata.org/the-childrens-wellbeing-and-schools-act-2026-commencement-no-2-england-regulations-2026/)** — `2026-07-13` | `8 Pages`
+- `[`UKSI-2026-822`]` **[The Nursing and Midwifery Council (Fees) (Practice Committee) (Fitness to Practise) (Amendment) Rules Order of Council 2026](https://www.indexdata.org/the-nursing-and-midwifery-council-fees-practice-committee-fitness-to-practise-amendment-rules-order-of-council-2026/)** — `2026-07-09` | `12 Pages`
+- `[`UKSI-2026-702`]` **[The National Health Service (Pharmaceutical and Local Pharmaceutical Services) (Amendment) Regulations 2026](https://www.indexdata.org/the-national-health-service-pharmaceutical-and-local-pharmaceutical-services-amendment-regulations-2026/)** — `2026-06-29` | `2 Pages`
+- `[`UKSI-2026-680`]` **[The Food Supplements Purity Criteria (Magnesium L-threonate monohydrate) (England) Regulations 2026](https://www.indexdata.org/the-food-supplements-purity-criteria-magnesium-l-threonate-monohydrate-england-regulations-2026/)** — `2026-06-22` | `4 Pages`
+- `[`UKSI-2026-614`]` **[NATIONAL HEALTH SERVICE, ENGLAND AND WALES](https://www.indexdata.org/national-health-service-england-and-wales/)** — `2026-06-09` | `4 Pages`
+- `[`UKSI-2026-554`]` **[The National Health Service (Primary Dental Services and Dental Charges) (Amendment) (No. 2) Regulations 2026](https://www.indexdata.org/the-national-health-service-primary-dental-services-and-dental-charges-amendment-no-2-regulations-2026/)** — `2026-05-20` | `36 Pages`
+- `[`UKSI-2026-536`]` **[The National Health Service (Charges to Overseas Visitors) (Amendment) Regulations 2026](https://www.indexdata.org/the-national-health-service-charges-to-overseas-visitors-amendment-regulations-2026/)** — `2026-05-18` | `2 Pages`
+- `[`UKSI-2026-535`]` **[The Health Protection (Notification) (Amendment) Regulations 2026](https://www.indexdata.org/the-health-protection-notification-amendment-regulations-2026/)** — `2026-05-18` | `2 Pages`
+- `[`UKSI-2026-532`]` **[The National Health Service (General Medical Services Contracts and Personal Medical Services Agreements) (Amendment) Regulations 2026](https://www.indexdata.org/the-national-health-service-general-medical-services-contracts-and-personal-medical-services-agreements-amendment-regulations-2026/)** — `2026-05-14` | `16 Pages`
+- `[`UKSI-2026-530`]` **[The Online National Health Service Trust (Establishment) Order 2026](https://www.indexdata.org/the-online-national-health-service-trust-establishment-order-2026/)** — `2026-05-13` | `4 Pages`
+- `[`UKSI-2026-493`]` **[The Charges for Residues Surveillance (Amendment) (England) Regulations 2026](https://www.indexdata.org/the-charges-for-residues-surveillance-amendment-england-regulations-2026/)** — `2026-05-05` | `4 Pages`
+- `[`UKSI-2026-495`]` **[The Health and Social Care Act 2008 (Regulated Activities) (Amendment) Regulations 2026](https://www.indexdata.org/the-health-and-social-care-act-2008-regulated-activities-amendment-regulations-2026/)** — `2026-04-29` | `4 Pages`
+
 ### [Ministry of Justice](https://www.indexdata.org/united-kingdom/ministry-of-justice/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/ministry-of-justice/](https://www.indexdata.org/united-kingdom/ministry-of-justice/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-justice/feed/)
 
@@ -1336,35 +1364,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/ministry-
 - `[`UKSI-2026-593`]` **[The Court Funds (Amendment) Rules 2026](https://www.indexdata.org/the-court-funds-amendment-rules-2026/)** — `2026-06-03` | `4 Pages`
 - `[`UKSI-2026-573`]` **[The Civil Legal Aid (Procedure) (Amendment) Regulations 2026](https://www.indexdata.org/the-civil-legal-aid-procedure-amendment-regulations-2026/)** — `2026-06-01` | `4 Pages`
 - `[`UKSI-2026-485`]` **[The First-tier Tribunal (Property Chamber) Fees (Amendment) Order 2026](https://www.indexdata.org/the-first-tier-tribunal-property-chamber-fees-amendment-order-2026/)** — `2026-04-30` | `8 Pages`
-
-### [Department of Health and Social Care](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/)
-Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/feed/)
-
-- `[`UK-GOV-5f54e968-7631-11e4-a3cb-005056011aef-2`]` **[Working for DHSC — Monitoring form](https://www.indexdata.org/working-for-dhsc-monitoring-form/)** — `2026-11-17` | `16 Pages`
-- `[`UK-GOV-5f54e968-7631-11e4-a3cb-005056011aef-1`]` **[Working for DHSC — APRHAI members candidate information pack](https://www.indexdata.org/working-for-dhsc-aprhai-members-candidate-information-pack/)** — `2026-11-17` | `17 Pages`
-- `[`UKSI-2026-1184`]` **[The National Health Service (Pharmaceutical and Local Pharmaceutical Services) (Amendment) (No. 3) Regulations 2026](https://www.indexdata.org/the-national-health-service-pharmaceutical-and-local-pharmaceutical-services-amendment-no-3-regulations-2026/)** — `2026-11-11` | `8 Pages`
-- `[`UK-GOV-c1dcb42a-b78b-44da-a00b-cafbf6d11044-1`]` **[Free sugars in processed fruit and vegetables: SACN statement — Free sugars in processed fruit and vegetables: SACN statement - full report](https://www.indexdata.org/free-sugars-in-processed-fruit-and-vegetables-sacn-statement-free-sugars-in-processed-fruit-and-vegetables-sacn-statement-full-report/)** — `2026-11-10` | `63 Pages`
-- `[`UKSI-2026-1092`]` **[The Welfare Food (Amendment) (England and Wales) Regulations 2026](https://www.indexdata.org/the-welfare-food-amendment-england-and-wales-regulations-2026/)** — `2026-10-13` | `8 Pages`
-- `[`UKSI-2026-1028`]` **[The Care and Support (Charging and Assessment of Resources) (Amendment) (No. 2) Regulations 2026](https://www.indexdata.org/the-care-and-support-charging-and-assessment-of-resources-amendment-no-2-regulations-2026/)** — `2026-09-15` | `2 Pages`
-- `[`UKSI-2026-1019`]` **[The Medical Training (Prioritisation for Specialty Training Programmes) Regulations 2026](https://www.indexdata.org/the-medical-training-prioritisation-for-specialty-training-programmes-regulations-2026/)** — `2026-09-10` | `4 Pages`
-- `[`UKSI-2026-996`]` **[The Tobacco and Vapes Act 2026 (Age of Sale Notices and Consequential Amendments) (England) Regulations 2026](https://www.indexdata.org/the-tobacco-and-vapes-act-2026-age-of-sale-notices-and-consequential-amendments-england-regulations-2026/)** — `2026-09-07` | `4 Pages`
-- `[`UKSI-2026-982`]` **[The Care Quality Commission (Additional Functions) (Amendment) Regulations 2026](https://www.indexdata.org/the-care-quality-commission-additional-functions-amendment-regulations-2026/)** — `2026-09-07` | `2 Pages`
-- `[`UKSI-2026-1003`]` **[The Northampton General Hospital NHS Trust (Establishment) (Amendment) Order 2026](https://www.indexdata.org/the-northampton-general-hospital-nhs-trust-establishment-amendment-order-2026/)** — `2026-09-07` | `2 Pages`
-- `[`UKSI-2026-961`]` **[The National Health Service (Pharmaceutical and Local Pharmaceutical Services) (Amendment) (No. 2) Regulations 2026](https://www.indexdata.org/the-national-health-service-pharmaceutical-and-local-pharmaceutical-services-amendment-no-2-regulations-2026/)** — `2026-09-02` | `8 Pages`
-- `[`UKSI-2026-962`]` **[The Personal Injuries (NHS Charges) (Information Provision and Amounts) (Amendment) Regulations 2026](https://www.indexdata.org/the-personal-injuries-nhs-charges-information-provision-and-amounts-amendment-regulations-2026/)** — `2026-09-01` | `4 Pages`
-- `[`UKSI-2026-852`]` **[The Health and Social Care Act 2012 (Commencement No. 12) Order 2026](https://www.indexdata.org/the-health-and-social-care-act-2012-commencement-no-12-order-2026/)** — `2026-07-15` | `8 Pages`
-- `[`UKSI-2026-803`]` **[The Children’s Wellbeing and Schools Act 2026 (Commencement No. 2) (England) Regulations 2026](https://www.indexdata.org/the-childrens-wellbeing-and-schools-act-2026-commencement-no-2-england-regulations-2026/)** — `2026-07-13` | `8 Pages`
-- `[`UKSI-2026-822`]` **[The Nursing and Midwifery Council (Fees) (Practice Committee) (Fitness to Practise) (Amendment) Rules Order of Council 2026](https://www.indexdata.org/the-nursing-and-midwifery-council-fees-practice-committee-fitness-to-practise-amendment-rules-order-of-council-2026/)** — `2026-07-09` | `12 Pages`
-- `[`UKSI-2026-702`]` **[The National Health Service (Pharmaceutical and Local Pharmaceutical Services) (Amendment) Regulations 2026](https://www.indexdata.org/the-national-health-service-pharmaceutical-and-local-pharmaceutical-services-amendment-regulations-2026/)** — `2026-06-29` | `2 Pages`
-- `[`UKSI-2026-680`]` **[The Food Supplements Purity Criteria (Magnesium L-threonate monohydrate) (England) Regulations 2026](https://www.indexdata.org/the-food-supplements-purity-criteria-magnesium-l-threonate-monohydrate-england-regulations-2026/)** — `2026-06-22` | `4 Pages`
-- `[`UKSI-2026-614`]` **[NATIONAL HEALTH SERVICE, ENGLAND AND WALES](https://www.indexdata.org/national-health-service-england-and-wales/)** — `2026-06-09` | `4 Pages`
-- `[`UKSI-2026-554`]` **[The National Health Service (Primary Dental Services and Dental Charges) (Amendment) (No. 2) Regulations 2026](https://www.indexdata.org/the-national-health-service-primary-dental-services-and-dental-charges-amendment-no-2-regulations-2026/)** — `2026-05-20` | `36 Pages`
-- `[`UKSI-2026-536`]` **[The National Health Service (Charges to Overseas Visitors) (Amendment) Regulations 2026](https://www.indexdata.org/the-national-health-service-charges-to-overseas-visitors-amendment-regulations-2026/)** — `2026-05-18` | `2 Pages`
-- `[`UKSI-2026-535`]` **[The Health Protection (Notification) (Amendment) Regulations 2026](https://www.indexdata.org/the-health-protection-notification-amendment-regulations-2026/)** — `2026-05-18` | `2 Pages`
-- `[`UKSI-2026-532`]` **[The National Health Service (General Medical Services Contracts and Personal Medical Services Agreements) (Amendment) Regulations 2026](https://www.indexdata.org/the-national-health-service-general-medical-services-contracts-and-personal-medical-services-agreements-amendment-regulations-2026/)** — `2026-05-14` | `16 Pages`
-- `[`UKSI-2026-530`]` **[The Online National Health Service Trust (Establishment) Order 2026](https://www.indexdata.org/the-online-national-health-service-trust-establishment-order-2026/)** — `2026-05-13` | `4 Pages`
-- `[`UKSI-2026-493`]` **[The Charges for Residues Surveillance (Amendment) (England) Regulations 2026](https://www.indexdata.org/the-charges-for-residues-surveillance-amendment-england-regulations-2026/)** — `2026-05-05` | `4 Pages`
-- `[`UKSI-2026-495`]` **[The Health and Social Care Act 2008 (Regulated Activities) (Amendment) Regulations 2026](https://www.indexdata.org/the-health-and-social-care-act-2008-regulated-activities-amendment-regulations-2026/)** — `2026-04-29` | `4 Pages`
 
 ### [Natural History Museum](https://www.indexdata.org/united-kingdom/natural-history-museum/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/natural-history-museum/](https://www.indexdata.org/united-kingdom/natural-history-museum/) | [RSS Feed](https://www.indexdata.org/united-kingdom/natural-history-museum/feed/)
@@ -1489,7 +1488,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 - `[`UKSI-2026-670`]` **[The Enterprise Act 2002 (Part 9 Restrictions on Disclosure of Information) (Specification) Order 2026](https://www.indexdata.org/the-enterprise-act-2002-part-9-restrictions-on-disclosure-of-information-specification-order-2026/)** — `2026-06-22` | `2 Pages`
 - `[`UKSI-2026-569`]` **[The Product Security and Telecommunications Infrastructure Act 2022 (Conferral of Tribunal Jurisdiction under the Landlord and Tenant Act 1954 etc.) Regulations 2026](https://www.indexdata.org/the-product-security-and-telecommunications-infrastructure-act-2022-conferral-of-tribunal-jurisdiction-under-the-landlord-and-tenant-act-1954-etc-regulations-2026/)** — `2026-06-01` | `4 Pages`
 - `[`UKSI-2026-559`]` **[The Employment Rights Act 2025 (Commencement No. 4 and Transitional and Saving Provisions) Regulations 2026](https://www.indexdata.org/the-employment-rights-act-2025-commencement-no-4-and-transitional-and-saving-provisions-regulations-2026/)** — `2026-05-26` | `8 Pages`
-- `[`UKSI-2026-478`]` **[The Public Interest Disclosure (Prescribed Persons) (Amendment) Order 2026](https://www.indexdata.org/the-public-interest-disclosure-prescribed-persons-amendment-order-2026/)** — `2026-04-28` | `8 Pages`
 
 ### [British Geological Survey](https://www.indexdata.org/united-kingdom/british-geological-survey/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/british-geological-survey/](https://www.indexdata.org/united-kingdom/british-geological-survey/) | [RSS Feed](https://www.indexdata.org/united-kingdom/british-geological-survey/feed/)
@@ -1782,6 +1780,12 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/northern-
 - `[`UK-GOV-93825179-2b29-42c4-9804-a28f68589d9f-1`]` **[Section 75 Equality Screening Form for Northern Ireland Office Consultation: Non-jury trial Provisions under the Justice and Security (Northern Ireland) Act 2007 — Section 75 Equality Screening Form: Non-Jury Trial Provisions under the Justice and Security (Northern Ireland) Act 2007](https://www.indexdata.org/section-75-equality-screening-form-for-northern-ireland-office-consultation-non-jury-trial-provisions-under-the-justice-and-security-northern-ireland-act-2007-section-75-equality-screenin/)** — `2026-11-16` | `23 Pages`
 - `[`UK-GOV-8110b05d-a585-40a1-b0fb-af932175067d-1`]` **[NIO launches consultation on the use of non-jury trials in Northern Ireland — Consultation: Non-Jury Trials Justice and Security (Northern Ireland) Act 2007](https://www.indexdata.org/nio-launches-consultation-on-the-use-of-non-jury-trials-in-northern-ireland-consultation-non-jury-trials-justice-and-security-northern-ireland-act-2007/)** — `2026-11-16` | `29 Pages`
 - `[`UKSI-2026-1140`]` **[The Northern Ireland Troubles (Legacy and Reconciliation) Act 2023 (Commencement No. 2 and Transitional Provisions) (Amendment No. 2) Regulations 2026](https://www.indexdata.org/the-northern-ireland-troubles-legacy-and-reconciliation-act-2023-commencement-no-2-and-transitional-provisions-amendment-no-2-regulations-2026/)** — `2026-10-29` | `2 Pages`
+
+### [Civil Nuclear Police Authority](https://www.indexdata.org/united-kingdom/civil-nuclear-police-authority/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/civil-nuclear-police-authority/](https://www.indexdata.org/united-kingdom/civil-nuclear-police-authority/) | [RSS Feed](https://www.indexdata.org/united-kingdom/civil-nuclear-police-authority/feed/)
+
+- `[`UK-GOV-5f65a883-7631-11e4-a3cb-005056011aef-2`]` **[Our governance - Civil Nuclear Police Authority — Terms of reference for the Audit, Risk and Finance Committee](https://www.indexdata.org/our-governance-civil-nuclear-police-authority-terms-of-reference-for-the-audit-risk-and-finance-committee/)** — `2026-11-17` | `5 Pages`
+- `[`UK-GOV-5f65a883-7631-11e4-a3cb-005056011aef-1`]` **[Our governance - Civil Nuclear Police Authority — Terms of Reference for the Senior Appointments Committee](https://www.indexdata.org/our-governance-civil-nuclear-police-authority-terms-of-reference-for-the-senior-appointments-committee/)** — `2026-11-17` | `4 Pages`
 
 ### [Education and Skills Funding Agency](https://www.indexdata.org/united-kingdom/education-and-skills-funding-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/education-and-skills-funding-agency/](https://www.indexdata.org/united-kingdom/education-and-skills-funding-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/education-and-skills-funding-agency/feed/)
