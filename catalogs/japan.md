@@ -5,16 +5,16 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/japan/feed/](https://www.indexdata.org/japan/feed/)  
 **Wikidata Sovereign Entity:** [`Q17`](https://www.wikidata.org/wiki/Q17)  
 **Governing Open-Government Framework:** *Copyright Act, Act No. 48 of 1970, Article 13*  
-**Total Indexed Dossiers in Japan:** `170` across `15` issuing authorities  
-**Last Automated Sync:** `2026-12-18 02:48 UTC`
+**Total Indexed Dossiers in Japan:** `176` across `16` issuing authorities  
+**Last Automated Sync:** `2026-12-18 04:04 UTC`
 
 ---
 
-## Issuing Authorities in Japan (15 Authorities)
+## Issuing Authorities in Japan (16 Authorities)
 
 - **[Fukuoka City](https://www.indexdata.org/japan/fukuoka-city/)** (`63` dossiers) — [Authority Archive](https://www.indexdata.org/japan/fukuoka-city/) | [RSS Feed](https://www.indexdata.org/japan/fukuoka-city/feed/)
 - **[National Agriculture and Food Research Organization (NARO)](https://www.indexdata.org/japan/national-agriculture-and-food-research-organization-naro/)** (`24` dossiers) — [Authority Archive](https://www.indexdata.org/japan/national-agriculture-and-food-research-organization-naro/) | [RSS Feed](https://www.indexdata.org/japan/national-agriculture-and-food-research-organization-naro/feed/)
-- **[Forestry and Forest Products Research Institute (FFPRI)](https://www.indexdata.org/japan/forestry-and-forest-products-research-institute-ffpri/)** (`16` dossiers) — [Authority Archive](https://www.indexdata.org/japan/forestry-and-forest-products-research-institute-ffpri/) | [RSS Feed](https://www.indexdata.org/japan/forestry-and-forest-products-research-institute-ffpri/feed/)
+- **[Forestry and Forest Products Research Institute (FFPRI)](https://www.indexdata.org/japan/forestry-and-forest-products-research-institute-ffpri/)** (`21` dossiers) — [Authority Archive](https://www.indexdata.org/japan/forestry-and-forest-products-research-institute-ffpri/) | [RSS Feed](https://www.indexdata.org/japan/forestry-and-forest-products-research-institute-ffpri/feed/)
 - **[Personal Information Protection Commission of Japan (PPC)](https://www.indexdata.org/japan/personal-information-protection-commission-of-japan-ppc/)** (`15` dossiers) — [Authority Archive](https://www.indexdata.org/japan/personal-information-protection-commission-of-japan-ppc/) | [RSS Feed](https://www.indexdata.org/japan/personal-information-protection-commission-of-japan-ppc/feed/)
 - **[Ministry of Justice of Japan (MOJ)](https://www.indexdata.org/japan/ministry-of-justice-of-japan-moj/)** (`12` dossiers) — [Authority Archive](https://www.indexdata.org/japan/ministry-of-justice-of-japan-moj/) | [RSS Feed](https://www.indexdata.org/japan/ministry-of-justice-of-japan-moj/feed/)
 - **[Ministry of Health, Labour and Welfare of Japan (MHLW)](https://www.indexdata.org/japan/ministry-of-health-labour-and-welfare-of-japan-mhlw/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/japan/ministry-of-health-labour-and-welfare-of-japan-mhlw/) | [RSS Feed](https://www.indexdata.org/japan/ministry-of-health-labour-and-welfare-of-japan-mhlw/feed/)
@@ -27,10 +27,11 @@
 - **[Imperial Household Agency](https://www.indexdata.org/japan/imperial-household-agency/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/japan/imperial-household-agency/) | [RSS Feed](https://www.indexdata.org/japan/imperial-household-agency/feed/)
 - **[Ministry of Agriculture, Forestry and Fisheries of Japan (MAFF)](https://www.indexdata.org/japan/ministry-of-agriculture-forestry-and-fisheries-of-japan-maff/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/japan/ministry-of-agriculture-forestry-and-fisheries-of-japan-maff/) | [RSS Feed](https://www.indexdata.org/japan/ministry-of-agriculture-forestry-and-fisheries-of-japan-maff/feed/)
 - **[Ministry of Defense of Japan (MOD)](https://www.indexdata.org/japan/ministry-of-defense-of-japan-mod/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/japan/ministry-of-defense-of-japan-mod/) | [RSS Feed](https://www.indexdata.org/japan/ministry-of-defense-of-japan-mod/feed/)
+- **[National Institutes for Quantum Science and Technology (QST)](https://www.indexdata.org/japan/national-institutes-for-quantum-science-and-technology-qst/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/japan/national-institutes-for-quantum-science-and-technology-qst/) | [RSS Feed](https://www.indexdata.org/japan/national-institutes-for-quantum-science-and-technology-qst/feed/)
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–170 of 170)
+## Indexed Statutory & Regulatory Dossiers (Records 1–176 of 176)
 
 ### [Fukuoka City](https://www.indexdata.org/japan/fukuoka-city/)
 Canonical Authority Archive: [https://www.indexdata.org/japan/fukuoka-city/](https://www.indexdata.org/japan/fukuoka-city/) | [RSS Feed](https://www.indexdata.org/japan/fukuoka-city/feed/)
@@ -130,6 +131,11 @@ Canonical Authority Archive: [https://www.indexdata.org/japan/national-agricultu
 ### [Forestry and Forest Products Research Institute (FFPRI)](https://www.indexdata.org/japan/forestry-and-forest-products-research-institute-ffpri/)
 Canonical Authority Archive: [https://www.indexdata.org/japan/forestry-and-forest-products-research-institute-ffpri/](https://www.indexdata.org/japan/forestry-and-forest-products-research-institute-ffpri/) | [RSS Feed](https://www.indexdata.org/japan/forestry-and-forest-products-research-institute-ffpri/feed/)
 
+- `[`JP-FFPRI-2006948`]` **[Factors associated with residents' personal protective responses to natural disasters in mountainous areas: A case study of Muong Gion Commune, Son La Province, Vietnam](https://www.indexdata.org/factors-associated-with-residents-personal-protective-responses-to-natural-disasters-in-mountainous-areas-a-case-study-of-muong-gion-commune-son-la-province-vietnam/)** — `2026-12-13` | `17 Pages`
+- `[`JP-FFPRI-2006946`]` **[Height Growth Patterns of Naturally Regenerated Kiso-hinoki Cypress (Chamaecyparis obtusa) Saplings in Central Japan](https://www.indexdata.org/height-growth-patterns-of-naturally-regenerated-kiso-hinoki-cypress-chamaecyparis-obtusa-saplings-in-central-japan/)** — `2026-12-13` | `14 Pages`
+- `[`JP-FFPRI-2006934`]` **[Interactive effects of fertilization and latitudinal gradient on the growth of mangrove forests: A global synthesis](https://www.indexdata.org/interactive-effects-of-fertilization-and-latitudinal-gradient-on-the-growth-of-mangrove-forests-a-global-synthesis/)** — `2026-12-09` | `6 Pages`
+- `[`JP-FFPRI-2006932`]` **[Breeding ecology of the Okinawa Robin Larvivora namiyei, endemic to Okinawajima in the Ryukyu Archipelago](https://www.indexdata.org/breeding-ecology-of-the-okinawa-robin-larvivora-namiyei-endemic-to-okinawajima-in-the-ryukyu-archipelago/)** — `2026-12-07` | `10 Pages`
+- `[`JP-FFPRI-2006928`]` **[Variations and influential factors of the seed oxygen isotope ratios across 42 forest plant species](https://www.indexdata.org/variations-and-influential-factors-of-the-seed-oxygen-isotope-ratios-across-42-forest-plant-species/)** — `2026-12-07` | `12 Pages`
 - `[`JP-FFPRI-2006925`]` **[Clonal Proliferation in Temperate Lianas: Vertical and Horizontal Growth Strategies Across Forest Strata](https://www.indexdata.org/clonal-proliferation-in-temperate-lianas-vertical-and-horizontal-growth-strategies-across-forest-strata/)** — `2026-12-04` | `13 Pages`
 - `[`JP-FFPRI-2006919`]` **[Reconstructing the dietary history of Japanese black bears through stable isotope analysis of hair](https://www.indexdata.org/reconstructing-the-dietary-history-of-japanese-black-bears-through-stable-isotope-analysis-of-hair/)** — `2026-12-04` | `15 Pages`
 - `[`JP-FFPRI-2006917`]` **[Multiple mechanical relaxations of wood under nonequilibrium molecular states during the moisture sorption process](https://www.indexdata.org/multiple-mechanical-relaxations-of-wood-under-nonequilibrium-molecular-states-during-the-moisture-sorption-process/)** — `2026-12-04` | `10 Pages`
@@ -261,6 +267,11 @@ Canonical Authority Archive: [https://www.indexdata.org/japan/ministry-of-agricu
 Canonical Authority Archive: [https://www.indexdata.org/japan/ministry-of-defense-of-japan-mod/](https://www.indexdata.org/japan/ministry-of-defense-of-japan-mod/) | [RSS Feed](https://www.indexdata.org/japan/ministry-of-defense-of-japan-mod/feed/)
 
 - `[`JP-EGOV-6E4D0CC2`]` **[Ministry of Defense of Japan (MOD) — Kouhyoushiryou (2022-08-17)](https://www.indexdata.org/ministry-of-defense-of-japan-mod-kouhyoushiryou-2022-08-17/)** — `2021-12-21` | `2 Pages`
+
+### [National Institutes for Quantum Science and Technology (QST)](https://www.indexdata.org/japan/national-institutes-for-quantum-science-and-technology-qst/)
+Canonical Authority Archive: [https://www.indexdata.org/japan/national-institutes-for-quantum-science-and-technology-qst/](https://www.indexdata.org/japan/national-institutes-for-quantum-science-and-technology-qst/) | [RSS Feed](https://www.indexdata.org/japan/national-institutes-for-quantum-science-and-technology-qst/feed/)
+
+- `[`JP-QST-2007833`]` **[Impact of Nonuniform Spatial Distribution of Ground-State Atoms on He I Line Intensity Ratio Analysis](https://www.indexdata.org/impact-of-nonuniform-spatial-distribution-of-ground-state-atoms-on-he-i-line-intensity-ratio-analysis/)** — `2026-12-17` | `2 Pages`
 
 ---
 

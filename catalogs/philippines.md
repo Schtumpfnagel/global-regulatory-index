@@ -5,18 +5,18 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/philippines/feed/](https://www.indexdata.org/philippines/feed/)  
 **Wikidata Sovereign Entity:** [`Q928`](https://www.wikidata.org/wiki/Q928)  
 **Governing Open-Government Framework:** *R.A. 8293 § 176.1 & Open Data Philippines Policy*  
-**Total Indexed Dossiers in Philippines:** `875` across `13` issuing authorities  
-**Last Automated Sync:** `2026-12-18 02:48 UTC`
+**Total Indexed Dossiers in Philippines:** `879` across `13` issuing authorities  
+**Last Automated Sync:** `2026-12-18 04:04 UTC`
 
 ---
 
 ## Issuing Authorities in Philippines (13 Authorities)
 
 - **[Department of Agriculture](https://www.indexdata.org/philippines/department-of-agriculture/)** (`369` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/department-of-agriculture/) | [RSS Feed](https://www.indexdata.org/philippines/department-of-agriculture/feed/)
-- **[Food and Drug Administration](https://www.indexdata.org/philippines/food-and-drug-administration/)** (`125` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/philippines/food-and-drug-administration/feed/)
+- **[Food and Drug Administration](https://www.indexdata.org/philippines/food-and-drug-administration/)** (`127` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/philippines/food-and-drug-administration/feed/)
 - **[National Privacy Commission](https://www.indexdata.org/philippines/national-privacy-commission/)** (`90` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/national-privacy-commission/) | [RSS Feed](https://www.indexdata.org/philippines/national-privacy-commission/feed/)
 - **[Maritime Industry Authority](https://www.indexdata.org/philippines/maritime-industry-authority/)** (`82` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/maritime-industry-authority/) | [RSS Feed](https://www.indexdata.org/philippines/maritime-industry-authority/feed/)
-- **[Commission on Human Rights](https://www.indexdata.org/philippines/commission-on-human-rights/)** (`57` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/commission-on-human-rights/) | [RSS Feed](https://www.indexdata.org/philippines/commission-on-human-rights/feed/)
+- **[Commission on Human Rights](https://www.indexdata.org/philippines/commission-on-human-rights/)** (`59` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/commission-on-human-rights/) | [RSS Feed](https://www.indexdata.org/philippines/commission-on-human-rights/feed/)
 - **[Board of Investments](https://www.indexdata.org/philippines/board-of-investments/)** (`56` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/board-of-investments/) | [RSS Feed](https://www.indexdata.org/philippines/board-of-investments/feed/)
 - **[Cooperative Development Authority](https://www.indexdata.org/philippines/cooperative-development-authority/)** (`46` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/cooperative-development-authority/) | [RSS Feed](https://www.indexdata.org/philippines/cooperative-development-authority/feed/)
 - **[Government Procurement Policy Board](https://www.indexdata.org/philippines/government-procurement-policy-board/)** (`42` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/government-procurement-policy-board/) | [RSS Feed](https://www.indexdata.org/philippines/government-procurement-policy-board/feed/)
@@ -28,7 +28,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–875 of 875)
+## Indexed Statutory & Regulatory Dossiers (Records 1–879 of 879)
 
 ### [Department of Agriculture](https://www.indexdata.org/philippines/department-of-agriculture/)
 Canonical Authority Archive: [https://www.indexdata.org/philippines/department-of-agriculture/](https://www.indexdata.org/philippines/department-of-agriculture/) | [RSS Feed](https://www.indexdata.org/philippines/department-of-agriculture/feed/)
@@ -406,6 +406,8 @@ Canonical Authority Archive: [https://www.indexdata.org/philippines/department-o
 ### [Food and Drug Administration](https://www.indexdata.org/philippines/food-and-drug-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/philippines/food-and-drug-administration/](https://www.indexdata.org/philippines/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/philippines/food-and-drug-administration/feed/)
 
+- `[`PH-FDA-125350`]` **[SVP(A)-2026-0130-AFO](https://www.indexdata.org/svpa-2026-0130-afo/)** — `2026-12-18` | `8 Pages`
+- `[`PH-FDA-125336`]` **[SVP(A)-2026-0127-PPO](https://www.indexdata.org/svpa-2026-0127-ppo/)** — `2026-12-18` | `4 Pages`
 - `[`PH-FDA-125328`]` **[AFO-PLMD-ENGR II](https://www.indexdata.org/afo-plmd-engr-ii/)** — `2026-12-17` | `3 Pages`
 - `[`PH-FDA-125325`]` **[SVP(A)-2026-021-DTQAL](https://www.indexdata.org/svpa-2026-021-dtqal/)** — `2026-12-17` | `3 Pages`
 - `[`PH-FDA-125321`]` **[SVP(A)-2026-020-DTQAL](https://www.indexdata.org/svpa-2026-020-dtqal/)** — `2026-12-17` | `3 Pages`
@@ -715,6 +717,8 @@ Canonical Authority Archive: [https://www.indexdata.org/philippines/maritime-ind
 ### [Commission on Human Rights](https://www.indexdata.org/philippines/commission-on-human-rights/)
 Canonical Authority Archive: [https://www.indexdata.org/philippines/commission-on-human-rights/](https://www.indexdata.org/philippines/commission-on-human-rights/) | [RSS Feed](https://www.indexdata.org/philippines/commission-on-human-rights/feed/)
 
+- `[`PH-CHR-88340`]` **[RFP EPA-2027-016 – Architect](https://www.indexdata.org/rfp-epa-2027-016-architect/)** — `2026-12-17` | `13 Pages`
+- `[`PH-CHR-88337`]` **[RFP EPA-2027-015 – Civil Engineer](https://www.indexdata.org/rfp-epa-2027-015-civil-engineer/)** — `2026-12-17` | `14 Pages`
 - `[`PH-CHR-88328`]` **[2026-137 – CHROMES (PART II)](https://www.indexdata.org/2026-137-chromes-part-ii/)** — `2026-12-16` | `138 Pages`
 - `[`PH-CHR-88324`]` **[IB-2026-136 – DTMS PART II](https://www.indexdata.org/ib-2026-136-dtms-part-ii/)** — `2026-12-16` | `143 Pages`
 - `[`PH-CHR-88300`]` **[&#91;Full report&#93; 2025 National Inquiry on Red-Tagging by the Commission on Human Rights](https://www.indexdata.org/full-report-2025-national-inquiry-on-red-tagging-by-the-commission-on-human-rights/)** — `2026-12-10` | `98 Pages`
