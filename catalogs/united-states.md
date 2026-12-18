@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,529` across `264` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,533` across `264` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md) | [Part 12](united-states-part-12.md)  
-**Last Automated Sync:** `2026-12-18 06:12 UTC`
+**Last Automated Sync:** `2026-12-18 07:32 UTC`
 
 ---
 
@@ -17,7 +17,7 @@
 - **[Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)** (`1,891` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,200` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`920` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`558` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`562` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`539` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`319` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
@@ -280,7 +280,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,529)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,533)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -319,6 +319,8 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-
 - `[`US-CDOC-119hdoc214`]` **[H. Doc. 119-214 - NOTIFICATION OF DESIGNATION OF KEVIN HUSE AS ACTING INSPECTOR GENERAL OF THE SOCIAL SECURITY ADMINISTRATION](https://www.indexdata.org/h-doc-119-214-notification-of-designation-of-kevin-huse-as-acting-inspector-general-of-the-social-security-administration/)** — `2026-12-01` | `3 Pages`
 - `[`US-CDOC-119hdoc213`]` **[H. Doc. 119-213 - CONTINUATION OF THE NATIONAL EMERGENCY WITH RESPECT TO HUMAN RIGHTS ABUSE](https://www.indexdata.org/h-doc-119-213-continuation-of-the-national-emergency-with-respect-to-human-rights-abuse/)** — `2026-12-01` | `5 Pages`
 - `[`US-CDOC-119hdoc212`]` **[H. Doc. 119-212 - CONTINUATION OF THE NATIONAL EMERGENCY WITH RESPECT TO GLOBAL ILLICIT DRUG TRAFFICKING](https://www.indexdata.org/h-doc-119-212-continuation-of-the-national-emergency-with-respect-to-global-illicit-drug-trafficking/)** — `2026-12-01` | `5 Pages`
+- `[`US-BILLS-119hres1708ih`]` **[H. Res. 1708 (IH) - Calling for the immediate and unconditional release of Dr. Hussam Abu Safiya, a Palestinian pediatrician and director of Kamal Adwan Hospital in the Gaza Strip, who has been unlawfully and arbitrarily detained without charge by the Government of Israel since December 27, 2024.](https://www.indexdata.org/h-res-1708-ih-calling-for-the-immediate-and-unconditional-release-of-dr-hussam-abu-safiya-a-palestinian-pediatrician-and-director-of-kamal-adwan-hospital-in-the-gaza-strip-who-has-been-unlawf/)** — `2026-12-01` | `7 Pages`
+- `[`US-BILLS-119hres1707ih`]` **[H. Res. 1707 (IH) - Expressing the need for the Federal Government to establish a national biodiversity strategy for protecting biodiversity for current and future generations.](https://www.indexdata.org/h-res-1707-ih-expressing-the-need-for-the-federal-government-to-establish-a-national-biodiversity-strategy-for-protecting-biodiversity-for-current-and-future-generations/)** — `2026-12-01` | `9 Pages`
 - `[`US-BILLS-119hres1706ih`]` **[H. Res. 1706 (IH) - Honoring the life and legacy of Jaswant Singh Khalra, and expressing support for accountability for his abduction and murder.](https://www.indexdata.org/h-res-1706-ih-honoring-the-life-and-legacy-of-jaswant-singh-khalra-and-expressing-support-for-accountability-for-his-abduction-and-murder/)** — `2026-12-01` | `6 Pages`
 - `[`US-BILLS-119hres1701ih`]` **[H. Res. 1701 (IH) - Expressing support for the designation of December 16, 2026, as the "National Day of Awareness for Missing and Murdered Black Women and Girls".](https://www.indexdata.org/h-res-1701-ih-expressing-support-for-the-designation-of-december-16-2026-as-the-national-day-of-awareness-for-missing-and-murdered-black-women-and-girls/)** — `2026-12-01` | `3 Pages`
 - `[`US-BILLS-119hres1700rh`]` **[H. Res. 1700 (RH) - Providing for consideration of the bill (H.R. 11245) to reauthorize title VII of the Foreign Intelligence Surveillance Act of 1978, and for other purposes; and for other purposes.](https://www.indexdata.org/h-res-1700-rh-providing-for-consideration-of-the-bill-h-r-11245-to-reauthorize-title-vii-of-the-foreign-intelligence-surveillance-act-of-1978-and-for-other-purposes-and-for-other-purposes/)** — `2026-12-01` | `4 Pages`
@@ -336,6 +338,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-
 - `[`US-BILLS-119hres1677ih`]` **[H. Res. 1677 (IH) - Supporting the goals and ideals of "Eye Donation Month".](https://www.indexdata.org/h-res-1677-ih-supporting-the-goals-and-ideals-of-eye-donation-month/)** — `2026-12-01` | `3 Pages`
 - `[`US-BILLS-119hres1676ih`]` **[H. Res. 1676 (IH) - Supporting the designation of November 2026 as "National Homeless Children and Youth Awareness Month".](https://www.indexdata.org/h-res-1676-ih-supporting-the-designation-of-november-2026-as-national-homeless-children-and-youth-awareness-month/)** — `2026-12-01` | `4 Pages`
 - `[`US-BILLS-119hr9611rh`]` **[H.R. 9611 (RH) - Less Bureaucracy, Better Higher Education Act](https://www.indexdata.org/h-r-9611-rh-less-bureaucracy-better-higher-education-act/)** — `2026-12-01` | `16 Pages`
+- `[`US-BILLS-119hr9606rh`]` **[H.R. 9606 (RH) - Less Bureaucracy, Better Child Care for Student Parents Act](https://www.indexdata.org/h-r-9606-rh-less-bureaucracy-better-child-care-for-student-parents-act/)** — `2026-12-01` | `12 Pages`
 - `[`US-BILLS-119hr9602rh`]` **[H.R. 9602 (RH) - Less Bureaucracy, Better Foreign Gift Transparency Act](https://www.indexdata.org/h-r-9602-rh-less-bureaucracy-better-foreign-gift-transparency-act/)** — `2026-12-01` | `12 Pages`
 - `[`US-BILLS-119hr9489enr`]` **[H.R. 9489 (ENR) - GRACE for Military Survivors Act](https://www.indexdata.org/h-r-9489-enr-grace-for-military-survivors-act/)** — `2026-12-01` | `2 Pages`
 - `[`US-BILLS-119hr9250rh`]` **[H.R. 9250 (RH) - America the Beautiful Act](https://www.indexdata.org/h-r-9250-rh-america-the-beautiful-act/)** — `2026-12-01` | `34 Pages`
@@ -375,6 +378,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-
 - `[`US-BILLS-119hr11435ih`]` **[H.R. 11435 (IH) - Private Loan Disability Discharge Act of 2026](https://www.indexdata.org/h-r-11435-ih-private-loan-disability-discharge-act-of-2026/)** — `2026-12-01` | `4 Pages`
 - `[`US-BILLS-119hr11434ih`]` **[H.R. 11434 (IH) - Student Loan Deferment for Sex-Based Harassment Survivors Act](https://www.indexdata.org/h-r-11434-ih-student-loan-deferment-for-sex-based-harassment-survivors-act/)** — `2026-12-01` | `5 Pages`
 - `[`US-BILLS-119hr11424ih`]` **[H.R. 11424 (IH) - Sam Graves Water Resources Development Act of 2026](https://www.indexdata.org/h-r-11424-ih-sam-graves-water-resources-development-act-of-2026/)** — `2026-12-01` | `580 Pages`
+- `[`US-BILLS-119hr11424eh`]` **[H.R. 11424 (EH) - Sam Graves Water Resources Development Act of 2026](https://www.indexdata.org/h-r-11424-eh-sam-graves-water-resources-development-act-of-2026/)** — `2026-12-01` | `582 Pages`
 - `[`US-BILLS-119hr11422ih`]` **[H.R. 11422 (IH) - DHS Funding Accountability II Act](https://www.indexdata.org/h-r-11422-ih-dhs-funding-accountability-ii-act/)** — `2026-12-01` | `2 Pages`
 - `[`US-BILLS-119hr11413ih`]` **[H.R. 11413 (IH) - Contracting Integrity Act](https://www.indexdata.org/h-r-11413-ih-contracting-integrity-act/)** — `2026-12-01` | `29 Pages`
 - `[`US-BILLS-119hr11410ih`]` **[H.R. 11410 (IH) - Bolstering Our Electronics Act of 2026](https://www.indexdata.org/h-r-11410-ih-bolstering-our-electronics-act-of-2026/)** — `2026-12-01` | `5 Pages`
@@ -514,10 +518,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-
 - `[`US-CHRG-119hhrg65540`]` **[Serial No. 119-44 - BUILDING AN AI-READY AMERICA: ADOPTING AI AT WORK](https://www.indexdata.org/serial-no-119-44-building-an-ai-ready-america-adopting-ai-at-work/)** — `2026-11-02` | `98 Pages`
 - `[`US-CRPT-119hrpt886`]` **[H. Rept. 119-886](https://www.indexdata.org/h-rept-119-886/)** — `2026-11-01` | `216 Pages`
 - `[`US-CRPT-119hrpt884`]` **[H. Rept. 119-884](https://www.indexdata.org/h-rept-119-884/)** — `2026-11-01` | `12 Pages`
-- `[`US-CRPT-119hrpt883`]` **[H. Rept. 119-883](https://www.indexdata.org/h-rept-119-883/)** — `2026-11-01` | `13 Pages`
-- `[`US-CRPT-119hrpt882`]` **[H. Rept. 119-882](https://www.indexdata.org/h-rept-119-882/)** — `2026-11-01` | `13 Pages`
-- `[`US-CRPT-119hrpt881`]` **[H. Rept. 119-881](https://www.indexdata.org/h-rept-119-881/)** — `2026-11-01` | `3 Pages`
-- `[`US-CRPT-119hrpt880`]` **[H. Rept. 119-880](https://www.indexdata.org/h-rept-119-880/)** — `2026-11-01` | `27 Pages`
 
 ### [U.S. Department of Energy (DOE)](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-department-of-energy-doe/](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/feed/)
