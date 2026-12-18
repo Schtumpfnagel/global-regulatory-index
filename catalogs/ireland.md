@@ -5,8 +5,8 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/ireland/feed/](https://www.indexdata.org/ireland/feed/)  
 **Wikidata Sovereign Entity:** [`Q27`](https://www.wikidata.org/wiki/Q27)  
 **Governing Open-Government Framework:** *PSI License / CC BY 4.0 / Oireachtas Open Data PSI Licence (S.I. No. 279/2005, S.I. No. 525/2015 & S.I. No. 376/2021)*  
-**Total Indexed Dossiers in Ireland:** `302` across `42` issuing authorities  
-**Last Automated Sync:** `2026-12-18 15:10 UTC`
+**Total Indexed Dossiers in Ireland:** `303` across `42` issuing authorities  
+**Last Automated Sync:** `2026-12-18 16:13 UTC`
 
 ---
 
@@ -19,10 +19,10 @@
 - **[Revenue Commissioners](https://www.indexdata.org/ireland/revenue-commissioners/)** (`20` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/revenue-commissioners/) | [RSS Feed](https://www.indexdata.org/ireland/revenue-commissioners/feed/)
 - **[Department of Housing, Local Government and Heritage](https://www.indexdata.org/ireland/department-of-housing-local-government-and-heritage/)** (`14` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/department-of-housing-local-government-and-heritage/) | [RSS Feed](https://www.indexdata.org/ireland/department-of-housing-local-government-and-heritage/feed/)
 - **[Minister for Justice, Home Affairs and Migration](https://www.indexdata.org/ireland/minister-for-justice-home-affairs-and-migration/)** (`13` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/minister-for-justice-home-affairs-and-migration/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-justice-home-affairs-and-migration/feed/)
+- **[Seanad Éireann](https://www.indexdata.org/ireland/seanad-ireann/)** (`11` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/seanad-ireann/) | [RSS Feed](https://www.indexdata.org/ireland/seanad-ireann/feed/)
 - **[Irish Fiscal Advisory Council](https://www.indexdata.org/ireland/irish-fiscal-advisory-council/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/irish-fiscal-advisory-council/) | [RSS Feed](https://www.indexdata.org/ireland/irish-fiscal-advisory-council/feed/)
 - **[Irish Human Rights and Equality Commission (IHREC)](https://www.indexdata.org/ireland/irish-human-rights-and-equality-commission-ihrec/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/irish-human-rights-and-equality-commission-ihrec/) | [RSS Feed](https://www.indexdata.org/ireland/irish-human-rights-and-equality-commission-ihrec/feed/)
 - **[Marine Institute](https://www.indexdata.org/ireland/marine-institute/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/marine-institute/) | [RSS Feed](https://www.indexdata.org/ireland/marine-institute/feed/)
-- **[Seanad Éireann](https://www.indexdata.org/ireland/seanad-ireann/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/seanad-ireann/) | [RSS Feed](https://www.indexdata.org/ireland/seanad-ireann/feed/)
 - **[Health Service Executive (HSE)](https://www.indexdata.org/ireland/health-service-executive-hse/)** (`9` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/health-service-executive-hse/) | [RSS Feed](https://www.indexdata.org/ireland/health-service-executive-hse/feed/)
 - **[National Treasury Management Agency (NTMA)](https://www.indexdata.org/ireland/national-treasury-management-agency-ntma/)** (`8` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/national-treasury-management-agency-ntma/) | [RSS Feed](https://www.indexdata.org/ireland/national-treasury-management-agency-ntma/feed/)
 - **[Minister for Finance](https://www.indexdata.org/ireland/minister-for-finance/)** (`7` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/minister-for-finance/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-finance/feed/)
@@ -57,7 +57,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–302 of 302)
+## Indexed Statutory & Regulatory Dossiers (Records 1–303 of 303)
 
 ### [Dáil Éireann](https://www.indexdata.org/ireland/d-il-ireann/)
 Canonical Authority Archive: [https://www.indexdata.org/ireland/d-il-ireann/](https://www.indexdata.org/ireland/d-il-ireann/) | [RSS Feed](https://www.indexdata.org/ireland/d-il-ireann/feed/)
@@ -243,6 +243,21 @@ Canonical Authority Archive: [https://www.indexdata.org/ireland/minister-for-jus
 - `[`IE-ACT-2026-9`]` **[International Protection Act 2026](https://www.indexdata.org/international-protection-act-2026/)** — `2026-04-22` | `291 Pages`
 - `[`IE-ACT-2025-13`]` **[Courts and Civil Law (Miscellaneous Provisions) Act 2025](https://www.indexdata.org/courts-and-civil-law-miscellaneous-provisions-act-2025/)** — `2025-12-10` | `12 Pages`
 
+### [Seanad Éireann](https://www.indexdata.org/ireland/seanad-ireann/)
+Canonical Authority Archive: [https://www.indexdata.org/ireland/seanad-ireann/](https://www.indexdata.org/ireland/seanad-ireann/) | [RSS Feed](https://www.indexdata.org/ireland/seanad-ireann/feed/)
+
+- `[`IE-BILL-2026-125`]` **[Wildlife (Amendment) Bill 2026](https://www.indexdata.org/wildlife-amendment-bill-2026/)** — `2026-12-17` | `6 Pages`
+- `[`IE-BILL-2026-110`]` **[Road Traffic (Garda Síochána Driving) Bill 2026](https://www.indexdata.org/road-traffic-garda-siochana-driving-bill-2026/)** — `2026-11-17` | `8 Pages`
+- `[`IE-BILL-2026-103`]` **[Safety, Health and Welfare at Work (Extreme Weather) Bill 2026](https://www.indexdata.org/safety-health-and-welfare-at-work-extreme-weather-bill-2026/)** — `2026-11-03` | `10 Pages`
+- `[`IE-BILL-2026-100`]` **[Patient Safety (Right to Escalation and Clinical Review) Bill 2026](https://www.indexdata.org/patient-safety-right-to-escalation-and-clinical-review-bill-2026/)** — `2026-10-20` | `12 Pages`
+- `[`IE-BILL-2026-97`]` **[Public Health (Tobacco Products and Nicotine Inhaling Products) (Amendment) (No. 2) Bill 2026](https://www.indexdata.org/public-health-tobacco-products-and-nicotine-inhaling-products-amendment-no-2-bill-2026/)** — `2026-10-13` | `8 Pages`
+- `[`IE-BILL-2026-96`]` **[Harassment, Harmful Communications and Related Offences (Amendment) (No. 3) Bill 2026](https://www.indexdata.org/harassment-harmful-communications-and-related-offences-amendment-no-3-bill-2026/)** — `2026-10-13` | `12 Pages`
+- `[`IE-BILL-2026-79`]` **[Adult Safeguarding Strategy Bill 2026](https://www.indexdata.org/adult-safeguarding-strategy-bill-2026/)** — `2026-07-08` | `12 Pages`
+- `[`IE-BILL-2026-77`]` **[Protection of Children (Online Age Verification) Bill 2026](https://www.indexdata.org/protection-of-children-online-age-verification-bill-2026/)** — `2026-07-02` | `10 Pages`
+- `[`IE-BILL-2026-60`]` **[Electoral (Amendment) (Voting Age) Bill 2026](https://www.indexdata.org/electoral-amendment-voting-age-bill-2026/)** — `2026-06-10` | `8 Pages`
+- `[`IE-BILL-2026-56`]` **[Prohibition of Lethal Autonomous Weapons Systems Bill 2026](https://www.indexdata.org/prohibition-of-lethal-autonomous-weapons-systems-bill-2026/)** — `2026-05-27` | `8 Pages`
+- `[`IE-BILL-2026-55`]` **[Air Navigation and Transport (Amendment) Bill 2026](https://www.indexdata.org/air-navigation-and-transport-amendment-bill-2026/)** — `2026-05-27` | `10 Pages`
+
 ### [Irish Fiscal Advisory Council](https://www.indexdata.org/ireland/irish-fiscal-advisory-council/)
 Canonical Authority Archive: [https://www.indexdata.org/ireland/irish-fiscal-advisory-council/](https://www.indexdata.org/ireland/irish-fiscal-advisory-council/) | [RSS Feed](https://www.indexdata.org/ireland/irish-fiscal-advisory-council/feed/)
 
@@ -284,20 +299,6 @@ Canonical Authority Archive: [https://www.indexdata.org/ireland/marine-institute
 - `[`IE-MARINE-10793-1921`]` **[Newport Research Facility, Annual Report No. 48 (a), 2002](https://www.indexdata.org/newport-research-facility-annual-report-no-48-a-2002/)** — `2024-07-09` | `37 Pages`
 - `[`IE-MARINE-10793-1916`]` **[Newport Research Facility, Annual Report No. 48, 2003](https://www.indexdata.org/newport-research-facility-annual-report-no-48-2003/)** — `2024-06-12` | `65 Pages`
 - `[`IE-DATAGOV-a5d0f330-b254-4e`]` **[SeaRover 2018 Deep Water Reef Habitat & Species Video Analysis Report](https://www.indexdata.org/searover-2018-deep-water-reef-habitat-species-video-analysis-report/)** — `2022-11-25` | `433 Pages`
-
-### [Seanad Éireann](https://www.indexdata.org/ireland/seanad-ireann/)
-Canonical Authority Archive: [https://www.indexdata.org/ireland/seanad-ireann/](https://www.indexdata.org/ireland/seanad-ireann/) | [RSS Feed](https://www.indexdata.org/ireland/seanad-ireann/feed/)
-
-- `[`IE-BILL-2026-110`]` **[Road Traffic (Garda Síochána Driving) Bill 2026](https://www.indexdata.org/road-traffic-garda-siochana-driving-bill-2026/)** — `2026-11-17` | `8 Pages`
-- `[`IE-BILL-2026-103`]` **[Safety, Health and Welfare at Work (Extreme Weather) Bill 2026](https://www.indexdata.org/safety-health-and-welfare-at-work-extreme-weather-bill-2026/)** — `2026-11-03` | `10 Pages`
-- `[`IE-BILL-2026-100`]` **[Patient Safety (Right to Escalation and Clinical Review) Bill 2026](https://www.indexdata.org/patient-safety-right-to-escalation-and-clinical-review-bill-2026/)** — `2026-10-20` | `12 Pages`
-- `[`IE-BILL-2026-97`]` **[Public Health (Tobacco Products and Nicotine Inhaling Products) (Amendment) (No. 2) Bill 2026](https://www.indexdata.org/public-health-tobacco-products-and-nicotine-inhaling-products-amendment-no-2-bill-2026/)** — `2026-10-13` | `8 Pages`
-- `[`IE-BILL-2026-96`]` **[Harassment, Harmful Communications and Related Offences (Amendment) (No. 3) Bill 2026](https://www.indexdata.org/harassment-harmful-communications-and-related-offences-amendment-no-3-bill-2026/)** — `2026-10-13` | `12 Pages`
-- `[`IE-BILL-2026-79`]` **[Adult Safeguarding Strategy Bill 2026](https://www.indexdata.org/adult-safeguarding-strategy-bill-2026/)** — `2026-07-08` | `12 Pages`
-- `[`IE-BILL-2026-77`]` **[Protection of Children (Online Age Verification) Bill 2026](https://www.indexdata.org/protection-of-children-online-age-verification-bill-2026/)** — `2026-07-02` | `10 Pages`
-- `[`IE-BILL-2026-60`]` **[Electoral (Amendment) (Voting Age) Bill 2026](https://www.indexdata.org/electoral-amendment-voting-age-bill-2026/)** — `2026-06-10` | `8 Pages`
-- `[`IE-BILL-2026-56`]` **[Prohibition of Lethal Autonomous Weapons Systems Bill 2026](https://www.indexdata.org/prohibition-of-lethal-autonomous-weapons-systems-bill-2026/)** — `2026-05-27` | `8 Pages`
-- `[`IE-BILL-2026-55`]` **[Air Navigation and Transport (Amendment) Bill 2026](https://www.indexdata.org/air-navigation-and-transport-amendment-bill-2026/)** — `2026-05-27` | `10 Pages`
 
 ### [Health Service Executive (HSE)](https://www.indexdata.org/ireland/health-service-executive-hse/)
 Canonical Authority Archive: [https://www.indexdata.org/ireland/health-service-executive-hse/](https://www.indexdata.org/ireland/health-service-executive-hse/) | [RSS Feed](https://www.indexdata.org/ireland/health-service-executive-hse/feed/)

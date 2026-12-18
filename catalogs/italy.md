@@ -5,22 +5,22 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/italy/feed/](https://www.indexdata.org/italy/feed/)  
 **Wikidata Sovereign Entity:** [`Q38`](https://www.wikidata.org/wiki/Q38)  
 **Governing Open-Government Framework:** *Decreto Legislativo n. 36/2006 & Legge n. 633/1941 art. 5*  
-**Total Indexed Dossiers in Italy:** `99` across `5` issuing authorities  
-**Last Automated Sync:** `2026-12-18 15:10 UTC`
+**Total Indexed Dossiers in Italy:** `101` across `5` issuing authorities  
+**Last Automated Sync:** `2026-12-18 16:13 UTC`
 
 ---
 
 ## Issuing Authorities in Italy (5 Authorities)
 
 - **[National Institute for Public Policy Analysis (INAPP)](https://www.indexdata.org/italy/national-institute-for-public-policy-analysis-inapp/)** (`43` dossiers) — [Authority Archive](https://www.indexdata.org/italy/national-institute-for-public-policy-analysis-inapp/) | [RSS Feed](https://www.indexdata.org/italy/national-institute-for-public-policy-analysis-inapp/feed/)
-- **[Italian Civil Aviation Authority (ENAC)](https://www.indexdata.org/italy/italian-civil-aviation-authority-enac/)** (`29` dossiers) — [Authority Archive](https://www.indexdata.org/italy/italian-civil-aviation-authority-enac/) | [RSS Feed](https://www.indexdata.org/italy/italian-civil-aviation-authority-enac/feed/)
+- **[Italian Civil Aviation Authority (ENAC)](https://www.indexdata.org/italy/italian-civil-aviation-authority-enac/)** (`31` dossiers) — [Authority Archive](https://www.indexdata.org/italy/italian-civil-aviation-authority-enac/) | [RSS Feed](https://www.indexdata.org/italy/italian-civil-aviation-authority-enac/feed/)
 - **[National Research Council of Italy (CNR)](https://www.indexdata.org/italy/national-research-council-of-italy-cnr/)** (`17` dossiers) — [Authority Archive](https://www.indexdata.org/italy/national-research-council-of-italy-cnr/) | [RSS Feed](https://www.indexdata.org/italy/national-research-council-of-italy-cnr/feed/)
 - **[Italian National Institute of Statistics (ISTAT)](https://www.indexdata.org/italy/italian-national-institute-of-statistics-istat/)** (`7` dossiers) — [Authority Archive](https://www.indexdata.org/italy/italian-national-institute-of-statistics-istat/) | [RSS Feed](https://www.indexdata.org/italy/italian-national-institute-of-statistics-istat/feed/)
 - **[National Institute for Astrophysics (INAF)](https://www.indexdata.org/italy/national-institute-for-astrophysics-inaf/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/italy/national-institute-for-astrophysics-inaf/) | [RSS Feed](https://www.indexdata.org/italy/national-institute-for-astrophysics-inaf/feed/)
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–99 of 99)
+## Indexed Statutory & Regulatory Dossiers (Records 1–101 of 101)
 
 ### [National Institute for Public Policy Analysis (INAPP)](https://www.indexdata.org/italy/national-institute-for-public-policy-analysis-inapp/)
 Canonical Authority Archive: [https://www.indexdata.org/italy/national-institute-for-public-policy-analysis-inapp/](https://www.indexdata.org/italy/national-institute-for-public-policy-analysis-inapp/) | [RSS Feed](https://www.indexdata.org/italy/national-institute-for-public-policy-analysis-inapp/feed/)
@@ -72,6 +72,8 @@ Canonical Authority Archive: [https://www.indexdata.org/italy/national-institute
 ### [Italian Civil Aviation Authority (ENAC)](https://www.indexdata.org/italy/italian-civil-aviation-authority-enac/)
 Canonical Authority Archive: [https://www.indexdata.org/italy/italian-civil-aviation-authority-enac/](https://www.indexdata.org/italy/italian-civil-aviation-authority-enac/) | [RSS Feed](https://www.indexdata.org/italy/italian-civil-aviation-authority-enac/feed/)
 
+- `[`IT-ENAC-84852`]` **[PEA LIMG](https://www.indexdata.org/pea-limg/)** — `2026-12-18` | `58 Pages`
+- `[`IT-ENAC-84850`]` **[Ord. n. 3 2026 – PEA LIMG](https://www.indexdata.org/ord-n-3-2026-pea-limg/)** — `2026-12-18` | `4 Pages`
 - `[`IT-ENAC-84726`]` **[Piano Assistenza Vittime Incidente Aereo e loro familiari Ciampino Rev 2 30042026](https://www.indexdata.org/piano-assistenza-vittime-incidente-aereo-e-loro-familiari-ciampino-rev-2-30042026/)** — `2026-12-15` | `56 Pages`
 - `[`IT-ENAC-84718`]` **[commenti Consultazione normativa](https://www.indexdata.org/commenti-consultazione-normativa/)** — `2026-12-15` | `13 Pages`
 - `[`IT-ENAC-84716`]` **[Reg. traffico di esseri umani finale](https://www.indexdata.org/reg-traffico-di-esseri-umani-finale/)** — `2026-12-15` | `10 Pages`

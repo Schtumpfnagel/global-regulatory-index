@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,566` across `266` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,568` across `266` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md) | [Part 12](united-states-part-12.md)  
-**Last Automated Sync:** `2026-12-18 15:10 UTC`
+**Last Automated Sync:** `2026-12-18 16:13 UTC`
 
 ---
 
@@ -17,7 +17,7 @@
 - **[Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)** (`1,892` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,201` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`920` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`568` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`570` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`539` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`319` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
@@ -282,7 +282,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,566)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,568)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -307,6 +307,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-
 - `[`US-CRPT-119hrpt888`]` **[H. Rept. 119-888](https://www.indexdata.org/h-rept-119-888/)** — `2026-12-01` | `23 Pages`
 - `[`US-CRPT-119hrpt887`]` **[H. Rept. 119-887](https://www.indexdata.org/h-rept-119-887/)** — `2026-12-01` | `16 Pages`
 - `[`US-CRPT-119hrpt885`]` **[H. Rept. 119-885](https://www.indexdata.org/h-rept-119-885/)** — `2026-12-01` | `27 Pages`
+- `[`US-CPRT-119HPRT66198`]` **[House Committee Print 119-42 - TEXT OF HOUSE AMENDMENT TO S. 4668 POTECTIONS OF STUDENT ATHLETES AND FAIR COMPETITION](https://www.indexdata.org/house-committee-print-119-42-text-of-house-amendment-to-s-4668-potections-of-student-athletes-and-fair-competition/)** — `2026-12-01` | `179 Pages`
 - `[`US-CPRT-119HPRT66014`]` **[CP-2 - MODERNIZATION EFFORTS IN THE U.S. HOUSE OF REPRESENTATIVES: A SUBCOMMITTEE ON MODERNIZATION AN INNOVATION PRINT FOR THE 119TH CONGRESS](https://www.indexdata.org/cp-2-modernization-efforts-in-the-u-s-house-of-representatives-a-subcommittee-on-modernization-an-innovation-print-for-the-119th-congress/)** — `2026-12-01` | `97 Pages`
 - `[`US-CHRG-119hhrg65789`]` **[Serial No. 119-48 - WORK, DIGNITY, AND CHOICE IN. DISABILITY EMPLOYMENT](https://www.indexdata.org/serial-no-119-48-work-dignity-and-choice-in-disability-employment/)** — `2026-12-01` | `72 Pages`
 - `[`US-CHRG-119hhrg65761`]` **[House Hearing, 119th Congress - COMMERCE, JUSTICE, SCIENCE, AND RELATED AGENCIES APPROPRIATIONS FOR 2027](https://www.indexdata.org/house-hearing-119th-congress-commerce-justice-science-and-related-agencies-appropriations-for-2027/)** — `2026-12-01` | `55 Pages`
@@ -317,6 +318,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-
 - `[`US-CHRG-119hhrg64414`]` **[Small Business Committee Document Number 119-42 - OVERSIGHT OF SBA'S OFFICE OF ENTREPRENEURIAL DEVELOPMENT](https://www.indexdata.org/small-business-committee-document-number-119-42-oversight-of-sbas-office-of-entrepreneurial-development/)** — `2026-12-01` | `65 Pages`
 - `[`US-CHRG-119hhrg64075`]` **[Small Business Committee Document Number 119-39 - FROM STARTUP TO SCALE: THE ROLE OF THE SBA OFFICE OF INVESTMENT AND INNOVATION IN POWERING AMERICA'S SMALL BUSINESSES](https://www.indexdata.org/small-business-committee-document-number-119-39-from-startup-to-scale-the-role-of-the-sba-office-of-investment-and-innovation-in-powering-americas-small-businesses/)** — `2026-12-01` | `55 Pages`
 - `[`US-CHRG-119hhrg63763`]` **[Serial No. 119-87 - OVERSIGHT HEARING ON EXAMINING THE PRESIDENT'S FISCAL YEAR 2027 BUDGET REQUEST FOR THE DEPARTMENT OF THE INTERIOR](https://www.indexdata.org/serial-no-119-87-oversight-hearing-on-examining-the-presidents-fiscal-year-2027-budget-request-for-the-department-of-the-interior/)** — `2026-12-01` | `152 Pages`
+- `[`US-CDOC-119hdoc216`]` **[H. Doc. 119-216 - VETO MESSAGE OF H.R. 185](https://www.indexdata.org/h-doc-119-216-veto-message-of-h-r-185/)** — `2026-12-01` | `6 Pages`
 - `[`US-CDOC-119hdoc215`]` **[H. Doc. 119-215 - NOTIFICATION OF DESIGNATION OF ANTHONY D'ESPOSITO AS ACTING INSPECTOR GENERAL OF THE FEDERAL HOUSING FINANCE AGENCY](https://www.indexdata.org/h-doc-119-215-notification-of-designation-of-anthony-desposito-as-acting-inspector-general-of-the-federal-housing-finance-agency/)** — `2026-12-01` | `3 Pages`
 - `[`US-CDOC-119hdoc214`]` **[H. Doc. 119-214 - NOTIFICATION OF DESIGNATION OF KEVIN HUSE AS ACTING INSPECTOR GENERAL OF THE SOCIAL SECURITY ADMINISTRATION](https://www.indexdata.org/h-doc-119-214-notification-of-designation-of-kevin-huse-as-acting-inspector-general-of-the-social-security-administration/)** — `2026-12-01` | `3 Pages`
 - `[`US-CDOC-119hdoc213`]` **[H. Doc. 119-213 - CONTINUATION OF THE NATIONAL EMERGENCY WITH RESPECT TO HUMAN RIGHTS ABUSE](https://www.indexdata.org/h-doc-119-213-continuation-of-the-national-emergency-with-respect-to-human-rights-abuse/)** — `2026-12-01` | `5 Pages`
@@ -682,8 +684,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/state-of-h
 - `[`US-HI-DLNR-40551`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — D-8](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-d-8/)** — `2026-11-01` | `4 Pages`
 - `[`US-HI-DLNR-40550`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — D-6](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-d-6/)** — `2026-11-01` | `11 Pages`
 - `[`US-HI-DLNR-40549`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — D-5](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-d-5/)** — `2026-11-01` | `5 Pages`
-- `[`US-HI-DLNR-40548`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — D-4](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-d-4/)** — `2026-11-01` | `12 Pages`
-- `[`US-HI-DLNR-40547`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — D-3](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-d-3/)** — `2026-11-01` | `6 Pages`
 
 ### [U.S. Department of Energy (DOE)](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-department-of-energy-doe/](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/feed/)

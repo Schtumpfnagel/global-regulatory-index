@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,566` across `266` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,568` across `266` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | **[Part 5 (Current)]** | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md) | [Part 12](united-states-part-12.md)  
-**Last Automated Sync:** `2026-12-18 15:10 UTC`
+**Last Automated Sync:** `2026-12-18 16:13 UTC`
 
 ---
 
@@ -17,7 +17,7 @@
 - **[Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)** (`1,892` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,201` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`920` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`568` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`570` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`539` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`319` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
@@ -282,7 +282,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 6,001–7,500 of 16,566)
+## Indexed Statutory & Regulatory Dossiers (Records 6,001–7,500 of 16,568)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
@@ -640,6 +640,8 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-av
 ### [Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/environmental-protection-agency/](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
 
+- `[`2025-22564`]` **[Air Plan Approval; Tennessee; Second Period Regional Haze Plan](https://www.indexdata.org/air-plan-approval-tennessee-second-period-regional-haze-plan/)** — `2025-12-11` | `3 Pages`
+- `[`2025-22562`]` **[Air Plan Approval; Ohio; Carmeuse Lime, Inc. SO2](https://www.indexdata.org/air-plan-approval-ohio-carmeuse-lime-inc-so2/)** — `2025-12-11` | `3 Pages`
 - `[`2025-22553`]` **[No-Migration Variance From Land Disposal Restrictions for Clean Harbors Lone Mountain, Oklahoma](https://www.indexdata.org/no-migration-variance-from-land-disposal-restrictions-for-clean-harbors-lone-mountain-oklahoma-2/)** — `2025-12-11` | `7 Pages`
 - `[`2025-22533`]` **[Air Plan Approval; Virginia; Amendment to the State Operating Permit for GP Big Island, LLC](https://www.indexdata.org/air-plan-approval-virginia-amendment-to-the-state-operating-permit-for-gp-big-island-llc-2/)** — `2025-12-11` | `3 Pages`
 - `[`2025-22530`]` **[Air Plan Approval; California; San Joaquin Valley Air Pollution Control District](https://www.indexdata.org/air-plan-approval-california-san-joaquin-valley-air-pollution-control-district-2/)** — `2025-12-11` | `3 Pages`
@@ -1278,8 +1280,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-ra
 - `[`2025-12164`]` **[Administrative Updates to the Rules, Standards, and Instructions Governing the Installation, Inspection, Maintenance, and Repair of Signal and Train Control Systems, Devices, and Appliances Regulations](https://www.indexdata.org/administrative-updates-to-the-rules-standards-and-instructions-governing-the-installation-inspection-maintenance-and-repair-of-signal-and-train-control-systems-devices-and-appliances-regulation/)** — `2025-07-01` | `4 Pages`
 - `[`2025-12163`]` **[Administrative Updates to the Signal Systems Reporting Requirements Regulations](https://www.indexdata.org/administrative-updates-to-the-signal-systems-reporting-requirements-regulations/)** — `2025-07-01` | `2 Pages`
 - `[`2025-12162`]` **[Administrative Updates to the United States Locational Requirement for Dispatching of United States Rail Operations Regulations](https://www.indexdata.org/administrative-updates-to-the-united-states-locational-requirement-for-dispatching-of-united-states-rail-operations-regulations/)** — `2025-07-01` | `3 Pages`
-- `[`2025-12161`]` **[Administrative Updates to the Passenger Equipment Safety Standards Regulations](https://www.indexdata.org/administrative-updates-to-the-passenger-equipment-safety-standards-regulations/)** — `2025-07-01` | `4 Pages`
-- `[`2025-12160`]` **[Administrative Updates to the Bridge Safety Standards Regulations](https://www.indexdata.org/administrative-updates-to-the-bridge-safety-standards-regulations/)** — `2025-07-01` | `3 Pages`
 
 ### [Surface Mining Reclamation and Enforcement Office](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/) | [RSS Feed](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/feed/)
