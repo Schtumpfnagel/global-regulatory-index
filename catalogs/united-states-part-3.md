@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,533` across `264` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,535` across `264` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | **[Part 3 (Current)]** | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md) | [Part 12](united-states-part-12.md)  
-**Last Automated Sync:** `2026-12-18 07:32 UTC`
+**Last Automated Sync:** `2026-12-18 07:55 UTC`
 
 ---
 
@@ -17,7 +17,7 @@
 - **[Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)** (`1,891` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,200` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`920` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`562` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`564` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`539` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`319` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
@@ -280,7 +280,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 16,533)
+## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 16,535)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
@@ -587,7 +587,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-av
 - `[`2026-08289`]` **[Airworthiness Directives; Airbus SAS Airplanes](https://www.indexdata.org/airworthiness-directives-airbus-sas-airplanes-54/)** — `2026-04-29` | `3 Pages`
 - `[`2026-08225`]` **[Airworthiness Directives; Safran Helicopter Engines, S.A. (Type Certificate Previously Held by Turbomeca, S.A.) Engines](https://www.indexdata.org/airworthiness-directives-safran-helicopter-engines-s-a-type-certificate-previously-held-by-turbomeca-s-a-engines-2/)** — `2026-04-28` | `3 Pages`
 - `[`2026-08191`]` **[Amendment of Class E Airspace; Miami, FL](https://www.indexdata.org/amendment-of-class-e-airspace-miami-fl/)** — `2026-04-28` | `2 Pages`
-- `[`2026-08154`]` **[Airworthiness Directives; The Boeing Company Airplanes](https://www.indexdata.org/airworthiness-directives-the-boeing-company-airplanes-42/)** — `2026-04-27` | `3 Pages`
 
 ### [Coast Guard](https://www.indexdata.org/united-states/coast-guard/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guard/](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
@@ -1048,7 +1047,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/national-o
 - `[`2026-08409`]` **[Fisheries of the Northeastern United States; 2026 and 2027 Summer Flounder, Scup, and Black Sea Bass Recreational Management Measures](https://www.indexdata.org/fisheries-of-the-northeastern-united-states-2026-and-2027-summer-flounder-scup-and-black-sea-bass-recreational-management-measures/)** — `2026-04-30` | `7 Pages`
 - `[`2026-08206`]` **[Magnuson-Stevens Fishery Conservation and Management Act Provisions; Fisheries of the Northeastern United States; Framework Adjustment 18 to the Summer Flounder, Scup, and Black Sea Bass Fishery Management Plan](https://www.indexdata.org/magnuson-stevens-fishery-conservation-and-management-act-provisions-fisheries-of-the-northeastern-united-states-framework-adjustment-18-to-the-summer-flounder-scup-and-black-sea-bass-fishery-manag/)** — `2026-04-28` | `5 Pages`
 - `[`2026-08205`]` **[Magnuson-Stevens Fishery Conservation and Management Act Provisions; Fisheries of the Northeastern United States; Framework Adjustment 19 to the Summer Flounder, Scup, and Black Sea Bass Fishery Management Plan, and Framework Adjustment 7 to the Bluefish Fishery Management Plan](https://www.indexdata.org/magnuson-stevens-fishery-conservation-and-management-act-provisions-fisheries-of-the-northeastern-united-states-framework-adjustment-19-to-the-summer-flounder-scup-and-black-sea-bass-fishery-manag/)** — `2026-04-28` | `11 Pages`
-- `[`2026-08172`]` **[Magnuson-Stevens Act Provisions; Fisheries of the Northeastern United States; Northeast Multispecies Fishery; Allocation of 2026 Northeast Multispecies Annual Catch Entitlements and Notice of Default Specifications](https://www.indexdata.org/magnuson-stevens-act-provisions-fisheries-of-the-northeastern-united-states-northeast-multispecies-fishery-allocation-of-2026-northeast-multispecies-annual-catch-entitlements-and-notice-of-default/)** — `2026-04-27` | `10 Pages`
 
 ### [Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/food-and-drug-administration/](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
@@ -1723,6 +1721,16 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/comptrolle
 - `[`2026-08328`]` **[National Bank Non-Interest Charges and Fees](https://www.indexdata.org/national-bank-non-interest-charges-and-fees/)** — `2026-04-29` | `7 Pages`
 - `[`2026-08298`]` **[Regulatory Capital Rule: Community Bank Leverage Ratio Framework](https://www.indexdata.org/regulatory-capital-rule-community-bank-leverage-ratio-framework/)** — `2026-04-29` | `17 Pages`
 
+### [Defense Department](https://www.indexdata.org/united-states/defense-department/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/defense-department/](https://www.indexdata.org/united-states/defense-department/) | [RSS Feed](https://www.indexdata.org/united-states/defense-department/feed/)
+
+- `[`2026-16359`]` **[Danger Zone: Pacific Ocean at Marine Corps Base Hawaii, Kaneohe Bay, Island of Oahu, Hawaii](https://www.indexdata.org/danger-zone-pacific-ocean-at-marine-corps-base-hawaii-kaneohe-bay-island-of-oahu-hawaii/)** — `2026-08-11` | `2 Pages`
+- `[`2026-16357`]` **[Restricted Area: Naval Weapons Station Seal Beach](https://www.indexdata.org/restricted-area-naval-weapons-station-seal-beach/)** — `2026-08-11` | `3 Pages`
+- `[`2026-14983`]` **[Nondiscrimination in Federally Assisted Programs of the Department of Defense-Effectuation of Title VI of the Civil Rights Act of 1964; Amendment](https://www.indexdata.org/nondiscrimination-in-federally-assisted-programs-of-the-department-of-defense-effectuation-of-title-vi-of-the-civil-rights-act-of-1964-amendment/)** — `2026-07-24` | `8 Pages`
+- `[`2026-14368`]` **[Privacy Act of 1974; Implementation](https://www.indexdata.org/privacy-act-of-1974-implementation/)** — `2026-07-16` | `3 Pages`
+- `[`2026-13375`]` **[Defense Federal Acquisition Regulation Supplement: Modifications to Printed Circuit Board Acquisition Restrictions (DFARS Case 2022-D011)](https://www.indexdata.org/defense-federal-acquisition-regulation-supplement-modifications-to-printed-circuit-board-acquisition-restrictions-dfars-case-2022-d011/)** — `2026-07-02` | `4 Pages`
+- `[`2026-09038`]` **[Defense Federal Acquisition Regulation Supplement: Disclosure of Greenhouse Gas Emissions (DFARS Case 2024-D021)](https://www.indexdata.org/defense-federal-acquisition-regulation-supplement-disclosure-of-greenhouse-gas-emissions-dfars-case-2024-d021/)** — `2026-05-07` | `3 Pages`
+
 ### [Federal Deposit Insurance Corporation](https://www.indexdata.org/united-states/federal-deposit-insurance-corporation/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-deposit-insurance-corporation/](https://www.indexdata.org/united-states/federal-deposit-insurance-corporation/) | [RSS Feed](https://www.indexdata.org/united-states/federal-deposit-insurance-corporation/feed/)
 
@@ -1862,14 +1870,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/commodity-
 - `[`2026-13571`]` **[Organic Certification Cost Share Program (OCCSP)](https://www.indexdata.org/organic-certification-cost-share-program-occsp/)** — `2026-07-06` | `7 Pages`
 - `[`2026-11002`]` **[Payment Limitation and Payment Eligibility](https://www.indexdata.org/payment-limitation-and-payment-eligibility/)** — `2026-06-02` | `8 Pages`
 - `[`2026-10930`]` **[Assistance for Specialty Crop Farmers (ASCF) Program](https://www.indexdata.org/assistance-for-specialty-crop-farmers-ascf-program/)** — `2026-06-01` | `8 Pages`
-
-### [Defense Department](https://www.indexdata.org/united-states/defense-department/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/defense-department/](https://www.indexdata.org/united-states/defense-department/) | [RSS Feed](https://www.indexdata.org/united-states/defense-department/feed/)
-
-- `[`2026-14983`]` **[Nondiscrimination in Federally Assisted Programs of the Department of Defense-Effectuation of Title VI of the Civil Rights Act of 1964; Amendment](https://www.indexdata.org/nondiscrimination-in-federally-assisted-programs-of-the-department-of-defense-effectuation-of-title-vi-of-the-civil-rights-act-of-1964-amendment/)** — `2026-07-24` | `8 Pages`
-- `[`2026-14368`]` **[Privacy Act of 1974; Implementation](https://www.indexdata.org/privacy-act-of-1974-implementation/)** — `2026-07-16` | `3 Pages`
-- `[`2026-13375`]` **[Defense Federal Acquisition Regulation Supplement: Modifications to Printed Circuit Board Acquisition Restrictions (DFARS Case 2022-D011)](https://www.indexdata.org/defense-federal-acquisition-regulation-supplement-modifications-to-printed-circuit-board-acquisition-restrictions-dfars-case-2022-d011/)** — `2026-07-02` | `4 Pages`
-- `[`2026-09038`]` **[Defense Federal Acquisition Regulation Supplement: Disclosure of Greenhouse Gas Emissions (DFARS Case 2024-D021)](https://www.indexdata.org/defense-federal-acquisition-regulation-supplement-disclosure-of-greenhouse-gas-emissions-dfars-case-2024-d021/)** — `2026-05-07` | `3 Pages`
 
 ### [Equal Employment Opportunity Commission](https://www.indexdata.org/united-states/equal-employment-opportunity-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/equal-employment-opportunity-commission/](https://www.indexdata.org/united-states/equal-employment-opportunity-commission/) | [RSS Feed](https://www.indexdata.org/united-states/equal-employment-opportunity-commission/feed/)
