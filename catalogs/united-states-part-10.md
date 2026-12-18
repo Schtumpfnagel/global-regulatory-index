@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,574` across `267` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,575` across `267` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | **[Part 10 (Current)]** | [Part 11](united-states-part-11.md) | [Part 12](united-states-part-12.md)  
-**Last Automated Sync:** `2026-12-18 20:57 UTC`
+**Last Automated Sync:** `2026-12-18 22:12 UTC`
 
 ---
 
@@ -31,7 +31,7 @@
 - **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`151` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
 - **[Education Department](https://www.indexdata.org/united-states/education-department/)** (`135` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/education-department/) | [RSS Feed](https://www.indexdata.org/united-states/education-department/feed/)
 - **[Foreign Assets Control Office](https://www.indexdata.org/united-states/foreign-assets-control-office/)** (`132` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/foreign-assets-control-office/) | [RSS Feed](https://www.indexdata.org/united-states/foreign-assets-control-office/feed/)
-- **[Industry and Security Bureau](https://www.indexdata.org/united-states/industry-and-security-bureau/)** (`125` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/industry-and-security-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/industry-and-security-bureau/feed/)
+- **[Industry and Security Bureau](https://www.indexdata.org/united-states/industry-and-security-bureau/)** (`126` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/industry-and-security-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/industry-and-security-bureau/feed/)
 - **[Drug Enforcement Administration](https://www.indexdata.org/united-states/drug-enforcement-administration/)** (`124` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/drug-enforcement-administration/) | [RSS Feed](https://www.indexdata.org/united-states/drug-enforcement-administration/feed/)
 - **[Securities and Exchange Commission](https://www.indexdata.org/united-states/securities-and-exchange-commission/)** (`124` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/securities-and-exchange-commission/) | [RSS Feed](https://www.indexdata.org/united-states/securities-and-exchange-commission/feed/)
 - **[Personnel Management Office](https://www.indexdata.org/united-states/personnel-management-office/)** (`118` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/personnel-management-office/) | [RSS Feed](https://www.indexdata.org/united-states/personnel-management-office/feed/)
@@ -283,7 +283,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 13,501–15,000 of 16,574)
+## Indexed Statutory & Regulatory Dossiers (Records 13,501–15,000 of 16,575)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
@@ -656,6 +656,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-av
 ### [Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/environmental-protection-agency/](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
 
+- `[`2024-02078`]` **[Air Plan Approval; Alabama; Birmingham Limited Maintenance Plan for the 2006 24-Hour PM2.5 NAAQS](https://www.indexdata.org/air-plan-approval-alabama-birmingham-limited-maintenance-plan-for-the-2006-24-hour-pm2-5-naaqs/)** — `2024-02-02` | `3 Pages`
 - `[`2024-01670`]` **[Air Plan Approval; Florida; Revisions to the State Implementation Plan Conformity Rule](https://www.indexdata.org/air-plan-approval-florida-revisions-to-the-state-implementation-plan-conformity-rule/)** — `2024-02-01` | `3 Pages`
 - `[`2024-01937`]` **[Air Plan Approval; New Hampshire; Amendments to Motor Vehicle Inspection and Maintenance Program Regulation](https://www.indexdata.org/air-plan-approval-new-hampshire-amendments-to-motor-vehicle-inspection-and-maintenance-program-regulation-2/)** — `2024-01-31` | `3 Pages`
 - `[`2024-01869`]` **[O-Benzyl-P-Chlorophenol (OBPCP); Exemption From the Requirement of a Pesticide Tolerance](https://www.indexdata.org/o-benzyl-p-chlorophenol-obpcp-exemption-from-the-requirement-of-a-pesticide-tolerance/)** — `2024-01-31` | `4 Pages`
@@ -1912,14 +1913,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/pension-be
 - `[`2023-26238`]` **[Allocation of Assets in Single-Employer Plans; Valuation of Benefits and Assets; Expected Retirement Age](https://www.indexdata.org/allocation-of-assets-in-single-employer-plans-valuation-of-benefits-and-assets-expected-retirement-age/)** — `2023-11-29` | `2 Pages`
 - `[`2023-24268`]` **[Technical Amendments: Special Financial Assistance Withdrawal Liability Condition; SECURE 2.0 Act; and Other Updates](https://www.indexdata.org/technical-amendments-special-financial-assistance-withdrawal-liability-condition-secure-2-0-act-and-other-updates/)** — `2023-11-07` | `6 Pages`
 
-### [Postal Regulatory Commission](https://www.indexdata.org/united-states/postal-regulatory-commission/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/postal-regulatory-commission/](https://www.indexdata.org/united-states/postal-regulatory-commission/) | [RSS Feed](https://www.indexdata.org/united-states/postal-regulatory-commission/feed/)
-
-- `[`2023-26393`]` **[Periodic Reporting](https://www.indexdata.org/periodic-reporting-18/)** — `2023-12-01` | `3 Pages`
-- `[`2023-25933`]` **[Market Dominant Postal Products](https://www.indexdata.org/market-dominant-postal-products-3/)** — `2023-11-24` | `2 Pages`
-- `[`2023-25430`]` **[Periodic Reporting](https://www.indexdata.org/periodic-reporting-19/)** — `2023-11-17` | `2 Pages`
-- `[`2023-20630`]` **[Periodic Reporting](https://www.indexdata.org/periodic-reporting-20/)** — `2023-09-26` | `2 Pages`
-
 ### [Prisons Bureau](https://www.indexdata.org/united-states/prisons-bureau/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/prisons-bureau/](https://www.indexdata.org/united-states/prisons-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/prisons-bureau/feed/)
 
@@ -1977,6 +1970,13 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/national-p
 - `[`2023-28659`]` **[Commercial Visitor Services; Concession Contracts](https://www.indexdata.org/commercial-visitor-services-concession-contracts/)** — `2023-12-29` | `23 Pages`
 - `[`2023-27168`]` **[Ozark National Scenic Riverways; Motorized Vessels](https://www.indexdata.org/ozark-national-scenic-riverways-motorized-vessels/)** — `2023-12-12` | `9 Pages`
 - `[`2023-23077`]` **[Cape Hatteras National Seashore; Bicycling](https://www.indexdata.org/cape-hatteras-national-seashore-bicycling-2/)** — `2023-10-19` | `4 Pages`
+
+### [Postal Regulatory Commission](https://www.indexdata.org/united-states/postal-regulatory-commission/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/postal-regulatory-commission/](https://www.indexdata.org/united-states/postal-regulatory-commission/) | [RSS Feed](https://www.indexdata.org/united-states/postal-regulatory-commission/feed/)
+
+- `[`2023-26393`]` **[Periodic Reporting](https://www.indexdata.org/periodic-reporting-18/)** — `2023-12-01` | `3 Pages`
+- `[`2023-25933`]` **[Market Dominant Postal Products](https://www.indexdata.org/market-dominant-postal-products-3/)** — `2023-11-24` | `2 Pages`
+- `[`2023-25430`]` **[Periodic Reporting](https://www.indexdata.org/periodic-reporting-19/)** — `2023-11-17` | `2 Pages`
 
 ### [Rural Housing Service](https://www.indexdata.org/united-states/rural-housing-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/rural-housing-service/](https://www.indexdata.org/united-states/rural-housing-service/) | [RSS Feed](https://www.indexdata.org/united-states/rural-housing-service/feed/)

@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,574` across `267` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,575` across `267` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md) | [Part 12](united-states-part-12.md)  
-**Last Automated Sync:** `2026-12-18 20:57 UTC`
+**Last Automated Sync:** `2026-12-18 22:12 UTC`
 
 ---
 
@@ -31,7 +31,7 @@
 - **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`151` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
 - **[Education Department](https://www.indexdata.org/united-states/education-department/)** (`135` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/education-department/) | [RSS Feed](https://www.indexdata.org/united-states/education-department/feed/)
 - **[Foreign Assets Control Office](https://www.indexdata.org/united-states/foreign-assets-control-office/)** (`132` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/foreign-assets-control-office/) | [RSS Feed](https://www.indexdata.org/united-states/foreign-assets-control-office/feed/)
-- **[Industry and Security Bureau](https://www.indexdata.org/united-states/industry-and-security-bureau/)** (`125` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/industry-and-security-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/industry-and-security-bureau/feed/)
+- **[Industry and Security Bureau](https://www.indexdata.org/united-states/industry-and-security-bureau/)** (`126` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/industry-and-security-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/industry-and-security-bureau/feed/)
 - **[Drug Enforcement Administration](https://www.indexdata.org/united-states/drug-enforcement-administration/)** (`124` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/drug-enforcement-administration/) | [RSS Feed](https://www.indexdata.org/united-states/drug-enforcement-administration/feed/)
 - **[Securities and Exchange Commission](https://www.indexdata.org/united-states/securities-and-exchange-commission/)** (`124` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/securities-and-exchange-commission/) | [RSS Feed](https://www.indexdata.org/united-states/securities-and-exchange-commission/feed/)
 - **[Personnel Management Office](https://www.indexdata.org/united-states/personnel-management-office/)** (`118` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/personnel-management-office/) | [RSS Feed](https://www.indexdata.org/united-states/personnel-management-office/feed/)
@@ -283,7 +283,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,574)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,575)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -754,7 +754,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/state-of-h
 - `[`US-HI-DLNR-40592`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — D-4a](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-d-4a/)** — `2026-11-01` | `12 Pages`
 - `[`US-HI-DLNR-40582`]` **[D-4T-11-09-26](https://www.indexdata.org/d-4t-11-09-26/)** — `2026-11-01` | `6 Pages`
 - `[`US-HI-DLNR-40581`]` **[D-6T-11-09-26](https://www.indexdata.org/d-6t-11-09-26/)** — `2026-11-01` | `12 Pages`
-- `[`US-HI-DLNR-40580`]` **[D-9T-11-09-26](https://www.indexdata.org/d-9t-11-09-26/)** — `2026-11-01` | `6 Pages`
 
 ### [United States Senate](https://www.indexdata.org/united-states/united-states-senate/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/united-states-senate/](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
@@ -1489,6 +1488,23 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-co
 - `[`2026-22600`]` **[Modernizing Spectrum Sharing for Satellite Broadband](https://www.indexdata.org/modernizing-spectrum-sharing-for-satellite-broadband-3/)** — `2026-11-05` | `2 Pages`
 - `[`2026-22408`]` **[Review of the Commission's Broadcast and Cable Equal Employment Opportunity Rules and Policies; Delete, Delete, Delete](https://www.indexdata.org/review-of-the-commissions-broadcast-and-cable-equal-employment-opportunity-rules-and-policies-delete-delete-delete/)** — `2026-11-03` | `2 Pages`
 
+### [Industry and Security Bureau](https://www.indexdata.org/united-states/industry-and-security-bureau/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/industry-and-security-bureau/](https://www.indexdata.org/united-states/industry-and-security-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/industry-and-security-bureau/feed/)
+
+- `[`US-FRPI-2026-26073`]` **[Defense Priorities and Allocations System Directive Allocation Order and Additional Requirements for Recoverable Critical Minerals and Materials; Correction](https://www.indexdata.org/defense-priorities-and-allocations-system-directive-allocation-order-and-additional-requirements-for-recoverable-critical-minerals-and-materials-correction/)** — `2026-12-18` | `19 Pages`
+- `[`US-FRPI-2026-26009`]` **[Additions and Revisions to the Entity List](https://www.indexdata.org/additions-and-revisions-to-the-entity-list-2/)** — `2026-12-18` | `28 Pages`
+- `[`US-FRPI-2026-25552`]` **[Section 232 National Security Investigation of Imports of Batteries and their Derivatives](https://www.indexdata.org/section-232-national-security-investigation-of-imports-of-batteries-and-their-derivatives/)** — `2026-12-11` | `5 Pages`
+- `[`US-FRPI-2026-25491`]` **[Procedures to Apply for Company-Specific Onshoring Agreements to Obtain Tariff Adjustments for Unmanned Aircraft Systems under Proclamation 11055](https://www.indexdata.org/procedures-to-apply-for-company-specific-onshoring-agreements-to-obtain-tariff-adjustments-for-unmanned-aircraft-systems-under-proclamation-11055/)** — `2026-12-11` | `9 Pages`
+- `[`US-FRPI-2026-25447`]` **[Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies](https://www.indexdata.org/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies/)** — `2026-12-11` | `50 Pages`
+- `[`US-FRPI-2026-25027`]` **[Syria's Country Group Status under the Export Administration Regulations](https://www.indexdata.org/syrias-country-group-status-under-the-export-administration-regulations/)** — `2026-12-08` | `50 Pages`
+- `[`US-FRPI-2026-24863`]` **[Procedures to Apply for Company-Specific Onshoring Agreements to Obtain Tariff Adjustments for Polysilicon and Polysilicon Derivatives under Proclamation 11052](https://www.indexdata.org/procedures-to-apply-for-company-specific-onshoring-agreements-to-obtain-tariff-adjustments-for-polysilicon-and-polysilicon-derivatives-under-proclamation-11052/)** — `2026-12-04` | `9 Pages`
+- `[`US-FRPI-2026-24712`]` **[Clarifications to the Harmonized Tariff Schedule of the United States for Duties Imposed by Presidential Proclamation 11052](https://www.indexdata.org/clarifications-to-the-harmonized-tariff-schedule-of-the-united-states-for-duties-imposed-by-presidential-proclamation-11052/)** — `2026-12-02` | `10 Pages`
+- `[`US-FR-2026-24367`]` **[Notice of Final Determination: Case No. ICTS-2025-006, RETN US LLC](https://www.indexdata.org/notice-of-final-determination-case-no-icts-2025-006-retn-us-llc/)** — `2026-12-01` | `2 Pages`
+- `[`US-FRPI-2026-24367`]` **[Determination: RETN US LLC, Case No. ICTS-2025-006](https://www.indexdata.org/determination-retn-us-llc-case-no-icts-2025-006/)** — `2026-11-27` | `3 Pages`
+- `[`2026-23999`]` **[Additions to the Entity List](https://www.indexdata.org/additions-to-the-entity-list-8/)** — `2026-11-25` | `3 Pages`
+- `[`US-FRPI-2026-23529`]` **[Addressing Remote Access to Advanced Semiconductors](https://www.indexdata.org/addressing-remote-access-to-advanced-semiconductors/)** — `2026-11-16` | `117 Pages`
+- `[`2026-22793`]` **[Extension of the Suspension of Expansion of End-User Controls for Affiliates of Certain Listed Entities](https://www.indexdata.org/extension-of-the-suspension-of-expansion-of-end-user-controls-for-affiliates-of-certain-listed-entities/)** — `2026-11-08` | `2 Pages`
+
 ### [Personnel Management Office](https://www.indexdata.org/united-states/personnel-management-office/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/personnel-management-office/](https://www.indexdata.org/united-states/personnel-management-office/) | [RSS Feed](https://www.indexdata.org/united-states/personnel-management-office/feed/)
 
@@ -1521,22 +1537,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/congressio
 - `[`US-CRS-IN12753`]` **[FY2027 Internal Revenue Service Budget Request](https://www.indexdata.org/fy2027-internal-revenue-service-budget-request/)** — `2026-11-03` | `4 Pages`
 - `[`US-CRS-R49500`]` **[Social Security: Trust Funds, Financing, and the Projected Shortfall](https://www.indexdata.org/social-security-trust-funds-financing-and-the-projected-shortfall/)** — `2026-11-02` | `40 Pages`
 - `[`US-CRS-IN12752`]` **[Congressional Considerations for Financial Institution Transaction Holds](https://www.indexdata.org/congressional-considerations-for-financial-institution-transaction-holds/)** — `2026-11-02` | `3 Pages`
-
-### [Industry and Security Bureau](https://www.indexdata.org/united-states/industry-and-security-bureau/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/industry-and-security-bureau/](https://www.indexdata.org/united-states/industry-and-security-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/industry-and-security-bureau/feed/)
-
-- `[`US-FRPI-2026-26009`]` **[Additions and Revisions to the Entity List](https://www.indexdata.org/additions-and-revisions-to-the-entity-list-2/)** — `2026-12-18` | `28 Pages`
-- `[`US-FRPI-2026-25552`]` **[Section 232 National Security Investigation of Imports of Batteries and their Derivatives](https://www.indexdata.org/section-232-national-security-investigation-of-imports-of-batteries-and-their-derivatives/)** — `2026-12-11` | `5 Pages`
-- `[`US-FRPI-2026-25491`]` **[Procedures to Apply for Company-Specific Onshoring Agreements to Obtain Tariff Adjustments for Unmanned Aircraft Systems under Proclamation 11055](https://www.indexdata.org/procedures-to-apply-for-company-specific-onshoring-agreements-to-obtain-tariff-adjustments-for-unmanned-aircraft-systems-under-proclamation-11055/)** — `2026-12-11` | `9 Pages`
-- `[`US-FRPI-2026-25447`]` **[Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies](https://www.indexdata.org/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies/)** — `2026-12-11` | `50 Pages`
-- `[`US-FRPI-2026-25027`]` **[Syria's Country Group Status under the Export Administration Regulations](https://www.indexdata.org/syrias-country-group-status-under-the-export-administration-regulations/)** — `2026-12-08` | `50 Pages`
-- `[`US-FRPI-2026-24863`]` **[Procedures to Apply for Company-Specific Onshoring Agreements to Obtain Tariff Adjustments for Polysilicon and Polysilicon Derivatives under Proclamation 11052](https://www.indexdata.org/procedures-to-apply-for-company-specific-onshoring-agreements-to-obtain-tariff-adjustments-for-polysilicon-and-polysilicon-derivatives-under-proclamation-11052/)** — `2026-12-04` | `9 Pages`
-- `[`US-FRPI-2026-24712`]` **[Clarifications to the Harmonized Tariff Schedule of the United States for Duties Imposed by Presidential Proclamation 11052](https://www.indexdata.org/clarifications-to-the-harmonized-tariff-schedule-of-the-united-states-for-duties-imposed-by-presidential-proclamation-11052/)** — `2026-12-02` | `10 Pages`
-- `[`US-FR-2026-24367`]` **[Notice of Final Determination: Case No. ICTS-2025-006, RETN US LLC](https://www.indexdata.org/notice-of-final-determination-case-no-icts-2025-006-retn-us-llc/)** — `2026-12-01` | `2 Pages`
-- `[`US-FRPI-2026-24367`]` **[Determination: RETN US LLC, Case No. ICTS-2025-006](https://www.indexdata.org/determination-retn-us-llc-case-no-icts-2025-006/)** — `2026-11-27` | `3 Pages`
-- `[`2026-23999`]` **[Additions to the Entity List](https://www.indexdata.org/additions-to-the-entity-list-8/)** — `2026-11-25` | `3 Pages`
-- `[`US-FRPI-2026-23529`]` **[Addressing Remote Access to Advanced Semiconductors](https://www.indexdata.org/addressing-remote-access-to-advanced-semiconductors/)** — `2026-11-16` | `117 Pages`
-- `[`2026-22793`]` **[Extension of the Suspension of Expansion of End-User Controls for Affiliates of Certain Listed Entities](https://www.indexdata.org/extension-of-the-suspension-of-expansion-of-end-user-controls-for-affiliates-of-certain-listed-entities/)** — `2026-11-08` | `2 Pages`
 
 ### [Centers for Medicare & Medicaid Services (CMS)](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services-cms/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services-cms/](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services-cms/) | [RSS Feed](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services-cms/feed/)
