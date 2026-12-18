@@ -5,14 +5,14 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/denmark/feed/](https://www.indexdata.org/denmark/feed/)  
 **Wikidata Sovereign Entity:** [`Q35`](https://www.wikidata.org/wiki/Q35)  
 **Governing Open-Government Framework:** *Ophavsretsloven § 9 (LBK nr 1144 af 23/10/2014) / PSI-loven (CC BY 4.0)*  
-**Total Indexed Dossiers in Denmark:** `88` across `9` issuing authorities  
-**Last Automated Sync:** `2026-12-18 14:45 UTC`
+**Total Indexed Dossiers in Denmark:** `89` across `9` issuing authorities  
+**Last Automated Sync:** `2026-12-18 15:10 UTC`
 
 ---
 
 ## Issuing Authorities in Denmark (9 Authorities)
 
-- **[Danish Financial Supervisory Authority (Finanstilsynet)](https://www.indexdata.org/denmark/danish-financial-supervisory-authority-finanstilsynet/)** (`30` dossiers) — [Authority Archive](https://www.indexdata.org/denmark/danish-financial-supervisory-authority-finanstilsynet/) | [RSS Feed](https://www.indexdata.org/denmark/danish-financial-supervisory-authority-finanstilsynet/feed/)
+- **[Danish Financial Supervisory Authority (Finanstilsynet)](https://www.indexdata.org/denmark/danish-financial-supervisory-authority-finanstilsynet/)** (`31` dossiers) — [Authority Archive](https://www.indexdata.org/denmark/danish-financial-supervisory-authority-finanstilsynet/) | [RSS Feed](https://www.indexdata.org/denmark/danish-financial-supervisory-authority-finanstilsynet/feed/)
 - **[Geological Survey of Denmark and Greenland (GEUS)](https://www.indexdata.org/denmark/geological-survey-of-denmark-and-greenland-geus/)** (`21` dossiers) — [Authority Archive](https://www.indexdata.org/denmark/geological-survey-of-denmark-and-greenland-geus/) | [RSS Feed](https://www.indexdata.org/denmark/geological-survey-of-denmark-and-greenland-geus/feed/)
 - **[Rigsrevisionen (National Audit Office of Denmark)](https://www.indexdata.org/denmark/rigsrevisionen-national-audit-office-of-denmark/)** (`14` dossiers) — [Authority Archive](https://www.indexdata.org/denmark/rigsrevisionen-national-audit-office-of-denmark/) | [RSS Feed](https://www.indexdata.org/denmark/rigsrevisionen-national-audit-office-of-denmark/feed/)
 - **[Ministry of Climate, Energy and Utilities (Klima-, Energi- og Forsyningsministeriet)](https://www.indexdata.org/denmark/ministry-of-climate-energy-and-utilities-klima-energi-og-forsyningsministeriet/)** (`8` dossiers) — [Authority Archive](https://www.indexdata.org/denmark/ministry-of-climate-energy-and-utilities-klima-energi-og-forsyningsministeriet/) | [RSS Feed](https://www.indexdata.org/denmark/ministry-of-climate-energy-and-utilities-klima-energi-og-forsyningsministeriet/feed/)
@@ -24,11 +24,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–88 of 88)
+## Indexed Statutory & Regulatory Dossiers (Records 1–89 of 89)
 
 ### [Danish Financial Supervisory Authority (Finanstilsynet)](https://www.indexdata.org/denmark/danish-financial-supervisory-authority-finanstilsynet/)
 Canonical Authority Archive: [https://www.indexdata.org/denmark/danish-financial-supervisory-authority-finanstilsynet/](https://www.indexdata.org/denmark/danish-financial-supervisory-authority-finanstilsynet/) | [RSS Feed](https://www.indexdata.org/denmark/danish-financial-supervisory-authority-finanstilsynet/feed/)
 
+- `[`DK-FTIL-vu-carnegie-worldwide`]` **[Redegørelse om inspektion i Investeringsforeningen Carnegie WorldWide &#124; Finanstilsynet](https://www.indexdata.org/redegorelse-om-inspektion-i-investeringsforeningen-carnegie-worldwide-finanstilsynet/)** — `2026-12-01` | `17 Pages`
 - `[`DK-FTIL-videreformidling-af-provisio`]` **[Videreformidling af provision for uafhængige rådgivere &#124; Finanstilsynet](https://www.indexdata.org/videreformidling-af-provision-for-uafhaengige-radgivere-finanstilsynet/)** — `2026-12-01` | `17 Pages`
 - `[`DK-FTIL-temaundersoegelse-om-boligfi`]` **[Temaundersøgelse af boligfinansiering med forhøjet risiko &#124; Finanstilsynet](https://www.indexdata.org/temaundersogelse-af-boligfinansiering-med-forhojet-risiko-finanstilsynet/)** — `2026-12-01` | `17 Pages`
 - `[`DK-FTIL-tandklinikker-faar-paabud`]` **[Tandklinikker får påbud efter udlån uden tilladelse &#124; Finanstilsynet](https://www.indexdata.org/tandklinikker-far-pabud-efter-udlan-uden-tilladelse-finanstilsynet/)** — `2026-12-01` | `17 Pages`
