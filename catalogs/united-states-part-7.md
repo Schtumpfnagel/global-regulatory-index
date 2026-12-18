@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,572` across `266` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,573` across `266` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | **[Part 7 (Current)]** | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md) | [Part 12](united-states-part-12.md)  
-**Last Automated Sync:** `2026-12-18 17:19 UTC`
+**Last Automated Sync:** `2026-12-18 18:40 UTC`
 
 ---
 
@@ -31,8 +31,8 @@
 - **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`151` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
 - **[Education Department](https://www.indexdata.org/united-states/education-department/)** (`135` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/education-department/) | [RSS Feed](https://www.indexdata.org/united-states/education-department/feed/)
 - **[Foreign Assets Control Office](https://www.indexdata.org/united-states/foreign-assets-control-office/)** (`132` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/foreign-assets-control-office/) | [RSS Feed](https://www.indexdata.org/united-states/foreign-assets-control-office/feed/)
+- **[Industry and Security Bureau](https://www.indexdata.org/united-states/industry-and-security-bureau/)** (`125` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/industry-and-security-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/industry-and-security-bureau/feed/)
 - **[Drug Enforcement Administration](https://www.indexdata.org/united-states/drug-enforcement-administration/)** (`124` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/drug-enforcement-administration/) | [RSS Feed](https://www.indexdata.org/united-states/drug-enforcement-administration/feed/)
-- **[Industry and Security Bureau](https://www.indexdata.org/united-states/industry-and-security-bureau/)** (`124` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/industry-and-security-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/industry-and-security-bureau/feed/)
 - **[Securities and Exchange Commission](https://www.indexdata.org/united-states/securities-and-exchange-commission/)** (`124` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/securities-and-exchange-commission/) | [RSS Feed](https://www.indexdata.org/united-states/securities-and-exchange-commission/feed/)
 - **[Personnel Management Office](https://www.indexdata.org/united-states/personnel-management-office/)** (`118` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/personnel-management-office/) | [RSS Feed](https://www.indexdata.org/united-states/personnel-management-office/feed/)
 - **[Veterans Affairs Department](https://www.indexdata.org/united-states/veterans-affairs-department/)** (`116` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/veterans-affairs-department/) | [RSS Feed](https://www.indexdata.org/united-states/veterans-affairs-department/feed/)
@@ -282,7 +282,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 9,001–10,500 of 16,572)
+## Indexed Statutory & Regulatory Dossiers (Records 9,001–10,500 of 16,573)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
@@ -1054,6 +1054,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/internal-r
 ### [Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/fish-and-wildlife-service/](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
 
+- `[`2025-00512`]` **[Migratory Bird Subsistence Harvest in Alaska](https://www.indexdata.org/migratory-bird-subsistence-harvest-in-alaska-4/)** — `2025-01-21` | `5 Pages`
 - `[`2024-31756`]` **[Endangered and Threatened Wildlife and Plants; Threatened Species Status With Section 4(d) Rule for Clear Lake Hitch](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-threatened-species-status-with-section-4d-rule-for-clear-lake-hitch/)** — `2025-01-16` | `26 Pages`
 - `[`2025-00330`]` **[Endangered and Threatened Wildlife and Plants; 12-Month Finding for the Northern Continental Divide Ecosystem of the Grizzly Bear in the Lower-48 States](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-12-month-finding-for-the-northern-continental-divide-ecosystem-of-the-grizzly-bear-in-the-lower-48-states/)** — `2025-01-15` | `4 Pages`
 - `[`2025-00329`]` **[Endangered and Threatened Wildlife and Plants; Grizzly Bear Listing on the List of Endangered and Threatened Wildlife With a Revised Section 4(d) Rule](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-grizzly-bear-listing-on-the-list-of-endangered-and-threatened-wildlife-with-a-revised-section-4d-rule/)** — `2025-01-15` | `43 Pages`
@@ -1828,15 +1829,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-el
 - `[`2024-27583`]` **[Contributions Through Untraceable Electronic Payment Methods](https://www.indexdata.org/contributions-through-untraceable-electronic-payment-methods/)** — `2024-11-26` | `2 Pages`
 - `[`2024-27395`]` **[Requirement To File FEC Form 3-Z](https://www.indexdata.org/requirement-to-file-fec-form-3-z/)** — `2024-11-26` | `2 Pages`
 
-### [Federal Housing Finance Agency](https://www.indexdata.org/united-states/federal-housing-finance-agency/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-housing-finance-agency/](https://www.indexdata.org/united-states/federal-housing-finance-agency/) | [RSS Feed](https://www.indexdata.org/united-states/federal-housing-finance-agency/feed/)
-
-- `[`2025-00775`]` **[Rules of Practice and Procedure; Civil Money Penalty Inflation Adjustment](https://www.indexdata.org/rules-of-practice-and-procedure-civil-money-penalty-inflation-adjustment/)** — `2025-01-16` | `3 Pages`
-- `[`2024-30793`]` **[2025-2027 Enterprise Housing Goals](https://www.indexdata.org/2025-2027-enterprise-housing-goals/)** — `2024-12-30` | `24 Pages`
-- `[`2024-24767`]` **[Federal Home Loan Bank System Boards of Directors and Executive Management](https://www.indexdata.org/federal-home-loan-bank-system-boards-of-directors-and-executive-management/)** — `2024-11-04` | `29 Pages`
-- `[`2024-22865`]` **[Unsecured Credit Limits for Federal Home Loan Banks](https://www.indexdata.org/unsecured-credit-limits-for-federal-home-loan-banks/)** — `2024-10-03` | `6 Pages`
-- `[`2024-22393`]` **[Suspended Counterparty Program](https://www.indexdata.org/suspended-counterparty-program-2/)** — `2024-10-01` | `5 Pages`
-
 ### [Occupational Safety and Health Administration](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/occupational-safety-and-health-administration/](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/) | [RSS Feed](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/feed/)
 
@@ -1887,6 +1879,14 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/corporatio
 - `[`2025-00635`]` **[Annual Civil Monetary Penalties Inflation Adjustment](https://www.indexdata.org/annual-civil-monetary-penalties-inflation-adjustment-2/)** — `2025-01-14` | `2 Pages`
 - `[`2024-28765`]` **[Restrictions on Operation of AmeriCorps Seniors Programs](https://www.indexdata.org/restrictions-on-operation-of-americorps-seniors-programs/)** — `2024-12-12` | `3 Pages`
 - `[`2024-24517`]` **[Protection of Human Subjects](https://www.indexdata.org/protection-of-human-subjects/)** — `2024-10-29` | `13 Pages`
+
+### [Federal Housing Finance Agency](https://www.indexdata.org/united-states/federal-housing-finance-agency/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-housing-finance-agency/](https://www.indexdata.org/united-states/federal-housing-finance-agency/) | [RSS Feed](https://www.indexdata.org/united-states/federal-housing-finance-agency/feed/)
+
+- `[`2025-00775`]` **[Rules of Practice and Procedure; Civil Money Penalty Inflation Adjustment](https://www.indexdata.org/rules-of-practice-and-procedure-civil-money-penalty-inflation-adjustment/)** — `2025-01-16` | `3 Pages`
+- `[`2024-30793`]` **[2025-2027 Enterprise Housing Goals](https://www.indexdata.org/2025-2027-enterprise-housing-goals/)** — `2024-12-30` | `24 Pages`
+- `[`2024-24767`]` **[Federal Home Loan Bank System Boards of Directors and Executive Management](https://www.indexdata.org/federal-home-loan-bank-system-boards-of-directors-and-executive-management/)** — `2024-11-04` | `29 Pages`
+- `[`2024-22865`]` **[Unsecured Credit Limits for Federal Home Loan Banks](https://www.indexdata.org/unsecured-credit-limits-for-federal-home-loan-banks/)** — `2024-10-03` | `6 Pages`
 
 ### [Forest Service](https://www.indexdata.org/united-states/forest-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/forest-service/](https://www.indexdata.org/united-states/forest-service/) | [RSS Feed](https://www.indexdata.org/united-states/forest-service/feed/)

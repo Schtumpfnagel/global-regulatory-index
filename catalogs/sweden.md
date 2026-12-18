@@ -5,14 +5,14 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/sweden/feed/](https://www.indexdata.org/sweden/feed/)  
 **Wikidata Sovereign Entity:** [`Q34`](https://www.wikidata.org/wiki/Q34)  
 **Governing Open-Government Framework:** *URL 9 § (1960:729) / SFS 2022:818 / CC BY 4.0*  
-**Total Indexed Dossiers in Sweden:** `54` across `9` issuing authorities  
-**Last Automated Sync:** `2026-12-18 17:19 UTC`
+**Total Indexed Dossiers in Sweden:** `55` across `9` issuing authorities  
+**Last Automated Sync:** `2026-12-18 18:40 UTC`
 
 ---
 
 ## Issuing Authorities in Sweden (9 Authorities)
 
-- **[Swedish Transport Administration (Trafikverket)](https://www.indexdata.org/sweden/swedish-transport-administration-trafikverket/)** (`31` dossiers) — [Authority Archive](https://www.indexdata.org/sweden/swedish-transport-administration-trafikverket/) | [RSS Feed](https://www.indexdata.org/sweden/swedish-transport-administration-trafikverket/feed/)
+- **[Swedish Transport Administration (Trafikverket)](https://www.indexdata.org/sweden/swedish-transport-administration-trafikverket/)** (`32` dossiers) — [Authority Archive](https://www.indexdata.org/sweden/swedish-transport-administration-trafikverket/) | [RSS Feed](https://www.indexdata.org/sweden/swedish-transport-administration-trafikverket/feed/)
 - **[Swedish Meteorological and Hydrological Institute (SMHI)](https://www.indexdata.org/sweden/swedish-meteorological-and-hydrological-institute-smhi/)** (`6` dossiers) — [Authority Archive](https://www.indexdata.org/sweden/swedish-meteorological-and-hydrological-institute-smhi/) | [RSS Feed](https://www.indexdata.org/sweden/swedish-meteorological-and-hydrological-institute-smhi/feed/)
 - **[Research Institutes of Sweden (RISE)](https://www.indexdata.org/sweden/research-institutes-of-sweden-rise/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/sweden/research-institutes-of-sweden-rise/) | [RSS Feed](https://www.indexdata.org/sweden/research-institutes-of-sweden-rise/feed/)
 - **[Swedish Parliament (Sveriges Riksdag)](https://www.indexdata.org/sweden/swedish-parliament-sveriges-riksdag/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/sweden/swedish-parliament-sveriges-riksdag/) | [RSS Feed](https://www.indexdata.org/sweden/swedish-parliament-sveriges-riksdag/feed/)
@@ -24,7 +24,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–54 of 54)
+## Indexed Statutory & Regulatory Dossiers (Records 1–55 of 55)
 
 ### [Swedish Transport Administration (Trafikverket)](https://www.indexdata.org/sweden/swedish-transport-administration-trafikverket/)
 Canonical Authority Archive: [https://www.indexdata.org/sweden/swedish-transport-administration-trafikverket/](https://www.indexdata.org/sweden/swedish-transport-administration-trafikverket/) | [RSS Feed](https://www.indexdata.org/sweden/swedish-transport-administration-trafikverket/feed/)
@@ -50,6 +50,7 @@ Canonical Authority Archive: [https://www.indexdata.org/sweden/swedish-transport
 - `[`SE-TRV-1983007`]` **[Multimodal Traffic Management: Project Report](https://www.indexdata.org/multimodal-traffic-management-project-report/)** — `2024-01-01` | `38 Pages`
 - `[`SE-TRV-1981955`]` **[Air-Charge : Feasibility study on system demonstrator for high-power charging of battery-electric aircraft](https://www.indexdata.org/air-charge-feasibility-study-on-system-demonstrator-for-high-power-charging-of-battery-electric-aircraft/)** — `2024-01-01` | `123 Pages`
 - `[`SE-OA-TRV-W4384115805`]` **[Final reports of JIP COVRIN and OHEJP exercise (SimEx) and evaluation reports](https://www.indexdata.org/final-reports-of-jip-covrin-and-ohejp-exercise-simex-and-evaluation-reports/)** — `2023-06-30` | `90 Pages`
+- `[`SE-OA-TRV-W4382180773`]` **[D4.28 Final reports of 2nd call JIPs and evaluation reports](https://www.indexdata.org/d4-28-final-reports-of-2nd-call-jips-and-evaluation-reports/)** — `2023-05-30` | `111 Pages`
 - `[`SE-TRV-trafikverket-19928`]` **[Evaluation of the potential of speed-limiting geofencing: Effects on traffic safety, health, and the environment](https://www.indexdata.org/evaluation-of-the-potential-of-speed-limiting-geofencing-effects-on-traffic-safety-health-and-the-environment/)** — `2023-01-01` | `82 Pages`
 - `[`SE-TRV-trafikverket-19926`]` **[Intensity and severity of ship conflicts: an AIS based approach](https://www.indexdata.org/intensity-and-severity-of-ship-conflicts-an-ais-based-approach/)** — `2023-01-01` | `20 Pages`
 - `[`SE-TRV-trafikverket-19924`]` **[Noise from ships powered by LNG or electricity and its effects: a cross-domain investigation: Final report of the Silent@Sea project](https://www.indexdata.org/noise-from-ships-powered-by-lng-or-electricity-and-its-effects-a-cross-domain-investigation-final-report-of-the-silentsea-project/)** — `2023-01-01` | `136 Pages`

@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `4,549` across `130` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `4,551` across `130` issuing authorities  
 **Catalog Volumes:** [Part 1](united-kingdom.md) | **[Part 2 (Current)]** | [Part 3](united-kingdom-part-3.md) | [Part 4](united-kingdom-part-4.md)  
-**Last Automated Sync:** `2026-12-18 17:19 UTC`
+**Last Automated Sync:** `2026-12-18 18:40 UTC`
 
 ---
 
@@ -31,7 +31,7 @@
 - **[Department of Health and Social Care](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/)** (`105` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/feed/)
 - **[Traffic Commissioners for Great Britain](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/)** (`101` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/) | [RSS Feed](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/feed/)
 - **[Department for Work and Pensions](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/)** (`85` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/feed/)
-- **[Department for Environment, Food & Rural Affairs](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/)** (`72` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/feed/)
+- **[Department for Environment, Food & Rural Affairs](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/)** (`74` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/feed/)
 - **[Animal and Plant Health Agency](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/)** (`60` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/feed/)
 - **[Marine Management Organisation](https://www.indexdata.org/united-kingdom/marine-management-organisation/)** (`49` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/marine-management-organisation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/marine-management-organisation/feed/)
 - **[Intellectual Property Office](https://www.indexdata.org/united-kingdom/intellectual-property-office/)** (`43` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/intellectual-property-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/intellectual-property-office/feed/)
@@ -146,11 +146,13 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 4,549)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 4,551)
 
 ### [HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
 
+- `[`UK-GOV-bed20427-f4e1-48a0-bae6-8eb3a87e2e4c-1`]` **[Thorndike Theatre, Church Street, Leatherhead, Surrey, KT22 8DF BIR/00CN/ERO/2025/0696 — 260609 Cost Decision](https://www.indexdata.org/thorndike-theatre-church-street-leatherhead-surrey-kt22-8df-bir-00cn-ero-2025-0696-260609-cost-decision/)** — `2026-11-17` | `2 Pages`
+- `[`UK-GOV-be95379a-1956-46b6-b1fd-07c4da7b802f-1`]` **[Louis Philippe Samnick v UBS Business Solutions AG UK Branch and others: &#91;2026&#93; EAT 170](https://www.indexdata.org/louis-philippe-samnick-v-ubs-business-solutions-ag-uk-branch-and-others-2026-eat-170/)** — `2026-11-17` | `13 Pages`
 - `[`UK-GOV-9a8421ac-f677-4512-bcaf-635b45039647-1`]` **[Apply to be joined as, or cease to be, a party to forced marriage protection proceedings: Form FL431](https://www.indexdata.org/apply-to-be-joined-as-or-cease-to-be-a-party-to-forced-marriage-protection-proceedings-form-fl431/)** — `2026-11-17` | `5 Pages`
 - `[`UK-GOV-96579d18-b7c7-4c7c-95a7-24861f3ba298-1`]` **[R Ward v Kier Construction Ltd: 6045259/2025 — R Ward v Kier Construction Ltd: 6045259/2025 - Strike Out](https://www.indexdata.org/r-ward-v-kier-construction-ltd-6045259-2025-r-ward-v-kier-construction-ltd-6045259-2025-strike-out/)** — `2026-11-17` | `2 Pages`
 - `[`UK-GOV-8779dc8c-554b-4e01-b4b6-971c89a5e211-1`]` **[Apply for a forced marriage protection order: Form FL401A](https://www.indexdata.org/apply-for-a-forced-marriage-protection-order-form-fl401a/)** — `2026-11-17` | `9 Pages`
@@ -495,8 +497,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-govern
 - `[`UKSI-2026-531`]` **[The Television Selection Services (Designation) Regulations 2026](https://www.indexdata.org/the-television-selection-services-designation-regulations-2026/)** — `2026-05-15` | `8 Pages`
 - `[`UKSI-2026-529`]` **[The Regulated Electronic Programme Guide (Prescribed Description and Transitional Arrangements) Regulations 2026](https://www.indexdata.org/the-regulated-electronic-programme-guide-prescribed-description-and-transitional-arrangements-regulations-2026/)** — `2026-05-15` | `4 Pages`
 - `[`UKSI-2026-521`]` **[The Biodiversity Beyond National Jurisdiction Act 2026 (Meaning of “Digital Sequence Information”) Regulations 2026](https://www.indexdata.org/the-biodiversity-beyond-national-jurisdiction-act-2026-meaning-of-digital-sequence-information-regulations-2026/)** — `2026-05-14` | `2 Pages`
-- `[`UKSI-2026-515`]` **[The Parochial Fees Order 2026](https://www.indexdata.org/the-parochial-fees-order-2026/)** — `2026-05-13` | `8 Pages`
-- `[`UKSI-2026-513`]` **[The Infrastructure Planning (Fees) (Amendment) Regulations 2026](https://www.indexdata.org/the-infrastructure-planning-fees-amendment-regulations-2026/)** — `2026-05-13` | `2 Pages`
 
 ### [Traffic Commissioners for Great Britain](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/) | [RSS Feed](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/feed/)

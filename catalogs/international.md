@@ -4,16 +4,16 @@
 **Canonical Jurisdiction Archive Hub:** [https://www.indexdata.org/international/](https://www.indexdata.org/international/)  
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/international/feed/](https://www.indexdata.org/international/feed/)  
 **Governing Open-Government Framework:** *WB OA Policy / CC BY 3.0 IGO & CC BY 4.0*  
-**Total Indexed Dossiers in International:** `1,770` across `30` issuing authorities  
+**Total Indexed Dossiers in International:** `1,771` across `30` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](international-part-2.md)  
-**Last Automated Sync:** `2026-12-18 17:19 UTC`
+**Last Automated Sync:** `2026-12-18 18:40 UTC`
 
 ---
 
 ## Issuing Authorities in International (30 Authorities)
 
 - **[European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)** (`341` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/) | [Wikidata `Q1377617`](https://www.wikidata.org/wiki/Q1377617)
-- **[World Bank](https://www.indexdata.org/international/world-bank/)** (`331` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/) | [Wikidata `Q7164`](https://www.wikidata.org/wiki/Q7164)
+- **[World Bank](https://www.indexdata.org/international/world-bank/)** (`332` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/) | [Wikidata `Q7164`](https://www.wikidata.org/wiki/Q7164)
 - **[Food and Agriculture Organization (FAO)](https://www.indexdata.org/international/food-and-agriculture-organization-fao/)** (`290` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao/feed/) | [Wikidata `Q82151`](https://www.wikidata.org/wiki/Q82151)
 - **[European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)** (`156` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/) | [Wikidata `Q899683`](https://www.wikidata.org/wiki/Q899683)
 - **[European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/)** (`137` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/feed/) | [Wikidata `Q806640`](https://www.wikidata.org/wiki/Q806640)
@@ -45,7 +45,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 1,770)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 1,771)
 
 ### [European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-securities-and-markets-authority-esma/](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/)
@@ -681,6 +681,7 @@ Canonical Authority Archive: [https://www.indexdata.org/international/food-and-a
 Canonical Authority Archive: [https://www.indexdata.org/international/world-bank/](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/)
 
 - `[`WB-WPS-11528`]` **[Housing as Economic Infrastructure: Estimating the Housing Sector’s Contribution to Global GDP (With Longitudinal Evidence from the Republic of Korea)](https://www.indexdata.org/housing-as-economic-infrastructure-estimating-the-housing-sectors-contribution-to-global-gdp-with-longitudinal-evidence-from-the-republic-of-korea/)** — `2026-12-18` | `41 Pages`
+- `[`WB-WDS-172597`]` **[The Changing Wealth of Nations 2021 : Managing Assets for the Future - Summary Booklet](https://www.indexdata.org/the-changing-wealth-of-nations-2021-managing-assets-for-the-future-summary-booklet/)** — `2026-12-18` | `40 Pages`
 - `[`WB-WPS-11527`]` **[Firms' Preferences for Emission Reduction Policies and Measuresv: A Quantitative Analysis for India](https://www.indexdata.org/firms-preferences-for-emission-reduction-policies-and-measuresv-a-quantitative-analysis-for-india/)** — `2026-12-17` | `46 Pages`
 - `[`WB-WDS-40146777`]` **[Revised Labor Management Procedures Livable Baku Project (P515029)](https://www.indexdata.org/revised-labor-management-procedures-livable-baku-project-p515029/)** — `2026-12-17` | `70 Pages`
 - `[`WB-WDS-218478`]` **[From Risk to Resilience : Insights on the Impacts of Climate and Climate Policies on Welfare](https://www.indexdata.org/from-risk-to-resilience-insights-on-the-impacts-of-climate-and-climate-policies-on-welfare/)** — `2026-12-17` | `98 Pages`
@@ -947,7 +948,6 @@ Canonical Authority Archive: [https://www.indexdata.org/international/world-bank
 - `[`WB-RES00769`]` **[Disclosable Restructuring Paper - Real Estate & Geospatial Infrastructure Project - P164555](https://www.indexdata.org/disclosable-restructuring-paper-real-estate-geospatial-infrastructure-project-p164555/)** — `2025-03-11` | `16 Pages`
 - `[`WB-RES00198`]` **[Disclosable Restructuring Paper - Sustainable Rural Economy Program - P174002](https://www.indexdata.org/disclosable-restructuring-paper-sustainable-rural-economy-program-p174002/)** — `2025-03-11` | `26 Pages`
 - `[`WB-PIDDA00160`]` **[Appraisal Program Information Document (PID)](https://www.indexdata.org/appraisal-program-information-document-pid/)** — `2025-03-11` | `8 Pages`
-- `[`WB-ISR03501`]` **[Disclosable Version of the ISR - Karnataka Sustainable Rural Water Supply Program - P179039 - Sequence No : 6](https://www.indexdata.org/disclosable-version-of-the-isr-karnataka-sustainable-rural-water-supply-program-p179039-sequence-no-6/)** — `2025-03-11` | `14 Pages`
 
 ### [European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/feed/)

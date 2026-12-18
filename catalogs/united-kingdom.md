@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `4,549` across `130` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `4,551` across `130` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-kingdom-part-2.md) | [Part 3](united-kingdom-part-3.md) | [Part 4](united-kingdom-part-4.md)  
-**Last Automated Sync:** `2026-12-18 17:19 UTC`
+**Last Automated Sync:** `2026-12-18 18:40 UTC`
 
 ---
 
@@ -31,7 +31,7 @@
 - **[Department of Health and Social Care](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/)** (`105` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/feed/)
 - **[Traffic Commissioners for Great Britain](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/)** (`101` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/) | [RSS Feed](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/feed/)
 - **[Department for Work and Pensions](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/)** (`85` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/feed/)
-- **[Department for Environment, Food & Rural Affairs](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/)** (`72` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/feed/)
+- **[Department for Environment, Food & Rural Affairs](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/)** (`74` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/feed/)
 - **[Animal and Plant Health Agency](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/)** (`60` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/feed/)
 - **[Marine Management Organisation](https://www.indexdata.org/united-kingdom/marine-management-organisation/)** (`49` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/marine-management-organisation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/marine-management-organisation/feed/)
 - **[Intellectual Property Office](https://www.indexdata.org/united-kingdom/intellectual-property-office/)** (`43` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/intellectual-property-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/intellectual-property-office/feed/)
@@ -146,7 +146,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 4,549)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 4,551)
 
 ### [Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
@@ -621,8 +621,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts
 - `[`UK-GOV-db7d7011-cbb2-4ff6-af2d-e937553c4fea-1`]` **[135 Elderfield Road, London, E5 0AY: LON/00AM/MRA/2026/0343 — E5 0AY_LON/00AM/MRA/2026/0343_Decision](https://www.indexdata.org/135-elderfield-road-london-e5-0ay-lon-00am-mra-2026-0343-e5-0ay_lon-00am-mra-2026-0343_decision/)** — `2026-11-17` | `6 Pages`
 - `[`UK-GOV-d6631ac2-b4ec-4c5f-b967-5738fc67307d-1`]` **[Ms Evemy v Tops Day Nurseries: 6015062/2025 — Ms Evemy v Tops Day Nurseries: 6015062/2025 - Judgment with Reasons](https://www.indexdata.org/ms-evemy-v-tops-day-nurseries-6015062-2025-ms-evemy-v-tops-day-nurseries-6015062-2025-judgment-with-reasons/)** — `2026-11-17` | `11 Pages`
 - `[`UK-GOV-ccd72bc3-c88c-4299-a239-902fedd52530-1`]` **[Mr K Uppal v The Commissioner of Police of the Metropolis: 6009245/2025 — Mr K Uppal v The Commissioner of Police of the Metropolis: 6009245/2025 - Preliminary](https://www.indexdata.org/mr-k-uppal-v-the-commissioner-of-police-of-the-metropolis-6009245-2025-mr-k-uppal-v-the-commissioner-of-police-of-the-metropolis-6009245-2025-preliminary/)** — `2026-11-17` | `2 Pages`
-- `[`UK-GOV-bed20427-f4e1-48a0-bae6-8eb3a87e2e4c-1`]` **[Thorndike Theatre, Church Street, Leatherhead, Surrey, KT22 8DF BIR/00CN/ERO/2025/0696 — 260609 Cost Decision](https://www.indexdata.org/thorndike-theatre-church-street-leatherhead-surrey-kt22-8df-bir-00cn-ero-2025-0696-260609-cost-decision/)** — `2026-11-17` | `2 Pages`
-- `[`UK-GOV-be95379a-1956-46b6-b1fd-07c4da7b802f-1`]` **[Louis Philippe Samnick v UBS Business Solutions AG UK Branch and others: &#91;2026&#93; EAT 170](https://www.indexdata.org/louis-philippe-samnick-v-ubs-business-solutions-ag-uk-branch-and-others-2026-eat-170/)** — `2026-11-17` | `13 Pages`
 
 ### [HM Government](https://www.indexdata.org/united-kingdom/hm-government/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-government/](https://www.indexdata.org/united-kingdom/hm-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government/feed/)
@@ -821,9 +819,11 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/ministry-
 ### [Department for Environment, Food & Rural Affairs](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/feed/)
 
+- `[`UK-GOV-fa08a5e3-71f6-4bd3-9a9b-d0fff6c933a8-2`]` **[Bird flu: near Thirsk, North Yorkshire, North Yorkshire (AIV2026/31) — Download the declaration of the ending of a protection zone](https://www.indexdata.org/bird-flu-near-thirsk-north-yorkshire-north-yorkshire-aiv2026-31-download-the-declaration-of-the-ending-of-a-protection-zone/)** — `2026-12-18` | `8 Pages`
 - `[`UK-GOV-ec5492dd-85c4-48fb-b367-339367bdba0f-3`]` **[Fisheries: bilateral agreement with the Faroe Islands for 2027 — Technical annex of fisheries consultations between the UK and the Faroe Islands](https://www.indexdata.org/fisheries-bilateral-agreement-with-the-faroe-islands-for-2027-technical-annex-of-fisheries-consultations-between-the-uk-and-the-faroe-islands/)** — `2026-12-18` | `46 Pages`
 - `[`UK-GOV-ec5492dd-85c4-48fb-b367-339367bdba0f-2`]` **[Fisheries: bilateral agreement with the Faroe Islands for 2027 — Agreed record of fisheries consultations between the UK and the Faroe Islands about demersal for 2027](https://www.indexdata.org/fisheries-bilateral-agreement-with-the-faroe-islands-for-2027-agreed-record-of-fisheries-consultations-between-the-uk-and-the-faroe-islands-about-demersal-for-2027/)** — `2026-12-18` | `8 Pages`
 - `[`UK-GOV-ec5492dd-85c4-48fb-b367-339367bdba0f-1`]` **[Fisheries: bilateral agreement with the Faroe Islands for 2027 — Agreed record of fisheries consultations between the UK and the Faroe Islands about pelagic for 2027](https://www.indexdata.org/fisheries-bilateral-agreement-with-the-faroe-islands-for-2027-agreed-record-of-fisheries-consultations-between-the-uk-and-the-faroe-islands-about-pelagic-for-2027/)** — `2026-12-18` | `6 Pages`
+- `[`UK-GOV-e0a05e84-9900-43eb-9198-049342b9489a-1`]` **[Bird flu: second near Billinghay, North Kesteven, Lincolnshire (AIV 2026/48) — Download the declaration of a protection zone and surveillance zone](https://www.indexdata.org/bird-flu-second-near-billinghay-north-kesteven-lincolnshire-aiv-2026-48-download-the-declaration-of-a-protection-zone-and-surveillance-zone/)** — `2026-12-18` | `16 Pages`
 - `[`UK-GOV-b239b310-fe7e-45a5-965b-dedc51d52e37-3`]` **[Small Animal Expert Group annual summary — Small Animal Expert Group Annual Summary 2023](https://www.indexdata.org/small-animal-expert-group-annual-summary-small-animal-expert-group-annual-summary-2023/)** — `2026-12-16` | `10 Pages`
 - `[`UK-GOV-b239b310-fe7e-45a5-965b-dedc51d52e37-2`]` **[Small Animal Expert Group annual summary — Small Animal Expert Group Annual Summary 2024](https://www.indexdata.org/small-animal-expert-group-annual-summary-small-animal-expert-group-annual-summary-2024/)** — `2026-12-16` | `12 Pages`
 - `[`UK-GOV-b239b310-fe7e-45a5-965b-dedc51d52e37-1`]` **[Small Animal Expert Group annual summary — Small Animal Expert Group Annual Summary 2025](https://www.indexdata.org/small-animal-expert-group-annual-summary-small-animal-expert-group-annual-summary-2025/)** — `2026-12-16` | `14 Pages`
