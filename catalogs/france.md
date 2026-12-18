@@ -5,15 +5,15 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/france/feed/](https://www.indexdata.org/france/feed/)  
 **Wikidata Sovereign Entity:** [`Q142`](https://www.wikidata.org/wiki/Q142)  
 **Governing Open-Government Framework:** *CRPA Art. L321-1 to L323-7 / Loi n° 2016-1321*  
-**Total Indexed Dossiers in France:** `1,086` across `21` issuing authorities  
-**Last Automated Sync:** `2026-12-18 13:26 UTC`
+**Total Indexed Dossiers in France:** `1,089` across `21` issuing authorities  
+**Last Automated Sync:** `2026-12-18 14:45 UTC`
 
 ---
 
 ## Issuing Authorities in France (21 Authorities)
 
 - **[Financial Markets Authority (Autorité des marchés financiers - AMF)](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/)** (`703` dossiers) — [Authority Archive](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/) | [RSS Feed](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/feed/)
-- **[French Agricultural Research Centre for International Development (CIRAD)](https://www.indexdata.org/france/french-agricultural-research-centre-for-international-development-cirad/)** (`93` dossiers) — [Authority Archive](https://www.indexdata.org/france/french-agricultural-research-centre-for-international-development-cirad/) | [RSS Feed](https://www.indexdata.org/france/french-agricultural-research-centre-for-international-development-cirad/feed/)
+- **[French Agricultural Research Centre for International Development (CIRAD)](https://www.indexdata.org/france/french-agricultural-research-centre-for-international-development-cirad/)** (`96` dossiers) — [Authority Archive](https://www.indexdata.org/france/french-agricultural-research-centre-for-international-development-cirad/) | [RSS Feed](https://www.indexdata.org/france/french-agricultural-research-centre-for-international-development-cirad/feed/)
 - **[Ministry of Higher Education and Research — Recherche Data Gouv](https://www.indexdata.org/france/ministry-of-higher-education-and-research-recherche-data-gouv/)** (`45` dossiers) — [Authority Archive](https://www.indexdata.org/france/ministry-of-higher-education-and-research-recherche-data-gouv/) | [RSS Feed](https://www.indexdata.org/france/ministry-of-higher-education-and-research-recherche-data-gouv/feed/)
 - **[Banque de France](https://www.indexdata.org/france/banque-de-france/)** (`35` dossiers) — [Authority Archive](https://www.indexdata.org/france/banque-de-france/) | [RSS Feed](https://www.indexdata.org/france/banque-de-france/feed/)
 - **[National Institute of Statistics and Economic Studies (INSEE)](https://www.indexdata.org/france/national-institute-of-statistics-and-economic-studies-insee/)** (`34` dossiers) — [Authority Archive](https://www.indexdata.org/france/national-institute-of-statistics-and-economic-studies-insee/) | [RSS Feed](https://www.indexdata.org/france/national-institute-of-statistics-and-economic-studies-insee/feed/)
@@ -36,7 +36,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,086 of 1,086)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,089 of 1,089)
 
 ### [Financial Markets Authority (Autorité des marchés financiers - AMF)](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/)
 Canonical Authority Archive: [https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/) | [RSS Feed](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/feed/)
@@ -748,9 +748,12 @@ Canonical Authority Archive: [https://www.indexdata.org/france/financial-markets
 ### [French Agricultural Research Centre for International Development (CIRAD)](https://www.indexdata.org/france/french-agricultural-research-centre-for-international-development-cirad/)
 Canonical Authority Archive: [https://www.indexdata.org/france/french-agricultural-research-centre-for-international-development-cirad/](https://www.indexdata.org/france/french-agricultural-research-centre-for-international-development-cirad/) | [RSS Feed](https://www.indexdata.org/france/french-agricultural-research-centre-for-international-development-cirad/feed/)
 
+- `[`FR-CIRAD-620570`]` **[Spatial entity extraction methods from arabic texts in the context of epidemiological surveillance: A comparative study](https://www.indexdata.org/spatial-entity-extraction-methods-from-arabic-texts-in-the-context-of-epidemiological-surveillance-a-comparative-study/)** — `2026-12-18` | `11 Pages`
 - `[`FR-CIRAD-620557`]` **[Simultaneous in #situ# rheometry and FTIR spectroscopy to track protein and starch molecular and rheological changes in gluten-free quinoa flour doughs during proofing and baking](https://www.indexdata.org/simultaneous-in-situ-rheometry-and-ftir-spectroscopy-to-track-protein-and-starch-molecular-and-rheological-changes-in-gluten-free-quinoa-flour-doughs-during-proofing-and-baking/)** — `2026-12-18` | `16 Pages`
 - `[`FR-CIRAD-620507`]` **[Ten rules for robust taxonomy in ecological datasets](https://www.indexdata.org/ten-rules-for-robust-taxonomy-in-ecological-datasets/)** — `2026-12-18` | `9 Pages`
 - `[`FR-CIRAD-620388`]` **[Assessment of the antimicrobial resistance research ecosystem in the Caribbean region](https://www.indexdata.org/assessment-of-the-antimicrobial-resistance-research-ecosystem-in-the-caribbean-region/)** — `2026-12-18` | `9 Pages`
+- `[`FR-CIRAD-620360`]` **[Evaluating the efficiency of baited BioFlyTrap P38T, h-trap, and nzi and vavoua traps towards biting flies of glossinidae, tabanidae and muscidae (stomoxyini) families in Northeastern KwaZulu-Natal](https://www.indexdata.org/evaluating-the-efficiency-of-baited-bioflytrap-p38t-h-trap-and-nzi-and-vavoua-traps-towards-biting-flies-of-glossinidae-tabanidae-and-muscidae-stomoxyini-families-in-northeastern-kwazulu-natal/)** — `2026-12-18` | `14 Pages`
+- `[`FR-CIRAD-620350`]` **[Environmental and demographic determinants of #Aedes albopictus# seasonal activity in southern France: A modeling study](https://www.indexdata.org/environmental-and-demographic-determinants-of-aedes-albopictus-seasonal-activity-in-southern-france-a-modeling-study/)** — `2026-12-18` | `19 Pages`
 - `[`FR-CIRAD-620516`]` **[Summary of taxonomy changes ratified by the International Committee on Taxonomy of Viruses (ICTV) from the Plant Viruses Subcommittee, 2026](https://www.indexdata.org/summary-of-taxonomy-changes-ratified-by-the-international-committee-on-taxonomy-of-viruses-ictv-from-the-plant-viruses-subcommittee-2026/)** — `2026-12-17` | `26 Pages`
 - `[`FR-CIRAD-620529`]` **[Proceedings of the 1st TSARA Science Days: Agroecology and sustainable food systems](https://www.indexdata.org/proceedings-of-the-1st-tsara-science-days-agroecology-and-sustainable-food-systems/)** — `2026-12-16` | `435 Pages`
 - `[`FR-CIRAD-620525`]` **[Measuring perceived legitimacy of food quality labels: A mixed qualitative-quantitative approach for developing formative indicators](https://www.indexdata.org/measuring-perceived-legitimacy-of-food-quality-labels-a-mixed-qualitative-quantitative-approach-for-developing-formative-indicators/)** — `2026-12-16` | `10 Pages`

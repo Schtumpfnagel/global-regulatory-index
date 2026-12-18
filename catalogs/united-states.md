@@ -5,13 +5,13 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,559` across `264` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,566` across `266` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md) | [Part 12](united-states-part-12.md)  
-**Last Automated Sync:** `2026-12-18 13:26 UTC`
+**Last Automated Sync:** `2026-12-18 14:45 UTC`
 
 ---
 
-## Issuing Authorities in United States (264 Authorities)
+## Issuing Authorities in United States (266 Authorities)
 
 - **[Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)** (`3,486` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
 - **[Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)** (`1,892` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
@@ -45,8 +45,8 @@
 - **[Surface Mining Reclamation and Enforcement Office](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/)** (`90` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/) | [RSS Feed](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/feed/)
 - **[National Credit Union Administration](https://www.indexdata.org/united-states/national-credit-union-administration/)** (`89` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-credit-union-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-credit-union-administration/feed/)
 - **[Consumer Product Safety Commission](https://www.indexdata.org/united-states/consumer-product-safety-commission/)** (`88` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/consumer-product-safety-commission/) | [RSS Feed](https://www.indexdata.org/united-states/consumer-product-safety-commission/feed/)
+- **[U.S. Department of Energy (DOE)](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/)** (`88` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/feed/)
 - **[National Aeronautics and Space Administration](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration/)** (`87` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration/feed/)
-- **[U.S. Department of Energy (DOE)](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/)** (`87` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/feed/)
 - **[Housing and Urban Development Department](https://www.indexdata.org/united-states/housing-and-urban-development-department/)** (`85` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/housing-and-urban-development-department/) | [RSS Feed](https://www.indexdata.org/united-states/housing-and-urban-development-department/feed/)
 - **[Defense Acquisition Regulations System](https://www.indexdata.org/united-states/defense-acquisition-regulations-system/)** (`84` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/defense-acquisition-regulations-system/) | [RSS Feed](https://www.indexdata.org/united-states/defense-acquisition-regulations-system/feed/)
 - **[Federal Motor Carrier Safety Administration](https://www.indexdata.org/united-states/federal-motor-carrier-safety-administration/)** (`82` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-motor-carrier-safety-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-motor-carrier-safety-administration/feed/)
@@ -97,7 +97,7 @@
 - **[Federal Procurement Policy Office](https://www.indexdata.org/united-states/federal-procurement-policy-office/)** (`28` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-procurement-policy-office/) | [RSS Feed](https://www.indexdata.org/united-states/federal-procurement-policy-office/feed/)
 - **[Federal Transit Administration](https://www.indexdata.org/united-states/federal-transit-administration/)** (`28` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-transit-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-transit-administration/feed/)
 - **[Food and Nutrition Service](https://www.indexdata.org/united-states/food-and-nutrition-service/)** (`28` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-nutrition-service/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-nutrition-service/feed/)
-- **[U.S. Nuclear Regulatory Commission (NRC)](https://www.indexdata.org/united-states/u-s-nuclear-regulatory-commission-nrc/)** (`26` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-nuclear-regulatory-commission-nrc/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-nuclear-regulatory-commission-nrc/feed/)
+- **[U.S. Nuclear Regulatory Commission (NRC)](https://www.indexdata.org/united-states/u-s-nuclear-regulatory-commission-nrc/)** (`27` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-nuclear-regulatory-commission-nrc/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-nuclear-regulatory-commission-nrc/feed/)
 - **[Equal Employment Opportunity Commission](https://www.indexdata.org/united-states/equal-employment-opportunity-commission/)** (`25` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/equal-employment-opportunity-commission/) | [RSS Feed](https://www.indexdata.org/united-states/equal-employment-opportunity-commission/feed/)
 - **[Surface Transportation Board](https://www.indexdata.org/united-states/surface-transportation-board/)** (`24` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/surface-transportation-board/) | [RSS Feed](https://www.indexdata.org/united-states/surface-transportation-board/feed/)
 - **[Federal Railroad Administration (FRA)](https://www.indexdata.org/united-states/federal-railroad-administration-fra/)** (`23` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-railroad-administration-fra/) | [RSS Feed](https://www.indexdata.org/united-states/federal-railroad-administration-fra/feed/)
@@ -187,6 +187,7 @@
 - **[National Weather Service (NOAA)](https://www.indexdata.org/united-states/national-weather-service-noaa/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-weather-service-noaa/) | [RSS Feed](https://www.indexdata.org/united-states/national-weather-service-noaa/feed/)
 - **[Office of the Attorney General](https://www.indexdata.org/united-states/office-of-the-attorney-general/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/office-of-the-attorney-general/) | [RSS Feed](https://www.indexdata.org/united-states/office-of-the-attorney-general/feed/)
 - **[Community Living Administration](https://www.indexdata.org/united-states/community-living-administration/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/community-living-administration/) | [RSS Feed](https://www.indexdata.org/united-states/community-living-administration/feed/)
+- **[Federal Transit Administration (FTA)](https://www.indexdata.org/united-states/federal-transit-administration-fta/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-transit-administration-fta/) | [RSS Feed](https://www.indexdata.org/united-states/federal-transit-administration-fta/feed/)
 - **[Internal Revenue Service (IRS)](https://www.indexdata.org/united-states/internal-revenue-service-irs/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/internal-revenue-service-irs/) | [RSS Feed](https://www.indexdata.org/united-states/internal-revenue-service-irs/feed/)
 - **[National Endowment for the Arts](https://www.indexdata.org/united-states/national-endowment-for-the-arts/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-endowment-for-the-arts/) | [RSS Feed](https://www.indexdata.org/united-states/national-endowment-for-the-arts/feed/)
 - **[National Energy Technology Laboratory (U.S. Department of Energy)](https://www.indexdata.org/united-states/national-energy-technology-laboratory-u-s-department-of-energy/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-energy-technology-laboratory-u-s-department-of-energy/) | [RSS Feed](https://www.indexdata.org/united-states/national-energy-technology-laboratory-u-s-department-of-energy/feed/)
@@ -273,6 +274,7 @@
 - **[Parole Commission](https://www.indexdata.org/united-states/parole-commission/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/parole-commission/) | [RSS Feed](https://www.indexdata.org/united-states/parole-commission/feed/)
 - **[Procurement and Property Management, Office of](https://www.indexdata.org/united-states/procurement-and-property-management-office-of/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/procurement-and-property-management-office-of/) | [RSS Feed](https://www.indexdata.org/united-states/procurement-and-property-management-office-of/feed/)
 - **[Reclamation Bureau](https://www.indexdata.org/united-states/reclamation-bureau/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/reclamation-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/reclamation-bureau/feed/)
+- **[U.S. Census Bureau](https://www.indexdata.org/united-states/u-s-census-bureau/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-census-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-census-bureau/feed/)
 - **[U.S. General Services Administration (GSA)](https://www.indexdata.org/united-states/u-s-general-services-administration-gsa/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-general-services-administration-gsa/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-general-services-administration-gsa/feed/)
 - **[U.S. Small Business Administration (SBA)](https://www.indexdata.org/united-states/u-s-small-business-administration-sba/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-small-business-administration-sba/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-small-business-administration-sba/feed/)
 - **[Under-Secretary for Economic Affairs](https://www.indexdata.org/united-states/under-secretary-for-economic-affairs/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/under-secretary-for-economic-affairs/) | [RSS Feed](https://www.indexdata.org/united-states/under-secretary-for-economic-affairs/feed/)
@@ -280,7 +282,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,559)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,566)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -523,92 +525,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-
 - `[`US-CRPT-119hrpt853`]` **[H. Rept. 119-853](https://www.indexdata.org/h-rept-119-853/)** — `2026-11-02` | `11 Pages`
 - `[`US-CHRG-119hhrg65540`]` **[Serial No. 119-44 - BUILDING AN AI-READY AMERICA: ADOPTING AI AT WORK](https://www.indexdata.org/serial-no-119-44-building-an-ai-ready-america-adopting-ai-at-work/)** — `2026-11-02` | `98 Pages`
 
-### [State of Hawaii — Department of Land and Natural Resources](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/) | [RSS Feed](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/feed/)
-
-- `[`US-HI-DLNR-41073`]` **[DLNR-2027-Organizational-Chart](https://www.indexdata.org/dlnr-2027-organizational-chart/)** — `2026-12-01` | `62 Pages`
-- `[`US-HI-DLNR-41071`]` **[V-AT-12-10-26](https://www.indexdata.org/v-at-12-10-26/)** — `2026-12-01` | `5 Pages`
-- `[`US-HI-DLNR-41070`]` **[VIII-AT-12-10-26](https://www.indexdata.org/viii-at-12-10-26/)** — `2026-12-01` | `3 Pages`
-- `[`US-HI-DLNR-41069`]` **[VI-AT-12-10-26](https://www.indexdata.org/vi-at-12-10-26/)** — `2026-12-01` | `4 Pages`
-- `[`US-HI-DLNR-41047`]` **[Minutes-261113](https://www.indexdata.org/minutes-261113/)** — `2026-12-01` | `11 Pages`
-- `[`US-HI-DLNR-41038`]` **[D-8T-12-11-26](https://www.indexdata.org/d-8t-12-11-26/)** — `2026-12-01` | `5 Pages`
-- `[`US-HI-DLNR-41031`]` **[C-1T-12-11-26](https://www.indexdata.org/c-1t-12-11-26/)** — `2026-12-01` | `2 Pages`
-- `[`US-HI-DLNR-41029`]` **[D-17T-12-10-26](https://www.indexdata.org/d-17t-12-10-26/)** — `2026-12-01` | `2 Pages`
-- `[`US-HI-DLNR-41028`]` **[D-9T-12-10-26](https://www.indexdata.org/d-9t-12-10-26/)** — `2026-12-01` | `3 Pages`
-- `[`US-HI-DLNR-41026`]` **[C-1T-12-10-26](https://www.indexdata.org/c-1t-12-10-26/)** — `2026-12-01` | `2 Pages`
-- `[`US-HI-DLNR-41024`]` **[Agenda-261211b](https://www.indexdata.org/agenda-261211b/)** — `2026-12-01` | `7 Pages`
-- `[`US-HI-DLNR-41021`]` **[D-2T-12-10-26](https://www.indexdata.org/d-2t-12-10-26/)** — `2026-12-01` | `2 Pages`
-- `[`US-HI-DLNR-41020`]` **[D-8T-12-10-26](https://www.indexdata.org/d-8t-12-10-26/)** — `2026-12-01` | `10 Pages`
-- `[`US-HI-DLNR-41018`]` **[D-4T-12-10-26](https://www.indexdata.org/d-4t-12-10-26/)** — `2026-12-01` | `2 Pages`
-- `[`US-HI-DLNR-41017`]` **[D-14T-12-10-26](https://www.indexdata.org/d-14t-12-10-26/)** — `2026-12-01` | `3 Pages`
-- `[`US-HI-DLNR-41011`]` **[H-1T-12-09-26-2](https://www.indexdata.org/h-1t-12-09-26-2/)** — `2026-12-01` | `8 Pages`
-- `[`US-HI-DLNR-41010`]` **[D-2T-12-09-26](https://www.indexdata.org/d-2t-12-09-26/)** — `2026-12-01` | `4 Pages`
-- `[`US-HI-DLNR-41009`]` **[H-1T-12-09-26-1](https://www.indexdata.org/h-1t-12-09-26-1/)** — `2026-12-01` | `7 Pages`
-- `[`US-HI-DLNR-41007`]` **[H-1T-12-09-26](https://www.indexdata.org/h-1t-12-09-26/)** — `2026-12-01` | `7 Pages`
-- `[`US-HI-DLNR-41005`]` **[H-1T-12-08-26-2](https://www.indexdata.org/h-1t-12-08-26-2/)** — `2026-12-01` | `17 Pages`
-- `[`US-HI-DLNR-41004`]` **[H-1T-12-08-26-1](https://www.indexdata.org/h-1t-12-08-26-1/)** — `2026-12-01` | `25 Pages`
-- `[`US-HI-DLNR-41002`]` **[Agenda-261211a](https://www.indexdata.org/agenda-261211a/)** — `2026-12-01` | `7 Pages`
-- `[`US-HI-DLNR-40998`]` **[H-1T-12-08-26](https://www.indexdata.org/h-1t-12-08-26/)** — `2026-12-01` | `25 Pages`
-- `[`US-HI-DLNR-40989`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — D-7a](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-d-7a/)** — `2026-12-01` | `8 Pages`
-- `[`US-HI-DLNR-40988`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — D-11a](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-d-11a/)** — `2026-12-01` | `10 Pages`
-- `[`US-HI-DLNR-40987`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — D-3a](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-d-3a/)** — `2026-12-01` | `6 Pages`
-- `[`US-HI-DLNR-40985`]` **[L-1T-12-05-26](https://www.indexdata.org/l-1t-12-05-26/)** — `2026-12-01` | `4 Pages`
-- `[`US-HI-DLNR-40984`]` **[H-1T-12-05-26](https://www.indexdata.org/h-1t-12-05-26/)** — `2026-12-01` | `4 Pages`
-- `[`US-HI-DLNR-40964`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — D-4](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-d-4-2/)** — `2026-12-01` | `8 Pages`
-- `[`US-HI-DLNR-40962`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — D-16](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-d-16/)** — `2026-12-01` | `6 Pages`
-- `[`US-HI-DLNR-40961`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — D-15](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-d-15/)** — `2026-12-01` | `5 Pages`
-- `[`US-HI-DLNR-40960`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — D-14](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-d-14/)** — `2026-12-01` | `12 Pages`
-- `[`US-HI-DLNR-40959`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — D-13](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-d-13/)** — `2026-12-01` | `8 Pages`
-- `[`US-HI-DLNR-40958`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — D-12](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-d-12/)** — `2026-12-01` | `7 Pages`
-- `[`US-HI-DLNR-40927`]` **[Agenda-261211](https://www.indexdata.org/agenda-261211/)** — `2026-12-01` | `7 Pages`
-- `[`US-HI-DLNR-40925`]` **[E-1-EXHIBIT-A](https://www.indexdata.org/e-1-exhibit-a/)** — `2026-12-01` | `3 Pages`
-- `[`US-HI-DLNR-40897`]` **[Agenda-261210](https://www.indexdata.org/agenda-261210/)** — `2026-12-01` | `4 Pages`
-- `[`US-HI-DLNR-40894`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — Item-VIII-A](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-item-viii-a/)** — `2026-12-01` | `43 Pages`
-- `[`US-HI-DLNR-40893`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — Item-VI-A-7](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-item-vi-a-7/)** — `2026-12-01` | `2 Pages`
-- `[`US-HI-DLNR-40892`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — Item-V-A](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-item-v-a/)** — `2026-12-01` | `9 Pages`
-- `[`US-HI-DLNR-40891`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — Item-IX-A](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-item-ix-a/)** — `2026-12-01` | `3 Pages`
-- `[`US-HI-DLNR-40890`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — Item-III](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-item-iii/)** — `2026-12-01` | `3 Pages`
-- `[`US-HI-DLNR-40749`]` **[C-8Ta-05-10-24](https://www.indexdata.org/c-8ta-05-10-24/)** — `2026-11-01` | `118 Pages`
-- `[`US-HI-DLNR-40682`]` **[Minutes-261023](https://www.indexdata.org/minutes-261023/)** — `2026-11-01` | `8 Pages`
-- `[`US-HI-DLNR-40680`]` **[J-2T-11-13-26](https://www.indexdata.org/j-2t-11-13-26/)** — `2026-11-01` | `14 Pages`
-- `[`US-HI-DLNR-40664`]` **[D-6T-11-13-26-6](https://www.indexdata.org/d-6t-11-13-26-6/)** — `2026-11-01` | `28 Pages`
-- `[`US-HI-DLNR-40662`]` **[C-1T-11-13-26-2](https://www.indexdata.org/c-1t-11-13-26-2/)** — `2026-11-01` | `8 Pages`
-- `[`US-HI-DLNR-40657`]` **[D-6T-11-13-26-1a](https://www.indexdata.org/d-6t-11-13-26-1a/)** — `2026-11-01` | `78 Pages`
-- `[`US-HI-DLNR-40656`]` **[C-1Ta-11-13-26](https://www.indexdata.org/c-1ta-11-13-26/)** — `2026-11-01` | `11 Pages`
-- `[`US-HI-DLNR-40654`]` **[D-10T-11-13-26](https://www.indexdata.org/d-10t-11-13-26/)** — `2026-11-01` | `8 Pages`
-- `[`US-HI-DLNR-40653`]` **[D-9T-11-13-26](https://www.indexdata.org/d-9t-11-13-26/)** — `2026-11-01` | `8 Pages`
-- `[`US-HI-DLNR-40651`]` **[D-5T-11-13-26](https://www.indexdata.org/d-5t-11-13-26/)** — `2026-11-01` | `9 Pages`
-- `[`US-HI-DLNR-40650`]` **[D-4T-11-13-26](https://www.indexdata.org/d-4t-11-13-26/)** — `2026-11-01` | `9 Pages`
-- `[`US-HI-DLNR-40649`]` **[D-3T-11-13-26](https://www.indexdata.org/d-3t-11-13-26/)** — `2026-11-01` | `9 Pages`
-- `[`US-HI-DLNR-40648`]` **[D-2T-11-13-26](https://www.indexdata.org/d-2t-11-13-26/)** — `2026-11-01` | `9 Pages`
-- `[`US-HI-DLNR-40629`]` **[J-1T-11-11-26](https://www.indexdata.org/j-1t-11-11-26/)** — `2026-11-01` | `9 Pages`
-- `[`US-HI-DLNR-40627`]` **[D-6T-11-11-26](https://www.indexdata.org/d-6t-11-11-26/)** — `2026-11-01` | `101 Pages`
-- `[`US-HI-DLNR-40624`]` **[D-6T-11-10-26](https://www.indexdata.org/d-6t-11-10-26/)** — `2026-11-01` | `65 Pages`
-- `[`US-HI-DLNR-40622`]` **[Agenda-261113a](https://www.indexdata.org/agenda-261113a/)** — `2026-11-01` | `8 Pages`
-- `[`US-HI-DLNR-40597`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — D-10a](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-d-10a/)** — `2026-11-01` | `5 Pages`
-- `[`US-HI-DLNR-40596`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — D-9a](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-d-9a/)** — `2026-11-01` | `10 Pages`
-- `[`US-HI-DLNR-40595`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — D-8a](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-d-8a/)** — `2026-11-01` | `4 Pages`
-- `[`US-HI-DLNR-40594`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — D-6a](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-d-6a/)** — `2026-11-01` | `11 Pages`
-- `[`US-HI-DLNR-40593`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — D-5a](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-d-5a/)** — `2026-11-01` | `5 Pages`
-- `[`US-HI-DLNR-40592`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — D-4a](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-d-4a/)** — `2026-11-01` | `12 Pages`
-- `[`US-HI-DLNR-40582`]` **[D-4T-11-09-26](https://www.indexdata.org/d-4t-11-09-26/)** — `2026-11-01` | `6 Pages`
-- `[`US-HI-DLNR-40581`]` **[D-6T-11-09-26](https://www.indexdata.org/d-6t-11-09-26/)** — `2026-11-01` | `12 Pages`
-- `[`US-HI-DLNR-40580`]` **[D-9T-11-09-26](https://www.indexdata.org/d-9t-11-09-26/)** — `2026-11-01` | `6 Pages`
-- `[`US-HI-DLNR-40578`]` **[C-1T-11-09-26](https://www.indexdata.org/c-1t-11-09-26/)** — `2026-11-01` | `2 Pages`
-- `[`US-HI-DLNR-40577`]` **[D-3T-11-09-26](https://www.indexdata.org/d-3t-11-09-26/)** — `2026-11-01` | `2 Pages`
-- `[`US-HI-DLNR-40552`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — D-9](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-d-9/)** — `2026-11-01` | `10 Pages`
-- `[`US-HI-DLNR-40551`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — D-8](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-d-8/)** — `2026-11-01` | `4 Pages`
-- `[`US-HI-DLNR-40550`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — D-6](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-d-6/)** — `2026-11-01` | `11 Pages`
-- `[`US-HI-DLNR-40549`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — D-5](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-d-5/)** — `2026-11-01` | `5 Pages`
-- `[`US-HI-DLNR-40548`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — D-4](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-d-4/)** — `2026-11-01` | `12 Pages`
-- `[`US-HI-DLNR-40547`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — D-3](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-d-3/)** — `2026-11-01` | `6 Pages`
-- `[`US-HI-DLNR-40525`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — A-1](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-a-1/)** — `2026-11-01` | `8 Pages`
-- `[`US-HI-DLNR-40521`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — L-1](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-l-1/)** — `2026-11-01` | `76 Pages`
-- `[`US-HI-DLNR-40520`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — K-2](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-k-2/)** — `2026-11-01` | `25 Pages`
-- `[`US-HI-DLNR-40519`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — K-1](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-k-1/)** — `2026-11-01` | `28 Pages`
-- `[`US-HI-DLNR-40518`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — K-3](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-k-3/)** — `2026-11-01` | `41 Pages`
-- `[`US-HI-DLNR-40517`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — J-2](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-j-2/)** — `2026-11-01` | `6 Pages`
-
 ### [National Aeronautics and Space Administration (NASA)](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/) | [RSS Feed](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/feed/)
 
@@ -689,9 +605,90 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/national-a
 - `[`US-NASA-NTRS-20250006500`]` **[The Tipping Points Modelling Intercomparison Project (TIPMIP): Assessing Tipping Point Risks in the Earth System](https://www.indexdata.org/the-tipping-points-modelling-intercomparison-project-tipmip-assessing-tipping-point-risks-in-the-earth-system/)** — `2026-11-01` | `52 Pages`
 - `[`US-NASA-NTRS-20250006457`]` **[A Fire-Driven Shift in Canadian Air Quality Concerns Mirrors Trends in the US](https://www.indexdata.org/a-fire-driven-shift-in-canadian-air-quality-concerns-mirrors-trends-in-the-us/)** — `2026-11-01` | `29 Pages`
 
+### [State of Hawaii — Department of Land and Natural Resources](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/) | [RSS Feed](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/feed/)
+
+- `[`US-HI-DLNR-41073`]` **[DLNR-2027-Organizational-Chart](https://www.indexdata.org/dlnr-2027-organizational-chart/)** — `2026-12-01` | `62 Pages`
+- `[`US-HI-DLNR-41071`]` **[V-AT-12-10-26](https://www.indexdata.org/v-at-12-10-26/)** — `2026-12-01` | `5 Pages`
+- `[`US-HI-DLNR-41070`]` **[VIII-AT-12-10-26](https://www.indexdata.org/viii-at-12-10-26/)** — `2026-12-01` | `3 Pages`
+- `[`US-HI-DLNR-41069`]` **[VI-AT-12-10-26](https://www.indexdata.org/vi-at-12-10-26/)** — `2026-12-01` | `4 Pages`
+- `[`US-HI-DLNR-41047`]` **[Minutes-261113](https://www.indexdata.org/minutes-261113/)** — `2026-12-01` | `11 Pages`
+- `[`US-HI-DLNR-41038`]` **[D-8T-12-11-26](https://www.indexdata.org/d-8t-12-11-26/)** — `2026-12-01` | `5 Pages`
+- `[`US-HI-DLNR-41031`]` **[C-1T-12-11-26](https://www.indexdata.org/c-1t-12-11-26/)** — `2026-12-01` | `2 Pages`
+- `[`US-HI-DLNR-41029`]` **[D-17T-12-10-26](https://www.indexdata.org/d-17t-12-10-26/)** — `2026-12-01` | `2 Pages`
+- `[`US-HI-DLNR-41028`]` **[D-9T-12-10-26](https://www.indexdata.org/d-9t-12-10-26/)** — `2026-12-01` | `3 Pages`
+- `[`US-HI-DLNR-41026`]` **[C-1T-12-10-26](https://www.indexdata.org/c-1t-12-10-26/)** — `2026-12-01` | `2 Pages`
+- `[`US-HI-DLNR-41024`]` **[Agenda-261211b](https://www.indexdata.org/agenda-261211b/)** — `2026-12-01` | `7 Pages`
+- `[`US-HI-DLNR-41021`]` **[D-2T-12-10-26](https://www.indexdata.org/d-2t-12-10-26/)** — `2026-12-01` | `2 Pages`
+- `[`US-HI-DLNR-41020`]` **[D-8T-12-10-26](https://www.indexdata.org/d-8t-12-10-26/)** — `2026-12-01` | `10 Pages`
+- `[`US-HI-DLNR-41018`]` **[D-4T-12-10-26](https://www.indexdata.org/d-4t-12-10-26/)** — `2026-12-01` | `2 Pages`
+- `[`US-HI-DLNR-41017`]` **[D-14T-12-10-26](https://www.indexdata.org/d-14t-12-10-26/)** — `2026-12-01` | `3 Pages`
+- `[`US-HI-DLNR-41011`]` **[H-1T-12-09-26-2](https://www.indexdata.org/h-1t-12-09-26-2/)** — `2026-12-01` | `8 Pages`
+- `[`US-HI-DLNR-41010`]` **[D-2T-12-09-26](https://www.indexdata.org/d-2t-12-09-26/)** — `2026-12-01` | `4 Pages`
+- `[`US-HI-DLNR-41009`]` **[H-1T-12-09-26-1](https://www.indexdata.org/h-1t-12-09-26-1/)** — `2026-12-01` | `7 Pages`
+- `[`US-HI-DLNR-41007`]` **[H-1T-12-09-26](https://www.indexdata.org/h-1t-12-09-26/)** — `2026-12-01` | `7 Pages`
+- `[`US-HI-DLNR-41005`]` **[H-1T-12-08-26-2](https://www.indexdata.org/h-1t-12-08-26-2/)** — `2026-12-01` | `17 Pages`
+- `[`US-HI-DLNR-41004`]` **[H-1T-12-08-26-1](https://www.indexdata.org/h-1t-12-08-26-1/)** — `2026-12-01` | `25 Pages`
+- `[`US-HI-DLNR-41002`]` **[Agenda-261211a](https://www.indexdata.org/agenda-261211a/)** — `2026-12-01` | `7 Pages`
+- `[`US-HI-DLNR-40998`]` **[H-1T-12-08-26](https://www.indexdata.org/h-1t-12-08-26/)** — `2026-12-01` | `25 Pages`
+- `[`US-HI-DLNR-40989`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — D-7a](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-d-7a/)** — `2026-12-01` | `8 Pages`
+- `[`US-HI-DLNR-40988`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — D-11a](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-d-11a/)** — `2026-12-01` | `10 Pages`
+- `[`US-HI-DLNR-40987`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — D-3a](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-d-3a/)** — `2026-12-01` | `6 Pages`
+- `[`US-HI-DLNR-40985`]` **[L-1T-12-05-26](https://www.indexdata.org/l-1t-12-05-26/)** — `2026-12-01` | `4 Pages`
+- `[`US-HI-DLNR-40984`]` **[H-1T-12-05-26](https://www.indexdata.org/h-1t-12-05-26/)** — `2026-12-01` | `4 Pages`
+- `[`US-HI-DLNR-40964`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — D-4](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-d-4-2/)** — `2026-12-01` | `8 Pages`
+- `[`US-HI-DLNR-40962`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — D-16](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-d-16/)** — `2026-12-01` | `6 Pages`
+- `[`US-HI-DLNR-40961`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — D-15](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-d-15/)** — `2026-12-01` | `5 Pages`
+- `[`US-HI-DLNR-40960`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — D-14](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-d-14/)** — `2026-12-01` | `12 Pages`
+- `[`US-HI-DLNR-40959`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — D-13](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-d-13/)** — `2026-12-01` | `8 Pages`
+- `[`US-HI-DLNR-40958`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — D-12](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-d-12/)** — `2026-12-01` | `7 Pages`
+- `[`US-HI-DLNR-40927`]` **[Agenda-261211](https://www.indexdata.org/agenda-261211/)** — `2026-12-01` | `7 Pages`
+- `[`US-HI-DLNR-40925`]` **[E-1-EXHIBIT-A](https://www.indexdata.org/e-1-exhibit-a/)** — `2026-12-01` | `3 Pages`
+- `[`US-HI-DLNR-40897`]` **[Agenda-261210](https://www.indexdata.org/agenda-261210/)** — `2026-12-01` | `4 Pages`
+- `[`US-HI-DLNR-40894`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — Item-VIII-A](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-item-viii-a/)** — `2026-12-01` | `43 Pages`
+- `[`US-HI-DLNR-40893`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — Item-VI-A-7](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-item-vi-a-7/)** — `2026-12-01` | `2 Pages`
+- `[`US-HI-DLNR-40892`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — Item-V-A](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-item-v-a/)** — `2026-12-01` | `9 Pages`
+- `[`US-HI-DLNR-40891`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — Item-IX-A](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-item-ix-a/)** — `2026-12-01` | `3 Pages`
+- `[`US-HI-DLNR-40890`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — Item-III](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-item-iii/)** — `2026-12-01` | `3 Pages`
+- `[`US-HI-DLNR-40749`]` **[C-8Ta-05-10-24](https://www.indexdata.org/c-8ta-05-10-24/)** — `2026-11-01` | `118 Pages`
+- `[`US-HI-DLNR-40682`]` **[Minutes-261023](https://www.indexdata.org/minutes-261023/)** — `2026-11-01` | `8 Pages`
+- `[`US-HI-DLNR-40680`]` **[J-2T-11-13-26](https://www.indexdata.org/j-2t-11-13-26/)** — `2026-11-01` | `14 Pages`
+- `[`US-HI-DLNR-40664`]` **[D-6T-11-13-26-6](https://www.indexdata.org/d-6t-11-13-26-6/)** — `2026-11-01` | `28 Pages`
+- `[`US-HI-DLNR-40662`]` **[C-1T-11-13-26-2](https://www.indexdata.org/c-1t-11-13-26-2/)** — `2026-11-01` | `8 Pages`
+- `[`US-HI-DLNR-40657`]` **[D-6T-11-13-26-1a](https://www.indexdata.org/d-6t-11-13-26-1a/)** — `2026-11-01` | `78 Pages`
+- `[`US-HI-DLNR-40656`]` **[C-1Ta-11-13-26](https://www.indexdata.org/c-1ta-11-13-26/)** — `2026-11-01` | `11 Pages`
+- `[`US-HI-DLNR-40654`]` **[D-10T-11-13-26](https://www.indexdata.org/d-10t-11-13-26/)** — `2026-11-01` | `8 Pages`
+- `[`US-HI-DLNR-40653`]` **[D-9T-11-13-26](https://www.indexdata.org/d-9t-11-13-26/)** — `2026-11-01` | `8 Pages`
+- `[`US-HI-DLNR-40651`]` **[D-5T-11-13-26](https://www.indexdata.org/d-5t-11-13-26/)** — `2026-11-01` | `9 Pages`
+- `[`US-HI-DLNR-40650`]` **[D-4T-11-13-26](https://www.indexdata.org/d-4t-11-13-26/)** — `2026-11-01` | `9 Pages`
+- `[`US-HI-DLNR-40649`]` **[D-3T-11-13-26](https://www.indexdata.org/d-3t-11-13-26/)** — `2026-11-01` | `9 Pages`
+- `[`US-HI-DLNR-40648`]` **[D-2T-11-13-26](https://www.indexdata.org/d-2t-11-13-26/)** — `2026-11-01` | `9 Pages`
+- `[`US-HI-DLNR-40629`]` **[J-1T-11-11-26](https://www.indexdata.org/j-1t-11-11-26/)** — `2026-11-01` | `9 Pages`
+- `[`US-HI-DLNR-40627`]` **[D-6T-11-11-26](https://www.indexdata.org/d-6t-11-11-26/)** — `2026-11-01` | `101 Pages`
+- `[`US-HI-DLNR-40624`]` **[D-6T-11-10-26](https://www.indexdata.org/d-6t-11-10-26/)** — `2026-11-01` | `65 Pages`
+- `[`US-HI-DLNR-40622`]` **[Agenda-261113a](https://www.indexdata.org/agenda-261113a/)** — `2026-11-01` | `8 Pages`
+- `[`US-HI-DLNR-40597`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — D-10a](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-d-10a/)** — `2026-11-01` | `5 Pages`
+- `[`US-HI-DLNR-40596`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — D-9a](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-d-9a/)** — `2026-11-01` | `10 Pages`
+- `[`US-HI-DLNR-40595`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — D-8a](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-d-8a/)** — `2026-11-01` | `4 Pages`
+- `[`US-HI-DLNR-40594`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — D-6a](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-d-6a/)** — `2026-11-01` | `11 Pages`
+- `[`US-HI-DLNR-40593`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — D-5a](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-d-5a/)** — `2026-11-01` | `5 Pages`
+- `[`US-HI-DLNR-40592`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — D-4a](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-d-4a/)** — `2026-11-01` | `12 Pages`
+- `[`US-HI-DLNR-40582`]` **[D-4T-11-09-26](https://www.indexdata.org/d-4t-11-09-26/)** — `2026-11-01` | `6 Pages`
+- `[`US-HI-DLNR-40581`]` **[D-6T-11-09-26](https://www.indexdata.org/d-6t-11-09-26/)** — `2026-11-01` | `12 Pages`
+- `[`US-HI-DLNR-40580`]` **[D-9T-11-09-26](https://www.indexdata.org/d-9t-11-09-26/)** — `2026-11-01` | `6 Pages`
+- `[`US-HI-DLNR-40578`]` **[C-1T-11-09-26](https://www.indexdata.org/c-1t-11-09-26/)** — `2026-11-01` | `2 Pages`
+- `[`US-HI-DLNR-40577`]` **[D-3T-11-09-26](https://www.indexdata.org/d-3t-11-09-26/)** — `2026-11-01` | `2 Pages`
+- `[`US-HI-DLNR-40552`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — D-9](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-d-9/)** — `2026-11-01` | `10 Pages`
+- `[`US-HI-DLNR-40551`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — D-8](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-d-8/)** — `2026-11-01` | `4 Pages`
+- `[`US-HI-DLNR-40550`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — D-6](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-d-6/)** — `2026-11-01` | `11 Pages`
+- `[`US-HI-DLNR-40549`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — D-5](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-d-5/)** — `2026-11-01` | `5 Pages`
+- `[`US-HI-DLNR-40548`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — D-4](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-d-4/)** — `2026-11-01` | `12 Pages`
+- `[`US-HI-DLNR-40547`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — D-3](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-d-3/)** — `2026-11-01` | `6 Pages`
+
 ### [U.S. Department of Energy (DOE)](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-department-of-energy-doe/](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/feed/)
 
+- `[`US-DOE-OSTI-17352184`]` **[Convenient preparation of monolignol early-lignification mixtures to facilitate NMR analysis of lignins](https://www.indexdata.org/convenient-preparation-of-monolignol-early-lignification-mixtures-to-facilitate-nmr-analysis-of-lignins/)** — `2026-12-18` | `35 Pages`
 - `[`US-DOE-OSTI-17433629`]` **[Bounding Hydrogen Diffusion into Stainless Steel Mini-Canisters During Radiolysis Experiments Using Pretreated Aluminum Surrogate Plates](https://www.indexdata.org/bounding-hydrogen-diffusion-into-stainless-steel-mini-canisters-during-radiolysis-experiments-using-pretreated-aluminum-surrogate-plates/)** — `2026-12-17` | `18 Pages`
 - `[`US-DOE-OSTI-17433313`]` **[Mechanistic insights into the selective ligninolysis of wheat straw by the grass-litter decomposer Agrocybe pediades: A multi-omics and chemical study](https://www.indexdata.org/mechanistic-insights-into-the-selective-ligninolysis-of-wheat-straw-by-the-grass-litter-decomposer-agrocybe-pediades-a-multi-omics-and-chemical-study/)** — `2026-12-16` | `17 Pages`
 - `[`US-DOE-OSTI-17292387`]` **[Physics-informed learning of proprietary inverter models for grid dynamic studies](https://www.indexdata.org/physics-informed-learning-of-proprietary-inverter-models-for-grid-dynamic-studies/)** — `2026-12-16` | `37 Pages`
@@ -762,7 +759,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-depart
 - `[`US-DOE-OSTI-17114851`]` **[A useful representation of TESS light curves](https://www.indexdata.org/a-useful-representation-of-tess-light-curves/)** — `2026-11-04` | `12 Pages`
 - `[`US-DOE-OSTI-17426775`]` **[High temperature X-ray sensing by 4H-SiC Schottky diodes](https://www.indexdata.org/high-temperature-x-ray-sensing-by-4h-sic-schottky-diodes/)** — `2026-11-02` | `6 Pages`
 - `[`US-DOE-OSTI-17426077`]` **[Nb3Sn superconducting radiofrequency cavity fabricated by sputter deposition from a stoichiometric target](https://www.indexdata.org/nb3sn-superconducting-radiofrequency-cavity-fabricated-by-sputter-deposition-from-a-stoichiometric-target/)** — `2026-11-02` | `43 Pages`
-- `[`US-DOE-OSTI-3704527`]` **[Calibration and performance of germanium high voltage detectors for SuperCDMS SNOLAB](https://www.indexdata.org/calibration-and-performance-of-germanium-high-voltage-detectors-for-supercdms-snolab/)** — `2026-11-01` | `13 Pages`
 
 ### [United States Senate](https://www.indexdata.org/united-states/united-states-senate/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/united-states-senate/](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
@@ -1216,6 +1212,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-geolog
 ### [U.S. Nuclear Regulatory Commission (NRC)](https://www.indexdata.org/united-states/u-s-nuclear-regulatory-commission-nrc/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-nuclear-regulatory-commission-nrc/](https://www.indexdata.org/united-states/u-s-nuclear-regulatory-commission-nrc/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-nuclear-regulatory-commission-nrc/feed/)
 
+- `[`US-FRPI-2026-25885`]` **[Exemption: Energy Northwest New Nuclear, LLC, Cascade Advanced Energy Generating Station](https://www.indexdata.org/exemption-energy-northwest-new-nuclear-llc-cascade-advanced-energy-generating-station/)** — `2026-12-18` | `9 Pages`
 - `[`US-FRPI-2026-25893`]` **[Meetings; Sunshine Act](https://www.indexdata.org/meetings-sunshine-act-31/)** — `2026-12-17` | `2 Pages`
 - `[`US-FRPI-2026-25782`]` **[Licenses; Exemptions, Applications, Amendments, etc.: Holtec Decommissioning International, LLC](https://www.indexdata.org/licenses-exemptions-applications-amendments-etc-holtec-decommissioning-international-llc/)** — `2026-12-17` | `8 Pages`
 - `[`US-FRPI-2026-25258`]` **[Meetings; Sunshine Act](https://www.indexdata.org/meetings-sunshine-act-26/)** — `2026-12-09` | `2 Pages`
@@ -1860,6 +1857,14 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/education-
 - `[`US-FR-2026-23616`]` **[Privacy Act of 1974; Matching Program](https://www.indexdata.org/privacy-act-of-1974-matching-program/)** — `2026-11-19` | `2 Pages`
 - `[`2026-22615`]` **[Proposed Priorities and Definitions-Secretary's Supplemental Priorities and Definitions](https://www.indexdata.org/proposed-priorities-and-definitions-secretarys-supplemental-priorities-and-definitions/)** — `2026-11-05` | `18 Pages`
 
+### [Federal Transit Administration (FTA)](https://www.indexdata.org/united-states/federal-transit-administration-fta/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-transit-administration-fta/](https://www.indexdata.org/united-states/federal-transit-administration-fta/) | [RSS Feed](https://www.indexdata.org/united-states/federal-transit-administration-fta/feed/)
+
+- `[`US-FRPI-2026-25889`]` **[Agency Information Collection Activities; Proposals, Submissions, and Approvals: Title VI as it Applies to FTA Grant Programs](https://www.indexdata.org/agency-information-collection-activities-proposals-submissions-and-approvals-title-vi-as-it-applies-to-fta-grant-programs/)** — `2026-12-18` | `3 Pages`
+- `[`US-FRPI-2026-25888`]` **[Agency Information Collection Activities; Proposals, Submissions, and Approvals: Metropolitan and Statewide and Nonmetropolitan Transportation Planning](https://www.indexdata.org/agency-information-collection-activities-proposals-submissions-and-approvals-metropolitan-and-statewide-and-nonmetropolitan-transportation-planning/)** — `2026-12-18` | `4 Pages`
+- `[`US-FRPI-2026-25887`]` **[Agency Information Collection Activities; Proposals, Submissions, and Approvals: Pre-Award, Post-Delivery Audit Requirements Under Buy America](https://www.indexdata.org/agency-information-collection-activities-proposals-submissions-and-approvals-pre-award-post-delivery-audit-requirements-under-buy-america/)** — `2026-12-18` | `3 Pages`
+- `[`US-FRPI-2026-25886`]` **[Prevention of Alcohol Misuse and Prohibited Drug Use in Transit Operations](https://www.indexdata.org/prevention-of-alcohol-misuse-and-prohibited-drug-use-in-transit-operations/)** — `2026-12-18` | `3 Pages`
+
 ### [Internal Revenue Service (IRS)](https://www.indexdata.org/united-states/internal-revenue-service-irs/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/internal-revenue-service-irs/](https://www.indexdata.org/united-states/internal-revenue-service-irs/) | [RSS Feed](https://www.indexdata.org/united-states/internal-revenue-service-irs/feed/)
 
@@ -2307,6 +2312,11 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/tennessee-
 Canonical Authority Archive: [https://www.indexdata.org/united-states/transportation-department/](https://www.indexdata.org/united-states/transportation-department/) | [RSS Feed](https://www.indexdata.org/united-states/transportation-department/feed/)
 
 - `[`US-FRPI-2026-25056`]` **[Guidance: Preferred Loan Sizing for Transit-Oriented Development Projects Under the Railroad Rehabilitation and Improvement Financing Program and Transportation Infrastructure Finance and Innovation Act Program](https://www.indexdata.org/guidance-preferred-loan-sizing-for-transit-oriented-development-projects-under-the-railroad-rehabilitation-and-improvement-financing-program-and-transportation-infrastructure-finance-and-innovation-a/)** — `2026-12-09` | `16 Pages`
+
+### [U.S. Census Bureau](https://www.indexdata.org/united-states/u-s-census-bureau/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-census-bureau/](https://www.indexdata.org/united-states/u-s-census-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-census-bureau/feed/)
+
+- `[`US-FRPI-2026-25884`]` **[Agency Information Collection Activities; Proposals, Submissions, and Approvals: State and Local Government Finance and Public Employment and Payroll Collections](https://www.indexdata.org/agency-information-collection-activities-proposals-submissions-and-approvals-state-and-local-government-finance-and-public-employment-and-payroll-collections/)** — `2026-12-18` | `7 Pages`
 
 ### [U.S. Department of Veterans Affairs (VA)](https://www.indexdata.org/united-states/u-s-department-of-veterans-affairs-va/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-department-of-veterans-affairs-va/](https://www.indexdata.org/united-states/u-s-department-of-veterans-affairs-va/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-department-of-veterans-affairs-va/feed/)

@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `4,521` across `130` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `4,529` across `130` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-kingdom-part-2.md) | [Part 3](united-kingdom-part-3.md) | [Part 4](united-kingdom-part-4.md)  
-**Last Automated Sync:** `2026-12-18 13:26 UTC`
+**Last Automated Sync:** `2026-12-18 14:45 UTC`
 
 ---
 
@@ -16,7 +16,7 @@
 - **[HM Government Legislation](https://www.indexdata.org/united-kingdom/hm-government-legislation/)** (`501` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-government-legislation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government-legislation/feed/)
 - **[HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)** (`461` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
 - **[HM Treasury](https://www.indexdata.org/united-kingdom/hm-treasury/)** (`319` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-treasury/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-treasury/feed/)
-- **[Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)** (`294` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
+- **[Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)** (`301` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
 - **[Ministry of Housing, Communities and Local Government](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/)** (`218` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/feed/)
 - **[Department for Transport](https://www.indexdata.org/united-kingdom/department-for-transport/)** (`208` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-transport/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-transport/feed/)
 - **[Department for Education](https://www.indexdata.org/united-kingdom/department-for-education/)** (`191` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-education/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-education/feed/)
@@ -33,7 +33,7 @@
 - **[Department for Work and Pensions](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/)** (`85` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/feed/)
 - **[Department for Environment, Food & Rural Affairs](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/)** (`69` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/feed/)
 - **[Animal and Plant Health Agency](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/)** (`60` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/feed/)
-- **[Marine Management Organisation](https://www.indexdata.org/united-kingdom/marine-management-organisation/)** (`48` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/marine-management-organisation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/marine-management-organisation/feed/)
+- **[Marine Management Organisation](https://www.indexdata.org/united-kingdom/marine-management-organisation/)** (`49` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/marine-management-organisation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/marine-management-organisation/feed/)
 - **[Intellectual Property Office](https://www.indexdata.org/united-kingdom/intellectual-property-office/)** (`43` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/intellectual-property-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/intellectual-property-office/feed/)
 - **[Competition and Markets Authority](https://www.indexdata.org/united-kingdom/competition-and-markets-authority/)** (`42` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/competition-and-markets-authority/) | [RSS Feed](https://www.indexdata.org/united-kingdom/competition-and-markets-authority/feed/)
 - **[Foreign, Commonwealth & Development Office](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/)** (`39` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/feed/)
@@ -146,7 +146,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 4,521)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 4,529)
 
 ### [HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
@@ -389,12 +389,19 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts
 ### [Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
 
+- `[`UK-JUD-134799`]` **[Courts and Tribunals Judiciary: 2026-0502- Response from London Fire Bridgade](https://www.indexdata.org/courts-and-tribunals-judiciary-2026-0502-response-from-london-fire-bridgade/)** — `2026-12-18` | `3 Pages`
+- `[`UK-JUD-134798`]` **[Courts and Tribunals Judiciary: Dexter Haye- Prevention of Future Deaths Report- 2026-0502](https://www.indexdata.org/courts-and-tribunals-judiciary-dexter-haye-prevention-of-future-deaths-report-2026-0502/)** — `2026-12-18` | `5 Pages`
 - `[`UK-JUD-134792`]` **[Courts and Tribunals Judiciary: Enkeleda Basha- Prevention of Future Deaths Report- 2026-0500](https://www.indexdata.org/courts-and-tribunals-judiciary-enkeleda-basha-prevention-of-future-deaths-report-2026-0500/)** — `2026-12-18` | `8 Pages`
 - `[`UK-JUD-134791`]` **[Courts and Tribunals Judiciary: 2026-0500- Response from Mid and South Essex NHS Foundation Trust](https://www.indexdata.org/courts-and-tribunals-judiciary-2026-0500-response-from-mid-and-south-essex-nhs-foundation-trust/)** — `2026-12-18` | `6 Pages`
 - `[`UK-JUD-134790`]` **[Courts and Tribunals Judiciary: 2026-0500- Response from Essex County Council](https://www.indexdata.org/courts-and-tribunals-judiciary-2026-0500-response-from-essex-county-council/)** — `2026-12-18` | `6 Pages`
 - `[`UK-JUD-134784`]` **[Courts and Tribunals Judiciary: 2026-0470 – Response from UK Health House](https://www.indexdata.org/courts-and-tribunals-judiciary-2026-0470-response-from-uk-health-house/)** — `2026-12-18` | `3 Pages`
 - `[`UK-JUD-134783`]` **[Courts and Tribunals Judiciary: 2026-0470 – Response from Department of Health and Social Care](https://www.indexdata.org/courts-and-tribunals-judiciary-2026-0470-response-from-department-of-health-and-social-care/)** — `2026-12-18` | `3 Pages`
 - `[`UK-JUD-134782`]` **[Courts and Tribunals Judiciary: Joseph Robinson – Prevention of Future Deaths Report – 2026-0470_Published](https://www.indexdata.org/courts-and-tribunals-judiciary-joseph-robinson-prevention-of-future-deaths-report-2026-0470_published/)** — `2026-12-18` | `3 Pages`
+- `[`UK-JUD-134778`]` **[Courts and Tribunals Judiciary: Emmanuel. Nigerian Adoption. 181226](https://www.indexdata.org/courts-and-tribunals-judiciary-emmanuel-nigerian-adoption-181226/)** — `2026-12-18` | `24 Pages`
+- `[`UK-JUD-134775`]` **[Courts and Tribunals Judiciary: 2026-0499- Response from Department of Health and Social Care](https://www.indexdata.org/courts-and-tribunals-judiciary-2026-0499-response-from-department-of-health-and-social-care/)** — `2026-12-18` | `2 Pages`
+- `[`UK-JUD-134774`]` **[Courts and Tribunals Judiciary: 2026-0499- Response from NHS England](https://www.indexdata.org/courts-and-tribunals-judiciary-2026-0499-response-from-nhs-england/)** — `2026-12-18` | `4 Pages`
+- `[`UK-JUD-134773`]` **[Courts and Tribunals Judiciary: Orion Homer- Prevention of Future Deaths Report- 2026-0499](https://www.indexdata.org/courts-and-tribunals-judiciary-orion-homer-prevention-of-future-deaths-report-2026-0499/)** — `2026-12-18` | `5 Pages`
+- `[`UK-JUD-134769`]` **[Courts and Tribunals Judiciary: Re NJ Final Approved Judgment](https://www.indexdata.org/courts-and-tribunals-judiciary-re-nj-final-approved-judgment/)** — `2026-12-18` | `8 Pages`
 - `[`UK-JUD-134766`]` **[Courts and Tribunals Judiciary: R v Nwankwo 2026 EWCA Crim 1666](https://www.indexdata.org/courts-and-tribunals-judiciary-r-v-nwankwo-2026-ewca-crim-1666/)** — `2026-12-18` | `33 Pages`
 - `[`UK-JUD-134764`]` **[Courts and Tribunals Judiciary: Meta-v-Ofcom 2026 EWHC 3376 (Admin) Judgment Summary](https://www.indexdata.org/courts-and-tribunals-judiciary-meta-v-ofcom-2026-ewhc-3376-admin-judgment-summary/)** — `2026-12-18` | `4 Pages`
 - `[`UK-JUD-134763`]` **[Courts and Tribunals Judiciary: Meta-v-Ofcom 2026 EWHC 3376 (Admin) FINAL](https://www.indexdata.org/courts-and-tribunals-judiciary-meta-v-ofcom-2026-ewhc-3376-admin-final/)** — `2026-12-18` | `67 Pages`
@@ -1164,6 +1171,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/home-offi
 ### [Marine Management Organisation](https://www.indexdata.org/united-kingdom/marine-management-organisation/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/marine-management-organisation/](https://www.indexdata.org/united-kingdom/marine-management-organisation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/marine-management-organisation/feed/)
 
+- `[`UK-GOV-f4963d90-b9d5-46d5-a038-4c0ce8bb8008-1`]` **[Falmouth Docks Development — Site Location - Falmouth Docks Development](https://www.indexdata.org/falmouth-docks-development-site-location-falmouth-docks-development/)** — `2026-12-18` | `2 Pages`
 - `[`UK-GOV-ff657fab-7ecc-42e2-b646-c7802f50dc80-68`]` **[United Kingdom Single Issuing Authority (UKSIA) — UK Foreign Vessel Licence (NOR Vessels) 2024 Conditions](https://www.indexdata.org/united-kingdom-single-issuing-authority-uksia-uk-foreign-vessel-licence-nor-vessels-2024-conditions/)** — `2026-12-09` | `20 Pages`
 - `[`UK-GOV-ff657fab-7ecc-42e2-b646-c7802f50dc80-67`]` **[United Kingdom Single Issuing Authority (UKSIA) — UK Foreign Vessel Licence (EU)(DSS)(TAR) Conditions 2024](https://www.indexdata.org/united-kingdom-single-issuing-authority-uksia-uk-foreign-vessel-licence-eudsstar-conditions-2024/)** — `2026-12-09` | `9 Pages`
 - `[`UK-GOV-ff657fab-7ecc-42e2-b646-c7802f50dc80-66`]` **[United Kingdom Single Issuing Authority (UKSIA) — UK Foreign Vessel Licence (EU Vessels) 2024 Conditions](https://www.indexdata.org/united-kingdom-single-issuing-authority-uksia-uk-foreign-vessel-licence-eu-vessels-2024-conditions/)** — `2026-12-09` | `19 Pages`
@@ -1188,9 +1196,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/marine-ma
 - `[`UK-GOV-ff657fab-7ecc-42e2-b646-c7802f50dc80-76`]` **[United Kingdom Single Issuing Authority (UKSIA) — UK Foreign Vessel Licence (EU Vessels) Variation 2 Conditions 14 March 2024](https://www.indexdata.org/united-kingdom-single-issuing-authority-uksia-uk-foreign-vessel-licence-eu-vessels-variation-2-conditions-14-march-2024/)** — `2026-11-19` | `20 Pages`
 - `[`UK-GOV-ff657fab-7ecc-42e2-b646-c7802f50dc80-75`]` **[United Kingdom Single Issuing Authority (UKSIA) — 2025 SIA Application to Fish in Third Country Waters - Faroe Islands](https://www.indexdata.org/united-kingdom-single-issuing-authority-uksia-2025-sia-application-to-fish-in-third-country-waters-faroe-islands/)** — `2026-11-19` | `4 Pages`
 - `[`UK-GOV-ff657fab-7ecc-42e2-b646-c7802f50dc80-74`]` **[United Kingdom Single Issuing Authority (UKSIA) — UK Vessel Licence - External Waters (Norway) Variation 1 Conditions 23 February 2024](https://www.indexdata.org/united-kingdom-single-issuing-authority-uksia-uk-vessel-licence-external-waters-norway-variation-1-conditions-23-february-2024/)** — `2026-11-19` | `6 Pages`
-- `[`UK-GOV-5fa6ed09-7631-11e4-a3cb-005056011aef-9`]` **[Our governance - Marine Management Organisation — 23 September 2014](https://www.indexdata.org/our-governance-marine-management-organisation-23-september-2014/)** — `2026-11-17` | `7 Pages`
-- `[`UK-GOV-5fa6ed09-7631-11e4-a3cb-005056011aef-8`]` **[Our governance - Marine Management Organisation — 24 June 2014](https://www.indexdata.org/our-governance-marine-management-organisation-24-june-2014/)** — `2026-11-17` | `5 Pages`
-- `[`UK-GOV-5fa6ed09-7631-11e4-a3cb-005056011aef-70`]` **[Our governance - Marine Management Organisation — 9 July 2026](https://www.indexdata.org/our-governance-marine-management-organisation-9-july-2026/)** — `2026-11-17` | `5 Pages`
 
 ### [Ministry of Housing, Communities and Local Government](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/feed/)
@@ -1808,13 +1813,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/border-fo
 - `[`UK-GOV-5dc53c03-7631-11e4-a3cb-005056011aef-2`]` **[Providing information about international general aviation flights — Authority to carry scheme](https://www.indexdata.org/providing-information-about-international-general-aviation-flights-authority-to-carry-scheme/)** — `2026-11-19` | `26 Pages`
 - `[`UK-GOV-5dc53c03-7631-11e4-a3cb-005056011aef-1`]` **[Providing information about international general aviation flights — General aviation guidance](https://www.indexdata.org/providing-information-about-international-general-aviation-flights-general-aviation-guidance/)** — `2026-11-19` | `26 Pages`
 
-### [Civil Nuclear Police Authority](https://www.indexdata.org/united-kingdom/civil-nuclear-police-authority/)
-Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/civil-nuclear-police-authority/](https://www.indexdata.org/united-kingdom/civil-nuclear-police-authority/) | [RSS Feed](https://www.indexdata.org/united-kingdom/civil-nuclear-police-authority/feed/)
-
-- `[`UK-GOV-5f65a883-7631-11e4-a3cb-005056011aef-5`]` **[Our governance - Civil Nuclear Police Authority — CNPA People Committee Terms of Reference](https://www.indexdata.org/our-governance-civil-nuclear-police-authority-cnpa-people-committee-terms-of-reference/)** — `2026-11-17` | `4 Pages`
-- `[`UK-GOV-5f65a883-7631-11e4-a3cb-005056011aef-4`]` **[Our governance - Civil Nuclear Police Authority — Terms of Reference for the Authority](https://www.indexdata.org/our-governance-civil-nuclear-police-authority-terms-of-reference-for-the-authority/)** — `2026-11-17` | `3 Pages`
-- `[`UK-GOV-5f65a883-7631-11e4-a3cb-005056011aef-3`]` **[Our governance - Civil Nuclear Police Authority — Terms of reference for the CNPA Board](https://www.indexdata.org/our-governance-civil-nuclear-police-authority-terms-of-reference-for-the-cnpa-board/)** — `2026-11-17` | `6 Pages`
-
 ### [Forestry Commission](https://www.indexdata.org/united-kingdom/forestry-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/forestry-commission/](https://www.indexdata.org/united-kingdom/forestry-commission/) | [RSS Feed](https://www.indexdata.org/united-kingdom/forestry-commission/feed/)
 
@@ -1868,12 +1866,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/cabinet-o
 
 - `[`UK-GOV-da569d48-9249-45fa-854e-05edc56c5081-2`]` **[Estimating and Should Cost Modelling: Tools and Templates — Complex Cost Model Handbook (PDF)](https://www.indexdata.org/estimating-and-should-cost-modelling-tools-and-templates-complex-cost-model-handbook-pdf/)** — `2026-12-18` | `57 Pages`
 - `[`UK-GOV-da569d48-9249-45fa-854e-05edc56c5081-1`]` **[Estimating and Should Cost Modelling: Tools and Templates — Estimating and SCM guidance note (PDF)](https://www.indexdata.org/estimating-and-should-cost-modelling-tools-and-templates-estimating-and-scm-guidance-note-pdf/)** — `2026-12-18` | `30 Pages`
-
-### [Companies House](https://www.indexdata.org/united-kingdom/companies-house/)
-Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/companies-house/](https://www.indexdata.org/united-kingdom/companies-house/) | [RSS Feed](https://www.indexdata.org/united-kingdom/companies-house/feed/)
-
-- `[`UK-GOV-602af0fa-7631-11e4-a3cb-005056011aef-3`]` **[About our services - Companies House — Fees determined by the registrar of Companies House December 2018](https://www.indexdata.org/about-our-services-companies-house-fees-determined-by-the-registrar-of-companies-house-december-2018/)** — `2026-11-17` | `28 Pages`
-- `[`UK-GOV-602af0fa-7631-11e4-a3cb-005056011aef-1`]` **[About our services - Companies House — Uniform Resource Identifiers (URI) Customer Guide](https://www.indexdata.org/about-our-services-companies-house-uniform-resource-identifiers-uri-customer-guide/)** — `2026-11-17` | `9 Pages`
 
 ### [High Speed Two (HS2) Limited](https://www.indexdata.org/united-kingdom/high-speed-two-hs2-limited/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/high-speed-two-hs2-limited/](https://www.indexdata.org/united-kingdom/high-speed-two-hs2-limited/) | [RSS Feed](https://www.indexdata.org/united-kingdom/high-speed-two-hs2-limited/feed/)

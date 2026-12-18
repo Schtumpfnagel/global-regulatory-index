@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,140` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,146` across `171` issuing authorities  
 **Catalog Volumes:** [Part 1](united-nations.md) | [Part 2](united-nations-part-2.md) | [Part 3](united-nations-part-3.md) | [Part 4](united-nations-part-4.md) | **[Part 5 (Current)]**  
-**Last Automated Sync:** `2026-12-18 13:26 UTC`
+**Last Automated Sync:** `2026-12-18 14:45 UTC`
 
 ---
 
@@ -21,7 +21,7 @@
 - **[UN Security Council (UNSC)](https://www.indexdata.org/united-nations/un-security-council-unsc/)** (`348` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-security-council-unsc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-security-council-unsc/feed/)
 - **[UN Human Rights Council & Treaty Bodies](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/)** (`270` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/feed/)
 - **[UN Development Programme (UNDP)](https://www.indexdata.org/united-nations/un-development-programme-undp/)** (`259` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-development-programme-undp/) | [RSS Feed](https://www.indexdata.org/united-nations/un-development-programme-undp/feed/) | [Wikidata `Q161718`](https://www.wikidata.org/wiki/Q161718)
-- **[UN High Commissioner for Refugees (UNHCR)](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/)** (`224` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/) | [RSS Feed](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/feed/) | [Wikidata `Q132551`](https://www.wikidata.org/wiki/Q132551)
+- **[UN High Commissioner for Refugees (UNHCR)](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/)** (`230` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/) | [RSS Feed](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/feed/) | [Wikidata `Q132551`](https://www.wikidata.org/wiki/Q132551)
 - **[United Nations Secretariat](https://www.indexdata.org/united-nations/united-nations-secretariat/)** (`197` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/united-nations-secretariat/) | [RSS Feed](https://www.indexdata.org/united-nations/united-nations-secretariat/feed/)
 - **[UN Economic and Social Council (ECOSOC)](https://www.indexdata.org/united-nations/un-economic-and-social-council-ecosoc/)** (`100` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-economic-and-social-council-ecosoc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-economic-and-social-council-ecosoc/feed/)
 - **[UN Trade and Development (UNCTAD)](https://www.indexdata.org/united-nations/un-trade-and-development-unctad/)** (`96` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-trade-and-development-unctad/) | [RSS Feed](https://www.indexdata.org/united-nations/un-trade-and-development-unctad/feed/) | [Wikidata `Q182000`](https://www.wikidata.org/wiki/Q182000)
@@ -187,7 +187,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 6,001–7,140 of 7,140)
+## Indexed Statutory & Regulatory Dossiers (Records 6,001–7,146 of 7,146)
 
 ### [UN Development Programme (UNDP)](https://www.indexdata.org/united-nations/un-development-programme-undp/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-development-programme-undp/](https://www.indexdata.org/united-nations/un-development-programme-undp/) | [RSS Feed](https://www.indexdata.org/united-nations/un-development-programme-undp/feed/)
@@ -646,6 +646,12 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-high-c
 - `[`UNHCR-HDX-692`]` **[Syrian Arab Republic - Participatory Assessment for Refugees, 2021](https://www.indexdata.org/syrian-arab-republic-participatory-assessment-for-refugees-2021/)** — `2022-06-18` | `48 Pages`
 - `[`UNHCR-HDX-643`]` **[Mexico - Socioeconomic Impact of COVID-19, 2021](https://www.indexdata.org/mexico-socioeconomic-impact-of-covid-19-2021/)** — `2022-03-22` | `28 Pages`
 - `[`UNHCR-HDX-498`]` **[Ecuador - High Frequency Survey - Q1Q2 2021](https://www.indexdata.org/ecuador-high-frequency-survey-q1q2-2021/)** — `2021-10-11` | `13 Pages`
+- `[`UNHCR-HDX-237`]` **[United Republic of Tanzania - Alternative Cooking Fuels and Training Programme - 2019](https://www.indexdata.org/united-republic-of-tanzania-alternative-cooking-fuels-and-training-programme-2019/)** — `2020-06-30` | `56 Pages`
+- `[`UNHCR-HDX-240`]` **[Lebanon - Monitoring of the Effects of Economic Deterioration on Refugee Households, Wave 2 (SYR) 2020](https://www.indexdata.org/lebanon-monitoring-of-the-effects-of-economic-deterioration-on-refugee-households-wave-2-syr-2020/)** — `2020-06-23` | `33 Pages`
+- `[`UNHCR-HDX-239`]` **[Lebanon - Monitoring of the Effects of Economic Deterioration on Refugee Households, Wave 1 (SYR) 2020](https://www.indexdata.org/lebanon-monitoring-of-the-effects-of-economic-deterioration-on-refugee-households-wave-1-syr-2020/)** — `2020-06-23` | `25 Pages`
+- `[`UNHCR-HDX-238`]` **[Lebanon - COVID19 Refugee Household Monitoring, 2020](https://www.indexdata.org/lebanon-covid19-refugee-household-monitoring-2020/)** — `2020-06-23` | `121 Pages`
+- `[`UNHCR-HDX-236`]` **[Kenya - Measuring statelessness: A study of the Pemba - 2016](https://www.indexdata.org/kenya-measuring-statelessness-a-study-of-the-pemba-2016/)** — `2020-06-18` | `27 Pages`
+- `[`UNHCR-HDX-235`]` **[United Republic of Tanzania - Standardized Expanded Nutrition Survey (SENS) in Kigoma Refugee Camps (Nyarugusu, Nduta and Mtendeli) - October 2019](https://www.indexdata.org/united-republic-of-tanzania-standardized-expanded-nutrition-survey-sens-in-kigoma-refugee-camps-nyarugusu-nduta-and-mtendeli-october-2019/)** — `2020-06-02` | `55 Pages`
 - `[`UNHCR-HDX-220`]` **[Lebanon - Vulnerability Assessment of Syrian Refugees in Arsaal - 2019](https://www.indexdata.org/lebanon-vulnerability-assessment-of-syrian-refugees-in-arsaal-2019/)** — `2020-05-20` | `169 Pages`
 - `[`UNHCR-HDX-215`]` **[Lebanon - Vulnerability Assessment of Syrian Refugees - 2019](https://www.indexdata.org/lebanon-vulnerability-assessment-of-syrian-refugees-2019/)** — `2020-05-20` | `176 Pages`
 - `[`UNHCR-HDX-213`]` **[Uganda - WASH KAP Survey Kyangwali Refugee Camp, November 2019](https://www.indexdata.org/uganda-wash-kap-survey-kyangwali-refugee-camp-november-2019/)** — `2020-05-20` | `40 Pages`
