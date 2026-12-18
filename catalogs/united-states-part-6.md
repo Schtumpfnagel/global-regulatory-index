@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,551` across `264` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,553` across `264` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | **[Part 6 (Current)]** | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md) | [Part 12](united-states-part-12.md)  
-**Last Automated Sync:** `2026-12-18 09:17 UTC`
+**Last Automated Sync:** `2026-12-18 10:58 UTC`
 
 ---
 
@@ -43,8 +43,8 @@
 - **[Consumer Financial Protection Bureau](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/)** (`100` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/feed/)
 - **[Federal Energy Regulatory Commission](https://www.indexdata.org/united-states/federal-energy-regulatory-commission/)** (`92` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-energy-regulatory-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-energy-regulatory-commission/feed/)
 - **[Surface Mining Reclamation and Enforcement Office](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/)** (`90` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/) | [RSS Feed](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/feed/)
+- **[National Credit Union Administration](https://www.indexdata.org/united-states/national-credit-union-administration/)** (`89` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-credit-union-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-credit-union-administration/feed/)
 - **[Consumer Product Safety Commission](https://www.indexdata.org/united-states/consumer-product-safety-commission/)** (`88` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/consumer-product-safety-commission/) | [RSS Feed](https://www.indexdata.org/united-states/consumer-product-safety-commission/feed/)
-- **[National Credit Union Administration](https://www.indexdata.org/united-states/national-credit-union-administration/)** (`88` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-credit-union-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-credit-union-administration/feed/)
 - **[National Aeronautics and Space Administration](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration/)** (`87` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration/feed/)
 - **[U.S. Department of Energy (DOE)](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/)** (`87` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/feed/)
 - **[Housing and Urban Development Department](https://www.indexdata.org/united-states/housing-and-urban-development-department/)** (`85` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/housing-and-urban-development-department/) | [RSS Feed](https://www.indexdata.org/united-states/housing-and-urban-development-department/feed/)
@@ -59,8 +59,8 @@
 - **[Federal Trade Commission](https://www.indexdata.org/united-states/federal-trade-commission/)** (`67` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-trade-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-trade-commission/feed/)
 - **[Occupational Safety and Health Administration](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/)** (`66` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/) | [RSS Feed](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/feed/)
 - **[United States Congress](https://www.indexdata.org/united-states/united-states-congress/)** (`65` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-congress/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-congress/feed/)
+- **[Federal Aviation Administration (FAA)](https://www.indexdata.org/united-states/federal-aviation-administration-faa/)** (`64` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-aviation-administration-faa/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration-faa/feed/)
 - **[Small Business Administration](https://www.indexdata.org/united-states/small-business-administration/)** (`64` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/small-business-administration/) | [RSS Feed](https://www.indexdata.org/united-states/small-business-administration/feed/)
-- **[Federal Aviation Administration (FAA)](https://www.indexdata.org/united-states/federal-aviation-administration-faa/)** (`63` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-aviation-administration-faa/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration-faa/feed/)
 - **[Health and Human Services Department](https://www.indexdata.org/united-states/health-and-human-services-department/)** (`63` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/health-and-human-services-department/) | [RSS Feed](https://www.indexdata.org/united-states/health-and-human-services-department/feed/)
 - **[General Services Administration](https://www.indexdata.org/united-states/general-services-administration/)** (`62` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/general-services-administration/) | [RSS Feed](https://www.indexdata.org/united-states/general-services-administration/feed/)
 - **[Children and Families Administration](https://www.indexdata.org/united-states/children-and-families-administration/)** (`60` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/children-and-families-administration/) | [RSS Feed](https://www.indexdata.org/united-states/children-and-families-administration/feed/)
@@ -280,7 +280,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 7,501–9,000 of 16,551)
+## Indexed Statutory & Regulatory Dossiers (Records 7,501–9,000 of 16,553)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
@@ -1505,6 +1505,27 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/nuclear-re
 - `[`2025-02036`]` **[Draft Regulatory Guide: Acceptability of ASME Code, Section III, Division 5, “High Temperature Reactors”](https://www.indexdata.org/draft-regulatory-guide-acceptability-of-asme-code-section-iii-division-5-high-temperature-reactors/)** — `2025-02-03` | `2 Pages`
 - `[`2025-02065`]` **[Regulatory Guides: Criteria for Power Systems for Nuclear Power Plants and Criteria for the Protection of Class 1E Power Systems and Equipment for Nuclear Power Plants](https://www.indexdata.org/regulatory-guides-criteria-for-power-systems-for-nuclear-power-plants-and-criteria-for-the-protection-of-class-1e-power-systems-and-equipment-for-nuclear-power-plants/)** — `2025-01-31` | `2 Pages`
 
+### [Federal Railroad Administration](https://www.indexdata.org/united-states/federal-railroad-administration/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-railroad-administration/](https://www.indexdata.org/united-states/federal-railroad-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-railroad-administration/feed/)
+
+- `[`2025-12145`]` **[Administrative Updates to the Steam Locomotive Inspection and Maintenance Standards Regulations](https://www.indexdata.org/administrative-updates-to-the-steam-locomotive-inspection-and-maintenance-standards-regulations/)** — `2025-07-01` | `4 Pages`
+- `[`2025-12138`]` **[Administrative Updates to the Safety Glazing Standards Regulations](https://www.indexdata.org/administrative-updates-to-the-safety-glazing-standards-regulations/)** — `2025-07-01` | `3 Pages`
+- `[`2025-12136`]` **[Administrative Updates to the Rear End Marking Device-Passenger, Commuter and Freight Trains Regulations](https://www.indexdata.org/administrative-updates-to-the-rear-end-marking-device-passenger-commuter-and-freight-trains-regulations/)** — `2025-07-01` | `3 Pages`
+- `[`2025-12135`]` **[Administrative Updates to the Railroad Accidents/Incidents: Reports Classification, and Investigations Regulations](https://www.indexdata.org/administrative-updates-to-the-railroad-accidents-incidents-reports-classification-and-investigations-regulations/)** — `2025-07-01` | `3 Pages`
+- `[`2025-12134`]` **[Administrative Updates to the Reflectorization of Rail Freight Rolling Stock Regulations](https://www.indexdata.org/administrative-updates-to-the-reflectorization-of-rail-freight-rolling-stock-regulations/)** — `2025-07-01` | `2 Pages`
+- `[`2025-12133`]` **[Administrative Updates to the Passenger Train Employee Hours of Service; Recordkeeping and Reporting; Sleeping Quarters Regulations](https://www.indexdata.org/administrative-updates-to-the-passenger-train-employee-hours-of-service-recordkeeping-and-reporting-sleeping-quarters-regulations/)** — `2025-07-01` | `2 Pages`
+- `[`2025-12129`]` **[Administrative Updates to the Federal Railroad Administration's State Safety Participation Regulations](https://www.indexdata.org/administrative-updates-to-the-federal-railroad-administrations-state-safety-participation-regulations/)** — `2025-07-01` | `5 Pages`
+- `[`2025-12126`]` **[Administrative Updates to the Federal Railroad Administration's Track Safety Standards](https://www.indexdata.org/administrative-updates-to-the-federal-railroad-administrations-track-safety-standards/)** — `2025-07-01` | `3 Pages`
+- `[`2025-12125`]` **[Administrative Updates to the Federal Railroad Administration's Rules of Practice](https://www.indexdata.org/administrative-updates-to-the-federal-railroad-administrations-rules-of-practice/)** — `2025-07-01` | `2 Pages`
+- `[`2025-12124`]` **[Amendments to the Federal Railroad Administration's Procedures for Service of Documents in Railroad Safety Enforcement Proceedings](https://www.indexdata.org/amendments-to-the-federal-railroad-administrations-procedures-for-service-of-documents-in-railroad-safety-enforcement-proceedings-2/)** — `2025-07-01` | `11 Pages`
+- `[`2025-12123`]` **[Prosecutorial Discretion of Enforcement Attorneys](https://www.indexdata.org/prosecutorial-discretion-of-enforcement-attorneys-2/)** — `2025-07-01` | `4 Pages`
+- `[`2025-12120`]` **[Administrative Updates to the Federal Railroad Administration's Railroad Operating Practices Regulations](https://www.indexdata.org/administrative-updates-to-the-federal-railroad-administrations-railroad-operating-practices-regulations/)** — `2025-07-01` | `3 Pages`
+- `[`2025-12111`]` **[Administrative Updates to the Federal Railroad Administration's Control of Alcohol and Drug Use Regulations](https://www.indexdata.org/administrative-updates-to-the-federal-railroad-administrations-control-of-alcohol-and-drug-use-regulations/)** — `2025-07-01` | `3 Pages`
+- `[`2025-12110`]` **[Administrative Updates to the Federal Railroad Administration's Railroad Freight Car Safety Standards](https://www.indexdata.org/administrative-updates-to-the-federal-railroad-administrations-railroad-freight-car-safety-standards/)** — `2025-07-01` | `2 Pages`
+- `[`2025-12105`]` **[Administrative Updates to the Federal Railroad Administration's Special Notice and Emergency Order Procedures: Railroad Track, Locomotive, and Equipment](https://www.indexdata.org/administrative-updates-to-the-federal-railroad-administrations-special-notice-and-emergency-order-procedures-railroad-track-locomotive-and-equipment/)** — `2025-07-01` | `3 Pages`
+- `[`2025-12104`]` **[Repealing Outdated Railroad Workplace Safety Requirements and Making Other Improvements](https://www.indexdata.org/repealing-outdated-railroad-workplace-safety-requirements-and-making-other-improvements-2/)** — `2025-07-01` | `5 Pages`
+- `[`2025-12103`]` **[Administrative Updates to the Federal Railroad Administration's Railroad Workplace Safety Regulations](https://www.indexdata.org/administrative-updates-to-the-federal-railroad-administrations-railroad-workplace-safety-regulations/)** — `2025-07-01` | `3 Pages`
+
 ### [Postal Service](https://www.indexdata.org/united-states/postal-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/postal-service/](https://www.indexdata.org/united-states/postal-service/) | [RSS Feed](https://www.indexdata.org/united-states/postal-service/feed/)
 
@@ -1546,26 +1567,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/securities
 - `[`2025-01923`]` **[Adoption of Updated EDGAR Filer Manual](https://www.indexdata.org/adoption-of-updated-edgar-filer-manual-5/)** — `2025-01-30` | `3 Pages`
 - `[`2025-01864`]` **[Staff Accounting Bulletin No. 122](https://www.indexdata.org/staff-accounting-bulletin-no-122/)** — `2025-01-30` | `2 Pages`
 - `[`2024-30433`]` **[Electronic Submission of Certain Materials Under the Securities Exchange Act of 1934; Amendments Regarding the FOCUS Report](https://www.indexdata.org/electronic-submission-of-certain-materials-under-the-securities-exchange-act-of-1934-amendments-regarding-the-focus-report/)** — `2025-01-21` | `177 Pages`
-
-### [Federal Railroad Administration](https://www.indexdata.org/united-states/federal-railroad-administration/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-railroad-administration/](https://www.indexdata.org/united-states/federal-railroad-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-railroad-administration/feed/)
-
-- `[`2025-12138`]` **[Administrative Updates to the Safety Glazing Standards Regulations](https://www.indexdata.org/administrative-updates-to-the-safety-glazing-standards-regulations/)** — `2025-07-01` | `3 Pages`
-- `[`2025-12136`]` **[Administrative Updates to the Rear End Marking Device-Passenger, Commuter and Freight Trains Regulations](https://www.indexdata.org/administrative-updates-to-the-rear-end-marking-device-passenger-commuter-and-freight-trains-regulations/)** — `2025-07-01` | `3 Pages`
-- `[`2025-12135`]` **[Administrative Updates to the Railroad Accidents/Incidents: Reports Classification, and Investigations Regulations](https://www.indexdata.org/administrative-updates-to-the-railroad-accidents-incidents-reports-classification-and-investigations-regulations/)** — `2025-07-01` | `3 Pages`
-- `[`2025-12134`]` **[Administrative Updates to the Reflectorization of Rail Freight Rolling Stock Regulations](https://www.indexdata.org/administrative-updates-to-the-reflectorization-of-rail-freight-rolling-stock-regulations/)** — `2025-07-01` | `2 Pages`
-- `[`2025-12133`]` **[Administrative Updates to the Passenger Train Employee Hours of Service; Recordkeeping and Reporting; Sleeping Quarters Regulations](https://www.indexdata.org/administrative-updates-to-the-passenger-train-employee-hours-of-service-recordkeeping-and-reporting-sleeping-quarters-regulations/)** — `2025-07-01` | `2 Pages`
-- `[`2025-12129`]` **[Administrative Updates to the Federal Railroad Administration's State Safety Participation Regulations](https://www.indexdata.org/administrative-updates-to-the-federal-railroad-administrations-state-safety-participation-regulations/)** — `2025-07-01` | `5 Pages`
-- `[`2025-12126`]` **[Administrative Updates to the Federal Railroad Administration's Track Safety Standards](https://www.indexdata.org/administrative-updates-to-the-federal-railroad-administrations-track-safety-standards/)** — `2025-07-01` | `3 Pages`
-- `[`2025-12125`]` **[Administrative Updates to the Federal Railroad Administration's Rules of Practice](https://www.indexdata.org/administrative-updates-to-the-federal-railroad-administrations-rules-of-practice/)** — `2025-07-01` | `2 Pages`
-- `[`2025-12124`]` **[Amendments to the Federal Railroad Administration's Procedures for Service of Documents in Railroad Safety Enforcement Proceedings](https://www.indexdata.org/amendments-to-the-federal-railroad-administrations-procedures-for-service-of-documents-in-railroad-safety-enforcement-proceedings-2/)** — `2025-07-01` | `11 Pages`
-- `[`2025-12123`]` **[Prosecutorial Discretion of Enforcement Attorneys](https://www.indexdata.org/prosecutorial-discretion-of-enforcement-attorneys-2/)** — `2025-07-01` | `4 Pages`
-- `[`2025-12120`]` **[Administrative Updates to the Federal Railroad Administration's Railroad Operating Practices Regulations](https://www.indexdata.org/administrative-updates-to-the-federal-railroad-administrations-railroad-operating-practices-regulations/)** — `2025-07-01` | `3 Pages`
-- `[`2025-12111`]` **[Administrative Updates to the Federal Railroad Administration's Control of Alcohol and Drug Use Regulations](https://www.indexdata.org/administrative-updates-to-the-federal-railroad-administrations-control-of-alcohol-and-drug-use-regulations/)** — `2025-07-01` | `3 Pages`
-- `[`2025-12110`]` **[Administrative Updates to the Federal Railroad Administration's Railroad Freight Car Safety Standards](https://www.indexdata.org/administrative-updates-to-the-federal-railroad-administrations-railroad-freight-car-safety-standards/)** — `2025-07-01` | `2 Pages`
-- `[`2025-12105`]` **[Administrative Updates to the Federal Railroad Administration's Special Notice and Emergency Order Procedures: Railroad Track, Locomotive, and Equipment](https://www.indexdata.org/administrative-updates-to-the-federal-railroad-administrations-special-notice-and-emergency-order-procedures-railroad-track-locomotive-and-equipment/)** — `2025-07-01` | `3 Pages`
-- `[`2025-12104`]` **[Repealing Outdated Railroad Workplace Safety Requirements and Making Other Improvements](https://www.indexdata.org/repealing-outdated-railroad-workplace-safety-requirements-and-making-other-improvements-2/)** — `2025-07-01` | `5 Pages`
-- `[`2025-12103`]` **[Administrative Updates to the Federal Railroad Administration's Railroad Workplace Safety Regulations](https://www.indexdata.org/administrative-updates-to-the-federal-railroad-administrations-railroad-workplace-safety-regulations/)** — `2025-07-01` | `3 Pages`
 
 ### [Mine Safety and Health Administration](https://www.indexdata.org/united-states/mine-safety-and-health-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/mine-safety-and-health-administration/](https://www.indexdata.org/united-states/mine-safety-and-health-administration/) | [RSS Feed](https://www.indexdata.org/united-states/mine-safety-and-health-administration/feed/)
@@ -1677,18 +1678,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/drug-enfor
 - `[`2025-05007`]` **[Expansion of Buprenorphine Treatment via Telemedicine Encounter and Continuity of Care via Telemedicine for Veterans Affairs Patients](https://www.indexdata.org/expansion-of-buprenorphine-treatment-via-telemedicine-encounter-and-continuity-of-care-via-telemedicine-for-veterans-affairs-patients/)** — `2025-03-24` | `3 Pages`
 - `[`2025-02793`]` **[Expansion of Buprenorphine Treatment via Telemedicine Encounter and Continuity of Care via Telemedicine for Veterans Affairs Patients](https://www.indexdata.org/expansion-of-buprenorphine-treatment-via-telemedicine-encounter-and-continuity-of-care-via-telemedicine-for-veterans-affairs-patients-2/)** — `2025-02-19` | `3 Pages`
 
-### [Housing and Urban Development Department](https://www.indexdata.org/united-states/housing-and-urban-development-department/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/housing-and-urban-development-department/](https://www.indexdata.org/united-states/housing-and-urban-development-department/) | [RSS Feed](https://www.indexdata.org/united-states/housing-and-urban-development-department/feed/)
-
-- `[`2025-10519`]` **[Adjustment of Civil Monetary Penalty Amounts for 2025](https://www.indexdata.org/adjustment-of-civil-monetary-penalty-amounts-for-2025/)** — `2025-06-12` | `5 Pages`
-- `[`2025-09991`]` **[Rescission of Affirmative Fair Housing Marketing Regulations](https://www.indexdata.org/rescission-of-affirmative-fair-housing-marketing-regulations/)** — `2025-06-03` | `4 Pages`
-- `[`2025-07961`]` **[Affirmatively Furthering Fair Housing Revisions; Extension of Comment Period](https://www.indexdata.org/affirmatively-furthering-fair-housing-revisions-extension-of-comment-period/)** — `2025-05-07` | `2 Pages`
-- `[`2025-06492`]` **[HOME Investment Partnerships Program: Program Updates and Streamlining-Delay of Effective Date, Withdrawal, and Correction](https://www.indexdata.org/home-investment-partnerships-program-program-updates-and-streamlining-delay-of-effective-date-withdrawal-and-correction/)** — `2025-04-17` | `3 Pages`
-- `[`2025-03360`]` **[Affirmatively Furthering Fair Housing Revisions](https://www.indexdata.org/affirmatively-furthering-fair-housing-revisions/)** — `2025-03-03` | `6 Pages`
-- `[`2025-03038`]` **[Manufactured Home Construction and Safety Standards; Postponing Effective Date](https://www.indexdata.org/manufactured-home-construction-and-safety-standards-postponing-effective-date/)** — `2025-02-25` | `2 Pages`
-- `[`2025-02088`]` **[HOME Investment Partnerships Program: Program Updates and Streamlining-Delay of Effective Date](https://www.indexdata.org/home-investment-partnerships-program-program-updates-and-streamlining-delay-of-effective-date/)** — `2025-02-03` | `2 Pages`
-- `[`2025-01300`]` **[Strengthening the Section 184 Indian Housing Loan Guarantee Program; Extension of Compliance Date](https://www.indexdata.org/strengthening-the-section-184-indian-housing-loan-guarantee-program-extension-of-compliance-date-2/)** — `2025-01-17` | `2 Pages`
-
 ### [Personnel Management Office](https://www.indexdata.org/united-states/personnel-management-office/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/personnel-management-office/](https://www.indexdata.org/united-states/personnel-management-office/) | [RSS Feed](https://www.indexdata.org/united-states/personnel-management-office/feed/)
 
@@ -1722,6 +1711,17 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/financial-
 - `[`2025-05199`]` **[Beneficial Ownership Information Reporting Requirement Revision and Deadline Extension](https://www.indexdata.org/beneficial-ownership-information-reporting-requirement-revision-and-deadline-extension/)** — `2025-03-26` | `10 Pages`
 - `[`2025-04099`]` **[Issuance of a Geographic Targeting Order Imposing Additional Recordkeeping and Reporting Requirements on Certain Money Services Businesses Along the Southwest Border](https://www.indexdata.org/issuance-of-a-geographic-targeting-order-imposing-additional-recordkeeping-and-reporting-requirements-on-certain-money-services-businesses-along-the-southwest-border/)** — `2025-03-14` | `3 Pages`
 - `[`2025-01374`]` **[Financial Crimes Enforcement Network; Inflation Adjustment of Civil Monetary Penalties](https://www.indexdata.org/financial-crimes-enforcement-network-inflation-adjustment-of-civil-monetary-penalties/)** — `2025-01-17` | `2 Pages`
+
+### [Housing and Urban Development Department](https://www.indexdata.org/united-states/housing-and-urban-development-department/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/housing-and-urban-development-department/](https://www.indexdata.org/united-states/housing-and-urban-development-department/) | [RSS Feed](https://www.indexdata.org/united-states/housing-and-urban-development-department/feed/)
+
+- `[`2025-10519`]` **[Adjustment of Civil Monetary Penalty Amounts for 2025](https://www.indexdata.org/adjustment-of-civil-monetary-penalty-amounts-for-2025/)** — `2025-06-12` | `5 Pages`
+- `[`2025-09991`]` **[Rescission of Affirmative Fair Housing Marketing Regulations](https://www.indexdata.org/rescission-of-affirmative-fair-housing-marketing-regulations/)** — `2025-06-03` | `4 Pages`
+- `[`2025-07961`]` **[Affirmatively Furthering Fair Housing Revisions; Extension of Comment Period](https://www.indexdata.org/affirmatively-furthering-fair-housing-revisions-extension-of-comment-period/)** — `2025-05-07` | `2 Pages`
+- `[`2025-06492`]` **[HOME Investment Partnerships Program: Program Updates and Streamlining-Delay of Effective Date, Withdrawal, and Correction](https://www.indexdata.org/home-investment-partnerships-program-program-updates-and-streamlining-delay-of-effective-date-withdrawal-and-correction/)** — `2025-04-17` | `3 Pages`
+- `[`2025-03360`]` **[Affirmatively Furthering Fair Housing Revisions](https://www.indexdata.org/affirmatively-furthering-fair-housing-revisions/)** — `2025-03-03` | `6 Pages`
+- `[`2025-03038`]` **[Manufactured Home Construction and Safety Standards; Postponing Effective Date](https://www.indexdata.org/manufactured-home-construction-and-safety-standards-postponing-effective-date/)** — `2025-02-25` | `2 Pages`
+- `[`2025-02088`]` **[HOME Investment Partnerships Program: Program Updates and Streamlining-Delay of Effective Date](https://www.indexdata.org/home-investment-partnerships-program-program-updates-and-streamlining-delay-of-effective-date/)** — `2025-02-03` | `2 Pages`
 
 ### [General Services Administration](https://www.indexdata.org/united-states/general-services-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/general-services-administration/](https://www.indexdata.org/united-states/general-services-administration/) | [RSS Feed](https://www.indexdata.org/united-states/general-services-administration/feed/)
@@ -1780,6 +1780,15 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-tr
 - `[`2025-00634`]` **[Petition for Rulemaking of Central Office of Reform and Efficiency (Negative Option Rule)](https://www.indexdata.org/petition-for-rulemaking-of-central-office-of-reform-and-efficiency-negative-option-rule/)** — `2025-01-21` | `2 Pages`
 - `[`2025-01361`]` **[Adjustments to Civil Penalty Amounts](https://www.indexdata.org/adjustments-to-civil-penalty-amounts/)** — `2025-01-17` | `3 Pages`
 
+### [Federal Transit Administration](https://www.indexdata.org/united-states/federal-transit-administration/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-transit-administration/](https://www.indexdata.org/united-states/federal-transit-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-transit-administration/feed/)
+
+- `[`2025-12143`]` **[Transportation for Elderly and Handicapped Persons](https://www.indexdata.org/transportation-for-elderly-and-handicapped-persons/)** — `2025-07-01` | `3 Pages`
+- `[`2025-12142`]` **[School Bus Operations](https://www.indexdata.org/school-bus-operations/)** — `2025-07-01` | `5 Pages`
+- `[`2025-12141`]` **[Charter Service](https://www.indexdata.org/charter-service/)** — `2025-07-01` | `14 Pages`
+- `[`2025-12140`]` **[Transit Asset Management](https://www.indexdata.org/transit-asset-management/)** — `2025-07-01` | `2 Pages`
+- `[`2025-12139`]` **[Organization, Functions, and Procedures](https://www.indexdata.org/organization-functions-and-procedures/)** — `2025-07-01` | `8 Pages`
+
 ### [Food and Nutrition Service](https://www.indexdata.org/united-states/food-and-nutrition-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/food-and-nutrition-service/](https://www.indexdata.org/united-states/food-and-nutrition-service/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-nutrition-service/feed/)
 
@@ -1830,14 +1839,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-re
 - `[`2025-08221`]` **[Curing Missed Loan Payments](https://www.indexdata.org/curing-missed-loan-payments-2/)** — `2025-05-12` | `2 Pages`
 - `[`2025-07977`]` **[Method of Correcting Errors Involving Retired Lifecycle Funds](https://www.indexdata.org/method-of-correcting-errors-involving-retired-lifecycle-funds-2/)** — `2025-05-08` | `2 Pages`
 - `[`2025-04913`]` **[Methodology for Calculating Earnings on Court-Ordered Payments](https://www.indexdata.org/methodology-for-calculating-earnings-on-court-ordered-payments/)** — `2025-03-24` | `2 Pages`
-
-### [Federal Transit Administration](https://www.indexdata.org/united-states/federal-transit-administration/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-transit-administration/](https://www.indexdata.org/united-states/federal-transit-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-transit-administration/feed/)
-
-- `[`2025-12142`]` **[School Bus Operations](https://www.indexdata.org/school-bus-operations/)** — `2025-07-01` | `5 Pages`
-- `[`2025-12141`]` **[Charter Service](https://www.indexdata.org/charter-service/)** — `2025-07-01` | `14 Pages`
-- `[`2025-12140`]` **[Transit Asset Management](https://www.indexdata.org/transit-asset-management/)** — `2025-07-01` | `2 Pages`
-- `[`2025-12139`]` **[Organization, Functions, and Procedures](https://www.indexdata.org/organization-functions-and-procedures/)** — `2025-07-01` | `8 Pages`
 
 ### [Health and Human Services Department](https://www.indexdata.org/united-states/health-and-human-services-department/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/health-and-human-services-department/](https://www.indexdata.org/united-states/health-and-human-services-department/) | [RSS Feed](https://www.indexdata.org/united-states/health-and-human-services-department/feed/)
@@ -2139,11 +2140,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/office-of-
 Canonical Authority Archive: [https://www.indexdata.org/united-states/parole-commission/](https://www.indexdata.org/united-states/parole-commission/) | [RSS Feed](https://www.indexdata.org/united-states/parole-commission/feed/)
 
 - `[`2025-09140`]` **[Paroling, Recommitting, and Supervising Federal Prisoners: Prisoners Serving Sentences Under the United States and District of Columbia Codes](https://www.indexdata.org/paroling-recommitting-and-supervising-federal-prisoners-prisoners-serving-sentences-under-the-united-states-and-district-of-columbia-codes/)** — `2025-05-21` | `2 Pages`
-
-### [Social Security Administration](https://www.indexdata.org/united-states/social-security-administration/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/social-security-administration/](https://www.indexdata.org/united-states/social-security-administration/) | [RSS Feed](https://www.indexdata.org/united-states/social-security-administration/feed/)
-
-- `[`2025-01283`]` **[Further Extension of the Flexibility in Evaluating “Close Proximity of Time” To Evaluate Ongoing Changes in Healthcare](https://www.indexdata.org/further-extension-of-the-flexibility-in-evaluating-close-proximity-of-time-to-evaluate-ongoing-changes-in-healthcare/)** — `2025-01-17` | `9 Pages`
 
 ### [State Department](https://www.indexdata.org/united-states/state-department/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/state-department/](https://www.indexdata.org/united-states/state-department/) | [RSS Feed](https://www.indexdata.org/united-states/state-department/feed/)

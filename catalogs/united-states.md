@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,551` across `264` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,553` across `264` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md) | [Part 12](united-states-part-12.md)  
-**Last Automated Sync:** `2026-12-18 09:17 UTC`
+**Last Automated Sync:** `2026-12-18 10:58 UTC`
 
 ---
 
@@ -43,8 +43,8 @@
 - **[Consumer Financial Protection Bureau](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/)** (`100` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/feed/)
 - **[Federal Energy Regulatory Commission](https://www.indexdata.org/united-states/federal-energy-regulatory-commission/)** (`92` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-energy-regulatory-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-energy-regulatory-commission/feed/)
 - **[Surface Mining Reclamation and Enforcement Office](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/)** (`90` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/) | [RSS Feed](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/feed/)
+- **[National Credit Union Administration](https://www.indexdata.org/united-states/national-credit-union-administration/)** (`89` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-credit-union-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-credit-union-administration/feed/)
 - **[Consumer Product Safety Commission](https://www.indexdata.org/united-states/consumer-product-safety-commission/)** (`88` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/consumer-product-safety-commission/) | [RSS Feed](https://www.indexdata.org/united-states/consumer-product-safety-commission/feed/)
-- **[National Credit Union Administration](https://www.indexdata.org/united-states/national-credit-union-administration/)** (`88` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-credit-union-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-credit-union-administration/feed/)
 - **[National Aeronautics and Space Administration](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration/)** (`87` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration/feed/)
 - **[U.S. Department of Energy (DOE)](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/)** (`87` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/feed/)
 - **[Housing and Urban Development Department](https://www.indexdata.org/united-states/housing-and-urban-development-department/)** (`85` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/housing-and-urban-development-department/) | [RSS Feed](https://www.indexdata.org/united-states/housing-and-urban-development-department/feed/)
@@ -59,8 +59,8 @@
 - **[Federal Trade Commission](https://www.indexdata.org/united-states/federal-trade-commission/)** (`67` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-trade-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-trade-commission/feed/)
 - **[Occupational Safety and Health Administration](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/)** (`66` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/) | [RSS Feed](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/feed/)
 - **[United States Congress](https://www.indexdata.org/united-states/united-states-congress/)** (`65` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-congress/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-congress/feed/)
+- **[Federal Aviation Administration (FAA)](https://www.indexdata.org/united-states/federal-aviation-administration-faa/)** (`64` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-aviation-administration-faa/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration-faa/feed/)
 - **[Small Business Administration](https://www.indexdata.org/united-states/small-business-administration/)** (`64` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/small-business-administration/) | [RSS Feed](https://www.indexdata.org/united-states/small-business-administration/feed/)
-- **[Federal Aviation Administration (FAA)](https://www.indexdata.org/united-states/federal-aviation-administration-faa/)** (`63` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-aviation-administration-faa/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration-faa/feed/)
 - **[Health and Human Services Department](https://www.indexdata.org/united-states/health-and-human-services-department/)** (`63` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/health-and-human-services-department/) | [RSS Feed](https://www.indexdata.org/united-states/health-and-human-services-department/feed/)
 - **[General Services Administration](https://www.indexdata.org/united-states/general-services-administration/)** (`62` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/general-services-administration/) | [RSS Feed](https://www.indexdata.org/united-states/general-services-administration/feed/)
 - **[Children and Families Administration](https://www.indexdata.org/united-states/children-and-families-administration/)** (`60` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/children-and-families-administration/) | [RSS Feed](https://www.indexdata.org/united-states/children-and-families-administration/feed/)
@@ -280,7 +280,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,551)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,553)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -685,8 +685,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-depart
 - `[`US-DOE-OSTI-3484879`]` **[Hurricane wind field representation shapes storm surge and building-scale flood hazard estimates](https://www.indexdata.org/hurricane-wind-field-representation-shapes-storm-surge-and-building-scale-flood-hazard-estimates/)** — `2026-11-01` | `17 Pages`
 - `[`US-DOE-OSTI-3484477`]` **[Conceptual design of highly-constrained splitters for the FFA@CEBAF energy upgrade study](https://www.indexdata.org/conceptual-design-of-highly-constrained-splitters-for-the-ffacebaf-energy-upgrade-study/)** — `2026-11-01` | `62 Pages`
 - `[`US-DOE-OSTI-3484463`]` **[Deciphering oxygen-induced surface segregation of Pt 3 V alloy using ambient pressure XPS](https://www.indexdata.org/deciphering-oxygen-induced-surface-segregation-of-pt-3-v-alloy-using-ambient-pressure-xps/)** — `2026-11-01` | `44 Pages`
-- `[`US-DOE-OSTI-3452356`]` **[Roadmap and benchmarking: Privacy in federated load forecasting](https://www.indexdata.org/roadmap-and-benchmarking-privacy-in-federated-load-forecasting/)** — `2026-11-01` | `15 Pages`
-- `[`US-DOE-OSTI-3452318`]` **[Examining experimental nitrogen-based emissions trends from ammonia/diesel and ammonia/hydrogen/diesel combustion](https://www.indexdata.org/examining-experimental-nitrogen-based-emissions-trends-from-ammonia-diesel-and-ammonia-hydrogen-diesel-combustion/)** — `2026-11-01` | `15 Pages`
 
 ### [National Aeronautics and Space Administration (NASA)](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/) | [RSS Feed](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/feed/)
@@ -905,6 +903,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-av
 - `[`US-DOT-ROSAP-94623`]` **[A Comparison of CEN and ASTM Test Methods for Composite Materials](https://www.indexdata.org/a-comparison-of-cen-and-astm-test-methods-for-composite-materials/)** — `2026-12-17` | `119 Pages`
 - `[`US-DOT-ROSAP-94622`]` **[Aircraft Response to Turbulence Recent Research Using a Wavelet Model](https://www.indexdata.org/aircraft-response-to-turbulence-recent-research-using-a-wavelet-model/)** — `2026-12-17` | `2 Pages`
 - `[`US-DOT-ROSAP-94620`]` **[Documentation of the Linear Statistical Discrete Gust Method](https://www.indexdata.org/documentation-of-the-linear-statistical-discrete-gust-method/)** — `2026-12-17` | `116 Pages`
+- `[`US-DOT-ROSAP-94619`]` **[Hazard Assessment for Usage Credits on Helicopters Using Health and Usage Monitoring System](https://www.indexdata.org/hazard-assessment-for-usage-credits-on-helicopters-using-health-and-usage-monitoring-system/)** — `2026-12-17` | `65 Pages`
 - `[`US-FR-2026-25640`]` **[Airworthiness Directives; Airbus Helicopters](https://www.indexdata.org/airworthiness-directives-airbus-helicopters-185/)** — `2026-12-16` | `4 Pages`
 - `[`US-FR-2026-25639`]` **[Airworthiness Directives; Airbus Helicopters](https://www.indexdata.org/airworthiness-directives-airbus-helicopters-186/)** — `2026-12-16` | `3 Pages`
 - `[`US-FRPI-2026-25320`]` **[Airworthiness Directives: Airbus SAS Airplanes](https://www.indexdata.org/airworthiness-directives-airbus-sas-airplanes-348/)** — `2026-12-10` | `14 Pages`
@@ -1373,6 +1372,28 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guar
 - `[`2026-22734`]` **[Drawbridge Operation Regulation; Harlem River, Between the Boroughs of Manhattan and the Bronx, New York City, New York](https://www.indexdata.org/drawbridge-operation-regulation-harlem-river-between-the-boroughs-of-manhattan-and-the-bronx-new-york-city-new-york/)** — `2026-11-06` | `3 Pages`
 - `[`2026-22677`]` **[Drawbridge Operation Regulation; Wishkah River, Aberdeen, WA](https://www.indexdata.org/drawbridge-operation-regulation-wishkah-river-aberdeen-wa-3/)** — `2026-11-06` | `3 Pages`
 
+### [National Credit Union Administration](https://www.indexdata.org/united-states/national-credit-union-administration/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/national-credit-union-administration/](https://www.indexdata.org/united-states/national-credit-union-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-credit-union-administration/feed/)
+
+- `[`US-FR-2026-25863`]` **[Allowance for Loan and Lease Losses Methodologies and Documentation for Federally Insured Credit Unions](https://www.indexdata.org/allowance-for-loan-and-lease-losses-methodologies-and-documentation-for-federally-insured-credit-unions-2/)** — `2026-12-18` | `3 Pages`
+- `[`US-FR-2026-25862`]` **[Current Expected Credit Losses](https://www.indexdata.org/current-expected-credit-losses-2/)** — `2026-12-18` | `4 Pages`
+- `[`US-FR-2026-25861`]` **[Regular Reserve Accounts](https://www.indexdata.org/regular-reserve-accounts-2/)** — `2026-12-18` | `3 Pages`
+- `[`2026-25863`]` **[Allowance for Loan and Lease Losses Methodologies and Documentation for Federally Insured Credit Unions](https://www.indexdata.org/allowance-for-loan-and-lease-losses-methodologies-and-documentation-for-federally-insured-credit-unions/)** — `2026-12-18` | `3 Pages`
+- `[`2026-25862`]` **[Current Expected Credit Losses](https://www.indexdata.org/current-expected-credit-losses/)** — `2026-12-18` | `4 Pages`
+- `[`2026-25861`]` **[Regular Reserve Accounts](https://www.indexdata.org/regular-reserve-accounts/)** — `2026-12-18` | `3 Pages`
+- `[`2026-25860`]` **[Treatment of Certain Emergency Amendments in the Capital Adequacy Rule](https://www.indexdata.org/treatment-of-certain-emergency-amendments-in-the-capital-adequacy-rule/)** — `2026-12-18` | `4 Pages`
+- `[`2026-23997`]` **[Supervisory Committee Audits And Verifications](https://www.indexdata.org/supervisory-committee-audits-and-verifications-2/)** — `2026-11-25` | `7 Pages`
+- `[`2026-23996`]` **[Corporate Credit Unions](https://www.indexdata.org/corporate-credit-unions-4/)** — `2026-11-25` | `4 Pages`
+- `[`2026-23994`]` **[Thresholds Increase for the Major Assets Prohibition of the Depository Institution Management Interlocks Act Rule](https://www.indexdata.org/thresholds-increase-for-the-major-assets-prohibition-of-the-depository-institution-management-interlocks-act-rule-2/)** — `2026-11-25` | `5 Pages`
+- `[`2026-23392`]` **[Chartering and Field of Membership for Federal Credit Unions; Associational Common Bonds and Client-Customer Relationships](https://www.indexdata.org/chartering-and-field-of-membership-for-federal-credit-unions-associational-common-bonds-and-client-customer-relationships/)** — `2026-11-17` | `10 Pages`
+- `[`2026-23288`]` **[Accuracy of Advertising and Notice of Insured Status](https://www.indexdata.org/accuracy-of-advertising-and-notice-of-insured-status-2/)** — `2026-11-14` | `5 Pages`
+- `[`2026-23286`]` **[Privacy of Consumer Financial Information](https://www.indexdata.org/privacy-of-consumer-financial-information/)** — `2026-11-14` | `2 Pages`
+- `[`2026-23281`]` **[Nondiscrimination Requirements](https://www.indexdata.org/nondiscrimination-requirements-2/)** — `2026-11-14` | `3 Pages`
+- `[`2026-23280`]` **[Registration of Mortgage Loan Originators](https://www.indexdata.org/registration-of-mortgage-loan-originators/)** — `2026-11-14` | `3 Pages`
+- `[`2026-22538`]` **[Treatment of Emergency Amendments: Paycheck Protection Program Liquidity Facility and Paycheck Protection Program Loans](https://www.indexdata.org/treatment-of-emergency-amendments-paycheck-protection-program-liquidity-facility-and-paycheck-protection-program-loans/)** — `2026-11-04` | `3 Pages`
+- `[`2026-22537`]` **[Member Business Loans; Commercial Lending](https://www.indexdata.org/member-business-loans-commercial-lending/)** — `2026-11-04` | `4 Pages`
+- `[`2026-22536`]` **[Statutory Lien](https://www.indexdata.org/statutory-lien/)** — `2026-11-04` | `2 Pages`
+
 ### [Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/environmental-protection-agency/](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
 
@@ -1393,27 +1414,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/environmen
 - `[`2026-23235`]` **[Air Plan Approval; AK; Fairbanks PM2.5 Boundary Redesignation and Clean Data Determination](https://www.indexdata.org/air-plan-approval-ak-fairbanks-pm2-5-boundary-redesignation-and-clean-data-determination/)** — `2026-11-14` | `5 Pages`
 - `[`2026-22647`]` **[Air Plan Revisions; Arizona; Maricopa County Air Quality Department; New Source Review; Emission Reduction Credits](https://www.indexdata.org/air-plan-revisions-arizona-maricopa-county-air-quality-department-new-source-review-emission-reduction-credits-2/)** — `2026-11-05` | `8 Pages`
 - `[`2026-22404`]` **[National Emission Standards for Hazardous Air Pollutants: Lime Manufacturing Plants Technology Review; Correction](https://www.indexdata.org/national-emission-standards-for-hazardous-air-pollutants-lime-manufacturing-plants-technology-review-correction-2/)** — `2026-11-03` | `2 Pages`
-
-### [National Credit Union Administration](https://www.indexdata.org/united-states/national-credit-union-administration/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/national-credit-union-administration/](https://www.indexdata.org/united-states/national-credit-union-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-credit-union-administration/feed/)
-
-- `[`US-FR-2026-25863`]` **[Allowance for Loan and Lease Losses Methodologies and Documentation for Federally Insured Credit Unions](https://www.indexdata.org/allowance-for-loan-and-lease-losses-methodologies-and-documentation-for-federally-insured-credit-unions-2/)** — `2026-12-18` | `3 Pages`
-- `[`US-FR-2026-25862`]` **[Current Expected Credit Losses](https://www.indexdata.org/current-expected-credit-losses-2/)** — `2026-12-18` | `4 Pages`
-- `[`2026-25863`]` **[Allowance for Loan and Lease Losses Methodologies and Documentation for Federally Insured Credit Unions](https://www.indexdata.org/allowance-for-loan-and-lease-losses-methodologies-and-documentation-for-federally-insured-credit-unions/)** — `2026-12-18` | `3 Pages`
-- `[`2026-25862`]` **[Current Expected Credit Losses](https://www.indexdata.org/current-expected-credit-losses/)** — `2026-12-18` | `4 Pages`
-- `[`2026-25861`]` **[Regular Reserve Accounts](https://www.indexdata.org/regular-reserve-accounts/)** — `2026-12-18` | `3 Pages`
-- `[`2026-25860`]` **[Treatment of Certain Emergency Amendments in the Capital Adequacy Rule](https://www.indexdata.org/treatment-of-certain-emergency-amendments-in-the-capital-adequacy-rule/)** — `2026-12-18` | `4 Pages`
-- `[`2026-23997`]` **[Supervisory Committee Audits And Verifications](https://www.indexdata.org/supervisory-committee-audits-and-verifications-2/)** — `2026-11-25` | `7 Pages`
-- `[`2026-23996`]` **[Corporate Credit Unions](https://www.indexdata.org/corporate-credit-unions-4/)** — `2026-11-25` | `4 Pages`
-- `[`2026-23994`]` **[Thresholds Increase for the Major Assets Prohibition of the Depository Institution Management Interlocks Act Rule](https://www.indexdata.org/thresholds-increase-for-the-major-assets-prohibition-of-the-depository-institution-management-interlocks-act-rule-2/)** — `2026-11-25` | `5 Pages`
-- `[`2026-23392`]` **[Chartering and Field of Membership for Federal Credit Unions; Associational Common Bonds and Client-Customer Relationships](https://www.indexdata.org/chartering-and-field-of-membership-for-federal-credit-unions-associational-common-bonds-and-client-customer-relationships/)** — `2026-11-17` | `10 Pages`
-- `[`2026-23288`]` **[Accuracy of Advertising and Notice of Insured Status](https://www.indexdata.org/accuracy-of-advertising-and-notice-of-insured-status-2/)** — `2026-11-14` | `5 Pages`
-- `[`2026-23286`]` **[Privacy of Consumer Financial Information](https://www.indexdata.org/privacy-of-consumer-financial-information/)** — `2026-11-14` | `2 Pages`
-- `[`2026-23281`]` **[Nondiscrimination Requirements](https://www.indexdata.org/nondiscrimination-requirements-2/)** — `2026-11-14` | `3 Pages`
-- `[`2026-23280`]` **[Registration of Mortgage Loan Originators](https://www.indexdata.org/registration-of-mortgage-loan-originators/)** — `2026-11-14` | `3 Pages`
-- `[`2026-22538`]` **[Treatment of Emergency Amendments: Paycheck Protection Program Liquidity Facility and Paycheck Protection Program Loans](https://www.indexdata.org/treatment-of-emergency-amendments-paycheck-protection-program-liquidity-facility-and-paycheck-protection-program-loans/)** — `2026-11-04` | `3 Pages`
-- `[`2026-22537`]` **[Member Business Loans; Commercial Lending](https://www.indexdata.org/member-business-loans-commercial-lending/)** — `2026-11-04` | `4 Pages`
-- `[`2026-22536`]` **[Statutory Lien](https://www.indexdata.org/statutory-lien/)** — `2026-11-04` | `2 Pages`
 
 ### [Federal Energy Regulatory Commission](https://www.indexdata.org/united-states/federal-energy-regulatory-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-energy-regulatory-commission/](https://www.indexdata.org/united-states/federal-energy-regulatory-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-energy-regulatory-commission/feed/)

@@ -5,14 +5,14 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/ireland/feed/](https://www.indexdata.org/ireland/feed/)  
 **Wikidata Sovereign Entity:** [`Q27`](https://www.wikidata.org/wiki/Q27)  
 **Governing Open-Government Framework:** *PSI License / CC BY 4.0 / Oireachtas Open Data PSI Licence (S.I. No. 279/2005, S.I. No. 525/2015 & S.I. No. 376/2021)*  
-**Total Indexed Dossiers in Ireland:** `297` across `42` issuing authorities  
-**Last Automated Sync:** `2026-12-18 09:17 UTC`
+**Total Indexed Dossiers in Ireland:** `298` across `42` issuing authorities  
+**Last Automated Sync:** `2026-12-18 10:58 UTC`
 
 ---
 
 ## Issuing Authorities in Ireland (42 Authorities)
 
-- **[Dáil Éireann](https://www.indexdata.org/ireland/d-il-ireann/)** (`34` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/d-il-ireann/) | [RSS Feed](https://www.indexdata.org/ireland/d-il-ireann/feed/)
+- **[Dáil Éireann](https://www.indexdata.org/ireland/d-il-ireann/)** (`35` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/d-il-ireann/) | [RSS Feed](https://www.indexdata.org/ireland/d-il-ireann/feed/)
 - **[The Arts Council](https://www.indexdata.org/ireland/the-arts-council/)** (`33` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/the-arts-council/) | [RSS Feed](https://www.indexdata.org/ireland/the-arts-council/feed/)
 - **[Economic and Social Research Institute (ESRI)](https://www.indexdata.org/ireland/economic-and-social-research-institute-esri/)** (`21` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/economic-and-social-research-institute-esri/) | [RSS Feed](https://www.indexdata.org/ireland/economic-and-social-research-institute-esri/feed/)
 - **[Health Research Board (HRB)](https://www.indexdata.org/ireland/health-research-board-hrb/)** (`20` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/health-research-board-hrb/) | [RSS Feed](https://www.indexdata.org/ireland/health-research-board-hrb/feed/)
@@ -57,11 +57,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–297 of 297)
+## Indexed Statutory & Regulatory Dossiers (Records 1–298 of 298)
 
 ### [Dáil Éireann](https://www.indexdata.org/ireland/d-il-ireann/)
 Canonical Authority Archive: [https://www.indexdata.org/ireland/d-il-ireann/](https://www.indexdata.org/ireland/d-il-ireann/) | [RSS Feed](https://www.indexdata.org/ireland/d-il-ireann/feed/)
 
+- `[`IE-BILL-2026-124`]` **[Decriminalisation of Sex Work and Safety and Human Rights of Sex Workers Bill 2026](https://www.indexdata.org/decriminalisation-of-sex-work-and-safety-and-human-rights-of-sex-workers-bill-2026/)** — `2026-12-16` | `18 Pages`
 - `[`IE-BILL-2026-123`]` **[Forty-first Amendment of the Constitution (Neutrality) Bill 2026](https://www.indexdata.org/forty-first-amendment-of-the-constitution-neutrality-bill-2026/)** — `2026-12-16` | `12 Pages`
 - `[`IE-BILL-2026-119`]` **[Child Trafficking and Pornography (Amendment) Bill 2026](https://www.indexdata.org/child-trafficking-and-pornography-amendment-bill-2026/)** — `2026-12-09` | `8 Pages`
 - `[`IE-BILL-2026-118`]` **[Electricity Regulation (Consumer Protection) Bill 2026](https://www.indexdata.org/electricity-regulation-consumer-protection-bill-2026/)** — `2026-11-25` | `8 Pages`
