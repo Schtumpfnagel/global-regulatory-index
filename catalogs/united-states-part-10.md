@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,553` across `264` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,557` across `264` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | **[Part 10 (Current)]** | [Part 11](united-states-part-11.md) | [Part 12](united-states-part-12.md)  
-**Last Automated Sync:** `2026-12-18 10:58 UTC`
+**Last Automated Sync:** `2026-12-18 12:15 UTC`
 
 ---
 
@@ -17,7 +17,7 @@
 - **[Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)** (`1,892` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,201` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`920` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`564` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`566` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`539` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`319` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
@@ -28,7 +28,7 @@
 - **[Centers for Medicare & Medicaid Services](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/)** (`181` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/) | [RSS Feed](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/feed/)
 - **[Office of the Secretary](https://www.indexdata.org/united-states/office-of-the-secretary/)** (`177` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/office-of-the-secretary/) | [RSS Feed](https://www.indexdata.org/united-states/office-of-the-secretary/feed/)
 - **[Pipeline and Hazardous Materials Safety Administration](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/)** (`164` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/) | [RSS Feed](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/feed/)
-- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`149` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
+- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`151` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
 - **[Education Department](https://www.indexdata.org/united-states/education-department/)** (`135` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/education-department/) | [RSS Feed](https://www.indexdata.org/united-states/education-department/feed/)
 - **[Foreign Assets Control Office](https://www.indexdata.org/united-states/foreign-assets-control-office/)** (`132` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/foreign-assets-control-office/) | [RSS Feed](https://www.indexdata.org/united-states/foreign-assets-control-office/feed/)
 - **[Drug Enforcement Administration](https://www.indexdata.org/united-states/drug-enforcement-administration/)** (`124` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/drug-enforcement-administration/) | [RSS Feed](https://www.indexdata.org/united-states/drug-enforcement-administration/feed/)
@@ -280,11 +280,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 13,501–15,000 of 16,553)
+## Indexed Statutory & Regulatory Dossiers (Records 13,501–15,000 of 16,557)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
 
+- `[`2024-01987`]` **[Amendment of Class E Airspace; Litchfield, MN](https://www.indexdata.org/amendment-of-class-e-airspace-litchfield-mn/)** — `2024-02-01` | `2 Pages`
 - `[`2024-01986`]` **[Amendment of Class E Airspace; Harrison, OH](https://www.indexdata.org/amendment-of-class-e-airspace-harrison-oh/)** — `2024-02-01` | `2 Pages`
 - `[`2024-01985`]` **[Airworthiness Directives; Britten-Norman Aircraft, Ltd. Airplanes](https://www.indexdata.org/airworthiness-directives-britten-norman-aircraft-ltd-airplanes-2/)** — `2024-02-01` | `4 Pages`
 - `[`2024-01976`]` **[Airworthiness Directives; Rolls-Royce Deutschland Ltd & Co KG Engines](https://www.indexdata.org/airworthiness-directives-rolls-royce-deutschland-ltd-co-kg-engines-41/)** — `2024-02-01` | `3 Pages`
@@ -651,10 +652,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-av
 - `[`2023-20635`]` **[Airworthiness Directives; Rolls-Royce Deutschland Ltd. & Co. KG Engines](https://www.indexdata.org/airworthiness-directives-rolls-royce-deutschland-ltd-co-kg-engines-54/)** — `2023-09-25` | `3 Pages`
 - `[`2023-20632`]` **[Amendment of United States Area Navigation (RNAV) Route T-242; Utqiagvik, AK](https://www.indexdata.org/amendment-of-united-states-area-navigation-rnav-route-t-242-utqiagvik-ak/)** — `2023-09-25` | `2 Pages`
 - `[`2023-20627`]` **[Amendment of United States Area Navigation (RNAV) Route T-223; Cape Newenham, AK](https://www.indexdata.org/amendment-of-united-states-area-navigation-rnav-route-t-223-cape-newenham-ak/)** — `2023-09-25` | `2 Pages`
-- `[`2023-20626`]` **[Amendment of V-388 Near Paradise, CA](https://www.indexdata.org/amendment-of-v-388-near-paradise-ca/)** — `2023-09-25` | `2 Pages`
-- `[`2023-20617`]` **[Renaming of Restricted Areas R-6302A, R-6302B, R-6302C, R-6302D, and R-6302E, and Updating the Using Agency, U.S. Army, Commanding General, III Armored Corps and Fort Cavazos, Fort Cavazos, TX](https://www.indexdata.org/renaming-of-restricted-areas-r-6302a-r-6302b-r-6302c-r-6302d-and-r-6302e-and-updating-the-using-agency-u-s-army-commanding-general-iii-armored-corps-and-fort-cavazos-fort-cavazos-tx/)** — `2023-09-25` | `3 Pages`
-- `[`2023-20613`]` **[Establishment of Area Navigation (RNAV) Routes; Eastern United States](https://www.indexdata.org/establishment-of-area-navigation-rnav-routes-eastern-united-states/)** — `2023-09-25` | `3 Pages`
-- `[`2023-20611`]` **[Revocation of VOR Federal Airway V-314; Maine](https://www.indexdata.org/revocation-of-vor-federal-airway-v-314-maine/)** — `2023-09-25` | `2 Pages`
 
 ### [Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/environmental-protection-agency/](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
@@ -1035,6 +1032,8 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/national-o
 ### [Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-communications-commission/](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
 
+- `[`2024-01996`]` **[Implement the Infrastructure Investment and Jobs Act: Prevention and Elimination of Digital Discrimination](https://www.indexdata.org/implement-the-infrastructure-investment-and-jobs-act-prevention-and-elimination-of-digital-discrimination/)** — `2024-02-01` | `11 Pages`
+- `[`2024-01995`]` **[Allocation of Spectrum for Non-Federal Space Launch Operations](https://www.indexdata.org/allocation-of-spectrum-for-non-federal-space-launch-operations-2/)** — `2024-02-01` | `11 Pages`
 - `[`2023-24626`]` **[Establishing Rules for Full Power Television and Class A Television Stations](https://www.indexdata.org/establishing-rules-for-full-power-television-and-class-a-television-stations-2/)** — `2024-02-01` | `42 Pages`
 - `[`2024-01928`]` **[Television Broadcasting Services Wittenberg and Shawano, Wisconsin](https://www.indexdata.org/television-broadcasting-services-wittenberg-and-shawano-wisconsin/)** — `2024-01-31` | `2 Pages`
 - `[`2024-01634`]` **[Connect America Fund](https://www.indexdata.org/connect-america-fund/)** — `2024-01-31` | `3 Pages`
@@ -1153,6 +1152,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/internal-r
 ### [Agricultural Marketing Service](https://www.indexdata.org/united-states/agricultural-marketing-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/agricultural-marketing-service/](https://www.indexdata.org/united-states/agricultural-marketing-service/) | [RSS Feed](https://www.indexdata.org/united-states/agricultural-marketing-service/feed/)
 
+- `[`2024-02024`]` **[Oranges, Grapefruit, Tangerines, and Pummelos Grown in Florida; Increased Assessment Rate](https://www.indexdata.org/oranges-grapefruit-tangerines-and-pummelos-grown-in-florida-increased-assessment-rate-4/)** — `2024-02-01` | `4 Pages`
 - `[`2024-01829`]` **[Milk in the Appalachian, Florida, and Southeast Marketing Areas; Amendments to Marketing Agreements and to Orders](https://www.indexdata.org/milk-in-the-appalachian-florida-and-southeast-marketing-areas-amendments-to-marketing-agreements-and-to-orders/)** — `2024-02-01` | `11 Pages`
 - `[`2024-01609`]` **[Walnuts Grown in Califfornia; Decreased Assessment Rate](https://www.indexdata.org/walnuts-grown-in-califfornia-decreased-assessment-rate/)** — `2024-01-30` | `4 Pages`
 - `[`2024-01247`]` **[Marketing Order Regulating the Handling of Spearmint Oil Produced in the Far West; Salable Quantities and Allotment Percentages for the 2024-2025 Marketing Year](https://www.indexdata.org/marketing-order-regulating-the-handling-of-spearmint-oil-produced-in-the-far-west-salable-quantities-and-allotment-percentages-for-the-2024-2025-marketing-year-2/)** — `2024-01-25` | `7 Pages`

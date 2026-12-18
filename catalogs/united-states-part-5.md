@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,553` across `264` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,557` across `264` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | **[Part 5 (Current)]** | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md) | [Part 12](united-states-part-12.md)  
-**Last Automated Sync:** `2026-12-18 10:58 UTC`
+**Last Automated Sync:** `2026-12-18 12:15 UTC`
 
 ---
 
@@ -17,7 +17,7 @@
 - **[Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)** (`1,892` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,201` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`920` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`564` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`566` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`539` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`319` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
@@ -28,7 +28,7 @@
 - **[Centers for Medicare & Medicaid Services](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/)** (`181` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/) | [RSS Feed](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/feed/)
 - **[Office of the Secretary](https://www.indexdata.org/united-states/office-of-the-secretary/)** (`177` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/office-of-the-secretary/) | [RSS Feed](https://www.indexdata.org/united-states/office-of-the-secretary/feed/)
 - **[Pipeline and Hazardous Materials Safety Administration](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/)** (`164` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/) | [RSS Feed](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/feed/)
-- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`149` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
+- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`151` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
 - **[Education Department](https://www.indexdata.org/united-states/education-department/)** (`135` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/education-department/) | [RSS Feed](https://www.indexdata.org/united-states/education-department/feed/)
 - **[Foreign Assets Control Office](https://www.indexdata.org/united-states/foreign-assets-control-office/)** (`132` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/foreign-assets-control-office/) | [RSS Feed](https://www.indexdata.org/united-states/foreign-assets-control-office/feed/)
 - **[Drug Enforcement Administration](https://www.indexdata.org/united-states/drug-enforcement-administration/)** (`124` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/drug-enforcement-administration/) | [RSS Feed](https://www.indexdata.org/united-states/drug-enforcement-administration/feed/)
@@ -280,7 +280,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 6,001–7,500 of 16,553)
+## Indexed Statutory & Regulatory Dossiers (Records 6,001–7,500 of 16,557)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
@@ -638,6 +638,8 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-av
 ### [Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/environmental-protection-agency/](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
 
+- `[`2025-22519`]` **[Pesticide Tolerances; Implementing Registration Review Decisions for Certain Pesticides; Atrazine, et al.](https://www.indexdata.org/pesticide-tolerances-implementing-registration-review-decisions-for-certain-pesticides-atrazine-et-al/)** — `2025-12-11` | `19 Pages`
+- `[`2025-22517`]` **[Air Plan Approval; Arizona; Maricopa County Air Quality Department; Volatile Organic Compounds and Particulate Matter; Solvent Cleaning; Architectural Coatings; Incinerators, Burn-Off Ovens, and Crematories](https://www.indexdata.org/air-plan-approval-arizona-maricopa-county-air-quality-department-volatile-organic-compounds-and-particulate-matter-solvent-cleaning-architectural-coatings-incinerators-burn-off-ovens-and-crema/)** — `2025-12-11` | `3 Pages`
 - `[`2025-22174`]` **[Azoxystrobin; Pesticide Tolerances](https://www.indexdata.org/azoxystrobin-pesticide-tolerances/)** — `2025-12-08` | `5 Pages`
 - `[`2025-22034`]` **[National Emission Standards for Hazardous Air Pollutants for Coke Ovens: Pushing, Quenching, and Battery Stacks, and Coke Oven Batteries; Rescission of Extension of Compliance Deadlines for Coke Oven Facilities](https://www.indexdata.org/national-emission-standards-for-hazardous-air-pollutants-for-coke-ovens-pushing-quenching-and-battery-stacks-and-coke-oven-batteries-rescission-of-extension-of-compliance-deadlines-for-coke-oven/)** — `2025-12-05` | `4 Pages`
 - `[`2025-22002`]` **[Air Plan Approval; Texas and Oklahoma; Texas Regional Haze Plans for the First and Second Implementation Periods and Five-Year Progress Report; Oklahoma Regional Haze Plan for the First Implementation Period](https://www.indexdata.org/air-plan-approval-texas-and-oklahoma-texas-regional-haze-plans-for-the-first-and-second-implementation-periods-and-five-year-progress-report-oklahoma-regional-haze-plan-for-the-first-implementation/)** — `2025-12-05` | `9 Pages`
@@ -914,6 +916,8 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/environmen
 ### [Coast Guard](https://www.indexdata.org/united-states/coast-guard/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guard/](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 
+- `[`2025-22518`]` **[Safety Zone; Patapsco River, Baltimore, MD](https://www.indexdata.org/safety-zone-patapsco-river-baltimore-md/)** — `2025-12-11` | `2 Pages`
+- `[`2025-22516`]` **[Safety Zones; Annual Events in the Captain of the Port Detroit Zone-Sandusky New Years Eve Fireworks](https://www.indexdata.org/safety-zones-annual-events-in-the-captain-of-the-port-detroit-zone-sandusky-new-years-eve-fireworks/)** — `2025-12-11` | `2 Pages`
 - `[`2025-22515`]` **[Safety Zone; Sandusky Bay, Sandusky, OH](https://www.indexdata.org/safety-zone-sandusky-bay-sandusky-oh-2/)** — `2025-12-11` | `2 Pages`
 - `[`2025-22438`]` **[Fixed and Moving Safety Zone; Vicinity of the M/V SAMPOGRACHT; Houston Ship Channel and Seabrook, TX](https://www.indexdata.org/fixed-and-moving-safety-zone-vicinity-of-the-m-v-sampogracht-houston-ship-channel-and-seabrook-tx/)** — `2025-12-10` | `2 Pages`
 - `[`2025-22416`]` **[Safety Zone; Detroit River, Detroit, MI](https://www.indexdata.org/safety-zone-detroit-river-detroit-mi/)** — `2025-12-10` | `2 Pages`
@@ -1198,8 +1202,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-ra
 - `[`2025-12153`]` **[Administrative Updates to the Railroad Safety Appliance Standards Regulations](https://www.indexdata.org/administrative-updates-to-the-railroad-safety-appliance-standards-regulations/)** — `2025-07-01` | `3 Pages`
 - `[`2025-12152`]` **[Administrative Updates to the Occupational Safety and Health in the Locomotive Cab Regulations](https://www.indexdata.org/administrative-updates-to-the-occupational-safety-and-health-in-the-locomotive-cab-regulations/)** — `2025-07-01` | `3 Pages`
 - `[`2025-12151`]` **[Administrative Updates to the Railroad Communications Regulations](https://www.indexdata.org/administrative-updates-to-the-railroad-communications-regulations/)** — `2025-07-01` | `3 Pages`
-- `[`2025-12147`]` **[Administrative Updates to the Use of Locomotive Horns at Public Highway-Rail Grade Crossings Regulations](https://www.indexdata.org/administrative-updates-to-the-use-of-locomotive-horns-at-public-highway-rail-grade-crossings-regulations/)** — `2025-07-01` | `4 Pages`
-- `[`2025-12146`]` **[Administrative Updates to the Railroad Locomotive Safety Standards Regulations](https://www.indexdata.org/administrative-updates-to-the-railroad-locomotive-safety-standards-regulations/)** — `2025-07-01` | `2 Pages`
 
 ### [Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/food-and-drug-administration/](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
@@ -1705,17 +1707,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/defense-ac
 - `[`2025-16204`]` **[Defense Federal Acquisition Regulation Supplement; Technical Amendments](https://www.indexdata.org/defense-federal-acquisition-regulation-supplement-technical-amendments/)** — `2025-08-25` | `4 Pages`
 - `[`2025-13521`]` **[Defense Federal Acquisition Regulation Supplement: Public Access to Results of Federally Funded Research (DFARS Case 2020-D028)](https://www.indexdata.org/defense-federal-acquisition-regulation-supplement-public-access-to-results-of-federally-funded-research-dfars-case-2020-d028/)** — `2025-07-18` | `2 Pages`
 
-### [Federal Transit Administration](https://www.indexdata.org/united-states/federal-transit-administration/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-transit-administration/](https://www.indexdata.org/united-states/federal-transit-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-transit-administration/feed/)
-
-- `[`2025-12248`]` **[Emergency Relief Program](https://www.indexdata.org/emergency-relief-program-2/)** — `2025-07-01` | `3 Pages`
-- `[`2025-12175`]` **[Private Investment Project Procedures](https://www.indexdata.org/private-investment-project-procedures-2/)** — `2025-07-01` | `3 Pages`
-- `[`2025-12174`]` **[Project Management Oversight](https://www.indexdata.org/project-management-oversight-2/)** — `2025-07-01` | `4 Pages`
-- `[`2025-12173`]` **[Transit Worker Hours of Service and Fatigue Risk Management; Withdrawal](https://www.indexdata.org/transit-worker-hours-of-service-and-fatigue-risk-management-withdrawal/)** — `2025-07-01` | `2 Pages`
-- `[`2025-12154`]` **[Major Capital Investment Projects](https://www.indexdata.org/major-capital-investment-projects/)** — `2025-07-01` | `7 Pages`
-- `[`2025-12150`]` **[Public Transportation Safety Certification Training Program](https://www.indexdata.org/public-transportation-safety-certification-training-program-2/)** — `2025-07-01` | `4 Pages`
-- `[`2025-12148`]` **[Rail Transit Roadway Worker Protection](https://www.indexdata.org/rail-transit-roadway-worker-protection-2/)** — `2025-07-01` | `3 Pages`
-
 ### [Securities and Exchange Commission](https://www.indexdata.org/united-states/securities-and-exchange-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/securities-and-exchange-commission/](https://www.indexdata.org/united-states/securities-and-exchange-commission/) | [RSS Feed](https://www.indexdata.org/united-states/securities-and-exchange-commission/feed/)
 
@@ -1814,6 +1805,15 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-mo
 - `[`2025-18869`]` **[Restoring Integrity to the Issuance of Non-Domiciled Commercial Drivers Licenses (CDL)](https://www.indexdata.org/restoring-integrity-to-the-issuance-of-non-domiciled-commercial-drivers-licenses-cdl-2/)** — `2025-09-29` | `18 Pages`
 - `[`2025-17939`]` **[Hours of Service of Drivers; Pilot Program To Allow Commercial Drivers To Split Sleeper Berth Time](https://www.indexdata.org/hours-of-service-of-drivers-pilot-program-to-allow-commercial-drivers-to-split-sleeper-berth-time/)** — `2025-09-17` | `9 Pages`
 - `[`2025-13928`]` **[Federal Motor Vehicle Safety Standards; Federal Motor Carrier Safety Regulations; Parts and Accessories Necessary for Safe Operation; Speed Limiting Devices; Withdrawal](https://www.indexdata.org/federal-motor-vehicle-safety-standards-federal-motor-carrier-safety-regulations-parts-and-accessories-necessary-for-safe-operation-speed-limiting-devices-withdrawal/)** — `2025-07-24` | `5 Pages`
+
+### [Federal Transit Administration](https://www.indexdata.org/united-states/federal-transit-administration/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-transit-administration/](https://www.indexdata.org/united-states/federal-transit-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-transit-administration/feed/)
+
+- `[`2025-12248`]` **[Emergency Relief Program](https://www.indexdata.org/emergency-relief-program-2/)** — `2025-07-01` | `3 Pages`
+- `[`2025-12175`]` **[Private Investment Project Procedures](https://www.indexdata.org/private-investment-project-procedures-2/)** — `2025-07-01` | `3 Pages`
+- `[`2025-12174`]` **[Project Management Oversight](https://www.indexdata.org/project-management-oversight-2/)** — `2025-07-01` | `4 Pages`
+- `[`2025-12173`]` **[Transit Worker Hours of Service and Fatigue Risk Management; Withdrawal](https://www.indexdata.org/transit-worker-hours-of-service-and-fatigue-risk-management-withdrawal/)** — `2025-07-01` | `2 Pages`
+- `[`2025-12154`]` **[Major Capital Investment Projects](https://www.indexdata.org/major-capital-investment-projects/)** — `2025-07-01` | `7 Pages`
 
 ### [Financial Crimes Enforcement Network](https://www.indexdata.org/united-states/financial-crimes-enforcement-network/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/financial-crimes-enforcement-network/](https://www.indexdata.org/united-states/financial-crimes-enforcement-network/) | [RSS Feed](https://www.indexdata.org/united-states/financial-crimes-enforcement-network/feed/)

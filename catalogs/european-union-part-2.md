@@ -5,15 +5,15 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/european-union/feed/](https://www.indexdata.org/european-union/feed/)  
 **Wikidata Sovereign Entity:** [`Q458`](https://www.wikidata.org/wiki/Q458)  
 **Governing Open-Government Framework:** *Commission Decision 2011/833/EU*  
-**Total Indexed Dossiers in European Union:** `5,598` across `30` issuing authorities  
+**Total Indexed Dossiers in European Union:** `5,599` across `30` issuing authorities  
 **Catalog Volumes:** [Part 1](european-union.md) | **[Part 2 (Current)]** | [Part 3](european-union-part-3.md) | [Part 4](european-union-part-4.md)  
-**Last Automated Sync:** `2026-12-18 10:58 UTC`
+**Last Automated Sync:** `2026-12-18 12:15 UTC`
 
 ---
 
 ## Issuing Authorities in European Union (30 Authorities)
 
-- **[European Investment Bank (EIB)](https://www.indexdata.org/european-union/european-investment-bank-eib/)** (`2,563` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-investment-bank-eib/) | [RSS Feed](https://www.indexdata.org/european-union/european-investment-bank-eib/feed/) | [Wikidata `Q192247`](https://www.wikidata.org/wiki/Q192247)
+- **[European Investment Bank (EIB)](https://www.indexdata.org/european-union/european-investment-bank-eib/)** (`2,564` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-investment-bank-eib/) | [RSS Feed](https://www.indexdata.org/european-union/european-investment-bank-eib/feed/) | [Wikidata `Q192247`](https://www.wikidata.org/wiki/Q192247)
 - **[European Commission](https://www.indexdata.org/european-union/european-commission/)** (`1,078` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-commission/) | [RSS Feed](https://www.indexdata.org/european-union/european-commission/feed/)
 - **[Council of the European Union](https://www.indexdata.org/european-union/council-of-the-european-union/)** (`647` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/council-of-the-european-union/) | [RSS Feed](https://www.indexdata.org/european-union/council-of-the-european-union/feed/)
 - **[European Parliament and Council of the EU](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-eu/)** (`646` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-eu/) | [RSS Feed](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-eu/feed/)
@@ -46,11 +46,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 5,598)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 5,599)
 
 ### [European Commission](https://www.indexdata.org/european-union/european-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/european-union/european-commission/](https://www.indexdata.org/european-union/european-commission/) | [RSS Feed](https://www.indexdata.org/european-union/european-commission/feed/)
 
+- `[`CELEX-32026D0782`]` **[Commission Implementing Decision (EU) 2026/782 of 27 March 2026 amending Implementing Decision (EU) 2026/582 concerning certain emergency measures relating to foot and mouth disease in Cyprus (notified under document C(2026) 2171)](https://www.indexdata.org/commission-implementing-decision-eu-2026-782-of-27-march-2026-amending-implementing-decision-eu-2026-582-concerning-certain-emergency-measures-relating-to-foot-and-mouth-disease-in-cypru/)** — `2026-03-27` | `17 Pages`
 - `[`CELEX-32026D0739`]` **[Commission Implementing Decision (EU) 2026/739 of 27 March 2026 revoking the authorisation for the placing on the market of products containing, consisting of or produced from genetically modified maize MON 87419 and repealing Implementing Decision (EU) 2023/2134 (notified under document C(2026) 1997)](https://www.indexdata.org/commission-implementing-decision-eu-2026-739-of-27-march-2026-revoking-the-authorisation-for-the-placing-on-the-market-of-products-containing-consisting-of-or-produced-from-genetically-modifie/)** — `2026-03-27` | `2 Pages`
 - `[`CELEX-32026D0738`]` **[Commission Implementing Decision (EU) 2026/738 of 27 March 2026 revoking the authorisation for the placing on the market of products containing, consisting of or produced from genetically modified maize MON 87403 and repealing Implementing Decision (EU) 2019/1307 (notified under document C(2026) 2001)](https://www.indexdata.org/commission-implementing-decision-eu-2026-738-of-27-march-2026-revoking-the-authorisation-for-the-placing-on-the-market-of-products-containing-consisting-of-or-produced-from-genetically-modifie/)** — `2026-03-27` | `2 Pages`
 - `[`CELEX-32026R0772`]` **[Commission Implementing Regulation (EU) 2026/772 of 26 March 2026 amending Annexes V and XIV to Implementing Regulation (EU) 2021/404 as regards the entries for the United Kingdom and the United States in the lists of third countries, territories, or zones thereof authorised for the entry into the Union of consignments of poultry and germinal products of poultry, and of fresh meat of poultry and game birds](https://www.indexdata.org/commission-implementing-regulation-eu-2026-772-of-26-march-2026-amending-annexes-v-and-xiv-to-implementing-regulation-eu-2021-404-as-regards-the-entries-for-the-united-kingdom-and-t/)** — `2026-03-26` | `7 Pages`
@@ -1208,7 +1209,6 @@ Canonical Authority Archive: [https://www.indexdata.org/european-union/european-
 - `[`EIB-PIPE-20090001_eia6_en`]` **[EIB Project Environmental Assessment: 20090001 Eia6](https://www.indexdata.org/eib-project-environmental-assessment-20090001-eia6/)** — `2025-04-15` | `13 Pages`
 - `[`EIB-PIPE-20090001_eia5_en`]` **[EIB Project Environmental Assessment: 20090001 Eia5](https://www.indexdata.org/eib-project-environmental-assessment-20090001-eia5/)** — `2025-04-15` | `29 Pages`
 - `[`EIB-PIPE-20090001_eia4_en`]` **[EIB Project Environmental Assessment: 20090001 Eia4](https://www.indexdata.org/eib-project-environmental-assessment-20090001-eia4/)** — `2025-04-15` | `29 Pages`
-- `[`EIB-PIPE-20090001_eia3_en`]` **[EIB Project Environmental Assessment: 20090001 Eia3](https://www.indexdata.org/eib-project-environmental-assessment-20090001-eia3/)** — `2025-04-15` | `29 Pages`
 
 ### [Council of the European Union](https://www.indexdata.org/european-union/council-of-the-european-union/)
 Canonical Authority Archive: [https://www.indexdata.org/european-union/council-of-the-european-union/](https://www.indexdata.org/european-union/council-of-the-european-union/) | [RSS Feed](https://www.indexdata.org/european-union/council-of-the-european-union/feed/)

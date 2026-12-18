@@ -5,15 +5,15 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/european-union/feed/](https://www.indexdata.org/european-union/feed/)  
 **Wikidata Sovereign Entity:** [`Q458`](https://www.wikidata.org/wiki/Q458)  
 **Governing Open-Government Framework:** *Commission Decision 2011/833/EU*  
-**Total Indexed Dossiers in European Union:** `5,598` across `30` issuing authorities  
+**Total Indexed Dossiers in European Union:** `5,599` across `30` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](european-union-part-2.md) | [Part 3](european-union-part-3.md) | [Part 4](european-union-part-4.md)  
-**Last Automated Sync:** `2026-12-18 10:58 UTC`
+**Last Automated Sync:** `2026-12-18 12:15 UTC`
 
 ---
 
 ## Issuing Authorities in European Union (30 Authorities)
 
-- **[European Investment Bank (EIB)](https://www.indexdata.org/european-union/european-investment-bank-eib/)** (`2,563` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-investment-bank-eib/) | [RSS Feed](https://www.indexdata.org/european-union/european-investment-bank-eib/feed/) | [Wikidata `Q192247`](https://www.wikidata.org/wiki/Q192247)
+- **[European Investment Bank (EIB)](https://www.indexdata.org/european-union/european-investment-bank-eib/)** (`2,564` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-investment-bank-eib/) | [RSS Feed](https://www.indexdata.org/european-union/european-investment-bank-eib/feed/) | [Wikidata `Q192247`](https://www.wikidata.org/wiki/Q192247)
 - **[European Commission](https://www.indexdata.org/european-union/european-commission/)** (`1,078` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-commission/) | [RSS Feed](https://www.indexdata.org/european-union/european-commission/feed/)
 - **[Council of the European Union](https://www.indexdata.org/european-union/council-of-the-european-union/)** (`647` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/council-of-the-european-union/) | [RSS Feed](https://www.indexdata.org/european-union/council-of-the-european-union/feed/)
 - **[European Parliament and Council of the EU](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-eu/)** (`646` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-eu/) | [RSS Feed](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-eu/feed/)
@@ -46,7 +46,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 5,598)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 5,599)
 
 ### [European Commission](https://www.indexdata.org/european-union/european-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/european-union/european-commission/](https://www.indexdata.org/european-union/european-commission/) | [RSS Feed](https://www.indexdata.org/european-union/european-commission/feed/)
@@ -631,7 +631,6 @@ Canonical Authority Archive: [https://www.indexdata.org/european-union/european-
 - `[`CELEX-32026R0794`]` **[Commission Delegated Regulation (EU) 2026/794 of 27 March 2026 amending Delegated Regulation (EU) 2020/686 as regards infection with bluetongue virus (serotypes 1–24), infection with epizootic haemorrhagic disease virus and contagious equine metritis (Taylorella equigenitalis)](https://www.indexdata.org/commission-delegated-regulation-eu-2026-794-of-27-march-2026-amending-delegated-regulation-eu-2020-686-as-regards-infection-with-bluetongue-virus-serotypes-1-24-infection-with/)** — `2026-03-27` | `6 Pages`
 - `[`CELEX-32026R0731`]` **[Commission Implementing Regulation (EU) 2026/731 of 27 March 2026 amending Implementing Regulation (EU) 2021/808 as regards its transitional provisions and certain provisions on sampling](https://www.indexdata.org/commission-implementing-regulation-eu-2026-731-of-27-march-2026-amending-implementing-regulation-eu-2021-808-as-regards-its-transitional-provisions-and-certain-provisions-on-sampling/)** — `2026-03-27` | `3 Pages`
 - `[`CELEX-32026D0783`]` **[Commission Implementing Decision (EU) 2026/783 of 27 March 2026 amending the Annex to Implementing Decision (EU) 2023/2447 concerning emergency measures in relation to outbreaks of highly pathogenic avian influenza in certain Member States (notified under document C(2026) 2167)](https://www.indexdata.org/commission-implementing-decision-eu-2026-783-of-27-march-2026-amending-the-annex-to-implementing-decision-eu-2023-2447-concerning-emergency-measures-in-relation-to-outbreaks-of-highly-pa/)** — `2026-03-27` | `46 Pages`
-- `[`CELEX-32026D0782`]` **[Commission Implementing Decision (EU) 2026/782 of 27 March 2026 amending Implementing Decision (EU) 2026/582 concerning certain emergency measures relating to foot and mouth disease in Cyprus (notified under document C(2026) 2171)](https://www.indexdata.org/commission-implementing-decision-eu-2026-782-of-27-march-2026-amending-implementing-decision-eu-2026-582-concerning-certain-emergency-measures-relating-to-foot-and-mouth-disease-in-cypru/)** — `2026-03-27` | `17 Pages`
 
 ### [Council of the European Union](https://www.indexdata.org/european-union/council-of-the-european-union/)
 Canonical Authority Archive: [https://www.indexdata.org/european-union/council-of-the-european-union/](https://www.indexdata.org/european-union/council-of-the-european-union/) | [RSS Feed](https://www.indexdata.org/european-union/council-of-the-european-union/feed/)
@@ -1484,6 +1483,7 @@ Canonical Authority Archive: [https://www.indexdata.org/european-union/european-
 ### [European Investment Bank (EIB)](https://www.indexdata.org/european-union/european-investment-bank-eib/)
 Canonical Authority Archive: [https://www.indexdata.org/european-union/european-investment-bank-eib/](https://www.indexdata.org/european-union/european-investment-bank-eib/) | [RSS Feed](https://www.indexdata.org/european-union/european-investment-bank-eib/feed/)
 
+- `[`EIB-EMN-15865-emn_ai-for-european-small-businesses-1`]` **[European Microfinance Network (EMN) ai for European Small Businesses 1](https://www.indexdata.org/european-microfinance-network-emn-ai-for-european-small-businesses-1/)** — `2026-12-18` | `22 Pages`
 - `[`EIB-EMN-15861-policy-paper-1`]` **[EIB Institute & European Microfinance: Policy paper (1)](https://www.indexdata.org/eib-institute-european-microfinance-policy-paper-1/)** — `2026-12-16` | `4 Pages`
 - `[`EIB-EMN-15855-microfinance-advocacy-committee-investeu-paper-final-1`]` **[Microfinance Advocacy Committee – InvestEU paper – FINAL 1](https://www.indexdata.org/microfinance-advocacy-committee-investeu-paper-final-1/)** — `2026-12-16` | `7 Pages`
 - `[`EIB-EMN-15852-ac26_conferencetk`]` **[EIB Institute & European Microfinance: Ac26 Conferencetk](https://www.indexdata.org/eib-institute-european-microfinance-ac26-conferencetk/)** — `2026-12-15` | `27 Pages`

@@ -5,22 +5,44 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/netherlands/feed/](https://www.indexdata.org/netherlands/feed/)  
 **Wikidata Sovereign Entity:** [`Q55`](https://www.wikidata.org/wiki/Q55)  
 **Governing Open-Government Framework:** *Auteurswet Art. 11 & Art. 15b / Who / CC0 1.0 / CC BY 4.0*  
-**Total Indexed Dossiers in Netherlands:** `49` across `5` issuing authorities  
-**Last Automated Sync:** `2026-12-18 10:58 UTC`
+**Total Indexed Dossiers in Netherlands:** `50` across `5` issuing authorities  
+**Last Automated Sync:** `2026-12-18 12:15 UTC`
 
 ---
 
 ## Issuing Authorities in Netherlands (5 Authorities)
 
+- **[Centrum Wiskunde & Informatica (CWI)](https://www.indexdata.org/netherlands/centrum-wiskunde-informatica-cwi/)** (`18` dossiers) — [Authority Archive](https://www.indexdata.org/netherlands/centrum-wiskunde-informatica-cwi/) | [RSS Feed](https://www.indexdata.org/netherlands/centrum-wiskunde-informatica-cwi/feed/)
 - **[Royal Netherlands Aerospace Centre (NLR)](https://www.indexdata.org/netherlands/royal-netherlands-aerospace-centre-nlr/)** (`18` dossiers) — [Authority Archive](https://www.indexdata.org/netherlands/royal-netherlands-aerospace-centre-nlr/) | [RSS Feed](https://www.indexdata.org/netherlands/royal-netherlands-aerospace-centre-nlr/feed/)
-- **[Centrum Wiskunde & Informatica (CWI)](https://www.indexdata.org/netherlands/centrum-wiskunde-informatica-cwi/)** (`17` dossiers) — [Authority Archive](https://www.indexdata.org/netherlands/centrum-wiskunde-informatica-cwi/) | [RSS Feed](https://www.indexdata.org/netherlands/centrum-wiskunde-informatica-cwi/feed/)
 - **[Research and Data Centre - Ministry of Justice and Security (WODC)](https://www.indexdata.org/netherlands/research-and-data-centre-ministry-of-justice-and-security-wodc/)** (`12` dossiers) — [Authority Archive](https://www.indexdata.org/netherlands/research-and-data-centre-ministry-of-justice-and-security-wodc/) | [RSS Feed](https://www.indexdata.org/netherlands/research-and-data-centre-ministry-of-justice-and-security-wodc/feed/)
 - **[House of Representatives of the Netherlands (Tweede Kamer)](https://www.indexdata.org/netherlands/house-of-representatives-of-the-netherlands-tweede-kamer/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/netherlands/house-of-representatives-of-the-netherlands-tweede-kamer/) | [RSS Feed](https://www.indexdata.org/netherlands/house-of-representatives-of-the-netherlands-tweede-kamer/feed/)
 - **[Netherlands Controlling Authority for Milk and Milk Products (COKZ)](https://www.indexdata.org/netherlands/netherlands-controlling-authority-for-milk-and-milk-products-cokz/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/netherlands/netherlands-controlling-authority-for-milk-and-milk-products-cokz/) | [RSS Feed](https://www.indexdata.org/netherlands/netherlands-controlling-authority-for-milk-and-milk-products-cokz/feed/)
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–49 of 49)
+## Indexed Statutory & Regulatory Dossiers (Records 1–50 of 50)
+
+### [Centrum Wiskunde & Informatica (CWI)](https://www.indexdata.org/netherlands/centrum-wiskunde-informatica-cwi/)
+Canonical Authority Archive: [https://www.indexdata.org/netherlands/centrum-wiskunde-informatica-cwi/](https://www.indexdata.org/netherlands/centrum-wiskunde-informatica-cwi/) | [RSS Feed](https://www.indexdata.org/netherlands/centrum-wiskunde-informatica-cwi/feed/)
+
+- `[`NL-CWI-36834`]` **[Controlling avalanche sizes in the Abelian sandpile model](https://www.indexdata.org/controlling-avalanche-sizes-in-the-abelian-sandpile-model/)** — `2026-11-11` | `37 Pages`
+- `[`NL-CWI-36854`]` **[Cryptology ePrint Archive](https://www.indexdata.org/cryptology-eprint-archive-4/)** — `2026-10-23` | `26 Pages`
+- `[`NL-CWI-36963`]` **[Cryptology ePrint Archive](https://www.indexdata.org/cryptology-eprint-archive-8/)** — `2026-10-19` | `46 Pages`
+- `[`NL-CWI-36853`]` **[Cryptology ePrint Archive](https://www.indexdata.org/cryptology-eprint-archive-3/)** — `2026-10-16` | `23 Pages`
+- `[`NL-CWI-36858`]` **[Cryptology ePrint Archive](https://www.indexdata.org/cryptology-eprint-archive/)** — `2026-10-06` | `75 Pages`
+- `[`NL-CWI-36855`]` **[Cryptology ePrint Archive](https://www.indexdata.org/cryptology-eprint-archive-2/)** — `2026-09-22` | `32 Pages`
+- `[`NL-CWI-36852`]` **[Cryptology ePrint Archive](https://www.indexdata.org/cryptology-eprint-archive-5/)** — `2026-09-17` | `52 Pages`
+- `[`NL-CWI-36844`]` **[Time integration as filtering: A space-time discretization-aware LES formulation](https://www.indexdata.org/time-integration-as-filtering-a-space-time-discretization-aware-les-formulation/)** — `2026-06-16` | `6 Pages`
+- `[`NL-CWI-36683`]` **[Welcome Message from the SIGMM Executives](https://www.indexdata.org/welcome-message-from-the-sigmm-executives/)** — `2026-05-29` | `2 Pages`
+- `[`NL-CWI-36815`]` **[Towards reproducible multimorbidity clustering in electronic health records: a transparent pipeline for aligning research aims and methodology](https://www.indexdata.org/towards-reproducible-multimorbidity-clustering-in-electronic-health-records-a-transparent-pipeline-for-aligning-research-aims-and-methodology/)** — `2026-05-26` | `35 Pages`
+- `[`NL-CWI-36856`]` **[Cryptology ePrint Archive](https://www.indexdata.org/cryptology-eprint-archive-6/)** — `2026-05-05` | `42 Pages`
+- `[`NL-CWI-36857`]` **[Cryptology ePrint Archive](https://www.indexdata.org/cryptology-eprint-archive-7/)** — `2026-03-28` | `43 Pages`
+- `[`NL-CWI-36769`]` **[Adaptive quantum phase estimation can be better than non-adaptive](https://www.indexdata.org/adaptive-quantum-phase-estimation-can-be-better-than-non-adaptive/)** — `2025-11-07` | `19 Pages`
+- `[`NL-CWI-36773`]` **[Randomized truncation of quantum states](https://www.indexdata.org/randomized-truncation-of-quantum-states/)** — `2025-10-09` | `57 Pages`
+- `[`NL-CWI-36768`]` **[QuantumBoost: A lazy, yet fast, quantum algorithm for learning with weak hypotheses](https://www.indexdata.org/quantumboost-a-lazy-yet-fast-quantum-algorithm-for-learning-with-weak-hypotheses/)** — `2025-10-06` | `22 Pages`
+- `[`NL-CWI-36770`]` **[Getting almost all the bits from a quantum random access code](https://www.indexdata.org/getting-almost-all-the-bits-from-a-quantum-random-access-code/)** — `2025-06-02` | `14 Pages`
+- `[`NL-CWI-35171`]` **[Breaking XOR arbiter PUFs with chosen challenge attack](https://www.indexdata.org/breaking-xor-arbiter-pufs-with-chosen-challenge-attack/)** — `2025-04-26` | `20 Pages`
+- `[`NL-CWI-10878`]` **[CWI. Probability, Networks and Algorithms &#91;PNA&#93;](https://www.indexdata.org/cwi-probability-networks-and-algorithms-pna/)** — `2006-01-01` | `14 Pages`
 
 ### [Royal Netherlands Aerospace Centre (NLR)](https://www.indexdata.org/netherlands/royal-netherlands-aerospace-centre-nlr/)
 Canonical Authority Archive: [https://www.indexdata.org/netherlands/royal-netherlands-aerospace-centre-nlr/](https://www.indexdata.org/netherlands/royal-netherlands-aerospace-centre-nlr/) | [RSS Feed](https://www.indexdata.org/netherlands/royal-netherlands-aerospace-centre-nlr/feed/)
@@ -43,27 +65,6 @@ Canonical Authority Archive: [https://www.indexdata.org/netherlands/royal-nether
 - `[`NL-NLR-1855`]` **[Aircraft Collision Risk Modelling for the Determination of Separation Minima](https://www.indexdata.org/aircraft-collision-risk-modelling-for-the-determination-of-separation-minima/)** — `2026-01-01` | `640 Pages`
 - `[`NL-NLR-WP-15204`]` **[E1841 v12 Research and development more electric and hydrogen powered aerospace](https://www.indexdata.org/e1841-v12-research-and-development-more-electric-and-hydrogen-powered-aerospace-2/)** — `2025-12-01` | `52 Pages`
 - `[`NL-NLR-WP-15106`]` **[E1841 v12 Research and development more electric and hydrogen powered aerospace](https://www.indexdata.org/e1841-v12-research-and-development-more-electric-and-hydrogen-powered-aerospace/)** — `2025-12-01` | `52 Pages`
-
-### [Centrum Wiskunde & Informatica (CWI)](https://www.indexdata.org/netherlands/centrum-wiskunde-informatica-cwi/)
-Canonical Authority Archive: [https://www.indexdata.org/netherlands/centrum-wiskunde-informatica-cwi/](https://www.indexdata.org/netherlands/centrum-wiskunde-informatica-cwi/) | [RSS Feed](https://www.indexdata.org/netherlands/centrum-wiskunde-informatica-cwi/feed/)
-
-- `[`NL-CWI-36834`]` **[Controlling avalanche sizes in the Abelian sandpile model](https://www.indexdata.org/controlling-avalanche-sizes-in-the-abelian-sandpile-model/)** — `2026-11-11` | `37 Pages`
-- `[`NL-CWI-36854`]` **[Cryptology ePrint Archive](https://www.indexdata.org/cryptology-eprint-archive-4/)** — `2026-10-23` | `26 Pages`
-- `[`NL-CWI-36963`]` **[Cryptology ePrint Archive](https://www.indexdata.org/cryptology-eprint-archive-8/)** — `2026-10-19` | `46 Pages`
-- `[`NL-CWI-36853`]` **[Cryptology ePrint Archive](https://www.indexdata.org/cryptology-eprint-archive-3/)** — `2026-10-16` | `23 Pages`
-- `[`NL-CWI-36858`]` **[Cryptology ePrint Archive](https://www.indexdata.org/cryptology-eprint-archive/)** — `2026-10-06` | `75 Pages`
-- `[`NL-CWI-36855`]` **[Cryptology ePrint Archive](https://www.indexdata.org/cryptology-eprint-archive-2/)** — `2026-09-22` | `32 Pages`
-- `[`NL-CWI-36852`]` **[Cryptology ePrint Archive](https://www.indexdata.org/cryptology-eprint-archive-5/)** — `2026-09-17` | `52 Pages`
-- `[`NL-CWI-36844`]` **[Time integration as filtering: A space-time discretization-aware LES formulation](https://www.indexdata.org/time-integration-as-filtering-a-space-time-discretization-aware-les-formulation/)** — `2026-06-16` | `6 Pages`
-- `[`NL-CWI-36683`]` **[Welcome Message from the SIGMM Executives](https://www.indexdata.org/welcome-message-from-the-sigmm-executives/)** — `2026-05-29` | `2 Pages`
-- `[`NL-CWI-36815`]` **[Towards reproducible multimorbidity clustering in electronic health records: a transparent pipeline for aligning research aims and methodology](https://www.indexdata.org/towards-reproducible-multimorbidity-clustering-in-electronic-health-records-a-transparent-pipeline-for-aligning-research-aims-and-methodology/)** — `2026-05-26` | `35 Pages`
-- `[`NL-CWI-36856`]` **[Cryptology ePrint Archive](https://www.indexdata.org/cryptology-eprint-archive-6/)** — `2026-05-05` | `42 Pages`
-- `[`NL-CWI-36857`]` **[Cryptology ePrint Archive](https://www.indexdata.org/cryptology-eprint-archive-7/)** — `2026-03-28` | `43 Pages`
-- `[`NL-CWI-36769`]` **[Adaptive quantum phase estimation can be better than non-adaptive](https://www.indexdata.org/adaptive-quantum-phase-estimation-can-be-better-than-non-adaptive/)** — `2025-11-07` | `19 Pages`
-- `[`NL-CWI-36773`]` **[Randomized truncation of quantum states](https://www.indexdata.org/randomized-truncation-of-quantum-states/)** — `2025-10-09` | `57 Pages`
-- `[`NL-CWI-36768`]` **[QuantumBoost: A lazy, yet fast, quantum algorithm for learning with weak hypotheses](https://www.indexdata.org/quantumboost-a-lazy-yet-fast-quantum-algorithm-for-learning-with-weak-hypotheses/)** — `2025-10-06` | `22 Pages`
-- `[`NL-CWI-36770`]` **[Getting almost all the bits from a quantum random access code](https://www.indexdata.org/getting-almost-all-the-bits-from-a-quantum-random-access-code/)** — `2025-06-02` | `14 Pages`
-- `[`NL-CWI-10878`]` **[CWI. Probability, Networks and Algorithms &#91;PNA&#93;](https://www.indexdata.org/cwi-probability-networks-and-algorithms-pna/)** — `2006-01-01` | `14 Pages`
 
 ### [Research and Data Centre - Ministry of Justice and Security (WODC)](https://www.indexdata.org/netherlands/research-and-data-centre-ministry-of-justice-and-security-wodc/)
 Canonical Authority Archive: [https://www.indexdata.org/netherlands/research-and-data-centre-ministry-of-justice-and-security-wodc/](https://www.indexdata.org/netherlands/research-and-data-centre-ministry-of-justice-and-security-wodc/) | [RSS Feed](https://www.indexdata.org/netherlands/research-and-data-centre-ministry-of-justice-and-security-wodc/feed/)
