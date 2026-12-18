@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `4,543` across `130` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `4,549` across `130` issuing authorities  
 **Catalog Volumes:** [Part 1](united-kingdom.md) | **[Part 2 (Current)]** | [Part 3](united-kingdom-part-3.md) | [Part 4](united-kingdom-part-4.md)  
-**Last Automated Sync:** `2026-12-18 16:13 UTC`
+**Last Automated Sync:** `2026-12-18 17:19 UTC`
 
 ---
 
@@ -17,7 +17,7 @@
 - **[HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)** (`462` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
 - **[HM Treasury](https://www.indexdata.org/united-kingdom/hm-treasury/)** (`319` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-treasury/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-treasury/feed/)
 - **[Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)** (`308` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
-- **[Ministry of Housing, Communities and Local Government](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/)** (`218` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/feed/)
+- **[Ministry of Housing, Communities and Local Government](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/)** (`221` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/feed/)
 - **[Department for Transport](https://www.indexdata.org/united-kingdom/department-for-transport/)** (`208` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-transport/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-transport/feed/)
 - **[Department for Education](https://www.indexdata.org/united-kingdom/department-for-education/)** (`193` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-education/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-education/feed/)
 - **[Home Office](https://www.indexdata.org/united-kingdom/home-office/)** (`171` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/home-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/home-office/feed/)
@@ -31,7 +31,7 @@
 - **[Department of Health and Social Care](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/)** (`105` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/feed/)
 - **[Traffic Commissioners for Great Britain](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/)** (`101` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/) | [RSS Feed](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/feed/)
 - **[Department for Work and Pensions](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/)** (`85` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/feed/)
-- **[Department for Environment, Food & Rural Affairs](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/)** (`69` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/feed/)
+- **[Department for Environment, Food & Rural Affairs](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/)** (`72` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/feed/)
 - **[Animal and Plant Health Agency](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/)** (`60` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/feed/)
 - **[Marine Management Organisation](https://www.indexdata.org/united-kingdom/marine-management-organisation/)** (`49` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/marine-management-organisation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/marine-management-organisation/feed/)
 - **[Intellectual Property Office](https://www.indexdata.org/united-kingdom/intellectual-property-office/)** (`43` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/intellectual-property-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/intellectual-property-office/feed/)
@@ -146,11 +146,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 4,543)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 4,549)
 
 ### [HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
 
+- `[`UK-GOV-9a8421ac-f677-4512-bcaf-635b45039647-1`]` **[Apply to be joined as, or cease to be, a party to forced marriage protection proceedings: Form FL431](https://www.indexdata.org/apply-to-be-joined-as-or-cease-to-be-a-party-to-forced-marriage-protection-proceedings-form-fl431/)** — `2026-11-17` | `5 Pages`
 - `[`UK-GOV-96579d18-b7c7-4c7c-95a7-24861f3ba298-1`]` **[R Ward v Kier Construction Ltd: 6045259/2025 — R Ward v Kier Construction Ltd: 6045259/2025 - Strike Out](https://www.indexdata.org/r-ward-v-kier-construction-ltd-6045259-2025-r-ward-v-kier-construction-ltd-6045259-2025-strike-out/)** — `2026-11-17` | `2 Pages`
 - `[`UK-GOV-8779dc8c-554b-4e01-b4b6-971c89a5e211-1`]` **[Apply for a forced marriage protection order: Form FL401A](https://www.indexdata.org/apply-for-a-forced-marriage-protection-order-form-fl401a/)** — `2026-11-17` | `9 Pages`
 - `[`UK-GOV-6b1687bb-b0c9-4a56-b656-43c194b39da2-1`]` **[Mr G Williams v ASDA Stores Ltd: &#91;2026&#93; EAT 178](https://www.indexdata.org/mr-g-williams-v-asda-stores-ltd-2026-eat-178/)** — `2026-11-17` | `9 Pages`
@@ -496,8 +497,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-govern
 - `[`UKSI-2026-521`]` **[The Biodiversity Beyond National Jurisdiction Act 2026 (Meaning of “Digital Sequence Information”) Regulations 2026](https://www.indexdata.org/the-biodiversity-beyond-national-jurisdiction-act-2026-meaning-of-digital-sequence-information-regulations-2026/)** — `2026-05-14` | `2 Pages`
 - `[`UKSI-2026-515`]` **[The Parochial Fees Order 2026](https://www.indexdata.org/the-parochial-fees-order-2026/)** — `2026-05-13` | `8 Pages`
 - `[`UKSI-2026-513`]` **[The Infrastructure Planning (Fees) (Amendment) Regulations 2026](https://www.indexdata.org/the-infrastructure-planning-fees-amendment-regulations-2026/)** — `2026-05-13` | `2 Pages`
-- `[`UKSI-2026-520`]` **[The Licensing Act 2003 (FIFA World Cup Licensing Hours) Order 2026](https://www.indexdata.org/the-licensing-act-2003-fifa-world-cup-licensing-hours-order-2026/)** — `2026-05-12` | `4 Pages`
-- `[`UKSI-2026-510`]` **[The Single Source Contract (Amendment) Regulations 2026](https://www.indexdata.org/the-single-source-contract-amendment-regulations-2026/)** — `2026-05-11` | `4 Pages`
 
 ### [Traffic Commissioners for Great Britain](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/) | [RSS Feed](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/feed/)
@@ -744,7 +743,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/ministry-
 - `[`UKSI-2026-571`]` **[The Housing Health and Safety Rating System (England) (Amendment) Regulations 2026](https://www.indexdata.org/the-housing-health-and-safety-rating-system-england-amendment-regulations-2026/)** — `2026-06-01` | `8 Pages`
 - `[`UKSI-2026-549`]` **[The Planning and Infrastructure Act 2025 (Commencement No. 3 and Transitional Provisions) Regulations 2026](https://www.indexdata.org/the-planning-and-infrastructure-act-2025-commencement-no-3-and-transitional-provisions-regulations-2026/)** — `2026-05-20` | `4 Pages`
 - `[`UKSI-2026-517`]` **[The Combined Authorities (Overview and Scrutiny Committees, Access to Information and Audit Committees) (Amendment) Order 2026](https://www.indexdata.org/the-combined-authorities-overview-and-scrutiny-committees-access-to-information-and-audit-committees-amendment-order-2026/)** — `2026-05-14` | `2 Pages`
-- `[`UKSI-2026-509`]` **[The Building Safety (Responsible Actors Scheme and Prohibitions) (Amendment) Regulations 2026](https://www.indexdata.org/the-building-safety-responsible-actors-scheme-and-prohibitions-amendment-regulations-2026/)** — `2026-05-11` | `8 Pages`
 
 ### [HM Treasury](https://www.indexdata.org/united-kingdom/hm-treasury/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-treasury/](https://www.indexdata.org/united-kingdom/hm-treasury/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-treasury/feed/)
@@ -1062,7 +1060,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 - `[`UKSI-2026-551`]` **[The Children’s Wellbeing and Schools Act 2026 (Commencement No. 1) (England) Regulations 2026](https://www.indexdata.org/the-childrens-wellbeing-and-schools-act-2026-commencement-no-1-england-regulations-2026/)** — `2026-05-20` | `2 Pages`
 - `[`UKSI-2026-528`]` **[The School Organisation (Establishment and Discontinuance of Schools) (Amendment) Regulations 2026](https://www.indexdata.org/the-school-organisation-establishment-and-discontinuance-of-schools-amendment-regulations-2026/)** — `2026-05-14` | `16 Pages`
 - `[`UKSI-2026-524`]` **[The Power to Award Degrees etc. (Richmond, The American International University in London, Inc.) Order 2026](https://www.indexdata.org/the-power-to-award-degrees-etc-richmond-the-american-international-university-in-london-inc-order-2026/)** — `2026-05-14` | `2 Pages`
-- `[`UKSI-2026-498`]` **[The Skills and Post-16 Education Act 2022 (Commencement No. 1) Regulations 2026](https://www.indexdata.org/the-skills-and-post-16-education-act-2022-commencement-no-1-regulations-2026/)** — `2026-05-11` | `2 Pages`
 
 ### [Department for Transport](https://www.indexdata.org/united-kingdom/department-for-transport/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-transport/](https://www.indexdata.org/united-kingdom/department-for-transport/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-transport/feed/)
@@ -1118,7 +1115,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 - `[`UKSI-2026-578`]` **[The M27 Motorway (Junctions 4 to 11) (Variable Speed Limits) (Amendment) Regulations 2026](https://www.indexdata.org/the-m27-motorway-junctions-4-to-11-variable-speed-limits-amendment-regulations-2026/)** — `2026-06-02` | `2 Pages`
 - `[`UKSI-2026-563`]` **[The Merchant Shipping (Port State Control) Regulations 2026](https://www.indexdata.org/the-merchant-shipping-port-state-control-regulations-2026/)** — `2026-06-02` | `36 Pages`
 - `[`UKSI-2026-519`]` **[The English Devolution and Community Empowerment Act 2026 (Consequential Amendments and Revocations) (England) Regulations 2026](https://www.indexdata.org/the-english-devolution-and-community-empowerment-act-2026-consequential-amendments-and-revocations-england-regulations-2026/)** — `2026-05-14` | `32 Pages`
-- `[`UKSI-2026-501`]` **[The Goods Vehicles (Testing, Drivers’ Hours and Tachographs etc.) (Amendment) Regulations 2026](https://www.indexdata.org/the-goods-vehicles-testing-drivers-hours-and-tachographs-etc-amendment-regulations-2026/)** — `2026-05-11` | `8 Pages`
 
 ### [Animal and Plant Health Agency](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/feed/)
@@ -1168,6 +1164,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/animal-an
 ### [Home Office](https://www.indexdata.org/united-kingdom/home-office/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/home-office/](https://www.indexdata.org/united-kingdom/home-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/home-office/feed/)
 
+- `[`UK-GOV-a680e1b5-e6ee-4843-8d03-06577844b719-1`]` **[Immigration Enforcement: live facial recognition legal mandate](https://www.indexdata.org/immigration-enforcement-live-facial-recognition-legal-mandate/)** — `2026-11-17` | `17 Pages`
 - `[`UK-GOV-67afd60f-6e39-4a75-bce7-35de8e7cb041-1`]` **[Live facial recognition: equality impact assessment (EIA)](https://www.indexdata.org/live-facial-recognition-equality-impact-assessment-eia/)** — `2026-11-17` | `17 Pages`
 - `[`UKSI-2026-1194`]` **[The Border Security, Asylum and Immigration Act 2025 (Specified Purposes Related to Policing) Regulations 2026](https://www.indexdata.org/the-border-security-asylum-and-immigration-act-2025-specified-purposes-related-to-policing-regulations-2026/)** — `2026-11-10` | `2 Pages`
 - `[`UKSI-2026-1168`]` **[The Registration of Births and Deaths (England and Wales) (Specified Requirements) Regulations 2026](https://www.indexdata.org/the-registration-of-births-and-deaths-england-and-wales-specified-requirements-regulations-2026/)** — `2026-11-04` | `4 Pages`
@@ -1207,7 +1204,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/home-offi
 - `[`UKSI-2026-607`]` **[The Controlled Drugs (Drug Precursors) (Amendment and Revocation) Regulations 2026](https://www.indexdata.org/the-controlled-drugs-drug-precursors-amendment-and-revocation-regulations-2026/)** — `2026-06-08` | `20 Pages`
 - `[`UKSI-2026-597`]` **[The Police (Conduct) (Amendment) Regulations 2026](https://www.indexdata.org/the-police-conduct-amendment-regulations-2026/)** — `2026-06-04` | `4 Pages`
 - `[`UKSI-2026-589`]` **[The Criminal Justice (International Co-operation) Act 1990 (Amendment) Order 2026](https://www.indexdata.org/the-criminal-justice-international-co-operation-act-1990-amendment-order-2026/)** — `2026-06-03` | `4 Pages`
-- `[`UKSI-2026-514`]` **[The Firearms (Variation of Fees) Order 2026](https://www.indexdata.org/the-firearms-variation-of-fees-order-2026/)** — `2026-05-12` | `4 Pages`
 
 ### [HM Government](https://www.indexdata.org/united-kingdom/hm-government/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-government/](https://www.indexdata.org/united-kingdom/hm-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government/feed/)
@@ -1571,6 +1567,22 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/medicines
 - `[`UK-GOV-c12c0d86-9e33-4d6e-9eda-b7ba91b7a787-2`]` **[International Recognition Procedure — Validation checklist form](https://www.indexdata.org/international-recognition-procedure-validation-checklist-form/)** — `2026-11-06` | `2 Pages`
 - `[`UK-GOV-c12c0d86-9e33-4d6e-9eda-b7ba91b7a787-1`]` **[International Recognition Procedure — IRP initial validation checklist](https://www.indexdata.org/international-recognition-procedure-irp-initial-validation-checklist/)** — `2026-11-06` | `2 Pages`
 
+### [HM Prison and Probation Service](https://www.indexdata.org/united-kingdom/hm-prison-and-probation-service/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-prison-and-probation-service/](https://www.indexdata.org/united-kingdom/hm-prison-and-probation-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-prison-and-probation-service/feed/)
+
+- `[`UK-GOV-a3ad97bb-742c-4553-88e1-6860caeadc7a-4`]` **[Feltham YOI: action plan — Feltham B Prison action plan - April 2023](https://www.indexdata.org/feltham-yoi-action-plan-feltham-b-prison-action-plan-april-2023/)** — `2026-11-17` | `14 Pages`
+- `[`UK-GOV-a3ad97bb-742c-4553-88e1-6860caeadc7a-3`]` **[Feltham YOI: action plan — Feltham A Prison action plan - June 2024](https://www.indexdata.org/feltham-yoi-action-plan-feltham-a-prison-action-plan-june-2024/)** — `2026-11-17` | `14 Pages`
+- `[`UK-GOV-a3ad97bb-742c-4553-88e1-6860caeadc7a-2`]` **[Feltham YOI: action plan — HMYOI Feltham A inspection response letter - June 2026](https://www.indexdata.org/feltham-yoi-action-plan-hmyoi-feltham-a-inspection-response-letter-june-2026/)** — `2026-11-17` | `2 Pages`
+- `[`UK-GOV-a3ad97bb-742c-4553-88e1-6860caeadc7a-1`]` **[Feltham YOI: action plan — HMP Feltham B inspection response letter - Nov 2026](https://www.indexdata.org/feltham-yoi-action-plan-hmp-feltham-b-inspection-response-letter-nov-2026/)** — `2026-11-17` | `2 Pages`
+- `[`UK-GOV-fa3765b1-aa0a-4ef7-8a03-b34f24c6ca03-1`]` **[Highpoint Prison: Action plan — HMP Highpoint - action plan - Nov 2026](https://www.indexdata.org/highpoint-prison-action-plan-hmp-highpoint-action-plan-nov-2026/)** — `2026-11-13` | `13 Pages`
+- `[`UK-GOV-a88038b0-ca1c-4c5f-98d5-a450abaf0260-9`]` **[Probation Service public protection inspection action plans — Wales Probation - public protection action plan - Aug 2026](https://www.indexdata.org/probation-service-public-protection-inspection-action-plans-wales-probation-public-protection-action-plan-aug-2026/)** — `2026-11-10` | `7 Pages`
+- `[`UK-GOV-a88038b0-ca1c-4c5f-98d5-a450abaf0260-8`]` **[Probation Service public protection inspection action plans — South West Probation - public protection action plan - March 2026](https://www.indexdata.org/probation-service-public-protection-inspection-action-plans-south-west-probation-public-protection-action-plan-march-2026/)** — `2026-11-10` | `7 Pages`
+- `[`UK-GOV-a88038b0-ca1c-4c5f-98d5-a450abaf0260-7`]` **[Probation Service public protection inspection action plans — South Central Probation - public protection action plan - March 2026](https://www.indexdata.org/probation-service-public-protection-inspection-action-plans-south-central-probation-public-protection-action-plan-march-2026/)** — `2026-11-10` | `10 Pages`
+- `[`UK-GOV-a88038b0-ca1c-4c5f-98d5-a450abaf0260-6`]` **[Probation Service public protection inspection action plans — North East Probation Region DiPP action plan - August 2026](https://www.indexdata.org/probation-service-public-protection-inspection-action-plans-north-east-probation-region-dipp-action-plan-august-2026/)** — `2026-11-10` | `9 Pages`
+- `[`UK-GOV-a88038b0-ca1c-4c5f-98d5-a450abaf0260-5`]` **[Probation Service public protection inspection action plans — National Action plan for HMI Probation dynamic inspection of Public Protection - Nov 2026](https://www.indexdata.org/probation-service-public-protection-inspection-action-plans-national-action-plan-for-hmi-probation-dynamic-inspection-of-public-protection-nov-2026/)** — `2026-11-10` | `14 Pages`
+- `[`UK-GOV-a88038b0-ca1c-4c5f-98d5-a450abaf0260-4`]` **[Probation Service public protection inspection action plans — London Probation region public protection action plan - Aug 2026](https://www.indexdata.org/probation-service-public-protection-inspection-action-plans-london-probation-region-public-protection-action-plan-aug-2026/)** — `2026-11-10` | `9 Pages`
+- `[`UK-GOV-a88038b0-ca1c-4c5f-98d5-a450abaf0260-3`]` **[Probation Service public protection inspection action plans — Kent, Surrey and Sussex Probation - Public protection action plan - Feb 2026](https://www.indexdata.org/probation-service-public-protection-inspection-action-plans-kent-surrey-and-sussex-probation-public-protection-action-plan-feb-2026/)** — `2026-11-10` | `7 Pages`
+
 ### [HM Passport Office](https://www.indexdata.org/united-kingdom/hm-passport-office/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-passport-office/](https://www.indexdata.org/united-kingdom/hm-passport-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-passport-office/feed/)
 
@@ -1627,18 +1639,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/rochdale-
 - `[`UK-DGOV-1ed5d69d-324-8b0ee362-0a1`]` **[Invitation to tender — Jan-Mar 2022 Invitation to Tender (pdf)](https://www.indexdata.org/invitation-to-tender-jan-mar-2022-invitation-to-tender-pdf/)** — `2026-11-05` | `2 Pages`
 - `[`UK-DGOV-1ed5d69d-324-78d5f123-700`]` **[Invitation to tender — Jan-Mar 2019 Invitation to Tender (pdf)](https://www.indexdata.org/invitation-to-tender-jan-mar-2019-invitation-to-tender-pdf/)** — `2026-11-05` | `2 Pages`
 - `[`UK-DGOV-1ed5d69d-324-645c7115-d65`]` **[Invitation to tender — Apr-Jun 2019 Invitation to Tender (pdf)](https://www.indexdata.org/invitation-to-tender-apr-jun-2019-invitation-to-tender-pdf/)** — `2026-11-05` | `2 Pages`
-
-### [HM Prison and Probation Service](https://www.indexdata.org/united-kingdom/hm-prison-and-probation-service/)
-Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-prison-and-probation-service/](https://www.indexdata.org/united-kingdom/hm-prison-and-probation-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-prison-and-probation-service/feed/)
-
-- `[`UK-GOV-fa3765b1-aa0a-4ef7-8a03-b34f24c6ca03-1`]` **[Highpoint Prison: Action plan — HMP Highpoint - action plan - Nov 2026](https://www.indexdata.org/highpoint-prison-action-plan-hmp-highpoint-action-plan-nov-2026/)** — `2026-11-13` | `13 Pages`
-- `[`UK-GOV-a88038b0-ca1c-4c5f-98d5-a450abaf0260-9`]` **[Probation Service public protection inspection action plans — Wales Probation - public protection action plan - Aug 2026](https://www.indexdata.org/probation-service-public-protection-inspection-action-plans-wales-probation-public-protection-action-plan-aug-2026/)** — `2026-11-10` | `7 Pages`
-- `[`UK-GOV-a88038b0-ca1c-4c5f-98d5-a450abaf0260-8`]` **[Probation Service public protection inspection action plans — South West Probation - public protection action plan - March 2026](https://www.indexdata.org/probation-service-public-protection-inspection-action-plans-south-west-probation-public-protection-action-plan-march-2026/)** — `2026-11-10` | `7 Pages`
-- `[`UK-GOV-a88038b0-ca1c-4c5f-98d5-a450abaf0260-7`]` **[Probation Service public protection inspection action plans — South Central Probation - public protection action plan - March 2026](https://www.indexdata.org/probation-service-public-protection-inspection-action-plans-south-central-probation-public-protection-action-plan-march-2026/)** — `2026-11-10` | `10 Pages`
-- `[`UK-GOV-a88038b0-ca1c-4c5f-98d5-a450abaf0260-6`]` **[Probation Service public protection inspection action plans — North East Probation Region DiPP action plan - August 2026](https://www.indexdata.org/probation-service-public-protection-inspection-action-plans-north-east-probation-region-dipp-action-plan-august-2026/)** — `2026-11-10` | `9 Pages`
-- `[`UK-GOV-a88038b0-ca1c-4c5f-98d5-a450abaf0260-5`]` **[Probation Service public protection inspection action plans — National Action plan for HMI Probation dynamic inspection of Public Protection - Nov 2026](https://www.indexdata.org/probation-service-public-protection-inspection-action-plans-national-action-plan-for-hmi-probation-dynamic-inspection-of-public-protection-nov-2026/)** — `2026-11-10` | `14 Pages`
-- `[`UK-GOV-a88038b0-ca1c-4c5f-98d5-a450abaf0260-4`]` **[Probation Service public protection inspection action plans — London Probation region public protection action plan - Aug 2026](https://www.indexdata.org/probation-service-public-protection-inspection-action-plans-london-probation-region-public-protection-action-plan-aug-2026/)** — `2026-11-10` | `9 Pages`
-- `[`UK-GOV-a88038b0-ca1c-4c5f-98d5-a450abaf0260-3`]` **[Probation Service public protection inspection action plans — Kent, Surrey and Sussex Probation - Public protection action plan - Feb 2026](https://www.indexdata.org/probation-service-public-protection-inspection-action-plans-kent-surrey-and-sussex-probation-public-protection-action-plan-feb-2026/)** — `2026-11-10` | `7 Pages`
 
 ### [UK Visas and Immigration](https://www.indexdata.org/united-kingdom/uk-visas-and-immigration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/uk-visas-and-immigration/](https://www.indexdata.org/united-kingdom/uk-visas-and-immigration/) | [RSS Feed](https://www.indexdata.org/united-kingdom/uk-visas-and-immigration/feed/)

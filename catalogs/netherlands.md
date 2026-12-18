@@ -5,14 +5,14 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/netherlands/feed/](https://www.indexdata.org/netherlands/feed/)  
 **Wikidata Sovereign Entity:** [`Q55`](https://www.wikidata.org/wiki/Q55)  
 **Governing Open-Government Framework:** *Auteurswet Art. 11 & Art. 15b / Who / CC0 1.0 / CC BY 4.0*  
-**Total Indexed Dossiers in Netherlands:** `50` across `5` issuing authorities  
-**Last Automated Sync:** `2026-12-18 16:13 UTC`
+**Total Indexed Dossiers in Netherlands:** `51` across `5` issuing authorities  
+**Last Automated Sync:** `2026-12-18 17:19 UTC`
 
 ---
 
 ## Issuing Authorities in Netherlands (5 Authorities)
 
-- **[Centrum Wiskunde & Informatica (CWI)](https://www.indexdata.org/netherlands/centrum-wiskunde-informatica-cwi/)** (`18` dossiers) — [Authority Archive](https://www.indexdata.org/netherlands/centrum-wiskunde-informatica-cwi/) | [RSS Feed](https://www.indexdata.org/netherlands/centrum-wiskunde-informatica-cwi/feed/)
+- **[Centrum Wiskunde & Informatica (CWI)](https://www.indexdata.org/netherlands/centrum-wiskunde-informatica-cwi/)** (`19` dossiers) — [Authority Archive](https://www.indexdata.org/netherlands/centrum-wiskunde-informatica-cwi/) | [RSS Feed](https://www.indexdata.org/netherlands/centrum-wiskunde-informatica-cwi/feed/)
 - **[Royal Netherlands Aerospace Centre (NLR)](https://www.indexdata.org/netherlands/royal-netherlands-aerospace-centre-nlr/)** (`18` dossiers) — [Authority Archive](https://www.indexdata.org/netherlands/royal-netherlands-aerospace-centre-nlr/) | [RSS Feed](https://www.indexdata.org/netherlands/royal-netherlands-aerospace-centre-nlr/feed/)
 - **[Research and Data Centre - Ministry of Justice and Security (WODC)](https://www.indexdata.org/netherlands/research-and-data-centre-ministry-of-justice-and-security-wodc/)** (`12` dossiers) — [Authority Archive](https://www.indexdata.org/netherlands/research-and-data-centre-ministry-of-justice-and-security-wodc/) | [RSS Feed](https://www.indexdata.org/netherlands/research-and-data-centre-ministry-of-justice-and-security-wodc/feed/)
 - **[House of Representatives of the Netherlands (Tweede Kamer)](https://www.indexdata.org/netherlands/house-of-representatives-of-the-netherlands-tweede-kamer/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/netherlands/house-of-representatives-of-the-netherlands-tweede-kamer/) | [RSS Feed](https://www.indexdata.org/netherlands/house-of-representatives-of-the-netherlands-tweede-kamer/feed/)
@@ -20,7 +20,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–50 of 50)
+## Indexed Statutory & Regulatory Dossiers (Records 1–51 of 51)
 
 ### [Centrum Wiskunde & Informatica (CWI)](https://www.indexdata.org/netherlands/centrum-wiskunde-informatica-cwi/)
 Canonical Authority Archive: [https://www.indexdata.org/netherlands/centrum-wiskunde-informatica-cwi/](https://www.indexdata.org/netherlands/centrum-wiskunde-informatica-cwi/) | [RSS Feed](https://www.indexdata.org/netherlands/centrum-wiskunde-informatica-cwi/feed/)
@@ -42,6 +42,7 @@ Canonical Authority Archive: [https://www.indexdata.org/netherlands/centrum-wisk
 - `[`NL-CWI-36768`]` **[QuantumBoost: A lazy, yet fast, quantum algorithm for learning with weak hypotheses](https://www.indexdata.org/quantumboost-a-lazy-yet-fast-quantum-algorithm-for-learning-with-weak-hypotheses/)** — `2025-10-06` | `22 Pages`
 - `[`NL-CWI-36770`]` **[Getting almost all the bits from a quantum random access code](https://www.indexdata.org/getting-almost-all-the-bits-from-a-quantum-random-access-code/)** — `2025-06-02` | `14 Pages`
 - `[`NL-CWI-35171`]` **[Breaking XOR arbiter PUFs with chosen challenge attack](https://www.indexdata.org/breaking-xor-arbiter-pufs-with-chosen-challenge-attack/)** — `2025-04-26` | `20 Pages`
+- `[`NL-CWI-35232`]` **[Stronger Security for Blind Signatures with Attributes](https://www.indexdata.org/stronger-security-for-blind-signatures-with-attributes/)** — `2025-02-05` | `23 Pages`
 - `[`NL-CWI-10878`]` **[CWI. Probability, Networks and Algorithms &#91;PNA&#93;](https://www.indexdata.org/cwi-probability-networks-and-algorithms-pna/)** — `2006-01-01` | `14 Pages`
 
 ### [Royal Netherlands Aerospace Centre (NLR)](https://www.indexdata.org/netherlands/royal-netherlands-aerospace-centre-nlr/)

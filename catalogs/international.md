@@ -4,9 +4,9 @@
 **Canonical Jurisdiction Archive Hub:** [https://www.indexdata.org/international/](https://www.indexdata.org/international/)  
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/international/feed/](https://www.indexdata.org/international/feed/)  
 **Governing Open-Government Framework:** *WB OA Policy / CC BY 3.0 IGO & CC BY 4.0*  
-**Total Indexed Dossiers in International:** `1,768` across `30` issuing authorities  
+**Total Indexed Dossiers in International:** `1,770` across `30` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](international-part-2.md)  
-**Last Automated Sync:** `2026-12-18 16:13 UTC`
+**Last Automated Sync:** `2026-12-18 17:19 UTC`
 
 ---
 
@@ -17,7 +17,7 @@
 - **[Food and Agriculture Organization (FAO)](https://www.indexdata.org/international/food-and-agriculture-organization-fao/)** (`290` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao/feed/) | [Wikidata `Q82151`](https://www.wikidata.org/wiki/Q82151)
 - **[European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)** (`156` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/) | [Wikidata `Q899683`](https://www.wikidata.org/wiki/Q899683)
 - **[European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/)** (`137` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/feed/) | [Wikidata `Q806640`](https://www.wikidata.org/wiki/Q806640)
-- **[Organisation for Economic Co-operation and Development (OECD)](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/)** (`118` dossiers) — [Authority Archive](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/) | [RSS Feed](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/feed/) | [Wikidata `Q41550`](https://www.wikidata.org/wiki/Q41550)
+- **[Organisation for Economic Co-operation and Development (OECD)](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/)** (`120` dossiers) — [Authority Archive](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/) | [RSS Feed](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/feed/) | [Wikidata `Q41550`](https://www.wikidata.org/wiki/Q41550)
 - **[European Insurance and Occupational Pensions Authority (EIOPA)](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/)** (`94` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/) | [RSS Feed](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/feed/) | [Wikidata `Q1377613`](https://www.wikidata.org/wiki/Q1377613)
 - **[European Court of Auditors (ECA)](https://www.indexdata.org/international/european-court-of-auditors-eca/)** (`87` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-court-of-auditors-eca/) | [RSS Feed](https://www.indexdata.org/international/european-court-of-auditors-eca/feed/) | [Wikidata `Q8919`](https://www.wikidata.org/wiki/Q8919)
 - **[European Central Bank (ECB)](https://www.indexdata.org/international/european-central-bank-ecb/)** (`53` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-central-bank-ecb/) | [RSS Feed](https://www.indexdata.org/international/european-central-bank-ecb/feed/) | [Wikidata `Q8901`](https://www.wikidata.org/wiki/Q8901)
@@ -45,7 +45,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 1,768)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 1,770)
 
 ### [European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-securities-and-markets-authority-esma/](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/)
@@ -948,8 +948,6 @@ Canonical Authority Archive: [https://www.indexdata.org/international/world-bank
 - `[`WB-RES00198`]` **[Disclosable Restructuring Paper - Sustainable Rural Economy Program - P174002](https://www.indexdata.org/disclosable-restructuring-paper-sustainable-rural-economy-program-p174002/)** — `2025-03-11` | `26 Pages`
 - `[`WB-PIDDA00160`]` **[Appraisal Program Information Document (PID)](https://www.indexdata.org/appraisal-program-information-document-pid/)** — `2025-03-11` | `8 Pages`
 - `[`WB-ISR03501`]` **[Disclosable Version of the ISR - Karnataka Sustainable Rural Water Supply Program - P179039 - Sequence No : 6](https://www.indexdata.org/disclosable-version-of-the-isr-karnataka-sustainable-rural-water-supply-program-p179039-sequence-no-6/)** — `2025-03-11` | `14 Pages`
-- `[`WB-ISR03423`]` **[Disclosable Version of the ISR - Supporting the Federal Policy for Enhancing Foundational Literacy - P505179 - Sequence No : 1](https://www.indexdata.org/disclosable-version-of-the-isr-supporting-the-federal-policy-for-enhancing-foundational-literacy-p505179-sequence-no-1/)** — `2025-03-11` | `19 Pages`
-- `[`WB-ISR03052`]` **[Disclosable Version of the ISR - Southern Waterway Corridors and Logistics Development Project - P169954 - Sequence No : 2](https://www.indexdata.org/disclosable-version-of-the-isr-southern-waterway-corridors-and-logistics-development-project-p169954-sequence-no-2/)** — `2025-03-11` | `9 Pages`
 
 ### [European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/feed/)
@@ -1089,8 +1087,10 @@ Canonical Authority Archive: [https://www.indexdata.org/international/european-c
 ### [Organisation for Economic Co-operation and Development (OECD)](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/)
 Canonical Authority Archive: [https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/) | [RSS Feed](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/feed/)
 
+- `[`OECD-AI-23440`]` **[Student_Agency_in_the_Age_of_AI_GPAI-associated report](https://www.indexdata.org/student_agency_in_the_age_of_ai_gpai-associated-report/)** — `2026-12-18` | `40 Pages`
 - `[`OECD-PUB-E51F4C90-EN`]` **[Shifting international investment positions globally: A stock-take](https://www.indexdata.org/shifting-international-investment-positions-globally-a-stock-take/)** — `2026-12-16` | `24 Pages`
 - `[`OECD-PUB-D306D329-EN`]` **[The Implications of Select EU Regulations for Manufacturing SMEs in Sweden: Towards Sustainability and Competitiveness](https://www.indexdata.org/the-implications-of-select-eu-regulations-for-manufacturing-smes-in-sweden-towards-sustainability-and-competitiveness/)** — `2026-12-15` | `107 Pages`
+- `[`OECD-AI-23437`]` **[Student_Agency_in_the_Age_of_AI_GPAI-associated report](https://www.indexdata.org/student_agency_in_the_age_of_ai_gpai-associated-report-2/)** — `2026-12-15` | `40 Pages`
 - `[`OECD-PUB-BE2902E0-EN`]` **[Balanced regional development and national competitiveness: The case of Korea](https://www.indexdata.org/balanced-regional-development-and-national-competitiveness-the-case-of-korea/)** — `2026-12-10` | `55 Pages`
 - `[`OECD-PUB-CDAB7F59-EN`]` **[Global Landscape of Extended Producer Responsibility: Policies, Progress, Practice](https://www.indexdata.org/global-landscape-of-extended-producer-responsibility-policies-progress-practice/)** — `2026-12-06` | `79 Pages`
 - `[`OECD-PUB-A8A96038-EN`]` **[Revenue Statistics 2026: Convergence of Tax Revenues](https://www.indexdata.org/revenue-statistics-2026-convergence-of-tax-revenues/)** — `2026-12-06` | `382 Pages`
