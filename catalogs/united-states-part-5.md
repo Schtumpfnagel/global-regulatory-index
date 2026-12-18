@@ -5,13 +5,13 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,573` across `266` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,574` across `267` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | **[Part 5 (Current)]** | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md) | [Part 12](united-states-part-12.md)  
-**Last Automated Sync:** `2026-12-18 18:40 UTC`
+**Last Automated Sync:** `2026-12-18 19:34 UTC`
 
 ---
 
-## Issuing Authorities in United States (266 Authorities)
+## Issuing Authorities in United States (267 Authorities)
 
 - **[Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)** (`3,486` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
 - **[Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)** (`1,892` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
@@ -274,6 +274,7 @@
 - **[Parole Commission](https://www.indexdata.org/united-states/parole-commission/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/parole-commission/) | [RSS Feed](https://www.indexdata.org/united-states/parole-commission/feed/)
 - **[Procurement and Property Management, Office of](https://www.indexdata.org/united-states/procurement-and-property-management-office-of/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/procurement-and-property-management-office-of/) | [RSS Feed](https://www.indexdata.org/united-states/procurement-and-property-management-office-of/feed/)
 - **[Reclamation Bureau](https://www.indexdata.org/united-states/reclamation-bureau/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/reclamation-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/reclamation-bureau/feed/)
+- **[Social Security Administration (SSA)](https://www.indexdata.org/united-states/social-security-administration-ssa/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/social-security-administration-ssa/) | [RSS Feed](https://www.indexdata.org/united-states/social-security-administration-ssa/feed/)
 - **[U.S. Census Bureau](https://www.indexdata.org/united-states/u-s-census-bureau/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-census-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-census-bureau/feed/)
 - **[U.S. General Services Administration (GSA)](https://www.indexdata.org/united-states/u-s-general-services-administration-gsa/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-general-services-administration-gsa/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-general-services-administration-gsa/feed/)
 - **[U.S. Small Business Administration (SBA)](https://www.indexdata.org/united-states/u-s-small-business-administration-sba/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-small-business-administration-sba/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-small-business-administration-sba/feed/)
@@ -282,7 +283,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 6,001–7,500 of 16,573)
+## Indexed Statutory & Regulatory Dossiers (Records 6,001–7,500 of 16,574)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
@@ -640,6 +641,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-av
 ### [Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/environmental-protection-agency/](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
 
+- `[`2025-22594`]` **[Air Plan Disapproval; Ohio; E-Check Attestation Provisions](https://www.indexdata.org/air-plan-disapproval-ohio-e-check-attestation-provisions/)** — `2025-12-11` | `4 Pages`
 - `[`2025-22584`]` **[Air Plan Approval; California; South Coast Air Quality Management District](https://www.indexdata.org/air-plan-approval-california-south-coast-air-quality-management-district/)** — `2025-12-11` | `2 Pages`
 - `[`2025-22582`]` **[Approval of Air Quality Implementation Plans; Arizona; Arizona Department of Environmental Quality; Stationary Source Permits; West Pinal County; PM10](https://www.indexdata.org/approval-of-air-quality-implementation-plans-arizona-arizona-department-of-environmental-quality-stationary-source-permits-west-pinal-county-pm10/)** — `2025-12-11` | `3 Pages`
 - `[`2025-22564`]` **[Air Plan Approval; Tennessee; Second Period Regional Haze Plan](https://www.indexdata.org/air-plan-approval-tennessee-second-period-regional-haze-plan/)** — `2025-12-11` | `3 Pages`
@@ -1306,7 +1308,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-ra
 - `[`2025-12170`]` **[Administrative Updates to the Grade Crossing Safety Regulations](https://www.indexdata.org/administrative-updates-to-the-grade-crossing-safety-regulations/)** — `2025-07-01` | `3 Pages`
 - `[`2025-12169`]` **[Repealing Certain Bridge Load Capacity Evaluation Requirements](https://www.indexdata.org/repealing-certain-bridge-load-capacity-evaluation-requirements-2/)** — `2025-07-01` | `3 Pages`
 - `[`2025-12168`]` **[Amendments to Brake System Maintenance and Inspection Requirements](https://www.indexdata.org/amendments-to-brake-system-maintenance-and-inspection-requirements-2/)** — `2025-07-01` | `7 Pages`
-- `[`2025-12167`]` **[Qualification and Certification of Locomotive Engineers and Conductors: Incorporation of Longstanding C3RS Waivers](https://www.indexdata.org/qualification-and-certification-of-locomotive-engineers-and-conductors-incorporation-of-longstanding-c3rs-waivers-2/)** — `2025-07-01` | `9 Pages`
 
 ### [Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/fish-and-wildlife-service/](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)

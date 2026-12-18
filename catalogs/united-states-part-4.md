@@ -5,13 +5,13 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,573` across `266` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,574` across `267` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | **[Part 4 (Current)]** | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md) | [Part 12](united-states-part-12.md)  
-**Last Automated Sync:** `2026-12-18 18:40 UTC`
+**Last Automated Sync:** `2026-12-18 19:34 UTC`
 
 ---
 
-## Issuing Authorities in United States (266 Authorities)
+## Issuing Authorities in United States (267 Authorities)
 
 - **[Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)** (`3,486` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
 - **[Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)** (`1,892` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
@@ -274,6 +274,7 @@
 - **[Parole Commission](https://www.indexdata.org/united-states/parole-commission/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/parole-commission/) | [RSS Feed](https://www.indexdata.org/united-states/parole-commission/feed/)
 - **[Procurement and Property Management, Office of](https://www.indexdata.org/united-states/procurement-and-property-management-office-of/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/procurement-and-property-management-office-of/) | [RSS Feed](https://www.indexdata.org/united-states/procurement-and-property-management-office-of/feed/)
 - **[Reclamation Bureau](https://www.indexdata.org/united-states/reclamation-bureau/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/reclamation-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/reclamation-bureau/feed/)
+- **[Social Security Administration (SSA)](https://www.indexdata.org/united-states/social-security-administration-ssa/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/social-security-administration-ssa/) | [RSS Feed](https://www.indexdata.org/united-states/social-security-administration-ssa/feed/)
 - **[U.S. Census Bureau](https://www.indexdata.org/united-states/u-s-census-bureau/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-census-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-census-bureau/feed/)
 - **[U.S. General Services Administration (GSA)](https://www.indexdata.org/united-states/u-s-general-services-administration-gsa/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-general-services-administration-gsa/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-general-services-administration-gsa/feed/)
 - **[U.S. Small Business Administration (SBA)](https://www.indexdata.org/united-states/u-s-small-business-administration-sba/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-small-business-administration-sba/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-small-business-administration-sba/feed/)
@@ -282,7 +283,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 4,501–6,000 of 16,573)
+## Indexed Statutory & Regulatory Dossiers (Records 4,501–6,000 of 16,574)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
@@ -859,7 +860,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/environmen
 - `[`2025-22610`]` **[Air Plan Approval; New Hampshire; Single Source VOC RACT Order for Hutchinson Sealing Systems](https://www.indexdata.org/air-plan-approval-new-hampshire-single-source-voc-ract-order-for-hutchinson-sealing-systems-2/)** — `2025-12-11` | `3 Pages`
 - `[`2025-22607`]` **[Air Plan Approval; Michigan; Moderate Attainment Plan Elements for the Allegan County, Berrien County, and Muskegon County Areas for the 2015 Ozone Standard](https://www.indexdata.org/air-plan-approval-michigan-moderate-attainment-plan-elements-for-the-allegan-county-berrien-county-and-muskegon-county-areas-for-the-2015-ozone-standard-2/)** — `2025-12-11` | `7 Pages`
 - `[`2025-22595`]` **[Air Plan Approval; Connecticut; Plan Submittals for the 2008 Ozone National Ambient Air Quality Standard](https://www.indexdata.org/air-plan-approval-connecticut-plan-submittals-for-the-2008-ozone-national-ambient-air-quality-standard/)** — `2025-12-11` | `2 Pages`
-- `[`2025-22594`]` **[Air Plan Disapproval; Ohio; E-Check Attestation Provisions](https://www.indexdata.org/air-plan-disapproval-ohio-e-check-attestation-provisions/)** — `2025-12-11` | `4 Pages`
 
 ### [National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
@@ -1259,6 +1259,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/food-and-d
 ### [Agricultural Marketing Service](https://www.indexdata.org/united-states/agricultural-marketing-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/agricultural-marketing-service/](https://www.indexdata.org/united-states/agricultural-marketing-service/) | [RSS Feed](https://www.indexdata.org/united-states/agricultural-marketing-service/feed/)
 
+- `[`2026-08335`]` **[Oranges and Grapefruit Grown in Lower Rio Grande Valley in Texas; Increased Assessment Rate](https://www.indexdata.org/oranges-and-grapefruit-grown-in-lower-rio-grande-valley-in-texas-increased-assessment-rate/)** — `2026-04-29` | `3 Pages`
 - `[`2026-06891`]` **[Grapes Grown in a Designated Area of Southeastern California; Decreased Assessment Rate](https://www.indexdata.org/grapes-grown-in-a-designated-area-of-southeastern-california-decreased-assessment-rate-2/)** — `2026-04-09` | `3 Pages`
 - `[`2026-06375`]` **[Sweet Onions Grown in the Walla Walla Valley of Southeast Washington and Northeast Oregon; Decreased Assessment Rate](https://www.indexdata.org/sweet-onions-grown-in-the-walla-walla-valley-of-southeast-washington-and-northeast-oregon-decreased-assessment-rate/)** — `2026-04-02` | `3 Pages`
 - `[`2026-06103`]` **[Softwood Lumber Board Assessment Rate Clarification and Changes to Membership](https://www.indexdata.org/softwood-lumber-board-assessment-rate-clarification-and-changes-to-membership-2/)** — `2026-03-30` | `7 Pages`

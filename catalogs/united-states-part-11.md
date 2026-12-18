@@ -5,13 +5,13 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,573` across `266` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,574` across `267` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | **[Part 11 (Current)]** | [Part 12](united-states-part-12.md)  
-**Last Automated Sync:** `2026-12-18 18:40 UTC`
+**Last Automated Sync:** `2026-12-18 19:34 UTC`
 
 ---
 
-## Issuing Authorities in United States (266 Authorities)
+## Issuing Authorities in United States (267 Authorities)
 
 - **[Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)** (`3,486` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
 - **[Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)** (`1,892` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
@@ -274,6 +274,7 @@
 - **[Parole Commission](https://www.indexdata.org/united-states/parole-commission/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/parole-commission/) | [RSS Feed](https://www.indexdata.org/united-states/parole-commission/feed/)
 - **[Procurement and Property Management, Office of](https://www.indexdata.org/united-states/procurement-and-property-management-office-of/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/procurement-and-property-management-office-of/) | [RSS Feed](https://www.indexdata.org/united-states/procurement-and-property-management-office-of/feed/)
 - **[Reclamation Bureau](https://www.indexdata.org/united-states/reclamation-bureau/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/reclamation-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/reclamation-bureau/feed/)
+- **[Social Security Administration (SSA)](https://www.indexdata.org/united-states/social-security-administration-ssa/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/social-security-administration-ssa/) | [RSS Feed](https://www.indexdata.org/united-states/social-security-administration-ssa/feed/)
 - **[U.S. Census Bureau](https://www.indexdata.org/united-states/u-s-census-bureau/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-census-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-census-bureau/feed/)
 - **[U.S. General Services Administration (GSA)](https://www.indexdata.org/united-states/u-s-general-services-administration-gsa/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-general-services-administration-gsa/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-general-services-administration-gsa/feed/)
 - **[U.S. Small Business Administration (SBA)](https://www.indexdata.org/united-states/u-s-small-business-administration-sba/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-small-business-administration-sba/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-small-business-administration-sba/feed/)
@@ -282,11 +283,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 15,001–16,500 of 16,573)
+## Indexed Statutory & Regulatory Dossiers (Records 15,001–16,500 of 16,574)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
 
+- `[`2023-20615`]` **[Airspace Designations; Incorporation by Reference Amendments](https://www.indexdata.org/airspace-designations-incorporation-by-reference-amendments-3/)** — `2023-09-26` | `11 Pages`
 - `[`2023-20531`]` **[Mitigation Methods for Launch Vehicle Upper Stages on the Creation of Orbital Debris](https://www.indexdata.org/mitigation-methods-for-launch-vehicle-upper-stages-on-the-creation-of-orbital-debris/)** — `2023-09-26` | `31 Pages`
 - `[`2023-20508`]` **[Airworthiness Directives; Airbus SAS Airplanes](https://www.indexdata.org/airworthiness-directives-airbus-sas-airplanes-303/)** — `2023-09-26` | `3 Pages`
 - `[`2023-20672`]` **[Airworthiness Directives; Rolls-Royce Deutschland Ltd & Co KG Engines](https://www.indexdata.org/airworthiness-directives-rolls-royce-deutschland-ltd-co-kg-engines-53/)** — `2023-09-25` | `3 Pages`
@@ -1273,37 +1275,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/fish-and-w
 - `[`2023-11653`]` **[Exhibition of Migratory Birds and Eagles](https://www.indexdata.org/exhibition-of-migratory-birds-and-eagles/)** — `2023-06-01` | `3 Pages`
 - `[`2023-11652`]` **[Regulatory Authorizations for Migratory Bird and Eagle Possession by the General Public, Educators, and Government Agencies](https://www.indexdata.org/regulatory-authorizations-for-migratory-bird-and-eagle-possession-by-the-general-public-educators-and-government-agencies-2/)** — `2023-06-01` | `13 Pages`
 
-### [Energy Department](https://www.indexdata.org/united-states/energy-department/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/energy-department/](https://www.indexdata.org/united-states/energy-department/) | [RSS Feed](https://www.indexdata.org/united-states/energy-department/feed/)
-
-- `[`2023-19999`]` **[Energy Conservation Program: Test Procedure for Commercial Refrigerators, Refrigerator-Freezers, and Freezers](https://www.indexdata.org/energy-conservation-program-test-procedure-for-commercial-refrigerators-refrigerator-freezers-and-freezers/)** — `2023-09-26` | `79 Pages`
-- `[`2023-20628`]` **[Energy Conservation Program: Energy Conservation Standards for Automatic Commercial Ice Makers](https://www.indexdata.org/energy-conservation-program-energy-conservation-standards-for-automatic-commercial-ice-makers-2/)** — `2023-09-25` | `8 Pages`
-- `[`2023-19908`]` **[Energy Conservation Program: Energy Conservation Standards for Commercial Packaged Boilers](https://www.indexdata.org/energy-conservation-program-energy-conservation-standards-for-commercial-packaged-boilers/)** — `2023-09-19` | `3 Pages`
-- `[`2023-17583`]` **[Energy Conservation Program: Energy Conservation Standards for Walk-In Coolers and Freezers](https://www.indexdata.org/energy-conservation-program-energy-conservation-standards-for-walk-in-coolers-and-freezers-3/)** — `2023-09-05` | `120 Pages`
-- `[`2023-18860`]` **[Energy Conservation Program: Energy Conservation Standards for Air Cleaners](https://www.indexdata.org/energy-conservation-program-energy-conservation-standards-for-air-cleaners/)** — `2023-08-31` | `7 Pages`
-- `[`2023-18850`]` **[Energy Conservation Program: Energy Conservation Standards for Consumer Boilers](https://www.indexdata.org/energy-conservation-program-energy-conservation-standards-for-consumer-boilers-2/)** — `2023-08-31` | `2 Pages`
-- `[`2023-18529`]` **[Energy Conservation Program: Test Procedure for Room Air Conditioners](https://www.indexdata.org/energy-conservation-program-test-procedure-for-room-air-conditioners/)** — `2023-08-30` | `2 Pages`
-- `[`2023-18082`]` **[Chronic Beryllium Disease Prevention Program](https://www.indexdata.org/chronic-beryllium-disease-prevention-program/)** — `2023-08-23` | `6 Pages`
-- `[`2023-17955`]` **[Coordination of Federal Authorizations for Electric Transmission Facilities](https://www.indexdata.org/coordination-of-federal-authorizations-for-electric-transmission-facilities-2/)** — `2023-08-22` | `2 Pages`
-- `[`2023-15857`]` **[Energy Conservation Program: Test Procedures for Air-Cooled, Evaporatively-Cooled, and Water-Cooled Commercial Package Air Conditioners and Heat Pumps](https://www.indexdata.org/energy-conservation-program-test-procedures-for-air-cooled-evaporatively-cooled-and-water-cooled-commercial-package-air-conditioners-and-heat-pumps/)** — `2023-08-17` | `67 Pages`
-- `[`2023-17283`]` **[Coordination of Federal Authorizations for Electric Transmission Facilities](https://www.indexdata.org/coordination-of-federal-authorizations-for-electric-transmission-facilities-3/)** — `2023-08-16` | `30 Pages`
-- `[`2023-16476`]` **[Energy Conservation Program: Energy Conservation Standards for Consumer Boilers](https://www.indexdata.org/energy-conservation-program-energy-conservation-standards-for-consumer-boilers-3/)** — `2023-08-14` | `90 Pages`
-- `[`2023-15712`]` **[Energy Conservation Program: Test Procedure for Fans and Blowers](https://www.indexdata.org/energy-conservation-program-test-procedure-for-fans-and-blowers/)** — `2023-08-08` | `7 Pages`
-- `[`2023-16475`]` **[Energy Conservation Program: Energy Conservation Standards for Consumer Conventional Cooking Products](https://www.indexdata.org/energy-conservation-program-energy-conservation-standards-for-consumer-conventional-cooking-products-5/)** — `2023-08-02` | `13 Pages`
-- `[`2023-15306`]` **[Energy Conservation Program: Energy Conservation Standards for Consumer Water Heaters](https://www.indexdata.org/energy-conservation-program-energy-conservation-standards-for-consumer-water-heaters-4/)** — `2023-07-28` | `120 Pages`
-- `[`2023-15725`]` **[Energy Conservation Program: Test Procedure for Dishwashers](https://www.indexdata.org/energy-conservation-program-test-procedure-for-dishwashers/)** — `2023-07-27` | `8 Pages`
-- `[`2023-14543`]` **[Unified Agenda of Federal Regulatory and Deregulatory Actions](https://www.indexdata.org/unified-agenda-of-federal-regulatory-and-deregulatory-actions-13/)** — `2023-07-27` | `4 Pages`
-- `[`2023-14980`]` **[Energy Conservation Program: Test Procedure for Dehumidifiers](https://www.indexdata.org/energy-conservation-program-test-procedure-for-dehumidifiers/)** — `2023-07-26` | `21 Pages`
-- `[`2023-12461`]` **[Organizational Changes in Certain Department of Energy Health, Safety, and Security Regulations](https://www.indexdata.org/organizational-changes-in-certain-department-of-energy-health-safety-and-security-regulations/)** — `2023-06-26` | `7 Pages`
-- `[`2023-12957`]` **[Energy Conservation Program: Energy Conservation Standards for Ceiling Fans](https://www.indexdata.org/energy-conservation-program-energy-conservation-standards-for-ceiling-fans/)** — `2023-06-22` | `82 Pages`
-- `[`2023-11429`]` **[Energy Conservation Program: Test Procedure for Consumer Water Heaters and Residential-Duty Commercial Water Heaters](https://www.indexdata.org/energy-conservation-program-test-procedure-for-consumer-water-heaters-and-residential-duty-commercial-water-heaters/)** — `2023-06-21` | `89 Pages`
-- `[`2023-12958`]` **[Energy Conservation Program: Energy Conservation Standards for Microwave Ovens](https://www.indexdata.org/energy-conservation-program-energy-conservation-standards-for-microwave-ovens/)** — `2023-06-20` | `49 Pages`
-- `[`2023-11782`]` **[Energy Conservation Program: Test Procedure for Portable Electric Spas](https://www.indexdata.org/energy-conservation-program-test-procedure-for-portable-electric-spas/)** — `2023-06-13` | `30 Pages`
-- `[`2023-11341`]` **[Energy Conservation Program: Test Procedure for Commercial Warm Air Furnaces](https://www.indexdata.org/energy-conservation-program-test-procedure-for-commercial-warm-air-furnaces/)** — `2023-06-02` | `20 Pages`
-- `[`2023-10859`]` **[Energy Conservation Program: Energy Conservation Standards for Computer Room Air Conditioners](https://www.indexdata.org/energy-conservation-program-energy-conservation-standards-for-computer-room-air-conditioners/)** — `2023-06-02` | `37 Pages`
-- `[`2023-10181`]` **[Energy Conservation Program: Energy Conservation Standards for Air Cooled, Three-Phase, Small Commercial Air Conditioners and Heat Pumps With a Cooling Capacity of Less Than 65,000 Btu/h and Air-Cooled, Three-Phase, Variable Refrigerant Flow Air Conditioners and Heat Pumps With a Cooling Capacity of Less Than 65,000 Btu/h](https://www.indexdata.org/energy-conservation-program-energy-conservation-standards-for-air-cooled-three-phase-small-commercial-air-conditioners-and-heat-pumps-with-a-cooling-capacity-of-less-than-65000-btu-h-and-air-coole/)** — `2023-06-02` | `22 Pages`
-- `[`2023-10019`]` **[Energy Conservation Program: Energy Conservation Standards for Electric Motors](https://www.indexdata.org/energy-conservation-program-energy-conservation-standards-for-electric-motors-2/)** — `2023-06-01` | `87 Pages`
-
 ### [Nuclear Regulatory Commission](https://www.indexdata.org/united-states/nuclear-regulatory-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/nuclear-regulatory-commission/](https://www.indexdata.org/united-states/nuclear-regulatory-commission/) | [RSS Feed](https://www.indexdata.org/united-states/nuclear-regulatory-commission/feed/)
 
@@ -1334,6 +1305,36 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/nuclear-re
 - `[`2023-12631`]` **[Draft Regulatory Guide: Damping Values for Seismic Design of Nuclear Power Plants](https://www.indexdata.org/draft-regulatory-guide-damping-values-for-seismic-design-of-nuclear-power-plants/)** — `2023-06-13` | `2 Pages`
 - `[`2023-12589`]` **[Draft Regulatory Guide: Release of Patients Administered Radioactive Material](https://www.indexdata.org/draft-regulatory-guide-release-of-patients-administered-radioactive-material/)** — `2023-06-13` | `2 Pages`
 - `[`2023-11895`]` **[Draft Regulatory Guide: Weather-Related Administrative Controls at Independent Spent Fuel Storage Installations](https://www.indexdata.org/draft-regulatory-guide-weather-related-administrative-controls-at-independent-spent-fuel-storage-installations/)** — `2023-06-05` | `2 Pages`
+
+### [Energy Department](https://www.indexdata.org/united-states/energy-department/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/energy-department/](https://www.indexdata.org/united-states/energy-department/) | [RSS Feed](https://www.indexdata.org/united-states/energy-department/feed/)
+
+- `[`2023-19999`]` **[Energy Conservation Program: Test Procedure for Commercial Refrigerators, Refrigerator-Freezers, and Freezers](https://www.indexdata.org/energy-conservation-program-test-procedure-for-commercial-refrigerators-refrigerator-freezers-and-freezers/)** — `2023-09-26` | `79 Pages`
+- `[`2023-20628`]` **[Energy Conservation Program: Energy Conservation Standards for Automatic Commercial Ice Makers](https://www.indexdata.org/energy-conservation-program-energy-conservation-standards-for-automatic-commercial-ice-makers-2/)** — `2023-09-25` | `8 Pages`
+- `[`2023-19908`]` **[Energy Conservation Program: Energy Conservation Standards for Commercial Packaged Boilers](https://www.indexdata.org/energy-conservation-program-energy-conservation-standards-for-commercial-packaged-boilers/)** — `2023-09-19` | `3 Pages`
+- `[`2023-17583`]` **[Energy Conservation Program: Energy Conservation Standards for Walk-In Coolers and Freezers](https://www.indexdata.org/energy-conservation-program-energy-conservation-standards-for-walk-in-coolers-and-freezers-3/)** — `2023-09-05` | `120 Pages`
+- `[`2023-18860`]` **[Energy Conservation Program: Energy Conservation Standards for Air Cleaners](https://www.indexdata.org/energy-conservation-program-energy-conservation-standards-for-air-cleaners/)** — `2023-08-31` | `7 Pages`
+- `[`2023-18850`]` **[Energy Conservation Program: Energy Conservation Standards for Consumer Boilers](https://www.indexdata.org/energy-conservation-program-energy-conservation-standards-for-consumer-boilers-2/)** — `2023-08-31` | `2 Pages`
+- `[`2023-18529`]` **[Energy Conservation Program: Test Procedure for Room Air Conditioners](https://www.indexdata.org/energy-conservation-program-test-procedure-for-room-air-conditioners/)** — `2023-08-30` | `2 Pages`
+- `[`2023-18082`]` **[Chronic Beryllium Disease Prevention Program](https://www.indexdata.org/chronic-beryllium-disease-prevention-program/)** — `2023-08-23` | `6 Pages`
+- `[`2023-17955`]` **[Coordination of Federal Authorizations for Electric Transmission Facilities](https://www.indexdata.org/coordination-of-federal-authorizations-for-electric-transmission-facilities-2/)** — `2023-08-22` | `2 Pages`
+- `[`2023-15857`]` **[Energy Conservation Program: Test Procedures for Air-Cooled, Evaporatively-Cooled, and Water-Cooled Commercial Package Air Conditioners and Heat Pumps](https://www.indexdata.org/energy-conservation-program-test-procedures-for-air-cooled-evaporatively-cooled-and-water-cooled-commercial-package-air-conditioners-and-heat-pumps/)** — `2023-08-17` | `67 Pages`
+- `[`2023-17283`]` **[Coordination of Federal Authorizations for Electric Transmission Facilities](https://www.indexdata.org/coordination-of-federal-authorizations-for-electric-transmission-facilities-3/)** — `2023-08-16` | `30 Pages`
+- `[`2023-16476`]` **[Energy Conservation Program: Energy Conservation Standards for Consumer Boilers](https://www.indexdata.org/energy-conservation-program-energy-conservation-standards-for-consumer-boilers-3/)** — `2023-08-14` | `90 Pages`
+- `[`2023-15712`]` **[Energy Conservation Program: Test Procedure for Fans and Blowers](https://www.indexdata.org/energy-conservation-program-test-procedure-for-fans-and-blowers/)** — `2023-08-08` | `7 Pages`
+- `[`2023-16475`]` **[Energy Conservation Program: Energy Conservation Standards for Consumer Conventional Cooking Products](https://www.indexdata.org/energy-conservation-program-energy-conservation-standards-for-consumer-conventional-cooking-products-5/)** — `2023-08-02` | `13 Pages`
+- `[`2023-15306`]` **[Energy Conservation Program: Energy Conservation Standards for Consumer Water Heaters](https://www.indexdata.org/energy-conservation-program-energy-conservation-standards-for-consumer-water-heaters-4/)** — `2023-07-28` | `120 Pages`
+- `[`2023-15725`]` **[Energy Conservation Program: Test Procedure for Dishwashers](https://www.indexdata.org/energy-conservation-program-test-procedure-for-dishwashers/)** — `2023-07-27` | `8 Pages`
+- `[`2023-14543`]` **[Unified Agenda of Federal Regulatory and Deregulatory Actions](https://www.indexdata.org/unified-agenda-of-federal-regulatory-and-deregulatory-actions-13/)** — `2023-07-27` | `4 Pages`
+- `[`2023-14980`]` **[Energy Conservation Program: Test Procedure for Dehumidifiers](https://www.indexdata.org/energy-conservation-program-test-procedure-for-dehumidifiers/)** — `2023-07-26` | `21 Pages`
+- `[`2023-12461`]` **[Organizational Changes in Certain Department of Energy Health, Safety, and Security Regulations](https://www.indexdata.org/organizational-changes-in-certain-department-of-energy-health-safety-and-security-regulations/)** — `2023-06-26` | `7 Pages`
+- `[`2023-12957`]` **[Energy Conservation Program: Energy Conservation Standards for Ceiling Fans](https://www.indexdata.org/energy-conservation-program-energy-conservation-standards-for-ceiling-fans/)** — `2023-06-22` | `82 Pages`
+- `[`2023-11429`]` **[Energy Conservation Program: Test Procedure for Consumer Water Heaters and Residential-Duty Commercial Water Heaters](https://www.indexdata.org/energy-conservation-program-test-procedure-for-consumer-water-heaters-and-residential-duty-commercial-water-heaters/)** — `2023-06-21` | `89 Pages`
+- `[`2023-12958`]` **[Energy Conservation Program: Energy Conservation Standards for Microwave Ovens](https://www.indexdata.org/energy-conservation-program-energy-conservation-standards-for-microwave-ovens/)** — `2023-06-20` | `49 Pages`
+- `[`2023-11782`]` **[Energy Conservation Program: Test Procedure for Portable Electric Spas](https://www.indexdata.org/energy-conservation-program-test-procedure-for-portable-electric-spas/)** — `2023-06-13` | `30 Pages`
+- `[`2023-11341`]` **[Energy Conservation Program: Test Procedure for Commercial Warm Air Furnaces](https://www.indexdata.org/energy-conservation-program-test-procedure-for-commercial-warm-air-furnaces/)** — `2023-06-02` | `20 Pages`
+- `[`2023-10859`]` **[Energy Conservation Program: Energy Conservation Standards for Computer Room Air Conditioners](https://www.indexdata.org/energy-conservation-program-energy-conservation-standards-for-computer-room-air-conditioners/)** — `2023-06-02` | `37 Pages`
+- `[`2023-10181`]` **[Energy Conservation Program: Energy Conservation Standards for Air Cooled, Three-Phase, Small Commercial Air Conditioners and Heat Pumps With a Cooling Capacity of Less Than 65,000 Btu/h and Air-Cooled, Three-Phase, Variable Refrigerant Flow Air Conditioners and Heat Pumps With a Cooling Capacity of Less Than 65,000 Btu/h](https://www.indexdata.org/energy-conservation-program-energy-conservation-standards-for-air-cooled-three-phase-small-commercial-air-conditioners-and-heat-pumps-with-a-cooling-capacity-of-less-than-65000-btu-h-and-air-coole/)** — `2023-06-02` | `22 Pages`
 
 ### [Centers for Medicare & Medicaid Services](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/) | [RSS Feed](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/feed/)
