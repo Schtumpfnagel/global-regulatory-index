@@ -5,16 +5,16 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `4,489` across `130` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `4,492` across `130` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-kingdom-part-2.md) | [Part 3](united-kingdom-part-3.md)  
-**Last Automated Sync:** `2026-12-17 23:31 UTC`
+**Last Automated Sync:** `2026-12-18 00:52 UTC`
 
 ---
 
 ## Issuing Authorities in United Kingdom (130 Authorities)
 
 - **[HM Government Legislation](https://www.indexdata.org/united-kingdom/hm-government-legislation/)** (`501` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-government-legislation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government-legislation/feed/)
-- **[HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)** (`450` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
+- **[HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)** (`453` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
 - **[HM Treasury](https://www.indexdata.org/united-kingdom/hm-treasury/)** (`319` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-treasury/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-treasury/feed/)
 - **[Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)** (`284` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
 - **[Ministry of Housing, Communities and Local Government](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/)** (`218` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/feed/)
@@ -146,11 +146,14 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 4,489)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 4,492)
 
 ### [HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
 
+- `[`UK-GOV-ca382a95-3871-4d0e-a573-cdc300be44f1-1`]` **[Apply to vary or discharge a prohibited steps order as an interested person other than the convicted parent: Form C147 — Apply to change or end a prohibited steps order made by the Crown Court: Form C147](https://www.indexdata.org/apply-to-vary-or-discharge-a-prohibited-steps-order-as-an-interested-person-other-than-the-convicted-parent-form-c147-apply-to-change-or-end-a-prohibited-steps-order-made-by-the-crown-court/)** — `2026-12-18` | `21 Pages`
+- `[`UK-GOV-56165586-9584-4d9e-927a-ba548f6f1350-1`]` **[Apply to vary or discharge a prohibited steps order as a convicted parent: Form C146 — Apply to change or end a prohibited steps order as a convicted parent: Form C146](https://www.indexdata.org/apply-to-vary-or-discharge-a-prohibited-steps-order-as-a-convicted-parent-form-c146-apply-to-change-or-end-a-prohibited-steps-order-as-a-convicted-parent-form-c146/)** — `2026-12-18` | `24 Pages`
+- `[`UK-GOV-40565552-7baf-4538-8dc0-73fc0eced292-1`]` **[Apply to review a prohibited steps order for a child: Form C145 — Apply to review a prohibited steps order as a local authority: Form C145](https://www.indexdata.org/apply-to-review-a-prohibited-steps-order-for-a-child-form-c145-apply-to-review-a-prohibited-steps-order-as-a-local-authority-form-c145/)** — `2026-12-18` | `25 Pages`
 - `[`UK-GOV-e301ca63-fb69-4748-8013-9092606c416f-2`]` **[Mr S Razavi v Governing Body of Davison Church of England Secondary School for Girls: 1401324/2022 — Mr S Razavi v Governing Body of Davison Church of England Secondary School for Girls: 1401324/2022 - Reconsideration](https://www.indexdata.org/mr-s-razavi-v-governing-body-of-davison-church-of-england-secondary-school-for-girls-1401324-2022-mr-s-razavi-v-governing-body-of-davison-church-of-england-secondary-school-for-girls-14013/)** — `2026-12-17` | `7 Pages`
 - `[`UK-GOV-e301ca63-fb69-4748-8013-9092606c416f-1`]` **[Mr S Razavi v Governing Body of Davison Church of England Secondary School for Girls: 1401324/2022 — Mr S Razavi v Governing Body of Davison Church of England Secondary School for Girls: 1401324/2022 - Judgment](https://www.indexdata.org/mr-s-razavi-v-governing-body-of-davison-church-of-england-secondary-school-for-girls-1401324-2022-mr-s-razavi-v-governing-body-of-davison-church-of-england-secondary-school-for-girls-14013-2/)** — `2026-12-17` | `2 Pages`
 - `[`UK-GOV-b8e66c8e-1ec5-4a11-b36b-b31352b097d7-2`]` **[L Scholz v Poppys Funeral Ltd: 6016655/2024 — L Scholz v Poppy's Funeral Ltd: 6016655/2024 - Judgment](https://www.indexdata.org/l-scholz-v-poppys-funeral-ltd-6016655-2024-l-scholz-v-poppys-funeral-ltd-6016655-2024-judgment/)** — `2026-12-17` | `2 Pages`
@@ -375,8 +378,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts
 - `[`UK-GOV-8779dc8c-554b-4e01-b4b6-971c89a5e211-1`]` **[Apply for a forced marriage protection order: Form FL401A](https://www.indexdata.org/apply-for-a-forced-marriage-protection-order-form-fl401a/)** — `2026-11-17` | `9 Pages`
 - `[`UK-GOV-6b1687bb-b0c9-4a56-b656-43c194b39da2-1`]` **[Mr G Williams v ASDA Stores Ltd: &#91;2026&#93; EAT 178](https://www.indexdata.org/mr-g-williams-v-asda-stores-ltd-2026-eat-178/)** — `2026-11-17` | `9 Pages`
 - `[`UK-GOV-57b73b30-4d4f-41a3-a505-6eab763ab9b8-1`]` **[Land on the south west side of Church Street, Epsom: BIR/00CN/EIA/2026/0115 — 261113 - PC - CTIL v Aviva Investors Costs Order](https://www.indexdata.org/land-on-the-south-west-side-of-church-street-epsom-bir-00cn-eia-2026-0115-261113-pc-ctil-v-aviva-investors-costs-order/)** — `2026-11-17` | `4 Pages`
-- `[`UK-GOV-1e5c6d94-9200-4a8c-a1d6-f0eff2df8035-2`]` **[Apply for an interim order as part of divorce, dissolution or separation court proceedings: Form D11 — Apply for an interim order as part of divorce, dissolution or separation court proceedings: Form D11 - large print](https://www.indexdata.org/apply-for-an-interim-order-as-part-of-divorce-dissolution-or-separation-court-proceedings-form-d11-apply-for-an-interim-order-as-part-of-divorce-dissolution-or-separation-court-proceeding/)** — `2026-11-17` | `11 Pages`
-- `[`UK-GOV-1e5c6d94-9200-4a8c-a1d6-f0eff2df8035-1`]` **[Apply for an interim order as part of divorce, dissolution or separation court proceedings: Form D11](https://www.indexdata.org/apply-for-an-interim-order-as-part-of-divorce-dissolution-or-separation-court-proceedings-form-d11/)** — `2026-11-17` | `7 Pages`
 
 ### [Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
@@ -1242,7 +1243,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/ministry-
 - `[`UKSI-2026-1242`]` **[The English Devolution and Community Empowerment Act 2026 (Commencement No. 6 and Transitional Provisions and Saving) Regulations 2026](https://www.indexdata.org/the-english-devolution-and-community-empowerment-act-2026-commencement-no-6-and-transitional-provisions-and-saving-regulations-2026/)** — `2026-11-25` | `8 Pages`
 - `[`UKSI-2026-1231`]` **[The Renters’ Rights Act 2025 (Commencement No. 4) Regulations 2026](https://www.indexdata.org/the-renters-rights-act-2025-commencement-no-4-regulations-2026/)** — `2026-11-24` | `12 Pages`
 - `[`UKSI-2026-1239`]` **[The Greater London Authority (Consolidated Council Tax Requirement Procedure) Regulations 2026](https://www.indexdata.org/the-greater-london-authority-consolidated-council-tax-requirement-procedure-regulations-2026/)** — `2026-11-23` | `2 Pages`
-- `[`UKSI-2026-1214`]` **[The Surrey Fire and Rescue Authority (Combination Scheme) Order 2026](https://www.indexdata.org/the-surrey-fire-and-rescue-authority-combination-scheme-order-2026/)** — `2026-11-16` | `12 Pages`
 
 ### [Animal and Plant Health Agency](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/feed/)

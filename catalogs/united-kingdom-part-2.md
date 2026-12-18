@@ -5,16 +5,16 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `4,489` across `130` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `4,492` across `130` issuing authorities  
 **Catalog Volumes:** [Part 1](united-kingdom.md) | **[Part 2 (Current)]** | [Part 3](united-kingdom-part-3.md)  
-**Last Automated Sync:** `2026-12-17 23:31 UTC`
+**Last Automated Sync:** `2026-12-18 00:52 UTC`
 
 ---
 
 ## Issuing Authorities in United Kingdom (130 Authorities)
 
 - **[HM Government Legislation](https://www.indexdata.org/united-kingdom/hm-government-legislation/)** (`501` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-government-legislation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government-legislation/feed/)
-- **[HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)** (`450` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
+- **[HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)** (`453` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
 - **[HM Treasury](https://www.indexdata.org/united-kingdom/hm-treasury/)** (`319` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-treasury/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-treasury/feed/)
 - **[Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)** (`284` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
 - **[Ministry of Housing, Communities and Local Government](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/)** (`218` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/feed/)
@@ -146,11 +146,13 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 4,489)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 4,492)
 
 ### [HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
 
+- `[`UK-GOV-1e5c6d94-9200-4a8c-a1d6-f0eff2df8035-2`]` **[Apply for an interim order as part of divorce, dissolution or separation court proceedings: Form D11 — Apply for an interim order as part of divorce, dissolution or separation court proceedings: Form D11 - large print](https://www.indexdata.org/apply-for-an-interim-order-as-part-of-divorce-dissolution-or-separation-court-proceedings-form-d11-apply-for-an-interim-order-as-part-of-divorce-dissolution-or-separation-court-proceeding/)** — `2026-11-17` | `11 Pages`
+- `[`UK-GOV-1e5c6d94-9200-4a8c-a1d6-f0eff2df8035-1`]` **[Apply for an interim order as part of divorce, dissolution or separation court proceedings: Form D11](https://www.indexdata.org/apply-for-an-interim-order-as-part-of-divorce-dissolution-or-separation-court-proceedings-form-d11/)** — `2026-11-17` | `7 Pages`
 - `[`UK-GOV-efbe2f5f-df2d-4236-8911-d3a5e6dad7f2-1`]` **[6 Beverley Court, Hounslow, TW4 5JJ: LON/00AT/MRA/2026/0085 - Relisted — TW4 5JJ_LON/00AT/MRA/2026/0085_Decision](https://www.indexdata.org/6-beverley-court-hounslow-tw4-5jj-lon-00at-mra-2026-0085-relisted-tw4-5jj_lon-00at-mra-2026-0085_decision/)** — `2026-11-16` | `8 Pages`
 - `[`UK-GOV-e0423b21-2605-4706-a397-b5340f83dbbb-1`]` **[CAM/00KF/LSC/2025/0613 : Richmond House, 67-71 Victoria Avenue, Southend-on-Sea, SS2 6EB (02)](https://www.indexdata.org/cam-00kf-lsc-2025-0613-richmond-house-67-71-victoria-avenue-southend-on-sea-ss2-6eb-02/)** — `2026-11-16` | `7 Pages`
 - `[`UK-GOV-da5afed6-6ae7-4f26-b9b3-28fd527d7815-4`]` **[Ms C Ferlin v La Salle Education Ltd: 2301720/2025 — Ms C Ferlin v La Salle Education Ltd: 2301720/2025 - Rule 22](https://www.indexdata.org/ms-c-ferlin-v-la-salle-education-ltd-2301720-2025-ms-c-ferlin-v-la-salle-education-ltd-2301720-2025-rule-22/)** — `2026-11-16` | `4 Pages`
@@ -505,7 +507,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-govern
 - `[`UKSI-2026-450`]` **[The Greater London Authority Elections (Amendment) Rules 2026](https://www.indexdata.org/the-greater-london-authority-elections-amendment-rules-2026/)** — `2026-04-21` | `4 Pages`
 - `[`UKSI-2026-439`]` **[The Automated Vehicles (Permits for Automated Passenger Services) Regulations 2026](https://www.indexdata.org/the-automated-vehicles-permits-for-automated-passenger-services-regulations-2026/)** — `2026-04-20` | `12 Pages`
 - `[`UKSI-2026-427`]` **[The Charities Acts 1992 and 2011 (Substitution of Sums) Order 2026](https://www.indexdata.org/the-charities-acts-1992-and-2011-substitution-of-sums-order-2026/)** — `2026-04-17` | `8 Pages`
-- `[`UKSI-2026-425`]` **[The Data Protection Act 2018 (Code of Practice on Artificial Intelligence and Automated Decision-Making) Regulations 2026](https://www.indexdata.org/the-data-protection-act-2018-code-of-practice-on-artificial-intelligence-and-automated-decision-making-regulations-2026/)** — `2026-04-16` | `4 Pages`
 
 ### [Traffic Commissioners for Great Britain](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/) | [RSS Feed](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/feed/)
@@ -762,6 +763,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/courts-an
 ### [Ministry of Housing, Communities and Local Government](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/feed/)
 
+- `[`UKSI-2026-1214`]` **[The Surrey Fire and Rescue Authority (Combination Scheme) Order 2026](https://www.indexdata.org/the-surrey-fire-and-rescue-authority-combination-scheme-order-2026/)** — `2026-11-16` | `12 Pages`
 - `[`UK-GOV-710cf7ed-6898-451c-95b4-6f6d808a53fb-9`]` **[Grenfell Tower: community update November 2026 — Grenfell Tower: community update November 2026 - Spanish](https://www.indexdata.org/grenfell-tower-community-update-november-2026-grenfell-tower-community-update-november-2026-spanish/)** — `2026-11-16` | `3 Pages`
 - `[`UK-GOV-710cf7ed-6898-451c-95b4-6f6d808a53fb-8`]` **[Grenfell Tower: community update November 2026 — Grenfell Tower: community update November 2026 - Somali](https://www.indexdata.org/grenfell-tower-community-update-november-2026-grenfell-tower-community-update-november-2026-somali/)** — `2026-11-16` | `3 Pages`
 - `[`UKSI-2026-1196`]` **[The Electrical Safety Standards in the Private Rented Sector and Social Rented Sector (England) (Amendment) Regulations 2026](https://www.indexdata.org/the-electrical-safety-standards-in-the-private-rented-sector-and-social-rented-sector-england-amendment-regulations-2026/)** — `2026-11-13` | `4 Pages`
@@ -1134,7 +1136,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 - `[`UKSI-2026-461`]` **[The Train Driving Licences and Certificates (Amendment) Regulations 2026](https://www.indexdata.org/the-train-driving-licences-and-certificates-amendment-regulations-2026/)** — `2026-04-27` | `4 Pages`
 - `[`UKSI-2026-460`]` **[The Aviation Safety (Amendment) Regulations 2026](https://www.indexdata.org/the-aviation-safety-amendment-regulations-2026/)** — `2026-04-27` | `2 Pages`
 - `[`UKSI-2026-437`]` **[The Automated Vehicles Act 2024 (Commencement No. 2) Regulations 2026](https://www.indexdata.org/the-automated-vehicles-act-2024-commencement-no-2-regulations-2026/)** — `2026-04-20` | `2 Pages`
-- `[`UKSI-2026-430`]` **[The Merchant Shipping (Accident Reporting and Investigation) Regulations 2026](https://www.indexdata.org/the-merchant-shipping-accident-reporting-and-investigation-regulations-2026/)** — `2026-04-16` | `24 Pages`
 
 ### [Home Office](https://www.indexdata.org/united-kingdom/home-office/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/home-office/](https://www.indexdata.org/united-kingdom/home-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/home-office/feed/)
@@ -1180,7 +1181,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/home-offi
 - `[`UKSI-2026-514`]` **[The Firearms (Variation of Fees) Order 2026](https://www.indexdata.org/the-firearms-variation-of-fees-order-2026/)** — `2026-05-12` | `4 Pages`
 - `[`UKSI-2026-500`]` **[The Asylum Seekers (Reception Conditions) (Amendment) Regulations 2026](https://www.indexdata.org/the-asylum-seekers-reception-conditions-amendment-regulations-2026/)** — `2026-05-06` | `2 Pages`
 - `[`UKSI-2026-499`]` **[The Immigration and Asylum (Provision of Accommodation to Failed Asylum-Seekers) (Amendment) Regulations 2026](https://www.indexdata.org/the-immigration-and-asylum-provision-of-accommodation-to-failed-asylum-seekers-amendment-regulations-2026/)** — `2026-05-06` | `2 Pages`
-- `[`UKSI-2026-428`]` **[The Ministry of Defence Police (Vetting) Regulations 2026](https://www.indexdata.org/the-ministry-of-defence-police-vetting-regulations-2026/)** — `2026-04-16` | `24 Pages`
 
 ### [Animal and Plant Health Agency](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/feed/)
