@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,583` across `267` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,585` across `267` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | **[Part 9 (Current)]** | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md) | [Part 12](united-states-part-12.md)  
-**Last Automated Sync:** `2026-12-19 07:02 UTC`
+**Last Automated Sync:** `2026-12-19 08:04 UTC`
 
 ---
 
@@ -17,7 +17,7 @@
 - **[Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)** (`1,892` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,201` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`920` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`575` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`577` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`539` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`319` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
@@ -283,7 +283,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 12,001–13,500 of 16,583)
+## Indexed Statutory & Regulatory Dossiers (Records 12,001–13,500 of 16,585)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
@@ -942,6 +942,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guar
 ### [National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
 
+- `[`2024-11989`]` **[Fisheries Off West Coast States; the Highly Migratory Species Fishery; El Nino Pacific Loggerhead Conservation Area Closure](https://www.indexdata.org/fisheries-off-west-coast-states-the-highly-migratory-species-fishery-el-nino-pacific-loggerhead-conservation-area-closure-2/)** — `2024-05-31` | `2 Pages`
 - `[`2024-11870`]` **[Atlantic Highly Migratory Species; Bluefin Tuna General Category Effort Controls and Related Regulations](https://www.indexdata.org/atlantic-highly-migratory-species-bluefin-tuna-general-category-effort-controls-and-related-regulations/)** — `2024-05-31` | `11 Pages`
 - `[`2024-11767`]` **[Endangered and Threatened Wildlife; 90-Day Finding on a Petition To List the Delaware River Atlantic Sturgeon (Acipenser oxyrinchus oxyrinchus) Population as an Endangered Distinct Population Segment Under the Endangered Species Act](https://www.indexdata.org/endangered-and-threatened-wildlife-90-day-finding-on-a-petition-to-list-the-delaware-river-atlantic-sturgeon-acipenser-oxyrinchus-oxyrinchus-population-as-an-endangered-distinct-population-segment/)** — `2024-05-31` | `7 Pages`
 - `[`2024-11866`]` **[Pacific Halibut Fisheries of the West Coast; 2024 Catch Sharing Plan and Recreational Management Measures; Correction](https://www.indexdata.org/pacific-halibut-fisheries-of-the-west-coast-2024-catch-sharing-plan-and-recreational-management-measures-correction/)** — `2024-05-30` | `2 Pages`
@@ -1047,7 +1048,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/national-o
 - `[`2024-02307`]` **[Fisheries of the Exclusive Economic Zone Off Alaska; Pacific Cod by Catcher Vessels Using Trawl Gear in the Central Regulatory Area of the Gulf of Alaska](https://www.indexdata.org/fisheries-of-the-exclusive-economic-zone-off-alaska-pacific-cod-by-catcher-vessels-using-trawl-gear-in-the-central-regulatory-area-of-the-gulf-of-alaska-6/)** — `2024-02-06` | `2 Pages`
 - `[`2024-02239`]` **[Fisheries of the Northeastern United States; Framework Adjustments to Northeast Multispecies, Atlantic Sea Scallop, Monkfish, Northeast Skate Complex, and Atlantic Herring Fisheries; Southern New England Habitat Area of Particular Concern Designation](https://www.indexdata.org/fisheries-of-the-northeastern-united-states-framework-adjustments-to-northeast-multispecies-atlantic-sea-scallop-monkfish-northeast-skate-complex-and-atlantic-herring-fisheries-southern-new-engl/)** — `2024-02-05` | `3 Pages`
 - `[`2024-02238`]` **[Pacific Island Fisheries; Annual Catch Limits and Accountability Measures for Main Hawaiian Islands Kona Crab for Fishing Years 2024-2026](https://www.indexdata.org/pacific-island-fisheries-annual-catch-limits-and-accountability-measures-for-main-hawaiian-islands-kona-crab-for-fishing-years-2024-2026-2/)** — `2024-02-05` | `3 Pages`
-- `[`2024-01952`]` **[Fisheries of the Exclusive Economic Zone Off Alaska; Amendment 126 to the Fishery Management Plans for Groundfish of the Bering Sea and Aleutian Islands Management Area and Amendment 114 to the Fishery Management Plan for Groundfish of the Gulf of Alaska To Expand Electronic Monitoring To the Pollock Fisheries](https://www.indexdata.org/fisheries-of-the-exclusive-economic-zone-off-alaska-amendment-126-to-the-fishery-management-plans-for-groundfish-of-the-bering-sea-and-aleutian-islands-management-area-and-amendment-114-to-the-fishe-2/)** — `2024-02-05` | `22 Pages`
 
 ### [Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-communications-commission/](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
@@ -1226,6 +1226,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/fish-and-w
 ### [Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/food-and-drug-administration/](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 
+- `[`2024-11987`]` **[Hazard Analysis and Risk-Based Preventive Controls for Human Food; Draft Guidance for Industry; Appendix 1; Extension of Comment Period](https://www.indexdata.org/hazard-analysis-and-risk-based-preventive-controls-for-human-food-draft-guidance-for-industry-appendix-1-extension-of-comment-period/)** — `2024-05-31` | `2 Pages`
 - `[`2024-11564`]` **[Administrative Destruction](https://www.indexdata.org/administrative-destruction/)** — `2024-05-31` | `7 Pages`
 - `[`2024-11639`]` **[Color Additive Certification; Increase in Fees for Certification Services; Extension of the Comment Period](https://www.indexdata.org/color-additive-certification-increase-in-fees-for-certification-services-extension-of-the-comment-period/)** — `2024-05-28` | `2 Pages`
 - `[`2024-11229`]` **[Labeling Requirements for Approved or Conditionally Approved New Animal Drugs; Extension of Comment Period](https://www.indexdata.org/labeling-requirements-for-approved-or-conditionally-approved-new-animal-drugs-extension-of-comment-period/)** — `2024-05-22` | `2 Pages`
@@ -1784,15 +1785,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/state-depa
 - `[`2024-06199`]` **[International Traffic in Arms Regulations: Revision to U.S. Munitions List Category XI-High-Energy Storage Capacitors](https://www.indexdata.org/international-traffic-in-arms-regulations-revision-to-u-s-munitions-list-category-xi-high-energy-storage-capacitors/)** — `2024-03-25` | `3 Pages`
 - `[`2024-05695`]` **[International Traffic in Arms Regulations: Addition to List of Proscribed Countries](https://www.indexdata.org/international-traffic-in-arms-regulations-addition-to-list-of-proscribed-countries/)** — `2024-03-15` | `2 Pages`
 
-### [Alcohol and Tobacco Tax and Trade Bureau](https://www.indexdata.org/united-states/alcohol-and-tobacco-tax-and-trade-bureau/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/alcohol-and-tobacco-tax-and-trade-bureau/](https://www.indexdata.org/united-states/alcohol-and-tobacco-tax-and-trade-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/alcohol-and-tobacco-tax-and-trade-bureau/feed/)
-
-- `[`2024-10626`]` **[Establishment of the Upper Cumberland Viticultural Area](https://www.indexdata.org/establishment-of-the-upper-cumberland-viticultural-area/)** — `2024-05-15` | `4 Pages`
-- `[`2024-08868`]` **[Establishment of the Yucaipa Valley Viticultural Area](https://www.indexdata.org/establishment-of-the-yucaipa-valley-viticultural-area/)** — `2024-04-25` | `5 Pages`
-- `[`2024-07395`]` **[Establishment of the Comptche Viticultural Area](https://www.indexdata.org/establishment-of-the-comptche-viticultural-area/)** — `2024-04-08` | `4 Pages`
-- `[`2024-05476`]` **[Establishment of the Contra Costa Viticultural Area and Modification of the San Francisco Bay and Central Coast Viticultural Areas](https://www.indexdata.org/establishment-of-the-contra-costa-viticultural-area-and-modification-of-the-san-francisco-bay-and-central-coast-viticultural-areas/)** — `2024-03-15` | `6 Pages`
-- `[`2024-01877`]` **[Expansion of the Red Hills Lake County Viticultural Area](https://www.indexdata.org/expansion-of-the-red-hills-lake-county-viticultural-area/)** — `2024-02-05` | `3 Pages`
-
 ### [Animal and Plant Health Inspection Service](https://www.indexdata.org/united-states/animal-and-plant-health-inspection-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/animal-and-plant-health-inspection-service/](https://www.indexdata.org/united-states/animal-and-plant-health-inspection-service/) | [RSS Feed](https://www.indexdata.org/united-states/animal-and-plant-health-inspection-service/feed/)
 
@@ -1863,6 +1855,14 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/agency-for
 - `[`2024-08588`]` **[U.S. Agency for International Development Acquisition Regulation; Administrative Updates: Correction](https://www.indexdata.org/u-s-agency-for-international-development-acquisition-regulation-administrative-updates-correction/)** — `2024-04-25` | `2 Pages`
 - `[`2024-05748`]` **[USAID Acquisition Regulation (AIDAR): Security and Information Technology Requirements](https://www.indexdata.org/usaid-acquisition-regulation-aidar-security-and-information-technology-requirements/)** — `2024-03-20` | `7 Pages`
 - `[`2024-03848`]` **[USAID Acquisition Regulation: Safeguarding Against Exploitation, Sexual Abuse, Child Abuse, and Child Neglect](https://www.indexdata.org/usaid-acquisition-regulation-safeguarding-against-exploitation-sexual-abuse-child-abuse-and-child-neglect/)** — `2024-02-28` | `6 Pages`
+
+### [Alcohol and Tobacco Tax and Trade Bureau](https://www.indexdata.org/united-states/alcohol-and-tobacco-tax-and-trade-bureau/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/alcohol-and-tobacco-tax-and-trade-bureau/](https://www.indexdata.org/united-states/alcohol-and-tobacco-tax-and-trade-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/alcohol-and-tobacco-tax-and-trade-bureau/feed/)
+
+- `[`2024-10626`]` **[Establishment of the Upper Cumberland Viticultural Area](https://www.indexdata.org/establishment-of-the-upper-cumberland-viticultural-area/)** — `2024-05-15` | `4 Pages`
+- `[`2024-08868`]` **[Establishment of the Yucaipa Valley Viticultural Area](https://www.indexdata.org/establishment-of-the-yucaipa-valley-viticultural-area/)** — `2024-04-25` | `5 Pages`
+- `[`2024-07395`]` **[Establishment of the Comptche Viticultural Area](https://www.indexdata.org/establishment-of-the-comptche-viticultural-area/)** — `2024-04-08` | `4 Pages`
+- `[`2024-05476`]` **[Establishment of the Contra Costa Viticultural Area and Modification of the San Francisco Bay and Central Coast Viticultural Areas](https://www.indexdata.org/establishment-of-the-contra-costa-viticultural-area-and-modification-of-the-san-francisco-bay-and-central-coast-viticultural-areas/)** — `2024-03-15` | `6 Pages`
 
 ### [Federal Highway Administration](https://www.indexdata.org/united-states/federal-highway-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-highway-administration/](https://www.indexdata.org/united-states/federal-highway-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-highway-administration/feed/)

@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,583` across `267` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,585` across `267` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | **[Part 5 (Current)]** | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md) | [Part 12](united-states-part-12.md)  
-**Last Automated Sync:** `2026-12-19 07:02 UTC`
+**Last Automated Sync:** `2026-12-19 08:04 UTC`
 
 ---
 
@@ -17,7 +17,7 @@
 - **[Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)** (`1,892` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,201` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`920` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`575` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`577` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`539` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`319` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
@@ -283,11 +283,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 6,001–7,500 of 16,583)
+## Indexed Statutory & Regulatory Dossiers (Records 6,001–7,500 of 16,585)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
 
+- `[`2025-22634`]` **[Amendment of United States Area Navigation Route Q-10 and Revocation of Alaska Area Navigation Routes J-804R and J-889R in Alaska](https://www.indexdata.org/amendment-of-united-states-area-navigation-route-q-10-and-revocation-of-alaska-area-navigation-routes-j-804r-and-j-889r-in-alaska-2/)** — `2025-12-12` | `3 Pages`
 - `[`2025-22632`]` **[Revocation of Very High Frequency Omnidirectional Range Federal Airway V-320 in the Vicinity of Mount Pleasant, Michigan](https://www.indexdata.org/revocation-of-very-high-frequency-omnidirectional-range-federal-airway-v-320-in-the-vicinity-of-mount-pleasant-michigan-2/)** — `2025-12-12` | `3 Pages`
 - `[`2025-22630`]` **[Airworthiness Directives; Bombardier, Inc., Airplanes](https://www.indexdata.org/airworthiness-directives-bombardier-inc-airplanes-23/)** — `2025-12-12` | `3 Pages`
 - `[`2025-22629`]` **[Airworthiness Directives; The Boeing Company Airplanes](https://www.indexdata.org/airworthiness-directives-the-boeing-company-airplanes-76/)** — `2025-12-12` | `4 Pages`
@@ -1121,6 +1122,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/national-o
 ### [Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-communications-commission/](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
 
+- `[`2025-22633`]` **[Delete, Delete, Delete; Removal of Obsolete Regulations](https://www.indexdata.org/delete-delete-delete-removal-of-obsolete-regulations/)** — `2025-12-12` | `16 Pages`
 - `[`2025-22437`]` **[Connect America Fund, Alaska Connect Fund, Connect America Fund-Alaska Plan et al.](https://www.indexdata.org/connect-america-fund-alaska-connect-fund-connect-america-fund-alaska-plan-et-al/)** — `2025-12-10` | `16 Pages`
 - `[`2025-22434`]` **[Wireless Emergency Alerts and the Emergency Alert System](https://www.indexdata.org/wireless-emergency-alerts-and-the-emergency-alert-system-2/)** — `2025-12-10` | `56 Pages`
 - `[`2025-22130`]` **[Incarcerated People's Communication Services; Implementation of the Martha Wright-Reed Act; Rates for Interstate Inmate Calling Services](https://www.indexdata.org/incarcerated-peoples-communication-services-implementation-of-the-martha-wright-reed-act-rates-for-interstate-inmate-calling-services-2/)** — `2025-12-05` | `9 Pages`
@@ -1387,27 +1389,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/centers-fo
 - `[`2025-12368`]` **[Medicare Program; End-Stage Renal Disease Prospective Payment System, Payment for Renal Dialysis Services Furnished to Individuals With Acute Kidney Injury, End-Stage Renal Disease Quality Incentive Program, and End-Stage Renal Disease Treatment Choices Model](https://www.indexdata.org/medicare-program-end-stage-renal-disease-prospective-payment-system-payment-for-renal-dialysis-services-furnished-to-individuals-with-acute-kidney-injury-end-stage-renal-disease-quality-incentive-p-2/)** — `2025-07-02` | `50 Pages`
 - `[`2025-12347`]` **[Medicare and Medicaid Programs; Calendar Year 2026 Home Health Prospective Payment System (HH PPS) Rate Update; Requirements for the HH Quality Reporting Program and the HH Value-Based Purchasing Expanded Model; Durable Medical Equipment, Prosthetics, Orthotics, and Supplies (DMEPOS) Competitive Bidding Program Updates; DMEPOS Accreditation Requirements; Provider Enrollment; and Other Medicare and Medicaid Policies](https://www.indexdata.org/medicare-and-medicaid-programs-calendar-year-2026-home-health-prospective-payment-system-hh-pps-rate-update-requirements-for-the-hh-quality-reporting-program-and-the-hh-value-based-purchasing-expa-2/)** — `2025-07-02` | `232 Pages`
 
-### [Federal Railroad Administration](https://www.indexdata.org/united-states/federal-railroad-administration/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-railroad-administration/](https://www.indexdata.org/united-states/federal-railroad-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-railroad-administration/feed/)
-
-- `[`2025-15022`]` **[Emergency Escape Breathing Apparatus Standards](https://www.indexdata.org/emergency-escape-breathing-apparatus-standards/)** — `2025-08-07` | `5 Pages`
-- `[`2025-13766`]` **[Accident/Incident Investigation Policy for Gathering Information and Consulting With Stakeholders](https://www.indexdata.org/accident-incident-investigation-policy-for-gathering-information-and-consulting-with-stakeholders/)** — `2025-07-22` | `3 Pages`
-- `[`2025-12194`]` **[Retiring Form FRA F 6180.107 and Form FRA F 6180.150](https://www.indexdata.org/retiring-form-fra-f-6180-107-and-form-fra-f-6180-150-2/)** — `2025-07-01` | `4 Pages`
-- `[`2025-12192`]` **[Repealing Special Approval Requirement for Freight Cars More Than 50 Years Old](https://www.indexdata.org/repealing-special-approval-requirement-for-freight-cars-more-than-50-years-old-2/)** — `2025-07-01` | `4 Pages`
-- `[`2025-12191`]` **[Repealing a Track Surface Requirement](https://www.indexdata.org/repealing-a-track-surface-requirement-2/)** — `2025-07-01` | `4 Pages`
-- `[`2025-12190`]` **[Updating the Definition of Person](https://www.indexdata.org/updating-the-definition-of-person/)** — `2025-07-01` | `6 Pages`
-- `[`2025-12189`]` **[Administrative Updates to the Federal Railroad Administration's Critical Incident Stress Plans Regulations](https://www.indexdata.org/administrative-updates-to-the-federal-railroad-administrations-critical-incident-stress-plans-regulations/)** — `2025-07-01` | `3 Pages`
-- `[`2025-12188`]` **[Removing Stenciling Requirement for Freight Cars Used for Tourist, Historic, Excursion, Educational, Recreational, or Private Purposes and Not Interchanged](https://www.indexdata.org/removing-stenciling-requirement-for-freight-cars-used-for-tourist-historic-excursion-educational-recreational-or-private-purposes-and-not-interchanged-2/)** — `2025-07-01` | `3 Pages`
-- `[`2025-12187`]` **[Regulatory Relief for End of Car Cushioning Units](https://www.indexdata.org/regulatory-relief-for-end-of-car-cushioning-units-2/)** — `2025-07-01` | `4 Pages`
-- `[`2025-12186`]` **[Regulatory Relief To Allow Speeds Up to 45 MPH for Non-Traversable Curbs](https://www.indexdata.org/regulatory-relief-to-allow-speeds-up-to-45-mph-for-non-traversable-curbs-2/)** — `2025-07-01` | `3 Pages`
-- `[`2025-12185`]` **[Administrative Updates to the Federal Railroad Administration's Risk Reduction Program Regulations](https://www.indexdata.org/administrative-updates-to-the-federal-railroad-administrations-risk-reduction-program-regulations/)** — `2025-07-01` | `4 Pages`
-- `[`2025-12184`]` **[Administrative Updates to the Federal Railroad Administration's System Safety Program Regulations](https://www.indexdata.org/administrative-updates-to-the-federal-railroad-administrations-system-safety-program-regulations/)** — `2025-07-01` | `4 Pages`
-- `[`2025-12183`]` **[Modernizing Dispatcher's Record of Train Movements](https://www.indexdata.org/modernizing-dispatchers-record-of-train-movements/)** — `2025-07-01` | `3 Pages`
-- `[`2025-12182`]` **[Administrative Updates to the Federal Railroad Administration's Safety Integration Plans Governing Railroad Consolidations, Mergers, and Acquisitions of Control Regulations](https://www.indexdata.org/administrative-updates-to-the-federal-railroad-administrations-safety-integration-plans-governing-railroad-consolidations-mergers-and-acquisitions-of-control-regulations/)** — `2025-07-01` | `2 Pages`
-- `[`2025-12181`]` **[Administrative Updates to the Training, Qualification, and Oversight for Safety-Related Railroad Employees Regulations](https://www.indexdata.org/administrative-updates-to-the-training-qualification-and-oversight-for-safety-related-railroad-employees-regulations/)** — `2025-07-01` | `3 Pages`
-- `[`2025-12179`]` **[Miscellaneous Amendments to FRA's Accident Reporting Regulations](https://www.indexdata.org/miscellaneous-amendments-to-fras-accident-reporting-regulations-2/)** — `2025-07-01` | `5 Pages`
-- `[`2025-12178`]` **[Regulatory Relief From Locomotive Horn Sounding Pattern at Public Highway-Rail Grade Crossings](https://www.indexdata.org/regulatory-relief-from-locomotive-horn-sounding-pattern-at-public-highway-rail-grade-crossings-2/)** — `2025-07-01` | `3 Pages`
-
 ### [Occupational Safety and Health Administration](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/occupational-safety-and-health-administration/](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/) | [RSS Feed](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/feed/)
 
@@ -1526,6 +1507,25 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/drug-enfor
 - `[`2025-15177`]` **[Specific Listing for Dipentylone, a Currently Controlled Schedule I Substance](https://www.indexdata.org/specific-listing-for-dipentylone-a-currently-controlled-schedule-i-substance/)** — `2025-08-08` | `3 Pages`
 - `[`2025-14037`]` **[Schedules of Controlled Substances: Extension of Temporary Placement of Clonazolam, Diclazepam, Etizolam, Flualprazolam, and Flubromazolam in Schedule I of the Controlled Substances Act](https://www.indexdata.org/schedules-of-controlled-substances-extension-of-temporary-placement-of-clonazolam-diclazepam-etizolam-flualprazolam-and-flubromazolam-in-schedule-i-of-the-controlled-substances-act/)** — `2025-07-25` | `3 Pages`
 - `[`2025-14022`]` **[Schedules of Controlled Substances: Placement of Clonazolam, Diclazepam, Etizolam, Flualprazolam, and Flubromazolam in Schedule I of the Controlled Substances Act](https://www.indexdata.org/schedules-of-controlled-substances-placement-of-clonazolam-diclazepam-etizolam-flualprazolam-and-flubromazolam-in-schedule-i-of-the-controlled-substances-act-2/)** — `2025-07-25` | `9 Pages`
+
+### [Federal Railroad Administration](https://www.indexdata.org/united-states/federal-railroad-administration/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-railroad-administration/](https://www.indexdata.org/united-states/federal-railroad-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-railroad-administration/feed/)
+
+- `[`2025-15022`]` **[Emergency Escape Breathing Apparatus Standards](https://www.indexdata.org/emergency-escape-breathing-apparatus-standards/)** — `2025-08-07` | `5 Pages`
+- `[`2025-13766`]` **[Accident/Incident Investigation Policy for Gathering Information and Consulting With Stakeholders](https://www.indexdata.org/accident-incident-investigation-policy-for-gathering-information-and-consulting-with-stakeholders/)** — `2025-07-22` | `3 Pages`
+- `[`2025-12194`]` **[Retiring Form FRA F 6180.107 and Form FRA F 6180.150](https://www.indexdata.org/retiring-form-fra-f-6180-107-and-form-fra-f-6180-150-2/)** — `2025-07-01` | `4 Pages`
+- `[`2025-12192`]` **[Repealing Special Approval Requirement for Freight Cars More Than 50 Years Old](https://www.indexdata.org/repealing-special-approval-requirement-for-freight-cars-more-than-50-years-old-2/)** — `2025-07-01` | `4 Pages`
+- `[`2025-12191`]` **[Repealing a Track Surface Requirement](https://www.indexdata.org/repealing-a-track-surface-requirement-2/)** — `2025-07-01` | `4 Pages`
+- `[`2025-12190`]` **[Updating the Definition of Person](https://www.indexdata.org/updating-the-definition-of-person/)** — `2025-07-01` | `6 Pages`
+- `[`2025-12189`]` **[Administrative Updates to the Federal Railroad Administration's Critical Incident Stress Plans Regulations](https://www.indexdata.org/administrative-updates-to-the-federal-railroad-administrations-critical-incident-stress-plans-regulations/)** — `2025-07-01` | `3 Pages`
+- `[`2025-12188`]` **[Removing Stenciling Requirement for Freight Cars Used for Tourist, Historic, Excursion, Educational, Recreational, or Private Purposes and Not Interchanged](https://www.indexdata.org/removing-stenciling-requirement-for-freight-cars-used-for-tourist-historic-excursion-educational-recreational-or-private-purposes-and-not-interchanged-2/)** — `2025-07-01` | `3 Pages`
+- `[`2025-12187`]` **[Regulatory Relief for End of Car Cushioning Units](https://www.indexdata.org/regulatory-relief-for-end-of-car-cushioning-units-2/)** — `2025-07-01` | `4 Pages`
+- `[`2025-12186`]` **[Regulatory Relief To Allow Speeds Up to 45 MPH for Non-Traversable Curbs](https://www.indexdata.org/regulatory-relief-to-allow-speeds-up-to-45-mph-for-non-traversable-curbs-2/)** — `2025-07-01` | `3 Pages`
+- `[`2025-12185`]` **[Administrative Updates to the Federal Railroad Administration's Risk Reduction Program Regulations](https://www.indexdata.org/administrative-updates-to-the-federal-railroad-administrations-risk-reduction-program-regulations/)** — `2025-07-01` | `4 Pages`
+- `[`2025-12184`]` **[Administrative Updates to the Federal Railroad Administration's System Safety Program Regulations](https://www.indexdata.org/administrative-updates-to-the-federal-railroad-administrations-system-safety-program-regulations/)** — `2025-07-01` | `4 Pages`
+- `[`2025-12183`]` **[Modernizing Dispatcher's Record of Train Movements](https://www.indexdata.org/modernizing-dispatchers-record-of-train-movements/)** — `2025-07-01` | `3 Pages`
+- `[`2025-12182`]` **[Administrative Updates to the Federal Railroad Administration's Safety Integration Plans Governing Railroad Consolidations, Mergers, and Acquisitions of Control Regulations](https://www.indexdata.org/administrative-updates-to-the-federal-railroad-administrations-safety-integration-plans-governing-railroad-consolidations-mergers-and-acquisitions-of-control-regulations/)** — `2025-07-01` | `2 Pages`
+- `[`2025-12181`]` **[Administrative Updates to the Training, Qualification, and Oversight for Safety-Related Railroad Employees Regulations](https://www.indexdata.org/administrative-updates-to-the-training-qualification-and-oversight-for-safety-related-railroad-employees-regulations/)** — `2025-07-01` | `3 Pages`
 
 ### [Consumer Financial Protection Bureau](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/consumer-financial-protection-bureau/](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/feed/)
