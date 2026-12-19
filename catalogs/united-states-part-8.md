@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,605` across `267` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,607` across `267` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | **[Part 8 (Current)]** | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md) | [Part 12](united-states-part-12.md)  
-**Last Automated Sync:** `2026-12-19 09:59 UTC`
+**Last Automated Sync:** `2026-12-19 11:00 UTC`
 
 ---
 
@@ -28,7 +28,7 @@
 - **[Centers for Medicare & Medicaid Services](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/)** (`181` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/) | [RSS Feed](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/feed/)
 - **[Office of the Secretary](https://www.indexdata.org/united-states/office-of-the-secretary/)** (`177` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/office-of-the-secretary/) | [RSS Feed](https://www.indexdata.org/united-states/office-of-the-secretary/feed/)
 - **[Pipeline and Hazardous Materials Safety Administration](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/)** (`164` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/) | [RSS Feed](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/feed/)
-- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`152` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
+- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`154` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
 - **[Education Department](https://www.indexdata.org/united-states/education-department/)** (`135` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/education-department/) | [RSS Feed](https://www.indexdata.org/united-states/education-department/feed/)
 - **[Foreign Assets Control Office](https://www.indexdata.org/united-states/foreign-assets-control-office/)** (`132` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/foreign-assets-control-office/) | [RSS Feed](https://www.indexdata.org/united-states/foreign-assets-control-office/feed/)
 - **[Industry and Security Bureau](https://www.indexdata.org/united-states/industry-and-security-bureau/)** (`126` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/industry-and-security-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/industry-and-security-bureau/feed/)
@@ -283,11 +283,13 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 10,501–12,000 of 16,605)
+## Indexed Statutory & Regulatory Dossiers (Records 10,501–12,000 of 16,607)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
 
+- `[`2024-22610`]` **[Amendment of United States Area Navigation (RNAV) Route Q-83; Eastern United States](https://www.indexdata.org/amendment-of-united-states-area-navigation-rnav-route-q-83-eastern-united-states/)** — `2024-10-03` | `2 Pages`
+- `[`2024-22574`]` **[Amendment of Class D and Class E Airspace and Revocation of Class E Airspace; Youngstown/Warren, OH](https://www.indexdata.org/amendment-of-class-d-and-class-e-airspace-and-revocation-of-class-e-airspace-youngstown-warren-oh-2/)** — `2024-10-03` | `3 Pages`
 - `[`2024-22569`]` **[Amendment of Class E Airspace; Ottumwa, IA](https://www.indexdata.org/amendment-of-class-e-airspace-ottumwa-ia-3/)** — `2024-10-03` | `2 Pages`
 - `[`2024-22568`]` **[Establishment of Class E Airspace; Washburn, ND](https://www.indexdata.org/establishment-of-class-e-airspace-washburn-nd-2/)** — `2024-10-03` | `3 Pages`
 - `[`2024-22802`]` **[Airworthiness Directives; The Boeing Company Airplanes](https://www.indexdata.org/airworthiness-directives-the-boeing-company-airplanes-189/)** — `2024-10-02` | `4 Pages`
@@ -601,7 +603,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-av
 - `[`2024-12296`]` **[Standard Instrument Approach Procedures, and Takeoff Minimums and Obstacle Departure Procedures; Miscellaneous Amendments](https://www.indexdata.org/standard-instrument-approach-procedures-and-takeoff-minimums-and-obstacle-departure-procedures-miscellaneous-amendments-116/)** — `2024-06-05` | `3 Pages`
 - `[`2024-12295`]` **[Standard Instrument Approach Procedures, and Takeoff Minimums and Obstacle Departure Procedures; Miscellaneous Amendments](https://www.indexdata.org/standard-instrument-approach-procedures-and-takeoff-minimums-and-obstacle-departure-procedures-miscellaneous-amendments-115/)** — `2024-06-05` | `2 Pages`
 - `[`2024-12045`]` **[Airworthiness Directives; Bombardier, Inc., Airplanes](https://www.indexdata.org/airworthiness-directives-bombardier-inc-airplanes-65/)** — `2024-06-05` | `3 Pages`
-- `[`2024-12113`]` **[Establishment of Class E Airspace; Valkaria, FL](https://www.indexdata.org/establishment-of-class-e-airspace-valkaria-fl/)** — `2024-06-04` | `2 Pages`
 
 ### [Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/environmental-protection-agency/](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
@@ -971,7 +972,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guar
 - `[`2024-12330`]` **[Safety Zone; Gulf of Mexico and South Bay, Boca Chica Beach, TX](https://www.indexdata.org/safety-zone-gulf-of-mexico-and-south-bay-boca-chica-beach-tx-2/)** — `2024-06-06` | `3 Pages`
 - `[`2024-12201`]` **[Digital Certificate of Number for State Numbered Vessels](https://www.indexdata.org/digital-certificate-of-number-for-state-numbered-vessels/)** — `2024-06-04` | `9 Pages`
 - `[`2024-12177`]` **[Safety Zone; Oswego River, Oswego, NY](https://www.indexdata.org/safety-zone-oswego-river-oswego-ny/)** — `2024-06-04` | `3 Pages`
-- `[`2024-12155`]` **[Temporary Final Rule; Little Connection Slough, Stockton, CA](https://www.indexdata.org/temporary-final-rule-little-connection-slough-stockton-ca/)** — `2024-06-04` | `2 Pages`
 
 ### [National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
