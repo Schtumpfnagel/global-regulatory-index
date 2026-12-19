@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,607` across `267` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,613` across `267` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md) | **[Part 12 (Current)]**  
-**Last Automated Sync:** `2026-12-19 12:00 UTC`
+**Last Automated Sync:** `2026-12-19 13:04 UTC`
 
 ---
 
@@ -66,10 +66,10 @@
 - **[Children and Families Administration](https://www.indexdata.org/united-states/children-and-families-administration/)** (`60` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/children-and-families-administration/) | [RSS Feed](https://www.indexdata.org/united-states/children-and-families-administration/feed/)
 - **[Comptroller of the Currency](https://www.indexdata.org/united-states/comptroller-of-the-currency/)** (`57` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/comptroller-of-the-currency/) | [RSS Feed](https://www.indexdata.org/united-states/comptroller-of-the-currency/feed/)
 - **[Federal Reserve System](https://www.indexdata.org/united-states/federal-reserve-system/)** (`57` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-reserve-system/) | [RSS Feed](https://www.indexdata.org/united-states/federal-reserve-system/feed/)
+- **[National Oceanic and Atmospheric Administration (NOAA)](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration-noaa/)** (`57` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration-noaa/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration-noaa/feed/)
 - **[Congressional Research Service (CRS)](https://www.indexdata.org/united-states/congressional-research-service-crs/)** (`56` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/congressional-research-service-crs/) | [RSS Feed](https://www.indexdata.org/united-states/congressional-research-service-crs/feed/)
+- **[National Marine Fisheries Service (NOAA Fisheries)](https://www.indexdata.org/united-states/national-marine-fisheries-service-noaa-fisheries/)** (`56` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-marine-fisheries-service-noaa-fisheries/) | [RSS Feed](https://www.indexdata.org/united-states/national-marine-fisheries-service-noaa-fisheries/feed/)
 - **[U.S. Customs and Border Protection](https://www.indexdata.org/united-states/u-s-customs-and-border-protection/)** (`56` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-customs-and-border-protection/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-customs-and-border-protection/feed/)
-- **[National Oceanic and Atmospheric Administration (NOAA)](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration-noaa/)** (`54` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration-noaa/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration-noaa/feed/)
-- **[National Marine Fisheries Service (NOAA Fisheries)](https://www.indexdata.org/united-states/national-marine-fisheries-service-noaa-fisheries/)** (`53` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-marine-fisheries-service-noaa-fisheries/) | [RSS Feed](https://www.indexdata.org/united-states/national-marine-fisheries-service-noaa-fisheries/feed/)
 - **[Justice Department](https://www.indexdata.org/united-states/justice-department/)** (`52` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/justice-department/) | [RSS Feed](https://www.indexdata.org/united-states/justice-department/feed/)
 - **[Federal Highway Administration](https://www.indexdata.org/united-states/federal-highway-administration/)** (`51` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-highway-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-highway-administration/feed/)
 - **[Financial Crimes Enforcement Network](https://www.indexdata.org/united-states/financial-crimes-enforcement-network/)** (`50` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/financial-crimes-enforcement-network/) | [RSS Feed](https://www.indexdata.org/united-states/financial-crimes-enforcement-network/feed/)
@@ -283,7 +283,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 16,501–16,607 of 16,607)
+## Indexed Statutory & Regulatory Dossiers (Records 16,501–16,613 of 16,613)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
@@ -314,9 +314,26 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-av
 - `[`2023-11064`]` **[Airworthiness Directives; The Boeing Company Airplanes](https://www.indexdata.org/airworthiness-directives-the-boeing-company-airplanes-304/)** — `2023-05-25` | `5 Pages`
 - `[`2023-10987`]` **[Special Conditions: B/E Aerospace Ltd., MHI RJ Aviation ULC Model CL-600-2B19 Airplane; Installation of a Therapeutic Oxygen System for Medical Use](https://www.indexdata.org/special-conditions-b-e-aerospace-ltd-mhi-rj-aviation-ulc-model-cl-600-2b19-airplane-installation-of-a-therapeutic-oxygen-system-for-medical-use/)** — `2023-05-24` | `3 Pages`
 
+### [Coast Guard](https://www.indexdata.org/united-states/coast-guard/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guard/](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
+
+- `[`2023-11824`]` **[Drawbridge Operation Regulation; Chicago River, Chicago, IL](https://www.indexdata.org/drawbridge-operation-regulation-chicago-river-chicago-il/)** — `2023-06-02` | `3 Pages`
+- `[`2023-11800`]` **[Safety Zone; San Francisco Giants Drone Display; San Francisco Bay, San Francisco, CA](https://www.indexdata.org/safety-zone-san-francisco-giants-drone-display-san-francisco-bay-san-francisco-ca/)** — `2023-06-02` | `3 Pages`
+- `[`2023-11797`]` **[Special Local Regulations Northern California and Lake Tahoe Area Annual Marine Events; Escape From Alcatraz Swim, San Francisco, CA](https://www.indexdata.org/special-local-regulations-northern-california-and-lake-tahoe-area-annual-marine-events-escape-from-alcatraz-swim-san-francisco-ca/)** — `2023-06-02` | `2 Pages`
+- `[`2023-11795`]` **[Safety Zone; Sausalito Fireworks Display; San Francisco Bay, Sausalito, CA](https://www.indexdata.org/safety-zone-sausalito-fireworks-display-san-francisco-bay-sausalito-ca/)** — `2023-06-02` | `3 Pages`
+- `[`2023-11732`]` **[Special Local Regulation; St. Mary's River, St. George's Creek, Piney Point, MD](https://www.indexdata.org/special-local-regulation-st-marys-river-st-georges-creek-piney-point-md-3/)** — `2023-06-02` | `4 Pages`
+- `[`2023-11624`]` **[Safety Zone; Whites Bay, Henderson Harbor, NY](https://www.indexdata.org/safety-zone-whites-bay-henderson-harbor-ny/)** — `2023-06-01` | `3 Pages`
+- `[`2023-11620`]` **[Special Local Regulation; Back River, Baltimore County, MD](https://www.indexdata.org/special-local-regulation-back-river-baltimore-county-md-6/)** — `2023-06-01` | `4 Pages`
+- `[`2023-11567`]` **[Safety Zone; CFK Swim Around Key West, Key West, FL](https://www.indexdata.org/safety-zone-cfk-swim-around-key-west-key-west-fl/)** — `2023-05-31` | `2 Pages`
+- `[`2023-11481`]` **[Safety Zone; Hurricanes, Tropical Storms and Other Disasters in Southeast Texas and Southwest Louisiana](https://www.indexdata.org/safety-zone-hurricanes-tropical-storms-and-other-disasters-in-southeast-texas-and-southwest-louisiana-2/)** — `2023-05-31` | `4 Pages`
+- `[`2023-11430`]` **[Safety Zone; Laguna Madre, South Padre Island, TX](https://www.indexdata.org/safety-zone-laguna-madre-south-padre-island-tx-10/)** — `2023-05-30` | `3 Pages`
+- `[`2023-11387`]` **[Safety Zone; La Quinta and Corpus Christi Shipping Channel, Ingleside, TX](https://www.indexdata.org/safety-zone-la-quinta-and-corpus-christi-shipping-channel-ingleside-tx-4/)** — `2023-05-26` | `3 Pages`
+- `[`2023-11294`]` **[Safety Zone; Illinois River Mile Markers 163.3 to 162.7, Peoria, IL](https://www.indexdata.org/safety-zone-illinois-river-mile-markers-163-3-to-162-7-peoria-il/)** — `2023-05-26` | `3 Pages`
+
 ### [Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/environmental-protection-agency/](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
 
+- `[`2023-05744`]` **[Federal “Good Neighbor Plan” for the 2015 Ozone National Ambient Air Quality Standards](https://www.indexdata.org/federal-good-neighbor-plan-for-the-2015-ozone-national-ambient-air-quality-standards/)** — `2023-06-05` | `265 Pages`
 - `[`2023-11752`]` **[Air Plan Approval; Pennsylvania; Infrastructure State Implementation Plan Revision Clean Air Act Section 110 Applicable Requirements for the 2015 8-Hour Ozone National Ambient Air Quality Standard (NAAQS)](https://www.indexdata.org/air-plan-approval-pennsylvania-infrastructure-state-implementation-plan-revision-clean-air-act-section-110-applicable-requirements-for-the-2015-8-hour-ozone-national-ambient-air-quality-standard-na/)** — `2023-06-02` | `3 Pages`
 - `[`2023-11683`]` **[Air Plan Approval; California; Mojave Desert Air Quality Management District](https://www.indexdata.org/air-plan-approval-california-mojave-desert-air-quality-management-district-3/)** — `2023-06-02` | `3 Pages`
 - `[`2023-11546`]` **[Air Plan Approval; State of Missouri; Restriction of Particulate Matter to the Ambient Air Beyond the Premises of Origin](https://www.indexdata.org/air-plan-approval-state-of-missouri-restriction-of-particulate-matter-to-the-ambient-air-beyond-the-premises-of-origin/)** — `2023-06-02` | `3 Pages`
@@ -328,20 +345,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/environmen
 - `[`2023-11317`]` **[Finding of Failure To Submit State Implementation Plan Submissions for the 2012 Fine Particulate Matter National Ambient Air Quality Standards; California; Los Angeles-South Coast Air Basin](https://www.indexdata.org/finding-of-failure-to-submit-state-implementation-plan-submissions-for-the-2012-fine-particulate-matter-national-ambient-air-quality-standards-california-los-angeles-south-coast-air-basin-2/)** — `2023-05-26` | `4 Pages`
 - `[`2023-10735`]` **[Updates to New Chemicals Regulations Under the Toxic Substances Control Act (TSCA)](https://www.indexdata.org/updates-to-new-chemicals-regulations-under-the-toxic-substances-control-act-tsca-2/)** — `2023-05-26` | `26 Pages`
 - `[`2023-10955`]` **[Air Plan Approval; AK; Revisions to Ice Fog and Sulfur Dioxide Regulations](https://www.indexdata.org/air-plan-approval-ak-revisions-to-ice-fog-and-sulfur-dioxide-regulations-2/)** — `2023-05-24` | `6 Pages`
-
-### [Coast Guard](https://www.indexdata.org/united-states/coast-guard/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guard/](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
-
-- `[`2023-11797`]` **[Special Local Regulations Northern California and Lake Tahoe Area Annual Marine Events; Escape From Alcatraz Swim, San Francisco, CA](https://www.indexdata.org/special-local-regulations-northern-california-and-lake-tahoe-area-annual-marine-events-escape-from-alcatraz-swim-san-francisco-ca/)** — `2023-06-02` | `2 Pages`
-- `[`2023-11795`]` **[Safety Zone; Sausalito Fireworks Display; San Francisco Bay, Sausalito, CA](https://www.indexdata.org/safety-zone-sausalito-fireworks-display-san-francisco-bay-sausalito-ca/)** — `2023-06-02` | `3 Pages`
-- `[`2023-11732`]` **[Special Local Regulation; St. Mary's River, St. George's Creek, Piney Point, MD](https://www.indexdata.org/special-local-regulation-st-marys-river-st-georges-creek-piney-point-md-3/)** — `2023-06-02` | `4 Pages`
-- `[`2023-11624`]` **[Safety Zone; Whites Bay, Henderson Harbor, NY](https://www.indexdata.org/safety-zone-whites-bay-henderson-harbor-ny/)** — `2023-06-01` | `3 Pages`
-- `[`2023-11620`]` **[Special Local Regulation; Back River, Baltimore County, MD](https://www.indexdata.org/special-local-regulation-back-river-baltimore-county-md-6/)** — `2023-06-01` | `4 Pages`
-- `[`2023-11567`]` **[Safety Zone; CFK Swim Around Key West, Key West, FL](https://www.indexdata.org/safety-zone-cfk-swim-around-key-west-key-west-fl/)** — `2023-05-31` | `2 Pages`
-- `[`2023-11481`]` **[Safety Zone; Hurricanes, Tropical Storms and Other Disasters in Southeast Texas and Southwest Louisiana](https://www.indexdata.org/safety-zone-hurricanes-tropical-storms-and-other-disasters-in-southeast-texas-and-southwest-louisiana-2/)** — `2023-05-31` | `4 Pages`
-- `[`2023-11430`]` **[Safety Zone; Laguna Madre, South Padre Island, TX](https://www.indexdata.org/safety-zone-laguna-madre-south-padre-island-tx-10/)** — `2023-05-30` | `3 Pages`
-- `[`2023-11387`]` **[Safety Zone; La Quinta and Corpus Christi Shipping Channel, Ingleside, TX](https://www.indexdata.org/safety-zone-la-quinta-and-corpus-christi-shipping-channel-ingleside-tx-4/)** — `2023-05-26` | `3 Pages`
-- `[`2023-11294`]` **[Safety Zone; Illinois River Mile Markers 163.3 to 162.7, Peoria, IL](https://www.indexdata.org/safety-zone-illinois-river-mile-markers-163-3-to-162-7-peoria-il/)** — `2023-05-26` | `3 Pages`
 
 ### [Energy Department](https://www.indexdata.org/united-states/energy-department/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/energy-department/](https://www.indexdata.org/united-states/energy-department/) | [RSS Feed](https://www.indexdata.org/united-states/energy-department/feed/)
@@ -384,6 +387,13 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/national-e
 - `[`US-DOE-NETL-0c22b8c5-9d21-43d3-a361-151ac5de2353`]` **[PROPOSAL: DEVELOPMENT OF UNDERGROUND COAL GASIFICATION IN NEW MEXICO](https://www.indexdata.org/proposal-development-of-underground-coal-gasification-in-new-mexico/)** — `1978-06-01` | `203 Pages`
 - `[`US-DOE-NETL-0fa2e599-4710-4f73-9a3f-6895b651b71b`]` **[PROCESS DESIGN OF A COUNTERCURRENT OIL-SHALE RETORT FOR INVESTIGATION OF SHALE-OIL MIST FORMATION](https://www.indexdata.org/process-design-of-a-countercurrent-oil-shale-retort-for-investigation-of-shale-oil-mist-formation/)** — `1955-01-01` | `77 Pages`
 
+### [Centers for Medicare & Medicaid Services](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/) | [RSS Feed](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/feed/)
+
+- `[`2023-11449`]` **[Medicare and Medicaid Programs; Policy and Regulatory Changes to the Omnibus COVID-19 Health Care Staff Vaccination Requirements; Additional Policy and Regulatory Changes to the Requirements for Long-Term Care (LTC) Facilities and Intermediate Care Facilities for Individuals With Intellectual Disabilities (ICFs-IID) To Provide COVID-19 Vaccine Education and Offer Vaccinations to Residents, Clients, and Staff; Policy and Regulatory Changes to the Long Term Care Facility COVID-19 Testing Requirements](https://www.indexdata.org/medicare-and-medicaid-programs-policy-and-regulatory-changes-to-the-omnibus-covid-19-health-care-staff-vaccination-requirements-additional-policy-and-regulatory-changes-to-the-requirements-for-long/)** — `2023-06-05` | `26 Pages`
+- `[`2023-11550`]` **[Medicare Program; Contract Year 2024 Policy and Technical Changes to the Medicare Advantage Program, Medicare Prescription Drug Benefit Program, Medicare Cost Plan Program, and Programs of All-Inclusive Care for the Elderly; Correction](https://www.indexdata.org/medicare-program-contract-year-2024-policy-and-technical-changes-to-the-medicare-advantage-program-medicare-prescription-drug-benefit-program-medicare-cost-plan-program-and-programs-of-all-inclusi-3/)** — `2023-05-31` | `2 Pages`
+- `[`2023-10934`]` **[Medicaid Program; Misclassification of Drugs, Program Administration and Program Integrity Updates Under the Medicaid Drug Rebate Program](https://www.indexdata.org/medicaid-program-misclassification-of-drugs-program-administration-and-program-integrity-updates-under-the-medicaid-drug-rebate-program-2/)** — `2023-05-26` | `59 Pages`
+
 ### [Defense Acquisition Regulations System](https://www.indexdata.org/united-states/defense-acquisition-regulations-system/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/defense-acquisition-regulations-system/](https://www.indexdata.org/united-states/defense-acquisition-regulations-system/) | [RSS Feed](https://www.indexdata.org/united-states/defense-acquisition-regulations-system/feed/)
 
@@ -404,12 +414,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/fish-and-w
 - `[`2023-11653`]` **[Exhibition of Migratory Birds and Eagles](https://www.indexdata.org/exhibition-of-migratory-birds-and-eagles/)** — `2023-06-01` | `3 Pages`
 - `[`2023-11652`]` **[Regulatory Authorizations for Migratory Bird and Eagle Possession by the General Public, Educators, and Government Agencies](https://www.indexdata.org/regulatory-authorizations-for-migratory-bird-and-eagle-possession-by-the-general-public-educators-and-government-agencies-2/)** — `2023-06-01` | `13 Pages`
 - `[`2023-11471`]` **[Endangered and Threatened Wildlife and Plants; Endangered Species Status for Sira Curassow and Southern Helmeted Curassow](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-endangered-species-status-for-sira-curassow-and-southern-helmeted-curassow-2/)** — `2023-05-31` | `11 Pages`
-
-### [Centers for Medicare & Medicaid Services](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/) | [RSS Feed](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/feed/)
-
-- `[`2023-11550`]` **[Medicare Program; Contract Year 2024 Policy and Technical Changes to the Medicare Advantage Program, Medicare Prescription Drug Benefit Program, Medicare Cost Plan Program, and Programs of All-Inclusive Care for the Elderly; Correction](https://www.indexdata.org/medicare-program-contract-year-2024-policy-and-technical-changes-to-the-medicare-advantage-program-medicare-prescription-drug-benefit-program-medicare-cost-plan-program-and-programs-of-all-inclusi-3/)** — `2023-05-31` | `2 Pages`
-- `[`2023-10934`]` **[Medicaid Program; Misclassification of Drugs, Program Administration and Program Integrity Updates Under the Medicaid Drug Rebate Program](https://www.indexdata.org/medicaid-program-misclassification-of-drugs-program-administration-and-program-integrity-updates-under-the-medicaid-drug-rebate-program-2/)** — `2023-05-26` | `59 Pages`
 
 ### [Consumer Financial Protection Bureau](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/consumer-financial-protection-bureau/](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/feed/)
@@ -450,6 +454,11 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/agricultur
 Canonical Authority Archive: [https://www.indexdata.org/united-states/census-bureau/](https://www.indexdata.org/united-states/census-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/census-bureau/feed/)
 
 - `[`2023-06064`]` **[Population Estimates Challenge Program](https://www.indexdata.org/population-estimates-challenge-program/)** — `2023-03-24` | `11 Pages`
+
+### [Chemical Safety and Hazard Investigation Board](https://www.indexdata.org/united-states/chemical-safety-and-hazard-investigation-board/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/chemical-safety-and-hazard-investigation-board/](https://www.indexdata.org/united-states/chemical-safety-and-hazard-investigation-board/) | [RSS Feed](https://www.indexdata.org/united-states/chemical-safety-and-hazard-investigation-board/feed/)
+
+- `[`2023-11802`]` **[Organization and Functions of the Chemical Safety and Hazard Investigation Board](https://www.indexdata.org/organization-and-functions-of-the-chemical-safety-and-hazard-investigation-board/)** — `2023-06-02` | `3 Pages`
 
 ### [Consumer Product Safety Commission](https://www.indexdata.org/united-states/consumer-product-safety-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/consumer-product-safety-commission/](https://www.indexdata.org/united-states/consumer-product-safety-commission/) | [RSS Feed](https://www.indexdata.org/united-states/consumer-product-safety-commission/feed/)
@@ -500,6 +509,11 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/national-c
 Canonical Authority Archive: [https://www.indexdata.org/united-states/nuclear-regulatory-commission/](https://www.indexdata.org/united-states/nuclear-regulatory-commission/) | [RSS Feed](https://www.indexdata.org/united-states/nuclear-regulatory-commission/feed/)
 
 - `[`2023-11179`]` **[Draft Regulatory Guide: Guidance for a Technology-Inclusive Content of Application Methodology To Inform the Licensing Basis and Content of Applications for Licenses, Certifications, and Approvals for Non-Light-Water Reactors](https://www.indexdata.org/draft-regulatory-guide-guidance-for-a-technology-inclusive-content-of-application-methodology-to-inform-the-licensing-basis-and-content-of-applications-for-licenses-certifications-and-approvals-for-3/)** — `2023-05-25` | `4 Pages`
+
+### [Office of the Secretary](https://www.indexdata.org/united-states/office-of-the-secretary/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/office-of-the-secretary/](https://www.indexdata.org/united-states/office-of-the-secretary/) | [RSS Feed](https://www.indexdata.org/united-states/office-of-the-secretary/feed/)
+
+- `[`2023-07998`]` **[Public Information, Freedom of Information Act and Privacy Act Regulations](https://www.indexdata.org/public-information-freedom-of-information-act-and-privacy-act-regulations/)** — `2023-06-05` | `4 Pages`
 
 ### [Pipeline and Hazardous Materials Safety Administration](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/) | [RSS Feed](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/feed/)
