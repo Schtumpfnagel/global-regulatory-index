@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/canada/feed/](https://www.indexdata.org/canada/feed/)  
 **Wikidata Sovereign Entity:** [`Q16`](https://www.wikidata.org/wiki/Q16)  
 **Governing Open-Government Framework:** *Reproduction of Federal Law Order (SI/97-5)*  
-**Total Indexed Dossiers in Canada:** `5,439` across `37` issuing authorities  
+**Total Indexed Dossiers in Canada:** `5,442` across `37` issuing authorities  
 **Catalog Volumes:** [Part 1](canada.md) | **[Part 2 (Current)]** | [Part 3](canada-part-3.md) | [Part 4](canada-part-4.md)  
-**Last Automated Sync:** `2026-12-19 02:54 UTC`
+**Last Automated Sync:** `2026-12-19 03:09 UTC`
 
 ---
 
@@ -17,7 +17,7 @@
 - **[Transport Canada](https://www.indexdata.org/canada/transport-canada/)** (`639` dossiers) — [Authority Archive](https://www.indexdata.org/canada/transport-canada/) | [RSS Feed](https://www.indexdata.org/canada/transport-canada/feed/)
 - **[Department of Finance Canada](https://www.indexdata.org/canada/department-of-finance-canada/)** (`360` dossiers) — [Authority Archive](https://www.indexdata.org/canada/department-of-finance-canada/) | [RSS Feed](https://www.indexdata.org/canada/department-of-finance-canada/feed/)
 - **[Crown-Indigenous Relations and Northern Affairs Canada](https://www.indexdata.org/canada/crown-indigenous-relations-and-northern-affairs-canada/)** (`156` dossiers) — [Authority Archive](https://www.indexdata.org/canada/crown-indigenous-relations-and-northern-affairs-canada/) | [RSS Feed](https://www.indexdata.org/canada/crown-indigenous-relations-and-northern-affairs-canada/feed/)
-- **[Natural Resources Canada](https://www.indexdata.org/canada/natural-resources-canada/)** (`149` dossiers) — [Authority Archive](https://www.indexdata.org/canada/natural-resources-canada/) | [RSS Feed](https://www.indexdata.org/canada/natural-resources-canada/feed/)
+- **[Natural Resources Canada](https://www.indexdata.org/canada/natural-resources-canada/)** (`152` dossiers) — [Authority Archive](https://www.indexdata.org/canada/natural-resources-canada/) | [RSS Feed](https://www.indexdata.org/canada/natural-resources-canada/feed/)
 - **[Health Canada](https://www.indexdata.org/canada/health-canada/)** (`84` dossiers) — [Authority Archive](https://www.indexdata.org/canada/health-canada/) | [RSS Feed](https://www.indexdata.org/canada/health-canada/feed/)
 - **[Innovation, Science and Economic Development Canada](https://www.indexdata.org/canada/innovation-science-and-economic-development-canada/)** (`81` dossiers) — [Authority Archive](https://www.indexdata.org/canada/innovation-science-and-economic-development-canada/) | [RSS Feed](https://www.indexdata.org/canada/innovation-science-and-economic-development-canada/feed/)
 - **[Environment and Climate Change Canada](https://www.indexdata.org/canada/environment-and-climate-change-canada/)** (`72` dossiers) — [Authority Archive](https://www.indexdata.org/canada/environment-and-climate-change-canada/) | [RSS Feed](https://www.indexdata.org/canada/environment-and-climate-change-canada/feed/)
@@ -53,11 +53,13 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 5,439)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 5,442)
 
 ### [Department of Justice Canada](https://www.indexdata.org/canada/department-of-justice-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-justice-canada/](https://www.indexdata.org/canada/department-of-justice-canada/) | [RSS Feed](https://www.indexdata.org/canada/department-of-justice-canada/feed/)
 
+- `[`SOR-79-477`]` **[Industrial Milk and Cream Stabilization 1979-80 Regulations](https://www.indexdata.org/industrial-milk-and-cream-stabilization-1979-80-regulations/)** — `2026-09-30` | `3 Pages`
+- `[`SOR-79-476`]` **[Corn Stabilization Regulations, 1977-78](https://www.indexdata.org/corn-stabilization-regulations-1977-78/)** — `2026-09-30` | `3 Pages`
 - `[`SOR-79-430`]` **[Broadcasting Industry Commission Salesmen Hours of Work Regulations](https://www.indexdata.org/broadcasting-industry-commission-salesmen-hours-of-work-regulations/)** — `2026-09-30` | `5 Pages`
 - `[`SOR-79-418`]` **[Ontario Pork Producers’ Marketing Order](https://www.indexdata.org/ontario-pork-producers-marketing-order/)** — `2026-09-30` | `6 Pages`
 - `[`SOR-79-416`]` **[Foreign Ownership of Land Regulations](https://www.indexdata.org/foreign-ownership-of-land-regulations/)** — `2026-09-30` | `49 Pages`
@@ -1042,13 +1044,11 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-jus
 - `[`SOR-2002-302`]` **[Newfoundland and Labrador Offshore Revenue Fiscal Equalization Offset Payments Regulations](https://www.indexdata.org/newfoundland-and-labrador-offshore-revenue-fiscal-equalization-offset-payments-regulations/)** — `2026-09-30` | `7 Pages`
 - `[`SOR-2002-301`]` **[Interprovincial Movement of Hazardous Waste Regulations](https://www.indexdata.org/interprovincial-movement-of-hazardous-waste-regulations/)** — `2026-09-30` | `3 Pages`
 - `[`SOR-2002-284`]` **[Regulations Establishing a List of Entities](https://www.indexdata.org/regulations-establishing-a-list-of-entities/)** — `2026-09-30` | `15 Pages`
-- `[`SOR-2002-263`]` **[Cost of Borrowing (Retail Associations) Regulations](https://www.indexdata.org/cost-of-borrowing-retail-associations-regulations/)** — `2026-09-30` | `33 Pages`
-- `[`SOR-2002-262`]` **[Cost of Borrowing (Authorized Foreign Banks) Regulations](https://www.indexdata.org/cost-of-borrowing-authorized-foreign-banks-regulations/)** — `2026-09-30` | `3 Pages`
-- `[`SOR-2002-260`]` **[Certain Chloroprene Sheets Remission Order](https://www.indexdata.org/certain-chloroprene-sheets-remission-order/)** — `2026-09-30` | `5 Pages`
 
 ### [Transport Canada](https://www.indexdata.org/canada/transport-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/transport-canada/](https://www.indexdata.org/canada/transport-canada/) | [RSS Feed](https://www.indexdata.org/canada/transport-canada/feed/)
 
+- `[`SOR-79-5`]` **[Import Permits Regulations](https://www.indexdata.org/import-permits-regulations/)** — `2026-09-30` | `8 Pages`
 - `[`SOR-79-373`]` **[Government Airport Concession Operations Regulations](https://www.indexdata.org/government-airport-concession-operations-regulations/)** — `2026-09-30` | `15 Pages`
 - `[`SOR-79-154`]` **[Port Wardens Tariff](https://www.indexdata.org/port-wardens-tariff/)** — `2026-09-30` | `3 Pages`
 - `[`SOR-78-771`]` **[Charlo Airport Zoning Regulations](https://www.indexdata.org/charlo-airport-zoning-regulations/)** — `2026-09-30` | `8 Pages`

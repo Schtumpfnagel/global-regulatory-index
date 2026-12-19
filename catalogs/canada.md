@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/canada/feed/](https://www.indexdata.org/canada/feed/)  
 **Wikidata Sovereign Entity:** [`Q16`](https://www.wikidata.org/wiki/Q16)  
 **Governing Open-Government Framework:** *Reproduction of Federal Law Order (SI/97-5)*  
-**Total Indexed Dossiers in Canada:** `5,439` across `37` issuing authorities  
+**Total Indexed Dossiers in Canada:** `5,442` across `37` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](canada-part-2.md) | [Part 3](canada-part-3.md) | [Part 4](canada-part-4.md)  
-**Last Automated Sync:** `2026-12-19 02:54 UTC`
+**Last Automated Sync:** `2026-12-19 03:09 UTC`
 
 ---
 
@@ -17,7 +17,7 @@
 - **[Transport Canada](https://www.indexdata.org/canada/transport-canada/)** (`639` dossiers) — [Authority Archive](https://www.indexdata.org/canada/transport-canada/) | [RSS Feed](https://www.indexdata.org/canada/transport-canada/feed/)
 - **[Department of Finance Canada](https://www.indexdata.org/canada/department-of-finance-canada/)** (`360` dossiers) — [Authority Archive](https://www.indexdata.org/canada/department-of-finance-canada/) | [RSS Feed](https://www.indexdata.org/canada/department-of-finance-canada/feed/)
 - **[Crown-Indigenous Relations and Northern Affairs Canada](https://www.indexdata.org/canada/crown-indigenous-relations-and-northern-affairs-canada/)** (`156` dossiers) — [Authority Archive](https://www.indexdata.org/canada/crown-indigenous-relations-and-northern-affairs-canada/) | [RSS Feed](https://www.indexdata.org/canada/crown-indigenous-relations-and-northern-affairs-canada/feed/)
-- **[Natural Resources Canada](https://www.indexdata.org/canada/natural-resources-canada/)** (`149` dossiers) — [Authority Archive](https://www.indexdata.org/canada/natural-resources-canada/) | [RSS Feed](https://www.indexdata.org/canada/natural-resources-canada/feed/)
+- **[Natural Resources Canada](https://www.indexdata.org/canada/natural-resources-canada/)** (`152` dossiers) — [Authority Archive](https://www.indexdata.org/canada/natural-resources-canada/) | [RSS Feed](https://www.indexdata.org/canada/natural-resources-canada/feed/)
 - **[Health Canada](https://www.indexdata.org/canada/health-canada/)** (`84` dossiers) — [Authority Archive](https://www.indexdata.org/canada/health-canada/) | [RSS Feed](https://www.indexdata.org/canada/health-canada/feed/)
 - **[Innovation, Science and Economic Development Canada](https://www.indexdata.org/canada/innovation-science-and-economic-development-canada/)** (`81` dossiers) — [Authority Archive](https://www.indexdata.org/canada/innovation-science-and-economic-development-canada/) | [RSS Feed](https://www.indexdata.org/canada/innovation-science-and-economic-development-canada/feed/)
 - **[Environment and Climate Change Canada](https://www.indexdata.org/canada/environment-and-climate-change-canada/)** (`72` dossiers) — [Authority Archive](https://www.indexdata.org/canada/environment-and-climate-change-canada/) | [RSS Feed](https://www.indexdata.org/canada/environment-and-climate-change-canada/feed/)
@@ -53,7 +53,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 5,439)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 5,442)
 
 ### [Department of Justice Canada](https://www.indexdata.org/canada/department-of-justice-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-justice-canada/](https://www.indexdata.org/canada/department-of-justice-canada/) | [RSS Feed](https://www.indexdata.org/canada/department-of-justice-canada/feed/)
@@ -926,8 +926,6 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-jus
 - `[`SOR-79-555`]` **[CRTC Tariff Regulations](https://www.indexdata.org/crtc-tariff-regulations/)** — `2026-09-30` | `11 Pages`
 - `[`SOR-79-542`]` **[Barley Stabilization Regulations, 1977-78](https://www.indexdata.org/barley-stabilization-regulations-1977-78/)** — `2026-09-30` | `3 Pages`
 - `[`SOR-79-538`]` **[Consolidated Regulations Delivery Regulations](https://www.indexdata.org/consolidated-regulations-delivery-regulations/)** — `2026-09-30` | `9 Pages`
-- `[`SOR-79-477`]` **[Industrial Milk and Cream Stabilization 1979-80 Regulations](https://www.indexdata.org/industrial-milk-and-cream-stabilization-1979-80-regulations/)** — `2026-09-30` | `3 Pages`
-- `[`SOR-79-476`]` **[Corn Stabilization Regulations, 1977-78](https://www.indexdata.org/corn-stabilization-regulations-1977-78/)** — `2026-09-30` | `3 Pages`
 
 ### [Transport Canada](https://www.indexdata.org/canada/transport-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/transport-canada/](https://www.indexdata.org/canada/transport-canada/) | [RSS Feed](https://www.indexdata.org/canada/transport-canada/feed/)
@@ -1194,7 +1192,6 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/transport-canada/
 - `[`SOR-80-176`]` **[Ontario Asparagus Marketing (Interprovincial and Export) Regulations](https://www.indexdata.org/ontario-asparagus-marketing-interprovincial-and-export-regulations/)** — `2026-09-30` | `9 Pages`
 - `[`SOR-80-175`]` **[Ontario Asparagus Pricing (Interprovincial and Export) Regulations](https://www.indexdata.org/ontario-asparagus-pricing-interprovincial-and-export-regulations/)** — `2026-09-30` | `6 Pages`
 - `[`SOR-79-72`]` **[Import of Chickens Permit](https://www.indexdata.org/import-of-chickens-permit/)** — `2026-09-30` | `5 Pages`
-- `[`SOR-79-5`]` **[Import Permits Regulations](https://www.indexdata.org/import-permits-regulations/)** — `2026-09-30` | `8 Pages`
 
 ### [Department of Finance Canada](https://www.indexdata.org/canada/department-of-finance-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-finance-canada/](https://www.indexdata.org/canada/department-of-finance-canada/) | [RSS Feed](https://www.indexdata.org/canada/department-of-finance-canada/feed/)
@@ -1290,7 +1287,10 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-fin
 ### [Natural Resources Canada](https://www.indexdata.org/canada/natural-resources-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/natural-resources-canada/](https://www.indexdata.org/canada/natural-resources-canada/) | [RSS Feed](https://www.indexdata.org/canada/natural-resources-canada/feed/)
 
+- `[`CA-FOSRC-1845-352659`]` **[An overview of seismic attenuation in the Southern Great Lakes Seismic Zone, Ontario](https://www.indexdata.org/an-overview-of-seismic-attenuation-in-the-southern-great-lakes-seismic-zone-ontario/)** — `2026-12-18` | `41 Pages`
+- `[`CA-FOSRC-1845-352652`]` **[The seismicity of Melville Island, Canadian Arctic, to 1988](https://www.indexdata.org/the-seismicity-of-melville-island-canadian-arctic-to-1988/)** — `2026-12-18` | `52 Pages`
 - `[`CA-FOSRC-1845-352617`]` **[Next Generation Brief 1](https://www.indexdata.org/next-generation-brief-1/)** — `2026-12-18` | `7 Pages`
+- `[`CA-FOSRC-1845-352663`]` **[Playing with Fire: A Quest to Design the System and Face the Flames - Gameplay and Elicitation Guide](https://www.indexdata.org/playing-with-fire-a-quest-to-design-the-system-and-face-the-flames-gameplay-and-elicitation-guide/)** — `2026-12-14` | `35 Pages`
 - `[`CA-FOSRC-1845-352590`]` **[Solar evaporation of flowback and produced water using polypyrrole/cellulose aerogel composite for freshwater generation and brine concentration](https://www.indexdata.org/solar-evaporation-of-flowback-and-produced-water-using-polypyrrole-cellulose-aerogel-composite-for-freshwater-generation-and-brine-concentration/)** — `2026-12-14` | `86 Pages`
 - `[`CA-FOSRC-1845-352500`]` **[Hydrocarbon resource assessment of south-central Canadian Arctic Islands](https://www.indexdata.org/hydrocarbon-resource-assessment-of-south-central-canadian-arctic-islands/)** — `2026-12-11` | `44 Pages`
 - `[`CA-FOSRC-1845-352613`]` **[In brief from CFS-LFC #69](https://www.indexdata.org/in-brief-from-cfs-lfc-69/)** — `2026-12-10` | `2 Pages`
