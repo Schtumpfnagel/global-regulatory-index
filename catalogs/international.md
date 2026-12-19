@@ -4,9 +4,9 @@
 **Canonical Jurisdiction Archive Hub:** [https://www.indexdata.org/international/](https://www.indexdata.org/international/)  
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/international/feed/](https://www.indexdata.org/international/feed/)  
 **Governing Open-Government Framework:** *WB OA Policy / CC BY 3.0 IGO & CC BY 4.0*  
-**Total Indexed Dossiers in International:** `1,775` across `30` issuing authorities  
+**Total Indexed Dossiers in International:** `1,776` across `30` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](international-part-2.md)  
-**Last Automated Sync:** `2026-12-19 00:53 UTC`
+**Last Automated Sync:** `2026-12-19 02:02 UTC`
 
 ---
 
@@ -16,7 +16,7 @@
 - **[World Bank](https://www.indexdata.org/international/world-bank/)** (`336` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/) | [Wikidata `Q7164`](https://www.wikidata.org/wiki/Q7164)
 - **[Food and Agriculture Organization (FAO)](https://www.indexdata.org/international/food-and-agriculture-organization-fao/)** (`290` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao/feed/) | [Wikidata `Q82151`](https://www.wikidata.org/wiki/Q82151)
 - **[European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)** (`156` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/) | [Wikidata `Q899683`](https://www.wikidata.org/wiki/Q899683)
-- **[European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/)** (`137` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/feed/) | [Wikidata `Q806640`](https://www.wikidata.org/wiki/Q806640)
+- **[European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/)** (`138` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/feed/) | [Wikidata `Q806640`](https://www.wikidata.org/wiki/Q806640)
 - **[Organisation for Economic Co-operation and Development (OECD)](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/)** (`120` dossiers) — [Authority Archive](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/) | [RSS Feed](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/feed/) | [Wikidata `Q41550`](https://www.wikidata.org/wiki/Q41550)
 - **[European Insurance and Occupational Pensions Authority (EIOPA)](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/)** (`94` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/) | [RSS Feed](https://www.indexdata.org/international/european-insurance-and-occupational-pensions-authority-eiopa/feed/) | [Wikidata `Q1377613`](https://www.wikidata.org/wiki/Q1377613)
 - **[European Court of Auditors (ECA)](https://www.indexdata.org/international/european-court-of-auditors-eca/)** (`87` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-court-of-auditors-eca/) | [RSS Feed](https://www.indexdata.org/international/european-court-of-auditors-eca/feed/) | [Wikidata `Q8919`](https://www.wikidata.org/wiki/Q8919)
@@ -45,7 +45,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 1,775)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 1,776)
 
 ### [European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-securities-and-markets-authority-esma/](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/)
@@ -947,11 +947,11 @@ Canonical Authority Archive: [https://www.indexdata.org/international/world-bank
 - `[`WB-STEP110310`]` **[West Bank and Gaza - MIDDLE EAST AND NORTH AFRICA- P174355- Digital West Bank and Gaza Project - Procurement Plan](https://www.indexdata.org/west-bank-and-gaza-middle-east-and-north-africa-p174355-digital-west-bank-and-gaza-project-procurement-plan/)** — `2025-03-11` | `7 Pages`
 - `[`WB-STEP110309`]` **[Eastern and Southern Africa - EASTERN AND SOUTHERN AFRICA- P177816- Food Systems Resilience Program for Eastern and Southern Africa (Phase 3) FSRP - Procurement Plan](https://www.indexdata.org/eastern-and-southern-africa-eastern-and-southern-africa-p177816-food-systems-resilience-program-for-eastern-and-southern-africa-phase-3-fsrp-procurement-plan/)** — `2025-03-11` | `8 Pages`
 - `[`WB-STEP110308`]` **[Turkiye - EUROPE AND CENTRAL ASIA- P180849- T?rkiye Earthquake Recovery and Reconstruction Project - Procurement Plan](https://www.indexdata.org/turkiye-europe-and-central-asia-p180849-trkiye-earthquake-recovery-and-reconstruction-project-procurement-plan/)** — `2025-03-11` | `15 Pages`
-- `[`WB-STEP110307`]` **[Pakistan - SOUTH ASIA- P172834- Sindh Early Learning Enhancement through Classroom Transformation - Procurement Plan](https://www.indexdata.org/pakistan-south-asia-p172834-sindh-early-learning-enhancement-through-classroom-transformation-procurement-plan/)** — `2025-03-11` | `10 Pages`
 
 ### [European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/feed/)
 
+- `[`ECDC-DOC-HEALTHCARE-ASSOCIATED-INFECTIONS-ACQUIRED-INTENS`]` **[Healthcare-associated infections acquired in intensive care units - Annual Epidemiological Report for 2023](https://www.indexdata.org/healthcare-associated-infections-acquired-in-intensive-care-units-annual-epidemiological-report-for-2023/)** — `2026-12-16` | `15 Pages`
 - `[`ECDC-DOC-AVIAN-INFLUENZA-OVERVIEW-SEPTEMBER-NOVEMBER-2026`]` **[Avian influenza overview September–November 2026](https://www.indexdata.org/avian-influenza-overview-september-november-2026/)** — `2026-12-08` | `69 Pages`
 - `[`ECDC-CELLAR-D5CAAD2F-F44B-11F1-A9C0-01AA75ED71A1`]` **[Surveillance and targeted testing for the early detection of zoonotic influenza in humans during the winter period in the EU/EEA : November 2026](https://www.indexdata.org/surveillance-and-targeted-testing-for-the-early-detection-of-zoonotic-influenza-in-humans-during-the-winter-period-in-the-eu-eea-november-2026/)** — `2026-12-08` | `12 Pages`
 - `[`ECDC-CELLAR-1D6FE4C4-F44C-11F1-A9C0-01AA75ED71A1`]` **[HIV/AIDS surveillance in Europe 2026 : 2025 data](https://www.indexdata.org/hiv-aids-surveillance-in-europe-2026-2025-data/)** — `2026-12-08` | `76 Pages`
