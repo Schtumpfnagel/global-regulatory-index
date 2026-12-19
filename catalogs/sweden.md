@@ -5,8 +5,8 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/sweden/feed/](https://www.indexdata.org/sweden/feed/)  
 **Wikidata Sovereign Entity:** [`Q34`](https://www.wikidata.org/wiki/Q34)  
 **Governing Open-Government Framework:** *URL 9 § (1960:729) / SFS 2022:818 / CC BY 4.0*  
-**Total Indexed Dossiers in Sweden:** `55` across `9` issuing authorities  
-**Last Automated Sync:** `2026-12-19 18:05 UTC`
+**Total Indexed Dossiers in Sweden:** `56` across `9` issuing authorities  
+**Last Automated Sync:** `2026-12-19 19:09 UTC`
 
 ---
 
@@ -14,7 +14,7 @@
 
 - **[Swedish Transport Administration (Trafikverket)](https://www.indexdata.org/sweden/swedish-transport-administration-trafikverket/)** (`32` dossiers) — [Authority Archive](https://www.indexdata.org/sweden/swedish-transport-administration-trafikverket/) | [RSS Feed](https://www.indexdata.org/sweden/swedish-transport-administration-trafikverket/feed/)
 - **[Swedish Meteorological and Hydrological Institute (SMHI)](https://www.indexdata.org/sweden/swedish-meteorological-and-hydrological-institute-smhi/)** (`6` dossiers) — [Authority Archive](https://www.indexdata.org/sweden/swedish-meteorological-and-hydrological-institute-smhi/) | [RSS Feed](https://www.indexdata.org/sweden/swedish-meteorological-and-hydrological-institute-smhi/feed/)
-- **[Research Institutes of Sweden (RISE)](https://www.indexdata.org/sweden/research-institutes-of-sweden-rise/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/sweden/research-institutes-of-sweden-rise/) | [RSS Feed](https://www.indexdata.org/sweden/research-institutes-of-sweden-rise/feed/)
+- **[Research Institutes of Sweden (RISE)](https://www.indexdata.org/sweden/research-institutes-of-sweden-rise/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/sweden/research-institutes-of-sweden-rise/) | [RSS Feed](https://www.indexdata.org/sweden/research-institutes-of-sweden-rise/feed/)
 - **[Swedish Parliament (Sveriges Riksdag)](https://www.indexdata.org/sweden/swedish-parliament-sveriges-riksdag/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/sweden/swedish-parliament-sveriges-riksdag/) | [RSS Feed](https://www.indexdata.org/sweden/swedish-parliament-sveriges-riksdag/feed/)
 - **[Swedish National Road and Transport Research Institute (VTI)](https://www.indexdata.org/sweden/swedish-national-road-and-transport-research-institute-vti/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/sweden/swedish-national-road-and-transport-research-institute-vti/) | [RSS Feed](https://www.indexdata.org/sweden/swedish-national-road-and-transport-research-institute-vti/feed/)
 - **[Government Offices of Sweden (Departementsserien)](https://www.indexdata.org/sweden/government-offices-of-sweden-departementsserien/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/sweden/government-offices-of-sweden-departementsserien/) | [RSS Feed](https://www.indexdata.org/sweden/government-offices-of-sweden-departementsserien/feed/)
@@ -24,7 +24,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–55 of 55)
+## Indexed Statutory & Regulatory Dossiers (Records 1–56 of 56)
 
 ### [Swedish Transport Administration (Trafikverket)](https://www.indexdata.org/sweden/swedish-transport-administration-trafikverket/)
 Canonical Authority Archive: [https://www.indexdata.org/sweden/swedish-transport-administration-trafikverket/](https://www.indexdata.org/sweden/swedish-transport-administration-trafikverket/) | [RSS Feed](https://www.indexdata.org/sweden/swedish-transport-administration-trafikverket/feed/)
@@ -78,6 +78,7 @@ Canonical Authority Archive: [https://www.indexdata.org/sweden/research-institut
 - `[`SE-RISE-1995581`]` **[EU regulatory sandboxes - An opportunity for coordinating AI Innovation](https://www.indexdata.org/eu-regulatory-sandboxes-an-opportunity-for-coordinating-ai-innovation/)** — `2025-01-01` | `25 Pages`
 - `[`SE-RISE-1995387`]` **[Life cycle assessment of Vidde’s pilot snowmobile - today and in future circular production systems](https://www.indexdata.org/life-cycle-assessment-of-viddes-pilot-snowmobile-today-and-in-future-circular-production-systems/)** — `2025-01-01` | `47 Pages`
 - `[`SE-RISE-1974413`]` **[Compartment Explosions Induced by Batteries](https://www.indexdata.org/compartment-explosions-induced-by-batteries/)** — `2025-01-01` | `59 Pages`
+- `[`SE-RISE-1973141`]` **[Reviving Food Resources : Enabling Upcycled Food Production in Sweden](https://www.indexdata.org/reviving-food-resources-enabling-upcycled-food-production-in-sweden/)** — `2025-01-01` | `35 Pages`
 - `[`SE-RISE-1964448`]` **[LCA of battery electric vehicle – normal and minimal battery sizes compared, including battery swapping](https://www.indexdata.org/lca-of-battery-electric-vehicle-normal-and-minimal-battery-sizes-compared-including-battery-swapping/)** — `2025-01-01` | `51 Pages`
 
 ### [Swedish Parliament (Sveriges Riksdag)](https://www.indexdata.org/sweden/swedish-parliament-sveriges-riksdag/)

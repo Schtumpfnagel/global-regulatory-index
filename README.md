@@ -115,8 +115,8 @@ dataset_info:
       dtype: string
   splits:
     - name: train
-      num_bytes: 21082703
-      num_examples: 47107
+      num_bytes: 21083091
+      num_examples: 47108
 ---
 
 # Global Regulatory & Statutory Open Metadata Index (2024–2026)
@@ -135,8 +135,8 @@ dataset_info:
 **Complete Authority Directory & Methodology:** [https://www.indexdata.org/methodology/](https://www.indexdata.org/methodology/)  
 **AI / LLM Manifest (`llms.txt` & `llms-full.txt`):** [https://www.indexdata.org/llms.txt](https://www.indexdata.org/llms.txt) | [https://www.indexdata.org/llms-full.txt](https://www.indexdata.org/llms-full.txt)  
 **Statutory Licensing Schedule:** [https://www.indexdata.org/terms-of-service/](https://www.indexdata.org/terms-of-service/)  
-**Last Automated Sync:** `2026-12-19 18:05 UTC`  
-**Total Indexed Public Records in Catalog:** `47,107` across `48` jurisdictions and `1,070` issuing authorities
+**Last Automated Sync:** `2026-12-19 19:09 UTC`  
+**Total Indexed Public Records in Catalog:** `47,108` across `48` jurisdictions and `1,070` issuing authorities
 
 ---
 
@@ -175,7 +175,7 @@ Every individual dossier in the repository is directly linked in its correspondi
 | **[Japan](https://www.indexdata.org/japan/)** | `176` | `16` | *Copyright Act, Act No. 48 of 1970, Article 13* | [https://www.indexdata.org/japan/](https://www.indexdata.org/japan/) ([RSS](https://www.indexdata.org/japan/feed/)) | [**All 176 Dossiers** (`catalogs/japan.md`)](catalogs/japan.md) |
 | **[Netherlands](https://www.indexdata.org/netherlands/)** | `51` | `5` | *Auteurswet Art. 11 & Art. 15b / Who / CC0 1.0 / CC BY 4.0* | [https://www.indexdata.org/netherlands/](https://www.indexdata.org/netherlands/) ([RSS](https://www.indexdata.org/netherlands/feed/)) | [**All 51 Dossiers** (`catalogs/netherlands.md`)](catalogs/netherlands.md) |
 | **[Russia](https://www.indexdata.org/russia/)** | `38` | `3` | *Civil Code Art. 1259(6) / Federal Law No. 8-FZ / Open Data Standard v3.0* | [https://www.indexdata.org/russia/](https://www.indexdata.org/russia/) ([RSS](https://www.indexdata.org/russia/feed/)) | [**All 38 Dossiers** (`catalogs/russia.md`)](catalogs/russia.md) |
-| **[Sweden](https://www.indexdata.org/sweden/)** | `55` | `9` | *URL 9 § (1960:729) / SFS 2022:818 / CC BY 4.0* | [https://www.indexdata.org/sweden/](https://www.indexdata.org/sweden/) ([RSS](https://www.indexdata.org/sweden/feed/)) | [**All 55 Dossiers** (`catalogs/sweden.md`)](catalogs/sweden.md) |
+| **[Sweden](https://www.indexdata.org/sweden/)** | `56` | `9` | *URL 9 § (1960:729) / SFS 2022:818 / CC BY 4.0* | [https://www.indexdata.org/sweden/](https://www.indexdata.org/sweden/) ([RSS](https://www.indexdata.org/sweden/feed/)) | [**All 56 Dossiers** (`catalogs/sweden.md`)](catalogs/sweden.md) |
 | **[Albania](https://www.indexdata.org/albania/)** | `0` | `0` | *Law No. 35/2016* | [https://www.indexdata.org/albania/](https://www.indexdata.org/albania/) ([RSS](https://www.indexdata.org/albania/feed/)) | [`catalogs/albania.md`](catalogs/albania.md) |
 | **[Armenia](https://www.indexdata.org/armenia/)** | `0` | `0` | *Law of the Republic of Armenia on Copyright and Related Rights, Art. 4* | [https://www.indexdata.org/armenia/](https://www.indexdata.org/armenia/) ([RSS](https://www.indexdata.org/armenia/feed/)) | [`catalogs/armenia.md`](catalogs/armenia.md) |
 | **[Austria](https://www.indexdata.org/austria/)** | `256` | `27` | *UrhG § 7 / IWG 2022 / CC BY 4.0* | [https://www.indexdata.org/austria/](https://www.indexdata.org/austria/) ([RSS](https://www.indexdata.org/austria/feed/)) | [**All 256 Dossiers** (`catalogs/austria.md`)](catalogs/austria.md) |
@@ -402,9 +402,9 @@ Every individual dossier in the repository is directly linked in its correspondi
 
 **[Russian Academy of Sciences](https://www.indexdata.org/russia/russian-academy-of-sciences/)** (`16` | [RSS](https://www.indexdata.org/russia/russian-academy-of-sciences/feed/)) &bull; **[Ministry of Finance of the Russian Federation](https://www.indexdata.org/russia/ministry-of-finance-of-the-russian-federation/)** (`14` | [RSS](https://www.indexdata.org/russia/ministry-of-finance-of-the-russian-federation/feed/)) &bull; **[Ministry of Health of the Russian Federation](https://www.indexdata.org/russia/ministry-of-health-of-the-russian-federation/)** (`8` | [RSS](https://www.indexdata.org/russia/ministry-of-health-of-the-russian-federation/feed/))
 
-### [Sweden](https://www.indexdata.org/sweden/) (9 Authorities | 55 Dossiers — [**All 55 Dossiers** (`catalogs/sweden.md`)](catalogs/sweden.md))
+### [Sweden](https://www.indexdata.org/sweden/) (9 Authorities | 56 Dossiers — [**All 56 Dossiers** (`catalogs/sweden.md`)](catalogs/sweden.md))
 
-**[Swedish Transport Administration (Trafikverket)](https://www.indexdata.org/sweden/swedish-transport-administration-trafikverket/)** (`32` | [RSS](https://www.indexdata.org/sweden/swedish-transport-administration-trafikverket/feed/)) &bull; **[Swedish Meteorological and Hydrological Institute (SMHI)](https://www.indexdata.org/sweden/swedish-meteorological-and-hydrological-institute-smhi/)** (`6` | [RSS](https://www.indexdata.org/sweden/swedish-meteorological-and-hydrological-institute-smhi/feed/)) &bull; **[Research Institutes of Sweden (RISE)](https://www.indexdata.org/sweden/research-institutes-of-sweden-rise/)** (`4` | [RSS](https://www.indexdata.org/sweden/research-institutes-of-sweden-rise/feed/)) &bull; **[Swedish Parliament (Sveriges Riksdag)](https://www.indexdata.org/sweden/swedish-parliament-sveriges-riksdag/)** (`4` | [RSS](https://www.indexdata.org/sweden/swedish-parliament-sveriges-riksdag/feed/)) &bull; **[Swedish National Road and Transport Research Institute (VTI)](https://www.indexdata.org/sweden/swedish-national-road-and-transport-research-institute-vti/)** (`3` | [RSS](https://www.indexdata.org/sweden/swedish-national-road-and-transport-research-institute-vti/feed/)) &bull; **[Government Offices of Sweden (Departementsserien)](https://www.indexdata.org/sweden/government-offices-of-sweden-departementsserien/)** (`2` | [RSS](https://www.indexdata.org/sweden/government-offices-of-sweden-departementsserien/feed/)) &bull; **[Statistics Sweden (SCB)](https://www.indexdata.org/sweden/statistics-sweden-scb/)** (`2` | [RSS](https://www.indexdata.org/sweden/statistics-sweden-scb/feed/)) &bull; **[Nordic Council of Ministers — Swedish & Nordic Cooperation Reports](https://www.indexdata.org/sweden/nordic-council-of-ministers-swedish-nordic-cooperation-reports/)** (`1` | [RSS](https://www.indexdata.org/sweden/nordic-council-of-ministers-swedish-nordic-cooperation-reports/feed/)) &bull; **[Sweden's Innovation Agency (Vinnova)](https://www.indexdata.org/sweden/sweden-s-innovation-agency-vinnova/)** (`1` | [RSS](https://www.indexdata.org/sweden/sweden-s-innovation-agency-vinnova/feed/))
+**[Swedish Transport Administration (Trafikverket)](https://www.indexdata.org/sweden/swedish-transport-administration-trafikverket/)** (`32` | [RSS](https://www.indexdata.org/sweden/swedish-transport-administration-trafikverket/feed/)) &bull; **[Swedish Meteorological and Hydrological Institute (SMHI)](https://www.indexdata.org/sweden/swedish-meteorological-and-hydrological-institute-smhi/)** (`6` | [RSS](https://www.indexdata.org/sweden/swedish-meteorological-and-hydrological-institute-smhi/feed/)) &bull; **[Research Institutes of Sweden (RISE)](https://www.indexdata.org/sweden/research-institutes-of-sweden-rise/)** (`5` | [RSS](https://www.indexdata.org/sweden/research-institutes-of-sweden-rise/feed/)) &bull; **[Swedish Parliament (Sveriges Riksdag)](https://www.indexdata.org/sweden/swedish-parliament-sveriges-riksdag/)** (`4` | [RSS](https://www.indexdata.org/sweden/swedish-parliament-sveriges-riksdag/feed/)) &bull; **[Swedish National Road and Transport Research Institute (VTI)](https://www.indexdata.org/sweden/swedish-national-road-and-transport-research-institute-vti/)** (`3` | [RSS](https://www.indexdata.org/sweden/swedish-national-road-and-transport-research-institute-vti/feed/)) &bull; **[Government Offices of Sweden (Departementsserien)](https://www.indexdata.org/sweden/government-offices-of-sweden-departementsserien/)** (`2` | [RSS](https://www.indexdata.org/sweden/government-offices-of-sweden-departementsserien/feed/)) &bull; **[Statistics Sweden (SCB)](https://www.indexdata.org/sweden/statistics-sweden-scb/)** (`2` | [RSS](https://www.indexdata.org/sweden/statistics-sweden-scb/feed/)) &bull; **[Nordic Council of Ministers — Swedish & Nordic Cooperation Reports](https://www.indexdata.org/sweden/nordic-council-of-ministers-swedish-nordic-cooperation-reports/)** (`1` | [RSS](https://www.indexdata.org/sweden/nordic-council-of-ministers-swedish-nordic-cooperation-reports/feed/)) &bull; **[Sweden's Innovation Agency (Vinnova)](https://www.indexdata.org/sweden/sweden-s-innovation-agency-vinnova/)** (`1` | [RSS](https://www.indexdata.org/sweden/sweden-s-innovation-agency-vinnova/feed/))
 
 ### [Austria](https://www.indexdata.org/austria/) (27 Authorities | 256 Dossiers — [**All 256 Dossiers** (`catalogs/austria.md`)](catalogs/austria.md))
 
@@ -474,7 +474,7 @@ Every individual dossier in the repository is directly linked in its correspondi
 
 ## Dataset Files & Schema
 
-- `regulatory_index_2026.csv` — UTF-8 comma-separated index of all `47,107` published regulatory dossiers.
+- `regulatory_index_2026.csv` — UTF-8 comma-separated index of all `47,108` published regulatory dossiers.
 - `regulatory_index_2026.jsonl` — Newline-delimited JSON records for programmatic ingestion and LLM/RAG citation pipelines.
 - `catalogs/*.md` — Complete, rendered Markdown dossier directories (auto-chunked at 1,500 records per file to guarantee 100% link rendering) linking every individual record, issuing authority, and jurisdiction on [indexdata.org](https://www.indexdata.org).
 - `complete_dossier_catalogs_2026.zip` — Consolidated archival ZIP bundle of all per-jurisdiction Markdown dossier catalogs for Harvard Dataverse and Figshare.
