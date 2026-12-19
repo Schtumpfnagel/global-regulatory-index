@@ -4,15 +4,15 @@
 **Canonical Jurisdiction Archive Hub:** [https://www.indexdata.org/international/](https://www.indexdata.org/international/)  
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/international/feed/](https://www.indexdata.org/international/feed/)  
 **Governing Open-Government Framework:** *WB OA Policy / CC BY 3.0 IGO & CC BY 4.0*  
-**Total Indexed Dossiers in International:** `1,777` across `30` issuing authorities  
+**Total Indexed Dossiers in International:** `1,787` across `30` issuing authorities  
 **Catalog Volumes:** [Part 1](international.md) | **[Part 2 (Current)]**  
-**Last Automated Sync:** `2026-12-19 03:09 UTC`
+**Last Automated Sync:** `2026-12-19 04:02 UTC`
 
 ---
 
 ## Issuing Authorities in International (30 Authorities)
 
-- **[European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)** (`341` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/) | [Wikidata `Q1377617`](https://www.wikidata.org/wiki/Q1377617)
+- **[European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)** (`351` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/) | [Wikidata `Q1377617`](https://www.wikidata.org/wiki/Q1377617)
 - **[World Bank](https://www.indexdata.org/international/world-bank/)** (`336` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/) | [Wikidata `Q7164`](https://www.wikidata.org/wiki/Q7164)
 - **[Food and Agriculture Organization (FAO)](https://www.indexdata.org/international/food-and-agriculture-organization-fao/)** (`291` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao/feed/) | [Wikidata `Q82151`](https://www.wikidata.org/wiki/Q82151)
 - **[European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)** (`156` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/) | [Wikidata `Q899683`](https://www.wikidata.org/wiki/Q899683)
@@ -45,7 +45,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–1,777 of 1,777)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–1,787 of 1,787)
 
 ### [European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-food-safety-authority-efsa/](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/)
@@ -156,6 +156,16 @@ Canonical Authority Archive: [https://www.indexdata.org/international/european-f
 ### [World Bank](https://www.indexdata.org/international/world-bank/)
 Canonical Authority Archive: [https://www.indexdata.org/international/world-bank/](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/)
 
+- `[`WB-STEP110318`]` **[Tajikistan - EUROPE AND CENTRAL ASIA- P150381- Public Finance Management Modernization Project 2 - Procurement Plan](https://www.indexdata.org/tajikistan-europe-and-central-asia-p150381-public-finance-management-modernization-project-2-procurement-plan/)** — `2025-03-11` | `10 Pages`
+- `[`WB-STEP110317`]` **[Rwanda - EASTERN AND SOUTHERN AFRICA- P165017- Second Rwanda Urban Development Project - Procurement Plan](https://www.indexdata.org/rwanda-eastern-and-southern-africa-p165017-second-rwanda-urban-development-project-procurement-plan/)** — `2025-03-11` | `4 Pages`
+- `[`WB-STEP110316`]` **[Tajikistan - EUROPE AND CENTRAL ASIA- P178831- Tajikistan Millati Solim Project - Procurement Plan](https://www.indexdata.org/tajikistan-europe-and-central-asia-p178831-tajikistan-millati-solim-project-procurement-plan-2/)** — `2025-03-11` | `7 Pages`
+- `[`WB-STEP110315`]` **[Bangladesh - SOUTH ASIA- P500727- Inclusive Services and Opportunities for Host Communities and Displaced Rohingya Population - Procurement Plan](https://www.indexdata.org/bangladesh-south-asia-p500727-inclusive-services-and-opportunities-for-host-communities-and-displaced-rohingya-population-procurement-plan/)** — `2025-03-11` | `5 Pages`
+- `[`WB-STEP110314`]` **[Turkiye - EUROPE AND CENTRAL ASIA- P176608- T?rkiye Earthquake, Floods and Wildfires Emergency Reconstruction Project - Procurement Plan](https://www.indexdata.org/turkiye-europe-and-central-asia-p176608-trkiye-earthquake-floods-and-wildfires-emergency-reconstruction-project-procurement-plan/)** — `2025-03-11` | `6 Pages`
+- `[`WB-STEP110313`]` **[Liberia - WESTERN AND CENTRAL AFRICA- P177478- Governance Reform and Accountability Transformation (GREAT) Project - Procurement Plan](https://www.indexdata.org/liberia-western-and-central-africa-p177478-governance-reform-and-accountability-transformation-great-project-procurement-plan/)** — `2025-03-11` | `10 Pages`
+- `[`WB-STEP110312`]` **[Moldova - EUROPE AND CENTRAL ASIA- P167790- Higher Education Project - Procurement Plan](https://www.indexdata.org/moldova-europe-and-central-asia-p167790-higher-education-project-procurement-plan-2/)** — `2025-03-11` | `9 Pages`
+- `[`WB-STEP110311`]` **[Ethiopia - EASTERN AND SOUTHERN AFRICA- P178808- Governance Modernization to Enable Efficient Service Delivery Project - Procurement Plan](https://www.indexdata.org/ethiopia-eastern-and-southern-africa-p178808-governance-modernization-to-enable-efficient-service-delivery-project-procurement-plan/)** — `2025-03-11` | `5 Pages`
+- `[`WB-STEP110310`]` **[West Bank and Gaza - MIDDLE EAST AND NORTH AFRICA- P174355- Digital West Bank and Gaza Project - Procurement Plan](https://www.indexdata.org/west-bank-and-gaza-middle-east-and-north-africa-p174355-digital-west-bank-and-gaza-project-procurement-plan/)** — `2025-03-11` | `7 Pages`
+- `[`WB-STEP110309`]` **[Eastern and Southern Africa - EASTERN AND SOUTHERN AFRICA- P177816- Food Systems Resilience Program for Eastern and Southern Africa (Phase 3) FSRP - Procurement Plan](https://www.indexdata.org/eastern-and-southern-africa-eastern-and-southern-africa-p177816-food-systems-resilience-program-for-eastern-and-southern-africa-phase-3-fsrp-procurement-plan/)** — `2025-03-11` | `8 Pages`
 - `[`WB-STEP110308`]` **[Turkiye - EUROPE AND CENTRAL ASIA- P180849- T?rkiye Earthquake Recovery and Reconstruction Project - Procurement Plan](https://www.indexdata.org/turkiye-europe-and-central-asia-p180849-trkiye-earthquake-recovery-and-reconstruction-project-procurement-plan/)** — `2025-03-11` | `15 Pages`
 - `[`WB-STEP110307`]` **[Pakistan - SOUTH ASIA- P172834- Sindh Early Learning Enhancement through Classroom Transformation - Procurement Plan](https://www.indexdata.org/pakistan-south-asia-p172834-sindh-early-learning-enhancement-through-classroom-transformation-procurement-plan/)** — `2025-03-11` | `10 Pages`
 - `[`WB-STEP110306`]` **[Argentina - LATIN AMERICA AND CARIBBEAN- P174946- Digital Inclusion and Innovation in Public Services in Argentina - Procurement Plan](https://www.indexdata.org/argentina-latin-america-and-caribbean-p174946-digital-inclusion-and-innovation-in-public-services-in-argentina-procurement-plan/)** — `2025-03-11` | `10 Pages`
