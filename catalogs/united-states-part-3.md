@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,613` across `267` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,617` across `267` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | **[Part 3 (Current)]** | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md) | [Part 12](united-states-part-12.md)  
-**Last Automated Sync:** `2026-12-20 05:01 UTC`
+**Last Automated Sync:** `2026-12-20 06:00 UTC`
 
 ---
 
@@ -17,7 +17,7 @@
 - **[Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)** (`1,892` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,201` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`924` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`580` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`581` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`541` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`320` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
@@ -28,7 +28,7 @@
 - **[Centers for Medicare & Medicaid Services](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/)** (`181` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/) | [RSS Feed](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/feed/)
 - **[Office of the Secretary](https://www.indexdata.org/united-states/office-of-the-secretary/)** (`177` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/office-of-the-secretary/) | [RSS Feed](https://www.indexdata.org/united-states/office-of-the-secretary/feed/)
 - **[Pipeline and Hazardous Materials Safety Administration](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/)** (`164` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/) | [RSS Feed](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/feed/)
-- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`154` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
+- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`157` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
 - **[Education Department](https://www.indexdata.org/united-states/education-department/)** (`135` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/education-department/) | [RSS Feed](https://www.indexdata.org/united-states/education-department/feed/)
 - **[Foreign Assets Control Office](https://www.indexdata.org/united-states/foreign-assets-control-office/)** (`132` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/foreign-assets-control-office/) | [RSS Feed](https://www.indexdata.org/united-states/foreign-assets-control-office/feed/)
 - **[Industry and Security Bureau](https://www.indexdata.org/united-states/industry-and-security-bureau/)** (`126` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/industry-and-security-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/industry-and-security-bureau/feed/)
@@ -283,11 +283,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 16,613)
+## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 16,617)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
 
+- `[`2026-16804`]` **[Establishment of Class E Airspace; Trading Bay Production Airport, Trading Bay, AK](https://www.indexdata.org/establishment-of-class-e-airspace-trading-bay-production-airport-trading-bay-ak/)** — `2026-08-18` | `3 Pages`
 - `[`2026-16795`]` **[Airworthiness Directives; The Boeing Company Airplanes](https://www.indexdata.org/airworthiness-directives-the-boeing-company-airplanes-26/)** — `2026-08-18` | `3 Pages`
 - `[`2026-16774`]` **[Revocation of Class E Airspace; Santa Elena, TX](https://www.indexdata.org/revocation-of-class-e-airspace-santa-elena-tx/)** — `2026-08-17` | `2 Pages`
 - `[`2026-16750`]` **[Establishment of Class E Airspace; DeKalb, IL](https://www.indexdata.org/establishment-of-class-e-airspace-dekalb-il/)** — `2026-08-17` | `2 Pages`
@@ -594,11 +595,12 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-av
 - `[`2026-08645`]` **[Establishment of Class D and Class E Airspace; Ceiba, PR](https://www.indexdata.org/establishment-of-class-d-and-class-e-airspace-ceiba-pr/)** — `2026-05-04` | `3 Pages`
 - `[`2026-08594`]` **[Airworthiness Directives; Airbus SAS Airplanes](https://www.indexdata.org/airworthiness-directives-airbus-sas-airplanes-52/)** — `2026-05-04` | `3 Pages`
 - `[`2026-08593`]` **[Airworthiness Directives; ATR-GIE Avions de Transport Régional Airplanes](https://www.indexdata.org/airworthiness-directives-atr-gie-avions-de-transport-regional-airplanes-7/)** — `2026-05-04` | `4 Pages`
-- `[`2026-08564`]` **[Modification of Class E Airspace; Nenana Municipal Airport, Nenana, AK](https://www.indexdata.org/modification-of-class-e-airspace-nenana-municipal-airport-nenana-ak/)** — `2026-05-01` | `2 Pages`
 
 ### [Coast Guard](https://www.indexdata.org/united-states/coast-guard/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guard/](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 
+- `[`2026-16807`]` **[Safety Zone; Lake Michigan, Gary, IN](https://www.indexdata.org/safety-zone-lake-michigan-gary-in/)** — `2026-08-18` | `2 Pages`
+- `[`2026-16806`]` **[Safety Zone; ANCHOR Floating Production Unit (FPU) Outer Continental Shelf Facility, Green Canyon Block 763, Gulf of America](https://www.indexdata.org/safety-zone-anchor-floating-production-unit-fpu-outer-continental-shelf-facility-green-canyon-block-763-gulf-of-america/)** — `2026-08-18` | `3 Pages`
 - `[`2026-16757`]` **[Safety Zone; Fox River, Green Bay, WI](https://www.indexdata.org/safety-zone-fox-river-green-bay-wi/)** — `2026-08-17` | `2 Pages`
 - `[`2026-16660`]` **[Special Local Regulation; ChattaWake Wakesurfing Event, Tennessee River, Chattanooga TN](https://www.indexdata.org/special-local-regulation-chattawake-wakesurfing-event-tennessee-river-chattanooga-tn/)** — `2026-08-14` | `2 Pages`
 - `[`2026-16645`]` **[Safety Zone; West Passage Narragansett Bay, Narragansett, RI](https://www.indexdata.org/safety-zone-west-passage-narragansett-bay-narragansett-ri/)** — `2026-08-14` | `3 Pages`
@@ -1278,32 +1280,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/fish-and-w
 - `[`2026-09885`]` **[Marine Mammals; Incidental Take of Polar Bears in the Southern Beaufort Sea; Seismic Exploration Activities by SAExploration, Inc.](https://www.indexdata.org/marine-mammals-incidental-take-of-polar-bears-in-the-southern-beaufort-sea-seismic-exploration-activities-by-saexploration-inc/)** — `2026-05-18` | `28 Pages`
 - `[`2026-08665`]` **[Endangered and Threatened Wildlife and Plants; 12-Month Not-Warranted Finding for the Temblor Legless Lizard](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-12-month-not-warranted-finding-for-the-temblor-legless-lizard/)** — `2026-05-04` | `5 Pages`
 
-### [Nuclear Regulatory Commission](https://www.indexdata.org/united-states/nuclear-regulatory-commission/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/nuclear-regulatory-commission/](https://www.indexdata.org/united-states/nuclear-regulatory-commission/) | [RSS Feed](https://www.indexdata.org/united-states/nuclear-regulatory-commission/feed/)
-
-- `[`2026-16374`]` **[NRC Modernization: Rulemaking Procedure, Federal Advisory Committee Act Alignment, Access, and Security](https://www.indexdata.org/nrc-modernization-rulemaking-procedure-federal-advisory-committee-act-alignment-access-and-security/)** — `2026-08-11` | `14 Pages`
-- `[`2026-16373`]` **[NRC Modernization: Rulemaking Procedure, Federal Advisory Committee Act Alignment, Access, and Security](https://www.indexdata.org/nrc-modernization-rulemaking-procedure-federal-advisory-committee-act-alignment-access-and-security-2/)** — `2026-08-11` | `3 Pages`
-- `[`2026-15213`]` **[Risk-Informed, Technology-Inclusive Regulatory Framework for Advanced Reactors; Correction](https://www.indexdata.org/risk-informed-technology-inclusive-regulatory-framework-for-advanced-reactors-correction/)** — `2026-07-28` | `2 Pages`
-- `[`2026-15117`]` **[Modernizing Package Certification Requirements](https://www.indexdata.org/modernizing-package-certification-requirements/)** — `2026-07-27` | `13 Pages`
-- `[`2026-15080`]` **[Reducing Barriers to Medical Use Licensing](https://www.indexdata.org/reducing-barriers-to-medical-use-licensing/)** — `2026-07-27` | `59 Pages`
-- `[`2026-14879`]` **[List of Approved Spent Fuel Storage Casks: Holtec International HI-STORM Flood/Wind System, Certificate of Compliance No. 1032, Amendment No. 10](https://www.indexdata.org/list-of-approved-spent-fuel-storage-casks-holtec-international-hi-storm-flood-wind-system-certificate-of-compliance-no-1032-amendment-no-10-3/)** — `2026-07-23` | `3 Pages`
-- `[`2026-14876`]` **[List of Approved Spent Fuel Storage Casks: Holtec International HI-STORM Flood/Wind System, Certificate of Compliance No. 1032, Amendment No. 10](https://www.indexdata.org/list-of-approved-spent-fuel-storage-casks-holtec-international-hi-storm-flood-wind-system-certificate-of-compliance-no-1032-amendment-no-10-2/)** — `2026-07-23` | `6 Pages`
-- `[`2026-14341`]` **[Modernizing Reactor Licensing, Safety Oversight, and Siting Practices](https://www.indexdata.org/modernizing-reactor-licensing-safety-oversight-and-siting-practices/)** — `2026-07-16` | `157 Pages`
-- `[`2026-14208`]` **[Reforming and Modernizing the NRC's Radiation Protection Framework](https://www.indexdata.org/reforming-and-modernizing-the-nrcs-radiation-protection-framework/)** — `2026-07-15` | `49 Pages`
-- `[`2026-13687`]` **[Implementation of the National Environmental Policy Act](https://www.indexdata.org/implementation-of-the-national-environmental-policy-act/)** — `2026-07-07` | `48 Pages`
-- `[`2026-13302`]` **[Integrated Low-Level Radioactive Waste Disposal](https://www.indexdata.org/integrated-low-level-radioactive-waste-disposal/)** — `2026-07-01` | `59 Pages`
-- `[`2026-13261`]` **[List of Approved Spent Fuel Storage Casks: NAC International, Inc., MAGNASTOR® Storage System, Certificate of Compliance No. 1031, Amendment Nos. 16 and 17 and Revisions to Amendment Nos. 0 Through 16](https://www.indexdata.org/list-of-approved-spent-fuel-storage-casks-nac-international-inc-magnastor-storage-system-certificate-of-compliance-no-1031-amendment-nos-16-and-17-and-revisions-to-amendment-nos-0-throu/)** — `2026-07-01` | `4 Pages`
-- `[`2026-13260`]` **[List of Approved Spent Fuel Storage Casks: NAC International, Inc., MAGNASTOR® Storage System, Certificate of Compliance No. 1031, Amendment Nos. 16 and 17 and Revisions to Amendment Nos. 0 Through 16](https://www.indexdata.org/list-of-approved-spent-fuel-storage-casks-nac-international-inc-magnastor-storage-system-certificate-of-compliance-no-1031-amendment-nos-16-and-17-and-revisions-to-amendment-nos-0-throu-2/)** — `2026-07-01` | `8 Pages`
-- `[`2026-12989`]` **[Modernizing Security Requirements](https://www.indexdata.org/modernizing-security-requirements/)** — `2026-06-26` | `62 Pages`
-- `[`2026-12887`]` **[Sunset Provisions](https://www.indexdata.org/sunset-provisions/)** — `2026-06-26` | `3 Pages`
-- `[`2026-12702`]` **[Modernizing Materials Licensing](https://www.indexdata.org/modernizing-materials-licensing/)** — `2026-06-24` | `36 Pages`
-- `[`2026-12067`]` **[Fee Schedules; Fee Recovery for Fiscal Year 2026](https://www.indexdata.org/fee-schedules-fee-recovery-for-fiscal-year-2026/)** — `2026-06-16` | `40 Pages`
-- `[`2026-10869`]` **[Adjustment of Civil Penalties for Inflation for Fiscal Year 2026](https://www.indexdata.org/adjustment-of-civil-penalties-for-inflation-for-fiscal-year-2026/)** — `2026-06-01` | `2 Pages`
-- `[`2026-10224`]` **[Modernizing NRC Regulations for Byproduct Material Use](https://www.indexdata.org/modernizing-nrc-regulations-for-byproduct-material-use/)** — `2026-05-21` | `2 Pages`
-- `[`2026-09877`]` **[Modernizing NRC Regulations for Byproduct Material Use](https://www.indexdata.org/modernizing-nrc-regulations-for-byproduct-material-use-2/)** — `2026-05-18` | `39 Pages`
-- `[`C1-2026-08550`]` **[Licensing Requirements for Microreactors and Other Reactors With Comparable Risk Profiles](https://www.indexdata.org/licensing-requirements-for-microreactors-and-other-reactors-with-comparable-risk-profiles/)** — `2026-05-15` | `2 Pages`
-- `[`2026-08550`]` **[Licensing Requirements for Microreactors and Other Reactors With Comparable Risk Profiles](https://www.indexdata.org/licensing-requirements-for-microreactors-and-other-reactors-with-comparable-risk-profiles-2/)** — `2026-05-01` | `139 Pages`
-
 ### [National Highway Traffic Safety Administration](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-highway-traffic-safety-administration/](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration/feed/)
 
@@ -1328,6 +1304,31 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/national-h
 - `[`2026-11069`]` **[Federal Motor Vehicle Safety Standards No. 303; Fuel System Integrity of Compressed Natural Gas Vehicles](https://www.indexdata.org/federal-motor-vehicle-safety-standards-no-303-fuel-system-integrity-of-compressed-natural-gas-vehicles/)** — `2026-06-03` | `5 Pages`
 - `[`2026-11068`]` **[Federal Motor Vehicle Safety Standards No. 216; Roof Crush Resistance, Federal Motor Vehicle Safety Standard No. 216a; Roof Crush Resistance; Upgraded Standard](https://www.indexdata.org/federal-motor-vehicle-safety-standards-no-216-roof-crush-resistance-federal-motor-vehicle-safety-standard-no-216a-roof-crush-resistance-upgraded-standard/)** — `2026-06-03` | `4 Pages`
 - `[`2026-09849`]` **[Event Data Recorders](https://www.indexdata.org/event-data-recorders/)** — `2026-05-18` | `12 Pages`
+
+### [Nuclear Regulatory Commission](https://www.indexdata.org/united-states/nuclear-regulatory-commission/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/nuclear-regulatory-commission/](https://www.indexdata.org/united-states/nuclear-regulatory-commission/) | [RSS Feed](https://www.indexdata.org/united-states/nuclear-regulatory-commission/feed/)
+
+- `[`2026-16374`]` **[NRC Modernization: Rulemaking Procedure, Federal Advisory Committee Act Alignment, Access, and Security](https://www.indexdata.org/nrc-modernization-rulemaking-procedure-federal-advisory-committee-act-alignment-access-and-security/)** — `2026-08-11` | `14 Pages`
+- `[`2026-16373`]` **[NRC Modernization: Rulemaking Procedure, Federal Advisory Committee Act Alignment, Access, and Security](https://www.indexdata.org/nrc-modernization-rulemaking-procedure-federal-advisory-committee-act-alignment-access-and-security-2/)** — `2026-08-11` | `3 Pages`
+- `[`2026-15213`]` **[Risk-Informed, Technology-Inclusive Regulatory Framework for Advanced Reactors; Correction](https://www.indexdata.org/risk-informed-technology-inclusive-regulatory-framework-for-advanced-reactors-correction/)** — `2026-07-28` | `2 Pages`
+- `[`2026-15117`]` **[Modernizing Package Certification Requirements](https://www.indexdata.org/modernizing-package-certification-requirements/)** — `2026-07-27` | `13 Pages`
+- `[`2026-15080`]` **[Reducing Barriers to Medical Use Licensing](https://www.indexdata.org/reducing-barriers-to-medical-use-licensing/)** — `2026-07-27` | `59 Pages`
+- `[`2026-14879`]` **[List of Approved Spent Fuel Storage Casks: Holtec International HI-STORM Flood/Wind System, Certificate of Compliance No. 1032, Amendment No. 10](https://www.indexdata.org/list-of-approved-spent-fuel-storage-casks-holtec-international-hi-storm-flood-wind-system-certificate-of-compliance-no-1032-amendment-no-10-3/)** — `2026-07-23` | `3 Pages`
+- `[`2026-14876`]` **[List of Approved Spent Fuel Storage Casks: Holtec International HI-STORM Flood/Wind System, Certificate of Compliance No. 1032, Amendment No. 10](https://www.indexdata.org/list-of-approved-spent-fuel-storage-casks-holtec-international-hi-storm-flood-wind-system-certificate-of-compliance-no-1032-amendment-no-10-2/)** — `2026-07-23` | `6 Pages`
+- `[`2026-14341`]` **[Modernizing Reactor Licensing, Safety Oversight, and Siting Practices](https://www.indexdata.org/modernizing-reactor-licensing-safety-oversight-and-siting-practices/)** — `2026-07-16` | `157 Pages`
+- `[`2026-14208`]` **[Reforming and Modernizing the NRC's Radiation Protection Framework](https://www.indexdata.org/reforming-and-modernizing-the-nrcs-radiation-protection-framework/)** — `2026-07-15` | `49 Pages`
+- `[`2026-13687`]` **[Implementation of the National Environmental Policy Act](https://www.indexdata.org/implementation-of-the-national-environmental-policy-act/)** — `2026-07-07` | `48 Pages`
+- `[`2026-13302`]` **[Integrated Low-Level Radioactive Waste Disposal](https://www.indexdata.org/integrated-low-level-radioactive-waste-disposal/)** — `2026-07-01` | `59 Pages`
+- `[`2026-13261`]` **[List of Approved Spent Fuel Storage Casks: NAC International, Inc., MAGNASTOR® Storage System, Certificate of Compliance No. 1031, Amendment Nos. 16 and 17 and Revisions to Amendment Nos. 0 Through 16](https://www.indexdata.org/list-of-approved-spent-fuel-storage-casks-nac-international-inc-magnastor-storage-system-certificate-of-compliance-no-1031-amendment-nos-16-and-17-and-revisions-to-amendment-nos-0-throu/)** — `2026-07-01` | `4 Pages`
+- `[`2026-13260`]` **[List of Approved Spent Fuel Storage Casks: NAC International, Inc., MAGNASTOR® Storage System, Certificate of Compliance No. 1031, Amendment Nos. 16 and 17 and Revisions to Amendment Nos. 0 Through 16](https://www.indexdata.org/list-of-approved-spent-fuel-storage-casks-nac-international-inc-magnastor-storage-system-certificate-of-compliance-no-1031-amendment-nos-16-and-17-and-revisions-to-amendment-nos-0-throu-2/)** — `2026-07-01` | `8 Pages`
+- `[`2026-12989`]` **[Modernizing Security Requirements](https://www.indexdata.org/modernizing-security-requirements/)** — `2026-06-26` | `62 Pages`
+- `[`2026-12887`]` **[Sunset Provisions](https://www.indexdata.org/sunset-provisions/)** — `2026-06-26` | `3 Pages`
+- `[`2026-12702`]` **[Modernizing Materials Licensing](https://www.indexdata.org/modernizing-materials-licensing/)** — `2026-06-24` | `36 Pages`
+- `[`2026-12067`]` **[Fee Schedules; Fee Recovery for Fiscal Year 2026](https://www.indexdata.org/fee-schedules-fee-recovery-for-fiscal-year-2026/)** — `2026-06-16` | `40 Pages`
+- `[`2026-10869`]` **[Adjustment of Civil Penalties for Inflation for Fiscal Year 2026](https://www.indexdata.org/adjustment-of-civil-penalties-for-inflation-for-fiscal-year-2026/)** — `2026-06-01` | `2 Pages`
+- `[`2026-10224`]` **[Modernizing NRC Regulations for Byproduct Material Use](https://www.indexdata.org/modernizing-nrc-regulations-for-byproduct-material-use/)** — `2026-05-21` | `2 Pages`
+- `[`2026-09877`]` **[Modernizing NRC Regulations for Byproduct Material Use](https://www.indexdata.org/modernizing-nrc-regulations-for-byproduct-material-use-2/)** — `2026-05-18` | `39 Pages`
+- `[`C1-2026-08550`]` **[Licensing Requirements for Microreactors and Other Reactors With Comparable Risk Profiles](https://www.indexdata.org/licensing-requirements-for-microreactors-and-other-reactors-with-comparable-risk-profiles/)** — `2026-05-15` | `2 Pages`
 
 ### [Personnel Management Office](https://www.indexdata.org/united-states/personnel-management-office/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/personnel-management-office/](https://www.indexdata.org/united-states/personnel-management-office/) | [RSS Feed](https://www.indexdata.org/united-states/personnel-management-office/feed/)
@@ -1547,7 +1548,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/education-
 - `[`2026-10620`]` **[Proposed Waiver and Extension of the Project Period With Funding for Arts in Education National Program](https://www.indexdata.org/proposed-waiver-and-extension-of-the-project-period-with-funding-for-arts-in-education-national-program/)** — `2026-05-28` | `2 Pages`
 - `[`2026-10013`]` **[Accountability in Higher Education and Access Through Demand-Driven Workforce Pell: Pell Grant Exclusion Relating to Other Grant Aid; and Workforce Pell Grants](https://www.indexdata.org/accountability-in-higher-education-and-access-through-demand-driven-workforce-pell-pell-grant-exclusion-relating-to-other-grant-aid-and-workforce-pell-grants/)** — `2026-05-19` | `85 Pages`
 - `[`2026-09111`]` **[Proposed Waiver and Extension of the Project Period With Funding for Native American Career and Technical Education Program (NACTEP)](https://www.indexdata.org/proposed-waiver-and-extension-of-the-project-period-with-funding-for-native-american-career-and-technical-education-program-nactep/)** — `2026-05-07` | `3 Pages`
-- `[`2026-08556`]` **[Reimagining and Improving Student Education-Federal Student Loan Program Final Regulations](https://www.indexdata.org/reimagining-and-improving-student-education-federal-student-loan-program-final-regulations/)** — `2026-05-01` | `134 Pages`
 
 ### [Agricultural Marketing Service](https://www.indexdata.org/united-states/agricultural-marketing-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/agricultural-marketing-service/](https://www.indexdata.org/united-states/agricultural-marketing-service/) | [RSS Feed](https://www.indexdata.org/united-states/agricultural-marketing-service/feed/)
@@ -1909,6 +1909,14 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/maritime-a
 - `[`2026-11269`]` **[Establishing United States Citizenship for MARAD Program Participation; Simplifying the Application Process](https://www.indexdata.org/establishing-united-states-citizenship-for-marad-program-participation-simplifying-the-application-process/)** — `2026-06-04` | `6 Pages`
 - `[`2026-11267`]` **[American Fisheries Act Program Update; Simplifying the Application Process](https://www.indexdata.org/american-fisheries-act-program-update-simplifying-the-application-process/)** — `2026-06-04` | `7 Pages`
 
+### [Treasury Department](https://www.indexdata.org/united-states/treasury-department/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/treasury-department/](https://www.indexdata.org/united-states/treasury-department/) | [RSS Feed](https://www.indexdata.org/united-states/treasury-department/feed/)
+
+- `[`2026-16796`]` **[GENIUS Act Regulations on Payment Stablecoin Issuance, Offer, and Sale](https://www.indexdata.org/genius-act-regulations-on-payment-stablecoin-issuance-offer-and-sale/)** — `2026-08-18` | `24 Pages`
+- `[`2026-15720`]` **[Rescinding Portions of Department of the Treasury Title VI Regulations To Conform More Closely With the Statutory Text and To Implement an Executive Order](https://www.indexdata.org/rescinding-portions-of-department-of-the-treasury-title-vi-regulations-to-conform-more-closely-with-the-statutory-text-and-to-implement-an-executive-order/)** — `2026-08-03` | `7 Pages`
+- `[`2026-12148`]` **[Proposed Rule for Privacy Act Exemptions](https://www.indexdata.org/proposed-rule-for-privacy-act-exemptions/)** — `2026-06-17` | `3 Pages`
+- `[`2026-10036`]` **[Real Estate Lending Escrow Accounts](https://www.indexdata.org/real-estate-lending-escrow-accounts-2/)** — `2026-05-19` | `8 Pages`
+
 ### [Census Bureau](https://www.indexdata.org/united-states/census-bureau/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/census-bureau/](https://www.indexdata.org/united-states/census-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/census-bureau/feed/)
 
@@ -1972,13 +1980,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/surface-tr
 - `[`2026-09189`]` **[Updating Class I Rail Carrier Reporting Requirements](https://www.indexdata.org/updating-class-i-rail-carrier-reporting-requirements/)** — `2026-05-08` | `14 Pages`
 - `[`2026-08747`]` **[Civil Monetary Penalties-2026 Adjustment](https://www.indexdata.org/civil-monetary-penalties-2026-adjustment/)** — `2026-05-05` | `3 Pages`
 
-### [Treasury Department](https://www.indexdata.org/united-states/treasury-department/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/treasury-department/](https://www.indexdata.org/united-states/treasury-department/) | [RSS Feed](https://www.indexdata.org/united-states/treasury-department/feed/)
-
-- `[`2026-15720`]` **[Rescinding Portions of Department of the Treasury Title VI Regulations To Conform More Closely With the Statutory Text and To Implement an Executive Order](https://www.indexdata.org/rescinding-portions-of-department-of-the-treasury-title-vi-regulations-to-conform-more-closely-with-the-statutory-text-and-to-implement-an-executive-order/)** — `2026-08-03` | `7 Pages`
-- `[`2026-12148`]` **[Proposed Rule for Privacy Act Exemptions](https://www.indexdata.org/proposed-rule-for-privacy-act-exemptions/)** — `2026-06-17` | `3 Pages`
-- `[`2026-10036`]` **[Real Estate Lending Escrow Accounts](https://www.indexdata.org/real-estate-lending-escrow-accounts-2/)** — `2026-05-19` | `8 Pages`
-
 ### [U.S. Customs and Border Protection](https://www.indexdata.org/united-states/u-s-customs-and-border-protection/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-customs-and-border-protection/](https://www.indexdata.org/united-states/u-s-customs-and-border-protection/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-customs-and-border-protection/feed/)
 
@@ -2039,12 +2040,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-tr
 
 - `[`2026-15824`]` **[Petition for Rulemaking of Matheus Garcia Pereira](https://www.indexdata.org/petition-for-rulemaking-of-matheus-garcia-pereira/)** — `2026-08-04` | `2 Pages`
 - `[`2026-15182`]` **[Petition for Rulemaking of the National Consumers League, Campaign for Fairer Gambling, the National Council for Problem Gambling, the Public Health Advocacy Institute, and Truth in Advertising, Inc.](https://www.indexdata.org/petition-for-rulemaking-of-the-national-consumers-league-campaign-for-fairer-gambling-the-national-council-for-problem-gambling-the-public-health-advocacy-institute-and-truth-in-advertising-inc/)** — `2026-07-28` | `2 Pages`
-
-### [Food Safety and Inspection Service](https://www.indexdata.org/united-states/food-safety-and-inspection-service/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/food-safety-and-inspection-service/](https://www.indexdata.org/united-states/food-safety-and-inspection-service/) | [RSS Feed](https://www.indexdata.org/united-states/food-safety-and-inspection-service/feed/)
-
-- `[`2026-10186`]` **[Visual Post-Mortem Inspection in Swine Slaughter Establishments](https://www.indexdata.org/visual-post-mortem-inspection-in-swine-slaughter-establishments/)** — `2026-05-21` | `10 Pages`
-- `[`2026-08580`]` **[Removal of Standard of Identity for Canned “Tripe With Milk”](https://www.indexdata.org/removal-of-standard-of-identity-for-canned-tripe-with-milk/)** — `2026-05-04` | `2 Pages`
 
 ### [Food and Nutrition Administration](https://www.indexdata.org/united-states/food-and-nutrition-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/food-and-nutrition-administration/](https://www.indexdata.org/united-states/food-and-nutrition-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-nutrition-administration/feed/)
@@ -2193,6 +2188,11 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-hi
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-mediation-and-conciliation-service/](https://www.indexdata.org/united-states/federal-mediation-and-conciliation-service/) | [RSS Feed](https://www.indexdata.org/united-states/federal-mediation-and-conciliation-service/feed/)
 
 - `[`2026-15798`]` **[Requests for Arbitration Panels](https://www.indexdata.org/requests-for-arbitration-panels-2/)** — `2026-08-04` | `6 Pages`
+
+### [Food Safety and Inspection Service](https://www.indexdata.org/united-states/food-safety-and-inspection-service/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/food-safety-and-inspection-service/](https://www.indexdata.org/united-states/food-safety-and-inspection-service/) | [RSS Feed](https://www.indexdata.org/united-states/food-safety-and-inspection-service/feed/)
+
+- `[`2026-10186`]` **[Visual Post-Mortem Inspection in Swine Slaughter Establishments](https://www.indexdata.org/visual-post-mortem-inspection-in-swine-slaughter-establishments/)** — `2026-05-21` | `10 Pages`
 
 ### [Government Accountability Office](https://www.indexdata.org/united-states/government-accountability-office/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/government-accountability-office/](https://www.indexdata.org/united-states/government-accountability-office/) | [RSS Feed](https://www.indexdata.org/united-states/government-accountability-office/feed/)

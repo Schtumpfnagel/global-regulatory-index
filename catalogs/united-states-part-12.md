@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,613` across `267` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,617` across `267` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md) | **[Part 12 (Current)]**  
-**Last Automated Sync:** `2026-12-20 05:01 UTC`
+**Last Automated Sync:** `2026-12-20 06:00 UTC`
 
 ---
 
@@ -17,7 +17,7 @@
 - **[Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)** (`1,892` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,201` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`924` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`580` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`581` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`541` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`320` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
@@ -28,7 +28,7 @@
 - **[Centers for Medicare & Medicaid Services](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/)** (`181` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/) | [RSS Feed](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/feed/)
 - **[Office of the Secretary](https://www.indexdata.org/united-states/office-of-the-secretary/)** (`177` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/office-of-the-secretary/) | [RSS Feed](https://www.indexdata.org/united-states/office-of-the-secretary/feed/)
 - **[Pipeline and Hazardous Materials Safety Administration](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/)** (`164` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/) | [RSS Feed](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/feed/)
-- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`154` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
+- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`157` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
 - **[Education Department](https://www.indexdata.org/united-states/education-department/)** (`135` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/education-department/) | [RSS Feed](https://www.indexdata.org/united-states/education-department/feed/)
 - **[Foreign Assets Control Office](https://www.indexdata.org/united-states/foreign-assets-control-office/)** (`132` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/foreign-assets-control-office/) | [RSS Feed](https://www.indexdata.org/united-states/foreign-assets-control-office/feed/)
 - **[Industry and Security Bureau](https://www.indexdata.org/united-states/industry-and-security-bureau/)** (`126` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/industry-and-security-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/industry-and-security-bureau/feed/)
@@ -283,7 +283,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 16,501–16,613 of 16,613)
+## Indexed Statutory & Regulatory Dossiers (Records 16,501–16,617 of 16,617)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
@@ -314,6 +314,24 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-av
 - `[`2023-11064`]` **[Airworthiness Directives; The Boeing Company Airplanes](https://www.indexdata.org/airworthiness-directives-the-boeing-company-airplanes-304/)** — `2023-05-25` | `5 Pages`
 - `[`2023-10987`]` **[Special Conditions: B/E Aerospace Ltd., MHI RJ Aviation ULC Model CL-600-2B19 Airplane; Installation of a Therapeutic Oxygen System for Medical Use](https://www.indexdata.org/special-conditions-b-e-aerospace-ltd-mhi-rj-aviation-ulc-model-cl-600-2b19-airplane-installation-of-a-therapeutic-oxygen-system-for-medical-use/)** — `2023-05-24` | `3 Pages`
 
+### [Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/environmental-protection-agency/](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
+
+- `[`2023-11684`]` **[Approval and Promulgation of Implementation Plans; New York; Particulate Matter Control Strategy](https://www.indexdata.org/approval-and-promulgation-of-implementation-plans-new-york-particulate-matter-control-strategy/)** — `2023-06-05` | `5 Pages`
+- `[`2023-11476`]` **[Standards of Performance for New Stationary Sources and Emission Guidelines for Existing Sources: Other Solid Waste Incineration Units Review; Withdrawal of Proposed Provision Removing Pyrolysis/Combustion Units](https://www.indexdata.org/standards-of-performance-for-new-stationary-sources-and-emission-guidelines-for-existing-sources-other-solid-waste-incineration-units-review-withdrawal-of-proposed-provision-removing-pyrolysis-combu/)** — `2023-06-05` | `2 Pages`
+- `[`2023-05744`]` **[Federal “Good Neighbor Plan” for the 2015 Ozone National Ambient Air Quality Standards](https://www.indexdata.org/federal-good-neighbor-plan-for-the-2015-ozone-national-ambient-air-quality-standards/)** — `2023-06-05` | `265 Pages`
+- `[`2023-11752`]` **[Air Plan Approval; Pennsylvania; Infrastructure State Implementation Plan Revision Clean Air Act Section 110 Applicable Requirements for the 2015 8-Hour Ozone National Ambient Air Quality Standard (NAAQS)](https://www.indexdata.org/air-plan-approval-pennsylvania-infrastructure-state-implementation-plan-revision-clean-air-act-section-110-applicable-requirements-for-the-2015-8-hour-ozone-national-ambient-air-quality-standard-na/)** — `2023-06-02` | `3 Pages`
+- `[`2023-11683`]` **[Air Plan Approval; California; Mojave Desert Air Quality Management District](https://www.indexdata.org/air-plan-approval-california-mojave-desert-air-quality-management-district-3/)** — `2023-06-02` | `3 Pages`
+- `[`2023-11546`]` **[Air Plan Approval; State of Missouri; Restriction of Particulate Matter to the Ambient Air Beyond the Premises of Origin](https://www.indexdata.org/air-plan-approval-state-of-missouri-restriction-of-particulate-matter-to-the-ambient-air-beyond-the-premises-of-origin/)** — `2023-06-02` | `3 Pages`
+- `[`2023-11619`]` **[National Emission Standards for Hazardous Air Pollutants: Ethylene Oxide Emissions Standards for Sterilization Facilities Residual Risk and Technology Review; Extension of Comment Period](https://www.indexdata.org/national-emission-standards-for-hazardous-air-pollutants-ethylene-oxide-emissions-standards-for-sterilization-facilities-residual-risk-and-technology-review-extension-of-comment-period/)** — `2023-06-01` | `2 Pages`
+- `[`2023-11477`]` **[Pesticides; Exemptions of Certain Plant-Incorporated Protectants (PIPs) Derived From Newer Technologies](https://www.indexdata.org/pesticides-exemptions-of-certain-plant-incorporated-protectants-pips-derived-from-newer-technologies/)** — `2023-05-31` | `24 Pages`
+- `[`2023-11407`]` **[Testing Provisions for Air Emission Sources; Correction](https://www.indexdata.org/testing-provisions-for-air-emission-sources-correction-2/)** — `2023-05-30` | `2 Pages`
+- `[`2023-11357`]` **[Air Plan Approval; Illinois; Second Maintenance Plan for 1997 Ozone NAAQS; Jersey County Portion of St. Louis Missouri-Illinois Area](https://www.indexdata.org/air-plan-approval-illinois-second-maintenance-plan-for-1997-ozone-naaqs-jersey-county-portion-of-st-louis-missouri-illinois-area/)** — `2023-05-30` | `2 Pages`
+- `[`2023-11355`]` **[Air Plan Approval; Ohio; Sulfur Dioxide Regulations](https://www.indexdata.org/air-plan-approval-ohio-sulfur-dioxide-regulations/)** — `2023-05-30` | `4 Pages`
+- `[`2023-11317`]` **[Finding of Failure To Submit State Implementation Plan Submissions for the 2012 Fine Particulate Matter National Ambient Air Quality Standards; California; Los Angeles-South Coast Air Basin](https://www.indexdata.org/finding-of-failure-to-submit-state-implementation-plan-submissions-for-the-2012-fine-particulate-matter-national-ambient-air-quality-standards-california-los-angeles-south-coast-air-basin-2/)** — `2023-05-26` | `4 Pages`
+- `[`2023-10735`]` **[Updates to New Chemicals Regulations Under the Toxic Substances Control Act (TSCA)](https://www.indexdata.org/updates-to-new-chemicals-regulations-under-the-toxic-substances-control-act-tsca-2/)** — `2023-05-26` | `26 Pages`
+- `[`2023-10955`]` **[Air Plan Approval; AK; Revisions to Ice Fog and Sulfur Dioxide Regulations](https://www.indexdata.org/air-plan-approval-ak-revisions-to-ice-fog-and-sulfur-dioxide-regulations-2/)** — `2023-05-24` | `6 Pages`
+
 ### [Coast Guard](https://www.indexdata.org/united-states/coast-guard/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guard/](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 
@@ -329,22 +347,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guar
 - `[`2023-11430`]` **[Safety Zone; Laguna Madre, South Padre Island, TX](https://www.indexdata.org/safety-zone-laguna-madre-south-padre-island-tx-10/)** — `2023-05-30` | `3 Pages`
 - `[`2023-11387`]` **[Safety Zone; La Quinta and Corpus Christi Shipping Channel, Ingleside, TX](https://www.indexdata.org/safety-zone-la-quinta-and-corpus-christi-shipping-channel-ingleside-tx-4/)** — `2023-05-26` | `3 Pages`
 - `[`2023-11294`]` **[Safety Zone; Illinois River Mile Markers 163.3 to 162.7, Peoria, IL](https://www.indexdata.org/safety-zone-illinois-river-mile-markers-163-3-to-162-7-peoria-il/)** — `2023-05-26` | `3 Pages`
-
-### [Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/environmental-protection-agency/](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
-
-- `[`2023-05744`]` **[Federal “Good Neighbor Plan” for the 2015 Ozone National Ambient Air Quality Standards](https://www.indexdata.org/federal-good-neighbor-plan-for-the-2015-ozone-national-ambient-air-quality-standards/)** — `2023-06-05` | `265 Pages`
-- `[`2023-11752`]` **[Air Plan Approval; Pennsylvania; Infrastructure State Implementation Plan Revision Clean Air Act Section 110 Applicable Requirements for the 2015 8-Hour Ozone National Ambient Air Quality Standard (NAAQS)](https://www.indexdata.org/air-plan-approval-pennsylvania-infrastructure-state-implementation-plan-revision-clean-air-act-section-110-applicable-requirements-for-the-2015-8-hour-ozone-national-ambient-air-quality-standard-na/)** — `2023-06-02` | `3 Pages`
-- `[`2023-11683`]` **[Air Plan Approval; California; Mojave Desert Air Quality Management District](https://www.indexdata.org/air-plan-approval-california-mojave-desert-air-quality-management-district-3/)** — `2023-06-02` | `3 Pages`
-- `[`2023-11546`]` **[Air Plan Approval; State of Missouri; Restriction of Particulate Matter to the Ambient Air Beyond the Premises of Origin](https://www.indexdata.org/air-plan-approval-state-of-missouri-restriction-of-particulate-matter-to-the-ambient-air-beyond-the-premises-of-origin/)** — `2023-06-02` | `3 Pages`
-- `[`2023-11619`]` **[National Emission Standards for Hazardous Air Pollutants: Ethylene Oxide Emissions Standards for Sterilization Facilities Residual Risk and Technology Review; Extension of Comment Period](https://www.indexdata.org/national-emission-standards-for-hazardous-air-pollutants-ethylene-oxide-emissions-standards-for-sterilization-facilities-residual-risk-and-technology-review-extension-of-comment-period/)** — `2023-06-01` | `2 Pages`
-- `[`2023-11477`]` **[Pesticides; Exemptions of Certain Plant-Incorporated Protectants (PIPs) Derived From Newer Technologies](https://www.indexdata.org/pesticides-exemptions-of-certain-plant-incorporated-protectants-pips-derived-from-newer-technologies/)** — `2023-05-31` | `24 Pages`
-- `[`2023-11407`]` **[Testing Provisions for Air Emission Sources; Correction](https://www.indexdata.org/testing-provisions-for-air-emission-sources-correction-2/)** — `2023-05-30` | `2 Pages`
-- `[`2023-11357`]` **[Air Plan Approval; Illinois; Second Maintenance Plan for 1997 Ozone NAAQS; Jersey County Portion of St. Louis Missouri-Illinois Area](https://www.indexdata.org/air-plan-approval-illinois-second-maintenance-plan-for-1997-ozone-naaqs-jersey-county-portion-of-st-louis-missouri-illinois-area/)** — `2023-05-30` | `2 Pages`
-- `[`2023-11355`]` **[Air Plan Approval; Ohio; Sulfur Dioxide Regulations](https://www.indexdata.org/air-plan-approval-ohio-sulfur-dioxide-regulations/)** — `2023-05-30` | `4 Pages`
-- `[`2023-11317`]` **[Finding of Failure To Submit State Implementation Plan Submissions for the 2012 Fine Particulate Matter National Ambient Air Quality Standards; California; Los Angeles-South Coast Air Basin](https://www.indexdata.org/finding-of-failure-to-submit-state-implementation-plan-submissions-for-the-2012-fine-particulate-matter-national-ambient-air-quality-standards-california-los-angeles-south-coast-air-basin-2/)** — `2023-05-26` | `4 Pages`
-- `[`2023-10735`]` **[Updates to New Chemicals Regulations Under the Toxic Substances Control Act (TSCA)](https://www.indexdata.org/updates-to-new-chemicals-regulations-under-the-toxic-substances-control-act-tsca-2/)** — `2023-05-26` | `26 Pages`
-- `[`2023-10955`]` **[Air Plan Approval; AK; Revisions to Ice Fog and Sulfur Dioxide Regulations](https://www.indexdata.org/air-plan-approval-ak-revisions-to-ice-fog-and-sulfur-dioxide-regulations-2/)** — `2023-05-24` | `6 Pages`
 
 ### [Energy Department](https://www.indexdata.org/united-states/energy-department/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/energy-department/](https://www.indexdata.org/united-states/energy-department/) | [RSS Feed](https://www.indexdata.org/united-states/energy-department/feed/)
@@ -374,6 +376,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/national-o
 ### [Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-communications-commission/](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
 
+- `[`2023-11733`]` **[Establishing Emergency Connectivity Fund To Close the Homework Gap](https://www.indexdata.org/establishing-emergency-connectivity-fund-to-close-the-homework-gap-2/)** — `2023-06-05` | `4 Pages`
 - `[`2023-11109`]` **[Assessment and Collection of Regulatory Fees for Fiscal Year 2023](https://www.indexdata.org/assessment-and-collection-of-regulatory-fees-for-fiscal-year-2023-2/)** — `2023-06-01` | `56 Pages`
 - `[`2023-10661`]` **[Updating the Intercarrier Compensation Regime To Eliminate Access Arbitrage](https://www.indexdata.org/updating-the-intercarrier-compensation-regime-to-eliminate-access-arbitrage-2/)** — `2023-06-01` | `22 Pages`
 - `[`2023-11103`]` **[Bridging the Digital Divide for Low-Income Consumers, Lifeline and Link Up Reform and Modernization, Telecommunications Carriers Eligible for Universal Service Support](https://www.indexdata.org/bridging-the-digital-divide-for-low-income-consumers-lifeline-and-link-up-reform-and-modernization-telecommunications-carriers-eligible-for-universal-service-support/)** — `2023-05-31` | `2 Pages`
@@ -489,6 +492,11 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/government
 Canonical Authority Archive: [https://www.indexdata.org/united-states/internal-revenue-service/](https://www.indexdata.org/united-states/internal-revenue-service/) | [RSS Feed](https://www.indexdata.org/united-states/internal-revenue-service/feed/)
 
 - `[`2023-11718`]` **[Additional Guidance on Low-Income Communities Bonus Credit Program](https://www.indexdata.org/additional-guidance-on-low-income-communities-bonus-credit-program-2/)** — `2023-06-01` | `12 Pages`
+
+### [Justice Department](https://www.indexdata.org/united-states/justice-department/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/justice-department/](https://www.indexdata.org/united-states/justice-department/) | [RSS Feed](https://www.indexdata.org/united-states/justice-department/feed/)
+
+- `[`2023-11637`]` **[Implementing the Child Pornography Victims Reserve](https://www.indexdata.org/implementing-the-child-pornography-victims-reserve-2/)** — `2023-06-05` | `9 Pages`
 
 ### [Land Management Bureau](https://www.indexdata.org/united-states/land-management-bureau/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/land-management-bureau/](https://www.indexdata.org/united-states/land-management-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/land-management-bureau/feed/)
