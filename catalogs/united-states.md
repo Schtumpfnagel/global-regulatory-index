@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,621` across `267` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,623` across `267` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md) | [Part 12](united-states-part-12.md)  
-**Last Automated Sync:** `2026-12-20 06:59 UTC`
+**Last Automated Sync:** `2026-12-20 07:16 UTC`
 
 ---
 
@@ -17,7 +17,7 @@
 - **[Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)** (`1,892` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,201` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`924` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`585` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`587` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`541` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`320` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
@@ -283,7 +283,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,621)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,623)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -354,9 +354,11 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-
 - `[`US-BILLS-119hr8463enr`]` **[H.R. 8463 (ENR) - Pre-Payment Fraud Prevention and Treasury Data Access Act](https://www.indexdata.org/h-r-8463-enr-pre-payment-fraud-prevention-and-treasury-data-access-act/)** — `2026-12-01` | `14 Pages`
 - `[`US-BILLS-119hr8463eas`]` **[H.R. 8463 (EAS) - Pre-Payment Fraud Prevention and Treasury Data Access Act](https://www.indexdata.org/h-r-8463-eas-pre-payment-fraud-prevention-and-treasury-data-access-act/)** — `2026-12-01` | `38 Pages`
 - `[`US-BILLS-119hr8419eh`]` **[H.R. 8419 (EH) - An Act To designate the facility of the United States Postal Service located at 3255 Northwest 94th Avenue in Coral Springs, Florida, as the "Nancy Metayer Post Office Building".](https://www.indexdata.org/h-r-8419-eh-an-act-to-designate-the-facility-of-the-united-states-postal-service-located-at-3255-northwest-94th-avenue-in-coral-springs-florida-as-the-nancy-metayer-post-office-building/)** — `2026-12-01` | `4 Pages`
+- `[`US-BILLS-119hr831rds`]` **[H.R. 831 (RDS) - Lower Colorado River Multi-Species Conservation Program Amendment Act of 2025](https://www.indexdata.org/h-r-831-rds-lower-colorado-river-multi-species-conservation-program-amendment-act-of-2025/)** — `2026-12-01` | `5 Pages`
 - `[`US-BILLS-119hr7618enr`]` **[H.R. 7618 (ENR) - American Battlefield Protection Program Amendments Act of 2026](https://www.indexdata.org/h-r-7618-enr-american-battlefield-protection-program-amendments-act-of-2026/)** — `2026-12-01` | `3 Pages`
 - `[`US-BILLS-119hr7495rh`]` **[H.R. 7495 (RH) - To authorize the establishment of memorials to the Wisconsin infantry officers and enlisted men who fought in the Battle of Antietam and the Second Battle of Bull Run, and for other purposes.](https://www.indexdata.org/h-r-7495-rh-to-authorize-the-establishment-of-memorials-to-the-wisconsin-infantry-officers-and-enlisted-men-who-fought-in-the-battle-of-antietam-and-the-second-battle-of-bull-run-and-for-other-p/)** — `2026-12-01` | `6 Pages`
 - `[`US-BILLS-119hr7273rh`]` **[H.R. 7273 (RH) - NASA Reauthorization Act of 2026](https://www.indexdata.org/h-r-7273-rh-nasa-reauthorization-act-of-2026/)** — `2026-12-01` | `202 Pages`
+- `[`US-BILLS-119hr7031rds`]` **[H.R. 7031 (RDS) - Making National Parks Safer Act](https://www.indexdata.org/h-r-7031-rds-making-national-parks-safer-act/)** — `2026-12-01` | `7 Pages`
 - `[`US-BILLS-119hr6504eas`]` **[H.R. 6504 (EAS) - An Act to extend duty-free treatment provided with respect to imports from Haiti under the Caribbean Basin Economic Recovery Act, and for other purposes.](https://www.indexdata.org/h-r-6504-eas-an-act-to-extend-duty-free-treatment-provided-with-respect-to-imports-from-haiti-under-the-caribbean-basin-economic-recovery-act-and-for-other-purposes/)** — `2026-12-01` | `4 Pages`
 - `[`US-BILLS-119hr5584rh`]` **[H.R. 5584 (RH) - Literacy in Future Technologies Artificial Intelligence Act](https://www.indexdata.org/h-r-5584-rh-literacy-in-future-technologies-artificial-intelligence-act/)** — `2026-12-01` | `8 Pages`
 - `[`US-BILLS-119hr5267eh`]` **[H.R. 5267 (EH) - American Franchise Act](https://www.indexdata.org/h-r-5267-eh-american-franchise-act/)** — `2026-12-01` | `12 Pages`
@@ -821,8 +823,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/national-a
 - `[`US-NASA-SCI-1529287`]` **[X-ray-STDT Charter 2026-Final](https://www.indexdata.org/x-ray-stdt-charter-2026-final/)** — `2026-11-01` | `3 Pages`
 - `[`US-NASA-SCI-1529269`]` **[X-ray-STDT_Charter 2026-Final.pdf](https://www.indexdata.org/x-ray-stdt_charter-2026-final-pdf/)** — `2026-11-01` | `3 Pages`
 - `[`US-NASA-SCI-1511582`]` **[Cross Section for Cosmic Rays Terms of Reference.docx](https://www.indexdata.org/cross-section-for-cosmic-rays-terms-of-reference-docx/)** — `2026-11-01` | `2 Pages`
-- `[`US-NASA-SCI-1510699`]` **[White Paper 2024 on Sounding Rockets](https://www.indexdata.org/white-paper-2024-on-sounding-rockets/)** — `2026-11-01` | `11 Pages`
-- `[`US-NASA-SCI-1510435`]` **[Mars Science Laboratory Science Team Papers — Nov. 2, 2026](https://www.indexdata.org/mars-science-laboratory-science-team-papers-nov-2-2026/)** — `2026-11-01` | `63 Pages`
 
 ### [National Marine Fisheries Service (NOAA Fisheries)](https://www.indexdata.org/united-states/national-marine-fisheries-service-noaa-fisheries/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-marine-fisheries-service-noaa-fisheries/](https://www.indexdata.org/united-states/national-marine-fisheries-service-noaa-fisheries/) | [RSS Feed](https://www.indexdata.org/united-states/national-marine-fisheries-service-noaa-fisheries/feed/)
