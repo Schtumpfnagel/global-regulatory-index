@@ -5,8 +5,8 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/ireland/feed/](https://www.indexdata.org/ireland/feed/)  
 **Wikidata Sovereign Entity:** [`Q27`](https://www.wikidata.org/wiki/Q27)  
 **Governing Open-Government Framework:** *PSI License / CC BY 4.0 / Oireachtas Open Data PSI Licence (S.I. No. 279/2005, S.I. No. 525/2015 & S.I. No. 376/2021)*  
-**Total Indexed Dossiers in Ireland:** `303` across `42` issuing authorities  
-**Last Automated Sync:** `2026-12-20 07:16 UTC`
+**Total Indexed Dossiers in Ireland:** `304` across `42` issuing authorities  
+**Last Automated Sync:** `2026-12-20 08:29 UTC`
 
 ---
 
@@ -14,7 +14,7 @@
 
 - **[Dáil Éireann](https://www.indexdata.org/ireland/d-il-ireann/)** (`35` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/d-il-ireann/) | [RSS Feed](https://www.indexdata.org/ireland/d-il-ireann/feed/)
 - **[The Arts Council](https://www.indexdata.org/ireland/the-arts-council/)** (`33` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/the-arts-council/) | [RSS Feed](https://www.indexdata.org/ireland/the-arts-council/feed/)
-- **[Economic and Social Research Institute (ESRI)](https://www.indexdata.org/ireland/economic-and-social-research-institute-esri/)** (`21` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/economic-and-social-research-institute-esri/) | [RSS Feed](https://www.indexdata.org/ireland/economic-and-social-research-institute-esri/feed/)
+- **[Economic and Social Research Institute (ESRI)](https://www.indexdata.org/ireland/economic-and-social-research-institute-esri/)** (`22` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/economic-and-social-research-institute-esri/) | [RSS Feed](https://www.indexdata.org/ireland/economic-and-social-research-institute-esri/feed/)
 - **[Health Research Board (HRB)](https://www.indexdata.org/ireland/health-research-board-hrb/)** (`20` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/health-research-board-hrb/) | [RSS Feed](https://www.indexdata.org/ireland/health-research-board-hrb/feed/)
 - **[Revenue Commissioners](https://www.indexdata.org/ireland/revenue-commissioners/)** (`20` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/revenue-commissioners/) | [RSS Feed](https://www.indexdata.org/ireland/revenue-commissioners/feed/)
 - **[Department of Housing, Local Government and Heritage](https://www.indexdata.org/ireland/department-of-housing-local-government-and-heritage/)** (`14` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/department-of-housing-local-government-and-heritage/) | [RSS Feed](https://www.indexdata.org/ireland/department-of-housing-local-government-and-heritage/feed/)
@@ -57,7 +57,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–303 of 303)
+## Indexed Statutory & Regulatory Dossiers (Records 1–304 of 304)
 
 ### [Dáil Éireann](https://www.indexdata.org/ireland/d-il-ireann/)
 Canonical Authority Archive: [https://www.indexdata.org/ireland/d-il-ireann/](https://www.indexdata.org/ireland/d-il-ireann/) | [RSS Feed](https://www.indexdata.org/ireland/d-il-ireann/feed/)
@@ -138,6 +138,7 @@ Canonical Authority Archive: [https://www.indexdata.org/ireland/the-arts-council
 ### [Economic and Social Research Institute (ESRI)](https://www.indexdata.org/ireland/economic-and-social-research-institute-esri/)
 Canonical Authority Archive: [https://www.indexdata.org/ireland/economic-and-social-research-institute-esri/](https://www.indexdata.org/ireland/economic-and-social-research-institute-esri/) | [RSS Feed](https://www.indexdata.org/ireland/economic-and-social-research-institute-esri/feed/)
 
+- `[`IE-OA-W7252623615`]` **[Quarterly Economic Commentary, Winter 2026](https://www.indexdata.org/quarterly-economic-commentary-winter-2026/)** — `2026-12-16` | `59 Pages`
 - `[`IE-OA-W7249580232`]` **[Participation in creative and cultural activities among children and young people in Ireland: Gaps and opportunities](https://www.indexdata.org/participation-in-creative-and-cultural-activities-among-children-and-young-people-in-ireland-gaps-and-opportunities/)** — `2026-12-10` | `146 Pages`
 - `[`IE-OA-W7248794892`]` **[Assessing economic trends in Ireland and Northern Ireland: 2nd edition](https://www.indexdata.org/assessing-economic-trends-in-ireland-and-northern-ireland-2nd-edition/)** — `2026-12-09` | `79 Pages`
 - `[`IE-OA-W7247735563`]` **[Asylum and migration overview 2025: Ireland](https://www.indexdata.org/asylum-and-migration-overview-2025-ireland/)** — `2026-12-08` | `209 Pages`

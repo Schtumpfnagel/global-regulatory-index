@@ -5,14 +5,14 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/austria/feed/](https://www.indexdata.org/austria/feed/)  
 **Wikidata Sovereign Entity:** [`Q40`](https://www.wikidata.org/wiki/Q40)  
 **Governing Open-Government Framework:** *UrhG § 7 / IWG 2022 / CC BY 4.0*  
-**Total Indexed Dossiers in Austria:** `256` across `27` issuing authorities  
-**Last Automated Sync:** `2026-12-20 07:16 UTC`
+**Total Indexed Dossiers in Austria:** `263` across `27` issuing authorities  
+**Last Automated Sync:** `2026-12-20 08:29 UTC`
 
 ---
 
 ## Issuing Authorities in Austria (27 Authorities)
 
-- **[Austrian Academy of Sciences (Österreichische Akademie der Wissenschaften - ÖAW)](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/)** (`109` dossiers) — [Authority Archive](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/) | [RSS Feed](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/feed/)
+- **[Austrian Academy of Sciences (Österreichische Akademie der Wissenschaften - ÖAW)](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/)** (`116` dossiers) — [Authority Archive](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/) | [RSS Feed](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/feed/)
 - **[Federal Chancellery of Austria (Bundeskanzleramt)](https://www.indexdata.org/austria/federal-chancellery-of-austria-bundeskanzleramt/)** (`48` dossiers) — [Authority Archive](https://www.indexdata.org/austria/federal-chancellery-of-austria-bundeskanzleramt/) | [RSS Feed](https://www.indexdata.org/austria/federal-chancellery-of-austria-bundeskanzleramt/feed/)
 - **[Austrian National Public Health Institute (Gesundheit Österreich GmbH - GÖG)](https://www.indexdata.org/austria/austrian-national-public-health-institute-gesundheit-sterreich-gmbh-g-g/)** (`32` dossiers) — [Authority Archive](https://www.indexdata.org/austria/austrian-national-public-health-institute-gesundheit-sterreich-gmbh-g-g/) | [RSS Feed](https://www.indexdata.org/austria/austrian-national-public-health-institute-gesundheit-sterreich-gmbh-g-g/feed/)
 - **[Oesterreichische Nationalbank (OeNB)](https://www.indexdata.org/austria/oesterreichische-nationalbank-oenb/)** (`23` dossiers) — [Authority Archive](https://www.indexdata.org/austria/oesterreichische-nationalbank-oenb/) | [RSS Feed](https://www.indexdata.org/austria/oesterreichische-nationalbank-oenb/feed/)
@@ -42,11 +42,16 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–256 of 256)
+## Indexed Statutory & Regulatory Dossiers (Records 1–263 of 263)
 
 ### [Austrian Academy of Sciences (Österreichische Akademie der Wissenschaften - ÖAW)](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/)
 Canonical Authority Archive: [https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/) | [RSS Feed](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/feed/)
 
+- `[`AT-STAT-OEAW-W7204862182`]` **[Glucose uptake during vertebrate regeneration differs locally and systemically with the extent of tissue loss](https://www.indexdata.org/glucose-uptake-during-vertebrate-regeneration-differs-locally-and-systemically-with-the-extent-of-tissue-loss/)** — `2026-12-19` | `14 Pages`
+- `[`AT-STAT-OEAW-W7252924329`]` **[Preliminary study for the identification of parchment species using PLS-DA and ER-FTIR spectroscopy](https://www.indexdata.org/preliminary-study-for-the-identification-of-parchment-species-using-pls-da-and-er-ftir-spectroscopy/)** — `2026-12-18` | `8 Pages`
+- `[`AT-STAT-OEAW-W7154477362`]` **[RADEM observations of the Van Allen belts during the JUICE Lunar-Earth Gravity Assist](https://www.indexdata.org/radem-observations-of-the-van-allen-belts-during-the-juice-lunar-earth-gravity-assist/)** — `2026-12-18` | `15 Pages`
+- `[`AT-STAT-OEAW-W7127453444`]` **[Fundamental Limits of Large Momentum Transfer in Optical Lattices](https://www.indexdata.org/fundamental-limits-of-large-momentum-transfer-in-optical-lattices/)** — `2026-12-18` | `18 Pages`
+- `[`AT-STAT-OEAW-W7252879652`]` **[A unified algebraic framework for quantum reference frames](https://www.indexdata.org/a-unified-algebraic-framework-for-quantum-reference-frames/)** — `2026-12-16` | `42 Pages`
 - `[`AT-STAT-OEAW-W7252620649`]` **[Theatre as a Venue and Tool of Social Change in the “Long” 19th Century: Forum Historiae. Journal for History and Related Disciplines, 19, vol. 2 (2025), ISSN 1337-6861, DOI: 10.31577/forhist.2025.19.2.1](https://www.indexdata.org/theatre-as-a-venue-and-tool-of-social-change-in-the-long-19th-century-forum-historiae-journal-for-history-and-related-disciplines-19-vol-2-2025-issn-1337-6861-doi-10-31577/)** — `2026-12-16` | `5 Pages`
 - `[`AT-STAT-OEAW-W7154628993`]` **[Hybrid heterologous immunity against SARS-CoV-2 shapes robust antiviral responses in children minimizing age-related immunological differences](https://www.indexdata.org/hybrid-heterologous-immunity-against-sars-cov-2-shapes-robust-antiviral-responses-in-children-minimizing-age-related-immunological-differences/)** — `2026-12-16` | `17 Pages`
 - `[`AT-STAT-OEAW-W7239868327`]` **[Per- and polyfluoroalkyl substances (PFAS)-free water-based, scalable inorganic–organic sol–gel coatings for hydrophobic and stain-resistant textiles](https://www.indexdata.org/per-and-polyfluoroalkyl-substances-pfas-free-water-based-scalable-inorganic-organic-sol-gel-coatings-for-hydrophobic-and-stain-resistant-textiles/)** — `2026-12-15` | `21 Pages`
@@ -61,6 +66,7 @@ Canonical Authority Archive: [https://www.indexdata.org/austria/austrian-academy
 - `[`AT-STAT-OEAW-W7252412723`]` **[Optimal interferometer delays for key rate estimation in high-dimensional QKD](https://www.indexdata.org/optimal-interferometer-delays-for-key-rate-estimation-in-high-dimensional-qkd/)** — `2026-12-13` | `12 Pages`
 - `[`AT-STAT-OEAW-W7251801073`]` **[OBELIX: from sensor design to integration in the Belle II vertex detector upgrade](https://www.indexdata.org/obelix-from-sensor-design-to-integration-in-the-belle-ii-vertex-detector-upgrade/)** — `2026-12-11` | `9 Pages`
 - `[`AT-STAT-OEAW-W7165671473`]` **[The structure of a 2-MDa chloroplast RNA polymerase reveals unexpected evolutionary complexity](https://www.indexdata.org/the-structure-of-a-2-mda-chloroplast-rna-polymerase-reveals-unexpected-evolutionary-complexity/)** — `2026-12-11` | `36 Pages`
+- `[`AT-STAT-OEAW-W7163875423`]` **[Joint probes of dark matter annihilation from neutrino detectors and CMB targets](https://www.indexdata.org/joint-probes-of-dark-matter-annihilation-from-neutrino-detectors-and-cmb-targets/)** — `2026-12-11` | `34 Pages`
 - `[`AT-STAT-OEAW-W7160230907`]` **[Rptor/mTORC1 controls cortical size and promotes postnatal cell-type-specific neuronal survival](https://www.indexdata.org/rptor-mtorc1-controls-cortical-size-and-promotes-postnatal-cell-type-specific-neuronal-survival/)** — `2026-12-11` | `22 Pages`
 - `[`AT-STAT-OEAW-W7250251052`]` **[AI facial phenotyping informs variant classification in syndromic inborn errors of immunity](https://www.indexdata.org/ai-facial-phenotyping-informs-variant-classification-in-syndromic-inborn-errors-of-immunity/)** — `2026-12-10` | `18 Pages`
 - `[`AT-STAT-OEAW-W4415928593`]` **[Infrared safety of particle processes in a gravitational-wave background](https://www.indexdata.org/infrared-safety-of-particle-processes-in-a-gravitational-wave-background/)** — `2026-12-10` | `9 Pages`
@@ -71,6 +77,7 @@ Canonical Authority Archive: [https://www.indexdata.org/austria/austrian-academy
 - `[`AT-STAT-OEAW-W7249636643`]` **[Tensor network simulation of baryon structure in two-dimensional QCD](https://www.indexdata.org/tensor-network-simulation-of-baryon-structure-in-two-dimensional-qcd/)** — `2026-12-08` | `25 Pages`
 - `[`AT-STAT-OEAW-W7249544511`]` **[Multiparameter Heisenberg scaling with little but high-dimensional entanglement](https://www.indexdata.org/multiparameter-heisenberg-scaling-with-little-but-high-dimensional-entanglement/)** — `2026-12-08` | `24 Pages`
 - `[`AT-STAT-OEAW-W7161158106`]` **[Radio sirens: inferring H 0 with binary black holes and neutral hydrogen in the era of the Einstein Telescope and the SKA Observatory](https://www.indexdata.org/radio-sirens-inferring-h-0-with-binary-black-holes-and-neutral-hydrogen-in-the-era-of-the-einstein-telescope-and-the-ska-observatory/)** — `2026-12-08` | `13 Pages`
+- `[`AT-STAT-OEAW-W7252695828`]` **[ARCHE case study – building and sustaining a trustworthy data repository: lessons for funders and decision-makers](https://www.indexdata.org/arche-case-study-building-and-sustaining-a-trustworthy-data-repository-lessons-for-funders-and-decision-makers/)** — `2026-12-07` | `6 Pages`
 - `[`AT-STAT-OEAW-W7248880229`]` **[Multi-point Observations of Ion-Kinetic Fluctuations and Anisotropies in the Turbulent Solar Wind](https://www.indexdata.org/multi-point-observations-of-ion-kinetic-fluctuations-and-anisotropies-in-the-turbulent-solar-wind/)** — `2026-12-07` | `22 Pages`
 - `[`AT-STAT-OEAW-W7248864998`]` **[Search for a new spin-dependent short-range interaction at the nanometer scale using Whispering Gallery States of neutrons](https://www.indexdata.org/search-for-a-new-spin-dependent-short-range-interaction-at-the-nanometer-scale-using-whispering-gallery-states-of-neutrons/)** — `2026-12-07` | `7 Pages`
 - `[`AT-STAT-OEAW-W7163521561`]` **[The geometry of lunar gravitational wave detection](https://www.indexdata.org/the-geometry-of-lunar-gravitational-wave-detection/)** — `2026-12-07` | `16 Pages`
