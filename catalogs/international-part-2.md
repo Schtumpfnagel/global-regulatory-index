@@ -4,15 +4,15 @@
 **Canonical Jurisdiction Archive Hub:** [https://www.indexdata.org/international/](https://www.indexdata.org/international/)  
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/international/feed/](https://www.indexdata.org/international/feed/)  
 **Governing Open-Government Framework:** *WB OA Policy / CC BY 3.0 IGO & CC BY 4.0*  
-**Total Indexed Dossiers in International:** `1,797` across `30` issuing authorities  
+**Total Indexed Dossiers in International:** `1,807` across `30` issuing authorities  
 **Catalog Volumes:** [Part 1](international.md) | **[Part 2 (Current)]**  
-**Last Automated Sync:** `2026-12-20 09:41 UTC`
+**Last Automated Sync:** `2026-12-20 11:00 UTC`
 
 ---
 
 ## Issuing Authorities in International (30 Authorities)
 
-- **[European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)** (`352` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/) | [Wikidata `Q1377617`](https://www.wikidata.org/wiki/Q1377617)
+- **[European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)** (`362` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/) | [Wikidata `Q1377617`](https://www.wikidata.org/wiki/Q1377617)
 - **[World Bank](https://www.indexdata.org/international/world-bank/)** (`337` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/) | [Wikidata `Q7164`](https://www.wikidata.org/wiki/Q7164)
 - **[Food and Agriculture Organization (FAO)](https://www.indexdata.org/international/food-and-agriculture-organization-fao/)** (`291` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao/feed/) | [Wikidata `Q82151`](https://www.wikidata.org/wiki/Q82151)
 - **[European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)** (`158` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/) | [Wikidata `Q899683`](https://www.wikidata.org/wiki/Q899683)
@@ -45,7 +45,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–1,797 of 1,797)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–1,807 of 1,807)
 
 ### [European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-food-safety-authority-efsa/](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/)
@@ -157,6 +157,16 @@ Canonical Authority Archive: [https://www.indexdata.org/international/european-f
 ### [World Bank](https://www.indexdata.org/international/world-bank/)
 Canonical Authority Archive: [https://www.indexdata.org/international/world-bank/](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/)
 
+- `[`WB-STEP110337`]` **[Nigeria - WESTERN AND CENTRAL AFRICA- P167156- Nigeria Improved Child Survival Program for Human Capital MPA - Procurement Plan](https://www.indexdata.org/nigeria-western-and-central-africa-p167156-nigeria-improved-child-survival-program-for-human-capital-mpa-procurement-plan-7/)** — `2025-03-11` | `14 Pages`
+- `[`WB-STEP110336`]` **[North Macedonia - EUROPE AND CENTRAL ASIA- P162246- Social Services Improvement Project - Procurement Plan](https://www.indexdata.org/north-macedonia-europe-and-central-asia-p162246-social-services-improvement-project-procurement-plan/)** — `2025-03-11` | `11 Pages`
+- `[`WB-STEP110335`]` **[North Macedonia - EUROPE AND CENTRAL ASIA- P171973- Primary Education Improvement Project - Procurement Plan](https://www.indexdata.org/north-macedonia-europe-and-central-asia-p171973-primary-education-improvement-project-procurement-plan/)** — `2025-03-11` | `8 Pages`
+- `[`WB-STEP110334`]` **[Nigeria - WESTERN AND CENTRAL AFRICA- P157891- Multi-Sectoral Crisis Recovery Project for North Eastern Nigeria - Procurement Plan](https://www.indexdata.org/nigeria-western-and-central-africa-p157891-multi-sectoral-crisis-recovery-project-for-north-eastern-nigeria-procurement-plan/)** — `2025-03-11` | `66 Pages`
+- `[`WB-STEP110333`]` **[Jordan - MIDDLE EAST AND NORTH AFRICA- P170669- Jordan Youth, Technology, and Jobs Project - Procurement Plan](https://www.indexdata.org/jordan-middle-east-and-north-africa-p170669-jordan-youth-technology-and-jobs-project-procurement-plan/)** — `2025-03-11` | `17 Pages`
+- `[`WB-STEP110332`]` **[Maldives - SOUTH ASIA- P179242- Transforming Fisheries Sector Management in South-West Indian Ocean Region and Maldives Project (TransFORM, SWIOFish5) - Procurement Plan](https://www.indexdata.org/maldives-south-asia-p179242-transforming-fisheries-sector-management-in-south-west-indian-ocean-region-and-maldives-project-transform-swiofish5-procurement-plan/)** — `2025-03-11` | `13 Pages`
+- `[`WB-STEP110331`]` **[Western and Central Africa - WESTERN AND CENTRAL AFRICA- P173197- Regional Sahel Pastoralism Support Project II - Procurement Plan](https://www.indexdata.org/western-and-central-africa-western-and-central-africa-p173197-regional-sahel-pastoralism-support-project-ii-procurement-plan/)** — `2025-03-11` | `17 Pages`
+- `[`WB-STEP110330`]` **[Turkiye - EUROPE AND CENTRAL ASIA- P179867- Public and Municipal Renewable Energy Project - Procurement Plan](https://www.indexdata.org/turkiye-europe-and-central-asia-p179867-public-and-municipal-renewable-energy-project-procurement-plan/)** — `2025-03-11` | `9 Pages`
+- `[`WB-STEP110329`]` **[Senegal - WESTERN AND CENTRAL AFRICA- P176544- Adaptive Safety Net - Procurement Plan](https://www.indexdata.org/senegal-western-and-central-africa-p176544-adaptive-safety-net-procurement-plan/)** — `2025-03-11` | `10 Pages`
+- `[`WB-STEP110328`]` **[Turkiye - EUROPE AND CENTRAL ASIA- P171471- Support for Transition to Labor Market Project - Procurement Plan](https://www.indexdata.org/turkiye-europe-and-central-asia-p171471-support-for-transition-to-labor-market-project-procurement-plan/)** — `2025-03-11` | `8 Pages`
 - `[`WB-STEP110327`]` **[Nigeria - WESTERN AND CENTRAL AFRICA- P169405- Sustainable Procurement, Environmental and Social Standards Enhancement Project (SPESSE) - Procurement Plan](https://www.indexdata.org/nigeria-western-and-central-africa-p169405-sustainable-procurement-environmental-and-social-standards-enhancement-project-spesse-procurement-plan/)** — `2025-03-11` | `4 Pages`
 - `[`WB-STEP110326`]` **[Nigeria - WESTERN AND CENTRAL AFRICA- P169405- Sustainable Procurement, Environmental and Social Standards Enhancement Project (SPESSE) - Procurement Plan](https://www.indexdata.org/nigeria-western-and-central-africa-p169405-sustainable-procurement-environmental-and-social-standards-enhancement-project-spesse-procurement-plan-2/)** — `2025-03-11` | `4 Pages`
 - `[`WB-STEP110325`]` **[Western and Central Africa - WESTERN AND CENTRAL AFRICA- P175043- Gulf of Guinea Northern Regions Social Cohesion project - Procurement Plan](https://www.indexdata.org/western-and-central-africa-western-and-central-africa-p175043-gulf-of-guinea-northern-regions-social-cohesion-project-procurement-plan/)** — `2025-03-11` | `17 Pages`
