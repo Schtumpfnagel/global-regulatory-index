@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,617` across `267` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,621` across `267` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | **[Part 2 (Current)]** | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md) | [Part 12](united-states-part-12.md)  
-**Last Automated Sync:** `2026-12-20 06:00 UTC`
+**Last Automated Sync:** `2026-12-20 06:59 UTC`
 
 ---
 
@@ -17,7 +17,7 @@
 - **[Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)** (`1,892` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,201` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`924` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`581` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`585` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`541` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`320` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
@@ -283,7 +283,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 16,617)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 16,621)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -1045,7 +1045,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guar
 - `[`2026-17098`]` **[Safety Zone: Piers Park, Boston Inner Harbor, East Boston MA](https://www.indexdata.org/safety-zone-piers-park-boston-inner-harbor-east-boston-ma/)** — `2026-08-21` | `2 Pages`
 - `[`2026-17097`]` **[Security Zone; Philippine Sea, Pacific Ocean, Apra Harbor, Guam](https://www.indexdata.org/security-zone-philippine-sea-pacific-ocean-apra-harbor-guam/)** — `2026-08-21` | `2 Pages`
 - `[`2026-17007`]` **[Special Local Regulation; North East, North East, MD](https://www.indexdata.org/special-local-regulation-north-east-north-east-md/)** — `2026-08-20` | `2 Pages`
-- `[`2026-16832`]` **[Anchorages; Bolivar Roads Channel, Galveston, TX](https://www.indexdata.org/anchorages-bolivar-roads-channel-galveston-tx/)** — `2026-08-18` | `2 Pages`
 
 ### [United States Congress](https://www.indexdata.org/united-states/united-states-congress/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/united-states-congress/](https://www.indexdata.org/united-states/united-states-congress/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-congress/feed/)
@@ -1162,7 +1161,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/national-o
 - `[`2026-17120`]` **[Fisheries of the South Atlantic; 2026 Commercial Closure of Red Snapper in the South Atlantic](https://www.indexdata.org/fisheries-of-the-south-atlantic-2026-commercial-closure-of-red-snapper-in-the-south-atlantic/)** — `2026-08-21` | `2 Pages`
 - `[`2026-17109`]` **[Fisheries of the Caribbean, Gulf of America, and South Atlantic; 2026 Commercial Closure for the Scamp and Yellowmouth Grouper Complex in the South Atlantic](https://www.indexdata.org/fisheries-of-the-caribbean-gulf-of-america-and-south-atlantic-2026-commercial-closure-for-the-scamp-and-yellowmouth-grouper-complex-in-the-south-atlantic/)** — `2026-08-21` | `2 Pages`
 - `[`2026-17003`]` **[Magnuson-Stevens Act Provisions; Fisheries Off West Coast States; Pacific Coast Groundfish Fishery; 2025-2026 Biennial Specifications and Management Measures; Inseason Adjustments](https://www.indexdata.org/magnuson-stevens-act-provisions-fisheries-off-west-coast-states-pacific-coast-groundfish-fishery-2025-2026-biennial-specifications-and-management-measures-inseason-adjustments/)** — `2026-08-20` | `4 Pages`
-- `[`2026-16870`]` **[Atlantic Highly Migratory Species; North Atlantic Swordfish, South Atlantic Swordfish, North Atlantic Albacore, and Atlantic Bluefin Tuna Quotas](https://www.indexdata.org/atlantic-highly-migratory-species-north-atlantic-swordfish-south-atlantic-swordfish-north-atlantic-albacore-and-atlantic-bluefin-tuna-quotas/)** — `2026-08-19` | `14 Pages`
 
 ### [Congressional Research Service (CRS)](https://www.indexdata.org/united-states/congressional-research-service-crs/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/congressional-research-service-crs/](https://www.indexdata.org/united-states/congressional-research-service-crs/) | [RSS Feed](https://www.indexdata.org/united-states/congressional-research-service-crs/feed/)
@@ -1441,6 +1439,27 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/centers-fo
 - `[`US-HHS-CDC-262661`]` **[Arboviral diseases, La Crosse virus disease (Week 42) Weekly cases* of notifiable diseases, United States, U.S. Territories, and Non-U.S. Residents week ending October 24, 2026](https://www.indexdata.org/arboviral-diseases-la-crosse-virus-disease-week-42-weekly-cases-of-notifiable-diseases-united-states-u-s-territories-and-non-u-s-residents-week-ending-october-24-2026/)** — `2026-10-30` | `3 Pages`
 - `[`US-HHS-CDC-262660`]` **[Arboviral diseases, Jamestown Canyon virus disease (Week 42) Weekly cases* of notifiable diseases, United States, U.S. Territories, and Non-U.S. Residents week ending October 24, 2026](https://www.indexdata.org/arboviral-diseases-jamestown-canyon-virus-disease-week-42-weekly-cases-of-notifiable-diseases-united-states-u-s-territories-and-non-u-s-residents-week-ending-october-24-2026/)** — `2026-10-30` | `3 Pages`
 
+### [National Aeronautics and Space Administration (NASA)](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/) | [RSS Feed](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/feed/)
+
+- `[`US-NASA-NTRS-20260010267`]` **[Long Duration MMOD Damage Survey of ISS S-Band Antenna (RFG S/N 003)](https://www.indexdata.org/long-duration-mmod-damage-survey-of-iss-s-band-antenna-rfg-s-n-003/)** — `2026-11-01` | `21 Pages`
+- `[`US-NASA-NTRS-20260009782`]` **[Prebiotic Organic Compounds in Asteroid Bennu and Ryugu Reflect Divergent Parent Body Histories](https://www.indexdata.org/prebiotic-organic-compounds-in-asteroid-bennu-and-ryugu-reflect-divergent-parent-body-histories/)** — `2026-11-01` | `12 Pages`
+- `[`US-NASA-NTRS-20260009452`]` **[The MISR Research Product Algorithm – Producing Global, Self-Consistent, Pixel-Level Aerosol Retrievals for the Multi-angle Imaging SpectroRadiometer](https://www.indexdata.org/the-misr-research-product-algorithm-producing-global-self-consistent-pixel-level-aerosol-retrievals-for-the-multi-angle-imaging-spectroradiometer/)** — `2026-11-01` | `19 Pages`
+- `[`US-NASA-NTRS-20260009427`]` **[SWOT-fitted river bathymetry for global hydrodynamic models](https://www.indexdata.org/swot-fitted-river-bathymetry-for-global-hydrodynamic-models/)** — `2026-11-01` | `17 Pages`
+- `[`US-NASA-NTRS-20260009280`]` **[Density and Habitat Use of the Southeastern Beach Mouse Peromyscus Polionotus Niveiventris](https://www.indexdata.org/density-and-habitat-use-of-the-southeastern-beach-mouse-peromyscus-polionotus-niveiventris/)** — `2026-11-01` | `32 Pages`
+- `[`US-NASA-NTRS-20260008519`]` **[Spatially Refined Satellite Gravimetry Captures Human Signatures in Global Terrestrial Water Storage Trends](https://www.indexdata.org/spatially-refined-satellite-gravimetry-captures-human-signatures-in-global-terrestrial-water-storage-trends/)** — `2026-11-01` | `32 Pages`
+- `[`US-NASA-NTRS-20260008417`]` **[On Surrogate Modeling of Static Response of AM Short-Fiber Thermoplastics Using Graph Neural Networks](https://www.indexdata.org/on-surrogate-modeling-of-static-response-of-am-short-fiber-thermoplastics-using-graph-neural-networks/)** — `2026-11-01` | `49 Pages`
+- `[`US-NASA-NTRS-20260006574`]` **[Post-Flight Assessment of the OSIRIS-REx Sample Return Capsule (SRC) for Organic and Other Potential Contaminants](https://www.indexdata.org/post-flight-assessment-of-the-osiris-rex-sample-return-capsule-src-for-organic-and-other-potential-contaminants/)** — `2026-11-01` | `41 Pages`
+- `[`US-NASA-NTRS-20260006044`]` **[Single-Kernel Near-Infrared Spectroscopy Enables Haploid Kernel Sorting in Field and Sweet Corn Using High-Oil Haploid Inducers Across Diverse Donor-Inducer Combinations](https://www.indexdata.org/single-kernel-near-infrared-spectroscopy-enables-haploid-kernel-sorting-in-field-and-sweet-corn-using-high-oil-haploid-inducers-across-diverse-donor-inducer-combinations/)** — `2026-11-01` | `33 Pages`
+- `[`US-NASA-NTRS-20260002592`]` **[Charge Diffusion and Modulation Transfer Function in A Nancy Grace Roman Space Telescope Detector](https://www.indexdata.org/charge-diffusion-and-modulation-transfer-function-in-a-nancy-grace-roman-space-telescope-detector/)** — `2026-11-01` | `20 Pages`
+- `[`US-NASA-NTRS-20260001987`]` **[A Summary of the NASA Hypervelocity Impact Technology (HVIT) Group: Risk Assessments, Hypervelocity Testing, and Hydrocode Simulations](https://www.indexdata.org/a-summary-of-the-nasa-hypervelocity-impact-technology-hvit-group-risk-assessments-hypervelocity-testing-and-hydrocode-simulations/)** — `2026-11-01` | `4 Pages`
+- `[`US-NASA-NTRS-20260001977`]` **[Time-History Statistic of Soot Formation in a Model Gas Turbine Combustor](https://www.indexdata.org/time-history-statistic-of-soot-formation-in-a-model-gas-turbine-combustor/)** — `2026-11-01` | `14 Pages`
+- `[`US-NASA-NTRS-20260000998`]` **[The Cloud Feedback Model Intercomparison Project (CFMIP) contribution to CMIP7](https://www.indexdata.org/the-cloud-feedback-model-intercomparison-project-cfmip-contribution-to-cmip7/)** — `2026-11-01` | `22 Pages`
+- `[`US-NASA-NTRS-20250008411`]` **[Offset Between Surface Elevation Table and Sediment Core Derived Accretion Rates: Case Study from Piermont Marsh, New York](https://www.indexdata.org/offset-between-surface-elevation-table-and-sediment-core-derived-accretion-rates-case-study-from-piermont-marsh-new-york/)** — `2026-11-01` | `62 Pages`
+- `[`US-NASA-NTRS-20250006532`]` **[Experimental Protocol for Phase 1 of the APARC QUOCA (QUasibiennial oscillation and Ozone Chemistry interactions in the Atmosphere) Working Group](https://www.indexdata.org/experimental-protocol-for-phase-1-of-the-aparc-quoca-quasibiennial-oscillation-and-ozone-chemistry-interactions-in-the-atmosphere-working-group/)** — `2026-11-01` | `36 Pages`
+- `[`US-NASA-NTRS-20250006500`]` **[The Tipping Points Modelling Intercomparison Project (TIPMIP): Assessing Tipping Point Risks in the Earth System](https://www.indexdata.org/the-tipping-points-modelling-intercomparison-project-tipmip-assessing-tipping-point-risks-in-the-earth-system/)** — `2026-11-01` | `52 Pages`
+- `[`US-NASA-NTRS-20250006457`]` **[A Fire-Driven Shift in Canadian Air Quality Concerns Mirrors Trends in the US](https://www.indexdata.org/a-fire-driven-shift-in-canadian-air-quality-concerns-mirrors-trends-in-the-us/)** — `2026-11-01` | `29 Pages`
+
 ### [U.S. Department of Energy (DOE)](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-department-of-energy-doe/](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/feed/)
 
@@ -1497,23 +1516,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/nuclear-re
 - `[`2026-18107`]` **[List of Approved Spent Fuel Storage Casks: Holtec International HI-STORM Flood/Wind System, Certificate of Compliance No. 1032, Amendment No. 10](https://www.indexdata.org/list-of-approved-spent-fuel-storage-casks-holtec-international-hi-storm-flood-wind-system-certificate-of-compliance-no-1032-amendment-no-10/)** — `2026-09-03` | `2 Pages`
 - `[`2026-17446`]` **[List of Approved Spent Fuel Storage Casks: TN Americas, LLC Standardized NUHOMS® Horizontal Modular Storage System for Irradiated Nuclear Fuel, Certificate of Compliance No. 1004, Renewed Amendment No. 19](https://www.indexdata.org/list-of-approved-spent-fuel-storage-casks-tn-americas-llc-standardized-nuhoms-horizontal-modular-storage-system-for-irradiated-nuclear-fuel-certificate-of-compliance-no-1004-renewed-amendme/)** — `2026-08-26` | `3 Pages`
 - `[`2026-17445`]` **[List of Approved Spent Fuel Storage Casks: TN Americas, LLC Standardized NUHOMS® Horizontal Modular Storage System for Irradiated Nuclear Fuel, Certificate of Compliance No. 1004, Renewed Amendment No. 19](https://www.indexdata.org/list-of-approved-spent-fuel-storage-casks-tn-americas-llc-standardized-nuhoms-horizontal-modular-storage-system-for-irradiated-nuclear-fuel-certificate-of-compliance-no-1004-renewed-amendme-2/)** — `2026-08-26` | `6 Pages`
-
-### [National Aeronautics and Space Administration (NASA)](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/) | [RSS Feed](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/feed/)
-
-- `[`US-NASA-NTRS-20260009280`]` **[Density and Habitat Use of the Southeastern Beach Mouse Peromyscus Polionotus Niveiventris](https://www.indexdata.org/density-and-habitat-use-of-the-southeastern-beach-mouse-peromyscus-polionotus-niveiventris/)** — `2026-11-01` | `32 Pages`
-- `[`US-NASA-NTRS-20260008519`]` **[Spatially Refined Satellite Gravimetry Captures Human Signatures in Global Terrestrial Water Storage Trends](https://www.indexdata.org/spatially-refined-satellite-gravimetry-captures-human-signatures-in-global-terrestrial-water-storage-trends/)** — `2026-11-01` | `32 Pages`
-- `[`US-NASA-NTRS-20260008417`]` **[On Surrogate Modeling of Static Response of AM Short-Fiber Thermoplastics Using Graph Neural Networks](https://www.indexdata.org/on-surrogate-modeling-of-static-response-of-am-short-fiber-thermoplastics-using-graph-neural-networks/)** — `2026-11-01` | `49 Pages`
-- `[`US-NASA-NTRS-20260006574`]` **[Post-Flight Assessment of the OSIRIS-REx Sample Return Capsule (SRC) for Organic and Other Potential Contaminants](https://www.indexdata.org/post-flight-assessment-of-the-osiris-rex-sample-return-capsule-src-for-organic-and-other-potential-contaminants/)** — `2026-11-01` | `41 Pages`
-- `[`US-NASA-NTRS-20260006044`]` **[Single-Kernel Near-Infrared Spectroscopy Enables Haploid Kernel Sorting in Field and Sweet Corn Using High-Oil Haploid Inducers Across Diverse Donor-Inducer Combinations](https://www.indexdata.org/single-kernel-near-infrared-spectroscopy-enables-haploid-kernel-sorting-in-field-and-sweet-corn-using-high-oil-haploid-inducers-across-diverse-donor-inducer-combinations/)** — `2026-11-01` | `33 Pages`
-- `[`US-NASA-NTRS-20260002592`]` **[Charge Diffusion and Modulation Transfer Function in A Nancy Grace Roman Space Telescope Detector](https://www.indexdata.org/charge-diffusion-and-modulation-transfer-function-in-a-nancy-grace-roman-space-telescope-detector/)** — `2026-11-01` | `20 Pages`
-- `[`US-NASA-NTRS-20260001987`]` **[A Summary of the NASA Hypervelocity Impact Technology (HVIT) Group: Risk Assessments, Hypervelocity Testing, and Hydrocode Simulations](https://www.indexdata.org/a-summary-of-the-nasa-hypervelocity-impact-technology-hvit-group-risk-assessments-hypervelocity-testing-and-hydrocode-simulations/)** — `2026-11-01` | `4 Pages`
-- `[`US-NASA-NTRS-20260001977`]` **[Time-History Statistic of Soot Formation in a Model Gas Turbine Combustor](https://www.indexdata.org/time-history-statistic-of-soot-formation-in-a-model-gas-turbine-combustor/)** — `2026-11-01` | `14 Pages`
-- `[`US-NASA-NTRS-20260000998`]` **[The Cloud Feedback Model Intercomparison Project (CFMIP) contribution to CMIP7](https://www.indexdata.org/the-cloud-feedback-model-intercomparison-project-cfmip-contribution-to-cmip7/)** — `2026-11-01` | `22 Pages`
-- `[`US-NASA-NTRS-20250008411`]` **[Offset Between Surface Elevation Table and Sediment Core Derived Accretion Rates: Case Study from Piermont Marsh, New York](https://www.indexdata.org/offset-between-surface-elevation-table-and-sediment-core-derived-accretion-rates-case-study-from-piermont-marsh-new-york/)** — `2026-11-01` | `62 Pages`
-- `[`US-NASA-NTRS-20250006532`]` **[Experimental Protocol for Phase 1 of the APARC QUOCA (QUasibiennial oscillation and Ozone Chemistry interactions in the Atmosphere) Working Group](https://www.indexdata.org/experimental-protocol-for-phase-1-of-the-aparc-quoca-quasibiennial-oscillation-and-ozone-chemistry-interactions-in-the-atmosphere-working-group/)** — `2026-11-01` | `36 Pages`
-- `[`US-NASA-NTRS-20250006500`]` **[The Tipping Points Modelling Intercomparison Project (TIPMIP): Assessing Tipping Point Risks in the Earth System](https://www.indexdata.org/the-tipping-points-modelling-intercomparison-project-tipmip-assessing-tipping-point-risks-in-the-earth-system/)** — `2026-11-01` | `52 Pages`
-- `[`US-NASA-NTRS-20250006457`]` **[A Fire-Driven Shift in Canadian Air Quality Concerns Mirrors Trends in the US](https://www.indexdata.org/a-fire-driven-shift-in-canadian-air-quality-concerns-mirrors-trends-in-the-us/)** — `2026-11-01` | `29 Pages`
 
 ### [Personnel Management Office](https://www.indexdata.org/united-states/personnel-management-office/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/personnel-management-office/](https://www.indexdata.org/united-states/personnel-management-office/) | [RSS Feed](https://www.indexdata.org/united-states/personnel-management-office/feed/)
@@ -1695,18 +1697,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/fish-and-w
 - `[`2026-17895`]` **[National Wildlife Refuge System; 2026-2027 Station-Specific Hunting and Sport Fishing Regulations](https://www.indexdata.org/national-wildlife-refuge-system-2026-2027-station-specific-hunting-and-sport-fishing-regulations/)** — `2026-09-01` | `77 Pages`
 - `[`2026-17733`]` **[Process for Authorizing Seasonal Migratory Game Bird Hunting](https://www.indexdata.org/process-for-authorizing-seasonal-migratory-game-bird-hunting/)** — `2026-08-31` | `22 Pages`
 
-### [Justice Department](https://www.indexdata.org/united-states/justice-department/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/justice-department/](https://www.indexdata.org/united-states/justice-department/) | [RSS Feed](https://www.indexdata.org/united-states/justice-department/feed/)
-
-- `[`2026-21923`]` **[Implementation of HAVANA Act of 2021](https://www.indexdata.org/implementation-of-havana-act-of-2021-5/)** — `2026-10-27` | `5 Pages`
-- `[`2026-21920`]` **[Bipartisan Safer Communities Act of 2022-Criteria for National Instant Criminal Background Check System (“NICS”) Background Checks of Firearm Handlers](https://www.indexdata.org/bipartisan-safer-communities-act-of-2022-criteria-for-national-instant-criminal-background-check-system-nics-background-checks-of-firearm-handlers-2/)** — `2026-10-27` | `17 Pages`
-- `[`2026-21063`]` **[Privacy Act of 1974; Implementation](https://www.indexdata.org/privacy-act-of-1974-implementation-3/)** — `2026-10-15` | `4 Pages`
-- `[`2026-21060`]` **[Privacy Act of 1974; Implementation](https://www.indexdata.org/privacy-act-of-1974-implementation-2/)** — `2026-10-15` | `3 Pages`
-- `[`2026-20532`]` **[Privacy Act of 1974; Implementation](https://www.indexdata.org/privacy-act-of-1974-implementation-4/)** — `2026-10-07` | `4 Pages`
-- `[`2026-19642`]` **[Department of Justice; Response to Correspondence Requesting Rulemaking](https://www.indexdata.org/department-of-justice-response-to-correspondence-requesting-rulemaking/)** — `2026-09-25` | `4 Pages`
-- `[`2026-17815`]` **[Technical Amendments to the Regulations Providing Whistleblower Protection for Federal Bureau of Investigation Employees](https://www.indexdata.org/technical-amendments-to-the-regulations-providing-whistleblower-protection-for-federal-bureau-of-investigation-employees/)** — `2026-09-01` | `2 Pages`
-- `[`2026-16846`]` **[Establishing the National Fraud Enforcement Division](https://www.indexdata.org/establishing-the-national-fraud-enforcement-division/)** — `2026-08-18` | `3 Pages`
-
 ### [Education Department](https://www.indexdata.org/united-states/education-department/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/education-department/](https://www.indexdata.org/united-states/education-department/) | [RSS Feed](https://www.indexdata.org/united-states/education-department/feed/)
 
@@ -1739,6 +1729,17 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/forest-ser
 - `[`2026-18648`]` **[Special Areas; Roadless Area Conservation](https://www.indexdata.org/special-areas-roadless-area-conservation/)** — `2026-09-11` | `2 Pages`
 - `[`2026-17211`]` **[Travel Management; National Forest System Lands](https://www.indexdata.org/travel-management-national-forest-system-lands/)** — `2026-08-24` | `6 Pages`
 - `[`2026-16965`]` **[Special Areas; Roadless Area Conservation](https://www.indexdata.org/special-areas-roadless-area-conservation-2/)** — `2026-08-20` | `6 Pages`
+
+### [Justice Department](https://www.indexdata.org/united-states/justice-department/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/justice-department/](https://www.indexdata.org/united-states/justice-department/) | [RSS Feed](https://www.indexdata.org/united-states/justice-department/feed/)
+
+- `[`2026-21923`]` **[Implementation of HAVANA Act of 2021](https://www.indexdata.org/implementation-of-havana-act-of-2021-5/)** — `2026-10-27` | `5 Pages`
+- `[`2026-21920`]` **[Bipartisan Safer Communities Act of 2022-Criteria for National Instant Criminal Background Check System (“NICS”) Background Checks of Firearm Handlers](https://www.indexdata.org/bipartisan-safer-communities-act-of-2022-criteria-for-national-instant-criminal-background-check-system-nics-background-checks-of-firearm-handlers-2/)** — `2026-10-27` | `17 Pages`
+- `[`2026-21063`]` **[Privacy Act of 1974; Implementation](https://www.indexdata.org/privacy-act-of-1974-implementation-3/)** — `2026-10-15` | `4 Pages`
+- `[`2026-21060`]` **[Privacy Act of 1974; Implementation](https://www.indexdata.org/privacy-act-of-1974-implementation-2/)** — `2026-10-15` | `3 Pages`
+- `[`2026-20532`]` **[Privacy Act of 1974; Implementation](https://www.indexdata.org/privacy-act-of-1974-implementation-4/)** — `2026-10-07` | `4 Pages`
+- `[`2026-19642`]` **[Department of Justice; Response to Correspondence Requesting Rulemaking](https://www.indexdata.org/department-of-justice-response-to-correspondence-requesting-rulemaking/)** — `2026-09-25` | `4 Pages`
+- `[`2026-17815`]` **[Technical Amendments to the Regulations Providing Whistleblower Protection for Federal Bureau of Investigation Employees](https://www.indexdata.org/technical-amendments-to-the-regulations-providing-whistleblower-protection-for-federal-bureau-of-investigation-employees/)** — `2026-09-01` | `2 Pages`
 
 ### [National Park Service](https://www.indexdata.org/united-states/national-park-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-park-service/](https://www.indexdata.org/united-states/national-park-service/) | [RSS Feed](https://www.indexdata.org/united-states/national-park-service/feed/)
@@ -2081,12 +2082,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/rural-busi
 - `[`2026-20178`]` **[Unleashing American Energy and Economic Prosperity; Rural Energy for America Program (REAP)](https://www.indexdata.org/unleashing-american-energy-and-economic-prosperity-rural-energy-for-america-program-reap/)** — `2026-10-01` | `34 Pages`
 - `[`2026-16914`]` **[Rescission of Rural Development's Construction and Repair Regulation](https://www.indexdata.org/rescission-of-rural-developments-construction-and-repair-regulation/)** — `2026-08-19` | `3 Pages`
 
-### [Surface Transportation Board](https://www.indexdata.org/united-states/surface-transportation-board/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/surface-transportation-board/](https://www.indexdata.org/united-states/surface-transportation-board/) | [RSS Feed](https://www.indexdata.org/united-states/surface-transportation-board/feed/)
-
-- `[`2026-20889`]` **[Fees for Services Performed in Connection With Licensing and Related Services-2026 Update](https://www.indexdata.org/fees-for-services-performed-in-connection-with-licensing-and-related-services-2026-update/)** — `2026-10-13` | `4 Pages`
-- `[`2026-16828`]` **[Changes to Delegations](https://www.indexdata.org/changes-to-delegations/)** — `2026-08-18` | `6 Pages`
-
 ### [Agriculture Department](https://www.indexdata.org/united-states/agriculture-department/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/agriculture-department/](https://www.indexdata.org/united-states/agriculture-department/) | [RSS Feed](https://www.indexdata.org/united-states/agriculture-department/feed/)
 
@@ -2231,6 +2226,11 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/prisons-bu
 Canonical Authority Archive: [https://www.indexdata.org/united-states/rural-housing-service/](https://www.indexdata.org/united-states/rural-housing-service/) | [RSS Feed](https://www.indexdata.org/united-states/rural-housing-service/feed/)
 
 - `[`2026-22038`]` **[Single Family Housing Guaranteed Loan Program-Income Producing Accessory Dwelling Unit (ADU) Provisions](https://www.indexdata.org/single-family-housing-guaranteed-loan-program-income-producing-accessory-dwelling-unit-adu-provisions-2/)** — `2026-10-29` | `4 Pages`
+
+### [Surface Transportation Board](https://www.indexdata.org/united-states/surface-transportation-board/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/surface-transportation-board/](https://www.indexdata.org/united-states/surface-transportation-board/) | [RSS Feed](https://www.indexdata.org/united-states/surface-transportation-board/feed/)
+
+- `[`2026-20889`]` **[Fees for Services Performed in Connection With Licensing and Related Services-2026 Update](https://www.indexdata.org/fees-for-services-performed-in-connection-with-licensing-and-related-services-2026-update/)** — `2026-10-13` | `4 Pages`
 
 ### [U S Customs And Border Protection](https://www.indexdata.org/united-states/u-s-customs-and-border-protection/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-customs-and-border-protection/](https://www.indexdata.org/united-states/u-s-customs-and-border-protection/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-customs-and-border-protection/feed/)
