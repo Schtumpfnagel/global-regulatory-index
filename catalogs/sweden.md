@@ -5,26 +5,26 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/sweden/feed/](https://www.indexdata.org/sweden/feed/)  
 **Wikidata Sovereign Entity:** [`Q34`](https://www.wikidata.org/wiki/Q34)  
 **Governing Open-Government Framework:** *URL 9 § (1960:729) / SFS 2022:818 / CC BY 4.0*  
-**Total Indexed Dossiers in Sweden:** `56` across `9` issuing authorities  
-**Last Automated Sync:** `2026-12-20 11:00 UTC`
+**Total Indexed Dossiers in Sweden:** `61` across `9` issuing authorities  
+**Last Automated Sync:** `2026-12-20 12:03 UTC`
 
 ---
 
 ## Issuing Authorities in Sweden (9 Authorities)
 
-- **[Swedish Transport Administration (Trafikverket)](https://www.indexdata.org/sweden/swedish-transport-administration-trafikverket/)** (`32` dossiers) — [Authority Archive](https://www.indexdata.org/sweden/swedish-transport-administration-trafikverket/) | [RSS Feed](https://www.indexdata.org/sweden/swedish-transport-administration-trafikverket/feed/)
+- **[Swedish Transport Administration (Trafikverket)](https://www.indexdata.org/sweden/swedish-transport-administration-trafikverket/)** (`36` dossiers) — [Authority Archive](https://www.indexdata.org/sweden/swedish-transport-administration-trafikverket/) | [RSS Feed](https://www.indexdata.org/sweden/swedish-transport-administration-trafikverket/feed/)
 - **[Swedish Meteorological and Hydrological Institute (SMHI)](https://www.indexdata.org/sweden/swedish-meteorological-and-hydrological-institute-smhi/)** (`6` dossiers) — [Authority Archive](https://www.indexdata.org/sweden/swedish-meteorological-and-hydrological-institute-smhi/) | [RSS Feed](https://www.indexdata.org/sweden/swedish-meteorological-and-hydrological-institute-smhi/feed/)
 - **[Research Institutes of Sweden (RISE)](https://www.indexdata.org/sweden/research-institutes-of-sweden-rise/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/sweden/research-institutes-of-sweden-rise/) | [RSS Feed](https://www.indexdata.org/sweden/research-institutes-of-sweden-rise/feed/)
 - **[Swedish Parliament (Sveriges Riksdag)](https://www.indexdata.org/sweden/swedish-parliament-sveriges-riksdag/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/sweden/swedish-parliament-sveriges-riksdag/) | [RSS Feed](https://www.indexdata.org/sweden/swedish-parliament-sveriges-riksdag/feed/)
+- **[Statistics Sweden (SCB)](https://www.indexdata.org/sweden/statistics-sweden-scb/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/sweden/statistics-sweden-scb/) | [RSS Feed](https://www.indexdata.org/sweden/statistics-sweden-scb/feed/)
 - **[Swedish National Road and Transport Research Institute (VTI)](https://www.indexdata.org/sweden/swedish-national-road-and-transport-research-institute-vti/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/sweden/swedish-national-road-and-transport-research-institute-vti/) | [RSS Feed](https://www.indexdata.org/sweden/swedish-national-road-and-transport-research-institute-vti/feed/)
 - **[Government Offices of Sweden (Departementsserien)](https://www.indexdata.org/sweden/government-offices-of-sweden-departementsserien/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/sweden/government-offices-of-sweden-departementsserien/) | [RSS Feed](https://www.indexdata.org/sweden/government-offices-of-sweden-departementsserien/feed/)
-- **[Statistics Sweden (SCB)](https://www.indexdata.org/sweden/statistics-sweden-scb/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/sweden/statistics-sweden-scb/) | [RSS Feed](https://www.indexdata.org/sweden/statistics-sweden-scb/feed/)
 - **[Nordic Council of Ministers — Swedish & Nordic Cooperation Reports](https://www.indexdata.org/sweden/nordic-council-of-ministers-swedish-nordic-cooperation-reports/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/sweden/nordic-council-of-ministers-swedish-nordic-cooperation-reports/) | [RSS Feed](https://www.indexdata.org/sweden/nordic-council-of-ministers-swedish-nordic-cooperation-reports/feed/)
 - **[Sweden's Innovation Agency (Vinnova)](https://www.indexdata.org/sweden/sweden-s-innovation-agency-vinnova/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/sweden/sweden-s-innovation-agency-vinnova/) | [RSS Feed](https://www.indexdata.org/sweden/sweden-s-innovation-agency-vinnova/feed/)
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–56 of 56)
+## Indexed Statutory & Regulatory Dossiers (Records 1–61 of 61)
 
 ### [Swedish Transport Administration (Trafikverket)](https://www.indexdata.org/sweden/swedish-transport-administration-trafikverket/)
 Canonical Authority Archive: [https://www.indexdata.org/sweden/swedish-transport-administration-trafikverket/](https://www.indexdata.org/sweden/swedish-transport-administration-trafikverket/) | [RSS Feed](https://www.indexdata.org/sweden/swedish-transport-administration-trafikverket/feed/)
@@ -51,10 +51,14 @@ Canonical Authority Archive: [https://www.indexdata.org/sweden/swedish-transport
 - `[`SE-TRV-1981955`]` **[Air-Charge : Feasibility study on system demonstrator for high-power charging of battery-electric aircraft](https://www.indexdata.org/air-charge-feasibility-study-on-system-demonstrator-for-high-power-charging-of-battery-electric-aircraft/)** — `2024-01-01` | `123 Pages`
 - `[`SE-OA-TRV-W4384115805`]` **[Final reports of JIP COVRIN and OHEJP exercise (SimEx) and evaluation reports](https://www.indexdata.org/final-reports-of-jip-covrin-and-ohejp-exercise-simex-and-evaluation-reports/)** — `2023-06-30` | `90 Pages`
 - `[`SE-OA-TRV-W4382180773`]` **[D4.28 Final reports of 2nd call JIPs and evaluation reports](https://www.indexdata.org/d4-28-final-reports-of-2nd-call-jips-and-evaluation-reports/)** — `2023-05-30` | `111 Pages`
+- `[`SE-OA-TRV-W4382180767`]` **[D4.29 5th Periodic Report on JIPs](https://www.indexdata.org/d4-29-5th-periodic-report-on-jips/)** — `2023-03-31` | `115 Pages`
 - `[`SE-TRV-trafikverket-19928`]` **[Evaluation of the potential of speed-limiting geofencing: Effects on traffic safety, health, and the environment](https://www.indexdata.org/evaluation-of-the-potential-of-speed-limiting-geofencing-effects-on-traffic-safety-health-and-the-environment/)** — `2023-01-01` | `82 Pages`
 - `[`SE-TRV-trafikverket-19926`]` **[Intensity and severity of ship conflicts: an AIS based approach](https://www.indexdata.org/intensity-and-severity-of-ship-conflicts-an-ais-based-approach/)** — `2023-01-01` | `20 Pages`
 - `[`SE-TRV-trafikverket-19924`]` **[Noise from ships powered by LNG or electricity and its effects: a cross-domain investigation: Final report of the Silent@Sea project](https://www.indexdata.org/noise-from-ships-powered-by-lng-or-electricity-and-its-effects-a-cross-domain-investigation-final-report-of-the-silentsea-project/)** — `2023-01-01` | `136 Pages`
 - `[`SE-TRV-trafikverket-19922`]` **[Pavements inputs variability characterization for Swedish roads](https://www.indexdata.org/pavements-inputs-variability-characterization-for-swedish-roads/)** — `2023-01-01` | `49 Pages`
+- `[`SE-OA-TRV-W4310697753`]` **[Deliverable D-WP6.1_20221031_MATRIX_Dashboard_User_Manual](https://www.indexdata.org/deliverable-d-wp6-1_20221031_matrix_dashboard_user_manual/)** — `2022-12-05` | `24 Pages`
+- `[`SE-OA-TRV-W4310697681`]` **[Deliverable D-WP6.2_20221031_MATRIX_Dashboard_Sustainability](https://www.indexdata.org/deliverable-d-wp6-2_20221031_matrix_dashboard_sustainability/)** — `2022-12-05` | `23 Pages`
+- `[`SE-OA-TRV-W4310514586`]` **[Deliverable D-WP5.2_MATRIX_OHS_Roadmap_Template](https://www.indexdata.org/deliverable-d-wp5-2_matrix_ohs_roadmap_template/)** — `2022-12-01` | `10 Pages`
 - `[`SE-TRV-trafikverket-19749`]` **[Life Cycle Assessment (LCA) and Life Cycle Cost (LCC) evoluation of Rockdrain and standard drainage system: Part of the Rockdrain research project](https://www.indexdata.org/life-cycle-assessment-lca-and-life-cycle-cost-lcc-evoluation-of-rockdrain-and-standard-drainage-system-part-of-the-rockdrain-research-project/)** — `2013-01-01` | `78 Pages`
 - `[`SE-TRV-trafikverket-19742`]` **[Freight Segmentation](https://www.indexdata.org/freight-segmentation/)** — `2013-01-01` | `27 Pages`
 - `[`SE-TRV-trafikverket-19816`]` **[Guide to grouting with silica sol – for sealing in hard rock](https://www.indexdata.org/guide-to-grouting-with-silica-sol-for-sealing-in-hard-rock/)** — `2012-01-01` | `82 Pages`
@@ -89,6 +93,13 @@ Canonical Authority Archive: [https://www.indexdata.org/sweden/swedish-parliamen
 - `[`SE-RD-HC0WRFR13EN`]` **[Sweden's monetary policy 2024 (Rapport från riksdagen 2024/25:RFR13)](https://www.indexdata.org/swedens-monetary-policy-2024-rapport-fran-riksdagen-2024-25rfr13/)** — `2025-01-01` | `68 Pages`
 - `[`SE-RD-H90WRFR5`]` **[Evaluation of the Riksbank's Monetary Policy 2015-2020 (Rapport från riksdagen 2021/22:RFR5)](https://www.indexdata.org/evaluation-of-the-riksbanks-monetary-policy-2015-2020-rapport-fran-riksdagen-2021-22rfr5/)** — `2022-03-31` | `98 Pages`
 
+### [Statistics Sweden (SCB)](https://www.indexdata.org/sweden/statistics-sweden-scb/)
+Canonical Authority Archive: [https://www.indexdata.org/sweden/statistics-sweden-scb/](https://www.indexdata.org/sweden/statistics-sweden-scb/) | [RSS Feed](https://www.indexdata.org/sweden/statistics-sweden-scb/feed/)
+
+- `[`SE-OA-SCB-W7235938030`]` **[Predation effects of seals and cormorants on fish populations: Protocol for an evidence synthesis project](https://www.indexdata.org/predation-effects-of-seals-and-cormorants-on-fish-populations-protocol-for-an-evidence-synthesis-project/)** — `2026-11-18` | `38 Pages`
+- `[`SE-OA-SCB-W7134855399`]` **[How are environmental contaminants taken up by plants when sewage sludge is used in agriculture?](https://www.indexdata.org/how-are-environmental-contaminants-taken-up-by-plants-when-sewage-sludge-is-used-in-agriculture/)** — `2026-01-26` | `6 Pages`
+- `[`SE-OA-SCB-W7108209991`]` **[What is the effect of harvest and associated management on soil carbon and greenhouse gas emissions in boreal and nemoral forests?](https://www.indexdata.org/what-is-the-effect-of-harvest-and-associated-management-on-soil-carbon-and-greenhouse-gas-emissions-in-boreal-and-nemoral-forests/)** — `2025-11-14` | `8 Pages`
+
 ### [Swedish National Road and Transport Research Institute (VTI)](https://www.indexdata.org/sweden/swedish-national-road-and-transport-research-institute-vti/)
 Canonical Authority Archive: [https://www.indexdata.org/sweden/swedish-national-road-and-transport-research-institute-vti/](https://www.indexdata.org/sweden/swedish-national-road-and-transport-research-institute-vti/) | [RSS Feed](https://www.indexdata.org/sweden/swedish-national-road-and-transport-research-institute-vti/feed/)
 
@@ -101,12 +112,6 @@ Canonical Authority Archive: [https://www.indexdata.org/sweden/government-office
 
 - `[`SE-RD-HCB417`]` **[Sweden's Eighth National Report under the Joint Convention on the safety of spent fuel management and on the safety of radioactive waste management (Departementsserien 2024:17)](https://www.indexdata.org/swedens-eighth-national-report-under-the-joint-convention-on-the-safety-of-spent-fuel-management-and-on-the-safety-of-radioactive-waste-management-departementsserien-202417/)** — `2024-08-21` | `190 Pages`
 - `[`SE-RD-HAB419`]` **[Sweden's Ninth National Report under the Convention on Nuclear Safety (Departementsserien 2022:19)](https://www.indexdata.org/swedens-ninth-national-report-under-the-convention-on-nuclear-safety-departementsserien-202219/)** — `2022-10-14` | `161 Pages`
-
-### [Statistics Sweden (SCB)](https://www.indexdata.org/sweden/statistics-sweden-scb/)
-Canonical Authority Archive: [https://www.indexdata.org/sweden/statistics-sweden-scb/](https://www.indexdata.org/sweden/statistics-sweden-scb/) | [RSS Feed](https://www.indexdata.org/sweden/statistics-sweden-scb/feed/)
-
-- `[`SE-OA-SCB-W7235938030`]` **[Predation effects of seals and cormorants on fish populations: Protocol for an evidence synthesis project](https://www.indexdata.org/predation-effects-of-seals-and-cormorants-on-fish-populations-protocol-for-an-evidence-synthesis-project/)** — `2026-11-18` | `38 Pages`
-- `[`SE-OA-SCB-W7134855399`]` **[How are environmental contaminants taken up by plants when sewage sludge is used in agriculture?](https://www.indexdata.org/how-are-environmental-contaminants-taken-up-by-plants-when-sewage-sludge-is-used-in-agriculture/)** — `2026-01-26` | `6 Pages`
 
 ### [Nordic Council of Ministers — Swedish & Nordic Cooperation Reports](https://www.indexdata.org/sweden/nordic-council-of-ministers-swedish-nordic-cooperation-reports/)
 Canonical Authority Archive: [https://www.indexdata.org/sweden/nordic-council-of-ministers-swedish-nordic-cooperation-reports/](https://www.indexdata.org/sweden/nordic-council-of-ministers-swedish-nordic-cooperation-reports/) | [RSS Feed](https://www.indexdata.org/sweden/nordic-council-of-ministers-swedish-nordic-cooperation-reports/feed/)
