@@ -6,7 +6,7 @@
 **Wikidata Sovereign Entity:** [`Q191`](https://www.wikidata.org/wiki/Q191)  
 **Governing Open-Government Framework:** *Estonian Copyright Act § 5(3)-(4), Public Information Act § 3¹ & Riigikogu Open Data Licence*  
 **Total Indexed Dossiers in Estonia:** `16` across `3` issuing authorities  
-**Last Automated Sync:** `2026-12-20 22:08 UTC`
+**Last Automated Sync:** `2026-12-20 23:09 UTC`
 
 ---
 
