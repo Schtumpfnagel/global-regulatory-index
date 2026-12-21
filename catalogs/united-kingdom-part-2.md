@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `4,564` across `130` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `4,565` across `130` issuing authorities  
 **Catalog Volumes:** [Part 1](united-kingdom.md) | **[Part 2 (Current)]** | [Part 3](united-kingdom-part-3.md) | [Part 4](united-kingdom-part-4.md)  
-**Last Automated Sync:** `2026-12-21 06:01 UTC`
+**Last Automated Sync:** `2026-12-21 07:01 UTC`
 
 ---
 
@@ -39,7 +39,7 @@
 - **[British Geological Survey](https://www.indexdata.org/united-kingdom/british-geological-survey/)** (`41` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/british-geological-survey/) | [RSS Feed](https://www.indexdata.org/united-kingdom/british-geological-survey/feed/)
 - **[Foreign, Commonwealth & Development Office](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/)** (`39` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/feed/)
 - **[Offshore Petroleum Regulator for Environment and Decommissioning](https://www.indexdata.org/united-kingdom/offshore-petroleum-regulator-for-environment-and-decommissioning/)** (`34` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/offshore-petroleum-regulator-for-environment-and-decommissioning/) | [RSS Feed](https://www.indexdata.org/united-kingdom/offshore-petroleum-regulator-for-environment-and-decommissioning/feed/)
-- **[HM Land Registry](https://www.indexdata.org/united-kingdom/hm-land-registry/)** (`27` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-land-registry/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-land-registry/feed/)
+- **[HM Land Registry](https://www.indexdata.org/united-kingdom/hm-land-registry/)** (`28` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-land-registry/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-land-registry/feed/)
 - **[UK Visas and Immigration](https://www.indexdata.org/united-kingdom/uk-visas-and-immigration/)** (`27` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/uk-visas-and-immigration/) | [RSS Feed](https://www.indexdata.org/united-kingdom/uk-visas-and-immigration/feed/)
 - **[National Audit Office](https://www.indexdata.org/united-kingdom/national-audit-office/)** (`26` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/national-audit-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/national-audit-office/feed/)
 - **[Natural History Museum](https://www.indexdata.org/united-kingdom/natural-history-museum/)** (`24` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/natural-history-museum/) | [RSS Feed](https://www.indexdata.org/united-kingdom/natural-history-museum/feed/)
@@ -146,11 +146,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 4,564)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 4,565)
 
 ### [HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
 
+- `[`UK-GOV-d6631ac2-b4ec-4c5f-b967-5738fc67307d-1`]` **[Ms Evemy v Tops Day Nurseries: 6015062/2025 — Ms Evemy v Tops Day Nurseries: 6015062/2025 - Judgment with Reasons](https://www.indexdata.org/ms-evemy-v-tops-day-nurseries-6015062-2025-ms-evemy-v-tops-day-nurseries-6015062-2025-judgment-with-reasons/)** — `2026-11-17` | `11 Pages`
 - `[`UK-GOV-ccd72bc3-c88c-4299-a239-902fedd52530-1`]` **[Mr K Uppal v The Commissioner of Police of the Metropolis: 6009245/2025 — Mr K Uppal v The Commissioner of Police of the Metropolis: 6009245/2025 - Preliminary](https://www.indexdata.org/mr-k-uppal-v-the-commissioner-of-police-of-the-metropolis-6009245-2025-mr-k-uppal-v-the-commissioner-of-police-of-the-metropolis-6009245-2025-preliminary/)** — `2026-11-17` | `2 Pages`
 - `[`UK-GOV-bed20427-f4e1-48a0-bae6-8eb3a87e2e4c-1`]` **[Thorndike Theatre, Church Street, Leatherhead, Surrey, KT22 8DF BIR/00CN/ERO/2025/0696 — 260609 Cost Decision](https://www.indexdata.org/thorndike-theatre-church-street-leatherhead-surrey-kt22-8df-bir-00cn-ero-2025-0696-260609-cost-decision/)** — `2026-11-17` | `2 Pages`
 - `[`UK-GOV-be95379a-1956-46b6-b1fd-07c4da7b802f-1`]` **[Louis Philippe Samnick v UBS Business Solutions AG UK Branch and others: &#91;2026&#93; EAT 170](https://www.indexdata.org/louis-philippe-samnick-v-ubs-business-solutions-ag-uk-branch-and-others-2026-eat-170/)** — `2026-11-17` | `13 Pages`
@@ -495,7 +496,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-govern
 - `[`UKSI-2026-560`]` **[The Anti-avoidance Information Notices (Resolution of Disputes as to Privilege) Regulations 2026](https://www.indexdata.org/the-anti-avoidance-information-notices-resolution-of-disputes-as-to-privilege-regulations-2026/)** — `2026-05-27` | `4 Pages`
 - `[`UKSI-2026-556`]` **[The A46 Coventry Junctions (Walsgrave) Development Consent (Correction) Order 2026](https://www.indexdata.org/the-a46-coventry-junctions-walsgrave-development-consent-correction-order-2026/)** — `2026-05-22` | `8 Pages`
 - `[`UKSI-2026-552`]` **[The Finance Act 2009, Sections 101 and 102 (Penalties for Non-disclosure and Promotion of Tax Avoidance Schemes) (Appointed Day) Order 2026](https://www.indexdata.org/the-finance-act-2009-sections-101-and-102-penalties-for-non-disclosure-and-promotion-of-tax-avoidance-schemes-appointed-day-order-2026/)** — `2026-05-20` | `2 Pages`
-- `[`UKSI-2026-531`]` **[The Television Selection Services (Designation) Regulations 2026](https://www.indexdata.org/the-television-selection-services-designation-regulations-2026/)** — `2026-05-15` | `8 Pages`
 
 ### [Traffic Commissioners for Great Britain](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/) | [RSS Feed](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/feed/)

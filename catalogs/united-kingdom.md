@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `4,564` across `130` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `4,565` across `130` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-kingdom-part-2.md) | [Part 3](united-kingdom-part-3.md) | [Part 4](united-kingdom-part-4.md)  
-**Last Automated Sync:** `2026-12-21 06:01 UTC`
+**Last Automated Sync:** `2026-12-21 07:01 UTC`
 
 ---
 
@@ -39,7 +39,7 @@
 - **[British Geological Survey](https://www.indexdata.org/united-kingdom/british-geological-survey/)** (`41` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/british-geological-survey/) | [RSS Feed](https://www.indexdata.org/united-kingdom/british-geological-survey/feed/)
 - **[Foreign, Commonwealth & Development Office](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/)** (`39` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/feed/)
 - **[Offshore Petroleum Regulator for Environment and Decommissioning](https://www.indexdata.org/united-kingdom/offshore-petroleum-regulator-for-environment-and-decommissioning/)** (`34` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/offshore-petroleum-regulator-for-environment-and-decommissioning/) | [RSS Feed](https://www.indexdata.org/united-kingdom/offshore-petroleum-regulator-for-environment-and-decommissioning/feed/)
-- **[HM Land Registry](https://www.indexdata.org/united-kingdom/hm-land-registry/)** (`27` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-land-registry/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-land-registry/feed/)
+- **[HM Land Registry](https://www.indexdata.org/united-kingdom/hm-land-registry/)** (`28` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-land-registry/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-land-registry/feed/)
 - **[UK Visas and Immigration](https://www.indexdata.org/united-kingdom/uk-visas-and-immigration/)** (`27` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/uk-visas-and-immigration/) | [RSS Feed](https://www.indexdata.org/united-kingdom/uk-visas-and-immigration/feed/)
 - **[National Audit Office](https://www.indexdata.org/united-kingdom/national-audit-office/)** (`26` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/national-audit-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/national-audit-office/feed/)
 - **[Natural History Museum](https://www.indexdata.org/united-kingdom/natural-history-museum/)** (`24` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/natural-history-museum/) | [RSS Feed](https://www.indexdata.org/united-kingdom/natural-history-museum/feed/)
@@ -146,7 +146,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 4,564)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 4,565)
 
 ### [Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
@@ -619,7 +619,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts
 - `[`UK-GOV-edd3c96f-dbc4-4553-bc61-d17c20153d63-1`]` **[Rooftop Site at Thorndike Theatre: BIR/00CN/ERO/2025/0696 — 261111 - PC - DECISION](https://www.indexdata.org/rooftop-site-at-thorndike-theatre-bir-00cn-ero-2025-0696-261111-pc-decision/)** — `2026-11-17` | `8 Pages`
 - `[`UK-GOV-ebbe02a5-acc6-49aa-ba53-e3ccba851928-1`]` **[S Katuruza v Efficiency-For Care Ltd: 6037574/2025 — S Katuruza v Efficiency-For Care Ltd: 6037574/2025 - Rule 22](https://www.indexdata.org/s-katuruza-v-efficiency-for-care-ltd-6037574-2025-s-katuruza-v-efficiency-for-care-ltd-6037574-2025-rule-22/)** — `2026-11-17` | `2 Pages`
 - `[`UK-GOV-db7d7011-cbb2-4ff6-af2d-e937553c4fea-1`]` **[135 Elderfield Road, London, E5 0AY: LON/00AM/MRA/2026/0343 — E5 0AY_LON/00AM/MRA/2026/0343_Decision](https://www.indexdata.org/135-elderfield-road-london-e5-0ay-lon-00am-mra-2026-0343-e5-0ay_lon-00am-mra-2026-0343_decision/)** — `2026-11-17` | `6 Pages`
-- `[`UK-GOV-d6631ac2-b4ec-4c5f-b967-5738fc67307d-1`]` **[Ms Evemy v Tops Day Nurseries: 6015062/2025 — Ms Evemy v Tops Day Nurseries: 6015062/2025 - Judgment with Reasons](https://www.indexdata.org/ms-evemy-v-tops-day-nurseries-6015062-2025-ms-evemy-v-tops-day-nurseries-6015062-2025-judgment-with-reasons/)** — `2026-11-17` | `11 Pages`
 
 ### [HM Government](https://www.indexdata.org/united-kingdom/hm-government/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-government/](https://www.indexdata.org/united-kingdom/hm-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government/feed/)
@@ -1460,6 +1459,24 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/uk-parlia
 - `[`UK-GOV-5f5aafac-7631-11e4-a3cb-005056011aef-33`]` **[About us - Family Procedure Rule Committee — July 2026 priorities table](https://www.indexdata.org/about-us-family-procedure-rule-committee-july-2026-priorities-table/)** — `2026-12-09` | `6 Pages`
 - `[`UK-GOV-5f5aafac-7631-11e4-a3cb-005056011aef-31`]` **[About us - Family Procedure Rule Committee — 15 June 2026 minutes](https://www.indexdata.org/about-us-family-procedure-rule-committee-15-june-2026-minutes/)** — `2026-12-09` | `13 Pages`
 
+### [HM Land Registry](https://www.indexdata.org/united-kingdom/hm-land-registry/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-land-registry/](https://www.indexdata.org/united-kingdom/hm-land-registry/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-land-registry/feed/)
+
+- `[`UK-GOV-716dd11d-1610-4ba1-887c-ae1126563990-1`]` **[Restriction: consent or certificate (RXC)](https://www.indexdata.org/restriction-consent-or-certificate-rxc/)** — `2026-12-21` | `4 Pages`
+- `[`UK-GOV-b8865285-012f-4ac8-a334-0532e1d02dc5-84`]` **[HM Land Registry: local land charges search results — Tonbridge and Malling Borough Council](https://www.indexdata.org/hm-land-registry-local-land-charges-search-results-tonbridge-and-malling-borough-council/)** — `2026-12-16` | `2 Pages`
+- `[`UK-GOV-b8865285-012f-4ac8-a334-0532e1d02dc5-83`]` **[HM Land Registry: local land charges search results — West Berkshire Council](https://www.indexdata.org/hm-land-registry-local-land-charges-search-results-west-berkshire-council/)** — `2026-12-16` | `3 Pages`
+- `[`UK-GOV-b8865285-012f-4ac8-a334-0532e1d02dc5-82`]` **[HM Land Registry: local land charges search results — Wakefield Metropolitan District Council](https://www.indexdata.org/hm-land-registry-local-land-charges-search-results-wakefield-metropolitan-district-council/)** — `2026-12-16` | `3 Pages`
+- `[`UK-GOV-5fa93596-7631-11e4-a3cb-005056011aef-1`]` **[Proprietors' names: search of the index (PN1)](https://www.indexdata.org/proprietors-names-search-of-the-index-pn1/)** — `2026-11-30` | `2 Pages`
+- `[`UK-GOV-5fa9412c-7631-11e4-a3cb-005056011aef-1`]` **[Existing unilateral notice: register as a beneficiary (UN3)](https://www.indexdata.org/existing-unilateral-notice-register-as-a-beneficiary-un3/)** — `2026-11-23` | `3 Pages`
+- `[`UK-GOV-5fa94038-7631-11e4-a3cb-005056011aef-1`]` **[Unilateral notice: application to enter (UN1)](https://www.indexdata.org/unilateral-notice-application-to-enter-un1/)** — `2026-11-23` | `4 Pages`
+- `[`UK-GOV-5fa93e15-7631-11e4-a3cb-005056011aef-1`]` **[Charge or portfolio of charges: transfer (TR4)](https://www.indexdata.org/charge-or-portfolio-of-charges-transfer-tr4/)** — `2026-11-23` | `3 Pages`
+- `[`UK-GOV-5fa93d7b-7631-11e4-a3cb-005056011aef-1`]` **[Portfolio of titles (whole or part): transfer (TR5)](https://www.indexdata.org/portfolio-of-titles-whole-or-part-transfer-tr5/)** — `2026-11-23` | `5 Pages`
+- `[`UK-GOV-5fa93ce0-7631-11e4-a3cb-005056011aef-1`]` **[Registered title(s) under power of sale: whole transfer (TR2)](https://www.indexdata.org/registered-titles-under-power-of-sale-whole-transfer-tr2/)** — `2026-11-23` | `4 Pages`
+- `[`UK-GOV-5fa93c49-7631-11e4-a3cb-005056011aef-1`]` **[Registered title(s): whole transfer (TR1)](https://www.indexdata.org/registered-titles-whole-transfer-tr1/)** — `2026-11-23` | `4 Pages`
+- `[`UK-GOV-5fa92309-7631-11e4-a3cb-005056011aef-1`]` **[Charge (mortgage): assent (AS2)](https://www.indexdata.org/charge-mortgage-assent-as2/)** — `2026-11-23` | `2 Pages`
+- `[`UK-GOV-5fa922bc-7631-11e4-a3cb-005056011aef-1`]` **[Change the register (AP1)](https://www.indexdata.org/change-the-register-ap1/)** — `2026-11-23` | `7 Pages`
+- `[`UK-GOV-5fa92136-7631-11e4-a3cb-005056011aef-1`]` **[Whole of registered title: assent (AS1)](https://www.indexdata.org/whole-of-registered-title-assent-as1/)** — `2026-11-23` | `4 Pages`
+
 ### [Natural England](https://www.indexdata.org/united-kingdom/natural-england/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/natural-england/](https://www.indexdata.org/united-kingdom/natural-england/) | [RSS Feed](https://www.indexdata.org/united-kingdom/natural-england/feed/)
 
@@ -1495,23 +1512,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/office-fo
 - `[`UK-GOV-f91e55d3-a2ea-49f9-9968-f68180449a5c-2`]` **[Designated standards: new or amended notices of publication — Dishwashers – proposal to amend, 27 October 2026 – publication of notice scheduled for 25November 2026](https://www.indexdata.org/designated-standards-new-or-amended-notices-of-publication-dishwashers-proposal-to-amend-27-october-2026-publication-of-notice-scheduled-for-25november-2026/)** — `2026-11-25` | `2 Pages`
 - `[`UK-GOV-f91e55d3-a2ea-49f9-9968-f68180449a5c-12`]` **[Designated standards: new or amended notices of publication — Pressure equipment notice of proposal to amend, 28 October 2026 – publication of notice scheduled for 26 November 2026](https://www.indexdata.org/designated-standards-new-or-amended-notices-of-publication-pressure-equipment-notice-of-proposal-to-amend-28-october-2026-publication-of-notice-scheduled-for-26-november-2026/)** — `2026-11-25` | `5 Pages`
 - `[`UK-GOV-f91e55d3-a2ea-49f9-9968-f68180449a5c-11`]` **[Designated standards: new or amended notices of publication — Supply of Machinery (Safety) Regulations proposal to amend, 28 October 2026 - publication of notice scheduled for 26 November 2026](https://www.indexdata.org/designated-standards-new-or-amended-notices-of-publication-supply-of-machinery-safety-regulations-proposal-to-amend-28-october-2026-publication-of-notice-scheduled-for-26-november-2026/)** — `2026-11-25` | `10 Pages`
-
-### [HM Land Registry](https://www.indexdata.org/united-kingdom/hm-land-registry/)
-Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-land-registry/](https://www.indexdata.org/united-kingdom/hm-land-registry/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-land-registry/feed/)
-
-- `[`UK-GOV-b8865285-012f-4ac8-a334-0532e1d02dc5-84`]` **[HM Land Registry: local land charges search results — Tonbridge and Malling Borough Council](https://www.indexdata.org/hm-land-registry-local-land-charges-search-results-tonbridge-and-malling-borough-council/)** — `2026-12-16` | `2 Pages`
-- `[`UK-GOV-b8865285-012f-4ac8-a334-0532e1d02dc5-83`]` **[HM Land Registry: local land charges search results — West Berkshire Council](https://www.indexdata.org/hm-land-registry-local-land-charges-search-results-west-berkshire-council/)** — `2026-12-16` | `3 Pages`
-- `[`UK-GOV-b8865285-012f-4ac8-a334-0532e1d02dc5-82`]` **[HM Land Registry: local land charges search results — Wakefield Metropolitan District Council](https://www.indexdata.org/hm-land-registry-local-land-charges-search-results-wakefield-metropolitan-district-council/)** — `2026-12-16` | `3 Pages`
-- `[`UK-GOV-5fa93596-7631-11e4-a3cb-005056011aef-1`]` **[Proprietors' names: search of the index (PN1)](https://www.indexdata.org/proprietors-names-search-of-the-index-pn1/)** — `2026-11-30` | `2 Pages`
-- `[`UK-GOV-5fa9412c-7631-11e4-a3cb-005056011aef-1`]` **[Existing unilateral notice: register as a beneficiary (UN3)](https://www.indexdata.org/existing-unilateral-notice-register-as-a-beneficiary-un3/)** — `2026-11-23` | `3 Pages`
-- `[`UK-GOV-5fa94038-7631-11e4-a3cb-005056011aef-1`]` **[Unilateral notice: application to enter (UN1)](https://www.indexdata.org/unilateral-notice-application-to-enter-un1/)** — `2026-11-23` | `4 Pages`
-- `[`UK-GOV-5fa93e15-7631-11e4-a3cb-005056011aef-1`]` **[Charge or portfolio of charges: transfer (TR4)](https://www.indexdata.org/charge-or-portfolio-of-charges-transfer-tr4/)** — `2026-11-23` | `3 Pages`
-- `[`UK-GOV-5fa93d7b-7631-11e4-a3cb-005056011aef-1`]` **[Portfolio of titles (whole or part): transfer (TR5)](https://www.indexdata.org/portfolio-of-titles-whole-or-part-transfer-tr5/)** — `2026-11-23` | `5 Pages`
-- `[`UK-GOV-5fa93ce0-7631-11e4-a3cb-005056011aef-1`]` **[Registered title(s) under power of sale: whole transfer (TR2)](https://www.indexdata.org/registered-titles-under-power-of-sale-whole-transfer-tr2/)** — `2026-11-23` | `4 Pages`
-- `[`UK-GOV-5fa93c49-7631-11e4-a3cb-005056011aef-1`]` **[Registered title(s): whole transfer (TR1)](https://www.indexdata.org/registered-titles-whole-transfer-tr1/)** — `2026-11-23` | `4 Pages`
-- `[`UK-GOV-5fa92309-7631-11e4-a3cb-005056011aef-1`]` **[Charge (mortgage): assent (AS2)](https://www.indexdata.org/charge-mortgage-assent-as2/)** — `2026-11-23` | `2 Pages`
-- `[`UK-GOV-5fa922bc-7631-11e4-a3cb-005056011aef-1`]` **[Change the register (AP1)](https://www.indexdata.org/change-the-register-ap1/)** — `2026-11-23` | `7 Pages`
-- `[`UK-GOV-5fa92136-7631-11e4-a3cb-005056011aef-1`]` **[Whole of registered title: assent (AS1)](https://www.indexdata.org/whole-of-registered-title-assent-as1/)** — `2026-11-23` | `4 Pages`
 
 ### [Law Commission](https://www.indexdata.org/united-kingdom/law-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/law-commission/](https://www.indexdata.org/united-kingdom/law-commission/) | [RSS Feed](https://www.indexdata.org/united-kingdom/law-commission/feed/)
