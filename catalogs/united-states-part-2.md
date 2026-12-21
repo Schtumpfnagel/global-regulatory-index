@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,639` across `267` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,640` across `267` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | **[Part 2 (Current)]** | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md) | [Part 12](united-states-part-12.md)  
-**Last Automated Sync:** `2026-12-21 16:02 UTC`
+**Last Automated Sync:** `2026-12-21 17:00 UTC`
 
 ---
 
@@ -28,7 +28,7 @@
 - **[Centers for Medicare & Medicaid Services](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/)** (`181` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/) | [RSS Feed](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/feed/)
 - **[Office of the Secretary](https://www.indexdata.org/united-states/office-of-the-secretary/)** (`177` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/office-of-the-secretary/) | [RSS Feed](https://www.indexdata.org/united-states/office-of-the-secretary/feed/)
 - **[Pipeline and Hazardous Materials Safety Administration](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/)** (`164` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/) | [RSS Feed](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/feed/)
-- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`162` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
+- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`163` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
 - **[Education Department](https://www.indexdata.org/united-states/education-department/)** (`135` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/education-department/) | [RSS Feed](https://www.indexdata.org/united-states/education-department/feed/)
 - **[Foreign Assets Control Office](https://www.indexdata.org/united-states/foreign-assets-control-office/)** (`132` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/foreign-assets-control-office/) | [RSS Feed](https://www.indexdata.org/united-states/foreign-assets-control-office/feed/)
 - **[Industry and Security Bureau](https://www.indexdata.org/united-states/industry-and-security-bureau/)** (`126` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/industry-and-security-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/industry-and-security-bureau/feed/)
@@ -283,7 +283,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 16,639)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 16,640)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -1823,15 +1823,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-custom
 - `[`2026-17926`]` **[Heightened Import Disclosures for Supply Chain Visibility](https://www.indexdata.org/heightened-import-disclosures-for-supply-chain-visibility/)** — `2026-09-02` | `7 Pages`
 - `[`2026-17390`]` **[Automated Commercial Environment (ACE) Electronic Export Manifest for Rail Cargo](https://www.indexdata.org/automated-commercial-environment-ace-electronic-export-manifest-for-rail-cargo/)** — `2026-08-26` | `58 Pages`
 
-### [Alcohol, Tobacco, Firearms, and Explosives Bureau](https://www.indexdata.org/united-states/alcohol-tobacco-firearms-and-explosives-bureau/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/alcohol-tobacco-firearms-and-explosives-bureau/](https://www.indexdata.org/united-states/alcohol-tobacco-firearms-and-explosives-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/alcohol-tobacco-firearms-and-explosives-bureau/feed/)
-
-- `[`2026-19694`]` **[Annual Notices on Explosive Materials Storage Facilities to Local Fire Authority](https://www.indexdata.org/annual-notices-on-explosive-materials-storage-facilities-to-local-fire-authority/)** — `2026-09-25` | `19 Pages`
-- `[`2026-19693`]` **[Implementing the Safe Explosives Act](https://www.indexdata.org/implementing-the-safe-explosives-act/)** — `2026-09-25` | `38 Pages`
-- `[`2026-19692`]` **[Revising Requirements and Exceptions for Storing Explosives](https://www.indexdata.org/revising-requirements-and-exceptions-for-storing-explosives/)** — `2026-09-25` | `10 Pages`
-- `[`2026-19691`]` **[Explosives Magazine Safety Requirements](https://www.indexdata.org/explosives-magazine-safety-requirements/)** — `2026-09-25` | `6 Pages`
-- `[`2026-16981`]` **[Application for Relief From Disabilities Imposed by Federal Laws With Respect to the Acquisition, Receipt, Transfer, Shipment, Transportation, or Possession of Firearms](https://www.indexdata.org/application-for-relief-from-disabilities-imposed-by-federal-laws-with-respect-to-the-acquisition-receipt-transfer-shipment-transportation-or-possession-of-firearms/)** — `2026-08-20` | `40 Pages`
-
 ### [Children and Families Administration](https://www.indexdata.org/united-states/children-and-families-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/children-and-families-administration/](https://www.indexdata.org/united-states/children-and-families-administration/) | [RSS Feed](https://www.indexdata.org/united-states/children-and-families-administration/feed/)
 
@@ -1876,6 +1867,14 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/surface-mi
 - `[`2026-17821`]` **[Montana Regulatory Program](https://www.indexdata.org/montana-regulatory-program/)** — `2026-09-01` | `2 Pages`
 - `[`2026-17333`]` **[Montana Regulatory Program](https://www.indexdata.org/montana-regulatory-program-2/)** — `2026-08-25` | `8 Pages`
 - `[`2026-17055`]` **[Montana Regulatory Program](https://www.indexdata.org/montana-regulatory-program-3/)** — `2026-08-21` | `6 Pages`
+
+### [Alcohol, Tobacco, Firearms, and Explosives Bureau](https://www.indexdata.org/united-states/alcohol-tobacco-firearms-and-explosives-bureau/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/alcohol-tobacco-firearms-and-explosives-bureau/](https://www.indexdata.org/united-states/alcohol-tobacco-firearms-and-explosives-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/alcohol-tobacco-firearms-and-explosives-bureau/feed/)
+
+- `[`2026-19694`]` **[Annual Notices on Explosive Materials Storage Facilities to Local Fire Authority](https://www.indexdata.org/annual-notices-on-explosive-materials-storage-facilities-to-local-fire-authority/)** — `2026-09-25` | `19 Pages`
+- `[`2026-19693`]` **[Implementing the Safe Explosives Act](https://www.indexdata.org/implementing-the-safe-explosives-act/)** — `2026-09-25` | `38 Pages`
+- `[`2026-19692`]` **[Revising Requirements and Exceptions for Storing Explosives](https://www.indexdata.org/revising-requirements-and-exceptions-for-storing-explosives/)** — `2026-09-25` | `10 Pages`
+- `[`2026-19691`]` **[Explosives Magazine Safety Requirements](https://www.indexdata.org/explosives-magazine-safety-requirements/)** — `2026-09-25` | `6 Pages`
 
 ### [Comptroller of the Currency](https://www.indexdata.org/united-states/comptroller-of-the-currency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/comptroller-of-the-currency/](https://www.indexdata.org/united-states/comptroller-of-the-currency/) | [RSS Feed](https://www.indexdata.org/united-states/comptroller-of-the-currency/feed/)
@@ -2064,6 +2063,12 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/national-h
 - `[`US-DOT-ROSAP-94167`]` **[Evaluation of the FMVSS No. 111 Rearview Image Requirements in Mitigating Backover Crashes](https://www.indexdata.org/evaluation-of-the-fmvss-no-111-rearview-image-requirements-in-mitigating-backover-crashes/)** — `2026-10-27` | `47 Pages`
 - `[`US-DOT-ROSAP-94165`]` **[Test Track Evaluation of FCW and BSW Installed on Motorcycles](https://www.indexdata.org/test-track-evaluation-of-fcw-and-bsw-installed-on-motorcycles/)** — `2026-10-26` | `63 Pages`
 
+### [National Marine Fisheries Service (NOAA Fisheries)](https://www.indexdata.org/united-states/national-marine-fisheries-service-noaa-fisheries/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/national-marine-fisheries-service-noaa-fisheries/](https://www.indexdata.org/united-states/national-marine-fisheries-service-noaa-fisheries/) | [RSS Feed](https://www.indexdata.org/united-states/national-marine-fisheries-service-noaa-fisheries/feed/)
+
+- `[`US-DOC-NOAA-76786`]` **[The Capital sector of the New England fishing fleet : An inventory](https://www.indexdata.org/the-capital-sector-of-the-new-england-fishing-fleet-an-inventory/)** — `2026-11-02` | `66 Pages`
+- `[`US-DOC-NOAA-74404`]` **[Fish injury and mortality events at the coastal Virginia offshore wind commercial project in 2024](https://www.indexdata.org/fish-injury-and-mortality-events-at-the-coastal-virginia-offshore-wind-commercial-project-in-2024/)** — `2026-11-02` | `48 Pages`
+
 ### [Office of the Secretary](https://www.indexdata.org/united-states/office-of-the-secretary/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/office-of-the-secretary/](https://www.indexdata.org/united-states/office-of-the-secretary/) | [RSS Feed](https://www.indexdata.org/united-states/office-of-the-secretary/feed/)
 
@@ -2185,11 +2190,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/national-f
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-institute-of-standards-and-technology/](https://www.indexdata.org/united-states/national-institute-of-standards-and-technology/) | [RSS Feed](https://www.indexdata.org/united-states/national-institute-of-standards-and-technology/feed/)
 
 - `[`2026-17082`]` **[Traffic and Conduct on the Grounds of Certain National Institute of Standards and Technology Sites](https://www.indexdata.org/traffic-and-conduct-on-the-grounds-of-certain-national-institute-of-standards-and-technology-sites/)** — `2026-08-21` | `3 Pages`
-
-### [National Marine Fisheries Service (NOAA Fisheries)](https://www.indexdata.org/united-states/national-marine-fisheries-service-noaa-fisheries/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/national-marine-fisheries-service-noaa-fisheries/](https://www.indexdata.org/united-states/national-marine-fisheries-service-noaa-fisheries/) | [RSS Feed](https://www.indexdata.org/united-states/national-marine-fisheries-service-noaa-fisheries/feed/)
-
-- `[`US-DOC-NOAA-74404`]` **[Fish injury and mortality events at the coastal Virginia offshore wind commercial project in 2024](https://www.indexdata.org/fish-injury-and-mortality-events-at-the-coastal-virginia-offshore-wind-commercial-project-in-2024/)** — `2026-11-02` | `48 Pages`
 
 ### [National Mediation Board](https://www.indexdata.org/united-states/national-mediation-board/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-mediation-board/](https://www.indexdata.org/united-states/national-mediation-board/) | [RSS Feed](https://www.indexdata.org/united-states/national-mediation-board/feed/)
