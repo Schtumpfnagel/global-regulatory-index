@@ -5,14 +5,14 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/denmark/feed/](https://www.indexdata.org/denmark/feed/)  
 **Wikidata Sovereign Entity:** [`Q35`](https://www.wikidata.org/wiki/Q35)  
 **Governing Open-Government Framework:** *Ophavsretsloven § 9 (LBK nr 1144 af 23/10/2014) / PSI-loven (CC BY 4.0)*  
-**Total Indexed Dossiers in Denmark:** `92` across `9` issuing authorities  
-**Last Automated Sync:** `2026-12-21 09:28 UTC`
+**Total Indexed Dossiers in Denmark:** `93` across `9` issuing authorities  
+**Last Automated Sync:** `2026-12-21 10:41 UTC`
 
 ---
 
 ## Issuing Authorities in Denmark (9 Authorities)
 
-- **[Danish Financial Supervisory Authority (Finanstilsynet)](https://www.indexdata.org/denmark/danish-financial-supervisory-authority-finanstilsynet/)** (`34` dossiers) — [Authority Archive](https://www.indexdata.org/denmark/danish-financial-supervisory-authority-finanstilsynet/) | [RSS Feed](https://www.indexdata.org/denmark/danish-financial-supervisory-authority-finanstilsynet/feed/)
+- **[Danish Financial Supervisory Authority (Finanstilsynet)](https://www.indexdata.org/denmark/danish-financial-supervisory-authority-finanstilsynet/)** (`35` dossiers) — [Authority Archive](https://www.indexdata.org/denmark/danish-financial-supervisory-authority-finanstilsynet/) | [RSS Feed](https://www.indexdata.org/denmark/danish-financial-supervisory-authority-finanstilsynet/feed/)
 - **[Geological Survey of Denmark and Greenland (GEUS)](https://www.indexdata.org/denmark/geological-survey-of-denmark-and-greenland-geus/)** (`21` dossiers) — [Authority Archive](https://www.indexdata.org/denmark/geological-survey-of-denmark-and-greenland-geus/) | [RSS Feed](https://www.indexdata.org/denmark/geological-survey-of-denmark-and-greenland-geus/feed/)
 - **[Rigsrevisionen (National Audit Office of Denmark)](https://www.indexdata.org/denmark/rigsrevisionen-national-audit-office-of-denmark/)** (`14` dossiers) — [Authority Archive](https://www.indexdata.org/denmark/rigsrevisionen-national-audit-office-of-denmark/) | [RSS Feed](https://www.indexdata.org/denmark/rigsrevisionen-national-audit-office-of-denmark/feed/)
 - **[Ministry of Climate, Energy and Utilities (Klima-, Energi- og Forsyningsministeriet)](https://www.indexdata.org/denmark/ministry-of-climate-energy-and-utilities-klima-energi-og-forsyningsministeriet/)** (`8` dossiers) — [Authority Archive](https://www.indexdata.org/denmark/ministry-of-climate-energy-and-utilities-klima-energi-og-forsyningsministeriet/) | [RSS Feed](https://www.indexdata.org/denmark/ministry-of-climate-energy-and-utilities-klima-energi-og-forsyningsministeriet/feed/)
@@ -24,7 +24,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–92 of 92)
+## Indexed Statutory & Regulatory Dossiers (Records 1–93 of 93)
 
 ### [Danish Financial Supervisory Authority (Finanstilsynet)](https://www.indexdata.org/denmark/danish-financial-supervisory-authority-finanstilsynet/)
 Canonical Authority Archive: [https://www.indexdata.org/denmark/danish-financial-supervisory-authority-finanstilsynet/](https://www.indexdata.org/denmark/danish-financial-supervisory-authority-finanstilsynet/) | [RSS Feed](https://www.indexdata.org/denmark/danish-financial-supervisory-authority-finanstilsynet/feed/)
@@ -57,6 +57,7 @@ Canonical Authority Archive: [https://www.indexdata.org/denmark/danish-financial
 - `[`DK-FTIL-danskerne-skal-vaere-forbere`]` **[Skærpet cybertrussel: Danskerne skal være forberedt på afbrydelser af finansielle tjenester &#124; Finanstilsynet](https://www.indexdata.org/skaerpet-cybertrussel-danskerne-skal-vaere-forberedt-pa-afbrydelser-af-finansielle-tjenester-finanstilsynet/)** — `2026-12-01` | `17 Pages`
 - `[`DK-FTIL-cases-og-spoergsmaal-og-svar`]` **[Eksempler og spørgsmål og svar &#124; Finanstilsynet](https://www.indexdata.org/eksempler-og-sporgsmal-og-svar-finanstilsynet/)** — `2026-12-01` | `17 Pages`
 - `[`DK-FTIL-boedeforelaeg-til-realkredit`]` **[Bødeforelæg til Realkredit Danmark A/S for ikke at have værdiansat udlejede ejerlejligheder til tredjepart korrekt &#124; Finanstilsynet](https://www.indexdata.org/bodeforelaeg-til-realkredit-danmark-a-s-for-ikke-at-have-vaerdiansat-udlejede-ejerlejligheder-til-tredjepart-korrekt-finanstilsynet/)** — `2026-12-01` | `17 Pages`
+- `[`DK-FTIL-bilag-iv-indberetninger`]` **[Bilag IV Indberetninger &#124; Finanstilsynet](https://www.indexdata.org/bilag-iv-indberetninger-finanstilsynet/)** — `2026-12-01` | `17 Pages`
 - `[`DK-FTIL-bestyrelse`]` **[Bestyrelsen &#124; Finanstilsynet](https://www.indexdata.org/bestyrelsen-finanstilsynet/)** — `2026-12-01` | `17 Pages`
 - `[`DK-FTIL-ansoegning-om-tilladelse-som`]` **[Ansøgning om tilladelse som leasingvirksomhed af motorkøretøjer på forholdsmæssig registreringsafgift &#124; Finanstilsynet](https://www.indexdata.org/ansogning-om-tilladelse-som-leasingvirksomhed-af-motorkoretojer-pa-forholdsmaessig-registreringsafgift-finanstilsynet/)** — `2026-12-01` | `17 Pages`
 - `[`DK-FTIL-ansoegning-investeringsraadg`]` **[Investeringsrådgiver &#124; Finanstilsynet](https://www.indexdata.org/investeringsradgiver-finanstilsynet/)** — `2026-12-01` | `17 Pages`
