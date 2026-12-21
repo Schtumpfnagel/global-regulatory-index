@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `4,576` across `130` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `4,584` across `130` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-kingdom-part-2.md) | [Part 3](united-kingdom-part-3.md) | [Part 4](united-kingdom-part-4.md)  
-**Last Automated Sync:** `2026-12-21 10:41 UTC`
+**Last Automated Sync:** `2026-12-21 11:53 UTC`
 
 ---
 
@@ -16,7 +16,7 @@
 - **[HM Government Legislation](https://www.indexdata.org/united-kingdom/hm-government-legislation/)** (`501` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-government-legislation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government-legislation/feed/)
 - **[HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)** (`463` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
 - **[HM Treasury](https://www.indexdata.org/united-kingdom/hm-treasury/)** (`319` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-treasury/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-treasury/feed/)
-- **[Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)** (`308` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
+- **[Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)** (`309` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
 - **[Ministry of Housing, Communities and Local Government](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/)** (`221` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/feed/)
 - **[Department for Transport](https://www.indexdata.org/united-kingdom/department-for-transport/)** (`208` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-transport/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-transport/feed/)
 - **[Department for Education](https://www.indexdata.org/united-kingdom/department-for-education/)** (`193` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-education/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-education/feed/)
@@ -33,8 +33,8 @@
 - **[Department for Work and Pensions](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/)** (`85` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/feed/)
 - **[Department for Environment, Food & Rural Affairs](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/)** (`74` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/feed/)
 - **[Animal and Plant Health Agency](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/)** (`60` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/feed/)
+- **[Intellectual Property Office](https://www.indexdata.org/united-kingdom/intellectual-property-office/)** (`49` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/intellectual-property-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/intellectual-property-office/feed/)
 - **[Marine Management Organisation](https://www.indexdata.org/united-kingdom/marine-management-organisation/)** (`49` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/marine-management-organisation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/marine-management-organisation/feed/)
-- **[Intellectual Property Office](https://www.indexdata.org/united-kingdom/intellectual-property-office/)** (`43` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/intellectual-property-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/intellectual-property-office/feed/)
 - **[Competition and Markets Authority](https://www.indexdata.org/united-kingdom/competition-and-markets-authority/)** (`42` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/competition-and-markets-authority/) | [RSS Feed](https://www.indexdata.org/united-kingdom/competition-and-markets-authority/feed/)
 - **[British Geological Survey](https://www.indexdata.org/united-kingdom/british-geological-survey/)** (`41` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/british-geological-survey/) | [RSS Feed](https://www.indexdata.org/united-kingdom/british-geological-survey/feed/)
 - **[Foreign, Commonwealth & Development Office](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/)** (`39` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/feed/)
@@ -52,9 +52,9 @@
 - **[Natural England](https://www.indexdata.org/united-kingdom/natural-england/)** (`15` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/natural-england/) | [RSS Feed](https://www.indexdata.org/united-kingdom/natural-england/feed/)
 - **[UK Parliament — Family Procedure Rule Committee](https://www.indexdata.org/united-kingdom/uk-parliament-family-procedure-rule-committee/)** (`15` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/uk-parliament-family-procedure-rule-committee/) | [RSS Feed](https://www.indexdata.org/united-kingdom/uk-parliament-family-procedure-rule-committee/feed/)
 - **[HM Prison and Probation Service](https://www.indexdata.org/united-kingdom/hm-prison-and-probation-service/)** (`14` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-prison-and-probation-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-prison-and-probation-service/feed/)
+- **[Law Commission](https://www.indexdata.org/united-kingdom/law-commission/)** (`14` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/law-commission/) | [RSS Feed](https://www.indexdata.org/united-kingdom/law-commission/feed/)
 - **[Veterinary Medicines Directorate](https://www.indexdata.org/united-kingdom/veterinary-medicines-directorate/)** (`14` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/veterinary-medicines-directorate/) | [RSS Feed](https://www.indexdata.org/united-kingdom/veterinary-medicines-directorate/feed/)
 - **[HM Revenue & Customs](https://www.indexdata.org/united-kingdom/hm-revenue-customs/)** (`13` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-revenue-customs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-revenue-customs/feed/)
-- **[Law Commission](https://www.indexdata.org/united-kingdom/law-commission/)** (`13` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/law-commission/) | [RSS Feed](https://www.indexdata.org/united-kingdom/law-commission/feed/)
 - **[Planning Inspectorate](https://www.indexdata.org/united-kingdom/planning-inspectorate/)** (`12` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/planning-inspectorate/) | [RSS Feed](https://www.indexdata.org/united-kingdom/planning-inspectorate/feed/)
 - **[Driver and Vehicle Standards Agency](https://www.indexdata.org/united-kingdom/driver-and-vehicle-standards-agency/)** (`11` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/driver-and-vehicle-standards-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/driver-and-vehicle-standards-agency/feed/)
 - **[HM Passport Office](https://www.indexdata.org/united-kingdom/hm-passport-office/)** (`11` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-passport-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-passport-office/feed/)
@@ -146,11 +146,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 4,576)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 4,584)
 
 ### [Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
 
+- `[`UK-JUD-134829`]` **[Courts and Tribunals Judiciary: Fiennes. Approved Note. 181226](https://www.indexdata.org/courts-and-tribunals-judiciary-fiennes-approved-note-181226/)** — `2026-12-21` | `6 Pages`
 - `[`UK-JUD-134816`]` **[Courts and Tribunals Judiciary: A and B – Murder – Sentencing Remarks – Dec 26 – Anonymised](https://www.indexdata.org/courts-and-tribunals-judiciary-a-and-b-murder-sentencing-remarks-dec-26-anonymised/)** — `2026-12-18` | `25 Pages`
 - `[`UK-JUD-134810`]` **[Courts and Tribunals Judiciary: 2026-0507 – Response from Northumberland Estates](https://www.indexdata.org/courts-and-tribunals-judiciary-2026-0507-response-from-northumberland-estates/)** — `2026-12-18` | `2 Pages`
 - `[`UK-JUD-134809`]` **[Courts and Tribunals Judiciary: 2026-0507 – Response from Northumberland County Council](https://www.indexdata.org/courts-and-tribunals-judiciary-2026-0507-response-from-northumberland-county-council/)** — `2026-12-18` | `5 Pages`
@@ -383,11 +384,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/courts-an
 - `[`UK-JUD-133300`]` **[Courts and Tribunals Judiciary: Angela Montgomery – Prevention of future deaths report – 2026-0432Published](https://www.indexdata.org/courts-and-tribunals-judiciary-angela-montgomery-prevention-of-future-deaths-report-2026-0432published/)** — `2026-11-17` | `4 Pages`
 - `[`UK-JUD-133296`]` **[Courts and Tribunals Judiciary: R (SKM) v Essex CC – Guy Vassall-Adams KC judgment final 17.11.26](https://www.indexdata.org/courts-and-tribunals-judiciary-r-skm-v-essex-cc-guy-vassall-adams-kc-judgment-final-17-11-26/)** — `2026-11-17` | `13 Pages`
 - `[`UK-JUD-133290`]` **[Courts and Tribunals Judiciary: Respondent’s Appeal Skeleton Argument – Graceguard Services Limited TA Seasoned Hands Care v SSHD – CA-2025-002824 (24.03.26) (13.10.26)](https://www.indexdata.org/courts-and-tribunals-judiciary-respondents-appeal-skeleton-argument-graceguard-services-limited-ta-seasoned-hands-care-v-sshd-ca-2025-002824-24-03-26-13-10-26/)** — `2026-11-17` | `14 Pages`
-- `[`UK-JUD-133289`]` **[Courts and Tribunals Judiciary: Graceguard – As Updated SKA](https://www.indexdata.org/courts-and-tribunals-judiciary-graceguard-as-updated-ska/)** — `2026-11-17` | `16 Pages`
-- `[`UK-JUD-133284`]` **[Courts and Tribunals Judiciary: (3) Approved Judgment_Cheshire East Borough Council v M and Others (Publication of Judgment)](https://www.indexdata.org/courts-and-tribunals-judiciary-3-approved-judgment_cheshire-east-borough-council-v-m-and-others-publication-of-judgment/)** — `2026-11-17` | `11 Pages`
-- `[`UK-JUD-133282`]` **[Courts and Tribunals Judiciary: (2) Approved Judgment_Cheshire East Borough Council v M and Others (Transparency)_LV26C50313](https://www.indexdata.org/courts-and-tribunals-judiciary-2-approved-judgment_cheshire-east-borough-council-v-m-and-others-transparency_lv26c50313/)** — `2026-11-17` | `17 Pages`
-- `[`UK-JUD-133280`]` **[Courts and Tribunals Judiciary: (1) Approved Judgment_Cheshire East Borough Council v M and Others (Discharge of Interim Care Orders)_LV26C50313](https://www.indexdata.org/courts-and-tribunals-judiciary-1-approved-judgment_cheshire-east-borough-council-v-m-and-others-discharge-of-interim-care-orders_lv26c50313/)** — `2026-11-17` | `16 Pages`
-- `[`UK-JUD-133269`]` **[Courts and Tribunals Judiciary: Consultation on the Deployment of Tribunal Members](https://www.indexdata.org/courts-and-tribunals-judiciary-consultation-on-the-deployment-of-tribunal-members/)** — `2026-11-17` | `24 Pages`
 
 ### [HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
@@ -616,8 +612,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts
 - `[`UK-GOV-0f748701-cc95-4283-bba0-167d6f176743-1`]` **[23 Horton Avenue, NW2 2RY - LON/00BK/HMF/2026/0089](https://www.indexdata.org/23-horton-avenue-nw2-2ry-lon-00bk-hmf-2026-0089/)** — `2026-11-18` | `16 Pages`
 - `[`UK-GOV-0979a202-6fd9-4aeb-9552-161da0aea3b9-1`]` **[Flat 5, 235 Lower Road, Surrey Quays, SE16 2LW: LON/00BE/HMG/2026/0027](https://www.indexdata.org/flat-5-235-lower-road-surrey-quays-se16-2lw-lon-00be-hmg-2026-0027/)** — `2026-11-18` | `12 Pages`
 - `[`UK-GOV-045ac1bc-5531-40d9-bcaf-c41c8143c4f8-1`]` **[Keele House, Academy Way, Dagenham, RM8 2FQ: LON/00AB/HIN/2025/0664](https://www.indexdata.org/keele-house-academy-way-dagenham-rm8-2fq-lon-00ab-hin-2025-0664/)** — `2026-11-18` | `25 Pages`
-- `[`UK-GOV-f2c6505e-78a4-40db-9904-e443351f9a1b-1`]` **[Flat 3, 47 Linden Gardens, London, W2 4HQ: LON/00AW/MRA/2026/0071 — W2 4HQ_LON/00AW/MRA/2026/0071_Decision](https://www.indexdata.org/flat-3-47-linden-gardens-london-w2-4hq-lon-00aw-mra-2026-0071-w2-4hq_lon-00aw-mra-2026-0071_decision/)** — `2026-11-17` | `4 Pages`
-- `[`UK-GOV-edd3c96f-dbc4-4553-bc61-d17c20153d63-1`]` **[Rooftop Site at Thorndike Theatre: BIR/00CN/ERO/2025/0696 — 261111 - PC - DECISION](https://www.indexdata.org/rooftop-site-at-thorndike-theatre-bir-00cn-ero-2025-0696-261111-pc-decision/)** — `2026-11-17` | `8 Pages`
 
 ### [HM Government](https://www.indexdata.org/united-kingdom/hm-government/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-government/](https://www.indexdata.org/united-kingdom/hm-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government/feed/)
@@ -869,6 +863,54 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 - `[`UK-GOV-fa08a5e3-71f6-4bd3-9a9b-d0fff6c933a8-1`]` **[Bird flu: near Thirsk, North Yorkshire, North Yorkshire (AIV2026/31) — Download the declaration of an avian influenza protection zone and surveillance zone (PDF)](https://www.indexdata.org/bird-flu-near-thirsk-north-yorkshire-north-yorkshire-aiv2026-31-download-the-declaration-of-an-avian-influenza-protection-zone-and-surveillance-zone-pdf/)** — `2026-11-18` | `16 Pages`
 - `[`UK-GOV-25a56332-7721-4a5f-9899-40f5bf082959-1`]` **[Bird flu: near Coningsby, East Lindsey, Lincolnshire (AIV2026/30) — Download the declaration of an avian influenza protection zone and surveillance zone (PDF)](https://www.indexdata.org/bird-flu-near-coningsby-east-lindsey-lincolnshire-aiv2026-30-download-the-declaration-of-an-avian-influenza-protection-zone-and-surveillance-zone-pdf/)** — `2026-11-18` | `16 Pages`
 
+### [Intellectual Property Office](https://www.indexdata.org/united-kingdom/intellectual-property-office/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/intellectual-property-office/](https://www.indexdata.org/united-kingdom/intellectual-property-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/intellectual-property-office/feed/)
+
+- `[`UK-GOV-a97b6cb7-f92e-4036-b56d-e8c67ed6dd0b-4`]` **[Requests for opinions: 2026 — Opinion 04/26](https://www.indexdata.org/requests-for-opinions-2026-opinion-04-26/)** — `2026-12-21` | `13 Pages`
+- `[`UK-GOV-a97b6cb7-f92e-4036-b56d-e8c67ed6dd0b-3`]` **[Requests for opinions: 2026 — Opinion 01/26](https://www.indexdata.org/requests-for-opinions-2026-opinion-01-26/)** — `2026-12-21` | `16 Pages`
+- `[`UK-GOV-a97b6cb7-f92e-4036-b56d-e8c67ed6dd0b-21`]` **[Requests for opinions: 2026 — Opinion 22/26](https://www.indexdata.org/requests-for-opinions-2026-opinion-22-26/)** — `2026-12-21` | `22 Pages`
+- `[`UK-GOV-a97b6cb7-f92e-4036-b56d-e8c67ed6dd0b-20`]` **[Requests for opinions: 2026 — Opinion 18/26](https://www.indexdata.org/requests-for-opinions-2026-opinion-18-26/)** — `2026-12-21` | `14 Pages`
+- `[`UK-GOV-a97b6cb7-f92e-4036-b56d-e8c67ed6dd0b-2`]` **[Requests for opinions: 2026 — Opinion 02/26](https://www.indexdata.org/requests-for-opinions-2026-opinion-02-26/)** — `2026-12-21` | `17 Pages`
+- `[`UK-GOV-a97b6cb7-f92e-4036-b56d-e8c67ed6dd0b-19`]` **[Requests for opinions: 2026 — Opinion 17/26](https://www.indexdata.org/requests-for-opinions-2026-opinion-17-26/)** — `2026-12-21` | `14 Pages`
+- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-95`]` **[Requests to amend a patent after grant — EP1995167](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-ep1995167/)** — `2026-12-09` | `2 Pages`
+- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-94`]` **[Requests to amend a patent after grant — EP2022349](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-ep2022349/)** — `2026-12-09` | `2 Pages`
+- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-93`]` **[Requests to amend a patent after grant — GB2498410](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-gb2498410/)** — `2026-12-09` | `18 Pages`
+- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-92`]` **[Requests to amend a patent after grant — GB2439562](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-gb2439562/)** — `2026-12-09` | `12 Pages`
+- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-91`]` **[Requests to amend a patent after grant — GB2469454](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-gb2469454/)** — `2026-12-09` | `2 Pages`
+- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-90`]` **[Requests to amend a patent after grant — EP0817637-amendment](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-ep0817637-amendment/)** — `2026-12-09` | `7 Pages`
+- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-89`]` **[Requests to amend a patent after grant — GB2519195](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-gb2519195/)** — `2026-12-09` | `10 Pages`
+- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-88`]` **[Requests to amend a patent after grant — EP1240041](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-ep1240041/)** — `2026-12-09` | `2 Pages`
+- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-87`]` **[Requests to amend a patent after grant — GB2380918](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-gb2380918/)** — `2026-12-09` | `10 Pages`
+- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-80`]` **[Requests to amend a patent after grant — EP1252179](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-ep1252179/)** — `2026-12-09` | `11 Pages`
+- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-8`]` **[Requests to amend a patent after grant — EP1085877](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-ep1085877/)** — `2026-12-09` | `7 Pages`
+- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-79`]` **[Requests to amend a patent after grant — EP1586580](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-ep1586580/)** — `2026-12-09` | `2 Pages`
+- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-78`]` **[Requests to amend a patent after grant — GB2381461](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-gb2381461/)** — `2026-12-09` | `5 Pages`
+- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-77`]` **[Requests to amend a patent after grant — EP0934061](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-ep0934061/)** — `2026-12-09` | `4 Pages`
+- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-76`]` **[Requests to amend a patent after grant — GB2381201](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-gb2381201/)** — `2026-12-09` | `7 Pages`
+- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-75`]` **[Requests to amend a patent after grant — GB2389052](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-gb2389052/)** — `2026-12-09` | `4 Pages`
+- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-74`]` **[Requests to amend a patent after grant — EP1721606](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-ep1721606/)** — `2026-12-09` | `8 Pages`
+- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-71`]` **[Requests to amend a patent after grant — EP1252179](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-ep1252179-2/)** — `2026-12-09` | `11 Pages`
+- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-70`]` **[Requests to amend a patent after grant — EP1115417](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-ep1115417/)** — `2026-12-09` | `3 Pages`
+- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-69`]` **[Requests to amend a patent after grant — EP2375336](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-ep2375336/)** — `2026-12-09` | `45 Pages`
+- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-68`]` **[Requests to amend a patent after grant — EP1586580](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-ep1586580-2/)** — `2026-12-09` | `2 Pages`
+- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-67`]` **[Requests to amend a patent after grant — GB2413482](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-gb2413482/)** — `2026-12-09` | `13 Pages`
+- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-66`]` **[Requests to amend a patent after grant — GB2463079](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-gb2463079/)** — `2026-12-09` | `12 Pages`
+- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-65`]` **[Requests to amend a patent after grant — EP2155135](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-ep2155135/)** — `2026-12-09` | `2 Pages`
+- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-64`]` **[Requests to amend a patent after grant — EP1379220 Proposed re-amendments](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-ep1379220-proposed-re-amendments/)** — `2026-12-09` | `4 Pages`
+- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-63`]` **[Requests to amend a patent after grant — GB2481423](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-gb2481423/)** — `2026-12-09` | `5 Pages`
+- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-62`]` **[Requests to amend a patent after grant — EP2119287](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-ep2119287/)** — `2026-12-09` | `2 Pages`
+- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-61`]` **[Requests to amend a patent after grant — EP2485514](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-ep2485514/)** — `2026-12-09` | `2 Pages`
+- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-6`]` **[Requests to amend a patent after grant — EP0800407](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-ep0800407/)** — `2026-12-09` | `3 Pages`
+- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-55`]` **[Requests to amend a patent after grant — GB2361976](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-gb2361976/)** — `2026-12-09` | `7 Pages`
+- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-52`]` **[Requests to amend a patent after grant — EP1667590](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-ep1667590/)** — `2026-12-09` | `4 Pages`
+- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-50`]` **[Requests to amend a patent after grant — GB2429159](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-gb2429159/)** — `2026-12-09` | `6 Pages`
+- `[`UK-GOV-a97b6cb7-f92e-4036-b56d-e8c67ed6dd0b-8`]` **[Requests for opinions: 2026 — Opinion 08/26](https://www.indexdata.org/requests-for-opinions-2026-opinion-08-26/)** — `2026-12-01` | `9 Pages`
+- `[`UK-GOV-a97b6cb7-f92e-4036-b56d-e8c67ed6dd0b-7`]` **[Requests for opinions: 2026 — Opinion 07/26](https://www.indexdata.org/requests-for-opinions-2026-opinion-07-26/)** — `2026-12-01` | `20 Pages`
+- `[`UK-GOV-a97b6cb7-f92e-4036-b56d-e8c67ed6dd0b-6`]` **[Requests for opinions: 2026 — Opinion 06/26](https://www.indexdata.org/requests-for-opinions-2026-opinion-06-26/)** — `2026-12-01` | `11 Pages`
+- `[`UK-GOV-a97b6cb7-f92e-4036-b56d-e8c67ed6dd0b-5`]` **[Requests for opinions: 2026 — Opinion 05/26](https://www.indexdata.org/requests-for-opinions-2026-opinion-05-26/)** — `2026-12-01` | `11 Pages`
+- `[`UK-GOV-a97b6cb7-f92e-4036-b56d-e8c67ed6dd0b-9`]` **[Requests for opinions: 2026 — Opinion 09/26](https://www.indexdata.org/requests-for-opinions-2026-opinion-09-26/)** — `2026-11-18` | `8 Pages`
+- `[`UK-GOV-8c09ce97-46db-4590-a1e1-3c0ccc5075be-1`]` **[Trade marks: standard opposition — Statement of use](https://www.indexdata.org/trade-marks-standard-opposition-statement-of-use/)** — `2026-11-18` | `3 Pages`
+
 ### [Ministry of Defence](https://www.indexdata.org/united-kingdom/ministry-of-defence/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/ministry-of-defence/](https://www.indexdata.org/united-kingdom/ministry-of-defence/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-defence/feed/)
 
@@ -1045,48 +1087,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/environme
 - `[`UK-DGOV-bea5ab31-96b-a1d4c2e7-e9f`]` **[Saltmarsh Analysis-Ready Data (NCEA) — PM_1125 - Saltmarsh mapping standard.pdf](https://www.indexdata.org/saltmarsh-analysis-ready-data-ncea-pm_1125-saltmarsh-mapping-standard-pdf-2/)** — `2026-11-20` | `38 Pages`
 - `[`UK-DGOV-bea5ab31-96b-7b15a78a-91b`]` **[Saltmarsh Analysis-Ready Data (NCEA) — NCEA Saltmarsh Network Methods Summary.pdf](https://www.indexdata.org/saltmarsh-analysis-ready-data-ncea-ncea-saltmarsh-network-methods-summary-pdf-2/)** — `2026-11-20` | `5 Pages`
 - `[`UK-DGOV-b0bbfacf-ccf-1373716c-7ed`]` **[Flood Map for Planning – Surface Water Spatial Planning Depths – Present Day — Surface Water Spatial Planning Product Description.pdf](https://www.indexdata.org/flood-map-for-planning-surface-water-spatial-planning-depths-present-day-surface-water-spatial-planning-product-description-pdf-2/)** — `2026-11-20` | `9 Pages`
-
-### [Intellectual Property Office](https://www.indexdata.org/united-kingdom/intellectual-property-office/)
-Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/intellectual-property-office/](https://www.indexdata.org/united-kingdom/intellectual-property-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/intellectual-property-office/feed/)
-
-- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-95`]` **[Requests to amend a patent after grant — EP1995167](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-ep1995167/)** — `2026-12-09` | `2 Pages`
-- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-94`]` **[Requests to amend a patent after grant — EP2022349](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-ep2022349/)** — `2026-12-09` | `2 Pages`
-- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-93`]` **[Requests to amend a patent after grant — GB2498410](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-gb2498410/)** — `2026-12-09` | `18 Pages`
-- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-92`]` **[Requests to amend a patent after grant — GB2439562](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-gb2439562/)** — `2026-12-09` | `12 Pages`
-- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-91`]` **[Requests to amend a patent after grant — GB2469454](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-gb2469454/)** — `2026-12-09` | `2 Pages`
-- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-90`]` **[Requests to amend a patent after grant — EP0817637-amendment](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-ep0817637-amendment/)** — `2026-12-09` | `7 Pages`
-- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-89`]` **[Requests to amend a patent after grant — GB2519195](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-gb2519195/)** — `2026-12-09` | `10 Pages`
-- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-88`]` **[Requests to amend a patent after grant — EP1240041](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-ep1240041/)** — `2026-12-09` | `2 Pages`
-- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-87`]` **[Requests to amend a patent after grant — GB2380918](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-gb2380918/)** — `2026-12-09` | `10 Pages`
-- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-80`]` **[Requests to amend a patent after grant — EP1252179](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-ep1252179/)** — `2026-12-09` | `11 Pages`
-- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-8`]` **[Requests to amend a patent after grant — EP1085877](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-ep1085877/)** — `2026-12-09` | `7 Pages`
-- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-79`]` **[Requests to amend a patent after grant — EP1586580](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-ep1586580/)** — `2026-12-09` | `2 Pages`
-- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-78`]` **[Requests to amend a patent after grant — GB2381461](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-gb2381461/)** — `2026-12-09` | `5 Pages`
-- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-77`]` **[Requests to amend a patent after grant — EP0934061](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-ep0934061/)** — `2026-12-09` | `4 Pages`
-- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-76`]` **[Requests to amend a patent after grant — GB2381201](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-gb2381201/)** — `2026-12-09` | `7 Pages`
-- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-75`]` **[Requests to amend a patent after grant — GB2389052](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-gb2389052/)** — `2026-12-09` | `4 Pages`
-- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-74`]` **[Requests to amend a patent after grant — EP1721606](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-ep1721606/)** — `2026-12-09` | `8 Pages`
-- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-71`]` **[Requests to amend a patent after grant — EP1252179](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-ep1252179-2/)** — `2026-12-09` | `11 Pages`
-- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-70`]` **[Requests to amend a patent after grant — EP1115417](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-ep1115417/)** — `2026-12-09` | `3 Pages`
-- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-69`]` **[Requests to amend a patent after grant — EP2375336](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-ep2375336/)** — `2026-12-09` | `45 Pages`
-- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-68`]` **[Requests to amend a patent after grant — EP1586580](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-ep1586580-2/)** — `2026-12-09` | `2 Pages`
-- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-67`]` **[Requests to amend a patent after grant — GB2413482](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-gb2413482/)** — `2026-12-09` | `13 Pages`
-- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-66`]` **[Requests to amend a patent after grant — GB2463079](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-gb2463079/)** — `2026-12-09` | `12 Pages`
-- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-65`]` **[Requests to amend a patent after grant — EP2155135](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-ep2155135/)** — `2026-12-09` | `2 Pages`
-- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-64`]` **[Requests to amend a patent after grant — EP1379220 Proposed re-amendments](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-ep1379220-proposed-re-amendments/)** — `2026-12-09` | `4 Pages`
-- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-63`]` **[Requests to amend a patent after grant — GB2481423](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-gb2481423/)** — `2026-12-09` | `5 Pages`
-- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-62`]` **[Requests to amend a patent after grant — EP2119287](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-ep2119287/)** — `2026-12-09` | `2 Pages`
-- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-61`]` **[Requests to amend a patent after grant — EP2485514](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-ep2485514/)** — `2026-12-09` | `2 Pages`
-- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-6`]` **[Requests to amend a patent after grant — EP0800407](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-ep0800407/)** — `2026-12-09` | `3 Pages`
-- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-55`]` **[Requests to amend a patent after grant — GB2361976](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-gb2361976/)** — `2026-12-09` | `7 Pages`
-- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-52`]` **[Requests to amend a patent after grant — EP1667590](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-ep1667590/)** — `2026-12-09` | `4 Pages`
-- `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-50`]` **[Requests to amend a patent after grant — GB2429159](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-gb2429159/)** — `2026-12-09` | `6 Pages`
-- `[`UK-GOV-a97b6cb7-f92e-4036-b56d-e8c67ed6dd0b-8`]` **[Requests for opinions: 2026 — Opinion 08/26](https://www.indexdata.org/requests-for-opinions-2026-opinion-08-26/)** — `2026-12-01` | `9 Pages`
-- `[`UK-GOV-a97b6cb7-f92e-4036-b56d-e8c67ed6dd0b-7`]` **[Requests for opinions: 2026 — Opinion 07/26](https://www.indexdata.org/requests-for-opinions-2026-opinion-07-26/)** — `2026-12-01` | `20 Pages`
-- `[`UK-GOV-a97b6cb7-f92e-4036-b56d-e8c67ed6dd0b-6`]` **[Requests for opinions: 2026 — Opinion 06/26](https://www.indexdata.org/requests-for-opinions-2026-opinion-06-26/)** — `2026-12-01` | `11 Pages`
-- `[`UK-GOV-a97b6cb7-f92e-4036-b56d-e8c67ed6dd0b-5`]` **[Requests for opinions: 2026 — Opinion 05/26](https://www.indexdata.org/requests-for-opinions-2026-opinion-05-26/)** — `2026-12-01` | `11 Pages`
-- `[`UK-GOV-a97b6cb7-f92e-4036-b56d-e8c67ed6dd0b-9`]` **[Requests for opinions: 2026 — Opinion 09/26](https://www.indexdata.org/requests-for-opinions-2026-opinion-09-26/)** — `2026-11-18` | `8 Pages`
-- `[`UK-GOV-8c09ce97-46db-4590-a1e1-3c0ccc5075be-1`]` **[Trade marks: standard opposition — Statement of use](https://www.indexdata.org/trade-marks-standard-opposition-statement-of-use/)** — `2026-11-18` | `3 Pages`
 
 ### [Foreign, Commonwealth & Development Office](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/feed/)
@@ -1514,6 +1514,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/office-fo
 ### [Law Commission](https://www.indexdata.org/united-kingdom/law-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/law-commission/](https://www.indexdata.org/united-kingdom/law-commission/) | [RSS Feed](https://www.indexdata.org/united-kingdom/law-commission/feed/)
 
+- `[`UK-LAWCOM-5429`]` **[Law Commission: Friendly societies: responses to consultation](https://www.indexdata.org/law-commission-friendly-societies-responses-to-consultation/)** — `2026-12-21` | `252 Pages`
 - `[`UK-LAWCOM-5428`]` **[Law Commission: Friendlies Responses to Consultation](https://www.indexdata.org/law-commission-friendlies-responses-to-consultation/)** — `2026-12-18` | `252 Pages`
 - `[`UK-LAWCOM-5393`]` **[Law Commission: Cynorthwywyr Ymchwil – Canllaw i ymgeiswyr ar sut mae gwneud cais](https://www.indexdata.org/law-commission-cynorthwywyr-ymchwil-canllaw-i-ymgeiswyr-ar-sut-mae-gwneud-cais/)** — `2026-12-17` | `21 Pages`
 - `[`UK-LAWCOM-5392`]` **[Law Commission: Canllaw i Ymgeiswyr – Cyffredinol](https://www.indexdata.org/law-commission-canllaw-i-ymgeiswyr-cyffredinol/)** — `2026-12-17` | `23 Pages`
@@ -1955,11 +1956,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/mining-re
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/national-armaments/](https://www.indexdata.org/united-kingdom/national-armaments/) | [RSS Feed](https://www.indexdata.org/united-kingdom/national-armaments/feed/)
 
 - `[`UK-GOV-e78fac9c-84bb-47e7-b2bf-66322d78fa16-1`]` **[MOD works with industry to ensure supply chain is cyber secure — National Cyber Action Plan 2026](https://www.indexdata.org/mod-works-with-industry-to-ensure-supply-chain-is-cyber-secure-national-cyber-action-plan-2026/)** — `2026-12-09` | `49 Pages`
-
-### [Office of the Public Guardian](https://www.indexdata.org/united-kingdom/office-of-the-public-guardian/)
-Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/office-of-the-public-guardian/](https://www.indexdata.org/united-kingdom/office-of-the-public-guardian/) | [RSS Feed](https://www.indexdata.org/united-kingdom/office-of-the-public-guardian/feed/)
-
-- `[`UK-GOV-f5962a20-258c-4ba6-93bc-c32d7fb95093-1`]` **[Avoiding errors when completing a lasting power of attorney form](https://www.indexdata.org/avoiding-errors-when-completing-a-lasting-power-of-attorney-form/)** — `2026-11-17` | `13 Pages`
 
 ### [Office of the Schools Adjudicator](https://www.indexdata.org/united-kingdom/office-of-the-schools-adjudicator/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/office-of-the-schools-adjudicator/](https://www.indexdata.org/united-kingdom/office-of-the-schools-adjudicator/) | [RSS Feed](https://www.indexdata.org/united-kingdom/office-of-the-schools-adjudicator/feed/)
