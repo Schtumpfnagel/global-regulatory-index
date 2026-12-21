@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/canada/feed/](https://www.indexdata.org/canada/feed/)  
 **Wikidata Sovereign Entity:** [`Q16`](https://www.wikidata.org/wiki/Q16)  
 **Governing Open-Government Framework:** *Reproduction of Federal Law Order (SI/97-5)*  
-**Total Indexed Dossiers in Canada:** `5,443` across `37` issuing authorities  
+**Total Indexed Dossiers in Canada:** `5,444` across `37` issuing authorities  
 **Catalog Volumes:** [Part 1](canada.md) | [Part 2](canada-part-2.md) | **[Part 3 (Current)]** | [Part 4](canada-part-4.md)  
-**Last Automated Sync:** `2026-12-21 18:26 UTC`
+**Last Automated Sync:** `2026-12-21 19:39 UTC`
 
 ---
 
@@ -20,7 +20,7 @@
 - **[Natural Resources Canada](https://www.indexdata.org/canada/natural-resources-canada/)** (`152` dossiers) — [Authority Archive](https://www.indexdata.org/canada/natural-resources-canada/) | [RSS Feed](https://www.indexdata.org/canada/natural-resources-canada/feed/)
 - **[Health Canada](https://www.indexdata.org/canada/health-canada/)** (`84` dossiers) — [Authority Archive](https://www.indexdata.org/canada/health-canada/) | [RSS Feed](https://www.indexdata.org/canada/health-canada/feed/)
 - **[Innovation, Science and Economic Development Canada](https://www.indexdata.org/canada/innovation-science-and-economic-development-canada/)** (`81` dossiers) — [Authority Archive](https://www.indexdata.org/canada/innovation-science-and-economic-development-canada/) | [RSS Feed](https://www.indexdata.org/canada/innovation-science-and-economic-development-canada/feed/)
-- **[Environment and Climate Change Canada](https://www.indexdata.org/canada/environment-and-climate-change-canada/)** (`72` dossiers) — [Authority Archive](https://www.indexdata.org/canada/environment-and-climate-change-canada/) | [RSS Feed](https://www.indexdata.org/canada/environment-and-climate-change-canada/feed/)
+- **[Environment and Climate Change Canada](https://www.indexdata.org/canada/environment-and-climate-change-canada/)** (`73` dossiers) — [Authority Archive](https://www.indexdata.org/canada/environment-and-climate-change-canada/) | [RSS Feed](https://www.indexdata.org/canada/environment-and-climate-change-canada/feed/)
 - **[Global Affairs Canada](https://www.indexdata.org/canada/global-affairs-canada/)** (`62` dossiers) — [Authority Archive](https://www.indexdata.org/canada/global-affairs-canada/) | [RSS Feed](https://www.indexdata.org/canada/global-affairs-canada/feed/)
 - **[Government and Municipalities of Québec](https://www.indexdata.org/canada/government-and-municipalities-of-qu-bec/)** (`55` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-and-municipalities-of-qu-bec/) | [RSS Feed](https://www.indexdata.org/canada/government-and-municipalities-of-qu-bec/feed/)
 - **[Public Safety Canada](https://www.indexdata.org/canada/public-safety-canada/)** (`48` dossiers) — [Authority Archive](https://www.indexdata.org/canada/public-safety-canada/) | [RSS Feed](https://www.indexdata.org/canada/public-safety-canada/feed/)
@@ -53,7 +53,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 5,443)
+## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 5,444)
 
 ### [Department of Justice Canada](https://www.indexdata.org/canada/department-of-justice-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-justice-canada/](https://www.indexdata.org/canada/department-of-justice-canada/) | [RSS Feed](https://www.indexdata.org/canada/department-of-justice-canada/feed/)
@@ -1052,6 +1052,7 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-jus
 ### [Transport Canada](https://www.indexdata.org/canada/transport-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/transport-canada/](https://www.indexdata.org/canada/transport-canada/) | [RSS Feed](https://www.indexdata.org/canada/transport-canada/feed/)
 
+- `[`SOR-2002-264`]` **[Support Orders and Support Provisions (Banks and Authorized Foreign Banks) Regulations](https://www.indexdata.org/support-orders-and-support-provisions-banks-and-authorized-foreign-banks-regulations/)** — `2026-09-30` | `7 Pages`
 - `[`SOR-2002-138`]` **[Moose Jaw Airport Zoning Regulations](https://www.indexdata.org/moose-jaw-airport-zoning-regulations/)** — `2026-09-30` | `17 Pages`
 - `[`SOR-2001-84`]` **[Laurentian Pilotage Tariff Regulations](https://www.indexdata.org/laurentian-pilotage-tariff-regulations/)** — `2026-09-30` | `3 Pages`
 - `[`SOR-2001-518`]` **[Goose Bay Airport Zoning Regulations](https://www.indexdata.org/goose-bay-airport-zoning-regulations/)** — `2026-09-30` | `13 Pages`
@@ -1404,7 +1405,6 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/crown-indigenous-
 - `[`SI-2002-142`]` **[Order Respecting the Withdrawal from Disposal of Certain Lands in the Northwest Territories (Edéhzhíe (Horn Plateau), N.W.T.)](https://www.indexdata.org/order-respecting-the-withdrawal-from-disposal-of-certain-lands-in-the-northwest-territories-edehzhie-horn-plateau-n-w-t/)** — `2026-09-30` | `3 Pages`
 - `[`SI-2002-123`]` **[Order Respecting the Withdrawal from Disposal of Certain Lands in the Northwest Territories (Salt River First Nation, N.W.T.)](https://www.indexdata.org/order-respecting-the-withdrawal-from-disposal-of-certain-lands-in-the-northwest-territories-salt-river-first-nation-n-w-t-2/)** — `2026-09-30` | `3 Pages`
 - `[`S-7.2`]` **[Security Screening Services Commercialization Act](https://www.indexdata.org/security-screening-services-commercialization-act/)** — `2026-09-30` | `28 Pages`
-- `[`S-15.7`]` **[Split Lake Cree First Nation Flooded Land Act](https://www.indexdata.org/split-lake-cree-first-nation-flooded-land-act/)** — `2026-09-30` | `6 Pages`
 
 ### [Governor General in Council](https://www.indexdata.org/canada/governor-general-in-council/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/governor-general-in-council/](https://www.indexdata.org/canada/governor-general-in-council/) | [RSS Feed](https://www.indexdata.org/canada/governor-general-in-council/feed/)

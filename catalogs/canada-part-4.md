@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/canada/feed/](https://www.indexdata.org/canada/feed/)  
 **Wikidata Sovereign Entity:** [`Q16`](https://www.wikidata.org/wiki/Q16)  
 **Governing Open-Government Framework:** *Reproduction of Federal Law Order (SI/97-5)*  
-**Total Indexed Dossiers in Canada:** `5,443` across `37` issuing authorities  
+**Total Indexed Dossiers in Canada:** `5,444` across `37` issuing authorities  
 **Catalog Volumes:** [Part 1](canada.md) | [Part 2](canada-part-2.md) | [Part 3](canada-part-3.md) | **[Part 4 (Current)]**  
-**Last Automated Sync:** `2026-12-21 18:26 UTC`
+**Last Automated Sync:** `2026-12-21 19:39 UTC`
 
 ---
 
@@ -20,7 +20,7 @@
 - **[Natural Resources Canada](https://www.indexdata.org/canada/natural-resources-canada/)** (`152` dossiers) — [Authority Archive](https://www.indexdata.org/canada/natural-resources-canada/) | [RSS Feed](https://www.indexdata.org/canada/natural-resources-canada/feed/)
 - **[Health Canada](https://www.indexdata.org/canada/health-canada/)** (`84` dossiers) — [Authority Archive](https://www.indexdata.org/canada/health-canada/) | [RSS Feed](https://www.indexdata.org/canada/health-canada/feed/)
 - **[Innovation, Science and Economic Development Canada](https://www.indexdata.org/canada/innovation-science-and-economic-development-canada/)** (`81` dossiers) — [Authority Archive](https://www.indexdata.org/canada/innovation-science-and-economic-development-canada/) | [RSS Feed](https://www.indexdata.org/canada/innovation-science-and-economic-development-canada/feed/)
-- **[Environment and Climate Change Canada](https://www.indexdata.org/canada/environment-and-climate-change-canada/)** (`72` dossiers) — [Authority Archive](https://www.indexdata.org/canada/environment-and-climate-change-canada/) | [RSS Feed](https://www.indexdata.org/canada/environment-and-climate-change-canada/feed/)
+- **[Environment and Climate Change Canada](https://www.indexdata.org/canada/environment-and-climate-change-canada/)** (`73` dossiers) — [Authority Archive](https://www.indexdata.org/canada/environment-and-climate-change-canada/) | [RSS Feed](https://www.indexdata.org/canada/environment-and-climate-change-canada/feed/)
 - **[Global Affairs Canada](https://www.indexdata.org/canada/global-affairs-canada/)** (`62` dossiers) — [Authority Archive](https://www.indexdata.org/canada/global-affairs-canada/) | [RSS Feed](https://www.indexdata.org/canada/global-affairs-canada/feed/)
 - **[Government and Municipalities of Québec](https://www.indexdata.org/canada/government-and-municipalities-of-qu-bec/)** (`55` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-and-municipalities-of-qu-bec/) | [RSS Feed](https://www.indexdata.org/canada/government-and-municipalities-of-qu-bec/feed/)
 - **[Public Safety Canada](https://www.indexdata.org/canada/public-safety-canada/)** (`48` dossiers) — [Authority Archive](https://www.indexdata.org/canada/public-safety-canada/) | [RSS Feed](https://www.indexdata.org/canada/public-safety-canada/feed/)
@@ -53,7 +53,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 4,501–5,443 of 5,443)
+## Indexed Statutory & Regulatory Dossiers (Records 4,501–5,444 of 5,444)
 
 ### [Department of Justice Canada](https://www.indexdata.org/canada/department-of-justice-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-justice-canada/](https://www.indexdata.org/canada/department-of-justice-canada/) | [RSS Feed](https://www.indexdata.org/canada/department-of-justice-canada/feed/)
@@ -826,6 +826,40 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/transport-canada/
 - `[`A-10.4`]` **[Airport Transfer (Miscellaneous Matters) Act](https://www.indexdata.org/airport-transfer-miscellaneous-matters-act/)** — `2026-09-30` | `10 Pages`
 - `[`A-1.5`]` **[Administrative Tribunals Support Service of Canada Act](https://www.indexdata.org/administrative-tribunals-support-service-of-canada-act/)** — `2026-09-30` | `16 Pages`
 
+### [Crown-Indigenous Relations and Northern Affairs Canada](https://www.indexdata.org/canada/crown-indigenous-relations-and-northern-affairs-canada/)
+Canonical Authority Archive: [https://www.indexdata.org/canada/crown-indigenous-relations-and-northern-affairs-canada/](https://www.indexdata.org/canada/crown-indigenous-relations-and-northern-affairs-canada/) | [RSS Feed](https://www.indexdata.org/canada/crown-indigenous-relations-and-northern-affairs-canada/feed/)
+
+- `[`S-15.7`]` **[Split Lake Cree First Nation Flooded Land Act](https://www.indexdata.org/split-lake-cree-first-nation-flooded-land-act/)** — `2026-09-30` | `6 Pages`
+- `[`S-1.04`]` **[Safe Drinking Water for First Nations Act](https://www.indexdata.org/safe-drinking-water-for-first-nations-act/)** — `2026-09-30` | `3 Pages`
+- `[`N-28.8`]` **[Nunavut Waters and Nunavut Surface Rights Tribunal Act](https://www.indexdata.org/nunavut-waters-and-nunavut-surface-rights-tribunal-act/)** — `2026-09-30` | `98 Pages`
+- `[`N-28.75`]` **[Nunavut Planning and Project Assessment Act](https://www.indexdata.org/nunavut-planning-and-project-assessment-act/)** — `2026-09-30` | `133 Pages`
+- `[`N-28.7`]` **[Nunavut Land Claims Agreement Act](https://www.indexdata.org/nunavut-land-claims-agreement-act/)** — `2026-09-30` | `8 Pages`
+- `[`N-28.6`]` **[Nunavut Act](https://www.indexdata.org/nunavut-act/)** — `2026-09-30` | `44 Pages`
+- `[`N-28.5`]` **[Nunavik Inuit Land Claims Agreement Act](https://www.indexdata.org/nunavik-inuit-land-claims-agreement-act/)** — `2026-09-30` | `8 Pages`
+- `[`N-27.3`]` **[Northwest Territories Waters Act](https://www.indexdata.org/northwest-territories-waters-act/)** — `2026-09-30` | `3 Pages`
+- `[`N-27.1`]` **[Northwest Territories Surface Rights Board Act](https://www.indexdata.org/northwest-territories-surface-rights-board-act/)** — `2026-09-30` | `3 Pages`
+- `[`N-27.05`]` **[Northwest Territories Act](https://www.indexdata.org/northwest-territories-act/)** — `2026-09-30` | `38 Pages`
+- `[`N-27`]` **[Northwest Territories Act](https://www.indexdata.org/northwest-territories-act-2/)** — `2026-09-30` | `3 Pages`
+- `[`N-24.5`]` **[Northern Canada Power Commission Yukon Assets Disposal Authorization Act](https://www.indexdata.org/northern-canada-power-commission-yukon-assets-disposal-authorization-act/)** — `2026-09-30` | `10 Pages`
+- `[`M-0.55`]` **[Maanulth First Nations Final Agreement Act](https://www.indexdata.org/maanulth-first-nations-final-agreement-act/)** — `2026-09-30` | `11 Pages`
+- `[`M-0.53`]` **[Manitoba Claim Settlement Implementation Act (Norway House Cree Nation)](https://www.indexdata.org/manitoba-claim-settlement-implementation-act-norway-house-cree-nation/)** — `2026-09-30` | `8 Pages`
+- `[`L-4.3`]` **[Labrador Inuit Land Claims Agreement Act](https://www.indexdata.org/labrador-inuit-land-claims-agreement-act/)** — `2026-09-30` | `11 Pages`
+- `[`I-7.88`]` **[Department of Indigenous Services Act](https://www.indexdata.org/department-of-indigenous-services-act/)** — `2026-09-30` | `11 Pages`
+- `[`I-7.85`]` **[Indigenous Languages Act](https://www.indexdata.org/indigenous-languages-act/)** — `2026-09-30` | `26 Pages`
+- `[`I-5.3`]` **[Indian Act Amendment and Replacement Act](https://www.indexdata.org/indian-act-amendment-and-replacement-act/)** — `2026-09-30` | `5 Pages`
+- `[`I-5`]` **[Indian Act](https://www.indexdata.org/indian-act/)** — `2026-09-30` | `82 Pages`
+- `[`F-11.8`]` **[First Nations Land Management Act](https://www.indexdata.org/first-nations-land-management-act/)** — `2026-09-30` | `3 Pages`
+- `[`F-11.75`]` **[First Nations Jurisdiction over Education in British Columbia Act](https://www.indexdata.org/first-nations-jurisdiction-over-education-in-british-columbia-act/)** — `2026-09-30` | `16 Pages`
+- `[`F-11.73`]` **[An Act respecting First Nations, Inuit and Métis children, youth and families](https://www.indexdata.org/an-act-respecting-first-nations-inuit-and-metis-children-youth-and-families/)** — `2026-09-30` | `21 Pages`
+- `[`F-11.7`]` **[First Nations Goods and Services Tax Act](https://www.indexdata.org/first-nations-goods-and-services-tax-act/)** — `2026-09-30` | `60 Pages`
+- `[`F-11.67`]` **[First Nations Fiscal Management Act](https://www.indexdata.org/first-nations-fiscal-management-act/)** — `2026-09-30` | `114 Pages`
+- `[`F-11.65`]` **[First Nations Elections Act](https://www.indexdata.org/first-nations-elections-act/)** — `2026-09-30` | `35 Pages`
+- `[`F-11.64`]` **[First Nations Commercial and Industrial Development Act](https://www.indexdata.org/first-nations-commercial-and-industrial-development-act/)** — `2026-09-30` | `12 Pages`
+- `[`C-49.8`]` **[Department of Crown-Indigenous Relations and Northern Affairs Act](https://www.indexdata.org/department-of-crown-indigenous-relations-and-northern-affairs-act/)** — `2026-09-30` | `14 Pages`
+- `[`C-45.75`]` **[Cree Nation of Eeyou Istchee Governance Agreement Act](https://www.indexdata.org/cree-nation-of-eeyou-istchee-governance-agreement-act/)** — `2026-09-30` | `14 Pages`
+- `[`C-45.7`]` **[Naskapi and the Cree-Naskapi Commission Act](https://www.indexdata.org/naskapi-and-the-cree-naskapi-commission-act/)** — `2026-09-30` | `101 Pages`
+- `[`C-10.56`]` **[Canada–United Kingdom Trade Continuity Agreement Implementation Act](https://www.indexdata.org/canada-united-kingdom-trade-continuity-agreement-implementation-act/)** — `2026-09-30` | `25 Pages`
+
 ### [Government of Yukon](https://www.indexdata.org/canada/government-of-yukon/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/government-of-yukon/](https://www.indexdata.org/canada/government-of-yukon/) | [RSS Feed](https://www.indexdata.org/canada/government-of-yukon/feed/)
 
@@ -859,39 +893,6 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/government-of-yuk
 - `[`CA-OPEN-e3daa037-5358-4f62-bc3e-4bd5096aa71d`]` **[Level 1: Introduction to the ATIPP Act Transcript](https://www.indexdata.org/level-1-introduction-to-the-atipp-act-transcript/)** — `2021-03-05` | `29 Pages`
 - `[`CA-OPEN-ead819a9-28cd-4434-a26d-fa3613c47ee3`]` **[2002–03 Budget](https://www.indexdata.org/2002-03-budget/)** — `2020-07-20` | `32 Pages`
 - `[`CA-OPEN-f63c55e9-8058-4370-be75-f2d099a842c6`]` **[Plans and Reports - Bonnett Plume Caribou](https://www.indexdata.org/plans-and-reports-bonnett-plume-caribou/)** — `2020-07-08` | `13 Pages`
-
-### [Crown-Indigenous Relations and Northern Affairs Canada](https://www.indexdata.org/canada/crown-indigenous-relations-and-northern-affairs-canada/)
-Canonical Authority Archive: [https://www.indexdata.org/canada/crown-indigenous-relations-and-northern-affairs-canada/](https://www.indexdata.org/canada/crown-indigenous-relations-and-northern-affairs-canada/) | [RSS Feed](https://www.indexdata.org/canada/crown-indigenous-relations-and-northern-affairs-canada/feed/)
-
-- `[`S-1.04`]` **[Safe Drinking Water for First Nations Act](https://www.indexdata.org/safe-drinking-water-for-first-nations-act/)** — `2026-09-30` | `3 Pages`
-- `[`N-28.8`]` **[Nunavut Waters and Nunavut Surface Rights Tribunal Act](https://www.indexdata.org/nunavut-waters-and-nunavut-surface-rights-tribunal-act/)** — `2026-09-30` | `98 Pages`
-- `[`N-28.75`]` **[Nunavut Planning and Project Assessment Act](https://www.indexdata.org/nunavut-planning-and-project-assessment-act/)** — `2026-09-30` | `133 Pages`
-- `[`N-28.7`]` **[Nunavut Land Claims Agreement Act](https://www.indexdata.org/nunavut-land-claims-agreement-act/)** — `2026-09-30` | `8 Pages`
-- `[`N-28.6`]` **[Nunavut Act](https://www.indexdata.org/nunavut-act/)** — `2026-09-30` | `44 Pages`
-- `[`N-28.5`]` **[Nunavik Inuit Land Claims Agreement Act](https://www.indexdata.org/nunavik-inuit-land-claims-agreement-act/)** — `2026-09-30` | `8 Pages`
-- `[`N-27.3`]` **[Northwest Territories Waters Act](https://www.indexdata.org/northwest-territories-waters-act/)** — `2026-09-30` | `3 Pages`
-- `[`N-27.1`]` **[Northwest Territories Surface Rights Board Act](https://www.indexdata.org/northwest-territories-surface-rights-board-act/)** — `2026-09-30` | `3 Pages`
-- `[`N-27.05`]` **[Northwest Territories Act](https://www.indexdata.org/northwest-territories-act/)** — `2026-09-30` | `38 Pages`
-- `[`N-27`]` **[Northwest Territories Act](https://www.indexdata.org/northwest-territories-act-2/)** — `2026-09-30` | `3 Pages`
-- `[`N-24.5`]` **[Northern Canada Power Commission Yukon Assets Disposal Authorization Act](https://www.indexdata.org/northern-canada-power-commission-yukon-assets-disposal-authorization-act/)** — `2026-09-30` | `10 Pages`
-- `[`M-0.55`]` **[Maanulth First Nations Final Agreement Act](https://www.indexdata.org/maanulth-first-nations-final-agreement-act/)** — `2026-09-30` | `11 Pages`
-- `[`M-0.53`]` **[Manitoba Claim Settlement Implementation Act (Norway House Cree Nation)](https://www.indexdata.org/manitoba-claim-settlement-implementation-act-norway-house-cree-nation/)** — `2026-09-30` | `8 Pages`
-- `[`L-4.3`]` **[Labrador Inuit Land Claims Agreement Act](https://www.indexdata.org/labrador-inuit-land-claims-agreement-act/)** — `2026-09-30` | `11 Pages`
-- `[`I-7.88`]` **[Department of Indigenous Services Act](https://www.indexdata.org/department-of-indigenous-services-act/)** — `2026-09-30` | `11 Pages`
-- `[`I-7.85`]` **[Indigenous Languages Act](https://www.indexdata.org/indigenous-languages-act/)** — `2026-09-30` | `26 Pages`
-- `[`I-5.3`]` **[Indian Act Amendment and Replacement Act](https://www.indexdata.org/indian-act-amendment-and-replacement-act/)** — `2026-09-30` | `5 Pages`
-- `[`I-5`]` **[Indian Act](https://www.indexdata.org/indian-act/)** — `2026-09-30` | `82 Pages`
-- `[`F-11.8`]` **[First Nations Land Management Act](https://www.indexdata.org/first-nations-land-management-act/)** — `2026-09-30` | `3 Pages`
-- `[`F-11.75`]` **[First Nations Jurisdiction over Education in British Columbia Act](https://www.indexdata.org/first-nations-jurisdiction-over-education-in-british-columbia-act/)** — `2026-09-30` | `16 Pages`
-- `[`F-11.73`]` **[An Act respecting First Nations, Inuit and Métis children, youth and families](https://www.indexdata.org/an-act-respecting-first-nations-inuit-and-metis-children-youth-and-families/)** — `2026-09-30` | `21 Pages`
-- `[`F-11.7`]` **[First Nations Goods and Services Tax Act](https://www.indexdata.org/first-nations-goods-and-services-tax-act/)** — `2026-09-30` | `60 Pages`
-- `[`F-11.67`]` **[First Nations Fiscal Management Act](https://www.indexdata.org/first-nations-fiscal-management-act/)** — `2026-09-30` | `114 Pages`
-- `[`F-11.65`]` **[First Nations Elections Act](https://www.indexdata.org/first-nations-elections-act/)** — `2026-09-30` | `35 Pages`
-- `[`F-11.64`]` **[First Nations Commercial and Industrial Development Act](https://www.indexdata.org/first-nations-commercial-and-industrial-development-act/)** — `2026-09-30` | `12 Pages`
-- `[`C-49.8`]` **[Department of Crown-Indigenous Relations and Northern Affairs Act](https://www.indexdata.org/department-of-crown-indigenous-relations-and-northern-affairs-act/)** — `2026-09-30` | `14 Pages`
-- `[`C-45.75`]` **[Cree Nation of Eeyou Istchee Governance Agreement Act](https://www.indexdata.org/cree-nation-of-eeyou-istchee-governance-agreement-act/)** — `2026-09-30` | `14 Pages`
-- `[`C-45.7`]` **[Naskapi and the Cree-Naskapi Commission Act](https://www.indexdata.org/naskapi-and-the-cree-naskapi-commission-act/)** — `2026-09-30` | `101 Pages`
-- `[`C-10.56`]` **[Canada–United Kingdom Trade Continuity Agreement Implementation Act](https://www.indexdata.org/canada-united-kingdom-trade-continuity-agreement-implementation-act/)** — `2026-09-30` | `25 Pages`
 
 ### [Natural Resources Canada](https://www.indexdata.org/canada/natural-resources-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/natural-resources-canada/](https://www.indexdata.org/canada/natural-resources-canada/) | [RSS Feed](https://www.indexdata.org/canada/natural-resources-canada/feed/)

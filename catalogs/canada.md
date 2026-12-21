@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/canada/feed/](https://www.indexdata.org/canada/feed/)  
 **Wikidata Sovereign Entity:** [`Q16`](https://www.wikidata.org/wiki/Q16)  
 **Governing Open-Government Framework:** *Reproduction of Federal Law Order (SI/97-5)*  
-**Total Indexed Dossiers in Canada:** `5,443` across `37` issuing authorities  
+**Total Indexed Dossiers in Canada:** `5,444` across `37` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](canada-part-2.md) | [Part 3](canada-part-3.md) | [Part 4](canada-part-4.md)  
-**Last Automated Sync:** `2026-12-21 18:26 UTC`
+**Last Automated Sync:** `2026-12-21 19:39 UTC`
 
 ---
 
@@ -20,7 +20,7 @@
 - **[Natural Resources Canada](https://www.indexdata.org/canada/natural-resources-canada/)** (`152` dossiers) — [Authority Archive](https://www.indexdata.org/canada/natural-resources-canada/) | [RSS Feed](https://www.indexdata.org/canada/natural-resources-canada/feed/)
 - **[Health Canada](https://www.indexdata.org/canada/health-canada/)** (`84` dossiers) — [Authority Archive](https://www.indexdata.org/canada/health-canada/) | [RSS Feed](https://www.indexdata.org/canada/health-canada/feed/)
 - **[Innovation, Science and Economic Development Canada](https://www.indexdata.org/canada/innovation-science-and-economic-development-canada/)** (`81` dossiers) — [Authority Archive](https://www.indexdata.org/canada/innovation-science-and-economic-development-canada/) | [RSS Feed](https://www.indexdata.org/canada/innovation-science-and-economic-development-canada/feed/)
-- **[Environment and Climate Change Canada](https://www.indexdata.org/canada/environment-and-climate-change-canada/)** (`72` dossiers) — [Authority Archive](https://www.indexdata.org/canada/environment-and-climate-change-canada/) | [RSS Feed](https://www.indexdata.org/canada/environment-and-climate-change-canada/feed/)
+- **[Environment and Climate Change Canada](https://www.indexdata.org/canada/environment-and-climate-change-canada/)** (`73` dossiers) — [Authority Archive](https://www.indexdata.org/canada/environment-and-climate-change-canada/) | [RSS Feed](https://www.indexdata.org/canada/environment-and-climate-change-canada/feed/)
 - **[Global Affairs Canada](https://www.indexdata.org/canada/global-affairs-canada/)** (`62` dossiers) — [Authority Archive](https://www.indexdata.org/canada/global-affairs-canada/) | [RSS Feed](https://www.indexdata.org/canada/global-affairs-canada/feed/)
 - **[Government and Municipalities of Québec](https://www.indexdata.org/canada/government-and-municipalities-of-qu-bec/)** (`55` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-and-municipalities-of-qu-bec/) | [RSS Feed](https://www.indexdata.org/canada/government-and-municipalities-of-qu-bec/feed/)
 - **[Public Safety Canada](https://www.indexdata.org/canada/public-safety-canada/)** (`48` dossiers) — [Authority Archive](https://www.indexdata.org/canada/public-safety-canada/) | [RSS Feed](https://www.indexdata.org/canada/public-safety-canada/feed/)
@@ -53,7 +53,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 5,443)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 5,444)
 
 ### [Department of Justice Canada](https://www.indexdata.org/canada/department-of-justice-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-justice-canada/](https://www.indexdata.org/canada/department-of-justice-canada/) | [RSS Feed](https://www.indexdata.org/canada/department-of-justice-canada/feed/)
@@ -925,7 +925,6 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-jus
 - `[`SOR-79-613`]` **[Canada Gazette (1978) Special Issue Regulations](https://www.indexdata.org/canada-gazette-1978-special-issue-regulations/)** — `2026-09-30` | `8 Pages`
 - `[`SOR-79-555`]` **[CRTC Tariff Regulations](https://www.indexdata.org/crtc-tariff-regulations/)** — `2026-09-30` | `11 Pages`
 - `[`SOR-79-542`]` **[Barley Stabilization Regulations, 1977-78](https://www.indexdata.org/barley-stabilization-regulations-1977-78/)** — `2026-09-30` | `3 Pages`
-- `[`SOR-79-538`]` **[Consolidated Regulations Delivery Regulations](https://www.indexdata.org/consolidated-regulations-delivery-regulations/)** — `2026-09-30` | `9 Pages`
 
 ### [Transport Canada](https://www.indexdata.org/canada/transport-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/transport-canada/](https://www.indexdata.org/canada/transport-canada/) | [RSS Feed](https://www.indexdata.org/canada/transport-canada/feed/)
@@ -1511,6 +1510,23 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/employment-and-so
 - `[`SOR-84-349`]` **[Water Supply and Sewage Disposal Services Charges Order (Peace River-Liard Regional District)](https://www.indexdata.org/water-supply-and-sewage-disposal-services-charges-order-peace-river-liard-regional-district/)** — `2026-09-30` | `6 Pages`
 - `[`SOR-83-813`]` **[Unemployment Insurance Account Advance Regulations](https://www.indexdata.org/unemployment-insurance-account-advance-regulations/)** — `2026-09-30` | `7 Pages`
 
+### [Environment and Climate Change Canada](https://www.indexdata.org/canada/environment-and-climate-change-canada/)
+Canonical Authority Archive: [https://www.indexdata.org/canada/environment-and-climate-change-canada/](https://www.indexdata.org/canada/environment-and-climate-change-canada/) | [RSS Feed](https://www.indexdata.org/canada/environment-and-climate-change-canada/feed/)
+
+- `[`CA-OPEN-b8c79d2f-3bd7-4f26-8102`]` **[Eastern Waterfowl Survey (EWS25) — CWS_EWS25_ProtocolDataDictionary.pdf](https://www.indexdata.org/eastern-waterfowl-survey-ews25-cws_ews25_protocoldatadictionary-pdf/)** — `2026-12-01` | `13 Pages`
+- `[`CA-OPEN-fb7dd0e4-2feb-4fc1-96e7`]` **[Planning Map for Public EV Charging Infrastructure — CORRIDOR MAP user guide 2026.pdf](https://www.indexdata.org/planning-map-for-public-ev-charging-infrastructure-corridor-map-user-guide-2026-pdf/)** — `2026-11-01` | `2 Pages`
+- `[`W-9`]` **[Canada Wildlife Act](https://www.indexdata.org/canada-wildlife-act/)** — `2026-09-30` | `38 Pages`
+- `[`W-10`]` **[National Wildlife Week Act](https://www.indexdata.org/national-wildlife-week-act/)** — `2026-09-30` | `4 Pages`
+- `[`SOR-93-3`]` **[Oil Pollution Prevention Regulations](https://www.indexdata.org/oil-pollution-prevention-regulations/)** — `2026-09-30` | `3 Pages`
+- `[`SOR-91-661`]` **[Pleasure Craft Sewage Pollution Prevention Regulations](https://www.indexdata.org/pleasure-craft-sewage-pollution-prevention-regulations/)** — `2026-09-30` | `3 Pages`
+- `[`SOR-91-659`]` **[Non-Pleasure Craft Sewage Pollution Prevention Regulations](https://www.indexdata.org/non-pleasure-craft-sewage-pollution-prevention-regulations/)** — `2026-09-30` | `3 Pages`
+- `[`SOR-82-832`]` **[Arctic Waters Experimental Pollution Regulations, 1982 (Dome Petroleum)](https://www.indexdata.org/arctic-waters-experimental-pollution-regulations-1982-dome-petroleum/)** — `2026-09-30` | `3 Pages`
+- `[`SOR-82-276`]` **[Arctic Waters Experimental Pollution Regulations, 1982](https://www.indexdata.org/arctic-waters-experimental-pollution-regulations-1982/)** — `2026-09-30` | `3 Pages`
+- `[`SOR-81-613`]` **[National Historic Parks Wildlife and Domestic Animals Regulations](https://www.indexdata.org/national-historic-parks-wildlife-and-domestic-animals-regulations/)** — `2026-09-30` | `11 Pages`
+- `[`SOR-81-401`]` **[National Parks Wildlife Regulations](https://www.indexdata.org/national-parks-wildlife-regulations/)** — `2026-09-30` | `13 Pages`
+- `[`SOR-80-9`]` **[Arctic Waters Experimental Pollution Regulations, 1979](https://www.indexdata.org/arctic-waters-experimental-pollution-regulations-1979/)** — `2026-09-30` | `3 Pages`
+- `[`SOR-80-831`]` **[Carbonated Beverage Glass Containers Regulations](https://www.indexdata.org/carbonated-beverage-glass-containers-regulations/)** — `2026-09-30` | `3 Pages`
+
 ### [Fisheries and Oceans Canada](https://www.indexdata.org/canada/fisheries-and-oceans-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/fisheries-and-oceans-canada/](https://www.indexdata.org/canada/fisheries-and-oceans-canada/) | [RSS Feed](https://www.indexdata.org/canada/fisheries-and-oceans-canada/feed/)
 
@@ -1527,22 +1543,6 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/fisheries-and-oce
 - `[`SOR-84-764`]` **[Order Authorizing the Minister of Regional Industrial Expansion to Exercise the Powers of the Minister of Fisheries and Oceans under Subsection 6(1) of the Act with Respect to Certain Companies](https://www.indexdata.org/order-authorizing-the-minister-of-regional-industrial-expansion-to-exercise-the-powers-of-the-minister-of-fisheries-and-oceans-under-subsection-61-of-the-act-with-respect-to-certain-companies/)** — `2026-09-30` | `4 Pages`
 - `[`SOR-82-611`]` **[St. Anthony Fisheries Limited Regulations](https://www.indexdata.org/st-anthony-fisheries-limited-regulations/)** — `2026-09-30` | `6 Pages`
 - `[`SOR-80-64`]` **[Northwest Atlantic Fisheries Organization Privileges and Immunities Order](https://www.indexdata.org/northwest-atlantic-fisheries-organization-privileges-and-immunities-order/)** — `2026-09-30` | `3 Pages`
-
-### [Environment and Climate Change Canada](https://www.indexdata.org/canada/environment-and-climate-change-canada/)
-Canonical Authority Archive: [https://www.indexdata.org/canada/environment-and-climate-change-canada/](https://www.indexdata.org/canada/environment-and-climate-change-canada/) | [RSS Feed](https://www.indexdata.org/canada/environment-and-climate-change-canada/feed/)
-
-- `[`CA-OPEN-fb7dd0e4-2feb-4fc1-96e7`]` **[Planning Map for Public EV Charging Infrastructure — CORRIDOR MAP user guide 2026.pdf](https://www.indexdata.org/planning-map-for-public-ev-charging-infrastructure-corridor-map-user-guide-2026-pdf/)** — `2026-11-01` | `2 Pages`
-- `[`W-9`]` **[Canada Wildlife Act](https://www.indexdata.org/canada-wildlife-act/)** — `2026-09-30` | `38 Pages`
-- `[`W-10`]` **[National Wildlife Week Act](https://www.indexdata.org/national-wildlife-week-act/)** — `2026-09-30` | `4 Pages`
-- `[`SOR-93-3`]` **[Oil Pollution Prevention Regulations](https://www.indexdata.org/oil-pollution-prevention-regulations/)** — `2026-09-30` | `3 Pages`
-- `[`SOR-91-661`]` **[Pleasure Craft Sewage Pollution Prevention Regulations](https://www.indexdata.org/pleasure-craft-sewage-pollution-prevention-regulations/)** — `2026-09-30` | `3 Pages`
-- `[`SOR-91-659`]` **[Non-Pleasure Craft Sewage Pollution Prevention Regulations](https://www.indexdata.org/non-pleasure-craft-sewage-pollution-prevention-regulations/)** — `2026-09-30` | `3 Pages`
-- `[`SOR-82-832`]` **[Arctic Waters Experimental Pollution Regulations, 1982 (Dome Petroleum)](https://www.indexdata.org/arctic-waters-experimental-pollution-regulations-1982-dome-petroleum/)** — `2026-09-30` | `3 Pages`
-- `[`SOR-82-276`]` **[Arctic Waters Experimental Pollution Regulations, 1982](https://www.indexdata.org/arctic-waters-experimental-pollution-regulations-1982/)** — `2026-09-30` | `3 Pages`
-- `[`SOR-81-613`]` **[National Historic Parks Wildlife and Domestic Animals Regulations](https://www.indexdata.org/national-historic-parks-wildlife-and-domestic-animals-regulations/)** — `2026-09-30` | `11 Pages`
-- `[`SOR-81-401`]` **[National Parks Wildlife Regulations](https://www.indexdata.org/national-parks-wildlife-regulations/)** — `2026-09-30` | `13 Pages`
-- `[`SOR-80-9`]` **[Arctic Waters Experimental Pollution Regulations, 1979](https://www.indexdata.org/arctic-waters-experimental-pollution-regulations-1979/)** — `2026-09-30` | `3 Pages`
-- `[`SOR-80-831`]` **[Carbonated Beverage Glass Containers Regulations](https://www.indexdata.org/carbonated-beverage-glass-containers-regulations/)** — `2026-09-30` | `3 Pages`
 
 ### [Government of Northwest Territories](https://www.indexdata.org/canada/government-of-northwest-territories/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/government-of-northwest-territories/](https://www.indexdata.org/canada/government-of-northwest-territories/) | [RSS Feed](https://www.indexdata.org/canada/government-of-northwest-territories/feed/)
