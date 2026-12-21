@@ -4,16 +4,16 @@
 **Canonical Jurisdiction Archive Hub:** [https://www.indexdata.org/international/](https://www.indexdata.org/international/)  
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/international/feed/](https://www.indexdata.org/international/feed/)  
 **Governing Open-Government Framework:** *WB OA Policy / CC BY 3.0 IGO & CC BY 4.0*  
-**Total Indexed Dossiers in International:** `1,819` across `30` issuing authorities  
+**Total Indexed Dossiers in International:** `1,820` across `30` issuing authorities  
 **Catalog Volumes:** [Part 1](international.md) | **[Part 2 (Current)]**  
-**Last Automated Sync:** `2026-12-21 19:39 UTC`
+**Last Automated Sync:** `2026-12-21 20:49 UTC`
 
 ---
 
 ## Issuing Authorities in International (30 Authorities)
 
 - **[European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)** (`372` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/) | [Wikidata `Q1377617`](https://www.wikidata.org/wiki/Q1377617)
-- **[World Bank](https://www.indexdata.org/international/world-bank/)** (`338` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/) | [Wikidata `Q7164`](https://www.wikidata.org/wiki/Q7164)
+- **[World Bank](https://www.indexdata.org/international/world-bank/)** (`339` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/) | [Wikidata `Q7164`](https://www.wikidata.org/wiki/Q7164)
 - **[Food and Agriculture Organization (FAO)](https://www.indexdata.org/international/food-and-agriculture-organization-fao/)** (`291` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao/feed/) | [Wikidata `Q82151`](https://www.wikidata.org/wiki/Q82151)
 - **[European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)** (`159` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/) | [Wikidata `Q899683`](https://www.wikidata.org/wiki/Q899683)
 - **[European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/)** (`139` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/feed/) | [Wikidata `Q806640`](https://www.wikidata.org/wiki/Q806640)
@@ -45,11 +45,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–1,819 of 1,819)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–1,820 of 1,820)
 
 ### [World Bank](https://www.indexdata.org/international/world-bank/)
 Canonical Authority Archive: [https://www.indexdata.org/international/world-bank/](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/)
 
+- `[`WB-STEP110350`]` **[Comoros - EASTERN AND SOUTHERN AFRICA- P173114- Comoros Interisland Connectivity Project - Procurement Plan](https://www.indexdata.org/comoros-eastern-and-southern-africa-p173114-comoros-interisland-connectivity-project-procurement-plan/)** — `2025-03-11` | `6 Pages`
 - `[`WB-STEP110349`]` **[Moldova - EUROPE AND CENTRAL ASIA- P167790- Higher Education Project - Procurement Plan](https://www.indexdata.org/moldova-europe-and-central-asia-p167790-higher-education-project-procurement-plan/)** — `2025-03-11` | `13 Pages`
 - `[`WB-STEP110348`]` **[Tajikistan - EUROPE AND CENTRAL ASIA- P178831- Tajikistan Millati Solim Project - Procurement Plan](https://www.indexdata.org/tajikistan-europe-and-central-asia-p178831-tajikistan-millati-solim-project-procurement-plan/)** — `2025-03-11` | `7 Pages`
 - `[`WB-STEP110347`]` **[India - SOUTH ASIA- P166020- West Bengal Inland Water Transport, Logistics and Spatial Development Project - Procurement Plan](https://www.indexdata.org/india-south-asia-p166020-west-bengal-inland-water-transport-logistics-and-spatial-development-project-procurement-plan/)** — `2025-03-11` | `8 Pages`
