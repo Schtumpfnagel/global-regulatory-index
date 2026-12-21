@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,640` across `267` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,641` across `267` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md) | [Part 12](united-states-part-12.md)  
-**Last Automated Sync:** `2026-12-21 17:00 UTC`
+**Last Automated Sync:** `2026-12-21 18:00 UTC`
 
 ---
 
@@ -28,7 +28,7 @@
 - **[Centers for Medicare & Medicaid Services](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/)** (`181` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/) | [RSS Feed](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/feed/)
 - **[Office of the Secretary](https://www.indexdata.org/united-states/office-of-the-secretary/)** (`177` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/office-of-the-secretary/) | [RSS Feed](https://www.indexdata.org/united-states/office-of-the-secretary/feed/)
 - **[Pipeline and Hazardous Materials Safety Administration](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/)** (`164` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/) | [RSS Feed](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/feed/)
-- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`163` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
+- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`164` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
 - **[Education Department](https://www.indexdata.org/united-states/education-department/)** (`135` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/education-department/) | [RSS Feed](https://www.indexdata.org/united-states/education-department/feed/)
 - **[Foreign Assets Control Office](https://www.indexdata.org/united-states/foreign-assets-control-office/)** (`132` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/foreign-assets-control-office/) | [RSS Feed](https://www.indexdata.org/united-states/foreign-assets-control-office/feed/)
 - **[Industry and Security Bureau](https://www.indexdata.org/united-states/industry-and-security-bureau/)** (`126` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/industry-and-security-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/industry-and-security-bureau/feed/)
@@ -283,7 +283,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,640)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,641)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -568,6 +568,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/united-sta
 - `[`US-CHRG-119shrg64456`]` **[S. Hrg. 119-514 - LEGISLATIVE HEARING TO RECEIVE TESTIMONY ON S. 2098, S. 1055 AND S. 699](https://www.indexdata.org/s-hrg-119-514-legislative-hearing-to-receive-testimony-on-s-2098-s-1055-and-s-699/)** — `2026-12-01` | `60 Pages`
 - `[`US-CHRG-119shrg64064`]` **[S. Hrg. 119-451 - IMPEACHMENT: HOLDING ROGUE JUDGES ACCOUNTABLE](https://www.indexdata.org/s-hrg-119-451-impeachment-holding-rogue-judges-accountable/)** — `2026-12-01` | `77 Pages`
 - `[`US-CHRG-119shrg62689`]` **[S. Hrg. 119-278 - BUILDING A 21ST CENTURY VA HEALTH CARE SYSTEM: ASSESSING EFFORTS TO RESTRUCTURE THE VETERANS HEALTH ADMINISTRATION](https://www.indexdata.org/s-hrg-119-278-building-a-21st-century-va-health-care-system-assessing-efforts-to-restructure-the-veterans-health-administration/)** — `2026-12-01` | `93 Pages`
+- `[`US-CDOC-119sdoc9`]` **[S. Doc. 119-9 - NATIONAL DEBATE TOPIC FOR HIGH SCHOOLS, 2026 - 2027](https://www.indexdata.org/s-doc-119-9-national-debate-topic-for-high-schools-2026-2027/)** — `2026-12-01` | `34 Pages`
 - `[`US-CDOC-119sdoc1`]` **[S. Doc. 119-1 - STANDING RULES, ORDERS LAWS, AND RESOLUTIONS AFFECTING THE BUSINESS &#91;TEXT NOT AVAILABLE, REFER TO PDF&#93;](https://www.indexdata.org/s-doc-119-1-standing-rules-orders-laws-and-resolutions-affecting-the-business-text-not-available-refer-to-pdf/)** — `2026-12-01` | `812 Pages`
 - `[`US-BILLS-119sres993is`]` **[S. Res. 993 (IS) - Amending the Standing Rules of the Senate to provide for special procedures relating to consideration of bipartisan bills.](https://www.indexdata.org/s-res-993-is-amending-the-standing-rules-of-the-senate-to-provide-for-special-procedures-relating-to-consideration-of-bipartisan-bills/)** — `2026-12-01` | `9 Pages`
 - `[`US-BILLS-119sres979pcs`]` **[S. Res. 979 (PCS) - Authorizing the en bloc consideration in Executive Session of certain nominations on the Executive Calendar.](https://www.indexdata.org/s-res-979-pcs-authorizing-the-en-bloc-consideration-in-executive-session-of-certain-nominations-on-the-executive-calendar/)** — `2026-12-01` | `20 Pages`
@@ -704,7 +705,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-depart
 - `[`US-DOE-OSTI-17427248`]` **[Integrated sub-element mesh-based R2S shutdown dose rate calculations in OpenMC](https://www.indexdata.org/integrated-sub-element-mesh-based-r2s-shutdown-dose-rate-calculations-in-openmc/)** — `2026-11-04` | `26 Pages`
 - `[`US-DOE-OSTI-17114851`]` **[A useful representation of TESS light curves](https://www.indexdata.org/a-useful-representation-of-tess-light-curves/)** — `2026-11-04` | `12 Pages`
 - `[`US-DOE-OSTI-17426775`]` **[High temperature X-ray sensing by 4H-SiC Schottky diodes](https://www.indexdata.org/high-temperature-x-ray-sensing-by-4h-sic-schottky-diodes/)** — `2026-11-02` | `6 Pages`
-- `[`US-DOE-OSTI-17426077`]` **[Nb3Sn superconducting radiofrequency cavity fabricated by sputter deposition from a stoichiometric target](https://www.indexdata.org/nb3sn-superconducting-radiofrequency-cavity-fabricated-by-sputter-deposition-from-a-stoichiometric-target/)** — `2026-11-02` | `43 Pages`
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)

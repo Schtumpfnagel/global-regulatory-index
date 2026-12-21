@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,640` across `267` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,641` across `267` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | **[Part 2 (Current)]** | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md) | [Part 12](united-states-part-12.md)  
-**Last Automated Sync:** `2026-12-21 17:00 UTC`
+**Last Automated Sync:** `2026-12-21 18:00 UTC`
 
 ---
 
@@ -28,7 +28,7 @@
 - **[Centers for Medicare & Medicaid Services](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/)** (`181` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/) | [RSS Feed](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/feed/)
 - **[Office of the Secretary](https://www.indexdata.org/united-states/office-of-the-secretary/)** (`177` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/office-of-the-secretary/) | [RSS Feed](https://www.indexdata.org/united-states/office-of-the-secretary/feed/)
 - **[Pipeline and Hazardous Materials Safety Administration](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/)** (`164` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/) | [RSS Feed](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/feed/)
-- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`163` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
+- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`164` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
 - **[Education Department](https://www.indexdata.org/united-states/education-department/)** (`135` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/education-department/) | [RSS Feed](https://www.indexdata.org/united-states/education-department/feed/)
 - **[Foreign Assets Control Office](https://www.indexdata.org/united-states/foreign-assets-control-office/)** (`132` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/foreign-assets-control-office/) | [RSS Feed](https://www.indexdata.org/united-states/foreign-assets-control-office/feed/)
 - **[Industry and Security Bureau](https://www.indexdata.org/united-states/industry-and-security-bureau/)** (`126` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/industry-and-security-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/industry-and-security-bureau/feed/)
@@ -283,7 +283,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 16,640)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 16,641)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -1440,6 +1440,28 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/national-o
 - `[`US-DOC-NOAA-77432`]` **[Evaluating spatial and temporal dynamics of cold- and warm-adapted fish in a changing Long Island Sound](https://www.indexdata.org/evaluating-spatial-and-temporal-dynamics-of-cold-and-warm-adapted-fish-in-a-changing-long-island-sound/)** — `2026-10-30` | `13 Pages`
 - `[`US-DOC-NOAA-77431`]` **[Evaluating species at risk in data‐limited fisheries: A productivity-susceptibility analysis for marine aquarium fish](https://www.indexdata.org/evaluating-species-at-risk-in-data%e2%80%90limited-fisheries-a-productivity-susceptibility-analysis-for-marine-aquarium-fish/)** — `2026-10-30` | `18 Pages`
 
+### [U.S. Department of Energy (DOE)](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-department-of-energy-doe/](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/feed/)
+
+- `[`US-DOE-OSTI-17426077`]` **[Nb3Sn superconducting radiofrequency cavity fabricated by sputter deposition from a stoichiometric target](https://www.indexdata.org/nb3sn-superconducting-radiofrequency-cavity-fabricated-by-sputter-deposition-from-a-stoichiometric-target/)** — `2026-11-02` | `43 Pages`
+- `[`US-DOE-OSTI-3704527`]` **[Calibration and performance of germanium high voltage detectors for SuperCDMS SNOLAB](https://www.indexdata.org/calibration-and-performance-of-germanium-high-voltage-detectors-for-supercdms-snolab/)** — `2026-11-01` | `13 Pages`
+- `[`US-DOE-OSTI-3633837`]` **[Ensemble Kalman filter for data assimilation coupled with low-resolution computations techniques applied in fluid dynamics](https://www.indexdata.org/ensemble-kalman-filter-for-data-assimilation-coupled-with-low-resolution-computations-techniques-applied-in-fluid-dynamics/)** — `2026-11-01` | `34 Pages`
+- `[`US-DOE-OSTI-3520936`]` **[Measuring success: A refined methodology for estimating long-term continuous improvement](https://www.indexdata.org/measuring-success-a-refined-methodology-for-estimating-long-term-continuous-improvement/)** — `2026-11-01` | `24 Pages`
+- `[`US-DOE-OSTI-3520480`]` **[High pressure effects on EBC systems in high temperature environments](https://www.indexdata.org/high-pressure-effects-on-ebc-systems-in-high-temperature-environments/)** — `2026-11-01` | `38 Pages`
+- `[`US-DOE-OSTI-3484879`]` **[Hurricane wind field representation shapes storm surge and building-scale flood hazard estimates](https://www.indexdata.org/hurricane-wind-field-representation-shapes-storm-surge-and-building-scale-flood-hazard-estimates/)** — `2026-11-01` | `17 Pages`
+- `[`US-DOE-OSTI-3484477`]` **[Conceptual design of highly-constrained splitters for the FFA@CEBAF energy upgrade study](https://www.indexdata.org/conceptual-design-of-highly-constrained-splitters-for-the-ffacebaf-energy-upgrade-study/)** — `2026-11-01` | `62 Pages`
+- `[`US-DOE-OSTI-3484463`]` **[Deciphering oxygen-induced surface segregation of Pt 3 V alloy using ambient pressure XPS](https://www.indexdata.org/deciphering-oxygen-induced-surface-segregation-of-pt-3-v-alloy-using-ambient-pressure-xps/)** — `2026-11-01` | `44 Pages`
+- `[`US-DOE-OSTI-3452356`]` **[Roadmap and benchmarking: Privacy in federated load forecasting](https://www.indexdata.org/roadmap-and-benchmarking-privacy-in-federated-load-forecasting/)** — `2026-11-01` | `15 Pages`
+- `[`US-DOE-OSTI-3452318`]` **[Examining experimental nitrogen-based emissions trends from ammonia/diesel and ammonia/hydrogen/diesel combustion](https://www.indexdata.org/examining-experimental-nitrogen-based-emissions-trends-from-ammonia-diesel-and-ammonia-hydrogen-diesel-combustion/)** — `2026-11-01` | `15 Pages`
+- `[`US-DOE-OSTI-17426815`]` **[IEnSF: Iterative Ensemble Score Filter for Reducing Error in Posterior Score Estimation in Nonlinear Data Assimilation](https://www.indexdata.org/iensf-iterative-ensemble-score-filter-for-reducing-error-in-posterior-score-estimation-in-nonlinear-data-assimilation/)** — `2026-11-01` | `38 Pages`
+- `[`US-DOE-OSTI-17425923`]` **[Synthesis of Random Multivariate Time Series with Exactly Prescribed Power Spectral Densities](https://www.indexdata.org/synthesis-of-random-multivariate-time-series-with-exactly-prescribed-power-spectral-densities/)** — `2026-11-01` | `10 Pages`
+- `[`US-DOE-OSTI-17423641`]` **[Effect of cations on van der Waals interactions between particles in aqueous alkali nitrate electrolytes](https://www.indexdata.org/effect-of-cations-on-van-der-waals-interactions-between-particles-in-aqueous-alkali-nitrate-electrolytes/)** — `2026-11-01` | `21 Pages`
+- `[`US-DOE-OSTI-17405345`]` **[Assessment of multi-stage telescopic control rods in a pebble bed reactor, Part I: Mechanical design, neutronic assessment, and economic analysis](https://www.indexdata.org/assessment-of-multi-stage-telescopic-control-rods-in-a-pebble-bed-reactor-part-i-mechanical-design-neutronic-assessment-and-economic-analysis/)** — `2026-11-01` | `42 Pages`
+- `[`US-DOE-OSTI-17197748`]` **[Investigation of wire arc additive manufacturing for the fabrication of composite autoclave molds](https://www.indexdata.org/investigation-of-wire-arc-additive-manufacturing-for-the-fabrication-of-composite-autoclave-molds/)** — `2026-11-01` | `15 Pages`
+- `[`US-DOE-OSTI-17197378`]` **[Enabling spatial analysis of living cell/electrode interfaces](https://www.indexdata.org/enabling-spatial-analysis-of-living-cell-electrode-interfaces/)** — `2026-11-01` | `11 Pages`
+- `[`US-DOE-OSTI-17136588`]` **[Investigation of the high-spin S2 states in photosystem II using Mn X-ray absorption spectroscopy with insights from XFEL crystallography](https://www.indexdata.org/investigation-of-the-high-spin-s2-states-in-photosystem-ii-using-mn-x-ray-absorption-spectroscopy-with-insights-from-xfel-crystallography/)** — `2026-11-01` | `13 Pages`
+- `[`US-DOE-OSTI-17132846`]` **[Unlocking durable and active non-oxidative dehydrogenation of light alkanes on protonic ceramic electrochemical cells](https://www.indexdata.org/unlocking-durable-and-active-non-oxidative-dehydrogenation-of-light-alkanes-on-protonic-ceramic-electrochemical-cells/)** — `2026-11-01` | `22 Pages`
+
 ### [Centers for Disease Control and Prevention (CDC)](https://www.indexdata.org/united-states/centers-for-disease-control-and-prevention-cdc/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/centers-for-disease-control-and-prevention-cdc/](https://www.indexdata.org/united-states/centers-for-disease-control-and-prevention-cdc/) | [RSS Feed](https://www.indexdata.org/united-states/centers-for-disease-control-and-prevention-cdc/feed/)
 
@@ -1460,27 +1482,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/centers-fo
 - `[`US-HHS-CDC-262662`]` **[Arboviral diseases, Powassan virus disease (Week 42) Weekly cases* of notifiable diseases, United States, U.S. Territories, and Non-U.S. Residents week ending October 24, 2026](https://www.indexdata.org/arboviral-diseases-powassan-virus-disease-week-42-weekly-cases-of-notifiable-diseases-united-states-u-s-territories-and-non-u-s-residents-week-ending-october-24-2026/)** — `2026-10-30` | `3 Pages`
 - `[`US-HHS-CDC-262661`]` **[Arboviral diseases, La Crosse virus disease (Week 42) Weekly cases* of notifiable diseases, United States, U.S. Territories, and Non-U.S. Residents week ending October 24, 2026](https://www.indexdata.org/arboviral-diseases-la-crosse-virus-disease-week-42-weekly-cases-of-notifiable-diseases-united-states-u-s-territories-and-non-u-s-residents-week-ending-october-24-2026/)** — `2026-10-30` | `3 Pages`
 - `[`US-HHS-CDC-262660`]` **[Arboviral diseases, Jamestown Canyon virus disease (Week 42) Weekly cases* of notifiable diseases, United States, U.S. Territories, and Non-U.S. Residents week ending October 24, 2026](https://www.indexdata.org/arboviral-diseases-jamestown-canyon-virus-disease-week-42-weekly-cases-of-notifiable-diseases-united-states-u-s-territories-and-non-u-s-residents-week-ending-october-24-2026/)** — `2026-10-30` | `3 Pages`
-
-### [U.S. Department of Energy (DOE)](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-department-of-energy-doe/](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/feed/)
-
-- `[`US-DOE-OSTI-3704527`]` **[Calibration and performance of germanium high voltage detectors for SuperCDMS SNOLAB](https://www.indexdata.org/calibration-and-performance-of-germanium-high-voltage-detectors-for-supercdms-snolab/)** — `2026-11-01` | `13 Pages`
-- `[`US-DOE-OSTI-3633837`]` **[Ensemble Kalman filter for data assimilation coupled with low-resolution computations techniques applied in fluid dynamics](https://www.indexdata.org/ensemble-kalman-filter-for-data-assimilation-coupled-with-low-resolution-computations-techniques-applied-in-fluid-dynamics/)** — `2026-11-01` | `34 Pages`
-- `[`US-DOE-OSTI-3520936`]` **[Measuring success: A refined methodology for estimating long-term continuous improvement](https://www.indexdata.org/measuring-success-a-refined-methodology-for-estimating-long-term-continuous-improvement/)** — `2026-11-01` | `24 Pages`
-- `[`US-DOE-OSTI-3520480`]` **[High pressure effects on EBC systems in high temperature environments](https://www.indexdata.org/high-pressure-effects-on-ebc-systems-in-high-temperature-environments/)** — `2026-11-01` | `38 Pages`
-- `[`US-DOE-OSTI-3484879`]` **[Hurricane wind field representation shapes storm surge and building-scale flood hazard estimates](https://www.indexdata.org/hurricane-wind-field-representation-shapes-storm-surge-and-building-scale-flood-hazard-estimates/)** — `2026-11-01` | `17 Pages`
-- `[`US-DOE-OSTI-3484477`]` **[Conceptual design of highly-constrained splitters for the FFA@CEBAF energy upgrade study](https://www.indexdata.org/conceptual-design-of-highly-constrained-splitters-for-the-ffacebaf-energy-upgrade-study/)** — `2026-11-01` | `62 Pages`
-- `[`US-DOE-OSTI-3484463`]` **[Deciphering oxygen-induced surface segregation of Pt 3 V alloy using ambient pressure XPS](https://www.indexdata.org/deciphering-oxygen-induced-surface-segregation-of-pt-3-v-alloy-using-ambient-pressure-xps/)** — `2026-11-01` | `44 Pages`
-- `[`US-DOE-OSTI-3452356`]` **[Roadmap and benchmarking: Privacy in federated load forecasting](https://www.indexdata.org/roadmap-and-benchmarking-privacy-in-federated-load-forecasting/)** — `2026-11-01` | `15 Pages`
-- `[`US-DOE-OSTI-3452318`]` **[Examining experimental nitrogen-based emissions trends from ammonia/diesel and ammonia/hydrogen/diesel combustion](https://www.indexdata.org/examining-experimental-nitrogen-based-emissions-trends-from-ammonia-diesel-and-ammonia-hydrogen-diesel-combustion/)** — `2026-11-01` | `15 Pages`
-- `[`US-DOE-OSTI-17426815`]` **[IEnSF: Iterative Ensemble Score Filter for Reducing Error in Posterior Score Estimation in Nonlinear Data Assimilation](https://www.indexdata.org/iensf-iterative-ensemble-score-filter-for-reducing-error-in-posterior-score-estimation-in-nonlinear-data-assimilation/)** — `2026-11-01` | `38 Pages`
-- `[`US-DOE-OSTI-17425923`]` **[Synthesis of Random Multivariate Time Series with Exactly Prescribed Power Spectral Densities](https://www.indexdata.org/synthesis-of-random-multivariate-time-series-with-exactly-prescribed-power-spectral-densities/)** — `2026-11-01` | `10 Pages`
-- `[`US-DOE-OSTI-17423641`]` **[Effect of cations on van der Waals interactions between particles in aqueous alkali nitrate electrolytes](https://www.indexdata.org/effect-of-cations-on-van-der-waals-interactions-between-particles-in-aqueous-alkali-nitrate-electrolytes/)** — `2026-11-01` | `21 Pages`
-- `[`US-DOE-OSTI-17405345`]` **[Assessment of multi-stage telescopic control rods in a pebble bed reactor, Part I: Mechanical design, neutronic assessment, and economic analysis](https://www.indexdata.org/assessment-of-multi-stage-telescopic-control-rods-in-a-pebble-bed-reactor-part-i-mechanical-design-neutronic-assessment-and-economic-analysis/)** — `2026-11-01` | `42 Pages`
-- `[`US-DOE-OSTI-17197748`]` **[Investigation of wire arc additive manufacturing for the fabrication of composite autoclave molds](https://www.indexdata.org/investigation-of-wire-arc-additive-manufacturing-for-the-fabrication-of-composite-autoclave-molds/)** — `2026-11-01` | `15 Pages`
-- `[`US-DOE-OSTI-17197378`]` **[Enabling spatial analysis of living cell/electrode interfaces](https://www.indexdata.org/enabling-spatial-analysis-of-living-cell-electrode-interfaces/)** — `2026-11-01` | `11 Pages`
-- `[`US-DOE-OSTI-17136588`]` **[Investigation of the high-spin S2 states in photosystem II using Mn X-ray absorption spectroscopy with insights from XFEL crystallography](https://www.indexdata.org/investigation-of-the-high-spin-s2-states-in-photosystem-ii-using-mn-x-ray-absorption-spectroscopy-with-insights-from-xfel-crystallography/)** — `2026-11-01` | `13 Pages`
-- `[`US-DOE-OSTI-17132846`]` **[Unlocking durable and active non-oxidative dehydrogenation of light alkanes on protonic ceramic electrochemical cells](https://www.indexdata.org/unlocking-durable-and-active-non-oxidative-dehydrogenation-of-light-alkanes-on-protonic-ceramic-electrochemical-cells/)** — `2026-11-01` | `22 Pages`
 
 ### [Homeland Security Department](https://www.indexdata.org/united-states/homeland-security-department/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/homeland-security-department/](https://www.indexdata.org/united-states/homeland-security-department/) | [RSS Feed](https://www.indexdata.org/united-states/homeland-security-department/feed/)
@@ -1931,13 +1932,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/animal-and
 - `[`2026-20630`]` **[Cut Flowers Regulations; Removal of Chrysanthemum White Rust-Related Provisions](https://www.indexdata.org/cut-flowers-regulations-removal-of-chrysanthemum-white-rust-related-provisions/)** — `2026-10-08` | `4 Pages`
 - `[`2026-19532`]` **[Amendments To Import Requirements for Highly Pathogenic Avian Influenza](https://www.indexdata.org/amendments-to-import-requirements-for-highly-pathogenic-avian-influenza/)** — `2026-09-24` | `4 Pages`
 
-### [Employment and Training Administration](https://www.indexdata.org/united-states/employment-and-training-administration/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/employment-and-training-administration/](https://www.indexdata.org/united-states/employment-and-training-administration/) | [RSS Feed](https://www.indexdata.org/united-states/employment-and-training-administration/feed/)
-
-- `[`2026-18978`]` **[Federal-State Unemployment Compensation (UC) Program; Data Availability](https://www.indexdata.org/federal-state-unemployment-compensation-uc-program-data-availability/)** — `2026-09-16` | `18 Pages`
-- `[`2026-17726`]` **[Rescission of Coordinated Enforcement Regulations](https://www.indexdata.org/rescission-of-coordinated-enforcement-regulations/)** — `2026-08-31` | `5 Pages`
-- `[`2026-16982`]` **[Wagner-Peyser Act Employment Service Staffing](https://www.indexdata.org/wagner-peyser-act-employment-service-staffing/)** — `2026-08-20` | `29 Pages`
-
 ### [Federal Deposit Insurance Corporation](https://www.indexdata.org/united-states/federal-deposit-insurance-corporation/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-deposit-insurance-corporation/](https://www.indexdata.org/united-states/federal-deposit-insurance-corporation/) | [RSS Feed](https://www.indexdata.org/united-states/federal-deposit-insurance-corporation/feed/)
 
@@ -1978,6 +1972,12 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/commerce-d
 
 - `[`2026-21764`]` **[Streamlining the Regulations Governing Testimony by Employees and the Production of Documents in Legal Proceedings; Correction](https://www.indexdata.org/streamlining-the-regulations-governing-testimony-by-employees-and-the-production-of-documents-in-legal-proceedings-correction/)** — `2026-10-24` | `2 Pages`
 - `[`2026-21272`]` **[Streamlining the Regulations Governing Testimony by Employees and the Production of Documents in Legal Proceedings](https://www.indexdata.org/streamlining-the-regulations-governing-testimony-by-employees-and-the-production-of-documents-in-legal-proceedings/)** — `2026-10-19` | `4 Pages`
+
+### [Employment and Training Administration](https://www.indexdata.org/united-states/employment-and-training-administration/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/employment-and-training-administration/](https://www.indexdata.org/united-states/employment-and-training-administration/) | [RSS Feed](https://www.indexdata.org/united-states/employment-and-training-administration/feed/)
+
+- `[`2026-18978`]` **[Federal-State Unemployment Compensation (UC) Program; Data Availability](https://www.indexdata.org/federal-state-unemployment-compensation-uc-program-data-availability/)** — `2026-09-16` | `18 Pages`
+- `[`2026-17726`]` **[Rescission of Coordinated Enforcement Regulations](https://www.indexdata.org/rescission-of-coordinated-enforcement-regulations/)** — `2026-08-31` | `5 Pages`
 
 ### [Executive Office for Immigration Review](https://www.indexdata.org/united-states/executive-office-for-immigration-review/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/executive-office-for-immigration-review/](https://www.indexdata.org/united-states/executive-office-for-immigration-review/) | [RSS Feed](https://www.indexdata.org/united-states/executive-office-for-immigration-review/feed/)
