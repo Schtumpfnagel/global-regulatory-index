@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,147` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,148` across `171` issuing authorities  
 **Catalog Volumes:** [Part 1](united-nations.md) | **[Part 2 (Current)]** | [Part 3](united-nations-part-3.md) | [Part 4](united-nations-part-4.md) | [Part 5](united-nations-part-5.md)  
-**Last Automated Sync:** `2026-12-21 15:09 UTC`
+**Last Automated Sync:** `2026-12-21 16:02 UTC`
 
 ---
 
@@ -24,7 +24,7 @@
 - **[UN High Commissioner for Refugees (UNHCR)](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/)** (`231` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/) | [RSS Feed](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/feed/) | [Wikidata `Q132551`](https://www.wikidata.org/wiki/Q132551)
 - **[United Nations Secretariat](https://www.indexdata.org/united-nations/united-nations-secretariat/)** (`197` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/united-nations-secretariat/) | [RSS Feed](https://www.indexdata.org/united-nations/united-nations-secretariat/feed/)
 - **[UN Economic and Social Council (ECOSOC)](https://www.indexdata.org/united-nations/un-economic-and-social-council-ecosoc/)** (`100` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-economic-and-social-council-ecosoc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-economic-and-social-council-ecosoc/feed/)
-- **[UN Trade and Development (UNCTAD)](https://www.indexdata.org/united-nations/un-trade-and-development-unctad/)** (`96` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-trade-and-development-unctad/) | [RSS Feed](https://www.indexdata.org/united-nations/un-trade-and-development-unctad/feed/) | [Wikidata `Q182000`](https://www.wikidata.org/wiki/Q182000)
+- **[UN Trade and Development (UNCTAD)](https://www.indexdata.org/united-nations/un-trade-and-development-unctad/)** (`97` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-trade-and-development-unctad/) | [RSS Feed](https://www.indexdata.org/united-nations/un-trade-and-development-unctad/feed/) | [Wikidata `Q182000`](https://www.wikidata.org/wiki/Q182000)
 - **[Programmes and Funds](https://www.indexdata.org/united-nations/programmes-and-funds/)** (`83` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/programmes-and-funds/) | [RSS Feed](https://www.indexdata.org/united-nations/programmes-and-funds/feed/)
 - **[Secretariat](https://www.indexdata.org/united-nations/secretariat/)** (`68` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/secretariat/) | [RSS Feed](https://www.indexdata.org/united-nations/secretariat/feed/)
 - **[United Nations General Assembly](https://www.indexdata.org/united-nations/united-nations-general-assembly/)** (`44` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/united-nations-general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/united-nations-general-assembly/feed/)
@@ -187,11 +187,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 7,147)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 7,148)
 
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 
+- `[`UN-A-HRC-RES-62-3`]` **[Situation of human rights of Rohingya Muslims and other minorities in Myanmar — resolution](https://www.indexdata.org/a-hrc-res-62-3-situation-of-human-rights-of-rohingya-muslims-and-other-minorities-in-myanmar-resolution/)** — `2026-07-08` | `16 Pages`
 - `[`UN-A-HRC-RES-62-28`]` **[Extreme poverty and human rights — resolution](https://www.indexdata.org/a-hrc-res-62-28-extreme-poverty-and-human-rights-resolution/)** — `2026-07-08` | `3 Pages`
 - `[`UN-A-HRC-RES-62-27`]` **[Twentieth anniversary of the Human Rights Council — resolution](https://www.indexdata.org/a-hrc-res-62-27-twentieth-anniversary-of-the-human-rights-council-resolution/)** — `2026-07-08` | `4 Pages`
 - `[`UN-A-HRC-RES-62-26`]` **[Technical assistance and capacity-building for South Sudan — resolution](https://www.indexdata.org/a-hrc-res-62-26-technical-assistance-and-capacity-building-for-south-sudan-resolution/)** — `2026-07-08` | `4 Pages`
@@ -1013,7 +1014,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/human-rig
 - `[`UN-CCPR-C-145-D-3702-2020`]` **[Decision adopted by the Committee under the Optional Protocol, concerning communication No. 3702/2020 — Human Rights Committee](https://www.indexdata.org/ccpr-c-145-d-3702-2020-decision-adopted-by-the-committee-under-the-optional-protocol-concerning-communication-no-3702-2020-human-rights-committee/)** — `2026-04-27` | `10 Pages`
 - `[`UN-CCPR-C-145-D-3718-2020`]` **[Decision adopted by the Committee under the Optional Protocol, concerning communication No. 3718/2020 — Human Rights Committee](https://www.indexdata.org/ccpr-c-145-d-3718-2020-decision-adopted-by-the-committee-under-the-optional-protocol-concerning-communication-no-3718-2020-human-rights-committee/)** — `2026-04-24` | `9 Pages`
 - `[`UN-CCPR-C-145-D-3708-2020`]` **[Decision adopted by the Committee under the Optional Protocol, concerning communication No. 3708/2020 — Human Rights Committee](https://www.indexdata.org/ccpr-c-145-d-3708-2020-decision-adopted-by-the-committee-under-the-optional-protocol-concerning-communication-no-3708-2020-human-rights-committee/)** — `2026-04-24` | `8 Pages`
-- `[`UN-CCPR-C-145-D-3250-2018`]` **[Views adopted by the Committee under the Optional Protocol, concerning Communication No. 3250/2018 — Human Rights Committee](https://www.indexdata.org/ccpr-c-145-d-3250-2018-views-adopted-by-the-committee-under-the-optional-protocol-concerning-communication-no-3250-2018-human-rights-committee/)** — `2026-04-24` | `20 Pages`
 
 ### [Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/economic-and-social-council/](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)

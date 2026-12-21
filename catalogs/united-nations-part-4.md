@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,147` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,148` across `171` issuing authorities  
 **Catalog Volumes:** [Part 1](united-nations.md) | [Part 2](united-nations-part-2.md) | [Part 3](united-nations-part-3.md) | **[Part 4 (Current)]** | [Part 5](united-nations-part-5.md)  
-**Last Automated Sync:** `2026-12-21 15:09 UTC`
+**Last Automated Sync:** `2026-12-21 16:02 UTC`
 
 ---
 
@@ -24,7 +24,7 @@
 - **[UN High Commissioner for Refugees (UNHCR)](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/)** (`231` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/) | [RSS Feed](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/feed/) | [Wikidata `Q132551`](https://www.wikidata.org/wiki/Q132551)
 - **[United Nations Secretariat](https://www.indexdata.org/united-nations/united-nations-secretariat/)** (`197` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/united-nations-secretariat/) | [RSS Feed](https://www.indexdata.org/united-nations/united-nations-secretariat/feed/)
 - **[UN Economic and Social Council (ECOSOC)](https://www.indexdata.org/united-nations/un-economic-and-social-council-ecosoc/)** (`100` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-economic-and-social-council-ecosoc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-economic-and-social-council-ecosoc/feed/)
-- **[UN Trade and Development (UNCTAD)](https://www.indexdata.org/united-nations/un-trade-and-development-unctad/)** (`96` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-trade-and-development-unctad/) | [RSS Feed](https://www.indexdata.org/united-nations/un-trade-and-development-unctad/feed/) | [Wikidata `Q182000`](https://www.wikidata.org/wiki/Q182000)
+- **[UN Trade and Development (UNCTAD)](https://www.indexdata.org/united-nations/un-trade-and-development-unctad/)** (`97` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-trade-and-development-unctad/) | [RSS Feed](https://www.indexdata.org/united-nations/un-trade-and-development-unctad/feed/) | [Wikidata `Q182000`](https://www.wikidata.org/wiki/Q182000)
 - **[Programmes and Funds](https://www.indexdata.org/united-nations/programmes-and-funds/)** (`83` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/programmes-and-funds/) | [RSS Feed](https://www.indexdata.org/united-nations/programmes-and-funds/feed/)
 - **[Secretariat](https://www.indexdata.org/united-nations/secretariat/)** (`68` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/secretariat/) | [RSS Feed](https://www.indexdata.org/united-nations/secretariat/feed/)
 - **[United Nations General Assembly](https://www.indexdata.org/united-nations/united-nations-general-assembly/)** (`44` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/united-nations-general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/united-nations-general-assembly/feed/)
@@ -187,11 +187,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 4,501–6,000 of 7,147)
+## Indexed Statutory & Regulatory Dossiers (Records 4,501–6,000 of 7,148)
 
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 
+- `[`UN-A-HRC-WG.6-52-SLE-3`]` **[Summary of stakeholders' submissions on Sierra Leone — &#91;Universal Periodic Review&#93; : report of the Office of the United Nations High Commissioner for Human Rights](https://www.indexdata.org/a-hrc-wg-6-52-sle-3-summary-of-stakeholders-submissions-on-sierra-leone-universal-periodic-review-report-of-the-office-of-the-united-nations-high-commissioner-for-human-rights/)** — `2026-01-26` | `13 Pages`
 - `[`UN-A-HRC-WG.6-52-NAM-3`]` **[Summary of stakeholders' submissions on Namibia — &#91;Universal Periodic Review&#93; : report of the Office of the United Nations High Commissioner for Human Rights](https://www.indexdata.org/a-hrc-wg-6-52-nam-3-summary-of-stakeholders-submissions-on-namibia-universal-periodic-review-report-of-the-office-of-the-united-nations-high-commissioner-for-human-rights/)** — `2026-01-26` | `11 Pages`
 - `[`UN-A-HRC-WG.6-52-EST-2`]` **[Estonia — compilation of information : &#91;Universal Periodic Review&#93;](https://www.indexdata.org/a-hrc-wg-6-52-est-2-estonia-compilation-of-information-universal-periodic-review/)** — `2026-01-26` | `13 Pages`
 - `[`UN-A-AC.109-2026-14`]` **[Tokelau — working paper](https://www.indexdata.org/a-ac-109-2026-14-tokelau-working-paper/)** — `2026-01-26` | `13 Pages`
@@ -897,7 +898,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-genera
 - `[`UN-A-RES-79-254`]` **[Administration of justice at the United Nations](https://www.indexdata.org/a-res-79-254-administration-of-justice-at-the-united-nations/)** — `2024-12-31` | `5 Pages`
 - `[`UN-A-RES-79-253`]` **[United Nations pension system](https://www.indexdata.org/a-res-79-253-united-nations-pension-system/)** — `2024-12-31` | `5 Pages`
 - `[`UN-A-RES-79-252-A-B`]` **[United Nations common system](https://www.indexdata.org/a-res-79-252-a-b-united-nations-common-system/)** — `2024-12-31` | `4 Pages`
-- `[`UN-A-RES-79-251`]` **[Report on the activities of the Ethics Office](https://www.indexdata.org/a-res-79-251-report-on-the-activities-of-the-ethics-office/)** — `2024-12-31` | `2 Pages`
 
 ### [UN Security Council (UNSC)](https://www.indexdata.org/united-nations/un-security-council-unsc/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-security-council-unsc/](https://www.indexdata.org/united-nations/un-security-council-unsc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-security-council-unsc/feed/)

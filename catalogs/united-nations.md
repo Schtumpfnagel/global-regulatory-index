@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,147` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,148` across `171` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-nations-part-2.md) | [Part 3](united-nations-part-3.md) | [Part 4](united-nations-part-4.md) | [Part 5](united-nations-part-5.md)  
-**Last Automated Sync:** `2026-12-21 15:09 UTC`
+**Last Automated Sync:** `2026-12-21 16:02 UTC`
 
 ---
 
@@ -24,7 +24,7 @@
 - **[UN High Commissioner for Refugees (UNHCR)](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/)** (`231` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/) | [RSS Feed](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/feed/) | [Wikidata `Q132551`](https://www.wikidata.org/wiki/Q132551)
 - **[United Nations Secretariat](https://www.indexdata.org/united-nations/united-nations-secretariat/)** (`197` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/united-nations-secretariat/) | [RSS Feed](https://www.indexdata.org/united-nations/united-nations-secretariat/feed/)
 - **[UN Economic and Social Council (ECOSOC)](https://www.indexdata.org/united-nations/un-economic-and-social-council-ecosoc/)** (`100` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-economic-and-social-council-ecosoc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-economic-and-social-council-ecosoc/feed/)
-- **[UN Trade and Development (UNCTAD)](https://www.indexdata.org/united-nations/un-trade-and-development-unctad/)** (`96` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-trade-and-development-unctad/) | [RSS Feed](https://www.indexdata.org/united-nations/un-trade-and-development-unctad/feed/) | [Wikidata `Q182000`](https://www.wikidata.org/wiki/Q182000)
+- **[UN Trade and Development (UNCTAD)](https://www.indexdata.org/united-nations/un-trade-and-development-unctad/)** (`97` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-trade-and-development-unctad/) | [RSS Feed](https://www.indexdata.org/united-nations/un-trade-and-development-unctad/feed/) | [Wikidata `Q182000`](https://www.wikidata.org/wiki/Q182000)
 - **[Programmes and Funds](https://www.indexdata.org/united-nations/programmes-and-funds/)** (`83` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/programmes-and-funds/) | [RSS Feed](https://www.indexdata.org/united-nations/programmes-and-funds/feed/)
 - **[Secretariat](https://www.indexdata.org/united-nations/secretariat/)** (`68` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/secretariat/) | [RSS Feed](https://www.indexdata.org/united-nations/secretariat/feed/)
 - **[United Nations General Assembly](https://www.indexdata.org/united-nations/united-nations-general-assembly/)** (`44` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/united-nations-general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/united-nations-general-assembly/feed/)
@@ -187,7 +187,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 7,147)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 7,148)
 
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
@@ -1124,7 +1124,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-a
 - `[`UN-A-HRC-RES-62-6`]` **[Enhancement of international cooperation in the field of human rights — resolution](https://www.indexdata.org/a-hrc-res-62-6-enhancement-of-international-cooperation-in-the-field-of-human-rights-resolution/)** — `2026-07-08` | `7 Pages`
 - `[`UN-A-HRC-RES-62-5`]` **[Business and human rights — resolution](https://www.indexdata.org/a-hrc-res-62-5-business-and-human-rights-resolution/)** — `2026-07-08` | `2 Pages`
 - `[`UN-A-HRC-RES-62-4`]` **[Human rights implications of the obstruction and denial of humanitarian access and threats to the safety of humanitarian personnel in armed conflict — resolution](https://www.indexdata.org/a-hrc-res-62-4-human-rights-implications-of-the-obstruction-and-denial-of-humanitarian-access-and-threats-to-the-safety-of-humanitarian-personnel-in-armed-conflict-resolution/)** — `2026-07-08` | `3 Pages`
-- `[`UN-A-HRC-RES-62-3`]` **[Situation of human rights of Rohingya Muslims and other minorities in Myanmar — resolution](https://www.indexdata.org/a-hrc-res-62-3-situation-of-human-rights-of-rohingya-muslims-and-other-minorities-in-myanmar-resolution/)** — `2026-07-08` | `16 Pages`
 
 ### [Security Council](https://www.indexdata.org/united-nations/security-council/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/security-council/](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
@@ -1723,6 +1722,14 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/programme
 - `[`UN-DP-2027-2`]` **[Decisions adopted by the Executive Board in 2026 — Executive Board of the United Nations Development Programme, the United Nations Population Fund and the United Nations Office for Project Services](https://www.indexdata.org/dp-2027-2-decisions-adopted-by-the-executive-board-in-2026-executive-board-of-the-united-nations-development-programme-the-united-nations-population-fund-and-the-united-nations-office-for/)** — `2026-09-14` | `32 Pages`
 - `[`UN-DP-2026-24`]` **[Report of the annual session 2026 (8 to 12 June 2026, New York) — Executive Board of the United Nations Development Programme, the United Nations Population Fund and the United Nations Office for Project Services](https://www.indexdata.org/dp-2026-24-report-of-the-annual-session-2026-8-to-12-june-2026-new-york-executive-board-of-the-united-nations-development-programme-the-united-nations-population-fund-and-the-united-na/)** — `2026-07-09` | `16 Pages`
 
+### [UN Trade and Development (UNCTAD)](https://www.indexdata.org/united-nations/un-trade-and-development-unctad/)
+Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-trade-and-development-unctad/](https://www.indexdata.org/united-nations/un-trade-and-development-unctad/) | [RSS Feed](https://www.indexdata.org/united-nations/un-trade-and-development-unctad/feed/)
+
+- `[`UNCTAD-TFT-MEDIA-4689`]` **[SITS 2026 Report](https://www.indexdata.org/sits-2026-report/)** — `2026-12-01` | `26 Pages`
+- `[`UNCTAD-TFT-MEDIA-4459`]` **[Digital Identity for Trade and Development_ TrainForTrade case studies in South-East Asia – dtlkdb2020d1_en](https://www.indexdata.org/digital-identity-for-trade-and-development_-trainfortrade-case-studies-in-south-east-asia-dtlkdb2020d1_en/)** — `2026-11-01` | `51 Pages`
+- `[`UNCTAD-TFT-MEDIA-3846`]` **[1.1 Course Description SITS 2026](https://www.indexdata.org/1-1-course-description-sits-2026/)** — `2026-10-01` | `2 Pages`
+- `[`UNCTAD-TFT-MEDIA-3842`]` **[3.1 SITS E-learning_Registration Instruction](https://www.indexdata.org/3-1-sits-e-learning_registration-instruction/)** — `2026-10-01` | `5 Pages`
+
 ### [United Nations Office for Disarmament Affairs](https://www.indexdata.org/united-nations/united-nations-office-for-disarmament-affairs/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/united-nations-office-for-disarmament-affairs/](https://www.indexdata.org/united-nations/united-nations-office-for-disarmament-affairs/) | [RSS Feed](https://www.indexdata.org/united-nations/united-nations-office-for-disarmament-affairs/feed/)
 
@@ -1730,13 +1737,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/united-na
 - `[`UN-TPNW-2026-INF-2`]` **[Information for participation by non-governmental organizations — Review Conference of the Parties to the Treaty on the Prohibition of Nuclear Weapons, New York, 30 November–4 December 2026](https://www.indexdata.org/tpnw-2026-inf-2-information-for-participation-by-non-governmental-organizations-review-conference-of-the-parties-to-the-treaty-on-the-prohibition-of-nuclear-weapons-new-york-30-november/)** — `2026-07-23` | `6 Pages`
 - `[`UN-TPNW-2026-INF-1`]` **[Information for States parties, observer States and intergovernmental organizations — Review Conference of the Parties to the Treaty on the Prohibition of Nuclear Weapons, New York, 30 November–4 December 2026](https://www.indexdata.org/tpnw-2026-inf-1-information-for-states-parties-observer-states-and-intergovernmental-organizations-review-conference-of-the-parties-to-the-treaty-on-the-prohibition-of-nuclear-weapons-ne/)** — `2026-07-23` | `9 Pages`
 - `[`UN-CCW-CONF.VII-PC-2`]` **[Provisional annotated programme of work of the Preparatory Committee — 7th Review Conference of the High Contracting Parties to the Convention on Prohibitions or Restrictions on the Use of Certain Conventional Weapons which May be Deemed to be Excessively Injurious or to Have Indiscriminate Effects, Preparatory Committee, Geneva, 7-9 September 2026](https://www.indexdata.org/ccw-conf-vii-pc-2-provisional-annotated-programme-of-work-of-the-preparatory-committee-7th-review-conference-of-the-high-contracting-parties-to-the-convention-on-prohibitions-or-restrictio/)** — `2026-07-10` | `2 Pages`
-
-### [UN Trade and Development (UNCTAD)](https://www.indexdata.org/united-nations/un-trade-and-development-unctad/)
-Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-trade-and-development-unctad/](https://www.indexdata.org/united-nations/un-trade-and-development-unctad/) | [RSS Feed](https://www.indexdata.org/united-nations/un-trade-and-development-unctad/feed/)
-
-- `[`UNCTAD-TFT-MEDIA-4459`]` **[Digital Identity for Trade and Development_ TrainForTrade case studies in South-East Asia – dtlkdb2020d1_en](https://www.indexdata.org/digital-identity-for-trade-and-development_-trainfortrade-case-studies-in-south-east-asia-dtlkdb2020d1_en/)** — `2026-11-01` | `51 Pages`
-- `[`UNCTAD-TFT-MEDIA-3846`]` **[1.1 Course Description SITS 2026](https://www.indexdata.org/1-1-course-description-sits-2026/)** — `2026-10-01` | `2 Pages`
-- `[`UNCTAD-TFT-MEDIA-3842`]` **[3.1 SITS E-learning_Registration Instruction](https://www.indexdata.org/3-1-sits-e-learning_registration-instruction/)** — `2026-10-01` | `5 Pages`
 
 ### [Review Conference of the Parties to the Treaty on the Prohibition of Nuclear Weapons](https://www.indexdata.org/united-nations/review-conference-of-the-parties-to-the-treaty-on-the-prohibition-of-nuclear-weapons/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/review-conference-of-the-parties-to-the-treaty-on-the-prohibition-of-nuclear-weapons/](https://www.indexdata.org/united-nations/review-conference-of-the-parties-to-the-treaty-on-the-prohibition-of-nuclear-weapons/) | [RSS Feed](https://www.indexdata.org/united-nations/review-conference-of-the-parties-to-the-treaty-on-the-prohibition-of-nuclear-weapons/feed/)

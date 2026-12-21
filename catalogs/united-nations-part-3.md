@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,147` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,148` across `171` issuing authorities  
 **Catalog Volumes:** [Part 1](united-nations.md) | [Part 2](united-nations-part-2.md) | **[Part 3 (Current)]** | [Part 4](united-nations-part-4.md) | [Part 5](united-nations-part-5.md)  
-**Last Automated Sync:** `2026-12-21 15:09 UTC`
+**Last Automated Sync:** `2026-12-21 16:02 UTC`
 
 ---
 
@@ -24,7 +24,7 @@
 - **[UN High Commissioner for Refugees (UNHCR)](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/)** (`231` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/) | [RSS Feed](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/feed/) | [Wikidata `Q132551`](https://www.wikidata.org/wiki/Q132551)
 - **[United Nations Secretariat](https://www.indexdata.org/united-nations/united-nations-secretariat/)** (`197` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/united-nations-secretariat/) | [RSS Feed](https://www.indexdata.org/united-nations/united-nations-secretariat/feed/)
 - **[UN Economic and Social Council (ECOSOC)](https://www.indexdata.org/united-nations/un-economic-and-social-council-ecosoc/)** (`100` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-economic-and-social-council-ecosoc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-economic-and-social-council-ecosoc/feed/)
-- **[UN Trade and Development (UNCTAD)](https://www.indexdata.org/united-nations/un-trade-and-development-unctad/)** (`96` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-trade-and-development-unctad/) | [RSS Feed](https://www.indexdata.org/united-nations/un-trade-and-development-unctad/feed/) | [Wikidata `Q182000`](https://www.wikidata.org/wiki/Q182000)
+- **[UN Trade and Development (UNCTAD)](https://www.indexdata.org/united-nations/un-trade-and-development-unctad/)** (`97` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-trade-and-development-unctad/) | [RSS Feed](https://www.indexdata.org/united-nations/un-trade-and-development-unctad/feed/) | [Wikidata `Q182000`](https://www.wikidata.org/wiki/Q182000)
 - **[Programmes and Funds](https://www.indexdata.org/united-nations/programmes-and-funds/)** (`83` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/programmes-and-funds/) | [RSS Feed](https://www.indexdata.org/united-nations/programmes-and-funds/feed/)
 - **[Secretariat](https://www.indexdata.org/united-nations/secretariat/)** (`68` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/secretariat/) | [RSS Feed](https://www.indexdata.org/united-nations/secretariat/feed/)
 - **[United Nations General Assembly](https://www.indexdata.org/united-nations/united-nations-general-assembly/)** (`44` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/united-nations-general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/united-nations-general-assembly/feed/)
@@ -187,7 +187,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 7,147)
+## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 7,148)
 
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
@@ -1074,7 +1074,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-a
 - `[`UN-A-HRC-RES-S-39-1`]` **[The situation of human rights in the Islamic Republic of Iran, especially in the context of the repression of nationwide protests starting on 28 December 2025 — resolution](https://www.indexdata.org/a-hrc-res-s-39-1-the-situation-of-human-rights-in-the-islamic-republic-of-iran-especially-in-the-context-of-the-repression-of-nationwide-protests-starting-on-28-december-2025-resolution/)** — `2026-01-27` | `4 Pages`
 - `[`UN-A-HRC-61-20`]` **[Situation of human rights in Colombia — report of the United Nations High Commissioner for Human Rights](https://www.indexdata.org/a-hrc-61-20-situation-of-human-rights-in-colombia-report-of-the-united-nations-high-commissioner-for-human-rights/)** — `2026-01-27` | `15 Pages`
 - `[`UN-A-80-605`]` **[Budget performance for the period from 1 July 2024 to 30 June 2025 and budget for the period from 1 July 2026 to 30 June 2027 for the United Nations Logistics Base — report of the Secretary-General](https://www.indexdata.org/a-80-605-budget-performance-for-the-period-from-1-july-2024-to-30-june-2025-and-budget-for-the-period-from-1-july-2026-to-30-june-2027-for-the-united-nations-logistics-base-report-of-the-s/)** — `2026-01-27` | `71 Pages`
-- `[`UN-A-HRC-WG.6-52-SLE-3`]` **[Summary of stakeholders' submissions on Sierra Leone — &#91;Universal Periodic Review&#93; : report of the Office of the United Nations High Commissioner for Human Rights](https://www.indexdata.org/a-hrc-wg-6-52-sle-3-summary-of-stakeholders-submissions-on-sierra-leone-universal-periodic-review-report-of-the-office-of-the-united-nations-high-commissioner-for-human-rights/)** — `2026-01-26` | `13 Pages`
 
 ### [Security Council](https://www.indexdata.org/united-nations/security-council/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/security-council/](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
@@ -1261,6 +1260,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/security-
 ### [Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/human-rights-bodies/](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
 
+- `[`UN-CCPR-C-145-D-3250-2018`]` **[Views adopted by the Committee under the Optional Protocol, concerning Communication No. 3250/2018 — Human Rights Committee](https://www.indexdata.org/ccpr-c-145-d-3250-2018-views-adopted-by-the-committee-under-the-optional-protocol-concerning-communication-no-3250-2018-human-rights-committee/)** — `2026-04-24` | `20 Pages`
 - `[`UN-CAT-C-SR.2236`]` **[Summary record (partial) of the 2236th meeting, held at the Palais Wilson, Geneva, on Monday, 13 April 2026 — Committee against Torture, 84th session](https://www.indexdata.org/cat-c-sr-2236-summary-record-partial-of-the-2236th-meeting-held-at-the-palais-wilson-geneva-on-monday-13-april-2026-committee-against-torture-84th-session/)** — `2026-04-24` | `3 Pages`
 - `[`UN-CED-C-SR.575`]` **[Summary record (partial) of the 575th meeting, held at the Palais Wilson, Geneva, on Thursday, 19 March 2026 — Committee on Enforced Disappearances, 30th session](https://www.indexdata.org/ced-c-sr-575-summary-record-partial-of-the-575th-meeting-held-at-the-palais-wilson-geneva-on-thursday-19-march-2026-committee-on-enforced-disappearances-30th-session/)** — `2026-04-23` | `3 Pages`
 - `[`UN-CED-C-SR.558`]` **[Summary record (partial) of the 558th meeting, held at the Palais Wilson, Geneva, on Monday, 9 March 2026 — Committee on Enforced Disappearances, 30th session](https://www.indexdata.org/ced-c-sr-558-summary-record-partial-of-the-558th-meeting-held-at-the-palais-wilson-geneva-on-monday-9-march-2026-committee-on-enforced-disappearances-30th-session/)** — `2026-04-23` | `5 Pages`
