@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,628` across `267` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,630` across `267` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md) | **[Part 12 (Current)]**  
-**Last Automated Sync:** `2026-12-20 23:09 UTC`
+**Last Automated Sync:** `2026-12-21 00:05 UTC`
 
 ---
 
@@ -28,7 +28,7 @@
 - **[Centers for Medicare & Medicaid Services](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/)** (`181` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/) | [RSS Feed](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/feed/)
 - **[Office of the Secretary](https://www.indexdata.org/united-states/office-of-the-secretary/)** (`177` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/office-of-the-secretary/) | [RSS Feed](https://www.indexdata.org/united-states/office-of-the-secretary/feed/)
 - **[Pipeline and Hazardous Materials Safety Administration](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/)** (`164` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/) | [RSS Feed](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/feed/)
-- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`160` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
+- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`162` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
 - **[Education Department](https://www.indexdata.org/united-states/education-department/)** (`135` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/education-department/) | [RSS Feed](https://www.indexdata.org/united-states/education-department/feed/)
 - **[Foreign Assets Control Office](https://www.indexdata.org/united-states/foreign-assets-control-office/)** (`132` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/foreign-assets-control-office/) | [RSS Feed](https://www.indexdata.org/united-states/foreign-assets-control-office/feed/)
 - **[Industry and Security Bureau](https://www.indexdata.org/united-states/industry-and-security-bureau/)** (`126` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/industry-and-security-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/industry-and-security-bureau/feed/)
@@ -283,7 +283,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 16,501–16,628 of 16,628)
+## Indexed Statutory & Regulatory Dossiers (Records 16,501–16,630 of 16,630)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
@@ -318,6 +318,25 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-av
 - `[`2023-11064`]` **[Airworthiness Directives; The Boeing Company Airplanes](https://www.indexdata.org/airworthiness-directives-the-boeing-company-airplanes-304/)** — `2023-05-25` | `5 Pages`
 - `[`2023-10987`]` **[Special Conditions: B/E Aerospace Ltd., MHI RJ Aviation ULC Model CL-600-2B19 Airplane; Installation of a Therapeutic Oxygen System for Medical Use](https://www.indexdata.org/special-conditions-b-e-aerospace-ltd-mhi-rj-aviation-ulc-model-cl-600-2b19-airplane-installation-of-a-therapeutic-oxygen-system-for-medical-use/)** — `2023-05-24` | `3 Pages`
 
+### [Coast Guard](https://www.indexdata.org/united-states/coast-guard/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guard/](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
+
+- `[`2023-11654`]` **[Special Local Regulation; Henderson Bay, Henderson Bay, NY](https://www.indexdata.org/special-local-regulation-henderson-bay-henderson-bay-ny/)** — `2023-06-06` | `5 Pages`
+- `[`2023-11879`]` **[Safety Zone; Annual Events in the Captain of the Port Buffalo Zone](https://www.indexdata.org/safety-zone-annual-events-in-the-captain-of-the-port-buffalo-zone/)** — `2023-06-05` | `2 Pages`
+- `[`2023-11848`]` **[Safety Zone; Kanawha River, Charleston, WV](https://www.indexdata.org/safety-zone-kanawha-river-charleston-wv-3/)** — `2023-06-05` | `3 Pages`
+- `[`2023-11824`]` **[Drawbridge Operation Regulation; Chicago River, Chicago, IL](https://www.indexdata.org/drawbridge-operation-regulation-chicago-river-chicago-il/)** — `2023-06-02` | `3 Pages`
+- `[`2023-11800`]` **[Safety Zone; San Francisco Giants Drone Display; San Francisco Bay, San Francisco, CA](https://www.indexdata.org/safety-zone-san-francisco-giants-drone-display-san-francisco-bay-san-francisco-ca/)** — `2023-06-02` | `3 Pages`
+- `[`2023-11797`]` **[Special Local Regulations Northern California and Lake Tahoe Area Annual Marine Events; Escape From Alcatraz Swim, San Francisco, CA](https://www.indexdata.org/special-local-regulations-northern-california-and-lake-tahoe-area-annual-marine-events-escape-from-alcatraz-swim-san-francisco-ca/)** — `2023-06-02` | `2 Pages`
+- `[`2023-11795`]` **[Safety Zone; Sausalito Fireworks Display; San Francisco Bay, Sausalito, CA](https://www.indexdata.org/safety-zone-sausalito-fireworks-display-san-francisco-bay-sausalito-ca/)** — `2023-06-02` | `3 Pages`
+- `[`2023-11732`]` **[Special Local Regulation; St. Mary's River, St. George's Creek, Piney Point, MD](https://www.indexdata.org/special-local-regulation-st-marys-river-st-georges-creek-piney-point-md-3/)** — `2023-06-02` | `4 Pages`
+- `[`2023-11624`]` **[Safety Zone; Whites Bay, Henderson Harbor, NY](https://www.indexdata.org/safety-zone-whites-bay-henderson-harbor-ny/)** — `2023-06-01` | `3 Pages`
+- `[`2023-11620`]` **[Special Local Regulation; Back River, Baltimore County, MD](https://www.indexdata.org/special-local-regulation-back-river-baltimore-county-md-6/)** — `2023-06-01` | `4 Pages`
+- `[`2023-11567`]` **[Safety Zone; CFK Swim Around Key West, Key West, FL](https://www.indexdata.org/safety-zone-cfk-swim-around-key-west-key-west-fl/)** — `2023-05-31` | `2 Pages`
+- `[`2023-11481`]` **[Safety Zone; Hurricanes, Tropical Storms and Other Disasters in Southeast Texas and Southwest Louisiana](https://www.indexdata.org/safety-zone-hurricanes-tropical-storms-and-other-disasters-in-southeast-texas-and-southwest-louisiana-2/)** — `2023-05-31` | `4 Pages`
+- `[`2023-11430`]` **[Safety Zone; Laguna Madre, South Padre Island, TX](https://www.indexdata.org/safety-zone-laguna-madre-south-padre-island-tx-10/)** — `2023-05-30` | `3 Pages`
+- `[`2023-11387`]` **[Safety Zone; La Quinta and Corpus Christi Shipping Channel, Ingleside, TX](https://www.indexdata.org/safety-zone-la-quinta-and-corpus-christi-shipping-channel-ingleside-tx-4/)** — `2023-05-26` | `3 Pages`
+- `[`2023-11294`]` **[Safety Zone; Illinois River Mile Markers 163.3 to 162.7, Peoria, IL](https://www.indexdata.org/safety-zone-illinois-river-mile-markers-163-3-to-162-7-peoria-il/)** — `2023-05-26` | `3 Pages`
+
 ### [Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/environmental-protection-agency/](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
 
@@ -336,24 +355,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/environmen
 - `[`2023-11317`]` **[Finding of Failure To Submit State Implementation Plan Submissions for the 2012 Fine Particulate Matter National Ambient Air Quality Standards; California; Los Angeles-South Coast Air Basin](https://www.indexdata.org/finding-of-failure-to-submit-state-implementation-plan-submissions-for-the-2012-fine-particulate-matter-national-ambient-air-quality-standards-california-los-angeles-south-coast-air-basin-2/)** — `2023-05-26` | `4 Pages`
 - `[`2023-10735`]` **[Updates to New Chemicals Regulations Under the Toxic Substances Control Act (TSCA)](https://www.indexdata.org/updates-to-new-chemicals-regulations-under-the-toxic-substances-control-act-tsca-2/)** — `2023-05-26` | `26 Pages`
 - `[`2023-10955`]` **[Air Plan Approval; AK; Revisions to Ice Fog and Sulfur Dioxide Regulations](https://www.indexdata.org/air-plan-approval-ak-revisions-to-ice-fog-and-sulfur-dioxide-regulations-2/)** — `2023-05-24` | `6 Pages`
-
-### [Coast Guard](https://www.indexdata.org/united-states/coast-guard/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guard/](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
-
-- `[`2023-11879`]` **[Safety Zone; Annual Events in the Captain of the Port Buffalo Zone](https://www.indexdata.org/safety-zone-annual-events-in-the-captain-of-the-port-buffalo-zone/)** — `2023-06-05` | `2 Pages`
-- `[`2023-11848`]` **[Safety Zone; Kanawha River, Charleston, WV](https://www.indexdata.org/safety-zone-kanawha-river-charleston-wv-3/)** — `2023-06-05` | `3 Pages`
-- `[`2023-11824`]` **[Drawbridge Operation Regulation; Chicago River, Chicago, IL](https://www.indexdata.org/drawbridge-operation-regulation-chicago-river-chicago-il/)** — `2023-06-02` | `3 Pages`
-- `[`2023-11800`]` **[Safety Zone; San Francisco Giants Drone Display; San Francisco Bay, San Francisco, CA](https://www.indexdata.org/safety-zone-san-francisco-giants-drone-display-san-francisco-bay-san-francisco-ca/)** — `2023-06-02` | `3 Pages`
-- `[`2023-11797`]` **[Special Local Regulations Northern California and Lake Tahoe Area Annual Marine Events; Escape From Alcatraz Swim, San Francisco, CA](https://www.indexdata.org/special-local-regulations-northern-california-and-lake-tahoe-area-annual-marine-events-escape-from-alcatraz-swim-san-francisco-ca/)** — `2023-06-02` | `2 Pages`
-- `[`2023-11795`]` **[Safety Zone; Sausalito Fireworks Display; San Francisco Bay, Sausalito, CA](https://www.indexdata.org/safety-zone-sausalito-fireworks-display-san-francisco-bay-sausalito-ca/)** — `2023-06-02` | `3 Pages`
-- `[`2023-11732`]` **[Special Local Regulation; St. Mary's River, St. George's Creek, Piney Point, MD](https://www.indexdata.org/special-local-regulation-st-marys-river-st-georges-creek-piney-point-md-3/)** — `2023-06-02` | `4 Pages`
-- `[`2023-11624`]` **[Safety Zone; Whites Bay, Henderson Harbor, NY](https://www.indexdata.org/safety-zone-whites-bay-henderson-harbor-ny/)** — `2023-06-01` | `3 Pages`
-- `[`2023-11620`]` **[Special Local Regulation; Back River, Baltimore County, MD](https://www.indexdata.org/special-local-regulation-back-river-baltimore-county-md-6/)** — `2023-06-01` | `4 Pages`
-- `[`2023-11567`]` **[Safety Zone; CFK Swim Around Key West, Key West, FL](https://www.indexdata.org/safety-zone-cfk-swim-around-key-west-key-west-fl/)** — `2023-05-31` | `2 Pages`
-- `[`2023-11481`]` **[Safety Zone; Hurricanes, Tropical Storms and Other Disasters in Southeast Texas and Southwest Louisiana](https://www.indexdata.org/safety-zone-hurricanes-tropical-storms-and-other-disasters-in-southeast-texas-and-southwest-louisiana-2/)** — `2023-05-31` | `4 Pages`
-- `[`2023-11430`]` **[Safety Zone; Laguna Madre, South Padre Island, TX](https://www.indexdata.org/safety-zone-laguna-madre-south-padre-island-tx-10/)** — `2023-05-30` | `3 Pages`
-- `[`2023-11387`]` **[Safety Zone; La Quinta and Corpus Christi Shipping Channel, Ingleside, TX](https://www.indexdata.org/safety-zone-la-quinta-and-corpus-christi-shipping-channel-ingleside-tx-4/)** — `2023-05-26` | `3 Pages`
-- `[`2023-11294`]` **[Safety Zone; Illinois River Mile Markers 163.3 to 162.7, Peoria, IL](https://www.indexdata.org/safety-zone-illinois-river-mile-markers-163-3-to-162-7-peoria-il/)** — `2023-05-26` | `3 Pages`
 
 ### [Energy Department](https://www.indexdata.org/united-states/energy-department/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/energy-department/](https://www.indexdata.org/united-states/energy-department/) | [RSS Feed](https://www.indexdata.org/united-states/energy-department/feed/)
@@ -546,6 +547,11 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/office-of-
 Canonical Authority Archive: [https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/) | [RSS Feed](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/feed/)
 
 - `[`2023-07109`]` **[Hazardous Materials: Harmonization With International Standards](https://www.indexdata.org/hazardous-materials-harmonization-with-international-standards-5/)** — `2023-05-30` | `55 Pages`
+
+### [Social Security Administration](https://www.indexdata.org/united-states/social-security-administration/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/social-security-administration/](https://www.indexdata.org/united-states/social-security-administration/) | [RSS Feed](https://www.indexdata.org/united-states/social-security-administration/feed/)
+
+- `[`2023-09824`]` **[Availability of Information and Records to the Public](https://www.indexdata.org/availability-of-information-and-records-to-the-public-2/)** — `2023-06-06` | `20 Pages`
 
 ### [State Department](https://www.indexdata.org/united-states/state-department/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/state-department/](https://www.indexdata.org/united-states/state-department/) | [RSS Feed](https://www.indexdata.org/united-states/state-department/feed/)

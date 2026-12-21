@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `4,557` across `130` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `4,563` across `130` issuing authorities  
 **Catalog Volumes:** [Part 1](united-kingdom.md) | **[Part 2 (Current)]** | [Part 3](united-kingdom-part-3.md) | [Part 4](united-kingdom-part-4.md)  
-**Last Automated Sync:** `2026-12-20 23:09 UTC`
+**Last Automated Sync:** `2026-12-21 00:05 UTC`
 
 ---
 
@@ -40,10 +40,10 @@
 - **[Foreign, Commonwealth & Development Office](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/)** (`39` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/feed/)
 - **[Offshore Petroleum Regulator for Environment and Decommissioning](https://www.indexdata.org/united-kingdom/offshore-petroleum-regulator-for-environment-and-decommissioning/)** (`34` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/offshore-petroleum-regulator-for-environment-and-decommissioning/) | [RSS Feed](https://www.indexdata.org/united-kingdom/offshore-petroleum-regulator-for-environment-and-decommissioning/feed/)
 - **[HM Land Registry](https://www.indexdata.org/united-kingdom/hm-land-registry/)** (`27` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-land-registry/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-land-registry/feed/)
+- **[UK Visas and Immigration](https://www.indexdata.org/united-kingdom/uk-visas-and-immigration/)** (`27` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/uk-visas-and-immigration/) | [RSS Feed](https://www.indexdata.org/united-kingdom/uk-visas-and-immigration/feed/)
 - **[National Audit Office](https://www.indexdata.org/united-kingdom/national-audit-office/)** (`26` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/national-audit-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/national-audit-office/feed/)
 - **[Natural History Museum](https://www.indexdata.org/united-kingdom/natural-history-museum/)** (`24` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/natural-history-museum/) | [RSS Feed](https://www.indexdata.org/united-kingdom/natural-history-museum/feed/)
 - **[Department for Business, Innovation, Science and Trade](https://www.indexdata.org/united-kingdom/department-for-business-innovation-science-and-trade/)** (`22` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-business-innovation-science-and-trade/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-business-innovation-science-and-trade/feed/)
-- **[UK Visas and Immigration](https://www.indexdata.org/united-kingdom/uk-visas-and-immigration/)** (`21` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/uk-visas-and-immigration/) | [RSS Feed](https://www.indexdata.org/united-kingdom/uk-visas-and-immigration/feed/)
 - **[Government Legal Department](https://www.indexdata.org/united-kingdom/government-legal-department/)** (`20` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/government-legal-department/) | [RSS Feed](https://www.indexdata.org/united-kingdom/government-legal-department/feed/)
 - **[Medicines and Healthcare products Regulatory Agency](https://www.indexdata.org/united-kingdom/medicines-and-healthcare-products-regulatory-agency/)** (`17` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/medicines-and-healthcare-products-regulatory-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/medicines-and-healthcare-products-regulatory-agency/feed/)
 - **[Office for Product Safety and Standards](https://www.indexdata.org/united-kingdom/office-for-product-safety-and-standards/)** (`16` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/office-for-product-safety-and-standards/) | [RSS Feed](https://www.indexdata.org/united-kingdom/office-for-product-safety-and-standards/feed/)
@@ -146,7 +146,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 4,557)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 4,563)
 
 ### [HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
@@ -676,6 +676,10 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/courts-an
 ### [Environment Agency](https://www.indexdata.org/united-kingdom/environment-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/environment-agency/](https://www.indexdata.org/united-kingdom/environment-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/environment-agency/feed/)
 
+- `[`UK-GOV-bf0f0dbf-90b1-4493-a057-9e424ccffcc0-9`]` **[Water situation: area monthly reports for England — Solent and South Downs water situation report: October 2026 full report](https://www.indexdata.org/water-situation-area-monthly-reports-for-england-solent-and-south-downs-water-situation-report-october-2026-full-report/)** — `2026-11-17` | `31 Pages`
+- `[`UK-GOV-bf0f0dbf-90b1-4493-a057-9e424ccffcc0-8`]` **[Water situation: area monthly reports for England — North-west England water situation: October 2026 full report](https://www.indexdata.org/water-situation-area-monthly-reports-for-england-north-west-england-water-situation-october-2026-full-report/)** — `2026-11-17` | `33 Pages`
+- `[`UK-GOV-bf0f0dbf-90b1-4493-a057-9e424ccffcc0-7`]` **[Water situation: area monthly reports for England — North East water situation: October 2026 full report](https://www.indexdata.org/water-situation-area-monthly-reports-for-england-north-east-water-situation-october-2026-full-report/)** — `2026-11-17` | `19 Pages`
+- `[`UK-GOV-bf0f0dbf-90b1-4493-a057-9e424ccffcc0-6`]` **[Water situation: area monthly reports for England — Midlands water situation report: October 2026 full report](https://www.indexdata.org/water-situation-area-monthly-reports-for-england-midlands-water-situation-report-october-2026-full-report/)** — `2026-11-17` | `29 Pages`
 - `[`UK-GOV-bf0f0dbf-90b1-4493-a057-9e424ccffcc0-5`]` **[Water situation: area monthly reports for England — Lincolnshire and Northamptonshire water situation: October 2026 full report](https://www.indexdata.org/water-situation-area-monthly-reports-for-england-lincolnshire-and-northamptonshire-water-situation-october-2026-full-report/)** — `2026-11-17` | `20 Pages`
 - `[`UK-GOV-bf0f0dbf-90b1-4493-a057-9e424ccffcc0-4`]` **[Water situation: area monthly reports for England — Kent and South London water situation: October 2026 full report](https://www.indexdata.org/water-situation-area-monthly-reports-for-england-kent-and-south-london-water-situation-october-2026-full-report/)** — `2026-11-17` | `27 Pages`
 - `[`UK-GOV-bf0f0dbf-90b1-4493-a057-9e424ccffcc0-3`]` **[Water situation: area monthly reports for England — Hertfordshire and North London water situation: October 2026 full report](https://www.indexdata.org/water-situation-area-monthly-reports-for-england-hertfordshire-and-north-london-water-situation-october-2026-full-report/)** — `2026-11-17` | `35 Pages`
@@ -1060,8 +1064,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 - `[`UKSI-2026-562`]` **[The Power to Award Degrees etc. (Academy of Live Technology Ltd) Order 2026](https://www.indexdata.org/the-power-to-award-degrees-etc-academy-of-live-technology-ltd-order-2026/)** — `2026-05-27` | `2 Pages`
 - `[`UKSI-2026-558`]` **[The Education (Educational Provision for Improving Behaviour) (Application to Academies and Pupil Referral Units and Minor Amendments) Regulations 2026](https://www.indexdata.org/the-education-educational-provision-for-improving-behaviour-application-to-academies-and-pupil-referral-units-and-minor-amendments-regulations-2026/)** — `2026-05-21` | `8 Pages`
 - `[`UKSI-2026-551`]` **[The Children’s Wellbeing and Schools Act 2026 (Commencement No. 1) (England) Regulations 2026](https://www.indexdata.org/the-childrens-wellbeing-and-schools-act-2026-commencement-no-1-england-regulations-2026/)** — `2026-05-20` | `2 Pages`
-- `[`UKSI-2026-528`]` **[The School Organisation (Establishment and Discontinuance of Schools) (Amendment) Regulations 2026](https://www.indexdata.org/the-school-organisation-establishment-and-discontinuance-of-schools-amendment-regulations-2026/)** — `2026-05-14` | `16 Pages`
-- `[`UKSI-2026-524`]` **[The Power to Award Degrees etc. (Richmond, The American International University in London, Inc.) Order 2026](https://www.indexdata.org/the-power-to-award-degrees-etc-richmond-the-american-international-university-in-london-inc-order-2026/)** — `2026-05-14` | `2 Pages`
 
 ### [Department for Transport](https://www.indexdata.org/united-kingdom/department-for-transport/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-transport/](https://www.indexdata.org/united-kingdom/department-for-transport/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-transport/feed/)
@@ -1281,9 +1283,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 - `[`UKSI-2026-608`]` **[The Morecambe Offshore Windfarm Generation Assets (Correction) Order 2026](https://www.indexdata.org/the-morecambe-offshore-windfarm-generation-assets-correction-order-2026/)** — `2026-06-05` | `8 Pages`
 - `[`UKSI-2026-606`]` **[The Cory Decarbonisation Project (Correction) Order 2026](https://www.indexdata.org/the-cory-decarbonisation-project-correction-order-2026/)** — `2026-06-05` | `4 Pages`
 - `[`UKSI-2026-667`]` **[The Sunnica Energy Farm (Amendment) Order 2026](https://www.indexdata.org/the-sunnica-energy-farm-amendment-order-2026/)** — `2026-05-21` | `4 Pages`
-- `[`UKSI-2026-577`]` **[The Dogger Bank South East and West Offshore Wind Farms Order 2026](https://www.indexdata.org/the-dogger-bank-south-east-and-west-offshore-wind-farms-order-2026/)** — `2026-05-14` | `336 Pages`
-- `[`UKSI-2026-567`]` **[The North Falls Offshore Wind Farm Order 2026](https://www.indexdata.org/the-north-falls-offshore-wind-farm-order-2026/)** — `2026-05-14` | `272 Pages`
-- `[`UKSI-2026-533`]` **[The North Lincolnshire Green Energy Park (Correction) Order 2026](https://www.indexdata.org/the-north-lincolnshire-green-energy-park-correction-order-2026/)** — `2026-05-14` | `8 Pages`
 
 ### [Ministry of Justice](https://www.indexdata.org/united-kingdom/ministry-of-justice/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/ministry-of-justice/](https://www.indexdata.org/united-kingdom/ministry-of-justice/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-justice/feed/)
@@ -1346,7 +1345,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 - `[`UKSI-2026-554`]` **[The National Health Service (Primary Dental Services and Dental Charges) (Amendment) (No. 2) Regulations 2026](https://www.indexdata.org/the-national-health-service-primary-dental-services-and-dental-charges-amendment-no-2-regulations-2026/)** — `2026-05-20` | `36 Pages`
 - `[`UKSI-2026-536`]` **[The National Health Service (Charges to Overseas Visitors) (Amendment) Regulations 2026](https://www.indexdata.org/the-national-health-service-charges-to-overseas-visitors-amendment-regulations-2026/)** — `2026-05-18` | `2 Pages`
 - `[`UKSI-2026-535`]` **[The Health Protection (Notification) (Amendment) Regulations 2026](https://www.indexdata.org/the-health-protection-notification-amendment-regulations-2026/)** — `2026-05-18` | `2 Pages`
-- `[`UKSI-2026-532`]` **[The National Health Service (General Medical Services Contracts and Personal Medical Services Agreements) (Amendment) Regulations 2026](https://www.indexdata.org/the-national-health-service-general-medical-services-contracts-and-personal-medical-services-agreements-amendment-regulations-2026/)** — `2026-05-14` | `16 Pages`
 
 ### [Marine Management Organisation](https://www.indexdata.org/united-kingdom/marine-management-organisation/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/marine-management-organisation/](https://www.indexdata.org/united-kingdom/marine-management-organisation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/marine-management-organisation/feed/)
@@ -1407,6 +1405,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/natural-h
 ### [Department for Environment, Food & Rural Affairs](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/feed/)
 
+- `[`UK-GOV-c8bfe5ae-4c3e-4431-a3f3-ee1caeb5b66a-1`]` **[Contingency plan for exotic notifiable diseases of animals in England](https://www.indexdata.org/contingency-plan-for-exotic-notifiable-diseases-of-animals-in-england/)** — `2026-11-17` | `126 Pages`
 - `[`UK-GOV-5d617ee2-a989-45cc-af01-2df3cacb6420-1`]` **[Seasonal workers reviews and surveys — Seasonal workers pilot 2019 review - appendices](https://www.indexdata.org/seasonal-workers-reviews-and-surveys-seasonal-workers-pilot-2019-review-appendices/)** — `2026-11-17` | `25 Pages`
 - `[`UK-GOV-2c8f6fbb-43db-4cf8-b7c2-9d2547f4070b-2`]` **[Bird flu: near Belford, North Northumberland, Northumberland (AIV2026/21) — Download the declaration of the ending of a protection zone](https://www.indexdata.org/bird-flu-near-belford-north-northumberland-northumberland-aiv2026-21-download-the-declaration-of-the-ending-of-a-protection-zone/)** — `2026-11-13` | `8 Pages`
 - `[`UK-GOV-2c8f6fbb-43db-4cf8-b7c2-9d2547f4070b-1`]` **[Bird flu: near Belford, North Northumberland, Northumberland (AIV2026/21) — Declaration of an avian influenza protection zone and surveillance zone](https://www.indexdata.org/bird-flu-near-belford-north-northumberland-northumberland-aiv2026-21-declaration-of-an-avian-influenza-protection-zone-and-surveillance-zone/)** — `2026-11-13` | `16 Pages`
@@ -1643,6 +1642,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/rochdale-
 ### [UK Visas and Immigration](https://www.indexdata.org/united-kingdom/uk-visas-and-immigration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/uk-visas-and-immigration/](https://www.indexdata.org/united-kingdom/uk-visas-and-immigration/) | [RSS Feed](https://www.indexdata.org/united-kingdom/uk-visas-and-immigration/feed/)
 
+- `[`UK-GOV-cb554ffd-0b1c-4dad-938f-3fd533c16a91-8`]` **[Ethiopia: country policy and information notes — Country bulletin, Ethiopia: humanitarian situation in Tigray](https://www.indexdata.org/ethiopia-country-policy-and-information-notes-country-bulletin-ethiopia-humanitarian-situation-in-tigray-2/)** — `2026-11-17` | `33 Pages`
 - `[`UK-GOV-cb554ffd-0b1c-4dad-938f-3fd533c16a91-7`]` **[Ethiopia: country policy and information notes — Country bulletin, Ethiopia: humanitarian situation in Tigray](https://www.indexdata.org/ethiopia-country-policy-and-information-notes-country-bulletin-ethiopia-humanitarian-situation-in-tigray/)** — `2026-11-13` | `33 Pages`
 - `[`UK-GOV-cb554ffd-0b1c-4dad-938f-3fd533c16a91-6`]` **[Ethiopia: country policy and information notes — Report of a fact-finding mission, Ethiopia: situation of the Tigrayans, December 2024](https://www.indexdata.org/ethiopia-country-policy-and-information-notes-report-of-a-fact-finding-mission-ethiopia-situation-of-the-tigrayans-december-2024/)** — `2026-11-13` | `48 Pages`
 - `[`UK-GOV-cb554ffd-0b1c-4dad-938f-3fd533c16a91-5`]` **[Ethiopia: country policy and information notes — Country policy and information note: Tigrayans and the Tigrayan People’s Liberation Front, Ethiopia, December 2024](https://www.indexdata.org/ethiopia-country-policy-and-information-notes-country-policy-and-information-note-tigrayans-and-the-tigrayan-peoples-liberation-front-ethiopia-december-2024/)** — `2026-11-13` | `98 Pages`
