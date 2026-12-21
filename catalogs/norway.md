@@ -5,8 +5,8 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/norway/feed/](https://www.indexdata.org/norway/feed/)  
 **Wikidata Sovereign Entity:** [`Q20`](https://www.wikidata.org/wiki/Q20)  
 **Governing Open-Government Framework:** *Åndsverkloven § 14 / NLOD 2.0*  
-**Total Indexed Dossiers in Norway:** `84` across `11` issuing authorities  
-**Last Automated Sync:** `2026-12-21 13:02 UTC`
+**Total Indexed Dossiers in Norway:** `85` across `11` issuing authorities  
+**Last Automated Sync:** `2026-12-21 14:07 UTC`
 
 ---
 
@@ -16,9 +16,9 @@
 - **[National Institute of Occupational Health (STAMI)](https://www.indexdata.org/norway/national-institute-of-occupational-health-stami/)** (`14` dossiers) — [Authority Archive](https://www.indexdata.org/norway/national-institute-of-occupational-health-stami/) | [RSS Feed](https://www.indexdata.org/norway/national-institute-of-occupational-health-stami/feed/)
 - **[Norwegian Defence Research Establishment (FFI)](https://www.indexdata.org/norway/norwegian-defence-research-establishment-ffi/)** (`13` dossiers) — [Authority Archive](https://www.indexdata.org/norway/norwegian-defence-research-establishment-ffi/) | [RSS Feed](https://www.indexdata.org/norway/norwegian-defence-research-establishment-ffi/feed/)
 - **[Norwegian Communications Authority (Nasjonal kommunikasjonsmyndighet - Nkom)](https://www.indexdata.org/norway/norwegian-communications-authority-nasjonal-kommunikasjonsmyndighet-nkom/)** (`9` dossiers) — [Authority Archive](https://www.indexdata.org/norway/norwegian-communications-authority-nasjonal-kommunikasjonsmyndighet-nkom/) | [RSS Feed](https://www.indexdata.org/norway/norwegian-communications-authority-nasjonal-kommunikasjonsmyndighet-nkom/feed/)
+- **[Parliamentary Ombud (Sivilombudet)](https://www.indexdata.org/norway/parliamentary-ombud-sivilombudet/)** (`8` dossiers) — [Authority Archive](https://www.indexdata.org/norway/parliamentary-ombud-sivilombudet/) | [RSS Feed](https://www.indexdata.org/norway/parliamentary-ombud-sivilombudet/feed/)
 - **[Statistics Norway (Statistisk sentralbyrå - SSB)](https://www.indexdata.org/norway/statistics-norway-statistisk-sentralbyr-ssb/)** (`8` dossiers) — [Authority Archive](https://www.indexdata.org/norway/statistics-norway-statistisk-sentralbyr-ssb/) | [RSS Feed](https://www.indexdata.org/norway/statistics-norway-statistisk-sentralbyr-ssb/feed/)
 - **[Norwegian Consumer Council (Forbrukerrådet)](https://www.indexdata.org/norway/norwegian-consumer-council-forbrukerr-det/)** (`7` dossiers) — [Authority Archive](https://www.indexdata.org/norway/norwegian-consumer-council-forbrukerr-det/) | [RSS Feed](https://www.indexdata.org/norway/norwegian-consumer-council-forbrukerr-det/feed/)
-- **[Parliamentary Ombud (Sivilombudet)](https://www.indexdata.org/norway/parliamentary-ombud-sivilombudet/)** (`7` dossiers) — [Authority Archive](https://www.indexdata.org/norway/parliamentary-ombud-sivilombudet/) | [RSS Feed](https://www.indexdata.org/norway/parliamentary-ombud-sivilombudet/feed/)
 - **[Institute of Marine Research (Havforskningsinstituttet)](https://www.indexdata.org/norway/institute-of-marine-research-havforskningsinstituttet/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/norway/institute-of-marine-research-havforskningsinstituttet/) | [RSS Feed](https://www.indexdata.org/norway/institute-of-marine-research-havforskningsinstituttet/feed/)
 - **[Norwegian Institute of Bioeconomy Research (NIBIO)](https://www.indexdata.org/norway/norwegian-institute-of-bioeconomy-research-nibio/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/norway/norwegian-institute-of-bioeconomy-research-nibio/) | [RSS Feed](https://www.indexdata.org/norway/norwegian-institute-of-bioeconomy-research-nibio/feed/)
 - **[Norwegian Food Safety Authority (Mattilsynet)](https://www.indexdata.org/norway/norwegian-food-safety-authority-mattilsynet/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/norway/norwegian-food-safety-authority-mattilsynet/) | [RSS Feed](https://www.indexdata.org/norway/norwegian-food-safety-authority-mattilsynet/feed/)
@@ -26,7 +26,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–84 of 84)
+## Indexed Statutory & Regulatory Dossiers (Records 1–85 of 85)
 
 ### [Geological Survey of Norway (Norges geologiske undersøkelse - NGU)](https://www.indexdata.org/norway/geological-survey-of-norway-norges-geologiske-unders-kelse-ngu/)
 Canonical Authority Archive: [https://www.indexdata.org/norway/geological-survey-of-norway-norges-geologiske-unders-kelse-ngu/](https://www.indexdata.org/norway/geological-survey-of-norway-norges-geologiske-unders-kelse-ngu/) | [RSS Feed](https://www.indexdata.org/norway/geological-survey-of-norway-norges-geologiske-unders-kelse-ngu/feed/)
@@ -95,6 +95,18 @@ Canonical Authority Archive: [https://www.indexdata.org/norway/norwegian-communi
 - `[`NO-OA-W4220775910`]` **[Samtale med fastlegen som tiltak for å øke vaksinasjonsdekningen, studieprotokoll &#91;Conversation with GP to increase vaccine coverage, study protocol&#93;](https://www.indexdata.org/samtale-med-fastlegen-som-tiltak-for-a-oke-vaksinasjonsdekningen-studieprotokoll-conversation-with-gp-to-increase-vaccine-coverage-study-protocol/)** — `2022-03-24` | `5 Pages`
 - `[`NO-OA-W4313682321`]` **[Informed Health Choices Newsletter 2019](https://www.indexdata.org/informed-health-choices-newsletter-2019/)** — `2022-03-20` | `42 Pages`
 
+### [Parliamentary Ombud (Sivilombudet)](https://www.indexdata.org/norway/parliamentary-ombud-sivilombudet/)
+Canonical Authority Archive: [https://www.indexdata.org/norway/parliamentary-ombud-sivilombudet/](https://www.indexdata.org/norway/parliamentary-ombud-sivilombudet/) | [RSS Feed](https://www.indexdata.org/norway/parliamentary-ombud-sivilombudet/feed/)
+
+- `[`NO-SIVILOMBUDET-64244`]` **[Full report: Thematic report on the use of mechanical restraints in mental health care](https://www.indexdata.org/full-report-thematic-report-on-the-use-of-mechanical-restraints-in-mental-health-care/)** — `2026-12-21` | `28 Pages`
+- `[`NO-SIVILOMBUDET-64034`]` **[261115 Statement to the UN Committee Against Torture](https://www.indexdata.org/261115-statement-to-the-un-committee-against-torture/)** — `2026-11-19` | `4 Pages`
+- `[`NO-SIVILOMBUDET-63978`]` **[Full report – Children in security cells and restraint beds in Norwegian prisons 2016-2025](https://www.indexdata.org/full-report-children-in-security-cells-and-restraint-beds-in-norwegian-prisons-2016-2025/)** — `2026-11-17` | `24 Pages`
+- `[`NO-SIVILOMBUDET-63971`]` **[Children in security cells and restraint beds in Norwegian prisons 2016-2025](https://www.indexdata.org/children-in-security-cells-and-restraint-beds-in-norwegian-prisons-2016-2025/)** — `2026-11-17` | `24 Pages`
+- `[`NO-SIVILOMBUDET-63790`]` **[Norwegian NPM submission to UN Committee Against Torture 85th session](https://www.indexdata.org/norwegian-npm-submission-to-un-committee-against-torture-85th-session/)** — `2026-10-26` | `28 Pages`
+- `[`NO-SIVILOMBUDET-63486`]` **[Special-report-to-the-Storting-on-extensive-cell-confinement-and-de-facto-isolation-in-Norwegian-prisons-2025 (1)](https://www.indexdata.org/special-report-to-the-storting-on-extensive-cell-confinement-and-de-facto-isolation-in-norwegian-prisons-2025-1/)** — `2026-09-11` | `48 Pages`
+- `[`NO-SIVILOMBUDET-63482`]` **[Special-report-to-the-Storting-on-extensive-cell-confinement-and-de-facto-isolation-in-Norwegian-prisons-2025 (1)](https://www.indexdata.org/special-report-to-the-storting-on-extensive-cell-confinement-and-de-facto-isolation-in-norwegian-prisons-2025-1-2/)** — `2026-09-11` | `48 Pages`
+- `[`NO-SIVILOMBUDET-63153`]` **[Thematic report 2026 – Healthcare services in prison](https://www.indexdata.org/thematic-report-2026-healthcare-services-in-prison/)** — `2026-06-19` | `28 Pages`
+
 ### [Statistics Norway (Statistisk sentralbyrå - SSB)](https://www.indexdata.org/norway/statistics-norway-statistisk-sentralbyr-ssb/)
 Canonical Authority Archive: [https://www.indexdata.org/norway/statistics-norway-statistisk-sentralbyr-ssb/](https://www.indexdata.org/norway/statistics-norway-statistisk-sentralbyr-ssb/) | [RSS Feed](https://www.indexdata.org/norway/statistics-norway-statistisk-sentralbyr-ssb/feed/)
 
@@ -117,17 +129,6 @@ Canonical Authority Archive: [https://www.indexdata.org/norway/norwegian-consume
 - `[`NO-FORBRUKERRADET-54386`]` **[NACA_CFA_PC_EPIC_EnshittificationReport_Feb27](https://www.indexdata.org/naca_cfa_pc_epic_enshittificationreport_feb27/)** — `2026-03-03` | `2 Pages`
 - `[`NO-FORBRUKERRADET-54306`]` **[2026-02-27 final letter to EU policymakers (2)](https://www.indexdata.org/2026-02-27-final-letter-to-eu-policymakers-2/)** — `2026-02-26` | `4 Pages`
 - `[`NO-FORBRUKERRADET-54292`]` **[2026-02-27 final letter to EU policymakers (1)](https://www.indexdata.org/2026-02-27-final-letter-to-eu-policymakers-1/)** — `2026-02-26` | `4 Pages`
-
-### [Parliamentary Ombud (Sivilombudet)](https://www.indexdata.org/norway/parliamentary-ombud-sivilombudet/)
-Canonical Authority Archive: [https://www.indexdata.org/norway/parliamentary-ombud-sivilombudet/](https://www.indexdata.org/norway/parliamentary-ombud-sivilombudet/) | [RSS Feed](https://www.indexdata.org/norway/parliamentary-ombud-sivilombudet/feed/)
-
-- `[`NO-SIVILOMBUDET-64034`]` **[261115 Statement to the UN Committee Against Torture](https://www.indexdata.org/261115-statement-to-the-un-committee-against-torture/)** — `2026-11-19` | `4 Pages`
-- `[`NO-SIVILOMBUDET-63978`]` **[Full report – Children in security cells and restraint beds in Norwegian prisons 2016-2025](https://www.indexdata.org/full-report-children-in-security-cells-and-restraint-beds-in-norwegian-prisons-2016-2025/)** — `2026-11-17` | `24 Pages`
-- `[`NO-SIVILOMBUDET-63971`]` **[Children in security cells and restraint beds in Norwegian prisons 2016-2025](https://www.indexdata.org/children-in-security-cells-and-restraint-beds-in-norwegian-prisons-2016-2025/)** — `2026-11-17` | `24 Pages`
-- `[`NO-SIVILOMBUDET-63790`]` **[Norwegian NPM submission to UN Committee Against Torture 85th session](https://www.indexdata.org/norwegian-npm-submission-to-un-committee-against-torture-85th-session/)** — `2026-10-26` | `28 Pages`
-- `[`NO-SIVILOMBUDET-63486`]` **[Special-report-to-the-Storting-on-extensive-cell-confinement-and-de-facto-isolation-in-Norwegian-prisons-2025 (1)](https://www.indexdata.org/special-report-to-the-storting-on-extensive-cell-confinement-and-de-facto-isolation-in-norwegian-prisons-2025-1/)** — `2026-09-11` | `48 Pages`
-- `[`NO-SIVILOMBUDET-63482`]` **[Special-report-to-the-Storting-on-extensive-cell-confinement-and-de-facto-isolation-in-Norwegian-prisons-2025 (1)](https://www.indexdata.org/special-report-to-the-storting-on-extensive-cell-confinement-and-de-facto-isolation-in-norwegian-prisons-2025-1-2/)** — `2026-09-11` | `48 Pages`
-- `[`NO-SIVILOMBUDET-63153`]` **[Thematic report 2026 – Healthcare services in prison](https://www.indexdata.org/thematic-report-2026-healthcare-services-in-prison/)** — `2026-06-19` | `28 Pages`
 
 ### [Institute of Marine Research (Havforskningsinstituttet)](https://www.indexdata.org/norway/institute-of-marine-research-havforskningsinstituttet/)
 Canonical Authority Archive: [https://www.indexdata.org/norway/institute-of-marine-research-havforskningsinstituttet/](https://www.indexdata.org/norway/institute-of-marine-research-havforskningsinstituttet/) | [RSS Feed](https://www.indexdata.org/norway/institute-of-marine-research-havforskningsinstituttet/feed/)

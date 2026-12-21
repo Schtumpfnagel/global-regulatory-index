@@ -5,8 +5,8 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/japan/feed/](https://www.indexdata.org/japan/feed/)  
 **Wikidata Sovereign Entity:** [`Q17`](https://www.wikidata.org/wiki/Q17)  
 **Governing Open-Government Framework:** *Copyright Act, Act No. 48 of 1970, Article 13*  
-**Total Indexed Dossiers in Japan:** `183` across `16` issuing authorities  
-**Last Automated Sync:** `2026-12-21 13:02 UTC`
+**Total Indexed Dossiers in Japan:** `184` across `16` issuing authorities  
+**Last Automated Sync:** `2026-12-21 14:07 UTC`
 
 ---
 
@@ -19,7 +19,7 @@
 - **[Ministry of Justice of Japan (MOJ)](https://www.indexdata.org/japan/ministry-of-justice-of-japan-moj/)** (`12` dossiers) — [Authority Archive](https://www.indexdata.org/japan/ministry-of-justice-of-japan-moj/) | [RSS Feed](https://www.indexdata.org/japan/ministry-of-justice-of-japan-moj/feed/)
 - **[Ministry of Health, Labour and Welfare of Japan (MHLW)](https://www.indexdata.org/japan/ministry-of-health-labour-and-welfare-of-japan-mhlw/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/japan/ministry-of-health-labour-and-welfare-of-japan-mhlw/) | [RSS Feed](https://www.indexdata.org/japan/ministry-of-health-labour-and-welfare-of-japan-mhlw/feed/)
 - **[Shizuoka City](https://www.indexdata.org/japan/shizuoka-city/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/japan/shizuoka-city/) | [RSS Feed](https://www.indexdata.org/japan/shizuoka-city/feed/)
-- **[Ministry of Land, Infrastructure, Transport and Tourism of Japan (MLIT)](https://www.indexdata.org/japan/ministry-of-land-infrastructure-transport-and-tourism-of-japan-mlit/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/japan/ministry-of-land-infrastructure-transport-and-tourism-of-japan-mlit/) | [RSS Feed](https://www.indexdata.org/japan/ministry-of-land-infrastructure-transport-and-tourism-of-japan-mlit/feed/)
+- **[Ministry of Land, Infrastructure, Transport and Tourism of Japan (MLIT)](https://www.indexdata.org/japan/ministry-of-land-infrastructure-transport-and-tourism-of-japan-mlit/)** (`6` dossiers) — [Authority Archive](https://www.indexdata.org/japan/ministry-of-land-infrastructure-transport-and-tourism-of-japan-mlit/) | [RSS Feed](https://www.indexdata.org/japan/ministry-of-land-infrastructure-transport-and-tourism-of-japan-mlit/feed/)
 - **[Ministry of the Environment of Japan (MOE)](https://www.indexdata.org/japan/ministry-of-the-environment-of-japan-moe/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/japan/ministry-of-the-environment-of-japan-moe/) | [RSS Feed](https://www.indexdata.org/japan/ministry-of-the-environment-of-japan-moe/feed/)
 - **[Hyuga City](https://www.indexdata.org/japan/hyuga-city/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/japan/hyuga-city/) | [RSS Feed](https://www.indexdata.org/japan/hyuga-city/feed/)
 - **[Osaka Prefectural](https://www.indexdata.org/japan/osaka-prefectural/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/japan/osaka-prefectural/) | [RSS Feed](https://www.indexdata.org/japan/osaka-prefectural/feed/)
@@ -31,7 +31,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–183 of 183)
+## Indexed Statutory & Regulatory Dossiers (Records 1–184 of 184)
 
 ### [Fukuoka City](https://www.indexdata.org/japan/fukuoka-city/)
 Canonical Authority Archive: [https://www.indexdata.org/japan/fukuoka-city/](https://www.indexdata.org/japan/fukuoka-city/) | [RSS Feed](https://www.indexdata.org/japan/fukuoka-city/feed/)
@@ -230,6 +230,7 @@ Canonical Authority Archive: [https://www.indexdata.org/japan/ministry-of-land-i
 - `[`JP-EGOV-B190B3E1`]` **[Ministry of Land, Infrastructure, Transport and Tourism of Japan (MLIT) — Official Regulatory Document (2020-12-07)](https://www.indexdata.org/ministry-of-land-infrastructure-transport-and-tourism-of-japan-mlit-official-regulatory-document-2020-12-07/)** — `2020-12-07` | `5 Pages`
 - `[`JP-EGOV-F7AA60D9`]` **[Ministry of Land, Infrastructure, Transport and Tourism of Japan (MLIT) — Official Regulatory Document (2019-02-13)](https://www.indexdata.org/ministry-of-land-infrastructure-transport-and-tourism-of-japan-mlit-official-regulatory-document-2019-02-13-2/)** — `2014-09-20` | `183 Pages`
 - `[`JP-EGOV-910DBEE5`]` **[Ministry of Land, Infrastructure, Transport and Tourism of Japan (MLIT) — Official Regulatory Document (2019-02-13)](https://www.indexdata.org/ministry-of-land-infrastructure-transport-and-tourism-of-japan-mlit-official-regulatory-document-2019-02-13/)** — `2014-09-20` | `388 Pages`
+- `[`JP-EGOV-70C4EDE1`]` **[Ministry of Land, Infrastructure, Transport and Tourism of Japan (MLIT) — Official Regulatory Document (2014-09-20)](https://www.indexdata.org/ministry-of-land-infrastructure-transport-and-tourism-of-japan-mlit-official-regulatory-document-2014-09-20/)** — `2014-09-20` | `11 Pages`
 
 ### [Ministry of the Environment of Japan (MOE)](https://www.indexdata.org/japan/ministry-of-the-environment-of-japan-moe/)
 Canonical Authority Archive: [https://www.indexdata.org/japan/ministry-of-the-environment-of-japan-moe/](https://www.indexdata.org/japan/ministry-of-the-environment-of-japan-moe/) | [RSS Feed](https://www.indexdata.org/japan/ministry-of-the-environment-of-japan-moe/feed/)
