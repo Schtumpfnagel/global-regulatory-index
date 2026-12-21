@@ -5,13 +5,13 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,641` across `267` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,643` across `268` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md) | [Part 12](united-states-part-12.md)  
-**Last Automated Sync:** `2026-12-21 20:49 UTC`
+**Last Automated Sync:** `2026-12-21 22:01 UTC`
 
 ---
 
-## Issuing Authorities in United States (267 Authorities)
+## Issuing Authorities in United States (268 Authorities)
 
 - **[Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)** (`3,487` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
 - **[Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)** (`1,892` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
@@ -183,12 +183,12 @@
 - **[State of Hawaii — Hawaii Invasive Species Council](https://www.indexdata.org/united-states/state-of-hawaii-hawaii-invasive-species-council/)** (`6` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/state-of-hawaii-hawaii-invasive-species-council/) | [RSS Feed](https://www.indexdata.org/united-states/state-of-hawaii-hawaii-invasive-species-council/feed/)
 - **[United States Coast Guard (USCG)](https://www.indexdata.org/united-states/united-states-coast-guard-uscg/)** (`6` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-coast-guard-uscg/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-coast-guard-uscg/feed/)
 - **[Indian Health Service](https://www.indexdata.org/united-states/indian-health-service/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/indian-health-service/) | [RSS Feed](https://www.indexdata.org/united-states/indian-health-service/feed/)
+- **[Internal Revenue Service (IRS)](https://www.indexdata.org/united-states/internal-revenue-service-irs/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/internal-revenue-service-irs/) | [RSS Feed](https://www.indexdata.org/united-states/internal-revenue-service-irs/feed/)
 - **[National Institute of Standards and Technology](https://www.indexdata.org/united-states/national-institute-of-standards-and-technology/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-institute-of-standards-and-technology/) | [RSS Feed](https://www.indexdata.org/united-states/national-institute-of-standards-and-technology/feed/)
 - **[National Weather Service (NOAA)](https://www.indexdata.org/united-states/national-weather-service-noaa/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-weather-service-noaa/) | [RSS Feed](https://www.indexdata.org/united-states/national-weather-service-noaa/feed/)
 - **[Office of the Attorney General](https://www.indexdata.org/united-states/office-of-the-attorney-general/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/office-of-the-attorney-general/) | [RSS Feed](https://www.indexdata.org/united-states/office-of-the-attorney-general/feed/)
 - **[Community Living Administration](https://www.indexdata.org/united-states/community-living-administration/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/community-living-administration/) | [RSS Feed](https://www.indexdata.org/united-states/community-living-administration/feed/)
 - **[Federal Transit Administration (FTA)](https://www.indexdata.org/united-states/federal-transit-administration-fta/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-transit-administration-fta/) | [RSS Feed](https://www.indexdata.org/united-states/federal-transit-administration-fta/feed/)
-- **[Internal Revenue Service (IRS)](https://www.indexdata.org/united-states/internal-revenue-service-irs/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/internal-revenue-service-irs/) | [RSS Feed](https://www.indexdata.org/united-states/internal-revenue-service-irs/feed/)
 - **[National Endowment for the Arts](https://www.indexdata.org/united-states/national-endowment-for-the-arts/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-endowment-for-the-arts/) | [RSS Feed](https://www.indexdata.org/united-states/national-endowment-for-the-arts/feed/)
 - **[National Energy Technology Laboratory (U.S. Department of Energy)](https://www.indexdata.org/united-states/national-energy-technology-laboratory-u-s-department-of-energy/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-energy-technology-laboratory-u-s-department-of-energy/) | [RSS Feed](https://www.indexdata.org/united-states/national-energy-technology-laboratory-u-s-department-of-energy/feed/)
 - **[Office of the Secretary of Labor](https://www.indexdata.org/united-states/office-of-the-secretary-of-labor/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/office-of-the-secretary-of-labor/) | [RSS Feed](https://www.indexdata.org/united-states/office-of-the-secretary-of-labor/feed/)
@@ -261,6 +261,7 @@
 - **[Millennium Challenge Corporation](https://www.indexdata.org/united-states/millennium-challenge-corporation/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/millennium-challenge-corporation/) | [RSS Feed](https://www.indexdata.org/united-states/millennium-challenge-corporation/feed/)
 - **[Minority Business Development Agency](https://www.indexdata.org/united-states/minority-business-development-agency/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/minority-business-development-agency/) | [RSS Feed](https://www.indexdata.org/united-states/minority-business-development-agency/feed/)
 - **[Morris K. Udall and Stewart L. Udall Foundation](https://www.indexdata.org/united-states/morris-k-udall-and-stewart-l-udall-foundation/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/morris-k-udall-and-stewart-l-udall-foundation/) | [RSS Feed](https://www.indexdata.org/united-states/morris-k-udall-and-stewart-l-udall-foundation/feed/)
+- **[National Council on Disability](https://www.indexdata.org/united-states/national-council-on-disability/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-council-on-disability/) | [RSS Feed](https://www.indexdata.org/united-states/national-council-on-disability/feed/)
 - **[National Environmental Satellite, Data, and Information Service (NESDIS)](https://www.indexdata.org/united-states/national-environmental-satellite-data-and-information-service-nesdis/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-environmental-satellite-data-and-information-service-nesdis/) | [RSS Feed](https://www.indexdata.org/united-states/national-environmental-satellite-data-and-information-service-nesdis/feed/)
 - **[National Intelligence, Office of the National Director](https://www.indexdata.org/united-states/national-intelligence-office-of-the-national-director/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-intelligence-office-of-the-national-director/) | [RSS Feed](https://www.indexdata.org/united-states/national-intelligence-office-of-the-national-director/feed/)
 - **[National Mediation Board](https://www.indexdata.org/united-states/national-mediation-board/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-mediation-board/) | [RSS Feed](https://www.indexdata.org/united-states/national-mediation-board/feed/)
@@ -283,7 +284,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,641)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,643)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -704,7 +705,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-depart
 - `[`US-DOE-OSTI-17427249`]` **[Adaptive Mesh Refinement for Monte Carlo Unstructured Mesh Tallies: Studies from Rod Bundles to a Whole Core](https://www.indexdata.org/adaptive-mesh-refinement-for-monte-carlo-unstructured-mesh-tallies-studies-from-rod-bundles-to-a-whole-core/)** — `2026-11-04` | `22 Pages`
 - `[`US-DOE-OSTI-17427248`]` **[Integrated sub-element mesh-based R2S shutdown dose rate calculations in OpenMC](https://www.indexdata.org/integrated-sub-element-mesh-based-r2s-shutdown-dose-rate-calculations-in-openmc/)** — `2026-11-04` | `26 Pages`
 - `[`US-DOE-OSTI-17114851`]` **[A useful representation of TESS light curves](https://www.indexdata.org/a-useful-representation-of-tess-light-curves/)** — `2026-11-04` | `12 Pages`
-- `[`US-DOE-OSTI-17426775`]` **[High temperature X-ray sensing by 4H-SiC Schottky diodes](https://www.indexdata.org/high-temperature-x-ray-sensing-by-4h-sic-schottky-diodes/)** — `2026-11-02` | `6 Pages`
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
@@ -992,7 +992,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/national-a
 - `[`US-NASA-NTRS-20260009662`]` **[Volume Filtered Subgrid Closures for Upscaled Modeling of Flow in A Porous Matrix](https://www.indexdata.org/volume-filtered-subgrid-closures-for-upscaled-modeling-of-flow-in-a-porous-matrix/)** — `2026-11-02` | `10 Pages`
 - `[`US-NASA-NTRS-20260009602`]` **[Process Specification for the Heat Treatment of Aluminum Alloys](https://www.indexdata.org/process-specification-for-the-heat-treatment-of-aluminum-alloys/)** — `2026-11-02` | `11 Pages`
 - `[`US-NASA-NTRS-20260009580`]` **[Process Specification for the Manual Arc Welding of Carbon Steel and Nickel Alloy Hardware](https://www.indexdata.org/process-specification-for-the-manual-arc-welding-of-carbon-steel-and-nickel-alloy-hardware/)** — `2026-11-02` | `26 Pages`
-- `[`US-NASA-NTRS-20260008527`]` **[SEILER-Net: Statistical Estimation of Lightning From Environmental Predictors Using A Regression Neural Network](https://www.indexdata.org/seiler-net-statistical-estimation-of-lightning-from-environmental-predictors-using-a-regression-neural-network/)** — `2026-11-02` | `12 Pages`
 
 ### [State of Hawaii — Department of Land and Natural Resources](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/) | [RSS Feed](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/feed/)
@@ -1806,6 +1805,15 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/fish-and-w
 - `[`2026-23706`]` **[Endangered and Threatened Wildlife and Plants; Endangered Species Status for Mazama Newt](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-endangered-species-status-for-mazama-newt/)** — `2026-11-20` | `13 Pages`
 - `[`2026-22682`]` **[Endangered and Threatened Wildlife and Plants; Technical Corrections for 43 Wildlife and Plant Species on the Lists of Endangered and Threatened Wildlife and Plants](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-technical-corrections-for-43-wildlife-and-plant-species-on-the-lists-of-endangered-and-threatened-wildlife-and-plants/)** — `2026-11-06` | `18 Pages`
 
+### [Internal Revenue Service (IRS)](https://www.indexdata.org/united-states/internal-revenue-service-irs/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/internal-revenue-service-irs/](https://www.indexdata.org/united-states/internal-revenue-service-irs/) | [RSS Feed](https://www.indexdata.org/united-states/internal-revenue-service-irs/feed/)
+
+- `[`US-FRPI-2026-26208`]` **[Application of the Personal Responsibility and Work Opportunity Reconciliation Act to the Refunded Portion of Certain Federal Refundable Tax Credits](https://www.indexdata.org/application-of-the-personal-responsibility-and-work-opportunity-reconciliation-act-to-the-refunded-portion-of-certain-federal-refundable-tax-credits/)** — `2026-12-21` | `82 Pages`
+- `[`US-FRPI-2026-25927`]` **[Trump Accounts](https://www.indexdata.org/trump-accounts-4/)** — `2026-12-17` | `2 Pages`
+- `[`US-FRPI-2026-25926`]` **[Trump Accounts; Correction](https://www.indexdata.org/trump-accounts-correction/)** — `2026-12-17` | `3 Pages`
+- `[`US-FR-2026-23533`]` **[Racial Nondiscrimination in Private Schools; Hearing](https://www.indexdata.org/racial-nondiscrimination-in-private-schools-hearing-3/)** — `2026-11-18` | `2 Pages`
+- `[`US-FR-2026-23530`]` **[Automatic Enrollment Requirements Under Section 414A](https://www.indexdata.org/automatic-enrollment-requirements-under-section-414a-3/)** — `2026-11-18` | `20 Pages`
+
 ### [Justice Department](https://www.indexdata.org/united-states/justice-department/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/justice-department/](https://www.indexdata.org/united-states/justice-department/) | [RSS Feed](https://www.indexdata.org/united-states/justice-department/feed/)
 
@@ -1864,14 +1872,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-tr
 - `[`US-FRPI-2026-25888`]` **[Agency Information Collection Activities; Proposals, Submissions, and Approvals: Metropolitan and Statewide and Nonmetropolitan Transportation Planning](https://www.indexdata.org/agency-information-collection-activities-proposals-submissions-and-approvals-metropolitan-and-statewide-and-nonmetropolitan-transportation-planning/)** — `2026-12-18` | `4 Pages`
 - `[`US-FRPI-2026-25887`]` **[Agency Information Collection Activities; Proposals, Submissions, and Approvals: Pre-Award, Post-Delivery Audit Requirements Under Buy America](https://www.indexdata.org/agency-information-collection-activities-proposals-submissions-and-approvals-pre-award-post-delivery-audit-requirements-under-buy-america/)** — `2026-12-18` | `3 Pages`
 - `[`US-FRPI-2026-25886`]` **[Prevention of Alcohol Misuse and Prohibited Drug Use in Transit Operations](https://www.indexdata.org/prevention-of-alcohol-misuse-and-prohibited-drug-use-in-transit-operations/)** — `2026-12-18` | `3 Pages`
-
-### [Internal Revenue Service (IRS)](https://www.indexdata.org/united-states/internal-revenue-service-irs/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/internal-revenue-service-irs/](https://www.indexdata.org/united-states/internal-revenue-service-irs/) | [RSS Feed](https://www.indexdata.org/united-states/internal-revenue-service-irs/feed/)
-
-- `[`US-FRPI-2026-25927`]` **[Trump Accounts](https://www.indexdata.org/trump-accounts-4/)** — `2026-12-17` | `2 Pages`
-- `[`US-FRPI-2026-25926`]` **[Trump Accounts; Correction](https://www.indexdata.org/trump-accounts-correction/)** — `2026-12-17` | `3 Pages`
-- `[`US-FR-2026-23533`]` **[Racial Nondiscrimination in Private Schools; Hearing](https://www.indexdata.org/racial-nondiscrimination-in-private-schools-hearing-3/)** — `2026-11-18` | `2 Pages`
-- `[`US-FR-2026-23530`]` **[Automatic Enrollment Requirements Under Section 414A](https://www.indexdata.org/automatic-enrollment-requirements-under-section-414a-3/)** — `2026-11-18` | `20 Pages`
 
 ### [International Trade Commission](https://www.indexdata.org/united-states/international-trade-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/international-trade-commission/](https://www.indexdata.org/united-states/international-trade-commission/) | [RSS Feed](https://www.indexdata.org/united-states/international-trade-commission/feed/)
@@ -2277,6 +2277,11 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/millennium
 Canonical Authority Archive: [https://www.indexdata.org/united-states/morris-k-udall-and-stewart-l-udall-foundation/](https://www.indexdata.org/united-states/morris-k-udall-and-stewart-l-udall-foundation/) | [RSS Feed](https://www.indexdata.org/united-states/morris-k-udall-and-stewart-l-udall-foundation/feed/)
 
 - `[`US-FRPI-2026-25311`]` **[Agency Information Collection Activities; Proposals, Submissions, and Approvals](https://www.indexdata.org/agency-information-collection-activities-proposals-submissions-and-approvals-5/)** — `2026-12-11` | `5 Pages`
+
+### [National Council on Disability](https://www.indexdata.org/united-states/national-council-on-disability/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/national-council-on-disability/](https://www.indexdata.org/united-states/national-council-on-disability/) | [RSS Feed](https://www.indexdata.org/united-states/national-council-on-disability/feed/)
+
+- `[`US-FRPI-2026-26228`]` **[Meetings; Sunshine Act](https://www.indexdata.org/meetings-sunshine-act-32/)** — `2026-12-21` | `2 Pages`
 
 ### [National Environmental Satellite, Data, and Information Service (NESDIS)](https://www.indexdata.org/united-states/national-environmental-satellite-data-and-information-service-nesdis/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-environmental-satellite-data-and-information-service-nesdis/](https://www.indexdata.org/united-states/national-environmental-satellite-data-and-information-service-nesdis/) | [RSS Feed](https://www.indexdata.org/united-states/national-environmental-satellite-data-and-information-service-nesdis/feed/)
