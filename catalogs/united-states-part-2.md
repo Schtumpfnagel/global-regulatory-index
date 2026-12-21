@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,643` across `268` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,644` across `268` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | **[Part 2 (Current)]** | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md) | [Part 12](united-states-part-12.md)  
-**Last Automated Sync:** `2026-12-21 22:01 UTC`
+**Last Automated Sync:** `2026-12-21 23:01 UTC`
 
 ---
 
@@ -54,7 +54,7 @@
 - **[Commodity Futures Trading Commission](https://www.indexdata.org/united-states/commodity-futures-trading-commission/)** (`81` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/commodity-futures-trading-commission/) | [RSS Feed](https://www.indexdata.org/united-states/commodity-futures-trading-commission/feed/)
 - **[Land Management Bureau](https://www.indexdata.org/united-states/land-management-bureau/)** (`81` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/land-management-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/land-management-bureau/feed/)
 - **[State Department](https://www.indexdata.org/united-states/state-department/)** (`80` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/state-department/) | [RSS Feed](https://www.indexdata.org/united-states/state-department/feed/)
-- **[National Aeronautics and Space Administration (NASA)](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/)** (`76` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/) | [RSS Feed](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/feed/)
+- **[National Aeronautics and Space Administration (NASA)](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/)** (`77` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/) | [RSS Feed](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/feed/)
 - **[Centers for Disease Control and Prevention (CDC)](https://www.indexdata.org/united-states/centers-for-disease-control-and-prevention-cdc/)** (`67` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/centers-for-disease-control-and-prevention-cdc/) | [RSS Feed](https://www.indexdata.org/united-states/centers-for-disease-control-and-prevention-cdc/feed/)
 - **[Federal Trade Commission](https://www.indexdata.org/united-states/federal-trade-commission/)** (`67` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-trade-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-trade-commission/feed/)
 - **[Occupational Safety and Health Administration](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/)** (`66` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/) | [RSS Feed](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/feed/)
@@ -284,7 +284,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 16,643)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 16,644)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -958,7 +958,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/environmen
 - `[`2026-16994`]` **[Proposed Deletion From the National Priorities List](https://www.indexdata.org/proposed-deletion-from-the-national-priorities-list/)** — `2026-08-20` | `3 Pages`
 - `[`2026-16990`]` **[Air Plan Approval; SC; Department Name Change](https://www.indexdata.org/air-plan-approval-sc-department-name-change/)** — `2026-08-20` | `3 Pages`
 - `[`2026-16989`]` **[Air Plan Approval; Arizona; Attainment Plan for the Hayden SO2 Nonattainment Area for the 1971 and 2010 Sulfur Dioxide National Ambient Air Quality Standards](https://www.indexdata.org/air-plan-approval-arizona-attainment-plan-for-the-hayden-so2-nonattainment-area-for-the-1971-and-2010-sulfur-dioxide-national-ambient-air-quality-standards/)** — `2026-08-20` | `7 Pages`
-- `[`2026-16988`]` **[Deletion From the National Priorities List](https://www.indexdata.org/deletion-from-the-national-priorities-list/)** — `2026-08-20` | `4 Pages`
 
 ### [Coast Guard](https://www.indexdata.org/united-states/coast-guard/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guard/](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
@@ -1281,6 +1280,38 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-govern
 - `[`US-GAO-gao-27-108692`]` **[Concrete Masonry Promotion Program: Commerce Could Enhance Its Oversight Controls](https://www.indexdata.org/concrete-masonry-promotion-program-commerce-could-enhance-its-oversight-controls/)** — `2026-10-05` | `31 Pages`
 - `[`US-GAO-gao-27-109056`]` **[Innovation in Action: Getting You Up to Speed on Manufacturing](https://www.indexdata.org/innovation-in-action-getting-you-up-to-speed-on-manufacturing/)** — `2026-10-02` | `2 Pages`
 
+### [National Aeronautics and Space Administration (NASA)](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/) | [RSS Feed](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/feed/)
+
+- `[`US-NASA-NTRS-20260009580`]` **[Process Specification for the Manual Arc Welding of Carbon Steel and Nickel Alloy Hardware](https://www.indexdata.org/process-specification-for-the-manual-arc-welding-of-carbon-steel-and-nickel-alloy-hardware/)** — `2026-11-02` | `26 Pages`
+- `[`US-NASA-NTRS-20260008527`]` **[SEILER-Net: Statistical Estimation of Lightning From Environmental Predictors Using A Regression Neural Network](https://www.indexdata.org/seiler-net-statistical-estimation-of-lightning-from-environmental-predictors-using-a-regression-neural-network/)** — `2026-11-02` | `12 Pages`
+- `[`US-NASA-SCI-1529555`]` **[X-ray-STDT-Charter 2026-Final](https://www.indexdata.org/x-ray-stdt-charter-2026-final-4/)** — `2026-11-01` | `3 Pages`
+- `[`US-NASA-SCI-1529362`]` **[X-ray-STDT Charter 2026-Final](https://www.indexdata.org/x-ray-stdt-charter-2026-final-3/)** — `2026-11-01` | `3 Pages`
+- `[`US-NASA-SCI-1529360`]` **[X-ray-DCL Astro2030 STDTs-Final](https://www.indexdata.org/x-ray-dcl-astro2030-stdts-final/)** — `2026-11-01` | `2 Pages`
+- `[`US-NASA-SCI-1529290`]` **[X-ray-STDT Charter 2026-Final](https://www.indexdata.org/x-ray-stdt-charter-2026-final-2/)** — `2026-11-01` | `3 Pages`
+- `[`US-NASA-SCI-1529287`]` **[X-ray-STDT Charter 2026-Final](https://www.indexdata.org/x-ray-stdt-charter-2026-final/)** — `2026-11-01` | `3 Pages`
+- `[`US-NASA-SCI-1529269`]` **[X-ray-STDT_Charter 2026-Final.pdf](https://www.indexdata.org/x-ray-stdt_charter-2026-final-pdf/)** — `2026-11-01` | `3 Pages`
+- `[`US-NASA-SCI-1511582`]` **[Cross Section for Cosmic Rays Terms of Reference.docx](https://www.indexdata.org/cross-section-for-cosmic-rays-terms-of-reference-docx/)** — `2026-11-01` | `2 Pages`
+- `[`US-NASA-SCI-1510699`]` **[White Paper 2024 on Sounding Rockets](https://www.indexdata.org/white-paper-2024-on-sounding-rockets/)** — `2026-11-01` | `11 Pages`
+- `[`US-NASA-SCI-1510435`]` **[Mars Science Laboratory Science Team Papers — Nov. 2, 2026](https://www.indexdata.org/mars-science-laboratory-science-team-papers-nov-2-2026/)** — `2026-11-01` | `63 Pages`
+- `[`US-NASA-NTRS-20260010267`]` **[Long Duration MMOD Damage Survey of ISS S-Band Antenna (RFG S/N 003)](https://www.indexdata.org/long-duration-mmod-damage-survey-of-iss-s-band-antenna-rfg-s-n-003/)** — `2026-11-01` | `21 Pages`
+- `[`US-NASA-NTRS-20260009782`]` **[Prebiotic Organic Compounds in Asteroid Bennu and Ryugu Reflect Divergent Parent Body Histories](https://www.indexdata.org/prebiotic-organic-compounds-in-asteroid-bennu-and-ryugu-reflect-divergent-parent-body-histories/)** — `2026-11-01` | `12 Pages`
+- `[`US-NASA-NTRS-20260009452`]` **[The MISR Research Product Algorithm – Producing Global, Self-Consistent, Pixel-Level Aerosol Retrievals for the Multi-angle Imaging SpectroRadiometer](https://www.indexdata.org/the-misr-research-product-algorithm-producing-global-self-consistent-pixel-level-aerosol-retrievals-for-the-multi-angle-imaging-spectroradiometer/)** — `2026-11-01` | `19 Pages`
+- `[`US-NASA-NTRS-20260009427`]` **[SWOT-fitted river bathymetry for global hydrodynamic models](https://www.indexdata.org/swot-fitted-river-bathymetry-for-global-hydrodynamic-models/)** — `2026-11-01` | `17 Pages`
+- `[`US-NASA-NTRS-20260009280`]` **[Density and Habitat Use of the Southeastern Beach Mouse Peromyscus Polionotus Niveiventris](https://www.indexdata.org/density-and-habitat-use-of-the-southeastern-beach-mouse-peromyscus-polionotus-niveiventris/)** — `2026-11-01` | `32 Pages`
+- `[`US-NASA-NTRS-20260008519`]` **[Spatially Refined Satellite Gravimetry Captures Human Signatures in Global Terrestrial Water Storage Trends](https://www.indexdata.org/spatially-refined-satellite-gravimetry-captures-human-signatures-in-global-terrestrial-water-storage-trends/)** — `2026-11-01` | `32 Pages`
+- `[`US-NASA-NTRS-20260008417`]` **[On Surrogate Modeling of Static Response of AM Short-Fiber Thermoplastics Using Graph Neural Networks](https://www.indexdata.org/on-surrogate-modeling-of-static-response-of-am-short-fiber-thermoplastics-using-graph-neural-networks/)** — `2026-11-01` | `49 Pages`
+- `[`US-NASA-NTRS-20260006574`]` **[Post-Flight Assessment of the OSIRIS-REx Sample Return Capsule (SRC) for Organic and Other Potential Contaminants](https://www.indexdata.org/post-flight-assessment-of-the-osiris-rex-sample-return-capsule-src-for-organic-and-other-potential-contaminants/)** — `2026-11-01` | `41 Pages`
+- `[`US-NASA-NTRS-20260006044`]` **[Single-Kernel Near-Infrared Spectroscopy Enables Haploid Kernel Sorting in Field and Sweet Corn Using High-Oil Haploid Inducers Across Diverse Donor-Inducer Combinations](https://www.indexdata.org/single-kernel-near-infrared-spectroscopy-enables-haploid-kernel-sorting-in-field-and-sweet-corn-using-high-oil-haploid-inducers-across-diverse-donor-inducer-combinations/)** — `2026-11-01` | `33 Pages`
+- `[`US-NASA-NTRS-20260002592`]` **[Charge Diffusion and Modulation Transfer Function in A Nancy Grace Roman Space Telescope Detector](https://www.indexdata.org/charge-diffusion-and-modulation-transfer-function-in-a-nancy-grace-roman-space-telescope-detector/)** — `2026-11-01` | `20 Pages`
+- `[`US-NASA-NTRS-20260001987`]` **[A Summary of the NASA Hypervelocity Impact Technology (HVIT) Group: Risk Assessments, Hypervelocity Testing, and Hydrocode Simulations](https://www.indexdata.org/a-summary-of-the-nasa-hypervelocity-impact-technology-hvit-group-risk-assessments-hypervelocity-testing-and-hydrocode-simulations/)** — `2026-11-01` | `4 Pages`
+- `[`US-NASA-NTRS-20260001977`]` **[Time-History Statistic of Soot Formation in a Model Gas Turbine Combustor](https://www.indexdata.org/time-history-statistic-of-soot-formation-in-a-model-gas-turbine-combustor/)** — `2026-11-01` | `14 Pages`
+- `[`US-NASA-NTRS-20260000998`]` **[The Cloud Feedback Model Intercomparison Project (CFMIP) contribution to CMIP7](https://www.indexdata.org/the-cloud-feedback-model-intercomparison-project-cfmip-contribution-to-cmip7/)** — `2026-11-01` | `22 Pages`
+- `[`US-NASA-NTRS-20250008411`]` **[Offset Between Surface Elevation Table and Sediment Core Derived Accretion Rates: Case Study from Piermont Marsh, New York](https://www.indexdata.org/offset-between-surface-elevation-table-and-sediment-core-derived-accretion-rates-case-study-from-piermont-marsh-new-york/)** — `2026-11-01` | `62 Pages`
+- `[`US-NASA-NTRS-20250006532`]` **[Experimental Protocol for Phase 1 of the APARC QUOCA (QUasibiennial oscillation and Ozone Chemistry interactions in the Atmosphere) Working Group](https://www.indexdata.org/experimental-protocol-for-phase-1-of-the-aparc-quoca-quasibiennial-oscillation-and-ozone-chemistry-interactions-in-the-atmosphere-working-group/)** — `2026-11-01` | `36 Pages`
+- `[`US-NASA-NTRS-20250006500`]` **[The Tipping Points Modelling Intercomparison Project (TIPMIP): Assessing Tipping Point Risks in the Earth System](https://www.indexdata.org/the-tipping-points-modelling-intercomparison-project-tipmip-assessing-tipping-point-risks-in-the-earth-system/)** — `2026-11-01` | `52 Pages`
+- `[`US-NASA-NTRS-20250006457`]` **[A Fire-Driven Shift in Canadian Air Quality Concerns Mirrors Trends in the US](https://www.indexdata.org/a-fire-driven-shift-in-canadian-air-quality-concerns-mirrors-trends-in-the-us/)** — `2026-11-01` | `29 Pages`
+
 ### [Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-communications-commission/](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
 
@@ -1311,37 +1342,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-co
 - `[`2026-17767`]` **[Promoting Telehealth in Rural America](https://www.indexdata.org/promoting-telehealth-in-rural-america/)** — `2026-08-31` | `10 Pages`
 - `[`2026-17761`]` **[Maximizing Efficiencies in Universal Service Administration](https://www.indexdata.org/maximizing-efficiencies-in-universal-service-administration/)** — `2026-08-31` | `10 Pages`
 - `[`2026-17508`]` **[Upper C-Band (3.98-4.2 GHz); Expanding Flexible Use of the 3.7 to 4.2 GHz Band; Correction](https://www.indexdata.org/upper-c-band-3-98-4-2-ghz-expanding-flexible-use-of-the-3-7-to-4-2-ghz-band-correction/)** — `2026-08-27` | `2 Pages`
-
-### [National Aeronautics and Space Administration (NASA)](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/) | [RSS Feed](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/feed/)
-
-- `[`US-NASA-NTRS-20260008527`]` **[SEILER-Net: Statistical Estimation of Lightning From Environmental Predictors Using A Regression Neural Network](https://www.indexdata.org/seiler-net-statistical-estimation-of-lightning-from-environmental-predictors-using-a-regression-neural-network/)** — `2026-11-02` | `12 Pages`
-- `[`US-NASA-SCI-1529555`]` **[X-ray-STDT-Charter 2026-Final](https://www.indexdata.org/x-ray-stdt-charter-2026-final-4/)** — `2026-11-01` | `3 Pages`
-- `[`US-NASA-SCI-1529362`]` **[X-ray-STDT Charter 2026-Final](https://www.indexdata.org/x-ray-stdt-charter-2026-final-3/)** — `2026-11-01` | `3 Pages`
-- `[`US-NASA-SCI-1529360`]` **[X-ray-DCL Astro2030 STDTs-Final](https://www.indexdata.org/x-ray-dcl-astro2030-stdts-final/)** — `2026-11-01` | `2 Pages`
-- `[`US-NASA-SCI-1529290`]` **[X-ray-STDT Charter 2026-Final](https://www.indexdata.org/x-ray-stdt-charter-2026-final-2/)** — `2026-11-01` | `3 Pages`
-- `[`US-NASA-SCI-1529287`]` **[X-ray-STDT Charter 2026-Final](https://www.indexdata.org/x-ray-stdt-charter-2026-final/)** — `2026-11-01` | `3 Pages`
-- `[`US-NASA-SCI-1529269`]` **[X-ray-STDT_Charter 2026-Final.pdf](https://www.indexdata.org/x-ray-stdt_charter-2026-final-pdf/)** — `2026-11-01` | `3 Pages`
-- `[`US-NASA-SCI-1511582`]` **[Cross Section for Cosmic Rays Terms of Reference.docx](https://www.indexdata.org/cross-section-for-cosmic-rays-terms-of-reference-docx/)** — `2026-11-01` | `2 Pages`
-- `[`US-NASA-SCI-1510699`]` **[White Paper 2024 on Sounding Rockets](https://www.indexdata.org/white-paper-2024-on-sounding-rockets/)** — `2026-11-01` | `11 Pages`
-- `[`US-NASA-SCI-1510435`]` **[Mars Science Laboratory Science Team Papers — Nov. 2, 2026](https://www.indexdata.org/mars-science-laboratory-science-team-papers-nov-2-2026/)** — `2026-11-01` | `63 Pages`
-- `[`US-NASA-NTRS-20260010267`]` **[Long Duration MMOD Damage Survey of ISS S-Band Antenna (RFG S/N 003)](https://www.indexdata.org/long-duration-mmod-damage-survey-of-iss-s-band-antenna-rfg-s-n-003/)** — `2026-11-01` | `21 Pages`
-- `[`US-NASA-NTRS-20260009782`]` **[Prebiotic Organic Compounds in Asteroid Bennu and Ryugu Reflect Divergent Parent Body Histories](https://www.indexdata.org/prebiotic-organic-compounds-in-asteroid-bennu-and-ryugu-reflect-divergent-parent-body-histories/)** — `2026-11-01` | `12 Pages`
-- `[`US-NASA-NTRS-20260009452`]` **[The MISR Research Product Algorithm – Producing Global, Self-Consistent, Pixel-Level Aerosol Retrievals for the Multi-angle Imaging SpectroRadiometer](https://www.indexdata.org/the-misr-research-product-algorithm-producing-global-self-consistent-pixel-level-aerosol-retrievals-for-the-multi-angle-imaging-spectroradiometer/)** — `2026-11-01` | `19 Pages`
-- `[`US-NASA-NTRS-20260009427`]` **[SWOT-fitted river bathymetry for global hydrodynamic models](https://www.indexdata.org/swot-fitted-river-bathymetry-for-global-hydrodynamic-models/)** — `2026-11-01` | `17 Pages`
-- `[`US-NASA-NTRS-20260009280`]` **[Density and Habitat Use of the Southeastern Beach Mouse Peromyscus Polionotus Niveiventris](https://www.indexdata.org/density-and-habitat-use-of-the-southeastern-beach-mouse-peromyscus-polionotus-niveiventris/)** — `2026-11-01` | `32 Pages`
-- `[`US-NASA-NTRS-20260008519`]` **[Spatially Refined Satellite Gravimetry Captures Human Signatures in Global Terrestrial Water Storage Trends](https://www.indexdata.org/spatially-refined-satellite-gravimetry-captures-human-signatures-in-global-terrestrial-water-storage-trends/)** — `2026-11-01` | `32 Pages`
-- `[`US-NASA-NTRS-20260008417`]` **[On Surrogate Modeling of Static Response of AM Short-Fiber Thermoplastics Using Graph Neural Networks](https://www.indexdata.org/on-surrogate-modeling-of-static-response-of-am-short-fiber-thermoplastics-using-graph-neural-networks/)** — `2026-11-01` | `49 Pages`
-- `[`US-NASA-NTRS-20260006574`]` **[Post-Flight Assessment of the OSIRIS-REx Sample Return Capsule (SRC) for Organic and Other Potential Contaminants](https://www.indexdata.org/post-flight-assessment-of-the-osiris-rex-sample-return-capsule-src-for-organic-and-other-potential-contaminants/)** — `2026-11-01` | `41 Pages`
-- `[`US-NASA-NTRS-20260006044`]` **[Single-Kernel Near-Infrared Spectroscopy Enables Haploid Kernel Sorting in Field and Sweet Corn Using High-Oil Haploid Inducers Across Diverse Donor-Inducer Combinations](https://www.indexdata.org/single-kernel-near-infrared-spectroscopy-enables-haploid-kernel-sorting-in-field-and-sweet-corn-using-high-oil-haploid-inducers-across-diverse-donor-inducer-combinations/)** — `2026-11-01` | `33 Pages`
-- `[`US-NASA-NTRS-20260002592`]` **[Charge Diffusion and Modulation Transfer Function in A Nancy Grace Roman Space Telescope Detector](https://www.indexdata.org/charge-diffusion-and-modulation-transfer-function-in-a-nancy-grace-roman-space-telescope-detector/)** — `2026-11-01` | `20 Pages`
-- `[`US-NASA-NTRS-20260001987`]` **[A Summary of the NASA Hypervelocity Impact Technology (HVIT) Group: Risk Assessments, Hypervelocity Testing, and Hydrocode Simulations](https://www.indexdata.org/a-summary-of-the-nasa-hypervelocity-impact-technology-hvit-group-risk-assessments-hypervelocity-testing-and-hydrocode-simulations/)** — `2026-11-01` | `4 Pages`
-- `[`US-NASA-NTRS-20260001977`]` **[Time-History Statistic of Soot Formation in a Model Gas Turbine Combustor](https://www.indexdata.org/time-history-statistic-of-soot-formation-in-a-model-gas-turbine-combustor/)** — `2026-11-01` | `14 Pages`
-- `[`US-NASA-NTRS-20260000998`]` **[The Cloud Feedback Model Intercomparison Project (CFMIP) contribution to CMIP7](https://www.indexdata.org/the-cloud-feedback-model-intercomparison-project-cfmip-contribution-to-cmip7/)** — `2026-11-01` | `22 Pages`
-- `[`US-NASA-NTRS-20250008411`]` **[Offset Between Surface Elevation Table and Sediment Core Derived Accretion Rates: Case Study from Piermont Marsh, New York](https://www.indexdata.org/offset-between-surface-elevation-table-and-sediment-core-derived-accretion-rates-case-study-from-piermont-marsh-new-york/)** — `2026-11-01` | `62 Pages`
-- `[`US-NASA-NTRS-20250006532`]` **[Experimental Protocol for Phase 1 of the APARC QUOCA (QUasibiennial oscillation and Ozone Chemistry interactions in the Atmosphere) Working Group](https://www.indexdata.org/experimental-protocol-for-phase-1-of-the-aparc-quoca-quasibiennial-oscillation-and-ozone-chemistry-interactions-in-the-atmosphere-working-group/)** — `2026-11-01` | `36 Pages`
-- `[`US-NASA-NTRS-20250006500`]` **[The Tipping Points Modelling Intercomparison Project (TIPMIP): Assessing Tipping Point Risks in the Earth System](https://www.indexdata.org/the-tipping-points-modelling-intercomparison-project-tipmip-assessing-tipping-point-risks-in-the-earth-system/)** — `2026-11-01` | `52 Pages`
-- `[`US-NASA-NTRS-20250006457`]` **[A Fire-Driven Shift in Canadian Air Quality Concerns Mirrors Trends in the US](https://www.indexdata.org/a-fire-driven-shift-in-canadian-air-quality-concerns-mirrors-trends-in-the-us/)** — `2026-11-01` | `29 Pages`
 
 ### [Internal Revenue Service](https://www.indexdata.org/united-states/internal-revenue-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/internal-revenue-service/](https://www.indexdata.org/united-states/internal-revenue-service/) | [RSS Feed](https://www.indexdata.org/united-states/internal-revenue-service/feed/)

@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,643` across `268` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,644` across `268` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md) | [Part 12](united-states-part-12.md)  
-**Last Automated Sync:** `2026-12-21 22:01 UTC`
+**Last Automated Sync:** `2026-12-21 23:01 UTC`
 
 ---
 
@@ -54,7 +54,7 @@
 - **[Commodity Futures Trading Commission](https://www.indexdata.org/united-states/commodity-futures-trading-commission/)** (`81` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/commodity-futures-trading-commission/) | [RSS Feed](https://www.indexdata.org/united-states/commodity-futures-trading-commission/feed/)
 - **[Land Management Bureau](https://www.indexdata.org/united-states/land-management-bureau/)** (`81` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/land-management-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/land-management-bureau/feed/)
 - **[State Department](https://www.indexdata.org/united-states/state-department/)** (`80` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/state-department/) | [RSS Feed](https://www.indexdata.org/united-states/state-department/feed/)
-- **[National Aeronautics and Space Administration (NASA)](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/)** (`76` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/) | [RSS Feed](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/feed/)
+- **[National Aeronautics and Space Administration (NASA)](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/)** (`77` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/) | [RSS Feed](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/feed/)
 - **[Centers for Disease Control and Prevention (CDC)](https://www.indexdata.org/united-states/centers-for-disease-control-and-prevention-cdc/)** (`67` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/centers-for-disease-control-and-prevention-cdc/) | [RSS Feed](https://www.indexdata.org/united-states/centers-for-disease-control-and-prevention-cdc/feed/)
 - **[Federal Trade Commission](https://www.indexdata.org/united-states/federal-trade-commission/)** (`67` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-trade-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-trade-commission/feed/)
 - **[Occupational Safety and Health Administration](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/)** (`66` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/) | [RSS Feed](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/feed/)
@@ -284,7 +284,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,643)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,644)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -945,6 +945,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/national-a
 
 - `[`US-FRPI-2026-24828`]` **[Agency Information Collection Activities; Proposals, Submissions, and Approvals: Generic Clearance for Improving Customer Experience](https://www.indexdata.org/agency-information-collection-activities-proposals-submissions-and-approvals-generic-clearance-for-improving-customer-experience/)** — `2026-12-07` | `4 Pages`
 - `[`US-NASA-NTRS-20260011227`]` **[Cryo-Characterization and Mechanical Results of Yarn Candidates for Spacesuits and Softgoods in the Lunar Environment](https://www.indexdata.org/cryo-characterization-and-mechanical-results-of-yarn-candidates-for-spacesuits-and-softgoods-in-the-lunar-environment/)** — `2026-12-04` | `11 Pages`
+- `[`US-NASA-SCI-1540778`]` **[NGC 7129 Mini Poster](https://www.indexdata.org/ngc-7129-mini-poster/)** — `2026-12-01` | `2 Pages`
 - `[`US-NASA-SCI-1539470`]` **[Noticias en español: Webb de la NASA descubre un planeta oculto en un famoso sistema estelar, PDF (502.62 KB)](https://www.indexdata.org/noticias-en-espanol-webb-de-la-nasa-descubre-un-planeta-oculto-en-un-famoso-sistema-estelar-pdf-502-62-kb/)** — `2026-12-01` | `6 Pages`
 - `[`US-NASA-SCI-1539341`]` **[Noticias en español: Hubble y Webb de la NASA descubren que objetos remotos del sistema solar “recuerdan” su pasado, PDF (393.02 KB)](https://www.indexdata.org/noticias-en-espanol-hubble-y-webb-de-la-nasa-descubren-que-objetos-remotos-del-sistema-solar-recuerdan-su-pasado-pdf-393-02-kb/)** — `2026-12-01` | `4 Pages`
 - `[`US-NASA-SCI-1539299`]` **[Noticias en español: Webb de la NASA revela un panorama dinámico de formación estelar, PDF (737.15 KB)](https://www.indexdata.org/noticias-en-espanol-webb-de-la-nasa-revela-un-panorama-dinamico-de-formacion-estelar-pdf-737-15-kb/)** — `2026-12-01` | `5 Pages`
@@ -991,7 +992,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/national-a
 - `[`US-NASA-NTRS-20260010020`]` **[Great Basin Water Resources: Creating a Remote Sensing User-Interface to Support Water Resource and Wetland Management for Inland Lakes](https://www.indexdata.org/great-basin-water-resources-creating-a-remote-sensing-user-interface-to-support-water-resource-and-wetland-management-for-inland-lakes/)** — `2026-11-02` | `8 Pages`
 - `[`US-NASA-NTRS-20260009662`]` **[Volume Filtered Subgrid Closures for Upscaled Modeling of Flow in A Porous Matrix](https://www.indexdata.org/volume-filtered-subgrid-closures-for-upscaled-modeling-of-flow-in-a-porous-matrix/)** — `2026-11-02` | `10 Pages`
 - `[`US-NASA-NTRS-20260009602`]` **[Process Specification for the Heat Treatment of Aluminum Alloys](https://www.indexdata.org/process-specification-for-the-heat-treatment-of-aluminum-alloys/)** — `2026-11-02` | `11 Pages`
-- `[`US-NASA-NTRS-20260009580`]` **[Process Specification for the Manual Arc Welding of Carbon Steel and Nickel Alloy Hardware](https://www.indexdata.org/process-specification-for-the-manual-arc-welding-of-carbon-steel-and-nickel-alloy-hardware/)** — `2026-11-02` | `26 Pages`
 
 ### [State of Hawaii — Department of Land and Natural Resources](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/) | [RSS Feed](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/feed/)
