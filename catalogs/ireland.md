@@ -5,8 +5,8 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/ireland/feed/](https://www.indexdata.org/ireland/feed/)  
 **Wikidata Sovereign Entity:** [`Q27`](https://www.wikidata.org/wiki/Q27)  
 **Governing Open-Government Framework:** *PSI License / CC BY 4.0 / Oireachtas Open Data PSI Licence (S.I. No. 279/2005, S.I. No. 525/2015 & S.I. No. 376/2021)*  
-**Total Indexed Dossiers in Ireland:** `304` across `42` issuing authorities  
-**Last Automated Sync:** `2026-12-21 11:53 UTC`
+**Total Indexed Dossiers in Ireland:** `305` across `42` issuing authorities  
+**Last Automated Sync:** `2026-12-21 13:02 UTC`
 
 ---
 
@@ -28,8 +28,8 @@
 - **[Minister for Finance](https://www.indexdata.org/ireland/minister-for-finance/)** (`7` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/minister-for-finance/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-finance/feed/)
 - **[Minister for Health](https://www.indexdata.org/ireland/minister-for-health/)** (`7` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/minister-for-health/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-health/feed/)
 - **[Minister for Housing, Local Government and Heritage](https://www.indexdata.org/ireland/minister-for-housing-local-government-and-heritage/)** (`7` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/minister-for-housing-local-government-and-heritage/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-housing-local-government-and-heritage/feed/)
+- **[The Pensions Authority](https://www.indexdata.org/ireland/the-pensions-authority/)** (`7` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/the-pensions-authority/) | [RSS Feed](https://www.indexdata.org/ireland/the-pensions-authority/feed/)
 - **[Department of Agriculture and Fisheries](https://www.indexdata.org/ireland/department-of-agriculture-and-fisheries/)** (`6` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/department-of-agriculture-and-fisheries/) | [RSS Feed](https://www.indexdata.org/ireland/department-of-agriculture-and-fisheries/feed/)
-- **[The Pensions Authority](https://www.indexdata.org/ireland/the-pensions-authority/)** (`6` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/the-pensions-authority/) | [RSS Feed](https://www.indexdata.org/ireland/the-pensions-authority/feed/)
 - **[Minister for Climate, Energy and the Environment](https://www.indexdata.org/ireland/minister-for-climate-energy-and-the-environment/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/minister-for-climate-energy-and-the-environment/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-climate-energy-and-the-environment/feed/)
 - **[Minister for Culture, Communications and Sport](https://www.indexdata.org/ireland/minister-for-culture-communications-and-sport/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/minister-for-culture-communications-and-sport/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-culture-communications-and-sport/feed/)
 - **[Minister for Children, Disability and Equality](https://www.indexdata.org/ireland/minister-for-children-disability-and-equality/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/minister-for-children-disability-and-equality/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-children-disability-and-equality/feed/)
@@ -57,7 +57,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–304 of 304)
+## Indexed Statutory & Regulatory Dossiers (Records 1–305 of 305)
 
 ### [Dáil Éireann](https://www.indexdata.org/ireland/d-il-ireann/)
 Canonical Authority Archive: [https://www.indexdata.org/ireland/d-il-ireann/](https://www.indexdata.org/ireland/d-il-ireann/) | [RSS Feed](https://www.indexdata.org/ireland/d-il-ireann/feed/)
@@ -359,6 +359,17 @@ Canonical Authority Archive: [https://www.indexdata.org/ireland/minister-for-hou
 - `[`IE-ACT-2025-9`]` **[Planning and Development (Amendment) Act 2025](https://www.indexdata.org/planning-and-development-amendment-act-2025/)** — `2025-07-23` | `27 Pages`
 - `[`IE-ACT-2025-5`]` **[Residential Tenancies (Amendment) Act 2025](https://www.indexdata.org/residential-tenancies-amendment-act-2025/)** — `2025-06-19` | `6 Pages`
 
+### [The Pensions Authority](https://www.indexdata.org/ireland/the-pensions-authority/)
+Canonical Authority Archive: [https://www.indexdata.org/ireland/the-pensions-authority/](https://www.indexdata.org/ireland/the-pensions-authority/) | [RSS Feed](https://www.indexdata.org/ireland/the-pensions-authority/feed/)
+
+- `[`IE-PA-9311`]` **[Q&A EIOPA data collection](https://www.indexdata.org/qa-eiopa-data-collection/)** — `2026-12-21` | `12 Pages`
+- `[`IE-PA-9190`]` **[The Pensions Authority Register of Administrators (updated November 2026)](https://www.indexdata.org/the-pensions-authority-register-of-administrators-updated-november-2026/)** — `2026-11-17` | `11 Pages`
+- `[`IE-PA-9092`]` **[Q&A EIOPA data collection v4 no TC](https://www.indexdata.org/qa-eiopa-data-collection-v4-no-tc/)** — `2026-10-22` | `6 Pages`
+- `[`IE-PA-9089`]` **[Payments over €20k in 2026](https://www.indexdata.org/payments-over-e20k-in-2026/)** — `2026-10-21` | `2 Pages`
+- `[`IE-PA-9088`]` **[Contracts over €25k in 2026](https://www.indexdata.org/contracts-over-e25k-in-2026/)** — `2026-10-21` | `2 Pages`
+- `[`IE-PA-9083`]` **[Q&A document EIOPA data reporting](https://www.indexdata.org/qa-document-eiopa-data-reporting/)** — `2026-10-20` | `6 Pages`
+- `[`IE-PA-8910`]` **[Petra Hielkema EIOPA speech](https://www.indexdata.org/petra-hielkema-eiopa-speech/)** — `2026-09-17` | `7 Pages`
+
 ### [Department of Agriculture and Fisheries](https://www.indexdata.org/ireland/department-of-agriculture-and-fisheries/)
 Canonical Authority Archive: [https://www.indexdata.org/ireland/department-of-agriculture-and-fisheries/](https://www.indexdata.org/ireland/department-of-agriculture-and-fisheries/) | [RSS Feed](https://www.indexdata.org/ireland/department-of-agriculture-and-fisheries/feed/)
 
@@ -368,16 +379,6 @@ Canonical Authority Archive: [https://www.indexdata.org/ireland/department-of-ag
 - `[`IE-MARINE-10793-405`]` **[Papers Presented to the 7th Session of the EIFAC Working Party on Eel](https://www.indexdata.org/papers-presented-to-the-7th-session-of-the-eifac-working-party-on-eel/)** — `2011-07-06` | `83 Pages`
 - `[`IE-MARINE-10793-397`]` **[The Effects of Drainage on the Trimblestown River](https://www.indexdata.org/the-effects-of-drainage-on-the-trimblestown-river/)** — `2011-07-06` | `21 Pages`
 - `[`IE-MARINE-10793-396`]` **[Pelagic Eggs and Young Stages of Fishes Taken on the South Coast of Ireland in 1967](https://www.indexdata.org/pelagic-eggs-and-young-stages-of-fishes-taken-on-the-south-coast-of-ireland-in-1967/)** — `2011-07-01` | `35 Pages`
-
-### [The Pensions Authority](https://www.indexdata.org/ireland/the-pensions-authority/)
-Canonical Authority Archive: [https://www.indexdata.org/ireland/the-pensions-authority/](https://www.indexdata.org/ireland/the-pensions-authority/) | [RSS Feed](https://www.indexdata.org/ireland/the-pensions-authority/feed/)
-
-- `[`IE-PA-9190`]` **[The Pensions Authority Register of Administrators (updated November 2026)](https://www.indexdata.org/the-pensions-authority-register-of-administrators-updated-november-2026/)** — `2026-11-17` | `11 Pages`
-- `[`IE-PA-9092`]` **[Q&A EIOPA data collection v4 no TC](https://www.indexdata.org/qa-eiopa-data-collection-v4-no-tc/)** — `2026-10-22` | `6 Pages`
-- `[`IE-PA-9089`]` **[Payments over €20k in 2026](https://www.indexdata.org/payments-over-e20k-in-2026/)** — `2026-10-21` | `2 Pages`
-- `[`IE-PA-9088`]` **[Contracts over €25k in 2026](https://www.indexdata.org/contracts-over-e25k-in-2026/)** — `2026-10-21` | `2 Pages`
-- `[`IE-PA-9083`]` **[Q&A document EIOPA data reporting](https://www.indexdata.org/qa-document-eiopa-data-reporting/)** — `2026-10-20` | `6 Pages`
-- `[`IE-PA-8910`]` **[Petra Hielkema EIOPA speech](https://www.indexdata.org/petra-hielkema-eiopa-speech/)** — `2026-09-17` | `7 Pages`
 
 ### [Minister for Climate, Energy and the Environment](https://www.indexdata.org/ireland/minister-for-climate-energy-and-the-environment/)
 Canonical Authority Archive: [https://www.indexdata.org/ireland/minister-for-climate-energy-and-the-environment/](https://www.indexdata.org/ireland/minister-for-climate-energy-and-the-environment/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-climate-energy-and-the-environment/feed/)
