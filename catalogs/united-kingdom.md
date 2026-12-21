@@ -5,16 +5,16 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `4,565` across `130` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `4,567` across `130` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-kingdom-part-2.md) | [Part 3](united-kingdom-part-3.md) | [Part 4](united-kingdom-part-4.md)  
-**Last Automated Sync:** `2026-12-21 08:15 UTC`
+**Last Automated Sync:** `2026-12-21 09:28 UTC`
 
 ---
 
 ## Issuing Authorities in United Kingdom (130 Authorities)
 
 - **[HM Government Legislation](https://www.indexdata.org/united-kingdom/hm-government-legislation/)** (`501` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-government-legislation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government-legislation/feed/)
-- **[HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)** (`462` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
+- **[HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)** (`463` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
 - **[HM Treasury](https://www.indexdata.org/united-kingdom/hm-treasury/)** (`319` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-treasury/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-treasury/feed/)
 - **[Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)** (`308` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
 - **[Ministry of Housing, Communities and Local Government](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/)** (`221` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/feed/)
@@ -45,7 +45,7 @@
 - **[Natural History Museum](https://www.indexdata.org/united-kingdom/natural-history-museum/)** (`24` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/natural-history-museum/) | [RSS Feed](https://www.indexdata.org/united-kingdom/natural-history-museum/feed/)
 - **[Department for Business, Innovation, Science and Trade](https://www.indexdata.org/united-kingdom/department-for-business-innovation-science-and-trade/)** (`22` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-business-innovation-science-and-trade/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-business-innovation-science-and-trade/feed/)
 - **[Government Legal Department](https://www.indexdata.org/united-kingdom/government-legal-department/)** (`20` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/government-legal-department/) | [RSS Feed](https://www.indexdata.org/united-kingdom/government-legal-department/feed/)
-- **[Medicines and Healthcare products Regulatory Agency](https://www.indexdata.org/united-kingdom/medicines-and-healthcare-products-regulatory-agency/)** (`17` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/medicines-and-healthcare-products-regulatory-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/medicines-and-healthcare-products-regulatory-agency/feed/)
+- **[Medicines and Healthcare products Regulatory Agency](https://www.indexdata.org/united-kingdom/medicines-and-healthcare-products-regulatory-agency/)** (`18` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/medicines-and-healthcare-products-regulatory-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/medicines-and-healthcare-products-regulatory-agency/feed/)
 - **[Office for Product Safety and Standards](https://www.indexdata.org/united-kingdom/office-for-product-safety-and-standards/)** (`16` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/office-for-product-safety-and-standards/) | [RSS Feed](https://www.indexdata.org/united-kingdom/office-for-product-safety-and-standards/feed/)
 - **[Department for Digital, Culture, Media and Sport](https://www.indexdata.org/united-kingdom/department-for-digital-culture-media-and-sport/)** (`15` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-digital-culture-media-and-sport/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-digital-culture-media-and-sport/feed/)
 - **[Maritime and Coastguard Agency](https://www.indexdata.org/united-kingdom/maritime-and-coastguard-agency/)** (`15` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/maritime-and-coastguard-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/maritime-and-coastguard-agency/feed/)
@@ -146,7 +146,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 4,565)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 4,567)
 
 ### [Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
@@ -392,6 +392,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/courts-an
 ### [HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
 
+- `[`UK-GOV-c6d7fd37-21d7-4846-bc00-33a9bacfabfe-1`]` **[Miss J Murray v Big Life Services Ltd: 6013380/2024 — Miss J Murray v Big Life Services Ltd: 6013380/2024 - Judgment with Reasons](https://www.indexdata.org/miss-j-murray-v-big-life-services-ltd-6013380-2024-miss-j-murray-v-big-life-services-ltd-6013380-2024-judgment-with-reasons/)** — `2026-12-21` | `53 Pages`
 - `[`UK-GOV-e1c0749c-7dbb-4541-8be6-c55a0bfea6f8-1`]` **[Flat A, 135 Wembley Hill Road, London, HA9 8DT: LON/00AE/MNR/2026/0427 — HA9 8DT_LON/00AE/MNR/2026/0427_Decision](https://www.indexdata.org/flat-a-135-wembley-hill-road-london-ha9-8dt-lon-00ae-mnr-2026-0427-ha9-8dt_lon-00ae-mnr-2026-0427_decision/)** — `2026-12-18` | `6 Pages`
 - `[`UK-GOV-cf3dcb69-8ad7-4bdc-8f05-d1d1afd48c96-1`]` **[Mr P Du Plessis v JC Lofts Ltd T/a Access4lofts: 6023046/2024 — Mr P Du Plessis v JC Lofts Ltd T/a Access4lofts: 6023046/2024 - Judgment with Reasons](https://www.indexdata.org/mr-p-du-plessis-v-jc-lofts-ltd-t-a-access4lofts-6023046-2024-mr-p-du-plessis-v-jc-lofts-ltd-t-a-access4lofts-6023046-2024-judgment-with-reasons/)** — `2026-12-18` | `4 Pages`
 - `[`UK-GOV-cc763cb5-5ea3-4fc1-8319-38ab4ea64cff-1`]` **[Ms D Power v Barnby Gate Surgery: 6039854/2025 — Ms D Power v Barnby Gate Surgery: 6039854/2025 - Judgment with Reasons](https://www.indexdata.org/ms-d-power-v-barnby-gate-surgery-6039854-2025-ms-d-power-v-barnby-gate-surgery-6039854-2025-judgment-with-reasons/)** — `2026-12-18` | `12 Pages`
@@ -618,7 +619,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts
 - `[`UK-GOV-f2c6505e-78a4-40db-9904-e443351f9a1b-1`]` **[Flat 3, 47 Linden Gardens, London, W2 4HQ: LON/00AW/MRA/2026/0071 — W2 4HQ_LON/00AW/MRA/2026/0071_Decision](https://www.indexdata.org/flat-3-47-linden-gardens-london-w2-4hq-lon-00aw-mra-2026-0071-w2-4hq_lon-00aw-mra-2026-0071_decision/)** — `2026-11-17` | `4 Pages`
 - `[`UK-GOV-edd3c96f-dbc4-4553-bc61-d17c20153d63-1`]` **[Rooftop Site at Thorndike Theatre: BIR/00CN/ERO/2025/0696 — 261111 - PC - DECISION](https://www.indexdata.org/rooftop-site-at-thorndike-theatre-bir-00cn-ero-2025-0696-261111-pc-decision/)** — `2026-11-17` | `8 Pages`
 - `[`UK-GOV-ebbe02a5-acc6-49aa-ba53-e3ccba851928-1`]` **[S Katuruza v Efficiency-For Care Ltd: 6037574/2025 — S Katuruza v Efficiency-For Care Ltd: 6037574/2025 - Rule 22](https://www.indexdata.org/s-katuruza-v-efficiency-for-care-ltd-6037574-2025-s-katuruza-v-efficiency-for-care-ltd-6037574-2025-rule-22/)** — `2026-11-17` | `2 Pages`
-- `[`UK-GOV-db7d7011-cbb2-4ff6-af2d-e937553c4fea-1`]` **[135 Elderfield Road, London, E5 0AY: LON/00AM/MRA/2026/0343 — E5 0AY_LON/00AM/MRA/2026/0343_Decision](https://www.indexdata.org/135-elderfield-road-london-e5-0ay-lon-00am-mra-2026-0343-e5-0ay_lon-00am-mra-2026-0343_decision/)** — `2026-11-17` | `6 Pages`
 
 ### [HM Government](https://www.indexdata.org/united-kingdom/hm-government/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-government/](https://www.indexdata.org/united-kingdom/hm-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government/feed/)
@@ -1678,6 +1678,15 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/legal-aid
 - `[`UK-GOV-144e3aaf-b1f3-47c9-b2f7-08e47bc5fae9-4`]` **[Qualified Legal Representative: claiming guidance — Legal aid agency privacy notice (June 2022) - Welsh version](https://www.indexdata.org/qualified-legal-representative-claiming-guidance-legal-aid-agency-privacy-notice-june-2022-welsh-version/)** — `2026-12-17` | `4 Pages`
 - `[`UK-GOV-144e3aaf-b1f3-47c9-b2f7-08e47bc5fae9-3`]` **[Qualified Legal Representative: claiming guidance — Legal aid agency privacy notice (June 2022)](https://www.indexdata.org/qualified-legal-representative-claiming-guidance-legal-aid-agency-privacy-notice-june-2022/)** — `2026-12-17` | `4 Pages`
 
+### [Medicines and Healthcare products Regulatory Agency](https://www.indexdata.org/united-kingdom/medicines-and-healthcare-products-regulatory-agency/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/medicines-and-healthcare-products-regulatory-agency/](https://www.indexdata.org/united-kingdom/medicines-and-healthcare-products-regulatory-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/medicines-and-healthcare-products-regulatory-agency/feed/)
+
+- `[`UK-GOV-99344bc7-2e77-4641-8439-14c86f1a458a-4`]` **[Clinical trials for medicines: modifying a clinical trial approval — Tab1. Route B substantial modifications in Modifying a Clinical Trial Approval](https://www.indexdata.org/clinical-trials-for-medicines-modifying-a-clinical-trial-approval-tab1-route-b-substantial-modifications-in-modifying-a-clinical-trial-approval/)** — `2026-12-21` | `2 Pages`
+- `[`UK-GOV-e8ca32ec-42ff-41b9-9aa3-b1f6d0df7cce-1`]` **[Class 3 Medicines Recall: Ascend Laboratories (UK) Limited, Varenicline film-coated tablets, Various Products, EL(26)A/55](https://www.indexdata.org/class-3-medicines-recall-ascend-laboratories-uk-limited-varenicline-film-coated-tablets-various-products-el26a-55/)** — `2026-12-16` | `4 Pages`
+- `[`UK-GOV-90f574b3-036b-4c52-b53d-7aa406ee2be8-1`]` **[Class 2 Medicines Recall: Ennogen IP Ltd., UNIPHYLLIN 200mg prolonged release tablets, EL(26)A/54](https://www.indexdata.org/class-2-medicines-recall-ennogen-ip-ltd-uniphyllin-200mg-prolonged-release-tablets-el26a-54/)** — `2026-12-14` | `4 Pages`
+- `[`UK-GOV-dffa7f45-186c-4834-aeaf-da180ca587c7-21`]` **[Marketing authorisations granted in 2026 — Marketing authorisations granted 1 to 14 January](https://www.indexdata.org/marketing-authorisations-granted-in-2026-marketing-authorisations-granted-1-to-14-january-2/)** — `2026-11-17` | `2 Pages`
+- `[`UK-GOV-dffa7f45-186c-4834-aeaf-da180ca587c7-2`]` **[Marketing authorisations granted in 2026 — Marketing authorisations granted 15 October to 31 October 2026](https://www.indexdata.org/marketing-authorisations-granted-in-2026-marketing-authorisations-granted-15-october-to-31-october-2026/)** — `2026-11-17` | `2 Pages`
+
 ### [Office for Veterans' Affairs](https://www.indexdata.org/united-kingdom/office-for-veterans-affairs/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/office-for-veterans-affairs/](https://www.indexdata.org/united-kingdom/office-for-veterans-affairs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/office-for-veterans-affairs/feed/)
 
@@ -1695,15 +1704,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/serious-f
 - `[`UK-GOV-4ef9a2a8-0ae2-4e0f-b656-ba3b0b653187-5`]` **[FOI Log - November 2026 — 2026-090](https://www.indexdata.org/foi-log-november-2026-2026-090/)** — `2026-12-01` | `2 Pages`
 - `[`UK-GOV-4ef9a2a8-0ae2-4e0f-b656-ba3b0b653187-3`]` **[FOI Log - November 2026 — 2026-088](https://www.indexdata.org/foi-log-november-2026-2026-088/)** — `2026-12-01` | `2 Pages`
 - `[`UK-GOV-4ef9a2a8-0ae2-4e0f-b656-ba3b0b653187-2`]` **[FOI Log - November 2026 — 2026-087](https://www.indexdata.org/foi-log-november-2026-2026-087/)** — `2026-12-01` | `2 Pages`
-
-### [UK Health Security Agency](https://www.indexdata.org/united-kingdom/uk-health-security-agency/)
-Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/uk-health-security-agency/](https://www.indexdata.org/united-kingdom/uk-health-security-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/uk-health-security-agency/feed/)
-
-- `[`UK-GOV-db0fa880-6f3b-44fe-875e-68a65351ce02-2`]` **[Environmental monitoring following the Grenfell Tower fire — Environmental monitoring following the Grenfell Tower fire: 29 December 2021 report (including all monitoring data to that date)](https://www.indexdata.org/environmental-monitoring-following-the-grenfell-tower-fire-environmental-monitoring-following-the-grenfell-tower-fire-29-december-2021-report-including-all-monitoring-data-to-that-date/)** — `2026-12-17` | `372 Pages`
-- `[`UK-GOV-db0fa880-6f3b-44fe-875e-68a65351ce02-1`]` **[Environmental monitoring following the Grenfell Tower fire — Environmental monitoring following the Grenfell Tower fire: 17 December 2026](https://www.indexdata.org/environmental-monitoring-following-the-grenfell-tower-fire-environmental-monitoring-following-the-grenfell-tower-fire-17-december-2026/)** — `2026-12-17` | `31 Pages`
-- `[`UK-GOV-5f54c4a2-7631-11e4-a3cb-005056011aef-1`]` **[Complete routine immunisation schedule — Complete routine immunisation schedule from 1 September 2026 (print version)](https://www.indexdata.org/complete-routine-immunisation-schedule-complete-routine-immunisation-schedule-from-1-september-2026-print-version/)** — `2026-11-30` | `2 Pages`
-- `[`UK-GOV-d446c753-58da-49a4-bdfc-4dfc01d72d12-1`]` **[Vaccinations for older adults — Guide to vaccinations for adults over 65](https://www.indexdata.org/vaccinations-for-older-adults-guide-to-vaccinations-for-adults-over-65/)** — `2026-11-19` | `20 Pages`
-- `[`UK-GOV-d91e113f-f694-476e-9aab-6b5222169394-1`]` **[UK Field Epidemiology Training Programme (UKFETP) — UK Field Epidemiology Training Programme Prospectus 2027](https://www.indexdata.org/uk-field-epidemiology-training-programme-ukfetp-uk-field-epidemiology-training-programme-prospectus-2027/)** — `2026-11-17` | `24 Pages`
 
 ### [UK Parliament — Committee on Toxicity of Chemicals in Food, Consumer Products and the Environment](https://www.indexdata.org/united-kingdom/uk-parliament-committee-on-toxicity-of-chemicals-in-food-consumer-products-and-the-environment/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/uk-parliament-committee-on-toxicity-of-chemicals-in-food-consumer-products-and-the-environment/](https://www.indexdata.org/united-kingdom/uk-parliament-committee-on-toxicity-of-chemicals-in-food-consumer-products-and-the-environment/) | [RSS Feed](https://www.indexdata.org/united-kingdom/uk-parliament-committee-on-toxicity-of-chemicals-in-food-consumer-products-and-the-environment/feed/)
@@ -1755,14 +1755,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/homes-eng
 - `[`UK-GOV-17828e0b-76c4-4125-8d6b-1954616795a0-2`]` **[Masterplanning and design — Download a garden community masterplan checklist](https://www.indexdata.org/masterplanning-and-design-download-a-garden-community-masterplan-checklist/)** — `2026-11-19` | `3 Pages`
 - `[`UK-GOV-17828e0b-76c4-4125-8d6b-1954616795a0-1`]` **[Masterplanning and design — Download information about the level of masterplan detail you can expect at each stage (PDF)](https://www.indexdata.org/masterplanning-and-design-download-information-about-the-level-of-masterplan-detail-you-can-expect-at-each-stage-pdf/)** — `2026-11-19` | `3 Pages`
 
-### [Medicines and Healthcare products Regulatory Agency](https://www.indexdata.org/united-kingdom/medicines-and-healthcare-products-regulatory-agency/)
-Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/medicines-and-healthcare-products-regulatory-agency/](https://www.indexdata.org/united-kingdom/medicines-and-healthcare-products-regulatory-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/medicines-and-healthcare-products-regulatory-agency/feed/)
-
-- `[`UK-GOV-e8ca32ec-42ff-41b9-9aa3-b1f6d0df7cce-1`]` **[Class 3 Medicines Recall: Ascend Laboratories (UK) Limited, Varenicline film-coated tablets, Various Products, EL(26)A/55](https://www.indexdata.org/class-3-medicines-recall-ascend-laboratories-uk-limited-varenicline-film-coated-tablets-various-products-el26a-55/)** — `2026-12-16` | `4 Pages`
-- `[`UK-GOV-90f574b3-036b-4c52-b53d-7aa406ee2be8-1`]` **[Class 2 Medicines Recall: Ennogen IP Ltd., UNIPHYLLIN 200mg prolonged release tablets, EL(26)A/54](https://www.indexdata.org/class-2-medicines-recall-ennogen-ip-ltd-uniphyllin-200mg-prolonged-release-tablets-el26a-54/)** — `2026-12-14` | `4 Pages`
-- `[`UK-GOV-dffa7f45-186c-4834-aeaf-da180ca587c7-21`]` **[Marketing authorisations granted in 2026 — Marketing authorisations granted 1 to 14 January](https://www.indexdata.org/marketing-authorisations-granted-in-2026-marketing-authorisations-granted-1-to-14-january-2/)** — `2026-11-17` | `2 Pages`
-- `[`UK-GOV-dffa7f45-186c-4834-aeaf-da180ca587c7-2`]` **[Marketing authorisations granted in 2026 — Marketing authorisations granted 15 October to 31 October 2026](https://www.indexdata.org/marketing-authorisations-granted-in-2026-marketing-authorisations-granted-15-october-to-31-october-2026/)** — `2026-11-17` | `2 Pages`
-
 ### [Ofsted](https://www.indexdata.org/united-kingdom/ofsted/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/ofsted/](https://www.indexdata.org/united-kingdom/ofsted/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ofsted/feed/)
 
@@ -1786,6 +1778,14 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/traffic-c
 - `[`UK-GOV-5e3247d9-7631-11e4-a3cb-005056011aef-49`]` **[PSV notices and proceedings for the West Midlands — NP - 2790 07 December 2026 (objection deadline 28 December 2026)](https://www.indexdata.org/psv-notices-and-proceedings-for-the-west-midlands-np-2790-07-december-2026-objection-deadline-28-december-2026/)** — `2026-12-14` | `14 Pages`
 - `[`UK-GOV-5e3247d9-7631-11e4-a3cb-005056011aef-48`]` **[PSV notices and proceedings for the West Midlands — NP - 2789 30 November 2026 (objection deadline 21 December 2026)](https://www.indexdata.org/psv-notices-and-proceedings-for-the-west-midlands-np-2789-30-november-2026-objection-deadline-21-december-2026/)** — `2026-12-14` | `14 Pages`
 - `[`UK-GOV-5e3247d9-7631-11e4-a3cb-005056011aef-47`]` **[PSV notices and proceedings for the West Midlands — NP - 2788 23 November 2026 (objection deadline 14 December 2026)](https://www.indexdata.org/psv-notices-and-proceedings-for-the-west-midlands-np-2788-23-november-2026-objection-deadline-14-december-2026/)** — `2026-12-14` | `14 Pages`
+
+### [UK Health Security Agency](https://www.indexdata.org/united-kingdom/uk-health-security-agency/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/uk-health-security-agency/](https://www.indexdata.org/united-kingdom/uk-health-security-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/uk-health-security-agency/feed/)
+
+- `[`UK-GOV-db0fa880-6f3b-44fe-875e-68a65351ce02-2`]` **[Environmental monitoring following the Grenfell Tower fire — Environmental monitoring following the Grenfell Tower fire: 29 December 2021 report (including all monitoring data to that date)](https://www.indexdata.org/environmental-monitoring-following-the-grenfell-tower-fire-environmental-monitoring-following-the-grenfell-tower-fire-29-december-2021-report-including-all-monitoring-data-to-that-date/)** — `2026-12-17` | `372 Pages`
+- `[`UK-GOV-db0fa880-6f3b-44fe-875e-68a65351ce02-1`]` **[Environmental monitoring following the Grenfell Tower fire — Environmental monitoring following the Grenfell Tower fire: 17 December 2026](https://www.indexdata.org/environmental-monitoring-following-the-grenfell-tower-fire-environmental-monitoring-following-the-grenfell-tower-fire-17-december-2026/)** — `2026-12-17` | `31 Pages`
+- `[`UK-GOV-5f54c4a2-7631-11e4-a3cb-005056011aef-1`]` **[Complete routine immunisation schedule — Complete routine immunisation schedule from 1 September 2026 (print version)](https://www.indexdata.org/complete-routine-immunisation-schedule-complete-routine-immunisation-schedule-from-1-september-2026-print-version/)** — `2026-11-30` | `2 Pages`
+- `[`UK-GOV-d446c753-58da-49a4-bdfc-4dfc01d72d12-1`]` **[Vaccinations for older adults — Guide to vaccinations for adults over 65](https://www.indexdata.org/vaccinations-for-older-adults-guide-to-vaccinations-for-adults-over-65/)** — `2026-11-19` | `20 Pages`
 
 ### [Advisory Council on the Misuse of Drugs](https://www.indexdata.org/united-kingdom/advisory-council-on-the-misuse-of-drugs/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/advisory-council-on-the-misuse-of-drugs/](https://www.indexdata.org/united-kingdom/advisory-council-on-the-misuse-of-drugs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/advisory-council-on-the-misuse-of-drugs/feed/)
