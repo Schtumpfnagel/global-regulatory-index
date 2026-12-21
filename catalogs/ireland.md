@@ -5,8 +5,8 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/ireland/feed/](https://www.indexdata.org/ireland/feed/)  
 **Wikidata Sovereign Entity:** [`Q27`](https://www.wikidata.org/wiki/Q27)  
 **Governing Open-Government Framework:** *PSI License / CC BY 4.0 / Oireachtas Open Data PSI Licence (S.I. No. 279/2005, S.I. No. 525/2015 & S.I. No. 376/2021)*  
-**Total Indexed Dossiers in Ireland:** `305` across `42` issuing authorities  
-**Last Automated Sync:** `2026-12-21 14:07 UTC`
+**Total Indexed Dossiers in Ireland:** `307` across `42` issuing authorities  
+**Last Automated Sync:** `2026-12-21 15:09 UTC`
 
 ---
 
@@ -15,7 +15,7 @@
 - **[Dáil Éireann](https://www.indexdata.org/ireland/d-il-ireann/)** (`35` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/d-il-ireann/) | [RSS Feed](https://www.indexdata.org/ireland/d-il-ireann/feed/)
 - **[The Arts Council](https://www.indexdata.org/ireland/the-arts-council/)** (`33` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/the-arts-council/) | [RSS Feed](https://www.indexdata.org/ireland/the-arts-council/feed/)
 - **[Economic and Social Research Institute (ESRI)](https://www.indexdata.org/ireland/economic-and-social-research-institute-esri/)** (`22` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/economic-and-social-research-institute-esri/) | [RSS Feed](https://www.indexdata.org/ireland/economic-and-social-research-institute-esri/feed/)
-- **[Health Research Board (HRB)](https://www.indexdata.org/ireland/health-research-board-hrb/)** (`20` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/health-research-board-hrb/) | [RSS Feed](https://www.indexdata.org/ireland/health-research-board-hrb/feed/)
+- **[Health Research Board (HRB)](https://www.indexdata.org/ireland/health-research-board-hrb/)** (`22` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/health-research-board-hrb/) | [RSS Feed](https://www.indexdata.org/ireland/health-research-board-hrb/feed/)
 - **[Revenue Commissioners](https://www.indexdata.org/ireland/revenue-commissioners/)** (`20` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/revenue-commissioners/) | [RSS Feed](https://www.indexdata.org/ireland/revenue-commissioners/feed/)
 - **[Department of Housing, Local Government and Heritage](https://www.indexdata.org/ireland/department-of-housing-local-government-and-heritage/)** (`14` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/department-of-housing-local-government-and-heritage/) | [RSS Feed](https://www.indexdata.org/ireland/department-of-housing-local-government-and-heritage/feed/)
 - **[Minister for Justice, Home Affairs and Migration](https://www.indexdata.org/ireland/minister-for-justice-home-affairs-and-migration/)** (`13` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/minister-for-justice-home-affairs-and-migration/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-justice-home-affairs-and-migration/feed/)
@@ -57,7 +57,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–305 of 305)
+## Indexed Statutory & Regulatory Dossiers (Records 1–307 of 307)
 
 ### [Dáil Éireann](https://www.indexdata.org/ireland/d-il-ireann/)
 Canonical Authority Archive: [https://www.indexdata.org/ireland/d-il-ireann/](https://www.indexdata.org/ireland/d-il-ireann/) | [RSS Feed](https://www.indexdata.org/ireland/d-il-ireann/feed/)
@@ -164,6 +164,8 @@ Canonical Authority Archive: [https://www.indexdata.org/ireland/economic-and-soc
 ### [Health Research Board (HRB)](https://www.indexdata.org/ireland/health-research-board-hrb/)
 Canonical Authority Archive: [https://www.indexdata.org/ireland/health-research-board-hrb/](https://www.indexdata.org/ireland/health-research-board-hrb/) | [RSS Feed](https://www.indexdata.org/ireland/health-research-board-hrb/feed/)
 
+- `[`IE-HRB-33978`]` **[Gender disaggregated data tables Accessible](https://www.indexdata.org/gender-disaggregated-data-tables-accessible/)** — `2026-12-21` | `2 Pages`
+- `[`IE-HRB-33977`]` **[Gender Equality Plan 2022-2027 FOR PUBLICATION Accessible](https://www.indexdata.org/gender-equality-plan-2022-2027-for-publication-accessible/)** — `2026-12-21` | `12 Pages`
 - `[`IE-HRB-33939`]` **[Research in Practice Fellowships for Health and Social care Practitioners (2026) applications awarded](https://www.indexdata.org/research-in-practice-fellowships-for-health-and-social-care-practitioners-2026-applications-awarded/)** — `2026-12-15` | `2 Pages`
 - `[`IE-HRB-33880`]` **[HRB Policy on Gender in Research Funding V3.0 2026](https://www.indexdata.org/hrb-policy-on-gender-in-research-funding-v3-0-2026/)** — `2026-12-10` | `6 Pages`
 - `[`IE-HRB-33847`]` **[Irish probable suicide deaths 2018](https://www.indexdata.org/irish-probable-suicide-deaths-2018/)** — `2026-12-09` | `60 Pages`
