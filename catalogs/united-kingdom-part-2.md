@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `4,563` across `130` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `4,564` across `130` issuing authorities  
 **Catalog Volumes:** [Part 1](united-kingdom.md) | **[Part 2 (Current)]** | [Part 3](united-kingdom-part-3.md) | [Part 4](united-kingdom-part-4.md)  
-**Last Automated Sync:** `2026-12-21 02:58 UTC`
+**Last Automated Sync:** `2026-12-21 04:00 UTC`
 
 ---
 
@@ -26,7 +26,7 @@
 - **[Department for Energy Security and Net Zero](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/)** (`135` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/feed/)
 - **[HM Government](https://www.indexdata.org/united-kingdom/hm-government/)** (`134` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government/feed/)
 - **[Department for Business and Trade](https://www.indexdata.org/united-kingdom/department-for-business-and-trade/)** (`119` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-business-and-trade/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-business-and-trade/feed/)
-- **[Ministry of Defence](https://www.indexdata.org/united-kingdom/ministry-of-defence/)** (`114` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ministry-of-defence/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-defence/feed/)
+- **[Ministry of Defence](https://www.indexdata.org/united-kingdom/ministry-of-defence/)** (`115` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ministry-of-defence/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-defence/feed/)
 - **[Environment Agency](https://www.indexdata.org/united-kingdom/environment-agency/)** (`108` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/environment-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/environment-agency/feed/)
 - **[Department of Health and Social Care](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/)** (`105` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/feed/)
 - **[Traffic Commissioners for Great Britain](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/)** (`101` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/) | [RSS Feed](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/feed/)
@@ -146,11 +146,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 4,563)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 4,564)
 
 ### [HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
 
+- `[`UK-GOV-ccd72bc3-c88c-4299-a239-902fedd52530-1`]` **[Mr K Uppal v The Commissioner of Police of the Metropolis: 6009245/2025 — Mr K Uppal v The Commissioner of Police of the Metropolis: 6009245/2025 - Preliminary](https://www.indexdata.org/mr-k-uppal-v-the-commissioner-of-police-of-the-metropolis-6009245-2025-mr-k-uppal-v-the-commissioner-of-police-of-the-metropolis-6009245-2025-preliminary/)** — `2026-11-17` | `2 Pages`
 - `[`UK-GOV-bed20427-f4e1-48a0-bae6-8eb3a87e2e4c-1`]` **[Thorndike Theatre, Church Street, Leatherhead, Surrey, KT22 8DF BIR/00CN/ERO/2025/0696 — 260609 Cost Decision](https://www.indexdata.org/thorndike-theatre-church-street-leatherhead-surrey-kt22-8df-bir-00cn-ero-2025-0696-260609-cost-decision/)** — `2026-11-17` | `2 Pages`
 - `[`UK-GOV-be95379a-1956-46b6-b1fd-07c4da7b802f-1`]` **[Louis Philippe Samnick v UBS Business Solutions AG UK Branch and others: &#91;2026&#93; EAT 170](https://www.indexdata.org/louis-philippe-samnick-v-ubs-business-solutions-ag-uk-branch-and-others-2026-eat-170/)** — `2026-11-17` | `13 Pages`
 - `[`UK-GOV-9a8421ac-f677-4512-bcaf-635b45039647-1`]` **[Apply to be joined as, or cease to be, a party to forced marriage protection proceedings: Form FL431](https://www.indexdata.org/apply-to-be-joined-as-or-cease-to-be-a-party-to-forced-marriage-protection-proceedings-form-fl431/)** — `2026-11-17` | `5 Pages`
@@ -495,7 +496,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-govern
 - `[`UKSI-2026-556`]` **[The A46 Coventry Junctions (Walsgrave) Development Consent (Correction) Order 2026](https://www.indexdata.org/the-a46-coventry-junctions-walsgrave-development-consent-correction-order-2026/)** — `2026-05-22` | `8 Pages`
 - `[`UKSI-2026-552`]` **[The Finance Act 2009, Sections 101 and 102 (Penalties for Non-disclosure and Promotion of Tax Avoidance Schemes) (Appointed Day) Order 2026](https://www.indexdata.org/the-finance-act-2009-sections-101-and-102-penalties-for-non-disclosure-and-promotion-of-tax-avoidance-schemes-appointed-day-order-2026/)** — `2026-05-20` | `2 Pages`
 - `[`UKSI-2026-531`]` **[The Television Selection Services (Designation) Regulations 2026](https://www.indexdata.org/the-television-selection-services-designation-regulations-2026/)** — `2026-05-15` | `8 Pages`
-- `[`UKSI-2026-529`]` **[The Regulated Electronic Programme Guide (Prescribed Description and Transitional Arrangements) Regulations 2026](https://www.indexdata.org/the-regulated-electronic-programme-guide-prescribed-description-and-transitional-arrangements-regulations-2026/)** — `2026-05-15` | `4 Pages`
 
 ### [Traffic Commissioners for Great Britain](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/) | [RSS Feed](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/feed/)

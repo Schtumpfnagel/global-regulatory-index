@@ -5,15 +5,15 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/israel/feed/](https://www.indexdata.org/israel/feed/)  
 **Wikidata Sovereign Entity:** [`Q801`](https://www.wikidata.org/wiki/Q801)  
 **Governing Open-Government Framework:** *Israel Copyright Act, 2007*  
-**Total Indexed Dossiers in Israel:** `146` across `16` issuing authorities  
-**Last Automated Sync:** `2026-12-21 02:58 UTC`
+**Total Indexed Dossiers in Israel:** `147` across `16` issuing authorities  
+**Last Automated Sync:** `2026-12-21 04:00 UTC`
 
 ---
 
 ## Issuing Authorities in Israel (16 Authorities)
 
 - **[Israel Innovation Authority (IIA)](https://www.indexdata.org/israel/israel-innovation-authority-iia/)** (`31` dossiers) — [Authority Archive](https://www.indexdata.org/israel/israel-innovation-authority-iia/) | [RSS Feed](https://www.indexdata.org/israel/israel-innovation-authority-iia/feed/)
-- **[Israel Nature and Parks Authority (INPA)](https://www.indexdata.org/israel/israel-nature-and-parks-authority-inpa/)** (`29` dossiers) — [Authority Archive](https://www.indexdata.org/israel/israel-nature-and-parks-authority-inpa/) | [RSS Feed](https://www.indexdata.org/israel/israel-nature-and-parks-authority-inpa/feed/)
+- **[Israel Nature and Parks Authority (INPA)](https://www.indexdata.org/israel/israel-nature-and-parks-authority-inpa/)** (`30` dossiers) — [Authority Archive](https://www.indexdata.org/israel/israel-nature-and-parks-authority-inpa/) | [RSS Feed](https://www.indexdata.org/israel/israel-nature-and-parks-authority-inpa/feed/)
 - **[Central Bureau of Statistics (CBS)](https://www.indexdata.org/israel/central-bureau-of-statistics-cbs/)** (`17` dossiers) — [Authority Archive](https://www.indexdata.org/israel/central-bureau-of-statistics-cbs/) | [RSS Feed](https://www.indexdata.org/israel/central-bureau-of-statistics-cbs/feed/)
 - **[Israel National Institute for Health Policy Research (NIHP)](https://www.indexdata.org/israel/israel-national-institute-for-health-policy-research-nihp/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/israel/israel-national-institute-for-health-policy-research-nihp/) | [RSS Feed](https://www.indexdata.org/israel/israel-national-institute-for-health-policy-research-nihp/feed/)
 - **[Israel Oceanographic and Limnological Research (IOLR)](https://www.indexdata.org/israel/israel-oceanographic-and-limnological-research-iolr/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/israel/israel-oceanographic-and-limnological-research-iolr/) | [RSS Feed](https://www.indexdata.org/israel/israel-oceanographic-and-limnological-research-iolr/feed/)
@@ -31,7 +31,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–146 of 146)
+## Indexed Statutory & Regulatory Dossiers (Records 1–147 of 147)
 
 ### [Israel Innovation Authority (IIA)](https://www.indexdata.org/israel/israel-innovation-authority-iia/)
 Canonical Authority Archive: [https://www.indexdata.org/israel/israel-innovation-authority-iia/](https://www.indexdata.org/israel/israel-innovation-authority-iia/) | [RSS Feed](https://www.indexdata.org/israel/israel-innovation-authority-iia/feed/)
@@ -71,6 +71,7 @@ Canonical Authority Archive: [https://www.indexdata.org/israel/israel-innovation
 ### [Israel Nature and Parks Authority (INPA)](https://www.indexdata.org/israel/israel-nature-and-parks-authority-inpa/)
 Canonical Authority Archive: [https://www.indexdata.org/israel/israel-nature-and-parks-authority-inpa/](https://www.indexdata.org/israel/israel-nature-and-parks-authority-inpa/) | [RSS Feed](https://www.indexdata.org/israel/israel-nature-and-parks-authority-inpa/feed/)
 
+- `[`IL-INPA-446248`]` **[kursi-en-025](https://www.indexdata.org/kursi-en-025/)** — `2026-12-20` | `2 Pages`
 - `[`IL-INPA-445484`]` **[8986-PRATIM](https://www.indexdata.org/8986-pratim/)** — `2026-12-08` | `15 Pages`
 - `[`IL-INPA-444462`]` **[Kursi HE](https://www.indexdata.org/kursi-he/)** — `2026-11-23` | `2 Pages`
 - `[`IL-INPA-444420`]` **[15-2022-52R Korazim](https://www.indexdata.org/15-2022-52r-korazim/)** — `2026-11-23` | `3 Pages`
