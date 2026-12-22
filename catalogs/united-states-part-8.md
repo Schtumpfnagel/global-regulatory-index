@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,651` across `268` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,655` across `268` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | **[Part 8 (Current)]** | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md) | [Part 12](united-states-part-12.md)  
-**Last Automated Sync:** `2026-12-22 08:16 UTC`
+**Last Automated Sync:** `2026-12-22 09:27 UTC`
 
 ---
 
@@ -17,7 +17,7 @@
 - **[Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)** (`1,892` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,201` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`924` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`595` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`599` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`541` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`320` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
@@ -284,7 +284,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 10,501–12,000 of 16,651)
+## Indexed Statutory & Regulatory Dossiers (Records 10,501–12,000 of 16,655)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
@@ -607,11 +607,11 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-av
 - `[`2024-12727`]` **[Amendment of Class E Airspace; Claremont, NH](https://www.indexdata.org/amendment-of-class-e-airspace-claremont-nh-3/)** — `2024-06-11` | `2 Pages`
 - `[`2024-12594`]` **[Airworthiness Directives; International Aero Engines, AG Engines](https://www.indexdata.org/airworthiness-directives-international-aero-engines-ag-engines-7/)** — `2024-06-11` | `6 Pages`
 - `[`2024-12588`]` **[Airworthiness Directives; GA8 Airvan (Pty) Ltd Airplanes](https://www.indexdata.org/airworthiness-directives-ga8-airvan-pty-ltd-airplanes/)** — `2024-06-11` | `4 Pages`
-- `[`2024-12581`]` **[Airworthiness Directives; Gulfstream Aerospace Corporation Airplanes](https://www.indexdata.org/airworthiness-directives-gulfstream-aerospace-corporation-airplanes-8/)** — `2024-06-07` | `5 Pages`
 
 ### [Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/environmental-protection-agency/](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
 
+- `[`2024-23140`]` **[Air Plan Approval; Ohio; Volatile Organic Compounds](https://www.indexdata.org/air-plan-approval-ohio-volatile-organic-compounds-2/)** — `2024-10-07` | `3 Pages`
 - `[`2024-23085`]` **[Flazasulfuron; Pesticide Tolerance](https://www.indexdata.org/flazasulfuron-pesticide-tolerance/)** — `2024-10-07` | `4 Pages`
 - `[`2024-22912`]` **[Iowa: Final Approval of State Underground Storage Tank Program Revisions, Codification, and Incorporation by Reference](https://www.indexdata.org/iowa-final-approval-of-state-underground-storage-tank-program-revisions-codification-and-incorporation-by-reference/)** — `2024-10-04` | `8 Pages`
 - `[`2024-22911`]` **[Iowa: Final Approval of State Underground Storage Tank Program Revisions, Codification, and Incorporation by Reference](https://www.indexdata.org/iowa-final-approval-of-state-underground-storage-tank-program-revisions-codification-and-incorporation-by-reference-2/)** — `2024-10-04` | `2 Pages`
@@ -833,6 +833,8 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/environmen
 ### [Coast Guard](https://www.indexdata.org/united-states/coast-guard/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guard/](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 
+- `[`2024-23090`]` **[Special Local Regulation; San Diego Bay, San Diego, CA](https://www.indexdata.org/special-local-regulation-san-diego-bay-san-diego-ca-2/)** — `2024-10-07` | `3 Pages`
+- `[`2024-23089`]` **[Special Local Regulation; Lake Havasu, Lake Havasu City, AZ](https://www.indexdata.org/special-local-regulation-lake-havasu-lake-havasu-city-az-4/)** — `2024-10-07` | `3 Pages`
 - `[`2024-22973`]` **[Safety Zone; Monte Foundation Fireworks, Monterey Bay, Capitola, CA](https://www.indexdata.org/safety-zone-monte-foundation-fireworks-monterey-bay-capitola-ca/)** — `2024-10-04` | `2 Pages`
 - `[`2024-22822`]` **[Drawbridge Operation Regulation; Hackensack River, Little Snake Hill, NJ](https://www.indexdata.org/drawbridge-operation-regulation-hackensack-river-little-snake-hill-nj-2/)** — `2024-10-03` | `4 Pages`
 - `[`2024-22821`]` **[Safety Zone; Smith Canal, Stockton, CA](https://www.indexdata.org/safety-zone-smith-canal-stockton-ca/)** — `2024-10-03` | `3 Pages`
@@ -981,12 +983,11 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guar
 - `[`2024-12642`]` **[Safety Zone; Washington Channel, Upper Potomac River, Washington, DC](https://www.indexdata.org/safety-zone-washington-channel-upper-potomac-river-washington-dc/)** — `2024-06-10` | `2 Pages`
 - `[`2024-12627`]` **[Safety Zone; Narragansett Bay, Newport, RI](https://www.indexdata.org/safety-zone-narragansett-bay-newport-ri/)** — `2024-06-10` | `3 Pages`
 - `[`2024-12619`]` **[Safety Zone; Chesapeake Bay, Approaches to Baltimore Harbor, MD](https://www.indexdata.org/safety-zone-chesapeake-bay-approaches-to-baltimore-harbor-md/)** — `2024-06-10` | `3 Pages`
-- `[`2024-12641`]` **[Safety Zone; Ludington Harbor, Ludington, MI](https://www.indexdata.org/safety-zone-ludington-harbor-ludington-mi/)** — `2024-06-07` | `3 Pages`
-- `[`2024-12572`]` **[Recordkeeping and Reporting Requirements To Document Environmental Compliance on Certain Commercial Vessels](https://www.indexdata.org/recordkeeping-and-reporting-requirements-to-document-environmental-compliance-on-certain-commercial-vessels/)** — `2024-06-07` | `3 Pages`
 
 ### [National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
 
+- `[`2024-23129`]` **[Atlantic Highly Migratory Species; Atlantic Bluefin Tuna Fisheries; General Category October Through November Quota Transfer](https://www.indexdata.org/atlantic-highly-migratory-species-atlantic-bluefin-tuna-fisheries-general-category-october-through-november-quota-transfer/)** — `2024-10-07` | `3 Pages`
 - `[`2024-23086`]` **[Fisheries of the Exclusive Economic Zone Off Alaska; Pacific Cod by Catcher Vessels Using Trawl Gear in the Central Regulatory Area of the Gulf of Alaska](https://www.indexdata.org/fisheries-of-the-exclusive-economic-zone-off-alaska-pacific-cod-by-catcher-vessels-using-trawl-gear-in-the-central-regulatory-area-of-the-gulf-of-alaska-4/)** — `2024-10-07` | `2 Pages`
 - `[`2024-23072`]` **[Revised Reporting Requirements Due to Catastrophic Conditions for Federal Seafood Dealers, Individual Fishing Quota Dealers, and Charter Vessels and Headboats in Portions of Florida and Georgia](https://www.indexdata.org/revised-reporting-requirements-due-to-catastrophic-conditions-for-federal-seafood-dealers-individual-fishing-quota-dealers-and-charter-vessels-and-headboats-in-portions-of-florida-and-georgia/)** — `2024-10-07` | `2 Pages`
 - `[`2024-22995`]` **[Fisheries of the Northeastern United States; Summer Flounder Fishery; Quota Transfer From North Carolina to Rhode Island](https://www.indexdata.org/fisheries-of-the-northeastern-united-states-summer-flounder-fishery-quota-transfer-from-north-carolina-to-rhode-island/)** — `2024-10-04` | `2 Pages`
@@ -1485,24 +1486,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/defense-ac
 - `[`2024-13864`]` **[Defense Federal Acquisition Regulation Supplement: Definition of Material Weakness (DFARS Case 2021-D006)](https://www.indexdata.org/defense-federal-acquisition-regulation-supplement-definition-of-material-weakness-dfars-case-2021-d006-2/)** — `2024-06-27` | `12 Pages`
 - `[`2024-13863`]` **[Defense Federal Acquisition Regulation Supplement: Architect and Engineering Service Fees (DFARS Case 2024-D019)](https://www.indexdata.org/defense-federal-acquisition-regulation-supplement-architect-and-engineering-service-fees-dfars-case-2024-d019/)** — `2024-06-27` | `3 Pages`
 
-### [National Aeronautics and Space Administration](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/national-aeronautics-and-space-administration/](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration/feed/)
-
-- `[`2024-21005`]` **[Uniform Administrative Requirements, Cost Principles, and Audit Requirements for Federal Awards](https://www.indexdata.org/uniform-administrative-requirements-cost-principles-and-audit-requirements-for-federal-awards-2/)** — `2024-09-17` | `2 Pages`
-- `[`2024-19174`]` **[Federal Acquisition Regulation; Technical Amendments](https://www.indexdata.org/federal-acquisition-regulation-technical-amendments-4/)** — `2024-08-29` | `2 Pages`
-- `[`2024-19173`]` **[Federal Acquisition Regulation: Reference to Penalty Threshold](https://www.indexdata.org/federal-acquisition-regulation-reference-to-penalty-threshold/)** — `2024-08-29` | `2 Pages`
-- `[`2024-19024`]` **[Federal Acquisition Regulation: Prohibition on the Use of Reverse Auctions for Complex, Specialized, or Substantial Design and Construction Services](https://www.indexdata.org/federal-acquisition-regulation-prohibition-on-the-use-of-reverse-auctions-for-complex-specialized-or-substantial-design-and-construction-services/)** — `2024-08-29` | `4 Pages`
-- `[`2024-16464`]` **[Semiannual Regulatory Agenda](https://www.indexdata.org/semiannual-regulatory-agenda-4/)** — `2024-08-16` | `4 Pages`
-- `[`2024-16462`]` **[Regulatory Agenda](https://www.indexdata.org/regulatory-agenda/)** — `2024-08-16` | `2 Pages`
-- `[`2024-16285`]` **[Federal Acquisition Regulation; Federal Acquisition Circular 2024-06; Small Entity Compliance Guide](https://www.indexdata.org/federal-acquisition-regulation-federal-acquisition-circular-2024-06-small-entity-compliance-guide/)** — `2024-07-30` | `2 Pages`
-- `[`2024-16284`]` **[Federal Acquisition Regulation; Technical Amendments](https://www.indexdata.org/federal-acquisition-regulation-technical-amendments-5/)** — `2024-07-30` | `2 Pages`
-- `[`2024-16283`]` **[Federal Acquisition Regulation: Limitation of Authority Regarding Extraordinary Contractual Actions](https://www.indexdata.org/federal-acquisition-regulation-limitation-of-authority-regarding-extraordinary-contractual-actions/)** — `2024-07-30` | `2 Pages`
-- `[`2024-16282`]` **[Federal Acquisition Regulation: Protests of Orders Set Aside for Small Business](https://www.indexdata.org/federal-acquisition-regulation-protests-of-orders-set-aside-for-small-business/)** — `2024-07-30` | `5 Pages`
-- `[`2024-16281`]` **[Federal Acquisition Regulation: Reverse Auction Guidance](https://www.indexdata.org/federal-acquisition-regulation-reverse-auction-guidance/)** — `2024-07-30` | `7 Pages`
-- `[`2024-15565`]` **[Federal Acquisition Regulation: Combating Trafficking in Persons-Definition and Agency Responsibilities](https://www.indexdata.org/federal-acquisition-regulation-combating-trafficking-in-persons-definition-and-agency-responsibilities/)** — `2024-07-18` | `4 Pages`
-- `[`2024-13819`]` **[Federal Acquisition Regulation: Prohibition on Certain Semiconductor Products and Services](https://www.indexdata.org/federal-acquisition-regulation-prohibition-on-certain-semiconductor-products-and-services-2/)** — `2024-06-26` | `2 Pages`
-- `[`2024-12570`]` **[Federal Acquisition Regulation: HUBZone Program](https://www.indexdata.org/federal-acquisition-regulation-hubzone-program/)** — `2024-06-07` | `6 Pages`
-
 ### [Consumer Financial Protection Bureau](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/consumer-financial-protection-bureau/](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/feed/)
 
@@ -1553,6 +1536,23 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/housing-an
 - `[`2024-13070`]` **[HOME Investment Partnerships Program: Program Updates and Streamlining; Public Listening Sessions](https://www.indexdata.org/home-investment-partnerships-program-program-updates-and-streamlining-public-listening-sessions/)** — `2024-06-14` | `2 Pages`
 - `[`2024-12777`]` **[Certification of Tribal Housing Counselors](https://www.indexdata.org/certification-of-tribal-housing-counselors/)** — `2024-06-12` | `7 Pages`
 - `[`2024-12702`]` **[Removal of Obsolete Regulations for Section 236 of the National Housing Act; Correction](https://www.indexdata.org/removal-of-obsolete-regulations-for-section-236-of-the-national-housing-act-correction/)** — `2024-06-11` | `2 Pages`
+
+### [National Aeronautics and Space Administration](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/national-aeronautics-and-space-administration/](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration/feed/)
+
+- `[`2024-21005`]` **[Uniform Administrative Requirements, Cost Principles, and Audit Requirements for Federal Awards](https://www.indexdata.org/uniform-administrative-requirements-cost-principles-and-audit-requirements-for-federal-awards-2/)** — `2024-09-17` | `2 Pages`
+- `[`2024-19174`]` **[Federal Acquisition Regulation; Technical Amendments](https://www.indexdata.org/federal-acquisition-regulation-technical-amendments-4/)** — `2024-08-29` | `2 Pages`
+- `[`2024-19173`]` **[Federal Acquisition Regulation: Reference to Penalty Threshold](https://www.indexdata.org/federal-acquisition-regulation-reference-to-penalty-threshold/)** — `2024-08-29` | `2 Pages`
+- `[`2024-19024`]` **[Federal Acquisition Regulation: Prohibition on the Use of Reverse Auctions for Complex, Specialized, or Substantial Design and Construction Services](https://www.indexdata.org/federal-acquisition-regulation-prohibition-on-the-use-of-reverse-auctions-for-complex-specialized-or-substantial-design-and-construction-services/)** — `2024-08-29` | `4 Pages`
+- `[`2024-16464`]` **[Semiannual Regulatory Agenda](https://www.indexdata.org/semiannual-regulatory-agenda-4/)** — `2024-08-16` | `4 Pages`
+- `[`2024-16462`]` **[Regulatory Agenda](https://www.indexdata.org/regulatory-agenda/)** — `2024-08-16` | `2 Pages`
+- `[`2024-16285`]` **[Federal Acquisition Regulation; Federal Acquisition Circular 2024-06; Small Entity Compliance Guide](https://www.indexdata.org/federal-acquisition-regulation-federal-acquisition-circular-2024-06-small-entity-compliance-guide/)** — `2024-07-30` | `2 Pages`
+- `[`2024-16284`]` **[Federal Acquisition Regulation; Technical Amendments](https://www.indexdata.org/federal-acquisition-regulation-technical-amendments-5/)** — `2024-07-30` | `2 Pages`
+- `[`2024-16283`]` **[Federal Acquisition Regulation: Limitation of Authority Regarding Extraordinary Contractual Actions](https://www.indexdata.org/federal-acquisition-regulation-limitation-of-authority-regarding-extraordinary-contractual-actions/)** — `2024-07-30` | `2 Pages`
+- `[`2024-16282`]` **[Federal Acquisition Regulation: Protests of Orders Set Aside for Small Business](https://www.indexdata.org/federal-acquisition-regulation-protests-of-orders-set-aside-for-small-business/)** — `2024-07-30` | `5 Pages`
+- `[`2024-16281`]` **[Federal Acquisition Regulation: Reverse Auction Guidance](https://www.indexdata.org/federal-acquisition-regulation-reverse-auction-guidance/)** — `2024-07-30` | `7 Pages`
+- `[`2024-15565`]` **[Federal Acquisition Regulation: Combating Trafficking in Persons-Definition and Agency Responsibilities](https://www.indexdata.org/federal-acquisition-regulation-combating-trafficking-in-persons-definition-and-agency-responsibilities/)** — `2024-07-18` | `4 Pages`
+- `[`2024-13819`]` **[Federal Acquisition Regulation: Prohibition on Certain Semiconductor Products and Services](https://www.indexdata.org/federal-acquisition-regulation-prohibition-on-certain-semiconductor-products-and-services-2/)** — `2024-06-26` | `2 Pages`
 
 ### [Surface Mining Reclamation and Enforcement Office](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/) | [RSS Feed](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/feed/)

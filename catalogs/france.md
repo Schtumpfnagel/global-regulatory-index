@@ -5,20 +5,20 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/france/feed/](https://www.indexdata.org/france/feed/)  
 **Wikidata Sovereign Entity:** [`Q142`](https://www.wikidata.org/wiki/Q142)  
 **Governing Open-Government Framework:** *CRPA Art. L321-1 to L323-7 / Loi n° 2016-1321*  
-**Total Indexed Dossiers in France:** `1,133` across `21` issuing authorities  
-**Last Automated Sync:** `2026-12-22 08:16 UTC`
+**Total Indexed Dossiers in France:** `1,137` across `22` issuing authorities  
+**Last Automated Sync:** `2026-12-22 09:27 UTC`
 
 ---
 
-## Issuing Authorities in France (21 Authorities)
+## Issuing Authorities in France (22 Authorities)
 
-- **[Financial Markets Authority (Autorité des marchés financiers - AMF)](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/)** (`747` dossiers) — [Authority Archive](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/) | [RSS Feed](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/feed/)
+- **[Financial Markets Authority (Autorité des marchés financiers - AMF)](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/)** (`749` dossiers) — [Authority Archive](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/) | [RSS Feed](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/feed/)
 - **[French Agricultural Research Centre for International Development (CIRAD)](https://www.indexdata.org/france/french-agricultural-research-centre-for-international-development-cirad/)** (`96` dossiers) — [Authority Archive](https://www.indexdata.org/france/french-agricultural-research-centre-for-international-development-cirad/) | [RSS Feed](https://www.indexdata.org/france/french-agricultural-research-centre-for-international-development-cirad/feed/)
 - **[Ministry of Higher Education and Research — Recherche Data Gouv](https://www.indexdata.org/france/ministry-of-higher-education-and-research-recherche-data-gouv/)** (`45` dossiers) — [Authority Archive](https://www.indexdata.org/france/ministry-of-higher-education-and-research-recherche-data-gouv/) | [RSS Feed](https://www.indexdata.org/france/ministry-of-higher-education-and-research-recherche-data-gouv/feed/)
 - **[Banque de France](https://www.indexdata.org/france/banque-de-france/)** (`35` dossiers) — [Authority Archive](https://www.indexdata.org/france/banque-de-france/) | [RSS Feed](https://www.indexdata.org/france/banque-de-france/feed/)
 - **[National Institute of Statistics and Economic Studies (INSEE)](https://www.indexdata.org/france/national-institute-of-statistics-and-economic-studies-insee/)** (`34` dossiers) — [Authority Archive](https://www.indexdata.org/france/national-institute-of-statistics-and-economic-studies-insee/) | [RSS Feed](https://www.indexdata.org/france/national-institute-of-statistics-and-economic-studies-insee/feed/)
 - **[Bretagne Développement Innovation (BDI)](https://www.indexdata.org/france/bretagne-d-veloppement-innovation-bdi/)** (`29` dossiers) — [Authority Archive](https://www.indexdata.org/france/bretagne-d-veloppement-innovation-bdi/) | [RSS Feed](https://www.indexdata.org/france/bretagne-d-veloppement-innovation-bdi/feed/)
-- **[French National Centre for Scientific Research (CNRS)](https://www.indexdata.org/france/french-national-centre-for-scientific-research-cnrs/)** (`28` dossiers) — [Authority Archive](https://www.indexdata.org/france/french-national-centre-for-scientific-research-cnrs/) | [RSS Feed](https://www.indexdata.org/france/french-national-centre-for-scientific-research-cnrs/feed/)
+- **[French National Centre for Scientific Research (CNRS)](https://www.indexdata.org/france/french-national-centre-for-scientific-research-cnrs/)** (`29` dossiers) — [Authority Archive](https://www.indexdata.org/france/french-national-centre-for-scientific-research-cnrs/) | [RSS Feed](https://www.indexdata.org/france/french-national-centre-for-scientific-research-cnrs/feed/)
 - **[French Institute of Oriental Archaeology (IFAO)](https://www.indexdata.org/france/french-institute-of-oriental-archaeology-ifao/)** (`23` dossiers) — [Authority Archive](https://www.indexdata.org/france/french-institute-of-oriental-archaeology-ifao/) | [RSS Feed](https://www.indexdata.org/france/french-institute-of-oriental-archaeology-ifao/feed/)
 - **[Interministerial Digital Directorate (Direction interministérielle du numérique - DINUM)](https://www.indexdata.org/france/interministerial-digital-directorate-direction-interminist-rielle-du-num-rique-dinum/)** (`23` dossiers) — [Authority Archive](https://www.indexdata.org/france/interministerial-digital-directorate-direction-interminist-rielle-du-num-rique-dinum/) | [RSS Feed](https://www.indexdata.org/france/interministerial-digital-directorate-direction-interminist-rielle-du-num-rique-dinum/feed/)
 - **[French Polar Institute Paul-Émile Victor (Institut polaire français Paul-Émile Victor - IPEV)](https://www.indexdata.org/france/french-polar-institute-paul-mile-victor-institut-polaire-fran-ais-paul-mile-victor-ipev/)** (`17` dossiers) — [Authority Archive](https://www.indexdata.org/france/french-polar-institute-paul-mile-victor-institut-polaire-fran-ais-paul-mile-victor-ipev/) | [RSS Feed](https://www.indexdata.org/france/french-polar-institute-paul-mile-victor-institut-polaire-fran-ais-paul-mile-victor-ipev/feed/)
@@ -33,14 +33,17 @@
 - **[French Agency for Ecological Transition (Agence de la transition écologique - ADEME)](https://www.indexdata.org/france/french-agency-for-ecological-transition-agence-de-la-transition-cologique-ademe/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/france/french-agency-for-ecological-transition-agence-de-la-transition-cologique-ademe/) | [RSS Feed](https://www.indexdata.org/france/french-agency-for-ecological-transition-agence-de-la-transition-cologique-ademe/feed/)
 - **[National Commission on Informatics and Liberty (Commission nationale de l'informatique et des libertés - CNIL)](https://www.indexdata.org/france/national-commission-on-informatics-and-liberty-commission-nationale-de-l-informatique-et-des-libert-s-cnil/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/france/national-commission-on-informatics-and-liberty-commission-nationale-de-l-informatique-et-des-libert-s-cnil/) | [RSS Feed](https://www.indexdata.org/france/national-commission-on-informatics-and-liberty-commission-nationale-de-l-informatique-et-des-libert-s-cnil/feed/)
 - **[French Aerospace Lab (ONERA)](https://www.indexdata.org/france/french-aerospace-lab-onera/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/france/french-aerospace-lab-onera/) | [RSS Feed](https://www.indexdata.org/france/french-aerospace-lab-onera/feed/)
+- **[Hydrographic and Oceanographic Service of the Navy (SHOM)](https://www.indexdata.org/france/hydrographic-and-oceanographic-service-of-the-navy-shom/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/france/hydrographic-and-oceanographic-service-of-the-navy-shom/) | [RSS Feed](https://www.indexdata.org/france/hydrographic-and-oceanographic-service-of-the-navy-shom/feed/)
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,133 of 1,133)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,137 of 1,137)
 
 ### [Financial Markets Authority (Autorité des marchés financiers - AMF)](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/)
 Canonical Authority Archive: [https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/) | [RSS Feed](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/feed/)
 
+- `[`FR-INFOFI-170681_20261222`]` **[Inside Information / Other news releases](https://www.indexdata.org/inside-information-other-news-releases-115/)** — `2026-12-22` | `3 Pages`
+- `[`FR-INFOFI-084074_20261222`]` **[Safran to acquire Triumph Geared Solutions — Inside Information](https://www.indexdata.org/safran-to-acquire-triumph-geared-solutions-inside-information/)** — `2026-12-22` | `2 Pages`
 - `[`FR-INFOFI-170675_20261221`]` **[Inside Information / Other news releases](https://www.indexdata.org/inside-information-other-news-releases-112/)** — `2026-12-21` | `3 Pages`
 - `[`FR-INFOFI-170669_20261221`]` **[Inside Information / Other news releases](https://www.indexdata.org/inside-information-other-news-releases-113/)** — `2026-12-21` | `2 Pages`
 - `[`FR-INFOFI-170667_20261221`]` **[Inside Information / Operations of the issuer (acquisitions, sales...)](https://www.indexdata.org/inside-information-operations-of-the-issuer-acquisitions-sales-8/)** — `2026-12-21` | `2 Pages`
@@ -1051,6 +1054,7 @@ Canonical Authority Archive: [https://www.indexdata.org/france/bretagne-d-velopp
 ### [French National Centre for Scientific Research (CNRS)](https://www.indexdata.org/france/french-national-centre-for-scientific-research-cnrs/)
 Canonical Authority Archive: [https://www.indexdata.org/france/french-national-centre-for-scientific-research-cnrs/](https://www.indexdata.org/france/french-national-centre-for-scientific-research-cnrs/) | [RSS Feed](https://www.indexdata.org/france/french-national-centre-for-scientific-research-cnrs/feed/)
 
+- `[`FR-OA-W7248823923`]` **[Emergent mechanism linking the ocean mesoscale and atmospheric variability](https://www.indexdata.org/emergent-mechanism-linking-the-ocean-mesoscale-and-atmospheric-variability/)** — `2026-12-08` | `56 Pages`
 - `[`FR-OA-W7242372232`]` **[November 2026 tornado-producing storms in Paraná, southern Brazil, strengthened by human-driven climate change](https://www.indexdata.org/november-2026-tornado-producing-storms-in-parana-southern-brazil-strengthened-by-human-driven-climate-change/)** — `2026-12-03` | `11 Pages`
 - `[`FR-OA-W7240253416`]` **[ECHOES - ECCCH Governance Model v1 (MS19)](https://www.indexdata.org/echoes-eccch-governance-model-v1-ms19/)** — `2026-11-27` | `28 Pages`
 - `[`FR-OA-W7238789064`]` **[November 2026 Florida floods strengthened by human-driven climate change](https://www.indexdata.org/november-2026-florida-floods-strengthened-by-human-driven-climate-change/)** — `2026-11-24` | `10 Pages`
@@ -1235,7 +1239,7 @@ Canonical Authority Archive: [https://www.indexdata.org/france/international-cen
 ### [Directorate of Legal and Administrative Information (Direction de l'information légale et administrative - DILA)](https://www.indexdata.org/france/directorate-of-legal-and-administrative-information-direction-de-l-information-l-gale-et-administrative-dila/)
 Canonical Authority Archive: [https://www.indexdata.org/france/directorate-of-legal-and-administrative-information-direction-de-l-information-l-gale-et-administrative-dila/](https://www.indexdata.org/france/directorate-of-legal-and-administrative-information-direction-de-l-information-l-gale-et-administrative-dila/) | [RSS Feed](https://www.indexdata.org/france/directorate-of-legal-and-administrative-information-direction-de-l-information-l-gale-et-administrative-dila/feed/)
 
-- `[`FR-DILA-ANN-api-lannuaire-administration-locale-competence-geographique-documentation_technique_api_annuaire_administration_competence_geographique_pdf`]` **[api-lannuaire-administration-locale-competence-geographique — Documentation-technique-API-Annuaire-administration-competence-geographique](https://www.indexdata.org/api-lannuaire-administration-locale-competence-geographique-documentation-technique-api-annuaire-administration-competence-geographique-934/)** — `2024-03-26` | `7 Pages`
+- `[`FR-DILA-ANN-api-lannuaire-administration-locale-competence-geographique-documentation_technique_api_annuaire_administration_competence_geographique_pdf`]` **[api-lannuaire-administration-locale-competence-geographique — Documentation-technique-API-Annuaire-administration-competence-geographique](https://www.indexdata.org/api-lannuaire-administration-locale-competence-geographique-documentation-technique-api-annuaire-administration-competence-geographique-935/)** — `2024-03-26` | `7 Pages`
 - `[`FR-DILA-ANN-api-lannuaire-administration-documentation_technique_api_annuaire_de_l_administration_pdf`]` **[api-lannuaire-administration — Documentation-technique-API-Annuaire-de-l-administration](https://www.indexdata.org/api-lannuaire-administration-documentation-technique-api-annuaire-de-l-administration/)** — `2023-12-11` | `9 Pages`
 
 ### [French Agency for Ecological Transition (Agence de la transition écologique - ADEME)](https://www.indexdata.org/france/french-agency-for-ecological-transition-agence-de-la-transition-cologique-ademe/)
@@ -1254,6 +1258,11 @@ Canonical Authority Archive: [https://www.indexdata.org/france/national-commissi
 Canonical Authority Archive: [https://www.indexdata.org/france/french-aerospace-lab-onera/](https://www.indexdata.org/france/french-aerospace-lab-onera/) | [RSS Feed](https://www.indexdata.org/france/french-aerospace-lab-onera/feed/)
 
 - `[`FR-OA-W7160410817`]` **[CO-CONSTRUCTION WORKSHOP REPORT - One Forest Vision Initiative (OFVi) - Democratic Republic of the Congo](https://www.indexdata.org/co-construction-workshop-report-one-forest-vision-initiative-ofvi-democratic-republic-of-the-congo/)** — `2026-05-06` | `31 Pages`
+
+### [Hydrographic and Oceanographic Service of the Navy (SHOM)](https://www.indexdata.org/france/hydrographic-and-oceanographic-service-of-the-navy-shom/)
+Canonical Authority Archive: [https://www.indexdata.org/france/hydrographic-and-oceanographic-service-of-the-navy-shom/](https://www.indexdata.org/france/hydrographic-and-oceanographic-service-of-the-navy-shom/) | [RSS Feed](https://www.indexdata.org/france/hydrographic-and-oceanographic-service-of-the-navy-shom/feed/)
+
+- `[`FR-OA-W7164852036`]` **[D6.2 Three co-design/co-creation/stakeholder consultation workshop reports, with recommendations/decisions for the project workplan](https://www.indexdata.org/d6-2-three-co-design-co-creation-stakeholder-consultation-workshop-reports-with-recommendations-decisions-for-the-project-workplan/)** — `2026-06-15` | `13 Pages`
 
 ---
 

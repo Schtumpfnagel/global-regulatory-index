@@ -5,14 +5,14 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/israel/feed/](https://www.indexdata.org/israel/feed/)  
 **Wikidata Sovereign Entity:** [`Q801`](https://www.wikidata.org/wiki/Q801)  
 **Governing Open-Government Framework:** *Israel Copyright Act, 2007*  
-**Total Indexed Dossiers in Israel:** `148` across `16` issuing authorities  
-**Last Automated Sync:** `2026-12-22 08:16 UTC`
+**Total Indexed Dossiers in Israel:** `150` across `16` issuing authorities  
+**Last Automated Sync:** `2026-12-22 09:27 UTC`
 
 ---
 
 ## Issuing Authorities in Israel (16 Authorities)
 
-- **[Israel Innovation Authority (IIA)](https://www.indexdata.org/israel/israel-innovation-authority-iia/)** (`32` dossiers) — [Authority Archive](https://www.indexdata.org/israel/israel-innovation-authority-iia/) | [RSS Feed](https://www.indexdata.org/israel/israel-innovation-authority-iia/feed/)
+- **[Israel Innovation Authority (IIA)](https://www.indexdata.org/israel/israel-innovation-authority-iia/)** (`33` dossiers) — [Authority Archive](https://www.indexdata.org/israel/israel-innovation-authority-iia/) | [RSS Feed](https://www.indexdata.org/israel/israel-innovation-authority-iia/feed/)
 - **[Israel Nature and Parks Authority (INPA)](https://www.indexdata.org/israel/israel-nature-and-parks-authority-inpa/)** (`30` dossiers) — [Authority Archive](https://www.indexdata.org/israel/israel-nature-and-parks-authority-inpa/) | [RSS Feed](https://www.indexdata.org/israel/israel-nature-and-parks-authority-inpa/feed/)
 - **[Central Bureau of Statistics (CBS)](https://www.indexdata.org/israel/central-bureau-of-statistics-cbs/)** (`17` dossiers) — [Authority Archive](https://www.indexdata.org/israel/central-bureau-of-statistics-cbs/) | [RSS Feed](https://www.indexdata.org/israel/central-bureau-of-statistics-cbs/feed/)
 - **[Israel National Institute for Health Policy Research (NIHP)](https://www.indexdata.org/israel/israel-national-institute-for-health-policy-research-nihp/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/israel/israel-national-institute-for-health-policy-research-nihp/) | [RSS Feed](https://www.indexdata.org/israel/israel-national-institute-for-health-policy-research-nihp/feed/)
@@ -25,13 +25,13 @@
 - **[Israel Meteorological Service (IMS)](https://www.indexdata.org/israel/israel-meteorological-service-ims/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/israel/israel-meteorological-service-ims/) | [RSS Feed](https://www.indexdata.org/israel/israel-meteorological-service-ims/feed/)
 - **[Ministry of Justice](https://www.indexdata.org/israel/ministry-of-justice/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/israel/ministry-of-justice/) | [RSS Feed](https://www.indexdata.org/israel/ministry-of-justice/feed/)
 - **[Bank of Israel](https://www.indexdata.org/israel/bank-of-israel/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/israel/bank-of-israel/) | [RSS Feed](https://www.indexdata.org/israel/bank-of-israel/feed/)
-- **[Ministry of Energy and Infrastructure](https://www.indexdata.org/israel/ministry-of-energy-and-infrastructure/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/israel/ministry-of-energy-and-infrastructure/) | [RSS Feed](https://www.indexdata.org/israel/ministry-of-energy-and-infrastructure/feed/)
+- **[Ministry of Energy and Infrastructure](https://www.indexdata.org/israel/ministry-of-energy-and-infrastructure/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/israel/ministry-of-energy-and-infrastructure/) | [RSS Feed](https://www.indexdata.org/israel/ministry-of-energy-and-infrastructure/feed/)
 - **[Israel Water Authority](https://www.indexdata.org/israel/israel-water-authority/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/israel/israel-water-authority/) | [RSS Feed](https://www.indexdata.org/israel/israel-water-authority/feed/)
 - **[Ministry of Agriculture and Food Security](https://www.indexdata.org/israel/ministry-of-agriculture-and-food-security/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/israel/ministry-of-agriculture-and-food-security/) | [RSS Feed](https://www.indexdata.org/israel/ministry-of-agriculture-and-food-security/feed/)
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–148 of 148)
+## Indexed Statutory & Regulatory Dossiers (Records 1–150 of 150)
 
 ### [Israel Innovation Authority (IIA)](https://www.indexdata.org/israel/israel-innovation-authority-iia/)
 Canonical Authority Archive: [https://www.indexdata.org/israel/israel-innovation-authority-iia/](https://www.indexdata.org/israel/israel-innovation-authority-iia/) | [RSS Feed](https://www.indexdata.org/israel/israel-innovation-authority-iia/feed/)
@@ -66,6 +66,7 @@ Canonical Authority Archive: [https://www.indexdata.org/israel/israel-innovation
 - `[`IL-IIA-EN-21483`]` **[High-Tech Employment Report 2025](https://www.indexdata.org/high-tech-employment-report-2025/)** — `2026-01-28` | `24 Pages`
 - `[`IL-IIA-EN-21262`]` **[Annual Report The State of High-Tech_2025](https://www.indexdata.org/annual-report-the-state-of-high-tech_2025/)** — `2025-12-15` | `64 Pages`
 - `[`IL-IIA-EN-21076`]` **[AI Tools Usage Brookdale Research](https://www.indexdata.org/ai-tools-usage-brookdale-research/)** — `2025-11-25` | `49 Pages`
+- `[`IL-OA-IIA-W7105996502`]` **[Defect Networks and String Theory: From Flux Tubes to M-Theory Branes](https://www.indexdata.org/defect-networks-and-string-theory-from-flux-tubes-to-m-theory-branes/)** — `2025-11-18` | `19 Pages`
 - `[`IL-IIA-EN-20100`]` **[Israeli Deep Tech report 2025_Dealroom](https://www.indexdata.org/israeli-deep-tech-report-2025_dealroom/)** — `2025-09-17` | `44 Pages`
 - `[`IL-IIA-EN-19955`]` **[Hong Kong-Guidelines](https://www.indexdata.org/hong-kong-guidelines/)** — `2025-09-09` | `4 Pages`
 
@@ -234,6 +235,7 @@ Canonical Authority Archive: [https://www.indexdata.org/israel/ministry-of-energ
 
 - `[`IL-OA-MOE-W7225245755`]` **[Data-driven well-resolved aggregate-capacity screening for brackish-blending management in Kuwait under pumping and total-dissolved-solids constraints](https://www.indexdata.org/data-driven-well-resolved-aggregate-capacity-screening-for-brackish-blending-management-in-kuwait-under-pumping-and-total-dissolved-solids-constraints/)** — `2026-11-04` | `24 Pages`
 - `[`IL-OA-MOE-W7222986258`]` **[FARG‘ONA VODIYSI SHAROITIDA SANOAT SOVITISH KORXONASINI QFES, LiFePO₄ BESS VA BOSHQARILADIGAN SOVITISH YUKLAMASI ASOSIDA ENERGIYA BILAN TA’MINLASH. 2-QISM. REJIM-PARAMETRIK VA TEXNIKIQTISODIY OPTIMALLASHTIRISH](https://www.indexdata.org/fargona-vodiysi-sharoitida-sanoat-sovitish-korxonasini-qfes-lifepo%e2%82%84-bess-va-boshqariladigan-sovitish-yuklamasi-asosida-energiya-bilan-taminlash-2-qism-rejim-parametrik-va/)** — `2026-09-26` | `19 Pages`
+- `[`IL-OA-MOE-W7202113621`]` **[Architecture of Managed Local Flexibility in the Power System of Ukraine](https://www.indexdata.org/architecture-of-managed-local-flexibility-in-the-power-system-of-ukraine/)** — `2026-08-10` | `30 Pages`
 
 ### [Israel Water Authority](https://www.indexdata.org/israel/israel-water-authority/)
 Canonical Authority Archive: [https://www.indexdata.org/israel/israel-water-authority/](https://www.indexdata.org/israel/israel-water-authority/) | [RSS Feed](https://www.indexdata.org/israel/israel-water-authority/feed/)
