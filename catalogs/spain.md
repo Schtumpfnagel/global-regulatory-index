@@ -5,12 +5,12 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/spain/feed/](https://www.indexdata.org/spain/feed/)  
 **Wikidata Sovereign Entity:** [`Q29`](https://www.wikidata.org/wiki/Q29)  
 **Governing Open-Government Framework:** *Art. 13 TRLPI (RDL 1/1996) & Law 37/2007 on Re-use of Public Sector Information (RD 1495/2011)*  
-**Total Indexed Dossiers in Spain:** `65` across `10` issuing authorities  
-**Last Automated Sync:** `2026-12-22 10:40 UTC`
+**Total Indexed Dossiers in Spain:** `66` across `11` issuing authorities  
+**Last Automated Sync:** `2026-12-22 11:55 UTC`
 
 ---
 
-## Issuing Authorities in Spain (10 Authorities)
+## Issuing Authorities in Spain (11 Authorities)
 
 - **[Government of Spain (Datos.gob.es)](https://www.indexdata.org/spain/government-of-spain-datos-gob-es/)** (`17` dossiers) — [Authority Archive](https://www.indexdata.org/spain/government-of-spain-datos-gob-es/) | [RSS Feed](https://www.indexdata.org/spain/government-of-spain-datos-gob-es/feed/)
 - **[Center for Energy, Environmental and Technological Research (CIEMAT)](https://www.indexdata.org/spain/center-for-energy-environmental-and-technological-research-ciemat/)** (`12` dossiers) — [Authority Archive](https://www.indexdata.org/spain/center-for-energy-environmental-and-technological-research-ciemat/) | [RSS Feed](https://www.indexdata.org/spain/center-for-energy-environmental-and-technological-research-ciemat/feed/)
@@ -20,12 +20,13 @@
 - **[Spanish National Center for Cardiovascular Research (CNIC)](https://www.indexdata.org/spain/spanish-national-center-for-cardiovascular-research-cnic/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/spain/spanish-national-center-for-cardiovascular-research-cnic/) | [RSS Feed](https://www.indexdata.org/spain/spanish-national-center-for-cardiovascular-research-cnic/feed/)
 - **[National Institute for Aerospace Technology (Instituto Nacional de Técnica Aeroespacial - INTA)](https://www.indexdata.org/spain/national-institute-for-aerospace-technology-instituto-nacional-de-t-cnica-aeroespacial-inta/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/spain/national-institute-for-aerospace-technology-instituto-nacional-de-t-cnica-aeroespacial-inta/) | [RSS Feed](https://www.indexdata.org/spain/national-institute-for-aerospace-technology-instituto-nacional-de-t-cnica-aeroespacial-inta/feed/)
 - **[Ministry of Culture (Ministerio de Cultura)](https://www.indexdata.org/spain/ministry-of-culture-ministerio-de-cultura/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/spain/ministry-of-culture-ministerio-de-cultura/) | [RSS Feed](https://www.indexdata.org/spain/ministry-of-culture-ministerio-de-cultura/feed/)
+- **[Ministry of Defence (Ministerio de Defensa)](https://www.indexdata.org/spain/ministry-of-defence-ministerio-de-defensa/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/spain/ministry-of-defence-ministerio-de-defensa/) | [RSS Feed](https://www.indexdata.org/spain/ministry-of-defence-ministerio-de-defensa/feed/)
 - **[National Center for Microbiology (ISCIII - CNM)](https://www.indexdata.org/spain/national-center-for-microbiology-isciii-cnm/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/spain/national-center-for-microbiology-isciii-cnm/) | [RSS Feed](https://www.indexdata.org/spain/national-center-for-microbiology-isciii-cnm/feed/)
 - **[Spanish National Cancer Research Centre (CNIO)](https://www.indexdata.org/spain/spanish-national-cancer-research-centre-cnio/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/spain/spanish-national-cancer-research-centre-cnio/) | [RSS Feed](https://www.indexdata.org/spain/spanish-national-cancer-research-centre-cnio/feed/)
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–65 of 65)
+## Indexed Statutory & Regulatory Dossiers (Records 1–66 of 66)
 
 ### [Government of Spain (Datos.gob.es)](https://www.indexdata.org/spain/government-of-spain-datos-gob-es/)
 Canonical Authority Archive: [https://www.indexdata.org/spain/government-of-spain-datos-gob-es/](https://www.indexdata.org/spain/government-of-spain-datos-gob-es/) | [RSS Feed](https://www.indexdata.org/spain/government-of-spain-datos-gob-es/feed/)
@@ -121,6 +122,11 @@ Canonical Authority Archive: [https://www.indexdata.org/spain/national-institute
 Canonical Authority Archive: [https://www.indexdata.org/spain/ministry-of-culture-ministerio-de-cultura/](https://www.indexdata.org/spain/ministry-of-culture-ministerio-de-cultura/) | [RSS Feed](https://www.indexdata.org/spain/ministry-of-culture-ministerio-de-cultura/feed/)
 
 - `[`ES-MCU-TRAVESIA-10421-3256`]` **[WARC implementation guidelines V 1.0](https://www.indexdata.org/warc-implementation-guidelines-v-1-0/)** — `2009-01-27` | `24 Pages`
+
+### [Ministry of Defence (Ministerio de Defensa)](https://www.indexdata.org/spain/ministry-of-defence-ministerio-de-defensa/)
+Canonical Authority Archive: [https://www.indexdata.org/spain/ministry-of-defence-ministerio-de-defensa/](https://www.indexdata.org/spain/ministry-of-defence-ministerio-de-defensa/) | [RSS Feed](https://www.indexdata.org/spain/ministry-of-defence-ministerio-de-defensa/feed/)
+
+- `[`ES-MINDEF-CUD-123456789-1134`]` **[A Data-Driven Framework for Quantitative NDT Data Fusion in Granite Masonry via Local Window Cross-Analysis: A Case Study Application](https://www.indexdata.org/a-data-driven-framework-for-quantitative-ndt-data-fusion-in-granite-masonry-via-local-window-cross-analysis-a-case-study-application/)** — `2026-12-15` | `22 Pages`
 
 ### [National Center for Microbiology (ISCIII - CNM)](https://www.indexdata.org/spain/national-center-for-microbiology-isciii-cnm/)
 Canonical Authority Archive: [https://www.indexdata.org/spain/national-center-for-microbiology-isciii-cnm/](https://www.indexdata.org/spain/national-center-for-microbiology-isciii-cnm/) | [RSS Feed](https://www.indexdata.org/spain/national-center-for-microbiology-isciii-cnm/feed/)
