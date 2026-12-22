@@ -4,16 +4,16 @@
 **Canonical Jurisdiction Archive Hub:** [https://www.indexdata.org/international/](https://www.indexdata.org/international/)  
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/international/feed/](https://www.indexdata.org/international/feed/)  
 **Governing Open-Government Framework:** *WB OA Policy / CC BY 3.0 IGO & CC BY 4.0*  
-**Total Indexed Dossiers in International:** `1,847` across `32` issuing authorities  
+**Total Indexed Dossiers in International:** `1,848` across `32` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](international-part-2.md)  
-**Last Automated Sync:** `2026-12-22 06:04 UTC`
+**Last Automated Sync:** `2026-12-22 07:01 UTC`
 
 ---
 
 ## Issuing Authorities in International (32 Authorities)
 
 - **[European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)** (`385` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/) | [Wikidata `Q1377617`](https://www.wikidata.org/wiki/Q1377617)
-- **[World Bank](https://www.indexdata.org/international/world-bank/)** (`345` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/) | [Wikidata `Q7164`](https://www.wikidata.org/wiki/Q7164)
+- **[World Bank](https://www.indexdata.org/international/world-bank/)** (`346` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/) | [Wikidata `Q7164`](https://www.wikidata.org/wiki/Q7164)
 - **[Food and Agriculture Organization (FAO)](https://www.indexdata.org/international/food-and-agriculture-organization-fao/)** (`292` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao/feed/) | [Wikidata `Q82151`](https://www.wikidata.org/wiki/Q82151)
 - **[European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)** (`159` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/) | [Wikidata `Q899683`](https://www.wikidata.org/wiki/Q899683)
 - **[European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/)** (`141` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/feed/) | [Wikidata `Q806640`](https://www.wikidata.org/wiki/Q806640)
@@ -47,7 +47,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 1,847)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 1,848)
 
 ### [European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-securities-and-markets-authority-esma/](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/)
@@ -726,6 +726,7 @@ Canonical Authority Archive: [https://www.indexdata.org/international/food-and-a
 ### [World Bank](https://www.indexdata.org/international/world-bank/)
 Canonical Authority Archive: [https://www.indexdata.org/international/world-bank/](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/)
 
+- `[`WB-WDS-218590`]` **[Lebanon Economic Monitor : Winter 2026 - Facing New Shocks without Buffers](https://www.indexdata.org/lebanon-economic-monitor-winter-2026-facing-new-shocks-without-buffers/)** — `2026-12-22` | `40 Pages`
 - `[`WB-WPS-11532`]` **[Scaling Literacy Instruction in Fragile Settings : Experimental Evidence on Teacher Coaching](https://www.indexdata.org/scaling-literacy-instruction-in-fragile-settings-experimental-evidence-on-teacher-coaching/)** — `2026-12-21` | `41 Pages`
 - `[`WB-WDS-218600`]` **[Poverty Maps for El Salvador, 2026 : Technical Report](https://www.indexdata.org/poverty-maps-for-el-salvador-2026-technical-report/)** — `2026-12-21` | `100 Pages`
 - `[`WB-WDS-218598`]` **[Documentation on Completed Work Asset Recycling (Presentation)](https://www.indexdata.org/documentation-on-completed-work-asset-recycling-presentation/)** — `2026-12-21` | `6 Pages`
@@ -1207,7 +1208,6 @@ Canonical Authority Archive: [https://www.indexdata.org/international/organisati
 - `[`OECD-AI-19008`]` **[AI for net zero assessing readiness for AI](https://www.indexdata.org/ai-for-net-zero-assessing-readiness-for-ai/)** — `2025-05-27` | `45 Pages`
 - `[`OECD-AI-18969`]` **[transparency-mechanisms-for-social-media-recommender-algorithms (2)](https://www.indexdata.org/transparency-mechanisms-for-social-media-recommender-algorithms-2/)** — `2025-05-27` | `50 Pages`
 - `[`OECD-AI-18964`]` **[Social Media Governance Project – July 2023 (1)](https://www.indexdata.org/social-media-governance-project-july-2023-1/)** — `2025-05-27` | `21 Pages`
-- `[`OECD-AI-18958`]` **[how-the-DSA-can-enable-a-public-science-of-digital-platform-social-impacts (1)](https://www.indexdata.org/how-the-dsa-can-enable-a-public-science-of-digital-platform-social-impacts-1/)** — `2025-05-27` | `13 Pages`
 
 ### [European Court of Auditors (ECA)](https://www.indexdata.org/international/european-court-of-auditors-eca/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-court-of-auditors-eca/](https://www.indexdata.org/international/european-court-of-auditors-eca/) | [RSS Feed](https://www.indexdata.org/international/european-court-of-auditors-eca/feed/)
