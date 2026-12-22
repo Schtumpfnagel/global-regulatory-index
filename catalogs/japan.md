@@ -5,8 +5,8 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/japan/feed/](https://www.indexdata.org/japan/feed/)  
 **Wikidata Sovereign Entity:** [`Q17`](https://www.wikidata.org/wiki/Q17)  
 **Governing Open-Government Framework:** *Copyright Act, Act No. 48 of 1970, Article 13*  
-**Total Indexed Dossiers in Japan:** `184` across `16` issuing authorities  
-**Last Automated Sync:** `2026-12-22 13:03 UTC`
+**Total Indexed Dossiers in Japan:** `185` across `16` issuing authorities  
+**Last Automated Sync:** `2026-12-22 14:02 UTC`
 
 ---
 
@@ -15,7 +15,7 @@
 - **[Fukuoka City](https://www.indexdata.org/japan/fukuoka-city/)** (`69` dossiers) — [Authority Archive](https://www.indexdata.org/japan/fukuoka-city/) | [RSS Feed](https://www.indexdata.org/japan/fukuoka-city/feed/)
 - **[National Agriculture and Food Research Organization (NARO)](https://www.indexdata.org/japan/national-agriculture-and-food-research-organization-naro/)** (`24` dossiers) — [Authority Archive](https://www.indexdata.org/japan/national-agriculture-and-food-research-organization-naro/) | [RSS Feed](https://www.indexdata.org/japan/national-agriculture-and-food-research-organization-naro/feed/)
 - **[Forestry and Forest Products Research Institute (FFPRI)](https://www.indexdata.org/japan/forestry-and-forest-products-research-institute-ffpri/)** (`21` dossiers) — [Authority Archive](https://www.indexdata.org/japan/forestry-and-forest-products-research-institute-ffpri/) | [RSS Feed](https://www.indexdata.org/japan/forestry-and-forest-products-research-institute-ffpri/feed/)
-- **[Personal Information Protection Commission of Japan (PPC)](https://www.indexdata.org/japan/personal-information-protection-commission-of-japan-ppc/)** (`15` dossiers) — [Authority Archive](https://www.indexdata.org/japan/personal-information-protection-commission-of-japan-ppc/) | [RSS Feed](https://www.indexdata.org/japan/personal-information-protection-commission-of-japan-ppc/feed/)
+- **[Personal Information Protection Commission of Japan (PPC)](https://www.indexdata.org/japan/personal-information-protection-commission-of-japan-ppc/)** (`16` dossiers) — [Authority Archive](https://www.indexdata.org/japan/personal-information-protection-commission-of-japan-ppc/) | [RSS Feed](https://www.indexdata.org/japan/personal-information-protection-commission-of-japan-ppc/feed/)
 - **[Ministry of Justice of Japan (MOJ)](https://www.indexdata.org/japan/ministry-of-justice-of-japan-moj/)** (`12` dossiers) — [Authority Archive](https://www.indexdata.org/japan/ministry-of-justice-of-japan-moj/) | [RSS Feed](https://www.indexdata.org/japan/ministry-of-justice-of-japan-moj/feed/)
 - **[Ministry of Health, Labour and Welfare of Japan (MHLW)](https://www.indexdata.org/japan/ministry-of-health-labour-and-welfare-of-japan-mhlw/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/japan/ministry-of-health-labour-and-welfare-of-japan-mhlw/) | [RSS Feed](https://www.indexdata.org/japan/ministry-of-health-labour-and-welfare-of-japan-mhlw/feed/)
 - **[Shizuoka City](https://www.indexdata.org/japan/shizuoka-city/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/japan/shizuoka-city/) | [RSS Feed](https://www.indexdata.org/japan/shizuoka-city/feed/)
@@ -31,7 +31,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–184 of 184)
+## Indexed Statutory & Regulatory Dossiers (Records 1–185 of 185)
 
 ### [Fukuoka City](https://www.indexdata.org/japan/fukuoka-city/)
 Canonical Authority Archive: [https://www.indexdata.org/japan/fukuoka-city/](https://www.indexdata.org/japan/fukuoka-city/) | [RSS Feed](https://www.indexdata.org/japan/fukuoka-city/feed/)
@@ -176,6 +176,7 @@ Canonical Authority Archive: [https://www.indexdata.org/japan/personal-informati
 - `[`JP-EGOV-89531551`]` **[Personal Information Protection Commission of Japan (PPC) — 260902 Shiryou 1 (2026-09-03)](https://www.indexdata.org/personal-information-protection-commission-of-japan-ppc-260902-shiryou-1-2026-09-03/)** — `2026-09-03` | `6 Pages`
 - `[`JP-EGOV-57DDD4E5`]` **[Personal Information Protection Commission of Japan (PPC) — 261201 Koutekibumon Guidelines (2023-03-13)](https://www.indexdata.org/personal-information-protection-commission-of-japan-ppc-261201-koutekibumon-guidelines-2023-03-13/)** — `2022-04-28` | `80 Pages`
 - `[`JP-EGOV-F0864C65`]` **[Personal Information Protection Commission of Japan (PPC) — Personal Development (2020-09-08)](https://www.indexdata.org/personal-information-protection-commission-of-japan-ppc-personal-development-2020-09-08/)** — `2022-04-01` | `5 Pages`
+- `[`JP-EGOV-A2D48A80`]` **[Personal Information Protection Commission of Japan (PPC) — Mynumber Point (2023-03-13)](https://www.indexdata.org/personal-information-protection-commission-of-japan-ppc-mynumber-point-2023-03-13/)** — `2022-04-01` | `39 Pages`
 - `[`JP-EGOV-58D0909F`]` **[Personal Information Protection Commission of Japan (PPC) — 240312 Kinyubunya Gl (2016-07-05)](https://www.indexdata.org/personal-information-protection-commission-of-japan-ppc-240312-kinyubunya-gl-2016-07-05/)** — `2022-03-01` | `20 Pages`
 
 ### [Ministry of Justice of Japan (MOJ)](https://www.indexdata.org/japan/ministry-of-justice-of-japan-moj/)
