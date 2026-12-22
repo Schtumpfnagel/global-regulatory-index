@@ -7,7 +7,7 @@
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
 **Total Indexed Dossiers in United Kingdom:** `4,633` across `132` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-kingdom-part-2.md) | [Part 3](united-kingdom-part-3.md) | [Part 4](united-kingdom-part-4.md)  
-**Last Automated Sync:** `2026-12-22 04:50 UTC`
+**Last Automated Sync:** `2026-12-22 06:04 UTC`
 
 ---
 

@@ -5,21 +5,21 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/philippines/feed/](https://www.indexdata.org/philippines/feed/)  
 **Wikidata Sovereign Entity:** [`Q928`](https://www.wikidata.org/wiki/Q928)  
 **Governing Open-Government Framework:** *R.A. 8293 § 176.1 & Open Data Philippines Policy*  
-**Total Indexed Dossiers in Philippines:** `926` across `13` issuing authorities  
-**Last Automated Sync:** `2026-12-22 04:50 UTC`
+**Total Indexed Dossiers in Philippines:** `929` across `13` issuing authorities  
+**Last Automated Sync:** `2026-12-22 06:04 UTC`
 
 ---
 
 ## Issuing Authorities in Philippines (13 Authorities)
 
-- **[Department of Agriculture](https://www.indexdata.org/philippines/department-of-agriculture/)** (`405` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/department-of-agriculture/) | [RSS Feed](https://www.indexdata.org/philippines/department-of-agriculture/feed/)
+- **[Department of Agriculture](https://www.indexdata.org/philippines/department-of-agriculture/)** (`407` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/department-of-agriculture/) | [RSS Feed](https://www.indexdata.org/philippines/department-of-agriculture/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/philippines/food-and-drug-administration/)** (`131` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/philippines/food-and-drug-administration/feed/)
 - **[National Privacy Commission](https://www.indexdata.org/philippines/national-privacy-commission/)** (`90` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/national-privacy-commission/) | [RSS Feed](https://www.indexdata.org/philippines/national-privacy-commission/feed/)
 - **[Maritime Industry Authority](https://www.indexdata.org/philippines/maritime-industry-authority/)** (`82` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/maritime-industry-authority/) | [RSS Feed](https://www.indexdata.org/philippines/maritime-industry-authority/feed/)
 - **[Commission on Human Rights](https://www.indexdata.org/philippines/commission-on-human-rights/)** (`62` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/commission-on-human-rights/) | [RSS Feed](https://www.indexdata.org/philippines/commission-on-human-rights/feed/)
 - **[Board of Investments](https://www.indexdata.org/philippines/board-of-investments/)** (`56` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/board-of-investments/) | [RSS Feed](https://www.indexdata.org/philippines/board-of-investments/feed/)
+- **[Government Procurement Policy Board](https://www.indexdata.org/philippines/government-procurement-policy-board/)** (`47` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/government-procurement-policy-board/) | [RSS Feed](https://www.indexdata.org/philippines/government-procurement-policy-board/feed/)
 - **[Cooperative Development Authority](https://www.indexdata.org/philippines/cooperative-development-authority/)** (`46` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/cooperative-development-authority/) | [RSS Feed](https://www.indexdata.org/philippines/cooperative-development-authority/feed/)
-- **[Government Procurement Policy Board](https://www.indexdata.org/philippines/government-procurement-policy-board/)** (`46` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/government-procurement-policy-board/) | [RSS Feed](https://www.indexdata.org/philippines/government-procurement-policy-board/feed/)
 - **[Philippine Carabao Center](https://www.indexdata.org/philippines/philippine-carabao-center/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/philippine-carabao-center/) | [RSS Feed](https://www.indexdata.org/philippines/philippine-carabao-center/feed/)
 - **[Food and Nutrition Research Institute](https://www.indexdata.org/philippines/food-and-nutrition-research-institute/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/food-and-nutrition-research-institute/) | [RSS Feed](https://www.indexdata.org/philippines/food-and-nutrition-research-institute/feed/)
 - **[Philippine Rice Research Institute](https://www.indexdata.org/philippines/philippine-rice-research-institute/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/philippine-rice-research-institute/) | [RSS Feed](https://www.indexdata.org/philippines/philippine-rice-research-institute/feed/)
@@ -28,11 +28,13 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–926 of 926)
+## Indexed Statutory & Regulatory Dossiers (Records 1–929 of 929)
 
 ### [Department of Agriculture](https://www.indexdata.org/philippines/department-of-agriculture/)
 Canonical Authority Archive: [https://www.indexdata.org/philippines/department-of-agriculture/](https://www.indexdata.org/philippines/department-of-agriculture/) | [RSS Feed](https://www.indexdata.org/philippines/department-of-agriculture/feed/)
 
+- `[`PH-DA-115392`]` **[mc69 s2026](https://www.indexdata.org/mc69-s2026/)** — `2026-12-22` | `14 Pages`
+- `[`PH-DA-115390`]` **[&#91;TEMPLATE&#93; RSBSA Enrollment Form 2026](https://www.indexdata.org/template-rsbsa-enrollment-form-2026/)** — `2026-12-22` | `2 Pages`
 - `[`PH-DA-115387`]` **[Clippings for December 22, 2026](https://www.indexdata.org/clippings-for-december-22-2026/)** — `2026-12-22` | `31 Pages`
 - `[`PH-DA-115385`]` **[so1705 s2026](https://www.indexdata.org/so1705-s2026/)** — `2026-12-22` | `3 Pages`
 - `[`PH-DA-115384`]` **[so1704 s2026](https://www.indexdata.org/so1704-s2026/)** — `2026-12-22` | `2 Pages`
@@ -880,6 +882,57 @@ Canonical Authority Archive: [https://www.indexdata.org/philippines/board-of-inv
 - `[`PH-BOI-20107`]` **[IIPS BOI Endorsement to SEC for Establishment of RHQ ROHQ or Conversion of RHQ to ROHQ](https://www.indexdata.org/iips-boi-endorsement-to-sec-for-establishment-of-rhq-rohq-or-conversion-of-rhq-to-rohq/)** — `2026-06-05` | `3 Pages`
 - `[`PH-BOI-20105`]` **[IDS Application for Registration under RA 11534 as amended by RA 12066 and Book 1 of Executive Order No 226](https://www.indexdata.org/ids-application-for-registration-under-ra-11534-as-amended-by-ra-12066-and-book-1-of-executive-order-no-226/)** — `2026-06-05` | `9 Pages`
 
+### [Government Procurement Policy Board](https://www.indexdata.org/philippines/government-procurement-policy-board/)
+Canonical Authority Archive: [https://www.indexdata.org/philippines/government-procurement-policy-board/](https://www.indexdata.org/philippines/government-procurement-policy-board/) | [RSS Feed](https://www.indexdata.org/philippines/government-procurement-policy-board/feed/)
+
+- `[`PH-GPPB-16874`]` **[NPM No 034-2026](https://www.indexdata.org/npm-no-034-2026/)** — `2026-12-22` | `2 Pages`
+- `[`PH-GPPB-16873`]` **[2026 APP Positive List as of 15 Dec 2026](https://www.indexdata.org/2026-app-positive-list-as-of-15-dec-2026/)** — `2026-12-22` | `47 Pages`
+- `[`PH-GPPB-16872`]` **[2025 APP Submission-Positive List (as of 15 Dec 2026)](https://www.indexdata.org/2025-app-submission-positive-list-as-of-15-dec-2026/)** — `2026-12-21` | `21 Pages`
+- `[`PH-GPPB-16871`]` **[2024 APP Submission-Positive List (as of 15 Dec 2026)](https://www.indexdata.org/2024-app-submission-positive-list-as-of-15-dec-2026/)** — `2026-12-21` | `37 Pages`
+- `[`PH-GPPB-16870`]` **[RFQ-AD-2026-020 – Supply, Delivery and Installation of Frosted Tint (2Sgd)](https://www.indexdata.org/rfq-ad-2026-020-supply-delivery-and-installation-of-frosted-tint-2sgd/)** — `2026-12-21` | `8 Pages`
+- `[`PH-GPPB-16865`]` **[Bid-Bulletin-2026-01 – Subscription to Enterprise Cloud Productivity Suite and](https://www.indexdata.org/bid-bulletin-2026-01-subscription-to-enterprise-cloud-productivity-suite-and/)** — `2026-12-16` | `2 Pages`
+- `[`PH-GPPB-16855`]` **[RFQ-CDDA-2026-017 Customized GPPB-Recognized Trainer Corporate Jacket R (1) (1)](https://www.indexdata.org/rfq-cdda-2026-017-customized-gppb-recognized-trainer-corporate-jacket-r-1-1/)** — `2026-12-14` | `7 Pages`
+- `[`PH-GPPB-16851`]` **[Positive List FY 2025 2nd Semester PMR as of 30 November 2026](https://www.indexdata.org/positive-list-fy-2025-2nd-semester-pmr-as-of-30-november-2026/)** — `2026-12-10` | `21 Pages`
+- `[`PH-GPPB-16850`]` **[Positive List FY 2024 1st Sem PMR as of 30 November 2026](https://www.indexdata.org/positive-list-fy-2024-1st-sem-pmr-as-of-30-november-2026/)** — `2026-12-10` | `4 Pages`
+- `[`PH-GPPB-16849`]` **[Positive List FY 2024 2nd Sem PMR as of 30 November 2026](https://www.indexdata.org/positive-list-fy-2024-2nd-sem-pmr-as-of-30-november-2026/)** — `2026-12-10` | `5 Pages`
+- `[`PH-GPPB-16848`]` **[Positive List FY 2025 1st Semester PMR as of 30 November 2026](https://www.indexdata.org/positive-list-fy-2025-1st-semester-pmr-as-of-30-november-2026/)** — `2026-12-10` | `18 Pages`
+- `[`PH-GPPB-16847`]` **[Positive List FY 2026 1st Semester PMR as of 30 November 2026](https://www.indexdata.org/positive-list-fy-2026-1st-semester-pmr-as-of-30-november-2026/)** — `2026-12-10` | `18 Pages`
+- `[`PH-GPPB-16843`]` **[PO-AD-2026-11-025 PMS ACU](https://www.indexdata.org/po-ad-2026-11-025-pms-acu/)** — `2026-12-09` | `4 Pages`
+- `[`PH-GPPB-16839`]` **[BAC-GDS-IMD-2026-007(EPA) Rebidding](https://www.indexdata.org/bac-gds-imd-2026-007epa-rebidding-2/)** — `2026-12-09` | `90 Pages`
+- `[`PH-GPPB-16836`]` **[BAC-GDS-IMD-2026-007(EPA) Rebidding](https://www.indexdata.org/bac-gds-imd-2026-007epa-rebidding/)** — `2026-12-09` | `90 Pages`
+- `[`PH-GPPB-16831`]` **[2026 APP Positive List as of 30 Nov 2026](https://www.indexdata.org/2026-app-positive-list-as-of-30-nov-2026/)** — `2026-12-04` | `47 Pages`
+- `[`PH-GPPB-16830`]` **[2024 APP Submission-Positive List (as of 30 Nov 2026)](https://www.indexdata.org/2024-app-submission-positive-list-as-of-30-nov-2026/)** — `2026-12-03` | `36 Pages`
+- `[`PH-GPPB-16801`]` **[PO-SD-2026-11-026 Tokens for the Government Procurement Policy Board Members and Inter-Agency Technical Working Group, Partner Agencies and Development Partner (2)](https://www.indexdata.org/po-sd-2026-11-026-tokens-for-the-government-procurement-policy-board-members-and-inter-agency-technical-working-group-partner-agencies-and-development-partner-2/)** — `2026-12-01` | `3 Pages`
+- `[`PH-GPPB-16787`]` **[Bid-Bulletin 2026-01 Security Services](https://www.indexdata.org/bid-bulletin-2026-01-security-services/)** — `2026-11-25` | `3 Pages`
+- `[`PH-GPPB-16786`]` **[Bid-Bulletin-2026-02 Security Services](https://www.indexdata.org/bid-bulletin-2026-02-security-services/)** — `2026-11-25` | `2 Pages`
+- `[`PH-GPPB-16785`]` **[Bid-Bulletin-2026-02](https://www.indexdata.org/bid-bulletin-2026-02/)** — `2026-11-25` | `2 Pages`
+- `[`PH-GPPB-16784`]` **[Bid-Bulletin-2026-01](https://www.indexdata.org/bid-bulletin-2026-01/)** — `2026-11-25` | `9 Pages`
+- `[`PH-GPPB-16768`]` **[PMO VI IMD Reposting 24 Nov 2026](https://www.indexdata.org/pmo-vi-imd-reposting-24-nov-2026/)** — `2026-11-25` | `5 Pages`
+- `[`PH-GPPB-16767`]` **[COS NOV Electrical Engineer](https://www.indexdata.org/cos-nov-electrical-engineer/)** — `2026-11-25` | `3 Pages`
+- `[`PH-GPPB-16766`]` **[Contractual Driver AD Reposting 24 Nov 2026](https://www.indexdata.org/contractual-driver-ad-reposting-24-nov-2026/)** — `2026-11-25` | `5 Pages`
+- `[`PH-GPPB-16765`]` **[ATTY III SD Reposting 24 Nov 2026](https://www.indexdata.org/atty-iii-sd-reposting-24-nov-2026/)** — `2026-11-25` | `6 Pages`
+- `[`PH-GPPB-16764`]` **[ATTY III LRD-A Reposting 24 Nov 2026](https://www.indexdata.org/atty-iii-lrd-a-reposting-24-nov-2026/)** — `2026-11-25` | `6 Pages`
+- `[`PH-GPPB-16763`]` **[AO II GPPB-TSOB-ADOF2-4-2021 Procurement AD](https://www.indexdata.org/ao-ii-gppb-tsob-adof2-4-2021-procurement-ad/)** — `2026-11-25` | `5 Pages`
+- `[`PH-GPPB-16762`]` **[AO 4 AD Reposting 24 Nov 2026](https://www.indexdata.org/ao-4-ad-reposting-24-nov-2026/)** — `2026-11-25` | `6 Pages`
+- `[`PH-GPPB-16758`]` **[RFQ-CDDA-2026-017 Customized GPPB-Recognized Trainer Corporate Jacket](https://www.indexdata.org/rfq-cdda-2026-017-customized-gppb-recognized-trainer-corporate-jacket/)** — `2026-11-24` | `6 Pages`
+- `[`PH-GPPB-16757`]` **[RFQ-CDDA-2026-018 Catering Service for the 2026 Year-End Activity for GPPB-Recognized Trainers](https://www.indexdata.org/rfq-cdda-2026-018-catering-service-for-the-2026-year-end-activity-for-gppb-recognized-trainers/)** — `2026-11-24` | `6 Pages`
+- `[`PH-GPPB-16755`]` **[RFQ-CDDA-2026-017 Customized GPPB-Recognized Trainer Corporate Jacket 3388](https://www.indexdata.org/rfq-cdda-2026-017-customized-gppb-recognized-trainer-corporate-jacket-3388/)** — `2026-11-23` | `6 Pages`
+- `[`PH-GPPB-16754`]` **[RFQ-CDDA-2026-018 Catering Service for the 2026 Year-End Activity for GPPB-Recognized Trainers 3015 6089](https://www.indexdata.org/rfq-cdda-2026-018-catering-service-for-the-2026-year-end-activity-for-gppb-recognized-trainers-3015-6089/)** — `2026-11-23` | `6 Pages`
+- `[`PH-GPPB-16751`]` **[RFQ-IMD-2026-019 – Procurement of Audio and Video Equipment 3](https://www.indexdata.org/rfq-imd-2026-019-procurement-of-audio-and-video-equipment-3/)** — `2026-11-23` | `6 Pages`
+- `[`PH-GPPB-16749`]` **[BED 3 NEP LEVEL FY 2027 sgd SCQ 11112026](https://www.indexdata.org/bed-3-nep-level-fy-2027-sgd-scq-11112026/)** — `2026-11-23` | `2 Pages`
+- `[`PH-GPPB-16748`]` **[BED 1 NEP LEVEL FY 2027 sgd SCQ 11112026](https://www.indexdata.org/bed-1-nep-level-fy-2027-sgd-scq-11112026/)** — `2026-11-23` | `4 Pages`
+- `[`PH-GPPB-16745`]` **[Bid-Bulletin-BAC-GDS-AD-006 (EPA) – Procurement of Security Services for GPBB-TSO (1)](https://www.indexdata.org/bid-bulletin-bac-gds-ad-006-epa-procurement-of-security-services-for-gpbb-tso-1/)** — `2026-11-20` | `3 Pages`
+- `[`PH-GPPB-16742`]` **[19th Update of APP for FY 2026 (1) (1)](https://www.indexdata.org/19th-update-of-app-for-fy-2026-1-1/)** — `2026-11-20` | `6 Pages`
+- `[`PH-GPPB-16740`]` **[FY 2024 PL as of 15 Nov 2026](https://www.indexdata.org/fy-2024-pl-as-of-15-nov-2026/)** — `2026-11-19` | `35 Pages`
+- `[`PH-GPPB-16734`]` **[SIGNED BED No. 2 v2 sgd wdd 11122026](https://www.indexdata.org/signed-bed-no-2-v2-sgd-wdd-11122026/)** — `2026-11-19` | `2 Pages`
+- `[`PH-GPPB-16714`]` **[RFQ-AD-2026 Additional Furniture and Fixtures (1)](https://www.indexdata.org/rfq-ad-2026-additional-furniture-and-fixtures-1/)** — `2026-11-13` | `11 Pages`
+- `[`PH-GPPB-16713`]` **[Bidding Documents – Subscription to Enterprise Cloud Productivity Suite and Ancillary Services (EPA) 11132026 (1)](https://www.indexdata.org/bidding-documents-subscription-to-enterprise-cloud-productivity-suite-and-ancillary-services-epa-11132026-1/)** — `2026-11-13` | `90 Pages`
+- `[`PH-GPPB-16712`]` **[Bidding Documents – Security Services (EPA) A (1)](https://www.indexdata.org/bidding-documents-security-services-epa-a-1/)** — `2026-11-13` | `94 Pages`
+- `[`PH-GPPB-16627`]` **[NOV EE-FMO reposting](https://www.indexdata.org/nov-ee-fmo-reposting/)** — `2026-11-12` | `3 Pages`
+- `[`PH-GPPB-16071`]` **[APP FY 2026 – 18th Update](https://www.indexdata.org/app-fy-2026-18th-update/)** — `2026-11-09` | `6 Pages`
+- `[`PH-GPPB-16054`]` **[NPM 033-2026](https://www.indexdata.org/npm-033-2026/)** — `2026-11-06` | `6 Pages`
+- `[`PH-GPPB-16044`]` **[Bid-Bulletin-2026-01 – One Unit Motor Vehicle 2](https://www.indexdata.org/bid-bulletin-2026-01-one-unit-motor-vehicle-2/)** — `2026-11-04` | `3 Pages`
+
 ### [Cooperative Development Authority](https://www.indexdata.org/philippines/cooperative-development-authority/)
 Canonical Authority Archive: [https://www.indexdata.org/philippines/cooperative-development-authority/](https://www.indexdata.org/philippines/cooperative-development-authority/) | [RSS Feed](https://www.indexdata.org/philippines/cooperative-development-authority/feed/)
 
@@ -929,56 +982,6 @@ Canonical Authority Archive: [https://www.indexdata.org/philippines/cooperative-
 - `[`PH-CDA-70050`]` **[PMR 1st Semester 2025](https://www.indexdata.org/pmr-1st-semester-2025/)** — `2026-08-12` | `2 Pages`
 - `[`PH-CDA-69906`]` **[Table](https://www.indexdata.org/table/)** — `2026-08-03` | `2 Pages`
 - `[`PH-CDA-69871`]` **[MIMAROPA NGPA APP 2026 Revised No. 1](https://www.indexdata.org/mimaropa-ngpa-app-2026-revised-no-1/)** — `2026-07-31` | `2 Pages`
-
-### [Government Procurement Policy Board](https://www.indexdata.org/philippines/government-procurement-policy-board/)
-Canonical Authority Archive: [https://www.indexdata.org/philippines/government-procurement-policy-board/](https://www.indexdata.org/philippines/government-procurement-policy-board/) | [RSS Feed](https://www.indexdata.org/philippines/government-procurement-policy-board/feed/)
-
-- `[`PH-GPPB-16873`]` **[2026 APP Positive List as of 15 Dec 2026](https://www.indexdata.org/2026-app-positive-list-as-of-15-dec-2026/)** — `2026-12-22` | `47 Pages`
-- `[`PH-GPPB-16872`]` **[2025 APP Submission-Positive List (as of 15 Dec 2026)](https://www.indexdata.org/2025-app-submission-positive-list-as-of-15-dec-2026/)** — `2026-12-21` | `21 Pages`
-- `[`PH-GPPB-16871`]` **[2024 APP Submission-Positive List (as of 15 Dec 2026)](https://www.indexdata.org/2024-app-submission-positive-list-as-of-15-dec-2026/)** — `2026-12-21` | `37 Pages`
-- `[`PH-GPPB-16870`]` **[RFQ-AD-2026-020 – Supply, Delivery and Installation of Frosted Tint (2Sgd)](https://www.indexdata.org/rfq-ad-2026-020-supply-delivery-and-installation-of-frosted-tint-2sgd/)** — `2026-12-21` | `8 Pages`
-- `[`PH-GPPB-16865`]` **[Bid-Bulletin-2026-01 – Subscription to Enterprise Cloud Productivity Suite and](https://www.indexdata.org/bid-bulletin-2026-01-subscription-to-enterprise-cloud-productivity-suite-and/)** — `2026-12-16` | `2 Pages`
-- `[`PH-GPPB-16855`]` **[RFQ-CDDA-2026-017 Customized GPPB-Recognized Trainer Corporate Jacket R (1) (1)](https://www.indexdata.org/rfq-cdda-2026-017-customized-gppb-recognized-trainer-corporate-jacket-r-1-1/)** — `2026-12-14` | `7 Pages`
-- `[`PH-GPPB-16851`]` **[Positive List FY 2025 2nd Semester PMR as of 30 November 2026](https://www.indexdata.org/positive-list-fy-2025-2nd-semester-pmr-as-of-30-november-2026/)** — `2026-12-10` | `21 Pages`
-- `[`PH-GPPB-16850`]` **[Positive List FY 2024 1st Sem PMR as of 30 November 2026](https://www.indexdata.org/positive-list-fy-2024-1st-sem-pmr-as-of-30-november-2026/)** — `2026-12-10` | `4 Pages`
-- `[`PH-GPPB-16849`]` **[Positive List FY 2024 2nd Sem PMR as of 30 November 2026](https://www.indexdata.org/positive-list-fy-2024-2nd-sem-pmr-as-of-30-november-2026/)** — `2026-12-10` | `5 Pages`
-- `[`PH-GPPB-16848`]` **[Positive List FY 2025 1st Semester PMR as of 30 November 2026](https://www.indexdata.org/positive-list-fy-2025-1st-semester-pmr-as-of-30-november-2026/)** — `2026-12-10` | `18 Pages`
-- `[`PH-GPPB-16847`]` **[Positive List FY 2026 1st Semester PMR as of 30 November 2026](https://www.indexdata.org/positive-list-fy-2026-1st-semester-pmr-as-of-30-november-2026/)** — `2026-12-10` | `18 Pages`
-- `[`PH-GPPB-16843`]` **[PO-AD-2026-11-025 PMS ACU](https://www.indexdata.org/po-ad-2026-11-025-pms-acu/)** — `2026-12-09` | `4 Pages`
-- `[`PH-GPPB-16839`]` **[BAC-GDS-IMD-2026-007(EPA) Rebidding](https://www.indexdata.org/bac-gds-imd-2026-007epa-rebidding-2/)** — `2026-12-09` | `90 Pages`
-- `[`PH-GPPB-16836`]` **[BAC-GDS-IMD-2026-007(EPA) Rebidding](https://www.indexdata.org/bac-gds-imd-2026-007epa-rebidding/)** — `2026-12-09` | `90 Pages`
-- `[`PH-GPPB-16831`]` **[2026 APP Positive List as of 30 Nov 2026](https://www.indexdata.org/2026-app-positive-list-as-of-30-nov-2026/)** — `2026-12-04` | `47 Pages`
-- `[`PH-GPPB-16830`]` **[2024 APP Submission-Positive List (as of 30 Nov 2026)](https://www.indexdata.org/2024-app-submission-positive-list-as-of-30-nov-2026/)** — `2026-12-03` | `36 Pages`
-- `[`PH-GPPB-16801`]` **[PO-SD-2026-11-026 Tokens for the Government Procurement Policy Board Members and Inter-Agency Technical Working Group, Partner Agencies and Development Partner (2)](https://www.indexdata.org/po-sd-2026-11-026-tokens-for-the-government-procurement-policy-board-members-and-inter-agency-technical-working-group-partner-agencies-and-development-partner-2/)** — `2026-12-01` | `3 Pages`
-- `[`PH-GPPB-16787`]` **[Bid-Bulletin 2026-01 Security Services](https://www.indexdata.org/bid-bulletin-2026-01-security-services/)** — `2026-11-25` | `3 Pages`
-- `[`PH-GPPB-16786`]` **[Bid-Bulletin-2026-02 Security Services](https://www.indexdata.org/bid-bulletin-2026-02-security-services/)** — `2026-11-25` | `2 Pages`
-- `[`PH-GPPB-16785`]` **[Bid-Bulletin-2026-02](https://www.indexdata.org/bid-bulletin-2026-02/)** — `2026-11-25` | `2 Pages`
-- `[`PH-GPPB-16784`]` **[Bid-Bulletin-2026-01](https://www.indexdata.org/bid-bulletin-2026-01/)** — `2026-11-25` | `9 Pages`
-- `[`PH-GPPB-16768`]` **[PMO VI IMD Reposting 24 Nov 2026](https://www.indexdata.org/pmo-vi-imd-reposting-24-nov-2026/)** — `2026-11-25` | `5 Pages`
-- `[`PH-GPPB-16767`]` **[COS NOV Electrical Engineer](https://www.indexdata.org/cos-nov-electrical-engineer/)** — `2026-11-25` | `3 Pages`
-- `[`PH-GPPB-16766`]` **[Contractual Driver AD Reposting 24 Nov 2026](https://www.indexdata.org/contractual-driver-ad-reposting-24-nov-2026/)** — `2026-11-25` | `5 Pages`
-- `[`PH-GPPB-16765`]` **[ATTY III SD Reposting 24 Nov 2026](https://www.indexdata.org/atty-iii-sd-reposting-24-nov-2026/)** — `2026-11-25` | `6 Pages`
-- `[`PH-GPPB-16764`]` **[ATTY III LRD-A Reposting 24 Nov 2026](https://www.indexdata.org/atty-iii-lrd-a-reposting-24-nov-2026/)** — `2026-11-25` | `6 Pages`
-- `[`PH-GPPB-16763`]` **[AO II GPPB-TSOB-ADOF2-4-2021 Procurement AD](https://www.indexdata.org/ao-ii-gppb-tsob-adof2-4-2021-procurement-ad/)** — `2026-11-25` | `5 Pages`
-- `[`PH-GPPB-16762`]` **[AO 4 AD Reposting 24 Nov 2026](https://www.indexdata.org/ao-4-ad-reposting-24-nov-2026/)** — `2026-11-25` | `6 Pages`
-- `[`PH-GPPB-16758`]` **[RFQ-CDDA-2026-017 Customized GPPB-Recognized Trainer Corporate Jacket](https://www.indexdata.org/rfq-cdda-2026-017-customized-gppb-recognized-trainer-corporate-jacket/)** — `2026-11-24` | `6 Pages`
-- `[`PH-GPPB-16757`]` **[RFQ-CDDA-2026-018 Catering Service for the 2026 Year-End Activity for GPPB-Recognized Trainers](https://www.indexdata.org/rfq-cdda-2026-018-catering-service-for-the-2026-year-end-activity-for-gppb-recognized-trainers/)** — `2026-11-24` | `6 Pages`
-- `[`PH-GPPB-16755`]` **[RFQ-CDDA-2026-017 Customized GPPB-Recognized Trainer Corporate Jacket 3388](https://www.indexdata.org/rfq-cdda-2026-017-customized-gppb-recognized-trainer-corporate-jacket-3388/)** — `2026-11-23` | `6 Pages`
-- `[`PH-GPPB-16754`]` **[RFQ-CDDA-2026-018 Catering Service for the 2026 Year-End Activity for GPPB-Recognized Trainers 3015 6089](https://www.indexdata.org/rfq-cdda-2026-018-catering-service-for-the-2026-year-end-activity-for-gppb-recognized-trainers-3015-6089/)** — `2026-11-23` | `6 Pages`
-- `[`PH-GPPB-16751`]` **[RFQ-IMD-2026-019 – Procurement of Audio and Video Equipment 3](https://www.indexdata.org/rfq-imd-2026-019-procurement-of-audio-and-video-equipment-3/)** — `2026-11-23` | `6 Pages`
-- `[`PH-GPPB-16749`]` **[BED 3 NEP LEVEL FY 2027 sgd SCQ 11112026](https://www.indexdata.org/bed-3-nep-level-fy-2027-sgd-scq-11112026/)** — `2026-11-23` | `2 Pages`
-- `[`PH-GPPB-16748`]` **[BED 1 NEP LEVEL FY 2027 sgd SCQ 11112026](https://www.indexdata.org/bed-1-nep-level-fy-2027-sgd-scq-11112026/)** — `2026-11-23` | `4 Pages`
-- `[`PH-GPPB-16745`]` **[Bid-Bulletin-BAC-GDS-AD-006 (EPA) – Procurement of Security Services for GPBB-TSO (1)](https://www.indexdata.org/bid-bulletin-bac-gds-ad-006-epa-procurement-of-security-services-for-gpbb-tso-1/)** — `2026-11-20` | `3 Pages`
-- `[`PH-GPPB-16742`]` **[19th Update of APP for FY 2026 (1) (1)](https://www.indexdata.org/19th-update-of-app-for-fy-2026-1-1/)** — `2026-11-20` | `6 Pages`
-- `[`PH-GPPB-16740`]` **[FY 2024 PL as of 15 Nov 2026](https://www.indexdata.org/fy-2024-pl-as-of-15-nov-2026/)** — `2026-11-19` | `35 Pages`
-- `[`PH-GPPB-16734`]` **[SIGNED BED No. 2 v2 sgd wdd 11122026](https://www.indexdata.org/signed-bed-no-2-v2-sgd-wdd-11122026/)** — `2026-11-19` | `2 Pages`
-- `[`PH-GPPB-16714`]` **[RFQ-AD-2026 Additional Furniture and Fixtures (1)](https://www.indexdata.org/rfq-ad-2026-additional-furniture-and-fixtures-1/)** — `2026-11-13` | `11 Pages`
-- `[`PH-GPPB-16713`]` **[Bidding Documents – Subscription to Enterprise Cloud Productivity Suite and Ancillary Services (EPA) 11132026 (1)](https://www.indexdata.org/bidding-documents-subscription-to-enterprise-cloud-productivity-suite-and-ancillary-services-epa-11132026-1/)** — `2026-11-13` | `90 Pages`
-- `[`PH-GPPB-16712`]` **[Bidding Documents – Security Services (EPA) A (1)](https://www.indexdata.org/bidding-documents-security-services-epa-a-1/)** — `2026-11-13` | `94 Pages`
-- `[`PH-GPPB-16627`]` **[NOV EE-FMO reposting](https://www.indexdata.org/nov-ee-fmo-reposting/)** — `2026-11-12` | `3 Pages`
-- `[`PH-GPPB-16071`]` **[APP FY 2026 – 18th Update](https://www.indexdata.org/app-fy-2026-18th-update/)** — `2026-11-09` | `6 Pages`
-- `[`PH-GPPB-16054`]` **[NPM 033-2026](https://www.indexdata.org/npm-033-2026/)** — `2026-11-06` | `6 Pages`
-- `[`PH-GPPB-16044`]` **[Bid-Bulletin-2026-01 – One Unit Motor Vehicle 2](https://www.indexdata.org/bid-bulletin-2026-01-one-unit-motor-vehicle-2/)** — `2026-11-04` | `3 Pages`
 
 ### [Philippine Carabao Center](https://www.indexdata.org/philippines/philippine-carabao-center/)
 Canonical Authority Archive: [https://www.indexdata.org/philippines/philippine-carabao-center/](https://www.indexdata.org/philippines/philippine-carabao-center/) | [RSS Feed](https://www.indexdata.org/philippines/philippine-carabao-center/feed/)

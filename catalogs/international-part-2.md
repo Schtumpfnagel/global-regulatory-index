@@ -4,15 +4,15 @@
 **Canonical Jurisdiction Archive Hub:** [https://www.indexdata.org/international/](https://www.indexdata.org/international/)  
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/international/feed/](https://www.indexdata.org/international/feed/)  
 **Governing Open-Government Framework:** *WB OA Policy / CC BY 3.0 IGO & CC BY 4.0*  
-**Total Indexed Dossiers in International:** `1,836` across `32` issuing authorities  
+**Total Indexed Dossiers in International:** `1,847` across `32` issuing authorities  
 **Catalog Volumes:** [Part 1](international.md) | **[Part 2 (Current)]**  
-**Last Automated Sync:** `2026-12-22 04:50 UTC`
+**Last Automated Sync:** `2026-12-22 06:04 UTC`
 
 ---
 
 ## Issuing Authorities in International (32 Authorities)
 
-- **[European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)** (`375` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/) | [Wikidata `Q1377617`](https://www.wikidata.org/wiki/Q1377617)
+- **[European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)** (`385` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/) | [Wikidata `Q1377617`](https://www.wikidata.org/wiki/Q1377617)
 - **[World Bank](https://www.indexdata.org/international/world-bank/)** (`345` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/) | [Wikidata `Q7164`](https://www.wikidata.org/wiki/Q7164)
 - **[Food and Agriculture Organization (FAO)](https://www.indexdata.org/international/food-and-agriculture-organization-fao/)** (`292` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao/feed/) | [Wikidata `Q82151`](https://www.wikidata.org/wiki/Q82151)
 - **[European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)** (`159` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/) | [Wikidata `Q899683`](https://www.wikidata.org/wiki/Q899683)
@@ -26,8 +26,8 @@
 - **[World Intellectual Property Organization (WIPO)](https://www.indexdata.org/international/world-intellectual-property-organization-wipo/)** (`24` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-intellectual-property-organization-wipo/) | [RSS Feed](https://www.indexdata.org/international/world-intellectual-property-organization-wipo/feed/) | [Wikidata `Q177773`](https://www.wikidata.org/wiki/Q177773)
 - **[World Bank — Energy Sector Management Assistance Program (ESMAP)](https://www.indexdata.org/international/world-bank-energy-sector-management-assistance-program-esmap/)** (`9` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank-energy-sector-management-assistance-program-esmap/) | [RSS Feed](https://www.indexdata.org/international/world-bank-energy-sector-management-assistance-program-esmap/feed/)
 - **[International Labour Organization (ILO)](https://www.indexdata.org/international/international-labour-organization-ilo/)** (`7` dossiers) — [Authority Archive](https://www.indexdata.org/international/international-labour-organization-ilo/) | [RSS Feed](https://www.indexdata.org/international/international-labour-organization-ilo/feed/) | [Wikidata `Q54129`](https://www.wikidata.org/wiki/Q54129)
+- **[World Bank — International Finance Corporation (IFC)](https://www.indexdata.org/international/world-bank-international-finance-corporation-ifc/)** (`7` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank-international-finance-corporation-ifc/) | [RSS Feed](https://www.indexdata.org/international/world-bank-international-finance-corporation-ifc/feed/)
 - **[Food and Agriculture Organization (FAO) — South West Indian Ocean Fisheries Commission (SWIOFC)](https://www.indexdata.org/international/food-and-agriculture-organization-fao-south-west-indian-ocean-fisheries-commission-swiofc/)** (`6` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao-south-west-indian-ocean-fisheries-commission-swiofc/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao-south-west-indian-ocean-fisheries-commission-swiofc/feed/)
-- **[World Bank — International Finance Corporation (IFC)](https://www.indexdata.org/international/world-bank-international-finance-corporation-ifc/)** (`6` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank-international-finance-corporation-ifc/) | [RSS Feed](https://www.indexdata.org/international/world-bank-international-finance-corporation-ifc/feed/)
 - **[Food and Agriculture Organization (FAO) — Committee on Fisheries (COFI)](https://www.indexdata.org/international/food-and-agriculture-organization-fao-committee-on-fisheries-cofi/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao-committee-on-fisheries-cofi/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao-committee-on-fisheries-cofi/feed/)
 - **[Food and Agriculture Organization (FAO) — Fishery Committee for the Eastern Central Atlantic (CECAF)](https://www.indexdata.org/international/food-and-agriculture-organization-fao-fishery-committee-for-the-eastern-central-atlantic-cecaf/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao-fishery-committee-for-the-eastern-central-atlantic-cecaf/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao-fishery-committee-for-the-eastern-central-atlantic-cecaf/feed/)
 - **[World Bank — International Bank for Reconstruction and Development (IBRD)](https://www.indexdata.org/international/world-bank-international-bank-for-reconstruction-and-development-ibrd/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank-international-bank-for-reconstruction-and-development-ibrd/) | [RSS Feed](https://www.indexdata.org/international/world-bank-international-bank-for-reconstruction-and-development-ibrd/feed/)
@@ -47,11 +47,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–1,836 of 1,836)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–1,847 of 1,847)
 
 ### [World Bank](https://www.indexdata.org/international/world-bank/)
 Canonical Authority Archive: [https://www.indexdata.org/international/world-bank/](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/)
 
+- `[`WB-OA-W4410256359`]` **[Promoting Innovative Startups: Quasi-Experimental Evidence from Tunisia](https://www.indexdata.org/promoting-innovative-startups-quasi-experimental-evidence-from-tunisia/)** — `2025-05-09` | `56 Pages`
 - `[`WB-34466400`]` **[Trust Fund Contribution Arrangement with the Government of Canada, represented by the Minister for International Development, acting through the DFATD, for TF069040](https://www.indexdata.org/trust-fund-contribution-arrangement-with-the-government-of-canada-represented-by-the-minister-for-international-development-acting-through-the-dfatd-for-tf069040/)** — `2025-03-12` | `3 Pages`
 - `[`WB-34466258`]` **[Amendment to the Loan Agreement for Loan 8797-IN](https://www.indexdata.org/amendment-to-the-loan-agreement-for-loan-8797-in/)** — `2025-03-12` | `4 Pages`
 - `[`WB-WDS-STEP110352`]` **[Tanzania - EASTERN AND SOUTHERN AFRICA- P166415- Higher Education for Economic Transformation Project - Procurement Plan](https://www.indexdata.org/tanzania-eastern-and-southern-africa-p166415-higher-education-for-economic-transformation-project-procurement-plan-2/)** — `2025-03-11` | `4 Pages`
@@ -181,6 +182,11 @@ Canonical Authority Archive: [https://www.indexdata.org/international/world-bank
 ### [European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-food-safety-authority-efsa/](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/)
 
+- `[`EFSA-OA-W4410289825`]` **[Vaccination and surveillance for high pathogenicity avian influenza in poultry—current situation and perspectives](https://www.indexdata.org/vaccination-and-surveillance-for-high-pathogenicity-avian-influenza-in-poultry-current-situation-and-perspectives/)** — `2025-05-12` | `20 Pages`
+- `[`EFSA-CELLAR-FA1C4F15-2F9F-11F0-8A44-01AA75ED71A1`]` **[Tools and methods for promoting vaccination acceptance and uptake : a social and behavioural science approach.](https://www.indexdata.org/tools-and-methods-for-promoting-vaccination-acceptance-and-uptake-a-social-and-behavioural-science-approach/)** — `2025-05-12` | `40 Pages`
+- `[`EFSA-CELLAR-7882FBE1-2FA3-11F0-8A44-01AA75ED71A1`]` **[Future challenges for infectious disease prevention and control : a strategic foresight approach to enhance European public health preparedness and resilience.](https://www.indexdata.org/future-challenges-for-infectious-disease-prevention-and-control-a-strategic-foresight-approach-to-enhance-european-public-health-preparedness-and-resilience/)** — `2025-05-12` | `36 Pages`
+- `[`EFSA-CELLAR-0EC3D9EE-2FA9-11F0-8A44-01AA75ED71A1`]` **[EC/ECDC/EFSA country visit to Montenegro to advance One Health responses against antimicrobial resistance : 10–14 June 2024.](https://www.indexdata.org/ec-ecdc-efsa-country-visit-to-montenegro-to-advance-one-health-responses-against-antimicrobial-resistance-10-14-june-2024/)** — `2025-05-12` | `30 Pages`
+- `[`EFSA-OA-W4410055985`]` **[Identifying human toxicodynamic variability: A systematic evidence map of the current knowledge](https://www.indexdata.org/identifying-human-toxicodynamic-variability-a-systematic-evidence-map-of-the-current-knowledge/)** — `2025-05-03` | `24 Pages`
 - `[`EFSA-CELLAR-B3B93A9D-1A72-11F0-B1A3-01AA75ED71A1`]` **[EFSA strategy 2027 : science, safe food, sustainability : updated edition.](https://www.indexdata.org/efsa-strategy-2027-science-safe-food-sustainability-updated-edition/)** — `2025-04-15` | `24 Pages`
 - `[`EFSA-CELLAR-33558768-0485-11F0-9503-01AA75ED71A1`]` **[Prolonged cross-border multi-serovar Salmonella outbreak linked to consumption of sprouted seeds.](https://www.indexdata.org/prolonged-cross-border-multi-serovar-salmonella-outbreak-linked-to-consumption-of-sprouted-seeds/)** — `2025-03-18` | `25 Pages`
 - `[`EFSA-CELLAR-DC56CEF4-F575-11EF-B7DB-01AA75ED71A1`]` **[Statement of revenue and expenditure for the 2025 financial year – European Food Safety Authority (EFSA)](https://www.indexdata.org/statement-of-revenue-and-expenditure-for-the-2025-financial-year-european-food-safety-authority-efsa/)** — `2025-02-28` | `7 Pages`
@@ -385,6 +391,17 @@ Canonical Authority Archive: [https://www.indexdata.org/international/food-and-a
 - `[`FAO-L7327E`]` **[Land system classification. A case history: Jordan](https://www.indexdata.org/land-system-classification-a-case-history-jordan/)** — `2023-05-05` | `132 Pages`
 - `[`FAO-AS652E`]` **[FAO Viet Nam Newsletter : August - November 2013](https://www.indexdata.org/fao-viet-nam-newsletter-august-november-2013/)** — `2023-05-05` | `4 Pages`
 
+### [European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/)
+Canonical Authority Archive: [https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/feed/)
+
+- `[`ECDC-DOC-TOOLS-AND-METHODS-PROMOTING-VACCINATION-ACCEPTAN`]` **[Tools and methods for promoting vaccination acceptance and uptake: a social and behavioural science approach](https://www.indexdata.org/tools-and-methods-for-promoting-vaccination-acceptance-and-uptake-a-social-and-behavioural-science-approach-2/)** — `2025-04-28` | `40 Pages`
+- `[`ECDC-DOC-GIARDIASIS-ANNUAL-EPIDEMIOLOGICAL-REPORT-2021`]` **[Giardiasis - Annual Epidemiological Report for 2021](https://www.indexdata.org/giardiasis-annual-epidemiological-report-for-2021/)** — `2024-12-17` | `5 Pages`
+- `[`ECDC-DOC-GIARDIASIS-ANNUAL-EPIDEMIOLOGICAL-REPORT-2020`]` **[Giardiasis - Annual Epidemiological Report for 2020](https://www.indexdata.org/giardiasis-annual-epidemiological-report-for-2020/)** — `2024-12-16` | `5 Pages`
+- `[`ECDC-DOC-SURVEILLANCE-AND-TARGETED-TESTING-EARLY-DETECTIO`]` **[Surveillance and targeted testing for the early detection of zoonotic influenza in humans during the winter period in the EU/EEA](https://www.indexdata.org/surveillance-and-targeted-testing-for-the-early-detection-of-zoonotic-influenza-in-humans-during-the-winter-period-in-the-eu-eea/)** — `2024-10-29` | `12 Pages`
+- `[`ECDC-DOC-ALL-ANNUAL-EPIDEMIOLOGICAL-REPORTS`]` **[Annual Epidemiological Reports (AERs)](https://www.indexdata.org/annual-epidemiological-reports-aers/)** — `2024-05-13` | `5 Pages`
+- `[`ECDC-DOC-DATA-PROTECTION-NOTICE-TESSY`]` **[Data protection notice for TESSy](https://www.indexdata.org/data-protection-notice-for-tessy/)** — `2023-10-19` | `3 Pages`
+- `[`ECDC-DOC-POLICY-DATA-SUBMISSION-ACCESS-AND-USE-DATA-WITHI`]` **[Policy on data submission, access and the use of data within TESSy, 2015](https://www.indexdata.org/policy-on-data-submission-access-and-the-use-of-data-within-tessy-2015/)** — `2023-08-16` | `8 Pages`
+
 ### [International Labour Organization (ILO)](https://www.indexdata.org/international/international-labour-organization-ilo/)
 Canonical Authority Archive: [https://www.indexdata.org/international/international-labour-organization-ilo/](https://www.indexdata.org/international/international-labour-organization-ilo/) | [RSS Feed](https://www.indexdata.org/international/international-labour-organization-ilo/feed/)
 
@@ -396,16 +413,6 @@ Canonical Authority Archive: [https://www.indexdata.org/international/internatio
 - `[`ILO-OAIRE-dedup_wf_002-038de15a24359b4aff5d08ce7b9c7a20`]` **[The Motherhood Pay Gap: A Review of the Issues, Theory and International Evidence](https://www.indexdata.org/the-motherhood-pay-gap-a-review-of-the-issues-theory-and-international-evidence/)** — `2015-01-01` | `82 Pages`
 - `[`ILO-OAIRE-dedup_wf_002-618a8c7d97a0077ffc7b1b521bcec069`]` **[Social Dialogue during the Financial and Economic Crisis: Results from the ILO/World Bank Inventory Using a Boolean Analysis on 44 Countries](https://www.indexdata.org/social-dialogue-during-the-financial-and-economic-crisis-results-from-the-ilo-world-bank-inventory-using-a-boolean-analysis-on-44-countries/)** — `2011-01-01` | `46 Pages`
 
-### [European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/)
-Canonical Authority Archive: [https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/feed/)
-
-- `[`ECDC-DOC-GIARDIASIS-ANNUAL-EPIDEMIOLOGICAL-REPORT-2021`]` **[Giardiasis - Annual Epidemiological Report for 2021](https://www.indexdata.org/giardiasis-annual-epidemiological-report-for-2021/)** — `2024-12-17` | `5 Pages`
-- `[`ECDC-DOC-GIARDIASIS-ANNUAL-EPIDEMIOLOGICAL-REPORT-2020`]` **[Giardiasis - Annual Epidemiological Report for 2020](https://www.indexdata.org/giardiasis-annual-epidemiological-report-for-2020/)** — `2024-12-16` | `5 Pages`
-- `[`ECDC-DOC-SURVEILLANCE-AND-TARGETED-TESTING-EARLY-DETECTIO`]` **[Surveillance and targeted testing for the early detection of zoonotic influenza in humans during the winter period in the EU/EEA](https://www.indexdata.org/surveillance-and-targeted-testing-for-the-early-detection-of-zoonotic-influenza-in-humans-during-the-winter-period-in-the-eu-eea/)** — `2024-10-29` | `12 Pages`
-- `[`ECDC-DOC-ALL-ANNUAL-EPIDEMIOLOGICAL-REPORTS`]` **[Annual Epidemiological Reports (AERs)](https://www.indexdata.org/annual-epidemiological-reports-aers/)** — `2024-05-13` | `5 Pages`
-- `[`ECDC-DOC-DATA-PROTECTION-NOTICE-TESSY`]` **[Data protection notice for TESSy](https://www.indexdata.org/data-protection-notice-for-tessy/)** — `2023-10-19` | `3 Pages`
-- `[`ECDC-DOC-POLICY-DATA-SUBMISSION-ACCESS-AND-USE-DATA-WITHI`]` **[Policy on data submission, access and the use of data within TESSy, 2015](https://www.indexdata.org/policy-on-data-submission-access-and-the-use-of-data-within-tessy-2015/)** — `2023-08-16` | `8 Pages`
-
 ### [World Bank — International Bank for Reconstruction and Development (IBRD)](https://www.indexdata.org/international/world-bank-international-bank-for-reconstruction-and-development-ibrd/)
 Canonical Authority Archive: [https://www.indexdata.org/international/world-bank-international-bank-for-reconstruction-and-development-ibrd/](https://www.indexdata.org/international/world-bank-international-bank-for-reconstruction-and-development-ibrd/) | [RSS Feed](https://www.indexdata.org/international/world-bank-international-bank-for-reconstruction-and-development-ibrd/feed/)
 
@@ -413,6 +420,13 @@ Canonical Authority Archive: [https://www.indexdata.org/international/world-bank
 - `[`WB-OA-W4389207873`]` **[Where Is Poverty Concentrated?: New Evidence Based on Internationally Consistent Urban and Poverty Measurements](https://www.indexdata.org/where-is-poverty-concentrated-new-evidence-based-on-internationally-consistent-urban-and-poverty-measurements/)** — `2023-11-29` | `96 Pages`
 - `[`WB-OA-W4313212742`]` **[Revisiting Entrepreneurial Ecosystems](https://www.indexdata.org/revisiting-entrepreneurial-ecosystems/)** — `2022-11-01` | `28 Pages`
 - `[`WB-OA-W4295885868`]` **[Turning COVID-19 Vaccines into Vaccinations: New Evidence from Sub-Saharan Africa](https://www.indexdata.org/turning-covid-19-vaccines-into-vaccinations-new-evidence-from-sub-saharan-africa/)** — `2022-08-01` | `30 Pages`
+
+### [Organisation for Economic Co-operation and Development (OECD)](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/)
+Canonical Authority Archive: [https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/) | [RSS Feed](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/feed/)
+
+- `[`OECD-AI-18956`]` **[how-the-DSA-can-enable-a-public-science-of-digital-platform-social-impacts (1)](https://www.indexdata.org/how-the-dsa-can-enable-a-public-science-of-digital-platform-social-impacts-1-2/)** — `2025-05-27` | `13 Pages`
+- `[`OECD-AI-18953`]` **[crowdsourcing annotations for harmful content classifiers an update from GPAI pilot project on political hate speech in India](https://www.indexdata.org/crowdsourcing-annotations-for-harmful-content-classifiers-an-update-from-gpai-pilot-project-on-political-hate-speech-in-india/)** — `2025-05-27` | `47 Pages`
+- `[`OECD-AI-18951`]` **[social-media-governance project_summary-of-work-in-2024](https://www.indexdata.org/social-media-governance-project_summary-of-work-in-2024/)** — `2025-05-27` | `19 Pages`
 
 ### [European Court of Auditors (ECA)](https://www.indexdata.org/international/european-court-of-auditors-eca/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-court-of-auditors-eca/](https://www.indexdata.org/international/european-court-of-auditors-eca/) | [RSS Feed](https://www.indexdata.org/international/european-court-of-auditors-eca/feed/)
@@ -423,6 +437,7 @@ Canonical Authority Archive: [https://www.indexdata.org/international/european-c
 ### [European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-securities-and-markets-authority-esma/](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/)
 
+- `[`ESMA-CELLAR-022FEB1E-3BCB-11`]` **[WHO is ESMA.](https://www.indexdata.org/who-is-esma/)** — `2025-05-27` | `2 Pages`
 - `[`ESMA-CELLAR-AAAA7955-0B85-11`]` **[Using artificial intelligence for investing : what you should consider.](https://www.indexdata.org/using-artificial-intelligence-for-investing-what-you-should-consider/)** — `2025-03-27` | `2 Pages`
 
 ---
