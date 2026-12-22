@@ -5,14 +5,14 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/philippines/feed/](https://www.indexdata.org/philippines/feed/)  
 **Wikidata Sovereign Entity:** [`Q928`](https://www.wikidata.org/wiki/Q928)  
 **Governing Open-Government Framework:** *R.A. 8293 § 176.1 & Open Data Philippines Policy*  
-**Total Indexed Dossiers in Philippines:** `919` across `13` issuing authorities  
-**Last Automated Sync:** `2026-12-22 01:12 UTC`
+**Total Indexed Dossiers in Philippines:** `921` across `13` issuing authorities  
+**Last Automated Sync:** `2026-12-22 02:24 UTC`
 
 ---
 
 ## Issuing Authorities in Philippines (13 Authorities)
 
-- **[Department of Agriculture](https://www.indexdata.org/philippines/department-of-agriculture/)** (`402` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/department-of-agriculture/) | [RSS Feed](https://www.indexdata.org/philippines/department-of-agriculture/feed/)
+- **[Department of Agriculture](https://www.indexdata.org/philippines/department-of-agriculture/)** (`404` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/department-of-agriculture/) | [RSS Feed](https://www.indexdata.org/philippines/department-of-agriculture/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/philippines/food-and-drug-administration/)** (`131` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/philippines/food-and-drug-administration/feed/)
 - **[National Privacy Commission](https://www.indexdata.org/philippines/national-privacy-commission/)** (`90` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/national-privacy-commission/) | [RSS Feed](https://www.indexdata.org/philippines/national-privacy-commission/feed/)
 - **[Maritime Industry Authority](https://www.indexdata.org/philippines/maritime-industry-authority/)** (`82` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/maritime-industry-authority/) | [RSS Feed](https://www.indexdata.org/philippines/maritime-industry-authority/feed/)
@@ -28,11 +28,13 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–919 of 919)
+## Indexed Statutory & Regulatory Dossiers (Records 1–921 of 921)
 
 ### [Department of Agriculture](https://www.indexdata.org/philippines/department-of-agriculture/)
 Canonical Authority Archive: [https://www.indexdata.org/philippines/department-of-agriculture/](https://www.indexdata.org/philippines/department-of-agriculture/) | [RSS Feed](https://www.indexdata.org/philippines/department-of-agriculture/feed/)
 
+- `[`PH-DA-115385`]` **[so1705 s2026](https://www.indexdata.org/so1705-s2026/)** — `2026-12-22` | `3 Pages`
+- `[`PH-DA-115384`]` **[so1704 s2026](https://www.indexdata.org/so1704-s2026/)** — `2026-12-22` | `2 Pages`
 - `[`PH-DA-115379`]` **[Price Monitoring December 21, 2026](https://www.indexdata.org/price-monitoring-december-21-2026/)** — `2026-12-21` | `6 Pages`
 - `[`PH-DA-115376`]` **[Daily Cigarette Price Monitoring December 21, 2026](https://www.indexdata.org/daily-cigarette-price-monitoring-december-21-2026/)** — `2026-12-21` | `15 Pages`
 - `[`PH-DA-115375`]` **[Daily Price Index December 21, 2026](https://www.indexdata.org/daily-price-index-december-21-2026/)** — `2026-12-21` | `12 Pages`
