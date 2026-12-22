@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,655` across `268` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,657` across `268` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md) | [Part 12](united-states-part-12.md)  
-**Last Automated Sync:** `2026-12-22 09:27 UTC`
+**Last Automated Sync:** `2026-12-22 10:40 UTC`
 
 ---
 
@@ -17,7 +17,7 @@
 - **[Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)** (`1,892` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,201` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`924` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`599` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`601` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`541` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`320` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
@@ -284,7 +284,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,655)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,657)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -328,6 +328,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-
 - `[`US-CDOC-119hdoc214`]` **[H. Doc. 119-214 - NOTIFICATION OF DESIGNATION OF KEVIN HUSE AS ACTING INSPECTOR GENERAL OF THE SOCIAL SECURITY ADMINISTRATION](https://www.indexdata.org/h-doc-119-214-notification-of-designation-of-kevin-huse-as-acting-inspector-general-of-the-social-security-administration/)** — `2026-12-01` | `3 Pages`
 - `[`US-CDOC-119hdoc213`]` **[H. Doc. 119-213 - CONTINUATION OF THE NATIONAL EMERGENCY WITH RESPECT TO HUMAN RIGHTS ABUSE](https://www.indexdata.org/h-doc-119-213-continuation-of-the-national-emergency-with-respect-to-human-rights-abuse/)** — `2026-12-01` | `5 Pages`
 - `[`US-CDOC-119hdoc212`]` **[H. Doc. 119-212 - CONTINUATION OF THE NATIONAL EMERGENCY WITH RESPECT TO GLOBAL ILLICIT DRUG TRAFFICKING](https://www.indexdata.org/h-doc-119-212-continuation-of-the-national-emergency-with-respect-to-global-illicit-drug-trafficking/)** — `2026-12-01` | `5 Pages`
+- `[`US-BILLS-119hres1709ih`]` **[H. Res. 1709 (IH) - Commending the unwavering service and commitment of the South Carolina Air National Guard.](https://www.indexdata.org/h-res-1709-ih-commending-the-unwavering-service-and-commitment-of-the-south-carolina-air-national-guard/)** — `2026-12-01` | `3 Pages`
 - `[`US-BILLS-119hres1708ih`]` **[H. Res. 1708 (IH) - Calling for the immediate and unconditional release of Dr. Hussam Abu Safiya, a Palestinian pediatrician and director of Kamal Adwan Hospital in the Gaza Strip, who has been unlawfully and arbitrarily detained without charge by the Government of Israel since December 27, 2024.](https://www.indexdata.org/h-res-1708-ih-calling-for-the-immediate-and-unconditional-release-of-dr-hussam-abu-safiya-a-palestinian-pediatrician-and-director-of-kamal-adwan-hospital-in-the-gaza-strip-who-has-been-unlawf/)** — `2026-12-01` | `7 Pages`
 - `[`US-BILLS-119hres1707ih`]` **[H. Res. 1707 (IH) - Expressing the need for the Federal Government to establish a national biodiversity strategy for protecting biodiversity for current and future generations.](https://www.indexdata.org/h-res-1707-ih-expressing-the-need-for-the-federal-government-to-establish-a-national-biodiversity-strategy-for-protecting-biodiversity-for-current-and-future-generations/)** — `2026-12-01` | `9 Pages`
 - `[`US-BILLS-119hres1706ih`]` **[H. Res. 1706 (IH) - Honoring the life and legacy of Jaswant Singh Khalra, and expressing support for accountability for his abduction and murder.](https://www.indexdata.org/h-res-1706-ih-honoring-the-life-and-legacy-of-jaswant-singh-khalra-and-expressing-support-for-accountability-for-his-abduction-and-murder/)** — `2026-12-01` | `6 Pages`
@@ -391,6 +392,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-
 - `[`US-BILLS-119hr1493enr`]` **[H.R. 1493 (ENR) - Dennis John Benigno Traumatic Brain Injury Program Reauthorization Act of 2026](https://www.indexdata.org/h-r-1493-enr-dennis-john-benigno-traumatic-brain-injury-program-reauthorization-act-of-2026/)** — `2026-12-01` | `4 Pages`
 - `[`US-BILLS-119hr1493eas`]` **[H.R. 1493 (EAS) - Dennis John Benigno Traumatic Brain Injury Program Reauthorization Act of 2026](https://www.indexdata.org/h-r-1493-eas-dennis-john-benigno-traumatic-brain-injury-program-reauthorization-act-of-2026/)** — `2026-12-01` | `12 Pages`
 - `[`US-BILLS-119hr11602ih`]` **[H.R. 11602 (IH) - Gun Violence Prevention and Community Safety Act of 2026](https://www.indexdata.org/h-r-11602-ih-gun-violence-prevention-and-community-safety-act-of-2026/)** — `2026-12-01` | `282 Pages`
+- `[`US-BILLS-119hr11600ih`]` **[H.R. 11600 (IH) - Cold War Nuclear Weapons Technician Veteran Act of 2026](https://www.indexdata.org/h-r-11600-ih-cold-war-nuclear-weapons-technician-veteran-act-of-2026/)** — `2026-12-01` | `9 Pages`
 - `[`US-BILLS-119hr11599ih`]` **[H.R. 11599 (IH) - Empowering States to Serve Veterans Act](https://www.indexdata.org/h-r-11599-ih-empowering-states-to-serve-veterans-act/)** — `2026-12-01` | `6 Pages`
 - `[`US-BILLS-119hr11598ih`]` **[H.R. 11598 (IH) - Grid Resiliency Tax Credit Act](https://www.indexdata.org/h-r-11598-ih-grid-resiliency-tax-credit-act/)** — `2026-12-01` | `16 Pages`
 - `[`US-BILLS-119hr11564ih`]` **[H.R. 11564 (IH) - Panama Canal Zone Veterans Act of 2026](https://www.indexdata.org/h-r-11564-ih-panama-canal-zone-veterans-act-of-2026/)** — `2026-12-01` | `5 Pages`
@@ -552,8 +554,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-
 - `[`US-BILLS-119hr10927ih`]` **[H.R. 10927 (IH) - Ballot Box Protection Act](https://www.indexdata.org/h-r-10927-ih-ballot-box-protection-act/)** — `2026-11-03` | `2 Pages`
 - `[`US-BILLS-119hr10923ih`]` **[H.R. 10923 (IH) - Public Health and Research Reforms in Controlled Substances Act of 2026](https://www.indexdata.org/h-r-10923-ih-public-health-and-research-reforms-in-controlled-substances-act-of-2026/)** — `2026-11-03` | `89 Pages`
 - `[`US-BILLS-119hr10920ih`]` **[H.R. 10920 (IH) - Telehealth Access and Licensure Portability Act of 2026](https://www.indexdata.org/h-r-10920-ih-telehealth-access-and-licensure-portability-act-of-2026/)** — `2026-11-03` | `2 Pages`
-- `[`US-BILLS-119hr10875ih`]` **[H.R. 10875 (IH) - Improving Medicare Coverage Act](https://www.indexdata.org/h-r-10875-ih-improving-medicare-coverage-act/)** — `2026-11-03` | `36 Pages`
-- `[`US-BILLS-119hjres221ih`]` **[H.J. Res. 221 (IH) - Proposing an amendment to the Constitution of the United States giving Congress power to regulate campaign contributions for Federal elections.](https://www.indexdata.org/h-j-res-221-ih-proposing-an-amendment-to-the-constitution-of-the-united-states-giving-congress-power-to-regulate-campaign-contributions-for-federal-elections/)** — `2026-11-03` | `3 Pages`
 
 ### [United States Senate](https://www.indexdata.org/united-states/united-states-senate/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/united-states-senate/](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)

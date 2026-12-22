@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,655` across `268` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,657` across `268` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | **[Part 3 (Current)]** | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md) | [Part 12](united-states-part-12.md)  
-**Last Automated Sync:** `2026-12-22 09:27 UTC`
+**Last Automated Sync:** `2026-12-22 10:40 UTC`
 
 ---
 
@@ -17,7 +17,7 @@
 - **[Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)** (`1,892` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,201` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`924` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`599` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`601` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`541` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`320` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
@@ -284,11 +284,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 16,655)
+## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 16,657)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
 
+- `[`2026-17056`]` **[Airworthiness Directives; The Boeing Company Airplanes](https://www.indexdata.org/airworthiness-directives-the-boeing-company-airplanes-25/)** — `2026-08-20` | `4 Pages`
 - `[`2026-16961`]` **[Airworthiness Directives; Dassault Aviation Airplanes](https://www.indexdata.org/airworthiness-directives-dassault-aviation-airplanes-7/)** — `2026-08-20` | `3 Pages`
 - `[`2026-16956`]` **[Airworthiness Directives; Rolls-Royce Deutschland Ltd & Co KG Engines](https://www.indexdata.org/airworthiness-directives-rolls-royce-deutschland-ltd-co-kg-engines-9/)** — `2026-08-20` | `3 Pages`
 - `[`2026-16954`]` **[Airworthiness Directives; International Aero Engines AG Engines](https://www.indexdata.org/airworthiness-directives-international-aero-engines-ag-engines/)** — `2026-08-20` | `5 Pages`
@@ -804,8 +805,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guar
 - `[`2026-09040`]` **[Safety Zone; West of Cyril E. King Airport, St. Thomas, VI](https://www.indexdata.org/safety-zone-west-of-cyril-e-king-airport-st-thomas-vi/)** — `2026-05-07` | `3 Pages`
 - `[`2026-08907`]` **[Safety Zone; Fireworks Displays Within the USCG East District (Formerly Fifth Coast Guard District); The Wharf, Washington, DC](https://www.indexdata.org/safety-zone-fireworks-displays-within-the-uscg-east-district-formerly-fifth-coast-guard-district-the-wharf-washington-dc/)** — `2026-05-06` | `3 Pages`
 - `[`2026-08904`]` **[Safety Zone; Delaware River, Camden, NJ, Battleship New Jersey](https://www.indexdata.org/safety-zone-delaware-river-camden-nj-battleship-new-jersey/)** — `2026-05-06` | `2 Pages`
-- `[`2026-08902`]` **[Special Local Regulation; Neuse and Trent Rivers, New Bern, NC](https://www.indexdata.org/special-local-regulation-neuse-and-trent-rivers-new-bern-nc/)** — `2026-05-06` | `3 Pages`
-- `[`2026-08901`]` **[Special Local Regulation; Bush River and Otter Point Creek; Between Perryman, MD and Edgewood, MD](https://www.indexdata.org/special-local-regulation-bush-river-and-otter-point-creek-between-perryman-md-and-edgewood-md/)** — `2026-05-06` | `3 Pages`
 
 ### [Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/environmental-protection-agency/](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
@@ -1436,6 +1435,26 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/energy-dep
 - `[`2026-10727`]` **[Zero-Based Regulating](https://www.indexdata.org/zero-based-regulating-3/)** — `2026-05-29` | `9 Pages`
 - `[`2026-10064`]` **[Renewable Energy Production Incentives](https://www.indexdata.org/renewable-energy-production-incentives/)** — `2026-05-20` | `4 Pages`
 
+### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+
+- `[`US-CDOC-119hdoc168`]` **[H. Doc. 119-168 - CERTIFICATION OF RESCISSION OF SYRIA'S DESIGNATION AS A STATE SPONSOR OF TERRORISM](https://www.indexdata.org/h-doc-119-168-certification-of-rescission-of-syrias-designation-as-a-state-sponsor-of-terrorism/)** — `2026-08-20` | `10 Pages`
+- `[`US-CPRT-119HPRT64275`]` **[CP-15 - FULL COMMITTEE BUSINESS MEETING MARK-UP OF SEVERAL BILLS](https://www.indexdata.org/cp-15-full-committee-business-meeting-mark-up-of-several-bills/)** — `2026-08-19` | `40 Pages`
+- `[`US-CPRT-119HPRT63946`]` **[House Committee Print 119-31 - RULES COMMITTEE PRINT 119-31 TEXT OF H.R. 7892, THE NO AID FOR GHOST STUDENTS ACT OF 2026](https://www.indexdata.org/house-committee-print-119-31-rules-committee-print-119-31-text-of-h-r-7892-the-no-aid-for-ghost-students-act-of-2026/)** — `2026-06-16` | `7 Pages`
+- `[`US-CPRT-119HPRT63941`]` **[House Committee Print 119-26 - RULES COMMITTEE PRINT 119-26 TEXT OF H.R. 2616, THE STOPPING INDOCTRINATION AND PROTECTING KIDS ACT](https://www.indexdata.org/house-committee-print-119-26-rules-committee-print-119-26-text-of-h-r-2616-the-stopping-indoctrination-and-protecting-kids-act/)** — `2026-06-16` | `2 Pages`
+- `[`US-CPRT-119HPRT63937`]` **[House Committee Print 119-22 - RULES COMMITTEE PRINT 119-22 TEXT OF H.R. 7567, THE FARM, FOOD, AND NATIONAL SECURITY ACT OF 2026](https://www.indexdata.org/house-committee-print-119-22-rules-committee-print-119-22-text-of-h-r-7567-the-farm-food-and-national-security-act-of-2026/)** — `2026-06-16` | `865 Pages`
+- `[`US-CPRT-119HPRT63947`]` **[House Committee Print 119-32 - RULES COMMITTEE PRINT 119-32](https://www.indexdata.org/house-committee-print-119-32-rules-committee-print-119-32/)** — `2026-06-15` | `13 Pages`
+- `[`US-CPRT-119HPRT63945`]` **[House Committee Print 119-30 - RULES COMMITTEE PRINT 119-30](https://www.indexdata.org/house-committee-print-119-30-rules-committee-print-119-30/)** — `2026-06-15` | `12 Pages`
+- `[`US-CPRT-119HPRT63944`]` **[House Committee Print 119-29 - RULES COMMITTEE PRINT 119-29 TEXT OF H.R. 4312, THE SCORE ACT](https://www.indexdata.org/house-committee-print-119-29-rules-committee-print-119-29-text-of-h-r-4312-the-score-act/)** — `2026-06-15` | `57 Pages`
+- `[`US-CPRT-119HPRT63943`]` **[House Committee Print 119-28 - RULES COMMITTEE PRINT 119-28](https://www.indexdata.org/house-committee-print-119-28-rules-committee-print-119-28/)** — `2026-06-15` | `17 Pages`
+- `[`US-CPRT-119HPRT63942`]` **[House Committee Print 119-27 - RULES COMMITTEE PRINT 119-27 TEXT OF HOUSE AMENDMENT TO S. 1318](https://www.indexdata.org/house-committee-print-119-27-rules-committee-print-119-27-text-of-house-amendment-to-s-1318/)** — `2026-06-15` | `9 Pages`
+- `[`US-CPRT-119HPRT63939`]` **[House Committee Print 119-24 - RULES COMMITTEE PRINT 119-24 TEXT OF H.R. 2289, THE AMERICAN BROADBAND DEPLOYMENT ACT OF 2026](https://www.indexdata.org/house-committee-print-119-24-rules-committee-print-119-24-text-of-h-r-2289-the-american-broadband-deployment-act-of-2026/)** — `2026-06-15` | `101 Pages`
+- `[`US-CPRT-119HPRT63938`]` **[House Committee Print 119-23 - RULES COMMITTEE PRINT 119-23 TEXT OF H.R. 1897, THE ESA AMENDMENTS ACT OF 2025](https://www.indexdata.org/house-committee-print-119-23-rules-committee-print-119-23-text-of-h-r-1897-the-esa-amendments-act-of-2025/)** — `2026-06-15` | `67 Pages`
+- `[`US-CPRT-119HPRT63936`]` **[House Committee Print 119-21 - RULES COMMITTEE PRINT 119-21 TEXT OF THE HOUSE AMENDMENT TO THE SENATE AMENDMENT TO H.R. 7147](https://www.indexdata.org/house-committee-print-119-21-rules-committee-print-119-21-text-of-the-house-amendment-to-the-senate-amendment-to-h-r-7147/)** — `2026-06-15` | `2 Pages`
+- `[`US-CPRT-119HPRT63935`]` **[House Committee Print 119-20 - RULES COMMITTEE PRINT 119-20 TEXT OF H.R. 4626, HOME APPLIANCE PROTECTION AND AFFORDABILITY ACT](https://www.indexdata.org/house-committee-print-119-20-rules-committee-print-119-20-text-of-h-r-4626-home-appliance-protection-and-affordability-act/)** — `2026-06-15` | `22 Pages`
+- `[`US-CPRT-119HPRT62789`]` **[CP-11 - FULL COMMITTEE BUSINESS MEETING MARK-UP OF SEVERAL BILLS for the COMMITTEE ON OVERSIGHT AND GOVERNMENT REFORM U.S. HOUSE OF REPRESENTATIVES ONE HUNDRED NINETEENTH CONGRESS SECOND SESSION](https://www.indexdata.org/cp-11-full-committee-business-meeting-mark-up-of-several-bills-for-the-committee-on-oversight-and-government-reform-u-s-house-of-representatives-one-hundred-nineteenth-congress-second-session/)** — `2026-06-11` | `38 Pages`
+- `[`US-CPRT-119HPRT62609`]` **[CP-10 - FULL COMMITTEE BUSINESS MEETING MARK-UP OF SEVERAL RESOLUTIONS for the COMMITTEE ON OVERSIGHT AND GOVERNMENT REFORM U.S. HOUSE OF REPRESENTATIVES ONE HUNDRED NINETEENTH CONGRESS SECOND SESSION](https://www.indexdata.org/cp-10-full-committee-business-meeting-mark-up-of-several-resolutions-for-the-committee-on-oversight-and-government-reform-u-s-house-of-representatives-one-hundred-nineteenth-congress-second-session/)** — `2026-06-11` | `76 Pages`
+
 ### [Centers for Medicare & Medicaid Services](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/) | [RSS Feed](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/feed/)
 
@@ -1473,25 +1492,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/commodity-
 - `[`2026-09428`]` **[Clearing Requirement Determination Under Section 2(h) of the Commodity Exchange Act for Interest Rate Swaps to Account for CAD and MXN Interest Rate Benchmark Transitions](https://www.indexdata.org/clearing-requirement-determination-under-section-2h-of-the-commodity-exchange-act-for-interest-rate-swaps-to-account-for-cad-and-mxn-interest-rate-benchmark-transitions/)** — `2026-05-12` | `29 Pages`
 - `[`2026-09327`]` **[Official Seal](https://www.indexdata.org/official-seal/)** — `2026-05-11` | `4 Pages`
 - `[`2026-08979`]` **[Privacy Act Regulations](https://www.indexdata.org/privacy-act-regulations/)** — `2026-05-06` | `3 Pages`
-
-### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
-
-- `[`US-CPRT-119HPRT64275`]` **[CP-15 - FULL COMMITTEE BUSINESS MEETING MARK-UP OF SEVERAL BILLS](https://www.indexdata.org/cp-15-full-committee-business-meeting-mark-up-of-several-bills/)** — `2026-08-19` | `40 Pages`
-- `[`US-CPRT-119HPRT63946`]` **[House Committee Print 119-31 - RULES COMMITTEE PRINT 119-31 TEXT OF H.R. 7892, THE NO AID FOR GHOST STUDENTS ACT OF 2026](https://www.indexdata.org/house-committee-print-119-31-rules-committee-print-119-31-text-of-h-r-7892-the-no-aid-for-ghost-students-act-of-2026/)** — `2026-06-16` | `7 Pages`
-- `[`US-CPRT-119HPRT63941`]` **[House Committee Print 119-26 - RULES COMMITTEE PRINT 119-26 TEXT OF H.R. 2616, THE STOPPING INDOCTRINATION AND PROTECTING KIDS ACT](https://www.indexdata.org/house-committee-print-119-26-rules-committee-print-119-26-text-of-h-r-2616-the-stopping-indoctrination-and-protecting-kids-act/)** — `2026-06-16` | `2 Pages`
-- `[`US-CPRT-119HPRT63937`]` **[House Committee Print 119-22 - RULES COMMITTEE PRINT 119-22 TEXT OF H.R. 7567, THE FARM, FOOD, AND NATIONAL SECURITY ACT OF 2026](https://www.indexdata.org/house-committee-print-119-22-rules-committee-print-119-22-text-of-h-r-7567-the-farm-food-and-national-security-act-of-2026/)** — `2026-06-16` | `865 Pages`
-- `[`US-CPRT-119HPRT63947`]` **[House Committee Print 119-32 - RULES COMMITTEE PRINT 119-32](https://www.indexdata.org/house-committee-print-119-32-rules-committee-print-119-32/)** — `2026-06-15` | `13 Pages`
-- `[`US-CPRT-119HPRT63945`]` **[House Committee Print 119-30 - RULES COMMITTEE PRINT 119-30](https://www.indexdata.org/house-committee-print-119-30-rules-committee-print-119-30/)** — `2026-06-15` | `12 Pages`
-- `[`US-CPRT-119HPRT63944`]` **[House Committee Print 119-29 - RULES COMMITTEE PRINT 119-29 TEXT OF H.R. 4312, THE SCORE ACT](https://www.indexdata.org/house-committee-print-119-29-rules-committee-print-119-29-text-of-h-r-4312-the-score-act/)** — `2026-06-15` | `57 Pages`
-- `[`US-CPRT-119HPRT63943`]` **[House Committee Print 119-28 - RULES COMMITTEE PRINT 119-28](https://www.indexdata.org/house-committee-print-119-28-rules-committee-print-119-28/)** — `2026-06-15` | `17 Pages`
-- `[`US-CPRT-119HPRT63942`]` **[House Committee Print 119-27 - RULES COMMITTEE PRINT 119-27 TEXT OF HOUSE AMENDMENT TO S. 1318](https://www.indexdata.org/house-committee-print-119-27-rules-committee-print-119-27-text-of-house-amendment-to-s-1318/)** — `2026-06-15` | `9 Pages`
-- `[`US-CPRT-119HPRT63939`]` **[House Committee Print 119-24 - RULES COMMITTEE PRINT 119-24 TEXT OF H.R. 2289, THE AMERICAN BROADBAND DEPLOYMENT ACT OF 2026](https://www.indexdata.org/house-committee-print-119-24-rules-committee-print-119-24-text-of-h-r-2289-the-american-broadband-deployment-act-of-2026/)** — `2026-06-15` | `101 Pages`
-- `[`US-CPRT-119HPRT63938`]` **[House Committee Print 119-23 - RULES COMMITTEE PRINT 119-23 TEXT OF H.R. 1897, THE ESA AMENDMENTS ACT OF 2025](https://www.indexdata.org/house-committee-print-119-23-rules-committee-print-119-23-text-of-h-r-1897-the-esa-amendments-act-of-2025/)** — `2026-06-15` | `67 Pages`
-- `[`US-CPRT-119HPRT63936`]` **[House Committee Print 119-21 - RULES COMMITTEE PRINT 119-21 TEXT OF THE HOUSE AMENDMENT TO THE SENATE AMENDMENT TO H.R. 7147](https://www.indexdata.org/house-committee-print-119-21-rules-committee-print-119-21-text-of-the-house-amendment-to-the-senate-amendment-to-h-r-7147/)** — `2026-06-15` | `2 Pages`
-- `[`US-CPRT-119HPRT63935`]` **[House Committee Print 119-20 - RULES COMMITTEE PRINT 119-20 TEXT OF H.R. 4626, HOME APPLIANCE PROTECTION AND AFFORDABILITY ACT](https://www.indexdata.org/house-committee-print-119-20-rules-committee-print-119-20-text-of-h-r-4626-home-appliance-protection-and-affordability-act/)** — `2026-06-15` | `22 Pages`
-- `[`US-CPRT-119HPRT62789`]` **[CP-11 - FULL COMMITTEE BUSINESS MEETING MARK-UP OF SEVERAL BILLS for the COMMITTEE ON OVERSIGHT AND GOVERNMENT REFORM U.S. HOUSE OF REPRESENTATIVES ONE HUNDRED NINETEENTH CONGRESS SECOND SESSION](https://www.indexdata.org/cp-11-full-committee-business-meeting-mark-up-of-several-bills-for-the-committee-on-oversight-and-government-reform-u-s-house-of-representatives-one-hundred-nineteenth-congress-second-session/)** — `2026-06-11` | `38 Pages`
-- `[`US-CPRT-119HPRT62609`]` **[CP-10 - FULL COMMITTEE BUSINESS MEETING MARK-UP OF SEVERAL RESOLUTIONS for the COMMITTEE ON OVERSIGHT AND GOVERNMENT REFORM U.S. HOUSE OF REPRESENTATIVES ONE HUNDRED NINETEENTH CONGRESS SECOND SESSION](https://www.indexdata.org/cp-10-full-committee-business-meeting-mark-up-of-several-resolutions-for-the-committee-on-oversight-and-government-reform-u-s-house-of-representatives-one-hundred-nineteenth-congress-second-session/)** — `2026-06-11` | `76 Pages`
 
 ### [Children and Families Administration](https://www.indexdata.org/united-states/children-and-families-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/children-and-families-administration/](https://www.indexdata.org/united-states/children-and-families-administration/) | [RSS Feed](https://www.indexdata.org/united-states/children-and-families-administration/feed/)

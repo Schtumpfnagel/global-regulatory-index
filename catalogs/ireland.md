@@ -5,15 +5,15 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/ireland/feed/](https://www.indexdata.org/ireland/feed/)  
 **Wikidata Sovereign Entity:** [`Q27`](https://www.wikidata.org/wiki/Q27)  
 **Governing Open-Government Framework:** *PSI License / CC BY 4.0 / Oireachtas Open Data PSI Licence (S.I. No. 279/2005, S.I. No. 525/2015 & S.I. No. 376/2021)*  
-**Total Indexed Dossiers in Ireland:** `309` across `42` issuing authorities  
-**Last Automated Sync:** `2026-12-22 09:27 UTC`
+**Total Indexed Dossiers in Ireland:** `311` across `42` issuing authorities  
+**Last Automated Sync:** `2026-12-22 10:40 UTC`
 
 ---
 
 ## Issuing Authorities in Ireland (42 Authorities)
 
+- **[The Arts Council](https://www.indexdata.org/ireland/the-arts-council/)** (`37` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/the-arts-council/) | [RSS Feed](https://www.indexdata.org/ireland/the-arts-council/feed/)
 - **[Dáil Éireann](https://www.indexdata.org/ireland/d-il-ireann/)** (`35` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/d-il-ireann/) | [RSS Feed](https://www.indexdata.org/ireland/d-il-ireann/feed/)
-- **[The Arts Council](https://www.indexdata.org/ireland/the-arts-council/)** (`35` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/the-arts-council/) | [RSS Feed](https://www.indexdata.org/ireland/the-arts-council/feed/)
 - **[Economic and Social Research Institute (ESRI)](https://www.indexdata.org/ireland/economic-and-social-research-institute-esri/)** (`22` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/economic-and-social-research-institute-esri/) | [RSS Feed](https://www.indexdata.org/ireland/economic-and-social-research-institute-esri/feed/)
 - **[Health Research Board (HRB)](https://www.indexdata.org/ireland/health-research-board-hrb/)** (`22` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/health-research-board-hrb/) | [RSS Feed](https://www.indexdata.org/ireland/health-research-board-hrb/feed/)
 - **[Revenue Commissioners](https://www.indexdata.org/ireland/revenue-commissioners/)** (`20` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/revenue-commissioners/) | [RSS Feed](https://www.indexdata.org/ireland/revenue-commissioners/feed/)
@@ -57,7 +57,48 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–309 of 309)
+## Indexed Statutory & Regulatory Dossiers (Records 1–311 of 311)
+
+### [The Arts Council](https://www.indexdata.org/ireland/the-arts-council/)
+Canonical Authority Archive: [https://www.indexdata.org/ireland/the-arts-council/](https://www.indexdata.org/ireland/the-arts-council/) | [RSS Feed](https://www.indexdata.org/ireland/the-arts-council/feed/)
+
+- `[`IE-AC-37594`]` **[Sept 2 Plenary Minutes Final Redacted](https://www.indexdata.org/sept-2-plenary-minutes-final-redacted/)** — `2026-12-22` | `6 Pages`
+- `[`IE-AC-37590`]` **[Sept 2 Plenary Minutes Final Redacted](https://www.indexdata.org/sept-2-plenary-minutes-final-redacted-2/)** — `2026-12-22` | `6 Pages`
+- `[`IE-AC-37586`]` **[Irish 2027 Theatre Artist Residency Guidelines](https://www.indexdata.org/irish-2027-theatre-artist-residency-guidelines/)** — `2026-12-21` | `62 Pages`
+- `[`IE-AC-37585`]` **[2027 Theatre Artist Residency Guidelines](https://www.indexdata.org/2027-theatre-artist-residency-guidelines/)** — `2026-12-21` | `56 Pages`
+- `[`IE-AC-37544`]` **[Arts Engagement. Long Lasting Conditions](https://www.indexdata.org/arts-engagement-long-lasting-conditions/)** — `2026-12-17` | `21 Pages`
+- `[`IE-AC-37541`]` **[AC Equality Data Report 2024 11.12.26 Final](https://www.indexdata.org/ac-equality-data-report-2024-11-12-26-final/)** — `2026-12-17` | `28 Pages`
+- `[`IE-AC-37540`]` **[AC Equality Data Report 2023 11.12.26 Final](https://www.indexdata.org/ac-equality-data-report-2023-11-12-26-final/)** — `2026-12-17` | `28 Pages`
+- `[`IE-AC-37538`]` **[Equality-Data-and-Arts-Council-Awards-Report-2022](https://www.indexdata.org/equality-data-and-arts-council-awards-report-2022/)** — `2026-12-17` | `29 Pages`
+- `[`IE-AC-37537`]` **[Equality-Data-and-Arts-Council-Awards-2021](https://www.indexdata.org/equality-data-and-arts-council-awards-2021/)** — `2026-12-17` | `19 Pages`
+- `[`IE-AC-37536`]` **[Diversity-and-Arts-Council-Awards-2020](https://www.indexdata.org/diversity-and-arts-council-awards-2020/)** — `2026-12-17` | `17 Pages`
+- `[`IE-AC-37533`]` **[AC Equality Data Report 2024 11.12.26 Final](https://www.indexdata.org/ac-equality-data-report-2024-11-12-26-final-2/)** — `2026-12-17` | `28 Pages`
+- `[`IE-AC-37503`]` **[2027 Mol Léiriúcháin Píolótach Amharclann Chorcaí Treoirlínte](https://www.indexdata.org/2027-mol-leiriuchain-piolotach-amharclann-chorcai-treoirlinte/)** — `2026-12-15` | `50 Pages`
+- `[`IE-AC-37499`]` **[Dámhachtain Coimisiún – Féilte 2027-2028 Treoirlínte](https://www.indexdata.org/damhachtain-coimisiun-feilte-2027-2028-treoirlinte/)** — `2026-12-15` | `62 Pages`
+- `[`IE-AC-37492`]` **[2027 Festival Commissions Award Guidelines](https://www.indexdata.org/2027-festival-commissions-award-guidelines/)** — `2026-12-15` | `56 Pages`
+- `[`IE-AC-37471`]` **[2027 Cork Theatre Producing Hub Pilot Guidelines](https://www.indexdata.org/2027-cork-theatre-producing-hub-pilot-guidelines/)** — `2026-12-11` | `46 Pages`
+- `[`IE-AC-37458`]` **[Digital Arts Mentorship Scheme 2026-27 Guidelines](https://www.indexdata.org/digital-arts-mentorship-scheme-2026-27-guidelines/)** — `2026-12-09` | `6 Pages`
+- `[`IE-AC-37452`]` **[How To Make A Podcast](https://www.indexdata.org/how-to-make-a-podcast/)** — `2026-12-09` | `13 Pages`
+- `[`IE-AC-37444`]` **[Arts & Health Training Revision Report](https://www.indexdata.org/arts-health-training-revision-report/)** — `2026-12-09` | `47 Pages`
+- `[`IE-AC-37404`]` **[2027 Scéim Camchuairte an Oileáin Chomhroinnte Treoirlínte](https://www.indexdata.org/2027-sceim-camchuairte-an-oileain-chomhroinnte-treoirlinte/)** — `2026-12-03` | `42 Pages`
+- `[`IE-AC-37394`]` **[2027 Shared Island Touring Guidelines](https://www.indexdata.org/2027-shared-island-touring-guidelines/)** — `2026-12-03` | `38 Pages`
+- `[`IE-AC-37389`]` **[Resources for artists and freelancers FD NOV26](https://www.indexdata.org/resources-for-artists-and-freelancers-fd-nov26/)** — `2026-12-03` | `7 Pages`
+- `[`IE-AC-37386`]` **[Arts and Health Training Provision Research 2026](https://www.indexdata.org/arts-and-health-training-provision-research-2026/)** — `2026-12-03` | `47 Pages`
+- `[`IE-AC-37376`]` **[Ráiteas Beartais na hEalaíona agus an tSláinte 2026](https://www.indexdata.org/raiteas-beartais-na-healaiona-agus-an-tslainte-2026/)** — `2026-12-02` | `11 Pages`
+- `[`IE-AC-37374`]` **[Arts and Health Policy Statement](https://www.indexdata.org/arts-and-health-policy-statement/)** — `2026-12-02` | `11 Pages`
+- `[`IE-AC-37324`]` **[CATs.pdf](https://www.indexdata.org/cats-pdf/)** — `2026-12-01` | `41 Pages`
+- `[`IE-AC-37311`]` **[2027 Scéim Camchuairte Saothair – Babhta 2 Treoirlínte](https://www.indexdata.org/2027-sceim-camchuairte-saothair-babhta-2-treoirlinte/)** — `2026-12-01` | `41 Pages`
+- `[`IE-AC-37304`]` **[2027 Touring Guidelines Round 2](https://www.indexdata.org/2027-touring-guidelines-round-2/)** — `2026-12-01` | `37 Pages`
+- `[`IE-AC-37290`]` **[RP Communications Officer – Content](https://www.indexdata.org/rp-communications-officer-content/)** — `2026-11-27` | `3 Pages`
+- `[`IE-AC-37271`]` **[An 2028 Scéim Camchuairte Saothair – Réamhphleanáil](https://www.indexdata.org/an-2028-sceim-camchuairte-saothair-reamhphleanail/)** — `2026-11-26` | `46 Pages`
+- `[`IE-AC-37264`]` **[2028 Advance Planning Touring Guidelines](https://www.indexdata.org/2028-advance-planning-touring-guidelines/)** — `2026-11-26` | `43 Pages`
+- `[`IE-AC-36895`]` **[COCandidateInformationBooklet](https://www.indexdata.org/cocandidateinformationbooklet/)** — `2026-11-10` | `8 Pages`
+- `[`IE-AC-36894`]` **[RP Traditional Arts Assistant Oct26](https://www.indexdata.org/rp-traditional-arts-assistant-oct26/)** — `2026-11-10` | `3 Pages`
+- `[`IE-AC-36832`]` **[School Coordinator Calendar](https://www.indexdata.org/school-coordinator-calendar/)** — `2026-11-04` | `3 Pages`
+- `[`IE-AC-36610`]` **[2027 Visual Arts Bursary Award, Round 1 Guidelines](https://www.indexdata.org/2027-visual-arts-bursary-award-round-1-guidelines/)** — `2026-11-02` | `56 Pages`
+- `[`IE-AC-36605`]` **[2027 Children and Young People’s Arts Bursary Award Guidelines, Round 1 (1)](https://www.indexdata.org/2027-children-and-young-peoples-arts-bursary-award-guidelines-round-1-1/)** — `2026-11-02` | `47 Pages`
+- `[`IE-AC-36601`]` **[2027 Dámhachtain Sparánachta Ceoil Treoirlínte](https://www.indexdata.org/2027-damhachtain-sparanachta-ceoil-treoirlinte/)** — `2026-11-02` | `52 Pages`
+- `[`IE-AC-36598`]` **[2027 Dámhachtain Sparánachta na nAmharc-Ealaíon Babhta 1 Treoirlínte](https://www.indexdata.org/2027-damhachtain-sparanachta-na-namharc-ealaion-babhta-1-treoirlinte/)** — `2026-11-02` | `60 Pages`
 
 ### [Dáil Éireann](https://www.indexdata.org/ireland/d-il-ireann/)
 Canonical Authority Archive: [https://www.indexdata.org/ireland/d-il-ireann/](https://www.indexdata.org/ireland/d-il-ireann/) | [RSS Feed](https://www.indexdata.org/ireland/d-il-ireann/feed/)
@@ -97,45 +138,6 @@ Canonical Authority Archive: [https://www.indexdata.org/ireland/d-il-ireann/](ht
 - `[`IE-BILL-2026-65`]` **[Planning for Constitutional Change Bill 2026](https://www.indexdata.org/planning-for-constitutional-change-bill-2026/)** — `2026-06-16` | `10 Pages`
 - `[`IE-BILL-2026-64`]` **[Forestry (Critical Infrastructure) (Amendment) Bill 2026](https://www.indexdata.org/forestry-critical-infrastructure-amendment-bill-2026/)** — `2026-06-16` | `8 Pages`
 - `[`IE-BILL-2026-61`]` **[Prohibition of Sulky-Racing Bill 2026](https://www.indexdata.org/prohibition-of-sulky-racing-bill-2026/)** — `2026-06-10` | `8 Pages`
-
-### [The Arts Council](https://www.indexdata.org/ireland/the-arts-council/)
-Canonical Authority Archive: [https://www.indexdata.org/ireland/the-arts-council/](https://www.indexdata.org/ireland/the-arts-council/) | [RSS Feed](https://www.indexdata.org/ireland/the-arts-council/feed/)
-
-- `[`IE-AC-37586`]` **[Irish 2027 Theatre Artist Residency Guidelines](https://www.indexdata.org/irish-2027-theatre-artist-residency-guidelines/)** — `2026-12-21` | `62 Pages`
-- `[`IE-AC-37585`]` **[2027 Theatre Artist Residency Guidelines](https://www.indexdata.org/2027-theatre-artist-residency-guidelines/)** — `2026-12-21` | `56 Pages`
-- `[`IE-AC-37544`]` **[Arts Engagement. Long Lasting Conditions](https://www.indexdata.org/arts-engagement-long-lasting-conditions/)** — `2026-12-17` | `21 Pages`
-- `[`IE-AC-37541`]` **[AC Equality Data Report 2024 11.12.26 Final](https://www.indexdata.org/ac-equality-data-report-2024-11-12-26-final/)** — `2026-12-17` | `28 Pages`
-- `[`IE-AC-37540`]` **[AC Equality Data Report 2023 11.12.26 Final](https://www.indexdata.org/ac-equality-data-report-2023-11-12-26-final/)** — `2026-12-17` | `28 Pages`
-- `[`IE-AC-37538`]` **[Equality-Data-and-Arts-Council-Awards-Report-2022](https://www.indexdata.org/equality-data-and-arts-council-awards-report-2022/)** — `2026-12-17` | `29 Pages`
-- `[`IE-AC-37537`]` **[Equality-Data-and-Arts-Council-Awards-2021](https://www.indexdata.org/equality-data-and-arts-council-awards-2021/)** — `2026-12-17` | `19 Pages`
-- `[`IE-AC-37536`]` **[Diversity-and-Arts-Council-Awards-2020](https://www.indexdata.org/diversity-and-arts-council-awards-2020/)** — `2026-12-17` | `17 Pages`
-- `[`IE-AC-37533`]` **[AC Equality Data Report 2024 11.12.26 Final](https://www.indexdata.org/ac-equality-data-report-2024-11-12-26-final-2/)** — `2026-12-17` | `28 Pages`
-- `[`IE-AC-37503`]` **[2027 Mol Léiriúcháin Píolótach Amharclann Chorcaí Treoirlínte](https://www.indexdata.org/2027-mol-leiriuchain-piolotach-amharclann-chorcai-treoirlinte/)** — `2026-12-15` | `50 Pages`
-- `[`IE-AC-37499`]` **[Dámhachtain Coimisiún – Féilte 2027-2028 Treoirlínte](https://www.indexdata.org/damhachtain-coimisiun-feilte-2027-2028-treoirlinte/)** — `2026-12-15` | `62 Pages`
-- `[`IE-AC-37492`]` **[2027 Festival Commissions Award Guidelines](https://www.indexdata.org/2027-festival-commissions-award-guidelines/)** — `2026-12-15` | `56 Pages`
-- `[`IE-AC-37471`]` **[2027 Cork Theatre Producing Hub Pilot Guidelines](https://www.indexdata.org/2027-cork-theatre-producing-hub-pilot-guidelines/)** — `2026-12-11` | `46 Pages`
-- `[`IE-AC-37458`]` **[Digital Arts Mentorship Scheme 2026-27 Guidelines](https://www.indexdata.org/digital-arts-mentorship-scheme-2026-27-guidelines/)** — `2026-12-09` | `6 Pages`
-- `[`IE-AC-37452`]` **[How To Make A Podcast](https://www.indexdata.org/how-to-make-a-podcast/)** — `2026-12-09` | `13 Pages`
-- `[`IE-AC-37444`]` **[Arts & Health Training Revision Report](https://www.indexdata.org/arts-health-training-revision-report/)** — `2026-12-09` | `47 Pages`
-- `[`IE-AC-37404`]` **[2027 Scéim Camchuairte an Oileáin Chomhroinnte Treoirlínte](https://www.indexdata.org/2027-sceim-camchuairte-an-oileain-chomhroinnte-treoirlinte/)** — `2026-12-03` | `42 Pages`
-- `[`IE-AC-37394`]` **[2027 Shared Island Touring Guidelines](https://www.indexdata.org/2027-shared-island-touring-guidelines/)** — `2026-12-03` | `38 Pages`
-- `[`IE-AC-37389`]` **[Resources for artists and freelancers FD NOV26](https://www.indexdata.org/resources-for-artists-and-freelancers-fd-nov26/)** — `2026-12-03` | `7 Pages`
-- `[`IE-AC-37386`]` **[Arts and Health Training Provision Research 2026](https://www.indexdata.org/arts-and-health-training-provision-research-2026/)** — `2026-12-03` | `47 Pages`
-- `[`IE-AC-37376`]` **[Ráiteas Beartais na hEalaíona agus an tSláinte 2026](https://www.indexdata.org/raiteas-beartais-na-healaiona-agus-an-tslainte-2026/)** — `2026-12-02` | `11 Pages`
-- `[`IE-AC-37374`]` **[Arts and Health Policy Statement](https://www.indexdata.org/arts-and-health-policy-statement/)** — `2026-12-02` | `11 Pages`
-- `[`IE-AC-37324`]` **[CATs.pdf](https://www.indexdata.org/cats-pdf/)** — `2026-12-01` | `41 Pages`
-- `[`IE-AC-37311`]` **[2027 Scéim Camchuairte Saothair – Babhta 2 Treoirlínte](https://www.indexdata.org/2027-sceim-camchuairte-saothair-babhta-2-treoirlinte/)** — `2026-12-01` | `41 Pages`
-- `[`IE-AC-37304`]` **[2027 Touring Guidelines Round 2](https://www.indexdata.org/2027-touring-guidelines-round-2/)** — `2026-12-01` | `37 Pages`
-- `[`IE-AC-37290`]` **[RP Communications Officer – Content](https://www.indexdata.org/rp-communications-officer-content/)** — `2026-11-27` | `3 Pages`
-- `[`IE-AC-37271`]` **[An 2028 Scéim Camchuairte Saothair – Réamhphleanáil](https://www.indexdata.org/an-2028-sceim-camchuairte-saothair-reamhphleanail/)** — `2026-11-26` | `46 Pages`
-- `[`IE-AC-37264`]` **[2028 Advance Planning Touring Guidelines](https://www.indexdata.org/2028-advance-planning-touring-guidelines/)** — `2026-11-26` | `43 Pages`
-- `[`IE-AC-36895`]` **[COCandidateInformationBooklet](https://www.indexdata.org/cocandidateinformationbooklet/)** — `2026-11-10` | `8 Pages`
-- `[`IE-AC-36894`]` **[RP Traditional Arts Assistant Oct26](https://www.indexdata.org/rp-traditional-arts-assistant-oct26/)** — `2026-11-10` | `3 Pages`
-- `[`IE-AC-36832`]` **[School Coordinator Calendar](https://www.indexdata.org/school-coordinator-calendar/)** — `2026-11-04` | `3 Pages`
-- `[`IE-AC-36610`]` **[2027 Visual Arts Bursary Award, Round 1 Guidelines](https://www.indexdata.org/2027-visual-arts-bursary-award-round-1-guidelines/)** — `2026-11-02` | `56 Pages`
-- `[`IE-AC-36605`]` **[2027 Children and Young People’s Arts Bursary Award Guidelines, Round 1 (1)](https://www.indexdata.org/2027-children-and-young-peoples-arts-bursary-award-guidelines-round-1-1/)** — `2026-11-02` | `47 Pages`
-- `[`IE-AC-36601`]` **[2027 Dámhachtain Sparánachta Ceoil Treoirlínte](https://www.indexdata.org/2027-damhachtain-sparanachta-ceoil-treoirlinte/)** — `2026-11-02` | `52 Pages`
-- `[`IE-AC-36598`]` **[2027 Dámhachtain Sparánachta na nAmharc-Ealaíon Babhta 1 Treoirlínte](https://www.indexdata.org/2027-damhachtain-sparanachta-na-namharc-ealaion-babhta-1-treoirlinte/)** — `2026-11-02` | `60 Pages`
 
 ### [Economic and Social Research Institute (ESRI)](https://www.indexdata.org/ireland/economic-and-social-research-institute-esri/)
 Canonical Authority Archive: [https://www.indexdata.org/ireland/economic-and-social-research-institute-esri/](https://www.indexdata.org/ireland/economic-and-social-research-institute-esri/) | [RSS Feed](https://www.indexdata.org/ireland/economic-and-social-research-institute-esri/feed/)

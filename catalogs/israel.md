@@ -5,14 +5,14 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/israel/feed/](https://www.indexdata.org/israel/feed/)  
 **Wikidata Sovereign Entity:** [`Q801`](https://www.wikidata.org/wiki/Q801)  
 **Governing Open-Government Framework:** *Israel Copyright Act, 2007*  
-**Total Indexed Dossiers in Israel:** `150` across `16` issuing authorities  
-**Last Automated Sync:** `2026-12-22 09:27 UTC`
+**Total Indexed Dossiers in Israel:** `156` across `16` issuing authorities  
+**Last Automated Sync:** `2026-12-22 10:40 UTC`
 
 ---
 
 ## Issuing Authorities in Israel (16 Authorities)
 
-- **[Israel Innovation Authority (IIA)](https://www.indexdata.org/israel/israel-innovation-authority-iia/)** (`33` dossiers) — [Authority Archive](https://www.indexdata.org/israel/israel-innovation-authority-iia/) | [RSS Feed](https://www.indexdata.org/israel/israel-innovation-authority-iia/feed/)
+- **[Israel Innovation Authority (IIA)](https://www.indexdata.org/israel/israel-innovation-authority-iia/)** (`35` dossiers) — [Authority Archive](https://www.indexdata.org/israel/israel-innovation-authority-iia/) | [RSS Feed](https://www.indexdata.org/israel/israel-innovation-authority-iia/feed/)
 - **[Israel Nature and Parks Authority (INPA)](https://www.indexdata.org/israel/israel-nature-and-parks-authority-inpa/)** (`30` dossiers) — [Authority Archive](https://www.indexdata.org/israel/israel-nature-and-parks-authority-inpa/) | [RSS Feed](https://www.indexdata.org/israel/israel-nature-and-parks-authority-inpa/feed/)
 - **[Central Bureau of Statistics (CBS)](https://www.indexdata.org/israel/central-bureau-of-statistics-cbs/)** (`17` dossiers) — [Authority Archive](https://www.indexdata.org/israel/central-bureau-of-statistics-cbs/) | [RSS Feed](https://www.indexdata.org/israel/central-bureau-of-statistics-cbs/feed/)
 - **[Israel National Institute for Health Policy Research (NIHP)](https://www.indexdata.org/israel/israel-national-institute-for-health-policy-research-nihp/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/israel/israel-national-institute-for-health-policy-research-nihp/) | [RSS Feed](https://www.indexdata.org/israel/israel-national-institute-for-health-policy-research-nihp/feed/)
@@ -20,18 +20,18 @@
 - **[Ministry of Finance](https://www.indexdata.org/israel/ministry-of-finance/)** (`8` dossiers) — [Authority Archive](https://www.indexdata.org/israel/ministry-of-finance/) | [RSS Feed](https://www.indexdata.org/israel/ministry-of-finance/feed/)
 - **[Ministry of Health — Northern District Health Bureau](https://www.indexdata.org/israel/ministry-of-health-northern-district-health-bureau/)** (`8` dossiers) — [Authority Archive](https://www.indexdata.org/israel/ministry-of-health-northern-district-health-bureau/) | [RSS Feed](https://www.indexdata.org/israel/ministry-of-health-northern-district-health-bureau/feed/)
 - **[Agricultural Research Organization (ARO) — The Volcani Center](https://www.indexdata.org/israel/agricultural-research-organization-aro-the-volcani-center/)** (`7` dossiers) — [Authority Archive](https://www.indexdata.org/israel/agricultural-research-organization-aro-the-volcani-center/) | [RSS Feed](https://www.indexdata.org/israel/agricultural-research-organization-aro-the-volcani-center/feed/)
+- **[Ministry of Energy and Infrastructure](https://www.indexdata.org/israel/ministry-of-energy-and-infrastructure/)** (`7` dossiers) — [Authority Archive](https://www.indexdata.org/israel/ministry-of-energy-and-infrastructure/) | [RSS Feed](https://www.indexdata.org/israel/ministry-of-energy-and-infrastructure/feed/)
 - **[Geological Survey of Israel (GSI)](https://www.indexdata.org/israel/geological-survey-of-israel-gsi/)** (`6` dossiers) — [Authority Archive](https://www.indexdata.org/israel/geological-survey-of-israel-gsi/) | [RSS Feed](https://www.indexdata.org/israel/geological-survey-of-israel-gsi/feed/)
 - **[Ministry of Health](https://www.indexdata.org/israel/ministry-of-health/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/israel/ministry-of-health/) | [RSS Feed](https://www.indexdata.org/israel/ministry-of-health/feed/)
 - **[Israel Meteorological Service (IMS)](https://www.indexdata.org/israel/israel-meteorological-service-ims/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/israel/israel-meteorological-service-ims/) | [RSS Feed](https://www.indexdata.org/israel/israel-meteorological-service-ims/feed/)
 - **[Ministry of Justice](https://www.indexdata.org/israel/ministry-of-justice/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/israel/ministry-of-justice/) | [RSS Feed](https://www.indexdata.org/israel/ministry-of-justice/feed/)
 - **[Bank of Israel](https://www.indexdata.org/israel/bank-of-israel/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/israel/bank-of-israel/) | [RSS Feed](https://www.indexdata.org/israel/bank-of-israel/feed/)
-- **[Ministry of Energy and Infrastructure](https://www.indexdata.org/israel/ministry-of-energy-and-infrastructure/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/israel/ministry-of-energy-and-infrastructure/) | [RSS Feed](https://www.indexdata.org/israel/ministry-of-energy-and-infrastructure/feed/)
 - **[Israel Water Authority](https://www.indexdata.org/israel/israel-water-authority/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/israel/israel-water-authority/) | [RSS Feed](https://www.indexdata.org/israel/israel-water-authority/feed/)
 - **[Ministry of Agriculture and Food Security](https://www.indexdata.org/israel/ministry-of-agriculture-and-food-security/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/israel/ministry-of-agriculture-and-food-security/) | [RSS Feed](https://www.indexdata.org/israel/ministry-of-agriculture-and-food-security/feed/)
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–150 of 150)
+## Indexed Statutory & Regulatory Dossiers (Records 1–156 of 156)
 
 ### [Israel Innovation Authority (IIA)](https://www.indexdata.org/israel/israel-innovation-authority-iia/)
 Canonical Authority Archive: [https://www.indexdata.org/israel/israel-innovation-authority-iia/](https://www.indexdata.org/israel/israel-innovation-authority-iia/) | [RSS Feed](https://www.indexdata.org/israel/israel-innovation-authority-iia/feed/)
@@ -66,6 +66,8 @@ Canonical Authority Archive: [https://www.indexdata.org/israel/israel-innovation
 - `[`IL-IIA-EN-21483`]` **[High-Tech Employment Report 2025](https://www.indexdata.org/high-tech-employment-report-2025/)** — `2026-01-28` | `24 Pages`
 - `[`IL-IIA-EN-21262`]` **[Annual Report The State of High-Tech_2025](https://www.indexdata.org/annual-report-the-state-of-high-tech_2025/)** — `2025-12-15` | `64 Pages`
 - `[`IL-IIA-EN-21076`]` **[AI Tools Usage Brookdale Research](https://www.indexdata.org/ai-tools-usage-brookdale-research/)** — `2025-11-25` | `49 Pages`
+- `[`IL-OA-IIA-W7106029072`]` **[Standard Model from Knot Complements: Three Generations, Mass Hierarchy, and CP Violation](https://www.indexdata.org/standard-model-from-knot-complements-three-generations-mass-hierarchy-and-cp-violation/)** — `2025-11-18` | `21 Pages`
+- `[`IL-OA-IIA-W7106003955`]` **[Zipf's Law, Partition Functions, and Cosmic Criticality: A Statistical Mechanical Framework for Hierarchical Structure](https://www.indexdata.org/zipfs-law-partition-functions-and-cosmic-criticality-a-statistical-mechanical-framework-for-hierarchical-structure/)** — `2025-11-18` | `35 Pages`
 - `[`IL-OA-IIA-W7105996502`]` **[Defect Networks and String Theory: From Flux Tubes to M-Theory Branes](https://www.indexdata.org/defect-networks-and-string-theory-from-flux-tubes-to-m-theory-branes/)** — `2025-11-18` | `19 Pages`
 - `[`IL-IIA-EN-20100`]` **[Israeli Deep Tech report 2025_Dealroom](https://www.indexdata.org/israeli-deep-tech-report-2025_dealroom/)** — `2025-09-17` | `44 Pages`
 - `[`IL-IIA-EN-19955`]` **[Hong Kong-Guidelines](https://www.indexdata.org/hong-kong-guidelines/)** — `2025-09-09` | `4 Pages`
@@ -188,6 +190,17 @@ Canonical Authority Archive: [https://www.indexdata.org/israel/agricultural-rese
 - `[`IL-OA-ARO-W7214761794`]` **[Tree-microbe-soil interactions affecting soil organic carbon fractions in Mediterranean forest soils](https://www.indexdata.org/tree-microbe-soil-interactions-affecting-soil-organic-carbon-fractions-in-mediterranean-forest-soils/)** — `2026-09-29` | `17 Pages`
 - `[`IL-OA-ARO-W7197045874`]` **[Rainwater Harvesting from Bitumen Roof for Managed Aquifer Recharge: First Flush Characterization and the Organic Carbon Challenge](https://www.indexdata.org/rainwater-harvesting-from-bitumen-roof-for-managed-aquifer-recharge-first-flush-characterization-and-the-organic-carbon-challenge/)** — `2026-08-06` | `28 Pages`
 
+### [Ministry of Energy and Infrastructure](https://www.indexdata.org/israel/ministry-of-energy-and-infrastructure/)
+Canonical Authority Archive: [https://www.indexdata.org/israel/ministry-of-energy-and-infrastructure/](https://www.indexdata.org/israel/ministry-of-energy-and-infrastructure/) | [RSS Feed](https://www.indexdata.org/israel/ministry-of-energy-and-infrastructure/feed/)
+
+- `[`IL-OA-MOE-W7225245755`]` **[Data-driven well-resolved aggregate-capacity screening for brackish-blending management in Kuwait under pumping and total-dissolved-solids constraints](https://www.indexdata.org/data-driven-well-resolved-aggregate-capacity-screening-for-brackish-blending-management-in-kuwait-under-pumping-and-total-dissolved-solids-constraints/)** — `2026-11-04` | `24 Pages`
+- `[`IL-OA-MOE-W7222986258`]` **[FARG‘ONA VODIYSI SHAROITIDA SANOAT SOVITISH KORXONASINI QFES, LiFePO₄ BESS VA BOSHQARILADIGAN SOVITISH YUKLAMASI ASOSIDA ENERGIYA BILAN TA’MINLASH. 2-QISM. REJIM-PARAMETRIK VA TEXNIKIQTISODIY OPTIMALLASHTIRISH](https://www.indexdata.org/fargona-vodiysi-sharoitida-sanoat-sovitish-korxonasini-qfes-lifepo%e2%82%84-bess-va-boshqariladigan-sovitish-yuklamasi-asosida-energiya-bilan-taminlash-2-qism-rejim-parametrik-va/)** — `2026-09-26` | `19 Pages`
+- `[`IL-OA-MOE-W7202113621`]` **[Architecture of Managed Local Flexibility in the Power System of Ukraine](https://www.indexdata.org/architecture-of-managed-local-flexibility-in-the-power-system-of-ukraine/)** — `2026-08-10` | `30 Pages`
+- `[`IL-OA-MOE-W7170166753`]` **[Ndahambele Shilombwelwa , EMP-G, 2026, Namibia](https://www.indexdata.org/ndahambele-shilombwelwa-emp-g-2026-namibia/)** — `2026-07-23` | `12 Pages`
+- `[`IL-OA-MOE-W7170142435`]` **[Off Grid Electricity Connection Using Energy Access Explorer – Case of Zambia](https://www.indexdata.org/off-grid-electricity-connection-using-energy-access-explorer-case-of-zambia/)** — `2026-07-23` | `10 Pages`
+- `[`IL-OA-MOE-W7128014141`]` **[Mapping Priority Areas for Electrification to Support Agriculture Growth and Food Security](https://www.indexdata.org/mapping-priority-areas-for-electrification-to-support-agriculture-growth-and-food-security/)** — `2026-02-05` | `18 Pages`
+- `[`IL-OA-MOE-W7127931456`]` **[Data Management and Governance Plan for the Implementation of Constituency Development Funds (CDF) Electrification Projects in Zambia](https://www.indexdata.org/data-management-and-governance-plan-for-the-implementation-of-constituency-development-funds-cdf-electrification-projects-in-zambia/)** — `2026-02-05` | `16 Pages`
+
 ### [Geological Survey of Israel (GSI)](https://www.indexdata.org/israel/geological-survey-of-israel-gsi/)
 Canonical Authority Archive: [https://www.indexdata.org/israel/geological-survey-of-israel-gsi/](https://www.indexdata.org/israel/geological-survey-of-israel-gsi/) | [RSS Feed](https://www.indexdata.org/israel/geological-survey-of-israel-gsi/feed/)
 
@@ -229,13 +242,6 @@ Canonical Authority Archive: [https://www.indexdata.org/israel/bank-of-israel/](
 - `[`IL-OA-BOI-W7161007510`]` **[Effects of Cattle Grazing on Microbial Pollution at the Watershed Scale: Field Observation, Laboratory Analyses, and Fate and Transport Modeling](https://www.indexdata.org/effects-of-cattle-grazing-on-microbial-pollution-at-the-watershed-scale-field-observation-laboratory-analyses-and-fate-and-transport-modeling/)** — `2026-05-13` | `27 Pages`
 - `[`IL-OA-BOI-W4401186808`]` **[Comparison of methods to calculate groundwater recharge for karst aquifers under a Mediterranean climate](https://www.indexdata.org/comparison-of-methods-to-calculate-groundwater-recharge-for-karst-aquifers-under-a-mediterranean-climate/)** — `2024-07-31` | `20 Pages`
 - `[`IL-OA-BOI-W4386629028`]` **[Groundwater Recharge Assessment for Small Karstic Catchment Basins with Different Extents of Anthropogenic Development](https://www.indexdata.org/groundwater-recharge-assessment-for-small-karstic-catchment-basins-with-different-extents-of-anthropogenic-development/)** — `2023-09-12` | `21 Pages`
-
-### [Ministry of Energy and Infrastructure](https://www.indexdata.org/israel/ministry-of-energy-and-infrastructure/)
-Canonical Authority Archive: [https://www.indexdata.org/israel/ministry-of-energy-and-infrastructure/](https://www.indexdata.org/israel/ministry-of-energy-and-infrastructure/) | [RSS Feed](https://www.indexdata.org/israel/ministry-of-energy-and-infrastructure/feed/)
-
-- `[`IL-OA-MOE-W7225245755`]` **[Data-driven well-resolved aggregate-capacity screening for brackish-blending management in Kuwait under pumping and total-dissolved-solids constraints](https://www.indexdata.org/data-driven-well-resolved-aggregate-capacity-screening-for-brackish-blending-management-in-kuwait-under-pumping-and-total-dissolved-solids-constraints/)** — `2026-11-04` | `24 Pages`
-- `[`IL-OA-MOE-W7222986258`]` **[FARG‘ONA VODIYSI SHAROITIDA SANOAT SOVITISH KORXONASINI QFES, LiFePO₄ BESS VA BOSHQARILADIGAN SOVITISH YUKLAMASI ASOSIDA ENERGIYA BILAN TA’MINLASH. 2-QISM. REJIM-PARAMETRIK VA TEXNIKIQTISODIY OPTIMALLASHTIRISH](https://www.indexdata.org/fargona-vodiysi-sharoitida-sanoat-sovitish-korxonasini-qfes-lifepo%e2%82%84-bess-va-boshqariladigan-sovitish-yuklamasi-asosida-energiya-bilan-taminlash-2-qism-rejim-parametrik-va/)** — `2026-09-26` | `19 Pages`
-- `[`IL-OA-MOE-W7202113621`]` **[Architecture of Managed Local Flexibility in the Power System of Ukraine](https://www.indexdata.org/architecture-of-managed-local-flexibility-in-the-power-system-of-ukraine/)** — `2026-08-10` | `30 Pages`
 
 ### [Israel Water Authority](https://www.indexdata.org/israel/israel-water-authority/)
 Canonical Authority Archive: [https://www.indexdata.org/israel/israel-water-authority/](https://www.indexdata.org/israel/israel-water-authority/) | [RSS Feed](https://www.indexdata.org/israel/israel-water-authority/feed/)
