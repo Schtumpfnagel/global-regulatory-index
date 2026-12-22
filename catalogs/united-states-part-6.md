@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,646` across `268` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,649` across `268` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | **[Part 6 (Current)]** | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md) | [Part 12](united-states-part-12.md)  
-**Last Automated Sync:** `2026-12-22 07:01 UTC`
+**Last Automated Sync:** `2026-12-22 08:01 UTC`
 
 ---
 
@@ -17,7 +17,7 @@
 - **[Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)** (`1,892` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,201` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`924` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`590` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`593` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`541` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`320` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
@@ -284,7 +284,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 7,501–9,000 of 16,646)
+## Indexed Statutory & Regulatory Dossiers (Records 7,501–9,000 of 16,649)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
@@ -741,13 +741,11 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-av
 - `[`2025-02134`]` **[Airworthiness Directives; Airbus SAS Airplanes](https://www.indexdata.org/airworthiness-directives-airbus-sas-airplanes-187/)** — `2025-02-04` | `3 Pages`
 - `[`2025-02133`]` **[Airworthiness Directives; Airbus SAS Airplanes](https://www.indexdata.org/airworthiness-directives-airbus-sas-airplanes-188/)** — `2025-02-04` | `5 Pages`
 - `[`2025-02131`]` **[Amendment of Class E Airspace; Marysville, OH](https://www.indexdata.org/amendment-of-class-e-airspace-marysville-oh-2/)** — `2025-02-04` | `2 Pages`
-- `[`2025-02069`]` **[Airworthiness Directives; The Boeing Company Airplanes](https://www.indexdata.org/airworthiness-directives-the-boeing-company-airplanes-159/)** — `2025-02-04` | `2 Pages`
-- `[`2025-02035`]` **[Airworthiness Directives; Bombardier, Inc., Airplanes](https://www.indexdata.org/airworthiness-directives-bombardier-inc-airplanes-45/)** — `2025-02-04` | `6 Pages`
-- `[`2025-02101`]` **[Standard Instrument Approach Procedures, and Takeoff Minimums and Obstacle Departure Procedures; Miscellaneous Amendments](https://www.indexdata.org/standard-instrument-approach-procedures-and-takeoff-minimums-and-obstacle-departure-procedures-miscellaneous-amendments-82/)** — `2025-02-03` | `3 Pages`
 
 ### [Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/environmental-protection-agency/](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
 
+- `[`2025-12404`]` **[Receipt of Pesticide Petitions Filed for Residues of Pesticide Chemicals in or on Various Commodities (February-May 2025)](https://www.indexdata.org/receipt-of-pesticide-petitions-filed-for-residues-of-pesticide-chemicals-in-or-on-various-commodities-february-may-2025/)** — `2025-07-03` | `5 Pages`
 - `[`2025-12323`]` **[National Volatile Organic Compound Emission Standards for Aerosol Coatings: Interim Final Rule](https://www.indexdata.org/national-volatile-organic-compound-emission-standards-for-aerosol-coatings-interim-final-rule/)** — `2025-07-02` | `6 Pages`
 - `[`2025-11446`]` **[Standards of Performance for New Stationary Sources and Emission Guidelines for Existing Sources: Other Solid Waste Incineration Units Review](https://www.indexdata.org/standards-of-performance-for-new-stationary-sources-and-emission-guidelines-for-existing-sources-other-solid-waste-incineration-units-review/)** — `2025-06-30` | `62 Pages`
 - `[`2025-11825`]` **[Air Plan Approval; Missouri; Control of Sulfur Dioxide Emissions and Approval and Promulgation of State Plan (Negative Declaration) for Designated Facilities and Pollutants](https://www.indexdata.org/air-plan-approval-missouri-control-of-sulfur-dioxide-emissions-and-approval-and-promulgation-of-state-plan-negative-declaration-for-designated-facilities-and-pollutants-2/)** — `2025-06-27` | `6 Pages`
@@ -1101,6 +1099,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/national-o
 ### [Energy Department](https://www.indexdata.org/united-states/energy-department/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/energy-department/](https://www.indexdata.org/united-states/energy-department/) | [RSS Feed](https://www.indexdata.org/united-states/energy-department/feed/)
 
+- `[`2025-12383`]` **[Revision of National Environmental Policy Act Implementing Procedures](https://www.indexdata.org/revision-of-national-environmental-policy-act-implementing-procedures/)** — `2025-07-03` | `40 Pages`
 - `[`2025-12328`]` **[Energy Conservation Standards for Manufactured Housing](https://www.indexdata.org/energy-conservation-standards-for-manufactured-housing/)** — `2025-07-02` | `6 Pages`
 - `[`2025-09591`]` **[Energy Conservation Program: Test Procedure for Central Air Conditioners and Heat Pumps](https://www.indexdata.org/energy-conservation-program-test-procedure-for-central-air-conditioners-and-heat-pumps-2/)** — `2025-05-29` | `5 Pages`
 - `[`2025-09064`]` **[Energy Conservation Program: Test Procedures for Central Air Conditioners and Heat Pumps](https://www.indexdata.org/energy-conservation-program-test-procedures-for-central-air-conditioners-and-heat-pumps/)** — `2025-05-20` | `2 Pages`
@@ -1464,6 +1463,31 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-mo
 - `[`2025-02968`]` **[Federal Motor Carrier Safety Regulations; Correction](https://www.indexdata.org/federal-motor-carrier-safety-regulations-correction/)** — `2025-02-24` | `2 Pages`
 - `[`2025-02707`]` **[Transparency in Property Broker Transactions](https://www.indexdata.org/transparency-in-property-broker-transactions/)** — `2025-02-18` | `2 Pages`
 
+### [Federal Highway Administration](https://www.indexdata.org/united-states/federal-highway-administration/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-highway-administration/](https://www.indexdata.org/united-states/federal-highway-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-highway-administration/feed/)
+
+- `[`2025-12364`]` **[Revision of National Environmental Policy Act Regulations](https://www.indexdata.org/revision-of-national-environmental-policy-act-regulations/)** — `2025-07-03` | `20 Pages`
+- `[`2025-09888`]` **[Incorporating Safety Into Federal-Aid Programs and Projects](https://www.indexdata.org/incorporating-safety-into-federal-aid-programs-and-projects/)** — `2025-06-03` | `2 Pages`
+- `[`2025-09887`]` **[Update of 23 CFR Part 630, Subparts A and G](https://www.indexdata.org/update-of-23-cfr-part-630-subparts-a-and-g/)** — `2025-06-03` | `2 Pages`
+- `[`2025-09886`]` **[Statewide and Nonmetropolitan Planning; Metropolitan Transportation Planning](https://www.indexdata.org/statewide-and-nonmetropolitan-planning-metropolitan-transportation-planning-2/)** — `2025-06-03` | `2 Pages`
+- `[`2025-09754`]` **[Rescinding Requirements Regarding Geodetic Markers](https://www.indexdata.org/rescinding-requirements-regarding-geodetic-markers/)** — `2025-05-30` | `3 Pages`
+- `[`2025-09753`]` **[State Highway Agency Equal Employment Opportunity Programs](https://www.indexdata.org/state-highway-agency-equal-employment-opportunity-programs/)** — `2025-05-30` | `3 Pages`
+- `[`2025-09737`]` **[Rescinding Regulations on Procedures for Advance Construction of Federal-aid Projects](https://www.indexdata.org/rescinding-regulations-on-procedures-for-advance-construction-of-federal-aid-projects-2/)** — `2025-05-30` | `2 Pages`
+- `[`2025-09736`]` **[Rescinding Preliminary Engineering Project 10-Year Repayment Provision](https://www.indexdata.org/rescinding-preliminary-engineering-project-10-year-repayment-provision/)** — `2025-05-30` | `3 Pages`
+- `[`2025-09735`]` **[Rescinding Regulations Regarding Management Systems Pertaining to the Forest Service and the Forest Highway Program](https://www.indexdata.org/rescinding-regulations-regarding-management-systems-pertaining-to-the-forest-service-and-the-forest-highway-program-2/)** — `2025-05-30` | `3 Pages`
+- `[`2025-09729`]` **[Rescinding Regulations Regarding Management Systems Pertaining to the National Park Service and the Park Roads and Parkways Program](https://www.indexdata.org/rescinding-regulations-regarding-management-systems-pertaining-to-the-national-park-service-and-the-park-roads-and-parkways-program-2/)** — `2025-05-30` | `3 Pages`
+- `[`2025-09728`]` **[Rescinding Requirements Regarding Required Contract Provisions for Federal-Aid Construction Contracts (Other Than Appalachian Contracts)](https://www.indexdata.org/rescinding-requirements-regarding-required-contract-provisions-for-federal-aid-construction-contracts-other-than-appalachian-contracts-2/)** — `2025-05-30` | `3 Pages`
+- `[`2025-09725`]` **[National Performance Management Measures; Rescinding Requirements for the First Performance Period](https://www.indexdata.org/national-performance-management-measures-rescinding-requirements-for-the-first-performance-period/)** — `2025-05-30` | `3 Pages`
+- `[`2025-09724`]` **[Rescinding Regulations Regarding Management Systems Pertaining to the Bureau of Indian Affairs and the Indian Reservation Roads Program](https://www.indexdata.org/rescinding-regulations-regarding-management-systems-pertaining-to-the-bureau-of-indian-affairs-and-the-indian-reservation-roads-program-2/)** — `2025-05-30` | `3 Pages`
+- `[`2025-09723`]` **[Rescinding Regulations Regarding Management Systems Pertaining to the Fish and Wildlife Service and the Refuge Roads Program](https://www.indexdata.org/rescinding-regulations-regarding-management-systems-pertaining-to-the-fish-and-wildlife-service-and-the-refuge-roads-program-2/)** — `2025-05-30` | `3 Pages`
+- `[`2025-09722`]` **[Rescinding Requirements Regarding the Forest Highway Program](https://www.indexdata.org/rescinding-requirements-regarding-the-forest-highway-program-2/)** — `2025-05-30` | `3 Pages`
+- `[`2025-09721`]` **[Rescinding Requirements Regarding Federal-Aid Contracts for Appalachian Contracts](https://www.indexdata.org/rescinding-requirements-regarding-federal-aid-contracts-for-appalachian-contracts-2/)** — `2025-05-30` | `4 Pages`
+- `[`2025-09715`]` **[Rescinding Requirements Regarding Bridges on Federal Dams](https://www.indexdata.org/rescinding-requirements-regarding-bridges-on-federal-dams-2/)** — `2025-05-30` | `3 Pages`
+- `[`2025-09714`]` **[Rescinding Regulations on Projects of National and Regional Significance Evaluation and Rating](https://www.indexdata.org/rescinding-regulations-on-projects-of-national-and-regional-significance-evaluation-and-rating/)** — `2025-05-30` | `3 Pages`
+- `[`2025-09708`]` **[Rescinding Requirements Regarding Management and Monitoring Systems](https://www.indexdata.org/rescinding-requirements-regarding-management-and-monitoring-systems/)** — `2025-05-30` | `3 Pages`
+- `[`2025-08352`]` **[National Performance Management Measures; Assessing Performance of the National Highway System, Greenhouse Gas Emissions Measure; Correction](https://www.indexdata.org/national-performance-management-measures-assessing-performance-of-the-national-highway-system-greenhouse-gas-emissions-measure-correction/)** — `2025-05-13` | `2 Pages`
+- `[`2025-06664`]` **[National Performance Management Measures; Assessing Performance of the National Highway System, Greenhouse Gas Emissions Measure](https://www.indexdata.org/national-performance-management-measures-assessing-performance-of-the-national-highway-system-greenhouse-gas-emissions-measure/)** — `2025-04-18` | `4 Pages`
+
 ### [Nuclear Regulatory Commission](https://www.indexdata.org/united-states/nuclear-regulatory-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/nuclear-regulatory-commission/](https://www.indexdata.org/united-states/nuclear-regulatory-commission/) | [RSS Feed](https://www.indexdata.org/united-states/nuclear-regulatory-commission/feed/)
 
@@ -1488,30 +1512,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/nuclear-re
 - `[`2025-02591`]` **[Regulatory Guide: Acceptable ASME Section XI Inservice Inspection Code Cases](https://www.indexdata.org/regulatory-guide-acceptable-asme-section-xi-inservice-inspection-code-cases/)** — `2025-02-14` | `2 Pages`
 - `[`2025-02209`]` **[List of Approved Spent Fuel Storage Casks: Holtec International HI-STORM UMAX Canister Storage System, Certificate of Compliance No. 1040, Revision 1 to Amendment Nos. 0 Through 2](https://www.indexdata.org/list-of-approved-spent-fuel-storage-casks-holtec-international-hi-storm-umax-canister-storage-system-certificate-of-compliance-no-1040-revision-1-to-amendment-nos-0-through-2/)** — `2025-02-04` | `3 Pages`
 - `[`2025-02208`]` **[List of Approved Spent Fuel Storage Casks: Holtec International HI-STORM UMAX Canister Storage System, Certificate of Compliance No. 1040, Revision 1 to Amendment Nos. 0 Through 2](https://www.indexdata.org/list-of-approved-spent-fuel-storage-casks-holtec-international-hi-storm-umax-canister-storage-system-certificate-of-compliance-no-1040-revision-1-to-amendment-nos-0-through-2-2/)** — `2025-02-04` | `5 Pages`
-
-### [Federal Highway Administration](https://www.indexdata.org/united-states/federal-highway-administration/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-highway-administration/](https://www.indexdata.org/united-states/federal-highway-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-highway-administration/feed/)
-
-- `[`2025-09888`]` **[Incorporating Safety Into Federal-Aid Programs and Projects](https://www.indexdata.org/incorporating-safety-into-federal-aid-programs-and-projects/)** — `2025-06-03` | `2 Pages`
-- `[`2025-09887`]` **[Update of 23 CFR Part 630, Subparts A and G](https://www.indexdata.org/update-of-23-cfr-part-630-subparts-a-and-g/)** — `2025-06-03` | `2 Pages`
-- `[`2025-09886`]` **[Statewide and Nonmetropolitan Planning; Metropolitan Transportation Planning](https://www.indexdata.org/statewide-and-nonmetropolitan-planning-metropolitan-transportation-planning-2/)** — `2025-06-03` | `2 Pages`
-- `[`2025-09754`]` **[Rescinding Requirements Regarding Geodetic Markers](https://www.indexdata.org/rescinding-requirements-regarding-geodetic-markers/)** — `2025-05-30` | `3 Pages`
-- `[`2025-09753`]` **[State Highway Agency Equal Employment Opportunity Programs](https://www.indexdata.org/state-highway-agency-equal-employment-opportunity-programs/)** — `2025-05-30` | `3 Pages`
-- `[`2025-09737`]` **[Rescinding Regulations on Procedures for Advance Construction of Federal-aid Projects](https://www.indexdata.org/rescinding-regulations-on-procedures-for-advance-construction-of-federal-aid-projects-2/)** — `2025-05-30` | `2 Pages`
-- `[`2025-09736`]` **[Rescinding Preliminary Engineering Project 10-Year Repayment Provision](https://www.indexdata.org/rescinding-preliminary-engineering-project-10-year-repayment-provision/)** — `2025-05-30` | `3 Pages`
-- `[`2025-09735`]` **[Rescinding Regulations Regarding Management Systems Pertaining to the Forest Service and the Forest Highway Program](https://www.indexdata.org/rescinding-regulations-regarding-management-systems-pertaining-to-the-forest-service-and-the-forest-highway-program-2/)** — `2025-05-30` | `3 Pages`
-- `[`2025-09729`]` **[Rescinding Regulations Regarding Management Systems Pertaining to the National Park Service and the Park Roads and Parkways Program](https://www.indexdata.org/rescinding-regulations-regarding-management-systems-pertaining-to-the-national-park-service-and-the-park-roads-and-parkways-program-2/)** — `2025-05-30` | `3 Pages`
-- `[`2025-09728`]` **[Rescinding Requirements Regarding Required Contract Provisions for Federal-Aid Construction Contracts (Other Than Appalachian Contracts)](https://www.indexdata.org/rescinding-requirements-regarding-required-contract-provisions-for-federal-aid-construction-contracts-other-than-appalachian-contracts-2/)** — `2025-05-30` | `3 Pages`
-- `[`2025-09725`]` **[National Performance Management Measures; Rescinding Requirements for the First Performance Period](https://www.indexdata.org/national-performance-management-measures-rescinding-requirements-for-the-first-performance-period/)** — `2025-05-30` | `3 Pages`
-- `[`2025-09724`]` **[Rescinding Regulations Regarding Management Systems Pertaining to the Bureau of Indian Affairs and the Indian Reservation Roads Program](https://www.indexdata.org/rescinding-regulations-regarding-management-systems-pertaining-to-the-bureau-of-indian-affairs-and-the-indian-reservation-roads-program-2/)** — `2025-05-30` | `3 Pages`
-- `[`2025-09723`]` **[Rescinding Regulations Regarding Management Systems Pertaining to the Fish and Wildlife Service and the Refuge Roads Program](https://www.indexdata.org/rescinding-regulations-regarding-management-systems-pertaining-to-the-fish-and-wildlife-service-and-the-refuge-roads-program-2/)** — `2025-05-30` | `3 Pages`
-- `[`2025-09722`]` **[Rescinding Requirements Regarding the Forest Highway Program](https://www.indexdata.org/rescinding-requirements-regarding-the-forest-highway-program-2/)** — `2025-05-30` | `3 Pages`
-- `[`2025-09721`]` **[Rescinding Requirements Regarding Federal-Aid Contracts for Appalachian Contracts](https://www.indexdata.org/rescinding-requirements-regarding-federal-aid-contracts-for-appalachian-contracts-2/)** — `2025-05-30` | `4 Pages`
-- `[`2025-09715`]` **[Rescinding Requirements Regarding Bridges on Federal Dams](https://www.indexdata.org/rescinding-requirements-regarding-bridges-on-federal-dams-2/)** — `2025-05-30` | `3 Pages`
-- `[`2025-09714`]` **[Rescinding Regulations on Projects of National and Regional Significance Evaluation and Rating](https://www.indexdata.org/rescinding-regulations-on-projects-of-national-and-regional-significance-evaluation-and-rating/)** — `2025-05-30` | `3 Pages`
-- `[`2025-09708`]` **[Rescinding Requirements Regarding Management and Monitoring Systems](https://www.indexdata.org/rescinding-requirements-regarding-management-and-monitoring-systems/)** — `2025-05-30` | `3 Pages`
-- `[`2025-08352`]` **[National Performance Management Measures; Assessing Performance of the National Highway System, Greenhouse Gas Emissions Measure; Correction](https://www.indexdata.org/national-performance-management-measures-assessing-performance-of-the-national-highway-system-greenhouse-gas-emissions-measure-correction/)** — `2025-05-13` | `2 Pages`
-- `[`2025-06664`]` **[National Performance Management Measures; Assessing Performance of the National Highway System, Greenhouse Gas Emissions Measure](https://www.indexdata.org/national-performance-management-measures-assessing-performance-of-the-national-highway-system-greenhouse-gas-emissions-measure/)** — `2025-04-18` | `4 Pages`
 
 ### [Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/fish-and-wildlife-service/](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)

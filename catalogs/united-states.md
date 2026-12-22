@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,646` across `268` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,649` across `268` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md) | [Part 12](united-states-part-12.md)  
-**Last Automated Sync:** `2026-12-22 07:01 UTC`
+**Last Automated Sync:** `2026-12-22 08:01 UTC`
 
 ---
 
@@ -17,7 +17,7 @@
 - **[Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)** (`1,892` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,201` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`924` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`590` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`593` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`541` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`320` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
@@ -284,7 +284,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,646)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,649)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -335,6 +335,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-
 - `[`US-BILLS-119hres1700rh`]` **[H. Res. 1700 (RH) - Providing for consideration of the bill (H.R. 11245) to reauthorize title VII of the Foreign Intelligence Surveillance Act of 1978, and for other purposes; and for other purposes.](https://www.indexdata.org/h-res-1700-rh-providing-for-consideration-of-the-bill-h-r-11245-to-reauthorize-title-vii-of-the-foreign-intelligence-surveillance-act-of-1978-and-for-other-purposes-and-for-other-purposes/)** — `2026-12-01` | `4 Pages`
 - `[`US-BILLS-119hres1699rh`]` **[H. Res. 1699 (RH) - Providing for consideration of the bill (H.R. 11244) to authorize appropriations for fiscal year 2027 for military activities of the Department of Defense, for military construction, and for defense activities of the Department of Energy, to prescribe military personnel strengths for such fiscal year, and for other purposes, and providing for disposition of the Senate amendment to the bill (H.R. 2306) to reauthorize the Adams Memorial Commission, and for other purposes.](https://www.indexdata.org/h-res-1699-rh-providing-for-consideration-of-the-bill-h-r-11244-to-authorize-appropriations-for-fiscal-year-2027-for-military-activities-of-the-department-of-defense-for-military-constructio/)** — `2026-12-01` | `4 Pages`
 - `[`US-BILLS-119hres1698rh`]` **[H. Res. 1698 (RH) - Providing for consideration of the bill (S. 4668) to protect the name, image, and likeness rights of, and provide protections for, student athletes and to promote fair competition among intercollegiate athletics, and for other purposes.](https://www.indexdata.org/h-res-1698-rh-providing-for-consideration-of-the-bill-s-4668-to-protect-the-name-image-and-likeness-rights-of-and-provide-protections-for-student-athletes-and-to-promote-fair-competition/)** — `2026-12-01` | `4 Pages`
+- `[`US-BILLS-119hres1697eh`]` **[H. Res. 1697 (EH) - Providing for the concurrence by the House in the Senate amendments to H.R. 2290, with amendments.](https://www.indexdata.org/h-res-1697-eh-providing-for-the-concurrence-by-the-house-in-the-senate-amendments-to-h-r-2290-with-amendments/)** — `2026-12-01` | `341 Pages`
 - `[`US-BILLS-119hres1694ih`]` **[H. Res. 1694 (IH) - Expressing the sense of the House of Representatives that the taxpayers of the United States must not be responsible for the bailout of artificial intelligence companies, their executives, or their investors, and that Congress must address the warning signs of systemic financial risk.](https://www.indexdata.org/h-res-1694-ih-expressing-the-sense-of-the-house-of-representatives-that-the-taxpayers-of-the-united-states-must-not-be-responsible-for-the-bailout-of-artificial-intelligence-companies-their-exe/)** — `2026-12-01` | `4 Pages`
 - `[`US-BILLS-119hres1693rh`]` **[H. Res. 1693 (RH) - Providing for consideration of the bill (H.R. 11270) to provide for the reform and continuation of agricultural and other programs of the Department of Agriculture through fiscal year 2031, and for other purposes.](https://www.indexdata.org/h-res-1693-rh-providing-for-consideration-of-the-bill-h-r-11270-to-provide-for-the-reform-and-continuation-of-agricultural-and-other-programs-of-the-department-of-agriculture-through-fiscal-y/)** — `2026-12-01` | `4 Pages`
 - `[`US-BILLS-119hres1692rh`]` **[H. Res. 1692 (RH) - Providing for consideration of the bill (S. 4668) to protect the name, image, and likeness rights of, and provide protections for, student athletes and to promote fair competition among intercollegiate athletics, and for other purposes.](https://www.indexdata.org/h-res-1692-rh-providing-for-consideration-of-the-bill-s-4668-to-protect-the-name-image-and-likeness-rights-of-and-provide-protections-for-student-athletes-and-to-promote-fair-competition/)** — `2026-12-01` | `4 Pages`
@@ -379,6 +380,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-
 - `[`US-BILLS-119hr2385rh`]` **[H.R. 2385 (RH) - Creating Resources for Every American To Experiment with Artificial Intelligence Act of 2026](https://www.indexdata.org/h-r-2385-rh-creating-resources-for-every-american-to-experiment-with-artificial-intelligence-act-of-2026/)** — `2026-12-01` | `16 Pages`
 - `[`US-BILLS-119hr2385rfs`]` **[H.R. 2385 (RFS) - Creating Resources for Every American To Experiment with Artificial Intelligence Act of 2026](https://www.indexdata.org/h-r-2385-rfs-creating-resources-for-every-american-to-experiment-with-artificial-intelligence-act-of-2026/)** — `2026-12-01` | `15 Pages`
 - `[`US-BILLS-119hr2317eas`]` **[H.R. 2317 (EAS) - Northern Nevada Economic Development and Conservation Act of 2026](https://www.indexdata.org/h-r-2317-eas-northern-nevada-economic-development-and-conservation-act-of-2026/)** — `2026-12-01` | `162 Pages`
+- `[`US-BILLS-119hr2290eah`]` **[H.R. 2290 (EAH) - An Act to provide that the memorial to commemorate the sacrifice and service of the women who worked on the home front to support the efforts of the United States military during World War II may be located on the National Mall, and for other purposes.](https://www.indexdata.org/h-r-2290-eah-an-act-to-provide-that-the-memorial-to-commemorate-the-sacrifice-and-service-of-the-women-who-worked-on-the-home-front-to-support-the-efforts-of-the-united-states-military-during-wor/)** — `2026-12-01` | `362 Pages`
 - `[`US-BILLS-119hr226enr`]` **[H.R. 226 (ENR) - Eastern Band of Cherokee Historic Lands Reacquisition Act](https://www.indexdata.org/h-r-226-enr-eastern-band-of-cherokee-historic-lands-reacquisition-act/)** — `2026-12-01` | `5 Pages`
 - `[`US-BILLS-119hr2252eas`]` **[H.R. 2252 (EAS) - North Dakota Trust Lands Completion Act of 2026](https://www.indexdata.org/h-r-2252-eas-north-dakota-trust-lands-completion-act-of-2026/)** — `2026-12-01` | `18 Pages`
 - `[`US-BILLS-119hr185eh`]` **[H.R. 185 (EH) - Epstein Files Transparency Act II](https://www.indexdata.org/h-r-185-eh-epstein-files-transparency-act-ii/)** — `2026-12-01` | `20 Pages`
@@ -418,6 +420,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-
 - `[`US-BILLS-119hr11368ih`]` **[H.R. 11368 (IH) - Child Citizen Protection Act](https://www.indexdata.org/h-r-11368-ih-child-citizen-protection-act/)** — `2026-12-01` | `2 Pages`
 - `[`US-BILLS-119hr11366ih`]` **[H.R. 11366 (IH) - Defend Our Soil Act](https://www.indexdata.org/h-r-11366-ih-defend-our-soil-act/)** — `2026-12-01` | `3 Pages`
 - `[`US-BILLS-119hr11361ih`]` **[H.R. 11361 (IH) - Protecting Foster Youth Resources Act](https://www.indexdata.org/h-r-11361-ih-protecting-foster-youth-resources-act/)** — `2026-12-01` | `22 Pages`
+- `[`US-BILLS-119hr11355ih`]` **[H.R. 11355 (IH) - Raúl M. Grijalva and A. Donald McEachin Environmental Justice For All Act](https://www.indexdata.org/h-r-11355-ih-raul-m-grijalva-and-a-donald-mceachin-environmental-justice-for-all-act/)** — `2026-12-01` | `137 Pages`
 - `[`US-BILLS-119hr11354ih`]` **[H.R. 11354 (IH) - Unbreakable Bonds Act](https://www.indexdata.org/h-r-11354-ih-unbreakable-bonds-act/)** — `2026-12-01` | `3 Pages`
 - `[`US-BILLS-119hr11352ih`]` **[H.R. 11352 (IH) - Turn Down the Noise on Data Centers Act](https://www.indexdata.org/h-r-11352-ih-turn-down-the-noise-on-data-centers-act/)** — `2026-12-01` | `4 Pages`
 - `[`US-BILLS-119hr11345ih`]` **[H.R. 11345 (IH) - Plug-In Solar Pathway Act](https://www.indexdata.org/h-r-11345-ih-plug-in-solar-pathway-act/)** — `2026-12-01` | `3 Pages`
@@ -767,7 +770,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-av
 - `[`2026-22496`]` **[Airworthiness Directives; Pilatus Aircraft Ltd](https://www.indexdata.org/airworthiness-directives-pilatus-aircraft-ltd/)** — `2026-11-04` | `3 Pages`
 - `[`2026-22400`]` **[Airworthiness Directives; Airbus Helicopters](https://www.indexdata.org/airworthiness-directives-airbus-helicopters-179/)** — `2026-11-03` | `4 Pages`
 - `[`2026-22383`]` **[Airworthiness Directives; The Boeing Company Airplanes](https://www.indexdata.org/airworthiness-directives-the-boeing-company-airplanes-309/)** — `2026-11-03` | `4 Pages`
-- `[`2026-22382`]` **[Airworthiness Directives; Embraer S.A. (Type Certificate Previously Held by Yaborã Indústria Aeronáutica S.A.; Embraer S.A.) Airplanes](https://www.indexdata.org/airworthiness-directives-embraer-s-a-type-certificate-previously-held-by-yabora-industria-aeronautica-s-a-embraer-s-a-airplanes-25/)** — `2026-11-03` | `4 Pages`
 
 ### [Federal Aviation Administration (FAA)](https://www.indexdata.org/united-states/federal-aviation-administration-faa/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration-faa/](https://www.indexdata.org/united-states/federal-aviation-administration-faa/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration-faa/feed/)
@@ -990,7 +992,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/national-a
 - `[`US-NASA-NTRS-20260008689`]` **[Composite RVE Generator Version 1 User Manual](https://www.indexdata.org/composite-rve-generator-version-1-user-manual/)** — `2026-11-06` | `34 Pages`
 - `[`US-NASA-NTRS-20260010365`]` **[UTM Airspace Prioritization Flight Activity After-Action Report](https://www.indexdata.org/utm-airspace-prioritization-flight-activity-after-action-report/)** — `2026-11-04` | `33 Pages`
 - `[`US-NASA-NTRS-20260009645`]` **[Broad Application Whipple Equation](https://www.indexdata.org/broad-application-whipple-equation/)** — `2026-11-03` | `15 Pages`
-- `[`US-NASA-NTRS-20260010020`]` **[Great Basin Water Resources: Creating a Remote Sensing User-Interface to Support Water Resource and Wetland Management for Inland Lakes](https://www.indexdata.org/great-basin-water-resources-creating-a-remote-sensing-user-interface-to-support-water-resource-and-wetland-management-for-inland-lakes/)** — `2026-11-02` | `8 Pages`
 
 ### [State of Hawaii — Department of Land and Natural Resources](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/) | [RSS Feed](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/feed/)
@@ -1918,13 +1919,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/animal-and
 - `[`2026-23818`]` **[Horse Protection Amendments; Extension of Postponement of Regulations](https://www.indexdata.org/horse-protection-amendments-extension-of-postponement-of-regulations/)** — `2026-11-21` | `3 Pages`
 - `[`US-FR-2026-23302`]` **[Notice of Request for Approval of a New Information Collection; Highly Pathogenic Avian Influenza: Administration of Vaccine in Zoos](https://www.indexdata.org/notice-of-request-for-approval-of-a-new-information-collection-highly-pathogenic-avian-influenza-administration-of-vaccine-in-zoos/)** — `2026-11-14` | `2 Pages`
 
-### [Centers for Medicare & Medicaid Services](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/) | [RSS Feed](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/feed/)
-
-- `[`2026-25135`]` **[Medicare and Medicaid Programs; Hospital Condition of Participation: Prohibiting Sex-Rejecting Procedures for Children; Extension of Timeline for Publication of Final Rule](https://www.indexdata.org/medicare-and-medicaid-programs-hospital-condition-of-participation-prohibiting-sex-rejecting-procedures-for-children-extension-of-timeline-for-publication-of-final-rule-2/)** — `2026-12-10` | `2 Pages`
-- `[`2026-22792`]` **[Medicare Drug Price Negotiation Program and Medicare Prescription Drug Benefit Program](https://www.indexdata.org/medicare-drug-price-negotiation-program-and-medicare-prescription-drug-benefit-program-2/)** — `2026-11-08` | `215 Pages`
-- `[`2026-22381`]` **[Medicare and Medicaid Programs; Organ Procurement Organizations Conditions for Coverage: Revisions to the Conditions for Coverage](https://www.indexdata.org/medicare-and-medicaid-programs-organ-procurement-organizations-conditions-for-coverage-revisions-to-the-conditions-for-coverage-2/)** — `2026-11-03` | `55 Pages`
-
 ### [Children and Families Administration](https://www.indexdata.org/united-states/children-and-families-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/children-and-families-administration/](https://www.indexdata.org/united-states/children-and-families-administration/) | [RSS Feed](https://www.indexdata.org/united-states/children-and-families-administration/feed/)
 
@@ -2028,6 +2022,12 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/bureau-of-
 
 - `[`US-DOT-ROSAP-94340`]` **[FLOW Report: A Summary of Program Development and Supply Chain Insights](https://www.indexdata.org/flow-report-a-summary-of-program-development-and-supply-chain-insights/)** — `2026-11-10` | `16 Pages`
 - `[`US-DOT-ROSAP-88515`]` **[Transportation Statistics Annual Report 2025](https://www.indexdata.org/transportation-statistics-annual-report-2025/)** — `2026-11-06` | `90 Pages`
+
+### [Centers for Medicare & Medicaid Services](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/) | [RSS Feed](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/feed/)
+
+- `[`2026-25135`]` **[Medicare and Medicaid Programs; Hospital Condition of Participation: Prohibiting Sex-Rejecting Procedures for Children; Extension of Timeline for Publication of Final Rule](https://www.indexdata.org/medicare-and-medicaid-programs-hospital-condition-of-participation-prohibiting-sex-rejecting-procedures-for-children-extension-of-timeline-for-publication-of-final-rule-2/)** — `2026-12-10` | `2 Pages`
+- `[`2026-22792`]` **[Medicare Drug Price Negotiation Program and Medicare Prescription Drug Benefit Program](https://www.indexdata.org/medicare-drug-price-negotiation-program-and-medicare-prescription-drug-benefit-program-2/)** — `2026-11-08` | `215 Pages`
 
 ### [Commerce Department](https://www.indexdata.org/united-states/commerce-department/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/commerce-department/](https://www.indexdata.org/united-states/commerce-department/) | [RSS Feed](https://www.indexdata.org/united-states/commerce-department/feed/)
