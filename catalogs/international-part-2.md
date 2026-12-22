@@ -4,16 +4,16 @@
 **Canonical Jurisdiction Archive Hub:** [https://www.indexdata.org/international/](https://www.indexdata.org/international/)  
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/international/feed/](https://www.indexdata.org/international/feed/)  
 **Governing Open-Government Framework:** *WB OA Policy / CC BY 3.0 IGO & CC BY 4.0*  
-**Total Indexed Dossiers in International:** `1,825` across `30` issuing authorities  
+**Total Indexed Dossiers in International:** `1,826` across `30` issuing authorities  
 **Catalog Volumes:** [Part 1](international.md) | **[Part 2 (Current)]**  
-**Last Automated Sync:** `2026-12-21 23:01 UTC`
+**Last Automated Sync:** `2026-12-22 00:04 UTC`
 
 ---
 
 ## Issuing Authorities in International (30 Authorities)
 
 - **[European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)** (`372` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/) | [Wikidata `Q1377617`](https://www.wikidata.org/wiki/Q1377617)
-- **[World Bank](https://www.indexdata.org/international/world-bank/)** (`344` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/) | [Wikidata `Q7164`](https://www.wikidata.org/wiki/Q7164)
+- **[World Bank](https://www.indexdata.org/international/world-bank/)** (`345` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/) | [Wikidata `Q7164`](https://www.wikidata.org/wiki/Q7164)
 - **[Food and Agriculture Organization (FAO)](https://www.indexdata.org/international/food-and-agriculture-organization-fao/)** (`291` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao/feed/) | [Wikidata `Q82151`](https://www.wikidata.org/wiki/Q82151)
 - **[European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)** (`159` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/) | [Wikidata `Q899683`](https://www.wikidata.org/wiki/Q899683)
 - **[European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/)** (`139` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/feed/) | [Wikidata `Q806640`](https://www.wikidata.org/wiki/Q806640)
@@ -45,11 +45,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–1,825 of 1,825)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–1,826 of 1,826)
 
 ### [World Bank](https://www.indexdata.org/international/world-bank/)
 Canonical Authority Archive: [https://www.indexdata.org/international/world-bank/](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/)
 
+- `[`WB-WDS-STEP110346`]` **[Colombia - LATIN AMERICA AND CARIBBEAN- P144271- Forest Conservation and Sustainability in the Heart of the Colombian Amazon - Procurement Plan](https://www.indexdata.org/colombia-latin-america-and-caribbean-p144271-forest-conservation-and-sustainability-in-the-heart-of-the-colombian-amazon-procurement-plan-2/)** — `2025-03-11` | `22 Pages`
 - `[`WB-WDS-STEP110343`]` **[India - SOUTH ASIA- P168633- Kerala Solid Waste Management Project - Procurement Plan](https://www.indexdata.org/india-south-asia-p168633-kerala-solid-waste-management-project-procurement-plan-3/)** — `2025-03-11` | `5 Pages`
 - `[`WB-WDS-STEP110342`]` **[Nigeria - WESTERN AND CENTRAL AFRICA- P167156- Nigeria Improved Child Survival Program for Human Capital MPA - Procurement Plan](https://www.indexdata.org/nigeria-western-and-central-africa-p167156-nigeria-improved-child-survival-program-for-human-capital-mpa-procurement-plan-8/)** — `2025-03-11` | `14 Pages`
 - `[`WB-STEP110353`]` **[Nigeria - WESTERN AND CENTRAL AFRICA- P167156- Nigeria Improved Child Survival Program for Human Capital MPA - Procurement Plan](https://www.indexdata.org/nigeria-western-and-central-africa-p167156-nigeria-improved-child-survival-program-for-human-capital-mpa-procurement-plan/)** — `2025-03-11` | `14 Pages`

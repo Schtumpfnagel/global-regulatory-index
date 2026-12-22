@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,644` across `268` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,645` across `268` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | **[Part 10 (Current)]** | [Part 11](united-states-part-11.md) | [Part 12](united-states-part-12.md)  
-**Last Automated Sync:** `2026-12-21 23:01 UTC`
+**Last Automated Sync:** `2026-12-22 00:04 UTC`
 
 ---
 
@@ -79,8 +79,8 @@
 - **[Federal Deposit Insurance Corporation](https://www.indexdata.org/united-states/federal-deposit-insurance-corporation/)** (`45` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-deposit-insurance-corporation/) | [RSS Feed](https://www.indexdata.org/united-states/federal-deposit-insurance-corporation/feed/)
 - **[Forest Service](https://www.indexdata.org/united-states/forest-service/)** (`41` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/forest-service/) | [RSS Feed](https://www.indexdata.org/united-states/forest-service/feed/)
 - **[Rural Housing Service](https://www.indexdata.org/united-states/rural-housing-service/)** (`41` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/rural-housing-service/) | [RSS Feed](https://www.indexdata.org/united-states/rural-housing-service/feed/)
+- **[U.S. Geological Survey (USGS)](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/)** (`41` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/feed/)
 - **[Animal and Plant Health Inspection Service](https://www.indexdata.org/united-states/animal-and-plant-health-inspection-service/)** (`40` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/animal-and-plant-health-inspection-service/) | [RSS Feed](https://www.indexdata.org/united-states/animal-and-plant-health-inspection-service/feed/)
-- **[U.S. Geological Survey (USGS)](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/)** (`40` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/feed/)
 - **[Employment and Training Administration](https://www.indexdata.org/united-states/employment-and-training-administration/)** (`39` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/employment-and-training-administration/) | [RSS Feed](https://www.indexdata.org/united-states/employment-and-training-administration/feed/)
 - **[Patent and Trademark Office](https://www.indexdata.org/united-states/patent-and-trademark-office/)** (`39` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/patent-and-trademark-office/) | [RSS Feed](https://www.indexdata.org/united-states/patent-and-trademark-office/feed/)
 - **[Executive Office of the President (The White House)](https://www.indexdata.org/united-states/executive-office-of-the-president-the-white-house/)** (`38` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/executive-office-of-the-president-the-white-house/) | [RSS Feed](https://www.indexdata.org/united-states/executive-office-of-the-president-the-white-house/feed/)
@@ -284,7 +284,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 13,501–15,000 of 16,644)
+## Indexed Statutory & Regulatory Dossiers (Records 13,501–15,000 of 16,645)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
@@ -799,7 +799,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/environmen
 - `[`2023-21757`]` **[Air Plan Disapproval; Texas; Contingency Measures for the Dallas-Fort Worth and Houston-Galveston-Brazoria Ozone Nonattainment Areas](https://www.indexdata.org/air-plan-disapproval-texas-contingency-measures-for-the-dallas-fort-worth-and-houston-galveston-brazoria-ozone-nonattainment-areas/)** — `2023-10-03` | `7 Pages`
 - `[`2023-21723`]` **[Air Plan Approval; Florida; Noninterference Demonstrations for Removal of CAIR and Obsolete Rules in the Florida SIP](https://www.indexdata.org/air-plan-approval-florida-noninterference-demonstrations-for-removal-of-cair-and-obsolete-rules-in-the-florida-sip/)** — `2023-10-03` | `2 Pages`
 - `[`2023-21700`]` **[Air Plan Approval; New Jersey; Redesignation of the Warren County 1971 Sulfur Dioxide Nonattainment Area to Attainment and Approval of the Area's Maintenance Plan](https://www.indexdata.org/air-plan-approval-new-jersey-redesignation-of-the-warren-county-1971-sulfur-dioxide-nonattainment-area-to-attainment-and-approval-of-the-areas-maintenance-plan/)** — `2023-10-02` | `4 Pages`
-- `[`2023-21267`]` **[Air Plan Approval; Washington; Southwest Clean Air Agency, General Air Quality Regulations](https://www.indexdata.org/air-plan-approval-washington-southwest-clean-air-agency-general-air-quality-regulations/)** — `2023-09-29` | `6 Pages`
 
 ### [Coast Guard](https://www.indexdata.org/united-states/coast-guard/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guard/](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
@@ -1359,6 +1358,30 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/industry-a
 - `[`2023-22873`]` **[Existing Validated End-User Authorizations in the People's Republic of China: Samsung China Semiconductor Co. Ltd. and SK Hynix Semiconductor (China) Ltd.](https://www.indexdata.org/existing-validated-end-user-authorizations-in-the-peoples-republic-of-china-samsung-china-semiconductor-co-ltd-and-sk-hynix-semiconductor-china-ltd/)** — `2023-10-17` | `4 Pages`
 - `[`2023-22536`]` **[Addition of Entities to the Entity List](https://www.indexdata.org/addition-of-entities-to-the-entity-list-3/)** — `2023-10-11` | `9 Pages`
 
+### [Office of the Secretary](https://www.indexdata.org/united-states/office-of-the-secretary/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/office-of-the-secretary/](https://www.indexdata.org/united-states/office-of-the-secretary/) | [RSS Feed](https://www.indexdata.org/united-states/office-of-the-secretary/feed/)
+
+- `[`2024-02519`]` **[Health Data, Technology, and Interoperability: Certification Program Updates, Algorithm Transparency, and Information Sharing; Correction](https://www.indexdata.org/health-data-technology-and-interoperability-certification-program-updates-algorithm-transparency-and-information-sharing-correction/)** — `2024-02-08` | `4 Pages`
+- `[`2024-01991`]` **[Rules of Practice and Procedure Before the Benefits Review Board](https://www.indexdata.org/rules-of-practice-and-procedure-before-the-benefits-review-board/)** — `2024-02-08` | `5 Pages`
+- `[`2024-01693`]` **[Medications for the Treatment of Opioid Use Disorder](https://www.indexdata.org/medications-for-the-treatment-of-opioid-use-disorder/)** — `2024-02-02` | `36 Pages`
+- `[`2024-01552`]` **[Privacy Act of 1974; Implementation](https://www.indexdata.org/privacy-act-of-1974-implementation-20/)** — `2024-01-26` | `3 Pages`
+- `[`2024-00647`]` **[Civil Monetary Penalty Inflation Adjustment](https://www.indexdata.org/civil-monetary-penalty-inflation-adjustment-7/)** — `2024-01-12` | `3 Pages`
+- `[`2024-00588`]` **[Privacy Act Regulations; Exemption for Investigative Records](https://www.indexdata.org/privacy-act-regulations-exemption-for-investigative-records/)** — `2024-01-12` | `2 Pages`
+- `[`2024-00091`]` **[Safeguarding the Rights of Conscience as Protected by Federal Statutes](https://www.indexdata.org/safeguarding-the-rights-of-conscience-as-protected-by-federal-statutes/)** — `2024-01-11` | `32 Pages`
+- `[`2024-00318`]` **[Privacy Act Regulations; Exemption for the Law Enforcement Records Management System](https://www.indexdata.org/privacy-act-regulations-exemption-for-the-law-enforcement-records-management-system-2/)** — `2024-01-10` | `4 Pages`
+- `[`2023-28857`]` **[Health Data, Technology, and Interoperability: Certification Program Updates, Algorithm Transparency, and Information Sharing](https://www.indexdata.org/health-data-technology-and-interoperability-certification-program-updates-algorithm-transparency-and-information-sharing/)** — `2024-01-09` | `247 Pages`
+- `[`2024-00005`]` **[Natural Resource Damages for Hazardous Substances](https://www.indexdata.org/natural-resource-damages-for-hazardous-substances-3/)** — `2024-01-05` | `7 Pages`
+- `[`2023-28484`]` **[Civil Monetary Penalty Adjustments for Inflation](https://www.indexdata.org/civil-monetary-penalty-adjustments-for-inflation-5/)** — `2023-12-27` | `4 Pages`
+- `[`2023-28408`]` **[Debt Management; Administrative Updates](https://www.indexdata.org/debt-management-administrative-updates/)** — `2023-12-27` | `2 Pages`
+- `[`2023-27280`]` **[Cybersecurity Maturity Model Certification (CMMC) Program](https://www.indexdata.org/cybersecurity-maturity-model-certification-cmmc-program-2/)** — `2023-12-26` | `81 Pages`
+- `[`2023-27171`]` **[National Industrial Security Program Operating Manual (NISPOM); Amendment](https://www.indexdata.org/national-industrial-security-program-operating-manual-nispom-amendment/)** — `2023-12-13` | `8 Pages`
+- `[`2023-27040`]` **[Native American Graves Protection and Repatriation Act Systematic Processes for Disposition or Repatriation of Native American Human Remains, Funerary Objects, Sacred Objects, and Objects of Cultural Patrimony](https://www.indexdata.org/native-american-graves-protection-and-repatriation-act-systematic-processes-for-disposition-or-repatriation-of-native-american-human-remains-funerary-objects-sacred-objects-and-objects-of-cultural/)** — `2023-12-13` | `89 Pages`
+- `[`2023-26392`]` **[DoD Freedom of Information Act (FOIA) Program; Amendment](https://www.indexdata.org/dod-freedom-of-information-act-foia-program-amendment/)** — `2023-12-05` | `3 Pages`
+- `[`2023-25681`]` **[Privacy Act of 1974; Exemptions](https://www.indexdata.org/privacy-act-of-1974-exemptions/)** — `2023-11-22` | `4 Pages`
+- `[`2023-23299`]` **[Privacy Act of 1974; Implementation](https://www.indexdata.org/privacy-act-of-1974-implementation-21/)** — `2023-10-25` | `3 Pages`
+- `[`2023-23013`]` **[Medical Malpractice Claims by Members of the Uniformed Services](https://www.indexdata.org/medical-malpractice-claims-by-members-of-the-uniformed-services-2/)** — `2023-10-20` | `4 Pages`
+- `[`2023-22524`]` **[Delegations of Authority](https://www.indexdata.org/delegations-of-authority-4/)** — `2023-10-12` | `2 Pages`
+
 ### [Centers for Medicare & Medicaid Services](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/) | [RSS Feed](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/feed/)
 
@@ -1381,29 +1404,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/centers-fo
 - `[`2023-22053`]` **[Medicare Program; FY 2024 Inpatient Psychiatric Facilities Prospective Payment System-Rate Update; Correction](https://www.indexdata.org/medicare-program-fy-2024-inpatient-psychiatric-facilities-prospective-payment-system-rate-update-correction/)** — `2023-10-04` | `3 Pages`
 - `[`2023-22051`]` **[Medicare Program; Inpatient Rehabilitation Facility Prospective Payment System for Federal Fiscal Year 2024 and Updates to the IRF Quality Reporting Program; Correction](https://www.indexdata.org/medicare-program-inpatient-rehabilitation-facility-prospective-payment-system-for-federal-fiscal-year-2024-and-updates-to-the-irf-quality-reporting-program-correction/)** — `2023-10-04` | `2 Pages`
 - `[`2023-22050`]` **[Medicare Program; Prospective Payment System and Consolidated Billing for Skilled Nursing Facilities; Updates to the Quality Reporting Program and Value-Based Purchasing Program for Federal Fiscal Year 2024; Correction](https://www.indexdata.org/medicare-program-prospective-payment-system-and-consolidated-billing-for-skilled-nursing-facilities-updates-to-the-quality-reporting-program-and-value-based-purchasing-program-for-federal-fiscal-yea-5/)** — `2023-10-04` | `6 Pages`
-
-### [Office of the Secretary](https://www.indexdata.org/united-states/office-of-the-secretary/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/office-of-the-secretary/](https://www.indexdata.org/united-states/office-of-the-secretary/) | [RSS Feed](https://www.indexdata.org/united-states/office-of-the-secretary/feed/)
-
-- `[`2024-01991`]` **[Rules of Practice and Procedure Before the Benefits Review Board](https://www.indexdata.org/rules-of-practice-and-procedure-before-the-benefits-review-board/)** — `2024-02-08` | `5 Pages`
-- `[`2024-01693`]` **[Medications for the Treatment of Opioid Use Disorder](https://www.indexdata.org/medications-for-the-treatment-of-opioid-use-disorder/)** — `2024-02-02` | `36 Pages`
-- `[`2024-01552`]` **[Privacy Act of 1974; Implementation](https://www.indexdata.org/privacy-act-of-1974-implementation-20/)** — `2024-01-26` | `3 Pages`
-- `[`2024-00647`]` **[Civil Monetary Penalty Inflation Adjustment](https://www.indexdata.org/civil-monetary-penalty-inflation-adjustment-7/)** — `2024-01-12` | `3 Pages`
-- `[`2024-00588`]` **[Privacy Act Regulations; Exemption for Investigative Records](https://www.indexdata.org/privacy-act-regulations-exemption-for-investigative-records/)** — `2024-01-12` | `2 Pages`
-- `[`2024-00091`]` **[Safeguarding the Rights of Conscience as Protected by Federal Statutes](https://www.indexdata.org/safeguarding-the-rights-of-conscience-as-protected-by-federal-statutes/)** — `2024-01-11` | `32 Pages`
-- `[`2024-00318`]` **[Privacy Act Regulations; Exemption for the Law Enforcement Records Management System](https://www.indexdata.org/privacy-act-regulations-exemption-for-the-law-enforcement-records-management-system-2/)** — `2024-01-10` | `4 Pages`
-- `[`2023-28857`]` **[Health Data, Technology, and Interoperability: Certification Program Updates, Algorithm Transparency, and Information Sharing](https://www.indexdata.org/health-data-technology-and-interoperability-certification-program-updates-algorithm-transparency-and-information-sharing/)** — `2024-01-09` | `247 Pages`
-- `[`2024-00005`]` **[Natural Resource Damages for Hazardous Substances](https://www.indexdata.org/natural-resource-damages-for-hazardous-substances-3/)** — `2024-01-05` | `7 Pages`
-- `[`2023-28484`]` **[Civil Monetary Penalty Adjustments for Inflation](https://www.indexdata.org/civil-monetary-penalty-adjustments-for-inflation-5/)** — `2023-12-27` | `4 Pages`
-- `[`2023-28408`]` **[Debt Management; Administrative Updates](https://www.indexdata.org/debt-management-administrative-updates/)** — `2023-12-27` | `2 Pages`
-- `[`2023-27280`]` **[Cybersecurity Maturity Model Certification (CMMC) Program](https://www.indexdata.org/cybersecurity-maturity-model-certification-cmmc-program-2/)** — `2023-12-26` | `81 Pages`
-- `[`2023-27171`]` **[National Industrial Security Program Operating Manual (NISPOM); Amendment](https://www.indexdata.org/national-industrial-security-program-operating-manual-nispom-amendment/)** — `2023-12-13` | `8 Pages`
-- `[`2023-27040`]` **[Native American Graves Protection and Repatriation Act Systematic Processes for Disposition or Repatriation of Native American Human Remains, Funerary Objects, Sacred Objects, and Objects of Cultural Patrimony](https://www.indexdata.org/native-american-graves-protection-and-repatriation-act-systematic-processes-for-disposition-or-repatriation-of-native-american-human-remains-funerary-objects-sacred-objects-and-objects-of-cultural/)** — `2023-12-13` | `89 Pages`
-- `[`2023-26392`]` **[DoD Freedom of Information Act (FOIA) Program; Amendment](https://www.indexdata.org/dod-freedom-of-information-act-foia-program-amendment/)** — `2023-12-05` | `3 Pages`
-- `[`2023-25681`]` **[Privacy Act of 1974; Exemptions](https://www.indexdata.org/privacy-act-of-1974-exemptions/)** — `2023-11-22` | `4 Pages`
-- `[`2023-23299`]` **[Privacy Act of 1974; Implementation](https://www.indexdata.org/privacy-act-of-1974-implementation-21/)** — `2023-10-25` | `3 Pages`
-- `[`2023-23013`]` **[Medical Malpractice Claims by Members of the Uniformed Services](https://www.indexdata.org/medical-malpractice-claims-by-members-of-the-uniformed-services-2/)** — `2023-10-20` | `4 Pages`
-- `[`2023-22524`]` **[Delegations of Authority](https://www.indexdata.org/delegations-of-authority-4/)** — `2023-10-12` | `2 Pages`
 
 ### [Education Department](https://www.indexdata.org/united-states/education-department/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/education-department/](https://www.indexdata.org/united-states/education-department/) | [RSS Feed](https://www.indexdata.org/united-states/education-department/feed/)

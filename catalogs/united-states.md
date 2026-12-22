@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,644` across `268` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,645` across `268` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md) | [Part 12](united-states-part-12.md)  
-**Last Automated Sync:** `2026-12-21 23:01 UTC`
+**Last Automated Sync:** `2026-12-22 00:04 UTC`
 
 ---
 
@@ -79,8 +79,8 @@
 - **[Federal Deposit Insurance Corporation](https://www.indexdata.org/united-states/federal-deposit-insurance-corporation/)** (`45` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-deposit-insurance-corporation/) | [RSS Feed](https://www.indexdata.org/united-states/federal-deposit-insurance-corporation/feed/)
 - **[Forest Service](https://www.indexdata.org/united-states/forest-service/)** (`41` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/forest-service/) | [RSS Feed](https://www.indexdata.org/united-states/forest-service/feed/)
 - **[Rural Housing Service](https://www.indexdata.org/united-states/rural-housing-service/)** (`41` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/rural-housing-service/) | [RSS Feed](https://www.indexdata.org/united-states/rural-housing-service/feed/)
+- **[U.S. Geological Survey (USGS)](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/)** (`41` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/feed/)
 - **[Animal and Plant Health Inspection Service](https://www.indexdata.org/united-states/animal-and-plant-health-inspection-service/)** (`40` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/animal-and-plant-health-inspection-service/) | [RSS Feed](https://www.indexdata.org/united-states/animal-and-plant-health-inspection-service/feed/)
-- **[U.S. Geological Survey (USGS)](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/)** (`40` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/feed/)
 - **[Employment and Training Administration](https://www.indexdata.org/united-states/employment-and-training-administration/)** (`39` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/employment-and-training-administration/) | [RSS Feed](https://www.indexdata.org/united-states/employment-and-training-administration/feed/)
 - **[Patent and Trademark Office](https://www.indexdata.org/united-states/patent-and-trademark-office/)** (`39` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/patent-and-trademark-office/) | [RSS Feed](https://www.indexdata.org/united-states/patent-and-trademark-office/feed/)
 - **[Executive Office of the President (The White House)](https://www.indexdata.org/united-states/executive-office-of-the-president-the-white-house/)** (`38` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/executive-office-of-the-president-the-white-house/) | [RSS Feed](https://www.indexdata.org/united-states/executive-office-of-the-president-the-white-house/feed/)
@@ -284,7 +284,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,644)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,645)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -991,7 +991,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/national-a
 - `[`US-NASA-NTRS-20260009645`]` **[Broad Application Whipple Equation](https://www.indexdata.org/broad-application-whipple-equation/)** — `2026-11-03` | `15 Pages`
 - `[`US-NASA-NTRS-20260010020`]` **[Great Basin Water Resources: Creating a Remote Sensing User-Interface to Support Water Resource and Wetland Management for Inland Lakes](https://www.indexdata.org/great-basin-water-resources-creating-a-remote-sensing-user-interface-to-support-water-resource-and-wetland-management-for-inland-lakes/)** — `2026-11-02` | `8 Pages`
 - `[`US-NASA-NTRS-20260009662`]` **[Volume Filtered Subgrid Closures for Upscaled Modeling of Flow in A Porous Matrix](https://www.indexdata.org/volume-filtered-subgrid-closures-for-upscaled-modeling-of-flow-in-a-porous-matrix/)** — `2026-11-02` | `10 Pages`
-- `[`US-NASA-NTRS-20260009602`]` **[Process Specification for the Heat Treatment of Aluminum Alloys](https://www.indexdata.org/process-specification-for-the-heat-treatment-of-aluminum-alloys/)** — `2026-11-02` | `11 Pages`
 
 ### [State of Hawaii — Department of Land and Natural Resources](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/) | [RSS Feed](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/feed/)
@@ -1162,6 +1161,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-depart
 ### [U.S. Geological Survey (USGS)](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-geological-survey-usgs/](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/feed/)
 
+- `[`US-DOI-USGS-pp1894G`]` **[Trends in water availability for the United States, 1980–2022](https://www.indexdata.org/trends-in-water-availability-for-the-united-states-1980-2022/)** — `2026-12-21` | `196 Pages`
 - `[`US-DOI-USGS-sir20265078`]` **[Simulations of the hydrologic effects of bottled-water withdrawals in two areas of Michigan for 2000–22 and potential changes on effects in the future](https://www.indexdata.org/simulations-of-the-hydrologic-effects-of-bottled-water-withdrawals-in-two-areas-of-michigan-for-2000-22-and-potential-changes-on-effects-in-the-future/)** — `2026-12-18` | `92 Pages`
 - `[`US-DOI-USGS-fs20263033`]` **[Synthesizing Insect Pollinator Ecology Intersections with Oil and Gas Activities to Inform Resource](https://www.indexdata.org/synthesizing-insect-pollinator-ecology-intersections-with-oil-and-gas-activities-to-inform-resource/)** — `2026-12-18` | `6 Pages`
 - `[`US-DOI-USGS-dr1231`]` **[The OpenET version 2.0 software system: A description of evapotranspiration data design, processing, and modeling operations](https://www.indexdata.org/the-openet-version-2-0-software-system-a-description-of-evapotranspiration-data-design-processing-and-modeling-operations/)** — `2026-12-17` | `86 Pages`

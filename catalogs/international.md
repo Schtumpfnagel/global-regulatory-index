@@ -4,16 +4,16 @@
 **Canonical Jurisdiction Archive Hub:** [https://www.indexdata.org/international/](https://www.indexdata.org/international/)  
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/international/feed/](https://www.indexdata.org/international/feed/)  
 **Governing Open-Government Framework:** *WB OA Policy / CC BY 3.0 IGO & CC BY 4.0*  
-**Total Indexed Dossiers in International:** `1,825` across `30` issuing authorities  
+**Total Indexed Dossiers in International:** `1,826` across `30` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](international-part-2.md)  
-**Last Automated Sync:** `2026-12-21 23:01 UTC`
+**Last Automated Sync:** `2026-12-22 00:04 UTC`
 
 ---
 
 ## Issuing Authorities in International (30 Authorities)
 
 - **[European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)** (`372` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/) | [Wikidata `Q1377617`](https://www.wikidata.org/wiki/Q1377617)
-- **[World Bank](https://www.indexdata.org/international/world-bank/)** (`344` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/) | [Wikidata `Q7164`](https://www.wikidata.org/wiki/Q7164)
+- **[World Bank](https://www.indexdata.org/international/world-bank/)** (`345` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/) | [Wikidata `Q7164`](https://www.wikidata.org/wiki/Q7164)
 - **[Food and Agriculture Organization (FAO)](https://www.indexdata.org/international/food-and-agriculture-organization-fao/)** (`291` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao/feed/) | [Wikidata `Q82151`](https://www.wikidata.org/wiki/Q82151)
 - **[European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)** (`159` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/) | [Wikidata `Q899683`](https://www.wikidata.org/wiki/Q899683)
 - **[European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/)** (`139` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/feed/) | [Wikidata `Q806640`](https://www.wikidata.org/wiki/Q806640)
@@ -45,7 +45,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 1,825)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 1,826)
 
 ### [European Securities and Markets Authority (ESMA)](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-securities-and-markets-authority-esma/](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/international/european-securities-and-markets-authority-esma/feed/)
@@ -718,6 +718,7 @@ Canonical Authority Archive: [https://www.indexdata.org/international/world-bank
 - `[`WB-WDS-218597`]` **[Documentation Completed Work Disruption and PPPs (Presentation)](https://www.indexdata.org/documentation-completed-work-disruption-and-ppps-presentation/)** — `2026-12-21` | `5 Pages`
 - `[`WB-WDS-218595`]` **[Public-Private Partnerships Reference Guide - Version 4.0](https://www.indexdata.org/public-private-partnerships-reference-guide-version-4-0/)** — `2026-12-21` | `370 Pages`
 - `[`WB-WDS-218592`]` **[Priced Out : The Costly Climb to Digital Connectivity for the World’s Poorest](https://www.indexdata.org/priced-out-the-costly-climb-to-digital-connectivity-for-the-worlds-poorest/)** — `2026-12-21` | `12 Pages`
+- `[`WB-WDS-218569`]` **[How a 100-Year-Old Pension Reform Can Help Guide Solutions to Today’s Coverage Problem](https://www.indexdata.org/how-a-100-year-old-pension-reform-can-help-guide-solutions-to-todays-coverage-problem/)** — `2026-12-21` | `8 Pages`
 - `[`WB-WDS-40147688`]` **[Revised Labor Management Procedures Accelerating Transport and Trade Connectivity in Eastern South Asia – Bangladesh Phase 1 Project (P176549)](https://www.indexdata.org/revised-labor-management-procedures-accelerating-transport-and-trade-connectivity-in-eastern-south-asia-bangladesh-phase-1-project-p176549/)** — `2026-12-20` | `37 Pages`
 - `[`WB-WPS-11531`]` **[Adopting Fast and Slow : Cross-Country Evidence on Business Adoption of Artificial Intelligence](https://www.indexdata.org/adopting-fast-and-slow-cross-country-evidence-on-business-adoption-of-artificial-intelligence/)** — `2026-12-18` | `28 Pages`
 - `[`WB-WPS-11530`]` **[Quantifying the Economic Impacts of Heightened Global Uncertainty on Developing Economies : Firm-Level and Macro Evidence](https://www.indexdata.org/quantifying-the-economic-impacts-of-heightened-global-uncertainty-on-developing-economies-firm-level-and-macro-evidence/)** — `2026-12-18` | `44 Pages`
@@ -938,7 +939,6 @@ Canonical Authority Archive: [https://www.indexdata.org/international/world-bank
 - `[`WB-WDS-STEP110350`]` **[Comoros - EASTERN AND SOUTHERN AFRICA- P173114- Comoros Interisland Connectivity Project - Procurement Plan](https://www.indexdata.org/comoros-eastern-and-southern-africa-p173114-comoros-interisland-connectivity-project-procurement-plan-2/)** — `2025-03-11` | `6 Pages`
 - `[`WB-WDS-STEP110348`]` **[Tajikistan - EUROPE AND CENTRAL ASIA- P178831- Tajikistan Millati Solim Project - Procurement Plan](https://www.indexdata.org/tajikistan-europe-and-central-asia-p178831-tajikistan-millati-solim-project-procurement-plan-3/)** — `2025-03-11` | `7 Pages`
 - `[`WB-WDS-STEP110347`]` **[India - SOUTH ASIA- P166020- West Bengal Inland Water Transport, Logistics and Spatial Development Project - Procurement Plan](https://www.indexdata.org/india-south-asia-p166020-west-bengal-inland-water-transport-logistics-and-spatial-development-project-procurement-plan-2/)** — `2025-03-11` | `8 Pages`
-- `[`WB-WDS-STEP110346`]` **[Colombia - LATIN AMERICA AND CARIBBEAN- P144271- Forest Conservation and Sustainability in the Heart of the Colombian Amazon - Procurement Plan](https://www.indexdata.org/colombia-latin-america-and-caribbean-p144271-forest-conservation-and-sustainability-in-the-heart-of-the-colombian-amazon-procurement-plan-2/)** — `2025-03-11` | `22 Pages`
 
 ### [European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/international/european-centre-for-disease-prevention-and-control-ecdc/feed/)
