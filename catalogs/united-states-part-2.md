@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,708` across `268` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,709` across `268` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | **[Part 2 (Current)]** | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md) | [Part 12](united-states-part-12.md)  
-**Last Automated Sync:** `2026-12-23 10:02 UTC`
+**Last Automated Sync:** `2026-12-23 11:03 UTC`
 
 ---
 
@@ -17,7 +17,7 @@
 - **[Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)** (`1,892` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,201` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`925` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`611` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`612` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`541` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`320` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
@@ -284,7 +284,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 16,708)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 16,709)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -977,7 +977,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/environmen
 - `[`2026-17488`]` **[Approval and Promulgation of State Air Quality Plans for Designated Facilities and Pollutants; City of Philadelphia; Negative Declarations for Existing Commercial and Industrial Solid Waste Incinerators, Large Municipal Waste Incinerators, Small Municipal Waste Incinerators, and Other Solid Waste Incinerators](https://www.indexdata.org/approval-and-promulgation-of-state-air-quality-plans-for-designated-facilities-and-pollutants-city-of-philadelphia-negative-declarations-for-existing-commercial-and-industrial-solid-waste-incinerato/)** — `2026-08-27` | `3 Pages`
 - `[`2026-17486`]` **[Air Plan Approval; Michigan; 2015 Ozone Moderate Reasonably Available Control Technology](https://www.indexdata.org/air-plan-approval-michigan-2015-ozone-moderate-reasonably-available-control-technology/)** — `2026-08-27` | `7 Pages`
 - `[`2026-17454`]` **[Florida: Final Authorization of State Hazardous Waste Management Program Revisions](https://www.indexdata.org/florida-final-authorization-of-state-hazardous-waste-management-program-revisions/)** — `2026-08-27` | `2 Pages`
-- `[`2026-17400`]` **[Significant New Use Rules on Certain Chemical Substances (24-5.5e)](https://www.indexdata.org/significant-new-use-rules-on-certain-chemical-substances-24-5-5e/)** — `2026-08-26` | `16 Pages`
 
 ### [Coast Guard](https://www.indexdata.org/united-states/coast-guard/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guard/](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
@@ -1587,6 +1586,20 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-geolog
 - `[`US-DOI-USGS-dr1233`]` **[Terrain-based map of mélange and intact rock at the junction of Coastal and Central Belt rocks of the Franciscan Complex between Gualala and Ukiah, northern California Coast Ranges](https://www.indexdata.org/terrain-based-map-of-melange-and-intact-rock-at-the-junction-of-coastal-and-central-belt-rocks-of-the-franciscan-complex-between-gualala-and-ukiah-northern-california-coast-ranges/)** — `2026-10-14` | `28 Pages`
 - `[`US-DOI-USGS-dr1234`]` **[Range-wide population trend analysis for greater sage-grouse ( Centrocercus urophasianus )—Updated 1960–2025](https://www.indexdata.org/range-wide-population-trend-analysis-for-greater-sage-grouse-centrocercus-urophasianus-updated-1960-2025/)** — `2026-10-09` | `56 Pages`
 
+### [Federal Highway Administration (FHWA)](https://www.indexdata.org/united-states/federal-highway-administration-fhwa/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-highway-administration-fhwa/](https://www.indexdata.org/united-states/federal-highway-administration-fhwa/) | [RSS Feed](https://www.indexdata.org/united-states/federal-highway-administration-fhwa/feed/)
+
+- `[`US-DOT-ROSAP-94251`]` **[Improving Internal Communications With SHA Employees](https://www.indexdata.org/improving-internal-communications-with-sha-employees/)** — `2026-11-03` | `133 Pages`
+- `[`US-DOT-ROSAP-94222`]` **[Effect of Carbon-Negative Carbon Black on Concrete Properties &#91;Research Project Brief&#93;](https://www.indexdata.org/effect-of-carbon-negative-carbon-black-on-concrete-properties-research-project-brief/)** — `2026-11-03` | `2 Pages`
+- `[`US-DOT-ROSAP-94221`]` **[Effect of Carbon-Negative Carbon Black on Concrete Properties](https://www.indexdata.org/effect-of-carbon-negative-carbon-black-on-concrete-properties/)** — `2026-11-03` | `33 Pages`
+- `[`US-DOT-ROSAP-94173`]` **[Central Building Information Modeling (BIM) Transportation Library - Proof of Concept and Deployment Plan](https://www.indexdata.org/central-building-information-modeling-bim-transportation-library-proof-of-concept-and-deployment-plan/)** — `2026-10-29` | `60 Pages`
+- `[`US-DOT-ROSAP-86424`]` **[Towards a Centralized BIM Transportation Library](https://www.indexdata.org/towards-a-centralized-bim-transportation-library/)** — `2026-10-29` | `113 Pages`
+- `[`US-DOT-ROSAP-60818`]` **[Roadway Lighting's Effect on Pedestrian Safety at Intersection and Midblock Crosswalks](https://www.indexdata.org/roadway-lightings-effect-on-pedestrian-safety-at-intersection-and-midblock-crosswalks/)** — `2026-10-28` | `61 Pages`
+- `[`US-DOT-ROSAP-94164`]` **[Work Zone Safety: Everybody's Responsibility: 2018 National Work Zone Awareness Week](https://www.indexdata.org/work-zone-safety-everybodys-responsibility-2018-national-work-zone-awareness-week/)** — `2026-10-26` | `2 Pages`
+- `[`US-DOT-ROSAP-94163`]` **[Work Zone Management Program: Join the Work Zone Data Initiative](https://www.indexdata.org/work-zone-management-program-join-the-work-zone-data-initiative/)** — `2026-10-26` | `2 Pages`
+- `[`US-DOT-ROSAP-94162`]` **[Bridge Formula Weights &#91;Brochure&#93;](https://www.indexdata.org/bridge-formula-weights-brochure/)** — `2026-10-26` | `6 Pages`
+- `[`US-DOT-ROSAP-94161`]` **[Parking Stress in DC: A Research Study of DC's Residential Parking Permit Program](https://www.indexdata.org/parking-stress-in-dc-a-research-study-of-dcs-residential-parking-permit-program/)** — `2026-10-26` | `32 Pages`
+
 ### [Federal Railroad Administration](https://www.indexdata.org/united-states/federal-railroad-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-railroad-administration/](https://www.indexdata.org/united-states/federal-railroad-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-railroad-administration/feed/)
 
@@ -1656,19 +1669,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/securities
 - `[`2026-18424`]` **[Political Contributions by Certain Investment Advisers](https://www.indexdata.org/political-contributions-by-certain-investment-advisers/)** — `2026-09-10` | `29 Pages`
 - `[`2026-18190`]` **[Transfer Agent Rules](https://www.indexdata.org/transfer-agent-rules/)** — `2026-09-04` | `116 Pages`
 - `[`2026-17939`]` **[Exemption of Debt Obligations Issued by the European Union Under the Securities Exchange Act of 1934 for Purposes of Trading Futures Contracts on Those Securities](https://www.indexdata.org/exemption-of-debt-obligations-issued-by-the-european-union-under-the-securities-exchange-act-of-1934-for-purposes-of-trading-futures-contracts-on-those-securities/)** — `2026-09-02` | `22 Pages`
-
-### [Federal Highway Administration (FHWA)](https://www.indexdata.org/united-states/federal-highway-administration-fhwa/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-highway-administration-fhwa/](https://www.indexdata.org/united-states/federal-highway-administration-fhwa/) | [RSS Feed](https://www.indexdata.org/united-states/federal-highway-administration-fhwa/feed/)
-
-- `[`US-DOT-ROSAP-94222`]` **[Effect of Carbon-Negative Carbon Black on Concrete Properties &#91;Research Project Brief&#93;](https://www.indexdata.org/effect-of-carbon-negative-carbon-black-on-concrete-properties-research-project-brief/)** — `2026-11-03` | `2 Pages`
-- `[`US-DOT-ROSAP-94221`]` **[Effect of Carbon-Negative Carbon Black on Concrete Properties](https://www.indexdata.org/effect-of-carbon-negative-carbon-black-on-concrete-properties/)** — `2026-11-03` | `33 Pages`
-- `[`US-DOT-ROSAP-94173`]` **[Central Building Information Modeling (BIM) Transportation Library - Proof of Concept and Deployment Plan](https://www.indexdata.org/central-building-information-modeling-bim-transportation-library-proof-of-concept-and-deployment-plan/)** — `2026-10-29` | `60 Pages`
-- `[`US-DOT-ROSAP-86424`]` **[Towards a Centralized BIM Transportation Library](https://www.indexdata.org/towards-a-centralized-bim-transportation-library/)** — `2026-10-29` | `113 Pages`
-- `[`US-DOT-ROSAP-60818`]` **[Roadway Lighting's Effect on Pedestrian Safety at Intersection and Midblock Crosswalks](https://www.indexdata.org/roadway-lightings-effect-on-pedestrian-safety-at-intersection-and-midblock-crosswalks/)** — `2026-10-28` | `61 Pages`
-- `[`US-DOT-ROSAP-94164`]` **[Work Zone Safety: Everybody's Responsibility: 2018 National Work Zone Awareness Week](https://www.indexdata.org/work-zone-safety-everybodys-responsibility-2018-national-work-zone-awareness-week/)** — `2026-10-26` | `2 Pages`
-- `[`US-DOT-ROSAP-94163`]` **[Work Zone Management Program: Join the Work Zone Data Initiative](https://www.indexdata.org/work-zone-management-program-join-the-work-zone-data-initiative/)** — `2026-10-26` | `2 Pages`
-- `[`US-DOT-ROSAP-94162`]` **[Bridge Formula Weights &#91;Brochure&#93;](https://www.indexdata.org/bridge-formula-weights-brochure/)** — `2026-10-26` | `6 Pages`
-- `[`US-DOT-ROSAP-94161`]` **[Parking Stress in DC: A Research Study of DC's Residential Parking Permit Program](https://www.indexdata.org/parking-stress-in-dc-a-research-study-of-dcs-residential-parking-permit-program/)** — `2026-10-26` | `32 Pages`
 
 ### [National Highway Traffic Safety Administration](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-highway-traffic-safety-administration/](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration/feed/)

@@ -5,13 +5,13 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/canada/feed/](https://www.indexdata.org/canada/feed/)  
 **Wikidata Sovereign Entity:** [`Q16`](https://www.wikidata.org/wiki/Q16)  
 **Governing Open-Government Framework:** *Reproduction of Federal Law Order (SI/97-5)*  
-**Total Indexed Dossiers in Canada:** `5,444` across `37` issuing authorities  
+**Total Indexed Dossiers in Canada:** `5,448` across `38` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](canada-part-2.md) | [Part 3](canada-part-3.md) | [Part 4](canada-part-4.md)  
-**Last Automated Sync:** `2026-12-23 10:02 UTC`
+**Last Automated Sync:** `2026-12-23 11:03 UTC`
 
 ---
 
-## Issuing Authorities in Canada (37 Authorities)
+## Issuing Authorities in Canada (38 Authorities)
 
 - **[Department of Justice Canada](https://www.indexdata.org/canada/department-of-justice-canada/)** (`3,424` dossiers) — [Authority Archive](https://www.indexdata.org/canada/department-of-justice-canada/) | [RSS Feed](https://www.indexdata.org/canada/department-of-justice-canada/feed/)
 - **[Transport Canada](https://www.indexdata.org/canada/transport-canada/)** (`639` dossiers) — [Authority Archive](https://www.indexdata.org/canada/transport-canada/) | [RSS Feed](https://www.indexdata.org/canada/transport-canada/feed/)
@@ -36,6 +36,7 @@
 - **[Government of Alberta](https://www.indexdata.org/canada/government-of-alberta/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-alberta/) | [RSS Feed](https://www.indexdata.org/canada/government-of-alberta/feed/)
 - **[Governor in Council](https://www.indexdata.org/canada/governor-in-council/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/canada/governor-in-council/) | [RSS Feed](https://www.indexdata.org/canada/governor-in-council/feed/)
 - **[Telefilm Canada](https://www.indexdata.org/canada/telefilm-canada/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/canada/telefilm-canada/) | [RSS Feed](https://www.indexdata.org/canada/telefilm-canada/feed/)
+- **[Government of New Brunswick](https://www.indexdata.org/canada/government-of-new-brunswick/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-new-brunswick/) | [RSS Feed](https://www.indexdata.org/canada/government-of-new-brunswick/feed/)
 - **[Government of Ontario](https://www.indexdata.org/canada/government-of-ontario/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-ontario/) | [RSS Feed](https://www.indexdata.org/canada/government-of-ontario/feed/)
 - **[Government of British Columbia](https://www.indexdata.org/canada/government-of-british-columbia/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-british-columbia/) | [RSS Feed](https://www.indexdata.org/canada/government-of-british-columbia/feed/)
 - **[Office of the Superintendent of Financial Institutions Canada](https://www.indexdata.org/canada/office-of-the-superintendent-of-financial-institutions-canada/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/canada/office-of-the-superintendent-of-financial-institutions-canada/) | [RSS Feed](https://www.indexdata.org/canada/office-of-the-superintendent-of-financial-institutions-canada/feed/)
@@ -53,7 +54,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 5,444)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 5,448)
 
 ### [Department of Justice Canada](https://www.indexdata.org/canada/department-of-justice-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-justice-canada/](https://www.indexdata.org/canada/department-of-justice-canada/) | [RSS Feed](https://www.indexdata.org/canada/department-of-justice-canada/feed/)
@@ -922,9 +923,6 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-jus
 - `[`SOR-79-817`]` **[By-laws Nos. 6 and 8 of VIA Rail Canada Inc.](https://www.indexdata.org/by-laws-nos-6-and-8-of-via-rail-canada-inc/)** — `2026-09-30` | `7 Pages`
 - `[`SOR-79-727`]` **[Quebec Hog Marketing Order](https://www.indexdata.org/quebec-hog-marketing-order/)** — `2026-09-30` | `6 Pages`
 - `[`SOR-79-678`]` **[Ontario Tender Fruit Order](https://www.indexdata.org/ontario-tender-fruit-order/)** — `2026-09-30` | `6 Pages`
-- `[`SOR-79-613`]` **[Canada Gazette (1978) Special Issue Regulations](https://www.indexdata.org/canada-gazette-1978-special-issue-regulations/)** — `2026-09-30` | `8 Pages`
-- `[`SOR-79-555`]` **[CRTC Tariff Regulations](https://www.indexdata.org/crtc-tariff-regulations/)** — `2026-09-30` | `11 Pages`
-- `[`SOR-79-542`]` **[Barley Stabilization Regulations, 1977-78](https://www.indexdata.org/barley-stabilization-regulations-1977-78/)** — `2026-09-30` | `3 Pages`
 
 ### [Transport Canada](https://www.indexdata.org/canada/transport-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/transport-canada/](https://www.indexdata.org/canada/transport-canada/) | [RSS Feed](https://www.indexdata.org/canada/transport-canada/feed/)
@@ -1441,31 +1439,6 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/health-canada/](h
 - `[`SOR-80-810`]` **[Hazardous Products (Mattresses) Regulations](https://www.indexdata.org/hazardous-products-mattresses-regulations/)** — `2026-09-30` | `3 Pages`
 - `[`SOR-79-732`]` **[Hazardous Products (Cellulose Insulation) Regulations](https://www.indexdata.org/hazardous-products-cellulose-insulation-regulations/)** — `2026-09-30` | `3 Pages`
 
-### [Innovation, Science and Economic Development Canada](https://www.indexdata.org/canada/innovation-science-and-economic-development-canada/)
-Canonical Authority Archive: [https://www.indexdata.org/canada/innovation-science-and-economic-development-canada/](https://www.indexdata.org/canada/innovation-science-and-economic-development-canada/) | [RSS Feed](https://www.indexdata.org/canada/innovation-science-and-economic-development-canada/feed/)
-
-- `[`W-6`]` **[Weights and Measures Act](https://www.indexdata.org/weights-and-measures-act/)** — `2026-09-30` | `51 Pages`
-- `[`T-3.4`]` **[Telecommunications Act](https://www.indexdata.org/telecommunications-act/)** — `2026-09-30` | `102 Pages`
-- `[`T-13`]` **[Trademarks Act](https://www.indexdata.org/trademarks-act/)** — `2026-09-30` | `115 Pages`
-- `[`SOR-99-460`]` **[Industrial Design Regulations](https://www.indexdata.org/industrial-design-regulations/)** — `2026-09-30` | `3 Pages`
-- `[`SOR-99-348`]` **[Regulations Prescribing Networks (Copyright Act)](https://www.indexdata.org/regulations-prescribing-networks-copyright-act/)** — `2026-09-30` | `5 Pages`
-- `[`SOR-97-457`]` **[Copyright Regulations](https://www.indexdata.org/copyright-regulations/)** — `2026-09-30` | `10 Pages`
-- `[`SOR-97-164`]` **[Regulations Establishing the Period Within Which Owners of Copyright not Represented by Collective Societies Can Claim Retransmission Royalties](https://www.indexdata.org/regulations-establishing-the-period-within-which-owners-of-copyright-not-represented-by-collective-societies-can-claim-retransmission-royalties/)** — `2026-09-30` | `5 Pages`
-- `[`SOR-96-484`]` **[Radiocommunication Regulations](https://www.indexdata.org/radiocommunication-regulations/)** — `2026-09-30` | `58 Pages`
-- `[`SOR-96-423`]` **[Patent Rules](https://www.indexdata.org/patent-rules/)** — `2026-09-30` | `3 Pages`
-- `[`SOR-96-195`]` **[Trade-marks Regulations](https://www.indexdata.org/trade-marks-regulations/)** — `2026-09-30` | `3 Pages`
-- `[`SOR-95-157`]` **[Telecommunications Fees Regulations, 1995](https://www.indexdata.org/telecommunications-fees-regulations-1995/)** — `2026-09-30` | `3 Pages`
-- `[`SOR-94-688`]` **[Patented Medicines Regulations](https://www.indexdata.org/patented-medicines-regulations/)** — `2026-09-30` | `13 Pages`
-- `[`SOR-94-667`]` **[Canadian Telecommunications Common Carrier Ownership and Control Regulations](https://www.indexdata.org/canadian-telecommunications-common-carrier-ownership-and-control-regulations/)** — `2026-09-30` | `47 Pages`
-- `[`SOR-94-290`]` **[Competition Tribunal Rules](https://www.indexdata.org/competition-tribunal-rules/)** — `2026-09-30` | `3 Pages`
-- `[`SOR-93-365`]` **[Telecommunications Apparatus Assessment and Testing Fees Order](https://www.indexdata.org/telecommunications-apparatus-assessment-and-testing-fees-order/)** — `2026-09-30` | `3 Pages`
-- `[`SOR-93-133`]` **[Patented Medicines (Notice of Compliance) Regulations](https://www.indexdata.org/patented-medicines-notice-of-compliance-regulations/)** — `2026-09-30` | `27 Pages`
-- `[`SOR-88-577`]` **[Terra Nova Telecommunications Inc. Shares Sale Order](https://www.indexdata.org/terra-nova-telecommunications-inc-shares-sale-order/)** — `2026-09-30` | `5 Pages`
-- `[`SOR-85-611`]` **[Investment Canada Regulations](https://www.indexdata.org/investment-canada-regulations/)** — `2026-09-30` | `28 Pages`
-- `[`SOR-81-907`]` **[International Telecommunications Satellite Organization (INTELSAT) Privileges and Immunities Order](https://www.indexdata.org/international-telecommunications-satellite-organization-intelsat-privileges-and-immunities-order/)** — `2026-09-30` | `5 Pages`
-- `[`SOR-81-319`]` **[Telecommunications and Electronic Maintenance Services Fees Order](https://www.indexdata.org/telecommunications-and-electronic-maintenance-services-fees-order/)** — `2026-09-30` | `6 Pages`
-- `[`SOR-79-554`]` **[CRTC Telecommunications Rules of Procedure](https://www.indexdata.org/crtc-telecommunications-rules-of-procedure/)** — `2026-09-30` | `3 Pages`
-
 ### [Crown-Indigenous Relations and Northern Affairs Canada](https://www.indexdata.org/canada/crown-indigenous-relations-and-northern-affairs-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/crown-indigenous-relations-and-northern-affairs-canada/](https://www.indexdata.org/canada/crown-indigenous-relations-and-northern-affairs-canada/) | [RSS Feed](https://www.indexdata.org/canada/crown-indigenous-relations-and-northern-affairs-canada/feed/)
 
@@ -1489,6 +1462,30 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/crown-indigenous-
 - `[`SOR-88-315`]` **[Cree-Naskapi Band Elections Regulations](https://www.indexdata.org/cree-naskapi-band-elections-regulations/)** — `2026-09-30` | `29 Pages`
 - `[`SOR-86-490`]` **[Cree-Naskapi Long-Term Borrowing Regulations, 1986](https://www.indexdata.org/cree-naskapi-long-term-borrowing-regulations-1986/)** — `2026-09-30` | `6 Pages`
 - `[`SOR-86-1070`]` **[Cree-Naskapi Land Registry Regulations](https://www.indexdata.org/cree-naskapi-land-registry-regulations/)** — `2026-09-30` | `27 Pages`
+
+### [Innovation, Science and Economic Development Canada](https://www.indexdata.org/canada/innovation-science-and-economic-development-canada/)
+Canonical Authority Archive: [https://www.indexdata.org/canada/innovation-science-and-economic-development-canada/](https://www.indexdata.org/canada/innovation-science-and-economic-development-canada/) | [RSS Feed](https://www.indexdata.org/canada/innovation-science-and-economic-development-canada/feed/)
+
+- `[`W-6`]` **[Weights and Measures Act](https://www.indexdata.org/weights-and-measures-act/)** — `2026-09-30` | `51 Pages`
+- `[`T-3.4`]` **[Telecommunications Act](https://www.indexdata.org/telecommunications-act/)** — `2026-09-30` | `102 Pages`
+- `[`T-13`]` **[Trademarks Act](https://www.indexdata.org/trademarks-act/)** — `2026-09-30` | `115 Pages`
+- `[`SOR-99-460`]` **[Industrial Design Regulations](https://www.indexdata.org/industrial-design-regulations/)** — `2026-09-30` | `3 Pages`
+- `[`SOR-99-348`]` **[Regulations Prescribing Networks (Copyright Act)](https://www.indexdata.org/regulations-prescribing-networks-copyright-act/)** — `2026-09-30` | `5 Pages`
+- `[`SOR-97-457`]` **[Copyright Regulations](https://www.indexdata.org/copyright-regulations/)** — `2026-09-30` | `10 Pages`
+- `[`SOR-97-164`]` **[Regulations Establishing the Period Within Which Owners of Copyright not Represented by Collective Societies Can Claim Retransmission Royalties](https://www.indexdata.org/regulations-establishing-the-period-within-which-owners-of-copyright-not-represented-by-collective-societies-can-claim-retransmission-royalties/)** — `2026-09-30` | `5 Pages`
+- `[`SOR-96-484`]` **[Radiocommunication Regulations](https://www.indexdata.org/radiocommunication-regulations/)** — `2026-09-30` | `58 Pages`
+- `[`SOR-96-423`]` **[Patent Rules](https://www.indexdata.org/patent-rules/)** — `2026-09-30` | `3 Pages`
+- `[`SOR-96-195`]` **[Trade-marks Regulations](https://www.indexdata.org/trade-marks-regulations/)** — `2026-09-30` | `3 Pages`
+- `[`SOR-95-157`]` **[Telecommunications Fees Regulations, 1995](https://www.indexdata.org/telecommunications-fees-regulations-1995/)** — `2026-09-30` | `3 Pages`
+- `[`SOR-94-688`]` **[Patented Medicines Regulations](https://www.indexdata.org/patented-medicines-regulations/)** — `2026-09-30` | `13 Pages`
+- `[`SOR-94-667`]` **[Canadian Telecommunications Common Carrier Ownership and Control Regulations](https://www.indexdata.org/canadian-telecommunications-common-carrier-ownership-and-control-regulations/)** — `2026-09-30` | `47 Pages`
+- `[`SOR-94-290`]` **[Competition Tribunal Rules](https://www.indexdata.org/competition-tribunal-rules/)** — `2026-09-30` | `3 Pages`
+- `[`SOR-93-365`]` **[Telecommunications Apparatus Assessment and Testing Fees Order](https://www.indexdata.org/telecommunications-apparatus-assessment-and-testing-fees-order/)** — `2026-09-30` | `3 Pages`
+- `[`SOR-93-133`]` **[Patented Medicines (Notice of Compliance) Regulations](https://www.indexdata.org/patented-medicines-notice-of-compliance-regulations/)** — `2026-09-30` | `27 Pages`
+- `[`SOR-88-577`]` **[Terra Nova Telecommunications Inc. Shares Sale Order](https://www.indexdata.org/terra-nova-telecommunications-inc-shares-sale-order/)** — `2026-09-30` | `5 Pages`
+- `[`SOR-85-611`]` **[Investment Canada Regulations](https://www.indexdata.org/investment-canada-regulations/)** — `2026-09-30` | `28 Pages`
+- `[`SOR-81-907`]` **[International Telecommunications Satellite Organization (INTELSAT) Privileges and Immunities Order](https://www.indexdata.org/international-telecommunications-satellite-organization-intelsat-privileges-and-immunities-order/)** — `2026-09-30` | `5 Pages`
+- `[`SOR-81-319`]` **[Telecommunications and Electronic Maintenance Services Fees Order](https://www.indexdata.org/telecommunications-and-electronic-maintenance-services-fees-order/)** — `2026-09-30` | `6 Pages`
 
 ### [Employment and Social Development Canada](https://www.indexdata.org/canada/employment-and-social-development-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/employment-and-social-development-canada/](https://www.indexdata.org/canada/employment-and-social-development-canada/) | [RSS Feed](https://www.indexdata.org/canada/employment-and-social-development-canada/feed/)
@@ -1616,6 +1613,14 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/government-of-alb
 - `[`CA-OPEN-ee40ba5f-5bbb-431e-86b9`]` **[Natural Regions and Subregions of Alberta — Natural Regions and Subregions of Alberta (PDF) (From Alberta Geodiscover Portal metadata)](https://www.indexdata.org/natural-regions-and-subregions-of-alberta-natural-regions-and-subregions-of-alberta-pdf-from-alberta-geodiscover-portal-metadata/)** — `2026-12-01` | `264 Pages`
 - `[`CA-OPEN-87d33fe5-f892-4775-8fda`]` **[Project Returns for Riparian Area Assessment of the Lower McLeod River Watershed — Riparian Area Assessment Final Report for the Lower McLeod (From Alberta Geodiscover Portal metadata)](https://www.indexdata.org/project-returns-for-riparian-area-assessment-of-the-lower-mcleod-river-watershed-riparian-area-assessment-final-report-for-the-lower-mcleod-from-alberta-geodiscover-portal-metadata/)** — `2026-12-01` | `66 Pages`
 - `[`CA-OPEN-cb4911f1-89d8-47f0-92e1`]` **[National Road Network (NRN) - AB, Alberta — PDF (From Alberta Geodiscover Portal metadata)](https://www.indexdata.org/national-road-network-nrn-ab-alberta-pdf-from-alberta-geodiscover-portal-metadata/)** — `2026-11-01` | `34 Pages`
+
+### [Government of New Brunswick](https://www.indexdata.org/canada/government-of-new-brunswick/)
+Canonical Authority Archive: [https://www.indexdata.org/canada/government-of-new-brunswick/](https://www.indexdata.org/canada/government-of-new-brunswick/) | [RSS Feed](https://www.indexdata.org/canada/government-of-new-brunswick/feed/)
+
+- `[`CA-OPEN-fe1761bf-5e9f-c098-098e`]` **[2022 - Supplier and Grant Payments by Department — Supplier Listings-Guide to Disclosure_Listes de fournisseurs-Guide de divulgation.pdf](https://www.indexdata.org/2022-supplier-and-grant-payments-by-department-supplier-listings-guide-to-disclosure_listes-de-fournisseurs-guide-de-divulgation-pdf/)** — `2026-12-01` | `2 Pages`
+- `[`CA-OPEN-fa349b87-f7af-1b65-2aa3`]` **[2025 - Payments to Medical Practitioners](https://www.indexdata.org/2025-payments-to-medical-practitioners/)** — `2026-12-01` | `2 Pages`
+- `[`CA-OPEN-eaaef3a6-1100-fa3b-5c05`]` **[2021 - Combined Supplier and Grant Payments — 2021-Supplier Lists - Guide to Disclosure_Listes de fournisseurs - Guide de divulgation.pdf](https://www.indexdata.org/2021-combined-supplier-and-grant-payments-2021-supplier-lists-guide-to-disclosure_listes-de-fournisseurs-guide-de-divulgation-pdf/)** — `2026-12-01` | `2 Pages`
+- `[`CA-OPEN-e1c463f1-636d-6144-a4bc`]` **[2020 - Employee Salaries](https://www.indexdata.org/2020-employee-salaries/)** — `2026-12-01` | `2 Pages`
 
 ### [Government of British Columbia](https://www.indexdata.org/canada/government-of-british-columbia/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/government-of-british-columbia/](https://www.indexdata.org/canada/government-of-british-columbia/) | [RSS Feed](https://www.indexdata.org/canada/government-of-british-columbia/feed/)

@@ -5,14 +5,14 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/france/feed/](https://www.indexdata.org/france/feed/)  
 **Wikidata Sovereign Entity:** [`Q142`](https://www.wikidata.org/wiki/Q142)  
 **Governing Open-Government Framework:** *CRPA Art. L321-1 to L323-7 / Loi n° 2016-1321*  
-**Total Indexed Dossiers in France:** `1,145` across `22` issuing authorities  
-**Last Automated Sync:** `2026-12-23 10:02 UTC`
+**Total Indexed Dossiers in France:** `1,147` across `22` issuing authorities  
+**Last Automated Sync:** `2026-12-23 11:03 UTC`
 
 ---
 
 ## Issuing Authorities in France (22 Authorities)
 
-- **[Financial Markets Authority (Autorité des marchés financiers - AMF)](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/)** (`756` dossiers) — [Authority Archive](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/) | [RSS Feed](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/feed/)
+- **[Financial Markets Authority (Autorité des marchés financiers - AMF)](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/)** (`758` dossiers) — [Authority Archive](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/) | [RSS Feed](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/feed/)
 - **[French Agricultural Research Centre for International Development (CIRAD)](https://www.indexdata.org/france/french-agricultural-research-centre-for-international-development-cirad/)** (`96` dossiers) — [Authority Archive](https://www.indexdata.org/france/french-agricultural-research-centre-for-international-development-cirad/) | [RSS Feed](https://www.indexdata.org/france/french-agricultural-research-centre-for-international-development-cirad/feed/)
 - **[Ministry of Higher Education and Research — Recherche Data Gouv](https://www.indexdata.org/france/ministry-of-higher-education-and-research-recherche-data-gouv/)** (`45` dossiers) — [Authority Archive](https://www.indexdata.org/france/ministry-of-higher-education-and-research-recherche-data-gouv/) | [RSS Feed](https://www.indexdata.org/france/ministry-of-higher-education-and-research-recherche-data-gouv/feed/)
 - **[Banque de France](https://www.indexdata.org/france/banque-de-france/)** (`35` dossiers) — [Authority Archive](https://www.indexdata.org/france/banque-de-france/) | [RSS Feed](https://www.indexdata.org/france/banque-de-france/feed/)
@@ -37,12 +37,14 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,145 of 1,145)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,147 of 1,147)
 
 ### [Financial Markets Authority (Autorité des marchés financiers - AMF)](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/)
 Canonical Authority Archive: [https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/) | [RSS Feed](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/feed/)
 
+- `[`FR-INFOFI-119419_20261223`]` **[Availability of the preparatory information for the Combined Shareholders' Meeting of January 28th, 2027 — Terms of availability of the preparatory documents for the GM](https://www.indexdata.org/availability-of-the-preparatory-information-for-the-combined-shareholders-meeting-of-january-28th-2027-terms-of-availability-of-the-preparatory-documents-for-the-gm/)** — `2026-12-23` | `2 Pages`
 - `[`FR-INFOFI-084080_20261223`]` **[EURAZEO EXPECTS FOR 2026 A VALUE ADJUSTMENT TO ITS BALANCE SHEET PORTFOLIO AND FUNDRAISING ABOVE EXPECTATIONS — Inside Information](https://www.indexdata.org/eurazeo-expects-for-2026-a-value-adjustment-to-its-balance-sheet-portfolio-and-fundraising-above-expectations-inside-information/)** — `2026-12-23` | `2 Pages`
+- `[`FR-INFOFI-082786_20261223`]` **[FINALISATION ANNOUNCEMENT AND EXTENSION OF THE ODD-LOT OFFER — Inside Information](https://www.indexdata.org/finalisation-announcement-and-extension-of-the-odd-lot-offer-inside-information/)** — `2026-12-23` | `5 Pages`
 - `[`FR-INFOFI-170683_20261222`]` **[Inside Information / Other news releases](https://www.indexdata.org/inside-information-other-news-releases-116/)** — `2026-12-22` | `2 Pages`
 - `[`FR-INFOFI-170681_20261222`]` **[Inside Information / Other news releases](https://www.indexdata.org/inside-information-other-news-releases-115/)** — `2026-12-22` | `3 Pages`
 - `[`FR-INFOFI-170677_20261222`]` **[Acquisition or disposal of the issuer's own shares / Transaction in own shares (aggregate version)](https://www.indexdata.org/acquisition-or-disposal-of-the-issuers-own-shares-transaction-in-own-shares-aggregate-version-8/)** — `2026-12-22` | `2 Pages`

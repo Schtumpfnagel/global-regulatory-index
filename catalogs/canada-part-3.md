@@ -5,13 +5,13 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/canada/feed/](https://www.indexdata.org/canada/feed/)  
 **Wikidata Sovereign Entity:** [`Q16`](https://www.wikidata.org/wiki/Q16)  
 **Governing Open-Government Framework:** *Reproduction of Federal Law Order (SI/97-5)*  
-**Total Indexed Dossiers in Canada:** `5,444` across `37` issuing authorities  
+**Total Indexed Dossiers in Canada:** `5,448` across `38` issuing authorities  
 **Catalog Volumes:** [Part 1](canada.md) | [Part 2](canada-part-2.md) | **[Part 3 (Current)]** | [Part 4](canada-part-4.md)  
-**Last Automated Sync:** `2026-12-23 10:02 UTC`
+**Last Automated Sync:** `2026-12-23 11:03 UTC`
 
 ---
 
-## Issuing Authorities in Canada (37 Authorities)
+## Issuing Authorities in Canada (38 Authorities)
 
 - **[Department of Justice Canada](https://www.indexdata.org/canada/department-of-justice-canada/)** (`3,424` dossiers) — [Authority Archive](https://www.indexdata.org/canada/department-of-justice-canada/) | [RSS Feed](https://www.indexdata.org/canada/department-of-justice-canada/feed/)
 - **[Transport Canada](https://www.indexdata.org/canada/transport-canada/)** (`639` dossiers) — [Authority Archive](https://www.indexdata.org/canada/transport-canada/) | [RSS Feed](https://www.indexdata.org/canada/transport-canada/feed/)
@@ -36,6 +36,7 @@
 - **[Government of Alberta](https://www.indexdata.org/canada/government-of-alberta/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-alberta/) | [RSS Feed](https://www.indexdata.org/canada/government-of-alberta/feed/)
 - **[Governor in Council](https://www.indexdata.org/canada/governor-in-council/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/canada/governor-in-council/) | [RSS Feed](https://www.indexdata.org/canada/governor-in-council/feed/)
 - **[Telefilm Canada](https://www.indexdata.org/canada/telefilm-canada/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/canada/telefilm-canada/) | [RSS Feed](https://www.indexdata.org/canada/telefilm-canada/feed/)
+- **[Government of New Brunswick](https://www.indexdata.org/canada/government-of-new-brunswick/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-new-brunswick/) | [RSS Feed](https://www.indexdata.org/canada/government-of-new-brunswick/feed/)
 - **[Government of Ontario](https://www.indexdata.org/canada/government-of-ontario/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-ontario/) | [RSS Feed](https://www.indexdata.org/canada/government-of-ontario/feed/)
 - **[Government of British Columbia](https://www.indexdata.org/canada/government-of-british-columbia/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-british-columbia/) | [RSS Feed](https://www.indexdata.org/canada/government-of-british-columbia/feed/)
 - **[Office of the Superintendent of Financial Institutions Canada](https://www.indexdata.org/canada/office-of-the-superintendent-of-financial-institutions-canada/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/canada/office-of-the-superintendent-of-financial-institutions-canada/) | [RSS Feed](https://www.indexdata.org/canada/office-of-the-superintendent-of-financial-institutions-canada/feed/)
@@ -53,11 +54,13 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 5,444)
+## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 5,448)
 
 ### [Department of Justice Canada](https://www.indexdata.org/canada/department-of-justice-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-justice-canada/](https://www.indexdata.org/canada/department-of-justice-canada/) | [RSS Feed](https://www.indexdata.org/canada/department-of-justice-canada/feed/)
 
+- `[`SOR-2002-301`]` **[Interprovincial Movement of Hazardous Waste Regulations](https://www.indexdata.org/interprovincial-movement-of-hazardous-waste-regulations/)** — `2026-09-30` | `3 Pages`
+- `[`SOR-2002-284`]` **[Regulations Establishing a List of Entities](https://www.indexdata.org/regulations-establishing-a-list-of-entities/)** — `2026-09-30` | `15 Pages`
 - `[`SOR-2002-263`]` **[Cost of Borrowing (Retail Associations) Regulations](https://www.indexdata.org/cost-of-borrowing-retail-associations-regulations/)** — `2026-09-30` | `33 Pages`
 - `[`SOR-2002-262`]` **[Cost of Borrowing (Authorized Foreign Banks) Regulations](https://www.indexdata.org/cost-of-borrowing-authorized-foreign-banks-regulations/)** — `2026-09-30` | `3 Pages`
 - `[`SOR-2002-260`]` **[Certain Chloroprene Sheets Remission Order](https://www.indexdata.org/certain-chloroprene-sheets-remission-order/)** — `2026-09-30` | `5 Pages`
@@ -1045,13 +1048,11 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-jus
 - `[`S-2.5`]` **[St. Peter’s Reserve Act](https://www.indexdata.org/st-peters-reserve-act/)** — `2026-09-30` | `5 Pages`
 - `[`S-19.6`]` **[Status of the Artist Act](https://www.indexdata.org/status-of-the-artist-act/)** — `2026-09-30` | `39 Pages`
 - `[`S-19`]` **[Statistics Act](https://www.indexdata.org/statistics-act/)** — `2026-09-30` | `25 Pages`
-- `[`S-18`]` **[State Immunity Act](https://www.indexdata.org/state-immunity-act/)** — `2026-09-30` | `15 Pages`
-- `[`S-16`]` **[Standards Council of Canada Act](https://www.indexdata.org/standards-council-of-canada-act/)** — `2026-09-30` | `15 Pages`
-- `[`S-15.9`]` **[Stablecoin Act](https://www.indexdata.org/stablecoin-act/)** — `2026-09-30` | `40 Pages`
 
 ### [Transport Canada](https://www.indexdata.org/canada/transport-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/transport-canada/](https://www.indexdata.org/canada/transport-canada/) | [RSS Feed](https://www.indexdata.org/canada/transport-canada/feed/)
 
+- `[`SOR-2002-265`]` **[Support Orders and Support Provisions (Retail Associations) Regulations](https://www.indexdata.org/support-orders-and-support-provisions-retail-associations-regulations/)** — `2026-09-30` | `6 Pages`
 - `[`SOR-2002-264`]` **[Support Orders and Support Provisions (Banks and Authorized Foreign Banks) Regulations](https://www.indexdata.org/support-orders-and-support-provisions-banks-and-authorized-foreign-banks-regulations/)** — `2026-09-30` | `7 Pages`
 - `[`SOR-2002-138`]` **[Moose Jaw Airport Zoning Regulations](https://www.indexdata.org/moose-jaw-airport-zoning-regulations/)** — `2026-09-30` | `17 Pages`
 - `[`SOR-2001-84`]` **[Laurentian Pilotage Tariff Regulations](https://www.indexdata.org/laurentian-pilotage-tariff-regulations/)** — `2026-09-30` | `3 Pages`
@@ -1219,11 +1220,11 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/transport-canada/
 - `[`SI-2001-96`]` **[Order transferring to the Canada Information Office the control and supervision of the portion of the public service known as the Communications Coordination Services Branch of the Department of Public Works and Government Services](https://www.indexdata.org/order-transferring-to-the-canada-information-office-the-control-and-supervision-of-the-portion-of-the-public-service-known-as-the-communications-coordination-services-branch-of-the-department-of-publi/)** — `2026-09-30` | `4 Pages`
 - `[`S-9`]` **[Canada Shipping Act](https://www.indexdata.org/canada-shipping-act/)** — `2026-09-30` | `3 Pages`
 - `[`S-25.5`]` **[Supporting Vulnerable Seniors and Strengthening Canada’s Economy Act](https://www.indexdata.org/supporting-vulnerable-seniors-and-strengthening-canadas-economy-act/)** — `2026-09-30` | `11 Pages`
-- `[`S-15.8`]` **[Sports Pool and Loto Canada Winding-Up Act](https://www.indexdata.org/sports-pool-and-loto-canada-winding-up-act/)** — `2026-09-30` | `5 Pages`
 
 ### [Department of Finance Canada](https://www.indexdata.org/canada/department-of-finance-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-finance-canada/](https://www.indexdata.org/canada/department-of-finance-canada/) | [RSS Feed](https://www.indexdata.org/canada/department-of-finance-canada/feed/)
 
+- `[`SOR-2002-266`]` **[Support Orders and Support Provisions (Trust and Loan Companies) Regulations](https://www.indexdata.org/support-orders-and-support-provisions-trust-and-loan-companies-regulations/)** — `2026-09-30` | `6 Pages`
 - `[`SOR-2002-184`]` **[Proceeds of Crime (Money Laundering) and Terrorist Financing Regulations](https://www.indexdata.org/proceeds-of-crime-money-laundering-and-terrorist-financing-regulations/)** — `2026-09-30` | `196 Pages`
 - `[`SOR-2002-163`]` **[Guidelines Respecting Control in Fact for the Purpose of Subsection 377(1) of the Bank Act](https://www.indexdata.org/guidelines-respecting-control-in-fact-for-the-purpose-of-subsection-3771-of-the-bank-act/)** — `2026-09-30` | `8 Pages`
 - `[`SOR-2002-162`]` **[Guidelines Respecting Control in Fact for the Purpose of Subsection 407.2(1) of the Insurance Companies Act](https://www.indexdata.org/guidelines-respecting-control-in-fact-for-the-purpose-of-subsection-407-21-of-the-insurance-companies-act/)** — `2026-09-30` | `8 Pages`

@@ -5,13 +5,13 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/canada/feed/](https://www.indexdata.org/canada/feed/)  
 **Wikidata Sovereign Entity:** [`Q16`](https://www.wikidata.org/wiki/Q16)  
 **Governing Open-Government Framework:** *Reproduction of Federal Law Order (SI/97-5)*  
-**Total Indexed Dossiers in Canada:** `5,444` across `37` issuing authorities  
+**Total Indexed Dossiers in Canada:** `5,448` across `38` issuing authorities  
 **Catalog Volumes:** [Part 1](canada.md) | **[Part 2 (Current)]** | [Part 3](canada-part-3.md) | [Part 4](canada-part-4.md)  
-**Last Automated Sync:** `2026-12-23 10:02 UTC`
+**Last Automated Sync:** `2026-12-23 11:03 UTC`
 
 ---
 
-## Issuing Authorities in Canada (37 Authorities)
+## Issuing Authorities in Canada (38 Authorities)
 
 - **[Department of Justice Canada](https://www.indexdata.org/canada/department-of-justice-canada/)** (`3,424` dossiers) — [Authority Archive](https://www.indexdata.org/canada/department-of-justice-canada/) | [RSS Feed](https://www.indexdata.org/canada/department-of-justice-canada/feed/)
 - **[Transport Canada](https://www.indexdata.org/canada/transport-canada/)** (`639` dossiers) — [Authority Archive](https://www.indexdata.org/canada/transport-canada/) | [RSS Feed](https://www.indexdata.org/canada/transport-canada/feed/)
@@ -36,6 +36,7 @@
 - **[Government of Alberta](https://www.indexdata.org/canada/government-of-alberta/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-alberta/) | [RSS Feed](https://www.indexdata.org/canada/government-of-alberta/feed/)
 - **[Governor in Council](https://www.indexdata.org/canada/governor-in-council/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/canada/governor-in-council/) | [RSS Feed](https://www.indexdata.org/canada/governor-in-council/feed/)
 - **[Telefilm Canada](https://www.indexdata.org/canada/telefilm-canada/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/canada/telefilm-canada/) | [RSS Feed](https://www.indexdata.org/canada/telefilm-canada/feed/)
+- **[Government of New Brunswick](https://www.indexdata.org/canada/government-of-new-brunswick/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-new-brunswick/) | [RSS Feed](https://www.indexdata.org/canada/government-of-new-brunswick/feed/)
 - **[Government of Ontario](https://www.indexdata.org/canada/government-of-ontario/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-ontario/) | [RSS Feed](https://www.indexdata.org/canada/government-of-ontario/feed/)
 - **[Government of British Columbia](https://www.indexdata.org/canada/government-of-british-columbia/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-british-columbia/) | [RSS Feed](https://www.indexdata.org/canada/government-of-british-columbia/feed/)
 - **[Office of the Superintendent of Financial Institutions Canada](https://www.indexdata.org/canada/office-of-the-superintendent-of-financial-institutions-canada/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/canada/office-of-the-superintendent-of-financial-institutions-canada/) | [RSS Feed](https://www.indexdata.org/canada/office-of-the-superintendent-of-financial-institutions-canada/feed/)
@@ -53,11 +54,14 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 5,444)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 5,448)
 
 ### [Department of Justice Canada](https://www.indexdata.org/canada/department-of-justice-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-justice-canada/](https://www.indexdata.org/canada/department-of-justice-canada/) | [RSS Feed](https://www.indexdata.org/canada/department-of-justice-canada/feed/)
 
+- `[`SOR-79-613`]` **[Canada Gazette (1978) Special Issue Regulations](https://www.indexdata.org/canada-gazette-1978-special-issue-regulations/)** — `2026-09-30` | `8 Pages`
+- `[`SOR-79-555`]` **[CRTC Tariff Regulations](https://www.indexdata.org/crtc-tariff-regulations/)** — `2026-09-30` | `11 Pages`
+- `[`SOR-79-542`]` **[Barley Stabilization Regulations, 1977-78](https://www.indexdata.org/barley-stabilization-regulations-1977-78/)** — `2026-09-30` | `3 Pages`
 - `[`SOR-79-538`]` **[Consolidated Regulations Delivery Regulations](https://www.indexdata.org/consolidated-regulations-delivery-regulations/)** — `2026-09-30` | `9 Pages`
 - `[`SOR-79-477`]` **[Industrial Milk and Cream Stabilization 1979-80 Regulations](https://www.indexdata.org/industrial-milk-and-cream-stabilization-1979-80-regulations/)** — `2026-09-30` | `3 Pages`
 - `[`SOR-79-476`]` **[Corn Stabilization Regulations, 1977-78](https://www.indexdata.org/corn-stabilization-regulations-1977-78/)** — `2026-09-30` | `3 Pages`
@@ -1043,8 +1047,6 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-jus
 - `[`SOR-2002-316`]` **[Dakota Tipi Band Council Elections Order](https://www.indexdata.org/dakota-tipi-band-council-elections-order/)** — `2026-09-30` | `3 Pages`
 - `[`SOR-2002-303`]` **[Dakota Tipi Band Council Method of Election Regulations](https://www.indexdata.org/dakota-tipi-band-council-method-of-election-regulations/)** — `2026-09-30` | `5 Pages`
 - `[`SOR-2002-302`]` **[Newfoundland and Labrador Offshore Revenue Fiscal Equalization Offset Payments Regulations](https://www.indexdata.org/newfoundland-and-labrador-offshore-revenue-fiscal-equalization-offset-payments-regulations/)** — `2026-09-30` | `7 Pages`
-- `[`SOR-2002-301`]` **[Interprovincial Movement of Hazardous Waste Regulations](https://www.indexdata.org/interprovincial-movement-of-hazardous-waste-regulations/)** — `2026-09-30` | `3 Pages`
-- `[`SOR-2002-284`]` **[Regulations Establishing a List of Entities](https://www.indexdata.org/regulations-establishing-a-list-of-entities/)** — `2026-09-30` | `15 Pages`
 
 ### [Transport Canada](https://www.indexdata.org/canada/transport-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/transport-canada/](https://www.indexdata.org/canada/transport-canada/) | [RSS Feed](https://www.indexdata.org/canada/transport-canada/feed/)
@@ -1213,7 +1215,6 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/transport-canada/
 - `[`SOR-2002-399`]` **[Imports of Certain Textile and Apparel Goods From Costa Rica Customs Duty Remission Order](https://www.indexdata.org/imports-of-certain-textile-and-apparel-goods-from-costa-rica-customs-duty-remission-order/)** — `2026-09-30` | `8 Pages`
 - `[`SOR-2002-317`]` **[Export of Substances Under the Rotterdam Convention Regulations](https://www.indexdata.org/export-of-substances-under-the-rotterdam-convention-regulations/)** — `2026-09-30` | `3 Pages`
 - `[`SOR-2002-307`]` **[Marine Liability Regulations](https://www.indexdata.org/marine-liability-regulations/)** — `2026-09-30` | `3 Pages`
-- `[`SOR-2002-265`]` **[Support Orders and Support Provisions (Retail Associations) Regulations](https://www.indexdata.org/support-orders-and-support-provisions-retail-associations-regulations/)** — `2026-09-30` | `6 Pages`
 
 ### [Department of Finance Canada](https://www.indexdata.org/canada/department-of-finance-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-finance-canada/](https://www.indexdata.org/canada/department-of-finance-canada/) | [RSS Feed](https://www.indexdata.org/canada/department-of-finance-canada/feed/)
@@ -1313,7 +1314,6 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-fin
 - `[`SOR-2003-185`]` **[Foreign Institutions Subject to the Canadian Residency Requirements Regulations (Insurance Companies)](https://www.indexdata.org/foreign-institutions-subject-to-the-canadian-residency-requirements-regulations-insurance-companies/)** — `2026-09-30` | `5 Pages`
 - `[`SOR-2003-115`]` **[Regulations Respecting Excise Licences and Registrations](https://www.indexdata.org/regulations-respecting-excise-licences-and-registrations/)** — `2026-09-30` | `11 Pages`
 - `[`SOR-2002-337`]` **[Charges for Services Provided by the Office of the Superintendent of Financial Institutions Regulations 2002](https://www.indexdata.org/charges-for-services-provided-by-the-office-of-the-superintendent-of-financial-institutions-regulations-2002/)** — `2026-09-30` | `8 Pages`
-- `[`SOR-2002-266`]` **[Support Orders and Support Provisions (Trust and Loan Companies) Regulations](https://www.indexdata.org/support-orders-and-support-provisions-trust-and-loan-companies-regulations/)** — `2026-09-30` | `6 Pages`
 
 ### [Global Affairs Canada](https://www.indexdata.org/canada/global-affairs-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/global-affairs-canada/](https://www.indexdata.org/canada/global-affairs-canada/) | [RSS Feed](https://www.indexdata.org/canada/global-affairs-canada/feed/)
@@ -1366,6 +1366,7 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/global-affairs-ca
 ### [Innovation, Science and Economic Development Canada](https://www.indexdata.org/canada/innovation-science-and-economic-development-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/innovation-science-and-economic-development-canada/](https://www.indexdata.org/canada/innovation-science-and-economic-development-canada/) | [RSS Feed](https://www.indexdata.org/canada/innovation-science-and-economic-development-canada/feed/)
 
+- `[`SOR-79-554`]` **[CRTC Telecommunications Rules of Procedure](https://www.indexdata.org/crtc-telecommunications-rules-of-procedure/)** — `2026-09-30` | `3 Pages`
 - `[`SOR-2025-63`]` **[Radiocommunication Act Exemption Order (Jammers — Certain Correctional Services)](https://www.indexdata.org/radiocommunication-act-exemption-order-jammers-certain-correctional-services/)** — `2026-09-30` | `13 Pages`
 - `[`SOR-2024-94`]` **[Radiocommunication Act Exemption Order (Jammers — Royal Canadian Mounted Police)](https://www.indexdata.org/radiocommunication-act-exemption-order-jammers-royal-canadian-mounted-police/)** — `2026-09-30` | `9 Pages`
 - `[`SOR-2024-7`]` **[Radiocommunication Act Exemption Order (Jammers — Department of National Defence and Canadian Forces)](https://www.indexdata.org/radiocommunication-act-exemption-order-jammers-department-of-national-defence-and-canadian-forces/)** — `2026-09-30` | `9 Pages`

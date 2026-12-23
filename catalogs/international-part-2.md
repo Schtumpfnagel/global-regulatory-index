@@ -4,9 +4,9 @@
 **Canonical Jurisdiction Archive Hub:** [https://www.indexdata.org/international/](https://www.indexdata.org/international/)  
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/international/feed/](https://www.indexdata.org/international/feed/)  
 **Governing Open-Government Framework:** *WB OA Policy / CC BY 3.0 IGO & CC BY 4.0*  
-**Total Indexed Dossiers in International:** `1,869` across `34` issuing authorities  
+**Total Indexed Dossiers in International:** `1,870` across `34` issuing authorities  
 **Catalog Volumes:** [Part 1](international.md) | **[Part 2 (Current)]**  
-**Last Automated Sync:** `2026-12-23 10:02 UTC`
+**Last Automated Sync:** `2026-12-23 11:03 UTC`
 
 ---
 
@@ -24,7 +24,7 @@
 - **[European Banking Authority (EBA)](https://www.indexdata.org/international/european-banking-authority-eba/)** (`51` dossiers) — [Authority Archive](https://www.indexdata.org/international/european-banking-authority-eba/) | [RSS Feed](https://www.indexdata.org/international/european-banking-authority-eba/feed/) | [Wikidata `Q1377610`](https://www.wikidata.org/wiki/Q1377610)
 - **[Food and Agriculture Organization (FAO) — FAO Council](https://www.indexdata.org/international/food-and-agriculture-organization-fao-fao-council/)** (`25` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao-fao-council/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao-fao-council/feed/)
 - **[World Intellectual Property Organization (WIPO)](https://www.indexdata.org/international/world-intellectual-property-organization-wipo/)** (`24` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-intellectual-property-organization-wipo/) | [RSS Feed](https://www.indexdata.org/international/world-intellectual-property-organization-wipo/feed/) | [Wikidata `Q177773`](https://www.wikidata.org/wiki/Q177773)
-- **[World Bank — Energy Sector Management Assistance Program (ESMAP)](https://www.indexdata.org/international/world-bank-energy-sector-management-assistance-program-esmap/)** (`9` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank-energy-sector-management-assistance-program-esmap/) | [RSS Feed](https://www.indexdata.org/international/world-bank-energy-sector-management-assistance-program-esmap/feed/)
+- **[World Bank — Energy Sector Management Assistance Program (ESMAP)](https://www.indexdata.org/international/world-bank-energy-sector-management-assistance-program-esmap/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank-energy-sector-management-assistance-program-esmap/) | [RSS Feed](https://www.indexdata.org/international/world-bank-energy-sector-management-assistance-program-esmap/feed/)
 - **[International Labour Organization (ILO)](https://www.indexdata.org/international/international-labour-organization-ilo/)** (`7` dossiers) — [Authority Archive](https://www.indexdata.org/international/international-labour-organization-ilo/) | [RSS Feed](https://www.indexdata.org/international/international-labour-organization-ilo/feed/) | [Wikidata `Q54129`](https://www.wikidata.org/wiki/Q54129)
 - **[World Bank — International Finance Corporation (IFC)](https://www.indexdata.org/international/world-bank-international-finance-corporation-ifc/)** (`7` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank-international-finance-corporation-ifc/) | [RSS Feed](https://www.indexdata.org/international/world-bank-international-finance-corporation-ifc/feed/)
 - **[Food and Agriculture Organization (FAO) — Codex Alimentarius Commission (CAC)](https://www.indexdata.org/international/food-and-agriculture-organization-fao-codex-alimentarius-commission-cac/)** (`6` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao-codex-alimentarius-commission-cac/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao-codex-alimentarius-commission-cac/feed/)
@@ -49,7 +49,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–1,869 of 1,869)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–1,870 of 1,870)
 
 ### [World Bank](https://www.indexdata.org/international/world-bank/)
 Canonical Authority Archive: [https://www.indexdata.org/international/world-bank/](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/)
@@ -184,6 +184,7 @@ Canonical Authority Archive: [https://www.indexdata.org/international/world-bank
 ### [European Food Safety Authority (EFSA)](https://www.indexdata.org/international/european-food-safety-authority-efsa/)
 Canonical Authority Archive: [https://www.indexdata.org/international/european-food-safety-authority-efsa/](https://www.indexdata.org/international/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/international/european-food-safety-authority-efsa/feed/)
 
+- `[`EFSA-KJ-15790221`]` **[From field to database: a review of practices of hunting bag data collection, obstacles and solutions across European countries](https://www.indexdata.org/from-field-to-database-a-review-of-practices-of-hunting-bag-data-collection-obstacles-and-solutions-across-european-countries/)** — `2025-07-02` | `50 Pages`
 - `[`EFSA-CELLAR-A4BE496D-56EC-11F0-A9D0-01AA75ED71A1`]` **[EFSA consolidated annual activity report 2024.](https://www.indexdata.org/efsa-consolidated-annual-activity-report-2024/)** — `2025-07-01` | `134 Pages`
 - `[`EFSA-KJ-15746733`]` **["Are ham sandwiches as good for you as they say?"- A review of the compliance of nutrition and health claims on breads and deli meats on the Irish market](https://www.indexdata.org/are-ham-sandwiches-as-good-for-you-as-they-say-a-review-of-the-compliance-of-nutrition-and-health-claims-on-breads-and-deli-meats-on-the-irish-market/)** — `2025-06-26` | `14 Pages`
 - `[`EFSA-KJ-15653488`]` **[The Stock of Knowledge Issue - Empirical Evidence from Ghana](https://www.indexdata.org/the-stock-of-knowledge-issue-empirical-evidence-from-ghana/)** — `2025-06-13` | `17 Pages`
