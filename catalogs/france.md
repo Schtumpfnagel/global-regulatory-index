@@ -5,8 +5,8 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/france/feed/](https://www.indexdata.org/france/feed/)  
 **Wikidata Sovereign Entity:** [`Q142`](https://www.wikidata.org/wiki/Q142)  
 **Governing Open-Government Framework:** *CRPA Art. L321-1 to L323-7 / Loi n° 2016-1321*  
-**Total Indexed Dossiers in France:** `1,144` across `22` issuing authorities  
-**Last Automated Sync:** `2026-12-23 09:06 UTC`
+**Total Indexed Dossiers in France:** `1,145` across `22` issuing authorities  
+**Last Automated Sync:** `2026-12-23 10:02 UTC`
 
 ---
 
@@ -24,7 +24,7 @@
 - **[French Polar Institute Paul-Émile Victor (Institut polaire français Paul-Émile Victor - IPEV)](https://www.indexdata.org/france/french-polar-institute-paul-mile-victor-institut-polaire-fran-ais-paul-mile-victor-ipev/)** (`17` dossiers) — [Authority Archive](https://www.indexdata.org/france/french-polar-institute-paul-mile-victor-institut-polaire-fran-ais-paul-mile-victor-ipev/) | [RSS Feed](https://www.indexdata.org/france/french-polar-institute-paul-mile-victor-institut-polaire-fran-ais-paul-mile-victor-ipev/feed/)
 - **[National Cybersecurity Agency of France (Agence nationale de la sécurité des systèmes d'information - ANSSI)](https://www.indexdata.org/france/national-cybersecurity-agency-of-france-agence-nationale-de-la-s-curit-des-syst-mes-d-information-anssi/)** (`13` dossiers) — [Authority Archive](https://www.indexdata.org/france/national-cybersecurity-agency-of-france-agence-nationale-de-la-s-curit-des-syst-mes-d-information-anssi/) | [RSS Feed](https://www.indexdata.org/france/national-cybersecurity-agency-of-france-agence-nationale-de-la-s-curit-des-syst-mes-d-information-anssi/feed/)
 - **[French Alternative Energies and Atomic Energy Commission (CEA — Cité des Énergies)](https://www.indexdata.org/france/french-alternative-energies-and-atomic-energy-commission-cea-cit-des-nergies/)** (`12` dossiers) — [Authority Archive](https://www.indexdata.org/france/french-alternative-energies-and-atomic-energy-commission-cea-cit-des-nergies/) | [RSS Feed](https://www.indexdata.org/france/french-alternative-energies-and-atomic-energy-commission-cea-cit-des-nergies/feed/)
-- **[National Research Institute for Agriculture, Food and Environment (INRAE)](https://www.indexdata.org/france/national-research-institute-for-agriculture-food-and-environment-inrae/)** (`9` dossiers) — [Authority Archive](https://www.indexdata.org/france/national-research-institute-for-agriculture-food-and-environment-inrae/) | [RSS Feed](https://www.indexdata.org/france/national-research-institute-for-agriculture-food-and-environment-inrae/feed/)
+- **[National Research Institute for Agriculture, Food and Environment (INRAE)](https://www.indexdata.org/france/national-research-institute-for-agriculture-food-and-environment-inrae/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/france/national-research-institute-for-agriculture-food-and-environment-inrae/) | [RSS Feed](https://www.indexdata.org/france/national-research-institute-for-agriculture-food-and-environment-inrae/feed/)
 - **[French National Institute for Research in Digital Science and Technology (Inria)](https://www.indexdata.org/france/french-national-institute-for-research-in-digital-science-and-technology-inria/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/france/french-national-institute-for-research-in-digital-science-and-technology-inria/) | [RSS Feed](https://www.indexdata.org/france/french-national-institute-for-research-in-digital-science-and-technology-inria/feed/)
 - **[French Anti-Doping Agency (Agence française de lutte contre le dopage - AFLD)](https://www.indexdata.org/france/french-anti-doping-agency-agence-fran-aise-de-lutte-contre-le-dopage-afld/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/france/french-anti-doping-agency-agence-fran-aise-de-lutte-contre-le-dopage-afld/) | [RSS Feed](https://www.indexdata.org/france/french-anti-doping-agency-agence-fran-aise-de-lutte-contre-le-dopage-afld/feed/)
 - **[French Research Institute for Exploitation of the Sea (Ifremer)](https://www.indexdata.org/france/french-research-institute-for-exploitation-of-the-sea-ifremer/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/france/french-research-institute-for-exploitation-of-the-sea-ifremer/) | [RSS Feed](https://www.indexdata.org/france/french-research-institute-for-exploitation-of-the-sea-ifremer/feed/)
@@ -37,7 +37,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,144 of 1,144)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,145 of 1,145)
 
 ### [Financial Markets Authority (Autorité des marchés financiers - AMF)](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/)
 Canonical Authority Archive: [https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/) | [RSS Feed](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/feed/)
@@ -1203,6 +1203,7 @@ Canonical Authority Archive: [https://www.indexdata.org/france/french-alternativ
 Canonical Authority Archive: [https://www.indexdata.org/france/national-research-institute-for-agriculture-food-and-environment-inrae/](https://www.indexdata.org/france/national-research-institute-for-agriculture-food-and-environment-inrae/) | [RSS Feed](https://www.indexdata.org/france/national-research-institute-for-agriculture-food-and-environment-inrae/feed/)
 
 - `[`FR-OA-W7248797076`]` **[Carbon footprint reporting at GenOuest](https://www.indexdata.org/carbon-footprint-reporting-at-genouest/)** — `2026-12-03` | `19 Pages`
+- `[`FR-OA-W7165185901`]` **[MetAIsAFe: A Machine Learning Meta-Modelling Framework for Global Sensitivity Analysis and Real-Time Prediction of Agroforestry System Dynamics](https://www.indexdata.org/metaisafe-a-machine-learning-meta-modelling-framework-for-global-sensitivity-analysis-and-real-time-prediction-of-agroforestry-system-dynamics/)** — `2026-06-18` | `22 Pages`
 - `[`FR-OA-W7203635773`]` **[REPORT : GINAMO workshop on genetic diversity indicators and the use of Galaxy workflows for their calculation, 20 May 2026, Cestas](https://www.indexdata.org/report-ginamo-workshop-on-genetic-diversity-indicators-and-the-use-of-galaxy-workflows-for-their-calculation-20-may-2026-cestas/)** — `2026-06-17` | `9 Pages`
 - `[`FR-OA-W7165018440`]` **[Report on in-depth modelling of tree and crop water relations in agroforestry](https://www.indexdata.org/report-on-in-depth-modelling-of-tree-and-crop-water-relations-in-agroforestry/)** — `2026-06-17` | `16 Pages`
 - `[`FR-OA-W7164877819`]` **[Can soil organic carbon be sustainably increased? A synthesis of scientific evidence and EJP SOIL results](https://www.indexdata.org/can-soil-organic-carbon-be-sustainably-increased-a-synthesis-of-scientific-evidence-and-ejp-soil-results/)** — `2026-06-15` | `6 Pages`

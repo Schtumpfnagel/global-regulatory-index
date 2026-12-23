@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,707` across `268` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,708` across `268` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md) | [Part 12](united-states-part-12.md)  
-**Last Automated Sync:** `2026-12-23 09:06 UTC`
+**Last Automated Sync:** `2026-12-23 10:02 UTC`
 
 ---
 
@@ -17,7 +17,7 @@
 - **[Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)** (`1,892` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,201` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`925` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`610` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`611` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`541` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`320` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
@@ -284,7 +284,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,707)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,708)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -317,6 +317,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-
 - `[`US-CHRG-119hhrg65789`]` **[Serial No. 119-48 - WORK, DIGNITY, AND CHOICE IN. DISABILITY EMPLOYMENT](https://www.indexdata.org/serial-no-119-48-work-dignity-and-choice-in-disability-employment/)** — `2026-12-01` | `72 Pages`
 - `[`US-CHRG-119hhrg65761`]` **[House Hearing, 119th Congress - COMMERCE, JUSTICE, SCIENCE, AND RELATED AGENCIES APPROPRIATIONS FOR 2027](https://www.indexdata.org/house-hearing-119th-congress-commerce-justice-science-and-related-agencies-appropriations-for-2027/)** — `2026-12-01` | `55 Pages`
 - `[`US-CHRG-119hhrg65760`]` **[House Hearing, 119th Congress - COMMERCE, JUSTICE, SCIENCE, AND RELATED AGENCIES APPROPRIATIONS FOR 2027](https://www.indexdata.org/house-hearing-119th-congress-commerce-justice-science-and-related-agencies-appropriations-for-2027-2/)** — `2026-12-01` | `61 Pages`
+- `[`US-CHRG-119hhrg64595`]` **[Serial No. 119-81 - EXAMINING HEALTHCARE MARKETS: FRAUD AND COMPETITION](https://www.indexdata.org/serial-no-119-81-examining-healthcare-markets-fraud-and-competition/)** — `2026-12-01` | `70 Pages`
 - `[`US-CHRG-119hhrg64594`]` **[Serial No. 119-84 - RESTORING ELECTION INTEGRITY: OVERSIGHT OF VOTER FRAUD IN NEW JERSEY](https://www.indexdata.org/serial-no-119-84-restoring-election-integrity-oversight-of-voter-fraud-in-new-jersey/)** — `2026-12-01` | `66 Pages`
 - `[`US-CHRG-119hhrg64566`]` **[Serial No. 119-61 - MEMORIALIZING OUR VETERANS: OUTREACH, UPKEEP, AND COMMUNITY PARTNERSHIPS AT VETERANS CEMETERIES](https://www.indexdata.org/serial-no-119-61-memorializing-our-veterans-outreach-upkeep-and-community-partnerships-at-veterans-cemeteries/)** — `2026-12-01` | `70 Pages`
 - `[`US-CHRG-119hhrg64509`]` **[Serial No. 119-79 - RENEWAL OF USPTO FEE SETTING AUTHORITY: GIVING FULL EFFECT TO THE AMERICA INVENTS ACT](https://www.indexdata.org/serial-no-119-79-renewal-of-uspto-fee-setting-authority-giving-full-effect-to-the-america-invents-act/)** — `2026-12-01` | `92 Pages`
@@ -1250,7 +1251,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-depart
 - `[`US-DOT-ROSAP-94075`]` **[Don't Mess With Texas Campaign Study: History, Effectiveness, and Success](https://www.indexdata.org/dont-mess-with-texas-campaign-study-history-effectiveness-and-success/)** — `2026-11-05` | `313 Pages`
 - `[`US-DOT-ROSAP-94074`]` **[The TxDOT Don't Mess With Texas Campaign 40th Anniversary: History, Benefits and Successes &#91;Executive Summary&#93;](https://www.indexdata.org/the-txdot-dont-mess-with-texas-campaign-40th-anniversary-history-benefits-and-successes-executive-summary/)** — `2026-11-05` | `4 Pages`
 - `[`US-DOT-ROSAP-94063`]` **[Roundabout Connected/Automated Vehicle Active Inference Control Strategies to Improve Safety for All Users: Phase-I](https://www.indexdata.org/roundabout-connected-automated-vehicle-active-inference-control-strategies-to-improve-safety-for-all-users-phase-i/)** — `2026-11-05` | `44 Pages`
-- `[`US-DOT-ROSAP-94250`]` **[Mitigation of Differential Settlement at Highway Bridge Approaches: Lightweight Cellular Concrete Technology &#91;Research Brief&#93;](https://www.indexdata.org/mitigation-of-differential-settlement-at-highway-bridge-approaches-lightweight-cellular-concrete-technology-research-brief/)** — `2026-11-03` | `2 Pages`
 
 ### [Federal Highway Administration (FHWA)](https://www.indexdata.org/united-states/federal-highway-administration-fhwa/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-highway-administration-fhwa/](https://www.indexdata.org/united-states/federal-highway-administration-fhwa/) | [RSS Feed](https://www.indexdata.org/united-states/federal-highway-administration-fhwa/feed/)

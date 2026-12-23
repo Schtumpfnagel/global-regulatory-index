@@ -5,14 +5,14 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/austria/feed/](https://www.indexdata.org/austria/feed/)  
 **Wikidata Sovereign Entity:** [`Q40`](https://www.wikidata.org/wiki/Q40)  
 **Governing Open-Government Framework:** *UrhG § 7 / IWG 2022 / CC BY 4.0*  
-**Total Indexed Dossiers in Austria:** `265` across `27` issuing authorities  
-**Last Automated Sync:** `2026-12-23 09:06 UTC`
+**Total Indexed Dossiers in Austria:** `267` across `27` issuing authorities  
+**Last Automated Sync:** `2026-12-23 10:02 UTC`
 
 ---
 
 ## Issuing Authorities in Austria (27 Authorities)
 
-- **[Austrian Academy of Sciences (Österreichische Akademie der Wissenschaften - ÖAW)](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/)** (`118` dossiers) — [Authority Archive](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/) | [RSS Feed](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/feed/)
+- **[Austrian Academy of Sciences (Österreichische Akademie der Wissenschaften - ÖAW)](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/)** (`120` dossiers) — [Authority Archive](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/) | [RSS Feed](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/feed/)
 - **[Federal Chancellery of Austria (Bundeskanzleramt)](https://www.indexdata.org/austria/federal-chancellery-of-austria-bundeskanzleramt/)** (`48` dossiers) — [Authority Archive](https://www.indexdata.org/austria/federal-chancellery-of-austria-bundeskanzleramt/) | [RSS Feed](https://www.indexdata.org/austria/federal-chancellery-of-austria-bundeskanzleramt/feed/)
 - **[Austrian National Public Health Institute (Gesundheit Österreich GmbH - GÖG)](https://www.indexdata.org/austria/austrian-national-public-health-institute-gesundheit-sterreich-gmbh-g-g/)** (`32` dossiers) — [Authority Archive](https://www.indexdata.org/austria/austrian-national-public-health-institute-gesundheit-sterreich-gmbh-g-g/) | [RSS Feed](https://www.indexdata.org/austria/austrian-national-public-health-institute-gesundheit-sterreich-gmbh-g-g/feed/)
 - **[Oesterreichische Nationalbank (OeNB)](https://www.indexdata.org/austria/oesterreichische-nationalbank-oenb/)** (`23` dossiers) — [Authority Archive](https://www.indexdata.org/austria/oesterreichische-nationalbank-oenb/) | [RSS Feed](https://www.indexdata.org/austria/oesterreichische-nationalbank-oenb/feed/)
@@ -42,11 +42,13 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–265 of 265)
+## Indexed Statutory & Regulatory Dossiers (Records 1–267 of 267)
 
 ### [Austrian Academy of Sciences (Österreichische Akademie der Wissenschaften - ÖAW)](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/)
 Canonical Authority Archive: [https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/) | [RSS Feed](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/feed/)
 
+- `[`AT-STAT-OEAW-W7223065926`]` **[Ansar Allah and Their Slogan: Hermeneutic Agency in Contentious Times](https://www.indexdata.org/ansar-allah-and-their-slogan-hermeneutic-agency-in-contentious-times/)** — `2026-12-22` | `21 Pages`
+- `[`AT-STAT-OEAW-W7253896114`]` **[MS16 – TDRs semantic descriptions](https://www.indexdata.org/ms16-tdrs-semantic-descriptions/)** — `2026-12-21` | `19 Pages`
 - `[`AT-STAT-OEAW-W7204862182`]` **[Glucose uptake during vertebrate regeneration differs locally and systemically with the extent of tissue loss](https://www.indexdata.org/glucose-uptake-during-vertebrate-regeneration-differs-locally-and-systemically-with-the-extent-of-tissue-loss/)** — `2026-12-19` | `14 Pages`
 - `[`AT-STAT-OEAW-W7253787005`]` **[Pseudorandomness of algebraic binary sequences](https://www.indexdata.org/pseudorandomness-of-algebraic-binary-sequences/)** — `2026-12-18` | `15 Pages`
 - `[`AT-STAT-OEAW-W7252924329`]` **[Preliminary study for the identification of parchment species using PLS-DA and ER-FTIR spectroscopy](https://www.indexdata.org/preliminary-study-for-the-identification-of-parchment-species-using-pls-da-and-er-ftir-spectroscopy/)** — `2026-12-18` | `8 Pages`
