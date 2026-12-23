@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/canada/feed/](https://www.indexdata.org/canada/feed/)  
 **Wikidata Sovereign Entity:** [`Q16`](https://www.wikidata.org/wiki/Q16)  
 **Governing Open-Government Framework:** *Reproduction of Federal Law Order (SI/97-5)*  
-**Total Indexed Dossiers in Canada:** `5,449` across `38` issuing authorities  
+**Total Indexed Dossiers in Canada:** `5,454` across `38` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](canada-part-2.md) | [Part 3](canada-part-3.md) | [Part 4](canada-part-4.md)  
-**Last Automated Sync:** `2026-12-23 16:00 UTC`
+**Last Automated Sync:** `2026-12-23 16:11 UTC`
 
 ---
 
@@ -33,6 +33,7 @@
 - **[International Development Research Centre](https://www.indexdata.org/canada/international-development-research-centre/)** (`28` dossiers) — [Authority Archive](https://www.indexdata.org/canada/international-development-research-centre/) | [RSS Feed](https://www.indexdata.org/canada/international-development-research-centre/feed/)
 - **[Department of National Defence](https://www.indexdata.org/canada/department-of-national-defence/)** (`17` dossiers) — [Authority Archive](https://www.indexdata.org/canada/department-of-national-defence/) | [RSS Feed](https://www.indexdata.org/canada/department-of-national-defence/feed/)
 - **[Government of Northwest Territories](https://www.indexdata.org/canada/government-of-northwest-territories/)** (`12` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-northwest-territories/) | [RSS Feed](https://www.indexdata.org/canada/government-of-northwest-territories/feed/)
+- **[Government of Nova Scotia](https://www.indexdata.org/canada/government-of-nova-scotia/)** (`6` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-nova-scotia/) | [RSS Feed](https://www.indexdata.org/canada/government-of-nova-scotia/feed/)
 - **[Government of Alberta](https://www.indexdata.org/canada/government-of-alberta/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-alberta/) | [RSS Feed](https://www.indexdata.org/canada/government-of-alberta/feed/)
 - **[Government of Ontario](https://www.indexdata.org/canada/government-of-ontario/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-ontario/) | [RSS Feed](https://www.indexdata.org/canada/government-of-ontario/feed/)
 - **[Governor in Council](https://www.indexdata.org/canada/governor-in-council/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/canada/governor-in-council/) | [RSS Feed](https://www.indexdata.org/canada/governor-in-council/feed/)
@@ -46,7 +47,6 @@
 - **[Department of Finance](https://www.indexdata.org/canada/department-of-finance/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/canada/department-of-finance/) | [RSS Feed](https://www.indexdata.org/canada/department-of-finance/feed/)
 - **[Department of Fisheries and Oceans](https://www.indexdata.org/canada/department-of-fisheries-and-oceans/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/canada/department-of-fisheries-and-oceans/) | [RSS Feed](https://www.indexdata.org/canada/department-of-fisheries-and-oceans/feed/)
 - **[Department of Indian Affairs and Northern Development](https://www.indexdata.org/canada/department-of-indian-affairs-and-northern-development/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/canada/department-of-indian-affairs-and-northern-development/) | [RSS Feed](https://www.indexdata.org/canada/department-of-indian-affairs-and-northern-development/feed/)
-- **[Government of Nova Scotia](https://www.indexdata.org/canada/government-of-nova-scotia/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-nova-scotia/) | [RSS Feed](https://www.indexdata.org/canada/government-of-nova-scotia/feed/)
 - **[Government of Quebec — Ministry of Ministère des Ressources naturelles et des Forêts](https://www.indexdata.org/canada/government-of-quebec-ministry-of-minist-re-des-ressources-naturelles-et-des-for-ts/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-quebec-ministry-of-minist-re-des-ressources-naturelles-et-des-for-ts/) | [RSS Feed](https://www.indexdata.org/canada/government-of-quebec-ministry-of-minist-re-des-ressources-naturelles-et-des-for-ts/feed/)
 - **[Minister of Veterans Affairs](https://www.indexdata.org/canada/minister-of-veterans-affairs/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/canada/minister-of-veterans-affairs/) | [RSS Feed](https://www.indexdata.org/canada/minister-of-veterans-affairs/feed/)
 - **[Office of the Superintendent of Financial Institutions](https://www.indexdata.org/canada/office-of-the-superintendent-of-financial-institutions/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/canada/office-of-the-superintendent-of-financial-institutions/) | [RSS Feed](https://www.indexdata.org/canada/office-of-the-superintendent-of-financial-institutions/feed/)
@@ -54,7 +54,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 5,449)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 5,454)
 
 ### [Department of Justice Canada](https://www.indexdata.org/canada/department-of-justice-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-justice-canada/](https://www.indexdata.org/canada/department-of-justice-canada/) | [RSS Feed](https://www.indexdata.org/canada/department-of-justice-canada/feed/)
@@ -919,9 +919,6 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-jus
 - `[`SOR-80-167`]` **[Yellow Seed Onion Stabilization 1978 Regulations](https://www.indexdata.org/yellow-seed-onion-stabilization-1978-regulations/)** — `2026-09-30` | `3 Pages`
 - `[`SOR-80-127`]` **[National Parks of Canada Camping Regulations](https://www.indexdata.org/national-parks-of-canada-camping-regulations/)** — `2026-09-30` | `15 Pages`
 - `[`SOR-79-840`]` **[Dairy Products Regulations](https://www.indexdata.org/dairy-products-regulations/)** — `2026-09-30` | `3 Pages`
-- `[`SOR-79-818`]` **[British Columbia Tree Fruit Order](https://www.indexdata.org/british-columbia-tree-fruit-order/)** — `2026-09-30` | `6 Pages`
-- `[`SOR-79-817`]` **[By-laws Nos. 6 and 8 of VIA Rail Canada Inc.](https://www.indexdata.org/by-laws-nos-6-and-8-of-via-rail-canada-inc/)** — `2026-09-30` | `7 Pages`
-- `[`SOR-79-727`]` **[Quebec Hog Marketing Order](https://www.indexdata.org/quebec-hog-marketing-order/)** — `2026-09-30` | `6 Pages`
 
 ### [Transport Canada](https://www.indexdata.org/canada/transport-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/transport-canada/](https://www.indexdata.org/canada/transport-canada/) | [RSS Feed](https://www.indexdata.org/canada/transport-canada/feed/)
@@ -1187,7 +1184,6 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/transport-canada/
 - `[`SOR-80-647`]` **[British Columbia Mushroom Marketing (Interprovincial and Export) Regulations](https://www.indexdata.org/british-columbia-mushroom-marketing-interprovincial-and-export-regulations/)** — `2026-09-30` | `14 Pages`
 - `[`SOR-80-176`]` **[Ontario Asparagus Marketing (Interprovincial and Export) Regulations](https://www.indexdata.org/ontario-asparagus-marketing-interprovincial-and-export-regulations/)** — `2026-09-30` | `9 Pages`
 - `[`SOR-80-175`]` **[Ontario Asparagus Pricing (Interprovincial and Export) Regulations](https://www.indexdata.org/ontario-asparagus-pricing-interprovincial-and-export-regulations/)** — `2026-09-30` | `6 Pages`
-- `[`SOR-79-72`]` **[Import of Chickens Permit](https://www.indexdata.org/import-of-chickens-permit/)** — `2026-09-30` | `5 Pages`
 
 ### [Department of Finance Canada](https://www.indexdata.org/canada/department-of-finance-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-finance-canada/](https://www.indexdata.org/canada/department-of-finance-canada/) | [RSS Feed](https://www.indexdata.org/canada/department-of-finance-canada/feed/)
@@ -1436,7 +1432,6 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/health-canada/](h
 - `[`SOR-86-239`]` **[Ontario Flue-Cured Tobacco Licence Charges (Interprovincial and Export) Order](https://www.indexdata.org/ontario-flue-cured-tobacco-licence-charges-interprovincial-and-export-order/)** — `2026-09-30` | `6 Pages`
 - `[`SOR-84-271`]` **[Hazardous Products (Infant Feeding Bottle Nipples) Regulations](https://www.indexdata.org/hazardous-products-infant-feeding-bottle-nipples-regulations/)** — `2026-09-30` | `3 Pages`
 - `[`SOR-80-810`]` **[Hazardous Products (Mattresses) Regulations](https://www.indexdata.org/hazardous-products-mattresses-regulations/)** — `2026-09-30` | `3 Pages`
-- `[`SOR-79-732`]` **[Hazardous Products (Cellulose Insulation) Regulations](https://www.indexdata.org/hazardous-products-cellulose-insulation-regulations/)** — `2026-09-30` | `3 Pages`
 
 ### [Crown-Indigenous Relations and Northern Affairs Canada](https://www.indexdata.org/canada/crown-indigenous-relations-and-northern-affairs-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/crown-indigenous-relations-and-northern-affairs-canada/](https://www.indexdata.org/canada/crown-indigenous-relations-and-northern-affairs-canada/) | [RSS Feed](https://www.indexdata.org/canada/crown-indigenous-relations-and-northern-affairs-canada/feed/)
@@ -1580,6 +1575,16 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/government-of-yuk
 - `[`CA-OPEN-1ad09367-d26e-455c-ba1e`]` **[Teslin flood hazard maps - bathymetric data — Teslin technical report](https://www.indexdata.org/teslin-flood-hazard-maps-bathymetric-data-teslin-technical-report/)** — `2026-12-01` | `435 Pages`
 - `[`CA-OPEN-036e1b84-0093-4c4e-b255`]` **[Southern Lakes flood hazard maps — Carcross AEP 0.5% with climate change flood hazard maps](https://www.indexdata.org/southern-lakes-flood-hazard-maps-carcross-aep-0-5-with-climate-change-flood-hazard-maps/)** — `2026-12-01` | `12 Pages`
 
+### [Government of Nova Scotia](https://www.indexdata.org/canada/government-of-nova-scotia/)
+Canonical Authority Archive: [https://www.indexdata.org/canada/government-of-nova-scotia/](https://www.indexdata.org/canada/government-of-nova-scotia/) | [RSS Feed](https://www.indexdata.org/canada/government-of-nova-scotia/feed/)
+
+- `[`CA-OPEN-efda1ae6-e4fa-0618-eaeb`]` **[Nova Scotia Provincial Ambient Fine Particulate Matter (PM2.5) Hourly Data Lake Major BAM/T640 — EPA-HQ-OAR-2023-0642-0029_content.pdf](https://www.indexdata.org/nova-scotia-provincial-ambient-fine-particulate-matter-pm2-5-hourly-data-lake-major-bam-t640-epa-hq-oar-2023-0642-0029_content-pdf/)** — `2026-12-01` | `4 Pages`
+- `[`CA-OPEN-ddcbdbaf-7d80-671b-e318`]` **[Youth Case Processing Provincial Statistics — Youth Case Processing 2013-2014.pdf](https://www.indexdata.org/youth-case-processing-provincial-statistics-youth-case-processing-2013-2014-pdf/)** — `2026-12-01` | `9 Pages`
+- `[`CA-OPEN-baf4c313-3da9-d803-7554`]` **[Nova Scotia Provincial Ambient Fine Particulate Matter (PM2.5) Hourly Data Kentville BAM/T640 — EPA-HQ-OAR-2023-0642-0029_content.pdf](https://www.indexdata.org/nova-scotia-provincial-ambient-fine-particulate-matter-pm2-5-hourly-data-kentville-bam-t640-epa-hq-oar-2023-0642-0029_content-pdf/)** — `2026-12-01` | `4 Pages`
+- `[`CA-OPEN-b5b01346-6a3f-a523-9f52`]` **[Traffic Volumes - Provincial Highway System — 2023 Primary Traffic Counts.pdf](https://www.indexdata.org/traffic-volumes-provincial-highway-system-2023-primary-traffic-counts-pdf/)** — `2026-12-01` | `284 Pages`
+- `[`CA-OPEN-b4cbcdb1-c977-989d-ca23`]` **[Nova Scotia Government Employee Absenteeism — Description of Nova Scotia Government Employee Absenteeism Open Data Dataset - EN.pdf](https://www.indexdata.org/nova-scotia-government-employee-absenteeism-description-of-nova-scotia-government-employee-absenteeism-open-data-dataset-en-pdf/)** — `2026-12-01` | `21 Pages`
+- `[`CA-OPEN-b3a5f227-b9b3-4bb9-daeb`]` **[Industry Specialization based on Business Locations by Functional Economic Regions — Cape Breton Regional Municipality Profile PRINT WEB.pdf](https://www.indexdata.org/industry-specialization-based-on-business-locations-by-functional-economic-regions-cape-breton-regional-municipality-profile-print-web-pdf/)** — `2026-11-01` | `46 Pages`
+
 ### [Telefilm Canada](https://www.indexdata.org/canada/telefilm-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/telefilm-canada/](https://www.indexdata.org/canada/telefilm-canada/) | [RSS Feed](https://www.indexdata.org/canada/telefilm-canada/feed/)
 
@@ -1659,11 +1664,6 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-fin
 Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-fisheries-and-oceans/](https://www.indexdata.org/canada/department-of-fisheries-and-oceans/) | [RSS Feed](https://www.indexdata.org/canada/department-of-fisheries-and-oceans/feed/)
 
 - `[`SOR-2026-242`]` **[Regulations Amending the Marine Mammal Regulations (Southern Resident Killer Whale Approach Distance)](https://www.indexdata.org/regulations-amending-the-marine-mammal-regulations-southern-resident-killer-whale-approach-distance/)** — `2026-11-29` | `5 Pages`
-
-### [Government of Nova Scotia](https://www.indexdata.org/canada/government-of-nova-scotia/)
-Canonical Authority Archive: [https://www.indexdata.org/canada/government-of-nova-scotia/](https://www.indexdata.org/canada/government-of-nova-scotia/) | [RSS Feed](https://www.indexdata.org/canada/government-of-nova-scotia/feed/)
-
-- `[`CA-OPEN-b3a5f227-b9b3-4bb9-daeb`]` **[Industry Specialization based on Business Locations by Functional Economic Regions — Cape Breton Regional Municipality Profile PRINT WEB.pdf](https://www.indexdata.org/industry-specialization-based-on-business-locations-by-functional-economic-regions-cape-breton-regional-municipality-profile-print-web-pdf/)** — `2026-11-01` | `46 Pages`
 
 ### [Government of Quebec — Ministry of Ministère des Ressources naturelles et des Forêts](https://www.indexdata.org/canada/government-of-quebec-ministry-of-minist-re-des-ressources-naturelles-et-des-for-ts/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/government-of-quebec-ministry-of-minist-re-des-ressources-naturelles-et-des-for-ts/](https://www.indexdata.org/canada/government-of-quebec-ministry-of-minist-re-des-ressources-naturelles-et-des-for-ts/) | [RSS Feed](https://www.indexdata.org/canada/government-of-quebec-ministry-of-minist-re-des-ressources-naturelles-et-des-for-ts/feed/)
