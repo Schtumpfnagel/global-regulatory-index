@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `4,766` across `133` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `4,767` across `133` issuing authorities  
 **Catalog Volumes:** [Part 1](united-kingdom.md) | **[Part 2 (Current)]** | [Part 3](united-kingdom-part-3.md) | [Part 4](united-kingdom-part-4.md)  
-**Last Automated Sync:** `2026-12-23 14:00 UTC`
+**Last Automated Sync:** `2026-12-23 15:04 UTC`
 
 ---
 
@@ -15,7 +15,7 @@
 
 - **[HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)** (`524` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
 - **[HM Government Legislation](https://www.indexdata.org/united-kingdom/hm-government-legislation/)** (`501` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-government-legislation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government-legislation/feed/)
-- **[Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)** (`338` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
+- **[Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)** (`339` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
 - **[HM Treasury](https://www.indexdata.org/united-kingdom/hm-treasury/)** (`322` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-treasury/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-treasury/feed/)
 - **[Ministry of Housing, Communities and Local Government](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/)** (`221` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/feed/)
 - **[Department for Transport](https://www.indexdata.org/united-kingdom/department-for-transport/)** (`209` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-transport/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-transport/feed/)
@@ -149,7 +149,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 4,766)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 4,767)
 
 ### [HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
@@ -769,7 +769,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-govern
 - `[`UKSI-2026-828`]` **[The Gambling (Fees) (Miscellaneous Amendments) Regulations 2026](https://www.indexdata.org/the-gambling-fees-miscellaneous-amendments-regulations-2026/)** — `2026-07-14` | `28 Pages`
 - `[`UKSI-2026-815`]` **[The Finance Act 2026 (Registration of Tax Advisers) (Exceptions) Regulations 2026](https://www.indexdata.org/the-finance-act-2026-registration-of-tax-advisers-exceptions-regulations-2026/)** — `2026-07-14` | `4 Pages`
 - `[`UKSI-2026-788`]` **[The Equality Act 2010 (Code of Practice on Services, Public Functions and Associations) (Commencement) Order 2026](https://www.indexdata.org/the-equality-act-2010-code-of-practice-on-services-public-functions-and-associations-commencement-order-2026/)** — `2026-07-14` | `4 Pages`
-- `[`UKSI-2026-787`]` **[The Equality Act 2010 (Code of Practice on Services, Public Functions and Associations) (Revocation) Order 2026](https://www.indexdata.org/the-equality-act-2010-code-of-practice-on-services-public-functions-and-associations-revocation-order-2026/)** — `2026-07-14` | `2 Pages`
 
 ### [Ministry of Defence](https://www.indexdata.org/united-kingdom/ministry-of-defence/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/ministry-of-defence/](https://www.indexdata.org/united-kingdom/ministry-of-defence/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-defence/feed/)
@@ -1051,6 +1050,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 ### [Department for Transport](https://www.indexdata.org/united-kingdom/department-for-transport/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-transport/](https://www.indexdata.org/united-kingdom/department-for-transport/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-transport/feed/)
 
+- `[`UKSI-2026-1233`]` **[The Air Navigation (Restriction of Flying) (Springholm, Dumfries and Galloway) (Emergency) Regulations 2026](https://www.indexdata.org/the-air-navigation-restriction-of-flying-springholm-dumfries-and-galloway-emergency-regulations-2026/)** — `2026-11-24` | `2 Pages`
 - `[`UKSI-2026-1221`]` **[The Air Navigation (Restriction of Flying) (New Year Celebrations, London) Regulations 2026](https://www.indexdata.org/the-air-navigation-restriction-of-flying-new-year-celebrations-london-regulations-2026/)** — `2026-11-24` | `3 Pages`
 - `[`UKSI-2026-1234`]` **[The Air Navigation (Restriction of Flying) (Stonehenge) (No. 2) Regulations 2026](https://www.indexdata.org/the-air-navigation-restriction-of-flying-stonehenge-no-2-regulations-2026/)** — `2026-11-23` | `2 Pages`
 - `[`UKSI-2026-1229`]` **[The Air Navigation (Restriction of Flying) (Portmoak, Perth and Kinross) (Emergency) (Revocation) Regulations 2026](https://www.indexdata.org/the-air-navigation-restriction-of-flying-portmoak-perth-and-kinross-emergency-revocation-regulations-2026/)** — `2026-11-23` | `2 Pages`

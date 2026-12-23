@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `4,766` across `133` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `4,767` across `133` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-kingdom-part-2.md) | [Part 3](united-kingdom-part-3.md) | [Part 4](united-kingdom-part-4.md)  
-**Last Automated Sync:** `2026-12-23 14:00 UTC`
+**Last Automated Sync:** `2026-12-23 15:04 UTC`
 
 ---
 
@@ -15,7 +15,7 @@
 
 - **[HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)** (`524` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
 - **[HM Government Legislation](https://www.indexdata.org/united-kingdom/hm-government-legislation/)** (`501` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-government-legislation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government-legislation/feed/)
-- **[Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)** (`338` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
+- **[Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)** (`339` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
 - **[HM Treasury](https://www.indexdata.org/united-kingdom/hm-treasury/)** (`322` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-treasury/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-treasury/feed/)
 - **[Ministry of Housing, Communities and Local Government](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/)** (`221` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/feed/)
 - **[Department for Transport](https://www.indexdata.org/united-kingdom/department-for-transport/)** (`209` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-transport/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-transport/feed/)
@@ -149,7 +149,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 4,766)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 4,767)
 
 ### [HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
@@ -423,6 +423,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts
 ### [Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
 
+- `[`UK-JUD-135040`]` **[Courts and Tribunals Judiciary: TYRRELL Sentencing remarks](https://www.indexdata.org/courts-and-tribunals-judiciary-tyrrell-sentencing-remarks/)** — `2026-12-23` | `10 Pages`
 - `[`UK-JUD-135031`]` **[Courts and Tribunals Judiciary: 2026-0510- Response from Secretary of State for Health and Social Care](https://www.indexdata.org/courts-and-tribunals-judiciary-2026-0510-response-from-secretary-of-state-for-health-and-social-care/)** — `2026-12-23` | `2 Pages`
 - `[`UK-JUD-135030`]` **[Courts and Tribunals Judiciary: 2026-0510- Response from NHS England](https://www.indexdata.org/courts-and-tribunals-judiciary-2026-0510-response-from-nhs-england/)** — `2026-12-23` | `4 Pages`
 - `[`UK-JUD-135029`]` **[Courts and Tribunals Judiciary: Pauline Cocking- Prevention of Future Deaths Report- 2026-0510](https://www.indexdata.org/courts-and-tribunals-judiciary-pauline-cocking-prevention-of-future-deaths-report-2026-0510/)** — `2026-12-23` | `3 Pages`
@@ -1377,27 +1378,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 - `[`UK-GOV-15796496-a7da-4952-a6c1-4597fecaf32e-2`]` **[Designated standards: pressure equipment — Designated standards: pressure equipment – notice of publication, 18 March 2026](https://www.indexdata.org/designated-standards-pressure-equipment-designated-standards-pressure-equipment-notice-of-publication-18-march-2026/)** — `2026-11-26` | `22 Pages`
 - `[`UK-GOV-15796496-a7da-4952-a6c1-4597fecaf32e-1`]` **[Designated standards: pressure equipment — Designated standards: pressure equipment – notice of publication, 26 November 2026](https://www.indexdata.org/designated-standards-pressure-equipment-designated-standards-pressure-equipment-notice-of-publication-26-november-2026/)** — `2026-11-26` | `25 Pages`
 
-### [Department for Transport](https://www.indexdata.org/united-kingdom/department-for-transport/)
-Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-transport/](https://www.indexdata.org/united-kingdom/department-for-transport/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-transport/feed/)
-
-- `[`UKSI-2026-1374`]` **[The Air Navigation (Restriction of Flying) (Spring Park) (EGR1U211) Regulations 2026](https://www.indexdata.org/the-air-navigation-restriction-of-flying-spring-park-egr1u211-regulations-2026/)** — `2026-12-18` | `2 Pages`
-- `[`UKSI-2026-1331`]` **[The Aviation Safety (Amendment) (No. 2) Regulations 2026](https://www.indexdata.org/the-aviation-safety-amendment-no-2-regulations-2026/)** — `2026-12-15` | `27 Pages`
-- `[`UK-GOV-d4bffa5e-6336-40d3-bf8c-4d519943c14b-1`]` **[Local transport authorities and the licensing of taxis and private hire vehicles — Local transport authorities and the licensing of taxis and private hire vehicles: government response (easy read version)](https://www.indexdata.org/local-transport-authorities-and-the-licensing-of-taxis-and-private-hire-vehicles-local-transport-authorities-and-the-licensing-of-taxis-and-private-hire-vehicles-government-response-easy-r/)** — `2026-12-15` | `10 Pages`
-- `[`UK-GOV-c36194c6-2a99-4296-b7c0-b52c6ec40481-3`]` **[National Standards for taxi and private hire vehicle licensing — National Standards for taxi and private hire vehicle licensing (Easy Read version)](https://www.indexdata.org/national-standards-for-taxi-and-private-hire-vehicle-licensing-national-standards-for-taxi-and-private-hire-vehicle-licensing-easy-read-version/)** — `2026-12-15` | `19 Pages`
-- `[`UK-GOV-c36194c6-2a99-4296-b7c0-b52c6ec40481-2`]` **[National Standards for taxi and private hire vehicle licensing — National Standards for taxi and private hire vehicle licensing (large print version)](https://www.indexdata.org/national-standards-for-taxi-and-private-hire-vehicle-licensing-national-standards-for-taxi-and-private-hire-vehicle-licensing-large-print-version/)** — `2026-12-15` | `140 Pages`
-- `[`UK-GOV-c36194c6-2a99-4296-b7c0-b52c6ec40481-1`]` **[National Standards for taxi and private hire vehicle licensing](https://www.indexdata.org/national-standards-for-taxi-and-private-hire-vehicle-licensing/)** — `2026-12-15` | `69 Pages`
-- `[`UKSI-2026-1327`]` **[The Civil Aviation (Environmental Protection) (Amendment) Regulations 2026](https://www.indexdata.org/the-civil-aviation-environmental-protection-amendment-regulations-2026/)** — `2026-12-10` | `4 Pages`
-- `[`UKSI-2026-1273`]` **[The Manston Airport Development Consent (Amendment) Order 2026](https://www.indexdata.org/the-manston-airport-development-consent-amendment-order-2026/)** — `2026-12-04` | `4 Pages`
-- `[`UKSI-2026-1282`]` **[The Air Navigation (Restriction of Flying) (Springholm, Dumfries and Galloway) (Emergency) (Revocation) Regulations 2026](https://www.indexdata.org/the-air-navigation-restriction-of-flying-springholm-dumfries-and-galloway-emergency-revocation-regulations-2026/)** — `2026-12-03` | `2 Pages`
-- `[`UKSI-2026-1260`]` **[The Air Navigation (Dangerous Goods) (Amendment) Regulations 2026](https://www.indexdata.org/the-air-navigation-dangerous-goods-amendment-regulations-2026/)** — `2026-11-30` | `2 Pages`
-- `[`UKSI-2026-1250`]` **[The Aviation Security (Smaller Aerodromes) Order 2026](https://www.indexdata.org/the-aviation-security-smaller-aerodromes-order-2026/)** — `2026-11-26` | `8 Pages`
-- `[`UK-GOV-2b70c42b-eddb-4ff7-a6c2-420eed31619b-4`]` **[Road Investment Strategy 3 (RIS3): 2026 to 2031 — Road Investment Strategy 3 (RIS3): 2026 to 2031 (large print version)](https://www.indexdata.org/road-investment-strategy-3-ris3-2026-to-2031-road-investment-strategy-3-ris3-2026-to-2031-large-print-version/)** — `2026-11-26` | `140 Pages`
-- `[`UK-GOV-2b70c42b-eddb-4ff7-a6c2-420eed31619b-3`]` **[Road Investment Strategy 3 (RIS3): 2026 to 2031 — Road Investment Strategy 3 (RIS3): 2026 to 2031 (print cover)](https://www.indexdata.org/road-investment-strategy-3-ris3-2026-to-2031-road-investment-strategy-3-ris3-2026-to-2031-print-cover/)** — `2026-11-26` | `2 Pages`
-- `[`UK-GOV-2b70c42b-eddb-4ff7-a6c2-420eed31619b-2`]` **[Road Investment Strategy 3 (RIS3): 2026 to 2031 — Road Investment Strategy 3 (RIS3): 2026 to 2031 (print version)](https://www.indexdata.org/road-investment-strategy-3-ris3-2026-to-2031-road-investment-strategy-3-ris3-2026-to-2031-print-version/)** — `2026-11-26` | `88 Pages`
-- `[`UK-GOV-2b70c42b-eddb-4ff7-a6c2-420eed31619b-1`]` **[Road Investment Strategy 3 (RIS3): 2026 to 2031](https://www.indexdata.org/road-investment-strategy-3-ris3-2026-to-2031/)** — `2026-11-26` | `92 Pages`
-- `[`UKSI-2026-1253`]` **[The Air Navigation (Restriction of Flying) (Helicopter Flight) (No. 12) Regulations 2026](https://www.indexdata.org/the-air-navigation-restriction-of-flying-helicopter-flight-no-12-regulations-2026/)** — `2026-11-25` | `4 Pages`
-- `[`UKSI-2026-1233`]` **[The Air Navigation (Restriction of Flying) (Springholm, Dumfries and Galloway) (Emergency) Regulations 2026](https://www.indexdata.org/the-air-navigation-restriction-of-flying-springholm-dumfries-and-galloway-emergency-regulations-2026/)** — `2026-11-24` | `2 Pages`
-
 ### [Animal and Plant Health Agency](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/feed/)
 
@@ -1417,6 +1397,26 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/animal-an
 - `[`UK-GOV-87b46e87-27c7-44fa-b7e9-1067ed555fce-2`]` **[Export bovine, ovine and caprine casings to Morocco: certificate 8963 — Export bovine, ovine and caprine casings to Morocco: EHC 8963, version 1](https://www.indexdata.org/export-bovine-ovine-and-caprine-casings-to-morocco-certificate-8963-export-bovine-ovine-and-caprine-casings-to-morocco-ehc-8963-version-1/)** — `2026-12-04` | `5 Pages`
 - `[`UK-GOV-87b46e87-27c7-44fa-b7e9-1067ed555fce-1`]` **[Export bovine, ovine and caprine casings to Morocco: certificate 8963 — guidance notes](https://www.indexdata.org/export-bovine-ovine-and-caprine-casings-to-morocco-certificate-8963-guidance-notes/)** — `2026-12-04` | `5 Pages`
 - `[`UK-GOV-f0955646-cabe-4b52-87ee-ffe030553d37-1`]` **[FOI/EIR responses published by APHA: October 2026 — Response: CITES Import of Asian elephant to Skanda Vale, Wales - FOI2026/19695](https://www.indexdata.org/foi-eir-responses-published-by-apha-october-2026-response-cites-import-of-asian-elephant-to-skanda-vale-wales-foi2026-19695/)** — `2026-11-27` | `52 Pages`
+
+### [Department for Transport](https://www.indexdata.org/united-kingdom/department-for-transport/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-transport/](https://www.indexdata.org/united-kingdom/department-for-transport/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-transport/feed/)
+
+- `[`UKSI-2026-1374`]` **[The Air Navigation (Restriction of Flying) (Spring Park) (EGR1U211) Regulations 2026](https://www.indexdata.org/the-air-navigation-restriction-of-flying-spring-park-egr1u211-regulations-2026/)** — `2026-12-18` | `2 Pages`
+- `[`UKSI-2026-1331`]` **[The Aviation Safety (Amendment) (No. 2) Regulations 2026](https://www.indexdata.org/the-aviation-safety-amendment-no-2-regulations-2026/)** — `2026-12-15` | `27 Pages`
+- `[`UK-GOV-d4bffa5e-6336-40d3-bf8c-4d519943c14b-1`]` **[Local transport authorities and the licensing of taxis and private hire vehicles — Local transport authorities and the licensing of taxis and private hire vehicles: government response (easy read version)](https://www.indexdata.org/local-transport-authorities-and-the-licensing-of-taxis-and-private-hire-vehicles-local-transport-authorities-and-the-licensing-of-taxis-and-private-hire-vehicles-government-response-easy-r/)** — `2026-12-15` | `10 Pages`
+- `[`UK-GOV-c36194c6-2a99-4296-b7c0-b52c6ec40481-3`]` **[National Standards for taxi and private hire vehicle licensing — National Standards for taxi and private hire vehicle licensing (Easy Read version)](https://www.indexdata.org/national-standards-for-taxi-and-private-hire-vehicle-licensing-national-standards-for-taxi-and-private-hire-vehicle-licensing-easy-read-version/)** — `2026-12-15` | `19 Pages`
+- `[`UK-GOV-c36194c6-2a99-4296-b7c0-b52c6ec40481-2`]` **[National Standards for taxi and private hire vehicle licensing — National Standards for taxi and private hire vehicle licensing (large print version)](https://www.indexdata.org/national-standards-for-taxi-and-private-hire-vehicle-licensing-national-standards-for-taxi-and-private-hire-vehicle-licensing-large-print-version/)** — `2026-12-15` | `140 Pages`
+- `[`UK-GOV-c36194c6-2a99-4296-b7c0-b52c6ec40481-1`]` **[National Standards for taxi and private hire vehicle licensing](https://www.indexdata.org/national-standards-for-taxi-and-private-hire-vehicle-licensing/)** — `2026-12-15` | `69 Pages`
+- `[`UKSI-2026-1327`]` **[The Civil Aviation (Environmental Protection) (Amendment) Regulations 2026](https://www.indexdata.org/the-civil-aviation-environmental-protection-amendment-regulations-2026/)** — `2026-12-10` | `4 Pages`
+- `[`UKSI-2026-1273`]` **[The Manston Airport Development Consent (Amendment) Order 2026](https://www.indexdata.org/the-manston-airport-development-consent-amendment-order-2026/)** — `2026-12-04` | `4 Pages`
+- `[`UKSI-2026-1282`]` **[The Air Navigation (Restriction of Flying) (Springholm, Dumfries and Galloway) (Emergency) (Revocation) Regulations 2026](https://www.indexdata.org/the-air-navigation-restriction-of-flying-springholm-dumfries-and-galloway-emergency-revocation-regulations-2026/)** — `2026-12-03` | `2 Pages`
+- `[`UKSI-2026-1260`]` **[The Air Navigation (Dangerous Goods) (Amendment) Regulations 2026](https://www.indexdata.org/the-air-navigation-dangerous-goods-amendment-regulations-2026/)** — `2026-11-30` | `2 Pages`
+- `[`UKSI-2026-1250`]` **[The Aviation Security (Smaller Aerodromes) Order 2026](https://www.indexdata.org/the-aviation-security-smaller-aerodromes-order-2026/)** — `2026-11-26` | `8 Pages`
+- `[`UK-GOV-2b70c42b-eddb-4ff7-a6c2-420eed31619b-4`]` **[Road Investment Strategy 3 (RIS3): 2026 to 2031 — Road Investment Strategy 3 (RIS3): 2026 to 2031 (large print version)](https://www.indexdata.org/road-investment-strategy-3-ris3-2026-to-2031-road-investment-strategy-3-ris3-2026-to-2031-large-print-version/)** — `2026-11-26` | `140 Pages`
+- `[`UK-GOV-2b70c42b-eddb-4ff7-a6c2-420eed31619b-3`]` **[Road Investment Strategy 3 (RIS3): 2026 to 2031 — Road Investment Strategy 3 (RIS3): 2026 to 2031 (print cover)](https://www.indexdata.org/road-investment-strategy-3-ris3-2026-to-2031-road-investment-strategy-3-ris3-2026-to-2031-print-cover/)** — `2026-11-26` | `2 Pages`
+- `[`UK-GOV-2b70c42b-eddb-4ff7-a6c2-420eed31619b-2`]` **[Road Investment Strategy 3 (RIS3): 2026 to 2031 — Road Investment Strategy 3 (RIS3): 2026 to 2031 (print version)](https://www.indexdata.org/road-investment-strategy-3-ris3-2026-to-2031-road-investment-strategy-3-ris3-2026-to-2031-print-version/)** — `2026-11-26` | `88 Pages`
+- `[`UK-GOV-2b70c42b-eddb-4ff7-a6c2-420eed31619b-1`]` **[Road Investment Strategy 3 (RIS3): 2026 to 2031](https://www.indexdata.org/road-investment-strategy-3-ris3-2026-to-2031/)** — `2026-11-26` | `92 Pages`
+- `[`UKSI-2026-1253`]` **[The Air Navigation (Restriction of Flying) (Helicopter Flight) (No. 12) Regulations 2026](https://www.indexdata.org/the-air-navigation-restriction-of-flying-helicopter-flight-no-12-regulations-2026/)** — `2026-11-25` | `4 Pages`
 
 ### [National Audit Office](https://www.indexdata.org/united-kingdom/national-audit-office/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/national-audit-office/](https://www.indexdata.org/united-kingdom/national-audit-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/national-audit-office/feed/)

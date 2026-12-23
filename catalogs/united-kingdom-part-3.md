@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `4,766` across `133` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `4,767` across `133` issuing authorities  
 **Catalog Volumes:** [Part 1](united-kingdom.md) | [Part 2](united-kingdom-part-2.md) | **[Part 3 (Current)]** | [Part 4](united-kingdom-part-4.md)  
-**Last Automated Sync:** `2026-12-23 14:00 UTC`
+**Last Automated Sync:** `2026-12-23 15:04 UTC`
 
 ---
 
@@ -15,7 +15,7 @@
 
 - **[HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)** (`524` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
 - **[HM Government Legislation](https://www.indexdata.org/united-kingdom/hm-government-legislation/)** (`501` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-government-legislation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government-legislation/feed/)
-- **[Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)** (`338` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
+- **[Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)** (`339` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
 - **[HM Treasury](https://www.indexdata.org/united-kingdom/hm-treasury/)** (`322` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-treasury/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-treasury/feed/)
 - **[Ministry of Housing, Communities and Local Government](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/)** (`221` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/feed/)
 - **[Department for Transport](https://www.indexdata.org/united-kingdom/department-for-transport/)** (`209` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-transport/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-transport/feed/)
@@ -149,11 +149,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 4,766)
+## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 4,767)
 
 ### [HM Government Legislation](https://www.indexdata.org/united-kingdom/hm-government-legislation/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-government-legislation/](https://www.indexdata.org/united-kingdom/hm-government-legislation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government-legislation/feed/)
 
+- `[`UKSI-2026-787`]` **[The Equality Act 2010 (Code of Practice on Services, Public Functions and Associations) (Revocation) Order 2026](https://www.indexdata.org/the-equality-act-2010-code-of-practice-on-services-public-functions-and-associations-revocation-order-2026/)** — `2026-07-14` | `2 Pages`
 - `[`UKSI-2026-807`]` **[The Finance Act 2026 (Registration of Tax Advisers) (Appointed Days and Transitional Provision) Regulations 2026](https://www.indexdata.org/the-finance-act-2026-registration-of-tax-advisers-appointed-days-and-transitional-provision-regulations-2026/)** — `2026-07-13` | `4 Pages`
 - `[`UKSI-2026-804`]` **[The Digital Communications and Contact Details Regulations 2026](https://www.indexdata.org/the-digital-communications-and-contact-details-regulations-2026/)** — `2026-07-13` | `4 Pages`
 - `[`UKSI-2026-798`]` **[The Ramsey Internal Drainage Board (Reconstitution) Order 2026](https://www.indexdata.org/the-ramsey-internal-drainage-board-reconstitution-order-2026/)** — `2026-07-13` | `4 Pages`
@@ -770,7 +771,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-treasu
 - `[`UKSI-2024-635`]` **[The Financial Services and Markets Act 2000 (Overseas Funds Regime) (Equivalence) (European Economic Area) Regulations 2024](https://www.indexdata.org/the-financial-services-and-markets-act-2000-overseas-funds-regime-equivalence-european-economic-area-regulations-2024/)** — `2024-05-13` | `2 Pages`
 - `[`UKSI-2024-626`]` **[Insolvency Proceedings (Monetary Limits) (Amendment) Order 2024](https://www.indexdata.org/insolvency-proceedings-monetary-limits-amendment-order-2024/)** — `2024-05-09` | `2 Pages`
 - `[`UKSI-2024-620`]` **[The Financial Services and Markets Act 2023 (Commencement No. 6) Regulations 2024](https://www.indexdata.org/the-financial-services-and-markets-act-2023-commencement-no-6-regulations-2024/)** — `2024-05-09` | `12 Pages`
-- `[`UKSI-2024-622`]` **[The Insolvency (England and Wales) (Amendment) Rules 2024](https://www.indexdata.org/the-insolvency-england-and-wales-amendment-rules-2024/)** — `2024-05-08` | `2 Pages`
 
 ### [Department for Transport](https://www.indexdata.org/united-kingdom/department-for-transport/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-transport/](https://www.indexdata.org/united-kingdom/department-for-transport/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-transport/feed/)

@@ -5,8 +5,8 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/austria/feed/](https://www.indexdata.org/austria/feed/)  
 **Wikidata Sovereign Entity:** [`Q40`](https://www.wikidata.org/wiki/Q40)  
 **Governing Open-Government Framework:** *UrhG § 7 / IWG 2022 / CC BY 4.0*  
-**Total Indexed Dossiers in Austria:** `267` across `27` issuing authorities  
-**Last Automated Sync:** `2026-12-23 14:00 UTC`
+**Total Indexed Dossiers in Austria:** `269` across `27` issuing authorities  
+**Last Automated Sync:** `2026-12-23 15:04 UTC`
 
 ---
 
@@ -14,7 +14,7 @@
 
 - **[Austrian Academy of Sciences (Österreichische Akademie der Wissenschaften - ÖAW)](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/)** (`120` dossiers) — [Authority Archive](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/) | [RSS Feed](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/feed/)
 - **[Federal Chancellery of Austria (Bundeskanzleramt)](https://www.indexdata.org/austria/federal-chancellery-of-austria-bundeskanzleramt/)** (`48` dossiers) — [Authority Archive](https://www.indexdata.org/austria/federal-chancellery-of-austria-bundeskanzleramt/) | [RSS Feed](https://www.indexdata.org/austria/federal-chancellery-of-austria-bundeskanzleramt/feed/)
-- **[Austrian National Public Health Institute (Gesundheit Österreich GmbH - GÖG)](https://www.indexdata.org/austria/austrian-national-public-health-institute-gesundheit-sterreich-gmbh-g-g/)** (`32` dossiers) — [Authority Archive](https://www.indexdata.org/austria/austrian-national-public-health-institute-gesundheit-sterreich-gmbh-g-g/) | [RSS Feed](https://www.indexdata.org/austria/austrian-national-public-health-institute-gesundheit-sterreich-gmbh-g-g/feed/)
+- **[Austrian National Public Health Institute (Gesundheit Österreich GmbH - GÖG)](https://www.indexdata.org/austria/austrian-national-public-health-institute-gesundheit-sterreich-gmbh-g-g/)** (`34` dossiers) — [Authority Archive](https://www.indexdata.org/austria/austrian-national-public-health-institute-gesundheit-sterreich-gmbh-g-g/) | [RSS Feed](https://www.indexdata.org/austria/austrian-national-public-health-institute-gesundheit-sterreich-gmbh-g-g/feed/)
 - **[Oesterreichische Nationalbank (OeNB)](https://www.indexdata.org/austria/oesterreichische-nationalbank-oenb/)** (`23` dossiers) — [Authority Archive](https://www.indexdata.org/austria/oesterreichische-nationalbank-oenb/) | [RSS Feed](https://www.indexdata.org/austria/oesterreichische-nationalbank-oenb/feed/)
 - **[Austrian Energy Regulatory Authority (E-Control)](https://www.indexdata.org/austria/austrian-energy-regulatory-authority-e-control/)** (`6` dossiers) — [Authority Archive](https://www.indexdata.org/austria/austrian-energy-regulatory-authority-e-control/) | [RSS Feed](https://www.indexdata.org/austria/austrian-energy-regulatory-authority-e-control/feed/)
 - **[Federal Ministry of Education, Science and Research of Austria](https://www.indexdata.org/austria/federal-ministry-of-education-science-and-research-of-austria/)** (`6` dossiers) — [Authority Archive](https://www.indexdata.org/austria/federal-ministry-of-education-science-and-research-of-austria/) | [RSS Feed](https://www.indexdata.org/austria/federal-ministry-of-education-science-and-research-of-austria/feed/)
@@ -42,7 +42,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–267 of 267)
+## Indexed Statutory & Regulatory Dossiers (Records 1–269 of 269)
 
 ### [Austrian Academy of Sciences (Österreichische Akademie der Wissenschaften - ÖAW)](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/)
 Canonical Authority Archive: [https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/) | [RSS Feed](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/feed/)
@@ -230,7 +230,9 @@ Canonical Authority Archive: [https://www.indexdata.org/austria/austrian-nationa
 - `[`AT-GOEG-429`]` **[Price comparison of high-cost medicines 2017.Study protocol](https://www.indexdata.org/price-comparison-of-high-cost-medicines-2017-study-protocol/)** — `2017-08-01` | `57 Pages`
 - `[`AT-GOEG-367`]` **[Study on impact analysis of Policy Options for strengthened EU cooperation on Health Technology Assessment (HTA)](https://www.indexdata.org/study-on-impact-analysis-of-policy-options-for-strengthened-eu-cooperation-on-health-technology-assessment-hta/)** — `2017-08-01` | `261 Pages`
 - `[`AT-GOEG-Study-on-better-cross-border-cooperation-for-high-cost-capital-investments-in-health.-European-Commission-Directorate-General-for-Health-and-Food-Safety-Brssel`]` **[Study on better cross-border cooperation for high-cost capital investments in health](https://www.indexdata.org/study-on-better-cross-border-cooperation-for-high-cost-capital-investments-in-health-45/)** — `2016-01-01` | `209 Pages`
+- `[`AT-GOEG-Study-on-better-cross-border-cooperation-for-high-cost-capital-investments-in-health.-European-Commission-Direct`]` **[Study on better cross-border cooperation for high-cost capital investments in health](https://www.indexdata.org/study-on-better-cross-border-cooperation-for-high-cost-capital-investments-in-health-2/)** — `2016-01-01` | `209 Pages`
 - `[`AT-GOEG-Pharmaceutical-pricing-and-reimbursement-reform-in-Kyrgyzstan.-WHO-Regional-Office-for-Europe-Copenhagen-ISBN-9789289052191`]` **[Pharmaceutical pricing and reimbursement reform in Kyrgyzstan](https://www.indexdata.org/pharmaceutical-pricing-and-reimbursement-reform-in-kyrgyzstan-43/)** — `2016-01-01` | `84 Pages`
+- `[`AT-GOEG-Pharmaceutical-pricing-and-reimbursement-reform-in-Kyrgyzstan.-WHO-Regional-Office-for-Europe-Copenhagen-ISBN-97`]` **[Pharmaceutical pricing and reimbursement reform in Kyrgyzstan](https://www.indexdata.org/pharmaceutical-pricing-and-reimbursement-reform-in-kyrgyzstan-2/)** — `2016-01-01` | `84 Pages`
 - `[`AT-GOEG-62`]` **[Pharmaceutical pricing and reimbursement reform in Kyrgyzstan](https://www.indexdata.org/pharmaceutical-pricing-and-reimbursement-reform-in-kyrgyzstan/)** — `2016-01-01` | `84 Pages`
 - `[`AT-GOEG-30`]` **[Study on better cross-border cooperation for high-cost capital investments in health](https://www.indexdata.org/study-on-better-cross-border-cooperation-for-high-cost-capital-investments-in-health/)** — `2016-01-01` | `209 Pages`
 - `[`AT-GOEG-221`]` **[Pharmaceutical regulation in 15 European countries. Review](https://www.indexdata.org/pharmaceutical-regulation-in-15-european-countries-review/)** — `2016-01-01` | `143 Pages`
