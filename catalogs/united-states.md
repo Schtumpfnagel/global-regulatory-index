@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,742` across `268` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,743` across `268` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md) | [Part 12](united-states-part-12.md)  
-**Last Automated Sync:** `2026-12-23 19:56 UTC`
+**Last Automated Sync:** `2026-12-23 21:02 UTC`
 
 ---
 
@@ -41,7 +41,7 @@
 - **[Federal Railroad Administration](https://www.indexdata.org/united-states/federal-railroad-administration/)** (`106` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-railroad-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-railroad-administration/feed/)
 - **[Homeland Security Department](https://www.indexdata.org/united-states/homeland-security-department/)** (`105` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/homeland-security-department/) | [RSS Feed](https://www.indexdata.org/united-states/homeland-security-department/feed/)
 - **[Consumer Financial Protection Bureau](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/)** (`101` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/feed/)
-- **[U.S. Department of Energy (DOE)](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/)** (`94` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/feed/)
+- **[U.S. Department of Energy (DOE)](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/)** (`95` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/feed/)
 - **[Federal Energy Regulatory Commission](https://www.indexdata.org/united-states/federal-energy-regulatory-commission/)** (`92` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-energy-regulatory-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-energy-regulatory-commission/feed/)
 - **[Surface Mining Reclamation and Enforcement Office](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/)** (`90` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/) | [RSS Feed](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/feed/)
 - **[National Credit Union Administration](https://www.indexdata.org/united-states/national-credit-union-administration/)** (`89` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-credit-union-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-credit-union-administration/feed/)
@@ -284,7 +284,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,742)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,743)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -630,6 +630,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/united-sta
 ### [U.S. Department of Energy (DOE)](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-department-of-energy-doe/](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/feed/)
 
+- `[`US-DOE-OSTI-17433655`]` **[Skew gradient embedding for thermodynamically consistent systems](https://www.indexdata.org/skew-gradient-embedding-for-thermodynamically-consistent-systems/)** — `2026-12-23` | `24 Pages`
 - `[`US-DOE-OSTI-17406075`]` **[Photocurable monoolein-based injectable system for in situ forming gel applications](https://www.indexdata.org/photocurable-monoolein-based-injectable-system-for-in-situ-forming-gel-applications/)** — `2026-12-22` | `27 Pages`
 - `[`US-DOE-OSTI-17434094`]` **[Spatial distribution of Mo and Fe in ZSM-5 governs methane dehydroaromatization performance](https://www.indexdata.org/spatial-distribution-of-mo-and-fe-in-zsm-5-governs-methane-dehydroaromatization-performance/)** — `2026-12-21` | `62 Pages`
 - `[`US-DOE-OSTI-17433990`]` **[Statistical inference for scenario-based dynamic optimization under uncertainty](https://www.indexdata.org/statistical-inference-for-scenario-based-dynamic-optimization-under-uncertainty/)** — `2026-12-19` | `11 Pages`
@@ -704,7 +705,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-depart
 - `[`US-DOE-OSTI-3452333`]` **[Catalytic monoterpenes conversion over Pd and zeolite to sustainable aviation fuel](https://www.indexdata.org/catalytic-monoterpenes-conversion-over-pd-and-zeolite-to-sustainable-aviation-fuel/)** — `2026-11-04` | `19 Pages`
 - `[`US-DOE-OSTI-17427249`]` **[Adaptive Mesh Refinement for Monte Carlo Unstructured Mesh Tallies: Studies from Rod Bundles to a Whole Core](https://www.indexdata.org/adaptive-mesh-refinement-for-monte-carlo-unstructured-mesh-tallies-studies-from-rod-bundles-to-a-whole-core/)** — `2026-11-04` | `22 Pages`
 - `[`US-DOE-OSTI-17427248`]` **[Integrated sub-element mesh-based R2S shutdown dose rate calculations in OpenMC](https://www.indexdata.org/integrated-sub-element-mesh-based-r2s-shutdown-dose-rate-calculations-in-openmc/)** — `2026-11-04` | `26 Pages`
-- `[`US-DOE-OSTI-17114851`]` **[A useful representation of TESS light curves](https://www.indexdata.org/a-useful-representation-of-tess-light-curves/)** — `2026-11-04` | `12 Pages`
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
