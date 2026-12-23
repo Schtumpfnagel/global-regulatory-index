@@ -5,8 +5,8 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/ireland/feed/](https://www.indexdata.org/ireland/feed/)  
 **Wikidata Sovereign Entity:** [`Q27`](https://www.wikidata.org/wiki/Q27)  
 **Governing Open-Government Framework:** *PSI License / CC BY 4.0 / Oireachtas Open Data PSI Licence (S.I. No. 279/2005, S.I. No. 525/2015 & S.I. No. 376/2021)*  
-**Total Indexed Dossiers in Ireland:** `312` across `42` issuing authorities  
-**Last Automated Sync:** `2026-12-23 12:01 UTC`
+**Total Indexed Dossiers in Ireland:** `313` across `42` issuing authorities  
+**Last Automated Sync:** `2026-12-23 13:01 UTC`
 
 ---
 
@@ -24,9 +24,9 @@
 - **[Irish Human Rights and Equality Commission (IHREC)](https://www.indexdata.org/ireland/irish-human-rights-and-equality-commission-ihrec/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/irish-human-rights-and-equality-commission-ihrec/) | [RSS Feed](https://www.indexdata.org/ireland/irish-human-rights-and-equality-commission-ihrec/feed/)
 - **[Marine Institute](https://www.indexdata.org/ireland/marine-institute/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/marine-institute/) | [RSS Feed](https://www.indexdata.org/ireland/marine-institute/feed/)
 - **[Health Service Executive (HSE)](https://www.indexdata.org/ireland/health-service-executive-hse/)** (`9` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/health-service-executive-hse/) | [RSS Feed](https://www.indexdata.org/ireland/health-service-executive-hse/feed/)
+- **[Minister for Health](https://www.indexdata.org/ireland/minister-for-health/)** (`8` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/minister-for-health/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-health/feed/)
 - **[National Treasury Management Agency (NTMA)](https://www.indexdata.org/ireland/national-treasury-management-agency-ntma/)** (`8` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/national-treasury-management-agency-ntma/) | [RSS Feed](https://www.indexdata.org/ireland/national-treasury-management-agency-ntma/feed/)
 - **[Minister for Finance](https://www.indexdata.org/ireland/minister-for-finance/)** (`7` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/minister-for-finance/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-finance/feed/)
-- **[Minister for Health](https://www.indexdata.org/ireland/minister-for-health/)** (`7` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/minister-for-health/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-health/feed/)
 - **[Minister for Housing, Local Government and Heritage](https://www.indexdata.org/ireland/minister-for-housing-local-government-and-heritage/)** (`7` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/minister-for-housing-local-government-and-heritage/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-housing-local-government-and-heritage/feed/)
 - **[The Pensions Authority](https://www.indexdata.org/ireland/the-pensions-authority/)** (`7` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/the-pensions-authority/) | [RSS Feed](https://www.indexdata.org/ireland/the-pensions-authority/feed/)
 - **[Department of Agriculture and Fisheries](https://www.indexdata.org/ireland/department-of-agriculture-and-fisheries/)** (`6` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/department-of-agriculture-and-fisheries/) | [RSS Feed](https://www.indexdata.org/ireland/department-of-agriculture-and-fisheries/feed/)
@@ -57,7 +57,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–312 of 312)
+## Indexed Statutory & Regulatory Dossiers (Records 1–313 of 313)
 
 ### [The Arts Council](https://www.indexdata.org/ireland/the-arts-council/)
 Canonical Authority Archive: [https://www.indexdata.org/ireland/the-arts-council/](https://www.indexdata.org/ireland/the-arts-council/) | [RSS Feed](https://www.indexdata.org/ireland/the-arts-council/feed/)
@@ -320,6 +320,18 @@ Canonical Authority Archive: [https://www.indexdata.org/ireland/health-service-e
 - `[`IE-OA-W7208982279`]` **[COVID-19 Daily Operations Update Acute Hospitals Performance Management and Improvement Unit 2000hrs Thursday 17th September 2020](https://www.indexdata.org/covid-19-daily-operations-update-acute-hospitals-performance-management-and-improvement-unit-2000hrs-thursday-17th-september-2020/)** — `2020-11-12` | `18 Pages`
 - `[`IE-OA-W7210233650`]` **[COVID-19 Daily Operations Update Acute Hospitals Performance Management and Improvement Unit 2000hrs Wednesday 12th August 2020](https://www.indexdata.org/covid-19-daily-operations-update-acute-hospitals-performance-management-and-improvement-unit-2000hrs-wednesday-12th-august-2020/)** — `2020-09-08` | `17 Pages`
 
+### [Minister for Health](https://www.indexdata.org/ireland/minister-for-health/)
+Canonical Authority Archive: [https://www.indexdata.org/ireland/minister-for-health/](https://www.indexdata.org/ireland/minister-for-health/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-health/feed/)
+
+- `[`IE-ACT-2026-44`]` **[Health Insurance (Amendment) Act 2026](https://www.indexdata.org/health-insurance-amendment-act-2026/)** — `2026-12-17` | `10 Pages`
+- `[`IE-BILL-2026-116`]` **[Health Insurance (Amendment) Bill 2026](https://www.indexdata.org/health-insurance-amendment-bill-2026/)** — `2026-11-24` | `10 Pages`
+- `[`IE-ACT-2026-38`]` **[Public Health (Tobacco Products and Nicotine Inhaling Products) (Amendment) Act 2026](https://www.indexdata.org/public-health-tobacco-products-and-nicotine-inhaling-products-amendment-act-2026/)** — `2026-10-27` | `38 Pages`
+- `[`IE-ACT-2026-32`]` **[Health (Provision of Contraception Prescribing Service in Retail Pharmacy Businesses) Act 2026](https://www.indexdata.org/health-provision-of-contraception-prescribing-service-in-retail-pharmacy-businesses-act-2026/)** — `2026-07-21` | `7 Pages`
+- `[`IE-ACT-2026-20`]` **[Public Health (Single-Use Vapes) Act 2026](https://www.indexdata.org/public-health-single-use-vapes-act-2026/)** — `2026-07-15` | `16 Pages`
+- `[`IE-ACT-2026-17`]` **[Health (Amendment) (Home Support Providers) Act 2026](https://www.indexdata.org/health-amendment-home-support-providers-act-2026/)** — `2026-07-01` | `45 Pages`
+- `[`IE-ACT-2025-14`]` **[Health Insurance (Amendment) Act 2025](https://www.indexdata.org/health-insurance-amendment-act-2025/)** — `2025-12-10` | `10 Pages`
+- `[`IE-ACT-2024-42`]` **[Health Insurance (Amendment) and Health (Provision of Menopause Products) Act 2024](https://www.indexdata.org/health-insurance-amendment-and-health-provision-of-menopause-products-act-2024/)** — `2024-11-11` | `13 Pages`
+
 ### [National Treasury Management Agency (NTMA)](https://www.indexdata.org/ireland/national-treasury-management-agency-ntma/)
 Canonical Authority Archive: [https://www.indexdata.org/ireland/national-treasury-management-agency-ntma/](https://www.indexdata.org/ireland/national-treasury-management-agency-ntma/) | [RSS Feed](https://www.indexdata.org/ireland/national-treasury-management-agency-ntma/feed/)
 
@@ -342,17 +354,6 @@ Canonical Authority Archive: [https://www.indexdata.org/ireland/minister-for-fin
 - `[`IE-ACT-2025-18`]` **[Finance Act 2025](https://www.indexdata.org/finance-act-2025-2/)** — `2025-12-23` | `161 Pages`
 - `[`IE-ACT-2025-6`]` **[Finance (Local Property Tax And Other Provisions) (Amendment) Act 2025](https://www.indexdata.org/finance-local-property-tax-and-other-provisions-amendment-act-2025/)** — `2025-07-02` | `11 Pages`
 - `[`IE-ACT-2024-43`]` **[Finance Act 2024](https://www.indexdata.org/finance-act-2024/)** — `2024-11-12` | `223 Pages`
-
-### [Minister for Health](https://www.indexdata.org/ireland/minister-for-health/)
-Canonical Authority Archive: [https://www.indexdata.org/ireland/minister-for-health/](https://www.indexdata.org/ireland/minister-for-health/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-health/feed/)
-
-- `[`IE-BILL-2026-116`]` **[Health Insurance (Amendment) Bill 2026](https://www.indexdata.org/health-insurance-amendment-bill-2026/)** — `2026-11-24` | `10 Pages`
-- `[`IE-ACT-2026-38`]` **[Public Health (Tobacco Products and Nicotine Inhaling Products) (Amendment) Act 2026](https://www.indexdata.org/public-health-tobacco-products-and-nicotine-inhaling-products-amendment-act-2026/)** — `2026-10-27` | `38 Pages`
-- `[`IE-ACT-2026-32`]` **[Health (Provision of Contraception Prescribing Service in Retail Pharmacy Businesses) Act 2026](https://www.indexdata.org/health-provision-of-contraception-prescribing-service-in-retail-pharmacy-businesses-act-2026/)** — `2026-07-21` | `7 Pages`
-- `[`IE-ACT-2026-20`]` **[Public Health (Single-Use Vapes) Act 2026](https://www.indexdata.org/public-health-single-use-vapes-act-2026/)** — `2026-07-15` | `16 Pages`
-- `[`IE-ACT-2026-17`]` **[Health (Amendment) (Home Support Providers) Act 2026](https://www.indexdata.org/health-amendment-home-support-providers-act-2026/)** — `2026-07-01` | `45 Pages`
-- `[`IE-ACT-2025-14`]` **[Health Insurance (Amendment) Act 2025](https://www.indexdata.org/health-insurance-amendment-act-2025/)** — `2025-12-10` | `10 Pages`
-- `[`IE-ACT-2024-42`]` **[Health Insurance (Amendment) and Health (Provision of Menopause Products) Act 2024](https://www.indexdata.org/health-insurance-amendment-and-health-provision-of-menopause-products-act-2024/)** — `2024-11-11` | `13 Pages`
 
 ### [Minister for Housing, Local Government and Heritage](https://www.indexdata.org/ireland/minister-for-housing-local-government-and-heritage/)
 Canonical Authority Archive: [https://www.indexdata.org/ireland/minister-for-housing-local-government-and-heritage/](https://www.indexdata.org/ireland/minister-for-housing-local-government-and-heritage/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-housing-local-government-and-heritage/feed/)
