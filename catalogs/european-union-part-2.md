@@ -5,13 +5,13 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/european-union/feed/](https://www.indexdata.org/european-union/feed/)  
 **Wikidata Sovereign Entity:** [`Q458`](https://www.wikidata.org/wiki/Q458)  
 **Governing Open-Government Framework:** *Commission Decision 2011/833/EU*  
-**Total Indexed Dossiers in European Union:** `5,613` across `33` issuing authorities  
+**Total Indexed Dossiers in European Union:** `5,616` across `34` issuing authorities  
 **Catalog Volumes:** [Part 1](european-union.md) | **[Part 2 (Current)]** | [Part 3](european-union-part-3.md) | [Part 4](european-union-part-4.md)  
-**Last Automated Sync:** `2026-12-23 04:41 UTC`
+**Last Automated Sync:** `2026-12-23 07:22 UTC`
 
 ---
 
-## Issuing Authorities in European Union (33 Authorities)
+## Issuing Authorities in European Union (34 Authorities)
 
 - **[European Investment Bank (EIB)](https://www.indexdata.org/european-union/european-investment-bank-eib/)** (`2,564` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-investment-bank-eib/) | [RSS Feed](https://www.indexdata.org/european-union/european-investment-bank-eib/feed/) | [Wikidata `Q192247`](https://www.wikidata.org/wiki/Q192247)
 - **[European Commission](https://www.indexdata.org/european-union/european-commission/)** (`1,080` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-commission/) | [RSS Feed](https://www.indexdata.org/european-union/european-commission/feed/)
@@ -23,6 +23,7 @@
 - **[European Central Bank (ECB)](https://www.indexdata.org/european-union/european-central-bank-ecb/)** (`26` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-central-bank-ecb/) | [RSS Feed](https://www.indexdata.org/european-union/european-central-bank-ecb/feed/) | [Wikidata `Q8901`](https://www.wikidata.org/wiki/Q8901)
 - **[Court of Justice of the European Union](https://www.indexdata.org/european-union/court-of-justice-of-the-european-union/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/court-of-justice-of-the-european-union/) | [RSS Feed](https://www.indexdata.org/european-union/court-of-justice-of-the-european-union/feed/)
 - **[European Parliament and Council of the European Union](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-european-union/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-european-union/) | [RSS Feed](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-european-union/feed/)
+- **[European Securities and Markets Authority (ESMA)](https://www.indexdata.org/european-union/european-securities-and-markets-authority-esma/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/european-union/european-securities-and-markets-authority-esma/feed/) | [Wikidata `Q1377617`](https://www.wikidata.org/wiki/Q1377617)
 - **[General Court of the European Union](https://www.indexdata.org/european-union/general-court-of-the-european-union/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/general-court-of-the-european-union/) | [RSS Feed](https://www.indexdata.org/european-union/general-court-of-the-european-union/feed/)
 - **[EFTA Surveillance Authority](https://www.indexdata.org/european-union/efta-surveillance-authority/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/efta-surveillance-authority/) | [RSS Feed](https://www.indexdata.org/european-union/efta-surveillance-authority/feed/)
 - **[European Central Bank](https://www.indexdata.org/european-union/european-central-bank/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-central-bank/) | [RSS Feed](https://www.indexdata.org/european-union/european-central-bank/feed/)
@@ -49,7 +50,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 5,613)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 5,616)
 
 ### [European Commission](https://www.indexdata.org/european-union/european-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/european-union/european-commission/](https://www.indexdata.org/european-union/european-commission/) | [RSS Feed](https://www.indexdata.org/european-union/european-commission/feed/)
@@ -938,6 +939,9 @@ Canonical Authority Archive: [https://www.indexdata.org/european-union/european-
 ### [Council of the European Union](https://www.indexdata.org/european-union/council-of-the-european-union/)
 Canonical Authority Archive: [https://www.indexdata.org/european-union/council-of-the-european-union/](https://www.indexdata.org/european-union/council-of-the-european-union/) | [RSS Feed](https://www.indexdata.org/european-union/council-of-the-european-union/feed/)
 
+- `[`CELEX-32026D0813`]` **[Council Decision (EU) 2026/813 of 30 March 2026 authorising the opening of negotiations with the United Kingdom of Great Britain and Northern Ireland for an agreement on the participation of the United Kingdom of Great Britain and Northern Ireland in the internal electricity market of the Union and an agreement on the financial contribution of the United Kingdom towards reducing economic, social and territorial disparities between the regions of the Union](https://www.indexdata.org/council-decision-eu-2026-813-of-30-march-2026-authorising-the-opening-of-negotiations-with-the-united-kingdom-of-great-britain-and-northern-ireland-for-an-agreement-on-the-participation-of-the-unite/)** — `2026-03-30` | `2 Pages`
+- `[`CELEX-32026D0811`]` **[Council Decision (EU) 2026/811 of 30 March 2026 appointing a member and an alternate member, proposed by the Kingdom of Spain, of the Committee of the Regions](https://www.indexdata.org/council-decision-eu-2026-811-of-30-march-2026-appointing-a-member-and-an-alternate-member-proposed-by-the-kingdom-of-spain-of-the-committee-of-the-regions/)** — `2026-03-30` | `2 Pages`
+- `[`CELEX-32026D0779`]` **[Council Decision (CFSP) 2026/779 of 30 March 2026 amending Decision 2011/235/CFSP concerning restrictive measures directed against certain persons and entities in view of the situation in Iran](https://www.indexdata.org/council-decision-cfsp-2026-779-of-30-march-2026-amending-decision-2011-235-cfsp-concerning-restrictive-measures-directed-against-certain-persons-and-entities-in-view-of-the-situation-in-iran/)** — `2026-03-30` | `4 Pages`
 - `[`CELEX-32026D0778`]` **[Council Decision (CFSP) 2026/778 of 30 March 2026 amending Decision (CFSP) 2024/583 on a European Union maritime security operation to safeguard freedom of navigation in relation to the Red Sea crisis (EUNAVFOR ASPIDES)](https://www.indexdata.org/council-decision-cfsp-2026-778-of-30-march-2026-amending-decision-cfsp-2024-583-on-a-european-union-maritime-security-operation-to-safeguard-freedom-of-navigation-in-relation-to-the-red-sea-crisis/)** — `2026-03-30` | `2 Pages`
 - `[`CELEX-32026D0777`]` **[Council Decision (CFSP) 2026/777 of 30 March 2026 amending Joint Action 2008/851/CFSP on a European Union military operation to contribute to maritime security in the West Indian Ocean and in the Red Sea (EUNAVFOR ATALANTA)](https://www.indexdata.org/council-decision-cfsp-2026-777-of-30-march-2026-amending-joint-action-2008-851-cfsp-on-a-european-union-military-operation-to-contribute-to-maritime-security-in-the-west-indian-ocean-and-in-the-red/)** — `2026-03-30` | `2 Pages`
 - `[`CELEX-32026D0774`]` **[Council Decision (CFSP) 2026/774 of 30 March 2026 amending Decision 2010/413/CFSP concerning restrictive measures against Iran](https://www.indexdata.org/council-decision-cfsp-2026-774-of-30-march-2026-amending-decision-2010-413-cfsp-concerning-restrictive-measures-against-iran/)** — `2026-03-30` | `4 Pages`
@@ -1492,9 +1496,6 @@ Canonical Authority Archive: [https://www.indexdata.org/european-union/european-
 - `[`EIB-PIPE-20090117_nts_en`]` **[EIB Project Environmental Assessment: 20090117 Non-Technical Summary (NTS)](https://www.indexdata.org/eib-project-environmental-assessment-20090117-non-technical-summary-nts/)** — `2025-04-15` | `21 Pages`
 - `[`EIB-PIPE-20090117_esia_en`]` **[EIB Project Environmental Assessment: 20090117 Environmental and Social Impact Assessment (ESIA)](https://www.indexdata.org/eib-project-environmental-assessment-20090117-environmental-and-social-impact-assessment-esia/)** — `2025-04-15` | `175 Pages`
 - `[`EIB-PIPE-20090117_esia1_en`]` **[EIB Project Environmental Assessment: 20090117 Esia1](https://www.indexdata.org/eib-project-environmental-assessment-20090117-esia1/)** — `2025-04-15` | `32 Pages`
-- `[`EIB-PIPE-20090117_eia_en`]` **[EIB Project Environmental Assessment: 20090117 Environmental Impact Assessment (EIA)](https://www.indexdata.org/eib-project-environmental-assessment-20090117-environmental-impact-assessment-eia/)** — `2025-04-15` | `11 Pages`
-- `[`EIB-PIPE-20090108_nts_en`]` **[EIB Project Environmental Assessment: 20090108 Non-Technical Summary (NTS)](https://www.indexdata.org/eib-project-environmental-assessment-20090108-non-technical-summary-nts/)** — `2025-04-15` | `21 Pages`
-- `[`EIB-PIPE-20090078_nts_en`]` **[EIB Project Environmental Assessment: 20090078 Non-Technical Summary (NTS)](https://www.indexdata.org/eib-project-environmental-assessment-20090078-non-technical-summary-nts/)** — `2025-04-15` | `40 Pages`
 
 ### [European Investment Fund (EIF)](https://www.indexdata.org/european-union/european-investment-fund-eif/)
 Canonical Authority Archive: [https://www.indexdata.org/european-union/european-investment-fund-eif/](https://www.indexdata.org/european-union/european-investment-fund-eif/) | [RSS Feed](https://www.indexdata.org/european-union/european-investment-fund-eif/feed/)

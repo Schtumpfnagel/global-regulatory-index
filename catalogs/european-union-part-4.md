@@ -5,13 +5,13 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/european-union/feed/](https://www.indexdata.org/european-union/feed/)  
 **Wikidata Sovereign Entity:** [`Q458`](https://www.wikidata.org/wiki/Q458)  
 **Governing Open-Government Framework:** *Commission Decision 2011/833/EU*  
-**Total Indexed Dossiers in European Union:** `5,613` across `33` issuing authorities  
+**Total Indexed Dossiers in European Union:** `5,616` across `34` issuing authorities  
 **Catalog Volumes:** [Part 1](european-union.md) | [Part 2](european-union-part-2.md) | [Part 3](european-union-part-3.md) | **[Part 4 (Current)]**  
-**Last Automated Sync:** `2026-12-23 04:41 UTC`
+**Last Automated Sync:** `2026-12-23 07:22 UTC`
 
 ---
 
-## Issuing Authorities in European Union (33 Authorities)
+## Issuing Authorities in European Union (34 Authorities)
 
 - **[European Investment Bank (EIB)](https://www.indexdata.org/european-union/european-investment-bank-eib/)** (`2,564` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-investment-bank-eib/) | [RSS Feed](https://www.indexdata.org/european-union/european-investment-bank-eib/feed/) | [Wikidata `Q192247`](https://www.wikidata.org/wiki/Q192247)
 - **[European Commission](https://www.indexdata.org/european-union/european-commission/)** (`1,080` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-commission/) | [RSS Feed](https://www.indexdata.org/european-union/european-commission/feed/)
@@ -23,6 +23,7 @@
 - **[European Central Bank (ECB)](https://www.indexdata.org/european-union/european-central-bank-ecb/)** (`26` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-central-bank-ecb/) | [RSS Feed](https://www.indexdata.org/european-union/european-central-bank-ecb/feed/) | [Wikidata `Q8901`](https://www.wikidata.org/wiki/Q8901)
 - **[Court of Justice of the European Union](https://www.indexdata.org/european-union/court-of-justice-of-the-european-union/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/court-of-justice-of-the-european-union/) | [RSS Feed](https://www.indexdata.org/european-union/court-of-justice-of-the-european-union/feed/)
 - **[European Parliament and Council of the European Union](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-european-union/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-european-union/) | [RSS Feed](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-european-union/feed/)
+- **[European Securities and Markets Authority (ESMA)](https://www.indexdata.org/european-union/european-securities-and-markets-authority-esma/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/european-union/european-securities-and-markets-authority-esma/feed/) | [Wikidata `Q1377617`](https://www.wikidata.org/wiki/Q1377617)
 - **[General Court of the European Union](https://www.indexdata.org/european-union/general-court-of-the-european-union/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/general-court-of-the-european-union/) | [RSS Feed](https://www.indexdata.org/european-union/general-court-of-the-european-union/feed/)
 - **[EFTA Surveillance Authority](https://www.indexdata.org/european-union/efta-surveillance-authority/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/efta-surveillance-authority/) | [RSS Feed](https://www.indexdata.org/european-union/efta-surveillance-authority/feed/)
 - **[European Central Bank](https://www.indexdata.org/european-union/european-central-bank/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-central-bank/) | [RSS Feed](https://www.indexdata.org/european-union/european-central-bank/feed/)
@@ -49,11 +50,14 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 4,501–5,613 of 5,613)
+## Indexed Statutory & Regulatory Dossiers (Records 4,501–5,616 of 5,616)
 
 ### [European Investment Bank (EIB)](https://www.indexdata.org/european-union/european-investment-bank-eib/)
 Canonical Authority Archive: [https://www.indexdata.org/european-union/european-investment-bank-eib/](https://www.indexdata.org/european-union/european-investment-bank-eib/) | [RSS Feed](https://www.indexdata.org/european-union/european-investment-bank-eib/feed/)
 
+- `[`EIB-EFS-eibis_2018_ireland_en`]` **[EIB Investment Survey (EIBIS) 2018 Ireland](https://www.indexdata.org/eib-investment-survey-eibis-2018-ireland/)** — `2025-04-14` | `24 Pages`
+- `[`EIB-EFS-eibis_2018_hungary_en`]` **[EIB Investment Survey (EIBIS) 2018 Hungary](https://www.indexdata.org/eib-investment-survey-eibis-2018-hungary/)** — `2025-04-14` | `24 Pages`
+- `[`EIB-EFS-eibis_2018_greece_en`]` **[EIB Investment Survey (EIBIS) 2018 Greece](https://www.indexdata.org/eib-investment-survey-eibis-2018-greece/)** — `2025-04-14` | `24 Pages`
 - `[`EIB-EFS-eibis_2018_germany_en`]` **[EIB Investment Survey (EIBIS) 2018 Germany](https://www.indexdata.org/eib-investment-survey-eibis-2018-germany/)** — `2025-04-14` | `24 Pages`
 - `[`EIB-EFS-eibis_2018_france_en`]` **[EIB Investment Survey (EIBIS) 2018 France](https://www.indexdata.org/eib-investment-survey-eibis-2018-france/)** — `2025-04-14` | `24 Pages`
 - `[`EIB-EFS-eibis_2018_finland_en`]` **[EIB Investment Survey (EIBIS) 2018 Finland](https://www.indexdata.org/eib-investment-survey-eibis-2018-finland/)** — `2025-04-14` | `24 Pages`
