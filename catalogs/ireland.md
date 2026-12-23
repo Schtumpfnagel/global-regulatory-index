@@ -5,8 +5,8 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/ireland/feed/](https://www.indexdata.org/ireland/feed/)  
 **Wikidata Sovereign Entity:** [`Q27`](https://www.wikidata.org/wiki/Q27)  
 **Governing Open-Government Framework:** *PSI License / CC BY 4.0 / Oireachtas Open Data PSI Licence (S.I. No. 279/2005, S.I. No. 525/2015 & S.I. No. 376/2021)*  
-**Total Indexed Dossiers in Ireland:** `311` across `42` issuing authorities  
-**Last Automated Sync:** `2026-12-23 11:03 UTC`
+**Total Indexed Dossiers in Ireland:** `312` across `42` issuing authorities  
+**Last Automated Sync:** `2026-12-23 12:01 UTC`
 
 ---
 
@@ -35,11 +35,11 @@
 - **[Minister for Children, Disability and Equality](https://www.indexdata.org/ireland/minister-for-children-disability-and-equality/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/minister-for-children-disability-and-equality/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-children-disability-and-equality/feed/)
 - **[Minister for Enterprise, Tourism and Employment](https://www.indexdata.org/ireland/minister-for-enterprise-tourism-and-employment/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/minister-for-enterprise-tourism-and-employment/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-enterprise-tourism-and-employment/feed/)
 - **[Minister for Social Protection](https://www.indexdata.org/ireland/minister-for-social-protection/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/minister-for-social-protection/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-social-protection/feed/)
+- **[Minister for Transport](https://www.indexdata.org/ireland/minister-for-transport/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/minister-for-transport/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-transport/feed/)
 - **[Commission for Communications Regulation (ComReg)](https://www.indexdata.org/ireland/commission-for-communications-regulation-comreg/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/commission-for-communications-regulation-comreg/) | [RSS Feed](https://www.indexdata.org/ireland/commission-for-communications-regulation-comreg/feed/)
 - **[Geological Survey Ireland](https://www.indexdata.org/ireland/geological-survey-ireland/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/geological-survey-ireland/) | [RSS Feed](https://www.indexdata.org/ireland/geological-survey-ireland/feed/)
 - **[Minister for Public Expenditure, Infrastructure, Public Service Reform and Digitalisation](https://www.indexdata.org/ireland/minister-for-public-expenditure-infrastructure-public-service-reform-and-digitalisation/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/minister-for-public-expenditure-infrastructure-public-service-reform-and-digitalisation/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-public-expenditure-infrastructure-public-service-reform-and-digitalisation/feed/)
 - **[Minister for Public Expenditure, National Development Plan Delivery and Reform](https://www.indexdata.org/ireland/minister-for-public-expenditure-national-development-plan-delivery-and-reform/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/minister-for-public-expenditure-national-development-plan-delivery-and-reform/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-public-expenditure-national-development-plan-delivery-and-reform/feed/)
-- **[Minister for Transport](https://www.indexdata.org/ireland/minister-for-transport/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/minister-for-transport/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-transport/feed/)
 - **[Department of the Marine](https://www.indexdata.org/ireland/department-of-the-marine/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/department-of-the-marine/) | [RSS Feed](https://www.indexdata.org/ireland/department-of-the-marine/feed/)
 - **[Higher Education Authority (HEA)](https://www.indexdata.org/ireland/higher-education-authority-hea/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/higher-education-authority-hea/) | [RSS Feed](https://www.indexdata.org/ireland/higher-education-authority-hea/feed/)
 - **[Minister for Enterprise, Trade and Employment](https://www.indexdata.org/ireland/minister-for-enterprise-trade-and-employment/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/minister-for-enterprise-trade-and-employment/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-enterprise-trade-and-employment/feed/)
@@ -57,7 +57,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–311 of 311)
+## Indexed Statutory & Regulatory Dossiers (Records 1–312 of 312)
 
 ### [The Arts Council](https://www.indexdata.org/ireland/the-arts-council/)
 Canonical Authority Archive: [https://www.indexdata.org/ireland/the-arts-council/](https://www.indexdata.org/ireland/the-arts-council/) | [RSS Feed](https://www.indexdata.org/ireland/the-arts-council/feed/)
@@ -428,6 +428,14 @@ Canonical Authority Archive: [https://www.indexdata.org/ireland/minister-for-soc
 - `[`IE-ACT-2025-19`]` **[Social Welfare and Automatic Enrolment Retirement Savings System (Amendment) Act 2025](https://www.indexdata.org/social-welfare-and-automatic-enrolment-retirement-savings-system-amendment-act-2025/)** — `2025-12-23` | `28 Pages`
 - `[`IE-ACT-2025-8`]` **[Social Welfare (Bereaved Partner’s Pension and Miscellaneous Provisions) Act 2025](https://www.indexdata.org/social-welfare-bereaved-partners-pension-and-miscellaneous-provisions-act-2025/)** — `2025-07-21` | `29 Pages`
 
+### [Minister for Transport](https://www.indexdata.org/ireland/minister-for-transport/)
+Canonical Authority Archive: [https://www.indexdata.org/ireland/minister-for-transport/](https://www.indexdata.org/ireland/minister-for-transport/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-transport/feed/)
+
+- `[`IE-ACT-2026-43`]` **[Dublin Transport Authority (Amendment) Act 2026](https://www.indexdata.org/dublin-transport-authority-amendment-act-2026/)** — `2026-12-17` | `6 Pages`
+- `[`IE-BILL-2026-83`]` **[National Vehicle and Driver File, Road Traffic and Roads Bill 2026](https://www.indexdata.org/national-vehicle-and-driver-file-road-traffic-and-roads-bill-2026/)** — `2026-09-04` | `26 Pages`
+- `[`IE-BILL-2026-82`]` **[Railway Safety Bill 2026](https://www.indexdata.org/railway-safety-bill-2026/)** — `2026-07-24` | `48 Pages`
+- `[`IE-ACT-2026-25`]` **[Dublin Airport (Passenger Capacity) Act 2026](https://www.indexdata.org/dublin-airport-passenger-capacity-act-2026/)** — `2026-07-16` | `38 Pages`
+
 ### [Commission for Communications Regulation (ComReg)](https://www.indexdata.org/ireland/commission-for-communications-regulation-comreg/)
 Canonical Authority Archive: [https://www.indexdata.org/ireland/commission-for-communications-regulation-comreg/](https://www.indexdata.org/ireland/commission-for-communications-regulation-comreg/) | [RSS Feed](https://www.indexdata.org/ireland/commission-for-communications-regulation-comreg/feed/)
 
@@ -455,13 +463,6 @@ Canonical Authority Archive: [https://www.indexdata.org/ireland/minister-for-pub
 - `[`IE-ACT-2025-1`]` **[Ministers and Secretaries and Ministerial, Parliamentary, Judicial and Court Offices (Amendment) Act 2025](https://www.indexdata.org/ministers-and-secretaries-and-ministerial-parliamentary-judicial-and-court-offices-amendment-act-2025/)** — `2025-02-21` | `5 Pages`
 - `[`IE-ACT-2024-46`]` **[Houses of the Oireachtas Commission (Amendment) Act 2024](https://www.indexdata.org/houses-of-the-oireachtas-commission-amendment-act-2024/)** — `2024-11-13` | `5 Pages`
 - `[`IE-ACT-2024-45`]` **[Appropriation Act 2024](https://www.indexdata.org/appropriation-act-2024/)** — `2024-11-13` | `14 Pages`
-
-### [Minister for Transport](https://www.indexdata.org/ireland/minister-for-transport/)
-Canonical Authority Archive: [https://www.indexdata.org/ireland/minister-for-transport/](https://www.indexdata.org/ireland/minister-for-transport/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-transport/feed/)
-
-- `[`IE-BILL-2026-83`]` **[National Vehicle and Driver File, Road Traffic and Roads Bill 2026](https://www.indexdata.org/national-vehicle-and-driver-file-road-traffic-and-roads-bill-2026/)** — `2026-09-04` | `26 Pages`
-- `[`IE-BILL-2026-82`]` **[Railway Safety Bill 2026](https://www.indexdata.org/railway-safety-bill-2026/)** — `2026-07-24` | `48 Pages`
-- `[`IE-ACT-2026-25`]` **[Dublin Airport (Passenger Capacity) Act 2026](https://www.indexdata.org/dublin-airport-passenger-capacity-act-2026/)** — `2026-07-16` | `38 Pages`
 
 ### [Department of the Marine](https://www.indexdata.org/ireland/department-of-the-marine/)
 Canonical Authority Archive: [https://www.indexdata.org/ireland/department-of-the-marine/](https://www.indexdata.org/ireland/department-of-the-marine/) | [RSS Feed](https://www.indexdata.org/ireland/department-of-the-marine/feed/)
