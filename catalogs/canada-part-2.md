@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/canada/feed/](https://www.indexdata.org/canada/feed/)  
 **Wikidata Sovereign Entity:** [`Q16`](https://www.wikidata.org/wiki/Q16)  
 **Governing Open-Government Framework:** *Reproduction of Federal Law Order (SI/97-5)*  
-**Total Indexed Dossiers in Canada:** `5,456` across `38` issuing authorities  
+**Total Indexed Dossiers in Canada:** `5,459` across `38` issuing authorities  
 **Catalog Volumes:** [Part 1](canada.md) | **[Part 2 (Current)]** | [Part 3](canada-part-3.md) | [Part 4](canada-part-4.md)  
-**Last Automated Sync:** `2026-12-23 18:40 UTC`
+**Last Automated Sync:** `2026-12-23 19:56 UTC`
 
 ---
 
@@ -33,12 +33,12 @@
 - **[International Development Research Centre](https://www.indexdata.org/canada/international-development-research-centre/)** (`28` dossiers) — [Authority Archive](https://www.indexdata.org/canada/international-development-research-centre/) | [RSS Feed](https://www.indexdata.org/canada/international-development-research-centre/feed/)
 - **[Department of National Defence](https://www.indexdata.org/canada/department-of-national-defence/)** (`17` dossiers) — [Authority Archive](https://www.indexdata.org/canada/department-of-national-defence/) | [RSS Feed](https://www.indexdata.org/canada/department-of-national-defence/feed/)
 - **[Government of Northwest Territories](https://www.indexdata.org/canada/government-of-northwest-territories/)** (`12` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-northwest-territories/) | [RSS Feed](https://www.indexdata.org/canada/government-of-northwest-territories/feed/)
+- **[Government of Alberta](https://www.indexdata.org/canada/government-of-alberta/)** (`6` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-alberta/) | [RSS Feed](https://www.indexdata.org/canada/government-of-alberta/feed/)
+- **[Government of British Columbia](https://www.indexdata.org/canada/government-of-british-columbia/)** (`6` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-british-columbia/) | [RSS Feed](https://www.indexdata.org/canada/government-of-british-columbia/feed/)
 - **[Government of Nova Scotia](https://www.indexdata.org/canada/government-of-nova-scotia/)** (`6` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-nova-scotia/) | [RSS Feed](https://www.indexdata.org/canada/government-of-nova-scotia/feed/)
-- **[Government of Alberta](https://www.indexdata.org/canada/government-of-alberta/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-alberta/) | [RSS Feed](https://www.indexdata.org/canada/government-of-alberta/feed/)
 - **[Government of Ontario](https://www.indexdata.org/canada/government-of-ontario/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-ontario/) | [RSS Feed](https://www.indexdata.org/canada/government-of-ontario/feed/)
 - **[Governor in Council](https://www.indexdata.org/canada/governor-in-council/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/canada/governor-in-council/) | [RSS Feed](https://www.indexdata.org/canada/governor-in-council/feed/)
 - **[Telefilm Canada](https://www.indexdata.org/canada/telefilm-canada/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/canada/telefilm-canada/) | [RSS Feed](https://www.indexdata.org/canada/telefilm-canada/feed/)
-- **[Government of British Columbia](https://www.indexdata.org/canada/government-of-british-columbia/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-british-columbia/) | [RSS Feed](https://www.indexdata.org/canada/government-of-british-columbia/feed/)
 - **[Government of New Brunswick](https://www.indexdata.org/canada/government-of-new-brunswick/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-new-brunswick/) | [RSS Feed](https://www.indexdata.org/canada/government-of-new-brunswick/feed/)
 - **[Office of the Superintendent of Financial Institutions Canada](https://www.indexdata.org/canada/office-of-the-superintendent-of-financial-institutions-canada/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/canada/office-of-the-superintendent-of-financial-institutions-canada/) | [RSS Feed](https://www.indexdata.org/canada/office-of-the-superintendent-of-financial-institutions-canada/feed/)
 - **[Canada Economic Development for Quebec Regions](https://www.indexdata.org/canada/canada-economic-development-for-quebec-regions/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/canada/canada-economic-development-for-quebec-regions/) | [RSS Feed](https://www.indexdata.org/canada/canada-economic-development-for-quebec-regions/feed/)
@@ -54,11 +54,13 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 5,456)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 5,459)
 
 ### [Department of Justice Canada](https://www.indexdata.org/canada/department-of-justice-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-justice-canada/](https://www.indexdata.org/canada/department-of-justice-canada/) | [RSS Feed](https://www.indexdata.org/canada/department-of-justice-canada/feed/)
 
+- `[`SOR-80-167`]` **[Yellow Seed Onion Stabilization 1978 Regulations](https://www.indexdata.org/yellow-seed-onion-stabilization-1978-regulations/)** — `2026-09-30` | `3 Pages`
+- `[`SOR-80-127`]` **[National Parks of Canada Camping Regulations](https://www.indexdata.org/national-parks-of-canada-camping-regulations/)** — `2026-09-30` | `15 Pages`
 - `[`SOR-79-840`]` **[Dairy Products Regulations](https://www.indexdata.org/dairy-products-regulations/)** — `2026-09-30` | `3 Pages`
 - `[`SOR-79-818`]` **[British Columbia Tree Fruit Order](https://www.indexdata.org/british-columbia-tree-fruit-order/)** — `2026-09-30` | `6 Pages`
 - `[`SOR-79-817`]` **[By-laws Nos. 6 and 8 of VIA Rail Canada Inc.](https://www.indexdata.org/by-laws-nos-6-and-8-of-via-rail-canada-inc/)** — `2026-09-30` | `7 Pages`
@@ -1044,13 +1046,11 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-jus
 - `[`SOR-2002-36`]` **[Canadian Chicken Marketing Quota Regulations](https://www.indexdata.org/canadian-chicken-marketing-quota-regulations/)** — `2026-09-30` | `18 Pages`
 - `[`SOR-2002-359`]` **[Precursor Control Regulations](https://www.indexdata.org/precursor-control-regulations/)** — `2026-09-30` | `100 Pages`
 - `[`SOR-2002-351`]` **[Order Raising the Limit on the Amount that the Canadian Broadcasting Corporation may Expend Under a Lease or Other Rental Agreement](https://www.indexdata.org/order-raising-the-limit-on-the-amount-that-the-canadian-broadcasting-corporation-may-expend-under-a-lease-or-other-rental-agreement/)** — `2026-09-30` | `4 Pages`
-- `[`SOR-2002-35`]` **[Canadian Chicken Marketing Levies Order](https://www.indexdata.org/canadian-chicken-marketing-levies-order/)** — `2026-09-30` | `15 Pages`
-- `[`SOR-2002-348`]` **[Origin Regulations (Safeguard Measures in Respect of the People’s Republic of China)](https://www.indexdata.org/origin-regulations-safeguard-measures-in-respect-of-the-peoples-republic-of-china/)** — `2026-09-30` | `5 Pages`
-- `[`SOR-2002-34`]` **[Canadian Chicken Anti-Dumping Regulations](https://www.indexdata.org/canadian-chicken-anti-dumping-regulations/)** — `2026-09-30` | `5 Pages`
 
 ### [Transport Canada](https://www.indexdata.org/canada/transport-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/transport-canada/](https://www.indexdata.org/canada/transport-canada/) | [RSS Feed](https://www.indexdata.org/canada/transport-canada/feed/)
 
+- `[`SOR-80-175`]` **[Ontario Asparagus Pricing (Interprovincial and Export) Regulations](https://www.indexdata.org/ontario-asparagus-pricing-interprovincial-and-export-regulations/)** — `2026-09-30` | `6 Pages`
 - `[`SOR-79-72`]` **[Import of Chickens Permit](https://www.indexdata.org/import-of-chickens-permit/)** — `2026-09-30` | `5 Pages`
 - `[`SOR-79-5`]` **[Import Permits Regulations](https://www.indexdata.org/import-permits-regulations/)** — `2026-09-30` | `8 Pages`
 - `[`SOR-79-373`]` **[Government Airport Concession Operations Regulations](https://www.indexdata.org/government-airport-concession-operations-regulations/)** — `2026-09-30` | `15 Pages`

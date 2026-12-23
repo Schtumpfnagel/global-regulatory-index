@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/canada/feed/](https://www.indexdata.org/canada/feed/)  
 **Wikidata Sovereign Entity:** [`Q16`](https://www.wikidata.org/wiki/Q16)  
 **Governing Open-Government Framework:** *Reproduction of Federal Law Order (SI/97-5)*  
-**Total Indexed Dossiers in Canada:** `5,456` across `38` issuing authorities  
+**Total Indexed Dossiers in Canada:** `5,459` across `38` issuing authorities  
 **Catalog Volumes:** [Part 1](canada.md) | [Part 2](canada-part-2.md) | [Part 3](canada-part-3.md) | **[Part 4 (Current)]**  
-**Last Automated Sync:** `2026-12-23 18:40 UTC`
+**Last Automated Sync:** `2026-12-23 19:56 UTC`
 
 ---
 
@@ -33,12 +33,12 @@
 - **[International Development Research Centre](https://www.indexdata.org/canada/international-development-research-centre/)** (`28` dossiers) — [Authority Archive](https://www.indexdata.org/canada/international-development-research-centre/) | [RSS Feed](https://www.indexdata.org/canada/international-development-research-centre/feed/)
 - **[Department of National Defence](https://www.indexdata.org/canada/department-of-national-defence/)** (`17` dossiers) — [Authority Archive](https://www.indexdata.org/canada/department-of-national-defence/) | [RSS Feed](https://www.indexdata.org/canada/department-of-national-defence/feed/)
 - **[Government of Northwest Territories](https://www.indexdata.org/canada/government-of-northwest-territories/)** (`12` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-northwest-territories/) | [RSS Feed](https://www.indexdata.org/canada/government-of-northwest-territories/feed/)
+- **[Government of Alberta](https://www.indexdata.org/canada/government-of-alberta/)** (`6` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-alberta/) | [RSS Feed](https://www.indexdata.org/canada/government-of-alberta/feed/)
+- **[Government of British Columbia](https://www.indexdata.org/canada/government-of-british-columbia/)** (`6` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-british-columbia/) | [RSS Feed](https://www.indexdata.org/canada/government-of-british-columbia/feed/)
 - **[Government of Nova Scotia](https://www.indexdata.org/canada/government-of-nova-scotia/)** (`6` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-nova-scotia/) | [RSS Feed](https://www.indexdata.org/canada/government-of-nova-scotia/feed/)
-- **[Government of Alberta](https://www.indexdata.org/canada/government-of-alberta/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-alberta/) | [RSS Feed](https://www.indexdata.org/canada/government-of-alberta/feed/)
 - **[Government of Ontario](https://www.indexdata.org/canada/government-of-ontario/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-ontario/) | [RSS Feed](https://www.indexdata.org/canada/government-of-ontario/feed/)
 - **[Governor in Council](https://www.indexdata.org/canada/governor-in-council/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/canada/governor-in-council/) | [RSS Feed](https://www.indexdata.org/canada/governor-in-council/feed/)
 - **[Telefilm Canada](https://www.indexdata.org/canada/telefilm-canada/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/canada/telefilm-canada/) | [RSS Feed](https://www.indexdata.org/canada/telefilm-canada/feed/)
-- **[Government of British Columbia](https://www.indexdata.org/canada/government-of-british-columbia/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-british-columbia/) | [RSS Feed](https://www.indexdata.org/canada/government-of-british-columbia/feed/)
 - **[Government of New Brunswick](https://www.indexdata.org/canada/government-of-new-brunswick/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-new-brunswick/) | [RSS Feed](https://www.indexdata.org/canada/government-of-new-brunswick/feed/)
 - **[Office of the Superintendent of Financial Institutions Canada](https://www.indexdata.org/canada/office-of-the-superintendent-of-financial-institutions-canada/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/canada/office-of-the-superintendent-of-financial-institutions-canada/) | [RSS Feed](https://www.indexdata.org/canada/office-of-the-superintendent-of-financial-institutions-canada/feed/)
 - **[Canada Economic Development for Quebec Regions](https://www.indexdata.org/canada/canada-economic-development-for-quebec-regions/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/canada/canada-economic-development-for-quebec-regions/) | [RSS Feed](https://www.indexdata.org/canada/canada-economic-development-for-quebec-regions/feed/)
@@ -54,7 +54,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 4,501–5,456 of 5,456)
+## Indexed Statutory & Regulatory Dossiers (Records 4,501–5,459 of 5,459)
 
 ### [Department of Justice Canada](https://www.indexdata.org/canada/department-of-justice-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-justice-canada/](https://www.indexdata.org/canada/department-of-justice-canada/) | [RSS Feed](https://www.indexdata.org/canada/department-of-justice-canada/feed/)
@@ -654,6 +654,7 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-jus
 ### [Department of Finance Canada](https://www.indexdata.org/canada/department-of-finance-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-finance-canada/](https://www.indexdata.org/canada/department-of-finance-canada/) | [RSS Feed](https://www.indexdata.org/canada/department-of-finance-canada/feed/)
 
+- `[`S-22.7`]` **[Canada Student Financial Assistance Act](https://www.indexdata.org/canada-student-financial-assistance-act/)** — `2026-09-30` | `37 Pages`
 - `[`R-7.36`]` **[Retail Payment Activities Act](https://www.indexdata.org/retail-payment-activities-act/)** — `2026-09-30` | `52 Pages`
 - `[`R-10.6`]` **[Royal Canadian Mounted Police Pension Continuation Act](https://www.indexdata.org/royal-canadian-mounted-police-pension-continuation-act/)** — `2026-09-30` | `38 Pages`
 - `[`P-8`]` **[Pension Fund Societies Act](https://www.indexdata.org/pension-fund-societies-act/)** — `2026-09-30` | `13 Pages`
@@ -1021,21 +1022,10 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/environment-and-c
 - `[`A-12`]` **[Arctic Waters Pollution Prevention Act](https://www.indexdata.org/arctic-waters-pollution-prevention-act/)** — `2026-09-30` | `25 Pages`
 - `[`CA-OPEN-fb7dd0e4-2feb-4fc1-96e7-aa626109f09c`]` **[Planning Map for Public EV Charging Infrastructure](https://www.indexdata.org/planning-map-for-public-ev-charging-infrastructure/)** — `2024-03-31` | `2 Pages`
 
-### [Public Safety Canada](https://www.indexdata.org/canada/public-safety-canada/)
-Canonical Authority Archive: [https://www.indexdata.org/canada/public-safety-canada/](https://www.indexdata.org/canada/public-safety-canada/) | [RSS Feed](https://www.indexdata.org/canada/public-safety-canada/feed/)
-
-- `[`R-11`]` **[Royal Canadian Mounted Police Superannuation Act](https://www.indexdata.org/royal-canadian-mounted-police-superannuation-act/)** — `2026-09-30` | `92 Pages`
-- `[`R-10`]` **[Royal Canadian Mounted Police Act](https://www.indexdata.org/royal-canadian-mounted-police-act/)** — `2026-09-30` | `136 Pages`
-- `[`N-16.62`]` **[National Security and Intelligence Review Agency Act](https://www.indexdata.org/national-security-and-intelligence-review-agency-act/)** — `2026-09-30` | `35 Pages`
-- `[`N-16.6`]` **[National Security and Intelligence Committee of Parliamentarians Act](https://www.indexdata.org/national-security-and-intelligence-committee-of-parliamentarians-act/)** — `2026-09-30` | `22 Pages`
-- `[`N-16.56`]` **[National Security Act, 2017](https://www.indexdata.org/national-security-act-2017/)** — `2026-09-30` | `33 Pages`
-- `[`F-11.6`]` **[Firearms Act](https://www.indexdata.org/firearms-act/)** — `2026-09-30` | `94 Pages`
-- `[`E-4.5`]` **[Emergencies Act](https://www.indexdata.org/emergencies-act/)** — `2026-09-30` | `42 Pages`
-- `[`C-44.6`]` **[Corrections and Conditional Release Act](https://www.indexdata.org/corrections-and-conditional-release-act/)** — `2026-09-30` | `209 Pages`
-
 ### [Employment and Social Development Canada](https://www.indexdata.org/canada/employment-and-social-development-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/employment-and-social-development-canada/](https://www.indexdata.org/canada/employment-and-social-development-canada/) | [RSS Feed](https://www.indexdata.org/canada/employment-and-social-development-canada/feed/)
 
+- `[`S-23`]` **[Canada Student Loans Act](https://www.indexdata.org/canada-student-loans-act/)** — `2026-09-30` | `32 Pages`
 - `[`O-9`]` **[Old Age Security Act](https://www.indexdata.org/old-age-security-act/)** — `2026-09-30` | `96 Pages`
 - `[`N-4.5`]` **[An Act to amend the Bills of Exchange Act, the Interpretation Act and the Canada Labour Code (National Day for Truth and Reconciliation)](https://www.indexdata.org/an-act-to-amend-the-bills-of-exchange-act-the-interpretation-act-and-the-canada-labour-code-national-day-for-truth-and-reconciliation/)** — `2026-09-30` | `5 Pages`
 - `[`L-4`]` **[Fair Wages and Hours of Labour Act](https://www.indexdata.org/fair-wages-and-hours-of-labour-act/)** — `2026-09-30` | `3 Pages`
@@ -1047,6 +1037,7 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/employment-and-so
 ### [Immigration, Refugees and Citizenship Canada](https://www.indexdata.org/canada/immigration-refugees-and-citizenship-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/immigration-refugees-and-citizenship-canada/](https://www.indexdata.org/canada/immigration-refugees-and-citizenship-canada/) | [RSS Feed](https://www.indexdata.org/canada/immigration-refugees-and-citizenship-canada/feed/)
 
+- `[`S-22.5`]` **[Strengthening Canada’s Immigration System and Borders Act](https://www.indexdata.org/strengthening-canadas-immigration-system-and-borders-act/)** — `2026-09-30` | `22 Pages`
 - `[`I-2.5`]` **[Immigration and Refugee Protection Act](https://www.indexdata.org/immigration-and-refugee-protection-act/)** — `2026-09-30` | `199 Pages`
 - `[`I-14.7`]` **[Integrated Cross-border Law Enforcement Operations Act](https://www.indexdata.org/integrated-cross-border-law-enforcement-operations-act/)** — `2026-09-30` | `9 Pages`
 - `[`C-52.6`]` **[Customs Act](https://www.indexdata.org/customs-act/)** — `2026-09-30` | `235 Pages`
@@ -1054,6 +1045,18 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/immigration-refug
 - `[`C-29.4`]` **[Department of Citizenship and Immigration Act](https://www.indexdata.org/department-of-citizenship-and-immigration-act/)** — `2026-09-30` | `9 Pages`
 - `[`C-29`]` **[Citizenship Act](https://www.indexdata.org/citizenship-act/)** — `2026-09-30` | `72 Pages`
 - `[`C-1.4`]` **[Canada Border Services Agency Act](https://www.indexdata.org/canada-border-services-agency-act/)** — `2026-09-30` | `32 Pages`
+
+### [Public Safety Canada](https://www.indexdata.org/canada/public-safety-canada/)
+Canonical Authority Archive: [https://www.indexdata.org/canada/public-safety-canada/](https://www.indexdata.org/canada/public-safety-canada/) | [RSS Feed](https://www.indexdata.org/canada/public-safety-canada/feed/)
+
+- `[`R-11`]` **[Royal Canadian Mounted Police Superannuation Act](https://www.indexdata.org/royal-canadian-mounted-police-superannuation-act/)** — `2026-09-30` | `92 Pages`
+- `[`R-10`]` **[Royal Canadian Mounted Police Act](https://www.indexdata.org/royal-canadian-mounted-police-act/)** — `2026-09-30` | `136 Pages`
+- `[`N-16.62`]` **[National Security and Intelligence Review Agency Act](https://www.indexdata.org/national-security-and-intelligence-review-agency-act/)** — `2026-09-30` | `35 Pages`
+- `[`N-16.6`]` **[National Security and Intelligence Committee of Parliamentarians Act](https://www.indexdata.org/national-security-and-intelligence-committee-of-parliamentarians-act/)** — `2026-09-30` | `22 Pages`
+- `[`N-16.56`]` **[National Security Act, 2017](https://www.indexdata.org/national-security-act-2017/)** — `2026-09-30` | `33 Pages`
+- `[`F-11.6`]` **[Firearms Act](https://www.indexdata.org/firearms-act/)** — `2026-09-30` | `94 Pages`
+- `[`E-4.5`]` **[Emergencies Act](https://www.indexdata.org/emergencies-act/)** — `2026-09-30` | `42 Pages`
+- `[`C-44.6`]` **[Corrections and Conditional Release Act](https://www.indexdata.org/corrections-and-conditional-release-act/)** — `2026-09-30` | `209 Pages`
 
 ### [Global Affairs Canada](https://www.indexdata.org/canada/global-affairs-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/global-affairs-canada/](https://www.indexdata.org/canada/global-affairs-canada/) | [RSS Feed](https://www.indexdata.org/canada/global-affairs-canada/feed/)

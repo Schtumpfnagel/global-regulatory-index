@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/canada/feed/](https://www.indexdata.org/canada/feed/)  
 **Wikidata Sovereign Entity:** [`Q16`](https://www.wikidata.org/wiki/Q16)  
 **Governing Open-Government Framework:** *Reproduction of Federal Law Order (SI/97-5)*  
-**Total Indexed Dossiers in Canada:** `5,456` across `38` issuing authorities  
+**Total Indexed Dossiers in Canada:** `5,459` across `38` issuing authorities  
 **Catalog Volumes:** [Part 1](canada.md) | [Part 2](canada-part-2.md) | **[Part 3 (Current)]** | [Part 4](canada-part-4.md)  
-**Last Automated Sync:** `2026-12-23 18:40 UTC`
+**Last Automated Sync:** `2026-12-23 19:56 UTC`
 
 ---
 
@@ -33,12 +33,12 @@
 - **[International Development Research Centre](https://www.indexdata.org/canada/international-development-research-centre/)** (`28` dossiers) — [Authority Archive](https://www.indexdata.org/canada/international-development-research-centre/) | [RSS Feed](https://www.indexdata.org/canada/international-development-research-centre/feed/)
 - **[Department of National Defence](https://www.indexdata.org/canada/department-of-national-defence/)** (`17` dossiers) — [Authority Archive](https://www.indexdata.org/canada/department-of-national-defence/) | [RSS Feed](https://www.indexdata.org/canada/department-of-national-defence/feed/)
 - **[Government of Northwest Territories](https://www.indexdata.org/canada/government-of-northwest-territories/)** (`12` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-northwest-territories/) | [RSS Feed](https://www.indexdata.org/canada/government-of-northwest-territories/feed/)
+- **[Government of Alberta](https://www.indexdata.org/canada/government-of-alberta/)** (`6` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-alberta/) | [RSS Feed](https://www.indexdata.org/canada/government-of-alberta/feed/)
+- **[Government of British Columbia](https://www.indexdata.org/canada/government-of-british-columbia/)** (`6` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-british-columbia/) | [RSS Feed](https://www.indexdata.org/canada/government-of-british-columbia/feed/)
 - **[Government of Nova Scotia](https://www.indexdata.org/canada/government-of-nova-scotia/)** (`6` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-nova-scotia/) | [RSS Feed](https://www.indexdata.org/canada/government-of-nova-scotia/feed/)
-- **[Government of Alberta](https://www.indexdata.org/canada/government-of-alberta/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-alberta/) | [RSS Feed](https://www.indexdata.org/canada/government-of-alberta/feed/)
 - **[Government of Ontario](https://www.indexdata.org/canada/government-of-ontario/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-ontario/) | [RSS Feed](https://www.indexdata.org/canada/government-of-ontario/feed/)
 - **[Governor in Council](https://www.indexdata.org/canada/governor-in-council/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/canada/governor-in-council/) | [RSS Feed](https://www.indexdata.org/canada/governor-in-council/feed/)
 - **[Telefilm Canada](https://www.indexdata.org/canada/telefilm-canada/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/canada/telefilm-canada/) | [RSS Feed](https://www.indexdata.org/canada/telefilm-canada/feed/)
-- **[Government of British Columbia](https://www.indexdata.org/canada/government-of-british-columbia/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-british-columbia/) | [RSS Feed](https://www.indexdata.org/canada/government-of-british-columbia/feed/)
 - **[Government of New Brunswick](https://www.indexdata.org/canada/government-of-new-brunswick/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-new-brunswick/) | [RSS Feed](https://www.indexdata.org/canada/government-of-new-brunswick/feed/)
 - **[Office of the Superintendent of Financial Institutions Canada](https://www.indexdata.org/canada/office-of-the-superintendent-of-financial-institutions-canada/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/canada/office-of-the-superintendent-of-financial-institutions-canada/) | [RSS Feed](https://www.indexdata.org/canada/office-of-the-superintendent-of-financial-institutions-canada/feed/)
 - **[Canada Economic Development for Quebec Regions](https://www.indexdata.org/canada/canada-economic-development-for-quebec-regions/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/canada/canada-economic-development-for-quebec-regions/) | [RSS Feed](https://www.indexdata.org/canada/canada-economic-development-for-quebec-regions/feed/)
@@ -54,11 +54,14 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 5,456)
+## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 5,459)
 
 ### [Department of Justice Canada](https://www.indexdata.org/canada/department-of-justice-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-justice-canada/](https://www.indexdata.org/canada/department-of-justice-canada/) | [RSS Feed](https://www.indexdata.org/canada/department-of-justice-canada/feed/)
 
+- `[`SOR-2002-35`]` **[Canadian Chicken Marketing Levies Order](https://www.indexdata.org/canadian-chicken-marketing-levies-order/)** — `2026-09-30` | `15 Pages`
+- `[`SOR-2002-348`]` **[Origin Regulations (Safeguard Measures in Respect of the People’s Republic of China)](https://www.indexdata.org/origin-regulations-safeguard-measures-in-respect-of-the-peoples-republic-of-china/)** — `2026-09-30` | `5 Pages`
+- `[`SOR-2002-34`]` **[Canadian Chicken Anti-Dumping Regulations](https://www.indexdata.org/canadian-chicken-anti-dumping-regulations/)** — `2026-09-30` | `5 Pages`
 - `[`SOR-2002-339`]` **[Shared Premises Regulations (Banks)](https://www.indexdata.org/shared-premises-regulations-banks/)** — `2026-09-30` | `5 Pages`
 - `[`SOR-2002-336`]` **[Designated Provisions (Customs) Regulations](https://www.indexdata.org/designated-provisions-customs-regulations/)** — `2026-09-30` | `24 Pages`
 - `[`SOR-2002-316`]` **[Dakota Tipi Band Council Elections Order](https://www.indexdata.org/dakota-tipi-band-council-elections-order/)** — `2026-09-30` | `3 Pages`
@@ -1325,7 +1328,6 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-fin
 - `[`SI-2005-128`]` **[McIntyre Lands Income Tax Remission Order](https://www.indexdata.org/mcintyre-lands-income-tax-remission-order/)** — `2026-09-30` | `7 Pages`
 - `[`SI-2003-164`]` **[Accredited ICAO Missions Remission Order (Part IX of the Excise Tax Act)](https://www.indexdata.org/accredited-icao-missions-remission-order-part-ix-of-the-excise-tax-act/)** — `2026-09-30` | `6 Pages`
 - `[`SI-2003-156`]` **[Order Declaring that all Provisions of Part X of the Financial Administration Act Apply to Parc Downsview Park Inc.](https://www.indexdata.org/order-declaring-that-all-provisions-of-part-x-of-the-financial-administration-act-apply-to-parc-downsview-park-inc/)** — `2026-09-30` | `3 Pages`
-- `[`S-22.7`]` **[Canada Student Financial Assistance Act](https://www.indexdata.org/canada-student-financial-assistance-act/)** — `2026-09-30` | `37 Pages`
 
 ### [Crown-Indigenous Relations and Northern Affairs Canada](https://www.indexdata.org/canada/crown-indigenous-relations-and-northern-affairs-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/crown-indigenous-relations-and-northern-affairs-canada/](https://www.indexdata.org/canada/crown-indigenous-relations-and-northern-affairs-canada/) | [RSS Feed](https://www.indexdata.org/canada/crown-indigenous-relations-and-northern-affairs-canada/feed/)
@@ -1512,7 +1514,6 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/immigration-refug
 - `[`SI-2006-73`]` **[Order Transferring from the Privy Council Office to the Department of Public Safety and Emergency Preparedness the Control and Supervision of the Borders Task Force](https://www.indexdata.org/order-transferring-from-the-privy-council-office-to-the-department-of-public-safety-and-emergency-preparedness-the-control-and-supervision-of-the-borders-task-force/)** — `2026-09-30` | `4 Pages`
 - `[`SI-2005-120`]` **[Order Setting Out the Respective Responsibilities of the Minister of Citizenship and Immigration and the Minister of Public Safety and Emergency Preparedness Under the Act](https://www.indexdata.org/order-setting-out-the-respective-responsibilities-of-the-minister-of-citizenship-and-immigration-and-the-minister-of-public-safety-and-emergency-preparedness-under-the-act/)** — `2026-09-30` | `3 Pages`
 - `[`SI-2003-214`]` **[Order Transferring from the Minister of Citizenship and Immigration to the Deputy Prime Minister and Minister of Public Safety and Emergency Preparedness the Control and Supervision of the Canada Border Services Agency](https://www.indexdata.org/order-transferring-from-the-minister-of-citizenship-and-immigration-to-the-deputy-prime-minister-and-minister-of-public-safety-and-emergency-preparedness-the-control-and-supervision-of-the-canada-bord/)** — `2026-09-30` | `4 Pages`
-- `[`S-22.5`]` **[Strengthening Canada’s Immigration System and Borders Act](https://www.indexdata.org/strengthening-canadas-immigration-system-and-borders-act/)** — `2026-09-30` | `22 Pages`
 
 ### [Health Canada](https://www.indexdata.org/canada/health-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/health-canada/](https://www.indexdata.org/canada/health-canada/) | [RSS Feed](https://www.indexdata.org/canada/health-canada/feed/)
@@ -1595,7 +1596,6 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/employment-and-so
 - `[`SI-91-104`]` **[Secretary of State Authority to Prescribe Fees Order (Student Loans)](https://www.indexdata.org/secretary-of-state-authority-to-prescribe-fees-order-student-loans/)** — `2026-09-30` | `4 Pages`
 - `[`SI-2021-19`]` **[Canada Emergency Response Benefit and Employment Insurance Emergency Response Benefit Remission Order](https://www.indexdata.org/canada-emergency-response-benefit-and-employment-insurance-emergency-response-benefit-remission-order/)** — `2026-09-30` | `6 Pages`
 - `[`SI-2002-60`]` **[Remission Order Concerning Interest Accruing on Certain Unemployment Insurance Overpayments](https://www.indexdata.org/remission-order-concerning-interest-accruing-on-certain-unemployment-insurance-overpayments/)** — `2026-09-30` | `5 Pages`
-- `[`S-23`]` **[Canada Student Loans Act](https://www.indexdata.org/canada-student-loans-act/)** — `2026-09-30` | `32 Pages`
 
 ### [Public Safety Canada](https://www.indexdata.org/canada/public-safety-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/public-safety-canada/](https://www.indexdata.org/canada/public-safety-canada/) | [RSS Feed](https://www.indexdata.org/canada/public-safety-canada/feed/)

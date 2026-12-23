@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/canada/feed/](https://www.indexdata.org/canada/feed/)  
 **Wikidata Sovereign Entity:** [`Q16`](https://www.wikidata.org/wiki/Q16)  
 **Governing Open-Government Framework:** *Reproduction of Federal Law Order (SI/97-5)*  
-**Total Indexed Dossiers in Canada:** `5,456` across `38` issuing authorities  
+**Total Indexed Dossiers in Canada:** `5,459` across `38` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](canada-part-2.md) | [Part 3](canada-part-3.md) | [Part 4](canada-part-4.md)  
-**Last Automated Sync:** `2026-12-23 18:40 UTC`
+**Last Automated Sync:** `2026-12-23 19:56 UTC`
 
 ---
 
@@ -33,12 +33,12 @@
 - **[International Development Research Centre](https://www.indexdata.org/canada/international-development-research-centre/)** (`28` dossiers) — [Authority Archive](https://www.indexdata.org/canada/international-development-research-centre/) | [RSS Feed](https://www.indexdata.org/canada/international-development-research-centre/feed/)
 - **[Department of National Defence](https://www.indexdata.org/canada/department-of-national-defence/)** (`17` dossiers) — [Authority Archive](https://www.indexdata.org/canada/department-of-national-defence/) | [RSS Feed](https://www.indexdata.org/canada/department-of-national-defence/feed/)
 - **[Government of Northwest Territories](https://www.indexdata.org/canada/government-of-northwest-territories/)** (`12` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-northwest-territories/) | [RSS Feed](https://www.indexdata.org/canada/government-of-northwest-territories/feed/)
+- **[Government of Alberta](https://www.indexdata.org/canada/government-of-alberta/)** (`6` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-alberta/) | [RSS Feed](https://www.indexdata.org/canada/government-of-alberta/feed/)
+- **[Government of British Columbia](https://www.indexdata.org/canada/government-of-british-columbia/)** (`6` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-british-columbia/) | [RSS Feed](https://www.indexdata.org/canada/government-of-british-columbia/feed/)
 - **[Government of Nova Scotia](https://www.indexdata.org/canada/government-of-nova-scotia/)** (`6` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-nova-scotia/) | [RSS Feed](https://www.indexdata.org/canada/government-of-nova-scotia/feed/)
-- **[Government of Alberta](https://www.indexdata.org/canada/government-of-alberta/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-alberta/) | [RSS Feed](https://www.indexdata.org/canada/government-of-alberta/feed/)
 - **[Government of Ontario](https://www.indexdata.org/canada/government-of-ontario/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-ontario/) | [RSS Feed](https://www.indexdata.org/canada/government-of-ontario/feed/)
 - **[Governor in Council](https://www.indexdata.org/canada/governor-in-council/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/canada/governor-in-council/) | [RSS Feed](https://www.indexdata.org/canada/governor-in-council/feed/)
 - **[Telefilm Canada](https://www.indexdata.org/canada/telefilm-canada/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/canada/telefilm-canada/) | [RSS Feed](https://www.indexdata.org/canada/telefilm-canada/feed/)
-- **[Government of British Columbia](https://www.indexdata.org/canada/government-of-british-columbia/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-british-columbia/) | [RSS Feed](https://www.indexdata.org/canada/government-of-british-columbia/feed/)
 - **[Government of New Brunswick](https://www.indexdata.org/canada/government-of-new-brunswick/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-new-brunswick/) | [RSS Feed](https://www.indexdata.org/canada/government-of-new-brunswick/feed/)
 - **[Office of the Superintendent of Financial Institutions Canada](https://www.indexdata.org/canada/office-of-the-superintendent-of-financial-institutions-canada/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/canada/office-of-the-superintendent-of-financial-institutions-canada/) | [RSS Feed](https://www.indexdata.org/canada/office-of-the-superintendent-of-financial-institutions-canada/feed/)
 - **[Canada Economic Development for Quebec Regions](https://www.indexdata.org/canada/canada-economic-development-for-quebec-regions/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/canada/canada-economic-development-for-quebec-regions/) | [RSS Feed](https://www.indexdata.org/canada/canada-economic-development-for-quebec-regions/feed/)
@@ -54,7 +54,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 5,456)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 5,459)
 
 ### [Department of Justice Canada](https://www.indexdata.org/canada/department-of-justice-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-justice-canada/](https://www.indexdata.org/canada/department-of-justice-canada/) | [RSS Feed](https://www.indexdata.org/canada/department-of-justice-canada/feed/)
@@ -916,8 +916,6 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-jus
 - `[`SOR-80-217`]` **[National Parks of Canada Garbage Regulations](https://www.indexdata.org/national-parks-of-canada-garbage-regulations/)** — `2026-09-30` | `24 Pages`
 - `[`SOR-80-183`]` **[Ontario Soya-Bean Order](https://www.indexdata.org/ontario-soya-bean-order/)** — `2026-09-30` | `6 Pages`
 - `[`SOR-80-182`]` **[Livestock Pedigree Associations Winding-up Regulations](https://www.indexdata.org/livestock-pedigree-associations-winding-up-regulations/)** — `2026-09-30` | `15 Pages`
-- `[`SOR-80-167`]` **[Yellow Seed Onion Stabilization 1978 Regulations](https://www.indexdata.org/yellow-seed-onion-stabilization-1978-regulations/)** — `2026-09-30` | `3 Pages`
-- `[`SOR-80-127`]` **[National Parks of Canada Camping Regulations](https://www.indexdata.org/national-parks-of-canada-camping-regulations/)** — `2026-09-30` | `15 Pages`
 
 ### [Transport Canada](https://www.indexdata.org/canada/transport-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/transport-canada/](https://www.indexdata.org/canada/transport-canada/) | [RSS Feed](https://www.indexdata.org/canada/transport-canada/feed/)
@@ -1182,7 +1180,6 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/transport-canada/
 - `[`SOR-80-803`]` **[Comox Airport Zoning Regulations](https://www.indexdata.org/comox-airport-zoning-regulations/)** — `2026-09-30` | `16 Pages`
 - `[`SOR-80-647`]` **[British Columbia Mushroom Marketing (Interprovincial and Export) Regulations](https://www.indexdata.org/british-columbia-mushroom-marketing-interprovincial-and-export-regulations/)** — `2026-09-30` | `14 Pages`
 - `[`SOR-80-176`]` **[Ontario Asparagus Marketing (Interprovincial and Export) Regulations](https://www.indexdata.org/ontario-asparagus-marketing-interprovincial-and-export-regulations/)** — `2026-09-30` | `9 Pages`
-- `[`SOR-80-175`]` **[Ontario Asparagus Pricing (Interprovincial and Export) Regulations](https://www.indexdata.org/ontario-asparagus-pricing-interprovincial-and-export-regulations/)** — `2026-09-30` | `6 Pages`
 
 ### [Department of Finance Canada](https://www.indexdata.org/canada/department-of-finance-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-finance-canada/](https://www.indexdata.org/canada/department-of-finance-canada/) | [RSS Feed](https://www.indexdata.org/canada/department-of-finance-canada/feed/)
@@ -1584,6 +1581,24 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/government-of-nov
 - `[`CA-OPEN-b4cbcdb1-c977-989d-ca23`]` **[Nova Scotia Government Employee Absenteeism — Description of Nova Scotia Government Employee Absenteeism Open Data Dataset - EN.pdf](https://www.indexdata.org/nova-scotia-government-employee-absenteeism-description-of-nova-scotia-government-employee-absenteeism-open-data-dataset-en-pdf/)** — `2026-12-01` | `21 Pages`
 - `[`CA-OPEN-b3a5f227-b9b3-4bb9-daeb`]` **[Industry Specialization based on Business Locations by Functional Economic Regions — Cape Breton Regional Municipality Profile PRINT WEB.pdf](https://www.indexdata.org/industry-specialization-based-on-business-locations-by-functional-economic-regions-cape-breton-regional-municipality-profile-print-web-pdf/)** — `2026-11-01` | `46 Pages`
 
+### [Government of Alberta](https://www.indexdata.org/canada/government-of-alberta/)
+Canonical Authority Archive: [https://www.indexdata.org/canada/government-of-alberta/](https://www.indexdata.org/canada/government-of-alberta/) | [RSS Feed](https://www.indexdata.org/canada/government-of-alberta/feed/)
+
+- `[`CA-OPEN-fa665601-a5f3-4cfb-9169`]` **[Alberta Integrated Jurisdictional Boundaries — BusinessRules_IntegratedJurisdictionBoundaries.pdf (From Alberta Geodiscover Portal metadata)](https://www.indexdata.org/alberta-integrated-jurisdictional-boundaries-businessrules_integratedjurisdictionboundaries-pdf-from-alberta-geodiscover-portal-metadata/)** — `2026-12-01` | `4 Pages`
+- `[`CA-OPEN-ee40ba5f-5bbb-431e-86b9`]` **[Natural Regions and Subregions of Alberta — Natural Regions and Subregions of Alberta (PDF) (From Alberta Geodiscover Portal metadata)](https://www.indexdata.org/natural-regions-and-subregions-of-alberta-natural-regions-and-subregions-of-alberta-pdf-from-alberta-geodiscover-portal-metadata/)** — `2026-12-01` | `264 Pages`
+- `[`CA-OPEN-87d33fe5-f892-4775-8fda`]` **[Project Returns for Riparian Area Assessment of the Lower McLeod River Watershed — Riparian Area Assessment Final Report for the Lower McLeod (From Alberta Geodiscover Portal metadata)](https://www.indexdata.org/project-returns-for-riparian-area-assessment-of-the-lower-mcleod-river-watershed-riparian-area-assessment-final-report-for-the-lower-mcleod-from-alberta-geodiscover-portal-metadata/)** — `2026-12-01` | `66 Pages`
+- `[`CA-OPEN-5e251dce-95ae-423b-bda1`]` **[Aerial Overview Surveys 2011 - Current — Aerial Overview Surveys 2011 - Current - (PDF)](https://www.indexdata.org/aerial-overview-surveys-2011-current-aerial-overview-surveys-2011-current-pdf/)** — `2026-12-01` | `65 Pages`
+- `[`CA-OPEN-cb4911f1-89d8-47f0-92e1`]` **[National Road Network (NRN) - AB, Alberta — PDF (From Alberta Geodiscover Portal metadata)](https://www.indexdata.org/national-road-network-nrn-ab-alberta-pdf-from-alberta-geodiscover-portal-metadata/)** — `2026-11-01` | `34 Pages`
+
+### [Government of British Columbia](https://www.indexdata.org/canada/government-of-british-columbia/)
+Canonical Authority Archive: [https://www.indexdata.org/canada/government-of-british-columbia/](https://www.indexdata.org/canada/government-of-british-columbia/) | [RSS Feed](https://www.indexdata.org/canada/government-of-british-columbia/feed/)
+
+- `[`CA-OPEN-7ea6556b-c113-4194-92f2`]` **[Caribou Habitat Model for the Western Cariboo Region (2001) — Multiscale Habitat Modeling for Woodland Caribou in the Itcha, Ilgachuz, and Rainbow Mountains of West-Central British Columbia](https://www.indexdata.org/caribou-habitat-model-for-the-western-cariboo-region-2001-multiscale-habitat-modeling-for-woodland-caribou-in-the-itcha-ilgachuz-and-rainbow-mountains-of-west-central-british-columbia/)** — `2026-12-01` | `74 Pages`
+- `[`CA-OPEN-6d983c4e-7d5f-4a16-975d`]` **[Caribou Habitat Model for the Western Cariboo Region (2017) — Apps & Dodd 2016: Caribou habitat modelling and evaluation of forest disturbance influences PDF](https://www.indexdata.org/caribou-habitat-model-for-the-western-cariboo-region-2017-apps-dodd-2016-caribou-habitat-modelling-and-evaluation-of-forest-disturbance-influences-pdf/)** — `2026-12-01` | `67 Pages`
+- `[`CA-OPEN-466ddecd-2701-4e97-84fb`]` **[Labour Force Survey (LFS) Monthly and Annual — Labour Force Survey (LFS) Earnings and Employment Trends Monthly Data Tables (PDF)](https://www.indexdata.org/labour-force-survey-lfs-monthly-and-annual-labour-force-survey-lfs-earnings-and-employment-trends-monthly-data-tables-pdf/)** — `2026-12-01` | `16 Pages`
+- `[`CA-OPEN-45a00be0-d572-4e42-be18`]` **[Building Permits (BPER) — Building Permits Highlights Report (PDF)](https://www.indexdata.org/building-permits-bper-building-permits-highlights-report-pdf/)** — `2026-12-01` | `2 Pages`
+- `[`CA-OPEN-9932cf39-456b-49f4-ba76`]` **[Biogeoclimatic Projections — Technical Report: BGC Projections for BC](https://www.indexdata.org/biogeoclimatic-projections-technical-report-bgc-projections-for-bc/)** — `2026-11-01` | `49 Pages`
+
 ### [Telefilm Canada](https://www.indexdata.org/canada/telefilm-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/telefilm-canada/](https://www.indexdata.org/canada/telefilm-canada/) | [RSS Feed](https://www.indexdata.org/canada/telefilm-canada/feed/)
 
@@ -1609,14 +1624,6 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/global-affairs-ca
 - `[`SOR-95-538`]` **[Consular Services Fees Regulations](https://www.indexdata.org/consular-services-fees-regulations/)** — `2026-09-30` | `6 Pages`
 - `[`SOR-88-485`]` **[Diplomatic Service (Special) Superannuation Regulations, 1988](https://www.indexdata.org/diplomatic-service-special-superannuation-regulations-1988/)** — `2026-09-30` | `6 Pages`
 
-### [Government of Alberta](https://www.indexdata.org/canada/government-of-alberta/)
-Canonical Authority Archive: [https://www.indexdata.org/canada/government-of-alberta/](https://www.indexdata.org/canada/government-of-alberta/) | [RSS Feed](https://www.indexdata.org/canada/government-of-alberta/feed/)
-
-- `[`CA-OPEN-fa665601-a5f3-4cfb-9169`]` **[Alberta Integrated Jurisdictional Boundaries — BusinessRules_IntegratedJurisdictionBoundaries.pdf (From Alberta Geodiscover Portal metadata)](https://www.indexdata.org/alberta-integrated-jurisdictional-boundaries-businessrules_integratedjurisdictionboundaries-pdf-from-alberta-geodiscover-portal-metadata/)** — `2026-12-01` | `4 Pages`
-- `[`CA-OPEN-ee40ba5f-5bbb-431e-86b9`]` **[Natural Regions and Subregions of Alberta — Natural Regions and Subregions of Alberta (PDF) (From Alberta Geodiscover Portal metadata)](https://www.indexdata.org/natural-regions-and-subregions-of-alberta-natural-regions-and-subregions-of-alberta-pdf-from-alberta-geodiscover-portal-metadata/)** — `2026-12-01` | `264 Pages`
-- `[`CA-OPEN-87d33fe5-f892-4775-8fda`]` **[Project Returns for Riparian Area Assessment of the Lower McLeod River Watershed — Riparian Area Assessment Final Report for the Lower McLeod (From Alberta Geodiscover Portal metadata)](https://www.indexdata.org/project-returns-for-riparian-area-assessment-of-the-lower-mcleod-river-watershed-riparian-area-assessment-final-report-for-the-lower-mcleod-from-alberta-geodiscover-portal-metadata/)** — `2026-12-01` | `66 Pages`
-- `[`CA-OPEN-cb4911f1-89d8-47f0-92e1`]` **[National Road Network (NRN) - AB, Alberta — PDF (From Alberta Geodiscover Portal metadata)](https://www.indexdata.org/national-road-network-nrn-ab-alberta-pdf-from-alberta-geodiscover-portal-metadata/)** — `2026-11-01` | `34 Pages`
-
 ### [Government of New Brunswick](https://www.indexdata.org/canada/government-of-new-brunswick/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/government-of-new-brunswick/](https://www.indexdata.org/canada/government-of-new-brunswick/) | [RSS Feed](https://www.indexdata.org/canada/government-of-new-brunswick/feed/)
 
@@ -1624,13 +1631,6 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/government-of-new
 - `[`CA-OPEN-fa349b87-f7af-1b65-2aa3`]` **[2025 - Payments to Medical Practitioners](https://www.indexdata.org/2025-payments-to-medical-practitioners/)** — `2026-12-01` | `2 Pages`
 - `[`CA-OPEN-eaaef3a6-1100-fa3b-5c05`]` **[2021 - Combined Supplier and Grant Payments — 2021-Supplier Lists - Guide to Disclosure_Listes de fournisseurs - Guide de divulgation.pdf](https://www.indexdata.org/2021-combined-supplier-and-grant-payments-2021-supplier-lists-guide-to-disclosure_listes-de-fournisseurs-guide-de-divulgation-pdf/)** — `2026-12-01` | `2 Pages`
 - `[`CA-OPEN-e1c463f1-636d-6144-a4bc`]` **[2020 - Employee Salaries](https://www.indexdata.org/2020-employee-salaries/)** — `2026-12-01` | `2 Pages`
-
-### [Government of British Columbia](https://www.indexdata.org/canada/government-of-british-columbia/)
-Canonical Authority Archive: [https://www.indexdata.org/canada/government-of-british-columbia/](https://www.indexdata.org/canada/government-of-british-columbia/) | [RSS Feed](https://www.indexdata.org/canada/government-of-british-columbia/feed/)
-
-- `[`CA-OPEN-466ddecd-2701-4e97-84fb`]` **[Labour Force Survey (LFS) Monthly and Annual — Labour Force Survey (LFS) Earnings and Employment Trends Monthly Data Tables (PDF)](https://www.indexdata.org/labour-force-survey-lfs-monthly-and-annual-labour-force-survey-lfs-earnings-and-employment-trends-monthly-data-tables-pdf/)** — `2026-12-01` | `16 Pages`
-- `[`CA-OPEN-45a00be0-d572-4e42-be18`]` **[Building Permits (BPER) — Building Permits Highlights Report (PDF)](https://www.indexdata.org/building-permits-bper-building-permits-highlights-report-pdf/)** — `2026-12-01` | `2 Pages`
-- `[`CA-OPEN-9932cf39-456b-49f4-ba76`]` **[Biogeoclimatic Projections — Technical Report: BGC Projections for BC](https://www.indexdata.org/biogeoclimatic-projections-technical-report-bgc-projections-for-bc/)** — `2026-11-01` | `49 Pages`
 
 ### [Government of Ontario](https://www.indexdata.org/canada/government-of-ontario/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/government-of-ontario/](https://www.indexdata.org/canada/government-of-ontario/) | [RSS Feed](https://www.indexdata.org/canada/government-of-ontario/feed/)
