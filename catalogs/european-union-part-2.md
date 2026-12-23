@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/european-union/feed/](https://www.indexdata.org/european-union/feed/)  
 **Wikidata Sovereign Entity:** [`Q458`](https://www.wikidata.org/wiki/Q458)  
 **Governing Open-Government Framework:** *Commission Decision 2011/833/EU*  
-**Total Indexed Dossiers in European Union:** `5,622` across `34` issuing authorities  
+**Total Indexed Dossiers in European Union:** `5,623` across `34` issuing authorities  
 **Catalog Volumes:** [Part 1](european-union.md) | **[Part 2 (Current)]** | [Part 3](european-union-part-3.md) | [Part 4](european-union-part-4.md)  
-**Last Automated Sync:** `2026-12-23 08:08 UTC`
+**Last Automated Sync:** `2026-12-23 09:06 UTC`
 
 ---
 
@@ -19,7 +19,7 @@
 - **[European Parliament and Council of the EU](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-eu/)** (`646` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-eu/) | [RSS Feed](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-eu/feed/)
 - **[European Investment Fund (EIF)](https://www.indexdata.org/european-union/european-investment-fund-eif/)** (`447` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-investment-fund-eif/) | [RSS Feed](https://www.indexdata.org/european-union/european-investment-fund-eif/feed/)
 - **[European Medicines Agency (EMA)](https://www.indexdata.org/european-union/european-medicines-agency-ema/)** (`133` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-medicines-agency-ema/) | [RSS Feed](https://www.indexdata.org/european-union/european-medicines-agency-ema/feed/) | [Wikidata `Q130146`](https://www.wikidata.org/wiki/Q130146)
-- **[European Environment Agency (EEA)](https://www.indexdata.org/european-union/european-environment-agency-eea/)** (`33` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-environment-agency-eea/) | [RSS Feed](https://www.indexdata.org/european-union/european-environment-agency-eea/feed/) | [Wikidata `Q693152`](https://www.wikidata.org/wiki/Q693152)
+- **[European Environment Agency (EEA)](https://www.indexdata.org/european-union/european-environment-agency-eea/)** (`34` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-environment-agency-eea/) | [RSS Feed](https://www.indexdata.org/european-union/european-environment-agency-eea/feed/) | [Wikidata `Q693152`](https://www.wikidata.org/wiki/Q693152)
 - **[European Central Bank (ECB)](https://www.indexdata.org/european-union/european-central-bank-ecb/)** (`26` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-central-bank-ecb/) | [RSS Feed](https://www.indexdata.org/european-union/european-central-bank-ecb/feed/) | [Wikidata `Q8901`](https://www.wikidata.org/wiki/Q8901)
 - **[Court of Justice of the European Union](https://www.indexdata.org/european-union/court-of-justice-of-the-european-union/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/court-of-justice-of-the-european-union/) | [RSS Feed](https://www.indexdata.org/european-union/court-of-justice-of-the-european-union/feed/)
 - **[European Parliament and Council of the European Union](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-european-union/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-european-union/) | [RSS Feed](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-european-union/feed/)
@@ -50,7 +50,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 5,622)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 5,623)
 
 ### [European Commission](https://www.indexdata.org/european-union/european-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/european-union/european-commission/](https://www.indexdata.org/european-union/european-commission/) | [RSS Feed](https://www.indexdata.org/european-union/european-commission/feed/)
@@ -563,6 +563,7 @@ Canonical Authority Archive: [https://www.indexdata.org/european-union/european-
 ### [European Parliament and Council of the EU](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-eu/)
 Canonical Authority Archive: [https://www.indexdata.org/european-union/european-parliament-and-council-of-the-eu/](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-eu/) | [RSS Feed](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-eu/feed/)
 
+- `[`CELEX-32026L0804`]` **[Directive (EU) 2026/804 of the European Parliament and of the Council of 30 March 2026 amending Directive 2014/49/EU as regards the scope of deposit protection, the use of deposit guarantee schemes funds, cross-border cooperation, and transparency (Text with EEA relevance)](https://www.indexdata.org/directive-eu-2026-804-of-the-european-parliament-and-of-the-council-of-30-march-2026-amending-directive-2014-49-eu-as-regards-the-scope-of-deposit-protection-the-use-of-deposit-guarantee-schemes-fu/)** — `2026-03-30` | `33 Pages`
 - `[`CELEX-32026L0799`]` **[Directive (EU) 2026/799 of the European Parliament and of the Council of 30 March 2026 harmonising certain aspects of insolvency law (Text with EEA relevance)](https://www.indexdata.org/directive-eu-2026-799-of-the-european-parliament-and-of-the-council-of-30-march-2026-harmonising-certain-aspects-of-insolvency-law-text-with-eea-relevance/)** — `2026-03-30` | `41 Pages`
 - `[`CELEX-32026D0867`]` **[Commission Decision (EU) 2026/867 of 27 March 2026 on the initiation of the detailed examination of certain performance targets included in the revised draft performance plan for the fourth reference period submitted by Slovakia pursuant to Regulation (EC) No 549/2004 of the European Parliament and of the Council (notified under document C(2026) 2012)](https://www.indexdata.org/commission-decision-eu-2026-867-of-27-march-2026-on-the-initiation-of-the-detailed-examination-of-certain-performance-targets-included-in-the-revised-draft-performance-plan-for-the-fourth-refer/)** — `2026-03-27` | `7 Pages`
 - `[`CELEX-32026D0866`]` **[Commission Decision (EU) 2026/866 of 27 March 2026 on the initiation of the detailed examination of certain performance targets included in the revised draft functional airspace block performance plan for the fourth reference period submitted by Switzerland pursuant to Regulation (EC) No 549/2004 of the European Parliament and of the Council (notified under document C(2026) 2002)](https://www.indexdata.org/commission-decision-eu-2026-866-of-27-march-2026-on-the-initiation-of-the-detailed-examination-of-certain-performance-targets-included-in-the-revised-draft-functional-airspace-block-performance/)** — `2026-03-27` | `8 Pages`
@@ -1495,7 +1496,6 @@ Canonical Authority Archive: [https://www.indexdata.org/european-union/european-
 - `[`EIB-PIPE-20090250_nts_en`]` **[EIB Project Environmental Assessment: 20090250 Non-Technical Summary (NTS)](https://www.indexdata.org/eib-project-environmental-assessment-20090250-non-technical-summary-nts/)** — `2025-04-15` | `33 Pages`
 - `[`EIB-PIPE-20090250_eia_en`]` **[EIB Project Environmental Assessment: 20090250 Environmental Impact Assessment (EIA)](https://www.indexdata.org/eib-project-environmental-assessment-20090250-environmental-impact-assessment-eia/)** — `2025-04-15` | `134 Pages`
 - `[`EIB-PIPE-20090229_eis_en`]` **[EIB Project Environmental Assessment: 20090229 eis](https://www.indexdata.org/eib-project-environmental-assessment-20090229-eis/)** — `2025-04-15` | `114 Pages`
-- `[`EIB-PIPE-20090227_nts_en`]` **[EIB Project Environmental Assessment: 20090227 Non-Technical Summary (NTS)](https://www.indexdata.org/eib-project-environmental-assessment-20090227-non-technical-summary-nts/)** — `2025-04-15` | `49 Pages`
 
 ### [European Investment Fund (EIF)](https://www.indexdata.org/european-union/european-investment-fund-eif/)
 Canonical Authority Archive: [https://www.indexdata.org/european-union/european-investment-fund-eif/](https://www.indexdata.org/european-union/european-investment-fund-eif/) | [RSS Feed](https://www.indexdata.org/european-union/european-investment-fund-eif/feed/)
