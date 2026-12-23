@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `4,709` across `133` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `4,711` across `133` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-kingdom-part-2.md) | [Part 3](united-kingdom-part-3.md) | [Part 4](united-kingdom-part-4.md)  
-**Last Automated Sync:** `2026-12-22 18:49 UTC`
+**Last Automated Sync:** `2026-12-23 04:41 UTC`
 
 ---
 
@@ -27,7 +27,7 @@
 - **[HM Government](https://www.indexdata.org/united-kingdom/hm-government/)** (`134` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government/feed/)
 - **[Ministry of Defence](https://www.indexdata.org/united-kingdom/ministry-of-defence/)** (`125` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ministry-of-defence/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-defence/feed/)
 - **[Department for Business and Trade](https://www.indexdata.org/united-kingdom/department-for-business-and-trade/)** (`119` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-business-and-trade/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-business-and-trade/feed/)
-- **[Environment Agency](https://www.indexdata.org/united-kingdom/environment-agency/)** (`110` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/environment-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/environment-agency/feed/)
+- **[Environment Agency](https://www.indexdata.org/united-kingdom/environment-agency/)** (`112` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/environment-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/environment-agency/feed/)
 - **[Department of Health and Social Care](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/)** (`105` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/feed/)
 - **[Traffic Commissioners for Great Britain](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/)** (`103` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/) | [RSS Feed](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/feed/)
 - **[Department for Work and Pensions](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/)** (`85` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/feed/)
@@ -149,7 +149,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 4,709)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 4,711)
 
 ### [HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
@@ -1109,6 +1109,8 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/environme
 
 - `[`UK-GOV-c85a13e2-412a-4bc4-9afb-da1b040e0fde-2`]` **[PO13 0AA, VECTOR AEROSPACE INTERNATIONAL LIMITED: environmental permit issued - EPR/YP3126SE/A001 — Issued Permit: VECTOR AEROSPACE INTERNATIONAL LIMITED](https://www.indexdata.org/po13-0aa-vector-aerospace-international-limited-environmental-permit-issued-epr-yp3126se-a001-issued-permit-vector-aerospace-international-limited/)** — `2026-12-22` | `31 Pages`
 - `[`UK-GOV-c85a13e2-412a-4bc4-9afb-da1b040e0fde-1`]` **[PO13 0AA, VECTOR AEROSPACE INTERNATIONAL LIMITED: environmental permit issued - EPR/YP3126SE/A001 — Decision Document: VECTOR AEROSPACE INTERNATIONAL LIMITED](https://www.indexdata.org/po13-0aa-vector-aerospace-international-limited-environmental-permit-issued-epr-yp3126se-a001-decision-document-vector-aerospace-international-limited/)** — `2026-12-22` | `20 Pages`
+- `[`UK-GOV-0c3f00ee-58d8-45a5-a541-985c8a343469-2`]` **[RM18 8UL, Thurrock Power 2 Limited: environmental permit issued - EPR/MP3529MF/A001 — Issued Permit: Thurrock Power 2 Limited](https://www.indexdata.org/rm18-8ul-thurrock-power-2-limited-environmental-permit-issued-epr-mp3529mf-a001-issued-permit-thurrock-power-2-limited/)** — `2026-12-22` | `34 Pages`
+- `[`UK-GOV-0c3f00ee-58d8-45a5-a541-985c8a343469-1`]` **[RM18 8UL, Thurrock Power 2 Limited: environmental permit issued - EPR/MP3529MF/A001 — Decision Document: Thurrock Power 2 Limited](https://www.indexdata.org/rm18-8ul-thurrock-power-2-limited-environmental-permit-issued-epr-mp3529mf-a001-decision-document-thurrock-power-2-limited/)** — `2026-12-22` | `25 Pages`
 - `[`UK-GOV-867ab337-fb71-49bd-b60c-d3e0e7e3892e-2`]` **[DN7 4JT, BDR Waste Disposal Limited: environmental permit refused - EPR/BV4428IU/V011 — Decision Document: BDR Waste Disposal Limited](https://www.indexdata.org/dn7-4jt-bdr-waste-disposal-limited-environmental-permit-refused-epr-bv4428iu-v011-decision-document-bdr-waste-disposal-limited/)** — `2026-12-14` | `7 Pages`
 - `[`UK-GOV-867ab337-fb71-49bd-b60c-d3e0e7e3892e-1`]` **[DN7 4JT, BDR Waste Disposal Limited: environmental permit refused - EPR/BV4428IU/V011 — Notice of Refusal: BDR Waste Disposal Limited](https://www.indexdata.org/dn7-4jt-bdr-waste-disposal-limited-environmental-permit-refused-epr-bv4428iu-v011-notice-of-refusal-bdr-waste-disposal-limited/)** — `2026-12-14` | `2 Pages`
 - `[`UK-DGOV-bea5ab31-96b-d24348fb-2b4`]` **[Saltmarsh Analysis-Ready Data (NCEA) — NCEA Saltmarsh Monitoring Framework Report Version 1.1 October 2026.pdf](https://www.indexdata.org/saltmarsh-analysis-ready-data-ncea-ncea-saltmarsh-monitoring-framework-report-version-1-1-october-2026-pdf-3/)** — `2026-12-11` | `39 Pages`
@@ -1144,8 +1146,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/environme
 - `[`UK-DGOV-e4698ae1-184-096e9026-3d9`]` **[Rivers and Sea defended and undefended flood risk depths – present day — Rivers_and_Sea_Defended_and_Undefended_Depths_Product_Description.pdf](https://www.indexdata.org/rivers-and-sea-defended-and-undefended-flood-risk-depths-present-day-rivers_and_sea_defended_and_undefended_depths_product_description-pdf-2/)** — `2026-11-20` | `10 Pages`
 - `[`UK-DGOV-dfd734fb-cc6-c258aeef-9ea`]` **[Flood Map for Planning – Surface Water Spatial Planning Extents – Present Day — Surface Water Spatial Planning Product Description.pdf](https://www.indexdata.org/flood-map-for-planning-surface-water-spatial-planning-extents-present-day-surface-water-spatial-planning-product-description-pdf-2/)** — `2026-11-20` | `9 Pages`
 - `[`UK-DGOV-bea5ab31-96b-ea51f72e-187`]` **[Saltmarsh Analysis-Ready Data (NCEA) — NCEA Saltmarsh Monitoring Framework Report Version 1.1 October 2026.pdf](https://www.indexdata.org/saltmarsh-analysis-ready-data-ncea-ncea-saltmarsh-monitoring-framework-report-version-1-1-october-2026-pdf-2/)** — `2026-11-20` | `39 Pages`
-- `[`UK-DGOV-bea5ab31-96b-d8bed81c-f2a`]` **[Saltmarsh Analysis-Ready Data (NCEA) — LIT 11543 - Water Framework Directive (WFD) saltmarsh monitoring_redacted.pdf](https://www.indexdata.org/saltmarsh-analysis-ready-data-ncea-lit-11543-water-framework-directive-wfd-saltmarsh-monitoring_redacted-pdf-2/)** — `2026-11-20` | `22 Pages`
-- `[`UK-DGOV-bea5ab31-96b-a1d4c2e7-e9f`]` **[Saltmarsh Analysis-Ready Data (NCEA) — PM_1125 - Saltmarsh mapping standard.pdf](https://www.indexdata.org/saltmarsh-analysis-ready-data-ncea-pm_1125-saltmarsh-mapping-standard-pdf-2/)** — `2026-11-20` | `38 Pages`
 
 ### [Marine Management Organisation](https://www.indexdata.org/united-kingdom/marine-management-organisation/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/marine-management-organisation/](https://www.indexdata.org/united-kingdom/marine-management-organisation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/marine-management-organisation/feed/)

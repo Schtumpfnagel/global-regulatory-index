@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `4,709` across `133` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `4,711` across `133` issuing authorities  
 **Catalog Volumes:** [Part 1](united-kingdom.md) | **[Part 2 (Current)]** | [Part 3](united-kingdom-part-3.md) | [Part 4](united-kingdom-part-4.md)  
-**Last Automated Sync:** `2026-12-22 18:49 UTC`
+**Last Automated Sync:** `2026-12-23 04:41 UTC`
 
 ---
 
@@ -27,7 +27,7 @@
 - **[HM Government](https://www.indexdata.org/united-kingdom/hm-government/)** (`134` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government/feed/)
 - **[Ministry of Defence](https://www.indexdata.org/united-kingdom/ministry-of-defence/)** (`125` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ministry-of-defence/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-defence/feed/)
 - **[Department for Business and Trade](https://www.indexdata.org/united-kingdom/department-for-business-and-trade/)** (`119` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-business-and-trade/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-business-and-trade/feed/)
-- **[Environment Agency](https://www.indexdata.org/united-kingdom/environment-agency/)** (`110` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/environment-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/environment-agency/feed/)
+- **[Environment Agency](https://www.indexdata.org/united-kingdom/environment-agency/)** (`112` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/environment-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/environment-agency/feed/)
 - **[Department of Health and Social Care](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/)** (`105` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/feed/)
 - **[Traffic Commissioners for Great Britain](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/)** (`103` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/) | [RSS Feed](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/feed/)
 - **[Department for Work and Pensions](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/)** (`85` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/feed/)
@@ -149,7 +149,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 4,709)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 4,711)
 
 ### [HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
@@ -697,6 +697,8 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-govern
 ### [Environment Agency](https://www.indexdata.org/united-kingdom/environment-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/environment-agency/](https://www.indexdata.org/united-kingdom/environment-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/environment-agency/feed/)
 
+- `[`UK-DGOV-bea5ab31-96b-d8bed81c-f2a`]` **[Saltmarsh Analysis-Ready Data (NCEA) — LIT 11543 - Water Framework Directive (WFD) saltmarsh monitoring_redacted.pdf](https://www.indexdata.org/saltmarsh-analysis-ready-data-ncea-lit-11543-water-framework-directive-wfd-saltmarsh-monitoring_redacted-pdf-2/)** — `2026-11-20` | `22 Pages`
+- `[`UK-DGOV-bea5ab31-96b-a1d4c2e7-e9f`]` **[Saltmarsh Analysis-Ready Data (NCEA) — PM_1125 - Saltmarsh mapping standard.pdf](https://www.indexdata.org/saltmarsh-analysis-ready-data-ncea-pm_1125-saltmarsh-mapping-standard-pdf-2/)** — `2026-11-20` | `38 Pages`
 - `[`UK-DGOV-bea5ab31-96b-7b15a78a-91b`]` **[Saltmarsh Analysis-Ready Data (NCEA) — NCEA Saltmarsh Network Methods Summary.pdf](https://www.indexdata.org/saltmarsh-analysis-ready-data-ncea-ncea-saltmarsh-network-methods-summary-pdf-2/)** — `2026-11-20` | `5 Pages`
 - `[`UK-DGOV-b0bbfacf-ccf-1373716c-7ed`]` **[Flood Map for Planning – Surface Water Spatial Planning Depths – Present Day — Surface Water Spatial Planning Product Description.pdf](https://www.indexdata.org/flood-map-for-planning-surface-water-spatial-planning-depths-present-day-surface-water-spatial-planning-product-description-pdf-2/)** — `2026-11-20` | `9 Pages`
 - `[`UK-GOV-bf0f0dbf-90b1-4493-a057-9e424ccffcc0-9`]` **[Water situation: area monthly reports for England — Solent and South Downs water situation report: October 2026 full report](https://www.indexdata.org/water-situation-area-monthly-reports-for-england-solent-and-south-downs-water-situation-report-october-2026-full-report/)** — `2026-11-17` | `31 Pages`
@@ -1093,7 +1095,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 - `[`UKSI-2026-855`]` **[The Children’s Wellbeing and Schools Act 2026 (Establishment of Schools) (Consequential Amendments) Regulations 2026](https://www.indexdata.org/the-childrens-wellbeing-and-schools-act-2026-establishment-of-schools-consequential-amendments-regulations-2026/)** — `2026-07-16` | `4 Pages`
 - `[`UKSI-2026-796`]` **[The Childcare (Miscellaneous Amendments) (England) Regulations 2026](https://www.indexdata.org/the-childcare-miscellaneous-amendments-england-regulations-2026/)** — `2026-07-09` | `8 Pages`
 - `[`UKSI-2026-743`]` **[The Education (Student Loans) (Repayment) (Amendment) Regulations 2026](https://www.indexdata.org/the-education-student-loans-repayment-amendment-regulations-2026/)** — `2026-07-02` | `4 Pages`
-- `[`UKSI-2026-740`]` **[The Northern School of Art (Becoming a Higher Education Corporation) Order 2026](https://www.indexdata.org/the-northern-school-of-art-becoming-a-higher-education-corporation-order-2026/)** — `2026-07-02` | `2 Pages`
 
 ### [Department for Transport](https://www.indexdata.org/united-kingdom/department-for-transport/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-transport/](https://www.indexdata.org/united-kingdom/department-for-transport/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-transport/feed/)
@@ -1136,7 +1137,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 - `[`UKSI-2026-820`]` **[The West Midlands Combined Authority (Key Route Network) (Amendment) Order 2026](https://www.indexdata.org/the-west-midlands-combined-authority-key-route-network-amendment-order-2026/)** — `2026-07-14` | `4 Pages`
 - `[`UKSI-2026-806`]` **[The Dunham Bridge (Revision of Tolls) Order 2026](https://www.indexdata.org/the-dunham-bridge-revision-of-tolls-order-2026/)** — `2026-07-10` | `2 Pages`
 - `[`UKSI-2026-764`]` **[The British Transport Police (Barred List and Advisory List) Regulations 2026](https://www.indexdata.org/the-british-transport-police-barred-list-and-advisory-list-regulations-2026/)** — `2026-07-06` | `12 Pages`
-- `[`UKSI-2026-741`]` **[The Motor Vehicles (Driving Licences) (Amendment) (No. 2) Regulations 2026](https://www.indexdata.org/the-motor-vehicles-driving-licences-amendment-no-2-regulations-2026/)** — `2026-07-02` | `8 Pages`
 
 ### [HM Treasury](https://www.indexdata.org/united-kingdom/hm-treasury/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-treasury/](https://www.indexdata.org/united-kingdom/hm-treasury/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-treasury/feed/)
