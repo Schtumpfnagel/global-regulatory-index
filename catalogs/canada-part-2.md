@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/canada/feed/](https://www.indexdata.org/canada/feed/)  
 **Wikidata Sovereign Entity:** [`Q16`](https://www.wikidata.org/wiki/Q16)  
 **Governing Open-Government Framework:** *Reproduction of Federal Law Order (SI/97-5)*  
-**Total Indexed Dossiers in Canada:** `5,448` across `38` issuing authorities  
+**Total Indexed Dossiers in Canada:** `5,449` across `38` issuing authorities  
 **Catalog Volumes:** [Part 1](canada.md) | **[Part 2 (Current)]** | [Part 3](canada-part-3.md) | [Part 4](canada-part-4.md)  
-**Last Automated Sync:** `2026-12-23 13:01 UTC`
+**Last Automated Sync:** `2026-12-23 14:00 UTC`
 
 ---
 
@@ -34,10 +34,10 @@
 - **[Department of National Defence](https://www.indexdata.org/canada/department-of-national-defence/)** (`17` dossiers) — [Authority Archive](https://www.indexdata.org/canada/department-of-national-defence/) | [RSS Feed](https://www.indexdata.org/canada/department-of-national-defence/feed/)
 - **[Government of Northwest Territories](https://www.indexdata.org/canada/government-of-northwest-territories/)** (`12` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-northwest-territories/) | [RSS Feed](https://www.indexdata.org/canada/government-of-northwest-territories/feed/)
 - **[Government of Alberta](https://www.indexdata.org/canada/government-of-alberta/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-alberta/) | [RSS Feed](https://www.indexdata.org/canada/government-of-alberta/feed/)
+- **[Government of Ontario](https://www.indexdata.org/canada/government-of-ontario/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-ontario/) | [RSS Feed](https://www.indexdata.org/canada/government-of-ontario/feed/)
 - **[Governor in Council](https://www.indexdata.org/canada/governor-in-council/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/canada/governor-in-council/) | [RSS Feed](https://www.indexdata.org/canada/governor-in-council/feed/)
 - **[Telefilm Canada](https://www.indexdata.org/canada/telefilm-canada/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/canada/telefilm-canada/) | [RSS Feed](https://www.indexdata.org/canada/telefilm-canada/feed/)
 - **[Government of New Brunswick](https://www.indexdata.org/canada/government-of-new-brunswick/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-new-brunswick/) | [RSS Feed](https://www.indexdata.org/canada/government-of-new-brunswick/feed/)
-- **[Government of Ontario](https://www.indexdata.org/canada/government-of-ontario/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-ontario/) | [RSS Feed](https://www.indexdata.org/canada/government-of-ontario/feed/)
 - **[Government of British Columbia](https://www.indexdata.org/canada/government-of-british-columbia/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-british-columbia/) | [RSS Feed](https://www.indexdata.org/canada/government-of-british-columbia/feed/)
 - **[Office of the Superintendent of Financial Institutions Canada](https://www.indexdata.org/canada/office-of-the-superintendent-of-financial-institutions-canada/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/canada/office-of-the-superintendent-of-financial-institutions-canada/) | [RSS Feed](https://www.indexdata.org/canada/office-of-the-superintendent-of-financial-institutions-canada/feed/)
 - **[Canada Economic Development for Quebec Regions](https://www.indexdata.org/canada/canada-economic-development-for-quebec-regions/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/canada/canada-economic-development-for-quebec-regions/) | [RSS Feed](https://www.indexdata.org/canada/canada-economic-development-for-quebec-regions/feed/)
@@ -54,11 +54,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 5,448)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 5,449)
 
 ### [Department of Justice Canada](https://www.indexdata.org/canada/department-of-justice-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-justice-canada/](https://www.indexdata.org/canada/department-of-justice-canada/) | [RSS Feed](https://www.indexdata.org/canada/department-of-justice-canada/feed/)
 
+- `[`SOR-79-678`]` **[Ontario Tender Fruit Order](https://www.indexdata.org/ontario-tender-fruit-order/)** — `2026-09-30` | `6 Pages`
 - `[`SOR-79-613`]` **[Canada Gazette (1978) Special Issue Regulations](https://www.indexdata.org/canada-gazette-1978-special-issue-regulations/)** — `2026-09-30` | `8 Pages`
 - `[`SOR-79-555`]` **[CRTC Tariff Regulations](https://www.indexdata.org/crtc-tariff-regulations/)** — `2026-09-30` | `11 Pages`
 - `[`SOR-79-542`]` **[Barley Stabilization Regulations, 1977-78](https://www.indexdata.org/barley-stabilization-regulations-1977-78/)** — `2026-09-30` | `3 Pages`
@@ -1046,7 +1047,6 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-jus
 - `[`SOR-2002-336`]` **[Designated Provisions (Customs) Regulations](https://www.indexdata.org/designated-provisions-customs-regulations/)** — `2026-09-30` | `24 Pages`
 - `[`SOR-2002-316`]` **[Dakota Tipi Band Council Elections Order](https://www.indexdata.org/dakota-tipi-band-council-elections-order/)** — `2026-09-30` | `3 Pages`
 - `[`SOR-2002-303`]` **[Dakota Tipi Band Council Method of Election Regulations](https://www.indexdata.org/dakota-tipi-band-council-method-of-election-regulations/)** — `2026-09-30` | `5 Pages`
-- `[`SOR-2002-302`]` **[Newfoundland and Labrador Offshore Revenue Fiscal Equalization Offset Payments Regulations](https://www.indexdata.org/newfoundland-and-labrador-offshore-revenue-fiscal-equalization-offset-payments-regulations/)** — `2026-09-30` | `7 Pages`
 
 ### [Transport Canada](https://www.indexdata.org/canada/transport-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/transport-canada/](https://www.indexdata.org/canada/transport-canada/) | [RSS Feed](https://www.indexdata.org/canada/transport-canada/feed/)

@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/canada/feed/](https://www.indexdata.org/canada/feed/)  
 **Wikidata Sovereign Entity:** [`Q16`](https://www.wikidata.org/wiki/Q16)  
 **Governing Open-Government Framework:** *Reproduction of Federal Law Order (SI/97-5)*  
-**Total Indexed Dossiers in Canada:** `5,448` across `38` issuing authorities  
+**Total Indexed Dossiers in Canada:** `5,449` across `38` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](canada-part-2.md) | [Part 3](canada-part-3.md) | [Part 4](canada-part-4.md)  
-**Last Automated Sync:** `2026-12-23 13:01 UTC`
+**Last Automated Sync:** `2026-12-23 14:00 UTC`
 
 ---
 
@@ -34,10 +34,10 @@
 - **[Department of National Defence](https://www.indexdata.org/canada/department-of-national-defence/)** (`17` dossiers) — [Authority Archive](https://www.indexdata.org/canada/department-of-national-defence/) | [RSS Feed](https://www.indexdata.org/canada/department-of-national-defence/feed/)
 - **[Government of Northwest Territories](https://www.indexdata.org/canada/government-of-northwest-territories/)** (`12` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-northwest-territories/) | [RSS Feed](https://www.indexdata.org/canada/government-of-northwest-territories/feed/)
 - **[Government of Alberta](https://www.indexdata.org/canada/government-of-alberta/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-alberta/) | [RSS Feed](https://www.indexdata.org/canada/government-of-alberta/feed/)
+- **[Government of Ontario](https://www.indexdata.org/canada/government-of-ontario/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-ontario/) | [RSS Feed](https://www.indexdata.org/canada/government-of-ontario/feed/)
 - **[Governor in Council](https://www.indexdata.org/canada/governor-in-council/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/canada/governor-in-council/) | [RSS Feed](https://www.indexdata.org/canada/governor-in-council/feed/)
 - **[Telefilm Canada](https://www.indexdata.org/canada/telefilm-canada/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/canada/telefilm-canada/) | [RSS Feed](https://www.indexdata.org/canada/telefilm-canada/feed/)
 - **[Government of New Brunswick](https://www.indexdata.org/canada/government-of-new-brunswick/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-new-brunswick/) | [RSS Feed](https://www.indexdata.org/canada/government-of-new-brunswick/feed/)
-- **[Government of Ontario](https://www.indexdata.org/canada/government-of-ontario/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-ontario/) | [RSS Feed](https://www.indexdata.org/canada/government-of-ontario/feed/)
 - **[Government of British Columbia](https://www.indexdata.org/canada/government-of-british-columbia/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-british-columbia/) | [RSS Feed](https://www.indexdata.org/canada/government-of-british-columbia/feed/)
 - **[Office of the Superintendent of Financial Institutions Canada](https://www.indexdata.org/canada/office-of-the-superintendent-of-financial-institutions-canada/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/canada/office-of-the-superintendent-of-financial-institutions-canada/) | [RSS Feed](https://www.indexdata.org/canada/office-of-the-superintendent-of-financial-institutions-canada/feed/)
 - **[Canada Economic Development for Quebec Regions](https://www.indexdata.org/canada/canada-economic-development-for-quebec-regions/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/canada/canada-economic-development-for-quebec-regions/) | [RSS Feed](https://www.indexdata.org/canada/canada-economic-development-for-quebec-regions/feed/)
@@ -54,7 +54,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 5,448)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 5,449)
 
 ### [Department of Justice Canada](https://www.indexdata.org/canada/department-of-justice-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-justice-canada/](https://www.indexdata.org/canada/department-of-justice-canada/) | [RSS Feed](https://www.indexdata.org/canada/department-of-justice-canada/feed/)
@@ -922,7 +922,6 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-jus
 - `[`SOR-79-818`]` **[British Columbia Tree Fruit Order](https://www.indexdata.org/british-columbia-tree-fruit-order/)** — `2026-09-30` | `6 Pages`
 - `[`SOR-79-817`]` **[By-laws Nos. 6 and 8 of VIA Rail Canada Inc.](https://www.indexdata.org/by-laws-nos-6-and-8-of-via-rail-canada-inc/)** — `2026-09-30` | `7 Pages`
 - `[`SOR-79-727`]` **[Quebec Hog Marketing Order](https://www.indexdata.org/quebec-hog-marketing-order/)** — `2026-09-30` | `6 Pages`
-- `[`SOR-79-678`]` **[Ontario Tender Fruit Order](https://www.indexdata.org/ontario-tender-fruit-order/)** — `2026-09-30` | `6 Pages`
 
 ### [Transport Canada](https://www.indexdata.org/canada/transport-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/transport-canada/](https://www.indexdata.org/canada/transport-canada/) | [RSS Feed](https://www.indexdata.org/canada/transport-canada/feed/)
@@ -1622,17 +1621,18 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/government-of-new
 - `[`CA-OPEN-eaaef3a6-1100-fa3b-5c05`]` **[2021 - Combined Supplier and Grant Payments — 2021-Supplier Lists - Guide to Disclosure_Listes de fournisseurs - Guide de divulgation.pdf](https://www.indexdata.org/2021-combined-supplier-and-grant-payments-2021-supplier-lists-guide-to-disclosure_listes-de-fournisseurs-guide-de-divulgation-pdf/)** — `2026-12-01` | `2 Pages`
 - `[`CA-OPEN-e1c463f1-636d-6144-a4bc`]` **[2020 - Employee Salaries](https://www.indexdata.org/2020-employee-salaries/)** — `2026-12-01` | `2 Pages`
 
+### [Government of Ontario](https://www.indexdata.org/canada/government-of-ontario/)
+Canonical Authority Archive: [https://www.indexdata.org/canada/government-of-ontario/](https://www.indexdata.org/canada/government-of-ontario/) | [RSS Feed](https://www.indexdata.org/canada/government-of-ontario/feed/)
+
+- `[`CA-OPEN-1ab20633-7c20-4004-b828`]` **[Air Contaminants Benchmarks List — Air Contaminants Benchmarks List Notes](https://www.indexdata.org/air-contaminants-benchmarks-list-air-contaminants-benchmarks-list-notes/)** — `2026-12-01` | `4 Pages`
+- `[`CA-OPEN-13cab7d0-4dac-4b44-b102`]` **[Environmental Compliance Reports — Metadata Record](https://www.indexdata.org/environmental-compliance-reports-metadata-record/)** — `2026-12-01` | `2 Pages`
+- `[`CA-OPEN-01742c1e-4d99-485c-a2a4`]` **[Occupational health and safety field visits, workplaces visited, and orders issued — Dataset terms of use, notes and caveats](https://www.indexdata.org/occupational-health-and-safety-field-visits-workplaces-visited-and-orders-issued-dataset-terms-of-use-notes-and-caveats/)** — `2026-12-01` | `3 Pages`
+
 ### [Government of British Columbia](https://www.indexdata.org/canada/government-of-british-columbia/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/government-of-british-columbia/](https://www.indexdata.org/canada/government-of-british-columbia/) | [RSS Feed](https://www.indexdata.org/canada/government-of-british-columbia/feed/)
 
 - `[`CA-OPEN-466ddecd-2701-4e97-84fb`]` **[Labour Force Survey (LFS) Monthly and Annual — Labour Force Survey (LFS) Earnings and Employment Trends Monthly Data Tables (PDF)](https://www.indexdata.org/labour-force-survey-lfs-monthly-and-annual-labour-force-survey-lfs-earnings-and-employment-trends-monthly-data-tables-pdf/)** — `2026-12-01` | `16 Pages`
 - `[`CA-OPEN-9932cf39-456b-49f4-ba76`]` **[Biogeoclimatic Projections — Technical Report: BGC Projections for BC](https://www.indexdata.org/biogeoclimatic-projections-technical-report-bgc-projections-for-bc/)** — `2026-11-01` | `49 Pages`
-
-### [Government of Ontario](https://www.indexdata.org/canada/government-of-ontario/)
-Canonical Authority Archive: [https://www.indexdata.org/canada/government-of-ontario/](https://www.indexdata.org/canada/government-of-ontario/) | [RSS Feed](https://www.indexdata.org/canada/government-of-ontario/feed/)
-
-- `[`CA-OPEN-1ab20633-7c20-4004-b828`]` **[Air Contaminants Benchmarks List — Air Contaminants Benchmarks List Notes](https://www.indexdata.org/air-contaminants-benchmarks-list-air-contaminants-benchmarks-list-notes/)** — `2026-12-01` | `4 Pages`
-- `[`CA-OPEN-01742c1e-4d99-485c-a2a4`]` **[Occupational health and safety field visits, workplaces visited, and orders issued — Dataset terms of use, notes and caveats](https://www.indexdata.org/occupational-health-and-safety-field-visits-workplaces-visited-and-orders-issued-dataset-terms-of-use-notes-and-caveats/)** — `2026-12-01` | `3 Pages`
 
 ### [Immigration, Refugees and Citizenship Canada](https://www.indexdata.org/canada/immigration-refugees-and-citizenship-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/immigration-refugees-and-citizenship-canada/](https://www.indexdata.org/canada/immigration-refugees-and-citizenship-canada/) | [RSS Feed](https://www.indexdata.org/canada/immigration-refugees-and-citizenship-canada/feed/)
