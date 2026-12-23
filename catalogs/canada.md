@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/canada/feed/](https://www.indexdata.org/canada/feed/)  
 **Wikidata Sovereign Entity:** [`Q16`](https://www.wikidata.org/wiki/Q16)  
 **Governing Open-Government Framework:** *Reproduction of Federal Law Order (SI/97-5)*  
-**Total Indexed Dossiers in Canada:** `5,454` across `38` issuing authorities  
+**Total Indexed Dossiers in Canada:** `5,456` across `38` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](canada-part-2.md) | [Part 3](canada-part-3.md) | [Part 4](canada-part-4.md)  
-**Last Automated Sync:** `2026-12-23 17:27 UTC`
+**Last Automated Sync:** `2026-12-23 18:40 UTC`
 
 ---
 
@@ -27,8 +27,8 @@
 - **[Agriculture and Agri-Food Canada](https://www.indexdata.org/canada/agriculture-and-agri-food-canada/)** (`46` dossiers) — [Authority Archive](https://www.indexdata.org/canada/agriculture-and-agri-food-canada/) | [RSS Feed](https://www.indexdata.org/canada/agriculture-and-agri-food-canada/feed/)
 - **[Government of Yukon](https://www.indexdata.org/canada/government-of-yukon/)** (`38` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-yukon/) | [RSS Feed](https://www.indexdata.org/canada/government-of-yukon/feed/)
 - **[Employment and Social Development Canada](https://www.indexdata.org/canada/employment-and-social-development-canada/)** (`37` dossiers) — [Authority Archive](https://www.indexdata.org/canada/employment-and-social-development-canada/) | [RSS Feed](https://www.indexdata.org/canada/employment-and-social-development-canada/feed/)
+- **[Fisheries and Oceans Canada](https://www.indexdata.org/canada/fisheries-and-oceans-canada/)** (`33` dossiers) — [Authority Archive](https://www.indexdata.org/canada/fisheries-and-oceans-canada/) | [RSS Feed](https://www.indexdata.org/canada/fisheries-and-oceans-canada/feed/)
 - **[Immigration, Refugees and Citizenship Canada](https://www.indexdata.org/canada/immigration-refugees-and-citizenship-canada/)** (`33` dossiers) — [Authority Archive](https://www.indexdata.org/canada/immigration-refugees-and-citizenship-canada/) | [RSS Feed](https://www.indexdata.org/canada/immigration-refugees-and-citizenship-canada/feed/)
-- **[Fisheries and Oceans Canada](https://www.indexdata.org/canada/fisheries-and-oceans-canada/)** (`32` dossiers) — [Authority Archive](https://www.indexdata.org/canada/fisheries-and-oceans-canada/) | [RSS Feed](https://www.indexdata.org/canada/fisheries-and-oceans-canada/feed/)
 - **[Governor General in Council](https://www.indexdata.org/canada/governor-general-in-council/)** (`31` dossiers) — [Authority Archive](https://www.indexdata.org/canada/governor-general-in-council/) | [RSS Feed](https://www.indexdata.org/canada/governor-general-in-council/feed/)
 - **[International Development Research Centre](https://www.indexdata.org/canada/international-development-research-centre/)** (`28` dossiers) — [Authority Archive](https://www.indexdata.org/canada/international-development-research-centre/) | [RSS Feed](https://www.indexdata.org/canada/international-development-research-centre/feed/)
 - **[Department of National Defence](https://www.indexdata.org/canada/department-of-national-defence/)** (`17` dossiers) — [Authority Archive](https://www.indexdata.org/canada/department-of-national-defence/) | [RSS Feed](https://www.indexdata.org/canada/department-of-national-defence/feed/)
@@ -38,8 +38,8 @@
 - **[Government of Ontario](https://www.indexdata.org/canada/government-of-ontario/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-ontario/) | [RSS Feed](https://www.indexdata.org/canada/government-of-ontario/feed/)
 - **[Governor in Council](https://www.indexdata.org/canada/governor-in-council/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/canada/governor-in-council/) | [RSS Feed](https://www.indexdata.org/canada/governor-in-council/feed/)
 - **[Telefilm Canada](https://www.indexdata.org/canada/telefilm-canada/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/canada/telefilm-canada/) | [RSS Feed](https://www.indexdata.org/canada/telefilm-canada/feed/)
+- **[Government of British Columbia](https://www.indexdata.org/canada/government-of-british-columbia/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-british-columbia/) | [RSS Feed](https://www.indexdata.org/canada/government-of-british-columbia/feed/)
 - **[Government of New Brunswick](https://www.indexdata.org/canada/government-of-new-brunswick/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-new-brunswick/) | [RSS Feed](https://www.indexdata.org/canada/government-of-new-brunswick/feed/)
-- **[Government of British Columbia](https://www.indexdata.org/canada/government-of-british-columbia/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-british-columbia/) | [RSS Feed](https://www.indexdata.org/canada/government-of-british-columbia/feed/)
 - **[Office of the Superintendent of Financial Institutions Canada](https://www.indexdata.org/canada/office-of-the-superintendent-of-financial-institutions-canada/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/canada/office-of-the-superintendent-of-financial-institutions-canada/) | [RSS Feed](https://www.indexdata.org/canada/office-of-the-superintendent-of-financial-institutions-canada/feed/)
 - **[Canada Economic Development for Quebec Regions](https://www.indexdata.org/canada/canada-economic-development-for-quebec-regions/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/canada/canada-economic-development-for-quebec-regions/) | [RSS Feed](https://www.indexdata.org/canada/canada-economic-development-for-quebec-regions/feed/)
 - **[Canada Revenue Agency](https://www.indexdata.org/canada/canada-revenue-agency/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/canada/canada-revenue-agency/) | [RSS Feed](https://www.indexdata.org/canada/canada-revenue-agency/feed/)
@@ -54,7 +54,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 5,454)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 5,456)
 
 ### [Department of Justice Canada](https://www.indexdata.org/canada/department-of-justice-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-justice-canada/](https://www.indexdata.org/canada/department-of-justice-canada/) | [RSS Feed](https://www.indexdata.org/canada/department-of-justice-canada/feed/)
@@ -918,7 +918,6 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-jus
 - `[`SOR-80-182`]` **[Livestock Pedigree Associations Winding-up Regulations](https://www.indexdata.org/livestock-pedigree-associations-winding-up-regulations/)** — `2026-09-30` | `15 Pages`
 - `[`SOR-80-167`]` **[Yellow Seed Onion Stabilization 1978 Regulations](https://www.indexdata.org/yellow-seed-onion-stabilization-1978-regulations/)** — `2026-09-30` | `3 Pages`
 - `[`SOR-80-127`]` **[National Parks of Canada Camping Regulations](https://www.indexdata.org/national-parks-of-canada-camping-regulations/)** — `2026-09-30` | `15 Pages`
-- `[`SOR-79-840`]` **[Dairy Products Regulations](https://www.indexdata.org/dairy-products-regulations/)** — `2026-09-30` | `3 Pages`
 
 ### [Transport Canada](https://www.indexdata.org/canada/transport-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/transport-canada/](https://www.indexdata.org/canada/transport-canada/) | [RSS Feed](https://www.indexdata.org/canada/transport-canada/feed/)
@@ -1345,7 +1344,6 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/natural-resources
 - `[`SOR-81-235`]` **[Northern Pipeline Notice of Objection Regulations](https://www.indexdata.org/northern-pipeline-notice-of-objection-regulations/)** — `2026-09-30` | `7 Pages`
 - `[`SOR-80-957`]` **[Determining that Telesat Canada Need Not Apply for a Certificate of Continuance Under the Act](https://www.indexdata.org/determining-that-telesat-canada-need-not-apply-for-a-certificate-of-continuance-under-the-act/)** — `2026-09-30` | `3 Pages`
 - `[`SOR-80-629`]` **[Determining that the Canada Development Corporation Need Not Apply for a Certificate of Continuance Under the Act](https://www.indexdata.org/determining-that-the-canada-development-corporation-need-not-apply-for-a-certificate-of-continuance-under-the-act/)** — `2026-09-30` | `3 Pages`
-- `[`SOR-79-82`]` **[Canada Oil and Gas Drilling Regulations](https://www.indexdata.org/canada-oil-and-gas-drilling-regulations/)** — `2026-09-30` | `3 Pages`
 
 ### [International Development Research Centre](https://www.indexdata.org/canada/international-development-research-centre/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/international-development-research-centre/](https://www.indexdata.org/canada/international-development-research-centre/) | [RSS Feed](https://www.indexdata.org/canada/international-development-research-centre/feed/)
@@ -1501,6 +1499,24 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/employment-and-so
 - `[`SOR-84-349`]` **[Water Supply and Sewage Disposal Services Charges Order (Peace River-Liard Regional District)](https://www.indexdata.org/water-supply-and-sewage-disposal-services-charges-order-peace-river-liard-regional-district/)** — `2026-09-30` | `6 Pages`
 - `[`SOR-83-813`]` **[Unemployment Insurance Account Advance Regulations](https://www.indexdata.org/unemployment-insurance-account-advance-regulations/)** — `2026-09-30` | `7 Pages`
 
+### [Fisheries and Oceans Canada](https://www.indexdata.org/canada/fisheries-and-oceans-canada/)
+Canonical Authority Archive: [https://www.indexdata.org/canada/fisheries-and-oceans-canada/](https://www.indexdata.org/canada/fisheries-and-oceans-canada/) | [RSS Feed](https://www.indexdata.org/canada/fisheries-and-oceans-canada/feed/)
+
+- `[`CA-OPEN-90592de0-fe2f-4672-b84b`]` **[Traditional fisheries knowledge for the southern Gulf of St. Lawrence (1994-1997) — Provisional atlas](https://www.indexdata.org/traditional-fisheries-knowledge-for-the-southern-gulf-of-st-lawrence-1994-1997-provisional-atlas/)** — `2026-12-01` | `90 Pages`
+- `[`CA-OPEN-80db810a-742d-4867-9d32`]` **[Multispecies Dive Pilot Surveys](https://www.indexdata.org/multispecies-dive-pilot-surveys/)** — `2026-12-01` | `17 Pages`
+- `[`CA-OPEN-c30dc299-9026-4c44-b631`]` **[Dietary composition and sources of variability in emerging offshore grey seal colonies in the Northwest Atlantic](https://www.indexdata.org/dietary-composition-and-sources-of-variability-in-emerging-offshore-grey-seal-colonies-in-the-northwest-atlantic/)** — `2026-11-01` | `2 Pages`
+- `[`CA-OPEN-ad463f13-8983-4a60-9210`]` **[Dolly Varden Harvest Monitoring Biological Data 2007-2014 — Data dictionary](https://www.indexdata.org/dolly-varden-harvest-monitoring-biological-data-2007-2014-data-dictionary/)** — `2026-11-01` | `3 Pages`
+- `[`CA-OPEN-996ae476-109c-4baf-b820`]` **[Fishery resources and habitats in a headwater lake of the Brock River, Northwest Territories -water quality data.](https://www.indexdata.org/fishery-resources-and-habitats-in-a-headwater-lake-of-the-brock-river-northwest-territories-water-quality-data/)** — `2026-11-01` | `3 Pages`
+- `[`CA-OPEN-3862c9fa-dbeb-4f00-ac03`]` **[Fisheries and Oceans Canada Regions — Detailed metadata](https://www.indexdata.org/fisheries-and-oceans-canada-regions-detailed-metadata/)** — `2026-11-01` | `13 Pages`
+- `[`CA-OPEN-02b9fc39-cd07-46ed-a413`]` **[Canada Coast Guard Regions — Detailed metadata](https://www.indexdata.org/canada-coast-guard-regions-detailed-metadata/)** — `2026-11-01` | `13 Pages`
+- `[`CA-OPEN-39acf317-c6c1-4ee6-a474-15a1979e140a`]` **[A Comparative Evaluation of the Efficacy of the Tobique River Atlantic Salmon Smolt-to-Adult Supplementation Program](https://www.indexdata.org/a-comparative-evaluation-of-the-efficacy-of-the-tobique-river-atlantic-salmon-smolt-to-adult-supplementation-program/)** — `2026-10-16` | `2 Pages`
+- `[`SOR-90-351`]` **[Management of Contaminated Fisheries Regulations](https://www.indexdata.org/management-of-contaminated-fisheries-regulations/)** — `2026-09-30` | `6 Pages`
+- `[`SOR-89-187`]` **[Order Authorizing the Minister of Finance to Exercise the Powers of the Minister of Fisheries and Oceans Referred to in the Act in Respect of National Sea Products Limited](https://www.indexdata.org/order-authorizing-the-minister-of-finance-to-exercise-the-powers-of-the-minister-of-fisheries-and-oceans-referred-to-in-the-act-in-respect-of-national-sea-products-limited/)** — `2026-09-30` | `4 Pages`
+- `[`SOR-87-91`]` **[Order Authorizing the Minister of State (Privatization and Regulatory Affairs) to Exercise the Powers Given to the Minister of Fisheries and Oceans Under the Act in Respect of Certain Companies](https://www.indexdata.org/order-authorizing-the-minister-of-state-privatization-and-regulatory-affairs-to-exercise-the-powers-given-to-the-minister-of-fisheries-and-oceans-under-the-act-in-respect-of-certain-companies/)** — `2026-09-30` | `4 Pages`
+- `[`SOR-84-764`]` **[Order Authorizing the Minister of Regional Industrial Expansion to Exercise the Powers of the Minister of Fisheries and Oceans under Subsection 6(1) of the Act with Respect to Certain Companies](https://www.indexdata.org/order-authorizing-the-minister-of-regional-industrial-expansion-to-exercise-the-powers-of-the-minister-of-fisheries-and-oceans-under-subsection-61-of-the-act-with-respect-to-certain-companies/)** — `2026-09-30` | `4 Pages`
+- `[`SOR-82-611`]` **[St. Anthony Fisheries Limited Regulations](https://www.indexdata.org/st-anthony-fisheries-limited-regulations/)** — `2026-09-30` | `6 Pages`
+- `[`SOR-80-64`]` **[Northwest Atlantic Fisheries Organization Privileges and Immunities Order](https://www.indexdata.org/northwest-atlantic-fisheries-organization-privileges-and-immunities-order/)** — `2026-09-30` | `3 Pages`
+
 ### [Environment and Climate Change Canada](https://www.indexdata.org/canada/environment-and-climate-change-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/environment-and-climate-change-canada/](https://www.indexdata.org/canada/environment-and-climate-change-canada/) | [RSS Feed](https://www.indexdata.org/canada/environment-and-climate-change-canada/feed/)
 
@@ -1517,23 +1533,6 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/environment-and-c
 - `[`SOR-81-401`]` **[National Parks Wildlife Regulations](https://www.indexdata.org/national-parks-wildlife-regulations/)** — `2026-09-30` | `13 Pages`
 - `[`SOR-80-9`]` **[Arctic Waters Experimental Pollution Regulations, 1979](https://www.indexdata.org/arctic-waters-experimental-pollution-regulations-1979/)** — `2026-09-30` | `3 Pages`
 - `[`SOR-80-831`]` **[Carbonated Beverage Glass Containers Regulations](https://www.indexdata.org/carbonated-beverage-glass-containers-regulations/)** — `2026-09-30` | `3 Pages`
-
-### [Fisheries and Oceans Canada](https://www.indexdata.org/canada/fisheries-and-oceans-canada/)
-Canonical Authority Archive: [https://www.indexdata.org/canada/fisheries-and-oceans-canada/](https://www.indexdata.org/canada/fisheries-and-oceans-canada/) | [RSS Feed](https://www.indexdata.org/canada/fisheries-and-oceans-canada/feed/)
-
-- `[`CA-OPEN-80db810a-742d-4867-9d32`]` **[Multispecies Dive Pilot Surveys](https://www.indexdata.org/multispecies-dive-pilot-surveys/)** — `2026-12-01` | `17 Pages`
-- `[`CA-OPEN-c30dc299-9026-4c44-b631`]` **[Dietary composition and sources of variability in emerging offshore grey seal colonies in the Northwest Atlantic](https://www.indexdata.org/dietary-composition-and-sources-of-variability-in-emerging-offshore-grey-seal-colonies-in-the-northwest-atlantic/)** — `2026-11-01` | `2 Pages`
-- `[`CA-OPEN-ad463f13-8983-4a60-9210`]` **[Dolly Varden Harvest Monitoring Biological Data 2007-2014 — Data dictionary](https://www.indexdata.org/dolly-varden-harvest-monitoring-biological-data-2007-2014-data-dictionary/)** — `2026-11-01` | `3 Pages`
-- `[`CA-OPEN-996ae476-109c-4baf-b820`]` **[Fishery resources and habitats in a headwater lake of the Brock River, Northwest Territories -water quality data.](https://www.indexdata.org/fishery-resources-and-habitats-in-a-headwater-lake-of-the-brock-river-northwest-territories-water-quality-data/)** — `2026-11-01` | `3 Pages`
-- `[`CA-OPEN-3862c9fa-dbeb-4f00-ac03`]` **[Fisheries and Oceans Canada Regions — Detailed metadata](https://www.indexdata.org/fisheries-and-oceans-canada-regions-detailed-metadata/)** — `2026-11-01` | `13 Pages`
-- `[`CA-OPEN-02b9fc39-cd07-46ed-a413`]` **[Canada Coast Guard Regions — Detailed metadata](https://www.indexdata.org/canada-coast-guard-regions-detailed-metadata/)** — `2026-11-01` | `13 Pages`
-- `[`CA-OPEN-39acf317-c6c1-4ee6-a474-15a1979e140a`]` **[A Comparative Evaluation of the Efficacy of the Tobique River Atlantic Salmon Smolt-to-Adult Supplementation Program](https://www.indexdata.org/a-comparative-evaluation-of-the-efficacy-of-the-tobique-river-atlantic-salmon-smolt-to-adult-supplementation-program/)** — `2026-10-16` | `2 Pages`
-- `[`SOR-90-351`]` **[Management of Contaminated Fisheries Regulations](https://www.indexdata.org/management-of-contaminated-fisheries-regulations/)** — `2026-09-30` | `6 Pages`
-- `[`SOR-89-187`]` **[Order Authorizing the Minister of Finance to Exercise the Powers of the Minister of Fisheries and Oceans Referred to in the Act in Respect of National Sea Products Limited](https://www.indexdata.org/order-authorizing-the-minister-of-finance-to-exercise-the-powers-of-the-minister-of-fisheries-and-oceans-referred-to-in-the-act-in-respect-of-national-sea-products-limited/)** — `2026-09-30` | `4 Pages`
-- `[`SOR-87-91`]` **[Order Authorizing the Minister of State (Privatization and Regulatory Affairs) to Exercise the Powers Given to the Minister of Fisheries and Oceans Under the Act in Respect of Certain Companies](https://www.indexdata.org/order-authorizing-the-minister-of-state-privatization-and-regulatory-affairs-to-exercise-the-powers-given-to-the-minister-of-fisheries-and-oceans-under-the-act-in-respect-of-certain-companies/)** — `2026-09-30` | `4 Pages`
-- `[`SOR-84-764`]` **[Order Authorizing the Minister of Regional Industrial Expansion to Exercise the Powers of the Minister of Fisheries and Oceans under Subsection 6(1) of the Act with Respect to Certain Companies](https://www.indexdata.org/order-authorizing-the-minister-of-regional-industrial-expansion-to-exercise-the-powers-of-the-minister-of-fisheries-and-oceans-under-subsection-61-of-the-act-with-respect-to-certain-companies/)** — `2026-09-30` | `4 Pages`
-- `[`SOR-82-611`]` **[St. Anthony Fisheries Limited Regulations](https://www.indexdata.org/st-anthony-fisheries-limited-regulations/)** — `2026-09-30` | `6 Pages`
-- `[`SOR-80-64`]` **[Northwest Atlantic Fisheries Organization Privileges and Immunities Order](https://www.indexdata.org/northwest-atlantic-fisheries-organization-privileges-and-immunities-order/)** — `2026-09-30` | `3 Pages`
 
 ### [Government of Northwest Territories](https://www.indexdata.org/canada/government-of-northwest-territories/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/government-of-northwest-territories/](https://www.indexdata.org/canada/government-of-northwest-territories/) | [RSS Feed](https://www.indexdata.org/canada/government-of-northwest-territories/feed/)
@@ -1626,18 +1625,19 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/government-of-new
 - `[`CA-OPEN-eaaef3a6-1100-fa3b-5c05`]` **[2021 - Combined Supplier and Grant Payments — 2021-Supplier Lists - Guide to Disclosure_Listes de fournisseurs - Guide de divulgation.pdf](https://www.indexdata.org/2021-combined-supplier-and-grant-payments-2021-supplier-lists-guide-to-disclosure_listes-de-fournisseurs-guide-de-divulgation-pdf/)** — `2026-12-01` | `2 Pages`
 - `[`CA-OPEN-e1c463f1-636d-6144-a4bc`]` **[2020 - Employee Salaries](https://www.indexdata.org/2020-employee-salaries/)** — `2026-12-01` | `2 Pages`
 
+### [Government of British Columbia](https://www.indexdata.org/canada/government-of-british-columbia/)
+Canonical Authority Archive: [https://www.indexdata.org/canada/government-of-british-columbia/](https://www.indexdata.org/canada/government-of-british-columbia/) | [RSS Feed](https://www.indexdata.org/canada/government-of-british-columbia/feed/)
+
+- `[`CA-OPEN-466ddecd-2701-4e97-84fb`]` **[Labour Force Survey (LFS) Monthly and Annual — Labour Force Survey (LFS) Earnings and Employment Trends Monthly Data Tables (PDF)](https://www.indexdata.org/labour-force-survey-lfs-monthly-and-annual-labour-force-survey-lfs-earnings-and-employment-trends-monthly-data-tables-pdf/)** — `2026-12-01` | `16 Pages`
+- `[`CA-OPEN-45a00be0-d572-4e42-be18`]` **[Building Permits (BPER) — Building Permits Highlights Report (PDF)](https://www.indexdata.org/building-permits-bper-building-permits-highlights-report-pdf/)** — `2026-12-01` | `2 Pages`
+- `[`CA-OPEN-9932cf39-456b-49f4-ba76`]` **[Biogeoclimatic Projections — Technical Report: BGC Projections for BC](https://www.indexdata.org/biogeoclimatic-projections-technical-report-bgc-projections-for-bc/)** — `2026-11-01` | `49 Pages`
+
 ### [Government of Ontario](https://www.indexdata.org/canada/government-of-ontario/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/government-of-ontario/](https://www.indexdata.org/canada/government-of-ontario/) | [RSS Feed](https://www.indexdata.org/canada/government-of-ontario/feed/)
 
 - `[`CA-OPEN-1ab20633-7c20-4004-b828`]` **[Air Contaminants Benchmarks List — Air Contaminants Benchmarks List Notes](https://www.indexdata.org/air-contaminants-benchmarks-list-air-contaminants-benchmarks-list-notes/)** — `2026-12-01` | `4 Pages`
 - `[`CA-OPEN-13cab7d0-4dac-4b44-b102`]` **[Environmental Compliance Reports — Metadata Record](https://www.indexdata.org/environmental-compliance-reports-metadata-record/)** — `2026-12-01` | `2 Pages`
 - `[`CA-OPEN-01742c1e-4d99-485c-a2a4`]` **[Occupational health and safety field visits, workplaces visited, and orders issued — Dataset terms of use, notes and caveats](https://www.indexdata.org/occupational-health-and-safety-field-visits-workplaces-visited-and-orders-issued-dataset-terms-of-use-notes-and-caveats/)** — `2026-12-01` | `3 Pages`
-
-### [Government of British Columbia](https://www.indexdata.org/canada/government-of-british-columbia/)
-Canonical Authority Archive: [https://www.indexdata.org/canada/government-of-british-columbia/](https://www.indexdata.org/canada/government-of-british-columbia/) | [RSS Feed](https://www.indexdata.org/canada/government-of-british-columbia/feed/)
-
-- `[`CA-OPEN-466ddecd-2701-4e97-84fb`]` **[Labour Force Survey (LFS) Monthly and Annual — Labour Force Survey (LFS) Earnings and Employment Trends Monthly Data Tables (PDF)](https://www.indexdata.org/labour-force-survey-lfs-monthly-and-annual-labour-force-survey-lfs-earnings-and-employment-trends-monthly-data-tables-pdf/)** — `2026-12-01` | `16 Pages`
-- `[`CA-OPEN-9932cf39-456b-49f4-ba76`]` **[Biogeoclimatic Projections — Technical Report: BGC Projections for BC](https://www.indexdata.org/biogeoclimatic-projections-technical-report-bgc-projections-for-bc/)** — `2026-11-01` | `49 Pages`
 
 ### [Immigration, Refugees and Citizenship Canada](https://www.indexdata.org/canada/immigration-refugees-and-citizenship-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/immigration-refugees-and-citizenship-canada/](https://www.indexdata.org/canada/immigration-refugees-and-citizenship-canada/) | [RSS Feed](https://www.indexdata.org/canada/immigration-refugees-and-citizenship-canada/feed/)

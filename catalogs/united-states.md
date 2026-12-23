@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,741` across `268` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,742` across `268` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md) | [Part 12](united-states-part-12.md)  
-**Last Automated Sync:** `2026-12-23 17:27 UTC`
+**Last Automated Sync:** `2026-12-23 18:40 UTC`
 
 ---
 
@@ -77,7 +77,7 @@
 - **[Postal Regulatory Commission](https://www.indexdata.org/united-states/postal-regulatory-commission/)** (`47` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/postal-regulatory-commission/) | [RSS Feed](https://www.indexdata.org/united-states/postal-regulatory-commission/feed/)
 - **[Alcohol and Tobacco Tax and Trade Bureau](https://www.indexdata.org/united-states/alcohol-and-tobacco-tax-and-trade-bureau/)** (`46` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/alcohol-and-tobacco-tax-and-trade-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/alcohol-and-tobacco-tax-and-trade-bureau/feed/)
 - **[Federal Deposit Insurance Corporation](https://www.indexdata.org/united-states/federal-deposit-insurance-corporation/)** (`45` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-deposit-insurance-corporation/) | [RSS Feed](https://www.indexdata.org/united-states/federal-deposit-insurance-corporation/feed/)
-- **[U.S. Geological Survey (USGS)](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/)** (`42` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/feed/)
+- **[U.S. Geological Survey (USGS)](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/)** (`43` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/feed/)
 - **[Forest Service](https://www.indexdata.org/united-states/forest-service/)** (`41` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/forest-service/) | [RSS Feed](https://www.indexdata.org/united-states/forest-service/feed/)
 - **[Rural Housing Service](https://www.indexdata.org/united-states/rural-housing-service/)** (`41` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/rural-housing-service/) | [RSS Feed](https://www.indexdata.org/united-states/rural-housing-service/feed/)
 - **[Animal and Plant Health Inspection Service](https://www.indexdata.org/united-states/animal-and-plant-health-inspection-service/)** (`40` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/animal-and-plant-health-inspection-service/) | [RSS Feed](https://www.indexdata.org/united-states/animal-and-plant-health-inspection-service/feed/)
@@ -284,7 +284,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,741)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,742)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -1165,6 +1165,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-securi
 ### [U.S. Geological Survey (USGS)](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-geological-survey-usgs/](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/feed/)
 
+- `[`US-DOI-USGS-sir20265086`]` **[Occurrence and distribution of per- and polyfluoroalkyl substances (PFAS) in surface waters of the Manasquan River watershed under base-flow conditions, 2024-25](https://www.indexdata.org/occurrence-and-distribution-of-per-and-polyfluoroalkyl-substances-pfas-in-surface-waters-of-the-manasquan-river-watershed-under-base-flow-conditions-2024-25/)** — `2026-12-23` | `60 Pages`
 - `[`US-DOI-USGS-fs20263032`]` **[The U.S. Geological Survey National Water-Quality Monitoring Network](https://www.indexdata.org/the-u-s-geological-survey-national-water-quality-monitoring-network/)** — `2026-12-22` | `4 Pages`
 - `[`US-DOI-USGS-pp1894G`]` **[Trends in water availability for the United States, 1980–2022](https://www.indexdata.org/trends-in-water-availability-for-the-united-states-1980-2022/)** — `2026-12-21` | `196 Pages`
 - `[`US-DOI-USGS-sir20265078`]` **[Simulations of the hydrologic effects of bottled-water withdrawals in two areas of Michigan for 2000–22 and potential changes on effects in the future](https://www.indexdata.org/simulations-of-the-hydrologic-effects-of-bottled-water-withdrawals-in-two-areas-of-michigan-for-2000-22-and-potential-changes-on-effects-in-the-future/)** — `2026-12-18` | `92 Pages`
@@ -1669,17 +1670,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-custom
 - `[`US-FR-2026-22735`]` **[Heightened Requirements for Foreign Importers of Record](https://www.indexdata.org/heightened-requirements-for-foreign-importers-of-record-2/)** — `2026-11-06` | `31 Pages`
 - `[`2026-22735`]` **[Heightened Requirements for Foreign Importers of Record](https://www.indexdata.org/heightened-requirements-for-foreign-importers-of-record/)** — `2026-11-06` | `31 Pages`
 
-### [Congressional Research Service (CRS)](https://www.indexdata.org/united-states/congressional-research-service-crs/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/congressional-research-service-crs/](https://www.indexdata.org/united-states/congressional-research-service-crs/) | [RSS Feed](https://www.indexdata.org/united-states/congressional-research-service-crs/feed/)
-
-- `[`US-CRS-R49508`]` **[The Higher Blends Infrastructure Incentive Program (HBIIP): An Overview](https://www.indexdata.org/the-higher-blends-infrastructure-incentive-program-hbiip-an-overview/)** — `2026-11-05` | `17 Pages`
-- `[`US-CRS-R49507`]` **[Federal Statistical Research Data Centers: An Overview](https://www.indexdata.org/federal-statistical-research-data-centers-an-overview/)** — `2026-11-05` | `26 Pages`
-- `[`US-CRS-R49506`]` **[Bipartisan American Affordability and Jobs Act (BAAJA) of 2026: Summary of All Sections](https://www.indexdata.org/bipartisan-american-affordability-and-jobs-act-baaja-of-2026-summary-of-all-sections/)** — `2026-11-05` | `38 Pages`
-- `[`US-CRS-R49505`]` **[Connecting Constituents to Federal Assistance for Law Enforcement](https://www.indexdata.org/connecting-constituents-to-federal-assistance-for-law-enforcement/)** — `2026-11-05` | `9 Pages`
-- `[`US-CRS-R49504`]` **[Bipartisan American Affordability and Jobs Act of 2026 (BAAJA): Analysis of Endangered Species Act Provisions](https://www.indexdata.org/bipartisan-american-affordability-and-jobs-act-of-2026-baaja-analysis-of-endangered-species-act-provisions/)** — `2026-11-05` | `18 Pages`
-- `[`US-CRS-IF13343`]` **[The Hatch Act: Special Considerations for High-Level Administration Officials](https://www.indexdata.org/the-hatch-act-special-considerations-for-high-level-administration-officials/)** — `2026-11-05` | `3 Pages`
-- `[`US-CRS-R49503`]` **[Appropriations for Rural Development Programs: Proposals for FY2027](https://www.indexdata.org/appropriations-for-rural-development-programs-proposals-for-fy2027/)** — `2026-11-04` | `15 Pages`
-
 ### [Food and Nutrition Administration](https://www.indexdata.org/united-states/food-and-nutrition-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/food-and-nutrition-administration/](https://www.indexdata.org/united-states/food-and-nutrition-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-nutrition-administration/feed/)
 
@@ -1701,6 +1691,16 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/internatio
 - `[`US-FR-2026-22942`]` **[Polytetramethylene Ether Glycol From the People's Republic of China: Preliminary Affirmative Determination of Sales at Less Than Fair Value](https://www.indexdata.org/polytetramethylene-ether-glycol-from-the-peoples-republic-of-china-preliminary-affirmative-determination-of-sales-at-less-than-fair-value/)** — `2026-11-10` | `3 Pages`
 - `[`US-FR-2026-22836`]` **[Seamless Carbon and Alloy Steel Standard, Line, and Pressure Pipe From India: Initiation of Countervailing Duty Investigation](https://www.indexdata.org/seamless-carbon-and-alloy-steel-standard-line-and-pressure-pipe-from-india-initiation-of-countervailing-duty-investigation/)** — `2026-11-08` | `5 Pages`
 - `[`US-FR-2026-22835`]` **[Seamless Carbon and Alloy Steel Standard, Line, and Pressure Pipe From Georgia and India: Initiation of Less-Than-Fair-Value Investigations](https://www.indexdata.org/seamless-carbon-and-alloy-steel-standard-line-and-pressure-pipe-from-georgia-and-india-initiation-of-less-than-fair-value-investigations/)** — `2026-11-08` | `7 Pages`
+
+### [Congressional Research Service (CRS)](https://www.indexdata.org/united-states/congressional-research-service-crs/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/congressional-research-service-crs/](https://www.indexdata.org/united-states/congressional-research-service-crs/) | [RSS Feed](https://www.indexdata.org/united-states/congressional-research-service-crs/feed/)
+
+- `[`US-CRS-R49508`]` **[The Higher Blends Infrastructure Incentive Program (HBIIP): An Overview](https://www.indexdata.org/the-higher-blends-infrastructure-incentive-program-hbiip-an-overview/)** — `2026-11-05` | `17 Pages`
+- `[`US-CRS-R49507`]` **[Federal Statistical Research Data Centers: An Overview](https://www.indexdata.org/federal-statistical-research-data-centers-an-overview/)** — `2026-11-05` | `26 Pages`
+- `[`US-CRS-R49506`]` **[Bipartisan American Affordability and Jobs Act (BAAJA) of 2026: Summary of All Sections](https://www.indexdata.org/bipartisan-american-affordability-and-jobs-act-baaja-of-2026-summary-of-all-sections/)** — `2026-11-05` | `38 Pages`
+- `[`US-CRS-R49505`]` **[Connecting Constituents to Federal Assistance for Law Enforcement](https://www.indexdata.org/connecting-constituents-to-federal-assistance-for-law-enforcement/)** — `2026-11-05` | `9 Pages`
+- `[`US-CRS-R49504`]` **[Bipartisan American Affordability and Jobs Act of 2026 (BAAJA): Analysis of Endangered Species Act Provisions](https://www.indexdata.org/bipartisan-american-affordability-and-jobs-act-of-2026-baaja-analysis-of-endangered-species-act-provisions/)** — `2026-11-05` | `18 Pages`
+- `[`US-CRS-IF13343`]` **[The Hatch Act: Special Considerations for High-Level Administration Officials](https://www.indexdata.org/the-hatch-act-special-considerations-for-high-level-administration-officials/)** — `2026-11-05` | `3 Pages`
 
 ### [Consumer Financial Protection Bureau](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/consumer-financial-protection-bureau/](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/feed/)

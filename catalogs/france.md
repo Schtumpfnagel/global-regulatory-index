@@ -5,14 +5,14 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/france/feed/](https://www.indexdata.org/france/feed/)  
 **Wikidata Sovereign Entity:** [`Q142`](https://www.wikidata.org/wiki/Q142)  
 **Governing Open-Government Framework:** *CRPA Art. L321-1 to L323-7 / Loi n° 2016-1321*  
-**Total Indexed Dossiers in France:** `1,149` across `22` issuing authorities  
-**Last Automated Sync:** `2026-12-23 17:27 UTC`
+**Total Indexed Dossiers in France:** `1,154` across `22` issuing authorities  
+**Last Automated Sync:** `2026-12-23 18:40 UTC`
 
 ---
 
 ## Issuing Authorities in France (22 Authorities)
 
-- **[Financial Markets Authority (Autorité des marchés financiers - AMF)](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/)** (`759` dossiers) — [Authority Archive](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/) | [RSS Feed](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/feed/)
+- **[Financial Markets Authority (Autorité des marchés financiers - AMF)](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/)** (`764` dossiers) — [Authority Archive](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/) | [RSS Feed](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/feed/)
 - **[French Agricultural Research Centre for International Development (CIRAD)](https://www.indexdata.org/france/french-agricultural-research-centre-for-international-development-cirad/)** (`96` dossiers) — [Authority Archive](https://www.indexdata.org/france/french-agricultural-research-centre-for-international-development-cirad/) | [RSS Feed](https://www.indexdata.org/france/french-agricultural-research-centre-for-international-development-cirad/feed/)
 - **[Ministry of Higher Education and Research — Recherche Data Gouv](https://www.indexdata.org/france/ministry-of-higher-education-and-research-recherche-data-gouv/)** (`45` dossiers) — [Authority Archive](https://www.indexdata.org/france/ministry-of-higher-education-and-research-recherche-data-gouv/) | [RSS Feed](https://www.indexdata.org/france/ministry-of-higher-education-and-research-recherche-data-gouv/feed/)
 - **[Banque de France](https://www.indexdata.org/france/banque-de-france/)** (`35` dossiers) — [Authority Archive](https://www.indexdata.org/france/banque-de-france/) | [RSS Feed](https://www.indexdata.org/france/banque-de-france/feed/)
@@ -37,14 +37,19 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,149 of 1,149)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,154 of 1,154)
 
 ### [Financial Markets Authority (Autorité des marchés financiers - AMF)](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/)
 Canonical Authority Archive: [https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/) | [RSS Feed](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/feed/)
 
+- `[`FR-INFOFI-670619_20261223`]` **[SUPPLEMENT N°1 EMTN SFIL 2026 — Terms of availability of prospectuses](https://www.indexdata.org/supplement-n1-emtn-sfil-2026-terms-of-availability-of-prospectuses/)** — `2026-12-23` | `9 Pages`
+- `[`FR-INFOFI-119679_20261223`]` **[Michelin to acquire IMPREG Group, continuing its growth in Polymer Composite Solutions — Inside Information](https://www.indexdata.org/michelin-to-acquire-impreg-group-continuing-its-growth-in-polymer-composite-solutions-inside-information/)** — `2026-12-23` | `2 Pages`
+- `[`FR-INFOFI-119642_20261223`]` **[ARGAN: Disclosure of transactions in own shares on December 21 and 22, 2026 — Acquisition or disposal of the issuer's own shares](https://www.indexdata.org/argan-disclosure-of-transactions-in-own-shares-on-december-21-and-22-2026-acquisition-or-disposal-of-the-issuers-own-shares/)** — `2026-12-23` | `3 Pages`
 - `[`FR-INFOFI-119629_20261223`]` **[Information regarding executed transactions within the framework of a share buyback programme (outside the liquidity agreement) from 14 December to 18 December 2026 — Acquisition or disposal of the issuer's own shares](https://www.indexdata.org/information-regarding-executed-transactions-within-the-framework-of-a-share-buyback-programme-outside-the-liquidity-agreement-from-14-december-to-18-december-2026-acquisition-or-disposal-o/)** — `2026-12-23` | `2 Pages`
 - `[`FR-INFOFI-119419_20261223`]` **[Availability of the preparatory information for the Combined Shareholders' Meeting of January 28th, 2027 — Terms of availability of the preparatory documents for the GM](https://www.indexdata.org/availability-of-the-preparatory-information-for-the-combined-shareholders-meeting-of-january-28th-2027-terms-of-availability-of-the-preparatory-documents-for-the-gm/)** — `2026-12-23` | `2 Pages`
+- `[`FR-INFOFI-084081_20261223`]` **[The Eiffage – Jan De Nul – Vinci – EEG consortium has been awarded the contract for the construction, in Mons (Belgium), of the new headquarters for SHAPE (Supreme Headquarters Allied Powers Europe) and an infrastructure facility for the NCIA — Inside Information](https://www.indexdata.org/the-eiffage-jan-de-nul-vinci-eeg-consortium-has-been-awarded-the-contract-for-the-construction-in-mons-belgium-of-the-new-headquarters-for-shape-supreme-headquarters/)** — `2026-12-23` | `2 Pages`
 - `[`FR-INFOFI-084080_20261223`]` **[EURAZEO EXPECTS FOR 2026 A VALUE ADJUSTMENT TO ITS BALANCE SHEET PORTFOLIO AND FUNDRAISING ABOVE EXPECTATIONS — Inside Information](https://www.indexdata.org/eurazeo-expects-for-2026-a-value-adjustment-to-its-balance-sheet-portfolio-and-fundraising-above-expectations-inside-information/)** — `2026-12-23` | `2 Pages`
+- `[`FR-INFOFI-082797_20261223`]` **[SELECTIRENTE secures a EUR 120 million corporate credit line — Inside Information](https://www.indexdata.org/selectirente-secures-a-eur-120-million-corporate-credit-line-inside-information/)** — `2026-12-23` | `2 Pages`
 - `[`FR-INFOFI-082786_20261223`]` **[FINALISATION ANNOUNCEMENT AND EXTENSION OF THE ODD-LOT OFFER — Inside Information](https://www.indexdata.org/finalisation-announcement-and-extension-of-the-odd-lot-offer-inside-information/)** — `2026-12-23` | `5 Pages`
 - `[`FR-INFOFI-170683_20261222`]` **[Inside Information / Other news releases](https://www.indexdata.org/inside-information-other-news-releases-116/)** — `2026-12-22` | `2 Pages`
 - `[`FR-INFOFI-170681_20261222`]` **[Inside Information / Other news releases](https://www.indexdata.org/inside-information-other-news-releases-115/)** — `2026-12-22` | `3 Pages`
