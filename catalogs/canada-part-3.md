@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/canada/feed/](https://www.indexdata.org/canada/feed/)  
 **Wikidata Sovereign Entity:** [`Q16`](https://www.wikidata.org/wiki/Q16)  
 **Governing Open-Government Framework:** *Reproduction of Federal Law Order (SI/97-5)*  
-**Total Indexed Dossiers in Canada:** `5,460` across `38` issuing authorities  
+**Total Indexed Dossiers in Canada:** `5,461` across `38` issuing authorities  
 **Catalog Volumes:** [Part 1](canada.md) | [Part 2](canada-part-2.md) | **[Part 3 (Current)]** | [Part 4](canada-part-4.md)  
-**Last Automated Sync:** `2026-12-24 16:03 UTC`
+**Last Automated Sync:** `2026-12-24 17:01 UTC`
 
 ---
 
@@ -20,7 +20,7 @@
 - **[Natural Resources Canada](https://www.indexdata.org/canada/natural-resources-canada/)** (`152` dossiers) — [Authority Archive](https://www.indexdata.org/canada/natural-resources-canada/) | [RSS Feed](https://www.indexdata.org/canada/natural-resources-canada/feed/)
 - **[Health Canada](https://www.indexdata.org/canada/health-canada/)** (`84` dossiers) — [Authority Archive](https://www.indexdata.org/canada/health-canada/) | [RSS Feed](https://www.indexdata.org/canada/health-canada/feed/)
 - **[Innovation, Science and Economic Development Canada](https://www.indexdata.org/canada/innovation-science-and-economic-development-canada/)** (`82` dossiers) — [Authority Archive](https://www.indexdata.org/canada/innovation-science-and-economic-development-canada/) | [RSS Feed](https://www.indexdata.org/canada/innovation-science-and-economic-development-canada/feed/)
-- **[Environment and Climate Change Canada](https://www.indexdata.org/canada/environment-and-climate-change-canada/)** (`73` dossiers) — [Authority Archive](https://www.indexdata.org/canada/environment-and-climate-change-canada/) | [RSS Feed](https://www.indexdata.org/canada/environment-and-climate-change-canada/feed/)
+- **[Environment and Climate Change Canada](https://www.indexdata.org/canada/environment-and-climate-change-canada/)** (`74` dossiers) — [Authority Archive](https://www.indexdata.org/canada/environment-and-climate-change-canada/) | [RSS Feed](https://www.indexdata.org/canada/environment-and-climate-change-canada/feed/)
 - **[Global Affairs Canada](https://www.indexdata.org/canada/global-affairs-canada/)** (`62` dossiers) — [Authority Archive](https://www.indexdata.org/canada/global-affairs-canada/) | [RSS Feed](https://www.indexdata.org/canada/global-affairs-canada/feed/)
 - **[Government and Municipalities of Québec](https://www.indexdata.org/canada/government-and-municipalities-of-qu-bec/)** (`55` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-and-municipalities-of-qu-bec/) | [RSS Feed](https://www.indexdata.org/canada/government-and-municipalities-of-qu-bec/feed/)
 - **[Public Safety Canada](https://www.indexdata.org/canada/public-safety-canada/)** (`48` dossiers) — [Authority Archive](https://www.indexdata.org/canada/public-safety-canada/) | [RSS Feed](https://www.indexdata.org/canada/public-safety-canada/feed/)
@@ -54,11 +54,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 5,460)
+## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 5,461)
 
 ### [Department of Justice Canada](https://www.indexdata.org/canada/department-of-justice-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-justice-canada/](https://www.indexdata.org/canada/department-of-justice-canada/) | [RSS Feed](https://www.indexdata.org/canada/department-of-justice-canada/feed/)
 
+- `[`SOR-2002-351`]` **[Order Raising the Limit on the Amount that the Canadian Broadcasting Corporation may Expend Under a Lease or Other Rental Agreement](https://www.indexdata.org/order-raising-the-limit-on-the-amount-that-the-canadian-broadcasting-corporation-may-expend-under-a-lease-or-other-rental-agreement/)** — `2026-09-30` | `4 Pages`
 - `[`SOR-2002-35`]` **[Canadian Chicken Marketing Levies Order](https://www.indexdata.org/canadian-chicken-marketing-levies-order/)** — `2026-09-30` | `15 Pages`
 - `[`SOR-2002-348`]` **[Origin Regulations (Safeguard Measures in Respect of the People’s Republic of China)](https://www.indexdata.org/origin-regulations-safeguard-measures-in-respect-of-the-peoples-republic-of-china/)** — `2026-09-30` | `5 Pages`
 - `[`SOR-2002-34`]` **[Canadian Chicken Anti-Dumping Regulations](https://www.indexdata.org/canadian-chicken-anti-dumping-regulations/)** — `2026-09-30` | `5 Pages`
@@ -1047,7 +1048,6 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-jus
 - `[`S-26`]` **[Supreme Court Act](https://www.indexdata.org/supreme-court-act/)** — `2026-09-30` | `38 Pages`
 - `[`S-24`]` **[Supplementary Retirement Benefits Act](https://www.indexdata.org/supplementary-retirement-benefits-act/)** — `2026-09-30` | `16 Pages`
 - `[`S-23.7`]` **[Supplementary Fiscal Equalization Payments 1982-87 Act](https://www.indexdata.org/supplementary-fiscal-equalization-payments-1982-87-act/)** — `2026-09-30` | `5 Pages`
-- `[`S-23.5`]` **[Succession to the Throne Act, 2013](https://www.indexdata.org/succession-to-the-throne-act-2013/)** — `2026-09-30` | `5 Pages`
 
 ### [Transport Canada](https://www.indexdata.org/canada/transport-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/transport-canada/](https://www.indexdata.org/canada/transport-canada/) | [RSS Feed](https://www.indexdata.org/canada/transport-canada/feed/)
