@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,747` across `268` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,749` across `268` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | **[Part 2 (Current)]** | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md) | [Part 12](united-states-part-12.md)  
-**Last Automated Sync:** `2026-12-24 08:08 UTC`
+**Last Automated Sync:** `2026-12-24 09:02 UTC`
 
 ---
 
@@ -17,7 +17,7 @@
 - **[Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)** (`1,897` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,201` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`927` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`624` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`626` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`541` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`321` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
@@ -284,7 +284,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 16,747)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 16,749)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -814,7 +814,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-av
 - `[`2026-17639`]` **[Airworthiness Directives; Pilatus Aircraft Ltd. Airplanes](https://www.indexdata.org/airworthiness-directives-pilatus-aircraft-ltd-airplanes-2/)** — `2026-08-28` | `3 Pages`
 - `[`2026-17615`]` **[Airworthiness Directives; Bell Textron Canada Limited Helicopters](https://www.indexdata.org/airworthiness-directives-bell-textron-canada-limited-helicopters-6/)** — `2026-08-28` | `4 Pages`
 - `[`2026-17609`]` **[Airworthiness Directives; Embraer S.A. Airplanes](https://www.indexdata.org/airworthiness-directives-embraer-s-a-airplanes-2/)** — `2026-08-28` | `3 Pages`
-- `[`2026-17584`]` **[Airworthiness Directives; Lycoming Engines](https://www.indexdata.org/airworthiness-directives-lycoming-engines/)** — `2026-08-28` | `4 Pages`
 
 ### [United States Senate](https://www.indexdata.org/united-states/united-states-senate/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/united-states-senate/](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
@@ -973,7 +972,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guar
 - `[`2026-17874`]` **[Safety Zone; Fort Myers Beach, FL](https://www.indexdata.org/safety-zone-fort-myers-beach-fl/)** — `2026-09-01` | `2 Pages`
 - `[`2026-17627`]` **[Safety Zone; Hurricanes, Tropical Storms, and Severe Weather Events in the Sector Mobile Captain of the Port Zone](https://www.indexdata.org/safety-zone-hurricanes-tropical-storms-and-severe-weather-events-in-the-sector-mobile-captain-of-the-port-zone/)** — `2026-08-28` | `3 Pages`
 - `[`2026-17608`]` **[Special Local Regulation; Chickahominy River, Williamsburg, VA](https://www.indexdata.org/special-local-regulation-chickahominy-river-williamsburg-va/)** — `2026-08-28` | `3 Pages`
-- `[`2026-17588`]` **[Safety Zones; Annual Events Requiring Safety Zones in the Captain of the Port Lake Michigan Zone, Fireworks at Pier Wisconsin](https://www.indexdata.org/safety-zones-annual-events-requiring-safety-zones-in-the-captain-of-the-port-lake-michigan-zone-fireworks-at-pier-wisconsin/)** — `2026-08-28` | `2 Pages`
 
 ### [Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/environmental-protection-agency/](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
@@ -1519,6 +1517,23 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-hi
 - `[`US-DOT-ROSAP-94162`]` **[Bridge Formula Weights &#91;Brochure&#93;](https://www.indexdata.org/bridge-formula-weights-brochure/)** — `2026-10-26` | `6 Pages`
 - `[`US-DOT-ROSAP-94161`]` **[Parking Stress in DC: A Research Study of DC's Residential Parking Permit Program](https://www.indexdata.org/parking-stress-in-dc-a-research-study-of-dcs-residential-parking-permit-program/)** — `2026-10-26` | `32 Pages`
 
+### [Federal Railroad Administration (FRA)](https://www.indexdata.org/united-states/federal-railroad-administration-fra/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-railroad-administration-fra/](https://www.indexdata.org/united-states/federal-railroad-administration-fra/) | [RSS Feed](https://www.indexdata.org/united-states/federal-railroad-administration-fra/feed/)
+
+- `[`US-DOT-ROSAP-94267`]` **[National Survey of Drowsy Driving Knowledge, Attitudes, and Behaviors &#91;Traffic Tech&#93;](https://www.indexdata.org/national-survey-of-drowsy-driving-knowledge-attitudes-and-behaviors-traffic-tech/)** — `2026-11-04` | `3 Pages`
+- `[`US-DOT-ROSAP-94266`]` **[National Survey of Drowsy Driving Knowledge, Attitudes, and Behaviors](https://www.indexdata.org/national-survey-of-drowsy-driving-knowledge-attitudes-and-behaviors/)** — `2026-11-04` | `115 Pages`
+- `[`US-DOT-ROSAP-94260`]` **[Impact of an Advanced Braking System over Rail Network Operational Parameters](https://www.indexdata.org/impact-of-an-advanced-braking-system-over-rail-network-operational-parameters/)** — `2026-11-03` | `67 Pages`
+- `[`US-DOT-ROSAP-94259`]` **[AI-Powered Bridge Defect Detection and Condition Assessment Using Drone-Collected Visual Data](https://www.indexdata.org/ai-powered-bridge-defect-detection-and-condition-assessment-using-drone-collected-visual-data/)** — `2026-11-03` | `38 Pages`
+- `[`US-DOT-ROSAP-94258`]` **[Who Uses 311? Patterns in Citizen-Reported Transportation Maintenance Requests](https://www.indexdata.org/who-uses-311-patterns-in-citizen-reported-transportation-maintenance-requests/)** — `2026-11-03` | `37 Pages`
+- `[`US-DOT-ROSAP-94257`]` **[Tribal Transportation Transitions: A Preliminary Study in California](https://www.indexdata.org/tribal-transportation-transitions-a-preliminary-study-in-california/)** — `2026-11-03` | `27 Pages`
+- `[`US-DOT-ROSAP-94247`]` **[An End-to-End Deep Learning System for Pavement Distress Detection, Severity Estimation, and Condition Reporting &#91;Research Brief&#93;](https://www.indexdata.org/an-end-to-end-deep-learning-system-for-pavement-distress-detection-severity-estimation-and-condition-reporting-research-brief/)** — `2026-11-03` | `2 Pages`
+- `[`US-DOT-ROSAP-94246`]` **[An End-to-End Deep Learning System for Pavement Distress Detection, Severity Estimation, and Condition Reporting](https://www.indexdata.org/an-end-to-end-deep-learning-system-for-pavement-distress-detection-severity-estimation-and-condition-reporting/)** — `2026-11-03` | `44 Pages`
+- `[`US-DOT-ROSAP-94244`]` **[Development of an Alabama Construction Stormwater Qualified Credentialed Professional Training Program](https://www.indexdata.org/development-of-an-alabama-construction-stormwater-qualified-credentialed-professional-training-program/)** — `2026-11-03` | `117 Pages`
+- `[`US-DOT-ROSAP-94192`]` **[Learning a Spatial Crash Typology Representation for Analyzing and Improving Multimodal Road Safety in New England](https://www.indexdata.org/learning-a-spatial-crash-typology-representation-for-analyzing-and-improving-multimodal-road-safety-in-new-england/)** — `2026-11-03` | `11 Pages`
+- `[`US-DOT-ROSAP-94181`]` **[Integrating Work Zone Data Exchange in Illinois for a Safer Roadway System &#91;Data Management Plan&#93;](https://www.indexdata.org/integrating-work-zone-data-exchange-in-illinois-for-a-safer-roadway-system-data-management-plan/)** — `2026-11-03` | `10 Pages`
+- `[`US-DOT-ROSAP-94095`]` **[Integrating Work Zone Data Exchange in Illinois for a Safer Roadway System](https://www.indexdata.org/integrating-work-zone-data-exchange-in-illinois-for-a-safer-roadway-system/)** — `2026-11-03` | `45 Pages`
+- `[`US-DOT-ROSAP-88011`]` **[SMART Counties in Kansas &#91;Data Management Plan&#93;](https://www.indexdata.org/smart-counties-in-kansas-data-management-plan/)** — `2026-11-03` | `7 Pages`
+
 ### [Nuclear Regulatory Commission](https://www.indexdata.org/united-states/nuclear-regulatory-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/nuclear-regulatory-commission/](https://www.indexdata.org/united-states/nuclear-regulatory-commission/) | [RSS Feed](https://www.indexdata.org/united-states/nuclear-regulatory-commission/feed/)
 
@@ -1566,21 +1581,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/centers-fo
 - `[`2026-19959`]` **[Medicare Program; Prospective Payment System and Consolidated Billing for Skilled Nursing Facilities; Updates to the Quality Reporting Program for Federal Fiscal Year 2027; Correction](https://www.indexdata.org/medicare-program-prospective-payment-system-and-consolidated-billing-for-skilled-nursing-facilities-updates-to-the-quality-reporting-program-for-federal-fiscal-year-2027-correction/)** — `2026-09-30` | `10 Pages`
 - `[`2026-19946`]` **[Medicare Program; Hospital Inpatient Prospective Payment Systems for Acute Care Hospitals (IPPS) and the Long-Term Care Hospital Prospective Payment System and Policy Changes and Fiscal Year (FY) 2027 Rates; Requirements for Quality Programs; Other Policy Changes; and Adoption of Updated Versions of Certain Health Information Technology Standards; Correction](https://www.indexdata.org/medicare-program-hospital-inpatient-prospective-payment-systems-for-acute-care-hospitals-ipps-and-the-long-term-care-hospital-prospective-payment-system-and-policy-changes-and-fiscal-year-fy-2027-2/)** — `2026-09-29` | `16 Pages`
 - `[`2026-19535`]` **[Request for Information; Medicare Part D Reasonable and Relevant Pharmacy Contracting Standards](https://www.indexdata.org/request-for-information-medicare-part-d-reasonable-and-relevant-pharmacy-contracting-standards/)** — `2026-09-24` | `5 Pages`
-
-### [Federal Railroad Administration (FRA)](https://www.indexdata.org/united-states/federal-railroad-administration-fra/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-railroad-administration-fra/](https://www.indexdata.org/united-states/federal-railroad-administration-fra/) | [RSS Feed](https://www.indexdata.org/united-states/federal-railroad-administration-fra/feed/)
-
-- `[`US-DOT-ROSAP-94260`]` **[Impact of an Advanced Braking System over Rail Network Operational Parameters](https://www.indexdata.org/impact-of-an-advanced-braking-system-over-rail-network-operational-parameters/)** — `2026-11-03` | `67 Pages`
-- `[`US-DOT-ROSAP-94259`]` **[AI-Powered Bridge Defect Detection and Condition Assessment Using Drone-Collected Visual Data](https://www.indexdata.org/ai-powered-bridge-defect-detection-and-condition-assessment-using-drone-collected-visual-data/)** — `2026-11-03` | `38 Pages`
-- `[`US-DOT-ROSAP-94258`]` **[Who Uses 311? Patterns in Citizen-Reported Transportation Maintenance Requests](https://www.indexdata.org/who-uses-311-patterns-in-citizen-reported-transportation-maintenance-requests/)** — `2026-11-03` | `37 Pages`
-- `[`US-DOT-ROSAP-94257`]` **[Tribal Transportation Transitions: A Preliminary Study in California](https://www.indexdata.org/tribal-transportation-transitions-a-preliminary-study-in-california/)** — `2026-11-03` | `27 Pages`
-- `[`US-DOT-ROSAP-94247`]` **[An End-to-End Deep Learning System for Pavement Distress Detection, Severity Estimation, and Condition Reporting &#91;Research Brief&#93;](https://www.indexdata.org/an-end-to-end-deep-learning-system-for-pavement-distress-detection-severity-estimation-and-condition-reporting-research-brief/)** — `2026-11-03` | `2 Pages`
-- `[`US-DOT-ROSAP-94246`]` **[An End-to-End Deep Learning System for Pavement Distress Detection, Severity Estimation, and Condition Reporting](https://www.indexdata.org/an-end-to-end-deep-learning-system-for-pavement-distress-detection-severity-estimation-and-condition-reporting/)** — `2026-11-03` | `44 Pages`
-- `[`US-DOT-ROSAP-94244`]` **[Development of an Alabama Construction Stormwater Qualified Credentialed Professional Training Program](https://www.indexdata.org/development-of-an-alabama-construction-stormwater-qualified-credentialed-professional-training-program/)** — `2026-11-03` | `117 Pages`
-- `[`US-DOT-ROSAP-94192`]` **[Learning a Spatial Crash Typology Representation for Analyzing and Improving Multimodal Road Safety in New England](https://www.indexdata.org/learning-a-spatial-crash-typology-representation-for-analyzing-and-improving-multimodal-road-safety-in-new-england/)** — `2026-11-03` | `11 Pages`
-- `[`US-DOT-ROSAP-94181`]` **[Integrating Work Zone Data Exchange in Illinois for a Safer Roadway System &#91;Data Management Plan&#93;](https://www.indexdata.org/integrating-work-zone-data-exchange-in-illinois-for-a-safer-roadway-system-data-management-plan/)** — `2026-11-03` | `10 Pages`
-- `[`US-DOT-ROSAP-94095`]` **[Integrating Work Zone Data Exchange in Illinois for a Safer Roadway System](https://www.indexdata.org/integrating-work-zone-data-exchange-in-illinois-for-a-safer-roadway-system/)** — `2026-11-03` | `45 Pages`
-- `[`US-DOT-ROSAP-88011`]` **[SMART Counties in Kansas &#91;Data Management Plan&#93;](https://www.indexdata.org/smart-counties-in-kansas-data-management-plan/)** — `2026-11-03` | `7 Pages`
 
 ### [U.S. Department of Transportation (USDOT)](https://www.indexdata.org/united-states/u-s-department-of-transportation-usdot/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-department-of-transportation-usdot/](https://www.indexdata.org/united-states/u-s-department-of-transportation-usdot/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-department-of-transportation-usdot/feed/)

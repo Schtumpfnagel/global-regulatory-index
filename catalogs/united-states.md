@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,747` across `268` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,749` across `268` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md) | [Part 12](united-states-part-12.md)  
-**Last Automated Sync:** `2026-12-24 08:08 UTC`
+**Last Automated Sync:** `2026-12-24 09:02 UTC`
 
 ---
 
@@ -17,7 +17,7 @@
 - **[Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)** (`1,897` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,201` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`927` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`624` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`626` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`541` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`321` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
@@ -284,7 +284,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,747)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,749)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -428,7 +428,9 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-
 - `[`US-BILLS-119hr11424enr`]` **[H.R. 11424 (ENR) - Sam Graves Water Resources Development Act of 2026](https://www.indexdata.org/h-r-11424-enr-sam-graves-water-resources-development-act-of-2026/)** — `2026-12-01` | `220 Pages`
 - `[`US-BILLS-119hr11424eh`]` **[H.R. 11424 (EH) - Sam Graves Water Resources Development Act of 2026](https://www.indexdata.org/h-r-11424-eh-sam-graves-water-resources-development-act-of-2026/)** — `2026-12-01` | `582 Pages`
 - `[`US-BILLS-119hr11422ih`]` **[H.R. 11422 (IH) - DHS Funding Accountability II Act](https://www.indexdata.org/h-r-11422-ih-dhs-funding-accountability-ii-act/)** — `2026-12-01` | `2 Pages`
+- `[`US-BILLS-119hr11414ih`]` **[H.R. 11414 (IH) - Expanding Support for United States Business Act](https://www.indexdata.org/h-r-11414-ih-expanding-support-for-united-states-business-act/)** — `2026-12-01` | `3 Pages`
 - `[`US-BILLS-119hr11413ih`]` **[H.R. 11413 (IH) - Contracting Integrity Act](https://www.indexdata.org/h-r-11413-ih-contracting-integrity-act/)** — `2026-12-01` | `29 Pages`
+- `[`US-BILLS-119hr11411ih`]` **[H.R. 11411 (IH) - Adams Memorial-Great American Heroes Act](https://www.indexdata.org/h-r-11411-ih-adams-memorial-great-american-heroes-act/)** — `2026-12-01` | `4 Pages`
 - `[`US-BILLS-119hr11410ih`]` **[H.R. 11410 (IH) - Bolstering Our Electronics Act of 2026](https://www.indexdata.org/h-r-11410-ih-bolstering-our-electronics-act-of-2026/)** — `2026-12-01` | `5 Pages`
 - `[`US-BILLS-119hr11409ih`]` **[H.R. 11409 (IH) - China Wrongful Detention Accountability Act](https://www.indexdata.org/h-r-11409-ih-china-wrongful-detention-accountability-act/)** — `2026-12-01` | `9 Pages`
 - `[`US-BILLS-119hr11408ih`]` **[H.R. 11408 (IH) - National Nature Assessment Act of 2026](https://www.indexdata.org/h-r-11408-ih-national-nature-assessment-act-of-2026/)** — `2026-12-01` | `5 Pages`
@@ -1463,23 +1465,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/national-c
 - `[`2026-23281`]` **[Nondiscrimination Requirements](https://www.indexdata.org/nondiscrimination-requirements-2/)** — `2026-11-14` | `3 Pages`
 - `[`2026-23280`]` **[Registration of Mortgage Loan Originators](https://www.indexdata.org/registration-of-mortgage-loan-originators/)** — `2026-11-14` | `3 Pages`
 
-### [Federal Railroad Administration (FRA)](https://www.indexdata.org/united-states/federal-railroad-administration-fra/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-railroad-administration-fra/](https://www.indexdata.org/united-states/federal-railroad-administration-fra/) | [RSS Feed](https://www.indexdata.org/united-states/federal-railroad-administration-fra/feed/)
-
-- `[`US-DOT-ROSAP-94733`]` **[Building a Secure Electronic Control Unit Hardware Platform for Connected Vehicles](https://www.indexdata.org/building-a-secure-electronic-control-unit-hardware-platform-for-connected-vehicles/)** — `2026-12-21` | `28 Pages`
-- `[`US-DOT-ROSAP-90509`]` **[Rail Service in the Midwest and Northeast Region &#91;Vol. II, Part 2: Local Rail Service Zone Reports - Ohio, Michigan, Indiana, Illinois, Virginia, and West Virginia&#93;](https://www.indexdata.org/rail-service-in-the-midwest-and-northeast-region-vol-ii-part-2-local-rail-service-zone-reports-ohio-michigan-indiana-illinois-virginia-and-west-virginia/)** — `2026-12-16` | `407 Pages`
-- `[`US-DOT-ROSAP-90508`]` **[Rail Service in the Midwest and Northeast Region &#91;Vol. II, Part 1: Local Rail Service Zone Reports - Maine, New Hampshire, Vermont, Massachusetts, Rhode Island, Connecticut, New York, New Jersey, Delaware, Maryland, Washington, D.C., and Pennsylvania](https://www.indexdata.org/rail-service-in-the-midwest-and-northeast-region-vol-ii-part-1-local-rail-service-zone-reports-maine-new-hampshire-vermont-massachusetts-rhode-island-connecticut-new-york-new-jersey-dela/)** — `2026-12-16` | `381 Pages`
-- `[`US-DOT-ROSAP-90507`]` **[Rail Service in the Midwest and Northeast Region: A Report by the Secretary of Transportation &#91;Vol. I: Conclusions and Recommendations&#93;](https://www.indexdata.org/rail-service-in-the-midwest-and-northeast-region-a-report-by-the-secretary-of-transportation-vol-i-conclusions-and-recommendations/)** — `2026-12-16` | `82 Pages`
-- `[`US-DOT-ROSAP-94713`]` **[Smart Counties in Kansas &#91;Final Implementation Report&#93;](https://www.indexdata.org/smart-counties-in-kansas-final-implementation-report/)** — `2026-12-14` | `24 Pages`
-- `[`US-DOT-ROSAP-94467`]` **[Dummy Head Tracking Software Development](https://www.indexdata.org/dummy-head-tracking-software-development/)** — `2026-11-19` | `444 Pages`
-- `[`US-DOT-ROSAP-94466`]` **[Technologies to Mitigate Illegal School Bus Passing](https://www.indexdata.org/technologies-to-mitigate-illegal-school-bus-passing/)** — `2026-11-19` | `54 Pages`
-- `[`US-DOT-ROSAP-94137`]` **[Capacity Building and Workforce Development for Coastal Transportation Infrastructure Exposed to Multi-Hazards: Phase I](https://www.indexdata.org/capacity-building-and-workforce-development-for-coastal-transportation-infrastructure-exposed-to-multi-hazards-phase-i/)** — `2026-11-05` | `126 Pages`
-- `[`US-DOT-ROSAP-94090`]` **[Roundabout Connected/Automated Vehicle Active Inference Control Strategies to Improve Safety for All Users: Phase-1 &#91;data management plan&#93;](https://www.indexdata.org/roundabout-connected-automated-vehicle-active-inference-control-strategies-to-improve-safety-for-all-users-phase-1-data-management-plan/)** — `2026-11-05` | `5 Pages`
-- `[`US-DOT-ROSAP-94004`]` **[Users' Manual for Kalker's Simplified Nonlinear Creep Theory](https://www.indexdata.org/users-manual-for-kalkers-simplified-nonlinear-creep-theory/)** — `2026-11-05` | `55 Pages`
-- `[`US-DOT-ROSAP-93879`]` **[Downtown Brockton Transportation Technology Project: Final Implementation Report](https://www.indexdata.org/downtown-brockton-transportation-technology-project-final-implementation-report/)** — `2026-11-05` | `30 Pages`
-- `[`US-DOT-ROSAP-94267`]` **[National Survey of Drowsy Driving Knowledge, Attitudes, and Behaviors &#91;Traffic Tech&#93;](https://www.indexdata.org/national-survey-of-drowsy-driving-knowledge-attitudes-and-behaviors-traffic-tech/)** — `2026-11-04` | `3 Pages`
-- `[`US-DOT-ROSAP-94266`]` **[National Survey of Drowsy Driving Knowledge, Attitudes, and Behaviors](https://www.indexdata.org/national-survey-of-drowsy-driving-knowledge-attitudes-and-behaviors/)** — `2026-11-04` | `115 Pages`
-
 ### [Personnel Management Office](https://www.indexdata.org/united-states/personnel-management-office/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/personnel-management-office/](https://www.indexdata.org/united-states/personnel-management-office/) | [RSS Feed](https://www.indexdata.org/united-states/personnel-management-office/feed/)
 
@@ -1592,6 +1577,21 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/centers-fo
 - `[`US-FRPI-2026-23242`]` **[Medicare, Medicaid, and Children's Health Insurance Programs: Announcement of the Extension and Modification of the Nationwide Temporary Moratorium on Enrollment of Hospices](https://www.indexdata.org/medicare-medicaid-and-childrens-health-insurance-programs-announcement-of-the-extension-and-modification-of-the-nationwide-temporary-moratorium-on-enrollment-of-hospices/)** — `2026-11-12` | `14 Pages`
 - `[`US-FRPI-2026-23241`]` **[Medicare, Medicaid, and Children's Health Insurance Programs: Announcement of the Extension and Modification of the Nationwide Temporary Moratorium on Enrollment of Home Health Agencies](https://www.indexdata.org/medicare-medicaid-and-childrens-health-insurance-programs-announcement-of-the-extension-and-modification-of-the-nationwide-temporary-moratorium-on-enrollment-of-home-health-agencies/)** — `2026-11-12` | `16 Pages`
 - `[`US-FRPI-2026-22812`]` **[Medicare and Medicaid Programs: Cutting Administrative Requirements for Excellence in Patient Care](https://www.indexdata.org/medicare-and-medicaid-programs-cutting-administrative-requirements-for-excellence-in-patient-care/)** — `2026-11-08` | `378 Pages`
+
+### [Federal Railroad Administration (FRA)](https://www.indexdata.org/united-states/federal-railroad-administration-fra/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-railroad-administration-fra/](https://www.indexdata.org/united-states/federal-railroad-administration-fra/) | [RSS Feed](https://www.indexdata.org/united-states/federal-railroad-administration-fra/feed/)
+
+- `[`US-DOT-ROSAP-94733`]` **[Building a Secure Electronic Control Unit Hardware Platform for Connected Vehicles](https://www.indexdata.org/building-a-secure-electronic-control-unit-hardware-platform-for-connected-vehicles/)** — `2026-12-21` | `28 Pages`
+- `[`US-DOT-ROSAP-90509`]` **[Rail Service in the Midwest and Northeast Region &#91;Vol. II, Part 2: Local Rail Service Zone Reports - Ohio, Michigan, Indiana, Illinois, Virginia, and West Virginia&#93;](https://www.indexdata.org/rail-service-in-the-midwest-and-northeast-region-vol-ii-part-2-local-rail-service-zone-reports-ohio-michigan-indiana-illinois-virginia-and-west-virginia/)** — `2026-12-16` | `407 Pages`
+- `[`US-DOT-ROSAP-90508`]` **[Rail Service in the Midwest and Northeast Region &#91;Vol. II, Part 1: Local Rail Service Zone Reports - Maine, New Hampshire, Vermont, Massachusetts, Rhode Island, Connecticut, New York, New Jersey, Delaware, Maryland, Washington, D.C., and Pennsylvania](https://www.indexdata.org/rail-service-in-the-midwest-and-northeast-region-vol-ii-part-1-local-rail-service-zone-reports-maine-new-hampshire-vermont-massachusetts-rhode-island-connecticut-new-york-new-jersey-dela/)** — `2026-12-16` | `381 Pages`
+- `[`US-DOT-ROSAP-90507`]` **[Rail Service in the Midwest and Northeast Region: A Report by the Secretary of Transportation &#91;Vol. I: Conclusions and Recommendations&#93;](https://www.indexdata.org/rail-service-in-the-midwest-and-northeast-region-a-report-by-the-secretary-of-transportation-vol-i-conclusions-and-recommendations/)** — `2026-12-16` | `82 Pages`
+- `[`US-DOT-ROSAP-94713`]` **[Smart Counties in Kansas &#91;Final Implementation Report&#93;](https://www.indexdata.org/smart-counties-in-kansas-final-implementation-report/)** — `2026-12-14` | `24 Pages`
+- `[`US-DOT-ROSAP-94467`]` **[Dummy Head Tracking Software Development](https://www.indexdata.org/dummy-head-tracking-software-development/)** — `2026-11-19` | `444 Pages`
+- `[`US-DOT-ROSAP-94466`]` **[Technologies to Mitigate Illegal School Bus Passing](https://www.indexdata.org/technologies-to-mitigate-illegal-school-bus-passing/)** — `2026-11-19` | `54 Pages`
+- `[`US-DOT-ROSAP-94137`]` **[Capacity Building and Workforce Development for Coastal Transportation Infrastructure Exposed to Multi-Hazards: Phase I](https://www.indexdata.org/capacity-building-and-workforce-development-for-coastal-transportation-infrastructure-exposed-to-multi-hazards-phase-i/)** — `2026-11-05` | `126 Pages`
+- `[`US-DOT-ROSAP-94090`]` **[Roundabout Connected/Automated Vehicle Active Inference Control Strategies to Improve Safety for All Users: Phase-1 &#91;data management plan&#93;](https://www.indexdata.org/roundabout-connected-automated-vehicle-active-inference-control-strategies-to-improve-safety-for-all-users-phase-1-data-management-plan/)** — `2026-11-05` | `5 Pages`
+- `[`US-DOT-ROSAP-94004`]` **[Users' Manual for Kalker's Simplified Nonlinear Creep Theory](https://www.indexdata.org/users-manual-for-kalkers-simplified-nonlinear-creep-theory/)** — `2026-11-05` | `55 Pages`
+- `[`US-DOT-ROSAP-93879`]` **[Downtown Brockton Transportation Technology Project: Final Implementation Report](https://www.indexdata.org/downtown-brockton-transportation-technology-project-final-implementation-report/)** — `2026-11-05` | `30 Pages`
 
 ### [National Center for Health Statistics (NCHS)](https://www.indexdata.org/united-states/national-center-for-health-statistics-nchs/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-center-for-health-statistics-nchs/](https://www.indexdata.org/united-states/national-center-for-health-statistics-nchs/) | [RSS Feed](https://www.indexdata.org/united-states/national-center-for-health-statistics-nchs/feed/)

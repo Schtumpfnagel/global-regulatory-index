@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `4,788` across `133` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `4,789` across `133` issuing authorities  
 **Catalog Volumes:** [Part 1](united-kingdom.md) | **[Part 2 (Current)]** | [Part 3](united-kingdom-part-3.md) | [Part 4](united-kingdom-part-4.md)  
-**Last Automated Sync:** `2026-12-24 08:08 UTC`
+**Last Automated Sync:** `2026-12-24 09:02 UTC`
 
 ---
 
@@ -27,7 +27,7 @@
 - **[HM Government](https://www.indexdata.org/united-kingdom/hm-government/)** (`134` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government/feed/)
 - **[Ministry of Defence](https://www.indexdata.org/united-kingdom/ministry-of-defence/)** (`125` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ministry-of-defence/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-defence/feed/)
 - **[Department for Business and Trade](https://www.indexdata.org/united-kingdom/department-for-business-and-trade/)** (`119` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-business-and-trade/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-business-and-trade/feed/)
-- **[Environment Agency](https://www.indexdata.org/united-kingdom/environment-agency/)** (`116` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/environment-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/environment-agency/feed/)
+- **[Environment Agency](https://www.indexdata.org/united-kingdom/environment-agency/)** (`117` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/environment-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/environment-agency/feed/)
 - **[Department of Health and Social Care](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/)** (`106` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/feed/)
 - **[Traffic Commissioners for Great Britain](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/)** (`103` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/) | [RSS Feed](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/feed/)
 - **[Department for Work and Pensions](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/)** (`85` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/feed/)
@@ -149,7 +149,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 4,788)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 4,789)
 
 ### [HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
@@ -883,7 +883,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-govern
 - `[`UKSI-2026-840`]` **[The Access to the Countryside (Coastal Margin) (Harwich to Shotley Gate) (No. 1) Order 2026](https://www.indexdata.org/the-access-to-the-countryside-coastal-margin-harwich-to-shotley-gate-no-1-order-2026/)** — `2026-07-16` | `4 Pages`
 - `[`UKSI-2026-1057`]` **[The M25 Junction 10/A3 Wisley Interchange Development Consent (Amendment) Order 2026](https://www.indexdata.org/the-m25-junction-10-a3-wisley-interchange-development-consent-amendment-order-2026/)** — `2026-07-16` | `4 Pages`
 - `[`UKSI-2026-838`]` **[The Wireless Telegraphy Act 2006 (Directions to OFCOM) (Revocation) Order 2026](https://www.indexdata.org/the-wireless-telegraphy-act-2006-directions-to-ofcom-revocation-order-2026/)** — `2026-07-15` | `2 Pages`
-- `[`UKSI-2026-837`]` **[The Trade (Mobile Roaming) (Amendment) Regulations 2026](https://www.indexdata.org/the-trade-mobile-roaming-amendment-regulations-2026/)** — `2026-07-15` | `2 Pages`
 
 ### [HM Government](https://www.indexdata.org/united-kingdom/hm-government/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-government/](https://www.indexdata.org/united-kingdom/hm-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government/feed/)
@@ -1621,6 +1620,18 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/rochdale-
 - `[`UK-DGOV-1ed5d69d-324-78d5f123-700`]` **[Invitation to tender — Jan-Mar 2019 Invitation to Tender (pdf)](https://www.indexdata.org/invitation-to-tender-jan-mar-2019-invitation-to-tender-pdf/)** — `2026-11-05` | `2 Pages`
 - `[`UK-DGOV-1ed5d69d-324-645c7115-d65`]` **[Invitation to tender — Apr-Jun 2019 Invitation to Tender (pdf)](https://www.indexdata.org/invitation-to-tender-apr-jun-2019-invitation-to-tender-pdf/)** — `2026-11-05` | `2 Pages`
 
+### [Office for Product Safety and Standards](https://www.indexdata.org/united-kingdom/office-for-product-safety-and-standards/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/office-for-product-safety-and-standards/](https://www.indexdata.org/united-kingdom/office-for-product-safety-and-standards/) | [RSS Feed](https://www.indexdata.org/united-kingdom/office-for-product-safety-and-standards/feed/)
+
+- `[`UK-GOV-f91e55d3-a2ea-49f9-9968-f68180449a5c-5`]` **[Designated standards: new or amended notices of publication — Space heaters and combination heaters - proposal to amend 27 October 2026 – publication of notice scheduled for 25 November 2026](https://www.indexdata.org/designated-standards-new-or-amended-notices-of-publication-space-heaters-and-combination-heaters-proposal-to-amend-27-october-2026-publication-of-notice-scheduled-for-25-novembe/)** — `2026-11-25` | `2 Pages`
+- `[`UK-GOV-f91e55d3-a2ea-49f9-9968-f68180449a5c-4`]` **[Designated standards: new or amended notices of publication — Refrigerating appliances with a direct sales function – proposal to amend, 27 October 2026 – publication of notice scheduled for 25 November 2026](https://www.indexdata.org/designated-standards-new-or-amended-notices-of-publication-refrigerating-appliances-with-a-direct-sales-function-proposal-to-amend-27-october-2026-publication-of-notice/)** — `2026-11-25` | `2 Pages`
+- `[`UK-GOV-f91e55d3-a2ea-49f9-9968-f68180449a5c-3`]` **[Designated standards: new or amended notices of publication — Solid fuel burners – proposal to amend, 27 October 2026 – publication of notice scheduled for 25 November 2026](https://www.indexdata.org/designated-standards-new-or-amended-notices-of-publication-solid-fuel-burners-proposal-to-amend-27-october-2026-publication-of-notice-scheduled-for-25-november-2026/)** — `2026-11-25` | `2 Pages`
+- `[`UK-GOV-f91e55d3-a2ea-49f9-9968-f68180449a5c-2`]` **[Designated standards: new or amended notices of publication — Dishwashers – proposal to amend, 27 October 2026 – publication of notice scheduled for 25November 2026](https://www.indexdata.org/designated-standards-new-or-amended-notices-of-publication-dishwashers-proposal-to-amend-27-october-2026-publication-of-notice-scheduled-for-25november-2026/)** — `2026-11-25` | `2 Pages`
+- `[`UK-GOV-f91e55d3-a2ea-49f9-9968-f68180449a5c-12`]` **[Designated standards: new or amended notices of publication — Pressure equipment notice of proposal to amend, 28 October 2026 – publication of notice scheduled for 26 November 2026](https://www.indexdata.org/designated-standards-new-or-amended-notices-of-publication-pressure-equipment-notice-of-proposal-to-amend-28-october-2026-publication-of-notice-scheduled-for-26-november-2026/)** — `2026-11-25` | `5 Pages`
+- `[`UK-GOV-f91e55d3-a2ea-49f9-9968-f68180449a5c-11`]` **[Designated standards: new or amended notices of publication — Supply of Machinery (Safety) Regulations proposal to amend, 28 October 2026 - publication of notice scheduled for 26 November 2026](https://www.indexdata.org/designated-standards-new-or-amended-notices-of-publication-supply-of-machinery-safety-regulations-proposal-to-amend-28-october-2026-publication-of-notice-scheduled-for-26-november-2026/)** — `2026-11-25` | `10 Pages`
+- `[`UK-GOV-4e5cc6c9-892d-4875-915e-2b75e8ba11a8-1`]` **[Experiences of harms from smart products in the home — Experiences of harms from smart products in the home report](https://www.indexdata.org/experiences-of-harms-from-smart-products-in-the-home-experiences-of-harms-from-smart-products-in-the-home-report/)** — `2026-11-17` | `53 Pages`
+- `[`UK-GOV-c5ead714-6431-4f5e-a69c-1308a63644e1-1`]` **[Product Recall: ELKA Rainwear Chemical Coverall with Helmet Hood (2611-0030) — Link to Product Image and PDF](https://www.indexdata.org/product-recall-elka-rainwear-chemical-coverall-with-helmet-hood-2611-0030-link-to-product-image-and-pdf/)** — `2026-11-12` | `2 Pages`
+
 ### [Planning Inspectorate](https://www.indexdata.org/united-kingdom/planning-inspectorate/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/planning-inspectorate/](https://www.indexdata.org/united-kingdom/planning-inspectorate/) | [RSS Feed](https://www.indexdata.org/united-kingdom/planning-inspectorate/feed/)
 
@@ -1665,17 +1676,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/intellect
 - `[`UK-GOV-b3cb0f77-91ef-4879-aa5d-e968be5abb9b-1`]` **[Design hearing decision: O/0992/26](https://www.indexdata.org/design-hearing-decision-o-0992-26/)** — `2026-11-11` | `35 Pages`
 - `[`UK-GOV-5f503267-7631-11e4-a3cb-005056011aef-1`]` **[Renewal of design registration — Renewal of design registration (Designs Form DF9A)](https://www.indexdata.org/renewal-of-design-registration-renewal-of-design-registration-designs-form-df9a/)** — `2026-11-05` | `4 Pages`
 - `[`UK-GOV-5f4f1e44-7631-11e4-a3cb-005056011aef-1`]` **[Renewal of trade mark registration — Renewal of trade mark registration (Form TM11)](https://www.indexdata.org/renewal-of-trade-mark-registration-renewal-of-trade-mark-registration-form-tm11/)** — `2026-11-05` | `4 Pages`
-
-### [Office for Product Safety and Standards](https://www.indexdata.org/united-kingdom/office-for-product-safety-and-standards/)
-Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/office-for-product-safety-and-standards/](https://www.indexdata.org/united-kingdom/office-for-product-safety-and-standards/) | [RSS Feed](https://www.indexdata.org/united-kingdom/office-for-product-safety-and-standards/feed/)
-
-- `[`UK-GOV-f91e55d3-a2ea-49f9-9968-f68180449a5c-4`]` **[Designated standards: new or amended notices of publication — Refrigerating appliances with a direct sales function – proposal to amend, 27 October 2026 – publication of notice scheduled for 25 November 2026](https://www.indexdata.org/designated-standards-new-or-amended-notices-of-publication-refrigerating-appliances-with-a-direct-sales-function-proposal-to-amend-27-october-2026-publication-of-notice/)** — `2026-11-25` | `2 Pages`
-- `[`UK-GOV-f91e55d3-a2ea-49f9-9968-f68180449a5c-3`]` **[Designated standards: new or amended notices of publication — Solid fuel burners – proposal to amend, 27 October 2026 – publication of notice scheduled for 25 November 2026](https://www.indexdata.org/designated-standards-new-or-amended-notices-of-publication-solid-fuel-burners-proposal-to-amend-27-october-2026-publication-of-notice-scheduled-for-25-november-2026/)** — `2026-11-25` | `2 Pages`
-- `[`UK-GOV-f91e55d3-a2ea-49f9-9968-f68180449a5c-2`]` **[Designated standards: new or amended notices of publication — Dishwashers – proposal to amend, 27 October 2026 – publication of notice scheduled for 25November 2026](https://www.indexdata.org/designated-standards-new-or-amended-notices-of-publication-dishwashers-proposal-to-amend-27-october-2026-publication-of-notice-scheduled-for-25november-2026/)** — `2026-11-25` | `2 Pages`
-- `[`UK-GOV-f91e55d3-a2ea-49f9-9968-f68180449a5c-12`]` **[Designated standards: new or amended notices of publication — Pressure equipment notice of proposal to amend, 28 October 2026 – publication of notice scheduled for 26 November 2026](https://www.indexdata.org/designated-standards-new-or-amended-notices-of-publication-pressure-equipment-notice-of-proposal-to-amend-28-october-2026-publication-of-notice-scheduled-for-26-november-2026/)** — `2026-11-25` | `5 Pages`
-- `[`UK-GOV-f91e55d3-a2ea-49f9-9968-f68180449a5c-11`]` **[Designated standards: new or amended notices of publication — Supply of Machinery (Safety) Regulations proposal to amend, 28 October 2026 - publication of notice scheduled for 26 November 2026](https://www.indexdata.org/designated-standards-new-or-amended-notices-of-publication-supply-of-machinery-safety-regulations-proposal-to-amend-28-october-2026-publication-of-notice-scheduled-for-26-november-2026/)** — `2026-11-25` | `10 Pages`
-- `[`UK-GOV-4e5cc6c9-892d-4875-915e-2b75e8ba11a8-1`]` **[Experiences of harms from smart products in the home — Experiences of harms from smart products in the home report](https://www.indexdata.org/experiences-of-harms-from-smart-products-in-the-home-experiences-of-harms-from-smart-products-in-the-home-report/)** — `2026-11-17` | `53 Pages`
-- `[`UK-GOV-c5ead714-6431-4f5e-a69c-1308a63644e1-1`]` **[Product Recall: ELKA Rainwear Chemical Coverall with Helmet Hood (2611-0030) — Link to Product Image and PDF](https://www.indexdata.org/product-recall-elka-rainwear-chemical-coverall-with-helmet-hood-2611-0030-link-to-product-image-and-pdf/)** — `2026-11-12` | `2 Pages`
 
 ### [Building Digital UK](https://www.indexdata.org/united-kingdom/building-digital-uk/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/building-digital-uk/](https://www.indexdata.org/united-kingdom/building-digital-uk/) | [RSS Feed](https://www.indexdata.org/united-kingdom/building-digital-uk/feed/)
