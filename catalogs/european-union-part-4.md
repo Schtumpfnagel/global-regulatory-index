@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/european-union/feed/](https://www.indexdata.org/european-union/feed/)  
 **Wikidata Sovereign Entity:** [`Q458`](https://www.wikidata.org/wiki/Q458)  
 **Governing Open-Government Framework:** *Commission Decision 2011/833/EU*  
-**Total Indexed Dossiers in European Union:** `6,596` across `38` issuing authorities  
+**Total Indexed Dossiers in European Union:** `6,597` across `38` issuing authorities  
 **Catalog Volumes:** [Part 1](european-union.md) | [Part 2](european-union-part-2.md) | [Part 3](european-union-part-3.md) | **[Part 4 (Current)]** | [Part 5](european-union-part-5.md)  
-**Last Automated Sync:** `2026-12-24 03:10 UTC`
+**Last Automated Sync:** `2026-12-24 04:06 UTC`
 
 ---
 
@@ -20,7 +20,7 @@
 - **[European Investment Fund (EIF)](https://www.indexdata.org/european-union/european-investment-fund-eif/)** (`447` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-investment-fund-eif/) | [RSS Feed](https://www.indexdata.org/european-union/european-investment-fund-eif/feed/)
 - **[European Securities and Markets Authority (ESMA)](https://www.indexdata.org/european-union/european-securities-and-markets-authority-esma/)** (`388` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/european-union/european-securities-and-markets-authority-esma/feed/) | [Wikidata `Q1377617`](https://www.wikidata.org/wiki/Q1377617)
 - **[European Food Safety Authority (EFSA)](https://www.indexdata.org/european-union/european-food-safety-authority-efsa/)** (`160` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/european-union/european-food-safety-authority-efsa/feed/) | [Wikidata `Q899683`](https://www.wikidata.org/wiki/Q899683)
-- **[European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/european-union/european-centre-for-disease-prevention-and-control-ecdc/)** (`142` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/european-union/european-centre-for-disease-prevention-and-control-ecdc/feed/) | [Wikidata `Q806640`](https://www.wikidata.org/wiki/Q806640)
+- **[European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/european-union/european-centre-for-disease-prevention-and-control-ecdc/)** (`143` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/european-union/european-centre-for-disease-prevention-and-control-ecdc/feed/) | [Wikidata `Q806640`](https://www.wikidata.org/wiki/Q806640)
 - **[European Medicines Agency (EMA)](https://www.indexdata.org/european-union/european-medicines-agency-ema/)** (`133` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-medicines-agency-ema/) | [RSS Feed](https://www.indexdata.org/european-union/european-medicines-agency-ema/feed/) | [Wikidata `Q130146`](https://www.wikidata.org/wiki/Q130146)
 - **[European Insurance and Occupational Pensions Authority (EIOPA)](https://www.indexdata.org/european-union/european-insurance-and-occupational-pensions-authority-eiopa/)** (`95` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-insurance-and-occupational-pensions-authority-eiopa/) | [RSS Feed](https://www.indexdata.org/european-union/european-insurance-and-occupational-pensions-authority-eiopa/feed/) | [Wikidata `Q1377613`](https://www.wikidata.org/wiki/Q1377613)
 - **[European Court of Auditors (ECA)](https://www.indexdata.org/european-union/european-court-of-auditors-eca/)** (`87` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-court-of-auditors-eca/) | [RSS Feed](https://www.indexdata.org/european-union/european-court-of-auditors-eca/feed/) | [Wikidata `Q8919`](https://www.wikidata.org/wiki/Q8919)
@@ -54,11 +54,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 4,501–6,000 of 6,596)
+## Indexed Statutory & Regulatory Dossiers (Records 4,501–6,000 of 6,597)
 
 ### [European Investment Bank (EIB)](https://www.indexdata.org/european-union/european-investment-bank-eib/)
 Canonical Authority Archive: [https://www.indexdata.org/european-union/european-investment-bank-eib/](https://www.indexdata.org/european-union/european-investment-bank-eib/) | [RSS Feed](https://www.indexdata.org/european-union/european-investment-bank-eib/feed/)
 
+- `[`EIB-EVT-20141211_innovfin_oslo_kampe_en`]` **[EIB Policy Conference: 20141211 Innovfin Oslo Kampe](https://www.indexdata.org/eib-policy-conference-20141211-innovfin-oslo-kampe/)** — `2025-04-15` | `11 Pages`
 - `[`EIB-EVT-20141211_innovfin_oslo_bank_workshop_en`]` **[EIB Policy Conference: 20141211 Innovfin Oslo Bank Workshop](https://www.indexdata.org/eib-policy-conference-20141211-innovfin-oslo-bank-workshop/)** — `2025-04-15` | `28 Pages`
 - `[`EIB-EVT-20141201_lima_cop20_eib_climate_action_in_latin_america_en`]` **[20141201 Lima Cop20 EIB Climate Action in Latin America](https://www.indexdata.org/20141201-lima-cop20-eib-climate-action-in-latin-america/)** — `2025-04-15` | `2 Pages`
 - `[`EIB-EVT-20141106_innovfin_warsaw_product_presentation_en`]` **[EIB Policy Conference: 20141106 Innovfin Warsaw Product Presentation](https://www.indexdata.org/eib-policy-conference-20141106-innovfin-warsaw-product-presentation/)** — `2025-04-15` | `34 Pages`
@@ -1557,7 +1558,6 @@ Canonical Authority Archive: [https://www.indexdata.org/european-union/european-
 - `[`EIF-GOV-lt-eif-transparency-policy`]` **[Lt EIF Transparency Policy](https://www.indexdata.org/lt-eif-transparency-policy/)** — `2025-03-14` | `15 Pages`
 - `[`EIF-GOV-it-eif-transparency-policy`]` **[It EIF Transparency Policy](https://www.indexdata.org/it-eif-transparency-policy/)** — `2025-03-14` | `18 Pages`
 - `[`EIF-GOV-fr-eif-transparency-policy`]` **[Fr EIF Transparency Policy](https://www.indexdata.org/fr-eif-transparency-policy/)** — `2025-03-14` | `18 Pages`
-- `[`EIF-REG-eibg-emas-environmental-policy`]` **[EIB Group Emas Environmental Policy](https://www.indexdata.org/eib-group-emas-environmental-policy/)** — `2025-03-04` | `2 Pages`
 
 ### [European Food Safety Authority (EFSA)](https://www.indexdata.org/european-union/european-food-safety-authority-efsa/)
 Canonical Authority Archive: [https://www.indexdata.org/european-union/european-food-safety-authority-efsa/](https://www.indexdata.org/european-union/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/european-union/european-food-safety-authority-efsa/feed/)

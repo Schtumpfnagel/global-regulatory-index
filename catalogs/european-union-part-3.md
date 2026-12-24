@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/european-union/feed/](https://www.indexdata.org/european-union/feed/)  
 **Wikidata Sovereign Entity:** [`Q458`](https://www.wikidata.org/wiki/Q458)  
 **Governing Open-Government Framework:** *Commission Decision 2011/833/EU*  
-**Total Indexed Dossiers in European Union:** `6,596` across `38` issuing authorities  
+**Total Indexed Dossiers in European Union:** `6,597` across `38` issuing authorities  
 **Catalog Volumes:** [Part 1](european-union.md) | [Part 2](european-union-part-2.md) | **[Part 3 (Current)]** | [Part 4](european-union-part-4.md) | [Part 5](european-union-part-5.md)  
-**Last Automated Sync:** `2026-12-24 03:10 UTC`
+**Last Automated Sync:** `2026-12-24 04:06 UTC`
 
 ---
 
@@ -20,7 +20,7 @@
 - **[European Investment Fund (EIF)](https://www.indexdata.org/european-union/european-investment-fund-eif/)** (`447` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-investment-fund-eif/) | [RSS Feed](https://www.indexdata.org/european-union/european-investment-fund-eif/feed/)
 - **[European Securities and Markets Authority (ESMA)](https://www.indexdata.org/european-union/european-securities-and-markets-authority-esma/)** (`388` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/european-union/european-securities-and-markets-authority-esma/feed/) | [Wikidata `Q1377617`](https://www.wikidata.org/wiki/Q1377617)
 - **[European Food Safety Authority (EFSA)](https://www.indexdata.org/european-union/european-food-safety-authority-efsa/)** (`160` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/european-union/european-food-safety-authority-efsa/feed/) | [Wikidata `Q899683`](https://www.wikidata.org/wiki/Q899683)
-- **[European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/european-union/european-centre-for-disease-prevention-and-control-ecdc/)** (`142` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/european-union/european-centre-for-disease-prevention-and-control-ecdc/feed/) | [Wikidata `Q806640`](https://www.wikidata.org/wiki/Q806640)
+- **[European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/european-union/european-centre-for-disease-prevention-and-control-ecdc/)** (`143` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/european-union/european-centre-for-disease-prevention-and-control-ecdc/feed/) | [Wikidata `Q806640`](https://www.wikidata.org/wiki/Q806640)
 - **[European Medicines Agency (EMA)](https://www.indexdata.org/european-union/european-medicines-agency-ema/)** (`133` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-medicines-agency-ema/) | [RSS Feed](https://www.indexdata.org/european-union/european-medicines-agency-ema/feed/) | [Wikidata `Q130146`](https://www.wikidata.org/wiki/Q130146)
 - **[European Insurance and Occupational Pensions Authority (EIOPA)](https://www.indexdata.org/european-union/european-insurance-and-occupational-pensions-authority-eiopa/)** (`95` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-insurance-and-occupational-pensions-authority-eiopa/) | [RSS Feed](https://www.indexdata.org/european-union/european-insurance-and-occupational-pensions-authority-eiopa/feed/) | [Wikidata `Q1377613`](https://www.wikidata.org/wiki/Q1377613)
 - **[European Court of Auditors (ECA)](https://www.indexdata.org/european-union/european-court-of-auditors-eca/)** (`87` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-court-of-auditors-eca/) | [RSS Feed](https://www.indexdata.org/european-union/european-court-of-auditors-eca/feed/) | [Wikidata `Q8919`](https://www.wikidata.org/wiki/Q8919)
@@ -54,7 +54,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 6,596)
+## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 6,597)
 
 ### [European Investment Bank (EIB)](https://www.indexdata.org/european-union/european-investment-bank-eib/)
 Canonical Authority Archive: [https://www.indexdata.org/european-union/european-investment-bank-eib/](https://www.indexdata.org/european-union/european-investment-bank-eib/) | [RSS Feed](https://www.indexdata.org/european-union/european-investment-bank-eib/feed/)
@@ -1025,7 +1025,6 @@ Canonical Authority Archive: [https://www.indexdata.org/european-union/european-
 - `[`EIB-EVT-20141211_innovfin_oslo_product_presentation_en`]` **[EIB Policy Conference: 20141211 Innovfin Oslo Product Presentation](https://www.indexdata.org/eib-policy-conference-20141211-innovfin-oslo-product-presentation/)** — `2025-04-15` | `34 Pages`
 - `[`EIB-EVT-20141211_innovfin_oslo_mgf_workshop_en`]` **[EIB Policy Conference: 20141211 Innovfin Oslo mgf Workshop](https://www.indexdata.org/eib-policy-conference-20141211-innovfin-oslo-mgf-workshop/)** — `2025-04-15` | `17 Pages`
 - `[`EIB-EVT-20141211_innovfin_oslo_kiiha_en`]` **[EIB Policy Conference: 20141211 Innovfin Oslo Kiiha](https://www.indexdata.org/eib-policy-conference-20141211-innovfin-oslo-kiiha/)** — `2025-04-15` | `14 Pages`
-- `[`EIB-EVT-20141211_innovfin_oslo_kampe_en`]` **[EIB Policy Conference: 20141211 Innovfin Oslo Kampe](https://www.indexdata.org/eib-policy-conference-20141211-innovfin-oslo-kampe/)** — `2025-04-15` | `11 Pages`
 
 ### [European Commission](https://www.indexdata.org/european-union/european-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/european-union/european-commission/](https://www.indexdata.org/european-union/european-commission/) | [RSS Feed](https://www.indexdata.org/european-union/european-commission/feed/)
@@ -1205,6 +1204,7 @@ Canonical Authority Archive: [https://www.indexdata.org/european-union/european-
 ### [European Parliament and Council of the EU](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-eu/)
 Canonical Authority Archive: [https://www.indexdata.org/european-union/european-parliament-and-council-of-the-eu/](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-eu/) | [RSS Feed](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-eu/feed/)
 
+- `[`CELEX-32025D2346`]` **[Commission Implementing Decision (EU) 2025/2346 of 20 November 2025 laying down rules for the application of Directive (EU) 2016/797 of the European Parliament and of the Council as regards a request from the Netherlands not to apply the table of priority of trackside supported levels set out in Commission Implementing Regulation (EU) 2023/1695 (notified under document C(2025) 7772)](https://www.indexdata.org/commission-implementing-decision-eu-2025-2346-of-20-november-2025-laying-down-rules-for-the-application-of-directive-eu-2016-797-of-the-european-parliament-and-of-the-council-as-regards/)** — `2025-11-20` | `21 Pages`
 - `[`CELEX-32025R2345`]` **[Commission Implementing Regulation (EU) 2025/2345 of 19 November 2025 renewing the approval of dazomet as an active substance for use in biocidal products of product-type 8 in accordance with Regulation (EU) No 528/2012 of the European Parliament and of the Council](https://www.indexdata.org/commission-implementing-regulation-eu-2025-2345-of-19-november-2025-renewing-the-approval-of-dazomet-as-an-active-substance-for-use-in-biocidal-products-of-product-type-8-in-accordance-with-reg/)** — `2025-11-19` | `3 Pages`
 - `[`CELEX-32025D2344`]` **[Commission Implementing Decision (EU) 2025/2344 of 19 November 2025 repealing Implementing Decision (EU) 2024/2930 postponing the expiry date of the approval of dazomet for use in biocidal products of product-type 8 in accordance with Regulation (EU) No 528/2012 of the European Parliament and of the Council](https://www.indexdata.org/commission-implementing-decision-eu-2025-2344-of-19-november-2025-repealing-implementing-decision-eu-2024-2930-postponing-the-expiry-date-of-the-approval-of-dazomet-for-use-in-biocidal-p/)** — `2025-11-19` | `2 Pages`
 - `[`CELEX-32025R2320`]` **[Commission Implementing Regulation (EU) 2025/2320 of 18 November 2025 amending Implementing Regulation (EU) 2021/633 imposing a definitive anti-dumping duty on imports of monosodium glutamate originating in the People’s Republic of China and in Indonesia following an expiry review pursuant to Article 11(2) of Regulation (EU) 2016/1036 of the European Parliament and of the Council](https://www.indexdata.org/commission-implementing-regulation-eu-2025-2320-of-18-november-2025-amending-implementing-regulation-eu-2021-633-imposing-a-definitive-anti-dumping-duty-on-imports-of-monosodium-glutamat/)** — `2025-11-18` | `2 Pages`

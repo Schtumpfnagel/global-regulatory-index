@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/european-union/feed/](https://www.indexdata.org/european-union/feed/)  
 **Wikidata Sovereign Entity:** [`Q458`](https://www.wikidata.org/wiki/Q458)  
 **Governing Open-Government Framework:** *Commission Decision 2011/833/EU*  
-**Total Indexed Dossiers in European Union:** `6,596` across `38` issuing authorities  
+**Total Indexed Dossiers in European Union:** `6,597` across `38` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](european-union-part-2.md) | [Part 3](european-union-part-3.md) | [Part 4](european-union-part-4.md) | [Part 5](european-union-part-5.md)  
-**Last Automated Sync:** `2026-12-24 03:10 UTC`
+**Last Automated Sync:** `2026-12-24 04:06 UTC`
 
 ---
 
@@ -20,7 +20,7 @@
 - **[European Investment Fund (EIF)](https://www.indexdata.org/european-union/european-investment-fund-eif/)** (`447` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-investment-fund-eif/) | [RSS Feed](https://www.indexdata.org/european-union/european-investment-fund-eif/feed/)
 - **[European Securities and Markets Authority (ESMA)](https://www.indexdata.org/european-union/european-securities-and-markets-authority-esma/)** (`388` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/european-union/european-securities-and-markets-authority-esma/feed/) | [Wikidata `Q1377617`](https://www.wikidata.org/wiki/Q1377617)
 - **[European Food Safety Authority (EFSA)](https://www.indexdata.org/european-union/european-food-safety-authority-efsa/)** (`160` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/european-union/european-food-safety-authority-efsa/feed/) | [Wikidata `Q899683`](https://www.wikidata.org/wiki/Q899683)
-- **[European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/european-union/european-centre-for-disease-prevention-and-control-ecdc/)** (`142` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/european-union/european-centre-for-disease-prevention-and-control-ecdc/feed/) | [Wikidata `Q806640`](https://www.wikidata.org/wiki/Q806640)
+- **[European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/european-union/european-centre-for-disease-prevention-and-control-ecdc/)** (`143` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/european-union/european-centre-for-disease-prevention-and-control-ecdc/feed/) | [Wikidata `Q806640`](https://www.wikidata.org/wiki/Q806640)
 - **[European Medicines Agency (EMA)](https://www.indexdata.org/european-union/european-medicines-agency-ema/)** (`133` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-medicines-agency-ema/) | [RSS Feed](https://www.indexdata.org/european-union/european-medicines-agency-ema/feed/) | [Wikidata `Q130146`](https://www.wikidata.org/wiki/Q130146)
 - **[European Insurance and Occupational Pensions Authority (EIOPA)](https://www.indexdata.org/european-union/european-insurance-and-occupational-pensions-authority-eiopa/)** (`95` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-insurance-and-occupational-pensions-authority-eiopa/) | [RSS Feed](https://www.indexdata.org/european-union/european-insurance-and-occupational-pensions-authority-eiopa/feed/) | [Wikidata `Q1377613`](https://www.wikidata.org/wiki/Q1377613)
 - **[European Court of Auditors (ECA)](https://www.indexdata.org/european-union/european-court-of-auditors-eca/)** (`87` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-court-of-auditors-eca/) | [RSS Feed](https://www.indexdata.org/european-union/european-court-of-auditors-eca/feed/) | [Wikidata `Q8919`](https://www.wikidata.org/wiki/Q8919)
@@ -54,7 +54,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 6,596)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 6,597)
 
 ### [European Commission](https://www.indexdata.org/european-union/european-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/european-union/european-commission/](https://www.indexdata.org/european-union/european-commission/) | [RSS Feed](https://www.indexdata.org/european-union/european-commission/feed/)
@@ -997,7 +997,6 @@ Canonical Authority Archive: [https://www.indexdata.org/european-union/council-o
 - `[`CELEX-32026D1711`]` **[Council Decision (CFSP) 2026/1711 of 13 July 2026 launching the European Union Partnership Mission in Armenia (EUPM Armenia) and amending Decision (CFSP) 2026/894](https://www.indexdata.org/council-decision-cfsp-2026-1711-of-13-july-2026-launching-the-european-union-partnership-mission-in-armenia-eupm-armenia-and-amending-decision-cfsp-2026-894/)** — `2026-07-13` | `2 Pages`
 - `[`CELEX-32026D1709`]` **[Council Decision (CFSP) 2026/1709 of 13 July 2026 amending Decision (CFSP) 2024/1484 concerning restrictive measures in view of the situation in Russia](https://www.indexdata.org/council-decision-cfsp-2026-1709-of-13-july-2026-amending-decision-cfsp-2024-1484-concerning-restrictive-measures-in-view-of-the-situation-in-russia/)** — `2026-07-13` | `25 Pages`
 - `[`CELEX-32026D1707`]` **[Council Decision (CFSP) 2026/1707 of 13 July 2026 amending Decision (CFSP) 2024/2643 concerning restrictive measures in view of Russia’s destabilising activities](https://www.indexdata.org/council-decision-cfsp-2026-1707-of-13-july-2026-amending-decision-cfsp-2024-2643-concerning-restrictive-measures-in-view-of-russias-destabilising-activities/)** — `2026-07-13` | `3 Pages`
-- `[`CELEX-32026D1705`]` **[Council Decision (CFSP) 2026/1705 of 13 July 2026 amending Decision (CFSP) 2023/2135 concerning restrictive measures in view of activities undermining the stability and political transition of Sudan](https://www.indexdata.org/council-decision-cfsp-2026-1705-of-13-july-2026-amending-decision-cfsp-2023-2135-concerning-restrictive-measures-in-view-of-activities-undermining-the-stability-and-political-transition-of-sudan/)** — `2026-07-13` | `3 Pages`
 
 ### [European Medicines Agency (EMA)](https://www.indexdata.org/european-union/european-medicines-agency-ema/)
 Canonical Authority Archive: [https://www.indexdata.org/european-union/european-medicines-agency-ema/](https://www.indexdata.org/european-union/european-medicines-agency-ema/) | [RSS Feed](https://www.indexdata.org/european-union/european-medicines-agency-ema/feed/)
@@ -1136,6 +1135,7 @@ Canonical Authority Archive: [https://www.indexdata.org/european-union/european-
 ### [European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/european-union/european-centre-for-disease-prevention-and-control-ecdc/)
 Canonical Authority Archive: [https://www.indexdata.org/european-union/european-centre-for-disease-prevention-and-control-ecdc/](https://www.indexdata.org/european-union/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/european-union/european-centre-for-disease-prevention-and-control-ecdc/feed/)
 
+- `[`ECDC-CELLAR-3E38BD6C-FF48-11F1-AC06-01AA75ED71A1`]` **[Early estimates of seasonal influenza vaccine effectiveness against medically-attended influenza in Europe, week 40–49, 2026](https://www.indexdata.org/early-estimates-of-seasonal-influenza-vaccine-effectiveness-against-medically-attended-influenza-in-europe-week-40-49-2026/)** — `2026-12-22` | `5 Pages`
 - `[`ECDC-CELLAR-AF062B5C-FDB9-11F1-B38B-01AA75ED71A1`]` **[Country report : ECDC public health emergency preparedness assessment for Ireland, 2026 : under Article 8 of the Regulation (EU) 2022/2371](https://www.indexdata.org/country-report-ecdc-public-health-emergency-preparedness-assessment-for-ireland-2026-under-article-8-of-the-regulation-eu-2022-2371/)** — `2026-12-21` | `39 Pages`
 - `[`ECDC-CELLAR-AEFA447A-FDB9-11F1-B38B-01AA75ED71A1`]` **[Generic protocol for RSV immunisation effectiveness studies among children under 24 months old : version 1](https://www.indexdata.org/generic-protocol-for-rsv-immunisation-effectiveness-studies-among-children-under-24-months-old-version-1/)** — `2026-12-21` | `32 Pages`
 - `[`ECDC-CELLAR-FC6AE76E-FB61-11F1-B38B-01AA75ED71A1`]` **[Surveillance of antimicrobial resistance in Europe, 2025 data](https://www.indexdata.org/surveillance-of-antimicrobial-resistance-in-europe-2025-data/)** — `2026-12-17` | `12 Pages`
