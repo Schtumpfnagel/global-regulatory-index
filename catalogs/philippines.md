@@ -5,8 +5,8 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/philippines/feed/](https://www.indexdata.org/philippines/feed/)  
 **Wikidata Sovereign Entity:** [`Q928`](https://www.wikidata.org/wiki/Q928)  
 **Governing Open-Government Framework:** *R.A. 8293 § 176.1 & Open Data Philippines Policy*  
-**Total Indexed Dossiers in Philippines:** `949` across `13` issuing authorities  
-**Last Automated Sync:** `2026-12-24 02:12 UTC`
+**Total Indexed Dossiers in Philippines:** `953` across `13` issuing authorities  
+**Last Automated Sync:** `2026-12-24 03:10 UTC`
 
 ---
 
@@ -16,7 +16,7 @@
 - **[Food and Drug Administration](https://www.indexdata.org/philippines/food-and-drug-administration/)** (`133` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/philippines/food-and-drug-administration/feed/)
 - **[National Privacy Commission](https://www.indexdata.org/philippines/national-privacy-commission/)** (`92` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/national-privacy-commission/) | [RSS Feed](https://www.indexdata.org/philippines/national-privacy-commission/feed/)
 - **[Maritime Industry Authority](https://www.indexdata.org/philippines/maritime-industry-authority/)** (`82` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/maritime-industry-authority/) | [RSS Feed](https://www.indexdata.org/philippines/maritime-industry-authority/feed/)
-- **[Commission on Human Rights](https://www.indexdata.org/philippines/commission-on-human-rights/)** (`62` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/commission-on-human-rights/) | [RSS Feed](https://www.indexdata.org/philippines/commission-on-human-rights/feed/)
+- **[Commission on Human Rights](https://www.indexdata.org/philippines/commission-on-human-rights/)** (`66` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/commission-on-human-rights/) | [RSS Feed](https://www.indexdata.org/philippines/commission-on-human-rights/feed/)
 - **[Board of Investments](https://www.indexdata.org/philippines/board-of-investments/)** (`56` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/board-of-investments/) | [RSS Feed](https://www.indexdata.org/philippines/board-of-investments/feed/)
 - **[Government Procurement Policy Board](https://www.indexdata.org/philippines/government-procurement-policy-board/)** (`52` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/government-procurement-policy-board/) | [RSS Feed](https://www.indexdata.org/philippines/government-procurement-policy-board/feed/)
 - **[Cooperative Development Authority](https://www.indexdata.org/philippines/cooperative-development-authority/)** (`46` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/cooperative-development-authority/) | [RSS Feed](https://www.indexdata.org/philippines/cooperative-development-authority/feed/)
@@ -28,7 +28,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–949 of 949)
+## Indexed Statutory & Regulatory Dossiers (Records 1–953 of 953)
 
 ### [Department of Agriculture](https://www.indexdata.org/philippines/department-of-agriculture/)
 Canonical Authority Archive: [https://www.indexdata.org/philippines/department-of-agriculture/](https://www.indexdata.org/philippines/department-of-agriculture/) | [RSS Feed](https://www.indexdata.org/philippines/department-of-agriculture/feed/)
@@ -777,6 +777,10 @@ Canonical Authority Archive: [https://www.indexdata.org/philippines/commission-o
 - `[`PH-CHR-88369`]` **[TIER 1 & 2 -RLIP](https://www.indexdata.org/tier-1-2-rlip/)** — `2026-12-21` | `2 Pages`
 - `[`PH-CHR-88368`]` **[TIER 2 -RLIP](https://www.indexdata.org/tier-2-rlip/)** — `2026-12-21` | `2 Pages`
 - `[`PH-CHR-88367`]` **[TIER 1 -RLIP](https://www.indexdata.org/tier-1-rlip/)** — `2026-12-21` | `2 Pages`
+- `[`PH-CHR-88363`]` **[TIER 1 & 2 -MOOE](https://www.indexdata.org/tier-1-2-mooe/)** — `2026-12-21` | `12 Pages`
+- `[`PH-CHR-88362`]` **[TIER 2 -MOOE](https://www.indexdata.org/tier-2-mooe/)** — `2026-12-21` | `12 Pages`
+- `[`PH-CHR-88361`]` **[TIER 1 -MOOE](https://www.indexdata.org/tier-1-mooe/)** — `2026-12-21` | `12 Pages`
+- `[`PH-CHR-88360`]` **[TIER 1 & 2 -PS](https://www.indexdata.org/tier-1-2-ps/)** — `2026-12-21` | `9 Pages`
 - `[`PH-CHR-88340`]` **[RFP EPA-2027-016 – Architect](https://www.indexdata.org/rfp-epa-2027-016-architect/)** — `2026-12-17` | `13 Pages`
 - `[`PH-CHR-88337`]` **[RFP EPA-2027-015 – Civil Engineer](https://www.indexdata.org/rfp-epa-2027-015-civil-engineer/)** — `2026-12-17` | `14 Pages`
 - `[`PH-CHR-88328`]` **[2026-137 – CHROMES (PART II)](https://www.indexdata.org/2026-137-chromes-part-ii/)** — `2026-12-16` | `138 Pages`
