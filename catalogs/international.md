@@ -4,14 +4,14 @@
 **Canonical Jurisdiction Archive Hub:** [https://www.indexdata.org/international/](https://www.indexdata.org/international/)  
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/international/feed/](https://www.indexdata.org/international/feed/)  
 **Governing Open-Government Framework:** *WB OA Policy / CC BY 3.0 IGO & CC BY 4.0*  
-**Total Indexed Dossiers in International:** `903` across `27` issuing authorities  
-**Last Automated Sync:** `2026-12-24 19:37 UTC`
+**Total Indexed Dossiers in International:** `907` across `27` issuing authorities  
+**Last Automated Sync:** `2026-12-24 20:50 UTC`
 
 ---
 
 ## Issuing Authorities in International (27 Authorities)
 
-- **[World Bank](https://www.indexdata.org/international/world-bank/)** (`360` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/) | [Wikidata `Q7164`](https://www.wikidata.org/wiki/Q7164)
+- **[World Bank](https://www.indexdata.org/international/world-bank/)** (`364` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/) | [Wikidata `Q7164`](https://www.wikidata.org/wiki/Q7164)
 - **[Food and Agriculture Organization (FAO)](https://www.indexdata.org/international/food-and-agriculture-organization-fao/)** (`297` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao/feed/) | [Wikidata `Q82151`](https://www.wikidata.org/wiki/Q82151)
 - **[Organisation for Economic Co-operation and Development (OECD)](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/)** (`124` dossiers) — [Authority Archive](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/) | [RSS Feed](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/feed/) | [Wikidata `Q41550`](https://www.wikidata.org/wiki/Q41550)
 - **[Food and Agriculture Organization (FAO) — FAO Council](https://www.indexdata.org/international/food-and-agriculture-organization-fao-fao-council/)** (`25` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao-fao-council/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao-fao-council/feed/)
@@ -41,12 +41,16 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–903 of 903)
+## Indexed Statutory & Regulatory Dossiers (Records 1–907 of 907)
 
 ### [World Bank](https://www.indexdata.org/international/world-bank/)
 Canonical Authority Archive: [https://www.indexdata.org/international/world-bank/](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/)
 
 - `[`WB-WPS-11533`]` **[An Evaluation of Urban Targeting for Social Safety Nets: Innovations and Practice in Togo](https://www.indexdata.org/an-evaluation-of-urban-targeting-for-social-safety-nets-innovations-and-practice-in-togo/)** — `2026-12-24` | `35 Pages`
+- `[`WB-WDS-218760`]` **[How to Enhance Climate Resilience in Performance-Based Road Asset Management Contract](https://www.indexdata.org/how-to-enhance-climate-resilience-in-performance-based-road-asset-management-contract/)** — `2026-12-24` | `125 Pages`
+- `[`WB-WDS-218758`]` **[What a Waste: Latin America and the Caribbean Building Circular and Resilient Systems](https://www.indexdata.org/what-a-waste-latin-america-and-the-caribbean-building-circular-and-resilient-systems/)** — `2026-12-24` | `144 Pages`
+- `[`WB-WDS-218757`]` **[FY 2026 Montenegro Country Opinion Survey Report](https://www.indexdata.org/fy-2026-montenegro-country-opinion-survey-report/)** — `2026-12-24` | `42 Pages`
+- `[`WB-WDS-218756`]` **[FY 2026 Republic of Congo Country Opinion Survey Report](https://www.indexdata.org/fy-2026-republic-of-congo-country-opinion-survey-report/)** — `2026-12-24` | `43 Pages`
 - `[`WB-WDS-218754`]` **[Unpacking Informality : Matching Policy to Informal Firms and Workers in Bangladesh](https://www.indexdata.org/unpacking-informality-matching-policy-to-informal-firms-and-workers-in-bangladesh/)** — `2026-12-24` | `70 Pages`
 - `[`WB-WDS-218723`]` **[Paths to Tourism Transformation in Uganda](https://www.indexdata.org/paths-to-tourism-transformation-in-uganda/)** — `2026-12-24` | `84 Pages`
 - `[`WB-WDS-218695`]` **[The Race to Prepare Teachers for a Digital Future : Evidence from Uganda’s Teacher Training Institutions, Policies, and Digital Skills Assessments](https://www.indexdata.org/the-race-to-prepare-teachers-for-a-digital-future-evidence-from-ugandas-teacher-training-institutions-policies-and-digital-skills-assessments/)** — `2026-12-23` | `56 Pages`
