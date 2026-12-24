@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,157` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,158` across `171` issuing authorities  
 **Catalog Volumes:** [Part 1](united-nations.md) | [Part 2](united-nations-part-2.md) | [Part 3](united-nations-part-3.md) | **[Part 4 (Current)]** | [Part 5](united-nations-part-5.md)  
-**Last Automated Sync:** `2026-12-24 12:01 UTC`
+**Last Automated Sync:** `2026-12-24 13:03 UTC`
 
 ---
 
@@ -15,7 +15,7 @@
 
 - **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,029` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 - **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`552` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
-- **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`527` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
+- **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`528` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
 - **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`516` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
 - **[UN General Assembly (UNGA)](https://www.indexdata.org/united-nations/un-general-assembly-unga/)** (`462` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-general-assembly-unga/) | [RSS Feed](https://www.indexdata.org/united-nations/un-general-assembly-unga/feed/)
 - **[UN Security Council (UNSC)](https://www.indexdata.org/united-nations/un-security-council-unsc/)** (`348` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-security-council-unsc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-security-council-unsc/feed/)
@@ -187,11 +187,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 4,501–6,000 of 7,157)
+## Indexed Statutory & Regulatory Dossiers (Records 4,501–6,000 of 7,158)
 
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 
+- `[`UN-A-HRC-61-20`]` **[Situation of human rights in Colombia — report of the United Nations High Commissioner for Human Rights](https://www.indexdata.org/a-hrc-61-20-situation-of-human-rights-in-colombia-report-of-the-united-nations-high-commissioner-for-human-rights/)** — `2026-01-27` | `15 Pages`
 - `[`UN-A-80-605`]` **[Budget performance for the period from 1 July 2024 to 30 June 2025 and budget for the period from 1 July 2026 to 30 June 2027 for the United Nations Logistics Base — report of the Secretary-General](https://www.indexdata.org/a-80-605-budget-performance-for-the-period-from-1-july-2024-to-30-june-2025-and-budget-for-the-period-from-1-july-2026-to-30-june-2027-for-the-united-nations-logistics-base-report-of-the-s/)** — `2026-01-27` | `71 Pages`
 - `[`UN-A-HRC-WG.6-52-SLE-3`]` **[Summary of stakeholders' submissions on Sierra Leone — &#91;Universal Periodic Review&#93; : report of the Office of the United Nations High Commissioner for Human Rights](https://www.indexdata.org/a-hrc-wg-6-52-sle-3-summary-of-stakeholders-submissions-on-sierra-leone-universal-periodic-review-report-of-the-office-of-the-united-nations-high-commissioner-for-human-rights/)** — `2026-01-26` | `13 Pages`
 - `[`UN-A-HRC-WG.6-52-NAM-3`]` **[Summary of stakeholders' submissions on Namibia — &#91;Universal Periodic Review&#93; : report of the Office of the United Nations High Commissioner for Human Rights](https://www.indexdata.org/a-hrc-wg-6-52-nam-3-summary-of-stakeholders-submissions-on-namibia-universal-periodic-review-report-of-the-office-of-the-united-nations-high-commissioner-for-human-rights/)** — `2026-01-26` | `11 Pages`
@@ -891,7 +892,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-genera
 - `[`UN-A-RES-79-275`]` **[79/275. The role of diamonds in fuelling conflict: breaking the link between the illicit transaction of rough diamonds and armed conflict as a contribution to prevention and settlement of conflicts](https://www.indexdata.org/79-275-the-role-of-diamonds-in-fuelling-conflict-breaking-the-link-between-the-illicit-transaction-of-rough-diamonds-and-armed-conflict-as-a-contribution-to-prevention-and-settlement-of-conflicts/)** — `2025-03-27` | `6 Pages`
 - `[`UN-A-RES-79-261`]` **[Working Capital Fund for 2025](https://www.indexdata.org/a-res-79-261-working-capital-fund-for-2025/)** — `2024-12-31` | `2 Pages`
 - `[`UN-A-RES-79-260`]` **[Unforeseen and extraordinary expenses for 2025](https://www.indexdata.org/a-res-79-260-unforeseen-and-extraordinary-expenses-for-2025/)** — `2024-12-31` | `2 Pages`
-- `[`UN-A-RES-79-259-A-C`]` **[Programme budget for 2025](https://www.indexdata.org/a-res-79-259-a-c-programme-budget-for-2025/)** — `2024-12-31` | `5 Pages`
 
 ### [UN Security Council (UNSC)](https://www.indexdata.org/united-nations/un-security-council-unsc/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-security-council-unsc/](https://www.indexdata.org/united-nations/un-security-council-unsc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-security-council-unsc/feed/)

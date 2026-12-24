@@ -5,14 +5,14 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/netherlands/feed/](https://www.indexdata.org/netherlands/feed/)  
 **Wikidata Sovereign Entity:** [`Q55`](https://www.wikidata.org/wiki/Q55)  
 **Governing Open-Government Framework:** *Auteurswet Art. 11 & Art. 15b / Who / CC0 1.0 / CC BY 4.0*  
-**Total Indexed Dossiers in Netherlands:** `51` across `5` issuing authorities  
-**Last Automated Sync:** `2026-12-24 12:01 UTC`
+**Total Indexed Dossiers in Netherlands:** `52` across `5` issuing authorities  
+**Last Automated Sync:** `2026-12-24 13:03 UTC`
 
 ---
 
 ## Issuing Authorities in Netherlands (5 Authorities)
 
-- **[Centrum Wiskunde & Informatica (CWI)](https://www.indexdata.org/netherlands/centrum-wiskunde-informatica-cwi/)** (`19` dossiers) — [Authority Archive](https://www.indexdata.org/netherlands/centrum-wiskunde-informatica-cwi/) | [RSS Feed](https://www.indexdata.org/netherlands/centrum-wiskunde-informatica-cwi/feed/)
+- **[Centrum Wiskunde & Informatica (CWI)](https://www.indexdata.org/netherlands/centrum-wiskunde-informatica-cwi/)** (`20` dossiers) — [Authority Archive](https://www.indexdata.org/netherlands/centrum-wiskunde-informatica-cwi/) | [RSS Feed](https://www.indexdata.org/netherlands/centrum-wiskunde-informatica-cwi/feed/)
 - **[Royal Netherlands Aerospace Centre (NLR)](https://www.indexdata.org/netherlands/royal-netherlands-aerospace-centre-nlr/)** (`18` dossiers) — [Authority Archive](https://www.indexdata.org/netherlands/royal-netherlands-aerospace-centre-nlr/) | [RSS Feed](https://www.indexdata.org/netherlands/royal-netherlands-aerospace-centre-nlr/feed/)
 - **[Research and Data Centre - Ministry of Justice and Security (WODC)](https://www.indexdata.org/netherlands/research-and-data-centre-ministry-of-justice-and-security-wodc/)** (`12` dossiers) — [Authority Archive](https://www.indexdata.org/netherlands/research-and-data-centre-ministry-of-justice-and-security-wodc/) | [RSS Feed](https://www.indexdata.org/netherlands/research-and-data-centre-ministry-of-justice-and-security-wodc/feed/)
 - **[House of Representatives of the Netherlands (Tweede Kamer)](https://www.indexdata.org/netherlands/house-of-representatives-of-the-netherlands-tweede-kamer/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/netherlands/house-of-representatives-of-the-netherlands-tweede-kamer/) | [RSS Feed](https://www.indexdata.org/netherlands/house-of-representatives-of-the-netherlands-tweede-kamer/feed/)
@@ -20,7 +20,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–51 of 51)
+## Indexed Statutory & Regulatory Dossiers (Records 1–52 of 52)
 
 ### [Centrum Wiskunde & Informatica (CWI)](https://www.indexdata.org/netherlands/centrum-wiskunde-informatica-cwi/)
 Canonical Authority Archive: [https://www.indexdata.org/netherlands/centrum-wiskunde-informatica-cwi/](https://www.indexdata.org/netherlands/centrum-wiskunde-informatica-cwi/) | [RSS Feed](https://www.indexdata.org/netherlands/centrum-wiskunde-informatica-cwi/feed/)
@@ -32,6 +32,7 @@ Canonical Authority Archive: [https://www.indexdata.org/netherlands/centrum-wisk
 - `[`NL-CWI-36858`]` **[Cryptology ePrint Archive](https://www.indexdata.org/cryptology-eprint-archive/)** — `2026-10-06` | `75 Pages`
 - `[`NL-CWI-36855`]` **[Cryptology ePrint Archive](https://www.indexdata.org/cryptology-eprint-archive-2/)** — `2026-09-22` | `32 Pages`
 - `[`NL-CWI-36852`]` **[Cryptology ePrint Archive](https://www.indexdata.org/cryptology-eprint-archive-5/)** — `2026-09-17` | `52 Pages`
+- `[`NL-CWI-37046`]` **[Dagstuhl Reports](https://www.indexdata.org/dagstuhl-reports/)** — `2026-06-23` | `14 Pages`
 - `[`NL-CWI-36844`]` **[Time integration as filtering: A space-time discretization-aware LES formulation](https://www.indexdata.org/time-integration-as-filtering-a-space-time-discretization-aware-les-formulation/)** — `2026-06-16` | `6 Pages`
 - `[`NL-CWI-36683`]` **[Welcome Message from the SIGMM Executives](https://www.indexdata.org/welcome-message-from-the-sigmm-executives/)** — `2026-05-29` | `2 Pages`
 - `[`NL-CWI-36815`]` **[Towards reproducible multimorbidity clustering in electronic health records: a transparent pipeline for aligning research aims and methodology](https://www.indexdata.org/towards-reproducible-multimorbidity-clustering-in-electronic-health-records-a-transparent-pipeline-for-aligning-research-aims-and-methodology/)** — `2026-05-26` | `35 Pages`

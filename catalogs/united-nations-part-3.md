@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,157` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,158` across `171` issuing authorities  
 **Catalog Volumes:** [Part 1](united-nations.md) | [Part 2](united-nations-part-2.md) | **[Part 3 (Current)]** | [Part 4](united-nations-part-4.md) | [Part 5](united-nations-part-5.md)  
-**Last Automated Sync:** `2026-12-24 12:01 UTC`
+**Last Automated Sync:** `2026-12-24 13:03 UTC`
 
 ---
 
@@ -15,7 +15,7 @@
 
 - **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,029` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 - **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`552` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
-- **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`527` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
+- **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`528` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
 - **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`516` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
 - **[UN General Assembly (UNGA)](https://www.indexdata.org/united-nations/un-general-assembly-unga/)** (`462` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-general-assembly-unga/) | [RSS Feed](https://www.indexdata.org/united-nations/un-general-assembly-unga/feed/)
 - **[UN Security Council (UNSC)](https://www.indexdata.org/united-nations/un-security-council-unsc/)** (`348` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-security-council-unsc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-security-council-unsc/feed/)
@@ -187,7 +187,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 7,157)
+## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 7,158)
 
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
@@ -1072,7 +1072,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-a
 - `[`UN-A-AC.300-2026-L.2`]` **[Draft summary of proceedings of the 1st session — Preparatory Committee for the United Nations Conference of Plenipotentiaries on Prevention and Punishment of Crimes against Humanity](https://www.indexdata.org/a-ac-300-2026-l-2-draft-summary-of-proceedings-of-the-1st-session-preparatory-committee-for-the-united-nations-conference-of-plenipotentiaries-on-prevention-and-punishment-of-crimes-agains/)** — `2026-01-28` | `3 Pages`
 - `[`UN-A-80-607`]` **[Budget performance for the period from 1 July 2024 to 30 June 2025 and budget for the period from 1 July 2026 to 30 June 2027 for the United Nations Peacekeeping Force in Cyprus — report of the Secretary-General](https://www.indexdata.org/a-80-607-budget-performance-for-the-period-from-1-july-2024-to-30-june-2025-and-budget-for-the-period-from-1-july-2026-to-30-june-2027-for-the-united-nations-peacekeeping-force-in-cyprus-r/)** — `2026-01-28` | `32 Pages`
 - `[`UN-A-HRC-RES-S-39-1`]` **[The situation of human rights in the Islamic Republic of Iran, especially in the context of the repression of nationwide protests starting on 28 December 2025 — resolution](https://www.indexdata.org/a-hrc-res-s-39-1-the-situation-of-human-rights-in-the-islamic-republic-of-iran-especially-in-the-context-of-the-repression-of-nationwide-protests-starting-on-28-december-2025-resolution/)** — `2026-01-27` | `4 Pages`
-- `[`UN-A-HRC-61-20`]` **[Situation of human rights in Colombia — report of the United Nations High Commissioner for Human Rights](https://www.indexdata.org/a-hrc-61-20-situation-of-human-rights-in-colombia-report-of-the-united-nations-high-commissioner-for-human-rights/)** — `2026-01-27` | `15 Pages`
 
 ### [Security Council](https://www.indexdata.org/united-nations/security-council/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/security-council/](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
@@ -1426,6 +1425,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/human-rig
 ### [Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/economic-and-social-council/](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
 
+- `[`UN-E-C.19-2026-L.6`]` **[Recommendations of the Permanent Forum on Indigenous Issues — human rights dialogue with the Special Rapporteur on the Rights of Indigenous Peoples and the Expert Mechanism on the Rights of Indigenous Peoples; annual review of progress on the implementation of general recommendation No. 39 (2022) (item 5 (d))](https://www.indexdata.org/e-c-19-2026-l-6-recommendations-of-the-permanent-forum-on-indigenous-issues-human-rights-dialogue-with-the-special-rapporteur-on-the-rights-of-indigenous-peoples-and-the-expert-mechanism-o/)** — `2026-04-24` | `3 Pages`
 - `[`UN-E-C.19-2026-L.5`]` **[Recommendations of the Permanent Forum on Indigenous Issues — discussion on the theme "Ensuring Indigenous Peoples' health, including in the context of conflict" (item 3)](https://www.indexdata.org/e-c-19-2026-l-5-recommendations-of-the-permanent-forum-on-indigenous-issues-discussion-on-the-theme-ensuring-indigenous-peoples-health-including-in-the-context-of-conflict-item-3/)** — `2026-04-24` | `4 Pages`
 - `[`UN-E-C.19-2026-L.4`]` **[Recommendations of the Permanent Forum — interregional, intergenerational and global dialogue (item 5 (e))](https://www.indexdata.org/e-c-19-2026-l-4-recommendations-of-the-permanent-forum-interregional-intergenerational-and-global-dialogue-item-5-e/)** — `2026-04-24` | `3 Pages`
 - `[`UN-E-C.19-2026-L.3`]` **[Draft decisions recommended by the Permanent Forum on Indigenous Issues for adoption by the Economic and Social Council — Permanent Forum on Indigenous Issues, 25th session, New York, 20 April–1 May 2026](https://www.indexdata.org/e-c-19-2026-l-3-draft-decisions-recommended-by-the-permanent-forum-on-indigenous-issues-for-adoption-by-the-economic-and-social-council-permanent-forum-on-indigenous-issues-25th-session/)** — `2026-04-24` | `2 Pages`
