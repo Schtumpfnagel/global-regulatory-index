@@ -4,14 +4,14 @@
 **Canonical Jurisdiction Archive Hub:** [https://www.indexdata.org/international/](https://www.indexdata.org/international/)  
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/international/feed/](https://www.indexdata.org/international/feed/)  
 **Governing Open-Government Framework:** *WB OA Policy / CC BY 3.0 IGO & CC BY 4.0*  
-**Total Indexed Dossiers in International:** `900` across `27` issuing authorities  
-**Last Automated Sync:** `2026-12-24 09:41 UTC`
+**Total Indexed Dossiers in International:** `901` across `27` issuing authorities  
+**Last Automated Sync:** `2026-12-24 11:02 UTC`
 
 ---
 
 ## Issuing Authorities in International (27 Authorities)
 
-- **[World Bank](https://www.indexdata.org/international/world-bank/)** (`357` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/) | [Wikidata `Q7164`](https://www.wikidata.org/wiki/Q7164)
+- **[World Bank](https://www.indexdata.org/international/world-bank/)** (`358` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/) | [Wikidata `Q7164`](https://www.wikidata.org/wiki/Q7164)
 - **[Food and Agriculture Organization (FAO)](https://www.indexdata.org/international/food-and-agriculture-organization-fao/)** (`297` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao/feed/) | [Wikidata `Q82151`](https://www.wikidata.org/wiki/Q82151)
 - **[Organisation for Economic Co-operation and Development (OECD)](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/)** (`124` dossiers) — [Authority Archive](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/) | [RSS Feed](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/feed/) | [Wikidata `Q41550`](https://www.wikidata.org/wiki/Q41550)
 - **[Food and Agriculture Organization (FAO) — FAO Council](https://www.indexdata.org/international/food-and-agriculture-organization-fao-fao-council/)** (`25` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao-fao-council/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao-fao-council/feed/)
@@ -41,11 +41,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–900 of 900)
+## Indexed Statutory & Regulatory Dossiers (Records 1–901 of 901)
 
 ### [World Bank](https://www.indexdata.org/international/world-bank/)
 Canonical Authority Archive: [https://www.indexdata.org/international/world-bank/](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/)
 
+- `[`WB-WDS-218723`]` **[Paths to Tourism Transformation in Uganda](https://www.indexdata.org/paths-to-tourism-transformation-in-uganda/)** — `2026-12-24` | `84 Pages`
 - `[`WB-WDS-218695`]` **[The Race to Prepare Teachers for a Digital Future : Evidence from Uganda’s Teacher Training Institutions, Policies, and Digital Skills Assessments](https://www.indexdata.org/the-race-to-prepare-teachers-for-a-digital-future-evidence-from-ugandas-teacher-training-institutions-policies-and-digital-skills-assessments/)** — `2026-12-23` | `56 Pages`
 - `[`WB-WDS-218662`]` **[China Economic Update : Bridging Divides, Building Demand](https://www.indexdata.org/china-economic-update-bridging-divides-building-demand/)** — `2026-12-23` | `43 Pages`
 - `[`WB-WDS-218657`]` **[Ethiopia Economic Update: Consolidating Macroeconomic Gains](https://www.indexdata.org/ethiopia-economic-update-consolidating-macroeconomic-gains/)** — `2026-12-22` | `28 Pages`
