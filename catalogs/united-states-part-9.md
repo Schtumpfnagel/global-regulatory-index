@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,749` across `268` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,755` across `268` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | **[Part 9 (Current)]** | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md) | [Part 12](united-states-part-12.md)  
-**Last Automated Sync:** `2026-12-24 11:02 UTC`
+**Last Automated Sync:** `2026-12-24 12:01 UTC`
 
 ---
 
@@ -55,8 +55,8 @@
 - **[Commodity Futures Trading Commission](https://www.indexdata.org/united-states/commodity-futures-trading-commission/)** (`81` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/commodity-futures-trading-commission/) | [RSS Feed](https://www.indexdata.org/united-states/commodity-futures-trading-commission/feed/)
 - **[Land Management Bureau](https://www.indexdata.org/united-states/land-management-bureau/)** (`81` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/land-management-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/land-management-bureau/feed/)
 - **[State Department](https://www.indexdata.org/united-states/state-department/)** (`81` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/state-department/) | [RSS Feed](https://www.indexdata.org/united-states/state-department/feed/)
+- **[Centers for Disease Control and Prevention (CDC)](https://www.indexdata.org/united-states/centers-for-disease-control-and-prevention-cdc/)** (`72` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/centers-for-disease-control-and-prevention-cdc/) | [RSS Feed](https://www.indexdata.org/united-states/centers-for-disease-control-and-prevention-cdc/feed/)
 - **[Federal Aviation Administration (FAA)](https://www.indexdata.org/united-states/federal-aviation-administration-faa/)** (`69` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-aviation-administration-faa/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration-faa/feed/)
-- **[Centers for Disease Control and Prevention (CDC)](https://www.indexdata.org/united-states/centers-for-disease-control-and-prevention-cdc/)** (`67` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/centers-for-disease-control-and-prevention-cdc/) | [RSS Feed](https://www.indexdata.org/united-states/centers-for-disease-control-and-prevention-cdc/feed/)
 - **[Federal Trade Commission](https://www.indexdata.org/united-states/federal-trade-commission/)** (`67` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-trade-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-trade-commission/feed/)
 - **[United States Congress](https://www.indexdata.org/united-states/united-states-congress/)** (`67` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-congress/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-congress/feed/)
 - **[Occupational Safety and Health Administration](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/)** (`66` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/) | [RSS Feed](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/feed/)
@@ -110,8 +110,8 @@
 - **[Engineers Corps](https://www.indexdata.org/united-states/engineers-corps/)** (`19` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/engineers-corps/) | [RSS Feed](https://www.indexdata.org/united-states/engineers-corps/feed/)
 - **[Federal Labor Relations Authority](https://www.indexdata.org/united-states/federal-labor-relations-authority/)** (`19` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-labor-relations-authority/) | [RSS Feed](https://www.indexdata.org/united-states/federal-labor-relations-authority/feed/)
 - **[Food Safety and Inspection Service](https://www.indexdata.org/united-states/food-safety-and-inspection-service/)** (`19` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-safety-and-inspection-service/) | [RSS Feed](https://www.indexdata.org/united-states/food-safety-and-inspection-service/feed/)
+- **[National Highway Traffic Safety Administration (NHTSA)](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration-nhtsa/)** (`19` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration-nhtsa/) | [RSS Feed](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration-nhtsa/feed/)
 - **[International Trade Administration](https://www.indexdata.org/united-states/international-trade-administration/)** (`18` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/international-trade-administration/) | [RSS Feed](https://www.indexdata.org/united-states/international-trade-administration/feed/)
-- **[National Highway Traffic Safety Administration (NHTSA)](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration-nhtsa/)** (`18` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration-nhtsa/) | [RSS Feed](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration-nhtsa/feed/)
 - **[Safety and Environmental Enforcement Bureau](https://www.indexdata.org/united-states/safety-and-environmental-enforcement-bureau/)** (`18` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/safety-and-environmental-enforcement-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/safety-and-environmental-enforcement-bureau/feed/)
 - **[Transportation Department](https://www.indexdata.org/united-states/transportation-department/)** (`18` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/transportation-department/) | [RSS Feed](https://www.indexdata.org/united-states/transportation-department/feed/)
 - **[Treasury Department](https://www.indexdata.org/united-states/treasury-department/)** (`18` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/treasury-department/) | [RSS Feed](https://www.indexdata.org/united-states/treasury-department/feed/)
@@ -284,11 +284,15 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 12,001–13,500 of 16,749)
+## Indexed Statutory & Regulatory Dossiers (Records 12,001–13,500 of 16,755)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
 
+- `[`2024-13179`]` **[Modification of Class E Airspace; Yerington Municipal Airport, Yerington, NV](https://www.indexdata.org/modification-of-class-e-airspace-yerington-municipal-airport-yerington-nv/)** — `2024-06-18` | `2 Pages`
+- `[`2024-13178`]` **[Amendment of VOR Federal Airways V-13, V-133, and V-300, and United States RNAV Route T-331; Establishment of Canadian RNAV Routes Q-924, T-765, T-776, and T-810; and Revocation of Jet Route J-533 and VOR Federal Airway V-348; Northcentral United States](https://www.indexdata.org/amendment-of-vor-federal-airways-v-13-v-133-and-v-300-and-united-states-rnav-route-t-331-establishment-of-canadian-rnav-routes-q-924-t-765-t-776-and-t-810-and-revocation-of-jet-route-j-533-and/)** — `2024-06-18` | `4 Pages`
+- `[`2024-13177`]` **[Establishment of Class E Airspace; Lincoln Airport, Lincoln MT](https://www.indexdata.org/establishment-of-class-e-airspace-lincoln-airport-lincoln-mt/)** — `2024-06-18` | `2 Pages`
+- `[`2024-13150`]` **[Airworthiness Directives; Airbus SAS Airplanes](https://www.indexdata.org/airworthiness-directives-airbus-sas-airplanes-238/)** — `2024-06-18` | `5 Pages`
 - `[`2024-12621`]` **[Removal of Check Pilot Medical Certificate Requirement](https://www.indexdata.org/removal-of-check-pilot-medical-certificate-requirement/)** — `2024-06-18` | `18 Pages`
 - `[`2024-13163`]` **[Airworthiness Directives; Leonardo S.p.a. Helicopters](https://www.indexdata.org/airworthiness-directives-leonardo-s-p-a-helicopters-41/)** — `2024-06-17` | `3 Pages`
 - `[`2024-13141`]` **[Airworthiness Directives; Airbus Canada Limited Partnership (Type Certificate Previously Held by C Series Aircraft Limited Partnership (CSALP); Bombardier, Inc.) Airplanes](https://www.indexdata.org/airworthiness-directives-airbus-canada-limited-partnership-type-certificate-previously-held-by-c-series-aircraft-limited-partnership-csalp-bombardier-inc-airplanes-55/)** — `2024-06-17` | `4 Pages`
@@ -645,10 +649,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-av
 - `[`2024-02330`]` **[Airplane Fuel Efficiency Certification](https://www.indexdata.org/airplane-fuel-efficiency-certification/)** — `2024-02-16` | `30 Pages`
 - `[`2024-03137`]` **[Airworthiness Directives; Airbus Helicopters](https://www.indexdata.org/airworthiness-directives-airbus-helicopters-165/)** — `2024-02-15` | `3 Pages`
 - `[`2024-03135`]` **[Standard Instrument Approach Procedures, and Takeoff Minimums and Obstacle Departure Procedures; Miscellaneous Amendments](https://www.indexdata.org/standard-instrument-approach-procedures-and-takeoff-minimums-and-obstacle-departure-procedures-miscellaneous-amendments-131/)** — `2024-02-15` | `2 Pages`
-- `[`2024-03134`]` **[Standard Instrument Approach Procedures, and Takeoff Minimums and Obstacle Departure Procedures; Miscellaneous Amendments](https://www.indexdata.org/standard-instrument-approach-procedures-and-takeoff-minimums-and-obstacle-departure-procedures-miscellaneous-amendments-132/)** — `2024-02-15` | `3 Pages`
-- `[`2024-03082`]` **[Airworthiness Directives; The Boeing Company Airplanes](https://www.indexdata.org/airworthiness-directives-the-boeing-company-airplanes-241/)** — `2024-02-15` | `4 Pages`
-- `[`2024-03081`]` **[Airworthiness Directives; De Havilland Aircraft of Canada Limited (Type Certificate Previously Held by Bombardier, Inc.) Airplanes](https://www.indexdata.org/airworthiness-directives-de-havilland-aircraft-of-canada-limited-type-certificate-previously-held-by-bombardier-inc-airplanes-16/)** — `2024-02-15` | `3 Pages`
-- `[`2024-03080`]` **[Airworthiness Directives; Airbus SAS Airplanes](https://www.indexdata.org/airworthiness-directives-airbus-sas-airplanes-263/)** — `2024-02-15` | `3 Pages`
 
 ### [Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/environmental-protection-agency/](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
@@ -1389,6 +1389,28 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/nuclear-re
 - `[`2024-04222`]` **[Draft Regulatory Guide: Preparing Probabilistic Fracture Mechanics Submittals](https://www.indexdata.org/draft-regulatory-guide-preparing-probabilistic-fracture-mechanics-submittals/)** — `2024-02-29` | `2 Pages`
 - `[`2024-03231`]` **[Fee Schedules; Fee Recovery for Fiscal Year 2024](https://www.indexdata.org/fee-schedules-fee-recovery-for-fiscal-year-2024-2/)** — `2024-02-20` | `27 Pages`
 
+### [Industry and Security Bureau](https://www.indexdata.org/united-states/industry-and-security-bureau/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/industry-and-security-bureau/](https://www.indexdata.org/united-states/industry-and-security-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/industry-and-security-bureau/feed/)
+
+- `[`2024-13148`]` **[Implementation of Additional Sanctions Against Russia and Belarus Under the Export Administration Regulations (EAR) and Refinements to Existing Controls](https://www.indexdata.org/implementation-of-additional-sanctions-against-russia-and-belarus-under-the-export-administration-regulations-ear-and-refinements-to-existing-controls/)** — `2024-06-18` | `37 Pages`
+- `[`2024-10725`]` **[Revisions of the Section 232 Steel and Aluminum Tariff Exclusions Process](https://www.indexdata.org/revisions-of-the-section-232-steel-and-aluminum-tariff-exclusions-process/)** — `2024-05-20` | `4 Pages`
+- `[`2024-10485`]` **[Additions of Entities to the Entity List](https://www.indexdata.org/additions-of-entities-to-the-entity-list/)** — `2024-05-14` | `10 Pages`
+- `[`2024-10280`]` **[Conforming and Clarifying Changes to the Export Administration Regulations (EAR)](https://www.indexdata.org/conforming-and-clarifying-changes-to-the-export-administration-regulations-ear/)** — `2024-05-10` | `4 Pages`
+- `[`2024-10079`]` **[Export Control Revisions for Australia, United Kingdom, United States (AUKUS) Enhanced Trilateral Security Partnership; Correction](https://www.indexdata.org/export-control-revisions-for-australia-united-kingdom-united-states-aukus-enhanced-trilateral-security-partnership-correction/)** — `2024-05-08` | `2 Pages`
+- `[`2024-08813`]` **[Revision of Firearms License Requirements](https://www.indexdata.org/revision-of-firearms-license-requirements-2/)** — `2024-04-30` | `37 Pages`
+- `[`2024-09076`]` **[Amendment to Existing Controls on Russia and Belarus Under the Export Administration Regulations (EAR) Adding New License Exception Medical Devices (MED); Corrections](https://www.indexdata.org/amendment-to-existing-controls-on-russia-and-belarus-under-the-export-administration-regulations-ear-adding-new-license-exception-medical-devices-med-corrections/)** — `2024-04-29` | `6 Pages`
+- `[`2024-08622`]` **[Export Control Measures Under the Export Administration Regulations (EAR) To Address Iranian Aggression Against Israel and Military Support for Russia](https://www.indexdata.org/export-control-measures-under-the-export-administration-regulations-ear-to-address-iranian-aggression-against-israel-and-military-support-for-russia/)** — `2024-04-22` | `4 Pages`
+- `[`2024-08446`]` **[Export Control Revisions for Australia, United Kingdom, United States (AUKUS) Enhanced Trilateral Security Partnership](https://www.indexdata.org/export-control-revisions-for-australia-united-kingdom-united-states-aukus-enhanced-trilateral-security-partnership/)** — `2024-04-19` | `10 Pages`
+- `[`2024-07760`]` **[Addition of Entities to and Revision of Entry on the Entity List](https://www.indexdata.org/addition-of-entities-to-and-revision-of-entry-on-the-entity-list-2/)** — `2024-04-11` | `5 Pages`
+- `[`2024-07004`]` **[Implementation of Additional Export Controls: Certain Advanced Computing Items; Supercomputer and Semiconductor End Use; Updates and Corrections; and Export Controls on Semiconductor Manufacturing Items; Corrections and Clarifications](https://www.indexdata.org/implementation-of-additional-export-controls-certain-advanced-computing-items-supercomputer-and-semiconductor-end-use-updates-and-corrections-and-export-controls-on-semiconductor-manufacturing-ite/)** — `2024-04-04` | `30 Pages`
+- `[`2024-06067`]` **[Export Administration Regulations End-User Controls: Imposition of Restrictions on Certain Persons Identified on the List of Specially Designated Nationals and Blocked Persons (SDN List)](https://www.indexdata.org/export-administration-regulations-end-user-controls-imposition-of-restrictions-on-certain-persons-identified-on-the-list-of-specially-designated-nationals-and-blocked-persons-sdn-list/)** — `2024-03-21` | `10 Pages`
+- `[`2024-05696`]` **[Revisions To Export, Reexport, and Transfer (In-Country) Controls for Nicaragua Under the Export Administration Regulations](https://www.indexdata.org/revisions-to-export-reexport-and-transfer-in-country-controls-for-nicaragua-under-the-export-administration-regulations/)** — `2024-03-15` | `5 Pages`
+- `[`2024-05267`]` **[Clarification of Controls on Radiation Hardened Integrated Circuits and Expansion of License Exception GOV](https://www.indexdata.org/clarification-of-controls-on-radiation-hardened-integrated-circuits-and-expansion-of-license-exception-gov/)** — `2024-03-13` | `7 Pages`
+- `[`2024-04382`]` **[Securing the Information and Communications Technology and Services Supply Chain: Connected Vehicles](https://www.indexdata.org/securing-the-information-and-communications-technology-and-services-supply-chain-connected-vehicles-3/)** — `2024-03-01` | `7 Pages`
+- `[`2024-03969`]` **[Additions of Entities to the Entity List](https://www.indexdata.org/additions-of-entities-to-the-entity-list-2/)** — `2024-02-27` | `19 Pages`
+- `[`2024-03674`]` **[Additions of Entities, Revisions of Entries, and Removal of an Entity From the Entity List](https://www.indexdata.org/additions-of-entities-revisions-of-entries-and-removal-of-an-entity-from-the-entity-list/)** — `2024-02-27` | `5 Pages`
+- `[`2024-03661`]` **[Revision of License Requirements of Certain Cameras, Systems, or Related Components](https://www.indexdata.org/revision-of-license-requirements-of-certain-cameras-systems-or-related-components/)** — `2024-02-23` | `6 Pages`
+
 ### [Veterans Affairs Department](https://www.indexdata.org/united-states/veterans-affairs-department/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/veterans-affairs-department/](https://www.indexdata.org/united-states/veterans-affairs-department/) | [RSS Feed](https://www.indexdata.org/united-states/veterans-affairs-department/feed/)
 
@@ -1409,28 +1431,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/veterans-a
 - `[`2024-04202`]` **[Processing Applications for Health Care, Sergeant First Class Heath Robinson Honoring Our Promise To Address Comprehensive Toxics Act of 2022, or the Honoring Our PACT Act of 2022](https://www.indexdata.org/processing-applications-for-health-care-sergeant-first-class-heath-robinson-honoring-our-promise-to-address-comprehensive-toxics-act-of-2022-or-the-honoring-our-pact-act-of-2022/)** — `2024-03-05` | `2 Pages`
 - `[`2024-04442`]` **[Agency Ethics Officials](https://www.indexdata.org/agency-ethics-officials/)** — `2024-03-04` | `2 Pages`
 - `[`2024-04275`]` **[Reproductive Health Services](https://www.indexdata.org/reproductive-health-services-3/)** — `2024-03-04` | `24 Pages`
-- `[`2024-03127`]` **[Beneficiary Travel and Special Mode Transportation Under 38 U.S.C. 111 Within the United States](https://www.indexdata.org/beneficiary-travel-and-special-mode-transportation-under-38-u-s-c-111-within-the-united-states/)** — `2024-02-15` | `2 Pages`
-
-### [Industry and Security Bureau](https://www.indexdata.org/united-states/industry-and-security-bureau/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/industry-and-security-bureau/](https://www.indexdata.org/united-states/industry-and-security-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/industry-and-security-bureau/feed/)
-
-- `[`2024-10725`]` **[Revisions of the Section 232 Steel and Aluminum Tariff Exclusions Process](https://www.indexdata.org/revisions-of-the-section-232-steel-and-aluminum-tariff-exclusions-process/)** — `2024-05-20` | `4 Pages`
-- `[`2024-10485`]` **[Additions of Entities to the Entity List](https://www.indexdata.org/additions-of-entities-to-the-entity-list/)** — `2024-05-14` | `10 Pages`
-- `[`2024-10280`]` **[Conforming and Clarifying Changes to the Export Administration Regulations (EAR)](https://www.indexdata.org/conforming-and-clarifying-changes-to-the-export-administration-regulations-ear/)** — `2024-05-10` | `4 Pages`
-- `[`2024-10079`]` **[Export Control Revisions for Australia, United Kingdom, United States (AUKUS) Enhanced Trilateral Security Partnership; Correction](https://www.indexdata.org/export-control-revisions-for-australia-united-kingdom-united-states-aukus-enhanced-trilateral-security-partnership-correction/)** — `2024-05-08` | `2 Pages`
-- `[`2024-08813`]` **[Revision of Firearms License Requirements](https://www.indexdata.org/revision-of-firearms-license-requirements-2/)** — `2024-04-30` | `37 Pages`
-- `[`2024-09076`]` **[Amendment to Existing Controls on Russia and Belarus Under the Export Administration Regulations (EAR) Adding New License Exception Medical Devices (MED); Corrections](https://www.indexdata.org/amendment-to-existing-controls-on-russia-and-belarus-under-the-export-administration-regulations-ear-adding-new-license-exception-medical-devices-med-corrections/)** — `2024-04-29` | `6 Pages`
-- `[`2024-08622`]` **[Export Control Measures Under the Export Administration Regulations (EAR) To Address Iranian Aggression Against Israel and Military Support for Russia](https://www.indexdata.org/export-control-measures-under-the-export-administration-regulations-ear-to-address-iranian-aggression-against-israel-and-military-support-for-russia/)** — `2024-04-22` | `4 Pages`
-- `[`2024-08446`]` **[Export Control Revisions for Australia, United Kingdom, United States (AUKUS) Enhanced Trilateral Security Partnership](https://www.indexdata.org/export-control-revisions-for-australia-united-kingdom-united-states-aukus-enhanced-trilateral-security-partnership/)** — `2024-04-19` | `10 Pages`
-- `[`2024-07760`]` **[Addition of Entities to and Revision of Entry on the Entity List](https://www.indexdata.org/addition-of-entities-to-and-revision-of-entry-on-the-entity-list-2/)** — `2024-04-11` | `5 Pages`
-- `[`2024-07004`]` **[Implementation of Additional Export Controls: Certain Advanced Computing Items; Supercomputer and Semiconductor End Use; Updates and Corrections; and Export Controls on Semiconductor Manufacturing Items; Corrections and Clarifications](https://www.indexdata.org/implementation-of-additional-export-controls-certain-advanced-computing-items-supercomputer-and-semiconductor-end-use-updates-and-corrections-and-export-controls-on-semiconductor-manufacturing-ite/)** — `2024-04-04` | `30 Pages`
-- `[`2024-06067`]` **[Export Administration Regulations End-User Controls: Imposition of Restrictions on Certain Persons Identified on the List of Specially Designated Nationals and Blocked Persons (SDN List)](https://www.indexdata.org/export-administration-regulations-end-user-controls-imposition-of-restrictions-on-certain-persons-identified-on-the-list-of-specially-designated-nationals-and-blocked-persons-sdn-list/)** — `2024-03-21` | `10 Pages`
-- `[`2024-05696`]` **[Revisions To Export, Reexport, and Transfer (In-Country) Controls for Nicaragua Under the Export Administration Regulations](https://www.indexdata.org/revisions-to-export-reexport-and-transfer-in-country-controls-for-nicaragua-under-the-export-administration-regulations/)** — `2024-03-15` | `5 Pages`
-- `[`2024-05267`]` **[Clarification of Controls on Radiation Hardened Integrated Circuits and Expansion of License Exception GOV](https://www.indexdata.org/clarification-of-controls-on-radiation-hardened-integrated-circuits-and-expansion-of-license-exception-gov/)** — `2024-03-13` | `7 Pages`
-- `[`2024-04382`]` **[Securing the Information and Communications Technology and Services Supply Chain: Connected Vehicles](https://www.indexdata.org/securing-the-information-and-communications-technology-and-services-supply-chain-connected-vehicles-3/)** — `2024-03-01` | `7 Pages`
-- `[`2024-03969`]` **[Additions of Entities to the Entity List](https://www.indexdata.org/additions-of-entities-to-the-entity-list-2/)** — `2024-02-27` | `19 Pages`
-- `[`2024-03674`]` **[Additions of Entities, Revisions of Entries, and Removal of an Entity From the Entity List](https://www.indexdata.org/additions-of-entities-revisions-of-entries-and-removal-of-an-entity-from-the-entity-list/)** — `2024-02-27` | `5 Pages`
-- `[`2024-03661`]` **[Revision of License Requirements of Certain Cameras, Systems, or Related Components](https://www.indexdata.org/revision-of-license-requirements-of-certain-cameras-systems-or-related-components/)** — `2024-02-23` | `6 Pages`
 
 ### [Housing and Urban Development Department](https://www.indexdata.org/united-states/housing-and-urban-development-department/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/housing-and-urban-development-department/](https://www.indexdata.org/united-states/housing-and-urban-development-department/) | [RSS Feed](https://www.indexdata.org/united-states/housing-and-urban-development-department/feed/)
@@ -2109,11 +2109,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/community-
 
 - `[`2024-07654`]` **[Adult Protective Services Functions and Grants Programs](https://www.indexdata.org/adult-protective-services-functions-and-grants-programs/)** — `2024-05-08` | `43 Pages`
 
-### [Copyright Office, Library of Congress](https://www.indexdata.org/united-states/copyright-office-library-of-congress/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/copyright-office-library-of-congress/](https://www.indexdata.org/united-states/copyright-office-library-of-congress/) | [RSS Feed](https://www.indexdata.org/united-states/copyright-office-library-of-congress/feed/)
-
-- `[`2024-03063`]` **[Group Registration of Two-Dimensional Artwork](https://www.indexdata.org/group-registration-of-two-dimensional-artwork-2/)** — `2024-02-15` | `10 Pages`
-
 ### [Copyright Royalty Board](https://www.indexdata.org/united-states/copyright-royalty-board/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/copyright-royalty-board/](https://www.indexdata.org/united-states/copyright-royalty-board/) | [RSS Feed](https://www.indexdata.org/united-states/copyright-royalty-board/feed/)
 
@@ -2163,6 +2158,11 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/financial-
 Canonical Authority Archive: [https://www.indexdata.org/united-states/fiscal-service/](https://www.indexdata.org/united-states/fiscal-service/) | [RSS Feed](https://www.indexdata.org/united-states/fiscal-service/feed/)
 
 - `[`2024-03204`]` **[Management of Federal Agency Disbursements](https://www.indexdata.org/management-of-federal-agency-disbursements-2/)** — `2024-02-21` | `7 Pages`
+
+### [Government Accountability Office](https://www.indexdata.org/united-states/government-accountability-office/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/government-accountability-office/](https://www.indexdata.org/united-states/government-accountability-office/) | [RSS Feed](https://www.indexdata.org/united-states/government-accountability-office/feed/)
+
+- `[`2024-13064`]` **[Personnel Appeals Board; Procedural Rules](https://www.indexdata.org/personnel-appeals-board-procedural-rules-2/)** — `2024-06-18` | `6 Pages`
 
 ### [Health Data, Technology, and Interoperability: Certification Program](https://www.indexdata.org/united-states/health-data-technology-and-interoperability-certification-program/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/health-data-technology-and-interoperability-certification-program/](https://www.indexdata.org/united-states/health-data-technology-and-interoperability-certification-program/) | [RSS Feed](https://www.indexdata.org/united-states/health-data-technology-and-interoperability-certification-program/feed/)
