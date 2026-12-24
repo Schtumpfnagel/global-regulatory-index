@@ -6,7 +6,7 @@
 **Wikidata Sovereign Entity:** [`Q183`](https://www.wikidata.org/wiki/Q183)  
 **Governing Open-Government Framework:** *UrhG § 5 / DL-DE->BY-2.0*  
 **Total Indexed Dossiers in Germany:** `159` across `5` issuing authorities  
-**Last Automated Sync:** `2026-12-24 07:05 UTC`
+**Last Automated Sync:** `2026-12-24 08:08 UTC`
 
 ---
 

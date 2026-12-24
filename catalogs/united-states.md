@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,743` across `268` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,747` across `268` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md) | [Part 12](united-states-part-12.md)  
-**Last Automated Sync:** `2026-12-24 07:05 UTC`
+**Last Automated Sync:** `2026-12-24 08:08 UTC`
 
 ---
 
@@ -17,7 +17,7 @@
 - **[Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)** (`1,897` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,201` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`927` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`620` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`624` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`541` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`321` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
@@ -284,7 +284,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,743)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,747)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -408,6 +408,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-
 - `[`US-BILLS-119hr11555ih`]` **[H.R. 11555 (IH) - Heart Event Avoidance, Research, and Treatment Foundation Act](https://www.indexdata.org/h-r-11555-ih-heart-event-avoidance-research-and-treatment-foundation-act/)** — `2026-12-01` | `9 Pages`
 - `[`US-BILLS-119hr11552ih`]` **[H.R. 11552 (IH) - Tribal Family Fairness Act](https://www.indexdata.org/h-r-11552-ih-tribal-family-fairness-act/)** — `2026-12-01` | `8 Pages`
 - `[`US-BILLS-119hr11540ih`]` **[H.R. 11540 (IH) - Creating Access to Residency Education Act of 2026](https://www.indexdata.org/h-r-11540-ih-creating-access-to-residency-education-act-of-2026/)** — `2026-12-01` | `4 Pages`
+- `[`US-BILLS-119hr11533ih`]` **[H.R. 11533 (IH) - Putting the CFPB Back to Work Act](https://www.indexdata.org/h-r-11533-ih-putting-the-cfpb-back-to-work-act/)** — `2026-12-01` | `5 Pages`
 - `[`US-BILLS-119hr11521ih`]` **[H.R. 11521 (IH) - Alternative Education Opportunity Act of 2026](https://www.indexdata.org/h-r-11521-ih-alternative-education-opportunity-act-of-2026/)** — `2026-12-01` | `2 Pages`
 - `[`US-BILLS-119hr11519ih`]` **[H.R. 11519 (IH) - Tax Credit for Student Parents Act](https://www.indexdata.org/h-r-11519-ih-tax-credit-for-student-parents-act/)** — `2026-12-01` | `4 Pages`
 - `[`US-BILLS-119hr11515ih`]` **[H.R. 11515 (IH) - ICE and CBP Offices of Professional Responsibility Transparency Act of 2026](https://www.indexdata.org/h-r-11515-ih-ice-and-cbp-offices-of-professional-responsibility-transparency-act-of-2026/)** — `2026-12-01` | `5 Pages`
@@ -424,14 +425,17 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-
 - `[`US-BILLS-119hr11435ih`]` **[H.R. 11435 (IH) - Private Loan Disability Discharge Act of 2026](https://www.indexdata.org/h-r-11435-ih-private-loan-disability-discharge-act-of-2026/)** — `2026-12-01` | `4 Pages`
 - `[`US-BILLS-119hr11434ih`]` **[H.R. 11434 (IH) - Student Loan Deferment for Sex-Based Harassment Survivors Act](https://www.indexdata.org/h-r-11434-ih-student-loan-deferment-for-sex-based-harassment-survivors-act/)** — `2026-12-01` | `5 Pages`
 - `[`US-BILLS-119hr11424ih`]` **[H.R. 11424 (IH) - Sam Graves Water Resources Development Act of 2026](https://www.indexdata.org/h-r-11424-ih-sam-graves-water-resources-development-act-of-2026/)** — `2026-12-01` | `580 Pages`
+- `[`US-BILLS-119hr11424enr`]` **[H.R. 11424 (ENR) - Sam Graves Water Resources Development Act of 2026](https://www.indexdata.org/h-r-11424-enr-sam-graves-water-resources-development-act-of-2026/)** — `2026-12-01` | `220 Pages`
 - `[`US-BILLS-119hr11424eh`]` **[H.R. 11424 (EH) - Sam Graves Water Resources Development Act of 2026](https://www.indexdata.org/h-r-11424-eh-sam-graves-water-resources-development-act-of-2026/)** — `2026-12-01` | `582 Pages`
 - `[`US-BILLS-119hr11422ih`]` **[H.R. 11422 (IH) - DHS Funding Accountability II Act](https://www.indexdata.org/h-r-11422-ih-dhs-funding-accountability-ii-act/)** — `2026-12-01` | `2 Pages`
 - `[`US-BILLS-119hr11413ih`]` **[H.R. 11413 (IH) - Contracting Integrity Act](https://www.indexdata.org/h-r-11413-ih-contracting-integrity-act/)** — `2026-12-01` | `29 Pages`
 - `[`US-BILLS-119hr11410ih`]` **[H.R. 11410 (IH) - Bolstering Our Electronics Act of 2026](https://www.indexdata.org/h-r-11410-ih-bolstering-our-electronics-act-of-2026/)** — `2026-12-01` | `5 Pages`
+- `[`US-BILLS-119hr11409ih`]` **[H.R. 11409 (IH) - China Wrongful Detention Accountability Act](https://www.indexdata.org/h-r-11409-ih-china-wrongful-detention-accountability-act/)** — `2026-12-01` | `9 Pages`
 - `[`US-BILLS-119hr11408ih`]` **[H.R. 11408 (IH) - National Nature Assessment Act of 2026](https://www.indexdata.org/h-r-11408-ih-national-nature-assessment-act-of-2026/)** — `2026-12-01` | `5 Pages`
 - `[`US-BILLS-119hr11406ih`]` **[H.R. 11406 (IH) - International Artificial Intelligence Safety Act of 2026](https://www.indexdata.org/h-r-11406-ih-international-artificial-intelligence-safety-act-of-2026/)** — `2026-12-01` | `8 Pages`
 - `[`US-BILLS-119hr11405ih`]` **[H.R. 11405 (IH) - To amend the Internal Revenue Code of 1986 to authorize the redisclosure of certain tax information related to education loans to the Congressional Budget Office, and for other purposes.](https://www.indexdata.org/h-r-11405-ih-to-amend-the-internal-revenue-code-of-1986-to-authorize-the-redisclosure-of-certain-tax-information-related-to-education-loans-to-the-congressional-budget-office-and-for-other-purpo/)** — `2026-12-01` | `3 Pages`
 - `[`US-BILLS-119hr11404ih`]` **[H.R. 11404 (IH) - Preventing Tax Fraud and Identity Theft Act](https://www.indexdata.org/h-r-11404-ih-preventing-tax-fraud-and-identity-theft-act/)** — `2026-12-01` | `3 Pages`
+- `[`US-BILLS-119hr11401ih`]` **[H.R. 11401 (IH) - Investing in Land Ports of Entry Act](https://www.indexdata.org/h-r-11401-ih-investing-in-land-ports-of-entry-act/)** — `2026-12-01` | `3 Pages`
 - `[`US-BILLS-119hr11397ih`]` **[H.R. 11397 (IH) - Young Fishermen’s Development Program Reauthorization Act](https://www.indexdata.org/h-r-11397-ih-young-fishermens-development-program-reauthorization-act/)** — `2026-12-01` | `3 Pages`
 - `[`US-BILLS-119hr11392ih`]` **[H.R. 11392 (IH) - Sexual Assault Kit Accountability and Backlog Reduction Act of 2026](https://www.indexdata.org/h-r-11392-ih-sexual-assault-kit-accountability-and-backlog-reduction-act-of-2026/)** — `2026-12-01` | `6 Pages`
 - `[`US-BILLS-119hr11386ih`]` **[H.R. 11386 (IH) - Kansas Tribal Sovereignty and Federal Trust Responsibility Restoration Act](https://www.indexdata.org/h-r-11386-ih-kansas-tribal-sovereignty-and-federal-trust-responsibility-restoration-act/)** — `2026-12-01` | `2 Pages`
@@ -702,9 +706,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-depart
 - `[`US-DOE-OSTI-17427574`]` **[Simulation of Multistable Structures using Physics-Informed Machine Learning](https://www.indexdata.org/simulation-of-multistable-structures-using-physics-informed-machine-learning/)** — `2026-11-07` | `34 Pages`
 - `[`US-DOE-OSTI-17427462`]` **[Life Cycle Carbon, Energy, and Water Impacts of Isobutanol and Sustainable Aviation Fuel from Pea Starch](https://www.indexdata.org/life-cycle-carbon-energy-and-water-impacts-of-isobutanol-and-sustainable-aviation-fuel-from-pea-starch/)** — `2026-11-06` | `10 Pages`
 - `[`US-DOE-OSTI-17427428`]` **[A Quantum Mechanics Study of Competitive Interactions of a Polymer within Ca2+ Ion Hydration Shell in an Energy Storage Material](https://www.indexdata.org/a-quantum-mechanics-study-of-competitive-interactions-of-a-polymer-within-ca2-ion-hydration-shell-in-an-energy-storage-material/)** — `2026-11-06` | `23 Pages`
-- `[`US-DOE-OSTI-3452333`]` **[Catalytic monoterpenes conversion over Pd and zeolite to sustainable aviation fuel](https://www.indexdata.org/catalytic-monoterpenes-conversion-over-pd-and-zeolite-to-sustainable-aviation-fuel/)** — `2026-11-04` | `19 Pages`
-- `[`US-DOE-OSTI-17427249`]` **[Adaptive Mesh Refinement for Monte Carlo Unstructured Mesh Tallies: Studies from Rod Bundles to a Whole Core](https://www.indexdata.org/adaptive-mesh-refinement-for-monte-carlo-unstructured-mesh-tallies-studies-from-rod-bundles-to-a-whole-core/)** — `2026-11-04` | `22 Pages`
-- `[`US-DOE-OSTI-17427248`]` **[Integrated sub-element mesh-based R2S shutdown dose rate calculations in OpenMC](https://www.indexdata.org/integrated-sub-element-mesh-based-r2s-shutdown-dose-rate-calculations-in-openmc/)** — `2026-11-04` | `26 Pages`
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
@@ -1196,7 +1197,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-geolog
 - `[`US-DOI-USGS-tm18C1`]` **[Methods and considerations for writing science syntheses for use in decision making on public lands](https://www.indexdata.org/methods-and-considerations-for-writing-science-syntheses-for-use-in-decision-making-on-public-lands/)** — `2026-11-09` | `34 Pages`
 - `[`US-DOI-USGS-fs20263011`]` **[Compensatory offsetting tool for energy infrastructure](https://www.indexdata.org/compensatory-offsetting-tool-for-energy-infrastructure/)** — `2026-11-09` | `2 Pages`
 - `[`US-DOI-USGS-sir20265028`]` **[Baseline water-quality inventory and summary for the Paterson Great Falls National Historical Park, New Jersey](https://www.indexdata.org/baseline-water-quality-inventory-and-summary-for-the-paterson-great-falls-national-historical-park-new-jersey/)** — `2026-11-05` | `76 Pages`
-- `[`US-DOI-USGS-tm6C3`]` **[An updated decision-support tool for grassland birds in the Avian-Impact Offset Method](https://www.indexdata.org/an-updated-decision-support-tool-for-grassland-birds-in-the-avian-impact-offset-method/)** — `2026-11-04` | `22 Pages`
 
 ### [U.S. Nuclear Regulatory Commission (NRC)](https://www.indexdata.org/united-states/u-s-nuclear-regulatory-commission-nrc/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-nuclear-regulatory-commission-nrc/](https://www.indexdata.org/united-states/u-s-nuclear-regulatory-commission-nrc/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-nuclear-regulatory-commission-nrc/feed/)
