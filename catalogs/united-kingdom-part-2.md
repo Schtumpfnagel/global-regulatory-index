@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `4,947` across `133` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `4,948` across `133` issuing authorities  
 **Catalog Volumes:** [Part 1](united-kingdom.md) | **[Part 2 (Current)]** | [Part 3](united-kingdom-part-3.md) | [Part 4](united-kingdom-part-4.md)  
-**Last Automated Sync:** `2026-12-25 12:58 UTC`
+**Last Automated Sync:** `2026-12-25 13:59 UTC`
 
 ---
 
@@ -94,6 +94,7 @@
 - **[Government Commercial Function](https://www.indexdata.org/united-kingdom/government-commercial-function/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/government-commercial-function/) | [RSS Feed](https://www.indexdata.org/united-kingdom/government-commercial-function/feed/)
 - **[Marine Accident Investigation Branch](https://www.indexdata.org/united-kingdom/marine-accident-investigation-branch/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/marine-accident-investigation-branch/) | [RSS Feed](https://www.indexdata.org/united-kingdom/marine-accident-investigation-branch/feed/)
 - **[Nuclear Decommissioning Authority](https://www.indexdata.org/united-kingdom/nuclear-decommissioning-authority/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/nuclear-decommissioning-authority/) | [RSS Feed](https://www.indexdata.org/united-kingdom/nuclear-decommissioning-authority/feed/)
+- **[OpenDataNI](https://www.indexdata.org/united-kingdom/opendatani/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/opendatani/) | [RSS Feed](https://www.indexdata.org/united-kingdom/opendatani/feed/)
 - **[Parliament of the United Kingdom](https://www.indexdata.org/united-kingdom/parliament-of-the-united-kingdom/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/parliament-of-the-united-kingdom/) | [RSS Feed](https://www.indexdata.org/united-kingdom/parliament-of-the-united-kingdom/feed/)
 - **[Secretary of State for Transport](https://www.indexdata.org/united-kingdom/secretary-of-state-for-transport/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/secretary-of-state-for-transport/) | [RSS Feed](https://www.indexdata.org/united-kingdom/secretary-of-state-for-transport/feed/)
 - **[Transport for Greater Manchester](https://www.indexdata.org/united-kingdom/transport-for-greater-manchester/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/transport-for-greater-manchester/) | [RSS Feed](https://www.indexdata.org/united-kingdom/transport-for-greater-manchester/feed/)
@@ -102,7 +103,6 @@
 - **[Healthcare Quality Improvement Partnership](https://www.indexdata.org/united-kingdom/healthcare-quality-improvement-partnership/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/healthcare-quality-improvement-partnership/) | [RSS Feed](https://www.indexdata.org/united-kingdom/healthcare-quality-improvement-partnership/feed/)
 - **[Independent Chief Inspector of Borders and Immigration](https://www.indexdata.org/united-kingdom/independent-chief-inspector-of-borders-and-immigration/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/independent-chief-inspector-of-borders-and-immigration/) | [RSS Feed](https://www.indexdata.org/united-kingdom/independent-chief-inspector-of-borders-and-immigration/feed/)
 - **[Ofqual](https://www.indexdata.org/united-kingdom/ofqual/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ofqual/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ofqual/feed/)
-- **[OpenDataNI](https://www.indexdata.org/united-kingdom/opendatani/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/opendatani/) | [RSS Feed](https://www.indexdata.org/united-kingdom/opendatani/feed/)
 - **[Rail Accident Investigation Branch](https://www.indexdata.org/united-kingdom/rail-accident-investigation-branch/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/rail-accident-investigation-branch/) | [RSS Feed](https://www.indexdata.org/united-kingdom/rail-accident-investigation-branch/feed/)
 - **[Youth Justice Board for England and Wales](https://www.indexdata.org/united-kingdom/youth-justice-board-for-england-and-wales/)** (`2` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/youth-justice-board-for-england-and-wales/) | [RSS Feed](https://www.indexdata.org/united-kingdom/youth-justice-board-for-england-and-wales/feed/)
 - **[Certification Officer](https://www.indexdata.org/united-kingdom/certification-officer/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/certification-officer/) | [RSS Feed](https://www.indexdata.org/united-kingdom/certification-officer/feed/)
@@ -149,7 +149,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 4,947)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 4,948)
 
 ### [HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
@@ -1006,7 +1006,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 - `[`UKSI-2026-1136`]` **[The Bus Services Act 2025 (Commencement No. 3 and Transitional Provision) (England) Regulations 2026](https://www.indexdata.org/the-bus-services-act-2025-commencement-no-3-and-transitional-provision-england-regulations-2026/)** — `2026-10-26` | `4 Pages`
 - `[`UKSI-2026-1127`]` **[The English Devolution and Community Empowerment Act 2026 (Commencement No. 3) Regulations 2026](https://www.indexdata.org/the-english-devolution-and-community-empowerment-act-2026-commencement-no-3-regulations-2026/)** — `2026-10-26` | `2 Pages`
 - `[`UKSI-2026-1108`]` **[The Air Navigation (Restriction of Flying) (Helicopter Flight) (No. 9) Regulations 2026](https://www.indexdata.org/the-air-navigation-restriction-of-flying-helicopter-flight-no-9-regulations-2026/)** — `2026-10-26` | `4 Pages`
-- `[`UKSI-2026-1107`]` **[The Intimate Image Reports (Trusted Flagger) Regulations 2026](https://www.indexdata.org/the-intimate-image-reports-trusted-flagger-regulations-2026/)** — `2026-10-20` | `2 Pages`
 
 ### [Department for Environment, Food and Rural Affairs](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/feed/)
@@ -1241,6 +1240,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-land-r
 ### [Offshore Petroleum Regulator for Environment and Decommissioning](https://www.indexdata.org/united-kingdom/offshore-petroleum-regulator-for-environment-and-decommissioning/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/offshore-petroleum-regulator-for-environment-and-decommissioning/](https://www.indexdata.org/united-kingdom/offshore-petroleum-regulator-for-environment-and-decommissioning/) | [RSS Feed](https://www.indexdata.org/united-kingdom/offshore-petroleum-regulator-for-environment-and-decommissioning/feed/)
 
+- `[`UK-GOV-911d8ca9-e434-4931-b7f3-28bd7c1bf992-96`]` **[Deep Drilling Screening Directions – 2026 — PENGUIN WEST, PAN NW WELL 211/13a- 21 sidetrack - Adura Operations Limited - DR/2624/0 - Decision Date 22/01/2026](https://www.indexdata.org/deep-drilling-screening-directions-2026-penguin-west-pan-nw-well-211-13a-21-sidetrack-adura-operations-limited-dr-2624-0-decision-date-22-01-2026-2/)** — `2026-11-27` | `12 Pages`
 - `[`UK-GOV-911d8ca9-e434-4931-b7f3-28bd7c1bf992-95`]` **[Deep Drilling Screening Directions – 2026 — CYGNUS, WELL 44/12a- AAJ planned well - Ithaca (NE) E&P Limited - DR/2528/4 - Decision Date 23/01/2026](https://www.indexdata.org/deep-drilling-screening-directions-2026-cygnus-well-44-12a-aaj-planned-well-ithaca-ne-ep-limited-dr-2528-4-decision-date-23-01-2026-2/)** — `2026-11-27` | `15 Pages`
 - `[`UK-GOV-911d8ca9-e434-4931-b7f3-28bd7c1bf992-94`]` **[Deep Drilling Screening Directions – 2026 — PIPER B FIELD - DRILLING PLATFORM PRODUCER WELL 15/17/T (from Donor well 15/17-B12) - NEO Energy Resources UK Limited - DR/2620/0 - Decision Date 11/02/2026](https://www.indexdata.org/deep-drilling-screening-directions-2026-piper-b-field-drilling-platform-producer-well-15-17-t-from-donor-well-15-17-b12-neo-energy-resources-uk-limited-dr-2620-0-decision-2/)** — `2026-11-27` | `12 Pages`
 - `[`UK-GOV-9c49153d-d750-4388-85c1-47e43e43f97f-9`]` **[Pipeline Screening Directions – 2026 — PIPELINE PL2225B - BBL Company V.O.F. - PL/2677/0 - Decision Date 04/09/2026](https://www.indexdata.org/pipeline-screening-directions-2026-pipeline-pl2225b-bbl-company-v-o-f-pl-2677-0-decision-date-04-09-2026/)** — `2026-11-26` | `13 Pages`
