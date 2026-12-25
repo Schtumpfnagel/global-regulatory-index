@@ -4,15 +4,15 @@
 **Canonical Jurisdiction Archive Hub:** [https://www.indexdata.org/international/](https://www.indexdata.org/international/)  
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/international/feed/](https://www.indexdata.org/international/feed/)  
 **Governing Open-Government Framework:** *WB OA Policy / CC BY 3.0 IGO & CC BY 4.0*  
-**Total Indexed Dossiers in International:** `907` across `27` issuing authorities  
-**Last Automated Sync:** `2026-12-25 01:58 UTC`
+**Total Indexed Dossiers in International:** `909` across `28` issuing authorities  
+**Last Automated Sync:** `2026-12-25 02:56 UTC`
 
 ---
 
-## Issuing Authorities in International (27 Authorities)
+## Issuing Authorities in International (28 Authorities)
 
 - **[World Bank](https://www.indexdata.org/international/world-bank/)** (`364` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/) | [Wikidata `Q7164`](https://www.wikidata.org/wiki/Q7164)
-- **[Food and Agriculture Organization (FAO)](https://www.indexdata.org/international/food-and-agriculture-organization-fao/)** (`297` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao/feed/) | [Wikidata `Q82151`](https://www.wikidata.org/wiki/Q82151)
+- **[Food and Agriculture Organization (FAO)](https://www.indexdata.org/international/food-and-agriculture-organization-fao/)** (`298` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao/feed/) | [Wikidata `Q82151`](https://www.wikidata.org/wiki/Q82151)
 - **[Organisation for Economic Co-operation and Development (OECD)](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/)** (`124` dossiers) — [Authority Archive](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/) | [RSS Feed](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/feed/) | [Wikidata `Q41550`](https://www.wikidata.org/wiki/Q41550)
 - **[Food and Agriculture Organization (FAO) — FAO Council](https://www.indexdata.org/international/food-and-agriculture-organization-fao-fao-council/)** (`25` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao-fao-council/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao-fao-council/feed/)
 - **[World Intellectual Property Organization (WIPO)](https://www.indexdata.org/international/world-intellectual-property-organization-wipo/)** (`24` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-intellectual-property-organization-wipo/) | [RSS Feed](https://www.indexdata.org/international/world-intellectual-property-organization-wipo/feed/) | [Wikidata `Q177773`](https://www.wikidata.org/wiki/Q177773)
@@ -33,6 +33,7 @@
 - **[Food and Agriculture Organization (FAO) — Committee on Agriculture (COAG)](https://www.indexdata.org/international/food-and-agriculture-organization-fao-committee-on-agriculture-coag/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao-committee-on-agriculture-coag/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao-committee-on-agriculture-coag/feed/)
 - **[Food and Agriculture Organization (FAO) — Committee on Forestry (COFO)](https://www.indexdata.org/international/food-and-agriculture-organization-fao-committee-on-forestry-cofo/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao-committee-on-forestry-cofo/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao-committee-on-forestry-cofo/feed/)
 - **[Food and Agriculture Organization (FAO) — FAO Conference](https://www.indexdata.org/international/food-and-agriculture-organization-fao-fao-conference/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao-fao-conference/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao-fao-conference/feed/)
+- **[Food and Agriculture Organization (FAO) — Global Soil Partnership (GSP)](https://www.indexdata.org/international/food-and-agriculture-organization-fao-global-soil-partnership-gsp/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao-global-soil-partnership-gsp/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao-global-soil-partnership-gsp/feed/)
 - **[Food and Agriculture Organization (FAO) — Indian Ocean Tuna Commission (IOTC)](https://www.indexdata.org/international/food-and-agriculture-organization-fao-indian-ocean-tuna-commission-iotc/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao-indian-ocean-tuna-commission-iotc/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao-indian-ocean-tuna-commission-iotc/feed/)
 - **[Food and Agriculture Organization (FAO) — Office of Evaluation (OED)](https://www.indexdata.org/international/food-and-agriculture-organization-fao-office-of-evaluation-oed/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao-office-of-evaluation-oed/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao-office-of-evaluation-oed/feed/)
 - **[Food and Agriculture Organization (FAO) — Regional Office for Africa (RAF)](https://www.indexdata.org/international/food-and-agriculture-organization-fao-regional-office-for-africa-raf/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao-regional-office-for-africa-raf/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao-regional-office-for-africa-raf/feed/)
@@ -41,7 +42,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–907 of 907)
+## Indexed Statutory & Regulatory Dossiers (Records 1–909 of 909)
 
 ### [World Bank](https://www.indexdata.org/international/world-bank/)
 Canonical Authority Archive: [https://www.indexdata.org/international/world-bank/](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/)
@@ -414,6 +415,7 @@ Canonical Authority Archive: [https://www.indexdata.org/international/world-bank
 ### [Food and Agriculture Organization (FAO)](https://www.indexdata.org/international/food-and-agriculture-organization-fao/)
 Canonical Authority Archive: [https://www.indexdata.org/international/food-and-agriculture-organization-fao/](https://www.indexdata.org/international/food-and-agriculture-organization-fao/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao/feed/)
 
+- `[`FAO-CE2590EN`]` **[Eastern Africa Resilience Programme of Work 2027–2030](https://www.indexdata.org/eastern-africa-resilience-programme-of-work-2027-2030/)** — `2026-12-24` | `48 Pages`
 - `[`FAO-CE3028EN`]` **[Belize coconut industry development strategy and road map 2026–2028](https://www.indexdata.org/belize-coconut-industry-development-strategy-and-road-map-2026-2028/)** — `2026-12-23` | `74 Pages`
 - `[`FAO-CE3111EN`]` **[Seasonal precipitation predictions: January–June 2027](https://www.indexdata.org/seasonal-precipitation-predictions-january-june-2027/)** — `2026-12-22` | `10 Pages`
 - `[`FAO-CE2916EN`]` **[Agrifood implications of the 2026 Middle East conflict for Jamaica](https://www.indexdata.org/agrifood-implications-of-the-2026-middle-east-conflict-for-jamaica/)** — `2026-12-22` | `28 Pages`
@@ -1032,6 +1034,11 @@ Canonical Authority Archive: [https://www.indexdata.org/international/food-and-a
 Canonical Authority Archive: [https://www.indexdata.org/international/food-and-agriculture-organization-fao-fao-conference/](https://www.indexdata.org/international/food-and-agriculture-organization-fao-fao-conference/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao-fao-conference/feed/)
 
 - `[`FAO-NV223EN`]` **[C 2027/20 - Report of the 54th Session of the Committee on World Food Security (Rome, 19–23 October 2026)](https://www.indexdata.org/c-2027-20-report-of-the-54th-session-of-the-committee-on-world-food-security-rome-19-23-october-2026/)** — `2026-11-12` | `41 Pages`
+
+### [Food and Agriculture Organization (FAO) — Global Soil Partnership (GSP)](https://www.indexdata.org/international/food-and-agriculture-organization-fao-global-soil-partnership-gsp/)
+Canonical Authority Archive: [https://www.indexdata.org/international/food-and-agriculture-organization-fao-global-soil-partnership-gsp/](https://www.indexdata.org/international/food-and-agriculture-organization-fao-global-soil-partnership-gsp/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao-global-soil-partnership-gsp/feed/)
+
+- `[`FAO-CE3110EN`]` **[Report of the Eighteenth Working Session of the Intergovernmental Technical Panel on Soils - ITPS-XVIII/23/Report](https://www.indexdata.org/report-of-the-eighteenth-working-session-of-the-intergovernmental-technical-panel-on-soils-itps-xviii-23-report/)** — `2026-12-24` | `23 Pages`
 
 ### [Food and Agriculture Organization (FAO) — Indian Ocean Tuna Commission (IOTC)](https://www.indexdata.org/international/food-and-agriculture-organization-fao-indian-ocean-tuna-commission-iotc/)
 Canonical Authority Archive: [https://www.indexdata.org/international/food-and-agriculture-organization-fao-indian-ocean-tuna-commission-iotc/](https://www.indexdata.org/international/food-and-agriculture-organization-fao-indian-ocean-tuna-commission-iotc/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao-indian-ocean-tuna-commission-iotc/feed/)

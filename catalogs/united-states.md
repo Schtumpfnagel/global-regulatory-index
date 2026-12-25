@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,771` across `268` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,775` across `268` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md) | [Part 12](united-states-part-12.md)  
-**Last Automated Sync:** `2026-12-25 01:58 UTC`
+**Last Automated Sync:** `2026-12-25 02:56 UTC`
 
 ---
 
@@ -17,7 +17,7 @@
 - **[Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)** (`1,897` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,201` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`929` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`626` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`630` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`543` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`321` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
@@ -284,7 +284,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,771)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,775)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -383,6 +383,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-
 - `[`US-BILLS-119hr3937eas`]` **[H.R. 3937 (EAS) - An Act to provide for the conveyance of certain Federal land in Chequamegon-Nicolet National Forest, and for other purposes.](https://www.indexdata.org/h-r-3937-eas-an-act-to-provide-for-the-conveyance-of-certain-federal-land-in-chequamegon-nicolet-national-forest-and-for-other-purposes/)** — `2026-12-01` | `4 Pages`
 - `[`US-BILLS-119hr3514eh`]` **[H.R. 3514 (EH) - Improving Seniors’ Timely Access to Care Act of 2026](https://www.indexdata.org/h-r-3514-eh-improving-seniors-timely-access-to-care-act-of-2026/)** — `2026-12-01` | `18 Pages`
 - `[`US-BILLS-119hr3307eh`]` **[H.R. 3307 (EH) - Eastern Mediterranean Gateway Act](https://www.indexdata.org/h-r-3307-eh-eastern-mediterranean-gateway-act/)** — `2026-12-01` | `10 Pages`
+- `[`US-BILLS-119hr3286rds`]` **[H.R. 3286 (RDS) - Mammoth Cave National Park Boundary Adjustment Act of 2026](https://www.indexdata.org/h-r-3286-rds-mammoth-cave-national-park-boundary-adjustment-act-of-2026/)** — `2026-12-01` | `2 Pages`
 - `[`US-BILLS-119hr2916enr`]` **[H.R. 2916 (ENR) - An Act To authorize, ratify, and confirm the Agreement of Settlement and Compromise to Resolve the Akwesasne Mohawk Land Claim in the State of New York, and for other purposes.](https://www.indexdata.org/h-r-2916-enr-an-act-to-authorize-ratify-and-confirm-the-agreement-of-settlement-and-compromise-to-resolve-the-akwesasne-mohawk-land-claim-in-the-state-of-new-york-and-for-other-purposes/)** — `2026-12-01` | `2 Pages`
 - `[`US-BILLS-119hr2805rds`]` **[H.R. 2805 (RDS) - Proper Leadership to Align Networks for Broadband Act](https://www.indexdata.org/h-r-2805-rds-proper-leadership-to-align-networks-for-broadband-act/)** — `2026-12-01` | `12 Pages`
 - `[`US-BILLS-119hr2785rds`]` **[H.R. 2785 (RDS) - New Mexico Land Grant-Mercedes Historical or Traditional Use Cooperation and Coordination Act](https://www.indexdata.org/h-r-2785-rds-new-mexico-land-grant-mercedes-historical-or-traditional-use-cooperation-and-coordination-act/)** — `2026-12-01` | `17 Pages`
@@ -414,7 +415,10 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-
 - `[`US-BILLS-119hr11515ih`]` **[H.R. 11515 (IH) - ICE and CBP Offices of Professional Responsibility Transparency Act of 2026](https://www.indexdata.org/h-r-11515-ih-ice-and-cbp-offices-of-professional-responsibility-transparency-act-of-2026/)** — `2026-12-01` | `5 Pages`
 - `[`US-BILLS-119hr11514ih`]` **[H.R. 11514 (IH) - To prohibit the U.S. Army Corps of Engineers from excluding certain measures from consideration in carrying out the study for ecosystem restoration, Imperial Streams Salton Sea, California, and for other purposes.](https://www.indexdata.org/h-r-11514-ih-to-prohibit-the-u-s-army-corps-of-engineers-from-excluding-certain-measures-from-consideration-in-carrying-out-the-study-for-ecosystem-restoration-imperial-streams-salton-sea-cali/)** — `2026-12-01` | `3 Pages`
 - `[`US-BILLS-119hr11498ih`]` **[H.R. 11498 (IH) - Creating Positive College Campus Racial Climates Act](https://www.indexdata.org/h-r-11498-ih-creating-positive-college-campus-racial-climates-act/)** — `2026-12-01` | `9 Pages`
+- `[`US-BILLS-119hr11489ih`]` **[H.R. 11489 (IH) - Better Utilizing Investments to Leverage Development and Generating Renewable Energy to Electrify the Nation’s Infrastructure and Jobs Act](https://www.indexdata.org/h-r-11489-ih-better-utilizing-investments-to-leverage-development-and-generating-renewable-energy-to-electrify-the-nations-infrastructure-and-jobs-act/)** — `2026-12-01` | `40 Pages`
 - `[`US-BILLS-119hr11477ih`]` **[H.R. 11477 (IH) - Russian Satellite Threat Assessment and Sanctions Act of 2026](https://www.indexdata.org/h-r-11477-ih-russian-satellite-threat-assessment-and-sanctions-act-of-2026/)** — `2026-12-01` | `16 Pages`
+- `[`US-BILLS-119hr11476ih`]` **[H.R. 11476 (IH) - Technological Innovation and Development for the Environment Act](https://www.indexdata.org/h-r-11476-ih-technological-innovation-and-development-for-the-environment-act/)** — `2026-12-01` | `2 Pages`
+- `[`US-BILLS-119hr11472ih`]` **[H.R. 11472 (IH) - Rare disease Advancement, surveillance Research, and Education Act of 2026](https://www.indexdata.org/h-r-11472-ih-rare-disease-advancement-surveillance-research-and-education-act-of-2026/)** — `2026-12-01` | `10 Pages`
 - `[`US-BILLS-119hr11467ih`]` **[H.R. 11467 (IH) - To extend the authority of the Export-Import Bank of the United States, and for other purposes.](https://www.indexdata.org/h-r-11467-ih-to-extend-the-authority-of-the-export-import-bank-of-the-united-states-and-for-other-purposes/)** — `2026-12-01` | `47 Pages`
 - `[`US-BILLS-119hr11466ih`]` **[H.R. 11466 (IH) - Everyday Electronics Affordability Act of 2026](https://www.indexdata.org/h-r-11466-ih-everyday-electronics-affordability-act-of-2026/)** — `2026-12-01` | `22 Pages`
 - `[`US-BILLS-119hr11460ih`]` **[H.R. 11460 (IH) - Connecting Our Neighbors to Networks and Ensuring Competitive Telecommunications Act of 2026](https://www.indexdata.org/h-r-11460-ih-connecting-our-neighbors-to-networks-and-ensuring-competitive-telecommunications-act-of-2026/)** — `2026-12-01` | `16 Pages`
@@ -1934,13 +1938,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/committee-
 - `[`US-FRPI-2026-25669`]` **[Procurement List; Additions and Deletions](https://www.indexdata.org/procurement-list-additions-and-deletions-2/)** — `2026-12-16` | `2 Pages`
 - `[`US-FRPI-2026-25668`]` **[Procurement List; Additions and Deletions](https://www.indexdata.org/procurement-list-additions-and-deletions/)** — `2026-12-16` | `3 Pages`
 
-### [Congressional Research Service (CRS)](https://www.indexdata.org/united-states/congressional-research-service-crs/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/congressional-research-service-crs/](https://www.indexdata.org/united-states/congressional-research-service-crs/) | [RSS Feed](https://www.indexdata.org/united-states/congressional-research-service-crs/feed/)
-
-- `[`US-CRS-R49508`]` **[The Higher Blends Infrastructure Incentive Program (HBIIP): An Overview](https://www.indexdata.org/the-higher-blends-infrastructure-incentive-program-hbiip-an-overview/)** — `2026-11-05` | `17 Pages`
-- `[`US-CRS-R49507`]` **[Federal Statistical Research Data Centers: An Overview](https://www.indexdata.org/federal-statistical-research-data-centers-an-overview/)** — `2026-11-05` | `26 Pages`
-- `[`US-CRS-R49506`]` **[Bipartisan American Affordability and Jobs Act (BAAJA) of 2026: Summary of All Sections](https://www.indexdata.org/bipartisan-american-affordability-and-jobs-act-baaja-of-2026-summary-of-all-sections/)** — `2026-11-05` | `38 Pages`
-
 ### [Copyright Royalty Board](https://www.indexdata.org/united-states/copyright-royalty-board/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/copyright-royalty-board/](https://www.indexdata.org/united-states/copyright-royalty-board/) | [RSS Feed](https://www.indexdata.org/united-states/copyright-royalty-board/feed/)
 
@@ -2291,11 +2288,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/morris-k-u
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-council-on-disability/](https://www.indexdata.org/united-states/national-council-on-disability/) | [RSS Feed](https://www.indexdata.org/united-states/national-council-on-disability/feed/)
 
 - `[`US-FRPI-2026-26228`]` **[Meetings; Sunshine Act](https://www.indexdata.org/meetings-sunshine-act-32/)** — `2026-12-21` | `2 Pages`
-
-### [National Environmental Satellite, Data, and Information Service (NESDIS)](https://www.indexdata.org/united-states/national-environmental-satellite-data-and-information-service-nesdis/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/national-environmental-satellite-data-and-information-service-nesdis/](https://www.indexdata.org/united-states/national-environmental-satellite-data-and-information-service-nesdis/) | [RSS Feed](https://www.indexdata.org/united-states/national-environmental-satellite-data-and-information-service-nesdis/feed/)
-
-- `[`US-DOC-NOAA-77449`]` **[Benefit-Cost Analysis of NOAA NEON Series-1 Sounder for Microwave-Based Applications (SMBA)](https://www.indexdata.org/benefit-cost-analysis-of-noaa-neon-series-1-sounder-for-microwave-based-applications-smba/)** — `2026-11-05` | `291 Pages`
 
 ### [National Institute of Standards and Technology (NIST)](https://www.indexdata.org/united-states/national-institute-of-standards-and-technology-nist/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-institute-of-standards-and-technology-nist/](https://www.indexdata.org/united-states/national-institute-of-standards-and-technology-nist/) | [RSS Feed](https://www.indexdata.org/united-states/national-institute-of-standards-and-technology-nist/feed/)
