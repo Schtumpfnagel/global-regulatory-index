@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `4,953` across `133` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `4,954` across `133` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-kingdom-part-2.md) | [Part 3](united-kingdom-part-3.md) | [Part 4](united-kingdom-part-4.md)  
-**Last Automated Sync:** `2026-12-25 22:00 UTC`
+**Last Automated Sync:** `2026-12-25 22:22 UTC`
 
 ---
 
@@ -37,7 +37,7 @@
 - **[Marine Management Organisation](https://www.indexdata.org/united-kingdom/marine-management-organisation/)** (`65` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/marine-management-organisation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/marine-management-organisation/feed/)
 - **[Intellectual Property Office](https://www.indexdata.org/united-kingdom/intellectual-property-office/)** (`55` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/intellectual-property-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/intellectual-property-office/feed/)
 - **[UK Visas and Immigration](https://www.indexdata.org/united-kingdom/uk-visas-and-immigration/)** (`53` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/uk-visas-and-immigration/) | [RSS Feed](https://www.indexdata.org/united-kingdom/uk-visas-and-immigration/feed/)
-- **[British Geological Survey](https://www.indexdata.org/united-kingdom/british-geological-survey/)** (`46` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/british-geological-survey/) | [RSS Feed](https://www.indexdata.org/united-kingdom/british-geological-survey/feed/)
+- **[British Geological Survey](https://www.indexdata.org/united-kingdom/british-geological-survey/)** (`47` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/british-geological-survey/) | [RSS Feed](https://www.indexdata.org/united-kingdom/british-geological-survey/feed/)
 - **[Foreign, Commonwealth & Development Office](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/)** (`45` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/feed/)
 - **[Competition and Markets Authority](https://www.indexdata.org/united-kingdom/competition-and-markets-authority/)** (`43` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/competition-and-markets-authority/) | [RSS Feed](https://www.indexdata.org/united-kingdom/competition-and-markets-authority/feed/)
 - **[Offshore Petroleum Regulator for Environment and Decommissioning](https://www.indexdata.org/united-kingdom/offshore-petroleum-regulator-for-environment-and-decommissioning/)** (`34` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/offshore-petroleum-regulator-for-environment-and-decommissioning/) | [RSS Feed](https://www.indexdata.org/united-kingdom/offshore-petroleum-regulator-for-environment-and-decommissioning/feed/)
@@ -149,7 +149,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 4,953)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 4,954)
 
 ### [HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
@@ -1013,7 +1013,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 - `[`UK-GOV-96de3529-e4c3-4c76-8eb9-07b15901719b-7`]` **[Agriculture in the United Kingdom 1988 – 2010 — Agriculture in the United Kingdom 2004](https://www.indexdata.org/agriculture-in-the-united-kingdom-1988-2010-agriculture-in-the-united-kingdom-2004/)** — `2026-11-27` | `151 Pages`
 - `[`UK-GOV-96de3529-e4c3-4c76-8eb9-07b15901719b-6`]` **[Agriculture in the United Kingdom 1988 – 2010 — Agriculture in the United Kingdom 2005](https://www.indexdata.org/agriculture-in-the-united-kingdom-1988-2010-agriculture-in-the-united-kingdom-2005/)** — `2026-11-27` | `136 Pages`
 - `[`UK-GOV-96de3529-e4c3-4c76-8eb9-07b15901719b-5`]` **[Agriculture in the United Kingdom 1988 – 2010 — Agriculture in the United Kingdom 2006](https://www.indexdata.org/agriculture-in-the-united-kingdom-1988-2010-agriculture-in-the-united-kingdom-2006/)** — `2026-11-27` | `139 Pages`
-- `[`UK-GOV-96de3529-e4c3-4c76-8eb9-07b15901719b-4`]` **[Agriculture in the United Kingdom 1988 – 2010 — Agriculture in the United Kingdom 2007](https://www.indexdata.org/agriculture-in-the-united-kingdom-1988-2010-agriculture-in-the-united-kingdom-2007/)** — `2026-11-27` | `152 Pages`
 
 ### [Ministry of Defence](https://www.indexdata.org/united-kingdom/ministry-of-defence/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/ministry-of-defence/](https://www.indexdata.org/united-kingdom/ministry-of-defence/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-defence/feed/)
@@ -1379,6 +1378,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/british-g
 
 - `[`UK-DGOV-fd4d6d4d-4c5-f13e330f-c39`]` **[Airborne geophysical data from HiRES1 project — IR/03/112 - The High Resolution Airborne Resource and Environmental Survey- (Phase 1) (HiRES-1): background, data processing and dissemination and future prospects - Report](https://www.indexdata.org/airborne-geophysical-data-from-hires1-project-ir-03-112-the-high-resolution-airborne-resource-and-environmental-survey-phase-1-hires-1-background-data-processing-and-dissemination-a-9/)** — `2026-12-25` | `36 Pages`
 - `[`UK-DGOV-c043db10-4db-f1899901-cee`]` **[EU Project Report: RISC - Research into Impacts and Safety in CO2 Storage, Final Report — Resource locator](https://www.indexdata.org/eu-project-report-risc-research-into-impacts-and-safety-in-co2-storage-final-report-resource-locator-9/)** — `2026-12-25` | `42 Pages`
+- `[`UK-DGOV-9da9a6f0-023-fd306dd5-323`]` **[Local and moment magnitudes of Preston New Road seismicity, 2018-2019 (NERC Grant NE/R018006/1) — Published Paper](https://www.indexdata.org/local-and-moment-magnitudes-of-preston-new-road-seismicity-2018-2019-nerc-grant-ne-r018006-1-published-paper-8/)** — `2026-12-25` | `32 Pages`
 - `[`UK-DGOV-87be3d18-4cc-f4bd8fcc-386`]` **[Pan-European Geo-Constraints Map for suction bucket foundations — Pan-European Catalogue of Key Parameters for Offshore Wind Farm Siting – v2](https://www.indexdata.org/pan-european-geo-constraints-map-for-suction-bucket-foundations-pan-european-catalogue-of-key-parameters-for-offshore-wind-farm-siting-v2-3/)** — `2026-12-25` | `42 Pages`
 - `[`UK-DGOV-70b78c87-05e-1a140062-35c`]` **[Photos, XRF elements, total N and C, and isotopic data (d18O, d13C) from Deep Sea Drilling Project Site 225 cores, central Red Sea — Deep Sea Drilling project Report](https://www.indexdata.org/photos-xrf-elements-total-n-and-c-and-isotopic-data-d18o-d13c-from-deep-sea-drilling-project-site-225-cores-central-red-sea-deep-sea-drilling-project-report-7/)** — `2026-12-25` | `56 Pages`
 - `[`UK-DGOV-5b97702b-c55-b7a3c992-25d`]` **[EU Project Report: SiteChar - Characterisation of European CO2 storage, Final Report — Resource locator](https://www.indexdata.org/eu-project-report-sitechar-characterisation-of-european-co2-storage-final-report-resource-locator-7/)** — `2026-12-25` | `31 Pages`
