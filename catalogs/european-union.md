@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/european-union/feed/](https://www.indexdata.org/european-union/feed/)  
 **Wikidata Sovereign Entity:** [`Q458`](https://www.wikidata.org/wiki/Q458)  
 **Governing Open-Government Framework:** *Commission Decision 2011/833/EU*  
-**Total Indexed Dossiers in European Union:** `6,602` across `38` issuing authorities  
+**Total Indexed Dossiers in European Union:** `6,604` across `38` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](european-union-part-2.md) | [Part 3](european-union-part-3.md) | [Part 4](european-union-part-4.md) | [Part 5](european-union-part-5.md)  
-**Last Automated Sync:** `2026-12-25 15:05 UTC`
+**Last Automated Sync:** `2026-12-25 16:02 UTC`
 
 ---
 
@@ -22,7 +22,7 @@
 - **[European Food Safety Authority (EFSA)](https://www.indexdata.org/european-union/european-food-safety-authority-efsa/)** (`160` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/european-union/european-food-safety-authority-efsa/feed/) | [Wikidata `Q899683`](https://www.wikidata.org/wiki/Q899683)
 - **[European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/european-union/european-centre-for-disease-prevention-and-control-ecdc/)** (`143` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/european-union/european-centre-for-disease-prevention-and-control-ecdc/feed/) | [Wikidata `Q806640`](https://www.wikidata.org/wiki/Q806640)
 - **[European Medicines Agency (EMA)](https://www.indexdata.org/european-union/european-medicines-agency-ema/)** (`133` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-medicines-agency-ema/) | [RSS Feed](https://www.indexdata.org/european-union/european-medicines-agency-ema/feed/) | [Wikidata `Q130146`](https://www.wikidata.org/wiki/Q130146)
-- **[European Insurance and Occupational Pensions Authority (EIOPA)](https://www.indexdata.org/european-union/european-insurance-and-occupational-pensions-authority-eiopa/)** (`95` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-insurance-and-occupational-pensions-authority-eiopa/) | [RSS Feed](https://www.indexdata.org/european-union/european-insurance-and-occupational-pensions-authority-eiopa/feed/) | [Wikidata `Q1377613`](https://www.wikidata.org/wiki/Q1377613)
+- **[European Insurance and Occupational Pensions Authority (EIOPA)](https://www.indexdata.org/european-union/european-insurance-and-occupational-pensions-authority-eiopa/)** (`97` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-insurance-and-occupational-pensions-authority-eiopa/) | [RSS Feed](https://www.indexdata.org/european-union/european-insurance-and-occupational-pensions-authority-eiopa/feed/) | [Wikidata `Q1377613`](https://www.wikidata.org/wiki/Q1377613)
 - **[European Court of Auditors (ECA)](https://www.indexdata.org/european-union/european-court-of-auditors-eca/)** (`87` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-court-of-auditors-eca/) | [RSS Feed](https://www.indexdata.org/european-union/european-court-of-auditors-eca/feed/) | [Wikidata `Q8919`](https://www.wikidata.org/wiki/Q8919)
 - **[European Central Bank (ECB)](https://www.indexdata.org/european-union/european-central-bank-ecb/)** (`80` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-central-bank-ecb/) | [RSS Feed](https://www.indexdata.org/european-union/european-central-bank-ecb/feed/) | [Wikidata `Q8901`](https://www.wikidata.org/wiki/Q8901)
 - **[European Banking Authority (EBA)](https://www.indexdata.org/european-union/european-banking-authority-eba/)** (`51` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-banking-authority-eba/) | [RSS Feed](https://www.indexdata.org/european-union/european-banking-authority-eba/feed/) | [Wikidata `Q1377610`](https://www.wikidata.org/wiki/Q1377610)
@@ -54,7 +54,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 6,602)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 6,604)
 
 ### [European Commission](https://www.indexdata.org/european-union/european-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/european-union/european-commission/](https://www.indexdata.org/european-union/european-commission/) | [RSS Feed](https://www.indexdata.org/european-union/european-commission/feed/)
@@ -995,8 +995,6 @@ Canonical Authority Archive: [https://www.indexdata.org/european-union/council-o
 - `[`CELEX-32026D1726`]` **[Council Decision (CFSP) 2026/1726 of 13 July 2026 appointing the European Union Special Representative for Kosovo](https://www.indexdata.org/council-decision-cfsp-2026-1726-of-13-july-2026-appointing-the-european-union-special-representative-for-kosovo/)** — `2026-07-13` | `6 Pages`
 - `[`CELEX-32026D1723`]` **[Council Decision (CFSP) 2026/1723 of 13 July 2026 amending Decision (CFSP) 2020/1999 concerning restrictive measures against serious human rights violations and abuses](https://www.indexdata.org/council-decision-cfsp-2026-1723-of-13-july-2026-amending-decision-cfsp-2020-1999-concerning-restrictive-measures-against-serious-human-rights-violations-and-abuses/)** — `2026-07-13` | `11 Pages`
 - `[`CELEX-32026D1722`]` **[Council Decision (CFSP) 2026/1722 of 13 July 2026 on an assistance measure under the European Peace Facility to support the Armed Forces of the Philippines](https://www.indexdata.org/council-decision-cfsp-2026-1722-of-13-july-2026-on-an-assistance-measure-under-the-european-peace-facility-to-support-the-armed-forces-of-the-philippines/)** — `2026-07-13` | `4 Pages`
-- `[`CELEX-32026D1721`]` **[Council Decision (CFSP) 2026/1721 of 13 July 2026 on an assistance measure under the European Peace Facility to support the Armed Forces of the Republic of Moldova with military equipment designed to deliver lethal force](https://www.indexdata.org/council-decision-cfsp-2026-1721-of-13-july-2026-on-an-assistance-measure-under-the-european-peace-facility-to-support-the-armed-forces-of-the-republic-of-moldova-with-military-equipment-designed-to/)** — `2026-07-13` | `5 Pages`
-- `[`CELEX-32026D1718`]` **[Council Decision (CFSP) 2026/1718 of 13 July 2026 extending the mandate of the European Union Special Representative for the Horn of Africa and amending Decision (CFSP) 2021/1012](https://www.indexdata.org/council-decision-cfsp-2026-1718-of-13-july-2026-extending-the-mandate-of-the-european-union-special-representative-for-the-horn-of-africa-and-amending-decision-cfsp-2021-1012/)** — `2026-07-13` | `3 Pages`
 
 ### [European Medicines Agency (EMA)](https://www.indexdata.org/european-union/european-medicines-agency-ema/)
 Canonical Authority Archive: [https://www.indexdata.org/european-union/european-medicines-agency-ema/](https://www.indexdata.org/european-union/european-medicines-agency-ema/) | [RSS Feed](https://www.indexdata.org/european-union/european-medicines-agency-ema/feed/)
@@ -1466,6 +1464,8 @@ Canonical Authority Archive: [https://www.indexdata.org/european-union/european-
 ### [European Insurance and Occupational Pensions Authority (EIOPA)](https://www.indexdata.org/european-union/european-insurance-and-occupational-pensions-authority-eiopa/)
 Canonical Authority Archive: [https://www.indexdata.org/european-union/european-insurance-and-occupational-pensions-authority-eiopa/](https://www.indexdata.org/european-union/european-insurance-and-occupational-pensions-authority-eiopa/) | [RSS Feed](https://www.indexdata.org/european-union/european-insurance-and-occupational-pensions-authority-eiopa/feed/)
 
+- `[`EIOPA-DOC-JOINT-BOARD-APPEAL-DISMISSES-INTERXION-HEADQUARTERS-BVS-APPEAL-A`]` **[Joint Board of Appeal dismisses InterXion HeadQuarters B.V.’s appeal against the ESAs on DORA designation](https://www.indexdata.org/joint-board-of-appeal-dismisses-interxion-headquarters-b-v-s-appeal-against-the-esas-on-dora-designation/)** — `2026-12-22` | `138 Pages`
+- `[`EIOPA-DOC-PUBLICATIONS-OP-ED-PERMANENT-DANISH-COMPROMISE-MAY-SET-CHANGES-M`]` **[Op-ed: A permanent Danish Compromise may set changes in motion in Europe's financial landscape](https://www.indexdata.org/op-ed-a-permanent-danish-compromise-may-set-changes-in-motion-in-europes-financial-landscape/)** — `2026-12-21` | `3 Pages`
 - `[`EIOPA-DOC-TOOLS-AND-DATA-SUPERVISORY-REPORTING`]` **[Supervisory reporting](https://www.indexdata.org/supervisory-reporting/)** — `2026-12-18` | `2 Pages`
 - `[`EIOPA-DOC-PUBLICATIONS-SUMMARY-RECOMMENDATION-REGISTRAR-INSTITUTIONS-OCCUP`]` **[Summary of the Recommendation to the Registrar of Institutions of Occupational Retirement Provisions (RIORPS) in Cyprus](https://www.indexdata.org/summary-of-the-recommendation-to-the-registrar-of-institutions-of-occupational-retirement-provisions-riorps-in-cyprus/)** — `2026-12-14` | `8 Pages`
 - `[`EIOPA-DOC-PUBLICATIONS-SINGLE-PROGRAMMING-DOCUMENT-2027-2029`]` **[Single Programming Document 2027-2029](https://www.indexdata.org/single-programming-document-2027-2029/)** — `2026-12-14` | `100 Pages`

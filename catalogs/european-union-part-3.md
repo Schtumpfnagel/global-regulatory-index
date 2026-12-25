@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/european-union/feed/](https://www.indexdata.org/european-union/feed/)  
 **Wikidata Sovereign Entity:** [`Q458`](https://www.wikidata.org/wiki/Q458)  
 **Governing Open-Government Framework:** *Commission Decision 2011/833/EU*  
-**Total Indexed Dossiers in European Union:** `6,602` across `38` issuing authorities  
+**Total Indexed Dossiers in European Union:** `6,604` across `38` issuing authorities  
 **Catalog Volumes:** [Part 1](european-union.md) | [Part 2](european-union-part-2.md) | **[Part 3 (Current)]** | [Part 4](european-union-part-4.md) | [Part 5](european-union-part-5.md)  
-**Last Automated Sync:** `2026-12-25 15:05 UTC`
+**Last Automated Sync:** `2026-12-25 16:02 UTC`
 
 ---
 
@@ -22,7 +22,7 @@
 - **[European Food Safety Authority (EFSA)](https://www.indexdata.org/european-union/european-food-safety-authority-efsa/)** (`160` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/european-union/european-food-safety-authority-efsa/feed/) | [Wikidata `Q899683`](https://www.wikidata.org/wiki/Q899683)
 - **[European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/european-union/european-centre-for-disease-prevention-and-control-ecdc/)** (`143` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/european-union/european-centre-for-disease-prevention-and-control-ecdc/feed/) | [Wikidata `Q806640`](https://www.wikidata.org/wiki/Q806640)
 - **[European Medicines Agency (EMA)](https://www.indexdata.org/european-union/european-medicines-agency-ema/)** (`133` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-medicines-agency-ema/) | [RSS Feed](https://www.indexdata.org/european-union/european-medicines-agency-ema/feed/) | [Wikidata `Q130146`](https://www.wikidata.org/wiki/Q130146)
-- **[European Insurance and Occupational Pensions Authority (EIOPA)](https://www.indexdata.org/european-union/european-insurance-and-occupational-pensions-authority-eiopa/)** (`95` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-insurance-and-occupational-pensions-authority-eiopa/) | [RSS Feed](https://www.indexdata.org/european-union/european-insurance-and-occupational-pensions-authority-eiopa/feed/) | [Wikidata `Q1377613`](https://www.wikidata.org/wiki/Q1377613)
+- **[European Insurance and Occupational Pensions Authority (EIOPA)](https://www.indexdata.org/european-union/european-insurance-and-occupational-pensions-authority-eiopa/)** (`97` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-insurance-and-occupational-pensions-authority-eiopa/) | [RSS Feed](https://www.indexdata.org/european-union/european-insurance-and-occupational-pensions-authority-eiopa/feed/) | [Wikidata `Q1377613`](https://www.wikidata.org/wiki/Q1377613)
 - **[European Court of Auditors (ECA)](https://www.indexdata.org/european-union/european-court-of-auditors-eca/)** (`87` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-court-of-auditors-eca/) | [RSS Feed](https://www.indexdata.org/european-union/european-court-of-auditors-eca/feed/) | [Wikidata `Q8919`](https://www.wikidata.org/wiki/Q8919)
 - **[European Central Bank (ECB)](https://www.indexdata.org/european-union/european-central-bank-ecb/)** (`80` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-central-bank-ecb/) | [RSS Feed](https://www.indexdata.org/european-union/european-central-bank-ecb/feed/) | [Wikidata `Q8901`](https://www.wikidata.org/wiki/Q8901)
 - **[European Banking Authority (EBA)](https://www.indexdata.org/european-union/european-banking-authority-eba/)** (`51` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-banking-authority-eba/) | [RSS Feed](https://www.indexdata.org/european-union/european-banking-authority-eba/feed/) | [Wikidata `Q1377610`](https://www.wikidata.org/wiki/Q1377610)
@@ -54,7 +54,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 6,602)
+## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 6,604)
 
 ### [European Investment Bank (EIB)](https://www.indexdata.org/european-union/european-investment-bank-eib/)
 Canonical Authority Archive: [https://www.indexdata.org/european-union/european-investment-bank-eib/](https://www.indexdata.org/european-union/european-investment-bank-eib/) | [RSS Feed](https://www.indexdata.org/european-union/european-investment-bank-eib/feed/)
@@ -1018,8 +1018,6 @@ Canonical Authority Archive: [https://www.indexdata.org/european-union/european-
 - `[`EIB-EVT-2014_01_30_csi_europe_lee_en`]` **[EIB Policy Conference: 2014 01 30 csi Europe lee](https://www.indexdata.org/eib-policy-conference-2014-01-30-csi-europe-lee/)** — `2025-04-15` | `20 Pages`
 - `[`EIB-EVT-2014_01_30_csi_europe_kontogeorgos_en`]` **[EIB Policy Conference: 2014 01 30 csi Europe Kontogeorgos](https://www.indexdata.org/eib-policy-conference-2014-01-30-csi-europe-kontogeorgos/)** — `2025-04-15` | `10 Pages`
 - `[`EIB-EVT-2014_01_30_csi_europe_gardner_evans_en`]` **[EIB Policy Conference: 2014 01 30 csi Europe Gardner Evans](https://www.indexdata.org/eib-policy-conference-2014-01-30-csi-europe-gardner-evans/)** — `2025-04-15` | `11 Pages`
-- `[`EIB-EVT-2014_01_30_csi_europe_field_en`]` **[EIB Policy Conference: 2014 01 30 csi Europe Field](https://www.indexdata.org/eib-policy-conference-2014-01-30-csi-europe-field/)** — `2025-04-15` | `11 Pages`
-- `[`EIB-EVT-2014_01_30_csi_europe_crome_en`]` **[EIB Policy Conference: 2014 01 30 csi Europe Crome](https://www.indexdata.org/eib-policy-conference-2014-01-30-csi-europe-crome/)** — `2025-04-15` | `17 Pages`
 
 ### [European Commission](https://www.indexdata.org/european-union/european-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/european-union/european-commission/](https://www.indexdata.org/european-union/european-commission/) | [RSS Feed](https://www.indexdata.org/european-union/european-commission/feed/)
@@ -1360,6 +1358,8 @@ Canonical Authority Archive: [https://www.indexdata.org/european-union/european-
 ### [Council of the European Union](https://www.indexdata.org/european-union/council-of-the-european-union/)
 Canonical Authority Archive: [https://www.indexdata.org/european-union/council-of-the-european-union/](https://www.indexdata.org/european-union/council-of-the-european-union/) | [RSS Feed](https://www.indexdata.org/european-union/council-of-the-european-union/feed/)
 
+- `[`CELEX-32025D2399`]` **[Council Decision (EU) 2025/2399 of 20 November 2025 on the conclusion of the Amending Protocol to the Agreement between the European Union and the Principality of Andorra on the automatic exchange of financial account information to improve international tax compliance](https://www.indexdata.org/council-decision-eu-2025-2399-of-20-november-2025-on-the-conclusion-of-the-amending-protocol-to-the-agreement-between-the-european-union-and-the-principality-of-andorra-on-the-automatic-exchange-of/)** — `2025-11-20` | `2 Pages`
+- `[`CELEX-32025D2394`]` **[Council Decision (EU) 2025/2394 of 20 November 2025 on the conclusion of the Amending Protocol to the Agreement between the European Union and the Principality of Monaco on the exchange of financial account information to improve international tax compliance in accordance with the Standard for Automatic Exchange of Financial Account Information in Tax Matters developed by the Organisation for Economic Cooperation and Development (OECD)](https://www.indexdata.org/council-decision-eu-2025-2394-of-20-november-2025-on-the-conclusion-of-the-amending-protocol-to-the-agreement-between-the-european-union-and-the-principality-of-monaco-on-the-exchange-of-financial-a/)** — `2025-11-20` | `2 Pages`
 - `[`CELEX-32025D2369`]` **[Council Decision (CFSP) 2025/2369 of 20 November 2025 amending Decision (CFSP) 2023/2135 concerning restrictive measures in view of activities undermining the stability and political transition of Sudan](https://www.indexdata.org/council-decision-cfsp-2025-2369-of-20-november-2025-amending-decision-cfsp-2023-2135-concerning-restrictive-measures-in-view-of-activities-undermining-the-stability-and-political-transition-of-sud/)** — `2025-11-20` | `2 Pages`
 - `[`CELEX-32025D2367`]` **[Council Decision (CFSP) 2025/2367 of 20 November 2025 on Union support for activities of the ATT Secretariat in support of the implementation of the Arms Trade Treaty](https://www.indexdata.org/council-decision-cfsp-2025-2367-of-20-november-2025-on-union-support-for-activities-of-the-att-secretariat-in-support-of-the-implementation-of-the-arms-trade-treaty/)** — `2025-11-20` | `7 Pages`
 - `[`CELEX-32025D2357`]` **[Council Decision (CFSP) 2025/2357 of 20 November 2025 amending Decision (CFSP) 2024/1484 concerning restrictive measures in view of the situation in Russia](https://www.indexdata.org/council-decision-cfsp-2025-2357-of-20-november-2025-amending-decision-cfsp-2024-1484-concerning-restrictive-measures-in-view-of-the-situation-in-russia/)** — `2025-11-20` | `11 Pages`
