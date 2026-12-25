@@ -5,14 +5,14 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/austria/feed/](https://www.indexdata.org/austria/feed/)  
 **Wikidata Sovereign Entity:** [`Q40`](https://www.wikidata.org/wiki/Q40)  
 **Governing Open-Government Framework:** *UrhG § 7 / IWG 2022 / CC BY 4.0*  
-**Total Indexed Dossiers in Austria:** `269` across `27` issuing authorities  
-**Last Automated Sync:** `2026-12-25 07:06 UTC`
+**Total Indexed Dossiers in Austria:** `276` across `27` issuing authorities  
+**Last Automated Sync:** `2026-12-25 08:00 UTC`
 
 ---
 
 ## Issuing Authorities in Austria (27 Authorities)
 
-- **[Austrian Academy of Sciences (Österreichische Akademie der Wissenschaften - ÖAW)](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/)** (`120` dossiers) — [Authority Archive](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/) | [RSS Feed](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/feed/)
+- **[Austrian Academy of Sciences (Österreichische Akademie der Wissenschaften - ÖAW)](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/)** (`127` dossiers) — [Authority Archive](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/) | [RSS Feed](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/feed/)
 - **[Federal Chancellery of Austria (Bundeskanzleramt)](https://www.indexdata.org/austria/federal-chancellery-of-austria-bundeskanzleramt/)** (`48` dossiers) — [Authority Archive](https://www.indexdata.org/austria/federal-chancellery-of-austria-bundeskanzleramt/) | [RSS Feed](https://www.indexdata.org/austria/federal-chancellery-of-austria-bundeskanzleramt/feed/)
 - **[Austrian National Public Health Institute (Gesundheit Österreich GmbH - GÖG)](https://www.indexdata.org/austria/austrian-national-public-health-institute-gesundheit-sterreich-gmbh-g-g/)** (`34` dossiers) — [Authority Archive](https://www.indexdata.org/austria/austrian-national-public-health-institute-gesundheit-sterreich-gmbh-g-g/) | [RSS Feed](https://www.indexdata.org/austria/austrian-national-public-health-institute-gesundheit-sterreich-gmbh-g-g/feed/)
 - **[Oesterreichische Nationalbank (OeNB)](https://www.indexdata.org/austria/oesterreichische-nationalbank-oenb/)** (`23` dossiers) — [Authority Archive](https://www.indexdata.org/austria/oesterreichische-nationalbank-oenb/) | [RSS Feed](https://www.indexdata.org/austria/oesterreichische-nationalbank-oenb/feed/)
@@ -42,12 +42,19 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–269 of 269)
+## Indexed Statutory & Regulatory Dossiers (Records 1–276 of 276)
 
 ### [Austrian Academy of Sciences (Österreichische Akademie der Wissenschaften - ÖAW)](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/)
 Canonical Authority Archive: [https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/) | [RSS Feed](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/feed/)
 
+- `[`AT-STAT-OEAW-W7254193290`]` **[Precision Kaonic Atom Spectroscopy at the DAФNE Collider](https://www.indexdata.org/precision-kaonic-atom-spectroscopy-at-the-da%d1%84ne-collider/)** — `2026-12-23` | `8 Pages`
+- `[`AT-STAT-OEAW-W7254179501`]` **[Preliminary biogeochemical evidence points to low mobility and female prominence in Late Neolithic and Copper Age Antequera (Spain)](https://www.indexdata.org/preliminary-biogeochemical-evidence-points-to-low-mobility-and-female-prominence-in-late-neolithic-and-copper-age-antequera-spain/)** — `2026-12-23` | `24 Pages`
+- `[`AT-STAT-OEAW-W7254162843`]` **[The Indo-Europeanization of Southeast Europe was a multilayered process unfolding across several millennia](https://www.indexdata.org/the-indo-europeanization-of-southeast-europe-was-a-multilayered-process-unfolding-across-several-millennia/)** — `2026-12-23` | `23 Pages`
+- `[`AT-STAT-OEAW-W7254154792`]` **[Genome-wide association study, meta-analysis, and cross-trait profiling identify loci with pleiotropic associations in acute myeloid leukemia susceptibility](https://www.indexdata.org/genome-wide-association-study-meta-analysis-and-cross-trait-profiling-identify-loci-with-pleiotropic-associations-in-acute-myeloid-leukemia-susceptibility/)** — `2026-12-23` | `17 Pages`
+- `[`AT-STAT-OEAW-W7212058132`]` **[The IRIS project. I. XUE: ProDiMo models of internally and externally irradiated planet-forming disks around 0.3 -- 4.0 M_⊙ stars](https://www.indexdata.org/the-iris-project-i-xue-prodimo-models-of-internally-and-externally-irradiated-planet-forming-disks-around-0-3-4-0-m_%e2%8a%99-stars/)** — `2026-12-23` | `23 Pages`
 - `[`AT-STAT-OEAW-W7223065926`]` **[Ansar Allah and Their Slogan: Hermeneutic Agency in Contentious Times](https://www.indexdata.org/ansar-allah-and-their-slogan-hermeneutic-agency-in-contentious-times/)** — `2026-12-22` | `21 Pages`
+- `[`AT-STAT-OEAW-W7254015655`]` **[Towards a theory of dissipative Dark Matter II: exact results](https://www.indexdata.org/towards-a-theory-of-dissipative-dark-matter-ii-exact-results/)** — `2026-12-21` | `78 Pages`
+- `[`AT-STAT-OEAW-W7253961800`]` **[D6.2 – Recommendations for cooperation and alignment between network members](https://www.indexdata.org/d6-2-recommendations-for-cooperation-and-alignment-between-network-members/)** — `2026-12-21` | `36 Pages`
 - `[`AT-STAT-OEAW-W7253896114`]` **[MS16 – TDRs semantic descriptions](https://www.indexdata.org/ms16-tdrs-semantic-descriptions/)** — `2026-12-21` | `19 Pages`
 - `[`AT-STAT-OEAW-W7204862182`]` **[Glucose uptake during vertebrate regeneration differs locally and systemically with the extent of tissue loss](https://www.indexdata.org/glucose-uptake-during-vertebrate-regeneration-differs-locally-and-systemically-with-the-extent-of-tissue-loss/)** — `2026-12-19` | `14 Pages`
 - `[`AT-STAT-OEAW-W7253787005`]` **[Pseudorandomness of algebraic binary sequences](https://www.indexdata.org/pseudorandomness-of-algebraic-binary-sequences/)** — `2026-12-18` | `15 Pages`

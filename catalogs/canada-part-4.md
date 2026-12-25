@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/canada/feed/](https://www.indexdata.org/canada/feed/)  
 **Wikidata Sovereign Entity:** [`Q16`](https://www.wikidata.org/wiki/Q16)  
 **Governing Open-Government Framework:** *Reproduction of Federal Law Order (SI/97-5)*  
-**Total Indexed Dossiers in Canada:** `5,461` across `38` issuing authorities  
+**Total Indexed Dossiers in Canada:** `5,465` across `38` issuing authorities  
 **Catalog Volumes:** [Part 1](canada.md) | [Part 2](canada-part-2.md) | [Part 3](canada-part-3.md) | **[Part 4 (Current)]**  
-**Last Automated Sync:** `2026-12-25 07:06 UTC`
+**Last Automated Sync:** `2026-12-25 08:00 UTC`
 
 ---
 
@@ -16,7 +16,7 @@
 - **[Department of Justice Canada](https://www.indexdata.org/canada/department-of-justice-canada/)** (`3,424` dossiers) — [Authority Archive](https://www.indexdata.org/canada/department-of-justice-canada/) | [RSS Feed](https://www.indexdata.org/canada/department-of-justice-canada/feed/)
 - **[Transport Canada](https://www.indexdata.org/canada/transport-canada/)** (`639` dossiers) — [Authority Archive](https://www.indexdata.org/canada/transport-canada/) | [RSS Feed](https://www.indexdata.org/canada/transport-canada/feed/)
 - **[Department of Finance Canada](https://www.indexdata.org/canada/department-of-finance-canada/)** (`360` dossiers) — [Authority Archive](https://www.indexdata.org/canada/department-of-finance-canada/) | [RSS Feed](https://www.indexdata.org/canada/department-of-finance-canada/feed/)
-- **[Crown-Indigenous Relations and Northern Affairs Canada](https://www.indexdata.org/canada/crown-indigenous-relations-and-northern-affairs-canada/)** (`156` dossiers) — [Authority Archive](https://www.indexdata.org/canada/crown-indigenous-relations-and-northern-affairs-canada/) | [RSS Feed](https://www.indexdata.org/canada/crown-indigenous-relations-and-northern-affairs-canada/feed/)
+- **[Crown-Indigenous Relations and Northern Affairs Canada](https://www.indexdata.org/canada/crown-indigenous-relations-and-northern-affairs-canada/)** (`160` dossiers) — [Authority Archive](https://www.indexdata.org/canada/crown-indigenous-relations-and-northern-affairs-canada/) | [RSS Feed](https://www.indexdata.org/canada/crown-indigenous-relations-and-northern-affairs-canada/feed/)
 - **[Natural Resources Canada](https://www.indexdata.org/canada/natural-resources-canada/)** (`152` dossiers) — [Authority Archive](https://www.indexdata.org/canada/natural-resources-canada/) | [RSS Feed](https://www.indexdata.org/canada/natural-resources-canada/feed/)
 - **[Health Canada](https://www.indexdata.org/canada/health-canada/)** (`84` dossiers) — [Authority Archive](https://www.indexdata.org/canada/health-canada/) | [RSS Feed](https://www.indexdata.org/canada/health-canada/feed/)
 - **[Innovation, Science and Economic Development Canada](https://www.indexdata.org/canada/innovation-science-and-economic-development-canada/)** (`82` dossiers) — [Authority Archive](https://www.indexdata.org/canada/innovation-science-and-economic-development-canada/) | [RSS Feed](https://www.indexdata.org/canada/innovation-science-and-economic-development-canada/feed/)
@@ -54,7 +54,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 4,501–5,461 of 5,461)
+## Indexed Statutory & Regulatory Dossiers (Records 4,501–5,465 of 5,465)
 
 ### [Department of Justice Canada](https://www.indexdata.org/canada/department-of-justice-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-justice-canada/](https://www.indexdata.org/canada/department-of-justice-canada/) | [RSS Feed](https://www.indexdata.org/canada/department-of-justice-canada/feed/)
@@ -874,6 +874,10 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/crown-indigenous-
 - `[`C-45.75`]` **[Cree Nation of Eeyou Istchee Governance Agreement Act](https://www.indexdata.org/cree-nation-of-eeyou-istchee-governance-agreement-act/)** — `2026-09-30` | `14 Pages`
 - `[`C-45.7`]` **[Naskapi and the Cree-Naskapi Commission Act](https://www.indexdata.org/naskapi-and-the-cree-naskapi-commission-act/)** — `2026-09-30` | `101 Pages`
 - `[`C-10.56`]` **[Canada–United Kingdom Trade Continuity Agreement Implementation Act](https://www.indexdata.org/canada-united-kingdom-trade-continuity-agreement-implementation-act/)** — `2026-09-30` | `25 Pages`
+- `[`CA-OA-W7254009897`]` **[The 1269±3 Ma Larder Lake dyke swarm of eastern Ontario and Quebec: a new addition to c. 1270 Ma magmatism in Laurentia-Baltica](https://www.indexdata.org/the-1269%c2%b13-ma-larder-lake-dyke-swarm-of-eastern-ontario-and-quebec-a-new-addition-to-c-1270-ma-magmatism-in-laurentia-baltica/)** — `2014-01-01` | `10 Pages`
+- `[`CA-OA-W7253939552`]` **[Confirmation of Mackenzie (c. 1270 Ma) ages for some of the Fortress Gabbro Sills and cross-cutting dykes](https://www.indexdata.org/confirmation-of-mackenzie-c-1270-ma-ages-for-some-of-the-fortress-gabbro-sills-and-cross-cutting-dykes/)** — `2014-01-01` | `11 Pages`
+- `[`CA-OA-W7253968009`]` **[The magmatic event barcode of the Dharwar craton, India, V: the NW-trending Anantapur–Kunigal giant dyke swarm (c. 2208 Ma)](https://www.indexdata.org/the-magmatic-event-barcode-of-the-dharwar-craton-india-v-the-nw-trending-anantapur-kunigal-giant-dyke-swarm-c-2208-ma/)** — `2013-01-01` | `12 Pages`
+- `[`CA-OA-W7253955313`]` **[The magmatic event barcode of the Dharwar craton, India, II: new insights into the giant Bangalore-Karimnagar swarm (c. 2368 Ma)](https://www.indexdata.org/the-magmatic-event-barcode-of-the-dharwar-craton-india-ii-new-insights-into-the-giant-bangalore-karimnagar-swarm-c-2368-ma/)** — `2013-01-01` | `17 Pages`
 
 ### [Government of Yukon](https://www.indexdata.org/canada/government-of-yukon/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/government-of-yukon/](https://www.indexdata.org/canada/government-of-yukon/) | [RSS Feed](https://www.indexdata.org/canada/government-of-yukon/feed/)
