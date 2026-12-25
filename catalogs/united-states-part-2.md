@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,775` across `268` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,777` across `268` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | **[Part 2 (Current)]** | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md) | [Part 12](united-states-part-12.md)  
-**Last Automated Sync:** `2026-12-25 02:56 UTC`
+**Last Automated Sync:** `2026-12-25 03:12 UTC`
 
 ---
 
@@ -17,7 +17,7 @@
 - **[Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)** (`1,897` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,201` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`929` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`630` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`632` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`543` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`321` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
@@ -284,7 +284,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 16,775)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 16,777)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -1346,8 +1346,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-co
 - `[`2026-18282`]` **[Unleashing Unlicensed Spectrum for Direct-to-Device](https://www.indexdata.org/unleashing-unlicensed-spectrum-for-direct-to-device/)** — `2026-09-08` | `15 Pages`
 - `[`2026-18033`]` **[Establishing the Digital Opportunity Data Collection; Modernizing the FCC Form 477 Data Program; Delete, Delete, Delete; Corrections](https://www.indexdata.org/establishing-the-digital-opportunity-data-collection-modernizing-the-fcc-form-477-data-program-delete-delete-delete-corrections/)** — `2026-09-03` | `2 Pages`
 - `[`2026-18015`]` **[Television Broadcasting Services Colusa, California](https://www.indexdata.org/television-broadcasting-services-colusa-california/)** — `2026-09-03` | `2 Pages`
-- `[`2026-17774`]` **[Consumer and Governmental Affairs Bureau Seeks To Dismiss Twenty-Four Mooted or Outdated Petitions](https://www.indexdata.org/consumer-and-governmental-affairs-bureau-seeks-to-dismiss-twenty-four-mooted-or-outdated-petitions/)** — `2026-08-31` | `2 Pages`
-- `[`2026-17767`]` **[Promoting Telehealth in Rural America](https://www.indexdata.org/promoting-telehealth-in-rural-america/)** — `2026-08-31` | `10 Pages`
 
 ### [U.S. Department of Energy (DOE)](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-department-of-energy-doe/](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/feed/)
@@ -1527,6 +1525,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-hi
 ### [Federal Railroad Administration (FRA)](https://www.indexdata.org/united-states/federal-railroad-administration-fra/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-railroad-administration-fra/](https://www.indexdata.org/united-states/federal-railroad-administration-fra/) | [RSS Feed](https://www.indexdata.org/united-states/federal-railroad-administration-fra/feed/)
 
+- `[`US-DOT-ROSAP-93879`]` **[Downtown Brockton Transportation Technology Project: Final Implementation Report](https://www.indexdata.org/downtown-brockton-transportation-technology-project-final-implementation-report/)** — `2026-11-05` | `30 Pages`
 - `[`US-DOT-ROSAP-94267`]` **[National Survey of Drowsy Driving Knowledge, Attitudes, and Behaviors &#91;Traffic Tech&#93;](https://www.indexdata.org/national-survey-of-drowsy-driving-knowledge-attitudes-and-behaviors-traffic-tech/)** — `2026-11-04` | `3 Pages`
 - `[`US-DOT-ROSAP-94266`]` **[National Survey of Drowsy Driving Knowledge, Attitudes, and Behaviors](https://www.indexdata.org/national-survey-of-drowsy-driving-knowledge-attitudes-and-behaviors/)** — `2026-11-04` | `115 Pages`
 - `[`US-DOT-ROSAP-94260`]` **[Impact of an Advanced Braking System over Rail Network Operational Parameters](https://www.indexdata.org/impact-of-an-advanced-braking-system-over-rail-network-operational-parameters/)** — `2026-11-03` | `67 Pages`
@@ -1561,6 +1560,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/nuclear-re
 ### [U.S. Geological Survey (USGS)](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-geological-survey-usgs/](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/feed/)
 
+- `[`US-DOI-USGS-sir20265028`]` **[Baseline water-quality inventory and summary for the Paterson Great Falls National Historical Park, New Jersey](https://www.indexdata.org/baseline-water-quality-inventory-and-summary-for-the-paterson-great-falls-national-historical-park-new-jersey/)** — `2026-11-05` | `76 Pages`
 - `[`US-DOI-USGS-tm6C3`]` **[An updated decision-support tool for grassland birds in the Avian-Impact Offset Method](https://www.indexdata.org/an-updated-decision-support-tool-for-grassland-birds-in-the-avian-impact-offset-method/)** — `2026-11-04` | `22 Pages`
 - `[`US-DOI-USGS-fs20263034`]` **[The National Wildlife Disease Database](https://www.indexdata.org/the-national-wildlife-disease-database/)** — `2026-10-30` | `2 Pages`
 - `[`US-DOI-USGS-dr1232`]` **[Distribution, abundance, and habitat characteristics of Coastal Cactus Wrens ( Campylorhynchus brunneicapillus ) in San Diego County, California—2025 data summary](https://www.indexdata.org/distribution-abundance-and-habitat-characteristics-of-coastal-cactus-wrens-campylorhynchus-brunneicapillus-in-san-diego-county-california-2025-data-summary/)** — `2026-10-30` | `28 Pages`
