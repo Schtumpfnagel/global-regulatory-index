@@ -7,7 +7,7 @@
 **Governing Open-Government Framework:** *Commission Decision 2011/833/EU*  
 **Total Indexed Dossiers in European Union:** `6,597` across `38` issuing authorities  
 **Catalog Volumes:** [Part 1](european-union.md) | [Part 2](european-union-part-2.md) | **[Part 3 (Current)]** | [Part 4](european-union-part-4.md) | [Part 5](european-union-part-5.md)  
-**Last Automated Sync:** `2026-12-25 00:47 UTC`
+**Last Automated Sync:** `2026-12-25 01:58 UTC`
 
 ---
 
