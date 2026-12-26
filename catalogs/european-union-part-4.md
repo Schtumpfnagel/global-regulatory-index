@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/european-union/feed/](https://www.indexdata.org/european-union/feed/)  
 **Wikidata Sovereign Entity:** [`Q458`](https://www.wikidata.org/wiki/Q458)  
 **Governing Open-Government Framework:** *Commission Decision 2011/833/EU*  
-**Total Indexed Dossiers in European Union:** `6,607` across `38` issuing authorities  
+**Total Indexed Dossiers in European Union:** `6,617` across `38` issuing authorities  
 **Catalog Volumes:** [Part 1](european-union.md) | [Part 2](european-union-part-2.md) | [Part 3](european-union-part-3.md) | **[Part 4 (Current)]** | [Part 5](european-union-part-5.md)  
-**Last Automated Sync:** `2026-12-26 10:32 UTC`
+**Last Automated Sync:** `2026-12-26 11:46 UTC`
 
 ---
 
@@ -18,7 +18,7 @@
 - **[Council of the European Union](https://www.indexdata.org/european-union/council-of-the-european-union/)** (`648` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/council-of-the-european-union/) | [RSS Feed](https://www.indexdata.org/european-union/council-of-the-european-union/feed/)
 - **[European Parliament and Council of the EU](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-eu/)** (`646` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-eu/) | [RSS Feed](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-eu/feed/)
 - **[European Investment Fund (EIF)](https://www.indexdata.org/european-union/european-investment-fund-eif/)** (`447` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-investment-fund-eif/) | [RSS Feed](https://www.indexdata.org/european-union/european-investment-fund-eif/feed/)
-- **[European Securities and Markets Authority (ESMA)](https://www.indexdata.org/european-union/european-securities-and-markets-authority-esma/)** (`393` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/european-union/european-securities-and-markets-authority-esma/feed/) | [Wikidata `Q1377617`](https://www.wikidata.org/wiki/Q1377617)
+- **[European Securities and Markets Authority (ESMA)](https://www.indexdata.org/european-union/european-securities-and-markets-authority-esma/)** (`403` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/european-union/european-securities-and-markets-authority-esma/feed/) | [Wikidata `Q1377617`](https://www.wikidata.org/wiki/Q1377617)
 - **[European Food Safety Authority (EFSA)](https://www.indexdata.org/european-union/european-food-safety-authority-efsa/)** (`161` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/european-union/european-food-safety-authority-efsa/feed/) | [Wikidata `Q899683`](https://www.wikidata.org/wiki/Q899683)
 - **[European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/european-union/european-centre-for-disease-prevention-and-control-ecdc/)** (`145` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/european-union/european-centre-for-disease-prevention-and-control-ecdc/feed/) | [Wikidata `Q806640`](https://www.wikidata.org/wiki/Q806640)
 - **[European Medicines Agency (EMA)](https://www.indexdata.org/european-union/european-medicines-agency-ema/)** (`133` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-medicines-agency-ema/) | [RSS Feed](https://www.indexdata.org/european-union/european-medicines-agency-ema/feed/) | [Wikidata `Q130146`](https://www.wikidata.org/wiki/Q130146)
@@ -54,11 +54,21 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 4,501–6,000 of 6,607)
+## Indexed Statutory & Regulatory Dossiers (Records 4,501–6,000 of 6,617)
 
 ### [European Investment Bank (EIB)](https://www.indexdata.org/european-union/european-investment-bank-eib/)
 Canonical Authority Archive: [https://www.indexdata.org/european-union/european-investment-bank-eib/](https://www.indexdata.org/european-union/european-investment-bank-eib/) | [RSS Feed](https://www.indexdata.org/european-union/european-investment-bank-eib/feed/)
 
+- `[`EIB-EVT-2014_03_12_luxembourg_sme_financing_enca_hauser_en`]` **[EIB Policy Conference: 2014 03 12 Luxembourg SME Financing Enca Hauser](https://www.indexdata.org/eib-policy-conference-2014-03-12-luxembourg-sme-financing-enca-hauser/)** — `2025-04-15` | `8 Pages`
+- `[`EIB-EVT-2014_03_12_luxembourg_sme_financing_enca_godemann_en`]` **[EIB Policy Conference: 2014 03 12 Luxembourg SME Financing Enca Godemann](https://www.indexdata.org/eib-policy-conference-2014-03-12-luxembourg-sme-financing-enca-godemann/)** — `2025-04-15` | `5 Pages`
+- `[`EIB-EVT-2014_03_12_luxembourg_sme_financing_enca_deuber_en`]` **[EIB Policy Conference: 2014 03 12 Luxembourg SME Financing Enca Deuber](https://www.indexdata.org/eib-policy-conference-2014-03-12-luxembourg-sme-financing-enca-deuber/)** — `2025-04-15` | `15 Pages`
+- `[`EIB-EVT-2014_03_10_investment_in_europe_molterer_revoltella_en`]` **[EIB Policy Conference: 2014 03 10 Investment in Europe Molterer Revoltella](https://www.indexdata.org/eib-policy-conference-2014-03-10-investment-in-europe-molterer-revoltella/)** — `2025-04-15` | `35 Pages`
+- `[`EIB-EVT-2014_03_10_investment_in_europe_grunwald_en`]` **[EIB Policy Conference: 2014 03 10 Investment in Europe Grunwald](https://www.indexdata.org/eib-policy-conference-2014-03-10-investment-in-europe-grunwald/)** — `2025-04-15` | `9 Pages`
+- `[`EIB-EVT-2014_01_30_csi_europe_vonthadden_en`]` **[EIB Policy Conference: 2014 01 30 csi Europe Vonthadden](https://www.indexdata.org/eib-policy-conference-2014-01-30-csi-europe-vonthadden/)** — `2025-04-15` | `9 Pages`
+- `[`EIB-EVT-2014_01_30_csi_europe_six_en`]` **[EIB Policy Conference: 2014 01 30 csi Europe six](https://www.indexdata.org/eib-policy-conference-2014-01-30-csi-europe-six/)** — `2025-04-15` | `20 Pages`
+- `[`EIB-EVT-2014_01_30_csi_europe_programme_en`]` **[EIB Policy Conference: 2014 01 30 csi Europe Programme](https://www.indexdata.org/eib-policy-conference-2014-01-30-csi-europe-programme/)** — `2025-04-15` | `2 Pages`
+- `[`EIB-EVT-2014_01_30_csi_europe_pinheiro_en`]` **[EIB Policy Conference: 2014 01 30 csi Europe Pinheiro](https://www.indexdata.org/eib-policy-conference-2014-01-30-csi-europe-pinheiro/)** — `2025-04-15` | `12 Pages`
+- `[`EIB-EVT-2014_01_30_csi_europe_lee_en`]` **[EIB Policy Conference: 2014 01 30 csi Europe lee](https://www.indexdata.org/eib-policy-conference-2014-01-30-csi-europe-lee/)** — `2025-04-15` | `20 Pages`
 - `[`EIB-EVT-2014_01_30_csi_europe_kontogeorgos_en`]` **[EIB Policy Conference: 2014 01 30 csi Europe Kontogeorgos](https://www.indexdata.org/eib-policy-conference-2014-01-30-csi-europe-kontogeorgos/)** — `2025-04-15` | `10 Pages`
 - `[`EIB-EVT-2014_01_30_csi_europe_gardner_evans_en`]` **[EIB Policy Conference: 2014 01 30 csi Europe Gardner Evans](https://www.indexdata.org/eib-policy-conference-2014-01-30-csi-europe-gardner-evans/)** — `2025-04-15` | `11 Pages`
 - `[`EIB-EVT-2014_01_30_csi_europe_field_en`]` **[EIB Policy Conference: 2014 01 30 csi Europe Field](https://www.indexdata.org/eib-policy-conference-2014-01-30-csi-europe-field/)** — `2025-04-15` | `11 Pages`
@@ -1540,16 +1550,6 @@ Canonical Authority Archive: [https://www.indexdata.org/european-union/european-
 - `[`EIB-ELENA-153-project-factsheet-styria`]` **[EIB ELENA Factsheet: 153 Project Factsheet Styria](https://www.indexdata.org/eib-elena-factsheet-153-project-factsheet-styria/)** — `2025-03-10` | `2 Pages`
 - `[`EIB-ELENA-152-project-factsheet-pablo`]` **[EIB ELENA Factsheet: 152 Project Factsheet Pablo](https://www.indexdata.org/eib-elena-factsheet-152-project-factsheet-pablo/)** — `2025-03-10` | `3 Pages`
 - `[`EIB-ELENA-151-project-factsheet-a-better-climate-for-piastow`]` **[EIB ELENA Factsheet: 151 Project Factsheet a Better Climate for Piastow](https://www.indexdata.org/eib-elena-factsheet-151-project-factsheet-a-better-climate-for-piastow/)** — `2025-03-10` | `2 Pages`
-- `[`EIB-ELENA-150-project-factsheet-murina`]` **[EIB ELENA Factsheet: 150 Project Factsheet Murina](https://www.indexdata.org/eib-elena-factsheet-150-project-factsheet-murina/)** — `2025-03-10` | `2 Pages`
-- `[`EIB-ELENA-149-project-factsheet-project-development-of-integrated-energy-efficiency-renovations`]` **[EIB ELENA Factsheet: 149 Project Factsheet Project Development of Integrated Energy Efficiency Renovations](https://www.indexdata.org/eib-elena-factsheet-149-project-factsheet-project-development-of-integrated-energy-efficiency-renovations/)** — `2025-03-10` | `2 Pages`
-- `[`EIB-ELENA-147-project-factsheet-improving-energy-efficiency-in-multi-family-residential-buildings-in-the-gzm-metropolis`]` **[EIB ELENA Factsheet: 147 Project Factsheet Improving Energy Efficiency in Multi Family Residential Buildings in the gzm Metropolis](https://www.indexdata.org/eib-elena-factsheet-147-project-factsheet-improving-energy-efficiency-in-multi-family-residential-buildings-in-the-gzm-metropolis/)** — `2025-03-10` | `2 Pages`
-- `[`EIB-ELENA-146-project-factsheet-gdansk-eco-synergy`]` **[EIB ELENA Factsheet: 146 Project Factsheet Gdansk eco Synergy](https://www.indexdata.org/eib-elena-factsheet-146-project-factsheet-gdansk-eco-synergy/)** — `2025-03-10` | `2 Pages`
-- `[`EIB-ELENA-143-project-factsheet-energogrants`]` **[EIB ELENA Factsheet: 143 Project Factsheet Energogrants](https://www.indexdata.org/eib-elena-factsheet-143-project-factsheet-energogrants/)** — `2025-03-07` | `3 Pages`
-- `[`EIB-ELENA-142-project-factsheet-ns-real-estate-energy-transition`]` **[EIB ELENA Factsheet: 142 Project Factsheet ns Real Estate Energy Transition](https://www.indexdata.org/eib-elena-factsheet-142-project-factsheet-ns-real-estate-energy-transition/)** — `2025-03-07` | `2 Pages`
-- `[`EIB-ELENA-141-project-factsheet-fr-eln-premiere-metropole-a-energie-positive`]` **[EIB ELENA Factsheet: 141 Project Factsheet fr eln Premiere Metropole a Energie Positive](https://www.indexdata.org/eib-elena-factsheet-141-project-factsheet-fr-eln-premiere-metropole-a-energie-positive/)** — `2025-03-07` | `3 Pages`
-- `[`EIB-ELENA-136-project-factsheet-teppi`]` **[EIB ELENA Factsheet: 136 Project Factsheet Teppi](https://www.indexdata.org/eib-elena-factsheet-136-project-factsheet-teppi/)** — `2025-03-06` | `3 Pages`
-- `[`EIB-ELENA-135-project-factsheet-bos4ee`]` **[EIB ELENA Factsheet: 135 Project Factsheet Bos4ee](https://www.indexdata.org/eib-elena-factsheet-135-project-factsheet-bos4ee/)** — `2025-03-06` | `2 Pages`
-- `[`EIB-ELENA-133-project-factsheet-penergy`]` **[EIB ELENA Factsheet: 133 Project Factsheet Penergy](https://www.indexdata.org/eib-elena-factsheet-133-project-factsheet-penergy/)** — `2025-03-06` | `2 Pages`
 
 ### [European Investment Fund (EIF)](https://www.indexdata.org/european-union/european-investment-fund-eif/)
 Canonical Authority Archive: [https://www.indexdata.org/european-union/european-investment-fund-eif/](https://www.indexdata.org/european-union/european-investment-fund-eif/) | [RSS Feed](https://www.indexdata.org/european-union/european-investment-fund-eif/feed/)
