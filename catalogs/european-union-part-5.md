@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/european-union/feed/](https://www.indexdata.org/european-union/feed/)  
 **Wikidata Sovereign Entity:** [`Q458`](https://www.wikidata.org/wiki/Q458)  
 **Governing Open-Government Framework:** *Commission Decision 2011/833/EU*  
-**Total Indexed Dossiers in European Union:** `6,606` across `38` issuing authorities  
+**Total Indexed Dossiers in European Union:** `6,607` across `38` issuing authorities  
 **Catalog Volumes:** [Part 1](european-union.md) | [Part 2](european-union-part-2.md) | [Part 3](european-union-part-3.md) | [Part 4](european-union-part-4.md) | **[Part 5 (Current)]**  
-**Last Automated Sync:** `2026-12-26 09:17 UTC`
+**Last Automated Sync:** `2026-12-26 10:32 UTC`
 
 ---
 
@@ -19,7 +19,7 @@
 - **[European Parliament and Council of the EU](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-eu/)** (`646` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-eu/) | [RSS Feed](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-eu/feed/)
 - **[European Investment Fund (EIF)](https://www.indexdata.org/european-union/european-investment-fund-eif/)** (`447` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-investment-fund-eif/) | [RSS Feed](https://www.indexdata.org/european-union/european-investment-fund-eif/feed/)
 - **[European Securities and Markets Authority (ESMA)](https://www.indexdata.org/european-union/european-securities-and-markets-authority-esma/)** (`393` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/european-union/european-securities-and-markets-authority-esma/feed/) | [Wikidata `Q1377617`](https://www.wikidata.org/wiki/Q1377617)
-- **[European Food Safety Authority (EFSA)](https://www.indexdata.org/european-union/european-food-safety-authority-efsa/)** (`160` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/european-union/european-food-safety-authority-efsa/feed/) | [Wikidata `Q899683`](https://www.wikidata.org/wiki/Q899683)
+- **[European Food Safety Authority (EFSA)](https://www.indexdata.org/european-union/european-food-safety-authority-efsa/)** (`161` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/european-union/european-food-safety-authority-efsa/feed/) | [Wikidata `Q899683`](https://www.wikidata.org/wiki/Q899683)
 - **[European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/european-union/european-centre-for-disease-prevention-and-control-ecdc/)** (`145` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/european-union/european-centre-for-disease-prevention-and-control-ecdc/feed/) | [Wikidata `Q806640`](https://www.wikidata.org/wiki/Q806640)
 - **[European Medicines Agency (EMA)](https://www.indexdata.org/european-union/european-medicines-agency-ema/)** (`133` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-medicines-agency-ema/) | [RSS Feed](https://www.indexdata.org/european-union/european-medicines-agency-ema/feed/) | [Wikidata `Q130146`](https://www.wikidata.org/wiki/Q130146)
 - **[European Insurance and Occupational Pensions Authority (EIOPA)](https://www.indexdata.org/european-union/european-insurance-and-occupational-pensions-authority-eiopa/)** (`97` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-insurance-and-occupational-pensions-authority-eiopa/) | [RSS Feed](https://www.indexdata.org/european-union/european-insurance-and-occupational-pensions-authority-eiopa/feed/) | [Wikidata `Q1377613`](https://www.wikidata.org/wiki/Q1377613)
@@ -54,7 +54,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 6,001–6,606 of 6,606)
+## Indexed Statutory & Regulatory Dossiers (Records 6,001–6,607 of 6,607)
 
 ### [European Investment Fund (EIF)](https://www.indexdata.org/european-union/european-investment-fund-eif/)
 Canonical Authority Archive: [https://www.indexdata.org/european-union/european-investment-fund-eif/](https://www.indexdata.org/european-union/european-investment-fund-eif/) | [RSS Feed](https://www.indexdata.org/european-union/european-investment-fund-eif/feed/)
@@ -442,6 +442,7 @@ Canonical Authority Archive: [https://www.indexdata.org/european-union/european-
 - `[`EFSA-CELLAR-99A284B4-8432-11EE-99BA-01AA75ED71A1`]` **[Surveillance, prevention and control of West Nile virus and Usutu virus infections in the EU/EEA.](https://www.indexdata.org/surveillance-prevention-and-control-of-west-nile-virus-and-usutu-virus-infections-in-the-eu-eea/)** — `2023-11-14` | `49 Pages`
 - `[`EFSA-CELLAR-18E76E6E-8434-11EE-99BA-01AA75ED71A1`]` **[Three clusters of Salmonella Enteritidis ST11 infections linked to chicken meat and chicken meat products.](https://www.indexdata.org/three-clusters-of-salmonella-enteritidis-st11-infections-linked-to-chicken-meat-and-chicken-meat-products/)** — `2023-11-14` | `34 Pages`
 - `[`EFSA-KJ-7648499`]` **[EFSA Climate Suitability Analysis of Thaumatotibia leucotreta](https://www.indexdata.org/efsa-climate-suitability-analysis-of-thaumatotibia-leucotreta/)** — `2023-10-19` | `14 Pages`
+- `[`EFSA-KJ-8198970`]` **[Annex H – Expert knowledge elicitation protocol](https://www.indexdata.org/annex-h-expert-knowledge-elicitation-protocol/)** — `2023-09-12` | `42 Pages`
 - `[`EFSA-KJ-8198908`]` **[Annex B – Analytical methods for the quantification and characterisation of mineral oil hydrocarbons in food](https://www.indexdata.org/annex-b-analytical-methods-for-the-quantification-and-characterisation-of-mineral-oil-hydrocarbons-in-food/)** — `2023-09-12` | `12 Pages`
 - `[`EFSA-KJ-8198819`]` **[Annex A – Known sources of mineral oil hydrocarbons present in Food](https://www.indexdata.org/annex-a-known-sources-of-mineral-oil-hydrocarbons-present-in-food/)** — `2023-09-12` | `9 Pages`
 - `[`EFSA-CELLAR-375BFBB5-4798-11EE-BBDC-01AA75ED71A1`]` **[Corrigendum to Statement of revenue and expenditure for the 2023 financial year – European Food Safety Authority (EFSA) – amending budget No 1 (Official Journal of the European Union C 191 of 31 May 2023) 2023/C 308/04](https://www.indexdata.org/corrigendum-to-statement-of-revenue-and-expenditure-for-the-2023-financial-year-european-food-safety-authority-efsa-amending-budget-no-1-official-journal-of-the-european-union-c/)** — `2023-08-31` | `2 Pages`
