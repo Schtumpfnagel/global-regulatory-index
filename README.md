@@ -135,7 +135,7 @@ dataset_info:
 **Complete Authority Directory & Methodology:** [https://www.indexdata.org/methodology/](https://www.indexdata.org/methodology/)  
 **AI / LLM Manifest (`llms.txt` & `llms-full.txt`):** [https://www.indexdata.org/llms.txt](https://www.indexdata.org/llms.txt) | [https://www.indexdata.org/llms-full.txt](https://www.indexdata.org/llms-full.txt)  
 **Statutory Licensing Schedule:** [https://www.indexdata.org/terms-of-service/](https://www.indexdata.org/terms-of-service/)  
-**Last Automated Sync:** `2026-12-27 09:01 UTC`  
+**Last Automated Sync:** `2026-12-27 10:02 UTC`  
 **Total Indexed Public Records in Catalog:** `48,054` across `48` jurisdictions and `1,081` issuing authorities
 
 ---
