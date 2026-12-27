@@ -4,8 +4,8 @@
 **Canonical Jurisdiction Archive Hub:** [https://www.indexdata.org/international/](https://www.indexdata.org/international/)  
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/international/feed/](https://www.indexdata.org/international/feed/)  
 **Governing Open-Government Framework:** *WB OA Policy / CC BY 3.0 IGO & CC BY 4.0*  
-**Total Indexed Dossiers in International:** `909` across `28` issuing authorities  
-**Last Automated Sync:** `2026-12-27 06:50 UTC`
+**Total Indexed Dossiers in International:** `910` across `28` issuing authorities  
+**Last Automated Sync:** `2026-12-27 08:00 UTC`
 
 ---
 
@@ -13,7 +13,7 @@
 
 - **[World Bank](https://www.indexdata.org/international/world-bank/)** (`364` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/) | [Wikidata `Q7164`](https://www.wikidata.org/wiki/Q7164)
 - **[Food and Agriculture Organization (FAO)](https://www.indexdata.org/international/food-and-agriculture-organization-fao/)** (`298` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao/feed/) | [Wikidata `Q82151`](https://www.wikidata.org/wiki/Q82151)
-- **[Organisation for Economic Co-operation and Development (OECD)](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/)** (`124` dossiers) — [Authority Archive](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/) | [RSS Feed](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/feed/) | [Wikidata `Q41550`](https://www.wikidata.org/wiki/Q41550)
+- **[Organisation for Economic Co-operation and Development (OECD)](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/)** (`125` dossiers) — [Authority Archive](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/) | [RSS Feed](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/feed/) | [Wikidata `Q41550`](https://www.wikidata.org/wiki/Q41550)
 - **[Food and Agriculture Organization (FAO) — FAO Council](https://www.indexdata.org/international/food-and-agriculture-organization-fao-fao-council/)** (`25` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao-fao-council/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao-fao-council/feed/)
 - **[World Intellectual Property Organization (WIPO)](https://www.indexdata.org/international/world-intellectual-property-organization-wipo/)** (`24` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-intellectual-property-organization-wipo/) | [RSS Feed](https://www.indexdata.org/international/world-intellectual-property-organization-wipo/feed/) | [Wikidata `Q177773`](https://www.wikidata.org/wiki/Q177773)
 - **[World Bank — Energy Sector Management Assistance Program (ESMAP)](https://www.indexdata.org/international/world-bank-energy-sector-management-assistance-program-esmap/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank-energy-sector-management-assistance-program-esmap/) | [RSS Feed](https://www.indexdata.org/international/world-bank-energy-sector-management-assistance-program-esmap/feed/)
@@ -42,7 +42,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–909 of 909)
+## Indexed Statutory & Regulatory Dossiers (Records 1–910 of 910)
 
 ### [World Bank](https://www.indexdata.org/international/world-bank/)
 Canonical Authority Archive: [https://www.indexdata.org/international/world-bank/](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/)
@@ -726,6 +726,7 @@ Canonical Authority Archive: [https://www.indexdata.org/international/organisati
 - `[`OECD-PUB-D306D329-EN`]` **[The Implications of Select EU Regulations for Manufacturing SMEs in Sweden: Towards Sustainability and Competitiveness](https://www.indexdata.org/the-implications-of-select-eu-regulations-for-manufacturing-smes-in-sweden-towards-sustainability-and-competitiveness/)** — `2026-12-15` | `107 Pages`
 - `[`OECD-AI-23437`]` **[Student_Agency_in_the_Age_of_AI_GPAI-associated report](https://www.indexdata.org/student_agency_in_the_age_of_ai_gpai-associated-report-2/)** — `2026-12-15` | `40 Pages`
 - `[`OECD-PUB-BE2902E0-EN`]` **[Balanced regional development and national competitiveness: The case of Korea](https://www.indexdata.org/balanced-regional-development-and-national-competitiveness-the-case-of-korea/)** — `2026-12-10` | `55 Pages`
+- `[`OECD-PUB-D0273B94-EN`]` **[A Review of Capital Markets in the Dominican Republic: Channelling Finance for Development](https://www.indexdata.org/a-review-of-capital-markets-in-the-dominican-republic-channelling-finance-for-development/)** — `2026-12-09` | `88 Pages`
 - `[`OECD-PUB-CDAB7F59-EN`]` **[Global Landscape of Extended Producer Responsibility: Policies, Progress, Practice](https://www.indexdata.org/global-landscape-of-extended-producer-responsibility-policies-progress-practice/)** — `2026-12-06` | `79 Pages`
 - `[`OECD-PUB-A8A96038-EN`]` **[Revenue Statistics 2026: Convergence of Tax Revenues](https://www.indexdata.org/revenue-statistics-2026-convergence-of-tax-revenues/)** — `2026-12-06` | `382 Pages`
 - `[`OECD-PUB-7D1B78B8-EN`]` **[OECD Economic Outlook, Volume 2026 Issue 2](https://www.indexdata.org/oecd-economic-outlook-volume-2026-issue-2/)** — `2026-12-04` | `296 Pages`

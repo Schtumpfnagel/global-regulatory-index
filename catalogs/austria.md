@@ -5,14 +5,14 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/austria/feed/](https://www.indexdata.org/austria/feed/)  
 **Wikidata Sovereign Entity:** [`Q40`](https://www.wikidata.org/wiki/Q40)  
 **Governing Open-Government Framework:** *UrhG § 7 / IWG 2022 / CC BY 4.0*  
-**Total Indexed Dossiers in Austria:** `276` across `27` issuing authorities  
-**Last Automated Sync:** `2026-12-27 06:50 UTC`
+**Total Indexed Dossiers in Austria:** `278` across `27` issuing authorities  
+**Last Automated Sync:** `2026-12-27 08:00 UTC`
 
 ---
 
 ## Issuing Authorities in Austria (27 Authorities)
 
-- **[Austrian Academy of Sciences (Österreichische Akademie der Wissenschaften - ÖAW)](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/)** (`127` dossiers) — [Authority Archive](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/) | [RSS Feed](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/feed/)
+- **[Austrian Academy of Sciences (Österreichische Akademie der Wissenschaften - ÖAW)](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/)** (`129` dossiers) — [Authority Archive](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/) | [RSS Feed](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/feed/)
 - **[Federal Chancellery of Austria (Bundeskanzleramt)](https://www.indexdata.org/austria/federal-chancellery-of-austria-bundeskanzleramt/)** (`48` dossiers) — [Authority Archive](https://www.indexdata.org/austria/federal-chancellery-of-austria-bundeskanzleramt/) | [RSS Feed](https://www.indexdata.org/austria/federal-chancellery-of-austria-bundeskanzleramt/feed/)
 - **[Austrian National Public Health Institute (Gesundheit Österreich GmbH - GÖG)](https://www.indexdata.org/austria/austrian-national-public-health-institute-gesundheit-sterreich-gmbh-g-g/)** (`34` dossiers) — [Authority Archive](https://www.indexdata.org/austria/austrian-national-public-health-institute-gesundheit-sterreich-gmbh-g-g/) | [RSS Feed](https://www.indexdata.org/austria/austrian-national-public-health-institute-gesundheit-sterreich-gmbh-g-g/feed/)
 - **[Oesterreichische Nationalbank (OeNB)](https://www.indexdata.org/austria/oesterreichische-nationalbank-oenb/)** (`23` dossiers) — [Authority Archive](https://www.indexdata.org/austria/oesterreichische-nationalbank-oenb/) | [RSS Feed](https://www.indexdata.org/austria/oesterreichische-nationalbank-oenb/feed/)
@@ -42,11 +42,13 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–276 of 276)
+## Indexed Statutory & Regulatory Dossiers (Records 1–278 of 278)
 
 ### [Austrian Academy of Sciences (Österreichische Akademie der Wissenschaften - ÖAW)](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/)
 Canonical Authority Archive: [https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/) | [RSS Feed](https://www.indexdata.org/austria/austrian-academy-of-sciences-sterreichische-akademie-der-wissenschaften-aw/feed/)
 
+- `[`AT-STAT-OEAW-W7254507262`]` **[Winter Light and the Myth of Sol Invictus: What Does 25 December Owe to Ancient Polytheism?](https://www.indexdata.org/winter-light-and-the-myth-of-sol-invictus-what-does-25-december-owe-to-ancient-polytheism/)** — `2026-12-25` | `6 Pages`
+- `[`AT-STAT-OEAW-W7254609404`]` **[GUIBRUSHR - A comprehensive tool to characterize exoplanet atmospheres at different spectroscopic resolutions and with a multi-instrument approach](https://www.indexdata.org/guibrushr-a-comprehensive-tool-to-characterize-exoplanet-atmospheres-at-different-spectroscopic-resolutions-and-with-a-multi-instrument-approach/)** — `2026-12-24` | `29 Pages`
 - `[`AT-STAT-OEAW-W7254193290`]` **[Precision Kaonic Atom Spectroscopy at the DAФNE Collider](https://www.indexdata.org/precision-kaonic-atom-spectroscopy-at-the-da%d1%84ne-collider/)** — `2026-12-23` | `8 Pages`
 - `[`AT-STAT-OEAW-W7254179501`]` **[Preliminary biogeochemical evidence points to low mobility and female prominence in Late Neolithic and Copper Age Antequera (Spain)](https://www.indexdata.org/preliminary-biogeochemical-evidence-points-to-low-mobility-and-female-prominence-in-late-neolithic-and-copper-age-antequera-spain/)** — `2026-12-23` | `24 Pages`
 - `[`AT-STAT-OEAW-W7254162843`]` **[The Indo-Europeanization of Southeast Europe was a multilayered process unfolding across several millennia](https://www.indexdata.org/the-indo-europeanization-of-southeast-europe-was-a-multilayered-process-unfolding-across-several-millennia/)** — `2026-12-23` | `23 Pages`
