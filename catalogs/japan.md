@@ -5,14 +5,14 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/japan/feed/](https://www.indexdata.org/japan/feed/)  
 **Wikidata Sovereign Entity:** [`Q17`](https://www.wikidata.org/wiki/Q17)  
 **Governing Open-Government Framework:** *Copyright Act, Act No. 48 of 1970, Article 13*  
-**Total Indexed Dossiers in Japan:** `189` across `16` issuing authorities  
-**Last Automated Sync:** `2026-12-27 14:12 UTC`
+**Total Indexed Dossiers in Japan:** `193` across `16` issuing authorities  
+**Last Automated Sync:** `2026-12-27 15:32 UTC`
 
 ---
 
 ## Issuing Authorities in Japan (16 Authorities)
 
-- **[Fukuoka City](https://www.indexdata.org/japan/fukuoka-city/)** (`72` dossiers) — [Authority Archive](https://www.indexdata.org/japan/fukuoka-city/) | [RSS Feed](https://www.indexdata.org/japan/fukuoka-city/feed/)
+- **[Fukuoka City](https://www.indexdata.org/japan/fukuoka-city/)** (`76` dossiers) — [Authority Archive](https://www.indexdata.org/japan/fukuoka-city/) | [RSS Feed](https://www.indexdata.org/japan/fukuoka-city/feed/)
 - **[National Agriculture and Food Research Organization (NARO)](https://www.indexdata.org/japan/national-agriculture-and-food-research-organization-naro/)** (`24` dossiers) — [Authority Archive](https://www.indexdata.org/japan/national-agriculture-and-food-research-organization-naro/) | [RSS Feed](https://www.indexdata.org/japan/national-agriculture-and-food-research-organization-naro/feed/)
 - **[Forestry and Forest Products Research Institute (FFPRI)](https://www.indexdata.org/japan/forestry-and-forest-products-research-institute-ffpri/)** (`21` dossiers) — [Authority Archive](https://www.indexdata.org/japan/forestry-and-forest-products-research-institute-ffpri/) | [RSS Feed](https://www.indexdata.org/japan/forestry-and-forest-products-research-institute-ffpri/feed/)
 - **[Personal Information Protection Commission of Japan (PPC)](https://www.indexdata.org/japan/personal-information-protection-commission-of-japan-ppc/)** (`17` dossiers) — [Authority Archive](https://www.indexdata.org/japan/personal-information-protection-commission-of-japan-ppc/) | [RSS Feed](https://www.indexdata.org/japan/personal-information-protection-commission-of-japan-ppc/feed/)
@@ -31,11 +31,13 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–189 of 189)
+## Indexed Statutory & Regulatory Dossiers (Records 1–193 of 193)
 
 ### [Fukuoka City](https://www.indexdata.org/japan/fukuoka-city/)
 Canonical Authority Archive: [https://www.indexdata.org/japan/fukuoka-city/](https://www.indexdata.org/japan/fukuoka-city/) | [RSS Feed](https://www.indexdata.org/japan/fukuoka-city/feed/)
 
+- `[`JP-EGOV-F01515D7`]` **[Fukuoka City — Taiki Houkokusyo 2025 (2026-12-24)](https://www.indexdata.org/fukuoka-city-taiki-houkokusyo-2025-2026-12-24/)** — `2026-12-27` | `152 Pages`
+- `[`JP-EGOV-528C6675`]` **[Fukuoka City — Taiki Houkokusyo 2024 (2026-12-24)](https://www.indexdata.org/fukuoka-city-taiki-houkokusyo-2024-2026-12-24/)** — `2026-12-27` | `152 Pages`
 - `[`JP-EGOV-1E468E6F`]` **[Fukuoka City — Taiki24 (2025-01-07)](https://www.indexdata.org/fukuoka-city-taiki24-2025-01-07/)** — `2026-12-20` | `162 Pages`
 - `[`JP-EGOV-FC562BDD`]` **[Fukuoka City — 20240520Zennsiitiran (2025-01-20)](https://www.indexdata.org/fukuoka-city-20240520zennsiitiran-2025-01-20/)** — `2026-10-15` | `2 Pages`
 - `[`JP-EGOV-FC325BA2`]` **[Fukuoka City — H22 Gaiyou (2025-01-24)](https://www.indexdata.org/fukuoka-city-h22-gaiyou-2025-01-24/)** — `2026-10-15` | `7 Pages`
@@ -76,6 +78,7 @@ Canonical Authority Archive: [https://www.indexdata.org/japan/fukuoka-city/](htt
 - `[`JP-EGOV-74D14294`]` **[Fukuoka City — 01 Nenpou 2025 (2026-09-11)](https://www.indexdata.org/fukuoka-city-01-nenpou-2025-2026-09-11/)** — `2026-10-15` | `16 Pages`
 - `[`JP-EGOV-6C9E0FE9`]` **[Fukuoka City — Suishitsu2011 (2025-01-07)](https://www.indexdata.org/fukuoka-city-suishitsu2011-2025-01-07/)** — `2026-10-15` | `237 Pages`
 - `[`JP-EGOV-6C1E15E6`]` **[Fukuoka City — Official Regulatory Document (2025-01-07)](https://www.indexdata.org/fukuoka-city-official-regulatory-document-2025-01-07-2/)** — `2026-10-15` | `2 Pages`
+- `[`JP-EGOV-69C285B0`]` **[Fukuoka City — Taiki29 (2025-01-07)](https://www.indexdata.org/fukuoka-city-taiki29-2025-01-07/)** — `2026-10-15` | `176 Pages`
 - `[`JP-EGOV-668D0590`]` **[Fukuoka City — 2026Kazeijyoukyoushirabe2 (2026-11-18)](https://www.indexdata.org/fukuoka-city-2026kazeijyoukyoushirabe2-2026-11-18/)** — `2026-10-15` | `115 Pages`
 - `[`JP-EGOV-6458362B`]` **[Fukuoka City — Upload (2025-01-07)](https://www.indexdata.org/fukuoka-city-upload-2025-01-07/)** — `2026-10-15` | `80 Pages`
 - `[`JP-EGOV-61A1284F`]` **[Fukuoka City — H30 Zeimutoukei (2025-01-07)](https://www.indexdata.org/fukuoka-city-h30-zeimutoukei-2025-01-07/)** — `2026-10-15` | `192 Pages`
@@ -85,6 +88,7 @@ Canonical Authority Archive: [https://www.indexdata.org/japan/fukuoka-city/](htt
 - `[`JP-EGOV-53A9A4E2`]` **[Fukuoka City — Official Regulatory Document (2025-01-07)](https://www.indexdata.org/fukuoka-city-official-regulatory-document-2025-01-07-4/)** — `2026-10-15` | `4 Pages`
 - `[`JP-EGOV-4D563AF0`]` **[Fukuoka City — R4Kyouikutoukeinennpou (2025-01-07)](https://www.indexdata.org/fukuoka-city-r4kyouikutoukeinennpou-2025-01-07/)** — `2026-10-15` | `50 Pages`
 - `[`JP-EGOV-429A2F1D`]` **[Fukuoka City — 00Hyoushimokuji (2025-01-07)](https://www.indexdata.org/fukuoka-city-00hyoushimokuji-2025-01-07/)** — `2026-10-15` | `4 Pages`
+- `[`JP-EGOV-40DAC4EC`]` **[Fukuoka City — R5Suisitusokuteikekkahoukokusyo (2025-05-22)](https://www.indexdata.org/fukuoka-city-r5suisitusokuteikekkahoukokusyo-2025-05-22/)** — `2026-10-15` | `250 Pages`
 - `[`JP-EGOV-3DCC410D`]` **[Fukuoka City — Official Regulatory Document (2026-10-28)](https://www.indexdata.org/fukuoka-city-official-regulatory-document-2026-10-28/)** — `2026-10-15` | `242 Pages`
 - `[`JP-EGOV-3D31526C`]` **[all_seika_nenpo_07.pdf](https://www.indexdata.org/all_seika_nenpo_07-pdf/)** — `2026-10-15` | `82 Pages`
 - `[`JP-EGOV-3D26E19D`]` **[Fukuoka City — Data Definition (2025-01-07)](https://www.indexdata.org/fukuoka-city-data-definition-2025-01-07-2/)** — `2026-10-15` | `3 Pages`
