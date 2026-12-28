@@ -5,14 +5,14 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/france/feed/](https://www.indexdata.org/france/feed/)  
 **Wikidata Sovereign Entity:** [`Q142`](https://www.wikidata.org/wiki/Q142)  
 **Governing Open-Government Framework:** *CRPA Art. L321-1 to L323-7 / Loi n° 2016-1321*  
-**Total Indexed Dossiers in France:** `1,163` across `22` issuing authorities  
-**Last Automated Sync:** `2026-12-28 17:16 UTC`
+**Total Indexed Dossiers in France:** `1,165` across `22` issuing authorities  
+**Last Automated Sync:** `2026-12-28 18:26 UTC`
 
 ---
 
 ## Issuing Authorities in France (22 Authorities)
 
-- **[Financial Markets Authority (Autorité des marchés financiers - AMF)](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/)** (`772` dossiers) — [Authority Archive](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/) | [RSS Feed](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/feed/)
+- **[Financial Markets Authority (Autorité des marchés financiers - AMF)](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/)** (`774` dossiers) — [Authority Archive](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/) | [RSS Feed](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/feed/)
 - **[French Agricultural Research Centre for International Development (CIRAD)](https://www.indexdata.org/france/french-agricultural-research-centre-for-international-development-cirad/)** (`96` dossiers) — [Authority Archive](https://www.indexdata.org/france/french-agricultural-research-centre-for-international-development-cirad/) | [RSS Feed](https://www.indexdata.org/france/french-agricultural-research-centre-for-international-development-cirad/feed/)
 - **[Ministry of Higher Education and Research — Recherche Data Gouv](https://www.indexdata.org/france/ministry-of-higher-education-and-research-recherche-data-gouv/)** (`45` dossiers) — [Authority Archive](https://www.indexdata.org/france/ministry-of-higher-education-and-research-recherche-data-gouv/) | [RSS Feed](https://www.indexdata.org/france/ministry-of-higher-education-and-research-recherche-data-gouv/feed/)
 - **[Banque de France](https://www.indexdata.org/france/banque-de-france/)** (`35` dossiers) — [Authority Archive](https://www.indexdata.org/france/banque-de-france/) | [RSS Feed](https://www.indexdata.org/france/banque-de-france/feed/)
@@ -37,12 +37,14 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,163 of 1,163)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,165 of 1,165)
 
 ### [Financial Markets Authority (Autorité des marchés financiers - AMF)](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/)
 Canonical Authority Archive: [https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/) | [RSS Feed](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/feed/)
 
 - `[`FR-INFOFI-670803_20261228`]` **[Inside Information: Other news releases](https://www.indexdata.org/inside-information-other-news-releases-117/)** — `2026-12-28` | `2 Pages`
+- `[`FR-INFOFI-110060_20261228`]` **[Societe Generale: Information regarding executed transactions within the framework of a share buy-back programme — Acquisition or disposal of the issuer's own shares](https://www.indexdata.org/societe-generale-information-regarding-executed-transactions-within-the-framework-of-a-share-buy-back-programme-acquisition-or-disposal-of-the-issuers-own-shares-3/)** — `2026-12-28` | `3 Pages`
+- `[`FR-INFOFI-084092_20261228`]` **[Disclosure of trading in own shares from December 21, 2026, to December 24, 2026. Detailed information per transaction — Acquisition or disposal of the issuer's own shares](https://www.indexdata.org/disclosure-of-trading-in-own-shares-from-december-21-2026-to-december-24-2026-detailed-information-per-transaction-acquisition-or-disposal-of-the-issuers-own-shares/)** — `2026-12-28` | `7 Pages`
 - `[`FR-INFOFI-670619_20261223`]` **[SUPPLEMENT N°1 EMTN SFIL 2026 — Terms of availability of prospectuses](https://www.indexdata.org/supplement-n1-emtn-sfil-2026-terms-of-availability-of-prospectuses/)** — `2026-12-23` | `9 Pages`
 - `[`FR-INFOFI-670608_20261223`]` **[SUPPLEMENT N°1 CAFFIL 2026 — Terms of availability of prospectuses](https://www.indexdata.org/supplement-n1-caffil-2026-terms-of-availability-of-prospectuses/)** — `2026-12-23` | `8 Pages`
 - `[`FR-INFOFI-119679_20261223`]` **[Michelin to acquire IMPREG Group, continuing its growth in Polymer Composite Solutions — Inside Information](https://www.indexdata.org/michelin-to-acquire-impreg-group-continuing-its-growth-in-polymer-composite-solutions-inside-information/)** — `2026-12-23` | `2 Pages`
