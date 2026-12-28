@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,167` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,168` across `171` issuing authorities  
 **Catalog Volumes:** [Part 1](united-nations.md) | [Part 2](united-nations-part-2.md) | [Part 3](united-nations-part-3.md) | [Part 4](united-nations-part-4.md) | **[Part 5 (Current)]**  
-**Last Automated Sync:** `2026-12-28 08:28 UTC`
+**Last Automated Sync:** `2026-12-28 09:44 UTC`
 
 ---
 
@@ -16,7 +16,7 @@
 - **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,029` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 - **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`552` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
 - **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`531` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
-- **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`516` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
+- **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`517` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
 - **[UN General Assembly (UNGA)](https://www.indexdata.org/united-nations/un-general-assembly-unga/)** (`462` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-general-assembly-unga/) | [RSS Feed](https://www.indexdata.org/united-nations/un-general-assembly-unga/feed/)
 - **[UN Security Council (UNSC)](https://www.indexdata.org/united-nations/un-security-council-unsc/)** (`348` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-security-council-unsc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-security-council-unsc/feed/)
 - **[UN Human Rights Council & Treaty Bodies](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/)** (`270` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/feed/)
@@ -187,7 +187,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 6,001–7,167 of 7,167)
+## Indexed Statutory & Regulatory Dossiers (Records 6,001–7,168 of 7,168)
 
 ### [UN Development Programme (UNDP)](https://www.indexdata.org/united-nations/un-development-programme-undp/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-development-programme-undp/](https://www.indexdata.org/united-nations/un-development-programme-undp/) | [RSS Feed](https://www.indexdata.org/united-nations/un-development-programme-undp/feed/)
@@ -1060,6 +1060,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/united-na
 ### [UN Human Rights Council & Treaty Bodies](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/feed/)
 
+- `[`UN-CRPD-C-IRL-1`]` **[Initial report submitted by Ireland under article 35 of the Convention, due in 2020 — Convention on the Rights of Persons with Disabilities](https://www.indexdata.org/crpd-c-irl-1-initial-report-submitted-by-ireland-under-article-35-of-the-convention-due-in-2020-convention-on-the-rights-of-persons-with-disabilities/)** — `2024-12-31` | `63 Pages`
 - `[`UN-CERD-C-KEN-CO-8-9`]` **[Concluding observations on the combined 8th and 9th periodic reports of Kenya — Committee on the Elimination of Racial Discrimination](https://www.indexdata.org/cerd-c-ken-co-8-9-concluding-observations-on-the-combined-8th-and-9th-periodic-reports-of-kenya-committee-on-the-elimination-of-racial-discrimination/)** — `2024-12-31` | `11 Pages`
 - `[`UN-A-HRC-58-59`]` **[The ocean and human rights — Report of the Special Rapporteur on the Human Right to a Clean, Healthy and Sustainable Environment, Astrid Puentes Riaño](https://www.indexdata.org/a-hrc-58-59-the-ocean-and-human-rights-report-of-the-special-rapporteur-on-the-human-right-to-a-clean-healthy-and-sustainable-environment-astrid-puentes-riano/)** — `2024-12-31` | `22 Pages`
 - `[`UN-A-HRC-58-35`]` **[Intersessional workshop on cultural rights and the protection of cultural heritage — Report of the United Nations High Commissioner for Human Rights](https://www.indexdata.org/a-hrc-58-35-intersessional-workshop-on-cultural-rights-and-the-protection-of-cultural-heritage-report-of-the-united-nations-high-commissioner-for-human-rights/)** — `2024-12-31` | `15 Pages`

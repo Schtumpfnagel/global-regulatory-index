@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,167` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,168` across `171` issuing authorities  
 **Catalog Volumes:** [Part 1](united-nations.md) | [Part 2](united-nations-part-2.md) | **[Part 3 (Current)]** | [Part 4](united-nations-part-4.md) | [Part 5](united-nations-part-5.md)  
-**Last Automated Sync:** `2026-12-28 08:28 UTC`
+**Last Automated Sync:** `2026-12-28 09:44 UTC`
 
 ---
 
@@ -16,7 +16,7 @@
 - **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,029` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 - **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`552` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
 - **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`531` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
-- **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`516` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
+- **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`517` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
 - **[UN General Assembly (UNGA)](https://www.indexdata.org/united-nations/un-general-assembly-unga/)** (`462` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-general-assembly-unga/) | [RSS Feed](https://www.indexdata.org/united-nations/un-general-assembly-unga/feed/)
 - **[UN Security Council (UNSC)](https://www.indexdata.org/united-nations/un-security-council-unsc/)** (`348` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-security-council-unsc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-security-council-unsc/feed/)
 - **[UN Human Rights Council & Treaty Bodies](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/)** (`270` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/feed/)
@@ -187,7 +187,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 7,167)
+## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 7,168)
 
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
@@ -1534,7 +1534,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/economic-
 - `[`UN-E-C.19-2026-L.1`]` **[Proposed organization of work — Permanent Forum on Indigenous Issues, 25th session, New York, 20 April–1 May 2026 : note](https://www.indexdata.org/e-c-19-2026-l-1-proposed-organization-of-work-permanent-forum-on-indigenous-issues-25th-session-new-york-20-april-1-may-2026-note/)** — `2026-01-29` | `3 Pages`
 - `[`UN-E-C.16-2026-6`]` **[Building climate-resilient water institutions — note](https://www.indexdata.org/e-c-16-2026-6-building-climate-resilient-water-institutions-note/)** — `2026-01-28` | `11 Pages`
 - `[`UN-E-C.16-2026-1`]` **[Annotated provisional agenda — Committee of Experts on Public Administration, 25th session, 13–17 April 2026](https://www.indexdata.org/e-c-16-2026-1-annotated-provisional-agenda-committee-of-experts-on-public-administration-25th-session-13-17-april-2026/)** — `2026-01-27` | `6 Pages`
-- `[`UN-E-2026-9-Add.9`]` **[Election of 5 members of the International Narcotics Control Board from among candidates nominated by Governments — note](https://www.indexdata.org/e-2026-9-add-9-election-of-5-members-of-the-international-narcotics-control-board-from-among-candidates-nominated-by-governments-note/)** — `2026-01-27` | `10 Pages`
 
 ### [Programmes and Funds](https://www.indexdata.org/united-nations/programmes-and-funds/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/programmes-and-funds/](https://www.indexdata.org/united-nations/programmes-and-funds/) | [RSS Feed](https://www.indexdata.org/united-nations/programmes-and-funds/feed/)
@@ -1567,6 +1566,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/programme
 ### [United Nations Secretariat](https://www.indexdata.org/united-nations/united-nations-secretariat/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/united-nations-secretariat/](https://www.indexdata.org/united-nations/united-nations-secretariat/) | [RSS Feed](https://www.indexdata.org/united-nations/united-nations-secretariat/feed/)
 
+- `[`UN-NPT-CONF.2026-INF-5`]` **[List of non-governmental organizations — 2026 Review Conference of the Parties to the Treaty on the Non-Proliferation of Nuclear Weapons, New York, 27 April–22 May 2026](https://www.indexdata.org/npt-conf-2026-inf-5-list-of-non-governmental-organizations-2026-review-conference-of-the-parties-to-the-treaty-on-the-non-proliferation-of-nuclear-weapons-new-york-27-april-22-ma/)** — `2026-04-24` | `5 Pages`
 - `[`UN-NV-2026-14`]` **[Diplomatic relations between Côte d'Ivoire and Guyana as of 23 April 2026](https://www.indexdata.org/nv-2026-14-diplomatic-relations-between-cote-divoire-and-guyana-as-of-23-april-2026/)** — `2026-04-23` | `5 Pages`
 - `[`UN-NV-2026-13`]` **[Diplomatic relations between Guinea-Bissau and Uzbekistan as of 22 April 2026](https://www.indexdata.org/nv-2026-13-diplomatic-relations-between-guinea-bissau-and-uzbekistan-as-of-22-april-2026/)** — `2026-04-22` | `6 Pages`
 - `[`UN-NPT-CONF.2026-30`]` **[Financial report — 2026 Review Conference of the Parties to the Treaty on the Non-Proliferation of Nuclear Weapons, New York, 27 April–22 May 2026](https://www.indexdata.org/npt-conf-2026-30-financial-report-2026-review-conference-of-the-parties-to-the-treaty-on-the-non-proliferation-of-nuclear-weapons-new-york-27-april-22-may-2026/)** — `2026-04-07` | `6 Pages`

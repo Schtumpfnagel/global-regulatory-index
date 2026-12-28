@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,167` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,168` across `171` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-nations-part-2.md) | [Part 3](united-nations-part-3.md) | [Part 4](united-nations-part-4.md) | [Part 5](united-nations-part-5.md)  
-**Last Automated Sync:** `2026-12-28 08:28 UTC`
+**Last Automated Sync:** `2026-12-28 09:44 UTC`
 
 ---
 
@@ -16,7 +16,7 @@
 - **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,029` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 - **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`552` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
 - **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`531` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
-- **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`516` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
+- **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`517` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
 - **[UN General Assembly (UNGA)](https://www.indexdata.org/united-nations/un-general-assembly-unga/)** (`462` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-general-assembly-unga/) | [RSS Feed](https://www.indexdata.org/united-nations/un-general-assembly-unga/feed/)
 - **[UN Security Council (UNSC)](https://www.indexdata.org/united-nations/un-security-council-unsc/)** (`348` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-security-council-unsc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-security-council-unsc/feed/)
 - **[UN Human Rights Council & Treaty Bodies](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/)** (`270` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/feed/)
@@ -187,7 +187,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 7,167)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 7,168)
 
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
@@ -1118,11 +1118,11 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-a
 - `[`UN-A-81-173`]` **[Measures to prevent terrorists from acquiring weapons of mass destruction — report of the Secretary-General](https://www.indexdata.org/a-81-173-measures-to-prevent-terrorists-from-acquiring-weapons-of-mass-destruction-report-of-the-secretary-general/)** — `2026-07-09` | `21 Pages`
 - `[`UN-A-81-157`]` **[Follow-up to the 2013 High-Level Meeting of the General Assembly on Nuclear Disarmament — report of the Secretary-General](https://www.indexdata.org/a-81-157-follow-up-to-the-2013-high-level-meeting-of-the-general-assembly-on-nuclear-disarmament-report-of-the-secretary-general/)** — `2026-07-09` | `9 Pages`
 - `[`UN-A-80-792`]` **[Note verbale dated 9 July 2026 from the Permanent Mission of Saudi Arabia to the United Nations addressed to the Secretary-General](https://www.indexdata.org/a-80-792-note-verbale-dated-9-july-2026-from-the-permanent-mission-of-saudi-arabia-to-the-united-nations-addressed-to-the-secretary-general/)** — `2026-07-09` | `2 Pages`
-- `[`UN-A-80-791`]` **[Letter dated 9 July 2026 from the Permanent Representative of Türkiye to the United Nations addressed to the Secretary-General](https://www.indexdata.org/a-80-791-letter-dated-9-july-2026-from-the-permanent-representative-of-turkiye-to-the-united-nations-addressed-to-the-secretary-general/)** — `2026-07-09` | `3 Pages`
 
 ### [Security Council](https://www.indexdata.org/united-nations/security-council/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/security-council/](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
 
+- `[`UN-S-PV.10301`]` **[Security Council, 81st year — 10301st meeting, Thursday, 17 December 2026, New York](https://www.indexdata.org/s-pv-10301-security-council-81st-year-10301st-meeting-thursday-17-december-2026-new-york/)** — `2026-12-28` | `13 Pages`
 - `[`UN-S-PV.10284`]` **[Security Council, 81st year — 10284th meeting Monday, 7 December 2026, New York](https://www.indexdata.org/s-pv-10284-security-council-81st-year-10284th-meeting-monday-7-december-2026-new-york/)** — `2026-12-14` | `12 Pages`
 - `[`UN-S-2026-976`]` **[Letter dated 9 December 2026 from the Permanent Representative of Liberia to the United Nations addressed to the Secretary-General](https://www.indexdata.org/s-2026-976-letter-dated-9-december-2026-from-the-permanent-representative-of-liberia-to-the-united-nations-addressed-to-the-secretary-general/)** — `2026-12-10` | `4 Pages`
 - `[`UN-S-RES-2840-2026`]` **[Resolution 2840 (2026)](https://www.indexdata.org/s-res-2840-2026-resolution-2840-2026/)** — `2026-12-07` | `5 Pages`
