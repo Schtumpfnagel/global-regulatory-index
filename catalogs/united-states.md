@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,789` across `268` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,790` across `268` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md) | [Part 12](united-states-part-12.md)  
-**Last Automated Sync:** `2026-12-28 13:59 UTC`
+**Last Automated Sync:** `2026-12-28 15:06 UTC`
 
 ---
 
@@ -17,7 +17,7 @@
 - **[Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)** (`1,897` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,201` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`929` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`632` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`633` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`543` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`321` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
@@ -284,7 +284,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,789)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,790)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -300,6 +300,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-
 - `[`US-CRPT-119hrpt900`]` **[H. Rept. 119-900](https://www.indexdata.org/h-rept-119-900/)** — `2026-12-01` | `3 Pages`
 - `[`US-CRPT-119hrpt898`]` **[H. Rept. 119-898](https://www.indexdata.org/h-rept-119-898/)** — `2026-12-01` | `121 Pages`
 - `[`US-CRPT-119hrpt897`]` **[H. Rept. 119-897](https://www.indexdata.org/h-rept-119-897/)** — `2026-12-01` | `52 Pages`
+- `[`US-CRPT-119hrpt896`]` **[H. Rept. 119-896](https://www.indexdata.org/h-rept-119-896/)** — `2026-12-01` | `34 Pages`
 - `[`US-CRPT-119hrpt895`]` **[H. Rept. 119-895](https://www.indexdata.org/h-rept-119-895/)** — `2026-12-01` | `12 Pages`
 - `[`US-CRPT-119hrpt894`]` **[H. Rept. 119-894](https://www.indexdata.org/h-rept-119-894/)** — `2026-12-01` | `24 Pages`
 - `[`US-CRPT-119hrpt893`]` **[H. Rept. 119-893](https://www.indexdata.org/h-rept-119-893/)** — `2026-12-01` | `55 Pages`
@@ -1895,14 +1896,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/pension-be
 - `[`2026-24434`]` **[Annual Financial and Actuarial Information Reporting](https://www.indexdata.org/annual-financial-and-actuarial-information-reporting/)** — `2026-12-02` | `6 Pages`
 - `[`2026-24270`]` **[Reportable Events and Certain Other Notification Requirements](https://www.indexdata.org/reportable-events-and-certain-other-notification-requirements/)** — `2026-11-28` | `8 Pages`
 
-### [U.S. Government Accountability Office (GAO)](https://www.indexdata.org/united-states/u-s-government-accountability-office-gao/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-government-accountability-office-gao/](https://www.indexdata.org/united-states/u-s-government-accountability-office-gao/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-government-accountability-office-gao/feed/)
-
-- `[`US-FRPI-2026-23866`]` **[Personnel Appeals Board; Procedural Rules](https://www.indexdata.org/personnel-appeals-board-procedural-rules-4/)** — `2026-11-23` | `24 Pages`
-- `[`US-GAO-gao-27-109299`]` **[Immigration Detention: Changes In Inspections of ICE Facilities Raise Questions About Oversight](https://www.indexdata.org/immigration-detention-changes-in-inspections-of-ice-facilities-raise-questions-about-oversight/)** — `2026-11-05` | `20 Pages`
-- `[`US-GAO-gao-27-109048`]` **[District of Columbia Charter Schools: Key Changes Made to Academic Accountability System](https://www.indexdata.org/district-of-columbia-charter-schools-key-changes-made-to-academic-accountability-system/)** — `2026-11-05` | `10 Pages`
-- `[`US-GAO-gao-27-108491`]` **[U.S. Patent and Trademark Office: Patent Backlog Reduction Efforts Pose Risks to Examiner Retention and Examination Quality](https://www.indexdata.org/u-s-patent-and-trademark-office-patent-backlog-reduction-efforts-pose-risks-to-examiner-retention-and-examination-quality/)** — `2026-11-05` | `44 Pages`
-
 ### [Agricultural Marketing Service](https://www.indexdata.org/united-states/agricultural-marketing-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/agricultural-marketing-service/](https://www.indexdata.org/united-states/agricultural-marketing-service/) | [RSS Feed](https://www.indexdata.org/united-states/agricultural-marketing-service/feed/)
 
@@ -2014,6 +2007,13 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-fish-a
 - `[`US-FR-2026-24572`]` **[Foreign Endangered Species; Receipt of Permit Applications](https://www.indexdata.org/foreign-endangered-species-receipt-of-permit-applications/)** — `2026-12-03` | `2 Pages`
 - `[`US-FR-2026-23615`]` **[Aquatic Nuisance Species Task Force Meeting](https://www.indexdata.org/aquatic-nuisance-species-task-force-meeting/)** — `2026-11-19` | `2 Pages`
 - `[`US-FRPI-2026-23561`]` **[Agency Information Collection Activities; Proposals, Submissions, and Approvals: Big Cat Public Safety Act](https://www.indexdata.org/agency-information-collection-activities-proposals-submissions-and-approvals-big-cat-public-safety-act/)** — `2026-11-18` | `14 Pages`
+
+### [U.S. Government Accountability Office (GAO)](https://www.indexdata.org/united-states/u-s-government-accountability-office-gao/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-government-accountability-office-gao/](https://www.indexdata.org/united-states/u-s-government-accountability-office-gao/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-government-accountability-office-gao/feed/)
+
+- `[`US-FRPI-2026-23866`]` **[Personnel Appeals Board; Procedural Rules](https://www.indexdata.org/personnel-appeals-board-procedural-rules-4/)** — `2026-11-23` | `24 Pages`
+- `[`US-GAO-gao-27-109299`]` **[Immigration Detention: Changes In Inspections of ICE Facilities Raise Questions About Oversight](https://www.indexdata.org/immigration-detention-changes-in-inspections-of-ice-facilities-raise-questions-about-oversight/)** — `2026-11-05` | `20 Pages`
+- `[`US-GAO-gao-27-109048`]` **[District of Columbia Charter Schools: Key Changes Made to Academic Accountability System](https://www.indexdata.org/district-of-columbia-charter-schools-key-changes-made-to-academic-accountability-system/)** — `2026-11-05` | `10 Pages`
 
 ### [United States Congress](https://www.indexdata.org/united-states/united-states-congress/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/united-states-congress/](https://www.indexdata.org/united-states/united-states-congress/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-congress/feed/)

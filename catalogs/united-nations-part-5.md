@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,168` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,170` across `171` issuing authorities  
 **Catalog Volumes:** [Part 1](united-nations.md) | [Part 2](united-nations-part-2.md) | [Part 3](united-nations-part-3.md) | [Part 4](united-nations-part-4.md) | **[Part 5 (Current)]**  
-**Last Automated Sync:** `2026-12-28 13:59 UTC`
+**Last Automated Sync:** `2026-12-28 15:06 UTC`
 
 ---
 
@@ -20,7 +20,7 @@
 - **[UN General Assembly (UNGA)](https://www.indexdata.org/united-nations/un-general-assembly-unga/)** (`462` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-general-assembly-unga/) | [RSS Feed](https://www.indexdata.org/united-nations/un-general-assembly-unga/feed/)
 - **[UN Security Council (UNSC)](https://www.indexdata.org/united-nations/un-security-council-unsc/)** (`348` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-security-council-unsc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-security-council-unsc/feed/)
 - **[UN Human Rights Council & Treaty Bodies](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/)** (`270` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/feed/)
-- **[UN Development Programme (UNDP)](https://www.indexdata.org/united-nations/un-development-programme-undp/)** (`259` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-development-programme-undp/) | [RSS Feed](https://www.indexdata.org/united-nations/un-development-programme-undp/feed/) | [Wikidata `Q161718`](https://www.wikidata.org/wiki/Q161718)
+- **[UN Development Programme (UNDP)](https://www.indexdata.org/united-nations/un-development-programme-undp/)** (`261` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-development-programme-undp/) | [RSS Feed](https://www.indexdata.org/united-nations/un-development-programme-undp/feed/) | [Wikidata `Q161718`](https://www.wikidata.org/wiki/Q161718)
 - **[UN High Commissioner for Refugees (UNHCR)](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/)** (`239` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/) | [RSS Feed](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/feed/) | [Wikidata `Q132551`](https://www.wikidata.org/wiki/Q132551)
 - **[United Nations Secretariat](https://www.indexdata.org/united-nations/united-nations-secretariat/)** (`197` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/united-nations-secretariat/) | [RSS Feed](https://www.indexdata.org/united-nations/united-nations-secretariat/feed/)
 - **[UN Economic and Social Council (ECOSOC)](https://www.indexdata.org/united-nations/un-economic-and-social-council-ecosoc/)** (`100` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-economic-and-social-council-ecosoc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-economic-and-social-council-ecosoc/feed/)
@@ -187,7 +187,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 6,001–7,168 of 7,168)
+## Indexed Statutory & Regulatory Dossiers (Records 6,001–7,170 of 7,170)
 
 ### [UN Development Programme (UNDP)](https://www.indexdata.org/united-nations/un-development-programme-undp/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-development-programme-undp/](https://www.indexdata.org/united-nations/un-development-programme-undp/) | [RSS Feed](https://www.indexdata.org/united-nations/un-development-programme-undp/feed/)
@@ -706,6 +706,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-a
 ### [UN Security Council (UNSC)](https://www.indexdata.org/united-nations/un-security-council-unsc/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-security-council-unsc/](https://www.indexdata.org/united-nations/un-security-council-unsc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-security-council-unsc/feed/)
 
+- `[`UN-S-2024-1001`]` **[Letter dated 30 December 2024 from the Chair of the Informal Working Group on International Tribunals addressed to the President of the Security Council](https://www.indexdata.org/s-2024-1001-letter-dated-30-december-2024-from-the-chair-of-the-informal-working-group-on-international-tribunals-addressed-to-the-president-of-the-security-council/)** — `2024-12-31` | `5 Pages`
 - `[`UN-S-2024-996`]` **[Letter dated 30 December 2024 from the Chair of the Security Council Committee established pursuant to resolution 1540 (2004) addressed to the President of the Security Council](https://www.indexdata.org/s-2024-996-letter-dated-30-december-2024-from-the-chair-of-the-security-council-committee-established-pursuant-to-resolution-1540-2004-addressed-to-the-president-of-the-security-council/)** — `2024-12-30` | `16 Pages`
 - `[`UN-S-2024-995`]` **[Letter dated 30 December 2024 from the Permanent Representative of Malta to the United Nations addressed to the President of the Security Council](https://www.indexdata.org/s-2024-995-letter-dated-30-december-2024-from-the-permanent-representative-of-malta-to-the-united-nations-addressed-to-the-president-of-the-security-council/)** — `2024-12-30` | `6 Pages`
 - `[`UN-S-2024-993`]` **[Letter dated 30 December 2024 from the Permanent Representative of the Islamic Republic of Iran to the United Nations addressed to the Secretary-General and the President of the Security Council](https://www.indexdata.org/s-2024-993-letter-dated-30-december-2024-from-the-permanent-representative-of-the-islamic-republic-of-iran-to-the-united-nations-addressed-to-the-secretary-general-and-the-president-of-the-security/)** — `2024-12-30` | `2 Pages`
@@ -1060,6 +1061,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/united-na
 ### [UN Human Rights Council & Treaty Bodies](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/feed/)
 
+- `[`UN-CRPD-C-TTO-1`]` **[Initial report submitted by Trinidad and Tobago under article 35 of the Convention, due in 2017 — Convention on the Rights of Persons with Disabilities](https://www.indexdata.org/crpd-c-tto-1-initial-report-submitted-by-trinidad-and-tobago-under-article-35-of-the-convention-due-in-2017-convention-on-the-rights-of-persons-with-disabilities/)** — `2024-12-31` | `22 Pages`
 - `[`UN-CRPD-C-IRL-1`]` **[Initial report submitted by Ireland under article 35 of the Convention, due in 2020 — Convention on the Rights of Persons with Disabilities](https://www.indexdata.org/crpd-c-irl-1-initial-report-submitted-by-ireland-under-article-35-of-the-convention-due-in-2020-convention-on-the-rights-of-persons-with-disabilities/)** — `2024-12-31` | `63 Pages`
 - `[`UN-CERD-C-KEN-CO-8-9`]` **[Concluding observations on the combined 8th and 9th periodic reports of Kenya — Committee on the Elimination of Racial Discrimination](https://www.indexdata.org/cerd-c-ken-co-8-9-concluding-observations-on-the-combined-8th-and-9th-periodic-reports-of-kenya-committee-on-the-elimination-of-racial-discrimination/)** — `2024-12-31` | `11 Pages`
 - `[`UN-A-HRC-58-59`]` **[The ocean and human rights — Report of the Special Rapporteur on the Human Right to a Clean, Healthy and Sustainable Environment, Astrid Puentes Riaño](https://www.indexdata.org/a-hrc-58-59-the-ocean-and-human-rights-report-of-the-special-rapporteur-on-the-human-right-to-a-clean-healthy-and-sustainable-environment-astrid-puentes-riano/)** — `2024-12-31` | `22 Pages`
