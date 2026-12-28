@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,792` across `268` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,793` across `268` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md) | [Part 12](united-states-part-12.md)  
-**Last Automated Sync:** `2026-12-28 16:09 UTC`
+**Last Automated Sync:** `2026-12-28 17:16 UTC`
 
 ---
 
@@ -41,7 +41,7 @@
 - **[Federal Railroad Administration](https://www.indexdata.org/united-states/federal-railroad-administration/)** (`106` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-railroad-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-railroad-administration/feed/)
 - **[Homeland Security Department](https://www.indexdata.org/united-states/homeland-security-department/)** (`105` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/homeland-security-department/) | [RSS Feed](https://www.indexdata.org/united-states/homeland-security-department/feed/)
 - **[Consumer Financial Protection Bureau](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/)** (`101` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/feed/)
-- **[U.S. Department of Energy (DOE)](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/)** (`96` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/feed/)
+- **[U.S. Department of Energy (DOE)](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/)** (`97` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/feed/)
 - **[Federal Energy Regulatory Commission](https://www.indexdata.org/united-states/federal-energy-regulatory-commission/)** (`92` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-energy-regulatory-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-energy-regulatory-commission/feed/)
 - **[Surface Mining Reclamation and Enforcement Office](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/)** (`90` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/) | [RSS Feed](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/feed/)
 - **[National Credit Union Administration](https://www.indexdata.org/united-states/national-credit-union-administration/)** (`89` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-credit-union-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-credit-union-administration/feed/)
@@ -284,7 +284,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,792)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,793)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -638,6 +638,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/united-sta
 ### [U.S. Department of Energy (DOE)](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-department-of-energy-doe/](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/feed/)
 
+- `[`US-DOE-OSTI-17433341`]` **[Models and solution methods for spatio-temporal design of energy networks with geographically distributed resources](https://www.indexdata.org/models-and-solution-methods-for-spatio-temporal-design-of-energy-networks-with-geographically-distributed-resources/)** — `2026-12-28` | `38 Pages`
 - `[`US-DOE-OSTI-17434750`]` **[Effective field theories for material media](https://www.indexdata.org/effective-field-theories-for-material-media/)** — `2026-12-24` | `90 Pages`
 - `[`US-DOE-OSTI-17433655`]` **[Skew gradient embedding for thermodynamically consistent systems](https://www.indexdata.org/skew-gradient-embedding-for-thermodynamically-consistent-systems/)** — `2026-12-23` | `24 Pages`
 - `[`US-DOE-OSTI-17406075`]` **[Photocurable monoolein-based injectable system for in situ forming gel applications](https://www.indexdata.org/photocurable-monoolein-based-injectable-system-for-in-situ-forming-gel-applications/)** — `2026-12-22` | `27 Pages`
@@ -894,7 +895,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/centers-fo
 - `[`US-HHS-CDC-262783`]` **[Arboviral diseases, St. Louis encephalitis virus disease (Week 43) Weekly cases* of notifiable diseases, United States, U.S. Territories, and Non-U.S. Residents week ending October 31, 2026](https://www.indexdata.org/arboviral-diseases-st-louis-encephalitis-virus-disease-week-43-weekly-cases-of-notifiable-diseases-united-states-u-s-territories-and-non-u-s-residents-week-ending-october-31-2026/)** — `2026-11-05` | `3 Pages`
 - `[`US-HHS-CDC-262782`]` **[Arboviral diseases, Powassan virus disease (Week 43) Weekly cases* of notifiable diseases, United States, U.S. Territories, and Non-U.S. Residents week ending October 31, 2026](https://www.indexdata.org/arboviral-diseases-powassan-virus-disease-week-43-weekly-cases-of-notifiable-diseases-united-states-u-s-territories-and-non-u-s-residents-week-ending-october-31-2026/)** — `2026-11-05` | `3 Pages`
 - `[`US-HHS-CDC-252993`]` **[Ebola Vaccine: What You Need to Know &#91;2025&#93;](https://www.indexdata.org/ebola-vaccine-what-you-need-to-know-2025/)** — `2026-11-05` | `2 Pages`
-- `[`US-HHS-CDC-118795`]` **[Ebola Vaccine: What You Need to Know &#91;2022&#93;](https://www.indexdata.org/ebola-vaccine-what-you-need-to-know-2022/)** — `2026-11-05` | `2 Pages`
 
 ### [Federal Aviation Administration (FAA)](https://www.indexdata.org/united-states/federal-aviation-administration-faa/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration-faa/](https://www.indexdata.org/united-states/federal-aviation-administration-faa/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration-faa/feed/)

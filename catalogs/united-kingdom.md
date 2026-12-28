@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `4,956` across `133` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `4,958` across `133` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-kingdom-part-2.md) | [Part 3](united-kingdom-part-3.md) | [Part 4](united-kingdom-part-4.md)  
-**Last Automated Sync:** `2026-12-28 16:09 UTC`
+**Last Automated Sync:** `2026-12-28 17:16 UTC`
 
 ---
 
@@ -31,8 +31,8 @@
 - **[Traffic Commissioners for Great Britain](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/)** (`110` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/) | [RSS Feed](https://www.indexdata.org/united-kingdom/traffic-commissioners-for-great-britain/feed/)
 - **[UK Health Security Agency](https://www.indexdata.org/united-kingdom/uk-health-security-agency/)** (`109` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/uk-health-security-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/uk-health-security-agency/feed/)
 - **[Department of Health and Social Care](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/)** (`106` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/feed/)
+- **[Department for Environment, Food & Rural Affairs](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/)** (`87` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/feed/)
 - **[Animal and Plant Health Agency](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/)** (`85` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/feed/)
-- **[Department for Environment, Food & Rural Affairs](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/)** (`85` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/feed/)
 - **[Department for Work and Pensions](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/)** (`85` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/feed/)
 - **[Marine Management Organisation](https://www.indexdata.org/united-kingdom/marine-management-organisation/)** (`65` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/marine-management-organisation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/marine-management-organisation/feed/)
 - **[Intellectual Property Office](https://www.indexdata.org/united-kingdom/intellectual-property-office/)** (`55` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/intellectual-property-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/intellectual-property-office/feed/)
@@ -149,7 +149,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 4,956)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 4,958)
 
 ### [HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
@@ -963,6 +963,8 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/environme
 ### [Department for Environment, Food & Rural Affairs](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/feed/)
 
+- `[`UK-GOV-bc09df02-ed77-417f-975b-46df3679ba14-2`]` **[Bird flu: near Frodsham, Cheshire West and Chester, Cheshire (AIV2026/36) — Download the declaration of the ending of a protection zone (PDF)](https://www.indexdata.org/bird-flu-near-frodsham-cheshire-west-and-chester-cheshire-aiv2026-36-download-the-declaration-of-the-ending-of-a-protection-zone-pdf/)** — `2026-12-28` | `8 Pages`
+- `[`UK-GOV-bc09df02-ed77-417f-975b-46df3679ba14-1`]` **[Bird flu: near Frodsham, Cheshire West and Chester, Cheshire (AIV2026/36) — Declaration of an avian influenza protection zone and surveillance zone (PDF)](https://www.indexdata.org/bird-flu-near-frodsham-cheshire-west-and-chester-cheshire-aiv2026-36-declaration-of-an-avian-influenza-protection-zone-and-surveillance-zone-pdf/)** — `2026-12-28` | `16 Pages`
 - `[`UK-GOV-8ab33072-c10a-429e-b670-72bd07eaec56-2`]` **[Bird flu: near Leominster, Herefordshire, Herefordshire (AIV2026/35) — Download the declaration of the ending of a protection zone](https://www.indexdata.org/bird-flu-near-leominster-herefordshire-herefordshire-aiv2026-35-download-the-declaration-of-the-ending-of-a-protection-zone/)** — `2026-12-28` | `8 Pages`
 - `[`UK-GOV-8ab33072-c10a-429e-b670-72bd07eaec56-1`]` **[Bird flu: near Leominster, Herefordshire, Herefordshire (AIV2026/35) — Declaration of an avian influenza protection zone and surveillance zone (PDF)](https://www.indexdata.org/bird-flu-near-leominster-herefordshire-herefordshire-aiv2026-35-declaration-of-an-avian-influenza-protection-zone-and-surveillance-zone-pdf/)** — `2026-12-28` | `17 Pages`
 - `[`UK-GOV-e222ae2c-b8cc-4644-8f03-eed2739c4492-2`]` **[Genetically modified organisms: Liverpool School of Tropical Medicine (26/R51/01) — Part B: Information about the release application to be included on the public register](https://www.indexdata.org/genetically-modified-organisms-liverpool-school-of-tropical-medicine-26-r51-01-part-b-information-about-the-release-application-to-be-included-on-the-public-register/)** — `2026-12-23` | `2 Pages`
@@ -1011,8 +1013,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 - `[`UK-GOV-c41355e3-a50c-4c72-ba0b-e56bdd62e779-2`]` **[Genetically modified organisms: John Innes Centre (26/R52/01) — Part A2 to A6: Application from John Innes Centre to release a GMO](https://www.indexdata.org/genetically-modified-organisms-john-innes-centre-26-r52-01-part-a2-to-a6-application-from-john-innes-centre-to-release-a-gmo/)** — `2026-11-27` | `13 Pages`
 - `[`UK-GOV-c41355e3-a50c-4c72-ba0b-e56bdd62e779-1`]` **[Genetically modified organisms: John Innes Centre (26/R52/01) — Part A1: Application from John Innes Centre to release a GMO](https://www.indexdata.org/genetically-modified-organisms-john-innes-centre-26-r52-01-part-a1-application-from-john-innes-centre-to-release-a-gmo/)** — `2026-11-27` | `29 Pages`
 - `[`UK-GOV-96de3529-e4c3-4c76-8eb9-07b15901719b-9`]` **[Agriculture in the United Kingdom 1988 – 2010 — Agriculture in the United Kingdom 2002](https://www.indexdata.org/agriculture-in-the-united-kingdom-1988-2010-agriculture-in-the-united-kingdom-2002/)** — `2026-11-27` | `136 Pages`
-- `[`UK-GOV-96de3529-e4c3-4c76-8eb9-07b15901719b-8`]` **[Agriculture in the United Kingdom 1988 – 2010 — Agriculture in the United Kingdom 2003](https://www.indexdata.org/agriculture-in-the-united-kingdom-1988-2010-agriculture-in-the-united-kingdom-2003/)** — `2026-11-27` | `166 Pages`
-- `[`UK-GOV-96de3529-e4c3-4c76-8eb9-07b15901719b-7`]` **[Agriculture in the United Kingdom 1988 – 2010 — Agriculture in the United Kingdom 2004](https://www.indexdata.org/agriculture-in-the-united-kingdom-1988-2010-agriculture-in-the-united-kingdom-2004/)** — `2026-11-27` | `151 Pages`
 
 ### [Ministry of Defence](https://www.indexdata.org/united-kingdom/ministry-of-defence/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/ministry-of-defence/](https://www.indexdata.org/united-kingdom/ministry-of-defence/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-defence/feed/)
