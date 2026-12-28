@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,783` across `268` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,789` across `268` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | **[Part 2 (Current)]** | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md) | [Part 12](united-states-part-12.md)  
-**Last Automated Sync:** `2026-12-28 12:45 UTC`
+**Last Automated Sync:** `2026-12-28 13:59 UTC`
 
 ---
 
@@ -80,6 +80,7 @@
 - **[U.S. Geological Survey (USGS)](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/)** (`43` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/feed/)
 - **[Forest Service](https://www.indexdata.org/united-states/forest-service/)** (`41` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/forest-service/) | [RSS Feed](https://www.indexdata.org/united-states/forest-service/feed/)
 - **[Rural Housing Service](https://www.indexdata.org/united-states/rural-housing-service/)** (`41` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/rural-housing-service/) | [RSS Feed](https://www.indexdata.org/united-states/rural-housing-service/feed/)
+- **[U.S. Securities and Exchange Commission (SEC)](https://www.indexdata.org/united-states/u-s-securities-and-exchange-commission-sec/)** (`41` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-securities-and-exchange-commission-sec/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-securities-and-exchange-commission-sec/feed/)
 - **[Animal and Plant Health Inspection Service](https://www.indexdata.org/united-states/animal-and-plant-health-inspection-service/)** (`40` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/animal-and-plant-health-inspection-service/) | [RSS Feed](https://www.indexdata.org/united-states/animal-and-plant-health-inspection-service/feed/)
 - **[Employment and Training Administration](https://www.indexdata.org/united-states/employment-and-training-administration/)** (`39` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/employment-and-training-administration/) | [RSS Feed](https://www.indexdata.org/united-states/employment-and-training-administration/feed/)
 - **[Patent and Trademark Office](https://www.indexdata.org/united-states/patent-and-trademark-office/)** (`39` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/patent-and-trademark-office/) | [RSS Feed](https://www.indexdata.org/united-states/patent-and-trademark-office/feed/)
@@ -89,7 +90,6 @@
 - **[Mine Safety and Health Administration](https://www.indexdata.org/united-states/mine-safety-and-health-administration/)** (`37` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/mine-safety-and-health-administration/) | [RSS Feed](https://www.indexdata.org/united-states/mine-safety-and-health-administration/feed/)
 - **[Pension Benefit Guaranty Corporation](https://www.indexdata.org/united-states/pension-benefit-guaranty-corporation/)** (`36` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/pension-benefit-guaranty-corporation/) | [RSS Feed](https://www.indexdata.org/united-states/pension-benefit-guaranty-corporation/feed/)
 - **[U.S. Government Accountability Office (GAO)](https://www.indexdata.org/united-states/u-s-government-accountability-office-gao/)** (`35` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-government-accountability-office-gao/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-government-accountability-office-gao/feed/)
-- **[U.S. Securities and Exchange Commission (SEC)](https://www.indexdata.org/united-states/u-s-securities-and-exchange-commission-sec/)** (`35` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-securities-and-exchange-commission-sec/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-securities-and-exchange-commission-sec/feed/)
 - **[Federal Highway Administration (FHWA)](https://www.indexdata.org/united-states/federal-highway-administration-fhwa/)** (`32` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-highway-administration-fhwa/) | [RSS Feed](https://www.indexdata.org/united-states/federal-highway-administration-fhwa/feed/)
 - **[Employee Benefits Security Administration](https://www.indexdata.org/united-states/employee-benefits-security-administration/)** (`31` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/employee-benefits-security-administration/) | [RSS Feed](https://www.indexdata.org/united-states/employee-benefits-security-administration/feed/)
 - **[Commerce Department](https://www.indexdata.org/united-states/commerce-department/)** (`29` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/commerce-department/) | [RSS Feed](https://www.indexdata.org/united-states/commerce-department/feed/)
@@ -284,7 +284,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 16,783)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 16,789)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -1287,6 +1287,8 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/national-a
 ### [U.S. Government Accountability Office (GAO)](https://www.indexdata.org/united-states/u-s-government-accountability-office-gao/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-government-accountability-office-gao/](https://www.indexdata.org/united-states/u-s-government-accountability-office-gao/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-government-accountability-office-gao/feed/)
 
+- `[`US-GAO-gao-27-108190`]` **[International Collaboration: Federal Banking Agencies Actively Participated in Standard-Setting Bodies](https://www.indexdata.org/international-collaboration-federal-banking-agencies-actively-participated-in-standard-setting-bodies/)** — `2026-11-05` | `45 Pages`
+- `[`US-GAO-gao-27-107925`]` **[Superfund: EPA Should Collect and Use Information on the Effectiveness of Its Recovery of Cleanup Costs](https://www.indexdata.org/superfund-epa-should-collect-and-use-information-on-the-effectiveness-of-its-recovery-of-cleanup-costs/)** — `2026-11-05` | `71 Pages`
 - `[`US-GAO-gao-27-900655`]` **[2027-2032 Strategic Plan: Serving Congress and the Nation](https://www.indexdata.org/2027-2032-strategic-plan-serving-congress-and-the-nation/)** — `2026-10-16` | `18 Pages`
 - `[`US-GAO-gao-27-109127`]` **[National Nuclear Security Administration: Reductions to Federal Workforce](https://www.indexdata.org/national-nuclear-security-administration-reductions-to-federal-workforce/)** — `2026-10-16` | `13 Pages`
 - `[`US-GAO-gao-27-109057`]` **[National Security: FBI Should Strengthen Partnerships to Combat Non-Traditional Intelligence Collectors](https://www.indexdata.org/national-security-fbi-should-strengthen-partnerships-to-combat-non-traditional-intelligence-collectors/)** — `2026-10-16` | `12 Pages`
@@ -1444,6 +1446,28 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/foreign-as
 - `[`2026-18569`]` **[Publication of Venezuela Sanctions Regulations Web General Licenses 30B and 51.](https://www.indexdata.org/publication-of-venezuela-sanctions-regulations-web-general-licenses-30b-and-51/)** — `2026-09-11` | `2 Pages`
 - `[`2026-18461`]` **[Iranian Transactions and Sanctions Regulations](https://www.indexdata.org/iranian-transactions-and-sanctions-regulations-2/)** — `2026-09-10` | `2 Pages`
 
+### [U.S. Department of Transportation (USDOT)](https://www.indexdata.org/united-states/u-s-department-of-transportation-usdot/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-department-of-transportation-usdot/](https://www.indexdata.org/united-states/u-s-department-of-transportation-usdot/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-department-of-transportation-usdot/feed/)
+
+- `[`US-DOT-ROSAP-94135`]` **[Research Experience for Undergraduates (REU): Smart Cities - Advancing Mobility](https://www.indexdata.org/research-experience-for-undergraduates-reu-smart-cities-advancing-mobility/)** — `2026-11-05` | `18 Pages`
+- `[`US-DOT-ROSAP-94106`]` **[Adopt-a-Highway Program History, Benefits and Successes](https://www.indexdata.org/adopt-a-highway-program-history-benefits-and-successes/)** — `2026-11-05` | `54 Pages`
+- `[`US-DOT-ROSAP-94088`]` **[Research Experience for Undergraduates (REU): Smart Cities Advancing Mobility &#91;Research Brief&#93;](https://www.indexdata.org/research-experience-for-undergraduates-reu-smart-cities-advancing-mobility-research-brief/)** — `2026-11-05` | `2 Pages`
+- `[`US-DOT-ROSAP-94076`]` **[The TxDOT Adopt-a-Highway Program 40th Anniversary: History, Benefits and Successes &#91;Executive Summary&#93;](https://www.indexdata.org/the-txdot-adopt-a-highway-program-40th-anniversary-history-benefits-and-successes-executive-summary/)** — `2026-11-05` | `4 Pages`
+- `[`US-DOT-ROSAP-94075`]` **[Don't Mess With Texas Campaign Study: History, Effectiveness, and Success](https://www.indexdata.org/dont-mess-with-texas-campaign-study-history-effectiveness-and-success/)** — `2026-11-05` | `313 Pages`
+- `[`US-DOT-ROSAP-94074`]` **[The TxDOT Don't Mess With Texas Campaign 40th Anniversary: History, Benefits and Successes &#91;Executive Summary&#93;](https://www.indexdata.org/the-txdot-dont-mess-with-texas-campaign-40th-anniversary-history-benefits-and-successes-executive-summary/)** — `2026-11-05` | `4 Pages`
+- `[`US-DOT-ROSAP-94063`]` **[Roundabout Connected/Automated Vehicle Active Inference Control Strategies to Improve Safety for All Users: Phase-I](https://www.indexdata.org/roundabout-connected-automated-vehicle-active-inference-control-strategies-to-improve-safety-for-all-users-phase-i/)** — `2026-11-05` | `44 Pages`
+- `[`US-DOT-ROSAP-94250`]` **[Mitigation of Differential Settlement at Highway Bridge Approaches: Lightweight Cellular Concrete Technology &#91;Research Brief&#93;](https://www.indexdata.org/mitigation-of-differential-settlement-at-highway-bridge-approaches-lightweight-cellular-concrete-technology-research-brief/)** — `2026-11-03` | `2 Pages`
+- `[`US-DOT-ROSAP-94249`]` **[The Effects of Autonomous Vehicles on Safety and Safety Culture in Freight Operations &#91;Brief&#93;](https://www.indexdata.org/the-effects-of-autonomous-vehicles-on-safety-and-safety-culture-in-freight-operations-brief/)** — `2026-11-03` | `2 Pages`
+- `[`US-DOT-ROSAP-94248`]` **[Assessment of Micropile Supported Integral Abutment Bridges](https://www.indexdata.org/assessment-of-micropile-supported-integral-abutment-bridges/)** — `2026-11-03` | `52 Pages`
+- `[`US-DOT-ROSAP-94226`]` **[Development of a Risk-Based Approach for KDOT Construction Inspection: Implementation Guidelines &#91;Technical Summary&#93;](https://www.indexdata.org/development-of-a-risk-based-approach-for-kdot-construction-inspection-implementation-guidelines-technical-summary/)** — `2026-11-03` | `2 Pages`
+- `[`US-DOT-ROSAP-94225`]` **[Development of a Risk-Based Approach for KDOT Construction Inspection: Implementation Guidelines](https://www.indexdata.org/development-of-a-risk-based-approach-for-kdot-construction-inspection-implementation-guidelines/)** — `2026-11-03` | `136 Pages`
+- `[`US-DOT-ROSAP-94220`]` **[Evaluate, Modify, and Adapt the ConcreteWorks Software for Iowa's Use, Phase II &#91;Tech Transfer Summary&#93;](https://www.indexdata.org/evaluate-modify-and-adapt-the-concreteworks-software-for-iowas-use-phase-ii-tech-transfer-summary/)** — `2026-11-03` | `4 Pages`
+- `[`US-DOT-ROSAP-94219`]` **[Evaluate, Modify, and Adapt the Concrete Works Software for Iowa's Use, Phase II](https://www.indexdata.org/evaluate-modify-and-adapt-the-concrete-works-software-for-iowas-use-phase-ii/)** — `2026-11-03` | `124 Pages`
+- `[`US-DOT-ROSAP-94216`]` **[LADOT SMART Grant, Code the Curb: Downtown Los Angeles &#91;Data Management Plan&#93;](https://www.indexdata.org/ladot-smart-grant-code-the-curb-downtown-los-angeles-data-management-plan/)** — `2026-11-03` | `6 Pages`
+- `[`US-DOT-ROSAP-94215`]` **[LADOT SMART Grant, Code the Curb: Downtown Los Angeles](https://www.indexdata.org/ladot-smart-grant-code-the-curb-downtown-los-angeles/)** — `2026-11-03` | `35 Pages`
+- `[`US-DOT-ROSAP-93588`]` **[Mitigation of Differential Settlement at Highway Bridge Approaches: Lightweight Cellular Concrete Technology](https://www.indexdata.org/mitigation-of-differential-settlement-at-highway-bridge-approaches-lightweight-cellular-concrete-technology/)** — `2026-11-03` | `129 Pages`
+- `[`US-DOT-ROSAP-93266`]` **[The Effects of Autonomous Vehicles on Safety and Safety Culture in Freight Operations](https://www.indexdata.org/the-effects-of-autonomous-vehicles-on-safety-and-safety-culture-in-freight-operations/)** — `2026-11-03` | `54 Pages`
+
 ### [Centers for Disease Control and Prevention (CDC)](https://www.indexdata.org/united-states/centers-for-disease-control-and-prevention-cdc/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/centers-for-disease-control-and-prevention-cdc/](https://www.indexdata.org/united-states/centers-for-disease-control-and-prevention-cdc/) | [RSS Feed](https://www.indexdata.org/united-states/centers-for-disease-control-and-prevention-cdc/feed/)
 
@@ -1465,6 +1489,27 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/centers-fo
 - `[`US-HHS-CDC-262661`]` **[Arboviral diseases, La Crosse virus disease (Week 42) Weekly cases* of notifiable diseases, United States, U.S. Territories, and Non-U.S. Residents week ending October 24, 2026](https://www.indexdata.org/arboviral-diseases-la-crosse-virus-disease-week-42-weekly-cases-of-notifiable-diseases-united-states-u-s-territories-and-non-u-s-residents-week-ending-october-24-2026/)** — `2026-10-30` | `3 Pages`
 - `[`US-HHS-CDC-262660`]` **[Arboviral diseases, Jamestown Canyon virus disease (Week 42) Weekly cases* of notifiable diseases, United States, U.S. Territories, and Non-U.S. Residents week ending October 24, 2026](https://www.indexdata.org/arboviral-diseases-jamestown-canyon-virus-disease-week-42-weekly-cases-of-notifiable-diseases-united-states-u-s-territories-and-non-u-s-residents-week-ending-october-24-2026/)** — `2026-10-30` | `3 Pages`
 
+### [Federal Railroad Administration (FRA)](https://www.indexdata.org/united-states/federal-railroad-administration-fra/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-railroad-administration-fra/](https://www.indexdata.org/united-states/federal-railroad-administration-fra/) | [RSS Feed](https://www.indexdata.org/united-states/federal-railroad-administration-fra/feed/)
+
+- `[`US-DOT-ROSAP-94137`]` **[Capacity Building and Workforce Development for Coastal Transportation Infrastructure Exposed to Multi-Hazards: Phase I](https://www.indexdata.org/capacity-building-and-workforce-development-for-coastal-transportation-infrastructure-exposed-to-multi-hazards-phase-i/)** — `2026-11-05` | `126 Pages`
+- `[`US-DOT-ROSAP-94090`]` **[Roundabout Connected/Automated Vehicle Active Inference Control Strategies to Improve Safety for All Users: Phase-1 &#91;data management plan&#93;](https://www.indexdata.org/roundabout-connected-automated-vehicle-active-inference-control-strategies-to-improve-safety-for-all-users-phase-1-data-management-plan/)** — `2026-11-05` | `5 Pages`
+- `[`US-DOT-ROSAP-94004`]` **[Users' Manual for Kalker's Simplified Nonlinear Creep Theory](https://www.indexdata.org/users-manual-for-kalkers-simplified-nonlinear-creep-theory/)** — `2026-11-05` | `55 Pages`
+- `[`US-DOT-ROSAP-93879`]` **[Downtown Brockton Transportation Technology Project: Final Implementation Report](https://www.indexdata.org/downtown-brockton-transportation-technology-project-final-implementation-report/)** — `2026-11-05` | `30 Pages`
+- `[`US-DOT-ROSAP-94267`]` **[National Survey of Drowsy Driving Knowledge, Attitudes, and Behaviors &#91;Traffic Tech&#93;](https://www.indexdata.org/national-survey-of-drowsy-driving-knowledge-attitudes-and-behaviors-traffic-tech/)** — `2026-11-04` | `3 Pages`
+- `[`US-DOT-ROSAP-94266`]` **[National Survey of Drowsy Driving Knowledge, Attitudes, and Behaviors](https://www.indexdata.org/national-survey-of-drowsy-driving-knowledge-attitudes-and-behaviors/)** — `2026-11-04` | `115 Pages`
+- `[`US-DOT-ROSAP-94260`]` **[Impact of an Advanced Braking System over Rail Network Operational Parameters](https://www.indexdata.org/impact-of-an-advanced-braking-system-over-rail-network-operational-parameters/)** — `2026-11-03` | `67 Pages`
+- `[`US-DOT-ROSAP-94259`]` **[AI-Powered Bridge Defect Detection and Condition Assessment Using Drone-Collected Visual Data](https://www.indexdata.org/ai-powered-bridge-defect-detection-and-condition-assessment-using-drone-collected-visual-data/)** — `2026-11-03` | `38 Pages`
+- `[`US-DOT-ROSAP-94258`]` **[Who Uses 311? Patterns in Citizen-Reported Transportation Maintenance Requests](https://www.indexdata.org/who-uses-311-patterns-in-citizen-reported-transportation-maintenance-requests/)** — `2026-11-03` | `37 Pages`
+- `[`US-DOT-ROSAP-94257`]` **[Tribal Transportation Transitions: A Preliminary Study in California](https://www.indexdata.org/tribal-transportation-transitions-a-preliminary-study-in-california/)** — `2026-11-03` | `27 Pages`
+- `[`US-DOT-ROSAP-94247`]` **[An End-to-End Deep Learning System for Pavement Distress Detection, Severity Estimation, and Condition Reporting &#91;Research Brief&#93;](https://www.indexdata.org/an-end-to-end-deep-learning-system-for-pavement-distress-detection-severity-estimation-and-condition-reporting-research-brief/)** — `2026-11-03` | `2 Pages`
+- `[`US-DOT-ROSAP-94246`]` **[An End-to-End Deep Learning System for Pavement Distress Detection, Severity Estimation, and Condition Reporting](https://www.indexdata.org/an-end-to-end-deep-learning-system-for-pavement-distress-detection-severity-estimation-and-condition-reporting/)** — `2026-11-03` | `44 Pages`
+- `[`US-DOT-ROSAP-94244`]` **[Development of an Alabama Construction Stormwater Qualified Credentialed Professional Training Program](https://www.indexdata.org/development-of-an-alabama-construction-stormwater-qualified-credentialed-professional-training-program/)** — `2026-11-03` | `117 Pages`
+- `[`US-DOT-ROSAP-94192`]` **[Learning a Spatial Crash Typology Representation for Analyzing and Improving Multimodal Road Safety in New England](https://www.indexdata.org/learning-a-spatial-crash-typology-representation-for-analyzing-and-improving-multimodal-road-safety-in-new-england/)** — `2026-11-03` | `11 Pages`
+- `[`US-DOT-ROSAP-94181`]` **[Integrating Work Zone Data Exchange in Illinois for a Safer Roadway System &#91;Data Management Plan&#93;](https://www.indexdata.org/integrating-work-zone-data-exchange-in-illinois-for-a-safer-roadway-system-data-management-plan/)** — `2026-11-03` | `10 Pages`
+- `[`US-DOT-ROSAP-94095`]` **[Integrating Work Zone Data Exchange in Illinois for a Safer Roadway System](https://www.indexdata.org/integrating-work-zone-data-exchange-in-illinois-for-a-safer-roadway-system/)** — `2026-11-03` | `45 Pages`
+- `[`US-DOT-ROSAP-88011`]` **[SMART Counties in Kansas &#91;Data Management Plan&#93;](https://www.indexdata.org/smart-counties-in-kansas-data-management-plan/)** — `2026-11-03` | `7 Pages`
+
 ### [Internal Revenue Service](https://www.indexdata.org/united-states/internal-revenue-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/internal-revenue-service/](https://www.indexdata.org/united-states/internal-revenue-service/) | [RSS Feed](https://www.indexdata.org/united-states/internal-revenue-service/feed/)
 
@@ -1485,26 +1530,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/internal-r
 - `[`2026-18219`]` **[Car Loan Interest Deduction](https://www.indexdata.org/car-loan-interest-deduction/)** — `2026-09-08` | `31 Pages`
 - `[`2026-18127`]` **[Racial Nondiscrimination in Private Schools](https://www.indexdata.org/racial-nondiscrimination-in-private-schools/)** — `2026-09-04` | `9 Pages`
 
-### [U.S. Department of Transportation (USDOT)](https://www.indexdata.org/united-states/u-s-department-of-transportation-usdot/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-department-of-transportation-usdot/](https://www.indexdata.org/united-states/u-s-department-of-transportation-usdot/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-department-of-transportation-usdot/feed/)
-
-- `[`US-DOT-ROSAP-94088`]` **[Research Experience for Undergraduates (REU): Smart Cities Advancing Mobility &#91;Research Brief&#93;](https://www.indexdata.org/research-experience-for-undergraduates-reu-smart-cities-advancing-mobility-research-brief/)** — `2026-11-05` | `2 Pages`
-- `[`US-DOT-ROSAP-94076`]` **[The TxDOT Adopt-a-Highway Program 40th Anniversary: History, Benefits and Successes &#91;Executive Summary&#93;](https://www.indexdata.org/the-txdot-adopt-a-highway-program-40th-anniversary-history-benefits-and-successes-executive-summary/)** — `2026-11-05` | `4 Pages`
-- `[`US-DOT-ROSAP-94075`]` **[Don't Mess With Texas Campaign Study: History, Effectiveness, and Success](https://www.indexdata.org/dont-mess-with-texas-campaign-study-history-effectiveness-and-success/)** — `2026-11-05` | `313 Pages`
-- `[`US-DOT-ROSAP-94074`]` **[The TxDOT Don't Mess With Texas Campaign 40th Anniversary: History, Benefits and Successes &#91;Executive Summary&#93;](https://www.indexdata.org/the-txdot-dont-mess-with-texas-campaign-40th-anniversary-history-benefits-and-successes-executive-summary/)** — `2026-11-05` | `4 Pages`
-- `[`US-DOT-ROSAP-94063`]` **[Roundabout Connected/Automated Vehicle Active Inference Control Strategies to Improve Safety for All Users: Phase-I](https://www.indexdata.org/roundabout-connected-automated-vehicle-active-inference-control-strategies-to-improve-safety-for-all-users-phase-i/)** — `2026-11-05` | `44 Pages`
-- `[`US-DOT-ROSAP-94250`]` **[Mitigation of Differential Settlement at Highway Bridge Approaches: Lightweight Cellular Concrete Technology &#91;Research Brief&#93;](https://www.indexdata.org/mitigation-of-differential-settlement-at-highway-bridge-approaches-lightweight-cellular-concrete-technology-research-brief/)** — `2026-11-03` | `2 Pages`
-- `[`US-DOT-ROSAP-94249`]` **[The Effects of Autonomous Vehicles on Safety and Safety Culture in Freight Operations &#91;Brief&#93;](https://www.indexdata.org/the-effects-of-autonomous-vehicles-on-safety-and-safety-culture-in-freight-operations-brief/)** — `2026-11-03` | `2 Pages`
-- `[`US-DOT-ROSAP-94248`]` **[Assessment of Micropile Supported Integral Abutment Bridges](https://www.indexdata.org/assessment-of-micropile-supported-integral-abutment-bridges/)** — `2026-11-03` | `52 Pages`
-- `[`US-DOT-ROSAP-94226`]` **[Development of a Risk-Based Approach for KDOT Construction Inspection: Implementation Guidelines &#91;Technical Summary&#93;](https://www.indexdata.org/development-of-a-risk-based-approach-for-kdot-construction-inspection-implementation-guidelines-technical-summary/)** — `2026-11-03` | `2 Pages`
-- `[`US-DOT-ROSAP-94225`]` **[Development of a Risk-Based Approach for KDOT Construction Inspection: Implementation Guidelines](https://www.indexdata.org/development-of-a-risk-based-approach-for-kdot-construction-inspection-implementation-guidelines/)** — `2026-11-03` | `136 Pages`
-- `[`US-DOT-ROSAP-94220`]` **[Evaluate, Modify, and Adapt the ConcreteWorks Software for Iowa's Use, Phase II &#91;Tech Transfer Summary&#93;](https://www.indexdata.org/evaluate-modify-and-adapt-the-concreteworks-software-for-iowas-use-phase-ii-tech-transfer-summary/)** — `2026-11-03` | `4 Pages`
-- `[`US-DOT-ROSAP-94219`]` **[Evaluate, Modify, and Adapt the Concrete Works Software for Iowa's Use, Phase II](https://www.indexdata.org/evaluate-modify-and-adapt-the-concrete-works-software-for-iowas-use-phase-ii/)** — `2026-11-03` | `124 Pages`
-- `[`US-DOT-ROSAP-94216`]` **[LADOT SMART Grant, Code the Curb: Downtown Los Angeles &#91;Data Management Plan&#93;](https://www.indexdata.org/ladot-smart-grant-code-the-curb-downtown-los-angeles-data-management-plan/)** — `2026-11-03` | `6 Pages`
-- `[`US-DOT-ROSAP-94215`]` **[LADOT SMART Grant, Code the Curb: Downtown Los Angeles](https://www.indexdata.org/ladot-smart-grant-code-the-curb-downtown-los-angeles/)** — `2026-11-03` | `35 Pages`
-- `[`US-DOT-ROSAP-93588`]` **[Mitigation of Differential Settlement at Highway Bridge Approaches: Lightweight Cellular Concrete Technology](https://www.indexdata.org/mitigation-of-differential-settlement-at-highway-bridge-approaches-lightweight-cellular-concrete-technology/)** — `2026-11-03` | `129 Pages`
-- `[`US-DOT-ROSAP-93266`]` **[The Effects of Autonomous Vehicles on Safety and Safety Culture in Freight Operations](https://www.indexdata.org/the-effects-of-autonomous-vehicles-on-safety-and-safety-culture-in-freight-operations/)** — `2026-11-03` | `54 Pages`
-
 ### [Federal Aviation Administration (FAA)](https://www.indexdata.org/united-states/federal-aviation-administration-faa/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration-faa/](https://www.indexdata.org/united-states/federal-aviation-administration-faa/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration-faa/feed/)
 
@@ -1523,25 +1548,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-av
 - `[`US-DOT-ROSAP-58419`]` **[Field Evaluation of Whole Airliner Decontamination Technologies for Narrow-Body Aircraft](https://www.indexdata.org/field-evaluation-of-whole-airliner-decontamination-technologies-for-narrow-body-aircraft/)** — `2026-10-29` | `16 Pages`
 - `[`US-DOT-ROSAP-94166`]` **[Analysis of Kiosk-Based Remote Exams for Aeromedical Certification: Proof of Concept and Preliminary Diagnostic Performance Studies](https://www.indexdata.org/analysis-of-kiosk-based-remote-exams-for-aeromedical-certification-proof-of-concept-and-preliminary-diagnostic-performance-studies/)** — `2026-10-26` | `49 Pages`
 - `[`US-DOT-ROSAP-94160`]` **[ATC Data Link Testbed External Interface Definitions](https://www.indexdata.org/atc-data-link-testbed-external-interface-definitions/)** — `2026-10-26` | `67 Pages`
-
-### [Federal Railroad Administration (FRA)](https://www.indexdata.org/united-states/federal-railroad-administration-fra/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-railroad-administration-fra/](https://www.indexdata.org/united-states/federal-railroad-administration-fra/) | [RSS Feed](https://www.indexdata.org/united-states/federal-railroad-administration-fra/feed/)
-
-- `[`US-DOT-ROSAP-94004`]` **[Users' Manual for Kalker's Simplified Nonlinear Creep Theory](https://www.indexdata.org/users-manual-for-kalkers-simplified-nonlinear-creep-theory/)** — `2026-11-05` | `55 Pages`
-- `[`US-DOT-ROSAP-93879`]` **[Downtown Brockton Transportation Technology Project: Final Implementation Report](https://www.indexdata.org/downtown-brockton-transportation-technology-project-final-implementation-report/)** — `2026-11-05` | `30 Pages`
-- `[`US-DOT-ROSAP-94267`]` **[National Survey of Drowsy Driving Knowledge, Attitudes, and Behaviors &#91;Traffic Tech&#93;](https://www.indexdata.org/national-survey-of-drowsy-driving-knowledge-attitudes-and-behaviors-traffic-tech/)** — `2026-11-04` | `3 Pages`
-- `[`US-DOT-ROSAP-94266`]` **[National Survey of Drowsy Driving Knowledge, Attitudes, and Behaviors](https://www.indexdata.org/national-survey-of-drowsy-driving-knowledge-attitudes-and-behaviors/)** — `2026-11-04` | `115 Pages`
-- `[`US-DOT-ROSAP-94260`]` **[Impact of an Advanced Braking System over Rail Network Operational Parameters](https://www.indexdata.org/impact-of-an-advanced-braking-system-over-rail-network-operational-parameters/)** — `2026-11-03` | `67 Pages`
-- `[`US-DOT-ROSAP-94259`]` **[AI-Powered Bridge Defect Detection and Condition Assessment Using Drone-Collected Visual Data](https://www.indexdata.org/ai-powered-bridge-defect-detection-and-condition-assessment-using-drone-collected-visual-data/)** — `2026-11-03` | `38 Pages`
-- `[`US-DOT-ROSAP-94258`]` **[Who Uses 311? Patterns in Citizen-Reported Transportation Maintenance Requests](https://www.indexdata.org/who-uses-311-patterns-in-citizen-reported-transportation-maintenance-requests/)** — `2026-11-03` | `37 Pages`
-- `[`US-DOT-ROSAP-94257`]` **[Tribal Transportation Transitions: A Preliminary Study in California](https://www.indexdata.org/tribal-transportation-transitions-a-preliminary-study-in-california/)** — `2026-11-03` | `27 Pages`
-- `[`US-DOT-ROSAP-94247`]` **[An End-to-End Deep Learning System for Pavement Distress Detection, Severity Estimation, and Condition Reporting &#91;Research Brief&#93;](https://www.indexdata.org/an-end-to-end-deep-learning-system-for-pavement-distress-detection-severity-estimation-and-condition-reporting-research-brief/)** — `2026-11-03` | `2 Pages`
-- `[`US-DOT-ROSAP-94246`]` **[An End-to-End Deep Learning System for Pavement Distress Detection, Severity Estimation, and Condition Reporting](https://www.indexdata.org/an-end-to-end-deep-learning-system-for-pavement-distress-detection-severity-estimation-and-condition-reporting/)** — `2026-11-03` | `44 Pages`
-- `[`US-DOT-ROSAP-94244`]` **[Development of an Alabama Construction Stormwater Qualified Credentialed Professional Training Program](https://www.indexdata.org/development-of-an-alabama-construction-stormwater-qualified-credentialed-professional-training-program/)** — `2026-11-03` | `117 Pages`
-- `[`US-DOT-ROSAP-94192`]` **[Learning a Spatial Crash Typology Representation for Analyzing and Improving Multimodal Road Safety in New England](https://www.indexdata.org/learning-a-spatial-crash-typology-representation-for-analyzing-and-improving-multimodal-road-safety-in-new-england/)** — `2026-11-03` | `11 Pages`
-- `[`US-DOT-ROSAP-94181`]` **[Integrating Work Zone Data Exchange in Illinois for a Safer Roadway System &#91;Data Management Plan&#93;](https://www.indexdata.org/integrating-work-zone-data-exchange-in-illinois-for-a-safer-roadway-system-data-management-plan/)** — `2026-11-03` | `10 Pages`
-- `[`US-DOT-ROSAP-94095`]` **[Integrating Work Zone Data Exchange in Illinois for a Safer Roadway System](https://www.indexdata.org/integrating-work-zone-data-exchange-in-illinois-for-a-safer-roadway-system/)** — `2026-11-03` | `45 Pages`
-- `[`US-DOT-ROSAP-88011`]` **[SMART Counties in Kansas &#91;Data Management Plan&#93;](https://www.indexdata.org/smart-counties-in-kansas-data-management-plan/)** — `2026-11-03` | `7 Pages`
 
 ### [Federal Highway Administration (FHWA)](https://www.indexdata.org/united-states/federal-highway-administration-fhwa/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-highway-administration-fhwa/](https://www.indexdata.org/united-states/federal-highway-administration-fhwa/) | [RSS Feed](https://www.indexdata.org/united-states/federal-highway-administration-fhwa/feed/)
@@ -1624,20 +1630,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/food-and-d
 - `[`2026-18612`]` **[Medical Devices; Cardiovascular Devices; Classification of the Cardiovascular Machine Learning-Based Notification Software](https://www.indexdata.org/medical-devices-cardiovascular-devices-classification-of-the-cardiovascular-machine-learning-based-notification-software/)** — `2026-09-11` | `3 Pages`
 - `[`2026-18433`]` **[Medical Devices; Cardiovascular Devices; Classification of the Mechanical Deviation Device for Esophageal Protection During Cardiac Ablation Procedures](https://www.indexdata.org/medical-devices-cardiovascular-devices-classification-of-the-mechanical-deviation-device-for-esophageal-protection-during-cardiac-ablation-procedures/)** — `2026-09-10` | `3 Pages`
 
-### [Homeland Security Department](https://www.indexdata.org/united-states/homeland-security-department/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/homeland-security-department/](https://www.indexdata.org/united-states/homeland-security-department/) | [RSS Feed](https://www.indexdata.org/united-states/homeland-security-department/feed/)
-
-- `[`2026-20956`]` **[Removing 30-Day Refugee Termination Notice](https://www.indexdata.org/removing-30-day-refugee-termination-notice/)** — `2026-10-14` | `15 Pages`
-- `[`2026-20955`]` **[Removal of Automatic Extensions for Certain Employment Authorization Documents](https://www.indexdata.org/removal-of-automatic-extensions-for-certain-employment-authorization-documents/)** — `2026-10-14` | `63 Pages`
-- `[`2026-20941`]` **[Removing Deference to Prior USCIS Determinations of Eligibility](https://www.indexdata.org/removing-deference-to-prior-uscis-determinations-of-eligibility/)** — `2026-10-14` | `15 Pages`
-- `[`2026-20660`]` **[Optional Practical Training Fees](https://www.indexdata.org/optional-practical-training-fees/)** — `2026-10-08` | `35 Pages`
-- `[`2026-20016`]` **[U.S. Citizenship and Immigration Services Employment-Based Immigrant Visa, Fifth Preference (EB-5) Fee Rule](https://www.indexdata.org/u-s-citizenship-and-immigration-services-employment-based-immigrant-visa-fifth-preference-eb-5-fee-rule/)** — `2026-09-30` | `46 Pages`
-- `[`2026-19207`]` **[Homeland Security Acquisition Regulation, Make Personal Protective Equipment in America Act Restrictions on Foreign Acquisition (HSAR Case 2024-003)](https://www.indexdata.org/homeland-security-acquisition-regulation-make-personal-protective-equipment-in-america-act-restrictions-on-foreign-acquisition-hsar-case-2024-003/)** — `2026-09-18` | `10 Pages`
-- `[`2026-18949`]` **[Registration of Lawful Permanent Residence for Children Born to Foreign Government Employees in the United States; Correction](https://www.indexdata.org/registration-of-lawful-permanent-residence-for-children-born-to-foreign-government-employees-in-the-united-states-correction/)** — `2026-09-16` | `2 Pages`
-- `[`2026-18631`]` **[Eliminating the Discretionary 60-Day Grace Period](https://www.indexdata.org/eliminating-the-discretionary-60-day-grace-period/)** — `2026-09-11` | `22 Pages`
-- `[`2026-18345`]` **[Registration of Lawful Permanent Residence for Children Born to Foreign Government Employees in the United States](https://www.indexdata.org/registration-of-lawful-permanent-residence-for-children-born-to-foreign-government-employees-in-the-united-states/)** — `2026-09-09` | `10 Pages`
-- `[`C3-2026-15190`]` **[Affirmative Asylum Referrals Without Interview](https://www.indexdata.org/affirmative-asylum-referrals-without-interview/)** — `2026-08-31` | `3 Pages`
-
 ### [Securities and Exchange Commission](https://www.indexdata.org/united-states/securities-and-exchange-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/securities-and-exchange-commission/](https://www.indexdata.org/united-states/securities-and-exchange-commission/) | [RSS Feed](https://www.indexdata.org/united-states/securities-and-exchange-commission/feed/)
 
@@ -1664,6 +1656,19 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/drug-enfor
 - `[`2026-20084`]` **[Extension of Reexportation Period.](https://www.indexdata.org/extension-of-reexportation-period/)** — `2026-10-01` | `5 Pages`
 - `[`2026-19400`]` **[Schedules of Controlled Substances: Placement of 4-Hydroxy-N,N-Diisopropyltryptamine (4-OH-DiPT), 5-Methoxy-alpha-Methyltryptamine (5-MeO-AMT), 5-Methoxy-N-Methyl-N-Isopropyltryptamine (5-MeO-MiPT), 5-Methoxy-N,N-Diethyltryptamine (5-MeO-DET), and N,N-Diisopropyltryptamine (DiPT) Into Schedule I](https://www.indexdata.org/schedules-of-controlled-substances-placement-of-4-hydroxy-nn-diisopropyltryptamine-4-oh-dipt-5-methoxy-alpha-methyltryptamine-5-meo-amt-5-methoxy-n-methyl-n-isopropyltryptamine-5-meo-mipt-5/)** — `2026-09-23` | `10 Pages`
 - `[`2026-19231`]` **[Schedules of Controlled Substances: Placement of Diphenidine in Schedule I](https://www.indexdata.org/schedules-of-controlled-substances-placement-of-diphenidine-in-schedule-i/)** — `2026-09-21` | `4 Pages`
+
+### [Homeland Security Department](https://www.indexdata.org/united-states/homeland-security-department/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/homeland-security-department/](https://www.indexdata.org/united-states/homeland-security-department/) | [RSS Feed](https://www.indexdata.org/united-states/homeland-security-department/feed/)
+
+- `[`2026-20956`]` **[Removing 30-Day Refugee Termination Notice](https://www.indexdata.org/removing-30-day-refugee-termination-notice/)** — `2026-10-14` | `15 Pages`
+- `[`2026-20955`]` **[Removal of Automatic Extensions for Certain Employment Authorization Documents](https://www.indexdata.org/removal-of-automatic-extensions-for-certain-employment-authorization-documents/)** — `2026-10-14` | `63 Pages`
+- `[`2026-20941`]` **[Removing Deference to Prior USCIS Determinations of Eligibility](https://www.indexdata.org/removing-deference-to-prior-uscis-determinations-of-eligibility/)** — `2026-10-14` | `15 Pages`
+- `[`2026-20660`]` **[Optional Practical Training Fees](https://www.indexdata.org/optional-practical-training-fees/)** — `2026-10-08` | `35 Pages`
+- `[`2026-20016`]` **[U.S. Citizenship and Immigration Services Employment-Based Immigrant Visa, Fifth Preference (EB-5) Fee Rule](https://www.indexdata.org/u-s-citizenship-and-immigration-services-employment-based-immigrant-visa-fifth-preference-eb-5-fee-rule/)** — `2026-09-30` | `46 Pages`
+- `[`2026-19207`]` **[Homeland Security Acquisition Regulation, Make Personal Protective Equipment in America Act Restrictions on Foreign Acquisition (HSAR Case 2024-003)](https://www.indexdata.org/homeland-security-acquisition-regulation-make-personal-protective-equipment-in-america-act-restrictions-on-foreign-acquisition-hsar-case-2024-003/)** — `2026-09-18` | `10 Pages`
+- `[`2026-18949`]` **[Registration of Lawful Permanent Residence for Children Born to Foreign Government Employees in the United States; Correction](https://www.indexdata.org/registration-of-lawful-permanent-residence-for-children-born-to-foreign-government-employees-in-the-united-states-correction/)** — `2026-09-16` | `2 Pages`
+- `[`2026-18631`]` **[Eliminating the Discretionary 60-Day Grace Period](https://www.indexdata.org/eliminating-the-discretionary-60-day-grace-period/)** — `2026-09-11` | `22 Pages`
+- `[`2026-18345`]` **[Registration of Lawful Permanent Residence for Children Born to Foreign Government Employees in the United States](https://www.indexdata.org/registration-of-lawful-permanent-residence-for-children-born-to-foreign-government-employees-in-the-united-states/)** — `2026-09-09` | `10 Pages`
 
 ### [National Credit Union Administration](https://www.indexdata.org/united-states/national-credit-union-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-credit-union-administration/](https://www.indexdata.org/united-states/national-credit-union-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-credit-union-administration/feed/)
@@ -1701,17 +1706,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/fish-and-w
 - `[`2026-18470`]` **[Endangered and Threatened Wildlife and Plants; Removal of Gila Chub From the List of Endangered and Threatened Wildlife](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-removal-of-gila-chub-from-the-list-of-endangered-and-threatened-wildlife/)** — `2026-09-10` | `2 Pages`
 - `[`2026-18123`]` **[Endangered and Threatened Wildlife and Plants; Nine Species Not Warranted for Listing as Endangered or Threatened Species](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-nine-species-not-warranted-for-listing-as-endangered-or-threatened-species/)** — `2026-09-04` | `15 Pages`
 - `[`2026-17895`]` **[National Wildlife Refuge System; 2026-2027 Station-Specific Hunting and Sport Fishing Regulations](https://www.indexdata.org/national-wildlife-refuge-system-2026-2027-station-specific-hunting-and-sport-fishing-regulations/)** — `2026-09-01` | `77 Pages`
-
-### [Justice Department](https://www.indexdata.org/united-states/justice-department/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/justice-department/](https://www.indexdata.org/united-states/justice-department/) | [RSS Feed](https://www.indexdata.org/united-states/justice-department/feed/)
-
-- `[`2026-21923`]` **[Implementation of HAVANA Act of 2021](https://www.indexdata.org/implementation-of-havana-act-of-2021-5/)** — `2026-10-27` | `5 Pages`
-- `[`2026-21920`]` **[Bipartisan Safer Communities Act of 2022-Criteria for National Instant Criminal Background Check System (“NICS”) Background Checks of Firearm Handlers](https://www.indexdata.org/bipartisan-safer-communities-act-of-2022-criteria-for-national-instant-criminal-background-check-system-nics-background-checks-of-firearm-handlers-2/)** — `2026-10-27` | `17 Pages`
-- `[`2026-21063`]` **[Privacy Act of 1974; Implementation](https://www.indexdata.org/privacy-act-of-1974-implementation-3/)** — `2026-10-15` | `4 Pages`
-- `[`2026-21060`]` **[Privacy Act of 1974; Implementation](https://www.indexdata.org/privacy-act-of-1974-implementation-2/)** — `2026-10-15` | `3 Pages`
-- `[`2026-20532`]` **[Privacy Act of 1974; Implementation](https://www.indexdata.org/privacy-act-of-1974-implementation-4/)** — `2026-10-07` | `4 Pages`
-- `[`2026-19642`]` **[Department of Justice; Response to Correspondence Requesting Rulemaking](https://www.indexdata.org/department-of-justice-response-to-correspondence-requesting-rulemaking/)** — `2026-09-25` | `4 Pages`
-- `[`2026-17815`]` **[Technical Amendments to the Regulations Providing Whistleblower Protection for Federal Bureau of Investigation Employees](https://www.indexdata.org/technical-amendments-to-the-regulations-providing-whistleblower-protection-for-federal-bureau-of-investigation-employees/)** — `2026-09-01` | `2 Pages`
 
 ### [National Highway Traffic Safety Administration](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-highway-traffic-safety-administration/](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration/feed/)
@@ -1765,6 +1759,16 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-re
 - `[`2026-20036`]` **[Regulation A: Extensions of Credit by Federal Reserve Banks](https://www.indexdata.org/regulation-a-extensions-of-credit-by-federal-reserve-banks/)** — `2026-09-30` | `2 Pages`
 - `[`2026-19899`]` **[Application Procedures for Board-Supervised Insured Depository Institutions Seeking Approval for a Subsidiary To Issue Payment Stablecoins](https://www.indexdata.org/application-procedures-for-board-supervised-insured-depository-institutions-seeking-approval-for-a-subsidiary-to-issue-payment-stablecoins/)** — `2026-09-29` | `16 Pages`
 - `[`2026-19860`]` **[Implementing the Federal Reserve Board's Responsibilities Under the GENIUS Act](https://www.indexdata.org/implementing-the-federal-reserve-boards-responsibilities-under-the-genius-act/)** — `2026-09-29` | `104 Pages`
+
+### [Justice Department](https://www.indexdata.org/united-states/justice-department/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/justice-department/](https://www.indexdata.org/united-states/justice-department/) | [RSS Feed](https://www.indexdata.org/united-states/justice-department/feed/)
+
+- `[`2026-21923`]` **[Implementation of HAVANA Act of 2021](https://www.indexdata.org/implementation-of-havana-act-of-2021-5/)** — `2026-10-27` | `5 Pages`
+- `[`2026-21920`]` **[Bipartisan Safer Communities Act of 2022-Criteria for National Instant Criminal Background Check System (“NICS”) Background Checks of Firearm Handlers](https://www.indexdata.org/bipartisan-safer-communities-act-of-2022-criteria-for-national-instant-criminal-background-check-system-nics-background-checks-of-firearm-handlers-2/)** — `2026-10-27` | `17 Pages`
+- `[`2026-21063`]` **[Privacy Act of 1974; Implementation](https://www.indexdata.org/privacy-act-of-1974-implementation-3/)** — `2026-10-15` | `4 Pages`
+- `[`2026-21060`]` **[Privacy Act of 1974; Implementation](https://www.indexdata.org/privacy-act-of-1974-implementation-2/)** — `2026-10-15` | `3 Pages`
+- `[`2026-20532`]` **[Privacy Act of 1974; Implementation](https://www.indexdata.org/privacy-act-of-1974-implementation-4/)** — `2026-10-07` | `4 Pages`
+- `[`2026-19642`]` **[Department of Justice; Response to Correspondence Requesting Rulemaking](https://www.indexdata.org/department-of-justice-response-to-correspondence-requesting-rulemaking/)** — `2026-09-25` | `4 Pages`
 
 ### [National Park Service](https://www.indexdata.org/united-states/national-park-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-park-service/](https://www.indexdata.org/united-states/national-park-service/) | [RSS Feed](https://www.indexdata.org/united-states/national-park-service/feed/)
@@ -1896,14 +1900,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-de
 - `[`2026-19310`]` **[State Bank Parity](https://www.indexdata.org/state-bank-parity/)** — `2026-09-22` | `9 Pages`
 - `[`2026-19308`]` **[Merger Transactions](https://www.indexdata.org/merger-transactions/)** — `2026-09-22` | `40 Pages`
 - `[`2026-17865`]` **[Reciprocal Deposits: Implementing the 21st Century ROAD to Housing Act](https://www.indexdata.org/reciprocal-deposits-implementing-the-21st-century-road-to-housing-act/)** — `2026-09-01` | `8 Pages`
-
-### [Federal Railroad Administration](https://www.indexdata.org/united-states/federal-railroad-administration/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-railroad-administration/](https://www.indexdata.org/united-states/federal-railroad-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-railroad-administration/feed/)
-
-- `[`2026-17792`]` **[Permitting Use of Computer-Based, Three-Dimensional Simulation for Periodic Refresher Training on Brake Systems](https://www.indexdata.org/permitting-use-of-computer-based-three-dimensional-simulation-for-periodic-refresher-training-on-brake-systems/)** — `2026-08-31` | `5 Pages`
-- `[`2026-17791`]` **[Miscellaneous Amendments to FRA's Accident Reporting Regulations](https://www.indexdata.org/miscellaneous-amendments-to-fras-accident-reporting-regulations/)** — `2026-08-31` | `5 Pages`
-- `[`2026-17790`]` **[Retiring Form FRA F 6180.107 and Form FRA F 6180.150](https://www.indexdata.org/retiring-form-fra-f-6180-107-and-form-fra-f-6180-150/)** — `2026-08-31` | `5 Pages`
-- `[`2026-17789`]` **[Repealing Outdated Railroad Workplace Safety Requirements and Making Other Improvements](https://www.indexdata.org/repealing-outdated-railroad-workplace-safety-requirements-and-making-other-improvements/)** — `2026-08-31` | `5 Pages`
 
 ### [Federal Trade Commission](https://www.indexdata.org/united-states/federal-trade-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-trade-commission/](https://www.indexdata.org/united-states/federal-trade-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-trade-commission/feed/)
