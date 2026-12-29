@@ -5,15 +5,15 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `5,037` across `134` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `5,039` across `134` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-kingdom-part-2.md) | [Part 3](united-kingdom-part-3.md) | [Part 4](united-kingdom-part-4.md)  
-**Last Automated Sync:** `2026-12-29 18:01 UTC`
+**Last Automated Sync:** `2026-12-29 19:04 UTC`
 
 ---
 
 ## Issuing Authorities in United Kingdom (134 Authorities)
 
-- **[HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)** (`555` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
+- **[HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)** (`556` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
 - **[HM Government Legislation](https://www.indexdata.org/united-kingdom/hm-government-legislation/)** (`501` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-government-legislation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government-legislation/feed/)
 - **[Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)** (`363` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
 - **[HM Treasury](https://www.indexdata.org/united-kingdom/hm-treasury/)** (`322` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-treasury/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-treasury/feed/)
@@ -54,8 +54,8 @@
 - **[Department for Digital, Culture, Media and Sport](https://www.indexdata.org/united-kingdom/department-for-digital-culture-media-and-sport/)** (`15` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-digital-culture-media-and-sport/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-digital-culture-media-and-sport/feed/)
 - **[Maritime and Coastguard Agency](https://www.indexdata.org/united-kingdom/maritime-and-coastguard-agency/)** (`15` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/maritime-and-coastguard-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/maritime-and-coastguard-agency/feed/)
 - **[UK Parliament — Family Procedure Rule Committee](https://www.indexdata.org/united-kingdom/uk-parliament-family-procedure-rule-committee/)** (`15` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/uk-parliament-family-procedure-rule-committee/) | [RSS Feed](https://www.indexdata.org/united-kingdom/uk-parliament-family-procedure-rule-committee/feed/)
+- **[Veterinary Medicines Directorate](https://www.indexdata.org/united-kingdom/veterinary-medicines-directorate/)** (`15` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/veterinary-medicines-directorate/) | [RSS Feed](https://www.indexdata.org/united-kingdom/veterinary-medicines-directorate/feed/)
 - **[Law Commission](https://www.indexdata.org/united-kingdom/law-commission/)** (`14` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/law-commission/) | [RSS Feed](https://www.indexdata.org/united-kingdom/law-commission/feed/)
-- **[Veterinary Medicines Directorate](https://www.indexdata.org/united-kingdom/veterinary-medicines-directorate/)** (`14` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/veterinary-medicines-directorate/) | [RSS Feed](https://www.indexdata.org/united-kingdom/veterinary-medicines-directorate/feed/)
 - **[Legal Aid Agency](https://www.indexdata.org/united-kingdom/legal-aid-agency/)** (`13` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/legal-aid-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/legal-aid-agency/feed/)
 - **[Planning Inspectorate](https://www.indexdata.org/united-kingdom/planning-inspectorate/)** (`12` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/planning-inspectorate/) | [RSS Feed](https://www.indexdata.org/united-kingdom/planning-inspectorate/feed/)
 - **[Driver and Vehicle Standards Agency](https://www.indexdata.org/united-kingdom/driver-and-vehicle-standards-agency/)** (`11` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/driver-and-vehicle-standards-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/driver-and-vehicle-standards-agency/feed/)
@@ -150,7 +150,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 5,037)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 5,039)
 
 ### [HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
@@ -186,6 +186,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts
 - `[`UK-GOV-1d42c830-2d88-43c4-94b5-6e693e15706e-3`]` **[Mr T Adesida v Hair and Beauty Palace Ventures Ltd: 3311657/2024 — Mr T Adesida v Hair and Beauty Palace Ventures Ltd: 3311657/2024 - Partial Strike Out](https://www.indexdata.org/mr-t-adesida-v-hair-and-beauty-palace-ventures-ltd-3311657-2024-mr-t-adesida-v-hair-and-beauty-palace-ventures-ltd-3311657-2024-partial-strike-out/)** — `2026-12-29` | `2 Pages`
 - `[`UK-GOV-1d42c830-2d88-43c4-94b5-6e693e15706e-2`]` **[Mr T Adesida v Hair and Beauty Palace Ventures Ltd: 3311657/2024 — Mr T Adesida v Hair and Beauty Palace Ventures Ltd: 3311657/2024 - Partial Strike Out](https://www.indexdata.org/mr-t-adesida-v-hair-and-beauty-palace-ventures-ltd-3311657-2024-mr-t-adesida-v-hair-and-beauty-palace-ventures-ltd-3311657-2024-partial-strike-out-2/)** — `2026-12-29` | `3 Pages`
 - `[`UK-GOV-1d42c830-2d88-43c4-94b5-6e693e15706e-1`]` **[Mr T Adesida v Hair and Beauty Palace Ventures Ltd: 3311657/2024 — Mr T Adesida v Hair and Beauty Palace Ventures Ltd: 3311657/2024 - Judgment](https://www.indexdata.org/mr-t-adesida-v-hair-and-beauty-palace-ventures-ltd-3311657-2024-mr-t-adesida-v-hair-and-beauty-palace-ventures-ltd-3311657-2024-judgment/)** — `2026-12-29` | `2 Pages`
+- `[`UK-GOV-09bda65c-a08b-4e4b-8f5e-8a80499b4f64-1`]` **[Ms S Artimenco v Dove Home Care Agency Ltd: 6019390/2025 — Ms S Artimenco v Dove Home Care Agency Ltd: 6019390/2025 - Reserved Judgment](https://www.indexdata.org/ms-s-artimenco-v-dove-home-care-agency-ltd-6019390-2025-ms-s-artimenco-v-dove-home-care-agency-ltd-6019390-2025-reserved-judgment/)** — `2026-12-29` | `21 Pages`
 - `[`UK-GOV-f37b3c72-269d-4be0-a4d8-b3f3e6993f51-1`]` **[Miss S Rani v British Broadcasting Corporation: 1302062/2025 and Others — Miss S Rani v British Broadcasting Corporation: 1302062/2025 and Others - Dismissal](https://www.indexdata.org/miss-s-rani-v-british-broadcasting-corporation-1302062-2025-and-others-miss-s-rani-v-british-broadcasting-corporation-1302062-2025-and-others-dismissal/)** — `2026-12-23` | `2 Pages`
 - `[`UK-GOV-e48f54af-5753-4974-938f-3f1fccb673c1-1`]` **[Mr A Fernandez v Simplicity Cloud Ltd in Liquidation: 6038455/2025 — Mr A Fernandez v Simplicity Cloud Ltd in Liquidation: 6038455/2025 - Judgment](https://www.indexdata.org/mr-a-fernandez-v-simplicity-cloud-ltd-in-liquidation-6038455-2025-mr-a-fernandez-v-simplicity-cloud-ltd-in-liquidation-6038455-2025-judgment/)** — `2026-12-23` | `3 Pages`
 - `[`UK-GOV-db798bf8-ca5a-456d-9e8e-0f9ba258fad1-1`]` **[Mr A Ramzan v The Commissioners of HM's Revenue and Customs: 6009360/2025 — Mr A Ramzan v The Commissioners of HM's Revenue and Customs: 6009360/2025 - Reconsideration](https://www.indexdata.org/mr-a-ramzan-v-the-commissioners-of-hms-revenue-and-customs-6009360-2025-mr-a-ramzan-v-the-commissioners-of-hms-revenue-and-customs-6009360-2025-reconsideration/)** — `2026-12-23` | `2 Pages`
@@ -418,7 +419,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts
 - `[`UK-GOV-d64a09c3-da40-4545-9747-bd8ab9cd737c-1`]` **[Ms L Furney v R Dobreva: 2301223/2026 — Ms L Furney v R Dobreva: 2301223/2026 - Strike Out](https://www.indexdata.org/ms-l-furney-v-r-dobreva-2301223-2026-ms-l-furney-v-r-dobreva-2301223-2026-strike-out/)** — `2026-11-30` | `2 Pages`
 - `[`UK-GOV-c323f47d-11c7-47ea-9355-108a5f2840b5-1`]` **[Ms E J Pirie v Aberdeenshire Council: 118253/2008 — Ms E J Pirie v Aberdeenshire Council: 118253/2008 - Strike Out](https://www.indexdata.org/ms-e-j-pirie-v-aberdeenshire-council-118253-2008-ms-e-j-pirie-v-aberdeenshire-council-118253-2008-strike-out/)** — `2026-11-30` | `2 Pages`
 - `[`UK-GOV-a4fd0f0d-d571-4f81-8db7-199132e38f92-2`]` **[Mr A R Al Ghanim v Domex Ltd: 6026070/2025 — Mr A R Al Ghanim v Domex Ltd: 6026070/2025 - Reconsideration](https://www.indexdata.org/mr-a-r-al-ghanim-v-domex-ltd-6026070-2025-mr-a-r-al-ghanim-v-domex-ltd-6026070-2025-reconsideration/)** — `2026-11-30` | `3 Pages`
-- `[`UK-GOV-a4fd0f0d-d571-4f81-8db7-199132e38f92-1`]` **[Mr A R Al Ghanim v Domex Ltd: 6026070/2025 — Mr A R Al Ghanim v Domex Ltd: 6026070/2025 - Judgment](https://www.indexdata.org/mr-a-r-al-ghanim-v-domex-ltd-6026070-2025-mr-a-r-al-ghanim-v-domex-ltd-6026070-2025-judgment/)** — `2026-11-30` | `2 Pages`
 
 ### [Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
@@ -1247,7 +1247,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 - `[`UK-GOV-7b1c202d-2d55-4423-8b31-6d12ee3df48e-1`]` **[Revised notice to improve: Richmond and Hillcroft Adult Community College](https://www.indexdata.org/revised-notice-to-improve-richmond-and-hillcroft-adult-community-college/)** — `2026-12-01` | `6 Pages`
 - `[`UKSI-2026-1263`]` **[The Requirements for School Food and Drink Regulations 2026](https://www.indexdata.org/the-requirements-for-school-food-and-drink-regulations-2026/)** — `2026-11-30` | `20 Pages`
 - `[`UK-GOV-b2f70e45-26e2-4786-aac1-4d3a7f85af35-1`]` **[Investigation outcome report: E-Training Ltd](https://www.indexdata.org/investigation-outcome-report-e-training-ltd/)** — `2026-11-30` | `4 Pages`
-- `[`UK-GOV-9d57b72d-5eed-4157-8244-4290e101bb84-1`]` **[Achieving data and digital excellence in children’s social care — Achieving data and digital excellence in children's social care](https://www.indexdata.org/achieving-data-and-digital-excellence-in-childrens-social-care-achieving-data-and-digital-excellence-in-childrens-social-care/)** — `2026-11-30` | `66 Pages`
 
 ### [Marine Management Organisation](https://www.indexdata.org/united-kingdom/marine-management-organisation/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/marine-management-organisation/](https://www.indexdata.org/united-kingdom/marine-management-organisation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/marine-management-organisation/feed/)
@@ -1817,6 +1816,13 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/secretary
 - `[`UKSI-2026-1296`]` **[The Northern Ireland Elections (Combined Polls 2027) Regulations 2026](https://www.indexdata.org/the-northern-ireland-elections-combined-polls-2027-regulations-2026/)** — `2026-12-09` | `23 Pages`
 - `[`UKSI-2026-1322`]` **[The Environmental Permitting (England and Wales) (Amendment) (England) Regulations 2026](https://www.indexdata.org/the-environmental-permitting-england-and-wales-amendment-england-regulations-2026/)** — `2026-12-03` | `24 Pages`
 
+### [Veterinary Medicines Directorate](https://www.indexdata.org/united-kingdom/veterinary-medicines-directorate/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/veterinary-medicines-directorate/](https://www.indexdata.org/united-kingdom/veterinary-medicines-directorate/) | [RSS Feed](https://www.indexdata.org/united-kingdom/veterinary-medicines-directorate/feed/)
+
+- `[`UK-GOV-01756b53-8cad-4765-9a82-f0ee8ed999a7-2`]` **[Exemption from authorisation for medicines for small pet animals — Schedule 6 Table of approved active substances](https://www.indexdata.org/exemption-from-authorisation-for-medicines-for-small-pet-animals-schedule-6-table-of-approved-active-substances/)** — `2026-12-29` | `21 Pages`
+- `[`UK-GOV-5fea0731-7631-11e4-a3cb-005056011aef-9`]` **[Our governance - Veterinary Medicines Directorate — VMD Management Board meeting minutes March 2022](https://www.indexdata.org/our-governance-veterinary-medicines-directorate-vmd-management-board-meeting-minutes-march-2022/)** — `2026-12-18` | `2 Pages`
+- `[`UK-GOV-5fea0731-7631-11e4-a3cb-005056011aef-8`]` **[Our governance - Veterinary Medicines Directorate — VMD Management Board meeting minutes December 2021](https://www.indexdata.org/our-governance-veterinary-medicines-directorate-vmd-management-board-meeting-minutes-december-2021/)** — `2026-12-18` | `2 Pages`
+
 ### [Building Safety Regulator](https://www.indexdata.org/united-kingdom/building-safety-regulator/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/building-safety-regulator/](https://www.indexdata.org/united-kingdom/building-safety-regulator/) | [RSS Feed](https://www.indexdata.org/united-kingdom/building-safety-regulator/feed/)
 
@@ -1882,12 +1888,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/rochdale-
 
 - `[`UK-DGOV-b7e5bb16-dc4-ffbf1014-2b8`]` **[Council Spending — July 2024 Council Spend (pdf)](https://www.indexdata.org/council-spending-july-2024-council-spend-pdf/)** — `2026-12-15` | `373 Pages`
 - `[`UK-DGOV-b7e5bb16-dc4-ff1137b4-f38`]` **[Council Spending — November 2018 Council Spend over £500 (pdf)](https://www.indexdata.org/council-spending-november-2018-council-spend-over-500-pdf/)** — `2026-12-15` | `476 Pages`
-
-### [Veterinary Medicines Directorate](https://www.indexdata.org/united-kingdom/veterinary-medicines-directorate/)
-Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/veterinary-medicines-directorate/](https://www.indexdata.org/united-kingdom/veterinary-medicines-directorate/) | [RSS Feed](https://www.indexdata.org/united-kingdom/veterinary-medicines-directorate/feed/)
-
-- `[`UK-GOV-5fea0731-7631-11e4-a3cb-005056011aef-9`]` **[Our governance - Veterinary Medicines Directorate — VMD Management Board meeting minutes March 2022](https://www.indexdata.org/our-governance-veterinary-medicines-directorate-vmd-management-board-meeting-minutes-march-2022/)** — `2026-12-18` | `2 Pages`
-- `[`UK-GOV-5fea0731-7631-11e4-a3cb-005056011aef-8`]` **[Our governance - Veterinary Medicines Directorate — VMD Management Board meeting minutes December 2021](https://www.indexdata.org/our-governance-veterinary-medicines-directorate-vmd-management-board-meeting-minutes-december-2021/)** — `2026-12-18` | `2 Pages`
 
 ### [Certification Officer](https://www.indexdata.org/united-kingdom/certification-officer/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/certification-officer/](https://www.indexdata.org/united-kingdom/certification-officer/) | [RSS Feed](https://www.indexdata.org/united-kingdom/certification-officer/feed/)
