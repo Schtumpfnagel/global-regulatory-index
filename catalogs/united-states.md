@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,827` across `268` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,828` across `268` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md) | [Part 12](united-states-part-12.md)  
-**Last Automated Sync:** `2026-12-29 16:45 UTC`
+**Last Automated Sync:** `2026-12-29 18:01 UTC`
 
 ---
 
@@ -17,7 +17,7 @@
 - **[Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)** (`1,897` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,201` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`929` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`645` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`646` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`543` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`321` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
@@ -284,7 +284,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,827)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,828)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -314,6 +314,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-
 - `[`US-CPRT-119HPRT66198`]` **[House Committee Print 119-42 - TEXT OF HOUSE AMENDMENT TO S. 4668 POTECTIONS OF STUDENT ATHLETES AND FAIR COMPETITION](https://www.indexdata.org/house-committee-print-119-42-text-of-house-amendment-to-s-4668-potections-of-student-athletes-and-fair-competition/)** — `2026-12-01` | `179 Pages`
 - `[`US-CPRT-119HPRT66014`]` **[CP-2 - MODERNIZATION EFFORTS IN THE U.S. HOUSE OF REPRESENTATIVES: A SUBCOMMITTEE ON MODERNIZATION AN INNOVATION PRINT FOR THE 119TH CONGRESS](https://www.indexdata.org/cp-2-modernization-efforts-in-the-u-s-house-of-representatives-a-subcommittee-on-modernization-an-innovation-print-for-the-119th-congress/)** — `2026-12-01` | `97 Pages`
 - `[`US-CHRG-119hhrg66309`]` **[Serial No. 119-49 - A REVIEW OF THE FISCAL YEAR 2027 BUDGET REQUEST FOR DHS](https://www.indexdata.org/serial-no-119-49-a-review-of-the-fiscal-year-2027-budget-request-for-dhs/)** — `2026-12-01` | `158 Pages`
+- `[`US-CHRG-119hhrg66168`]` **[Small Business Committee Document Number 119-47 - BEYOND THE CONTENT: SMALL BUSINESS IN AMERICA'S CREATOR ECONOMY](https://www.indexdata.org/small-business-committee-document-number-119-47-beyond-the-content-small-business-in-americas-creator-economy/)** — `2026-12-01` | `59 Pages`
 - `[`US-CHRG-119hhrg66074`]` **[Small Business Committee Document Number 119-46 - PROTECTING MAIN STREET, SECURING AMERICA: EXAMINING CYBERSECURITY CHALLENGES FOR SMALL BUSINESS CONTRACTORS](https://www.indexdata.org/small-business-committee-document-number-119-46-protecting-main-street-securing-america-examining-cybersecurity-challenges-for-small-business-contractors/)** — `2026-12-01` | `59 Pages`
 - `[`US-CHRG-119hhrg66046`]` **[Serial No. 119-74 - SAT STREAMLINING ACT: MODERNIZING SATELLITE LICENSING FOR THE FINAL FRONTIER](https://www.indexdata.org/serial-no-119-74-sat-streamlining-act-modernizing-satellite-licensing-for-the-final-frontier/)** — `2026-12-01` | `107 Pages`
 - `[`US-CHRG-119hhrg65792`]` **[Serial No. 119-64 - BEYOND GO-LIVE: VA ELECTRONIC HEALTH RECORD MODERNIZATION STATUS UPDATE](https://www.indexdata.org/serial-no-119-64-beyond-go-live-va-electronic-health-record-modernization-status-update/)** — `2026-12-01` | `107 Pages`
@@ -552,7 +553,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-
 - `[`US-CDOC-119hdoc207`]` **[H. Doc. 119-207 - CONTINUATION OF NATIONAL EMERGENCY WITH RESPECT TO THE PROLIFERATION OF WEAPONS OF MASS DESTRUCTION](https://www.indexdata.org/h-doc-119-207-continuation-of-national-emergency-with-respect-to-the-proliferation-of-weapons-of-mass-destruction/)** — `2026-11-06` | `5 Pages`
 - `[`US-BILLS-119hres1649ih`]` **[H. Res. 1649 (IH) - Expressing support for the designation of the first full week of November as "National Animal Shelter Appreciation Week".](https://www.indexdata.org/h-res-1649-ih-expressing-support-for-the-designation-of-the-first-full-week-of-november-as-national-animal-shelter-appreciation-week/)** — `2026-11-06` | `3 Pages`
 - `[`US-BILLS-119hres1648ih`]` **[H. Res. 1648 (IH) - Congress at Work Resolution](https://www.indexdata.org/h-res-1648-ih-congress-at-work-resolution/)** — `2026-11-06` | `6 Pages`
-- `[`US-BILLS-119hr9614rh`]` **[H.R. 9614 (RH) - NRC Staff Pay Alignment Act](https://www.indexdata.org/h-r-9614-rh-nrc-staff-pay-alignment-act/)** — `2026-11-06` | `8 Pages`
 
 ### [United States Senate](https://www.indexdata.org/united-states/united-states-senate/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/united-states-senate/](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)

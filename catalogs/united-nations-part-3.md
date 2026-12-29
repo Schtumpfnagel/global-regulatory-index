@@ -5,15 +5,15 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,202` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,203` across `171` issuing authorities  
 **Catalog Volumes:** [Part 1](united-nations.md) | [Part 2](united-nations-part-2.md) | **[Part 3 (Current)]** | [Part 4](united-nations-part-4.md) | [Part 5](united-nations-part-5.md)  
-**Last Automated Sync:** `2026-12-29 16:45 UTC`
+**Last Automated Sync:** `2026-12-29 18:01 UTC`
 
 ---
 
 ## Issuing Authorities in United Nations (171 Authorities)
 
-- **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,029` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
+- **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,030` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 - **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`554` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
 - **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`538` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
 - **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`517` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
@@ -187,11 +187,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 7,202)
+## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 7,203)
 
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 
+- `[`UN-A-80-722`]` **[Letter dated 28 April 2026 from the Permanent Representative of Turkmenistan to the United Nations addressed to the Secretary-General](https://www.indexdata.org/a-80-722-letter-dated-28-april-2026-from-the-permanent-representative-of-turkmenistan-to-the-united-nations-addressed-to-the-secretary-general/)** — `2026-04-28` | `6 Pages`
 - `[`UN-A-80-721`]` **[Letter dated 24 April 2026 from the Permanent Representative of Türkiye to the United Nations addressed to the Secretary-General](https://www.indexdata.org/a-80-721-letter-dated-24-april-2026-from-the-permanent-representative-of-turkiye-to-the-united-nations-addressed-to-the-secretary-general/)** — `2026-04-28` | `3 Pages`
 - `[`UN-A-RES-80-256`]` **[Organization of the 2026 high-level meeting on HIV/AIDS — resolution](https://www.indexdata.org/a-res-80-256-organization-of-the-2026-high-level-meeting-on-hiv-aids-resolution/)** — `2026-04-27` | `4 Pages`
 - `[`UN-A-HRC-WGAD-2026-19`]` **[Opinions adopted by the Working Group on Arbitrary Detention at its 105th session, 23 March-1 April 2026 — Opinion No. 19/2026 concerning Abdel Khaleq Farouq (Egypt)](https://www.indexdata.org/a-hrc-wgad-2026-19-opinions-adopted-by-the-working-group-on-arbitrary-detention-at-its-105th-session-23-march-1-april-2026-opinion-no-19-2026-concerning-abdel-khaleq-farouq-egypt/)** — `2026-04-27` | `13 Pages`
@@ -1694,13 +1695,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/internati
 - `[`UN-SPLOS-36-3`]` **[Report on budgetary matters for the financial period 2025](https://www.indexdata.org/splos-36-3-report-on-budgetary-matters-for-the-financial-period-2025/)** — `2026-04-01` | `11 Pages`
 - `[`UN-SPLOS-36-2`]` **[Annual report of the International Tribunal for the Law of the Sea for 2025](https://www.indexdata.org/splos-36-2-annual-report-of-the-international-tribunal-for-the-law-of-the-sea-for-2025/)** — `2026-04-01` | `24 Pages`
 
-### [UN Security Council (UNSC)](https://www.indexdata.org/united-nations/un-security-council-unsc/)
-Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-security-council-unsc/](https://www.indexdata.org/united-nations/un-security-council-unsc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-security-council-unsc/feed/)
-
-- `[`UN-S-RES-2818-2026`]` **[Resolution 2818 (2026)](https://www.indexdata.org/s-res-2818-2026-resolution-2818-2026/)** — `2026-03-16` | `3 Pages`
-- `[`UN-S-RES-2817-2026`]` **[Resolution 2817 (2026)](https://www.indexdata.org/s-res-2817-2026-resolution-2817-2026/)** — `2026-03-11` | `2 Pages`
-- `[`UN-S-RES-2815-2026`]` **[Resolution 2815 (2026)](https://www.indexdata.org/s-res-2815-2026-resolution-2815-2026/)** — `2026-01-30` | `8 Pages`
-
 ### [United Nations Meeting of States Parties](https://www.indexdata.org/united-nations/united-nations-meeting-of-states-parties/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/united-nations-meeting-of-states-parties/](https://www.indexdata.org/united-nations/united-nations-meeting-of-states-parties/) | [RSS Feed](https://www.indexdata.org/united-nations/united-nations-meeting-of-states-parties/feed/)
 
@@ -1719,6 +1713,12 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/people-s-
 
 - `[`UN-NPT-CONF.2026-WP.60`]` **[Elements of the final document of the NPT 11th Review Conference — working paper](https://www.indexdata.org/npt-conf-2026-wp-60-elements-of-the-final-document-of-the-npt-11th-review-conference-working-paper/)** — `2026-04-25` | `5 Pages`
 - `[`UN-NPT-CONF.2026-33`]` **[Implementation of the Treaty on the Non-Proliferation of Nuclear Weapons in the People's Republic of China — national report](https://www.indexdata.org/npt-conf-2026-33-implementation-of-the-treaty-on-the-non-proliferation-of-nuclear-weapons-in-the-peoples-republic-of-china-national-report/)** — `2026-04-17` | `23 Pages`
+
+### [UN Security Council (UNSC)](https://www.indexdata.org/united-nations/un-security-council-unsc/)
+Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-security-council-unsc/](https://www.indexdata.org/united-nations/un-security-council-unsc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-security-council-unsc/feed/)
+
+- `[`UN-S-RES-2818-2026`]` **[Resolution 2818 (2026)](https://www.indexdata.org/s-res-2818-2026-resolution-2818-2026/)** — `2026-03-16` | `3 Pages`
+- `[`UN-S-RES-2817-2026`]` **[Resolution 2817 (2026)](https://www.indexdata.org/s-res-2817-2026-resolution-2817-2026/)** — `2026-03-11` | `2 Pages`
 
 ### [United Nations Office for Disarmament Affairs (UNODA)](https://www.indexdata.org/united-nations/united-nations-office-for-disarmament-affairs-unoda/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/united-nations-office-for-disarmament-affairs-unoda/](https://www.indexdata.org/united-nations/united-nations-office-for-disarmament-affairs-unoda/) | [RSS Feed](https://www.indexdata.org/united-nations/united-nations-office-for-disarmament-affairs-unoda/feed/)

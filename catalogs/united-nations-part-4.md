@@ -5,15 +5,15 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,202` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,203` across `171` issuing authorities  
 **Catalog Volumes:** [Part 1](united-nations.md) | [Part 2](united-nations-part-2.md) | [Part 3](united-nations-part-3.md) | **[Part 4 (Current)]** | [Part 5](united-nations-part-5.md)  
-**Last Automated Sync:** `2026-12-29 16:45 UTC`
+**Last Automated Sync:** `2026-12-29 18:01 UTC`
 
 ---
 
 ## Issuing Authorities in United Nations (171 Authorities)
 
-- **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,029` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
+- **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,030` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 - **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`554` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
 - **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`538` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
 - **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`517` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
@@ -187,7 +187,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 4,501–6,000 of 7,202)
+## Indexed Statutory & Regulatory Dossiers (Records 4,501–6,000 of 7,203)
 
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
@@ -617,7 +617,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-a
 - `[`UN-A-C.6-79-SR.2`]` **[Summary record of the 2nd meeting — 6th Committee, held at Headquarters, New York, on Wednesday, 2 October 2024, General Assembly, 79th session](https://www.indexdata.org/a-c-6-79-sr-2-summary-record-of-the-2nd-meeting-6th-committee-held-at-headquarters-new-york-on-wednesday-2-october-2024-general-assembly-79th-session/)** — `2025-01-23` | `25 Pages`
 - `[`UN-A-C.2-79-SR.26`]` **[Summary record of the 26th meeting — 2nd Committee, held at Headquarters, New York, on Wednesday, 27 November 2024, General Assembly, 79th session](https://www.indexdata.org/a-c-2-79-sr-26-summary-record-of-the-26th-meeting-2nd-committee-held-at-headquarters-new-york-on-wednesday-27-november-2024-general-assembly-79th-session/)** — `2025-01-23` | `25 Pages`
 - `[`UN-A-79-754`]` **[Letter dated 23 January 2025 from the Permanent Representative of Ukraine to the United Nations addressed to the Secretary-General](https://www.indexdata.org/a-79-754-letter-dated-23-january-2025-from-the-permanent-representative-of-ukraine-to-the-united-nations-addressed-to-the-secretary-general/)** — `2025-01-23` | `2 Pages`
-- `[`UN-A-79-743`]` **[Identical letters dated 21 January 2025 from the Chargé d'affaires a.i. of the Permanent Mission of Lebanon to the United Nations addressed to the Secretary-General and the President of the Security Council](https://www.indexdata.org/a-79-743-identical-letters-dated-21-january-2025-from-the-charge-daffaires-a-i-of-the-permanent-mission-of-lebanon-to-the-united-nations-addressed-to-the-secretary-general-and-the-president-of-th/)** — `2025-01-22` | `2 Pages`
 
 ### [UN General Assembly (UNGA)](https://www.indexdata.org/united-nations/un-general-assembly-unga/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-general-assembly-unga/](https://www.indexdata.org/united-nations/un-general-assembly-unga/) | [RSS Feed](https://www.indexdata.org/united-nations/un-general-assembly-unga/feed/)
@@ -1051,6 +1050,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/economic-
 ### [UN Security Council (UNSC)](https://www.indexdata.org/united-nations/un-security-council-unsc/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-security-council-unsc/](https://www.indexdata.org/united-nations/un-security-council-unsc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-security-council-unsc/feed/)
 
+- `[`UN-S-RES-2815-2026`]` **[Resolution 2815 (2026)](https://www.indexdata.org/s-res-2815-2026-resolution-2815-2026/)** — `2026-01-30` | `8 Pages`
 - `[`UN-S-RES-2809-2025`]` **[Resolution 2809 (2025)](https://www.indexdata.org/s-res-2809-2025-resolution-2809-2025/)** — `2025-12-23` | `8 Pages`
 - `[`UN-S-RES-2808-2025`]` **[Resolution 2808 (2025)](https://www.indexdata.org/s-res-2808-2025-resolution-2808-2025/)** — `2025-12-19` | `15 Pages`
 - `[`UN-S-RES-2807-2025`]` **[Resolution 2807 (2025)](https://www.indexdata.org/s-res-2807-2025-resolution-2807-2025/)** — `2025-12-12` | `2 Pages`
