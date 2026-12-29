@@ -5,23 +5,23 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `4,986` across `134` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `4,996` across `134` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-kingdom-part-2.md) | [Part 3](united-kingdom-part-3.md) | [Part 4](united-kingdom-part-4.md)  
-**Last Automated Sync:** `2026-12-29 12:01 UTC`
+**Last Automated Sync:** `2026-12-29 13:04 UTC`
 
 ---
 
 ## Issuing Authorities in United Kingdom (134 Authorities)
 
-- **[HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)** (`533` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
+- **[HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)** (`534` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
 - **[HM Government Legislation](https://www.indexdata.org/united-kingdom/hm-government-legislation/)** (`501` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-government-legislation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government-legislation/feed/)
-- **[Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)** (`347` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
+- **[Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)** (`354` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
 - **[HM Treasury](https://www.indexdata.org/united-kingdom/hm-treasury/)** (`322` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-treasury/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-treasury/feed/)
 - **[Ministry of Housing, Communities and Local Government](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/)** (`221` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/feed/)
 - **[Department for Transport](https://www.indexdata.org/united-kingdom/department-for-transport/)** (`209` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-transport/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-transport/feed/)
 - **[Department for Education](https://www.indexdata.org/united-kingdom/department-for-education/)** (`193` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-education/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-education/feed/)
 - **[Home Office](https://www.indexdata.org/united-kingdom/home-office/)** (`174` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/home-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/home-office/feed/)
-- **[Ministry of Justice](https://www.indexdata.org/united-kingdom/ministry-of-justice/)** (`165` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ministry-of-justice/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-justice/feed/)
+- **[Ministry of Justice](https://www.indexdata.org/united-kingdom/ministry-of-justice/)** (`167` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ministry-of-justice/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-justice/feed/)
 - **[Department for Environment, Food and Rural Affairs](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/)** (`150` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/feed/)
 - **[Environment Agency](https://www.indexdata.org/united-kingdom/environment-agency/)** (`138` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/environment-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/environment-agency/feed/)
 - **[Department for Energy Security and Net Zero](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/)** (`136` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/feed/)
@@ -150,11 +150,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 4,986)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 4,996)
 
 ### [HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
 
+- `[`UK-GOV-a05b7853-fc00-46ba-8f67-9e87a574cdd2-1`]` **[Mrs A Nayak v Royal Mail Group Ltd: 6034474/2026 — Mrs A Nayak v Royal Mail Group Ltd: 6034474/2026 - Preliminary](https://www.indexdata.org/mrs-a-nayak-v-royal-mail-group-ltd-6034474-2026-mrs-a-nayak-v-royal-mail-group-ltd-6034474-2026-preliminary/)** — `2026-12-29` | `6 Pages`
 - `[`UK-GOV-8b8e0fb6-906c-4032-8469-f4fc4acee7ff-1`]` **[Dr R Tomlins v CU Corporate Services Ltd: 6044829/2025 — Dr R Tomlins v CU Corporate Services Ltd: 6044829/2025 - Preliminary](https://www.indexdata.org/dr-r-tomlins-v-cu-corporate-services-ltd-6044829-2025-dr-r-tomlins-v-cu-corporate-services-ltd-6044829-2025-preliminary/)** — `2026-12-29` | `2 Pages`
 - `[`UK-GOV-88db061a-621f-4fe4-9f47-c6085a0ae9d0-2`]` **[Mr D Phillips v Blaenau Gwent County Borough Council: 6038026/2025 — Mr D Phillips v Blaenau Gwent County Borough Council: 6038026/2025 - Reasons](https://www.indexdata.org/mr-d-phillips-v-blaenau-gwent-county-borough-council-6038026-2025-mr-d-phillips-v-blaenau-gwent-county-borough-council-6038026-2025-reasons/)** — `2026-12-29` | `40 Pages`
 - `[`UK-GOV-88db061a-621f-4fe4-9f47-c6085a0ae9d0-1`]` **[Mr D Phillips v Blaenau Gwent County Borough Council: 6038026/2025 — Mr D Phillips v Blaenau Gwent County Borough Council: 6038026/2025 - Dismissal](https://www.indexdata.org/mr-d-phillips-v-blaenau-gwent-county-borough-council-6038026-2025-mr-d-phillips-v-blaenau-gwent-county-borough-council-6038026-2025-dismissal/)** — `2026-12-29` | `2 Pages`
@@ -405,6 +406,13 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts
 ### [Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
 
+- `[`UK-JUD-135122`]` **[Courts and Tribunals Judiciary: Liam Pettican – Prevention of Future Deaths Report- 2026-0521](https://www.indexdata.org/courts-and-tribunals-judiciary-liam-pettican-prevention-of-future-deaths-report-2026-0521/)** — `2026-12-29` | `6 Pages`
+- `[`UK-JUD-135121`]` **[Courts and Tribunals Judiciary: 2026-0521 – Response from Aneurin Bevan university health board](https://www.indexdata.org/courts-and-tribunals-judiciary-2026-0521-response-from-aneurin-bevan-university-health-board/)** — `2026-12-29` | `6 Pages`
+- `[`UK-JUD-135118`]` **[Courts and Tribunals Judiciary: 2026-0520 – Response from NHS England](https://www.indexdata.org/courts-and-tribunals-judiciary-2026-0520-response-from-nhs-england/)** — `2026-12-29` | `4 Pages`
+- `[`UK-JUD-135117`]` **[Courts and Tribunals Judiciary: 2026-0520 – Response from Department of Health and social care](https://www.indexdata.org/courts-and-tribunals-judiciary-2026-0520-response-from-department-of-health-and-social-care/)** — `2026-12-29` | `2 Pages`
+- `[`UK-JUD-135116`]` **[Courts and Tribunals Judiciary: 2026-0520 – Response from East Suffolk and North Essex NHS Foundation Trust (ESNEFT)](https://www.indexdata.org/courts-and-tribunals-judiciary-2026-0520-response-from-east-suffolk-and-north-essex-nhs-foundation-trust-esneft/)** — `2026-12-29` | `4 Pages`
+- `[`UK-JUD-135115`]` **[Courts and Tribunals Judiciary: Alison Richardson – Prevention of Future Deaths Report- 2026-0520](https://www.indexdata.org/courts-and-tribunals-judiciary-alison-richardson-prevention-of-future-deaths-report-2026-0520/)** — `2026-12-29` | `5 Pages`
+- `[`UK-JUD-135097`]` **[Courts and Tribunals Judiciary: Nathan Docwra – Prevention of Future Deaths Report- 2026-0519](https://www.indexdata.org/courts-and-tribunals-judiciary-nathan-docwra-prevention-of-future-deaths-report-2026-0519/)** — `2026-12-29` | `3 Pages`
 - `[`UK-JUD-135094`]` **[Courts and Tribunals Judiciary: Gareth Thomas – Prevention of Future Deaths Report- 2026-0517](https://www.indexdata.org/courts-and-tribunals-judiciary-gareth-thomas-prevention-of-future-deaths-report-2026-0517/)** — `2026-12-29` | `6 Pages`
 - `[`UK-JUD-135093`]` **[Courts and Tribunals Judiciary: 2026-0517 – Response from National institute of Health and Care Excellence](https://www.indexdata.org/courts-and-tribunals-judiciary-2026-0517-response-from-national-institute-of-health-and-care-excellence/)** — `2026-12-29` | `4 Pages`
 - `[`UK-JUD-135085`]` **[Courts and Tribunals Judiciary: 2026-0518 – Response from department of Business and Trade](https://www.indexdata.org/courts-and-tribunals-judiciary-2026-0518-response-from-department-of-business-and-trade/)** — `2026-12-29` | `2 Pages`
@@ -627,16 +635,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/courts-an
 - `[`UK-JUD-133878`]` **[Courts and Tribunals Judiciary: CA-2026-000160 – Appellants’ Replacement Skeleton Argument – 16 October 2026](https://www.indexdata.org/courts-and-tribunals-judiciary-ca-2026-000160-appellants-replacement-skeleton-argument-16-october-2026/)** — `2026-11-28` | `15 Pages`
 - `[`UK-JUD-133874`]` **[Courts and Tribunals Judiciary: 2026.10.20 Respondent’s Replacement Skeleton Argument](https://www.indexdata.org/courts-and-tribunals-judiciary-2026-10-20-respondents-replacement-skeleton-argument/)** — `2026-11-28` | `26 Pages`
 - `[`UK-JUD-133873`]` **[Courts and Tribunals Judiciary: 2026.10.30 – CA-2026-000044 – Evolution Capital Management LLC v Gagliardi – Appellant’s Replacement Skeleton Argument](https://www.indexdata.org/courts-and-tribunals-judiciary-2026-10-30-ca-2026-000044-evolution-capital-management-llc-v-gagliardi-appellants-replacement-skeleton-argument/)** — `2026-11-28` | `26 Pages`
-- `[`UK-JUD-133868`]` **[Courts and Tribunals Judiciary: Mapping the Landscape of Domestic Abuse Activity in the Family Justice System &#91;November 2026&#93;](https://www.indexdata.org/courts-and-tribunals-judiciary-mapping-the-landscape-of-domestic-abuse-activity-in-the-family-justice-system-november-2026/)** — `2026-11-27` | `6 Pages`
-- `[`UK-JUD-133829`]` **[Courts and Tribunals Judiciary: Sentencing Remarks – Daly](https://www.indexdata.org/courts-and-tribunals-judiciary-sentencing-remarks-daly/)** — `2026-11-27` | `15 Pages`
-- `[`UK-JUD-133826`]` **[Courts and Tribunals Judiciary: AJAI Joshua- Sentencing Remarks- 27 November 2026](https://www.indexdata.org/courts-and-tribunals-judiciary-ajai-joshua-sentencing-remarks-27-november-2026/)** — `2026-11-27` | `9 Pages`
-- `[`UK-JUD-133821`]` **[Courts and Tribunals Judiciary: AJAI^J Joshua- Sentencing Remarks- 27 November 2026](https://www.indexdata.org/courts-and-tribunals-judiciary-ajaij-joshua-sentencing-remarks-27-november-2026/)** — `2026-11-27` | `9 Pages`
-- `[`UK-JUD-133818`]` **[Courts and Tribunals Judiciary: AJAI^J Joshua- Sentencing Remarks- 27 November 2026](https://www.indexdata.org/courts-and-tribunals-judiciary-ajaij-joshua-sentencing-remarks-27-november-2026-2/)** — `2026-11-27` | `9 Pages`
-- `[`UK-JUD-133813`]` **[Courts and Tribunals Judiciary: Final Judgment – Nour Ismail v SSHD – Guy Vassall-Adams KC 27.11.26](https://www.indexdata.org/courts-and-tribunals-judiciary-final-judgment-nour-ismail-v-sshd-guy-vassall-adams-kc-27-11-26/)** — `2026-11-27` | `19 Pages`
-- `[`UK-JUD-133810`]` **[Courts and Tribunals Judiciary: 2026-0466- Response from Department for Transport](https://www.indexdata.org/courts-and-tribunals-judiciary-2026-0466-response-from-department-for-transport/)** — `2026-11-27` | `2 Pages`
-- `[`UK-JUD-133809`]` **[Courts and Tribunals Judiciary: Kieran Walsh- Prevention of Future Deaths Report-2026-0466](https://www.indexdata.org/courts-and-tribunals-judiciary-kieran-walsh-prevention-of-future-deaths-report-2026-0466/)** — `2026-11-27` | `4 Pages`
-- `[`UK-JUD-133808`]` **[Courts and Tribunals Judiciary: 2026-0466- Response from National Highways](https://www.indexdata.org/courts-and-tribunals-judiciary-2026-0466-response-from-national-highways/)** — `2026-11-27` | `6 Pages`
-- `[`UK-JUD-133805`]` **[Courts and Tribunals Judiciary: 26-11-19 Vaughan lecture](https://www.indexdata.org/courts-and-tribunals-judiciary-26-11-19-vaughan-lecture/)** — `2026-11-27` | `22 Pages`
 
 ### [UK Health Security Agency](https://www.indexdata.org/united-kingdom/uk-health-security-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/uk-health-security-agency/](https://www.indexdata.org/united-kingdom/uk-health-security-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/uk-health-security-agency/feed/)
@@ -751,6 +749,8 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/uk-health
 ### [Ministry of Justice](https://www.indexdata.org/united-kingdom/ministry-of-justice/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/ministry-of-justice/](https://www.indexdata.org/united-kingdom/ministry-of-justice/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-justice/feed/)
 
+- `[`UK-GOV-915af08c-8745-42de-a84b-6b44aaaafd4c-3`]` **[Procedure rules and forms for civil proceedings in magistrates’ courts and the Crown Court — Crown Court Rules 1982](https://www.indexdata.org/procedure-rules-and-forms-for-civil-proceedings-in-magistrates-courts-and-the-crown-court-crown-court-rules-1982/)** — `2026-12-29` | `21 Pages`
+- `[`UK-GOV-915af08c-8745-42de-a84b-6b44aaaafd4c-2`]` **[Procedure rules and forms for civil proceedings in magistrates’ courts and the Crown Court — Magistrates’ Courts (Forms) Rules 1981](https://www.indexdata.org/procedure-rules-and-forms-for-civil-proceedings-in-magistrates-courts-and-the-crown-court-magistrates-courts-forms-rules-1981/)** — `2026-12-29` | `7 Pages`
 - `[`UK-GOV-dfa819c3-fe1a-4b0c-a2a9-090d5b70ce5c-1`]` **[MOJ circular: Sexual offences against children under 16](https://www.indexdata.org/moj-circular-sexual-offences-against-children-under-16/)** — `2026-12-18` | `5 Pages`
 - `[`UK-GOV-d6e5f7e7-6ba3-4574-bc1d-5b8dc90f9629-6`]` **[Updating magistrates’ expenses policy — Impact assessment](https://www.indexdata.org/updating-magistrates-expenses-policy-impact-assessment/)** — `2026-12-16` | `15 Pages`
 - `[`UK-GOV-d6e5f7e7-6ba3-4574-bc1d-5b8dc90f9629-5`]` **[Updating magistrates’ expenses policy — Public sector equality duty analysis](https://www.indexdata.org/updating-magistrates-expenses-policy-public-sector-equality-duty-analysis/)** — `2026-12-16` | `28 Pages`
