@@ -5,8 +5,8 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/ireland/feed/](https://www.indexdata.org/ireland/feed/)  
 **Wikidata Sovereign Entity:** [`Q27`](https://www.wikidata.org/wiki/Q27)  
 **Governing Open-Government Framework:** *PSI License / CC BY 4.0 / Oireachtas Open Data PSI Licence (S.I. No. 279/2005, S.I. No. 525/2015 & S.I. No. 376/2021)*  
-**Total Indexed Dossiers in Ireland:** `315` across `42` issuing authorities  
-**Last Automated Sync:** `2026-12-29 14:22 UTC`
+**Total Indexed Dossiers in Ireland:** `316` across `42` issuing authorities  
+**Last Automated Sync:** `2026-12-29 15:36 UTC`
 
 ---
 
@@ -24,9 +24,9 @@
 - **[Irish Human Rights and Equality Commission (IHREC)](https://www.indexdata.org/ireland/irish-human-rights-and-equality-commission-ihrec/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/irish-human-rights-and-equality-commission-ihrec/) | [RSS Feed](https://www.indexdata.org/ireland/irish-human-rights-and-equality-commission-ihrec/feed/)
 - **[Marine Institute](https://www.indexdata.org/ireland/marine-institute/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/marine-institute/) | [RSS Feed](https://www.indexdata.org/ireland/marine-institute/feed/)
 - **[Health Service Executive (HSE)](https://www.indexdata.org/ireland/health-service-executive-hse/)** (`9` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/health-service-executive-hse/) | [RSS Feed](https://www.indexdata.org/ireland/health-service-executive-hse/feed/)
+- **[Minister for Finance](https://www.indexdata.org/ireland/minister-for-finance/)** (`8` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/minister-for-finance/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-finance/feed/)
 - **[Minister for Health](https://www.indexdata.org/ireland/minister-for-health/)** (`8` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/minister-for-health/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-health/feed/)
 - **[National Treasury Management Agency (NTMA)](https://www.indexdata.org/ireland/national-treasury-management-agency-ntma/)** (`8` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/national-treasury-management-agency-ntma/) | [RSS Feed](https://www.indexdata.org/ireland/national-treasury-management-agency-ntma/feed/)
-- **[Minister for Finance](https://www.indexdata.org/ireland/minister-for-finance/)** (`7` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/minister-for-finance/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-finance/feed/)
 - **[Minister for Housing, Local Government and Heritage](https://www.indexdata.org/ireland/minister-for-housing-local-government-and-heritage/)** (`7` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/minister-for-housing-local-government-and-heritage/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-housing-local-government-and-heritage/feed/)
 - **[The Pensions Authority](https://www.indexdata.org/ireland/the-pensions-authority/)** (`7` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/the-pensions-authority/) | [RSS Feed](https://www.indexdata.org/ireland/the-pensions-authority/feed/)
 - **[Department of Agriculture and Fisheries](https://www.indexdata.org/ireland/department-of-agriculture-and-fisheries/)** (`6` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/department-of-agriculture-and-fisheries/) | [RSS Feed](https://www.indexdata.org/ireland/department-of-agriculture-and-fisheries/feed/)
@@ -57,7 +57,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–315 of 315)
+## Indexed Statutory & Regulatory Dossiers (Records 1–316 of 316)
 
 ### [The Arts Council](https://www.indexdata.org/ireland/the-arts-council/)
 Canonical Authority Archive: [https://www.indexdata.org/ireland/the-arts-council/](https://www.indexdata.org/ireland/the-arts-council/) | [RSS Feed](https://www.indexdata.org/ireland/the-arts-council/feed/)
@@ -321,6 +321,18 @@ Canonical Authority Archive: [https://www.indexdata.org/ireland/health-service-e
 - `[`IE-OA-W7208982279`]` **[COVID-19 Daily Operations Update Acute Hospitals Performance Management and Improvement Unit 2000hrs Thursday 17th September 2020](https://www.indexdata.org/covid-19-daily-operations-update-acute-hospitals-performance-management-and-improvement-unit-2000hrs-thursday-17th-september-2020/)** — `2020-11-12` | `18 Pages`
 - `[`IE-OA-W7210233650`]` **[COVID-19 Daily Operations Update Acute Hospitals Performance Management and Improvement Unit 2000hrs Wednesday 12th August 2020](https://www.indexdata.org/covid-19-daily-operations-update-acute-hospitals-performance-management-and-improvement-unit-2000hrs-wednesday-12th-august-2020/)** — `2020-09-08` | `17 Pages`
 
+### [Minister for Finance](https://www.indexdata.org/ireland/minister-for-finance/)
+Canonical Authority Archive: [https://www.indexdata.org/ireland/minister-for-finance/](https://www.indexdata.org/ireland/minister-for-finance/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-finance/feed/)
+
+- `[`IE-ACT-2026-46`]` **[Finance (No. 2) Act 2026](https://www.indexdata.org/finance-no-2-act-2026/)** — `2026-12-22` | `242 Pages`
+- `[`IE-BILL-2026-99`]` **[Finance (International Financial Institutions) Bill 2026](https://www.indexdata.org/finance-international-financial-institutions-bill-2026/)** — `2026-10-21` | `180 Pages`
+- `[`IE-BILL-2026-98`]` **[Finance (No. 2) Bill 2026](https://www.indexdata.org/finance-no-2-bill-2026/)** — `2026-10-19` | `242 Pages`
+- `[`IE-ACT-2026-24`]` **[Finance Act 2026](https://www.indexdata.org/finance-act-2026-2/)** — `2026-07-15` | `12 Pages`
+- `[`IE-ACT-2026-22`]` **[National Treasury Management Agency (Miscellaneous Provisions) Act 2026](https://www.indexdata.org/national-treasury-management-agency-miscellaneous-provisions-act-2026/)** — `2026-07-15` | `49 Pages`
+- `[`IE-ACT-2025-18`]` **[Finance Act 2025](https://www.indexdata.org/finance-act-2025-2/)** — `2025-12-23` | `161 Pages`
+- `[`IE-ACT-2025-6`]` **[Finance (Local Property Tax And Other Provisions) (Amendment) Act 2025](https://www.indexdata.org/finance-local-property-tax-and-other-provisions-amendment-act-2025/)** — `2025-07-02` | `11 Pages`
+- `[`IE-ACT-2024-43`]` **[Finance Act 2024](https://www.indexdata.org/finance-act-2024/)** — `2024-11-12` | `223 Pages`
+
 ### [Minister for Health](https://www.indexdata.org/ireland/minister-for-health/)
 Canonical Authority Archive: [https://www.indexdata.org/ireland/minister-for-health/](https://www.indexdata.org/ireland/minister-for-health/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-health/feed/)
 
@@ -344,17 +356,6 @@ Canonical Authority Archive: [https://www.indexdata.org/ireland/national-treasur
 - `[`IE-NTMA-ntma-annual-report-financial-statements-20`]` **[NTMA Annual Report Financial Statements 2025](https://www.indexdata.org/ntma-annual-report-financial-statements-2025/)** — `2026-07-08` | `356 Pages`
 - `[`IE-NTMA-carbon-fund-annual-report-2025`]` **[Carbon Fund Annual Report 2025](https://www.indexdata.org/carbon-fund-annual-report-2025/)** — `2026-07-08` | `14 Pages`
 - `[`IE-NTMA-ntma-climate-strategy-2026-final`]` **[NTMA Climate Strategy 2026 final](https://www.indexdata.org/ntma-climate-strategy-2026-final/)** — `2026-07-01` | `13 Pages`
-
-### [Minister for Finance](https://www.indexdata.org/ireland/minister-for-finance/)
-Canonical Authority Archive: [https://www.indexdata.org/ireland/minister-for-finance/](https://www.indexdata.org/ireland/minister-for-finance/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-finance/feed/)
-
-- `[`IE-BILL-2026-99`]` **[Finance (International Financial Institutions) Bill 2026](https://www.indexdata.org/finance-international-financial-institutions-bill-2026/)** — `2026-10-21` | `180 Pages`
-- `[`IE-BILL-2026-98`]` **[Finance (No. 2) Bill 2026](https://www.indexdata.org/finance-no-2-bill-2026/)** — `2026-10-19` | `242 Pages`
-- `[`IE-ACT-2026-24`]` **[Finance Act 2026](https://www.indexdata.org/finance-act-2026-2/)** — `2026-07-15` | `12 Pages`
-- `[`IE-ACT-2026-22`]` **[National Treasury Management Agency (Miscellaneous Provisions) Act 2026](https://www.indexdata.org/national-treasury-management-agency-miscellaneous-provisions-act-2026/)** — `2026-07-15` | `49 Pages`
-- `[`IE-ACT-2025-18`]` **[Finance Act 2025](https://www.indexdata.org/finance-act-2025-2/)** — `2025-12-23` | `161 Pages`
-- `[`IE-ACT-2025-6`]` **[Finance (Local Property Tax And Other Provisions) (Amendment) Act 2025](https://www.indexdata.org/finance-local-property-tax-and-other-provisions-amendment-act-2025/)** — `2025-07-02` | `11 Pages`
-- `[`IE-ACT-2024-43`]` **[Finance Act 2024](https://www.indexdata.org/finance-act-2024/)** — `2024-11-12` | `223 Pages`
 
 ### [Minister for Housing, Local Government and Heritage](https://www.indexdata.org/ireland/minister-for-housing-local-government-and-heritage/)
 Canonical Authority Archive: [https://www.indexdata.org/ireland/minister-for-housing-local-government-and-heritage/](https://www.indexdata.org/ireland/minister-for-housing-local-government-and-heritage/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-housing-local-government-and-heritage/feed/)

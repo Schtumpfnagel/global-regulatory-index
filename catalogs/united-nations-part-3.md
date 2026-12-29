@@ -5,16 +5,16 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,201` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,202` across `171` issuing authorities  
 **Catalog Volumes:** [Part 1](united-nations.md) | [Part 2](united-nations-part-2.md) | **[Part 3 (Current)]** | [Part 4](united-nations-part-4.md) | [Part 5](united-nations-part-5.md)  
-**Last Automated Sync:** `2026-12-29 14:22 UTC`
+**Last Automated Sync:** `2026-12-29 15:36 UTC`
 
 ---
 
 ## Issuing Authorities in United Nations (171 Authorities)
 
 - **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,029` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
-- **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`553` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
+- **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`554` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
 - **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`538` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
 - **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`517` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
 - **[UN General Assembly (UNGA)](https://www.indexdata.org/united-nations/un-general-assembly-unga/)** (`462` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-general-assembly-unga/) | [RSS Feed](https://www.indexdata.org/united-nations/un-general-assembly-unga/feed/)
@@ -187,11 +187,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 7,201)
+## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 7,202)
 
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 
+- `[`UN-A-80-721`]` **[Letter dated 24 April 2026 from the Permanent Representative of Türkiye to the United Nations addressed to the Secretary-General](https://www.indexdata.org/a-80-721-letter-dated-24-april-2026-from-the-permanent-representative-of-turkiye-to-the-united-nations-addressed-to-the-secretary-general/)** — `2026-04-28` | `3 Pages`
 - `[`UN-A-RES-80-256`]` **[Organization of the 2026 high-level meeting on HIV/AIDS — resolution](https://www.indexdata.org/a-res-80-256-organization-of-the-2026-high-level-meeting-on-hiv-aids-resolution/)** — `2026-04-27` | `4 Pages`
 - `[`UN-A-HRC-WGAD-2026-19`]` **[Opinions adopted by the Working Group on Arbitrary Detention at its 105th session, 23 March-1 April 2026 — Opinion No. 19/2026 concerning Abdel Khaleq Farouq (Egypt)](https://www.indexdata.org/a-hrc-wgad-2026-19-opinions-adopted-by-the-working-group-on-arbitrary-detention-at-its-105th-session-23-march-1-april-2026-opinion-no-19-2026-concerning-abdel-khaleq-farouq-egypt/)** — `2026-04-27` | `13 Pages`
 - `[`UN-A-HRC-62-58`]` **[Cooperation with Georgia — report of the United Nations High Commissioner for Human Rights](https://www.indexdata.org/a-hrc-62-58-cooperation-with-georgia-report-of-the-united-nations-high-commissioner-for-human-rights/)** — `2026-04-27` | `14 Pages`
@@ -1242,7 +1243,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/security-
 - `[`UN-S-2026-10-Add.6`]` **[Summary statement of matters of which the Security Council is seized and of the stage reached in their consideration — addendum](https://www.indexdata.org/s-2026-10-add-6-summary-statement-of-matters-of-which-the-security-council-is-seized-and-of-the-stage-reached-in-their-consideration-addendum/)** — `2026-02-09` | `4 Pages`
 - `[`UN-S-2026-63`]` **[Letter dated 5 February 2026 from the Permanent Representative of Pakistan to the United Nations addressed to the President of the Security Council](https://www.indexdata.org/s-2026-63-letter-dated-5-february-2026-from-the-permanent-representative-of-pakistan-to-the-united-nations-addressed-to-the-president-of-the-security-council/)** — `2026-02-05` | `4 Pages`
 - `[`UN-S-2026-55`]` **[Identical letters dated 26 January 2026 from the Permanent Representative of the Republic of Iraq to the United Nations addressed to the Secretary-General and the President of the Security Council](https://www.indexdata.org/s-2026-55-identical-letters-dated-26-january-2026-from-the-permanent-representative-of-the-republic-of-iraq-to-the-united-nations-addressed-to-the-secretary-general-and-the-president-of-the-security/)** — `2026-02-03` | `2 Pages`
-- `[`UN-S-2026-50`]` **[Draft resolution](https://www.indexdata.org/s-2026-50-draft-resolution/)** — `2026-01-30` | `8 Pages`
 
 ### [Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/human-rights-bodies/](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)

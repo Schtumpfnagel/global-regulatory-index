@@ -5,17 +5,17 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `5,009` across `134` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `5,018` across `134` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-kingdom-part-2.md) | [Part 3](united-kingdom-part-3.md) | [Part 4](united-kingdom-part-4.md)  
-**Last Automated Sync:** `2026-12-29 14:22 UTC`
+**Last Automated Sync:** `2026-12-29 15:36 UTC`
 
 ---
 
 ## Issuing Authorities in United Kingdom (134 Authorities)
 
-- **[HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)** (`534` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
+- **[HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)** (`541` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
 - **[HM Government Legislation](https://www.indexdata.org/united-kingdom/hm-government-legislation/)** (`501` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-government-legislation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government-legislation/feed/)
-- **[Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)** (`361` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
+- **[Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)** (`363` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
 - **[HM Treasury](https://www.indexdata.org/united-kingdom/hm-treasury/)** (`322` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-treasury/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-treasury/feed/)
 - **[Ministry of Housing, Communities and Local Government](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/)** (`221` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/feed/)
 - **[Department for Transport](https://www.indexdata.org/united-kingdom/department-for-transport/)** (`209` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-transport/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-transport/feed/)
@@ -150,15 +150,22 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 5,009)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 5,018)
 
 ### [HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
 
+- `[`UK-GOV-ed5f4ddc-52f7-40be-828b-a532bbbf5543-1`]` **[Mr A Maher v Mitigo Ltd: 6026006/2025 — Mr A Maher v Mitigo Ltd: 6026006/2025 - Judgment with Reasons](https://www.indexdata.org/mr-a-maher-v-mitigo-ltd-6026006-2025-mr-a-maher-v-mitigo-ltd-6026006-2025-judgment-with-reasons/)** — `2026-12-29` | `26 Pages`
+- `[`UK-GOV-b110783b-3335-4100-a43b-a254e996f592-1`]` **[N Dinu v Global International Trading Ltd: 6020638/2025 — N Dinu v Global International Trading Ltd: 6020638/2025 - Dismissal](https://www.indexdata.org/n-dinu-v-global-international-trading-ltd-6020638-2025-n-dinu-v-global-international-trading-ltd-6020638-2025-dismissal/)** — `2026-12-29` | `2 Pages`
+- `[`UK-GOV-ace16449-b4c2-4b24-ae4a-4e401bf124f2-1`]` **[Miss T Buckley v Inspire Children’s Services Ltd: 6018451/2025 — Miss T Buckley v Inspire Children’s Services Ltd: 6018451/2025 - Dismissal](https://www.indexdata.org/miss-t-buckley-v-inspire-childrens-services-ltd-6018451-2025-miss-t-buckley-v-inspire-childrens-services-ltd-6018451-2025-dismissal/)** — `2026-12-29` | `2 Pages`
 - `[`UK-GOV-a05b7853-fc00-46ba-8f67-9e87a574cdd2-1`]` **[Mrs A Nayak v Royal Mail Group Ltd: 6034474/2026 — Mrs A Nayak v Royal Mail Group Ltd: 6034474/2026 - Preliminary](https://www.indexdata.org/mrs-a-nayak-v-royal-mail-group-ltd-6034474-2026-mrs-a-nayak-v-royal-mail-group-ltd-6034474-2026-preliminary/)** — `2026-12-29` | `6 Pages`
+- `[`UK-GOV-9f6c665f-c7a3-47e5-9930-bf73ac798ecd-1`]` **[J Cox v Ali legal Ltd: 6042329/2025 — J Cox v Ali legal Ltd: 6042329/2025 - Rule 22](https://www.indexdata.org/j-cox-v-ali-legal-ltd-6042329-2025-j-cox-v-ali-legal-ltd-6042329-2025-rule-22/)** — `2026-12-29` | `2 Pages`
 - `[`UK-GOV-8b8e0fb6-906c-4032-8469-f4fc4acee7ff-1`]` **[Dr R Tomlins v CU Corporate Services Ltd: 6044829/2025 — Dr R Tomlins v CU Corporate Services Ltd: 6044829/2025 - Preliminary](https://www.indexdata.org/dr-r-tomlins-v-cu-corporate-services-ltd-6044829-2025-dr-r-tomlins-v-cu-corporate-services-ltd-6044829-2025-preliminary/)** — `2026-12-29` | `2 Pages`
 - `[`UK-GOV-88db061a-621f-4fe4-9f47-c6085a0ae9d0-2`]` **[Mr D Phillips v Blaenau Gwent County Borough Council: 6038026/2025 — Mr D Phillips v Blaenau Gwent County Borough Council: 6038026/2025 - Reasons](https://www.indexdata.org/mr-d-phillips-v-blaenau-gwent-county-borough-council-6038026-2025-mr-d-phillips-v-blaenau-gwent-county-borough-council-6038026-2025-reasons/)** — `2026-12-29` | `40 Pages`
 - `[`UK-GOV-88db061a-621f-4fe4-9f47-c6085a0ae9d0-1`]` **[Mr D Phillips v Blaenau Gwent County Borough Council: 6038026/2025 — Mr D Phillips v Blaenau Gwent County Borough Council: 6038026/2025 - Dismissal](https://www.indexdata.org/mr-d-phillips-v-blaenau-gwent-county-borough-council-6038026-2025-mr-d-phillips-v-blaenau-gwent-county-borough-council-6038026-2025-dismissal/)** — `2026-12-29` | `2 Pages`
+- `[`UK-GOV-8230e74a-97a1-4f70-ba2a-bead8f3f93d0-3`]` **[Dr D Osin v Tokamak Energy Ltd: 6002533/2025 — Dr D Osin v Tokamak Energy Ltd: 6002533/2025 - Costs](https://www.indexdata.org/dr-d-osin-v-tokamak-energy-ltd-6002533-2025-dr-d-osin-v-tokamak-energy-ltd-6002533-2025-costs/)** — `2026-12-29` | `2 Pages`
+- `[`UK-GOV-8230e74a-97a1-4f70-ba2a-bead8f3f93d0-2`]` **[Dr D Osin v Tokamak Energy Ltd: 6002533/2025 — Dr D Osin v Tokamak Energy Ltd: 6002533/2025 - Reasons](https://www.indexdata.org/dr-d-osin-v-tokamak-energy-ltd-6002533-2025-dr-d-osin-v-tokamak-energy-ltd-6002533-2025-reasons/)** — `2026-12-29` | `17 Pages`
+- `[`UK-GOV-8230e74a-97a1-4f70-ba2a-bead8f3f93d0-1`]` **[Dr D Osin v Tokamak Energy Ltd: 6002533/2025 — Dr D Osin v Tokamak Energy Ltd: 6002533/2025 - Dismissal](https://www.indexdata.org/dr-d-osin-v-tokamak-energy-ltd-6002533-2025-dr-d-osin-v-tokamak-energy-ltd-6002533-2025-dismissal/)** — `2026-12-29` | `2 Pages`
 - `[`UK-GOV-7633bed6-1fe8-4aba-bfd2-5620f86847b4-1`]` **[F Hickton v Deal Education Alliance For Learning Trust: 2306939/2020 — F Hickton v Deal Education Alliance For Learning Trust: 2306939/2020 - Strike Out](https://www.indexdata.org/f-hickton-v-deal-education-alliance-for-learning-trust-2306939-2020-f-hickton-v-deal-education-alliance-for-learning-trust-2306939-2020-strike-out/)** — `2026-12-29` | `2 Pages`
 - `[`UK-GOV-701e469a-f470-4b51-ab0b-481d3b0d2f50-1`]` **[McBride v The Scottish Ministers: &#91;2026&#93; EAT 208](https://www.indexdata.org/mcbride-v-the-scottish-ministers-2026-eat-208/)** — `2026-12-29` | `22 Pages`
 - `[`UK-GOV-659ff50d-9eb2-4e17-b481-35a58e6832f1-7`]` **[Mr A Moleta v Little Fair Nursing Home Ltd: 2301961/2020 — Mr A Moleta v Little Fair Nursing Home Ltd: 2301961/2020 - Reconsideration](https://www.indexdata.org/mr-a-moleta-v-little-fair-nursing-home-ltd-2301961-2020-mr-a-moleta-v-little-fair-nursing-home-ltd-2301961-2020-reconsideration-2/)** — `2026-12-29` | `2 Pages`
@@ -409,6 +416,8 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/courts-an
 - `[`UK-JUD-135142`]` **[Courts and Tribunals Judiciary: 2026-0341- Response from Cornwall Partnership NHS Foundation Trust and South-West Probation Service](https://www.indexdata.org/courts-and-tribunals-judiciary-2026-0341-response-from-cornwall-partnership-nhs-foundation-trust-and-south-west-probation-service/)** — `2026-12-29` | `5 Pages`
 - `[`UK-JUD-135140`]` **[Courts and Tribunals Judiciary: 2025-0074 – Response from National Highways](https://www.indexdata.org/courts-and-tribunals-judiciary-2025-0074-response-from-national-highways/)** — `2026-12-29` | `2 Pages`
 - `[`UK-JUD-135137`]` **[Courts and Tribunals Judiciary: Filing – Transcript of Judgment ACO – AC2025-LON-001163](https://www.indexdata.org/courts-and-tribunals-judiciary-filing-transcript-of-judgment-aco-ac2025-lon-001163/)** — `2026-12-29` | `25 Pages`
+- `[`UK-JUD-135136`]` **[Courts and Tribunals Judiciary: 2026-0524 – Response from Aneurin Bevan university health board](https://www.indexdata.org/courts-and-tribunals-judiciary-2026-0524-response-from-aneurin-bevan-university-health-board/)** — `2026-12-29` | `6 Pages`
+- `[`UK-JUD-135135`]` **[Courts and Tribunals Judiciary: Maureen Williams – Prevention of Future Deaths Report- 2026-0524](https://www.indexdata.org/courts-and-tribunals-judiciary-maureen-williams-prevention-of-future-deaths-report-2026-0524/)** — `2026-12-29` | `3 Pages`
 - `[`UK-JUD-135130`]` **[Courts and Tribunals Judiciary: 2026-0523 – Response from Swansea Bay University Health Board](https://www.indexdata.org/courts-and-tribunals-judiciary-2026-0523-response-from-swansea-bay-university-health-board/)** — `2026-12-29` | `6 Pages`
 - `[`UK-JUD-135129`]` **[Courts and Tribunals Judiciary: Paul Urch – Prevention of Future Deaths Report- 2026-0523](https://www.indexdata.org/courts-and-tribunals-judiciary-paul-urch-prevention-of-future-deaths-report-2026-0523/)** — `2026-12-29` | `5 Pages`
 - `[`UK-JUD-135126`]` **[Courts and Tribunals Judiciary: 2026-0522 – Response from Cumbria, Northumberland, Tyne and Wear NHS Foundation Trust](https://www.indexdata.org/courts-and-tribunals-judiciary-2026-0522-response-from-cumbria-northumberland-tyne-and-wear-nhs-foundation-trust/)** — `2026-12-29` | `4 Pages`
@@ -956,15 +965,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/environme
 - `[`UK-DGOV-b9d1e95e-0e8-c438c5b9-d56`]` **[AIMS Channel — AIMS_Channel_product_description.pdf](https://www.indexdata.org/aims-channel-aims_channel_product_description-pdf/)** — `2026-11-30` | `5 Pages`
 - `[`UK-DGOV-a3861a23-78a-b67b3191-b59`]` **[AIMS Asset Bundle — AIMS_Beach_Structure_product_description.pdf](https://www.indexdata.org/aims-asset-bundle-aims_beach_structure_product_description-pdf/)** — `2026-11-30` | `5 Pages`
 - `[`UK-DGOV-a3861a23-78a-9a2708d3-7b3`]` **[AIMS Asset Bundle — AIMS_Building_Compounds_product_description.pdf](https://www.indexdata.org/aims-asset-bundle-aims_building_compounds_product_description-pdf/)** — `2026-11-30` | `5 Pages`
-- `[`UK-DGOV-a3861a23-78a-7ba302f0-4a3`]` **[AIMS Asset Bundle — AIMS_Channel_Crossing_product_description.pdf](https://www.indexdata.org/aims-asset-bundle-aims_channel_crossing_product_description-pdf/)** — `2026-11-30` | `5 Pages`
-- `[`UK-DGOV-a3861a23-78a-6d468625-7fa`]` **[AIMS Asset Bundle — AIMS_Land_product_description.pdf](https://www.indexdata.org/aims-asset-bundle-aims_land_product_description-pdf/)** — `2026-11-30` | `5 Pages`
-- `[`UK-DGOV-a3861a23-78a-5fafd4ae-a80`]` **[AIMS Asset Bundle — AIMS_Channel_product_description.pdf](https://www.indexdata.org/aims-asset-bundle-aims_channel_product_description-pdf/)** — `2026-11-30` | `5 Pages`
-- `[`UK-DGOV-a3861a23-78a-2dfcb4de-df8`]` **[AIMS Asset Bundle — AIMS_Aids_to_Navigation_product_description.pdf](https://www.indexdata.org/aims-asset-bundle-aims_aids_to_navigation_product_description-pdf/)** — `2026-11-30` | `5 Pages`
-- `[`UK-DGOV-a3861a23-78a-2cf0c675-1e4`]` **[AIMS Asset Bundle — AIMS_Structure_product_description.pdf](https://www.indexdata.org/aims-asset-bundle-aims_structure_product_description-pdf/)** — `2026-11-30` | `5 Pages`
-- `[`UK-DGOV-a3861a23-78a-1f1d5a1b-ff6`]` **[AIMS Asset Bundle — AIMS_Spatial_Flood_Defences_product_description.pdf](https://www.indexdata.org/aims-asset-bundle-aims_spatial_flood_defences_product_description-pdf/)** — `2026-11-30` | `6 Pages`
-- `[`UK-DGOV-a3861a23-78a-02efa080-2db`]` **[AIMS Asset Bundle — AIMS_Instrument_product_description.pdf](https://www.indexdata.org/aims-asset-bundle-aims_instrument_product_description-pdf/)** — `2026-11-30` | `5 Pages`
-- `[`UK-DGOV-a30e5d92-7e9-213cd861-be8`]` **[AIMS Land — AIMS_Land_product_description.pdf](https://www.indexdata.org/aims-land-aims_land_product_description-pdf/)** — `2026-11-30` | `5 Pages`
-- `[`UK-DGOV-a157e969-5d6-478b6d7d-bbb`]` **[AIMS Instrument — AIMS_Instrument_product_description.pdf](https://www.indexdata.org/aims-instrument-aims_instrument_product_description-pdf/)** — `2026-11-30` | `5 Pages`
 
 ### [Ministry of Defence](https://www.indexdata.org/united-kingdom/ministry-of-defence/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/ministry-of-defence/](https://www.indexdata.org/united-kingdom/ministry-of-defence/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-defence/feed/)

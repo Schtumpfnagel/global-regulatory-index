@@ -5,16 +5,16 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,201` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,202` across `171` issuing authorities  
 **Catalog Volumes:** [Part 1](united-nations.md) | **[Part 2 (Current)]** | [Part 3](united-nations-part-3.md) | [Part 4](united-nations-part-4.md) | [Part 5](united-nations-part-5.md)  
-**Last Automated Sync:** `2026-12-29 14:22 UTC`
+**Last Automated Sync:** `2026-12-29 15:36 UTC`
 
 ---
 
 ## Issuing Authorities in United Nations (171 Authorities)
 
 - **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,029` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
-- **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`553` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
+- **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`554` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
 - **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`538` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
 - **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`517` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
 - **[UN General Assembly (UNGA)](https://www.indexdata.org/united-nations/un-general-assembly-unga/)** (`462` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-general-assembly-unga/) | [RSS Feed](https://www.indexdata.org/united-nations/un-general-assembly-unga/feed/)
@@ -187,11 +187,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 7,201)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 7,202)
 
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 
+- `[`UN-A-HRC-62-G-1`]` **[Note verbale dated 30 April 2026 from the Permanent Mission of Uzbekistan to the United Nations Office at Geneva addressed to the Office of the United Nations High Commissioner for Human Rights](https://www.indexdata.org/a-hrc-62-g-1-note-verbale-dated-30-april-2026-from-the-permanent-mission-of-uzbekistan-to-the-united-nations-office-at-geneva-addressed-to-the-office-of-the-united-nations-high-commissioner-for-huma/)** — `2026-07-10` | `3 Pages`
 - `[`UN-A-HRC-62-41-Add.2`]` **[Visit to Chad — report of the Special Rapporteur on Trafficking in Persons, Especially Women and Children, Siobhán Mullally](https://www.indexdata.org/a-hrc-62-41-add-2-visit-to-chad-report-of-the-special-rapporteur-on-trafficking-in-persons-especially-women-and-children-siobhan-mullally/)** — `2026-07-10` | `17 Pages`
 - `[`UN-A-HRC-61-SR.51`]` **[Summary record of the 51st meeting, held at the Palais des Nations, Geneva, on Friday, 27 March 2026 — Human Rights Council, 61st session](https://www.indexdata.org/a-hrc-61-sr-51-summary-record-of-the-51st-meeting-held-at-the-palais-des-nations-geneva-on-friday-27-march-2026-human-rights-council-61st-session/)** — `2026-07-10` | `27 Pages`
 - `[`UN-A-AC.96-77-3`]` **[Note on international protection — note](https://www.indexdata.org/a-ac-96-77-3-note-on-international-protection-note/)** — `2026-07-10` | `16 Pages`
@@ -863,7 +864,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-a
 - `[`UN-A-CN.10-2026-WP.2`]` **[Strengthening the working methods of the Disarmament Commission — working paper](https://www.indexdata.org/a-cn-10-2026-wp-2-strengthening-the-working-methods-of-the-disarmament-commission-working-paper/)** — `2026-04-28` | `2 Pages`
 - `[`UN-A-80-725`]` **[Note verbale dated 19 April 2026 from the Permanent Mission of Tunisia to the United Nations addressed to the Secretary-General](https://www.indexdata.org/a-80-725-note-verbale-dated-19-april-2026-from-the-permanent-mission-of-tunisia-to-the-united-nations-addressed-to-the-secretary-general/)** — `2026-04-28` | `2 Pages`
 - `[`UN-A-80-722`]` **[Letter dated 28 April 2026 from the Permanent Representative of Turkmenistan to the United Nations addressed to the Secretary-General](https://www.indexdata.org/a-80-722-letter-dated-28-april-2026-from-the-permanent-representative-of-turkmenistan-to-the-united-nations-addressed-to-the-secretary-general/)** — `2026-04-28` | `6 Pages`
-- `[`UN-A-80-721`]` **[Letter dated 24 April 2026 from the Permanent Representative of Türkiye to the United Nations addressed to the Secretary-General](https://www.indexdata.org/a-80-721-letter-dated-24-april-2026-from-the-permanent-representative-of-turkiye-to-the-united-nations-addressed-to-the-secretary-general/)** — `2026-04-28` | `3 Pages`
 
 ### [Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/human-rights-bodies/](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)

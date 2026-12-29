@@ -5,16 +5,16 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,201` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,202` across `171` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-nations-part-2.md) | [Part 3](united-nations-part-3.md) | [Part 4](united-nations-part-4.md) | [Part 5](united-nations-part-5.md)  
-**Last Automated Sync:** `2026-12-29 14:22 UTC`
+**Last Automated Sync:** `2026-12-29 15:36 UTC`
 
 ---
 
 ## Issuing Authorities in United Nations (171 Authorities)
 
 - **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,029` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
-- **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`553` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
+- **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`554` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
 - **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`538` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
 - **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`517` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
 - **[UN General Assembly (UNGA)](https://www.indexdata.org/united-nations/un-general-assembly-unga/)** (`462` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-general-assembly-unga/) | [RSS Feed](https://www.indexdata.org/united-nations/un-general-assembly-unga/feed/)
@@ -187,7 +187,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 7,201)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 7,202)
 
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
@@ -1099,7 +1099,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-a
 - `[`UN-A-HRC-63-17`]` **[Report of the Working Group on the Universal Periodic Review — Singapore](https://www.indexdata.org/a-hrc-63-17-report-of-the-working-group-on-the-universal-periodic-review-singapore/)** — `2026-07-10` | `25 Pages`
 - `[`UN-A-HRC-63-14`]` **[Report of the Working Group on the Universal Periodic Review — Solomon Islands](https://www.indexdata.org/a-hrc-63-14-report-of-the-working-group-on-the-universal-periodic-review-solomon-islands/)** — `2026-07-10` | `21 Pages`
 - `[`UN-A-HRC-63-10`]` **[Report of the Working Group on the Universal Periodic Review — Denmark](https://www.indexdata.org/a-hrc-63-10-report-of-the-working-group-on-the-universal-periodic-review-denmark/)** — `2026-07-10` | `26 Pages`
-- `[`UN-A-HRC-62-G-1`]` **[Note verbale dated 30 April 2026 from the Permanent Mission of Uzbekistan to the United Nations Office at Geneva addressed to the Office of the United Nations High Commissioner for Human Rights](https://www.indexdata.org/a-hrc-62-g-1-note-verbale-dated-30-april-2026-from-the-permanent-mission-of-uzbekistan-to-the-united-nations-office-at-geneva-addressed-to-the-office-of-the-united-nations-high-commissioner-for-huma/)** — `2026-07-10` | `3 Pages`
 
 ### [Security Council](https://www.indexdata.org/united-nations/security-council/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/security-council/](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
@@ -1429,6 +1428,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/human-rig
 ### [Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/economic-and-social-council/](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
 
+- `[`UN-E-2027-45`]` **[Committee of Experts on International Cooperation in Tax Matters — report on the 33rd session (Geneva, 20-23 October 2026)](https://www.indexdata.org/e-2027-45-committee-of-experts-on-international-cooperation-in-tax-matters-report-on-the-33rd-session-geneva-20-23-october-2026/)** — `2026-12-29` | `25 Pages`
 - `[`UN-E-C.12-81-1`]` **[Annotated provisional agenda — Committee on Economic, Social and Cultural Rights, 81st session, Geneva, 8-24 February 2027](https://www.indexdata.org/e-c-12-81-1-annotated-provisional-agenda-committee-on-economic-social-and-cultural-rights-81st-session-geneva-8-24-february-2027/)** — `2026-12-24` | `6 Pages`
 - `[`UN-E-C.12-81-2`]` **[Status of submission of reports by States parties under articles 16 and 17 of the Covenant — &#91;International Covenant on Economic, Social and Cultural Rights&#93; : note](https://www.indexdata.org/e-c-12-81-2-status-of-submission-of-reports-by-states-parties-under-articles-16-and-17-of-the-covenant-international-covenant-on-economic-social-and-cultural-rights-note/)** — `2026-12-16` | `68 Pages`
 - `[`UN-E-C.12-KOR-RQ-5`]` **[Replies of the Republic of Korea to the list of issues in relation to its 5th periodic report — Committee on Economic, Social and Cultural Rights](https://www.indexdata.org/e-c-12-kor-rq-5-replies-of-the-republic-of-korea-to-the-list-of-issues-in-relation-to-its-5th-periodic-report-committee-on-economic-social-and-cultural-rights/)** — `2026-12-11` | `22 Pages`
