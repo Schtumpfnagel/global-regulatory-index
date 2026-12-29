@@ -5,14 +5,14 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/france/feed/](https://www.indexdata.org/france/feed/)  
 **Wikidata Sovereign Entity:** [`Q142`](https://www.wikidata.org/wiki/Q142)  
 **Governing Open-Government Framework:** *CRPA Art. L321-1 to L323-7 / Loi n° 2016-1321*  
-**Total Indexed Dossiers in France:** `1,170` across `22` issuing authorities  
-**Last Automated Sync:** `2026-12-29 10:03 UTC`
+**Total Indexed Dossiers in France:** `1,172` across `22` issuing authorities  
+**Last Automated Sync:** `2026-12-29 11:04 UTC`
 
 ---
 
 ## Issuing Authorities in France (22 Authorities)
 
-- **[Financial Markets Authority (Autorité des marchés financiers - AMF)](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/)** (`779` dossiers) — [Authority Archive](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/) | [RSS Feed](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/feed/)
+- **[Financial Markets Authority (Autorité des marchés financiers - AMF)](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/)** (`781` dossiers) — [Authority Archive](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/) | [RSS Feed](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/feed/)
 - **[French Agricultural Research Centre for International Development (CIRAD)](https://www.indexdata.org/france/french-agricultural-research-centre-for-international-development-cirad/)** (`96` dossiers) — [Authority Archive](https://www.indexdata.org/france/french-agricultural-research-centre-for-international-development-cirad/) | [RSS Feed](https://www.indexdata.org/france/french-agricultural-research-centre-for-international-development-cirad/feed/)
 - **[Ministry of Higher Education and Research — Recherche Data Gouv](https://www.indexdata.org/france/ministry-of-higher-education-and-research-recherche-data-gouv/)** (`45` dossiers) — [Authority Archive](https://www.indexdata.org/france/ministry-of-higher-education-and-research-recherche-data-gouv/) | [RSS Feed](https://www.indexdata.org/france/ministry-of-higher-education-and-research-recherche-data-gouv/feed/)
 - **[Banque de France](https://www.indexdata.org/france/banque-de-france/)** (`35` dossiers) — [Authority Archive](https://www.indexdata.org/france/banque-de-france/) | [RSS Feed](https://www.indexdata.org/france/banque-de-france/feed/)
@@ -37,11 +37,13 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,170 of 1,170)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,172 of 1,172)
 
 ### [Financial Markets Authority (Autorité des marchés financiers - AMF)](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/)
 Canonical Authority Archive: [https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/) | [RSS Feed](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/feed/)
 
+- `[`FR-INFOFI-670852_20261229`]` **[Inside Information / Operations of the issuer (acquisitions, sales...)](https://www.indexdata.org/inside-information-operations-of-the-issuer-acquisitions-sales-9/)** — `2026-12-29` | `2 Pages`
+- `[`FR-INFOFI-170705_20261229`]` **[Acquisition or disposal of the issuer's own shares / Transaction in own shares (aggregate version)](https://www.indexdata.org/acquisition-or-disposal-of-the-issuers-own-shares-transaction-in-own-shares-aggregate-version-9/)** — `2026-12-29` | `2 Pages`
 - `[`FR-INFOFI-670830_20261228`]` **[Installment of the first half of simple bonds — Inside Information](https://www.indexdata.org/installment-of-the-first-half-of-simple-bonds-inside-information/)** — `2026-12-28` | `3 Pages`
 - `[`FR-INFOFI-670803_20261228`]` **[Inside Information: Other news releases](https://www.indexdata.org/inside-information-other-news-releases-117/)** — `2026-12-28` | `2 Pages`
 - `[`FR-INFOFI-110060_20261228`]` **[Societe Generale: Information regarding executed transactions within the framework of a share buy-back programme — Acquisition or disposal of the issuer's own shares](https://www.indexdata.org/societe-generale-information-regarding-executed-transactions-within-the-framework-of-a-share-buy-back-programme-acquisition-or-disposal-of-the-issuers-own-shares-3/)** — `2026-12-28` | `3 Pages`
