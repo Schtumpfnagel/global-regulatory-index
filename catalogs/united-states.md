@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,797` across `268` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,799` across `268` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md) | [Part 12](united-states-part-12.md)  
-**Last Automated Sync:** `2026-12-29 03:04 UTC`
+**Last Automated Sync:** `2026-12-29 04:03 UTC`
 
 ---
 
@@ -27,7 +27,7 @@
 - **[Agricultural Marketing Service](https://www.indexdata.org/united-states/agricultural-marketing-service/)** (`193` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/agricultural-marketing-service/) | [RSS Feed](https://www.indexdata.org/united-states/agricultural-marketing-service/feed/)
 - **[Centers for Medicare & Medicaid Services](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/)** (`181` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/) | [RSS Feed](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/feed/)
 - **[Office of the Secretary](https://www.indexdata.org/united-states/office-of-the-secretary/)** (`177` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/office-of-the-secretary/) | [RSS Feed](https://www.indexdata.org/united-states/office-of-the-secretary/feed/)
-- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`173` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
+- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`175` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
 - **[Pipeline and Hazardous Materials Safety Administration](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/)** (`165` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/) | [RSS Feed](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/feed/)
 - **[Education Department](https://www.indexdata.org/united-states/education-department/)** (`136` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/education-department/) | [RSS Feed](https://www.indexdata.org/united-states/education-department/feed/)
 - **[Foreign Assets Control Office](https://www.indexdata.org/united-states/foreign-assets-control-office/)** (`132` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/foreign-assets-control-office/) | [RSS Feed](https://www.indexdata.org/united-states/foreign-assets-control-office/feed/)
@@ -284,7 +284,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,797)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,799)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -593,6 +593,8 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/united-sta
 - `[`US-BILLS-119s6088es`]` **[S. 6088 (ES) - Export Controls Modernization Act of 2026](https://www.indexdata.org/s-6088-es-export-controls-modernization-act-of-2026/)** — `2026-12-01` | `100 Pages`
 - `[`US-BILLS-119s6016is`]` **[S. 6016 (IS) - No Betting on Patients Act](https://www.indexdata.org/s-6016-is-no-betting-on-patients-act/)** — `2026-12-01` | `3 Pages`
 - `[`US-BILLS-119s6002is`]` **[S. 6002 (IS) - Buy Green Act of 2026](https://www.indexdata.org/s-6002-is-buy-green-act-of-2026/)** — `2026-12-01` | `41 Pages`
+- `[`US-BILLS-119s5980is`]` **[S. 5980 (IS) - DC Violent Crime Accountability Act](https://www.indexdata.org/s-5980-is-dc-violent-crime-accountability-act/)** — `2026-12-01` | `3 Pages`
+- `[`US-BILLS-119s5976is`]` **[S. 5976 (IS) - Regulatory Tailoring and Capital Access Act](https://www.indexdata.org/s-5976-is-regulatory-tailoring-and-capital-access-act/)** — `2026-12-01` | `173 Pages`
 - `[`US-BILLS-119s5957is`]` **[S. 5957 (IS) - Judicial Improvements and Technical Corrections Act of 2026](https://www.indexdata.org/s-5957-is-judicial-improvements-and-technical-corrections-act-of-2026/)** — `2026-12-01` | `14 Pages`
 - `[`US-BILLS-119s5868is`]` **[S. 5868 (IS) - Terry Technical Correction Act](https://www.indexdata.org/s-5868-is-terry-technical-correction-act/)** — `2026-12-01` | `4 Pages`
 - `[`US-BILLS-119s5848es`]` **[S. 5848 (ES) - An Act To make technical changes to the Bipartisan American Affordability and Jobs Act of 2026 and the amendments made by that Act, and for other purposes.](https://www.indexdata.org/s-5848-es-an-act-to-make-technical-changes-to-the-bipartisan-american-affordability-and-jobs-act-of-2026-and-the-amendments-made-by-that-act-and-for-other-purposes/)** — `2026-12-01` | `14 Pages`
@@ -1006,8 +1008,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/centers-fo
 - `[`US-HHS-CDC-262789`]` **[Salmonella Paratyphi infection (Week 43) Weekly cases* of notifiable diseases, United States, U.S. Territories, and Non-U.S. Residents week ending October 31, 2026](https://www.indexdata.org/salmonella-paratyphi-infection-week-43-weekly-cases-of-notifiable-diseases-united-states-u-s-territories-and-non-u-s-residents-week-ending-october-31-2026/)** — `2026-11-05` | `3 Pages`
 - `[`US-HHS-CDC-262788`]` **[Salmonellosis (excluding Salmonella Typhi infection and Salmonella Paratyphi infection) (Week 43) Weekly cases* of notifiable diseases, United States, U.S. Territories, and Non-U.S. Residents week ending October 31, 2026](https://www.indexdata.org/salmonellosis-excluding-salmonella-typhi-infection-and-salmonella-paratyphi-infection-week-43-weekly-cases-of-notifiable-diseases-united-states-u-s-territories-and-non-u-s-residents-week-end/)** — `2026-11-05` | `3 Pages`
 - `[`US-HHS-CDC-262787`]` **[Candida auris, screening (Week 43) Weekly cases* of notifiable diseases, United States, U.S. Territories, and Non-U.S. Residents week ending October 31, 2026](https://www.indexdata.org/candida-auris-screening-week-43-weekly-cases-of-notifiable-diseases-united-states-u-s-territories-and-non-u-s-residents-week-ending-october-31-2026/)** — `2026-11-05` | `3 Pages`
-- `[`US-HHS-CDC-262786`]` **[Candida auris, clinical (Week 43) Weekly cases* of notifiable diseases, United States, U.S. Territories, and Non-U.S. Residents week ending October 31, 2026](https://www.indexdata.org/candida-auris-clinical-week-43-weekly-cases-of-notifiable-diseases-united-states-u-s-territories-and-non-u-s-residents-week-ending-october-31-2026/)** — `2026-11-05` | `3 Pages`
-- `[`US-HHS-CDC-262785`]` **[Arboviral diseases, Western equine encephalitis virus disease (Week 43) Weekly cases* of notifiable diseases, United States, U.S. Territories, and Non-U.S. Residents week ending October 31, 2026](https://www.indexdata.org/arboviral-diseases-western-equine-encephalitis-virus-disease-week-43-weekly-cases-of-notifiable-diseases-united-states-u-s-territories-and-non-u-s-residents-week-ending-october-31-2026/)** — `2026-11-05` | `3 Pages`
 
 ### [State of Hawaii — Department of Land and Natural Resources](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/) | [RSS Feed](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/feed/)
