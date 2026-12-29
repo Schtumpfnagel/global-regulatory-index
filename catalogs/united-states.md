@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,828` across `268` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,830` across `268` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md) | [Part 12](united-states-part-12.md)  
-**Last Automated Sync:** `2026-12-29 21:02 UTC`
+**Last Automated Sync:** `2026-12-29 21:47 UTC`
 
 ---
 
@@ -65,7 +65,7 @@
 - **[General Services Administration](https://www.indexdata.org/united-states/general-services-administration/)** (`63` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/general-services-administration/) | [RSS Feed](https://www.indexdata.org/united-states/general-services-administration/feed/)
 - **[National Marine Fisheries Service (NOAA Fisheries)](https://www.indexdata.org/united-states/national-marine-fisheries-service-noaa-fisheries/)** (`62` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-marine-fisheries-service-noaa-fisheries/) | [RSS Feed](https://www.indexdata.org/united-states/national-marine-fisheries-service-noaa-fisheries/feed/)
 - **[Children and Families Administration](https://www.indexdata.org/united-states/children-and-families-administration/)** (`60` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/children-and-families-administration/) | [RSS Feed](https://www.indexdata.org/united-states/children-and-families-administration/feed/)
-- **[National Oceanic and Atmospheric Administration (NOAA)](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration-noaa/)** (`58` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration-noaa/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration-noaa/feed/)
+- **[National Oceanic and Atmospheric Administration (NOAA)](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration-noaa/)** (`59` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration-noaa/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration-noaa/feed/)
 - **[Comptroller of the Currency](https://www.indexdata.org/united-states/comptroller-of-the-currency/)** (`57` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/comptroller-of-the-currency/) | [RSS Feed](https://www.indexdata.org/united-states/comptroller-of-the-currency/feed/)
 - **[Federal Reserve System](https://www.indexdata.org/united-states/federal-reserve-system/)** (`57` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-reserve-system/) | [RSS Feed](https://www.indexdata.org/united-states/federal-reserve-system/feed/)
 - **[Congressional Research Service (CRS)](https://www.indexdata.org/united-states/congressional-research-service-crs/)** (`56` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/congressional-research-service-crs/) | [RSS Feed](https://www.indexdata.org/united-states/congressional-research-service-crs/feed/)
@@ -183,6 +183,7 @@
 - **[National Institute of Standards and Technology (NIST)](https://www.indexdata.org/united-states/national-institute-of-standards-and-technology-nist/)** (`6` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-institute-of-standards-and-technology-nist/) | [RSS Feed](https://www.indexdata.org/united-states/national-institute-of-standards-and-technology-nist/feed/)
 - **[State of Hawaii — Hawaii Invasive Species Council](https://www.indexdata.org/united-states/state-of-hawaii-hawaii-invasive-species-council/)** (`6` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/state-of-hawaii-hawaii-invasive-species-council/) | [RSS Feed](https://www.indexdata.org/united-states/state-of-hawaii-hawaii-invasive-species-council/feed/)
 - **[United States Coast Guard (USCG)](https://www.indexdata.org/united-states/united-states-coast-guard-uscg/)** (`6` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-coast-guard-uscg/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-coast-guard-uscg/feed/)
+- **[Federal Deposit Insurance Corporation (FDIC)](https://www.indexdata.org/united-states/federal-deposit-insurance-corporation-fdic/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-deposit-insurance-corporation-fdic/) | [RSS Feed](https://www.indexdata.org/united-states/federal-deposit-insurance-corporation-fdic/feed/)
 - **[Indian Health Service](https://www.indexdata.org/united-states/indian-health-service/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/indian-health-service/) | [RSS Feed](https://www.indexdata.org/united-states/indian-health-service/feed/)
 - **[Internal Revenue Service (IRS)](https://www.indexdata.org/united-states/internal-revenue-service-irs/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/internal-revenue-service-irs/) | [RSS Feed](https://www.indexdata.org/united-states/internal-revenue-service-irs/feed/)
 - **[National Institute of Standards and Technology](https://www.indexdata.org/united-states/national-institute-of-standards-and-technology/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-institute-of-standards-and-technology/) | [RSS Feed](https://www.indexdata.org/united-states/national-institute-of-standards-and-technology/feed/)
@@ -190,7 +191,6 @@
 - **[Office of the Attorney General](https://www.indexdata.org/united-states/office-of-the-attorney-general/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/office-of-the-attorney-general/) | [RSS Feed](https://www.indexdata.org/united-states/office-of-the-attorney-general/feed/)
 - **[U.S. Department of Veterans Affairs (VA)](https://www.indexdata.org/united-states/u-s-department-of-veterans-affairs-va/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-department-of-veterans-affairs-va/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-department-of-veterans-affairs-va/feed/)
 - **[Community Living Administration](https://www.indexdata.org/united-states/community-living-administration/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/community-living-administration/) | [RSS Feed](https://www.indexdata.org/united-states/community-living-administration/feed/)
-- **[Federal Deposit Insurance Corporation (FDIC)](https://www.indexdata.org/united-states/federal-deposit-insurance-corporation-fdic/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-deposit-insurance-corporation-fdic/) | [RSS Feed](https://www.indexdata.org/united-states/federal-deposit-insurance-corporation-fdic/feed/)
 - **[Federal Transit Administration (FTA)](https://www.indexdata.org/united-states/federal-transit-administration-fta/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-transit-administration-fta/) | [RSS Feed](https://www.indexdata.org/united-states/federal-transit-administration-fta/feed/)
 - **[National Endowment for the Arts](https://www.indexdata.org/united-states/national-endowment-for-the-arts/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-endowment-for-the-arts/) | [RSS Feed](https://www.indexdata.org/united-states/national-endowment-for-the-arts/feed/)
 - **[National Energy Technology Laboratory (U.S. Department of Energy)](https://www.indexdata.org/united-states/national-energy-technology-laboratory-u-s-department-of-energy/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-energy-technology-laboratory-u-s-department-of-energy/) | [RSS Feed](https://www.indexdata.org/united-states/national-energy-technology-laboratory-u-s-department-of-energy/feed/)
@@ -284,7 +284,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,828)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,830)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -551,8 +551,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-
 - `[`US-CDOC-119hdoc209`]` **[H. Doc. 119-209 - SECURITIES INVESTMENTS THAT FINANCE CERTAIN COMPANIES OF THE PEOPLE'S REPUBLIC OF CHINA](https://www.indexdata.org/h-doc-119-209-securities-investments-that-finance-certain-companies-of-the-peoples-republic-of-china/)** — `2026-11-06` | `6 Pages`
 - `[`US-CDOC-119hdoc208`]` **[H. Doc. 119-208 - CONTINUATION OF THE NATIONAL EMERGENCY WITH RESPECT TO THE SITUATION IN NICARAGUA](https://www.indexdata.org/h-doc-119-208-continuation-of-the-national-emergency-with-respect-to-the-situation-in-nicaragua/)** — `2026-11-06` | `5 Pages`
 - `[`US-CDOC-119hdoc207`]` **[H. Doc. 119-207 - CONTINUATION OF NATIONAL EMERGENCY WITH RESPECT TO THE PROLIFERATION OF WEAPONS OF MASS DESTRUCTION](https://www.indexdata.org/h-doc-119-207-continuation-of-national-emergency-with-respect-to-the-proliferation-of-weapons-of-mass-destruction/)** — `2026-11-06` | `5 Pages`
-- `[`US-BILLS-119hres1649ih`]` **[H. Res. 1649 (IH) - Expressing support for the designation of the first full week of November as "National Animal Shelter Appreciation Week".](https://www.indexdata.org/h-res-1649-ih-expressing-support-for-the-designation-of-the-first-full-week-of-november-as-national-animal-shelter-appreciation-week/)** — `2026-11-06` | `3 Pages`
-- `[`US-BILLS-119hres1648ih`]` **[H. Res. 1648 (IH) - Congress at Work Resolution](https://www.indexdata.org/h-res-1648-ih-congress-at-work-resolution/)** — `2026-11-06` | `6 Pages`
 
 ### [United States Senate](https://www.indexdata.org/united-states/united-states-senate/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/united-states-senate/](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
@@ -1053,6 +1051,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-securi
 ### [National Oceanic and Atmospheric Administration (NOAA)](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration-noaa/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration-noaa/](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration-noaa/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration-noaa/feed/)
 
+- `[`US-FRPI-2026-26659`]` **[Fisheries of the Exclusive Economic Zone off Alaska: Pacific Cod by Catcher/Processors Using Hook-and-Line Gear in the Western Regulatory Area of the Gulf of Alaska](https://www.indexdata.org/fisheries-of-the-exclusive-economic-zone-off-alaska-pacific-cod-by-catcher-processors-using-hook-and-line-gear-in-the-western-regulatory-area-of-the-gulf-of-alaska-2/)** — `2026-12-29` | `3 Pages`
 - `[`US-FRPI-2026-26011`]` **[Agency Information Collection Activities; Proposals, Submissions, and Approvals: Weather Modification Activities Reports; Correction](https://www.indexdata.org/agency-information-collection-activities-proposals-submissions-and-approvals-weather-modification-activities-reports-correction/)** — `2026-12-21` | `2 Pages`
 - `[`US-FR-2026-25965`]` **[Fisheries of the Northeastern United States; Framework Adjustments to Northeast Multispecies, Monkfish, Northeast Skate Complex, and Atlantic Herring Fisheries; 2025 Essential Fish Habitat Designations](https://www.indexdata.org/fisheries-of-the-northeastern-united-states-framework-adjustments-to-northeast-multispecies-monkfish-northeast-skate-complex-and-atlantic-herring-fisheries-2025-essential-fish-habitat-designation/)** — `2026-12-19` | `4 Pages`
 - `[`US-DOC-NOAA-78166`]` **[Off-shore Aquaculture : Stress Reduction and Performance of Finfish](https://www.indexdata.org/off-shore-aquaculture-stress-reduction-and-performance-of-finfish/)** — `2026-12-18` | `17 Pages`
@@ -1797,6 +1796,15 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/employment
 - `[`2026-23370`]` **[Modernizing the Labor Market Test and Improving Protections for U.S. Workers in the PERM Immigrant Visa Program](https://www.indexdata.org/modernizing-the-labor-market-test-and-improving-protections-for-u-s-workers-in-the-perm-immigrant-visa-program/)** — `2026-11-17` | `107 Pages`
 - `[`2026-22903`]` **[Unemployment Insurance Program National Minimum Weekly Work Search Requirements](https://www.indexdata.org/unemployment-insurance-program-national-minimum-weekly-work-search-requirements/)** — `2026-11-10` | `22 Pages`
 
+### [Federal Deposit Insurance Corporation (FDIC)](https://www.indexdata.org/united-states/federal-deposit-insurance-corporation-fdic/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-deposit-insurance-corporation-fdic/](https://www.indexdata.org/united-states/federal-deposit-insurance-corporation-fdic/) | [RSS Feed](https://www.indexdata.org/united-states/federal-deposit-insurance-corporation-fdic/feed/)
+
+- `[`US-FRPI-2026-26657`]` **[Community Reinvestment Act Regulations Asset-Size Thresholds](https://www.indexdata.org/community-reinvestment-act-regulations-asset-size-thresholds-2/)** — `2026-12-29` | `4 Pages`
+- `[`US-FR-2026-26379`]` **[Agency Information Collection Activities: Proposed Collection Renewal; Comment Request](https://www.indexdata.org/agency-information-collection-activities-proposed-collection-renewal-comment-request/)** — `2026-12-24` | `4 Pages`
+- `[`US-FRPI-2026-25432`]` **[Meetings; Sunshine Act](https://www.indexdata.org/meetings-sunshine-act-29/)** — `2026-12-11` | `2 Pages`
+- `[`US-FRPI-2026-25188`]` **[Meetings; Sunshine Act](https://www.indexdata.org/meetings-sunshine-act-25/)** — `2026-12-09` | `2 Pages`
+- `[`US-FR-2026-24372`]` **[Request for Information Regarding Information Technology Exams](https://www.indexdata.org/request-for-information-regarding-information-technology-exams/)** — `2026-12-01` | `4 Pages`
+
 ### [Financial Crimes Enforcement Network](https://www.indexdata.org/united-states/financial-crimes-enforcement-network/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/financial-crimes-enforcement-network/](https://www.indexdata.org/united-states/financial-crimes-enforcement-network/) | [RSS Feed](https://www.indexdata.org/united-states/financial-crimes-enforcement-network/feed/)
 
@@ -1865,14 +1873,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/education-
 - `[`2026-25504`]` **[Intent To Establish a Negotiated Rulemaking Committee](https://www.indexdata.org/intent-to-establish-a-negotiated-rulemaking-committee/)** — `2026-12-15` | `2 Pages`
 - `[`2026-24891`]` **[Impact Aid Programs; Corrections](https://www.indexdata.org/impact-aid-programs-corrections/)** — `2026-12-08` | `2 Pages`
 - `[`US-FR-2026-23616`]` **[Privacy Act of 1974; Matching Program](https://www.indexdata.org/privacy-act-of-1974-matching-program/)** — `2026-11-19` | `2 Pages`
-
-### [Federal Deposit Insurance Corporation (FDIC)](https://www.indexdata.org/united-states/federal-deposit-insurance-corporation-fdic/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-deposit-insurance-corporation-fdic/](https://www.indexdata.org/united-states/federal-deposit-insurance-corporation-fdic/) | [RSS Feed](https://www.indexdata.org/united-states/federal-deposit-insurance-corporation-fdic/feed/)
-
-- `[`US-FR-2026-26379`]` **[Agency Information Collection Activities: Proposed Collection Renewal; Comment Request](https://www.indexdata.org/agency-information-collection-activities-proposed-collection-renewal-comment-request/)** — `2026-12-24` | `4 Pages`
-- `[`US-FRPI-2026-25432`]` **[Meetings; Sunshine Act](https://www.indexdata.org/meetings-sunshine-act-29/)** — `2026-12-11` | `2 Pages`
-- `[`US-FRPI-2026-25188`]` **[Meetings; Sunshine Act](https://www.indexdata.org/meetings-sunshine-act-25/)** — `2026-12-09` | `2 Pages`
-- `[`US-FR-2026-24372`]` **[Request for Information Regarding Information Technology Exams](https://www.indexdata.org/request-for-information-regarding-information-technology-exams/)** — `2026-12-01` | `4 Pages`
 
 ### [Federal Transit Administration (FTA)](https://www.indexdata.org/united-states/federal-transit-administration-fta/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-transit-administration-fta/](https://www.indexdata.org/united-states/federal-transit-administration-fta/) | [RSS Feed](https://www.indexdata.org/united-states/federal-transit-administration-fta/feed/)
