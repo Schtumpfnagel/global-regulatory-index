@@ -1,10 +1,10 @@
 {
   "profile": "tabular-data-package",
   "name": "global-regulatory-index",
-  "title": "Global Regulatory & Statutory Open Metadata Index (2024–2026) — 48,109 Official Dossiers",
+  "title": "Global Regulatory & Statutory Open Metadata Index (2024–2026) — 48,110 Official Dossiers",
   "homepage": "https://www.indexdata.org/",
-  "version": "2026.12.28",
-  "created": "2026-12-28",
+  "version": "2026.12.29",
+  "created": "2026-12-29",
   "id": "https://doi.org/10.5281/zenodo.23612006",
   "licenses": [
     {

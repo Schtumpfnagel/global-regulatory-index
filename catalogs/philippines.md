@@ -5,8 +5,8 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/philippines/feed/](https://www.indexdata.org/philippines/feed/)  
 **Wikidata Sovereign Entity:** [`Q928`](https://www.wikidata.org/wiki/Q928)  
 **Governing Open-Government Framework:** *R.A. 8293 § 176.1 & Open Data Philippines Policy*  
-**Total Indexed Dossiers in Philippines:** `974` across `13` issuing authorities  
-**Last Automated Sync:** `2026-12-28 23:18 UTC`
+**Total Indexed Dossiers in Philippines:** `975` across `13` issuing authorities  
+**Last Automated Sync:** `2026-12-29 00:30 UTC`
 
 ---
 
@@ -14,7 +14,7 @@
 
 - **[Department of Agriculture](https://www.indexdata.org/philippines/department-of-agriculture/)** (`436` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/department-of-agriculture/) | [RSS Feed](https://www.indexdata.org/philippines/department-of-agriculture/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/philippines/food-and-drug-administration/)** (`133` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/philippines/food-and-drug-administration/feed/)
-- **[National Privacy Commission](https://www.indexdata.org/philippines/national-privacy-commission/)** (`92` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/national-privacy-commission/) | [RSS Feed](https://www.indexdata.org/philippines/national-privacy-commission/feed/)
+- **[National Privacy Commission](https://www.indexdata.org/philippines/national-privacy-commission/)** (`93` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/national-privacy-commission/) | [RSS Feed](https://www.indexdata.org/philippines/national-privacy-commission/feed/)
 - **[Maritime Industry Authority](https://www.indexdata.org/philippines/maritime-industry-authority/)** (`82` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/maritime-industry-authority/) | [RSS Feed](https://www.indexdata.org/philippines/maritime-industry-authority/feed/)
 - **[Commission on Human Rights](https://www.indexdata.org/philippines/commission-on-human-rights/)** (`68` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/commission-on-human-rights/) | [RSS Feed](https://www.indexdata.org/philippines/commission-on-human-rights/feed/)
 - **[Board of Investments](https://www.indexdata.org/philippines/board-of-investments/)** (`56` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/board-of-investments/) | [RSS Feed](https://www.indexdata.org/philippines/board-of-investments/feed/)
@@ -28,7 +28,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–974 of 974)
+## Indexed Statutory & Regulatory Dossiers (Records 1–975 of 975)
 
 ### [Department of Agriculture](https://www.indexdata.org/philippines/department-of-agriculture/)
 Canonical Authority Archive: [https://www.indexdata.org/philippines/department-of-agriculture/](https://www.indexdata.org/philippines/department-of-agriculture/) | [RSS Feed](https://www.indexdata.org/philippines/department-of-agriculture/feed/)
@@ -610,6 +610,7 @@ Canonical Authority Archive: [https://www.indexdata.org/philippines/food-and-dru
 ### [National Privacy Commission](https://www.indexdata.org/philippines/national-privacy-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/philippines/national-privacy-commission/](https://www.indexdata.org/philippines/national-privacy-commission/) | [RSS Feed](https://www.indexdata.org/philippines/national-privacy-commission/feed/)
 
+- `[`PH-NPC-54529`]` **[For Public Consultation - Circular - Guidelines on Cross-Border Transfers of Personal Data and Recognized Transfer Mechnisms](https://www.indexdata.org/for-public-consultation-circular-guidelines-on-cross-border-transfers-of-personal-data-and-recognized-transfer-mechnisms/)** — `2026-12-29` | `13 Pages`
 - `[`PH-NPC-54513`]` **[2026.12.22 RFQ Lease of Centralized Print Services Solution](https://www.indexdata.org/2026-12-22-rfq-lease-of-centralized-print-services-solution/)** — `2026-12-24` | `23 Pages`
 - `[`PH-NPC-54506`]` **[2026.12.23 RFQ 2027 Privacy Awareness Week - PAW Lease of Venue](https://www.indexdata.org/2026-12-23-rfq-2027-privacy-awareness-week-paw-lease-of-venue/)** — `2026-12-24` | `16 Pages`
 - `[`PH-NPC-54481`]` **[2025-098 Professional Services (Highly Technical Consultant for the Installation and Implementation of ISO IEC 270012022 Information Security Management System)](https://www.indexdata.org/2025-098-professional-services-highly-technical-consultant-for-the-installation-and-implementation-of-iso-iec-270012022-information-security-management-system/)** — `2026-12-17` | `12 Pages`
