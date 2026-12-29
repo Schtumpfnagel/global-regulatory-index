@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,180` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,190` across `171` issuing authorities  
 **Catalog Volumes:** [Part 1](united-nations.md) | [Part 2](united-nations-part-2.md) | [Part 3](united-nations-part-3.md) | [Part 4](united-nations-part-4.md) | **[Part 5 (Current)]**  
-**Last Automated Sync:** `2026-12-29 13:04 UTC`
+**Last Automated Sync:** `2026-12-29 14:05 UTC`
 
 ---
 
@@ -19,8 +19,8 @@
 - **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`517` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
 - **[UN General Assembly (UNGA)](https://www.indexdata.org/united-nations/un-general-assembly-unga/)** (`462` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-general-assembly-unga/) | [RSS Feed](https://www.indexdata.org/united-nations/un-general-assembly-unga/feed/)
 - **[UN Security Council (UNSC)](https://www.indexdata.org/united-nations/un-security-council-unsc/)** (`348` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-security-council-unsc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-security-council-unsc/feed/)
+- **[UN Development Programme (UNDP)](https://www.indexdata.org/united-nations/un-development-programme-undp/)** (`271` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-development-programme-undp/) | [RSS Feed](https://www.indexdata.org/united-nations/un-development-programme-undp/feed/) | [Wikidata `Q161718`](https://www.wikidata.org/wiki/Q161718)
 - **[UN Human Rights Council & Treaty Bodies](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/)** (`270` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/feed/)
-- **[UN Development Programme (UNDP)](https://www.indexdata.org/united-nations/un-development-programme-undp/)** (`261` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-development-programme-undp/) | [RSS Feed](https://www.indexdata.org/united-nations/un-development-programme-undp/feed/) | [Wikidata `Q161718`](https://www.wikidata.org/wiki/Q161718)
 - **[UN High Commissioner for Refugees (UNHCR)](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/)** (`241` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/) | [RSS Feed](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/feed/) | [Wikidata `Q132551`](https://www.wikidata.org/wiki/Q132551)
 - **[United Nations Secretariat](https://www.indexdata.org/united-nations/united-nations-secretariat/)** (`197` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/united-nations-secretariat/) | [RSS Feed](https://www.indexdata.org/united-nations/united-nations-secretariat/feed/)
 - **[UN Economic and Social Council (ECOSOC)](https://www.indexdata.org/united-nations/un-economic-and-social-council-ecosoc/)** (`100` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-economic-and-social-council-ecosoc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-economic-and-social-council-ecosoc/feed/)
@@ -187,7 +187,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 6,001–7,180 of 7,180)
+## Indexed Statutory & Regulatory Dossiers (Records 6,001–7,190 of 7,190)
 
 ### [UN Development Programme (UNDP)](https://www.indexdata.org/united-nations/un-development-programme-undp/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-development-programme-undp/](https://www.indexdata.org/united-nations/un-development-programme-undp/) | [RSS Feed](https://www.indexdata.org/united-nations/un-development-programme-undp/feed/)
@@ -418,6 +418,9 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-develo
 ### [UN High Commissioner for Refugees (UNHCR)](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/) | [RSS Feed](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/feed/)
 
+- `[`UNHCR-HDX-1222`]` **[Estonia - Socio-Economic Insights Survey (SEIS) - 2024](https://www.indexdata.org/estonia-socio-economic-insights-survey-seis-2024/)** — `2025-01-09` | `339 Pages`
+- `[`UNHCR-HDX-1217`]` **[Zimbabwe - Joint Assessment - 2023](https://www.indexdata.org/zimbabwe-joint-assessment-2023/)** — `2025-01-09` | `274 Pages`
+- `[`UNHCR-HDX-1216`]` **[Hungary - Socio-Economic Insights Survey (SEIS) - 2024](https://www.indexdata.org/hungary-socio-economic-insights-survey-seis-2024/)** — `2025-01-09` | `330 Pages`
 - `[`UNHCR-HDX-960`]` **[Peru - Results Monitoring Survey, 2023 Q2](https://www.indexdata.org/peru-results-monitoring-survey-2023-q2/)** — `2024-12-05` | `261 Pages`
 - `[`UNHCR-HDX-1098`]` **[Jordan - Socio-Economic Survey on Refugees in Camps - Vulnerability Assessment Framework (VAF), 2024](https://www.indexdata.org/jordan-socio-economic-survey-on-refugees-in-camps-vulnerability-assessment-framework-vaf-2024/)** — `2024-10-31` | `57 Pages`
 - `[`UNHCR-HDX-1030`]` **[Jordan - Socio-Economic Survey on Refugees in Host Communities - Vulnerability Assessment Framework (VAF), 2024](https://www.indexdata.org/jordan-socio-economic-survey-on-refugees-in-host-communities-vulnerability-assessment-framework-vaf-2024/)** — `2024-10-31` | `59 Pages`
@@ -566,6 +569,12 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-high-c
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 
+- `[`UN-A-C.3-79-SR.25`]` **[Summary record of the 25th meeting — 3rd Committee, held at Headquarters, New York, on Tuesday, 22 October 2024, General Assembly, 79th session](https://www.indexdata.org/a-c-3-79-sr-25-summary-record-of-the-25th-meeting-3rd-committee-held-at-headquarters-new-york-on-tuesday-22-october-2024-general-assembly-79th-session/)** — `2025-01-15` | `28 Pages`
+- `[`UN-A-C.3-79-SR.15`]` **[Summary record of the 15th meeting — 3rd Committee, held at Headquarters, New York, on Tuesday, 15 October 2024, General Assembly, 79th session](https://www.indexdata.org/a-c-3-79-sr-15-summary-record-of-the-15th-meeting-3rd-committee-held-at-headquarters-new-york-on-tuesday-15-october-2024-general-assembly-79th-session/)** — `2025-01-14` | `21 Pages`
+- `[`UN-A-79-L.51`]` **[Eightieth anniversary of the end of the 2nd World War — draft resolution](https://www.indexdata.org/a-79-l-51-eightieth-anniversary-of-the-end-of-the-2nd-world-war-draft-resolution/)** — `2025-01-14` | `2 Pages`
+- `[`UN-A-C.6-79-SR.1`]` **[Summary record of the 1st meeting — 6th Committee, held at Headquarters, New York, on Wednesday, 2 October 2024, General Assembly, 79th session](https://www.indexdata.org/a-c-6-79-sr-1-summary-record-of-the-1st-meeting-6th-committee-held-at-headquarters-new-york-on-wednesday-2-october-2024-general-assembly-79th-session/)** — `2025-01-13` | `24 Pages`
+- `[`UN-A-C.3-79-SR.20`]` **[Summary record of the 20th meeting — 3rd Committee, held at Headquarters, New York, on Friday, 18 October 2024, General Assembly, 79th session](https://www.indexdata.org/a-c-3-79-sr-20-summary-record-of-the-20th-meeting-3rd-committee-held-at-headquarters-new-york-on-friday-18-october-2024-general-assembly-79th-session/)** — `2025-01-13` | `17 Pages`
+- `[`UN-A-C.3-79-SR.44`]` **[Summary record of the 44th meeting — 3rd Committee, held at Headquarters, New York, on Wednesday, 6 November 2024, General Assembly, 79th session](https://www.indexdata.org/a-c-3-79-sr-44-summary-record-of-the-44th-meeting-3rd-committee-held-at-headquarters-new-york-on-wednesday-6-november-2024-general-assembly-79th-session/)** — `2025-01-10` | `22 Pages`
 - `[`UN-A-C.3-79-SR.43`]` **[Summary record of the 43rd meeting — 3rd Committee, held at Headquarters, New York, on Wednesday, 6 November 2024, General Assembly, 79th session](https://www.indexdata.org/a-c-3-79-sr-43-summary-record-of-the-43rd-meeting-3rd-committee-held-at-headquarters-new-york-on-wednesday-6-november-2024-general-assembly-79th-session/)** — `2025-01-08` | `19 Pages`
 - `[`UN-A-AC.183-L.2-Add.46`]` **[Resolutions, decisions and voting records of the General Assembly, the Security Council, the Economic and Social Council and the Human Rights Council relating to the Question of Palestine — 2024](https://www.indexdata.org/a-ac-183-l-2-add-46-resolutions-decisions-and-voting-records-of-the-general-assembly-the-security-council-the-economic-and-social-council-and-the-human-rights-council-relating-to-the-question-of/)** — `2024-12-31` | `92 Pages`
 - `[`UN-A-C.5-79-L.26`]` **[Proposed programme budget for 2025 — report of the 5th Committee : General Assembly, 79th session](https://www.indexdata.org/a-c-5-79-l-26-proposed-programme-budget-for-2025-report-of-the-5th-committee-general-assembly-79th-session/)** — `2024-12-24` | `82 Pages`
@@ -1328,6 +1337,18 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/other-un-
 - `[`UN-4123968`]` **[Women's rights in Afghanistan one year after the Taliban take-over — gender alert : no. 2](https://www.indexdata.org/4123968-womens-rights-in-afghanistan-one-year-after-the-taliban-take-over-gender-alert-no-2/)** — `2022-08-15` | `11 Pages`
 - `[`UN-TD-UNCTAD-OSG-INF-2022-2`]` **[UNCTAD/OSG/INF/2022/2&#93; Maritime trade disrupted — the war in Ukraine and its effects on maritime trade logistics](https://www.indexdata.org/td-unctad-osg-inf-2022-2-maritime-trade-disrupted-the-war-in-ukraine-and-its-effects-on-maritime-trade-logistics/)** — `2022-06-28` | `11 Pages`
 
+### [Security Council](https://www.indexdata.org/united-nations/security-council/)
+Canonical Authority Archive: [https://www.indexdata.org/united-nations/security-council/](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
+
+- `[`UN-S-2025-22`]` **[Letter dated 9 January 2025 from the President of the Security Council acting in the absence of a Chair of the Security Council Committee established pursuant to resolution 1373 (2001) concerning counter-terrorism addressed to the President of the Security Council](https://www.indexdata.org/s-2025-22-letter-dated-9-january-2025-from-the-president-of-the-security-council-acting-in-the-absence-of-a-chair-of-the-security-council-committee-established-pursuant-to-resolution-1373-2001-con/)** — `2025-01-10` | `14 Pages`
+- `[`UN-S-2024-843`]` **[Letter dated 20 November 2024 from the Permanent Representative of the United Arab Emirates to the United Nations addressed to the President of the Security Council](https://www.indexdata.org/s-2024-843-letter-dated-20-november-2024-from-the-permanent-representative-of-the-united-arab-emirates-to-the-united-nations-addressed-to-the-president-of-the-security-council/)** — `2024-11-21` | `3 Pages`
+- `[`UN-S-RES-2716-2023`]` **[Resolution 2716 (2023)](https://www.indexdata.org/s-res-2716-2023-resolution-2716-2023/)** — `2023-12-14` | `6 Pages`
+- `[`UN-S-2023-984`]` **[Draft resolution](https://www.indexdata.org/s-2023-984-draft-resolution/)** — `2023-12-14` | `6 Pages`
+- `[`UN-S-2022-969`]` **[Letter dated 16 December 2022 from the Chair of the Security Council Committee Established pursuant to Resolution 1988 (2011) addressed to the President of the Security Council](https://www.indexdata.org/s-2022-969-letter-dated-16-december-2022-from-the-chair-of-the-security-council-committee-established-pursuant-to-resolution-1988-2011-addressed-to-the-president-of-the-security-council/)** — `2022-12-31` | `6 Pages`
+- `[`UN-S-RES-2665-2022`]` **[Resolution 2665 (2022)](https://www.indexdata.org/s-res-2665-2022-resolution-2665-2022/)** — `2022-12-16` | `6 Pages`
+- `[`UN-S-2022-955`]` **[Draft resolution](https://www.indexdata.org/s-2022-955-draft-resolution/)** — `2022-12-16` | `6 Pages`
+- `[`UN-S-RES-2664-2022`]` **[Resolution 2664 (2022)](https://www.indexdata.org/s-res-2664-2022-resolution-2664-2022/)** — `2022-12-09` | `4 Pages`
+
 ### [United Nations Office for the Coordination of Humanitarian Affairs (OCHA)](https://www.indexdata.org/united-nations/united-nations-office-for-the-coordination-of-humanitarian-affairs-ocha/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/united-nations-office-for-the-coordination-of-humanitarian-affairs-ocha/](https://www.indexdata.org/united-nations/united-nations-office-for-the-coordination-of-humanitarian-affairs-ocha/) | [RSS Feed](https://www.indexdata.org/united-nations/united-nations-office-for-the-coordination-of-humanitarian-affairs-ocha/feed/)
 
@@ -1339,17 +1360,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/united-na
 - `[`UN-4048421`]` **[Global humanitarian overview 2024 — abridged report](https://www.indexdata.org/4048421-global-humanitarian-overview-2024-abridged-report/)** — `2023-12-01` | `20 Pages`
 - `[`UN-4058972`]` **[Global humanitarian overview 2023 — September update](https://www.indexdata.org/4058972-global-humanitarian-overview-2023-september-update/)** — `2023-09-30` | `13 Pages`
 - `[`UN-4055736`]` **[Revised humanitarian response plan — Sudan](https://www.indexdata.org/4055736-revised-humanitarian-response-plan-sudan/)** — `2023-05-17` | `48 Pages`
-
-### [Security Council](https://www.indexdata.org/united-nations/security-council/)
-Canonical Authority Archive: [https://www.indexdata.org/united-nations/security-council/](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
-
-- `[`UN-S-2024-843`]` **[Letter dated 20 November 2024 from the Permanent Representative of the United Arab Emirates to the United Nations addressed to the President of the Security Council](https://www.indexdata.org/s-2024-843-letter-dated-20-november-2024-from-the-permanent-representative-of-the-united-arab-emirates-to-the-united-nations-addressed-to-the-president-of-the-security-council/)** — `2024-11-21` | `3 Pages`
-- `[`UN-S-RES-2716-2023`]` **[Resolution 2716 (2023)](https://www.indexdata.org/s-res-2716-2023-resolution-2716-2023/)** — `2023-12-14` | `6 Pages`
-- `[`UN-S-2023-984`]` **[Draft resolution](https://www.indexdata.org/s-2023-984-draft-resolution/)** — `2023-12-14` | `6 Pages`
-- `[`UN-S-2022-969`]` **[Letter dated 16 December 2022 from the Chair of the Security Council Committee Established pursuant to Resolution 1988 (2011) addressed to the President of the Security Council](https://www.indexdata.org/s-2022-969-letter-dated-16-december-2022-from-the-chair-of-the-security-council-committee-established-pursuant-to-resolution-1988-2011-addressed-to-the-president-of-the-security-council/)** — `2022-12-31` | `6 Pages`
-- `[`UN-S-RES-2665-2022`]` **[Resolution 2665 (2022)](https://www.indexdata.org/s-res-2665-2022-resolution-2665-2022/)** — `2022-12-16` | `6 Pages`
-- `[`UN-S-2022-955`]` **[Draft resolution](https://www.indexdata.org/s-2022-955-draft-resolution/)** — `2022-12-16` | `6 Pages`
-- `[`UN-S-RES-2664-2022`]` **[Resolution 2664 (2022)](https://www.indexdata.org/s-res-2664-2022-resolution-2664-2022/)** — `2022-12-09` | `4 Pages`
 
 ### [Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/human-rights-bodies/](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
