@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,799` across `268` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,803` across `268` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | **[Part 6 (Current)]** | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md) | [Part 12](united-states-part-12.md)  
-**Last Automated Sync:** `2026-12-29 06:33 UTC`
+**Last Automated Sync:** `2026-12-29 07:51 UTC`
 
 ---
 
@@ -17,7 +17,7 @@
 - **[Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)** (`1,897` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,201` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`929` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`635` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`639` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`543` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`321` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
@@ -284,7 +284,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 7,501–9,000 of 16,799)
+## Indexed Statutory & Regulatory Dossiers (Records 7,501–9,000 of 16,803)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
@@ -869,7 +869,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/environmen
 - `[`2025-03609`]` **[Air Plan Approval; SC; Updates to the Cross-State Air Pollution Rule](https://www.indexdata.org/air-plan-approval-sc-updates-to-the-cross-state-air-pollution-rule/)** — `2025-03-07` | `3 Pages`
 - `[`2025-03608`]` **[Air Plan Approval; Alabama; Administrative Corrections and VOC Definition](https://www.indexdata.org/air-plan-approval-alabama-administrative-corrections-and-voc-definition-2/)** — `2025-03-07` | `4 Pages`
 - `[`2025-03227`]` **[Deletion From the National Priorities List](https://www.indexdata.org/deletion-from-the-national-priorities-list-3/)** — `2025-03-05` | `3 Pages`
-- `[`2025-03272`]` **[Hazardous Waste Management System; Identification and Listing of Hazardous Waste](https://www.indexdata.org/hazardous-waste-management-system-identification-and-listing-of-hazardous-waste-2/)** — `2025-03-03` | `4 Pages`
 
 ### [Coast Guard](https://www.indexdata.org/united-states/coast-guard/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guard/](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
@@ -1335,6 +1334,8 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/pipeline-a
 ### [Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/food-and-drug-administration/](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 
+- `[`2025-13421`]` **[Revocation of Food Standards for 11 Products Not Currently Sold](https://www.indexdata.org/revocation-of-food-standards-for-11-products-not-currently-sold-2/)** — `2025-07-17` | `5 Pages`
+- `[`2025-13420`]` **[Proposal To Revoke 23 Standards of Identity for Foods](https://www.indexdata.org/proposal-to-revoke-23-standards-of-identity-for-foods/)** — `2025-07-17` | `8 Pages`
 - `[`2025-13175`]` **[Listing of Color Additives Exempt From Certification; Gardenia (Genipin) Blue](https://www.indexdata.org/listing-of-color-additives-exempt-from-certification-gardenia-genipin-blue/)** — `2025-07-15` | `5 Pages`
 - `[`2025-11796`]` **[Medical Devices; Clinical Chemistry and Clinical Toxicology Devices; Classification of the Muscular Dystrophy Newborn Screening Test](https://www.indexdata.org/medical-devices-clinical-chemistry-and-clinical-toxicology-devices-classification-of-the-muscular-dystrophy-newborn-screening-test/)** — `2025-06-26` | `3 Pages`
 - `[`2025-11794`]` **[Medical Devices; Immunology and Microbiology Devices; Classification of the Herpes Simplex Virus Nucleic Acid-Based Assay for Central Nervous System Infections](https://www.indexdata.org/medical-devices-immunology-and-microbiology-devices-classification-of-the-herpes-simplex-virus-nucleic-acid-based-assay-for-central-nervous-system-infections/)** — `2025-06-26` | `3 Pages`
@@ -1427,32 +1428,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/fish-and-w
 - `[`2025-03818`]` **[Endangered and Threatened Wildlife and Plants; Similarity of Appearance Explanation for the Northern Distinct Population Segment of the Southern Subspecies of Scarlet Macaw](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-similarity-of-appearance-explanation-for-the-northern-distinct-population-segment-of-the-southern-subspecies-of-scarlet-macaw-2/)** — `2025-03-11` | `5 Pages`
 - `[`2025-03671`]` **[Endangered and Threatened Wildlife and Plants; 12-Month Not-Warranted Finding for the Spinytail Crayfish](https://www.indexdata.org/endangered-and-threatened-wildlife-and-plants-12-month-not-warranted-finding-for-the-spinytail-crayfish/)** — `2025-03-11` | `3 Pages`
 
-### [National Highway Traffic Safety Administration](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/national-highway-traffic-safety-administration/](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration/feed/)
-
-- `[`2025-13244`]` **[Technical Amendment to the Uniform Procedures for State Highway Safety Grant Programs](https://www.indexdata.org/technical-amendment-to-the-uniform-procedures-for-state-highway-safety-grant-programs/)** — `2025-07-15` | `4 Pages`
-- `[`2025-12363`]` **[Recission of NHTSA's 1975 Procedures for Considering Environmental Impacts](https://www.indexdata.org/recission-of-nhtsas-1975-procedures-for-considering-environmental-impacts/)** — `2025-07-03` | `5 Pages`
-- `[`2025-12311`]` **[Federal Motor Vehicle Safety Standard No. 213a; Child Restraint Systems-Side Impact Protection; Federal Motor Vehicle Safety Standard No. 213; Child Restraint Systems, Federal Motor Vehicle Safety Standard No. 213b; Child Restraint Systems](https://www.indexdata.org/federal-motor-vehicle-safety-standard-no-213a-child-restraint-systems-side-impact-protection-federal-motor-vehicle-safety-standard-no-213-child-restraint-systems-federal-motor-vehicle-safety-sta-2/)** — `2025-07-02` | `2 Pages`
-- `[`2025-10586`]` **[Resetting the Corporate Average Fuel Economy Program](https://www.indexdata.org/resetting-the-corporate-average-fuel-economy-program/)** — `2025-06-11` | `10 Pages`
-- `[`2025-09752`]` **[Removing Obsolete Procedures From the Consumer Assistance to Recycle and Save Act of 2009](https://www.indexdata.org/removing-obsolete-procedures-from-the-consumer-assistance-to-recycle-and-save-act-of-2009-2/)** — `2025-05-30` | `4 Pages`
-- `[`2025-09751`]` **[Removing Obsolete Directives From Phase-In Reporting Requirements](https://www.indexdata.org/removing-obsolete-directives-from-phase-in-reporting-requirements-2/)** — `2025-05-30` | `5 Pages`
-- `[`2025-09750`]` **[Federal Motor Vehicle Safety Standard No. 213a; Child Restraint Systems-Side Impact Protection; Federal Motor Vehicle Safety Standard No. 213; Child Restraint Systems, Federal Motor Vehicle Safety Standard No. 213b; Child Restraint Systems](https://www.indexdata.org/federal-motor-vehicle-safety-standard-no-213a-child-restraint-systems-side-impact-protection-federal-motor-vehicle-safety-standard-no-213-child-restraint-systems-federal-motor-vehicle-safety-sta-3/)** — `2025-05-30` | `10 Pages`
-- `[`2025-09749`]` **[Federal Motor Vehicle Safety Standards No. 304, Compressed Natural Gas Fuel Container Integrity](https://www.indexdata.org/federal-motor-vehicle-safety-standards-no-304-compressed-natural-gas-fuel-container-integrity-2/)** — `2025-05-30` | `4 Pages`
-- `[`2025-09748`]` **[Federal Motor Vehicle Safety Standards No. 303, Fuel System Integrity of Compressed Natural Gas Vehicles](https://www.indexdata.org/federal-motor-vehicle-safety-standards-no-303-fuel-system-integrity-of-compressed-natural-gas-vehicles-2/)** — `2025-05-30` | `5 Pages`
-- `[`2025-09747`]` **[Federal Motor Vehicle Safety Standards No. 301, Fuel System Integrity](https://www.indexdata.org/federal-motor-vehicle-safety-standards-no-301-fuel-system-integrity-2/)** — `2025-05-30` | `4 Pages`
-- `[`2025-09746`]` **[Federal Motor Vehicle Safety Standards No. 222; School Bus Passenger Seating and Crash Protection](https://www.indexdata.org/federal-motor-vehicle-safety-standards-no-222-school-bus-passenger-seating-and-crash-protection-2/)** — `2025-05-30` | `5 Pages`
-- `[`2025-09745`]` **[Federal Motor Vehicle Safety Standard No. 217; Bus Emergency Exits and Window Retention and Release](https://www.indexdata.org/federal-motor-vehicle-safety-standard-no-217-bus-emergency-exits-and-window-retention-and-release/)** — `2025-05-30` | `4 Pages`
-- `[`2025-09744`]` **[Federal Motor Vehicle Safety Standard; No. 216; Roof Crush Resistance, Federal Motor Vehicle Safety Standard No. 216a; Roof Crush Resistance; Upgraded Standard](https://www.indexdata.org/federal-motor-vehicle-safety-standard-no-216-roof-crush-resistance-federal-motor-vehicle-safety-standard-no-216a-roof-crush-resistance-upgraded-standard/)** — `2025-05-30` | `4 Pages`
-- `[`2025-09743`]` **[Federal Motor Vehicle Safety Standards No. 214, Side Impact Protection](https://www.indexdata.org/federal-motor-vehicle-safety-standards-no-214-side-impact-protection/)** — `2025-05-30` | `5 Pages`
-- `[`2025-09742`]` **[Federal Motor Vehicle Safety Standard No. 210; Seat Belt Assembly Anchorages](https://www.indexdata.org/federal-motor-vehicle-safety-standard-no-210-seat-belt-assembly-anchorages/)** — `2025-05-30` | `5 Pages`
-- `[`2025-09741`]` **[Federal Motor Vehicle Safety Standards No. 207; Seating systems](https://www.indexdata.org/federal-motor-vehicle-safety-standards-no-207-seating-systems-2/)** — `2025-05-30` | `5 Pages`
-- `[`2025-09740`]` **[Federal Motor Vehicle Safety Standards No. 206; Door Locks and Door Retention Components](https://www.indexdata.org/federal-motor-vehicle-safety-standards-no-206-door-locks-and-door-retention-components-2/)** — `2025-05-30` | `4 Pages`
-- `[`2025-09739`]` **[Federal Motor Vehicle Safety Standards No. 205, Glazing Materials; No. 205(a), Glazing Equipment Manufactured Before September 1, 2006, and Glazing Materials Used in Vehicles Manufactured Before November 1, 2006](https://www.indexdata.org/federal-motor-vehicle-safety-standards-no-205-glazing-materials-no-205a-glazing-equipment-manufactured-before-september-1-2006-and-glazing-materials-used-in-vehicles-manufactured-before-novem-2/)** — `2025-05-30` | `5 Pages`
-- `[`2025-09738`]` **[Federal Motor Vehicle Safety Standard No. 204; Steering Control Rearward Displacement](https://www.indexdata.org/federal-motor-vehicle-safety-standard-no-204-steering-control-rearward-displacement/)** — `2025-05-30` | `6 Pages`
-- `[`2025-09712`]` **[Federal Motor Vehicle Safety Standards No. 218; Motorcycle Helmets; Withdrawal](https://www.indexdata.org/federal-motor-vehicle-safety-standards-no-218-motorcycle-helmets-withdrawal/)** — `2025-05-30` | `2 Pages`
-- `[`2025-03355`]` **[Implementing the Whistleblower Provisions of the Vehicle Safety Act](https://www.indexdata.org/implementing-the-whistleblower-provisions-of-the-vehicle-safety-act/)** — `2025-03-03` | `2 Pages`
-- `[`2025-03348`]` **[Federal Motor Vehicle Safety Standards; Child Restraint Systems, Child Restraint Anchorage Systems, Incorporation by Reference; Correction](https://www.indexdata.org/federal-motor-vehicle-safety-standards-child-restraint-systems-child-restraint-anchorage-systems-incorporation-by-reference-correction/)** — `2025-03-03` | `2 Pages`
-
 ### [Federal Highway Administration](https://www.indexdata.org/united-states/federal-highway-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-highway-administration/](https://www.indexdata.org/united-states/federal-highway-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-highway-administration/feed/)
 
@@ -1503,6 +1478,30 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-mo
 - `[`2025-09704`]` **[Parts and Accessories Necessary for Safe Operation; Certification and Labeling Requirements for Rear Impact Protection Guards](https://www.indexdata.org/parts-and-accessories-necessary-for-safe-operation-certification-and-labeling-requirements-for-rear-impact-protection-guards-2/)** — `2025-05-30` | `5 Pages`
 - `[`2025-09703`]` **[Civil Penalties Schedule Update](https://www.indexdata.org/civil-penalties-schedule-update/)** — `2025-05-30` | `4 Pages`
 
+### [National Highway Traffic Safety Administration](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/national-highway-traffic-safety-administration/](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration/feed/)
+
+- `[`2025-13244`]` **[Technical Amendment to the Uniform Procedures for State Highway Safety Grant Programs](https://www.indexdata.org/technical-amendment-to-the-uniform-procedures-for-state-highway-safety-grant-programs/)** — `2025-07-15` | `4 Pages`
+- `[`2025-12363`]` **[Recission of NHTSA's 1975 Procedures for Considering Environmental Impacts](https://www.indexdata.org/recission-of-nhtsas-1975-procedures-for-considering-environmental-impacts/)** — `2025-07-03` | `5 Pages`
+- `[`2025-12311`]` **[Federal Motor Vehicle Safety Standard No. 213a; Child Restraint Systems-Side Impact Protection; Federal Motor Vehicle Safety Standard No. 213; Child Restraint Systems, Federal Motor Vehicle Safety Standard No. 213b; Child Restraint Systems](https://www.indexdata.org/federal-motor-vehicle-safety-standard-no-213a-child-restraint-systems-side-impact-protection-federal-motor-vehicle-safety-standard-no-213-child-restraint-systems-federal-motor-vehicle-safety-sta-2/)** — `2025-07-02` | `2 Pages`
+- `[`2025-10586`]` **[Resetting the Corporate Average Fuel Economy Program](https://www.indexdata.org/resetting-the-corporate-average-fuel-economy-program/)** — `2025-06-11` | `10 Pages`
+- `[`2025-09752`]` **[Removing Obsolete Procedures From the Consumer Assistance to Recycle and Save Act of 2009](https://www.indexdata.org/removing-obsolete-procedures-from-the-consumer-assistance-to-recycle-and-save-act-of-2009-2/)** — `2025-05-30` | `4 Pages`
+- `[`2025-09751`]` **[Removing Obsolete Directives From Phase-In Reporting Requirements](https://www.indexdata.org/removing-obsolete-directives-from-phase-in-reporting-requirements-2/)** — `2025-05-30` | `5 Pages`
+- `[`2025-09750`]` **[Federal Motor Vehicle Safety Standard No. 213a; Child Restraint Systems-Side Impact Protection; Federal Motor Vehicle Safety Standard No. 213; Child Restraint Systems, Federal Motor Vehicle Safety Standard No. 213b; Child Restraint Systems](https://www.indexdata.org/federal-motor-vehicle-safety-standard-no-213a-child-restraint-systems-side-impact-protection-federal-motor-vehicle-safety-standard-no-213-child-restraint-systems-federal-motor-vehicle-safety-sta-3/)** — `2025-05-30` | `10 Pages`
+- `[`2025-09749`]` **[Federal Motor Vehicle Safety Standards No. 304, Compressed Natural Gas Fuel Container Integrity](https://www.indexdata.org/federal-motor-vehicle-safety-standards-no-304-compressed-natural-gas-fuel-container-integrity-2/)** — `2025-05-30` | `4 Pages`
+- `[`2025-09748`]` **[Federal Motor Vehicle Safety Standards No. 303, Fuel System Integrity of Compressed Natural Gas Vehicles](https://www.indexdata.org/federal-motor-vehicle-safety-standards-no-303-fuel-system-integrity-of-compressed-natural-gas-vehicles-2/)** — `2025-05-30` | `5 Pages`
+- `[`2025-09747`]` **[Federal Motor Vehicle Safety Standards No. 301, Fuel System Integrity](https://www.indexdata.org/federal-motor-vehicle-safety-standards-no-301-fuel-system-integrity-2/)** — `2025-05-30` | `4 Pages`
+- `[`2025-09746`]` **[Federal Motor Vehicle Safety Standards No. 222; School Bus Passenger Seating and Crash Protection](https://www.indexdata.org/federal-motor-vehicle-safety-standards-no-222-school-bus-passenger-seating-and-crash-protection-2/)** — `2025-05-30` | `5 Pages`
+- `[`2025-09745`]` **[Federal Motor Vehicle Safety Standard No. 217; Bus Emergency Exits and Window Retention and Release](https://www.indexdata.org/federal-motor-vehicle-safety-standard-no-217-bus-emergency-exits-and-window-retention-and-release/)** — `2025-05-30` | `4 Pages`
+- `[`2025-09744`]` **[Federal Motor Vehicle Safety Standard; No. 216; Roof Crush Resistance, Federal Motor Vehicle Safety Standard No. 216a; Roof Crush Resistance; Upgraded Standard](https://www.indexdata.org/federal-motor-vehicle-safety-standard-no-216-roof-crush-resistance-federal-motor-vehicle-safety-standard-no-216a-roof-crush-resistance-upgraded-standard/)** — `2025-05-30` | `4 Pages`
+- `[`2025-09743`]` **[Federal Motor Vehicle Safety Standards No. 214, Side Impact Protection](https://www.indexdata.org/federal-motor-vehicle-safety-standards-no-214-side-impact-protection/)** — `2025-05-30` | `5 Pages`
+- `[`2025-09742`]` **[Federal Motor Vehicle Safety Standard No. 210; Seat Belt Assembly Anchorages](https://www.indexdata.org/federal-motor-vehicle-safety-standard-no-210-seat-belt-assembly-anchorages/)** — `2025-05-30` | `5 Pages`
+- `[`2025-09741`]` **[Federal Motor Vehicle Safety Standards No. 207; Seating systems](https://www.indexdata.org/federal-motor-vehicle-safety-standards-no-207-seating-systems-2/)** — `2025-05-30` | `5 Pages`
+- `[`2025-09740`]` **[Federal Motor Vehicle Safety Standards No. 206; Door Locks and Door Retention Components](https://www.indexdata.org/federal-motor-vehicle-safety-standards-no-206-door-locks-and-door-retention-components-2/)** — `2025-05-30` | `4 Pages`
+- `[`2025-09739`]` **[Federal Motor Vehicle Safety Standards No. 205, Glazing Materials; No. 205(a), Glazing Equipment Manufactured Before September 1, 2006, and Glazing Materials Used in Vehicles Manufactured Before November 1, 2006](https://www.indexdata.org/federal-motor-vehicle-safety-standards-no-205-glazing-materials-no-205a-glazing-equipment-manufactured-before-september-1-2006-and-glazing-materials-used-in-vehicles-manufactured-before-novem-2/)** — `2025-05-30` | `5 Pages`
+- `[`2025-09738`]` **[Federal Motor Vehicle Safety Standard No. 204; Steering Control Rearward Displacement](https://www.indexdata.org/federal-motor-vehicle-safety-standard-no-204-steering-control-rearward-displacement/)** — `2025-05-30` | `6 Pages`
+- `[`2025-09712`]` **[Federal Motor Vehicle Safety Standards No. 218; Motorcycle Helmets; Withdrawal](https://www.indexdata.org/federal-motor-vehicle-safety-standards-no-218-motorcycle-helmets-withdrawal/)** — `2025-05-30` | `2 Pages`
+
 ### [Land Management Bureau](https://www.indexdata.org/united-states/land-management-bureau/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/land-management-bureau/](https://www.indexdata.org/united-states/land-management-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/land-management-bureau/feed/)
 
@@ -1552,6 +1551,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/mine-safet
 ### [Nuclear Regulatory Commission](https://www.indexdata.org/united-states/nuclear-regulatory-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/nuclear-regulatory-commission/](https://www.indexdata.org/united-states/nuclear-regulatory-commission/) | [RSS Feed](https://www.indexdata.org/united-states/nuclear-regulatory-commission/feed/)
 
+- `[`2025-13422`]` **[Administrative False Claims Act of 2023](https://www.indexdata.org/administrative-false-claims-act-of-2023/)** — `2025-07-17` | `5 Pages`
 - `[`2025-12397`]` **[Revising the Duration of Design Certifications](https://www.indexdata.org/revising-the-duration-of-design-certifications-3/)** — `2025-07-02` | `3 Pages`
 - `[`2025-12396`]` **[Revising the Duration of Design Certifications](https://www.indexdata.org/revising-the-duration-of-design-certifications-2/)** — `2025-07-02` | `5 Pages`
 - `[`2025-11544`]` **[Fee Schedules; Fee Recovery for Fiscal Year 2025](https://www.indexdata.org/fee-schedules-fee-recovery-for-fiscal-year-2025/)** — `2025-06-24` | `36 Pages`
@@ -1634,6 +1634,22 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-tr
 - `[`2025-12140`]` **[Transit Asset Management](https://www.indexdata.org/transit-asset-management/)** — `2025-07-01` | `2 Pages`
 - `[`2025-12139`]` **[Organization, Functions, and Procedures](https://www.indexdata.org/organization-functions-and-procedures/)** — `2025-07-01` | `8 Pages`
 
+### [Postal Service](https://www.indexdata.org/united-states/postal-service/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/postal-service/](https://www.indexdata.org/united-states/postal-service/) | [RSS Feed](https://www.indexdata.org/united-states/postal-service/feed/)
+
+- `[`2025-13415`]` **[Administrative False Claims Act](https://www.indexdata.org/administrative-false-claims-act/)** — `2025-07-17` | `6 Pages`
+- `[`2025-11390`]` **[International Mailing Services: Price Changes](https://www.indexdata.org/international-mailing-services-price-changes-2/)** — `2025-06-20` | `2 Pages`
+- `[`2025-10984`]` **[Rules of Practice Before the Postal Service Board of Contract Appeals](https://www.indexdata.org/rules-of-practice-before-the-postal-service-board-of-contract-appeals/)** — `2025-06-18` | `7 Pages`
+- `[`2025-10462`]` **[New Mailing Standards for Domestic Mailing Services Products](https://www.indexdata.org/new-mailing-standards-for-domestic-mailing-services-products-3/)** — `2025-06-10` | `22 Pages`
+- `[`2025-09351`]` **[Domestic Mail Manual; Incorporation by Reference](https://www.indexdata.org/domestic-mail-manual-incorporation-by-reference/)** — `2025-05-23` | `2 Pages`
+- `[`2025-08939`]` **[Domestic Competitive Products Pricing and Mailing Standards Changes](https://www.indexdata.org/domestic-competitive-products-pricing-and-mailing-standards-changes-3/)** — `2025-05-20` | `7 Pages`
+- `[`2025-08691`]` **[Optional 5-Digit/3-Digit/ADC Sortation](https://www.indexdata.org/optional-5-digit-3-digit-adc-sortation/)** — `2025-05-16` | `3 Pages`
+- `[`2025-07388`]` **[New Mailing Standards for Domestic Mailing Services Products](https://www.indexdata.org/new-mailing-standards-for-domestic-mailing-services-products-4/)** — `2025-05-01` | `29 Pages`
+- `[`2025-06769`]` **[Purchasing of Property and Services](https://www.indexdata.org/purchasing-of-property-and-services-2/)** — `2025-04-23` | `3 Pages`
+- `[`2025-06656`]` **[International Mailing Services: Proposed Price Changes](https://www.indexdata.org/international-mailing-services-proposed-price-changes-2/)** — `2025-04-18` | `2 Pages`
+- `[`2025-05514`]` **[Priority Mail Express Service Standard](https://www.indexdata.org/priority-mail-express-service-standard/)** — `2025-04-01` | `4 Pages`
+- `[`2025-03902`]` **[Securing Bundles of Flats](https://www.indexdata.org/securing-bundles-of-flats/)** — `2025-03-12` | `3 Pages`
+
 ### [Agricultural Marketing Service](https://www.indexdata.org/united-states/agricultural-marketing-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/agricultural-marketing-service/](https://www.indexdata.org/united-states/agricultural-marketing-service/) | [RSS Feed](https://www.indexdata.org/united-states/agricultural-marketing-service/feed/)
 
@@ -1663,21 +1679,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/consumer-f
 - `[`2025-08345`]` **[Registry of Nonbank Covered Persons Subject to Certain Agency and Court Orders; Proposed Rescission](https://www.indexdata.org/registry-of-nonbank-covered-persons-subject-to-certain-agency-and-court-orders-proposed-rescission/)** — `2025-05-14` | `3 Pages`
 - `[`2025-08344`]` **[Rules of Practice for Adjudication Proceedings; Rescission](https://www.indexdata.org/rules-of-practice-for-adjudication-proceedings-rescission/)** — `2025-05-13` | `21 Pages`
 - `[`2025-08286`]` **[Interpretive Rules, Policy Statements, and Advisory Opinions; Withdrawal](https://www.indexdata.org/interpretive-rules-policy-statements-and-advisory-opinions-withdrawal/)** — `2025-05-12` | `4 Pages`
-
-### [Postal Service](https://www.indexdata.org/united-states/postal-service/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/postal-service/](https://www.indexdata.org/united-states/postal-service/) | [RSS Feed](https://www.indexdata.org/united-states/postal-service/feed/)
-
-- `[`2025-11390`]` **[International Mailing Services: Price Changes](https://www.indexdata.org/international-mailing-services-price-changes-2/)** — `2025-06-20` | `2 Pages`
-- `[`2025-10984`]` **[Rules of Practice Before the Postal Service Board of Contract Appeals](https://www.indexdata.org/rules-of-practice-before-the-postal-service-board-of-contract-appeals/)** — `2025-06-18` | `7 Pages`
-- `[`2025-10462`]` **[New Mailing Standards for Domestic Mailing Services Products](https://www.indexdata.org/new-mailing-standards-for-domestic-mailing-services-products-3/)** — `2025-06-10` | `22 Pages`
-- `[`2025-09351`]` **[Domestic Mail Manual; Incorporation by Reference](https://www.indexdata.org/domestic-mail-manual-incorporation-by-reference/)** — `2025-05-23` | `2 Pages`
-- `[`2025-08939`]` **[Domestic Competitive Products Pricing and Mailing Standards Changes](https://www.indexdata.org/domestic-competitive-products-pricing-and-mailing-standards-changes-3/)** — `2025-05-20` | `7 Pages`
-- `[`2025-08691`]` **[Optional 5-Digit/3-Digit/ADC Sortation](https://www.indexdata.org/optional-5-digit-3-digit-adc-sortation/)** — `2025-05-16` | `3 Pages`
-- `[`2025-07388`]` **[New Mailing Standards for Domestic Mailing Services Products](https://www.indexdata.org/new-mailing-standards-for-domestic-mailing-services-products-4/)** — `2025-05-01` | `29 Pages`
-- `[`2025-06769`]` **[Purchasing of Property and Services](https://www.indexdata.org/purchasing-of-property-and-services-2/)** — `2025-04-23` | `3 Pages`
-- `[`2025-06656`]` **[International Mailing Services: Proposed Price Changes](https://www.indexdata.org/international-mailing-services-proposed-price-changes-2/)** — `2025-04-18` | `2 Pages`
-- `[`2025-05514`]` **[Priority Mail Express Service Standard](https://www.indexdata.org/priority-mail-express-service-standard/)** — `2025-04-01` | `4 Pages`
-- `[`2025-03902`]` **[Securing Bundles of Flats](https://www.indexdata.org/securing-bundles-of-flats/)** — `2025-03-12` | `3 Pages`
 
 ### [Office of the Secretary](https://www.indexdata.org/united-states/office-of-the-secretary/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/office-of-the-secretary/](https://www.indexdata.org/united-states/office-of-the-secretary/) | [RSS Feed](https://www.indexdata.org/united-states/office-of-the-secretary/feed/)
@@ -1801,15 +1802,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/general-se
 - `[`2025-06181`]` **[Federal Management Regulation; Soliciting Union Memberships Among Contractors in GSA-Controlled Buildings; Planned Rescission](https://www.indexdata.org/federal-management-regulation-soliciting-union-memberships-among-contractors-in-gsa-controlled-buildings-planned-rescission/)** — `2025-04-16` | `2 Pages`
 - `[`2025-06180`]` **[Federal Management Regulation; Federal Advisory Committee Management; Planned Revision](https://www.indexdata.org/federal-management-regulation-federal-advisory-committee-management-planned-revision/)** — `2025-04-16` | `2 Pages`
 
-### [Housing and Urban Development Department](https://www.indexdata.org/united-states/housing-and-urban-development-department/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/housing-and-urban-development-department/](https://www.indexdata.org/united-states/housing-and-urban-development-department/) | [RSS Feed](https://www.indexdata.org/united-states/housing-and-urban-development-department/feed/)
-
-- `[`2025-10519`]` **[Adjustment of Civil Monetary Penalty Amounts for 2025](https://www.indexdata.org/adjustment-of-civil-monetary-penalty-amounts-for-2025/)** — `2025-06-12` | `5 Pages`
-- `[`2025-09991`]` **[Rescission of Affirmative Fair Housing Marketing Regulations](https://www.indexdata.org/rescission-of-affirmative-fair-housing-marketing-regulations/)** — `2025-06-03` | `4 Pages`
-- `[`2025-07961`]` **[Affirmatively Furthering Fair Housing Revisions; Extension of Comment Period](https://www.indexdata.org/affirmatively-furthering-fair-housing-revisions-extension-of-comment-period/)** — `2025-05-07` | `2 Pages`
-- `[`2025-06492`]` **[HOME Investment Partnerships Program: Program Updates and Streamlining-Delay of Effective Date, Withdrawal, and Correction](https://www.indexdata.org/home-investment-partnerships-program-program-updates-and-streamlining-delay-of-effective-date-withdrawal-and-correction/)** — `2025-04-17` | `3 Pages`
-- `[`2025-03360`]` **[Affirmatively Furthering Fair Housing Revisions](https://www.indexdata.org/affirmatively-furthering-fair-housing-revisions/)** — `2025-03-03` | `6 Pages`
-
 ### [U.S. Customs and Border Protection](https://www.indexdata.org/united-states/u-s-customs-and-border-protection/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-customs-and-border-protection/](https://www.indexdata.org/united-states/u-s-customs-and-border-protection/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-customs-and-border-protection/feed/)
 
@@ -1850,6 +1842,14 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/food-safet
 - `[`2025-12032`]` **[Removal of Standard of Identity for Canned “Tripe With Milk”](https://www.indexdata.org/removal-of-standard-of-identity-for-canned-tripe-with-milk-2/)** — `2025-06-30` | `3 Pages`
 - `[`2025-11816`]` **[Publication Method of Lists of States With and Without State Meat or Poultry Inspection Programs](https://www.indexdata.org/publication-method-of-lists-of-states-with-and-without-state-meat-or-poultry-inspection-programs/)** — `2025-06-26` | `3 Pages`
 - `[`2025-07187`]` **[Salmonella Framework for Raw Poultry Products](https://www.indexdata.org/salmonella-framework-for-raw-poultry-products/)** — `2025-04-25` | `2 Pages`
+
+### [Housing and Urban Development Department](https://www.indexdata.org/united-states/housing-and-urban-development-department/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/housing-and-urban-development-department/](https://www.indexdata.org/united-states/housing-and-urban-development-department/) | [RSS Feed](https://www.indexdata.org/united-states/housing-and-urban-development-department/feed/)
+
+- `[`2025-10519`]` **[Adjustment of Civil Monetary Penalty Amounts for 2025](https://www.indexdata.org/adjustment-of-civil-monetary-penalty-amounts-for-2025/)** — `2025-06-12` | `5 Pages`
+- `[`2025-09991`]` **[Rescission of Affirmative Fair Housing Marketing Regulations](https://www.indexdata.org/rescission-of-affirmative-fair-housing-marketing-regulations/)** — `2025-06-03` | `4 Pages`
+- `[`2025-07961`]` **[Affirmatively Furthering Fair Housing Revisions; Extension of Comment Period](https://www.indexdata.org/affirmatively-furthering-fair-housing-revisions-extension-of-comment-period/)** — `2025-05-07` | `2 Pages`
+- `[`2025-06492`]` **[HOME Investment Partnerships Program: Program Updates and Streamlining-Delay of Effective Date, Withdrawal, and Correction](https://www.indexdata.org/home-investment-partnerships-program-program-updates-and-streamlining-delay-of-effective-date-withdrawal-and-correction/)** — `2025-04-17` | `3 Pages`
 
 ### [Justice Department](https://www.indexdata.org/united-states/justice-department/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/justice-department/](https://www.indexdata.org/united-states/justice-department/) | [RSS Feed](https://www.indexdata.org/united-states/justice-department/feed/)

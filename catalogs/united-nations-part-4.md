@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,170` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,171` across `171` issuing authorities  
 **Catalog Volumes:** [Part 1](united-nations.md) | [Part 2](united-nations-part-2.md) | [Part 3](united-nations-part-3.md) | **[Part 4 (Current)]** | [Part 5](united-nations-part-5.md)  
-**Last Automated Sync:** `2026-12-29 06:33 UTC`
+**Last Automated Sync:** `2026-12-29 07:51 UTC`
 
 ---
 
@@ -15,7 +15,7 @@
 
 - **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,029` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 - **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`552` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
-- **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`531` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
+- **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`532` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
 - **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`517` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
 - **[UN General Assembly (UNGA)](https://www.indexdata.org/united-nations/un-general-assembly-unga/)** (`462` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-general-assembly-unga/) | [RSS Feed](https://www.indexdata.org/united-nations/un-general-assembly-unga/feed/)
 - **[UN Security Council (UNSC)](https://www.indexdata.org/united-nations/un-security-council-unsc/)** (`348` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-security-council-unsc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-security-council-unsc/feed/)
@@ -187,7 +187,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 4,501–6,000 of 7,170)
+## Indexed Statutory & Regulatory Dossiers (Records 4,501–6,000 of 7,171)
 
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
@@ -1049,7 +1049,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-securi
 - `[`UN-S-2024-925`]` **[Letter dated 17 December 2024 from the Chair of the Security Council Committee established pursuant to resolution 2206 (2015) concerning South Sudan addressed to the President of the Security Council](https://www.indexdata.org/letter-dated-17-december-2024-from-the-chair-of-the-security-council-committee-established-pursuant-to-resolution-2206-2015-concerning-south-sudan-addressed-to-the-president-of-the-security-council/)** — `2024-12-31` | `5 Pages`
 - `[`UN-S-2024-1008`]` **[Letter dated 31 December 2024 from the President of the Security Council addressed to the Secretary-General](https://www.indexdata.org/s-2024-1008-letter-dated-31-december-2024-from-the-president-of-the-security-council-addressed-to-the-secretary-general/)** — `2024-12-31` | `2 Pages`
 - `[`UN-S-2024-1007`]` **[Letter dated 31 December 2024 from the President of the Security Council addressed to the Secretary-General](https://www.indexdata.org/s-2024-1007-letter-dated-31-december-2024-from-the-president-of-the-security-council-addressed-to-the-secretary-general/)** — `2024-12-31` | `2 Pages`
-- `[`UN-S-2024-1002`]` **[Letter dated 30 December 2024 from the Representatives of Sierra Leone, Slovenia and Switzerland to the United Nations addressed to the Secretary-General](https://www.indexdata.org/s-2024-1002-letter-dated-30-december-2024-from-the-representatives-of-sierra-leone-slovenia-and-switzerland-to-the-united-nations-addressed-to-the-secretary-general/)** — `2024-12-31` | `3 Pages`
 
 ### [Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/economic-and-social-council/](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
@@ -1579,6 +1578,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/human-rig
 ### [Security Council](https://www.indexdata.org/united-nations/security-council/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/security-council/](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
 
+- `[`UN-S-RES-2813-2026`]` **[Resolution 2813 (2026)](https://www.indexdata.org/s-res-2813-2026-resolution-2813-2026/)** — `2026-01-27` | `2 Pages`
 - `[`UN-S-2026-40`]` **[Draft resolution](https://www.indexdata.org/s-2026-40-draft-resolution/)** — `2026-01-27` | `2 Pages`
 - `[`UN-S-2026-38`]` **[Letter dated 16 January 2026 from the Permanent Representative of Sierra Leone to the United Nations addressed to the President of the Security Council](https://www.indexdata.org/s-2026-38-letter-dated-16-january-2026-from-the-permanent-representative-of-sierra-leone-to-the-united-nations-addressed-to-the-president-of-the-security-council/)** — `2026-01-20` | `15 Pages`
 - `[`UN-S-2026-36`]` **[Letter dated 16 January 2026 from the Secretary-General addressed to the President of the Security Council](https://www.indexdata.org/s-2026-36-letter-dated-16-january-2026-from-the-secretary-general-addressed-to-the-president-of-the-security-council/)** — `2026-01-20` | `5 Pages`

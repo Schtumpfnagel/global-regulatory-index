@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,170` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,171` across `171` issuing authorities  
 **Catalog Volumes:** [Part 1](united-nations.md) | [Part 2](united-nations-part-2.md) | **[Part 3 (Current)]** | [Part 4](united-nations-part-4.md) | [Part 5](united-nations-part-5.md)  
-**Last Automated Sync:** `2026-12-29 06:33 UTC`
+**Last Automated Sync:** `2026-12-29 07:51 UTC`
 
 ---
 
@@ -15,7 +15,7 @@
 
 - **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,029` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 - **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`552` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
-- **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`531` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
+- **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`532` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
 - **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`517` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
 - **[UN General Assembly (UNGA)](https://www.indexdata.org/united-nations/un-general-assembly-unga/)** (`462` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-general-assembly-unga/) | [RSS Feed](https://www.indexdata.org/united-nations/un-general-assembly-unga/feed/)
 - **[UN Security Council (UNSC)](https://www.indexdata.org/united-nations/un-security-council-unsc/)** (`348` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-security-council-unsc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-security-council-unsc/feed/)
@@ -187,7 +187,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 7,170)
+## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 7,171)
 
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
@@ -1251,7 +1251,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/security-
 - `[`UN-S-2026-50`]` **[Draft resolution](https://www.indexdata.org/s-2026-50-draft-resolution/)** — `2026-01-30` | `8 Pages`
 - `[`UN-S-2026-52`]` **[Letter dated 29 January 2026 from the Permanent Representatives of Denmark, Germany and Sweden to the United Nations addressed to the President of the Security Council](https://www.indexdata.org/s-2026-52-letter-dated-29-january-2026-from-the-permanent-representatives-of-denmark-germany-and-sweden-to-the-united-nations-addressed-to-the-president-of-the-security-council/)** — `2026-01-29` | `2 Pages`
 - `[`UN-S-2026-51`]` **[Letter dated 28 January 2026 from the Permanent Representative of the Islamic Republic of Iran to the United Nations addressed to the Secretary-General and the President of the Security Council](https://www.indexdata.org/s-2026-51-letter-dated-28-january-2026-from-the-permanent-representative-of-the-islamic-republic-of-iran-to-the-united-nations-addressed-to-the-secretary-general-and-the-president-of-the-security-co/)** — `2026-01-29` | `2 Pages`
-- `[`UN-S-RES-2813-2026`]` **[Resolution 2813 (2026)](https://www.indexdata.org/s-res-2813-2026-resolution-2813-2026/)** — `2026-01-27` | `2 Pages`
 
 ### [Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/human-rights-bodies/](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
@@ -1956,6 +1955,11 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/the-vienn
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/united-kingdom-and-france/](https://www.indexdata.org/united-nations/united-kingdom-and-france/) | [RSS Feed](https://www.indexdata.org/united-nations/united-kingdom-and-france/feed/)
 
 - `[`UN-NPT-CONF.2026-WP.40`]` **[Enhancing transparency and accountability in the Non-Proliferation Treaty review cycle — working paper](https://www.indexdata.org/npt-conf-2026-wp-40-enhancing-transparency-and-accountability-in-the-non-proliferation-treaty-review-cycle-working-paper/)** — `2026-04-10` | `8 Pages`
+
+### [United Nations (NPT Review Conference)](https://www.indexdata.org/united-nations/united-nations-npt-review-conference/)
+Canonical Authority Archive: [https://www.indexdata.org/united-nations/united-nations-npt-review-conference/](https://www.indexdata.org/united-nations/united-nations-npt-review-conference/) | [RSS Feed](https://www.indexdata.org/united-nations/united-nations-npt-review-conference/feed/)
+
+- `[`UN-NPT-CONF.2026-WP.56`]` **[Transparency and accountability elements for the upcoming Treaty on the Non-Proliferation of Nuclear Weapons review cycle — working paper](https://www.indexdata.org/npt-conf-2026-wp-56-transparency-and-accountability-elements-for-the-upcoming-treaty-on-the-non-proliferation-of-nuclear-weapons-review-cycle-working-paper/)** — `2026-04-24` | `2 Pages`
 
 ### [United Nations General Assembly](https://www.indexdata.org/united-nations/united-nations-general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/united-nations-general-assembly/](https://www.indexdata.org/united-nations/united-nations-general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/united-nations-general-assembly/feed/)

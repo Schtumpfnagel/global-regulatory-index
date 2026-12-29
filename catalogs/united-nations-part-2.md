@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,170` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,171` across `171` issuing authorities  
 **Catalog Volumes:** [Part 1](united-nations.md) | **[Part 2 (Current)]** | [Part 3](united-nations-part-3.md) | [Part 4](united-nations-part-4.md) | [Part 5](united-nations-part-5.md)  
-**Last Automated Sync:** `2026-12-29 06:33 UTC`
+**Last Automated Sync:** `2026-12-29 07:51 UTC`
 
 ---
 
@@ -15,7 +15,7 @@
 
 - **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,029` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 - **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`552` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
-- **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`531` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
+- **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`532` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
 - **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`517` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
 - **[UN General Assembly (UNGA)](https://www.indexdata.org/united-nations/un-general-assembly-unga/)** (`462` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-general-assembly-unga/) | [RSS Feed](https://www.indexdata.org/united-nations/un-general-assembly-unga/feed/)
 - **[UN Security Council (UNSC)](https://www.indexdata.org/united-nations/un-security-council-unsc/)** (`348` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-security-council-unsc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-security-council-unsc/feed/)
@@ -187,11 +187,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 7,170)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 7,171)
 
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 
+- `[`UN-A-81-173`]` **[Measures to prevent terrorists from acquiring weapons of mass destruction — report of the Secretary-General](https://www.indexdata.org/a-81-173-measures-to-prevent-terrorists-from-acquiring-weapons-of-mass-destruction-report-of-the-secretary-general/)** — `2026-07-09` | `21 Pages`
 - `[`UN-A-81-157`]` **[Follow-up to the 2013 High-Level Meeting of the General Assembly on Nuclear Disarmament — report of the Secretary-General](https://www.indexdata.org/a-81-157-follow-up-to-the-2013-high-level-meeting-of-the-general-assembly-on-nuclear-disarmament-report-of-the-secretary-general/)** — `2026-07-09` | `9 Pages`
 - `[`UN-A-80-792`]` **[Note verbale dated 9 July 2026 from the Permanent Mission of Saudi Arabia to the United Nations addressed to the Secretary-General](https://www.indexdata.org/a-80-792-note-verbale-dated-9-july-2026-from-the-permanent-mission-of-saudi-arabia-to-the-united-nations-addressed-to-the-secretary-general/)** — `2026-07-09` | `2 Pages`
 - `[`UN-A-80-791`]` **[Letter dated 9 July 2026 from the Permanent Representative of Türkiye to the United Nations addressed to the Secretary-General](https://www.indexdata.org/a-80-791-letter-dated-9-july-2026-from-the-permanent-representative-of-turkiye-to-the-united-nations-addressed-to-the-secretary-general/)** — `2026-07-09` | `3 Pages`
@@ -1841,11 +1842,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/republic-
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/republic-of-slovenia/](https://www.indexdata.org/united-nations/republic-of-slovenia/) | [RSS Feed](https://www.indexdata.org/united-nations/republic-of-slovenia/feed/)
 
 - `[`UN-NPT-CONF.2026-47`]` **[Implementation of the action plan of the 2010 Review Conference of the Parties to the Treaty on the Non-Proliferation of Nuclear Weapons — report](https://www.indexdata.org/npt-conf-2026-47-implementation-of-the-action-plan-of-the-2010-review-conference-of-the-parties-to-the-treaty-on-the-non-proliferation-of-nuclear-weapons-report/)** — `2026-05-04` | `8 Pages`
-
-### [United Nations (NPT Review Conference)](https://www.indexdata.org/united-nations/united-nations-npt-review-conference/)
-Canonical Authority Archive: [https://www.indexdata.org/united-nations/united-nations-npt-review-conference/](https://www.indexdata.org/united-nations/united-nations-npt-review-conference/) | [RSS Feed](https://www.indexdata.org/united-nations/united-nations-npt-review-conference/feed/)
-
-- `[`UN-NPT-CONF.2026-WP.56`]` **[Transparency and accountability elements for the upcoming Treaty on the Non-Proliferation of Nuclear Weapons review cycle — working paper](https://www.indexdata.org/npt-conf-2026-wp-56-transparency-and-accountability-elements-for-the-upcoming-treaty-on-the-non-proliferation-of-nuclear-weapons-review-cycle-working-paper/)** — `2026-04-24` | `2 Pages`
 
 ### [United Nations Credentials Committee](https://www.indexdata.org/united-nations/united-nations-credentials-committee/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/united-nations-credentials-committee/](https://www.indexdata.org/united-nations/united-nations-credentials-committee/) | [RSS Feed](https://www.indexdata.org/united-nations/united-nations-credentials-committee/feed/)

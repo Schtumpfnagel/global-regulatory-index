@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,170` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,171` across `171` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-nations-part-2.md) | [Part 3](united-nations-part-3.md) | [Part 4](united-nations-part-4.md) | [Part 5](united-nations-part-5.md)  
-**Last Automated Sync:** `2026-12-29 06:33 UTC`
+**Last Automated Sync:** `2026-12-29 07:51 UTC`
 
 ---
 
@@ -15,7 +15,7 @@
 
 - **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,029` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 - **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`552` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
-- **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`531` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
+- **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`532` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
 - **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`517` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
 - **[UN General Assembly (UNGA)](https://www.indexdata.org/united-nations/un-general-assembly-unga/)** (`462` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-general-assembly-unga/) | [RSS Feed](https://www.indexdata.org/united-nations/un-general-assembly-unga/feed/)
 - **[UN Security Council (UNSC)](https://www.indexdata.org/united-nations/un-security-council-unsc/)** (`348` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-security-council-unsc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-security-council-unsc/feed/)
@@ -187,7 +187,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 7,170)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 7,171)
 
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
@@ -1115,7 +1115,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-a
 - `[`UN-A-HRC-63-34`]` **[Making the human right to sanitation a reality for all — report of the Special Rapporteur on the Human Rights to Safe Drinking Water and Sanitation, Pedro Arrojo Agudo](https://www.indexdata.org/a-hrc-63-34-making-the-human-right-to-sanitation-a-reality-for-all-report-of-the-special-rapporteur-on-the-human-rights-to-safe-drinking-water-and-sanitation-pedro-arrojo-agudo/)** — `2026-07-09` | `20 Pages`
 - `[`UN-A-HRC-63-12`]` **[Report of the Working Group on the Universal Periodic Review — Somalia](https://www.indexdata.org/a-hrc-63-12-report-of-the-working-group-on-the-universal-periodic-review-somalia/)** — `2026-07-09` | `27 Pages`
 - `[`UN-A-CONF.241-L.1`]` **[Abu Dhabi Declaration of the 15th United Nations Congress on Crime Prevention and Criminal Justice](https://www.indexdata.org/a-conf-241-l-1-abu-dhabi-declaration-of-the-15th-united-nations-congress-on-crime-prevention-and-criminal-justice/)** — `2026-07-09` | `11 Pages`
-- `[`UN-A-81-173`]` **[Measures to prevent terrorists from acquiring weapons of mass destruction — report of the Secretary-General](https://www.indexdata.org/a-81-173-measures-to-prevent-terrorists-from-acquiring-weapons-of-mass-destruction-report-of-the-secretary-general/)** — `2026-07-09` | `21 Pages`
 
 ### [Security Council](https://www.indexdata.org/united-nations/security-council/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/security-council/](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
@@ -1291,6 +1290,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/security-
 ### [Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/human-rights-bodies/](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
 
+- `[`UN-CCPR-C-146-D-3280-2018`]` **[Views adopted by the Committee under the Optional Protocol, concerning communication No. 3280/2018 — Human Rights Committee](https://www.indexdata.org/ccpr-c-146-d-3280-2018-views-adopted-by-the-committee-under-the-optional-protocol-concerning-communication-no-3280-2018-human-rights-committee/)** — `2026-12-24` | `11 Pages`
 - `[`UN-CRC-C-SR.2954`]` **[Summary record of the 2954th meeting, held at the Palais des Nations, Geneva, on Monday, 14 September 2026 — Committee on the Rights of the Child, 101st session](https://www.indexdata.org/crc-c-sr-2954-summary-record-of-the-2954th-meeting-held-at-the-palais-des-nations-geneva-on-monday-14-september-2026-committee-on-the-rights-of-the-child-101st-session/)** — `2026-12-23` | `13 Pages`
 - `[`UN-CRC-C-SR.2947`]` **[Summary record of the 2947th meeting, held at the Palais des Nations, Geneva, on Tuesday, 8 September 2026 — Committee on the Rights of the Child, 101st session](https://www.indexdata.org/crc-c-sr-2947-summary-record-of-the-2947th-meeting-held-at-the-palais-des-nations-geneva-on-tuesday-8-september-2026-committee-on-the-rights-of-the-child-101st-session/)** — `2026-12-23` | `10 Pages`
 - `[`UN-CRC-C-SR.2946`]` **[Summary record of the 2946th meeting, held at the Palais des Nations, Geneva, on Monday, 7 September 2026 — Committee on the Rights of the Child, 101st session](https://www.indexdata.org/crc-c-sr-2946-summary-record-of-the-2946th-meeting-held-at-the-palais-des-nations-geneva-on-monday-7-september-2026-committee-on-the-rights-of-the-child-101st-session/)** — `2026-12-23` | `10 Pages`
