@@ -5,17 +5,17 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,178` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,180` across `171` issuing authorities  
 **Catalog Volumes:** [Part 1](united-nations.md) | [Part 2](united-nations-part-2.md) | [Part 3](united-nations-part-3.md) | **[Part 4 (Current)]** | [Part 5](united-nations-part-5.md)  
-**Last Automated Sync:** `2026-12-29 09:01 UTC`
+**Last Automated Sync:** `2026-12-29 10:03 UTC`
 
 ---
 
 ## Issuing Authorities in United Nations (171 Authorities)
 
 - **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,029` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
-- **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`552` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
-- **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`537` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
+- **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`553` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
+- **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`538` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
 - **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`517` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
 - **[UN General Assembly (UNGA)](https://www.indexdata.org/united-nations/un-general-assembly-unga/)** (`462` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-general-assembly-unga/) | [RSS Feed](https://www.indexdata.org/united-nations/un-general-assembly-unga/feed/)
 - **[UN Security Council (UNSC)](https://www.indexdata.org/united-nations/un-security-council-unsc/)** (`348` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-security-council-unsc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-security-council-unsc/feed/)
@@ -187,11 +187,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 4,501–6,000 of 7,178)
+## Indexed Statutory & Regulatory Dossiers (Records 4,501–6,000 of 7,180)
 
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 
+- `[`UN-A-80-606`]` **[Letter dated 22 January 2026 from the Permanent Representative of Namibia to the United Nations addressed to the Secretary-General](https://www.indexdata.org/a-80-606-letter-dated-22-january-2026-from-the-permanent-representative-of-namibia-to-the-united-nations-addressed-to-the-secretary-general/)** — `2026-01-29` | `5 Pages`
 - `[`UN-A-HRC-WG.6-52-SYC-2`]` **[Seychelles — compilation of information : &#91;Universal Periodic Review&#93;](https://www.indexdata.org/a-hrc-wg-6-52-syc-2-seychelles-compilation-of-information-universal-periodic-review/)** — `2026-01-28` | `11 Pages`
 - `[`UN-A-HRC-WG.6-52-NER-3`]` **[Summary of stakeholders' submissions on Niger — &#91;Universal Periodic Review&#93; : report of the Office of the United Nations High Commissioner for Human Rights](https://www.indexdata.org/a-hrc-wg-6-52-ner-3-summary-of-stakeholders-submissions-on-niger-universal-periodic-review-report-of-the-office-of-the-united-nations-high-commissioner-for-human-rights/)** — `2026-01-28` | `11 Pages`
 - `[`UN-A-HRC-WG.6-52-DNK-3`]` **[Summary of stakeholders' submissions on Denmark — &#91;Universal Periodic Review&#93; : report of the Office of the United Nations High Commissioner for Human Rights](https://www.indexdata.org/a-hrc-wg-6-52-dnk-3-summary-of-stakeholders-submissions-on-denmark-universal-periodic-review-report-of-the-office-of-the-united-nations-high-commissioner-for-human-rights/)** — `2026-01-28` | `10 Pages`
@@ -622,7 +623,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-a
 - `[`UN-A-C.6-79-SR.1`]` **[Summary record of the 1st meeting — 6th Committee, held at Headquarters, New York, on Wednesday, 2 October 2024, General Assembly, 79th session](https://www.indexdata.org/a-c-6-79-sr-1-summary-record-of-the-1st-meeting-6th-committee-held-at-headquarters-new-york-on-wednesday-2-october-2024-general-assembly-79th-session/)** — `2025-01-13` | `24 Pages`
 - `[`UN-A-C.3-79-SR.20`]` **[Summary record of the 20th meeting — 3rd Committee, held at Headquarters, New York, on Friday, 18 October 2024, General Assembly, 79th session](https://www.indexdata.org/a-c-3-79-sr-20-summary-record-of-the-20th-meeting-3rd-committee-held-at-headquarters-new-york-on-friday-18-october-2024-general-assembly-79th-session/)** — `2025-01-13` | `17 Pages`
 - `[`UN-A-C.3-79-SR.44`]` **[Summary record of the 44th meeting — 3rd Committee, held at Headquarters, New York, on Wednesday, 6 November 2024, General Assembly, 79th session](https://www.indexdata.org/a-c-3-79-sr-44-summary-record-of-the-44th-meeting-3rd-committee-held-at-headquarters-new-york-on-wednesday-6-november-2024-general-assembly-79th-session/)** — `2025-01-10` | `22 Pages`
-- `[`UN-A-C.3-79-SR.43`]` **[Summary record of the 43rd meeting — 3rd Committee, held at Headquarters, New York, on Wednesday, 6 November 2024, General Assembly, 79th session](https://www.indexdata.org/a-c-3-79-sr-43-summary-record-of-the-43rd-meeting-3rd-committee-held-at-headquarters-new-york-on-wednesday-6-november-2024-general-assembly-79th-session/)** — `2025-01-08` | `19 Pages`
 
 ### [UN General Assembly (UNGA)](https://www.indexdata.org/united-nations/un-general-assembly-unga/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-general-assembly-unga/](https://www.indexdata.org/united-nations/un-general-assembly-unga/) | [RSS Feed](https://www.indexdata.org/united-nations/un-general-assembly-unga/feed/)
@@ -901,6 +901,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-genera
 ### [Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/economic-and-social-council/](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
 
+- `[`UN-E-C.16-2026-6`]` **[Building climate-resilient water institutions — note](https://www.indexdata.org/e-c-16-2026-6-building-climate-resilient-water-institutions-note/)** — `2026-01-28` | `11 Pages`
 - `[`UN-E-C.16-2026-1`]` **[Annotated provisional agenda — Committee of Experts on Public Administration, 25th session, 13–17 April 2026](https://www.indexdata.org/e-c-16-2026-1-annotated-provisional-agenda-committee-of-experts-on-public-administration-25th-session-13-17-april-2026/)** — `2026-01-27` | `6 Pages`
 - `[`UN-E-2026-9-Add.9`]` **[Election of 5 members of the International Narcotics Control Board from among candidates nominated by Governments — note](https://www.indexdata.org/e-2026-9-add-9-election-of-5-members-of-the-international-narcotics-control-board-from-among-candidates-nominated-by-governments-note/)** — `2026-01-27` | `10 Pages`
 - `[`UN-E-2026-9-Add.10`]` **[Election of 5 members of the International Narcotics Control Board from among candidates nominated by Governments — note](https://www.indexdata.org/e-2026-9-add-10-election-of-5-members-of-the-international-narcotics-control-board-from-among-candidates-nominated-by-governments-note/)** — `2026-01-27` | `27 Pages`
@@ -1713,7 +1714,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/agency-fo
 
 - `[`UN-NPT-CONF.2026-PC.III-WP.34`]` **[Implementing obligations and commitments to avoid nuclear risk : lessons from the dialogue of the Agency for the Prohibition of Nuclear Weapons in Latin America and the Caribbean with the nuclear-weapon States — working paper](https://www.indexdata.org/npt-conf-2026-pc-iii-wp-34-implementing-obligations-and-commitments-to-avoid-nuclear-risk-lessons-from-the-dialogue-of-the-agency-for-the-prohibition-of-nuclear-weapons-in-latin-america-and-the-ca/)** — `2025-04-21` | `3 Pages`
 - `[`UN-TPNW-MSP-2025-WP.1-Rev.1`]` **[Advancing the Treaty on the Prohibition of Nuclear Weapons : complementarity, universality and gender perspectives — working paper](https://www.indexdata.org/tpnw-msp-2025-wp-1-rev-1-advancing-the-treaty-on-the-prohibition-of-nuclear-weapons-complementarity-universality-and-gender-perspectives-working-paper/)** — `2025-02-24` | `4 Pages`
-- `[`UN-TPNW-MSP-2025-WP.1`]` **[Advancing the Treaty on the Prohibition of Nuclear Weapons — complementarity, universality and gender perspectives : working paper](https://www.indexdata.org/tpnw-msp-2025-wp-1-advancing-the-treaty-on-the-prohibition-of-nuclear-weapons-complementarity-universality-and-gender-perspectives-working-paper/)** — `2025-01-09` | `4 Pages`
 
 ### [Other UN Bodies and Entities](https://www.indexdata.org/united-nations/other-un-bodies-and-entities/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/other-un-bodies-and-entities/](https://www.indexdata.org/united-nations/other-un-bodies-and-entities/) | [RSS Feed](https://www.indexdata.org/united-nations/other-un-bodies-and-entities/feed/)

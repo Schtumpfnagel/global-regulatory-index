@@ -5,17 +5,17 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,178` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,180` across `171` issuing authorities  
 **Catalog Volumes:** [Part 1](united-nations.md) | [Part 2](united-nations-part-2.md) | **[Part 3 (Current)]** | [Part 4](united-nations-part-4.md) | [Part 5](united-nations-part-5.md)  
-**Last Automated Sync:** `2026-12-29 09:01 UTC`
+**Last Automated Sync:** `2026-12-29 10:03 UTC`
 
 ---
 
 ## Issuing Authorities in United Nations (171 Authorities)
 
 - **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,029` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
-- **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`552` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
-- **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`537` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
+- **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`553` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
+- **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`538` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
 - **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`517` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
 - **[UN General Assembly (UNGA)](https://www.indexdata.org/united-nations/un-general-assembly-unga/)** (`462` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-general-assembly-unga/) | [RSS Feed](https://www.indexdata.org/united-nations/un-general-assembly-unga/feed/)
 - **[UN Security Council (UNSC)](https://www.indexdata.org/united-nations/un-security-council-unsc/)** (`348` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-security-council-unsc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-security-council-unsc/feed/)
@@ -187,11 +187,13 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 7,178)
+## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 7,180)
 
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 
+- `[`UN-A-80-719`]` **[Letter dated 18 March 2026 from the Permanent Representative of the Islamic Republic of Iran to the United Nations addressed to the Secretary-General](https://www.indexdata.org/a-80-719-letter-dated-18-march-2026-from-the-permanent-representative-of-the-islamic-republic-of-iran-to-the-united-nations-addressed-to-the-secretary-general/)** — `2026-04-27` | `10 Pages`
+- `[`UN-A-80-718`]` **[Letter dated 16 March 2026 from the Permanent Representative of the Islamic Republic of Iran to the United Nations addressed to the Secretary-General](https://www.indexdata.org/a-80-718-letter-dated-16-march-2026-from-the-permanent-representative-of-the-islamic-republic-of-iran-to-the-united-nations-addressed-to-the-secretary-general/)** — `2026-04-27` | `20 Pages`
 - `[`UN-A-80-717`]` **[Letter dated 27 February 2026 from the Permanent Representative of the Islamic Republic of Iran to the United Nations addressed to the Secretary-General](https://www.indexdata.org/a-80-717-letter-dated-27-february-2026-from-the-permanent-representative-of-the-islamic-republic-of-iran-to-the-united-nations-addressed-to-the-secretary-general/)** — `2026-04-27` | `47 Pages`
 - `[`UN-A-CN.10-2026-INF-1`]` **[List of participants — Disarmament Commission, substantive session of 2026, New York, 6–24 April 2026](https://www.indexdata.org/a-cn-10-2026-inf-1-list-of-participants-disarmament-commission-substantive-session-of-2026-new-york-6-24-april-2026/)** — `2026-04-26` | `10 Pages`
 - `[`UN-A-CN.10-2026-WP.1`]` **[Approach of the Russian Federation to the methods of work of the Disarmament Commission — working paper](https://www.indexdata.org/a-cn-10-2026-wp-1-approach-of-the-russian-federation-to-the-methods-of-work-of-the-disarmament-commission-working-paper/)** — `2026-04-24` | `3 Pages`
@@ -1066,7 +1068,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-a
 - `[`UN-A-80-L.43`]` **[Promotion of interreligious and intercultural dialogue, understanding and cooperation for peace — draft resolution](https://www.indexdata.org/a-80-l-43-promotion-of-interreligious-and-intercultural-dialogue-understanding-and-cooperation-for-peace-draft-resolution/)** — `2026-01-29` | `6 Pages`
 - `[`UN-A-80-610`]` **[Protection of persons in the event of disasters : compilation of proposals for amendments to the draft articles on protection of persons in the event of disasters — report of the Secretary-General](https://www.indexdata.org/a-80-610-protection-of-persons-in-the-event-of-disasters-compilation-of-proposals-for-amendments-to-the-draft-articles-on-protection-of-persons-in-the-event-of-disasters-report-of-the-se/)** — `2026-01-29` | `41 Pages`
 - `[`UN-A-80-608`]` **[Report of the Joint Inspection Unit for 2025 — note](https://www.indexdata.org/a-80-608-report-of-the-joint-inspection-unit-for-2025-note/)** — `2026-01-29` | `2 Pages`
-- `[`UN-A-80-606`]` **[Letter dated 22 January 2026 from the Permanent Representative of Namibia to the United Nations addressed to the Secretary-General](https://www.indexdata.org/a-80-606-letter-dated-22-january-2026-from-the-permanent-representative-of-namibia-to-the-united-nations-addressed-to-the-secretary-general/)** — `2026-01-29` | `5 Pages`
 
 ### [Security Council](https://www.indexdata.org/united-nations/security-council/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/security-council/](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
@@ -1526,7 +1527,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/economic-
 - `[`UN-E-C.16-2026-5`]` **[Three key pillars for public administration transformation — note](https://www.indexdata.org/e-c-16-2026-5-three-key-pillars-for-public-administration-transformation-note/)** — `2026-01-30` | `15 Pages`
 - `[`UN-E-C.16-2026-2`]` **[Transformative actions for a sustainable future for all — note](https://www.indexdata.org/e-c-16-2026-2-transformative-actions-for-a-sustainable-future-for-all-note/)** — `2026-01-30` | `14 Pages`
 - `[`UN-E-C.19-2026-L.1`]` **[Proposed organization of work — Permanent Forum on Indigenous Issues, 25th session, New York, 20 April–1 May 2026 : note](https://www.indexdata.org/e-c-19-2026-l-1-proposed-organization-of-work-permanent-forum-on-indigenous-issues-25th-session-new-york-20-april-1-may-2026-note/)** — `2026-01-29` | `3 Pages`
-- `[`UN-E-C.16-2026-6`]` **[Building climate-resilient water institutions — note](https://www.indexdata.org/e-c-16-2026-6-building-climate-resilient-water-institutions-note/)** — `2026-01-28` | `11 Pages`
 
 ### [Programmes and Funds](https://www.indexdata.org/united-nations/programmes-and-funds/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/programmes-and-funds/](https://www.indexdata.org/united-nations/programmes-and-funds/) | [RSS Feed](https://www.indexdata.org/united-nations/programmes-and-funds/feed/)

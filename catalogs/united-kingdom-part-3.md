@@ -5,15 +5,15 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `4,958` across `133` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `4,966` across `133` issuing authorities  
 **Catalog Volumes:** [Part 1](united-kingdom.md) | [Part 2](united-kingdom-part-2.md) | **[Part 3 (Current)]** | [Part 4](united-kingdom-part-4.md)  
-**Last Automated Sync:** `2026-12-29 09:01 UTC`
+**Last Automated Sync:** `2026-12-29 10:03 UTC`
 
 ---
 
 ## Issuing Authorities in United Kingdom (133 Authorities)
 
-- **[HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)** (`524` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
+- **[HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)** (`532` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
 - **[HM Government Legislation](https://www.indexdata.org/united-kingdom/hm-government-legislation/)** (`501` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-government-legislation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government-legislation/feed/)
 - **[Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)** (`340` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
 - **[HM Treasury](https://www.indexdata.org/united-kingdom/hm-treasury/)** (`322` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-treasury/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-treasury/feed/)
@@ -149,7 +149,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 4,958)
+## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 4,966)
 
 ### [HM Government Legislation](https://www.indexdata.org/united-kingdom/hm-government-legislation/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-government-legislation/](https://www.indexdata.org/united-kingdom/hm-government-legislation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government-legislation/feed/)
@@ -546,10 +546,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-govern
 - `[`UKSI-2024-1046`]` **[The Regulation of Premium Rate Services Order 2024](https://www.indexdata.org/the-regulation-of-premium-rate-services-order-2024/)** — `2024-10-21` | `48 Pages`
 - `[`UKSI-2024-1049`]` **[The Internet Domain Registry (Prescribed Practices and Prescribed Requirements) Regulations 2024](https://www.indexdata.org/the-internet-domain-registry-prescribed-practices-and-prescribed-requirements-regulations-2024/)** — `2024-10-17` | `4 Pages`
 - `[`UKSI-2024-1033`]` **[The Media Act 2024 (Commencement No. 2 and Transitional and Saving Provisions) Regulations 2024](https://www.indexdata.org/the-media-act-2024-commencement-no-2-and-transitional-and-saving-provisions-regulations-2024/)** — `2024-10-15` | `4 Pages`
-- `[`UKSI-2024-1030`]` **[The Access to the Countryside (Coastal Margin) (Shotley Gate to Felixstowe) (No. 2) Order 2024](https://www.indexdata.org/the-access-to-the-countryside-coastal-margin-shotley-gate-to-felixstowe-no-2-order-2024/)** — `2024-10-15` | `2 Pages`
-- `[`UKSI-2024-1026`]` **[The Budget Responsibility Act 2024 (Commencement) Regulations 2024](https://www.indexdata.org/the-budget-responsibility-act-2024-commencement-regulations-2024/)** — `2024-10-14` | `2 Pages`
-- `[`UKSI-2024-1021`]` **[The Investigatory Powers (Amendment) Act 2024 (Commencement No. 1 and Transitional Provisions) Regulations 2024](https://www.indexdata.org/the-investigatory-powers-amendment-act-2024-commencement-no-1-and-transitional-provisions-regulations-2024/)** — `2024-10-10` | `4 Pages`
-- `[`UKSI-2024-1023`]` **[The Child Trust Funds (Amendment) (No. 2) Regulations 2024](https://www.indexdata.org/the-child-trust-funds-amendment-no-2-regulations-2024/)** — `2024-10-09` | `4 Pages`
 
 ### [HM Treasury](https://www.indexdata.org/united-kingdom/hm-treasury/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-treasury/](https://www.indexdata.org/united-kingdom/hm-treasury/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-treasury/feed/)
@@ -762,12 +758,15 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-treasu
 - `[`UKSI-2024-1071`]` **[The Financial Services and Markets Act 2023 (Commencement No. 8) Regulations 2024](https://www.indexdata.org/the-financial-services-and-markets-act-2023-commencement-no-8-regulations-2024/)** — `2024-10-28` | `12 Pages`
 - `[`UKSI-2024-1051`]` **[The Critical Benchmarks Regulations 2024](https://www.indexdata.org/the-critical-benchmarks-regulations-2024/)** — `2024-10-21` | `2 Pages`
 - `[`UKSI-2024-1035`]` **[The Designation of Special Tax Sites (Celtic Freeport) Regulations 2024](https://www.indexdata.org/the-designation-of-special-tax-sites-celtic-freeport-regulations-2024/)** — `2024-10-16` | `4 Pages`
-- `[`UKSI-2024-1024`]` **[The Building Societies Act 1986 (Amendment of Small Business Turnover Limit) Order 2024](https://www.indexdata.org/the-building-societies-act-1986-amendment-of-small-business-turnover-limit-order-2024/)** — `2024-10-10` | `2 Pages`
-- `[`UKSI-2024-1022`]` **[The Individual Savings Account (Amendment) (No. 2) Regulations 2024](https://www.indexdata.org/the-individual-savings-account-amendment-no-2-regulations-2024/)** — `2024-10-09` | `8 Pages`
 
 ### [Department for Transport](https://www.indexdata.org/united-kingdom/department-for-transport/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-transport/](https://www.indexdata.org/united-kingdom/department-for-transport/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-transport/feed/)
 
+- `[`UKSI-2026-1120`]` **[The Air Navigation (Restriction of Flying) (Llanelli, Carmarthenshire) Regulations 2026](https://www.indexdata.org/the-air-navigation-restriction-of-flying-llanelli-carmarthenshire-regulations-2026/)** — `2026-10-27` | `2 Pages`
+- `[`UKSI-2026-1137`]` **[The Transport Infrastructure (Fees) Regulations 2026](https://www.indexdata.org/the-transport-infrastructure-fees-regulations-2026/)** — `2026-10-26` | `8 Pages`
+- `[`UKSI-2026-1136`]` **[The Bus Services Act 2025 (Commencement No. 3 and Transitional Provision) (England) Regulations 2026](https://www.indexdata.org/the-bus-services-act-2025-commencement-no-3-and-transitional-provision-england-regulations-2026/)** — `2026-10-26` | `4 Pages`
+- `[`UKSI-2026-1127`]` **[The English Devolution and Community Empowerment Act 2026 (Commencement No. 3) Regulations 2026](https://www.indexdata.org/the-english-devolution-and-community-empowerment-act-2026-commencement-no-3-regulations-2026/)** — `2026-10-26` | `2 Pages`
+- `[`UKSI-2026-1108`]` **[The Air Navigation (Restriction of Flying) (Helicopter Flight) (No. 9) Regulations 2026](https://www.indexdata.org/the-air-navigation-restriction-of-flying-helicopter-flight-no-9-regulations-2026/)** — `2026-10-26` | `4 Pages`
 - `[`UKSI-2026-1107`]` **[The Intimate Image Reports (Trusted Flagger) Regulations 2026](https://www.indexdata.org/the-intimate-image-reports-trusted-flagger-regulations-2026/)** — `2026-10-20` | `2 Pages`
 - `[`UKSI-2026-1088`]` **[The Port of Tyne Harbour Revision Order 2026](https://www.indexdata.org/the-port-of-tyne-harbour-revision-order-2026/)** — `2026-10-13` | `48 Pages`
 - `[`UKSI-2026-1029`]` **[The Street Works (Charges for Occupation of the Highway) (No. 2) Order 2026](https://www.indexdata.org/the-street-works-charges-for-occupation-of-the-highway-no-2-order-2026/)** — `2026-09-15` | `4 Pages`
@@ -902,6 +901,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 ### [Ministry of Housing, Communities and Local Government](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/feed/)
 
+- `[`UKSI-2026-1128`]` **[The Leasehold and Freehold Reform Act 2024 (Commencement No. 4 and Saving Provision) (England) Regulations 2026](https://www.indexdata.org/the-leasehold-and-freehold-reform-act-2024-commencement-no-4-and-saving-provision-england-regulations-2026/)** — `2026-10-25` | `8 Pages`
 - `[`UKSI-2026-1118`]` **[The English Devolution and Community Empowerment Act 2026 (Consequential Amendments) (Precepts) (England) Regulations 2026](https://www.indexdata.org/the-english-devolution-and-community-empowerment-act-2026-consequential-amendments-precepts-england-regulations-2026/)** — `2026-10-22` | `4 Pages`
 - `[`UKSI-2026-1094`]` **[The Building (Local Authority Charges and Amendments Relating to Charging) (England) Regulations 2026](https://www.indexdata.org/the-building-local-authority-charges-and-amendments-relating-to-charging-england-regulations-2026/)** — `2026-10-14` | `12 Pages`
 - `[`UKSI-2026-1085`]` **[The Housing (Empty Dwelling Management Orders) (Prescribed Period of Time and Prescribed Requirements) (England) (Amendment) Order 2026](https://www.indexdata.org/the-housing-empty-dwelling-management-orders-prescribed-period-of-time-and-prescribed-requirements-england-amendment-order-2026/)** — `2026-10-14` | `4 Pages`
@@ -1120,7 +1120,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/home-offi
 - `[`UKSI-2024-1085`]` **[The Nationality, Immigration and Asylum Act 2002 (Juxtaposed Controls) (Amendment) Order 2024](https://www.indexdata.org/the-nationality-immigration-and-asylum-act-2002-juxtaposed-controls-amendment-order-2024/)** — `2024-10-31` | `2 Pages`
 - `[`UKSI-2024-1067`]` **[Criminal Law, England And Wales](https://www.indexdata.org/criminal-law-england-and-wales-2/)** — `2024-10-24` | `2 Pages`
 - `[`UKSI-2024-1050`]` **[The Public Order Act 2023 (Commencement No. 5) (England and Wales) Regulations 2024](https://www.indexdata.org/the-public-order-act-2023-commencement-no-5-england-and-wales-regulations-2024/)** — `2024-10-21` | `2 Pages`
-- `[`UKSI-2024-1029`]` **[The Proceeds of Crime Act 2002 (Application of Police and Criminal Evidence Act 1984) (Amendment No. 2) Order 2024](https://www.indexdata.org/the-proceeds-of-crime-act-2002-application-of-police-and-criminal-evidence-act-1984-amendment-no-2-order-2024/)** — `2024-10-15` | `2 Pages`
 
 ### [Department for Education](https://www.indexdata.org/united-kingdom/department-for-education/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-education/](https://www.indexdata.org/united-kingdom/department-for-education/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-education/feed/)
@@ -1498,7 +1497,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 - `[`UKSI-2024-1140`]` **[The Animal Health (Approved Disinfectants and Animal Gatherings) (Fees) (England) (Amendment) Order 2024](https://www.indexdata.org/the-animal-health-approved-disinfectants-and-animal-gatherings-fees-england-amendment-order-2024/)** — `2024-11-06` | `8 Pages`
 - `[`UKSI-2024-1101`]` **[The Feed Additives (Authorisations) and Uses of Feed Intended for Particular Nutritional Purposes (Amendment of Commission Regulation (EU) 2020/354) (England) Regulations 2024](https://www.indexdata.org/the-feed-additives-authorisations-and-uses-of-feed-intended-for-particular-nutritional-purposes-amendment-of-commission-regulation-eu-2020-354-england-regulations-2024/)** — `2024-11-04` | `60 Pages`
 - `[`UKSI-2024-1093`]` **[The Trade in Endangered Species of Wild Fauna and Flora (Council Regulation (EC) No 338/97) (Amendment) Regulations 2024](https://www.indexdata.org/the-trade-in-endangered-species-of-wild-fauna-and-flora-council-regulation-ec-no-338-97-amendment-regulations-2024/)** — `2024-11-04` | `4 Pages`
-- `[`UKSI-2024-1028`]` **[The Sea Fisheries (Amendment) (No. 2) Regulations 2024](https://www.indexdata.org/the-sea-fisheries-amendment-no-2-regulations-2024/)** — `2024-10-15` | `4 Pages`
 
 ### [Department of Health and Social Care](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/feed/)
@@ -1700,6 +1698,11 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/ministry-
 - `[`UKSI-2024-1036`]` **[The Armed Forces (Court Martial) (Amendment) Rules 2024](https://www.indexdata.org/the-armed-forces-court-martial-amendment-rules-2024/)** — `2024-10-15` | `8 Pages`
 - `[`UKSI-2024-1032`]` **[The Armed Forces Act 2016 (Commencement No. 5) Regulations 2024](https://www.indexdata.org/the-armed-forces-act-2016-commencement-no-5-regulations-2024/)** — `2024-10-15` | `2 Pages`
 
+### [Department for Business, Innovation, Science and Trade](https://www.indexdata.org/united-kingdom/department-for-business-innovation-science-and-trade/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-business-innovation-science-and-trade/](https://www.indexdata.org/united-kingdom/department-for-business-innovation-science-and-trade/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-business-innovation-science-and-trade/feed/)
+
+- `[`UKSI-2026-1129`]` **[The Code of Practice (Access and Unfair Practices During the Recognition and Derecognition Process) Order 2026](https://www.indexdata.org/the-code-of-practice-access-and-unfair-practices-during-the-recognition-and-derecognition-process-order-2026/)** — `2026-10-26` | `4 Pages`
+
 ### [Department for Digital, Culture, Media and Sport](https://www.indexdata.org/united-kingdom/department-for-digital-culture-media-and-sport/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-digital-culture-media-and-sport/](https://www.indexdata.org/united-kingdom/department-for-digital-culture-media-and-sport/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-digital-culture-media-and-sport/feed/)
 
@@ -1714,6 +1717,11 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/family-pr
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/secretary-of-state-for-energy-security-and-net-zero/](https://www.indexdata.org/united-kingdom/secretary-of-state-for-energy-security-and-net-zero/) | [RSS Feed](https://www.indexdata.org/united-kingdom/secretary-of-state-for-energy-security-and-net-zero/feed/)
 
 - `[`UKSI-2026-1254`]` **[The Morgan Offshore Wind Project and Morecambe Offshore Windfarm Transmission Assets Order 2026](https://www.indexdata.org/the-morgan-offshore-wind-project-and-morecambe-offshore-windfarm-transmission-assets-order-2026/)** — `2026-09-14` | `356 Pages`
+
+### [Transport for London](https://www.indexdata.org/united-kingdom/transport-for-london/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/transport-for-london/](https://www.indexdata.org/united-kingdom/transport-for-london/) | [RSS Feed](https://www.indexdata.org/united-kingdom/transport-for-london/feed/)
+
+- `[`UKSI-2026-1122`]` **[The Pedicabs (London) (Amendment) Regulations 2026](https://www.indexdata.org/the-pedicabs-london-amendment-regulations-2026/)** — `2026-10-27` | `7 Pages`
 
 ---
 

@@ -5,17 +5,17 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,178` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,180` across `171` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-nations-part-2.md) | [Part 3](united-nations-part-3.md) | [Part 4](united-nations-part-4.md) | [Part 5](united-nations-part-5.md)  
-**Last Automated Sync:** `2026-12-29 09:01 UTC`
+**Last Automated Sync:** `2026-12-29 10:03 UTC`
 
 ---
 
 ## Issuing Authorities in United Nations (171 Authorities)
 
 - **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,029` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
-- **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`552` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
-- **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`537` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
+- **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`553` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
+- **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`538` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
 - **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`517` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
 - **[UN General Assembly (UNGA)](https://www.indexdata.org/united-nations/un-general-assembly-unga/)** (`462` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-general-assembly-unga/) | [RSS Feed](https://www.indexdata.org/united-nations/un-general-assembly-unga/feed/)
 - **[UN Security Council (UNSC)](https://www.indexdata.org/united-nations/un-security-council-unsc/)** (`348` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-security-council-unsc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-security-council-unsc/feed/)
@@ -187,7 +187,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 7,178)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 7,180)
 
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
@@ -1285,6 +1285,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/security-
 ### [Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/human-rights-bodies/](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
 
+- `[`UN-CAT-C-85-D-1187-2023`]` **[Decision adopted by the Committee under article 22 of the Convention, concerning communication No. 1187/2023 — Committee against Torture](https://www.indexdata.org/cat-c-85-d-1187-2023-decision-adopted-by-the-committee-under-article-22-of-the-convention-concerning-communication-no-1187-2023-committee-against-torture/)** — `2026-12-28` | `7 Pages`
 - `[`UN-CRPD-C-SR.856`]` **[Summary record of the 856th meeting, held at the Palais des Nations, Geneva, on Thursday, 20 August 2026 — Committee on the Rights of Persons with Disabilities, 35th session](https://www.indexdata.org/crpd-c-sr-856-summary-record-of-the-856th-meeting-held-at-the-palais-des-nations-geneva-on-thursday-20-august-2026-committee-on-the-rights-of-persons-with-disabilities-35th-session/)** — `2026-12-24` | `12 Pages`
 - `[`UN-CRPD-C-SR.855`]` **[Summary record of the 855th meeting, held at the Palais des Nations, Geneva, on Thursday, 20 August 2026 — Committee on the Rights of Persons with Disabilities, 35th session](https://www.indexdata.org/crpd-c-sr-855-summary-record-of-the-855th-meeting-held-at-the-palais-des-nations-geneva-on-thursday-20-august-2026-committee-on-the-rights-of-persons-with-disabilities-35th-session/)** — `2026-12-24` | `11 Pages`
 - `[`UN-CRC-C-SR.2957`]` **[Summary record of the 2957th meeting, held at the Palais des Nations, Geneva, on Wednesday, 16 September 2026 — Committee on the Rights of the Child, 101st session](https://www.indexdata.org/crc-c-sr-2957-summary-record-of-the-2957th-meeting-held-at-the-palais-des-nations-geneva-on-wednesday-16-september-2026-committee-on-the-rights-of-the-child-101st-session/)** — `2026-12-24` | `14 Pages`
@@ -1437,12 +1438,11 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/human-rig
 - `[`UN-CERD-C-SR.3209`]` **[Summary record of the 3209th meeting, held at the Palais Wilson, Geneva, on Tuesday, 21 April 2026 — Committee on the Elimination of Racial Discrimination, 117th session](https://www.indexdata.org/cerd-c-sr-3209-summary-record-of-the-3209th-meeting-held-at-the-palais-wilson-geneva-on-tuesday-21-april-2026-committee-on-the-elimination-of-racial-discrimination-117th-session/)** — `2026-07-14` | `14 Pages`
 - `[`UN-CRC-C-101-1`]` **[Annotated provisional agenda — Committee on the Rights of the Child, 101st session, Geneva, 1-28 September 2026](https://www.indexdata.org/crc-c-101-1-annotated-provisional-agenda-committee-on-the-rights-of-the-child-101st-session-geneva-1-28-september-2026/)** — `2026-07-10` | `4 Pages`
 - `[`UN-CMW-C-42-2-Add.1`]` **[Report on follow-up to the concluding observations of the Committee on the Protection of the Rights of All Migrant Workers and Members of Their Families — addendum](https://www.indexdata.org/cmw-c-42-2-add-1-report-on-follow-up-to-the-concluding-observations-of-the-committee-on-the-protection-of-the-rights-of-all-migrant-workers-and-members-of-their-families-addendum/)** — `2026-07-10` | `7 Pages`
-- `[`UN-CRPD-C-SR.829`]` **[Summary record of the 829th meeting, held at the Palais Wilson, Geneva, on Tuesday, 17 March 2026 — Committee on the Rights of Persons with Disabilities, 34th session](https://www.indexdata.org/crpd-c-sr-829-summary-record-of-the-829th-meeting-held-at-the-palais-wilson-geneva-on-tuesday-17-march-2026-committee-on-the-rights-of-persons-with-disabilities-34th-session/)** — `2026-07-09` | `9 Pages`
-- `[`UN-CRPD-C-SR.827`]` **[Summary record of the 827th meeting, held at the Palais Wilson, Geneva, on Monday, 16 March 2026 — Committee on the Rights of Persons with Disabilities, 34th session](https://www.indexdata.org/crpd-c-sr-827-summary-record-of-the-827th-meeting-held-at-the-palais-wilson-geneva-on-monday-16-march-2026-committee-on-the-rights-of-persons-with-disabilities-34th-session/)** — `2026-07-09` | `10 Pages`
 
 ### [Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/economic-and-social-council/](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
 
+- `[`UN-E-C.12-81-1`]` **[Annotated provisional agenda — Committee on Economic, Social and Cultural Rights, 81st session, Geneva, 8-24 February 2027](https://www.indexdata.org/e-c-12-81-1-annotated-provisional-agenda-committee-on-economic-social-and-cultural-rights-81st-session-geneva-8-24-february-2027/)** — `2026-12-24` | `6 Pages`
 - `[`UN-E-C.12-81-2`]` **[Status of submission of reports by States parties under articles 16 and 17 of the Covenant — &#91;International Covenant on Economic, Social and Cultural Rights&#93; : note](https://www.indexdata.org/e-c-12-81-2-status-of-submission-of-reports-by-states-parties-under-articles-16-and-17-of-the-covenant-international-covenant-on-economic-social-and-cultural-rights-note/)** — `2026-12-16` | `68 Pages`
 - `[`UN-E-C.12-KOR-RQ-5`]` **[Replies of the Republic of Korea to the list of issues in relation to its 5th periodic report — Committee on Economic, Social and Cultural Rights](https://www.indexdata.org/e-c-12-kor-rq-5-replies-of-the-republic-of-korea-to-the-list-of-issues-in-relation-to-its-5th-periodic-report-committee-on-economic-social-and-cultural-rights/)** — `2026-12-11` | `22 Pages`
 - `[`UN-E-C.12-PAK-CO-2`]` **[Concluding observations on the 2nd periodic report of Pakistan — Committee on Economic, Social and Cultural Rights](https://www.indexdata.org/e-c-12-pak-co-2-concluding-observations-on-the-2nd-periodic-report-of-pakistan-committee-on-economic-social-and-cultural-rights/)** — `2026-12-10` | `16 Pages`

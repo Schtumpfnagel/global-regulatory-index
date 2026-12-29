@@ -5,17 +5,17 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,178` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,180` across `171` issuing authorities  
 **Catalog Volumes:** [Part 1](united-nations.md) | [Part 2](united-nations-part-2.md) | [Part 3](united-nations-part-3.md) | [Part 4](united-nations-part-4.md) | **[Part 5 (Current)]**  
-**Last Automated Sync:** `2026-12-29 09:01 UTC`
+**Last Automated Sync:** `2026-12-29 10:03 UTC`
 
 ---
 
 ## Issuing Authorities in United Nations (171 Authorities)
 
 - **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,029` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
-- **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`552` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
-- **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`537` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
+- **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`553` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
+- **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`538` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
 - **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`517` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
 - **[UN General Assembly (UNGA)](https://www.indexdata.org/united-nations/un-general-assembly-unga/)** (`462` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-general-assembly-unga/) | [RSS Feed](https://www.indexdata.org/united-nations/un-general-assembly-unga/feed/)
 - **[UN Security Council (UNSC)](https://www.indexdata.org/united-nations/un-security-council-unsc/)** (`348` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-security-council-unsc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-security-council-unsc/feed/)
@@ -187,7 +187,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 6,001–7,178 of 7,178)
+## Indexed Statutory & Regulatory Dossiers (Records 6,001–7,180 of 7,180)
 
 ### [UN Development Programme (UNDP)](https://www.indexdata.org/united-nations/un-development-programme-undp/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-development-programme-undp/](https://www.indexdata.org/united-nations/un-development-programme-undp/) | [RSS Feed](https://www.indexdata.org/united-nations/un-development-programme-undp/feed/)
@@ -566,6 +566,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-high-c
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 
+- `[`UN-A-C.3-79-SR.43`]` **[Summary record of the 43rd meeting — 3rd Committee, held at Headquarters, New York, on Wednesday, 6 November 2024, General Assembly, 79th session](https://www.indexdata.org/a-c-3-79-sr-43-summary-record-of-the-43rd-meeting-3rd-committee-held-at-headquarters-new-york-on-wednesday-6-november-2024-general-assembly-79th-session/)** — `2025-01-08` | `19 Pages`
 - `[`UN-A-AC.183-L.2-Add.46`]` **[Resolutions, decisions and voting records of the General Assembly, the Security Council, the Economic and Social Council and the Human Rights Council relating to the Question of Palestine — 2024](https://www.indexdata.org/a-ac-183-l-2-add-46-resolutions-decisions-and-voting-records-of-the-general-assembly-the-security-council-the-economic-and-social-council-and-the-human-rights-council-relating-to-the-question-of/)** — `2024-12-31` | `92 Pages`
 - `[`UN-A-C.5-79-L.26`]` **[Proposed programme budget for 2025 — report of the 5th Committee : General Assembly, 79th session](https://www.indexdata.org/a-c-5-79-l-26-proposed-programme-budget-for-2025-report-of-the-5th-committee-general-assembly-79th-session/)** — `2024-12-24` | `82 Pages`
 - `[`UN-A-C.5-79-L.22`]` **[Programme budget implications relating to the programme budget for 2025 — draft decisions](https://www.indexdata.org/a-c-5-79-l-22-programme-budget-implications-relating-to-the-programme-budget-for-2025-draft-decisions/)** — `2024-12-24` | `6 Pages`
@@ -1433,6 +1434,11 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/united-na
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/2020-review-conference-of-the-parties-to-the-treaty-on-the-non-proliferation-of-nuclear-weapons/](https://www.indexdata.org/united-nations/2020-review-conference-of-the-parties-to-the-treaty-on-the-non-proliferation-of-nuclear-weapons/) | [RSS Feed](https://www.indexdata.org/united-nations/2020-review-conference-of-the-parties-to-the-treaty-on-the-non-proliferation-of-nuclear-weapons/feed/)
 
 - `[`UN-NPT-CONF.2020-60`]` **[On the North Korean nuclear challenge — Statement open for endorsement by all States parties to the Treaty on the Non-Proliferation of Nuclear Weapons](https://www.indexdata.org/npt-conf-2020-60-on-the-north-korean-nuclear-challenge-statement-open-for-endorsement-by-all-states-parties-to-the-treaty-on-the-non-proliferation-of-nuclear-weapons/)** — `2022-08-19` | `2 Pages`
+
+### [Agency for the Prohibition of Nuclear Weapons in Latin America and the Caribbean (OPANAL)](https://www.indexdata.org/united-nations/agency-for-the-prohibition-of-nuclear-weapons-in-latin-america-and-the-caribbean-opanal/)
+Canonical Authority Archive: [https://www.indexdata.org/united-nations/agency-for-the-prohibition-of-nuclear-weapons-in-latin-america-and-the-caribbean-opanal/](https://www.indexdata.org/united-nations/agency-for-the-prohibition-of-nuclear-weapons-in-latin-america-and-the-caribbean-opanal/) | [RSS Feed](https://www.indexdata.org/united-nations/agency-for-the-prohibition-of-nuclear-weapons-in-latin-america-and-the-caribbean-opanal/feed/)
+
+- `[`UN-TPNW-MSP-2025-WP.1`]` **[Advancing the Treaty on the Prohibition of Nuclear Weapons — complementarity, universality and gender perspectives : working paper](https://www.indexdata.org/tpnw-msp-2025-wp-1-advancing-the-treaty-on-the-prohibition-of-nuclear-weapons-complementarity-universality-and-gender-perspectives-working-paper/)** — `2025-01-09` | `4 Pages`
 
 ### [Brazilian Institute of Geography and Statistics (IBGE)](https://www.indexdata.org/united-nations/brazilian-institute-of-geography-and-statistics-ibge/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/brazilian-institute-of-geography-and-statistics-ibge/](https://www.indexdata.org/united-nations/brazilian-institute-of-geography-and-statistics-ibge/) | [RSS Feed](https://www.indexdata.org/united-nations/brazilian-institute-of-geography-and-statistics-ibge/feed/)

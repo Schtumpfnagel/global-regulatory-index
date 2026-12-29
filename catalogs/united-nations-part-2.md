@@ -5,17 +5,17 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,178` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,180` across `171` issuing authorities  
 **Catalog Volumes:** [Part 1](united-nations.md) | **[Part 2 (Current)]** | [Part 3](united-nations-part-3.md) | [Part 4](united-nations-part-4.md) | [Part 5](united-nations-part-5.md)  
-**Last Automated Sync:** `2026-12-29 09:01 UTC`
+**Last Automated Sync:** `2026-12-29 10:03 UTC`
 
 ---
 
 ## Issuing Authorities in United Nations (171 Authorities)
 
 - **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,029` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
-- **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`552` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
-- **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`537` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
+- **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`553` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
+- **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`538` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
 - **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`517` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
 - **[UN General Assembly (UNGA)](https://www.indexdata.org/united-nations/un-general-assembly-unga/)** (`462` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-general-assembly-unga/) | [RSS Feed](https://www.indexdata.org/united-nations/un-general-assembly-unga/feed/)
 - **[UN Security Council (UNSC)](https://www.indexdata.org/united-nations/un-security-council-unsc/)** (`348` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-security-council-unsc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-security-council-unsc/feed/)
@@ -187,7 +187,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 7,178)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 7,180)
 
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
@@ -859,12 +859,12 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-a
 - `[`UN-A-HRC-62-58`]` **[Cooperation with Georgia — report of the United Nations High Commissioner for Human Rights](https://www.indexdata.org/a-hrc-62-58-cooperation-with-georgia-report-of-the-united-nations-high-commissioner-for-human-rights/)** — `2026-04-27` | `14 Pages`
 - `[`UN-A-HRC-62-36`]` **[Agribusiness, food security and human rights — report of the Working Group on the Issue of Human Rights and Transnational Corporations and other Business Enterprises](https://www.indexdata.org/a-hrc-62-36-agribusiness-food-security-and-human-rights-report-of-the-working-group-on-the-issue-of-human-rights-and-transnational-corporations-and-other-business-enterprises/)** — `2026-04-27` | `20 Pages`
 - `[`UN-A-80-720`]` **[Letter dated 18 March 2026 from the Permanent Representative of the Islamic Republic of Iran to the United Nations addressed to the Secretary-General](https://www.indexdata.org/a-80-720-letter-dated-18-march-2026-from-the-permanent-representative-of-the-islamic-republic-of-iran-to-the-united-nations-addressed-to-the-secretary-general/)** — `2026-04-27` | `68 Pages`
-- `[`UN-A-80-719`]` **[Letter dated 18 March 2026 from the Permanent Representative of the Islamic Republic of Iran to the United Nations addressed to the Secretary-General](https://www.indexdata.org/a-80-719-letter-dated-18-march-2026-from-the-permanent-representative-of-the-islamic-republic-of-iran-to-the-united-nations-addressed-to-the-secretary-general/)** — `2026-04-27` | `10 Pages`
-- `[`UN-A-80-718`]` **[Letter dated 16 March 2026 from the Permanent Representative of the Islamic Republic of Iran to the United Nations addressed to the Secretary-General](https://www.indexdata.org/a-80-718-letter-dated-16-march-2026-from-the-permanent-representative-of-the-islamic-republic-of-iran-to-the-united-nations-addressed-to-the-secretary-general/)** — `2026-04-27` | `20 Pages`
 
 ### [Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/human-rights-bodies/](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
 
+- `[`UN-CRPD-C-SR.829`]` **[Summary record of the 829th meeting, held at the Palais Wilson, Geneva, on Tuesday, 17 March 2026 — Committee on the Rights of Persons with Disabilities, 34th session](https://www.indexdata.org/crpd-c-sr-829-summary-record-of-the-829th-meeting-held-at-the-palais-wilson-geneva-on-tuesday-17-march-2026-committee-on-the-rights-of-persons-with-disabilities-34th-session/)** — `2026-07-09` | `9 Pages`
+- `[`UN-CRPD-C-SR.827`]` **[Summary record of the 827th meeting, held at the Palais Wilson, Geneva, on Monday, 16 March 2026 — Committee on the Rights of Persons with Disabilities, 34th session](https://www.indexdata.org/crpd-c-sr-827-summary-record-of-the-827th-meeting-held-at-the-palais-wilson-geneva-on-monday-16-march-2026-committee-on-the-rights-of-persons-with-disabilities-34th-session/)** — `2026-07-09` | `10 Pages`
 - `[`UN-CMW-C-LSO-Q-2`]` **[List of issues in relation to the 2nd periodic report of Lesotho — Committee on the Protection of the Rights of All Migrant Workers and Members of Their Families](https://www.indexdata.org/cmw-c-lso-q-2-list-of-issues-in-relation-to-the-2nd-periodic-report-of-lesotho-committee-on-the-protection-of-the-rights-of-all-migrant-workers-and-members-of-their-families/)** — `2026-07-09` | `9 Pages`
 - `[`UN-CED-C-IRQ-QSA-AI-1`]` **[Stand-alone request to Iraq for additional information under article 29 (4) of the Convention — Committee on Enforced Disappearances : note](https://www.indexdata.org/ced-c-irq-qsa-ai-1-stand-alone-request-to-iraq-for-additional-information-under-article-29-4-of-the-convention-committee-on-enforced-disappearances-note/)** — `2026-07-09` | `2 Pages`
 - `[`UN-CRC-C-BDI-3-5`]` **[Combined 3rd to 5th periodic reports submitted by Burundi under article 44 of the Convention, due in 2015 — Convention on the Rights of the Child](https://www.indexdata.org/crc-c-bdi-3-5-combined-3rd-to-5th-periodic-reports-submitted-by-burundi-under-article-44-of-the-convention-due-in-2015-convention-on-the-rights-of-the-child/)** — `2026-07-08` | `27 Pages`
