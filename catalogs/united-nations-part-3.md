@@ -5,15 +5,15 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,210` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,211` across `171` issuing authorities  
 **Catalog Volumes:** [Part 1](united-nations.md) | [Part 2](united-nations-part-2.md) | **[Part 3 (Current)]** | [Part 4](united-nations-part-4.md) | [Part 5](united-nations-part-5.md)  
-**Last Automated Sync:** `2026-12-30 21:05 UTC`
+**Last Automated Sync:** `2026-12-30 22:12 UTC`
 
 ---
 
 ## Issuing Authorities in United Nations (171 Authorities)
 
-- **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,033` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
+- **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,034` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 - **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`554` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
 - **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`538` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
 - **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`519` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
@@ -187,7 +187,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 7,210)
+## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 7,211)
 
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
@@ -1248,6 +1248,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/security-
 ### [Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/human-rights-bodies/](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
 
+- `[`UN-CRPD-C-34-D-65-2019`]` **[Decision adopted by the Committee under article 2 of the Optional Protocol, concerning communication No. 65/2019 — Committee on the Rights of Persons with Disabilities](https://www.indexdata.org/crpd-c-34-d-65-2019-decision-adopted-by-the-committee-under-article-2-of-the-optional-protocol-concerning-communication-no-65-2019-committee-on-the-rights-of-persons-with-disabilities/)** — `2026-04-28` | `8 Pages`
 - `[`UN-CRC-C-OPSC-MYS-QPR-1`]` **[List of issues prior to submission of the report of Malaysia under article 12 (1) of the Optional Protocol to the Convention on the Rights of the Child on the Sale of Children, Child Prostitution and Child Pornography](https://www.indexdata.org/crc-c-opsc-mys-qpr-1-list-of-issues-prior-to-submission-of-the-report-of-malaysia-under-article-12-1-of-the-optional-protocol-to-the-convention-on-the-rights-of-the-child-on-the-sale-of-children/)** — `2026-04-28` | `6 Pages`
 - `[`UN-CCPR-C-BIH-QPR-4`]` **[List of issues prior to submission of the 4th periodic report of Bosnia and Herzegovina — Human Rights Committee](https://www.indexdata.org/ccpr-c-bih-qpr-4-list-of-issues-prior-to-submission-of-the-4th-periodic-report-of-bosnia-and-herzegovina-human-rights-committee/)** — `2026-04-28` | `5 Pages`
 - `[`UN-CRPD-C-ISL-Q-1`]` **[List of issues in relation to the initial report of Iceland — Committee on the Rights of Persons with Disabilities](https://www.indexdata.org/crpd-c-isl-q-1-list-of-issues-in-relation-to-the-initial-report-of-iceland-committee-on-the-rights-of-persons-with-disabilities/)** — `2026-04-27` | `10 Pages`
@@ -1409,7 +1410,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/human-rig
 - `[`UN-CEDAW-C-BRN-QPR-3-4`]` **[List of issues and questions prior to the submission of the combined 3rd and 4th periodic reports of Brunei Darussalam — Committee on the Elimination of Discrimination against Women](https://www.indexdata.org/cedaw-c-brn-qpr-3-4-list-of-issues-and-questions-prior-to-the-submission-of-the-combined-3rd-and-4th-periodic-reports-of-brunei-darussalam-committee-on-the-elimination-of-discrimination-ag/)** — `2026-02-05` | `7 Pages`
 - `[`UN-CAT-C-JOR-FCO-4`]` **[Information received from Jordan on follow-up to the concluding observations on its 4th periodic report — Committee against Torture](https://www.indexdata.org/cat-c-jor-fco-4-information-received-from-jordan-on-follow-up-to-the-concluding-observations-on-its-4th-periodic-report-committee-against-torture/)** — `2026-02-04` | `8 Pages`
 - `[`UN-CERD-C-GC-39`]` **[Joint general recommendation No. 39 (2025) of the Committee on the Elimination of Racial Discrimination and general comment No. 8 (2025) of the Committee on the Protection of the Rights of All Migrant Workers and Members of Their Families on thematic guidelines for eradicating xenophobia towards migrants and others perceived as such](https://www.indexdata.org/cerd-c-gc-39-joint-general-recommendation-no-39-2025-of-the-committee-on-the-elimination-of-racial-discrimination-and-general-comment-no-8-2025-of-the-committee-on-the-protection-of-the-rights/)** — `2026-02-03` | `20 Pages`
-- `[`UN-CERD-C-GC-38`]` **[Joint general recommendation No. 38 (2025) of the Committee on the Elimination of Racial Discrimination and general comment No. 7 (2025) of the Committee on the Protection of the Rights of All Migrant Workers and Members of Their Families on general guidelines for eradicating xenophobia towards migrants and others perceived as such](https://www.indexdata.org/cerd-c-gc-38-joint-general-recommendation-no-38-2025-of-the-committee-on-the-elimination-of-racial-discrimination-and-general-comment-no-7-2025-of-the-committee-on-the-protection-of-the-rights/)** — `2026-02-03` | `21 Pages`
 
 ### [Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/economic-and-social-council/](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)

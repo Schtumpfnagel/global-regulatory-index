@@ -5,15 +5,15 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,210` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,211` across `171` issuing authorities  
 **Catalog Volumes:** [Part 1](united-nations.md) | **[Part 2 (Current)]** | [Part 3](united-nations-part-3.md) | [Part 4](united-nations-part-4.md) | [Part 5](united-nations-part-5.md)  
-**Last Automated Sync:** `2026-12-30 21:05 UTC`
+**Last Automated Sync:** `2026-12-30 22:12 UTC`
 
 ---
 
 ## Issuing Authorities in United Nations (171 Authorities)
 
-- **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,033` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
+- **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,034` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 - **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`554` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
 - **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`538` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
 - **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`519` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
@@ -187,7 +187,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 7,210)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 7,211)
 
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
@@ -1025,7 +1025,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/human-rig
 - `[`UN-CRC-C-BLZ-3-4`]` **[Combined 3rd and 4th periodic reports submitted by Belize under article 44 of the Convention, due in 2007 — Convention on the Rights of the Child](https://www.indexdata.org/crc-c-blz-3-4-combined-3rd-and-4th-periodic-reports-submitted-by-belize-under-article-44-of-the-convention-due-in-2007-convention-on-the-rights-of-the-child/)** — `2026-04-29` | `41 Pages`
 - `[`UN-CCPR-C-SR.4264`]` **[Summary record of the 4264th meeting, held at the Palais Wilson, Geneva, on Tuesday, 3 March 2026 — Human Rights Committee, 145th session](https://www.indexdata.org/ccpr-c-sr-4264-summary-record-of-the-4264th-meeting-held-at-the-palais-wilson-geneva-on-tuesday-3-march-2026-human-rights-committee-145th-session/)** — `2026-04-29` | `15 Pages`
 - `[`UN-CRPD-C-34-D-78-2020`]` **[Views adopted by the Committee under article 5 of the Optional Protocol, concerning communication No. 78/2020 — Committee on the Rights of Persons with Disabilities](https://www.indexdata.org/crpd-c-34-d-78-2020-views-adopted-by-the-committee-under-article-5-of-the-optional-protocol-concerning-communication-no-78-2020-committee-on-the-rights-of-persons-with-disabilities/)** — `2026-04-28` | `9 Pages`
-- `[`UN-CRPD-C-34-D-65-2019`]` **[Decision adopted by the Committee under article 2 of the Optional Protocol, concerning communication No. 65/2019 — Committee on the Rights of Persons with Disabilities](https://www.indexdata.org/crpd-c-34-d-65-2019-decision-adopted-by-the-committee-under-article-2-of-the-optional-protocol-concerning-communication-no-65-2019-committee-on-the-rights-of-persons-with-disabilities/)** — `2026-04-28` | `8 Pages`
 
 ### [Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/economic-and-social-council/](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
@@ -1857,6 +1856,11 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/united-na
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/united-nations-main-committee-i-of-the-2026-review-conference-of-the-parties-to-the-treaty-on-the-non-proliferation-of-nuclear-weapons/](https://www.indexdata.org/united-nations/united-nations-main-committee-i-of-the-2026-review-conference-of-the-parties-to-the-treaty-on-the-non-proliferation-of-nuclear-weapons/) | [RSS Feed](https://www.indexdata.org/united-nations/united-nations-main-committee-i-of-the-2026-review-conference-of-the-parties-to-the-treaty-on-the-non-proliferation-of-nuclear-weapons/feed/)
 
 - `[`UN-NPT-CONF.2026-MC.I-SR.2`]` **[Summary record of the 2nd meeting, held at Headquarters, New York, on Friday, 1 May 2026 — Main Committee I, 2026 Review Conference of the Parties to the Treaty on the Non-Proliferation of Nuclear Weapons](https://www.indexdata.org/npt-conf-2026-mc-i-sr-2-summary-record-of-the-2nd-meeting-held-at-headquarters-new-york-on-friday-1-may-2026-main-committee-i-2026-review-conference-of-the-parties-to-the-treaty-on-th/)** — `2026-05-22` | `34 Pages`
+
+### [United Nations Meeting of States Parties](https://www.indexdata.org/united-nations/united-nations-meeting-of-states-parties/)
+Canonical Authority Archive: [https://www.indexdata.org/united-nations/united-nations-meeting-of-states-parties/](https://www.indexdata.org/united-nations/united-nations-meeting-of-states-parties/) | [RSS Feed](https://www.indexdata.org/united-nations/united-nations-meeting-of-states-parties/feed/)
+
+- `[`UN-SPLOS-36-13`]` **[Report of the 36th Meeting of States Parties — United Nations Convention on the Law of the Sea, Meeting of States Parties, 36th meeting, New York, 15–19 June 2026](https://www.indexdata.org/splos-36-13-report-of-the-36th-meeting-of-states-parties-united-nations-convention-on-the-law-of-the-sea-meeting-of-states-parties-36th-meeting-new-york-15-19-june-2026/)** — `2026-07-10` | `14 Pages`
 
 ### [United Nations Security Council](https://www.indexdata.org/united-nations/united-nations-security-council/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/united-nations-security-council/](https://www.indexdata.org/united-nations/united-nations-security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/united-nations-security-council/feed/)

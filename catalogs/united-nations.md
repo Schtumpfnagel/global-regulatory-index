@@ -5,15 +5,15 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,210` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,211` across `171` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-nations-part-2.md) | [Part 3](united-nations-part-3.md) | [Part 4](united-nations-part-4.md) | [Part 5](united-nations-part-5.md)  
-**Last Automated Sync:** `2026-12-30 21:05 UTC`
+**Last Automated Sync:** `2026-12-30 22:12 UTC`
 
 ---
 
 ## Issuing Authorities in United Nations (171 Authorities)
 
-- **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,033` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
+- **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,034` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 - **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`554` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
 - **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`538` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
 - **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`519` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
@@ -187,12 +187,13 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 7,210)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 7,211)
 
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 
 - `[`UN-A-HRC-64-49-Add.1`]` **[Prison overcrowding — report of the Special Rapporteur on Torture and Other Cruel, Inhuman or Degrading Treatment or Punishment, Pau Pérez-Sales : addendum](https://www.indexdata.org/a-hrc-64-49-add-1-prison-overcrowding-report-of-the-special-rapporteur-on-torture-and-other-cruel-inhuman-or-degrading-treatment-or-punishment-pau-perez-sales-addendum/)** — `2026-12-29` | `16 Pages`
+- `[`UN-A-81-552`]` **[Letter dated 29 December 2026 from the Chargé d'affaires a.i. of the Permanent Mission of Ukraine to the United Nations addressed to the Secretary-General](https://www.indexdata.org/a-81-552-letter-dated-29-december-2026-from-the-charge-daffaires-a-i-of-the-permanent-mission-of-ukraine-to-the-united-nations-addressed-to-the-secretary-general/)** — `2026-12-29` | `2 Pages`
 - `[`UN-A-80-PV.69-Resumption-1`]` **[General Assembly official records, 80th session — 69th plenary meeting, Tuesday, 30 December 2025, New York](https://www.indexdata.org/a-80-pv-69-resumption-1-general-assembly-official-records-80th-session-69th-plenary-meeting-tuesday-30-december-2025-new-york/)** — `2026-12-29` | `8 Pages`
 - `[`UN-A-81-548`]` **[Letter dated 28 December 2026 from the Permanent Representative of Cuba to the United Nations addressed to the Secretary-General](https://www.indexdata.org/a-81-548-letter-dated-28-december-2026-from-the-permanent-representative-of-cuba-to-the-united-nations-addressed-to-the-secretary-general/)** — `2026-12-28` | `2 Pages`
 - `[`UN-A-C.5-81-L.13`]` **[Financing of the International Residual Mechanism for Criminal Tribunals — draft resolution](https://www.indexdata.org/a-c-5-81-l-13-financing-of-the-international-residual-mechanism-for-criminal-tribunals-draft-resolution/)** — `2026-12-26` | `3 Pages`
@@ -1770,11 +1771,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/executive
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/republic-of-malta-gender-focal-point/](https://www.indexdata.org/united-nations/republic-of-malta-gender-focal-point/) | [RSS Feed](https://www.indexdata.org/united-nations/republic-of-malta-gender-focal-point/feed/)
 
 - `[`UN-TPNW-2026-3`]` **[Report of the gender focal point (Malta) — Review Conference of the Parties to the Treaty on the Prohibition of Nuclear Weapons, New York, 30 November-4 December 2026](https://www.indexdata.org/tpnw-2026-3-report-of-the-gender-focal-point-malta-review-conference-of-the-parties-to-the-treaty-on-the-prohibition-of-nuclear-weapons-new-york-30-november-4-december-2026/)** — `2026-09-29` | `8 Pages`
-
-### [United Nations Meeting of States Parties](https://www.indexdata.org/united-nations/united-nations-meeting-of-states-parties/)
-Canonical Authority Archive: [https://www.indexdata.org/united-nations/united-nations-meeting-of-states-parties/](https://www.indexdata.org/united-nations/united-nations-meeting-of-states-parties/) | [RSS Feed](https://www.indexdata.org/united-nations/united-nations-meeting-of-states-parties/feed/)
-
-- `[`UN-SPLOS-36-13`]` **[Report of the 36th Meeting of States Parties — United Nations Convention on the Law of the Sea, Meeting of States Parties, 36th meeting, New York, 15–19 June 2026](https://www.indexdata.org/splos-36-13-report-of-the-36th-meeting-of-states-parties-united-nations-convention-on-the-law-of-the-sea-meeting-of-states-parties-36th-meeting-new-york-15-19-june-2026/)** — `2026-07-10` | `14 Pages`
 
 ### [United Nations System Chief Executives Board for Coordination (CEB)](https://www.indexdata.org/united-nations/united-nations-system-chief-executives-board-for-coordination-ceb/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/united-nations-system-chief-executives-board-for-coordination-ceb/](https://www.indexdata.org/united-nations/united-nations-system-chief-executives-board-for-coordination-ceb/) | [RSS Feed](https://www.indexdata.org/united-nations/united-nations-system-chief-executives-board-for-coordination-ceb/feed/)
