@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,204` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,207` across `171` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-nations-part-2.md) | [Part 3](united-nations-part-3.md) | [Part 4](united-nations-part-4.md) | [Part 5](united-nations-part-5.md)  
-**Last Automated Sync:** `2026-12-30 12:35 UTC`
+**Last Automated Sync:** `2026-12-30 13:53 UTC`
 
 ---
 
@@ -16,10 +16,10 @@
 - **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,031` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 - **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`554` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
 - **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`538` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
-- **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`517` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
+- **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`518` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
 - **[UN General Assembly (UNGA)](https://www.indexdata.org/united-nations/un-general-assembly-unga/)** (`462` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-general-assembly-unga/) | [RSS Feed](https://www.indexdata.org/united-nations/un-general-assembly-unga/feed/)
 - **[UN Security Council (UNSC)](https://www.indexdata.org/united-nations/un-security-council-unsc/)** (`348` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-security-council-unsc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-security-council-unsc/feed/)
-- **[UN Development Programme (UNDP)](https://www.indexdata.org/united-nations/un-development-programme-undp/)** (`281` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-development-programme-undp/) | [RSS Feed](https://www.indexdata.org/united-nations/un-development-programme-undp/feed/) | [Wikidata `Q161718`](https://www.wikidata.org/wiki/Q161718)
+- **[UN Development Programme (UNDP)](https://www.indexdata.org/united-nations/un-development-programme-undp/)** (`283` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-development-programme-undp/) | [RSS Feed](https://www.indexdata.org/united-nations/un-development-programme-undp/feed/) | [Wikidata `Q161718`](https://www.wikidata.org/wiki/Q161718)
 - **[UN Human Rights Council & Treaty Bodies](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/)** (`270` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/feed/)
 - **[UN High Commissioner for Refugees (UNHCR)](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/)** (`242` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/) | [RSS Feed](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/feed/) | [Wikidata `Q132551`](https://www.wikidata.org/wiki/Q132551)
 - **[United Nations Secretariat](https://www.indexdata.org/united-nations/united-nations-secretariat/)** (`197` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/united-nations-secretariat/) | [RSS Feed](https://www.indexdata.org/united-nations/united-nations-secretariat/feed/)
@@ -187,7 +187,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 7,204)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 7,207)
 
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
@@ -1098,11 +1098,11 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-a
 - `[`UN-A-81-166`]` **[Independence of judges and lawyers — note](https://www.indexdata.org/a-81-166-independence-of-judges-and-lawyers-note/)** — `2026-07-13` | `23 Pages`
 - `[`UN-A-81-164`]` **[Elimination of discrimination against persons affected by leprosy (Hansen's disease) and their family members — note](https://www.indexdata.org/a-81-164-elimination-of-discrimination-against-persons-affected-by-leprosy-hansens-disease-and-their-family-members-note/)** — `2026-07-13` | `22 Pages`
 - `[`UN-A-81-163`]` **[Women, disarmament, non-proliferation and arms control — report of the Secretary-General](https://www.indexdata.org/a-81-163-women-disarmament-non-proliferation-and-arms-control-report-of-the-secretary-general/)** — `2026-07-13` | `17 Pages`
-- `[`UN-A-HRC-63-17`]` **[Report of the Working Group on the Universal Periodic Review — Singapore](https://www.indexdata.org/a-hrc-63-17-report-of-the-working-group-on-the-universal-periodic-review-singapore/)** — `2026-07-10` | `25 Pages`
 
 ### [Security Council](https://www.indexdata.org/united-nations/security-council/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/security-council/](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
 
+- `[`UN-S-PV.10311`]` **[Security Council, 81st year — 10311th meeting Wednesday, 23 December 2026, New York](https://www.indexdata.org/s-pv-10311-security-council-81st-year-10311th-meeting-wednesday-23-december-2026-new-york/)** — `2026-12-30` | `13 Pages`
 - `[`UN-S-PV.10301`]` **[Security Council, 81st year — 10301st meeting, Thursday, 17 December 2026, New York](https://www.indexdata.org/s-pv-10301-security-council-81st-year-10301st-meeting-thursday-17-december-2026-new-york/)** — `2026-12-28` | `13 Pages`
 - `[`UN-S-PV.10284`]` **[Security Council, 81st year — 10284th meeting Monday, 7 December 2026, New York](https://www.indexdata.org/s-pv-10284-security-council-81st-year-10284th-meeting-monday-7-december-2026-new-york/)** — `2026-12-14` | `12 Pages`
 - `[`UN-S-2026-976`]` **[Letter dated 9 December 2026 from the Permanent Representative of Liberia to the United Nations addressed to the Secretary-General](https://www.indexdata.org/s-2026-976-letter-dated-9-december-2026-from-the-permanent-representative-of-liberia-to-the-united-nations-addressed-to-the-secretary-general/)** — `2026-12-10` | `4 Pages`
@@ -1654,6 +1654,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-develo
 - `[`UNDP-UNDL-4137687`]` **[&#91;DP/DCP/ECU/5&#93; Country programme document for Ecuador (2027–2030)](https://www.indexdata.org/dp-dcp-ecu-5-country-programme-document-for-ecuador-2027-2030/)** — `2026-12-07` | `15 Pages`
 - `[`UNDP-UNDL-4137685`]` **[&#91;DP/DCP/COG/4&#93; Country programme document for the Republic of the Congo (2027-2031)](https://www.indexdata.org/dp-dcp-cog-4-country-programme-document-for-the-republic-of-the-congo-2027-2031/)** — `2026-12-07` | `19 Pages`
 - `[`UNDP-UNDL-4137682`]` **[&#91;DP/DCP/BFA/4&#93; Country programme document for Burkina Faso (2027–2030)](https://www.indexdata.org/dp-dcp-bfa-4-country-programme-document-for-burkina-faso-2027-2030/)** — `2026-12-07` | `18 Pages`
+- `[`UNDP-UNDL-4137808`]` **[&#91;DP/2027/CRP.1&#93; Annual workplan 2027 of the Executive Board of UNDP, UNFPA and UNOPS](https://www.indexdata.org/dp-2027-crp-1-annual-workplan-2027-of-the-executive-board-of-undp-unfpa-and-unops/)** — `2026-11-30` | `6 Pages`
 - `[`UNDP-UNDL-4137698`]` **[&#91;DP/DSP/CAR/5&#93; Multi-country programme document for Barbados and the Eastern Caribbean (2027–2031)](https://www.indexdata.org/dp-dsp-car-5-multi-country-programme-document-for-barbados-and-the-eastern-caribbean-2027-2031/)** — `2026-11-20` | `14 Pages`
 - `[`UNDP-UNDL-4137695`]` **[&#91;DP/DCP/TTO/5&#93; Multi-country programme document for Trinidad and Tobago (2027–2031)](https://www.indexdata.org/dp-dcp-tto-5-multi-country-programme-document-for-trinidad-and-tobago-2027-2031/)** — `2026-11-20` | `15 Pages`
 - `[`UNDP-UNDL-4137692`]` **[&#91;DP/DCP/SLV/5&#93; Country programme document for El Salvador (2027–2031)](https://www.indexdata.org/dp-dcp-slv-5-country-programme-document-for-el-salvador-2027-2031/)** — `2026-11-20` | `14 Pages`
@@ -1723,20 +1724,19 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-trade-
 - `[`UNCTAD-TFT-MEDIA-3846`]` **[1.1 Course Description SITS 2026](https://www.indexdata.org/1-1-course-description-sits-2026/)** — `2026-10-01` | `2 Pages`
 - `[`UNCTAD-TFT-MEDIA-3842`]` **[3.1 SITS E-learning_Registration Instruction](https://www.indexdata.org/3-1-sits-e-learning_registration-instruction/)** — `2026-10-01` | `5 Pages`
 
-### [United Nations Office for Disarmament Affairs](https://www.indexdata.org/united-nations/united-nations-office-for-disarmament-affairs/)
-Canonical Authority Archive: [https://www.indexdata.org/united-nations/united-nations-office-for-disarmament-affairs/](https://www.indexdata.org/united-nations/united-nations-office-for-disarmament-affairs/) | [RSS Feed](https://www.indexdata.org/united-nations/united-nations-office-for-disarmament-affairs/feed/)
-
-- `[`UN-TPNW-2026-INF-3-Rev.1`]` **[Indicative timetable — Review Conference of the Parties to the Treaty on the Prohibition of Nuclear Weapons, New York, 30 November–4 December 2026](https://www.indexdata.org/tpnw-2026-inf-3-rev-1-indicative-timetable-review-conference-of-the-parties-to-the-treaty-on-the-prohibition-of-nuclear-weapons-new-york-30-november-4-december-2026/)** — `2026-11-19` | `6 Pages`
-- `[`UN-TPNW-2026-INF-2`]` **[Information for participation by non-governmental organizations — Review Conference of the Parties to the Treaty on the Prohibition of Nuclear Weapons, New York, 30 November–4 December 2026](https://www.indexdata.org/tpnw-2026-inf-2-information-for-participation-by-non-governmental-organizations-review-conference-of-the-parties-to-the-treaty-on-the-prohibition-of-nuclear-weapons-new-york-30-november/)** — `2026-07-23` | `6 Pages`
-- `[`UN-TPNW-2026-INF-1`]` **[Information for States parties, observer States and intergovernmental organizations — Review Conference of the Parties to the Treaty on the Prohibition of Nuclear Weapons, New York, 30 November–4 December 2026](https://www.indexdata.org/tpnw-2026-inf-1-information-for-states-parties-observer-states-and-intergovernmental-organizations-review-conference-of-the-parties-to-the-treaty-on-the-prohibition-of-nuclear-weapons-ne/)** — `2026-07-23` | `9 Pages`
-- `[`UN-CCW-CONF.VII-PC-2`]` **[Provisional annotated programme of work of the Preparatory Committee — 7th Review Conference of the High Contracting Parties to the Convention on Prohibitions or Restrictions on the Use of Certain Conventional Weapons which May be Deemed to be Excessively Injurious or to Have Indiscriminate Effects, Preparatory Committee, Geneva, 7-9 September 2026](https://www.indexdata.org/ccw-conf-vii-pc-2-provisional-annotated-programme-of-work-of-the-preparatory-committee-7th-review-conference-of-the-high-contracting-parties-to-the-convention-on-prohibitions-or-restrictio/)** — `2026-07-10` | `2 Pages`
-
 ### [Programmes and Funds](https://www.indexdata.org/united-nations/programmes-and-funds/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/programmes-and-funds/](https://www.indexdata.org/united-nations/programmes-and-funds/) | [RSS Feed](https://www.indexdata.org/united-nations/programmes-and-funds/feed/)
 
 - `[`UN-DP-2027-3`]` **[UNDP: Report on the recommendations of the United Nations Board of Auditors for 2025: status of implementation — report of the UNDP Administrator](https://www.indexdata.org/dp-2027-3-undp-report-on-the-recommendations-of-the-united-nations-board-of-auditors-for-2025-status-of-implementation-report-of-the-undp-administrator-2/)** — `2026-12-17` | `20 Pages`
 - `[`UN-4016248`]` **[Rethinking our food systems — a guide for multi-stakeholder collaboration](https://www.indexdata.org/4016248-rethinking-our-food-systems-a-guide-for-multi-stakeholder-collaboration/)** — `2026-10-27` | `132 Pages`
 - `[`UN-DP-2027-2`]` **[Decisions adopted by the Executive Board in 2026 — Executive Board of the United Nations Development Programme, the United Nations Population Fund and the United Nations Office for Project Services](https://www.indexdata.org/dp-2027-2-decisions-adopted-by-the-executive-board-in-2026-executive-board-of-the-united-nations-development-programme-the-united-nations-population-fund-and-the-united-nations-office-for/)** — `2026-09-14` | `32 Pages`
+
+### [United Nations Office for Disarmament Affairs](https://www.indexdata.org/united-nations/united-nations-office-for-disarmament-affairs/)
+Canonical Authority Archive: [https://www.indexdata.org/united-nations/united-nations-office-for-disarmament-affairs/](https://www.indexdata.org/united-nations/united-nations-office-for-disarmament-affairs/) | [RSS Feed](https://www.indexdata.org/united-nations/united-nations-office-for-disarmament-affairs/feed/)
+
+- `[`UN-TPNW-2026-INF-3-Rev.1`]` **[Indicative timetable — Review Conference of the Parties to the Treaty on the Prohibition of Nuclear Weapons, New York, 30 November–4 December 2026](https://www.indexdata.org/tpnw-2026-inf-3-rev-1-indicative-timetable-review-conference-of-the-parties-to-the-treaty-on-the-prohibition-of-nuclear-weapons-new-york-30-november-4-december-2026/)** — `2026-11-19` | `6 Pages`
+- `[`UN-TPNW-2026-INF-2`]` **[Information for participation by non-governmental organizations — Review Conference of the Parties to the Treaty on the Prohibition of Nuclear Weapons, New York, 30 November–4 December 2026](https://www.indexdata.org/tpnw-2026-inf-2-information-for-participation-by-non-governmental-organizations-review-conference-of-the-parties-to-the-treaty-on-the-prohibition-of-nuclear-weapons-new-york-30-november/)** — `2026-07-23` | `6 Pages`
+- `[`UN-TPNW-2026-INF-1`]` **[Information for States parties, observer States and intergovernmental organizations — Review Conference of the Parties to the Treaty on the Prohibition of Nuclear Weapons, New York, 30 November–4 December 2026](https://www.indexdata.org/tpnw-2026-inf-1-information-for-states-parties-observer-states-and-intergovernmental-organizations-review-conference-of-the-parties-to-the-treaty-on-the-prohibition-of-nuclear-weapons-ne/)** — `2026-07-23` | `9 Pages`
 
 ### [Review Conference of the Parties to the Treaty on the Prohibition of Nuclear Weapons](https://www.indexdata.org/united-nations/review-conference-of-the-parties-to-the-treaty-on-the-prohibition-of-nuclear-weapons/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/review-conference-of-the-parties-to-the-treaty-on-the-prohibition-of-nuclear-weapons/](https://www.indexdata.org/united-nations/review-conference-of-the-parties-to-the-treaty-on-the-prohibition-of-nuclear-weapons/) | [RSS Feed](https://www.indexdata.org/united-nations/review-conference-of-the-parties-to-the-treaty-on-the-prohibition-of-nuclear-weapons/feed/)

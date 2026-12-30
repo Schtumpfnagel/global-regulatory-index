@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,204` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,207` across `171` issuing authorities  
 **Catalog Volumes:** [Part 1](united-nations.md) | [Part 2](united-nations-part-2.md) | **[Part 3 (Current)]** | [Part 4](united-nations-part-4.md) | [Part 5](united-nations-part-5.md)  
-**Last Automated Sync:** `2026-12-30 12:35 UTC`
+**Last Automated Sync:** `2026-12-30 13:53 UTC`
 
 ---
 
@@ -16,10 +16,10 @@
 - **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,031` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 - **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`554` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
 - **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`538` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
-- **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`517` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
+- **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`518` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
 - **[UN General Assembly (UNGA)](https://www.indexdata.org/united-nations/un-general-assembly-unga/)** (`462` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-general-assembly-unga/) | [RSS Feed](https://www.indexdata.org/united-nations/un-general-assembly-unga/feed/)
 - **[UN Security Council (UNSC)](https://www.indexdata.org/united-nations/un-security-council-unsc/)** (`348` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-security-council-unsc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-security-council-unsc/feed/)
-- **[UN Development Programme (UNDP)](https://www.indexdata.org/united-nations/un-development-programme-undp/)** (`281` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-development-programme-undp/) | [RSS Feed](https://www.indexdata.org/united-nations/un-development-programme-undp/feed/) | [Wikidata `Q161718`](https://www.wikidata.org/wiki/Q161718)
+- **[UN Development Programme (UNDP)](https://www.indexdata.org/united-nations/un-development-programme-undp/)** (`283` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-development-programme-undp/) | [RSS Feed](https://www.indexdata.org/united-nations/un-development-programme-undp/feed/) | [Wikidata `Q161718`](https://www.wikidata.org/wiki/Q161718)
 - **[UN Human Rights Council & Treaty Bodies](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/)** (`270` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/feed/)
 - **[UN High Commissioner for Refugees (UNHCR)](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/)** (`242` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/) | [RSS Feed](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/feed/) | [Wikidata `Q132551`](https://www.wikidata.org/wiki/Q132551)
 - **[United Nations Secretariat](https://www.indexdata.org/united-nations/united-nations-secretariat/)** (`197` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/united-nations-secretariat/) | [RSS Feed](https://www.indexdata.org/united-nations/united-nations-secretariat/feed/)
@@ -187,11 +187,14 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 7,204)
+## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 7,207)
 
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 
+- `[`UN-A-HRC-62-44-Add.1`]` **[Visit to Dominica — report of the Special Rapporteur on the Promotion and Protection of Human Rights in the Context of Climate Change, Elisa Morgera](https://www.indexdata.org/a-hrc-62-44-add-1-visit-to-dominica-report-of-the-special-rapporteur-on-the-promotion-and-protection-of-human-rights-in-the-context-of-climate-change-elisa-morgera/)** — `2026-04-28` | `22 Pages`
+- `[`UN-A-HRC-61-74`]` **[Situation of human rights in Haiti — report of the United Nations High Commissioner for Human Rights](https://www.indexdata.org/a-hrc-61-74-situation-of-human-rights-in-haiti-report-of-the-united-nations-high-commissioner-for-human-rights/)** — `2026-04-28` | `14 Pages`
+- `[`UN-A-CN.10-2026-WP.2`]` **[Strengthening the working methods of the Disarmament Commission — working paper](https://www.indexdata.org/a-cn-10-2026-wp-2-strengthening-the-working-methods-of-the-disarmament-commission-working-paper/)** — `2026-04-28` | `2 Pages`
 - `[`UN-A-80-725`]` **[Note verbale dated 19 April 2026 from the Permanent Mission of Tunisia to the United Nations addressed to the Secretary-General](https://www.indexdata.org/a-80-725-note-verbale-dated-19-april-2026-from-the-permanent-mission-of-tunisia-to-the-united-nations-addressed-to-the-secretary-general/)** — `2026-04-28` | `2 Pages`
 - `[`UN-A-80-722`]` **[Letter dated 28 April 2026 from the Permanent Representative of Turkmenistan to the United Nations addressed to the Secretary-General](https://www.indexdata.org/a-80-722-letter-dated-28-april-2026-from-the-permanent-representative-of-turkmenistan-to-the-united-nations-addressed-to-the-secretary-general/)** — `2026-04-28` | `6 Pages`
 - `[`UN-A-80-721`]` **[Letter dated 24 April 2026 from the Permanent Representative of Türkiye to the United Nations addressed to the Secretary-General](https://www.indexdata.org/a-80-721-letter-dated-24-april-2026-from-the-permanent-representative-of-turkiye-to-the-united-nations-addressed-to-the-secretary-general/)** — `2026-04-28` | `3 Pages`
@@ -1063,9 +1066,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-a
 - `[`UN-A-80-626`]` **[Status of implementation of the information and communications technology strategy for the United Nations — report of the Advisory Committee on Administrative and Budgetary Questions](https://www.indexdata.org/a-80-626-status-of-implementation-of-the-information-and-communications-technology-strategy-for-the-united-nations-report-of-the-advisory-committee-on-administrative-and-budgetary-question/)** — `2026-02-04` | `15 Pages`
 - `[`UN-A-HRC-WG.6-52-SLE-2`]` **[Sierra Leone — compilation of information : &#91;Universal Periodic Review&#93;](https://www.indexdata.org/a-hrc-wg-6-52-sle-2-sierra-leone-compilation-of-information-universal-periodic-review/)** — `2026-02-03` | `11 Pages`
 - `[`UN-A-80-621`]` **[Budget performance for the period from 1 July 2024 to 30 June 2025 and budget for the period from 1 July 2026 to 30 June 2027 for the United Nations Mission in South Sudan — report of the Secretary-General](https://www.indexdata.org/a-80-621-budget-performance-for-the-period-from-1-july-2024-to-30-june-2025-and-budget-for-the-period-from-1-july-2026-to-30-june-2027-for-the-united-nations-mission-in-south-sudan-report/)** — `2026-02-03` | `63 Pages`
-- `[`UN-A-80-620`]` **[Activities of the United Nations System in implementing the United Nations Global Counter-Terrorism Strategy — report of the Secretary-General](https://www.indexdata.org/a-80-620-activities-of-the-united-nations-system-in-implementing-the-united-nations-global-counter-terrorism-strategy-report-of-the-secretary-general/)** — `2026-02-03` | `21 Pages`
-- `[`UN-A-80-619`]` **[Appointment of members of the Independent International Scientific Panel on Artificial Intelligence — note](https://www.indexdata.org/a-80-619-appointment-of-members-of-the-independent-international-scientific-panel-on-artificial-intelligence-note/)** — `2026-02-03` | `2 Pages`
-- `[`UN-A-80-616`]` **[Letter dated 2 February 2026 from the representatives of Brazil, Chile and Mexico to the United Nations addressed to the President of the General Assembly and the President of the Security Council](https://www.indexdata.org/a-80-616-letter-dated-2-february-2026-from-the-representatives-of-brazil-chile-and-mexico-to-the-united-nations-addressed-to-the-president-of-the-general-assembly-and-the-president-of-the-security/)** — `2026-02-03` | `12 Pages`
 
 ### [Security Council](https://www.indexdata.org/united-nations/security-council/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/security-council/](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)

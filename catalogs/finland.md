@@ -5,15 +5,15 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/finland/feed/](https://www.indexdata.org/finland/feed/)  
 **Wikidata Sovereign Entity:** [`Q33`](https://www.wikidata.org/wiki/Q33)  
 **Governing Open-Government Framework:** *Copyright Act (404/1961) § 9 & Act on the Openness of Government Activities (621/1999) / CC BY 4.0*  
-**Total Indexed Dossiers in Finland:** `88` across `14` issuing authorities  
-**Last Automated Sync:** `2026-12-30 12:35 UTC`
+**Total Indexed Dossiers in Finland:** `89` across `14` issuing authorities  
+**Last Automated Sync:** `2026-12-30 13:53 UTC`
 
 ---
 
 ## Issuing Authorities in Finland (14 Authorities)
 
 - **[National Audit Office of Finland (VTV)](https://www.indexdata.org/finland/national-audit-office-of-finland-vtv/)** (`39` dossiers) — [Authority Archive](https://www.indexdata.org/finland/national-audit-office-of-finland-vtv/) | [RSS Feed](https://www.indexdata.org/finland/national-audit-office-of-finland-vtv/feed/)
-- **[Natural Resources Institute Finland (Luke)](https://www.indexdata.org/finland/natural-resources-institute-finland-luke/)** (`16` dossiers) — [Authority Archive](https://www.indexdata.org/finland/natural-resources-institute-finland-luke/) | [RSS Feed](https://www.indexdata.org/finland/natural-resources-institute-finland-luke/feed/)
+- **[Natural Resources Institute Finland (Luke)](https://www.indexdata.org/finland/natural-resources-institute-finland-luke/)** (`17` dossiers) — [Authority Archive](https://www.indexdata.org/finland/natural-resources-institute-finland-luke/) | [RSS Feed](https://www.indexdata.org/finland/natural-resources-institute-finland-luke/feed/)
 - **[Sitra (The Finnish Innovation Fund)](https://www.indexdata.org/finland/sitra-the-finnish-innovation-fund/)** (`9` dossiers) — [Authority Archive](https://www.indexdata.org/finland/sitra-the-finnish-innovation-fund/) | [RSS Feed](https://www.indexdata.org/finland/sitra-the-finnish-innovation-fund/feed/)
 - **[Finnish Environment Institute (SYKE)](https://www.indexdata.org/finland/finnish-environment-institute-syke/)** (`6` dossiers) — [Authority Archive](https://www.indexdata.org/finland/finnish-environment-institute-syke/) | [RSS Feed](https://www.indexdata.org/finland/finnish-environment-institute-syke/feed/)
 - **[Finnish Government (Valtioneuvosto)](https://www.indexdata.org/finland/finnish-government-valtioneuvosto/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/finland/finnish-government-valtioneuvosto/) | [RSS Feed](https://www.indexdata.org/finland/finnish-government-valtioneuvosto/feed/)
@@ -29,7 +29,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–88 of 88)
+## Indexed Statutory & Regulatory Dossiers (Records 1–89 of 89)
 
 ### [National Audit Office of Finland (VTV)](https://www.indexdata.org/finland/national-audit-office-of-finland-vtv/)
 Canonical Authority Archive: [https://www.indexdata.org/finland/national-audit-office-of-finland-vtv/](https://www.indexdata.org/finland/national-audit-office-of-finland-vtv/) | [RSS Feed](https://www.indexdata.org/finland/national-audit-office-of-finland-vtv/feed/)
@@ -77,6 +77,7 @@ Canonical Authority Archive: [https://www.indexdata.org/finland/national-audit-o
 ### [Natural Resources Institute Finland (Luke)](https://www.indexdata.org/finland/natural-resources-institute-finland-luke/)
 Canonical Authority Archive: [https://www.indexdata.org/finland/natural-resources-institute-finland-luke/](https://www.indexdata.org/finland/natural-resources-institute-finland-luke/) | [RSS Feed](https://www.indexdata.org/finland/natural-resources-institute-finland-luke/feed/)
 
+- `[`FI-LUKE-104745`]` **[Exploring the research landscape of forest policy and economics via a citation network](https://www.indexdata.org/exploring-the-research-landscape-of-forest-policy-and-economics-via-a-citation-network/)** — `2026-12-30` | `12 Pages`
 - `[`FI-LUKE-104687`]` **[Environmental life cycle assessment of biomethane : The effect of hydrogen-boosted methane production](https://www.indexdata.org/environmental-life-cycle-assessment-of-biomethane-the-effect-of-hydrogen-boosted-methane-production/)** — `2026-12-17` | `10 Pages`
 - `[`FI-LUKE-104643`]` **[Beyond forest cover: Canopy architecture links plant community dynamics to forest function and resilience](https://www.indexdata.org/beyond-forest-cover-canopy-architecture-links-plant-community-dynamics-to-forest-function-and-resilience/)** — `2026-12-15` | `15 Pages`
 - `[`FI-LUKE-104634`]` **[Fragmented regulation, uneven evidence : A scoping review of EU forest-related policy instruments with Finland as a nested case](https://www.indexdata.org/fragmented-regulation-uneven-evidence-a-scoping-review-of-eu-forest-related-policy-instruments-with-finland-as-a-nested-case/)** — `2026-12-11` | `16 Pages`
