@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/european-union/feed/](https://www.indexdata.org/european-union/feed/)  
 **Wikidata Sovereign Entity:** [`Q458`](https://www.wikidata.org/wiki/Q458)  
 **Governing Open-Government Framework:** *Commission Decision 2011/833/EU*  
-**Total Indexed Dossiers in European Union:** `6,632` across `38` issuing authorities  
+**Total Indexed Dossiers in European Union:** `6,633` across `38` issuing authorities  
 **Catalog Volumes:** [Part 1](european-union.md) | [Part 2](european-union-part-2.md) | **[Part 3 (Current)]** | [Part 4](european-union-part-4.md) | [Part 5](european-union-part-5.md)  
-**Last Automated Sync:** `2026-12-30 22:12 UTC`
+**Last Automated Sync:** `2026-12-30 23:18 UTC`
 
 ---
 
@@ -19,7 +19,7 @@
 - **[European Parliament and Council of the EU](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-eu/)** (`646` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-eu/) | [RSS Feed](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-eu/feed/)
 - **[European Investment Fund (EIF)](https://www.indexdata.org/european-union/european-investment-fund-eif/)** (`447` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-investment-fund-eif/) | [RSS Feed](https://www.indexdata.org/european-union/european-investment-fund-eif/feed/)
 - **[European Securities and Markets Authority (ESMA)](https://www.indexdata.org/european-union/european-securities-and-markets-authority-esma/)** (`403` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/european-union/european-securities-and-markets-authority-esma/feed/) | [Wikidata `Q1377617`](https://www.wikidata.org/wiki/Q1377617)
-- **[European Food Safety Authority (EFSA)](https://www.indexdata.org/european-union/european-food-safety-authority-efsa/)** (`168` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/european-union/european-food-safety-authority-efsa/feed/) | [Wikidata `Q899683`](https://www.wikidata.org/wiki/Q899683)
+- **[European Food Safety Authority (EFSA)](https://www.indexdata.org/european-union/european-food-safety-authority-efsa/)** (`169` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/european-union/european-food-safety-authority-efsa/feed/) | [Wikidata `Q899683`](https://www.wikidata.org/wiki/Q899683)
 - **[European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/european-union/european-centre-for-disease-prevention-and-control-ecdc/)** (`146` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/european-union/european-centre-for-disease-prevention-and-control-ecdc/feed/) | [Wikidata `Q806640`](https://www.wikidata.org/wiki/Q806640)
 - **[European Medicines Agency (EMA)](https://www.indexdata.org/european-union/european-medicines-agency-ema/)** (`133` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-medicines-agency-ema/) | [RSS Feed](https://www.indexdata.org/european-union/european-medicines-agency-ema/feed/) | [Wikidata `Q130146`](https://www.wikidata.org/wiki/Q130146)
 - **[European Insurance and Occupational Pensions Authority (EIOPA)](https://www.indexdata.org/european-union/european-insurance-and-occupational-pensions-authority-eiopa/)** (`97` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-insurance-and-occupational-pensions-authority-eiopa/) | [RSS Feed](https://www.indexdata.org/european-union/european-insurance-and-occupational-pensions-authority-eiopa/feed/) | [Wikidata `Q1377613`](https://www.wikidata.org/wiki/Q1377613)
@@ -54,7 +54,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 6,632)
+## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 6,633)
 
 ### [European Investment Bank (EIB)](https://www.indexdata.org/european-union/european-investment-bank-eib/)
 Canonical Authority Archive: [https://www.indexdata.org/european-union/european-investment-bank-eib/](https://www.indexdata.org/european-union/european-investment-bank-eib/) | [RSS Feed](https://www.indexdata.org/european-union/european-investment-bank-eib/feed/)
@@ -997,11 +997,11 @@ Canonical Authority Archive: [https://www.indexdata.org/european-union/european-
 - `[`EIB-EVT-2014_09_10_consultation_meeting_transparency_policy_brussels_presentation_en`]` **[EIB Policy Conference: 2014 09 10 Consultation Meeting Transparency Policy Brussels Presentation](https://www.indexdata.org/eib-policy-conference-2014-09-10-consultation-meeting-transparency-policy-brussels-presentation/)** — `2025-04-15` | `15 Pages`
 - `[`EIB-EVT-2014_09_04_investment_finance_and_the_recovery_lisbon_speakers_guide_en`]` **[EIB Policy Conference: 2014 09 04 Investment Finance and the Recovery Lisbon Speakers Guide](https://www.indexdata.org/eib-policy-conference-2014-09-04-investment-finance-and-the-recovery-lisbon-speakers-guide/)** — `2025-04-15` | `11 Pages`
 - `[`EIB-EVT-2014_09_04_investment_finance_and_the_recovery_lisbon_issues_notes_en`]` **[EIB Policy Conference: 2014 09 04 Investment Finance and the Recovery Lisbon Issues Notes](https://www.indexdata.org/eib-policy-conference-2014-09-04-investment-finance-and-the-recovery-lisbon-issues-notes/)** — `2025-04-15` | `4 Pages`
-- `[`EIB-EVT-2014_07_10_transparency_policy_kick_off_presentation_en`]` **[EIB Policy Conference: 2014 07 10 Transparency Policy Kick off Presentation](https://www.indexdata.org/eib-policy-conference-2014-07-10-transparency-policy-kick-off-presentation/)** — `2025-04-15` | `15 Pages`
 
 ### [European Commission](https://www.indexdata.org/european-union/european-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/european-union/european-commission/](https://www.indexdata.org/european-union/european-commission/) | [RSS Feed](https://www.indexdata.org/european-union/european-commission/feed/)
 
+- `[`CELEX-32025D2406`]` **[Commission Implementing Decision (EU) 2025/2406 of 24 November 2025 amending the Annex to Implementing Decision (EU) 2025/2256 concerning emergency measures in relation to outbreaks of Newcastle disease in Poland (notified under document C(2025) 8107)](https://www.indexdata.org/commission-implementing-decision-eu-2025-2406-of-24-november-2025-amending-the-annex-to-implementing-decision-eu-2025-2256-concerning-emergency-measures-in-relation-to-outbreaks-of-newca/)** — `2025-11-24` | `16 Pages`
 - `[`CELEX-32025D2391`]` **[Commission Implementing Decision (EU) 2025/2391 of 24 November 2025 amending Implementing Decision (EU) 2024/2207 concerning certain emergency measures relating to sheep pox and goat pox in Greece (notified under document C(2025) 8105)](https://www.indexdata.org/commission-implementing-decision-eu-2025-2391-of-24-november-2025-amending-implementing-decision-eu-2024-2207-concerning-certain-emergency-measures-relating-to-sheep-pox-and-goat-pox-in/)** — `2025-11-24` | `73 Pages`
 - `[`CELEX-32025R2411`]` **[Commission Implementing Regulation (EU) 2025/2411 of 22 November 2025 amending Regulation (EC) No 1484/95 as regards fixing representative prices in the poultrymeat and egg sectors and for egg albumin](https://www.indexdata.org/commission-implementing-regulation-eu-2025-2411-of-22-november-2025-amending-regulation-ec-no-1484-95-as-regards-fixing-representative-prices-in-the-poultrymeat-and-egg-sectors-and-for-e/)** — `2025-11-22` | `3 Pages`
 - `[`CELEX-32025R2347`]` **[Commission Implementing Regulation (EU) 2025/2347 of 21 November 2025 on the fees and charges levied by the European Union Aviation Safety Agency, and repealing Implementing Regulation (EU) 2019/2153](https://www.indexdata.org/commission-implementing-regulation-eu-2025-2347-of-21-november-2025-on-the-fees-and-charges-levied-by-the-european-union-aviation-safety-agency-and-repealing-implementing-regulation-eu/)** — `2025-11-21` | `48 Pages`
