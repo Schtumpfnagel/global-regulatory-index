@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,845` across `268` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,849` across `268` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md) | [Part 12](united-states-part-12.md)  
-**Last Automated Sync:** `2026-12-30 11:16 UTC`
+**Last Automated Sync:** `2026-12-30 12:35 UTC`
 
 ---
 
@@ -17,7 +17,7 @@
 - **[Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)** (`1,897` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,201` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`929` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`646` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`650` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`547` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`321` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
@@ -284,7 +284,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,845)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,849)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -429,8 +429,11 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-
 - `[`US-BILLS-119hr11515ih`]` **[H.R. 11515 (IH) - ICE and CBP Offices of Professional Responsibility Transparency Act of 2026](https://www.indexdata.org/h-r-11515-ih-ice-and-cbp-offices-of-professional-responsibility-transparency-act-of-2026/)** — `2026-12-01` | `5 Pages`
 - `[`US-BILLS-119hr11514ih`]` **[H.R. 11514 (IH) - To prohibit the U.S. Army Corps of Engineers from excluding certain measures from consideration in carrying out the study for ecosystem restoration, Imperial Streams Salton Sea, California, and for other purposes.](https://www.indexdata.org/h-r-11514-ih-to-prohibit-the-u-s-army-corps-of-engineers-from-excluding-certain-measures-from-consideration-in-carrying-out-the-study-for-ecosystem-restoration-imperial-streams-salton-sea-cali/)** — `2026-12-01` | `3 Pages`
 - `[`US-BILLS-119hr11498ih`]` **[H.R. 11498 (IH) - Creating Positive College Campus Racial Climates Act](https://www.indexdata.org/h-r-11498-ih-creating-positive-college-campus-racial-climates-act/)** — `2026-12-01` | `9 Pages`
+- `[`US-BILLS-119hr11490ih`]` **[H.R. 11490 (IH) - Keep Kids in School Act](https://www.indexdata.org/h-r-11490-ih-keep-kids-in-school-act/)** — `2026-12-01` | `6 Pages`
 - `[`US-BILLS-119hr11489ih`]` **[H.R. 11489 (IH) - Better Utilizing Investments to Leverage Development and Generating Renewable Energy to Electrify the Nation’s Infrastructure and Jobs Act](https://www.indexdata.org/h-r-11489-ih-better-utilizing-investments-to-leverage-development-and-generating-renewable-energy-to-electrify-the-nations-infrastructure-and-jobs-act/)** — `2026-12-01` | `40 Pages`
 - `[`US-BILLS-119hr11484ih`]` **[H.R. 11484 (IH) - Developing a Workforce and Capacity Coordination Plan for the Navy and Coast Guard Act](https://www.indexdata.org/h-r-11484-ih-developing-a-workforce-and-capacity-coordination-plan-for-the-navy-and-coast-guard-act/)** — `2026-12-01` | `5 Pages`
+- `[`US-BILLS-119hr11479ih`]` **[H.R. 11479 (IH) - Better Earning, Eating, Farming Act](https://www.indexdata.org/h-r-11479-ih-better-earning-eating-farming-act/)** — `2026-12-01` | `10 Pages`
+- `[`US-BILLS-119hr11478ih`]` **[H.R. 11478 (IH) - Strengthening Civics Education Act](https://www.indexdata.org/h-r-11478-ih-strengthening-civics-education-act/)** — `2026-12-01` | `9 Pages`
 - `[`US-BILLS-119hr11477ih`]` **[H.R. 11477 (IH) - Russian Satellite Threat Assessment and Sanctions Act of 2026](https://www.indexdata.org/h-r-11477-ih-russian-satellite-threat-assessment-and-sanctions-act-of-2026/)** — `2026-12-01` | `16 Pages`
 - `[`US-BILLS-119hr11476ih`]` **[H.R. 11476 (IH) - Technological Innovation and Development for the Environment Act](https://www.indexdata.org/h-r-11476-ih-technological-innovation-and-development-for-the-environment-act/)** — `2026-12-01` | `2 Pages`
 - `[`US-BILLS-119hr11472ih`]` **[H.R. 11472 (IH) - Rare disease Advancement, surveillance Research, and Education Act of 2026](https://www.indexdata.org/h-r-11472-ih-rare-disease-advancement-surveillance-research-and-education-act-of-2026/)** — `2026-12-01` | `10 Pages`
@@ -448,6 +451,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-
 - `[`US-BILLS-119hr11424eh`]` **[H.R. 11424 (EH) - Sam Graves Water Resources Development Act of 2026](https://www.indexdata.org/h-r-11424-eh-sam-graves-water-resources-development-act-of-2026/)** — `2026-12-01` | `582 Pages`
 - `[`US-BILLS-119hr11422ih`]` **[H.R. 11422 (IH) - DHS Funding Accountability II Act](https://www.indexdata.org/h-r-11422-ih-dhs-funding-accountability-ii-act/)** — `2026-12-01` | `2 Pages`
 - `[`US-BILLS-119hr11420ih`]` **[H.R. 11420 (IH) - Gold-Spotted Oak Borer Eradication and Control Act of 2026](https://www.indexdata.org/h-r-11420-ih-gold-spotted-oak-borer-eradication-and-control-act-of-2026/)** — `2026-12-01` | `2 Pages`
+- `[`US-BILLS-119hr11416ih`]` **[H.R. 11416 (IH) - Lily’s Act](https://www.indexdata.org/h-r-11416-ih-lilys-act/)** — `2026-12-01` | `27 Pages`
 - `[`US-BILLS-119hr11414ih`]` **[H.R. 11414 (IH) - Expanding Support for United States Business Act](https://www.indexdata.org/h-r-11414-ih-expanding-support-for-united-states-business-act/)** — `2026-12-01` | `3 Pages`
 - `[`US-BILLS-119hr11413ih`]` **[H.R. 11413 (IH) - Contracting Integrity Act](https://www.indexdata.org/h-r-11413-ih-contracting-integrity-act/)** — `2026-12-01` | `29 Pages`
 - `[`US-BILLS-119hr11411ih`]` **[H.R. 11411 (IH) - Adams Memorial-Great American Heroes Act](https://www.indexdata.org/h-r-11411-ih-adams-memorial-great-american-heroes-act/)** — `2026-12-01` | `4 Pages`
@@ -1035,7 +1039,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-securi
 - `[`US-FRPI-2026-23340`]` **[Self-Regulatory Organizations; Proposed Rule Changes: The Nasdaq Stock Market LLC](https://www.indexdata.org/self-regulatory-organizations-proposed-rule-changes-the-nasdaq-stock-market-llc/)** — `2026-11-16` | `11 Pages`
 - `[`US-FRPI-2026-23339`]` **[Self-Regulatory Organizations; Proposed Rule Changes: Financial Industry Regulatory Authority, Inc.](https://www.indexdata.org/self-regulatory-organizations-proposed-rule-changes-financial-industry-regulatory-authority-inc/)** — `2026-11-16` | `9 Pages`
 - `[`US-FRPI-2026-23338`]` **[Self-Regulatory Organizations; Proposed Rule Changes: 24X National Exchange LLC](https://www.indexdata.org/self-regulatory-organizations-proposed-rule-changes-24x-national-exchange-llc/)** — `2026-11-16` | `9 Pages`
-- `[`US-FR-2026-22741`]` **[Amendments to the “Small Business” and “Small Organization” Definitions for Investment Companies and Investment Advisers for Purposes of the Regulatory Flexibility Act](https://www.indexdata.org/amendments-to-the-small-business-and-small-organization-definitions-for-investment-companies-and-investment-advisers-for-purposes-of-the-regulatory-flexibility-act-2/)** — `2026-11-06` | `23 Pages`
 
 ### [National Oceanic and Atmospheric Administration (NOAA)](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration-noaa/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration-noaa/](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration-noaa/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration-noaa/feed/)
@@ -1159,8 +1162,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/executive-
 - `[`US-FR-2026-23113`]` **[Establishment of the Oval Office National Monument](https://www.indexdata.org/establishment-of-the-oval-office-national-monument/)** — `2026-11-11` | `2 Pages`
 - `[`US-FRPI-2026-23113`]` **[Oval Office National Monument; Establishment (Proc. 11080)](https://www.indexdata.org/oval-office-national-monument-establishment-proc-11080/)** — `2026-11-10` | `3 Pages`
 - `[`US-EOP-WH-2026ModifyingAuto338.prc_.AnnexI-3`]` **[2026ModifyingAuto338.prc .AnnexI-3](https://www.indexdata.org/2026modifyingauto338-prc-annexi-3/)** — `2026-11-07` | `6 Pages`
-- `[`US-FR-2026-22789`]` **[The American Declaration of Freedom in Space](https://www.indexdata.org/the-american-declaration-of-freedom-in-space/)** — `2026-11-06` | `2 Pages`
-- `[`US-FR-2026-22787`]` **[Anti-Communism Week, 2026](https://www.indexdata.org/anti-communism-week-2026/)** — `2026-11-06` | `2 Pages`
 
 ### [U.S. Geological Survey (USGS)](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-geological-survey-usgs/](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-geological-survey-usgs/feed/)
@@ -1700,17 +1701,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/securities
 - `[`2026-24680`]` **[Supplement to Commission Guidance Regarding Proxy Voting Responsibilities of Investment Advisers](https://www.indexdata.org/supplement-to-commission-guidance-regarding-proxy-voting-responsibilities-of-investment-advisers/)** — `2026-12-04` | `3 Pages`
 - `[`2026-23951`]` **[Restructuring the Governance and Funding Model of the Consolidated Audit Trail](https://www.indexdata.org/restructuring-the-governance-and-funding-model-of-the-consolidated-audit-trail/)** — `2026-11-24` | `91 Pages`
 
-### [U.S. Customs and Border Protection](https://www.indexdata.org/united-states/u-s-customs-and-border-protection/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-customs-and-border-protection/](https://www.indexdata.org/united-states/u-s-customs-and-border-protection/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-customs-and-border-protection/feed/)
-
-- `[`US-FR-2026-24804`]` **[Technical Amendment to List of User Fee Airports: Adding Waterbury-Oxford Airport and Removing Two Airports](https://www.indexdata.org/technical-amendment-to-list-of-user-fee-airports-adding-waterbury-oxford-airport-and-removing-two-airports/)** — `2026-12-05` | `3 Pages`
-- `[`2026-24804`]` **[Technical Amendment to List of User Fee Airports: Adding Waterbury-Oxford Airport and Removing Two Airports](https://www.indexdata.org/technical-amendment-to-list-of-user-fee-airports-adding-waterbury-oxford-airport-and-removing-two-airports-2/)** — `2026-12-05` | `3 Pages`
-- `[`2026-24487`]` **[Extension of Import Restrictions Imposed on Archaeological and Ethnological Material of Bolivia](https://www.indexdata.org/extension-of-import-restrictions-imposed-on-archaeological-and-ethnological-material-of-bolivia/)** — `2026-12-03` | `3 Pages`
-- `[`2026-23795`]` **[Extension of Import Restrictions Imposed on Archaeological and Ethnological Material of Egypt](https://www.indexdata.org/extension-of-import-restrictions-imposed-on-archaeological-and-ethnological-material-of-egypt/)** — `2026-11-21` | `3 Pages`
-- `[`2026-23724`]` **[Extension of Import Restrictions Imposed on Archaeological and Ethnological Material of Greece](https://www.indexdata.org/extension-of-import-restrictions-imposed-on-archaeological-and-ethnological-material-of-greece/)** — `2026-11-20` | `3 Pages`
-- `[`US-FR-C1-2026-19414`]` **[Electronic Export Manifest for Truck Cargo Test](https://www.indexdata.org/electronic-export-manifest-for-truck-cargo-test/)** — `2026-11-08` | `2 Pages`
-- `[`US-FR-2026-22735`]` **[Heightened Requirements for Foreign Importers of Record](https://www.indexdata.org/heightened-requirements-for-foreign-importers-of-record-2/)** — `2026-11-06` | `31 Pages`
-
 ### [Consumer Financial Protection Bureau](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/consumer-financial-protection-bureau/](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/feed/)
 
@@ -1790,6 +1780,16 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/state-depa
 - `[`US-FRPI-2026-23240`]` **[Designation as Terrorist or Global Terrorist: Los Lorenzanas](https://www.indexdata.org/designation-as-terrorist-or-global-terrorist-los-lorenzanas/)** — `2026-11-13` | `2 Pages`
 - `[`US-FRPI-2026-23317`]` **[Pilot for Online Version of Application for a U.S. Passport](https://www.indexdata.org/pilot-for-online-version-of-application-for-a-u-s-passport/)** — `2026-11-12` | `7 Pages`
 - `[`US-FRPI-2026-22875`]` **[Agency Information Collection Activities; Proposals, Submissions, and Approvals: Improving Customer Experience (OMB Circular A-11, Section 280 Implementation)](https://www.indexdata.org/agency-information-collection-activities-proposals-submissions-and-approvals-improving-customer-experience-omb-circular-a-11-section-280-implementation/)** — `2026-11-09` | `4 Pages`
+
+### [U.S. Customs and Border Protection](https://www.indexdata.org/united-states/u-s-customs-and-border-protection/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-customs-and-border-protection/](https://www.indexdata.org/united-states/u-s-customs-and-border-protection/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-customs-and-border-protection/feed/)
+
+- `[`US-FR-2026-24804`]` **[Technical Amendment to List of User Fee Airports: Adding Waterbury-Oxford Airport and Removing Two Airports](https://www.indexdata.org/technical-amendment-to-list-of-user-fee-airports-adding-waterbury-oxford-airport-and-removing-two-airports/)** — `2026-12-05` | `3 Pages`
+- `[`2026-24804`]` **[Technical Amendment to List of User Fee Airports: Adding Waterbury-Oxford Airport and Removing Two Airports](https://www.indexdata.org/technical-amendment-to-list-of-user-fee-airports-adding-waterbury-oxford-airport-and-removing-two-airports-2/)** — `2026-12-05` | `3 Pages`
+- `[`2026-24487`]` **[Extension of Import Restrictions Imposed on Archaeological and Ethnological Material of Bolivia](https://www.indexdata.org/extension-of-import-restrictions-imposed-on-archaeological-and-ethnological-material-of-bolivia/)** — `2026-12-03` | `3 Pages`
+- `[`2026-23795`]` **[Extension of Import Restrictions Imposed on Archaeological and Ethnological Material of Egypt](https://www.indexdata.org/extension-of-import-restrictions-imposed-on-archaeological-and-ethnological-material-of-egypt/)** — `2026-11-21` | `3 Pages`
+- `[`2026-23724`]` **[Extension of Import Restrictions Imposed on Archaeological and Ethnological Material of Greece](https://www.indexdata.org/extension-of-import-restrictions-imposed-on-archaeological-and-ethnological-material-of-greece/)** — `2026-11-20` | `3 Pages`
+- `[`US-FR-C1-2026-19414`]` **[Electronic Export Manifest for Truck Cargo Test](https://www.indexdata.org/electronic-export-manifest-for-truck-cargo-test/)** — `2026-11-08` | `2 Pages`
 
 ### [Employment and Training Administration](https://www.indexdata.org/united-states/employment-and-training-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/employment-and-training-administration/](https://www.indexdata.org/united-states/employment-and-training-administration/) | [RSS Feed](https://www.indexdata.org/united-states/employment-and-training-administration/feed/)
