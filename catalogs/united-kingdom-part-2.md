@@ -5,13 +5,13 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `5,039` across `134` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `5,040` across `135` issuing authorities  
 **Catalog Volumes:** [Part 1](united-kingdom.md) | **[Part 2 (Current)]** | [Part 3](united-kingdom-part-3.md) | [Part 4](united-kingdom-part-4.md)  
-**Last Automated Sync:** `2026-12-30 07:09 UTC`
+**Last Automated Sync:** `2026-12-30 08:11 UTC`
 
 ---
 
-## Issuing Authorities in United Kingdom (134 Authorities)
+## Issuing Authorities in United Kingdom (135 Authorities)
 
 - **[HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)** (`556` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
 - **[HM Government Legislation](https://www.indexdata.org/united-kingdom/hm-government-legislation/)** (`501` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-government-legislation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government-legislation/feed/)
@@ -147,14 +147,16 @@
 - **[The Lady Chief Justice](https://www.indexdata.org/united-kingdom/the-lady-chief-justice/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/the-lady-chief-justice/) | [RSS Feed](https://www.indexdata.org/united-kingdom/the-lady-chief-justice/feed/)
 - **[Transport for London](https://www.indexdata.org/united-kingdom/transport-for-london/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/transport-for-london/) | [RSS Feed](https://www.indexdata.org/united-kingdom/transport-for-london/feed/)
 - **[UK Parliament — Migration Advisory Committee](https://www.indexdata.org/united-kingdom/uk-parliament-migration-advisory-committee/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/uk-parliament-migration-advisory-committee/) | [RSS Feed](https://www.indexdata.org/united-kingdom/uk-parliament-migration-advisory-committee/feed/)
+- **[Worcestershire Acute Hospitals NHS Trust](https://www.indexdata.org/united-kingdom/worcestershire-acute-hospitals-nhs-trust/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/worcestershire-acute-hospitals-nhs-trust/) | [RSS Feed](https://www.indexdata.org/united-kingdom/worcestershire-acute-hospitals-nhs-trust/feed/)
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 5,039)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 5,040)
 
 ### [HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
 
+- `[`UK-GOV-a4fd0f0d-d571-4f81-8db7-199132e38f92-2`]` **[Mr A R Al Ghanim v Domex Ltd: 6026070/2025 — Mr A R Al Ghanim v Domex Ltd: 6026070/2025 - Reconsideration](https://www.indexdata.org/mr-a-r-al-ghanim-v-domex-ltd-6026070-2025-mr-a-r-al-ghanim-v-domex-ltd-6026070-2025-reconsideration/)** — `2026-11-30` | `3 Pages`
 - `[`UK-GOV-a4fd0f0d-d571-4f81-8db7-199132e38f92-1`]` **[Mr A R Al Ghanim v Domex Ltd: 6026070/2025 — Mr A R Al Ghanim v Domex Ltd: 6026070/2025 - Judgment](https://www.indexdata.org/mr-a-r-al-ghanim-v-domex-ltd-6026070-2025-mr-a-r-al-ghanim-v-domex-ltd-6026070-2025-judgment/)** — `2026-11-30` | `2 Pages`
 - `[`UK-GOV-98530ad5-454a-4372-b67f-fccd5b2d3b77-1`]` **[Ms E Gillies v Aberdeenshire Council: 134811/2007 — Ms E Gillies v Aberdeenshire Council: 134811/2007 - Strike Out](https://www.indexdata.org/ms-e-gillies-v-aberdeenshire-council-134811-2007-ms-e-gillies-v-aberdeenshire-council-134811-2007-strike-out/)** — `2026-11-30` | `2 Pages`
 - `[`UK-GOV-81e524fb-5e9b-4b97-8c49-5b28ba1b4d5d-1`]` **[Ms V Clifford v Aberdeenshire Council: 134817/2007 — Ms V Clifford v Aberdeenshire Council: 134817/2007 - Strike Out](https://www.indexdata.org/ms-v-clifford-v-aberdeenshire-council-134817-2007-ms-v-clifford-v-aberdeenshire-council-134817-2007-strike-out/)** — `2026-11-30` | `2 Pages`
@@ -1554,21 +1556,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-passpo
 - `[`UK-GOV-5e16d17e-7631-11e4-a3cb-005056011aef-1`]` **[Application form to correct details on a death registration](https://www.indexdata.org/application-form-to-correct-details-on-a-death-registration/)** — `2026-11-09` | `4 Pages`
 - `[`UK-GOV-5e16d134-7631-11e4-a3cb-005056011aef-1`]` **[Application form to remove the wrong father's details from a birth registration](https://www.indexdata.org/application-form-to-remove-the-wrong-fathers-details-from-a-birth-registration/)** — `2026-11-09` | `4 Pages`
 
-### [Maritime and Coastguard Agency](https://www.indexdata.org/united-kingdom/maritime-and-coastguard-agency/)
-Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/maritime-and-coastguard-agency/](https://www.indexdata.org/united-kingdom/maritime-and-coastguard-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/maritime-and-coastguard-agency/feed/)
-
-- `[`UK-GOV-5f20a45e-7631-11e4-a3cb-005056011aef-9`]` **[Survey and inspection of fishing vessels chapters 1 to 17 (MSIS 27) — Chapter 7: Structural fire protection (MSIS 27)](https://www.indexdata.org/survey-and-inspection-of-fishing-vessels-chapters-1-to-17-msis-27-chapter-7-structural-fire-protection-msis-27/)** — `2026-11-13` | `21 Pages`
-- `[`UK-GOV-5f20a45e-7631-11e4-a3cb-005056011aef-8`]` **[Survey and inspection of fishing vessels chapters 1 to 17 (MSIS 27) — Chapter 6: Electrical equipment and installations (MSIS 27)](https://www.indexdata.org/survey-and-inspection-of-fishing-vessels-chapters-1-to-17-msis-27-chapter-6-electrical-equipment-and-installations-msis-27/)** — `2026-11-13` | `18 Pages`
-- `[`UK-GOV-5f20a45e-7631-11e4-a3cb-005056011aef-7`]` **[Survey and inspection of fishing vessels chapters 1 to 17 (MSIS 27) — Chapter 5: Bilge pumping arrangements (MSIS 27)](https://www.indexdata.org/survey-and-inspection-of-fishing-vessels-chapters-1-to-17-msis-27-chapter-5-bilge-pumping-arrangements-msis-27/)** — `2026-11-13` | `16 Pages`
-- `[`UK-GOV-5f20a45e-7631-11e4-a3cb-005056011aef-6`]` **[Survey and inspection of fishing vessels chapters 1 to 17 (MSIS 27) — Chapter 4: Machinery (MSIS 27)](https://www.indexdata.org/survey-and-inspection-of-fishing-vessels-chapters-1-to-17-msis-27-chapter-4-machinery-msis-27/)** — `2026-11-13` | `53 Pages`
-- `[`UK-GOV-5f20a45e-7631-11e4-a3cb-005056011aef-5`]` **[Survey and inspection of fishing vessels chapters 1 to 17 (MSIS 27) — Chapter 3: Stability part C (MSIS 27)](https://www.indexdata.org/survey-and-inspection-of-fishing-vessels-chapters-1-to-17-msis-27-chapter-3-stability-part-c-msis-27/)** — `2026-11-13` | `30 Pages`
-- `[`UK-GOV-5f20a45e-7631-11e4-a3cb-005056011aef-4`]` **[Survey and inspection of fishing vessels chapters 1 to 17 (MSIS 27) — Chapter 3: Stability part B (MSIS 27)](https://www.indexdata.org/survey-and-inspection-of-fishing-vessels-chapters-1-to-17-msis-27-chapter-3-stability-part-b-msis-27/)** — `2026-11-13` | `61 Pages`
-- `[`UK-GOV-5f20a45e-7631-11e4-a3cb-005056011aef-3`]` **[Survey and inspection of fishing vessels chapters 1 to 17 (MSIS 27) — Chapter 3: Stability part A (MSIS 27)](https://www.indexdata.org/survey-and-inspection-of-fishing-vessels-chapters-1-to-17-msis-27-chapter-3-stability-part-a-msis-27/)** — `2026-11-13` | `19 Pages`
-- `[`UK-GOV-5f20a45e-7631-11e4-a3cb-005056011aef-21`]` **[Survey and inspection of fishing vessels chapters 1 to 17 (MSIS 27) — MSIS 27 chapter 1 appendix B](https://www.indexdata.org/survey-and-inspection-of-fishing-vessels-chapters-1-to-17-msis-27-msis-27-chapter-1-appendix-b/)** — `2026-11-13` | `40 Pages`
-- `[`UK-GOV-d8b328dc-24e4-4c8a-a5dd-e093eec06210-1`]` **[Use and perceptions of the definition of 'pleasure vessel'](https://www.indexdata.org/use-and-perceptions-of-the-definition-of-pleasure-vessel/)** — `2026-11-10` | `13 Pages`
-- `[`UK-GOV-2274d4a4-1c1e-43d2-9387-94db5d4c3e16-2`]` **[Royal Navy Memorandums of Understanding — Engineering Royal Naval Conversion Flow Diagrams](https://www.indexdata.org/royal-navy-memorandums-of-understanding-engineering-royal-naval-conversion-flow-diagrams/)** — `2026-11-03` | `6 Pages`
-- `[`UK-GOV-691ad336-1984-4453-a51c-9a7259a3a91a-1`]` **[How to apply for a UK Certificate of Proficiency for Able Seafarer Engine — Able seafarer engine CoP (MSF 4284)](https://www.indexdata.org/how-to-apply-for-a-uk-certificate-of-proficiency-for-able-seafarer-engine-able-seafarer-engine-cop-msf-4284/)** — `2026-11-01` | `4 Pages`
-
 ### [Department of Health and Social Care](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-of-health-and-social-care/feed/)
 
@@ -1582,6 +1569,20 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 - `[`UK-GOV-5f54e968-7631-11e4-a3cb-005056011aef-1`]` **[Working for DHSC — APRHAI members candidate information pack](https://www.indexdata.org/working-for-dhsc-aprhai-members-candidate-information-pack/)** — `2026-11-17` | `17 Pages`
 - `[`UKSI-2026-1184`]` **[The National Health Service (Pharmaceutical and Local Pharmaceutical Services) (Amendment) (No. 3) Regulations 2026](https://www.indexdata.org/the-national-health-service-pharmaceutical-and-local-pharmaceutical-services-amendment-no-3-regulations-2026/)** — `2026-11-11` | `8 Pages`
 - `[`UK-GOV-c1dcb42a-b78b-44da-a00b-cafbf6d11044-1`]` **[Free sugars in processed fruit and vegetables: SACN statement — Free sugars in processed fruit and vegetables: SACN statement - full report](https://www.indexdata.org/free-sugars-in-processed-fruit-and-vegetables-sacn-statement-free-sugars-in-processed-fruit-and-vegetables-sacn-statement-full-report/)** — `2026-11-10` | `63 Pages`
+
+### [Maritime and Coastguard Agency](https://www.indexdata.org/united-kingdom/maritime-and-coastguard-agency/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/maritime-and-coastguard-agency/](https://www.indexdata.org/united-kingdom/maritime-and-coastguard-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/maritime-and-coastguard-agency/feed/)
+
+- `[`UK-GOV-5f20a45e-7631-11e4-a3cb-005056011aef-9`]` **[Survey and inspection of fishing vessels chapters 1 to 17 (MSIS 27) — Chapter 7: Structural fire protection (MSIS 27)](https://www.indexdata.org/survey-and-inspection-of-fishing-vessels-chapters-1-to-17-msis-27-chapter-7-structural-fire-protection-msis-27/)** — `2026-11-13` | `21 Pages`
+- `[`UK-GOV-5f20a45e-7631-11e4-a3cb-005056011aef-8`]` **[Survey and inspection of fishing vessels chapters 1 to 17 (MSIS 27) — Chapter 6: Electrical equipment and installations (MSIS 27)](https://www.indexdata.org/survey-and-inspection-of-fishing-vessels-chapters-1-to-17-msis-27-chapter-6-electrical-equipment-and-installations-msis-27/)** — `2026-11-13` | `18 Pages`
+- `[`UK-GOV-5f20a45e-7631-11e4-a3cb-005056011aef-7`]` **[Survey and inspection of fishing vessels chapters 1 to 17 (MSIS 27) — Chapter 5: Bilge pumping arrangements (MSIS 27)](https://www.indexdata.org/survey-and-inspection-of-fishing-vessels-chapters-1-to-17-msis-27-chapter-5-bilge-pumping-arrangements-msis-27/)** — `2026-11-13` | `16 Pages`
+- `[`UK-GOV-5f20a45e-7631-11e4-a3cb-005056011aef-6`]` **[Survey and inspection of fishing vessels chapters 1 to 17 (MSIS 27) — Chapter 4: Machinery (MSIS 27)](https://www.indexdata.org/survey-and-inspection-of-fishing-vessels-chapters-1-to-17-msis-27-chapter-4-machinery-msis-27/)** — `2026-11-13` | `53 Pages`
+- `[`UK-GOV-5f20a45e-7631-11e4-a3cb-005056011aef-5`]` **[Survey and inspection of fishing vessels chapters 1 to 17 (MSIS 27) — Chapter 3: Stability part C (MSIS 27)](https://www.indexdata.org/survey-and-inspection-of-fishing-vessels-chapters-1-to-17-msis-27-chapter-3-stability-part-c-msis-27/)** — `2026-11-13` | `30 Pages`
+- `[`UK-GOV-5f20a45e-7631-11e4-a3cb-005056011aef-4`]` **[Survey and inspection of fishing vessels chapters 1 to 17 (MSIS 27) — Chapter 3: Stability part B (MSIS 27)](https://www.indexdata.org/survey-and-inspection-of-fishing-vessels-chapters-1-to-17-msis-27-chapter-3-stability-part-b-msis-27/)** — `2026-11-13` | `61 Pages`
+- `[`UK-GOV-5f20a45e-7631-11e4-a3cb-005056011aef-3`]` **[Survey and inspection of fishing vessels chapters 1 to 17 (MSIS 27) — Chapter 3: Stability part A (MSIS 27)](https://www.indexdata.org/survey-and-inspection-of-fishing-vessels-chapters-1-to-17-msis-27-chapter-3-stability-part-a-msis-27/)** — `2026-11-13` | `19 Pages`
+- `[`UK-GOV-5f20a45e-7631-11e4-a3cb-005056011aef-21`]` **[Survey and inspection of fishing vessels chapters 1 to 17 (MSIS 27) — MSIS 27 chapter 1 appendix B](https://www.indexdata.org/survey-and-inspection-of-fishing-vessels-chapters-1-to-17-msis-27-msis-27-chapter-1-appendix-b/)** — `2026-11-13` | `40 Pages`
+- `[`UK-GOV-d8b328dc-24e4-4c8a-a5dd-e093eec06210-1`]` **[Use and perceptions of the definition of 'pleasure vessel'](https://www.indexdata.org/use-and-perceptions-of-the-definition-of-pleasure-vessel/)** — `2026-11-10` | `13 Pages`
+- `[`UK-GOV-2274d4a4-1c1e-43d2-9387-94db5d4c3e16-2`]` **[Royal Navy Memorandums of Understanding — Engineering Royal Naval Conversion Flow Diagrams](https://www.indexdata.org/royal-navy-memorandums-of-understanding-engineering-royal-naval-conversion-flow-diagrams/)** — `2026-11-03` | `6 Pages`
 
 ### [NHS England](https://www.indexdata.org/united-kingdom/nhs-england/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/nhs-england/](https://www.indexdata.org/united-kingdom/nhs-england/) | [RSS Feed](https://www.indexdata.org/united-kingdom/nhs-england/feed/)

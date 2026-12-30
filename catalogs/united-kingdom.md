@@ -5,13 +5,13 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `5,039` across `134` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `5,040` across `135` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-kingdom-part-2.md) | [Part 3](united-kingdom-part-3.md) | [Part 4](united-kingdom-part-4.md)  
-**Last Automated Sync:** `2026-12-30 07:09 UTC`
+**Last Automated Sync:** `2026-12-30 08:11 UTC`
 
 ---
 
-## Issuing Authorities in United Kingdom (134 Authorities)
+## Issuing Authorities in United Kingdom (135 Authorities)
 
 - **[HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)** (`556` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
 - **[HM Government Legislation](https://www.indexdata.org/united-kingdom/hm-government-legislation/)** (`501` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-government-legislation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government-legislation/feed/)
@@ -147,10 +147,11 @@
 - **[The Lady Chief Justice](https://www.indexdata.org/united-kingdom/the-lady-chief-justice/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/the-lady-chief-justice/) | [RSS Feed](https://www.indexdata.org/united-kingdom/the-lady-chief-justice/feed/)
 - **[Transport for London](https://www.indexdata.org/united-kingdom/transport-for-london/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/transport-for-london/) | [RSS Feed](https://www.indexdata.org/united-kingdom/transport-for-london/feed/)
 - **[UK Parliament — Migration Advisory Committee](https://www.indexdata.org/united-kingdom/uk-parliament-migration-advisory-committee/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/uk-parliament-migration-advisory-committee/) | [RSS Feed](https://www.indexdata.org/united-kingdom/uk-parliament-migration-advisory-committee/feed/)
+- **[Worcestershire Acute Hospitals NHS Trust](https://www.indexdata.org/united-kingdom/worcestershire-acute-hospitals-nhs-trust/)** (`1` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/worcestershire-acute-hospitals-nhs-trust/) | [RSS Feed](https://www.indexdata.org/united-kingdom/worcestershire-acute-hospitals-nhs-trust/feed/)
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 5,039)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 5,040)
 
 ### [HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
@@ -418,7 +419,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts
 - `[`UK-GOV-dc75b6f9-80b6-46aa-b1bf-348be248782c-1`]` **[Ms A Robertson v Aberdeenshire Council: 134822/2007 — Ms A Robertson v Aberdeenshire Council: 134822/2007 - Strike Out](https://www.indexdata.org/ms-a-robertson-v-aberdeenshire-council-134822-2007-ms-a-robertson-v-aberdeenshire-council-134822-2007-strike-out/)** — `2026-11-30` | `2 Pages`
 - `[`UK-GOV-d64a09c3-da40-4545-9747-bd8ab9cd737c-1`]` **[Ms L Furney v R Dobreva: 2301223/2026 — Ms L Furney v R Dobreva: 2301223/2026 - Strike Out](https://www.indexdata.org/ms-l-furney-v-r-dobreva-2301223-2026-ms-l-furney-v-r-dobreva-2301223-2026-strike-out/)** — `2026-11-30` | `2 Pages`
 - `[`UK-GOV-c323f47d-11c7-47ea-9355-108a5f2840b5-1`]` **[Ms E J Pirie v Aberdeenshire Council: 118253/2008 — Ms E J Pirie v Aberdeenshire Council: 118253/2008 - Strike Out](https://www.indexdata.org/ms-e-j-pirie-v-aberdeenshire-council-118253-2008-ms-e-j-pirie-v-aberdeenshire-council-118253-2008-strike-out/)** — `2026-11-30` | `2 Pages`
-- `[`UK-GOV-a4fd0f0d-d571-4f81-8db7-199132e38f92-2`]` **[Mr A R Al Ghanim v Domex Ltd: 6026070/2025 — Mr A R Al Ghanim v Domex Ltd: 6026070/2025 - Reconsideration](https://www.indexdata.org/mr-a-r-al-ghanim-v-domex-ltd-6026070-2025-mr-a-r-al-ghanim-v-domex-ltd-6026070-2025-reconsideration/)** — `2026-11-30` | `3 Pages`
 
 ### [Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
@@ -2003,6 +2003,11 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/uk-defenc
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/uk-parliament-regulatory-policy-committee/](https://www.indexdata.org/united-kingdom/uk-parliament-regulatory-policy-committee/) | [RSS Feed](https://www.indexdata.org/united-kingdom/uk-parliament-regulatory-policy-committee/feed/)
 
 - `[`UK-GOV-9b1c2c62-d3ec-4094-9931-35af7cc027b4-1`]` **[RPC Opinion: Status Framework Reform OA](https://www.indexdata.org/rpc-opinion-status-framework-reform-oa/)** — `2026-12-22` | `8 Pages`
+
+### [Worcestershire Acute Hospitals NHS Trust](https://www.indexdata.org/united-kingdom/worcestershire-acute-hospitals-nhs-trust/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/worcestershire-acute-hospitals-nhs-trust/](https://www.indexdata.org/united-kingdom/worcestershire-acute-hospitals-nhs-trust/) | [RSS Feed](https://www.indexdata.org/united-kingdom/worcestershire-acute-hospitals-nhs-trust/feed/)
+
+- `[`UK-DGOV-72eaec8e-0d3-80abab43-8a4`]` **[Spend over £25,000 in Worcestershire Acute Hospitals NHS Trust — Spend over 25K - March 2024](https://www.indexdata.org/spend-over-25000-in-worcestershire-acute-hospitals-nhs-trust-spend-over-25k-march-2024/)** — `2026-12-29` | `4 Pages`
 
 ---
 
