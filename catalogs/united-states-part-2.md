@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,881` across `270` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,882` across `270` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | **[Part 2 (Current)]** | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md) | [Part 12](united-states-part-12.md)  
-**Last Automated Sync:** `2026-12-30 17:51 UTC`
+**Last Automated Sync:** `2026-12-30 18:26 UTC`
 
 ---
 
@@ -17,7 +17,7 @@
 - **[Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)** (`1,897` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,202` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`929` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`655` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`656` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`547` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`321` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
@@ -286,7 +286,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 16,881)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 16,882)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -1432,27 +1432,27 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/national-o
 - `[`US-DOC-NOAA-77432`]` **[Evaluating spatial and temporal dynamics of cold- and warm-adapted fish in a changing Long Island Sound](https://www.indexdata.org/evaluating-spatial-and-temporal-dynamics-of-cold-and-warm-adapted-fish-in-a-changing-long-island-sound/)** — `2026-10-30` | `13 Pages`
 - `[`US-DOC-NOAA-77431`]` **[Evaluating species at risk in data‐limited fisheries: A productivity-susceptibility analysis for marine aquarium fish](https://www.indexdata.org/evaluating-species-at-risk-in-data%e2%80%90limited-fisheries-a-productivity-susceptibility-analysis-for-marine-aquarium-fish/)** — `2026-10-30` | `18 Pages`
 
-### [Foreign Assets Control Office](https://www.indexdata.org/united-states/foreign-assets-control-office/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/foreign-assets-control-office/](https://www.indexdata.org/united-states/foreign-assets-control-office/) | [RSS Feed](https://www.indexdata.org/united-states/foreign-assets-control-office/feed/)
+### [Federal Aviation Administration (FAA)](https://www.indexdata.org/united-states/federal-aviation-administration-faa/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration-faa/](https://www.indexdata.org/united-states/federal-aviation-administration-faa/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration-faa/feed/)
 
-- `[`2026-20831`]` **[Publication of Venezuela Sanctions Regulations Web General License 60](https://www.indexdata.org/publication-of-venezuela-sanctions-regulations-web-general-license-60/)** — `2026-10-13` | `2 Pages`
-- `[`2026-20014`]` **[Publication of Russian Harmful Foreign Activities Sanctions Regulations Web General Licenses 131E, 131F, and 131G](https://www.indexdata.org/publication-of-russian-harmful-foreign-activities-sanctions-regulations-web-general-licenses-131e-131f-and-131g/)** — `2026-09-30` | `2 Pages`
-- `[`2026-20011`]` **[Publication of Transnational Criminal Organizations Sanctions Regulations Web General License 2](https://www.indexdata.org/publication-of-transnational-criminal-organizations-sanctions-regulations-web-general-license-2/)** — `2026-09-30` | `2 Pages`
-- `[`2026-20010`]` **[Publication of Iran-Related Web General Licenses X and X1](https://www.indexdata.org/publication-of-iran-related-web-general-licenses-x-and-x1/)** — `2026-09-30` | `2 Pages`
-- `[`2026-20009`]` **[Publication of Venezuela Sanctions Regulations Web General Licenses 46D, 47B, 48C, 50C, 51C, 52B, 54B, and 61A](https://www.indexdata.org/publication-of-venezuela-sanctions-regulations-web-general-licenses-46d-47b-48c-50c-51c-52b-54b-and-61a/)** — `2026-09-30` | `7 Pages`
-- `[`2026-20008`]` **[Publication of Venezuela Sanctions Regulations Web General Licenses 52, 53, 54, 55, 56, 57, and 58](https://www.indexdata.org/publication-of-venezuela-sanctions-regulations-web-general-licenses-52-53-54-55-56-57-and-58/)** — `2026-09-30` | `5 Pages`
-- `[`2026-20007`]` **[Removing Duplicative Penalties Information and Reorganizing Certain Parts](https://www.indexdata.org/removing-duplicative-penalties-information-and-reorganizing-certain-parts/)** — `2026-09-30` | `15 Pages`
-- `[`2026-20006`]` **[Publication of Venezuela Sanctions Regulations Web General Licenses 46C, 47A, 48B, 50B, 51B, 52A, and 54A](https://www.indexdata.org/publication-of-venezuela-sanctions-regulations-web-general-licenses-46c-47a-48b-50b-51b-52a-and-54a/)** — `2026-09-30` | `8 Pages`
-- `[`2026-19978`]` **[Iranian Transactions and Sanctions Regulations](https://www.indexdata.org/iranian-transactions-and-sanctions-regulations/)** — `2026-09-30` | `4 Pages`
-- `[`2026-19977`]` **[Cuba Sanctions Regulations](https://www.indexdata.org/cuba-sanctions-regulations/)** — `2026-09-30` | `11 Pages`
-- `[`2026-19973`]` **[Cuban Assets Control Regulations](https://www.indexdata.org/cuban-assets-control-regulations/)** — `2026-09-30` | `8 Pages`
-- `[`2026-19678`]` **[Sanctions Penalties Regulations](https://www.indexdata.org/sanctions-penalties-regulations/)** — `2026-09-25` | `5 Pages`
-- `[`2026-19657`]` **[Terrorism List Governments Sanctions Regulations](https://www.indexdata.org/terrorism-list-governments-sanctions-regulations/)** — `2026-09-25` | `2 Pages`
-- `[`2026-19424`]` **[Publication of Iran-Related Web General Licenses Y and Z](https://www.indexdata.org/publication-of-iran-related-web-general-licenses-y-and-z/)** — `2026-09-23` | `3 Pages`
-- `[`2026-19423`]` **[Publication of the Democratic Republic of the Congo Sanctions Regulations Web General License 2](https://www.indexdata.org/publication-of-the-democratic-republic-of-the-congo-sanctions-regulations-web-general-license-2/)** — `2026-09-23` | `2 Pages`
-- `[`2026-18572`]` **[Publication of Venezuela Sanctions Regulations Web General Licenses 50A and 51A](https://www.indexdata.org/publication-of-venezuela-sanctions-regulations-web-general-licenses-50a-and-51a/)** — `2026-09-11` | `3 Pages`
-- `[`2026-18569`]` **[Publication of Venezuela Sanctions Regulations Web General Licenses 30B and 51.](https://www.indexdata.org/publication-of-venezuela-sanctions-regulations-web-general-licenses-30b-and-51/)** — `2026-09-11` | `2 Pages`
-- `[`2026-18461`]` **[Iranian Transactions and Sanctions Regulations](https://www.indexdata.org/iranian-transactions-and-sanctions-regulations-2/)** — `2026-09-10` | `2 Pages`
+- `[`US-DOT-ROSAP-94371`]` **[Verification Test of the Maintenance Management System (MMS) Version A04 Letter of Findings](https://www.indexdata.org/verification-test-of-the-maintenance-management-system-mms-version-a04-letter-of-findings/)** — `2026-11-09` | `38 Pages`
+- `[`US-DOT-ROSAP-94370`]` **[Verification Test of the Interim Monitor and Control Software (IMCS) Version R07.32 Letter of Findings](https://www.indexdata.org/verification-test-of-the-interim-monitor-and-control-software-imcs-version-r07-32-letter-of-findings/)** — `2026-11-09` | `7 Pages`
+- `[`US-DOT-ROSAP-93318`]` **[What Aircrews Should Know About Their Occupational Exposure to Ionizing Radiation, 2026 Edition](https://www.indexdata.org/what-aircrews-should-know-about-their-occupational-exposure-to-ionizing-radiation-2026-edition/)** — `2026-11-09` | `23 Pages`
+- `[`US-DOT-ROSAP-94261`]` **[Icing Characteristics of Low Altitude, Supercooled Layer Clouds](https://www.indexdata.org/icing-characteristics-of-low-altitude-supercooled-layer-clouds/)** — `2026-11-03` | `73 Pages`
+- `[`US-DOT-ROSAP-94255`]` **[A Sensitivity Study of Aircraft Evacuation Times regarding Seat-to-Aisle Time and Operational Variations](https://www.indexdata.org/a-sensitivity-study-of-aircraft-evacuation-times-regarding-seat-to-aisle-time-and-operational-variations/)** — `2026-11-03` | `50 Pages`
+- `[`US-DOT-ROSAP-94245`]` **[Mini-NASPAC Test Plan](https://www.indexdata.org/mini-naspac-test-plan/)** — `2026-11-03` | `7 Pages`
+- `[`US-DOT-ROSAP-94243`]` **[Reduced Approach Lighting Systems (ALS) Configuration Simulation Testing](https://www.indexdata.org/reduced-approach-lighting-systems-als-configuration-simulation-testing/)** — `2026-11-03` | `40 Pages`
+- `[`US-DOT-ROSAP-94242`]` **[Impact Damage Characterization and Damage Tolerance of Composite Sandwich Airframe Structures - Phase II](https://www.indexdata.org/impact-damage-characterization-and-damage-tolerance-of-composite-sandwich-airframe-structures-phase-ii/)** — `2026-11-03` | `87 Pages`
+- `[`US-DOT-ROSAP-94241`]` **[Effect of Residual and Intercycle Ice Accretions on Airfoil Performance](https://www.indexdata.org/effect-of-residual-and-intercycle-ice-accretions-on-airfoil-performance/)** — `2026-11-03` | `55 Pages`
+- `[`US-DOT-ROSAP-94172`]` **[Field Evaluation of Whole Airliner Decontamination Technologies for Narrow-Body Aircraft &#91;2026&#93;](https://www.indexdata.org/field-evaluation-of-whole-airliner-decontamination-technologies-for-narrow-body-aircraft-2026/)** — `2026-10-29` | `17 Pages`
+- `[`US-DOT-ROSAP-94171`]` **[Field Evaluation of Whole Airliner Decontamination Technologies - Wide-Body Aircraft With Dual-Use Application for Railcars &#91;2026&#93;](https://www.indexdata.org/field-evaluation-of-whole-airliner-decontamination-technologies-wide-body-aircraft-with-dual-use-application-for-railcars-2026/)** — `2026-10-29` | `20 Pages`
+- `[`US-DOT-ROSAP-94170`]` **[Report to the FAA on the Airliner Cabin Environment](https://www.indexdata.org/report-to-the-faa-on-the-airliner-cabin-environment/)** — `2026-10-29` | `111 Pages`
+- `[`US-DOT-ROSAP-94169`]` **[Bleed-Air Sensing: Wireless Sensor Networks in Mock-up Cabin](https://www.indexdata.org/bleed-air-sensing-wireless-sensor-networks-in-mock-up-cabin/)** — `2026-10-29` | `19 Pages`
+- `[`US-DOT-ROSAP-94168`]` **[Bleed Air Contaminant Particulate Measurements &#91;Presentation&#93;](https://www.indexdata.org/bleed-air-contaminant-particulate-measurements-presentation/)** — `2026-10-29` | `17 Pages`
+- `[`US-DOT-ROSAP-58420`]` **[Field Evaluation of Whole Airliner Decontamination Technologies - Wide-Body Aircraft with Dual-Use Application for Railcars](https://www.indexdata.org/field-evaluation-of-whole-airliner-decontamination-technologies-wide-body-aircraft-with-dual-use-application-for-railcars/)** — `2026-10-29` | `20 Pages`
+- `[`US-DOT-ROSAP-58419`]` **[Field Evaluation of Whole Airliner Decontamination Technologies for Narrow-Body Aircraft](https://www.indexdata.org/field-evaluation-of-whole-airliner-decontamination-technologies-for-narrow-body-aircraft/)** — `2026-10-29` | `16 Pages`
+- `[`US-DOT-ROSAP-94166`]` **[Analysis of Kiosk-Based Remote Exams for Aeromedical Certification: Proof of Concept and Preliminary Diagnostic Performance Studies](https://www.indexdata.org/analysis-of-kiosk-based-remote-exams-for-aeromedical-certification-proof-of-concept-and-preliminary-diagnostic-performance-studies/)** — `2026-10-26` | `49 Pages`
+- `[`US-DOT-ROSAP-94160`]` **[ATC Data Link Testbed External Interface Definitions](https://www.indexdata.org/atc-data-link-testbed-external-interface-definitions/)** — `2026-10-26` | `67 Pages`
 
 ### [U.S. Department of Transportation (USDOT)](https://www.indexdata.org/united-states/u-s-department-of-transportation-usdot/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-department-of-transportation-usdot/](https://www.indexdata.org/united-states/u-s-department-of-transportation-usdot/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-department-of-transportation-usdot/feed/)
@@ -1476,27 +1476,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-depart
 - `[`US-DOT-ROSAP-93588`]` **[Mitigation of Differential Settlement at Highway Bridge Approaches: Lightweight Cellular Concrete Technology](https://www.indexdata.org/mitigation-of-differential-settlement-at-highway-bridge-approaches-lightweight-cellular-concrete-technology/)** — `2026-11-03` | `129 Pages`
 - `[`US-DOT-ROSAP-93266`]` **[The Effects of Autonomous Vehicles on Safety and Safety Culture in Freight Operations](https://www.indexdata.org/the-effects-of-autonomous-vehicles-on-safety-and-safety-culture-in-freight-operations/)** — `2026-11-03` | `54 Pages`
 
-### [Federal Aviation Administration (FAA)](https://www.indexdata.org/united-states/federal-aviation-administration-faa/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration-faa/](https://www.indexdata.org/united-states/federal-aviation-administration-faa/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration-faa/feed/)
-
-- `[`US-DOT-ROSAP-94370`]` **[Verification Test of the Interim Monitor and Control Software (IMCS) Version R07.32 Letter of Findings](https://www.indexdata.org/verification-test-of-the-interim-monitor-and-control-software-imcs-version-r07-32-letter-of-findings/)** — `2026-11-09` | `7 Pages`
-- `[`US-DOT-ROSAP-93318`]` **[What Aircrews Should Know About Their Occupational Exposure to Ionizing Radiation, 2026 Edition](https://www.indexdata.org/what-aircrews-should-know-about-their-occupational-exposure-to-ionizing-radiation-2026-edition/)** — `2026-11-09` | `23 Pages`
-- `[`US-DOT-ROSAP-94261`]` **[Icing Characteristics of Low Altitude, Supercooled Layer Clouds](https://www.indexdata.org/icing-characteristics-of-low-altitude-supercooled-layer-clouds/)** — `2026-11-03` | `73 Pages`
-- `[`US-DOT-ROSAP-94255`]` **[A Sensitivity Study of Aircraft Evacuation Times regarding Seat-to-Aisle Time and Operational Variations](https://www.indexdata.org/a-sensitivity-study-of-aircraft-evacuation-times-regarding-seat-to-aisle-time-and-operational-variations/)** — `2026-11-03` | `50 Pages`
-- `[`US-DOT-ROSAP-94245`]` **[Mini-NASPAC Test Plan](https://www.indexdata.org/mini-naspac-test-plan/)** — `2026-11-03` | `7 Pages`
-- `[`US-DOT-ROSAP-94243`]` **[Reduced Approach Lighting Systems (ALS) Configuration Simulation Testing](https://www.indexdata.org/reduced-approach-lighting-systems-als-configuration-simulation-testing/)** — `2026-11-03` | `40 Pages`
-- `[`US-DOT-ROSAP-94242`]` **[Impact Damage Characterization and Damage Tolerance of Composite Sandwich Airframe Structures - Phase II](https://www.indexdata.org/impact-damage-characterization-and-damage-tolerance-of-composite-sandwich-airframe-structures-phase-ii/)** — `2026-11-03` | `87 Pages`
-- `[`US-DOT-ROSAP-94241`]` **[Effect of Residual and Intercycle Ice Accretions on Airfoil Performance](https://www.indexdata.org/effect-of-residual-and-intercycle-ice-accretions-on-airfoil-performance/)** — `2026-11-03` | `55 Pages`
-- `[`US-DOT-ROSAP-94172`]` **[Field Evaluation of Whole Airliner Decontamination Technologies for Narrow-Body Aircraft &#91;2026&#93;](https://www.indexdata.org/field-evaluation-of-whole-airliner-decontamination-technologies-for-narrow-body-aircraft-2026/)** — `2026-10-29` | `17 Pages`
-- `[`US-DOT-ROSAP-94171`]` **[Field Evaluation of Whole Airliner Decontamination Technologies - Wide-Body Aircraft With Dual-Use Application for Railcars &#91;2026&#93;](https://www.indexdata.org/field-evaluation-of-whole-airliner-decontamination-technologies-wide-body-aircraft-with-dual-use-application-for-railcars-2026/)** — `2026-10-29` | `20 Pages`
-- `[`US-DOT-ROSAP-94170`]` **[Report to the FAA on the Airliner Cabin Environment](https://www.indexdata.org/report-to-the-faa-on-the-airliner-cabin-environment/)** — `2026-10-29` | `111 Pages`
-- `[`US-DOT-ROSAP-94169`]` **[Bleed-Air Sensing: Wireless Sensor Networks in Mock-up Cabin](https://www.indexdata.org/bleed-air-sensing-wireless-sensor-networks-in-mock-up-cabin/)** — `2026-10-29` | `19 Pages`
-- `[`US-DOT-ROSAP-94168`]` **[Bleed Air Contaminant Particulate Measurements &#91;Presentation&#93;](https://www.indexdata.org/bleed-air-contaminant-particulate-measurements-presentation/)** — `2026-10-29` | `17 Pages`
-- `[`US-DOT-ROSAP-58420`]` **[Field Evaluation of Whole Airliner Decontamination Technologies - Wide-Body Aircraft with Dual-Use Application for Railcars](https://www.indexdata.org/field-evaluation-of-whole-airliner-decontamination-technologies-wide-body-aircraft-with-dual-use-application-for-railcars/)** — `2026-10-29` | `20 Pages`
-- `[`US-DOT-ROSAP-58419`]` **[Field Evaluation of Whole Airliner Decontamination Technologies for Narrow-Body Aircraft](https://www.indexdata.org/field-evaluation-of-whole-airliner-decontamination-technologies-for-narrow-body-aircraft/)** — `2026-10-29` | `16 Pages`
-- `[`US-DOT-ROSAP-94166`]` **[Analysis of Kiosk-Based Remote Exams for Aeromedical Certification: Proof of Concept and Preliminary Diagnostic Performance Studies](https://www.indexdata.org/analysis-of-kiosk-based-remote-exams-for-aeromedical-certification-proof-of-concept-and-preliminary-diagnostic-performance-studies/)** — `2026-10-26` | `49 Pages`
-- `[`US-DOT-ROSAP-94160`]` **[ATC Data Link Testbed External Interface Definitions](https://www.indexdata.org/atc-data-link-testbed-external-interface-definitions/)** — `2026-10-26` | `67 Pages`
-
 ### [Federal Railroad Administration (FRA)](https://www.indexdata.org/united-states/federal-railroad-administration-fra/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-railroad-administration-fra/](https://www.indexdata.org/united-states/federal-railroad-administration-fra/) | [RSS Feed](https://www.indexdata.org/united-states/federal-railroad-administration-fra/feed/)
 
@@ -1517,6 +1496,27 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-ra
 - `[`US-DOT-ROSAP-94181`]` **[Integrating Work Zone Data Exchange in Illinois for a Safer Roadway System &#91;Data Management Plan&#93;](https://www.indexdata.org/integrating-work-zone-data-exchange-in-illinois-for-a-safer-roadway-system-data-management-plan/)** — `2026-11-03` | `10 Pages`
 - `[`US-DOT-ROSAP-94095`]` **[Integrating Work Zone Data Exchange in Illinois for a Safer Roadway System](https://www.indexdata.org/integrating-work-zone-data-exchange-in-illinois-for-a-safer-roadway-system/)** — `2026-11-03` | `45 Pages`
 - `[`US-DOT-ROSAP-88011`]` **[SMART Counties in Kansas &#91;Data Management Plan&#93;](https://www.indexdata.org/smart-counties-in-kansas-data-management-plan/)** — `2026-11-03` | `7 Pages`
+
+### [Foreign Assets Control Office](https://www.indexdata.org/united-states/foreign-assets-control-office/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/foreign-assets-control-office/](https://www.indexdata.org/united-states/foreign-assets-control-office/) | [RSS Feed](https://www.indexdata.org/united-states/foreign-assets-control-office/feed/)
+
+- `[`2026-20831`]` **[Publication of Venezuela Sanctions Regulations Web General License 60](https://www.indexdata.org/publication-of-venezuela-sanctions-regulations-web-general-license-60/)** — `2026-10-13` | `2 Pages`
+- `[`2026-20014`]` **[Publication of Russian Harmful Foreign Activities Sanctions Regulations Web General Licenses 131E, 131F, and 131G](https://www.indexdata.org/publication-of-russian-harmful-foreign-activities-sanctions-regulations-web-general-licenses-131e-131f-and-131g/)** — `2026-09-30` | `2 Pages`
+- `[`2026-20011`]` **[Publication of Transnational Criminal Organizations Sanctions Regulations Web General License 2](https://www.indexdata.org/publication-of-transnational-criminal-organizations-sanctions-regulations-web-general-license-2/)** — `2026-09-30` | `2 Pages`
+- `[`2026-20010`]` **[Publication of Iran-Related Web General Licenses X and X1](https://www.indexdata.org/publication-of-iran-related-web-general-licenses-x-and-x1/)** — `2026-09-30` | `2 Pages`
+- `[`2026-20009`]` **[Publication of Venezuela Sanctions Regulations Web General Licenses 46D, 47B, 48C, 50C, 51C, 52B, 54B, and 61A](https://www.indexdata.org/publication-of-venezuela-sanctions-regulations-web-general-licenses-46d-47b-48c-50c-51c-52b-54b-and-61a/)** — `2026-09-30` | `7 Pages`
+- `[`2026-20008`]` **[Publication of Venezuela Sanctions Regulations Web General Licenses 52, 53, 54, 55, 56, 57, and 58](https://www.indexdata.org/publication-of-venezuela-sanctions-regulations-web-general-licenses-52-53-54-55-56-57-and-58/)** — `2026-09-30` | `5 Pages`
+- `[`2026-20007`]` **[Removing Duplicative Penalties Information and Reorganizing Certain Parts](https://www.indexdata.org/removing-duplicative-penalties-information-and-reorganizing-certain-parts/)** — `2026-09-30` | `15 Pages`
+- `[`2026-20006`]` **[Publication of Venezuela Sanctions Regulations Web General Licenses 46C, 47A, 48B, 50B, 51B, 52A, and 54A](https://www.indexdata.org/publication-of-venezuela-sanctions-regulations-web-general-licenses-46c-47a-48b-50b-51b-52a-and-54a/)** — `2026-09-30` | `8 Pages`
+- `[`2026-19978`]` **[Iranian Transactions and Sanctions Regulations](https://www.indexdata.org/iranian-transactions-and-sanctions-regulations/)** — `2026-09-30` | `4 Pages`
+- `[`2026-19977`]` **[Cuba Sanctions Regulations](https://www.indexdata.org/cuba-sanctions-regulations/)** — `2026-09-30` | `11 Pages`
+- `[`2026-19973`]` **[Cuban Assets Control Regulations](https://www.indexdata.org/cuban-assets-control-regulations/)** — `2026-09-30` | `8 Pages`
+- `[`2026-19678`]` **[Sanctions Penalties Regulations](https://www.indexdata.org/sanctions-penalties-regulations/)** — `2026-09-25` | `5 Pages`
+- `[`2026-19657`]` **[Terrorism List Governments Sanctions Regulations](https://www.indexdata.org/terrorism-list-governments-sanctions-regulations/)** — `2026-09-25` | `2 Pages`
+- `[`2026-19424`]` **[Publication of Iran-Related Web General Licenses Y and Z](https://www.indexdata.org/publication-of-iran-related-web-general-licenses-y-and-z/)** — `2026-09-23` | `3 Pages`
+- `[`2026-19423`]` **[Publication of the Democratic Republic of the Congo Sanctions Regulations Web General License 2](https://www.indexdata.org/publication-of-the-democratic-republic-of-the-congo-sanctions-regulations-web-general-license-2/)** — `2026-09-23` | `2 Pages`
+- `[`2026-18572`]` **[Publication of Venezuela Sanctions Regulations Web General Licenses 50A and 51A](https://www.indexdata.org/publication-of-venezuela-sanctions-regulations-web-general-licenses-50a-and-51a/)** — `2026-09-11` | `3 Pages`
+- `[`2026-18569`]` **[Publication of Venezuela Sanctions Regulations Web General Licenses 30B and 51.](https://www.indexdata.org/publication-of-venezuela-sanctions-regulations-web-general-licenses-30b-and-51/)** — `2026-09-11` | `2 Pages`
 
 ### [Federal Highway Administration (FHWA)](https://www.indexdata.org/united-states/federal-highway-administration-fhwa/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-highway-administration-fhwa/](https://www.indexdata.org/united-states/federal-highway-administration-fhwa/) | [RSS Feed](https://www.indexdata.org/united-states/federal-highway-administration-fhwa/feed/)

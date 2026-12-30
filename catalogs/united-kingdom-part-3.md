@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `5,084` across `136` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `5,086` across `136` issuing authorities  
 **Catalog Volumes:** [Part 1](united-kingdom.md) | [Part 2](united-kingdom-part-2.md) | **[Part 3 (Current)]** | [Part 4](united-kingdom-part-4.md)  
-**Last Automated Sync:** `2026-12-30 17:51 UTC`
+**Last Automated Sync:** `2026-12-30 18:26 UTC`
 
 ---
 
@@ -20,7 +20,7 @@
 - **[Ministry of Housing, Communities and Local Government](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/)** (`221` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/feed/)
 - **[Department for Transport](https://www.indexdata.org/united-kingdom/department-for-transport/)** (`209` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-transport/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-transport/feed/)
 - **[Department for Education](https://www.indexdata.org/united-kingdom/department-for-education/)** (`193` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-education/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-education/feed/)
-- **[Home Office](https://www.indexdata.org/united-kingdom/home-office/)** (`176` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/home-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/home-office/feed/)
+- **[Home Office](https://www.indexdata.org/united-kingdom/home-office/)** (`178` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/home-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/home-office/feed/)
 - **[Ministry of Justice](https://www.indexdata.org/united-kingdom/ministry-of-justice/)** (`167` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ministry-of-justice/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-justice/feed/)
 - **[Department for Environment, Food and Rural Affairs](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/)** (`150` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/feed/)
 - **[Environment Agency](https://www.indexdata.org/united-kingdom/environment-agency/)** (`144` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/environment-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/environment-agency/feed/)
@@ -152,7 +152,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 5,084)
+## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 5,086)
 
 ### [HM Government Legislation](https://www.indexdata.org/united-kingdom/hm-government-legislation/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-government-legislation/](https://www.indexdata.org/united-kingdom/hm-government-legislation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government-legislation/feed/)
@@ -523,7 +523,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-govern
 - `[`UKSI-2024-1287`]` **[The Access to the Countryside (Coastal Margin) (Eastbourne to Camber) (No. 1) Order 2024](https://www.indexdata.org/the-access-to-the-countryside-coastal-margin-eastbourne-to-camber-no-1-order-2024/)** — `2024-12-04` | `4 Pages`
 - `[`UKSI-2024-1240`]` **[The Criminal Finances Act 2017 and Economic Crime and Corporate Transparency Act 2023 (Consequential Amendments) Regulations 2024](https://www.indexdata.org/the-criminal-finances-act-2017-and-economic-crime-and-corporate-transparency-act-2023-consequential-amendments-regulations-2024/)** — `2024-11-27` | `4 Pages`
 - `[`UKSI-2024-1228`]` **[The Local Authority (Duty to Secure Early Years Provision Free of Charge) and Childcare (Free of Charge for Working Parents) (England) (Amendment) Regulations 2024](https://www.indexdata.org/the-local-authority-duty-to-secure-early-years-provision-free-of-charge-and-childcare-free-of-charge-for-working-parents-england-amendment-regulations-2024/)** — `2024-11-27` | `8 Pages`
-- `[`UKSI-2024-1253`]` **[The Communications Act 2003 (Disclosure of Information) Order 2024](https://www.indexdata.org/the-communications-act-2003-disclosure-of-information-order-2024/)** — `2024-11-26` | `2 Pages`
 
 ### [HM Treasury](https://www.indexdata.org/united-kingdom/hm-treasury/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-treasury/](https://www.indexdata.org/united-kingdom/hm-treasury/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-treasury/feed/)
@@ -860,6 +859,8 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 ### [Ministry of Housing, Communities and Local Government](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/feed/)
 
+- `[`UK-GOV-892fd976-42b0-4ba7-a951-0f9a4784142b-3`]` **[Apply to vote by proxy if you're in the armed forces - paper form — Application to vote by proxy in Wales for members of the armed forces](https://www.indexdata.org/apply-to-vote-by-proxy-if-youre-in-the-armed-forces-paper-form-application-to-vote-by-proxy-in-wales-for-members-of-the-armed-forces/)** — `2026-11-03` | `2 Pages`
+- `[`UK-GOV-892fd976-42b0-4ba7-a951-0f9a4784142b-2`]` **[Apply to vote by proxy if you're in the armed forces - paper form — Application to vote by proxy in Scotland for members of the armed forces](https://www.indexdata.org/apply-to-vote-by-proxy-if-youre-in-the-armed-forces-paper-form-application-to-vote-by-proxy-in-scotland-for-members-of-the-armed-forces/)** — `2026-11-03` | `2 Pages`
 - `[`UK-GOV-892fd976-42b0-4ba7-a951-0f9a4784142b-1`]` **[Apply to vote by proxy if you're in the armed forces - paper form — Application to vote by proxy in England for members of the armed forces](https://www.indexdata.org/apply-to-vote-by-proxy-if-youre-in-the-armed-forces-paper-form-application-to-vote-by-proxy-in-england-for-members-of-the-armed-forces/)** — `2026-11-03` | `2 Pages`
 - `[`UK-GOV-745b6014-5ef6-4b37-a7c7-eb476f21f6ad-3`]` **[Apply to vote by proxy due to attendance on an educational course - paper form — Application to vote by proxy in Wales due to attendance on an educational course](https://www.indexdata.org/apply-to-vote-by-proxy-due-to-attendance-on-an-educational-course-paper-form-application-to-vote-by-proxy-in-wales-due-to-attendance-on-an-educational-course/)** — `2026-11-03` | `5 Pages`
 - `[`UK-GOV-745b6014-5ef6-4b37-a7c7-eb476f21f6ad-2`]` **[Apply to vote by proxy due to attendance on an educational course - paper form — Application to vote by proxy in Scotland due to attendance on an educational course](https://www.indexdata.org/apply-to-vote-by-proxy-due-to-attendance-on-an-educational-course-paper-form-application-to-vote-by-proxy-in-scotland-due-to-attendance-on-an-educational-course/)** — `2026-11-03` | `5 Pages`
@@ -1173,7 +1174,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/home-offi
 - `[`UKSI-2024-1313`]` **[The Immigration and Nationality (Fees) (Amendment) (No. 2) Regulations 2024](https://www.indexdata.org/the-immigration-and-nationality-fees-amendment-no-2-regulations-2024/)** — `2024-12-11` | `8 Pages`
 - `[`UKSI-2024-1316`]` **[The Bail and Release from Custody (Scotland) Act 2023 (Consequential Modifications) Order 2024](https://www.indexdata.org/the-bail-and-release-from-custody-scotland-act-2023-consequential-modifications-order-2024/)** — `2024-12-09` | `4 Pages`
 - `[`UKSI-2024-1304`]` **[The Miners’ Strike (Pardons) (Scotland) Act 2022 (Consequential Modifications) Order 2024](https://www.indexdata.org/the-miners-strike-pardons-scotland-act-2022-consequential-modifications-order-2024/)** — `2024-12-09` | `2 Pages`
-- `[`UKSI-2024-1227`]` **[The Immigration and Police (Passenger, Crew and Service Information) Order 2024](https://www.indexdata.org/the-immigration-and-police-passenger-crew-and-service-information-order-2024/)** — `2024-11-26` | `12 Pages`
 
 ### [Department for Environment, Food and Rural Affairs](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/feed/)

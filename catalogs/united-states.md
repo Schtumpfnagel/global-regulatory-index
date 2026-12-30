@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,881` across `270` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,882` across `270` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md) | [Part 12](united-states-part-12.md)  
-**Last Automated Sync:** `2026-12-30 17:51 UTC`
+**Last Automated Sync:** `2026-12-30 18:26 UTC`
 
 ---
 
@@ -17,7 +17,7 @@
 - **[Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)** (`1,897` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,202` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`929` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`655` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`656` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`547` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`321` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
@@ -286,7 +286,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,881)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,882)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -317,6 +317,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-
 - `[`US-CPRT-119HPRT66014`]` **[CP-2 - MODERNIZATION EFFORTS IN THE U.S. HOUSE OF REPRESENTATIVES: A SUBCOMMITTEE ON MODERNIZATION AN INNOVATION PRINT FOR THE 119TH CONGRESS](https://www.indexdata.org/cp-2-modernization-efforts-in-the-u-s-house-of-representatives-a-subcommittee-on-modernization-an-innovation-print-for-the-119th-congress/)** — `2026-12-01` | `97 Pages`
 - `[`US-CHRG-119hhrg66309`]` **[Serial No. 119-49 - A REVIEW OF THE FISCAL YEAR 2027 BUDGET REQUEST FOR DHS](https://www.indexdata.org/serial-no-119-49-a-review-of-the-fiscal-year-2027-budget-request-for-dhs/)** — `2026-12-01` | `158 Pages`
 - `[`US-CHRG-119hhrg66168`]` **[Small Business Committee Document Number 119-47 - BEYOND THE CONTENT: SMALL BUSINESS IN AMERICA'S CREATOR ECONOMY](https://www.indexdata.org/small-business-committee-document-number-119-47-beyond-the-content-small-business-in-americas-creator-economy/)** — `2026-12-01` | `59 Pages`
+- `[`US-CHRG-119hhrg66109`]` **[Serial No. 119-86 - A CLIMATE OF BIAS: HOW ENVIRONMENTAL ACTIVISTS INFLUENCE THE JUDICIARY](https://www.indexdata.org/serial-no-119-86-a-climate-of-bias-how-environmental-activists-influence-the-judiciary/)** — `2026-12-01` | `67 Pages`
 - `[`US-CHRG-119hhrg66074`]` **[Small Business Committee Document Number 119-46 - PROTECTING MAIN STREET, SECURING AMERICA: EXAMINING CYBERSECURITY CHALLENGES FOR SMALL BUSINESS CONTRACTORS](https://www.indexdata.org/small-business-committee-document-number-119-46-protecting-main-street-securing-america-examining-cybersecurity-challenges-for-small-business-contractors/)** — `2026-12-01` | `59 Pages`
 - `[`US-CHRG-119hhrg66046`]` **[Serial No. 119-74 - SAT STREAMLINING ACT: MODERNIZING SATELLITE LICENSING FOR THE FINAL FRONTIER](https://www.indexdata.org/serial-no-119-74-sat-streamlining-act-modernizing-satellite-licensing-for-the-final-frontier/)** — `2026-12-01` | `107 Pages`
 - `[`US-CHRG-119hhrg65792`]` **[Serial No. 119-64 - BEYOND GO-LIVE: VA ELECTRONIC HEALTH RECORD MODERNIZATION STATUS UPDATE](https://www.indexdata.org/serial-no-119-64-beyond-go-live-va-electronic-health-record-modernization-status-update/)** — `2026-12-01` | `107 Pages`
@@ -897,7 +898,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-av
 - `[`US-FR-2026-22951`]` **[Special Conditions: Gulfstream Aerospace Corporation, Model GVII-G400 Airplane; Flight Envelope Protection: Takeoff Stall Protection](https://www.indexdata.org/special-conditions-gulfstream-aerospace-corporation-model-gvii-g400-airplane-flight-envelope-protection-takeoff-stall-protection-2/)** — `2026-11-10` | `2 Pages`
 - `[`US-DOT-ROSAP-94373`]` **[Guidance for Selection of Proper Asphalt Binder Grade](https://www.indexdata.org/guidance-for-selection-of-proper-asphalt-binder-grade/)** — `2026-11-09` | `41 Pages`
 - `[`US-DOT-ROSAP-94372`]` **[Verification Test of the Remote Maintenance Monitoring System (RMMS) Interface Control Document Database Tool (ICDDT) Version Beta 2.06 Letter of Findings](https://www.indexdata.org/verification-test-of-the-remote-maintenance-monitoring-system-rmms-interface-control-document-database-tool-icddt-version-beta-2-06-letter-of-findings/)** — `2026-11-09` | `5 Pages`
-- `[`US-DOT-ROSAP-94371`]` **[Verification Test of the Maintenance Management System (MMS) Version A04 Letter of Findings](https://www.indexdata.org/verification-test-of-the-maintenance-management-system-mms-version-a04-letter-of-findings/)** — `2026-11-09` | `38 Pages`
 
 ### [National Aeronautics and Space Administration (NASA)](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/) | [RSS Feed](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/feed/)

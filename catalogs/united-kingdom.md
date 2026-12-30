@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `5,084` across `136` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `5,086` across `136` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-kingdom-part-2.md) | [Part 3](united-kingdom-part-3.md) | [Part 4](united-kingdom-part-4.md)  
-**Last Automated Sync:** `2026-12-30 17:51 UTC`
+**Last Automated Sync:** `2026-12-30 18:26 UTC`
 
 ---
 
@@ -20,7 +20,7 @@
 - **[Ministry of Housing, Communities and Local Government](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/)** (`221` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/feed/)
 - **[Department for Transport](https://www.indexdata.org/united-kingdom/department-for-transport/)** (`209` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-transport/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-transport/feed/)
 - **[Department for Education](https://www.indexdata.org/united-kingdom/department-for-education/)** (`193` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-education/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-education/feed/)
-- **[Home Office](https://www.indexdata.org/united-kingdom/home-office/)** (`176` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/home-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/home-office/feed/)
+- **[Home Office](https://www.indexdata.org/united-kingdom/home-office/)** (`178` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/home-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/home-office/feed/)
 - **[Ministry of Justice](https://www.indexdata.org/united-kingdom/ministry-of-justice/)** (`167` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/ministry-of-justice/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-justice/feed/)
 - **[Department for Environment, Food and Rural Affairs](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/)** (`150` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/feed/)
 - **[Environment Agency](https://www.indexdata.org/united-kingdom/environment-agency/)** (`144` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/environment-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/environment-agency/feed/)
@@ -152,7 +152,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 5,084)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 5,086)
 
 ### [HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
@@ -1078,8 +1078,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/intellect
 - `[`UK-GOV-5f679991-7631-11e4-a3cb-005056011aef-50`]` **[Requests to amend a patent after grant — GB2429159](https://www.indexdata.org/requests-to-amend-a-patent-after-grant-gb2429159/)** — `2026-12-09` | `6 Pages`
 - `[`UK-GOV-a97b6cb7-f92e-4036-b56d-e8c67ed6dd0b-8`]` **[Requests for opinions: 2026 — Opinion 08/26](https://www.indexdata.org/requests-for-opinions-2026-opinion-08-26/)** — `2026-12-01` | `9 Pages`
 - `[`UK-GOV-a97b6cb7-f92e-4036-b56d-e8c67ed6dd0b-7`]` **[Requests for opinions: 2026 — Opinion 07/26](https://www.indexdata.org/requests-for-opinions-2026-opinion-07-26/)** — `2026-12-01` | `20 Pages`
-- `[`UK-GOV-a97b6cb7-f92e-4036-b56d-e8c67ed6dd0b-6`]` **[Requests for opinions: 2026 — Opinion 06/26](https://www.indexdata.org/requests-for-opinions-2026-opinion-06-26/)** — `2026-12-01` | `11 Pages`
-- `[`UK-GOV-a97b6cb7-f92e-4036-b56d-e8c67ed6dd0b-5`]` **[Requests for opinions: 2026 — Opinion 05/26](https://www.indexdata.org/requests-for-opinions-2026-opinion-05-26/)** — `2026-12-01` | `11 Pages`
 
 ### [Ministry of Defence](https://www.indexdata.org/united-kingdom/ministry-of-defence/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/ministry-of-defence/](https://www.indexdata.org/united-kingdom/ministry-of-defence/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-defence/feed/)
@@ -1370,6 +1368,8 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/home-offi
 
 - `[`UK-GOV-aee39409-37e4-428a-bb0d-e58363b57dda-2`]` **[Training and development under the Animals (Scientific Procedures) Act 1986 — Training and development under ASPA: applying the requirements in practice](https://www.indexdata.org/training-and-development-under-the-animals-scientific-procedures-act-1986-training-and-development-under-aspa-applying-the-requirements-in-practice/)** — `2026-12-30` | `46 Pages`
 - `[`UK-GOV-aee39409-37e4-428a-bb0d-e58363b57dda-1`]` **[Training and development under the Animals (Scientific Procedures) Act 1986 — Guidance for training and continuous professional development under the Animals (Scientific Procedures) Act 1986](https://www.indexdata.org/training-and-development-under-the-animals-scientific-procedures-act-1986-guidance-for-training-and-continuous-professional-development-under-the-animals-scientific-procedures-act-1986/)** — `2026-12-30` | `62 Pages`
+- `[`UK-GOV-5dbcc639-7631-11e4-a3cb-005056011aef-9`]` **[Research and testing using animals: licences and compliance — Standard genetically altered zebrafish protocols](https://www.indexdata.org/research-and-testing-using-animals-licences-and-compliance-standard-genetically-altered-zebrafish-protocols/)** — `2026-12-30` | `28 Pages`
+- `[`UK-GOV-5dbcc639-7631-11e4-a3cb-005056011aef-8`]` **[Research and testing using animals: licences and compliance — Standard genetically altered rodents protocols](https://www.indexdata.org/research-and-testing-using-animals-licences-and-compliance-standard-genetically-altered-rodents-protocols/)** — `2026-12-30` | `40 Pages`
 - `[`UK-GOV-e5d218ea-ccee-4855-ba73-6a2ac96d4d6d-5`]` **[Non-technical summaries and retrospective assessments granted in 2026 — Non-technical summaries: projects granted in 2026, retrospective assessment, January to March](https://www.indexdata.org/non-technical-summaries-and-retrospective-assessments-granted-in-2026-non-technical-summaries-projects-granted-in-2026-retrospective-assessment-january-to-march/)** — `2026-12-29` | `210 Pages`
 - `[`UK-GOV-e5d218ea-ccee-4855-ba73-6a2ac96d4d6d-4`]` **[Non-technical summaries and retrospective assessments granted in 2026 — Non-technical summaries for projects granted in 2026, January to March](https://www.indexdata.org/non-technical-summaries-and-retrospective-assessments-granted-in-2026-non-technical-summaries-for-projects-granted-in-2026-january-to-march/)** — `2026-12-29` | `748 Pages`
 - `[`UK-GOV-e5d218ea-ccee-4855-ba73-6a2ac96d4d6d-3`]` **[Non-technical summaries and retrospective assessments granted in 2026 — Non-technical summaries: projects granted in 2026, retrospective assessment, April to June](https://www.indexdata.org/non-technical-summaries-and-retrospective-assessments-granted-in-2026-non-technical-summaries-projects-granted-in-2026-retrospective-assessment-april-to-june/)** — `2026-12-29` | `350 Pages`
