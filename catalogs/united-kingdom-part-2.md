@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `5,074` across `136` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `5,075` across `136` issuing authorities  
 **Catalog Volumes:** [Part 1](united-kingdom.md) | **[Part 2 (Current)]** | [Part 3](united-kingdom-part-3.md) | [Part 4](united-kingdom-part-4.md)  
-**Last Automated Sync:** `2026-12-30 15:15 UTC`
+**Last Automated Sync:** `2026-12-30 16:29 UTC`
 
 ---
 
@@ -41,8 +41,8 @@
 - **[British Geological Survey](https://www.indexdata.org/united-kingdom/british-geological-survey/)** (`47` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/british-geological-survey/) | [RSS Feed](https://www.indexdata.org/united-kingdom/british-geological-survey/feed/)
 - **[Foreign, Commonwealth & Development Office](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/)** (`45` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/feed/)
 - **[Offshore Petroleum Regulator for Environment and Decommissioning](https://www.indexdata.org/united-kingdom/offshore-petroleum-regulator-for-environment-and-decommissioning/)** (`34` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/offshore-petroleum-regulator-for-environment-and-decommissioning/) | [RSS Feed](https://www.indexdata.org/united-kingdom/offshore-petroleum-regulator-for-environment-and-decommissioning/feed/)
+- **[HM Land Registry](https://www.indexdata.org/united-kingdom/hm-land-registry/)** (`29` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-land-registry/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-land-registry/feed/)
 - **[National Audit Office](https://www.indexdata.org/united-kingdom/national-audit-office/)** (`29` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/national-audit-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/national-audit-office/feed/)
-- **[HM Land Registry](https://www.indexdata.org/united-kingdom/hm-land-registry/)** (`28` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-land-registry/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-land-registry/feed/)
 - **[Department for Business, Innovation, Science and Trade](https://www.indexdata.org/united-kingdom/department-for-business-innovation-science-and-trade/)** (`24` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-business-innovation-science-and-trade/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-business-innovation-science-and-trade/feed/)
 - **[Natural History Museum](https://www.indexdata.org/united-kingdom/natural-history-museum/)** (`24` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/natural-history-museum/) | [RSS Feed](https://www.indexdata.org/united-kingdom/natural-history-museum/feed/)
 - **[Government Legal Department](https://www.indexdata.org/united-kingdom/government-legal-department/)** (`20` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/government-legal-department/) | [RSS Feed](https://www.indexdata.org/united-kingdom/government-legal-department/feed/)
@@ -152,7 +152,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 5,074)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 5,075)
 
 ### [HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
@@ -996,7 +996,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/ministry-
 - `[`UK-GOV-745b6014-5ef6-4b37-a7c7-eb476f21f6ad-3`]` **[Apply to vote by proxy due to attendance on an educational course - paper form — Application to vote by proxy in Wales due to attendance on an educational course](https://www.indexdata.org/apply-to-vote-by-proxy-due-to-attendance-on-an-educational-course-paper-form-application-to-vote-by-proxy-in-wales-due-to-attendance-on-an-educational-course/)** — `2026-11-03` | `5 Pages`
 - `[`UK-GOV-745b6014-5ef6-4b37-a7c7-eb476f21f6ad-2`]` **[Apply to vote by proxy due to attendance on an educational course - paper form — Application to vote by proxy in Scotland due to attendance on an educational course](https://www.indexdata.org/apply-to-vote-by-proxy-due-to-attendance-on-an-educational-course-paper-form-application-to-vote-by-proxy-in-scotland-due-to-attendance-on-an-educational-course/)** — `2026-11-03` | `5 Pages`
 - `[`UK-GOV-745b6014-5ef6-4b37-a7c7-eb476f21f6ad-1`]` **[Apply to vote by proxy due to attendance on an educational course - paper form — Application to vote by proxy in England due to attendance on an educational course](https://www.indexdata.org/apply-to-vote-by-proxy-due-to-attendance-on-an-educational-course-paper-form-application-to-vote-by-proxy-in-england-due-to-attendance-on-an-educational-course/)** — `2026-11-03` | `5 Pages`
-- `[`UK-GOV-7394a851-df93-4968-8fd6-969713c82733-3`]` **[Apply to vote by proxy at a particular election or referendum - paper form — Application to vote by proxy in Wales at a particular election](https://www.indexdata.org/apply-to-vote-by-proxy-at-a-particular-election-or-referendum-paper-form-application-to-vote-by-proxy-in-wales-at-a-particular-election/)** — `2026-11-03` | `2 Pages`
 
 ### [Department for Environment, Food & Rural Affairs](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/feed/)
@@ -1842,6 +1841,13 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/secretary
 - `[`UKSI-2026-1189`]` **[The Network Rail (Tackley Level Crossing) Order 2026](https://www.indexdata.org/the-network-rail-tackley-level-crossing-order-2026/)** — `2026-11-16` | `23 Pages`
 - `[`UKSI-2026-1227`]` **[The Cambourne to Cambridge Order 2026](https://www.indexdata.org/the-cambourne-to-cambridge-order-2026/)** — `2026-11-05` | `116 Pages`
 
+### [Serious Fraud Office](https://www.indexdata.org/united-kingdom/serious-fraud-office/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/serious-fraud-office/](https://www.indexdata.org/united-kingdom/serious-fraud-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/serious-fraud-office/feed/)
+
+- `[`UK-GOV-4ef9a2a8-0ae2-4e0f-b656-ba3b0b653187-5`]` **[FOI Log - November 2026 — 2026-090](https://www.indexdata.org/foi-log-november-2026-2026-090/)** — `2026-12-01` | `2 Pages`
+- `[`UK-GOV-4ef9a2a8-0ae2-4e0f-b656-ba3b0b653187-3`]` **[FOI Log - November 2026 — 2026-088](https://www.indexdata.org/foi-log-november-2026-2026-088/)** — `2026-12-01` | `2 Pages`
+- `[`UK-GOV-4ef9a2a8-0ae2-4e0f-b656-ba3b0b653187-2`]` **[FOI Log - November 2026 — 2026-087](https://www.indexdata.org/foi-log-november-2026-2026-087/)** — `2026-12-01` | `2 Pages`
+
 ### [Transport for Greater Manchester](https://www.indexdata.org/united-kingdom/transport-for-greater-manchester/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/transport-for-greater-manchester/](https://www.indexdata.org/united-kingdom/transport-for-greater-manchester/) | [RSS Feed](https://www.indexdata.org/united-kingdom/transport-for-greater-manchester/feed/)
 
@@ -1891,12 +1897,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/secretary
 
 - `[`UKSI-2026-1244`]` **[The Proceeds of Crime Act 2002 (References to Financial Investigators) (England and Wales and Northern Ireland) (Amendment) Order 2026](https://www.indexdata.org/the-proceeds-of-crime-act-2002-references-to-financial-investigators-england-and-wales-and-northern-ireland-amendment-order-2026/)** — `2026-11-24` | `12 Pages`
 - `[`UKSI-2026-1162`]` **[The Strategic Planning Authorities (Spatial Development Strategy) Regulations 2026](https://www.indexdata.org/the-strategic-planning-authorities-spatial-development-strategy-regulations-2026/)** — `2026-11-04` | `12 Pages`
-
-### [Serious Fraud Office](https://www.indexdata.org/united-kingdom/serious-fraud-office/)
-Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/serious-fraud-office/](https://www.indexdata.org/united-kingdom/serious-fraud-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/serious-fraud-office/feed/)
-
-- `[`UK-GOV-4ef9a2a8-0ae2-4e0f-b656-ba3b0b653187-3`]` **[FOI Log - November 2026 — 2026-088](https://www.indexdata.org/foi-log-november-2026-2026-088/)** — `2026-12-01` | `2 Pages`
-- `[`UK-GOV-4ef9a2a8-0ae2-4e0f-b656-ba3b0b653187-2`]` **[FOI Log - November 2026 — 2026-087](https://www.indexdata.org/foi-log-november-2026-2026-087/)** — `2026-12-01` | `2 Pages`
 
 ### [UK Defence Innovation](https://www.indexdata.org/united-kingdom/uk-defence-innovation/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/uk-defence-innovation/](https://www.indexdata.org/united-kingdom/uk-defence-innovation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/uk-defence-innovation/feed/)

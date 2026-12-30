@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `5,074` across `136` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `5,075` across `136` issuing authorities  
 **Catalog Volumes:** [Part 1](united-kingdom.md) | [Part 2](united-kingdom-part-2.md) | **[Part 3 (Current)]** | [Part 4](united-kingdom-part-4.md)  
-**Last Automated Sync:** `2026-12-30 15:15 UTC`
+**Last Automated Sync:** `2026-12-30 16:29 UTC`
 
 ---
 
@@ -41,8 +41,8 @@
 - **[British Geological Survey](https://www.indexdata.org/united-kingdom/british-geological-survey/)** (`47` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/british-geological-survey/) | [RSS Feed](https://www.indexdata.org/united-kingdom/british-geological-survey/feed/)
 - **[Foreign, Commonwealth & Development Office](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/)** (`45` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/feed/)
 - **[Offshore Petroleum Regulator for Environment and Decommissioning](https://www.indexdata.org/united-kingdom/offshore-petroleum-regulator-for-environment-and-decommissioning/)** (`34` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/offshore-petroleum-regulator-for-environment-and-decommissioning/) | [RSS Feed](https://www.indexdata.org/united-kingdom/offshore-petroleum-regulator-for-environment-and-decommissioning/feed/)
+- **[HM Land Registry](https://www.indexdata.org/united-kingdom/hm-land-registry/)** (`29` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-land-registry/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-land-registry/feed/)
 - **[National Audit Office](https://www.indexdata.org/united-kingdom/national-audit-office/)** (`29` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/national-audit-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/national-audit-office/feed/)
-- **[HM Land Registry](https://www.indexdata.org/united-kingdom/hm-land-registry/)** (`28` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-land-registry/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-land-registry/feed/)
 - **[Department for Business, Innovation, Science and Trade](https://www.indexdata.org/united-kingdom/department-for-business-innovation-science-and-trade/)** (`24` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-business-innovation-science-and-trade/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-business-innovation-science-and-trade/feed/)
 - **[Natural History Museum](https://www.indexdata.org/united-kingdom/natural-history-museum/)** (`24` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/natural-history-museum/) | [RSS Feed](https://www.indexdata.org/united-kingdom/natural-history-museum/feed/)
 - **[Government Legal Department](https://www.indexdata.org/united-kingdom/government-legal-department/)** (`20` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/government-legal-department/) | [RSS Feed](https://www.indexdata.org/united-kingdom/government-legal-department/feed/)
@@ -152,7 +152,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 5,074)
+## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 5,075)
 
 ### [HM Government Legislation](https://www.indexdata.org/united-kingdom/hm-government-legislation/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-government-legislation/](https://www.indexdata.org/united-kingdom/hm-government-legislation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government-legislation/feed/)
@@ -861,6 +861,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 ### [Ministry of Housing, Communities and Local Government](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/feed/)
 
+- `[`UK-GOV-7394a851-df93-4968-8fd6-969713c82733-3`]` **[Apply to vote by proxy at a particular election or referendum - paper form — Application to vote by proxy in Wales at a particular election](https://www.indexdata.org/apply-to-vote-by-proxy-at-a-particular-election-or-referendum-paper-form-application-to-vote-by-proxy-in-wales-at-a-particular-election/)** — `2026-11-03` | `2 Pages`
 - `[`UK-GOV-7394a851-df93-4968-8fd6-969713c82733-2`]` **[Apply to vote by proxy at a particular election or referendum - paper form — Application to vote by proxy in Scotland at a particular election](https://www.indexdata.org/apply-to-vote-by-proxy-at-a-particular-election-or-referendum-paper-form-application-to-vote-by-proxy-in-scotland-at-a-particular-election/)** — `2026-11-03` | `2 Pages`
 - `[`UK-GOV-7394a851-df93-4968-8fd6-969713c82733-1`]` **[Apply to vote by proxy at a particular election or referendum - paper form — Application to vote by proxy in England at a particular election](https://www.indexdata.org/apply-to-vote-by-proxy-at-a-particular-election-or-referendum-paper-form-application-to-vote-by-proxy-in-england-at-a-particular-election/)** — `2026-11-03` | `2 Pages`
 - `[`UK-GOV-5f58413a-7631-11e4-a3cb-005056011aef-2`]` **[Apply for a postal vote - paper form — Postal vote application form (Overseas voters)](https://www.indexdata.org/apply-for-a-postal-vote-paper-form-postal-vote-application-form-overseas-voters/)** — `2026-11-03` | `2 Pages`
@@ -1362,7 +1363,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 - `[`UKSI-2024-1236`]` **[The Enterprise Act 2002 (Mergers and Market Investigations) (Determination of Control and Turnover for Penalties) Regulations 2024](https://www.indexdata.org/the-enterprise-act-2002-mergers-and-market-investigations-determination-of-control-and-turnover-for-penalties-regulations-2024/)** — `2024-11-25` | `8 Pages`
 - `[`UKSI-2024-1235`]` **[The Competition Act 1998 (Determination of Turnover for Penalties) Regulations 2024](https://www.indexdata.org/the-competition-act-1998-determination-of-turnover-for-penalties-regulations-2024/)** — `2024-11-25` | `8 Pages`
 - `[`UKSI-2024-1233`]` **[The Competition Appeal Tribunal (Amendment) Rules 2024](https://www.indexdata.org/the-competition-appeal-tribunal-amendment-rules-2024/)** — `2024-11-25` | `4 Pages`
-- `[`UKSI-2024-1226`]` **[The Digital Markets, Competition and Consumers Act 2024 (Commencement No. 1 and Savings and Transitional Provisions) Regulations 2024](https://www.indexdata.org/the-digital-markets-competition-and-consumers-act-2024-commencement-no-1-and-savings-and-transitional-provisions-regulations-2024/)** — `2024-11-25` | `16 Pages`
 
 ### [Department for Energy Security and Net Zero](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/feed/)

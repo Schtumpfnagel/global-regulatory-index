@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `5,074` across `136` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `5,075` across `136` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-kingdom-part-2.md) | [Part 3](united-kingdom-part-3.md) | [Part 4](united-kingdom-part-4.md)  
-**Last Automated Sync:** `2026-12-30 15:15 UTC`
+**Last Automated Sync:** `2026-12-30 16:29 UTC`
 
 ---
 
@@ -41,8 +41,8 @@
 - **[British Geological Survey](https://www.indexdata.org/united-kingdom/british-geological-survey/)** (`47` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/british-geological-survey/) | [RSS Feed](https://www.indexdata.org/united-kingdom/british-geological-survey/feed/)
 - **[Foreign, Commonwealth & Development Office](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/)** (`45` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/feed/)
 - **[Offshore Petroleum Regulator for Environment and Decommissioning](https://www.indexdata.org/united-kingdom/offshore-petroleum-regulator-for-environment-and-decommissioning/)** (`34` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/offshore-petroleum-regulator-for-environment-and-decommissioning/) | [RSS Feed](https://www.indexdata.org/united-kingdom/offshore-petroleum-regulator-for-environment-and-decommissioning/feed/)
+- **[HM Land Registry](https://www.indexdata.org/united-kingdom/hm-land-registry/)** (`29` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-land-registry/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-land-registry/feed/)
 - **[National Audit Office](https://www.indexdata.org/united-kingdom/national-audit-office/)** (`29` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/national-audit-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/national-audit-office/feed/)
-- **[HM Land Registry](https://www.indexdata.org/united-kingdom/hm-land-registry/)** (`28` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-land-registry/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-land-registry/feed/)
 - **[Department for Business, Innovation, Science and Trade](https://www.indexdata.org/united-kingdom/department-for-business-innovation-science-and-trade/)** (`24` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-business-innovation-science-and-trade/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-business-innovation-science-and-trade/feed/)
 - **[Natural History Museum](https://www.indexdata.org/united-kingdom/natural-history-museum/)** (`24` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/natural-history-museum/) | [RSS Feed](https://www.indexdata.org/united-kingdom/natural-history-museum/feed/)
 - **[Government Legal Department](https://www.indexdata.org/united-kingdom/government-legal-department/)** (`20` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/government-legal-department/) | [RSS Feed](https://www.indexdata.org/united-kingdom/government-legal-department/feed/)
@@ -152,7 +152,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 5,074)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 5,075)
 
 ### [HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
@@ -1697,6 +1697,15 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 - `[`UK-GOV-5e96dacc-7631-11e4-a3cb-005056011aef-96`]` **[Advice for decision making: staff guide — Chapter B3: Evidence of age and death](https://www.indexdata.org/advice-for-decision-making-staff-guide-chapter-b3-evidence-of-age-and-death/)** — `2026-12-11` | `35 Pages`
 - `[`UKSI-2026-1274`]` **[The Social Security (Persons Detained in Hospital) (Amendment) Regulations 2026](https://www.indexdata.org/the-social-security-persons-detained-in-hospital-amendment-regulations-2026/)** — `2026-12-02` | `16 Pages`
 
+### [HM Land Registry](https://www.indexdata.org/united-kingdom/hm-land-registry/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-land-registry/](https://www.indexdata.org/united-kingdom/hm-land-registry/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-land-registry/feed/)
+
+- `[`UK-GOV-2582723e-8885-4772-8c12-0aab1c1eed2c-14`]` **[HM Land Registry training hub — TR1 example](https://www.indexdata.org/hm-land-registry-training-hub-tr1-example/)** — `2026-12-30` | `4 Pages`
+- `[`UK-GOV-716dd11d-1610-4ba1-887c-ae1126563990-1`]` **[Restriction: consent or certificate (RXC)](https://www.indexdata.org/restriction-consent-or-certificate-rxc/)** — `2026-12-21` | `4 Pages`
+- `[`UK-GOV-b8865285-012f-4ac8-a334-0532e1d02dc5-84`]` **[HM Land Registry: local land charges search results — Tonbridge and Malling Borough Council](https://www.indexdata.org/hm-land-registry-local-land-charges-search-results-tonbridge-and-malling-borough-council/)** — `2026-12-16` | `2 Pages`
+- `[`UK-GOV-b8865285-012f-4ac8-a334-0532e1d02dc5-83`]` **[HM Land Registry: local land charges search results — West Berkshire Council](https://www.indexdata.org/hm-land-registry-local-land-charges-search-results-west-berkshire-council/)** — `2026-12-16` | `3 Pages`
+- `[`UK-GOV-b8865285-012f-4ac8-a334-0532e1d02dc5-82`]` **[HM Land Registry: local land charges search results — Wakefield Metropolitan District Council](https://www.indexdata.org/hm-land-registry-local-land-charges-search-results-wakefield-metropolitan-district-council/)** — `2026-12-16` | `3 Pages`
+
 ### [Office for Veterans' Affairs](https://www.indexdata.org/united-kingdom/office-for-veterans-affairs/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/office-for-veterans-affairs/](https://www.indexdata.org/united-kingdom/office-for-veterans-affairs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/office-for-veterans-affairs/feed/)
 
@@ -1739,14 +1748,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 - `[`UKSI-2026-1268`]` **[The Care and Support (Charging and Assessment of Resources) (Amendment) (No. 3) Regulations 2026](https://www.indexdata.org/the-care-and-support-charging-and-assessment-of-resources-amendment-no-3-regulations-2026/)** — `2026-12-03` | `2 Pages`
 - `[`UKSI-2026-1281`]` **[The Tobacco and Vapes Act 2026 (Display of Tobacco Products) (Consequential Amendments) Regulations 2026](https://www.indexdata.org/the-tobacco-and-vapes-act-2026-display-of-tobacco-products-consequential-amendments-regulations-2026/)** — `2026-12-01` | `2 Pages`
 - `[`UKSI-2026-1278`]` **[The Tobacco and Vapes Act 2026 (Age Verification Defence to Underage Sales) (England and Wales) Regulations 2026](https://www.indexdata.org/the-tobacco-and-vapes-act-2026-age-verification-defence-to-underage-sales-england-and-wales-regulations-2026/)** — `2026-12-01` | `4 Pages`
-
-### [HM Land Registry](https://www.indexdata.org/united-kingdom/hm-land-registry/)
-Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-land-registry/](https://www.indexdata.org/united-kingdom/hm-land-registry/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-land-registry/feed/)
-
-- `[`UK-GOV-716dd11d-1610-4ba1-887c-ae1126563990-1`]` **[Restriction: consent or certificate (RXC)](https://www.indexdata.org/restriction-consent-or-certificate-rxc/)** — `2026-12-21` | `4 Pages`
-- `[`UK-GOV-b8865285-012f-4ac8-a334-0532e1d02dc5-84`]` **[HM Land Registry: local land charges search results — Tonbridge and Malling Borough Council](https://www.indexdata.org/hm-land-registry-local-land-charges-search-results-tonbridge-and-malling-borough-council/)** — `2026-12-16` | `2 Pages`
-- `[`UK-GOV-b8865285-012f-4ac8-a334-0532e1d02dc5-83`]` **[HM Land Registry: local land charges search results — West Berkshire Council](https://www.indexdata.org/hm-land-registry-local-land-charges-search-results-west-berkshire-council/)** — `2026-12-16` | `3 Pages`
-- `[`UK-GOV-b8865285-012f-4ac8-a334-0532e1d02dc5-82`]` **[HM Land Registry: local land charges search results — Wakefield Metropolitan District Council](https://www.indexdata.org/hm-land-registry-local-land-charges-search-results-wakefield-metropolitan-district-council/)** — `2026-12-16` | `3 Pages`
 
 ### [Office for Product Safety and Standards](https://www.indexdata.org/united-kingdom/office-for-product-safety-and-standards/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/office-for-product-safety-and-standards/](https://www.indexdata.org/united-kingdom/office-for-product-safety-and-standards/) | [RSS Feed](https://www.indexdata.org/united-kingdom/office-for-product-safety-and-standards/feed/)
@@ -1811,13 +1812,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/secretary
 - `[`UKSI-2026-1320`]` **[The AWE Pension Scheme (Transfer of Assets) Regulations 2026](https://www.indexdata.org/the-awe-pension-scheme-transfer-of-assets-regulations-2026/)** — `2026-12-10` | `8 Pages`
 - `[`UKSI-2026-1296`]` **[The Northern Ireland Elections (Combined Polls 2027) Regulations 2026](https://www.indexdata.org/the-northern-ireland-elections-combined-polls-2027-regulations-2026/)** — `2026-12-09` | `23 Pages`
 - `[`UKSI-2026-1322`]` **[The Environmental Permitting (England and Wales) (Amendment) (England) Regulations 2026](https://www.indexdata.org/the-environmental-permitting-england-and-wales-amendment-england-regulations-2026/)** — `2026-12-03` | `24 Pages`
-
-### [Serious Fraud Office](https://www.indexdata.org/united-kingdom/serious-fraud-office/)
-Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/serious-fraud-office/](https://www.indexdata.org/united-kingdom/serious-fraud-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/serious-fraud-office/feed/)
-
-- `[`UK-GOV-4ef9a2a8-0ae2-4e0f-b656-ba3b0b653187-7`]` **[FOI Log - November 2026 — 2026-092](https://www.indexdata.org/foi-log-november-2026-2026-092/)** — `2026-12-01` | `2 Pages`
-- `[`UK-GOV-4ef9a2a8-0ae2-4e0f-b656-ba3b0b653187-6`]` **[FOI Log - November 2026 — 2026-091](https://www.indexdata.org/foi-log-november-2026-2026-091/)** — `2026-12-01` | `2 Pages`
-- `[`UK-GOV-4ef9a2a8-0ae2-4e0f-b656-ba3b0b653187-5`]` **[FOI Log - November 2026 — 2026-090](https://www.indexdata.org/foi-log-november-2026-2026-090/)** — `2026-12-01` | `2 Pages`
 
 ### [Veterinary Medicines Directorate](https://www.indexdata.org/united-kingdom/veterinary-medicines-directorate/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/veterinary-medicines-directorate/](https://www.indexdata.org/united-kingdom/veterinary-medicines-directorate/) | [RSS Feed](https://www.indexdata.org/united-kingdom/veterinary-medicines-directorate/feed/)
@@ -1885,6 +1879,12 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/rochdale-
 
 - `[`UK-DGOV-b7e5bb16-dc4-ffbf1014-2b8`]` **[Council Spending — July 2024 Council Spend (pdf)](https://www.indexdata.org/council-spending-july-2024-council-spend-pdf/)** — `2026-12-15` | `373 Pages`
 - `[`UK-DGOV-b7e5bb16-dc4-ff1137b4-f38`]` **[Council Spending — November 2018 Council Spend over £500 (pdf)](https://www.indexdata.org/council-spending-november-2018-council-spend-over-500-pdf/)** — `2026-12-15` | `476 Pages`
+
+### [Serious Fraud Office](https://www.indexdata.org/united-kingdom/serious-fraud-office/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/serious-fraud-office/](https://www.indexdata.org/united-kingdom/serious-fraud-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/serious-fraud-office/feed/)
+
+- `[`UK-GOV-4ef9a2a8-0ae2-4e0f-b656-ba3b0b653187-7`]` **[FOI Log - November 2026 — 2026-092](https://www.indexdata.org/foi-log-november-2026-2026-092/)** — `2026-12-01` | `2 Pages`
+- `[`UK-GOV-4ef9a2a8-0ae2-4e0f-b656-ba3b0b653187-6`]` **[FOI Log - November 2026 — 2026-091](https://www.indexdata.org/foi-log-november-2026-2026-091/)** — `2026-12-01` | `2 Pages`
 
 ### [Certification Officer](https://www.indexdata.org/united-kingdom/certification-officer/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/certification-officer/](https://www.indexdata.org/united-kingdom/certification-officer/) | [RSS Feed](https://www.indexdata.org/united-kingdom/certification-officer/feed/)
