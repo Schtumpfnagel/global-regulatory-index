@@ -5,15 +5,15 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `5,045` across `135` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `5,051` across `135` issuing authorities  
 **Catalog Volumes:** [Part 1](united-kingdom.md) | [Part 2](united-kingdom-part-2.md) | [Part 3](united-kingdom-part-3.md) | **[Part 4 (Current)]**  
-**Last Automated Sync:** `2026-12-30 09:17 UTC`
+**Last Automated Sync:** `2026-12-30 10:11 UTC`
 
 ---
 
 ## Issuing Authorities in United Kingdom (135 Authorities)
 
-- **[HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)** (`559` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
+- **[HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)** (`565` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
 - **[HM Government Legislation](https://www.indexdata.org/united-kingdom/hm-government-legislation/)** (`501` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-government-legislation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government-legislation/feed/)
 - **[Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)** (`363` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
 - **[HM Treasury](https://www.indexdata.org/united-kingdom/hm-treasury/)** (`322` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-treasury/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-treasury/feed/)
@@ -151,7 +151,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 4,501–5,045 of 5,045)
+## Indexed Statutory & Regulatory Dossiers (Records 4,501–5,051 of 5,051)
 
 ### [HM Government Legislation](https://www.indexdata.org/united-kingdom/hm-government-legislation/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-government-legislation/](https://www.indexdata.org/united-kingdom/hm-government-legislation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government-legislation/feed/)
@@ -290,6 +290,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-govern
 ### [HM Treasury](https://www.indexdata.org/united-kingdom/hm-treasury/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-treasury/](https://www.indexdata.org/united-kingdom/hm-treasury/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-treasury/feed/)
 
+- `[`UKSI-2024-1186`]` **[The Alcoholic Products (Excise Duty) (Amendment) Regulations 2024](https://www.indexdata.org/the-alcoholic-products-excise-duty-amendment-regulations-2024/)** — `2024-11-18` | `12 Pages`
 - `[`UKSI-2024-1116`]` **[The Insurance and Reinsurance Undertakings (Overseas Insurance Regime, Transitional Provisions, etc.) Regulations 2024](https://www.indexdata.org/the-insurance-and-reinsurance-undertakings-overseas-insurance-regime-transitional-provisions-etc-regulations-2024/)** — `2024-11-06` | `16 Pages`
 - `[`UKSI-2024-1115`]` **[The Financial Services and Markets Act 2023 (Consequential Amendments) Regulations 2024](https://www.indexdata.org/the-financial-services-and-markets-act-2023-consequential-amendments-regulations-2024/)** — `2024-11-06` | `4 Pages`
 - `[`UKSI-2024-1106`]` **[The Free Zone (Customs Site No. 1 Thames) Designation (Amendment) Order 2024](https://www.indexdata.org/the-free-zone-customs-site-no-1-thames-designation-amendment-order-2024/)** — `2024-11-05` | `2 Pages`
@@ -386,6 +387,10 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-treasu
 ### [Ministry of Housing, Communities and Local Government](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/feed/)
 
+- `[`UKSI-2024-1179`]` **[LOCAL GOVERNMENT, ENGLAND](https://www.indexdata.org/local-government-england/)** — `2024-11-18` | `8 Pages`
+- `[`UKSI-2024-1180`]` **[The Essex (Electoral Changes) Order 2024](https://www.indexdata.org/the-essex-electoral-changes-order-2024/)** — `2024-11-13` | `12 Pages`
+- `[`UKSI-2024-1189`]` **[The Derbyshire (Electoral Changes) Order 2024](https://www.indexdata.org/the-derbyshire-electoral-changes-order-2024/)** — `2024-11-12` | `12 Pages`
+- `[`UKSI-2024-1184`]` **[The Staffordshire (Electoral Changes) Order 2024](https://www.indexdata.org/the-staffordshire-electoral-changes-order-2024/)** — `2024-11-12` | `12 Pages`
 - `[`UKSI-2024-1182`]` **[The Calderdale (Electoral Changes) Order 2024](https://www.indexdata.org/the-calderdale-electoral-changes-order-2024/)** — `2024-11-12` | `8 Pages`
 - `[`UKSI-2024-1181`]` **[The Coventry (Electoral Changes) Order 2024](https://www.indexdata.org/the-coventry-electoral-changes-order-2024/)** — `2024-11-12` | `8 Pages`
 - `[`UKSI-2024-1073`]` **[The Housing (Right to Buy) (Limits on Discount) (England) Order 2024](https://www.indexdata.org/the-housing-right-to-buy-limits-on-discount-england-order-2024/)** — `2024-10-28` | `8 Pages`
@@ -561,6 +566,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 ### [Department for Transport](https://www.indexdata.org/united-kingdom/department-for-transport/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-transport/](https://www.indexdata.org/united-kingdom/department-for-transport/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-transport/feed/)
 
+- `[`UKSI-2024-1187`]` **[The Renewable Transport Fuel Obligations (Sustainable Aviation Fuel) Order 2024](https://www.indexdata.org/the-renewable-transport-fuel-obligations-sustainable-aviation-fuel-order-2024/)** — `2024-11-18` | `36 Pages`
 - `[`UKSI-2024-1130`]` **[The Vehicle Emissions Trading Schemes (Amendment) Order 2024](https://www.indexdata.org/the-vehicle-emissions-trading-schemes-amendment-order-2024/)** — `2024-11-06` | `12 Pages`
 - `[`UKSI-2024-1089`]` **[The Carbon Dioxide Transport and Storage (Determination of Turnover for Penalties) Regulations 2024](https://www.indexdata.org/the-carbon-dioxide-transport-and-storage-determination-of-turnover-for-penalties-regulations-2024/)** — `2024-10-31` | `4 Pages`
 - `[`UKSI-2024-1084`]` **[The Road Vehicles (Construction and Use) (Amendment) Regulations 2024](https://www.indexdata.org/the-road-vehicles-construction-and-use-amendment-regulations-2024/)** — `2024-10-30` | `2 Pages`
