@@ -5,15 +5,15 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,203` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,204` across `171` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-nations-part-2.md) | [Part 3](united-nations-part-3.md) | [Part 4](united-nations-part-4.md) | [Part 5](united-nations-part-5.md)  
-**Last Automated Sync:** `2026-12-30 08:11 UTC`
+**Last Automated Sync:** `2026-12-30 09:17 UTC`
 
 ---
 
 ## Issuing Authorities in United Nations (171 Authorities)
 
-- **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,030` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
+- **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,031` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 - **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`554` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
 - **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`538` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
 - **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`517` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
@@ -187,11 +187,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 7,203)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 7,204)
 
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 
+- `[`UN-A-HRC-64-49-Add.1`]` **[Prison overcrowding — report of the Special Rapporteur on Torture and Other Cruel, Inhuman or Degrading Treatment or Punishment, Pau Pérez-Sales : addendum](https://www.indexdata.org/a-hrc-64-49-add-1-prison-overcrowding-report-of-the-special-rapporteur-on-torture-and-other-cruel-inhuman-or-degrading-treatment-or-punishment-pau-perez-sales-addendum/)** — `2026-12-29` | `16 Pages`
 - `[`UN-A-80-PV.69-Resumption-1`]` **[General Assembly official records, 80th session — 69th plenary meeting, Tuesday, 30 December 2025, New York](https://www.indexdata.org/a-80-pv-69-resumption-1-general-assembly-official-records-80th-session-69th-plenary-meeting-tuesday-30-december-2025-new-york/)** — `2026-12-29` | `8 Pages`
 - `[`UN-A-81-525`]` **[Identical letters dated 9 December 2026 from the Permanent Representative of Cuba to the United Nations addressed to the Secretary-General and the President of the General Assembly](https://www.indexdata.org/a-81-525-identical-letters-dated-9-december-2026-from-the-permanent-representative-of-cuba-to-the-united-nations-addressed-to-the-secretary-general-and-the-president-of-the-general-assembly/)** — `2026-12-22` | `3 Pages`
 - `[`UN-A-CONF.240-2026-10`]` **[Report of the Credentials Committee — 2026 United Nations Water Conference to Accelerate the Implementation of Sustainable Development Goal 6: Ensure availability and sustainable management of water and sanitation for all, Abu Dhabi, 8–10 December 2026](https://www.indexdata.org/a-conf-240-2026-10-report-of-the-credentials-committee-2026-united-nations-water-conference-to-accelerate-the-implementation-of-sustainable-development-goal-6-ensure-availability-and-sust/)** — `2026-12-09` | `3 Pages`
@@ -1098,7 +1099,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-a
 - `[`UN-A-81-164`]` **[Elimination of discrimination against persons affected by leprosy (Hansen's disease) and their family members — note](https://www.indexdata.org/a-81-164-elimination-of-discrimination-against-persons-affected-by-leprosy-hansens-disease-and-their-family-members-note/)** — `2026-07-13` | `22 Pages`
 - `[`UN-A-81-163`]` **[Women, disarmament, non-proliferation and arms control — report of the Secretary-General](https://www.indexdata.org/a-81-163-women-disarmament-non-proliferation-and-arms-control-report-of-the-secretary-general/)** — `2026-07-13` | `17 Pages`
 - `[`UN-A-HRC-63-17`]` **[Report of the Working Group on the Universal Periodic Review — Singapore](https://www.indexdata.org/a-hrc-63-17-report-of-the-working-group-on-the-universal-periodic-review-singapore/)** — `2026-07-10` | `25 Pages`
-- `[`UN-A-HRC-63-14`]` **[Report of the Working Group on the Universal Periodic Review — Solomon Islands](https://www.indexdata.org/a-hrc-63-14-report-of-the-working-group-on-the-universal-periodic-review-solomon-islands/)** — `2026-07-10` | `21 Pages`
 
 ### [Security Council](https://www.indexdata.org/united-nations/security-council/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/security-council/](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)

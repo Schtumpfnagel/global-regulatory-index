@@ -5,15 +5,15 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,203` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,204` across `171` issuing authorities  
 **Catalog Volumes:** [Part 1](united-nations.md) | **[Part 2 (Current)]** | [Part 3](united-nations-part-3.md) | [Part 4](united-nations-part-4.md) | [Part 5](united-nations-part-5.md)  
-**Last Automated Sync:** `2026-12-30 08:11 UTC`
+**Last Automated Sync:** `2026-12-30 09:17 UTC`
 
 ---
 
 ## Issuing Authorities in United Nations (171 Authorities)
 
-- **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,030` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
+- **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,031` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 - **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`554` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
 - **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`538` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
 - **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`517` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
@@ -187,11 +187,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 7,203)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 7,204)
 
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 
+- `[`UN-A-HRC-63-14`]` **[Report of the Working Group on the Universal Periodic Review — Solomon Islands](https://www.indexdata.org/a-hrc-63-14-report-of-the-working-group-on-the-universal-periodic-review-solomon-islands/)** — `2026-07-10` | `21 Pages`
 - `[`UN-A-HRC-63-10`]` **[Report of the Working Group on the Universal Periodic Review — Denmark](https://www.indexdata.org/a-hrc-63-10-report-of-the-working-group-on-the-universal-periodic-review-denmark/)** — `2026-07-10` | `26 Pages`
 - `[`UN-A-HRC-62-G-1`]` **[Note verbale dated 30 April 2026 from the Permanent Mission of Uzbekistan to the United Nations Office at Geneva addressed to the Office of the United Nations High Commissioner for Human Rights](https://www.indexdata.org/a-hrc-62-g-1-note-verbale-dated-30-april-2026-from-the-permanent-mission-of-uzbekistan-to-the-united-nations-office-at-geneva-addressed-to-the-office-of-the-united-nations-high-commissioner-for-huma/)** — `2026-07-10` | `3 Pages`
 - `[`UN-A-HRC-62-41-Add.2`]` **[Visit to Chad — report of the Special Rapporteur on Trafficking in Persons, Especially Women and Children, Siobhán Mullally](https://www.indexdata.org/a-hrc-62-41-add-2-visit-to-chad-report-of-the-special-rapporteur-on-trafficking-in-persons-especially-women-and-children-siobhan-mullally/)** — `2026-07-10` | `17 Pages`
@@ -863,7 +864,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-a
 - `[`UN-A-HRC-62-44-Add.1`]` **[Visit to Dominica — report of the Special Rapporteur on the Promotion and Protection of Human Rights in the Context of Climate Change, Elisa Morgera](https://www.indexdata.org/a-hrc-62-44-add-1-visit-to-dominica-report-of-the-special-rapporteur-on-the-promotion-and-protection-of-human-rights-in-the-context-of-climate-change-elisa-morgera/)** — `2026-04-28` | `22 Pages`
 - `[`UN-A-HRC-61-74`]` **[Situation of human rights in Haiti — report of the United Nations High Commissioner for Human Rights](https://www.indexdata.org/a-hrc-61-74-situation-of-human-rights-in-haiti-report-of-the-united-nations-high-commissioner-for-human-rights/)** — `2026-04-28` | `14 Pages`
 - `[`UN-A-CN.10-2026-WP.2`]` **[Strengthening the working methods of the Disarmament Commission — working paper](https://www.indexdata.org/a-cn-10-2026-wp-2-strengthening-the-working-methods-of-the-disarmament-commission-working-paper/)** — `2026-04-28` | `2 Pages`
-- `[`UN-A-80-725`]` **[Note verbale dated 19 April 2026 from the Permanent Mission of Tunisia to the United Nations addressed to the Secretary-General](https://www.indexdata.org/a-80-725-note-verbale-dated-19-april-2026-from-the-permanent-mission-of-tunisia-to-the-united-nations-addressed-to-the-secretary-general/)** — `2026-04-28` | `2 Pages`
 
 ### [Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/human-rights-bodies/](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)

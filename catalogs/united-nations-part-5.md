@@ -5,15 +5,15 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,203` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,204` across `171` issuing authorities  
 **Catalog Volumes:** [Part 1](united-nations.md) | [Part 2](united-nations-part-2.md) | [Part 3](united-nations-part-3.md) | [Part 4](united-nations-part-4.md) | **[Part 5 (Current)]**  
-**Last Automated Sync:** `2026-12-30 08:11 UTC`
+**Last Automated Sync:** `2026-12-30 09:17 UTC`
 
 ---
 
 ## Issuing Authorities in United Nations (171 Authorities)
 
-- **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,030` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
+- **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,031` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 - **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`554` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
 - **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`538` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
 - **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`517` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
@@ -187,7 +187,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 6,001–7,203 of 7,203)
+## Indexed Statutory & Regulatory Dossiers (Records 6,001–7,204 of 7,204)
 
 ### [UN Development Programme (UNDP)](https://www.indexdata.org/united-nations/un-development-programme-undp/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-development-programme-undp/](https://www.indexdata.org/united-nations/un-development-programme-undp/) | [RSS Feed](https://www.indexdata.org/united-nations/un-development-programme-undp/feed/)
@@ -418,6 +418,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-develo
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 
+- `[`UN-A-79-754`]` **[Letter dated 23 January 2025 from the Permanent Representative of Ukraine to the United Nations addressed to the Secretary-General](https://www.indexdata.org/a-79-754-letter-dated-23-january-2025-from-the-permanent-representative-of-ukraine-to-the-united-nations-addressed-to-the-secretary-general/)** — `2025-01-23` | `2 Pages`
 - `[`UN-A-79-743`]` **[Identical letters dated 21 January 2025 from the Chargé d'affaires a.i. of the Permanent Mission of Lebanon to the United Nations addressed to the Secretary-General and the President of the Security Council](https://www.indexdata.org/a-79-743-identical-letters-dated-21-january-2025-from-the-charge-daffaires-a-i-of-the-permanent-mission-of-lebanon-to-the-united-nations-addressed-to-the-secretary-general-and-the-president-of-th/)** — `2025-01-22` | `2 Pages`
 - `[`UN-A-C.3-79-SR.38`]` **[Summary record of the 38th meeting — 3rd Committee, held at Headquarters, New York, on Friday, 1 November 2024, General Assembly, 79th session](https://www.indexdata.org/a-c-3-79-sr-38-summary-record-of-the-38th-meeting-3rd-committee-held-at-headquarters-new-york-on-friday-1-november-2024-general-assembly-79th-session/)** — `2025-01-21` | `24 Pages`
 - `[`UN-A-C.3-79-SR.24`]` **[Summary record of the 24th meeting — 3rd Committee, held at Headquarters, New York, on Tuesday, 22 October 2024, General Assembly, 79th session](https://www.indexdata.org/a-c-3-79-sr-24-summary-record-of-the-24th-meeting-3rd-committee-held-at-headquarters-new-york-on-tuesday-22-october-2024-general-assembly-79th-session/)** — `2025-01-21` | `22 Pages`
