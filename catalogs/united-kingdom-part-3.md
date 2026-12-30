@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `5,051` across `135` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `5,054` across `135` issuing authorities  
 **Catalog Volumes:** [Part 1](united-kingdom.md) | [Part 2](united-kingdom-part-2.md) | **[Part 3 (Current)]** | [Part 4](united-kingdom-part-4.md)  
-**Last Automated Sync:** `2026-12-30 10:11 UTC`
+**Last Automated Sync:** `2026-12-30 11:16 UTC`
 
 ---
 
@@ -34,7 +34,7 @@
 - **[Department for Environment, Food & Rural Affairs](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/)** (`92` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/feed/)
 - **[Animal and Plant Health Agency](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/)** (`85` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/feed/)
 - **[Department for Work and Pensions](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/)** (`85` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/feed/)
-- **[Marine Management Organisation](https://www.indexdata.org/united-kingdom/marine-management-organisation/)** (`66` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/marine-management-organisation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/marine-management-organisation/feed/)
+- **[Marine Management Organisation](https://www.indexdata.org/united-kingdom/marine-management-organisation/)** (`69` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/marine-management-organisation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/marine-management-organisation/feed/)
 - **[Intellectual Property Office](https://www.indexdata.org/united-kingdom/intellectual-property-office/)** (`55` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/intellectual-property-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/intellectual-property-office/feed/)
 - **[UK Visas and Immigration](https://www.indexdata.org/united-kingdom/uk-visas-and-immigration/)** (`53` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/uk-visas-and-immigration/) | [RSS Feed](https://www.indexdata.org/united-kingdom/uk-visas-and-immigration/feed/)
 - **[British Geological Survey](https://www.indexdata.org/united-kingdom/british-geological-survey/)** (`47` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/british-geological-survey/) | [RSS Feed](https://www.indexdata.org/united-kingdom/british-geological-survey/feed/)
@@ -151,7 +151,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 5,051)
+## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 5,054)
 
 ### [HM Government Legislation](https://www.indexdata.org/united-kingdom/hm-government-legislation/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-government-legislation/](https://www.indexdata.org/united-kingdom/hm-government-legislation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government-legislation/feed/)
@@ -525,8 +525,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-govern
 - `[`UKSI-2024-1253`]` **[The Communications Act 2003 (Disclosure of Information) Order 2024](https://www.indexdata.org/the-communications-act-2003-disclosure-of-information-order-2024/)** — `2024-11-26` | `2 Pages`
 - `[`UKSI-2024-1222`]` **[The Cottam Solar Project (Correction) Order 2024](https://www.indexdata.org/the-cottam-solar-project-correction-order-2024/)** — `2024-11-25` | `8 Pages`
 - `[`UKSI-2024-1201`]` **[The Local Loans (Increase of Limit) Order 2024](https://www.indexdata.org/the-local-loans-increase-of-limit-order-2024/)** — `2024-11-21` | `2 Pages`
-- `[`UKSI-2024-1188`]` **[The Online Safety Act 2023 (Priority Offences) (Amendment) Regulations 2024 (revoked)](https://www.indexdata.org/the-online-safety-act-2023-priority-offences-amendment-regulations-2024-revoked/)** — `2024-11-19` | `2 Pages`
-- `[`UKSI-2024-1191`]` **[The Domestic Abuse Act 2021 (Commencement No. 6 and Saving Provisions) Regulations 2024](https://www.indexdata.org/the-domestic-abuse-act-2021-commencement-no-6-and-saving-provisions-regulations-2024/)** — `2024-11-18` | `4 Pages`
 
 ### [HM Treasury](https://www.indexdata.org/united-kingdom/hm-treasury/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-treasury/](https://www.indexdata.org/united-kingdom/hm-treasury/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-treasury/feed/)
@@ -1076,11 +1074,11 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/home-offi
 - `[`UKSI-2024-1227`]` **[The Immigration and Police (Passenger, Crew and Service Information) Order 2024](https://www.indexdata.org/the-immigration-and-police-passenger-crew-and-service-information-order-2024/)** — `2024-11-26` | `12 Pages`
 - `[`UKSI-2024-1220`]` **[The Sentencing Act 2020 (Special Procedures for Community and Suspended Sentence Orders) (Amendment) Regulations 2024](https://www.indexdata.org/the-sentencing-act-2020-special-procedures-for-community-and-suspended-sentence-orders-amendment-regulations-2024/)** — `2024-11-25` | `2 Pages`
 - `[`UKSI-2024-1218`]` **[The Immigration (Passenger Transit Visa) (Amendment) (No. 2) Order 2024](https://www.indexdata.org/the-immigration-passenger-transit-visa-amendment-no-2-order-2024/)** — `2024-11-25` | `2 Pages`
-- `[`UKSI-2024-1192`]` **[The Immigration and Nationality (Fees) (Amendment) Order 2024](https://www.indexdata.org/the-immigration-and-nationality-fees-amendment-order-2024/)** — `2024-11-19` | `4 Pages`
 
 ### [Department for Environment, Food and Rural Affairs](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-environment-food-and-rural-affairs/feed/)
 
+- `[`UK-DGOV-b7712d2e-deb-e0390bbf-94d`]` **[Animal health status of countries approved to export animals and animal products to Great Britain — Bovine Spongiform Encephalopathy (BSE) risk status](https://www.indexdata.org/animal-health-status-of-countries-approved-to-export-animals-and-animal-products-to-great-britain-bovine-spongiform-encephalopathy-bse-risk-status/)** — `2026-11-03` | `3 Pages`
 - `[`UK-DGOV-b7712d2e-deb-9d73932e-ce8`]` **[Animal health status of countries approved to export animals and animal products to Great Britain — Regions of European Union Member States restricted due to African Swine Fever outbreaks 03/11/2026](https://www.indexdata.org/animal-health-status-of-countries-approved-to-export-animals-and-animal-products-to-great-britain-regions-of-european-union-member-states-restricted-due-to-african-swine-fever-outbreaks-03-1/)** — `2026-11-03` | `88 Pages`
 - `[`UK-DGOV-dd2a5b45-984-fc151ffb-ccc`]` **[Organogram of Staff Roles & Salaries — Organogram, as of 30/06/2010 (from legacy dataset)](https://www.indexdata.org/organogram-of-staff-roles-salaries-organogram-as-of-30-06-2010-from-legacy-dataset/)** — `2026-10-30` | `39 Pages`
 - `[`UK-DGOV-dd2a5b45-984-6d0c706c-ac8`]` **[Organogram of Staff Roles & Salaries — Organogram, as of 01/03/2011 (from legacy dataset)](https://www.indexdata.org/organogram-of-staff-roles-salaries-organogram-as-of-01-03-2011-from-legacy-dataset/)** — `2026-10-30` | `38 Pages`
@@ -1710,6 +1708,12 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/maritime-
 - `[`UK-GOV-5f209bab-7631-11e4-a3cb-005056011aef-1`]` **[How to apply for a UK Certificate of Proficiency for Able Seafarer Deck — MSF 4310 Application for a certificate of proficiency as able seafarer deck regulation II/5](https://www.indexdata.org/how-to-apply-for-a-uk-certificate-of-proficiency-for-able-seafarer-deck-msf-4310-application-for-a-certificate-of-proficiency-as-able-seafarer-deck-regulation-ii-5/)** — `2026-11-01` | `4 Pages`
 - `[`UK-GOV-4f3dce26-6a19-4b6c-98af-9c64666c2455-1`]` **[MSN 1862 (M) - Amendment 1 - UK Requirements for Deck Ratings](https://www.indexdata.org/msn-1862-m-amendment-1-uk-requirements-for-deck-ratings/)** — `2026-11-01` | `26 Pages`
 - `[`UK-GOV-25bea314-33fa-4bba-adcf-173f2134a05a-1`]` **[MSN 1863 (M+F) - Amendment 1 - UK Requirements for Engine Room Ratings](https://www.indexdata.org/msn-1863-mf-amendment-1-uk-requirements-for-engine-room-ratings/)** — `2026-11-01` | `17 Pages`
+
+### [Legal Aid Agency](https://www.indexdata.org/united-kingdom/legal-aid-agency/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/legal-aid-agency/](https://www.indexdata.org/united-kingdom/legal-aid-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/legal-aid-agency/feed/)
+
+- `[`UK-GOV-030da3ab-e9c0-45e9-aa54-1a21bb02496c-7`]` **[Submit a Bulk Claim (SaBC) — Guidance for reporting crime lower work](https://www.indexdata.org/submit-a-bulk-claim-sabc-guidance-for-reporting-crime-lower-work/)** — `2026-11-03` | `136 Pages`
+- `[`UK-GOV-030da3ab-e9c0-45e9-aa54-1a21bb02496c-6`]` **[Submit a Bulk Claim (SaBC) — Guidance for Reporting Legal Help and Mediation Work on SaBC_V8.0_ 26 October 2026](https://www.indexdata.org/submit-a-bulk-claim-sabc-guidance-for-reporting-legal-help-and-mediation-work-on-sabc_v8-0_-26-october-2026/)** — `2026-11-03` | `191 Pages`
 
 ### [Office of Communications (OFCOM)](https://www.indexdata.org/united-kingdom/office-of-communications-ofcom/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/office-of-communications-ofcom/](https://www.indexdata.org/united-kingdom/office-of-communications-ofcom/) | [RSS Feed](https://www.indexdata.org/united-kingdom/office-of-communications-ofcom/feed/)

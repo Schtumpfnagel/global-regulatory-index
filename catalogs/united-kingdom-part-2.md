@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `5,051` across `135` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `5,054` across `135` issuing authorities  
 **Catalog Volumes:** [Part 1](united-kingdom.md) | **[Part 2 (Current)]** | [Part 3](united-kingdom-part-3.md) | [Part 4](united-kingdom-part-4.md)  
-**Last Automated Sync:** `2026-12-30 10:11 UTC`
+**Last Automated Sync:** `2026-12-30 11:16 UTC`
 
 ---
 
@@ -34,7 +34,7 @@
 - **[Department for Environment, Food & Rural Affairs](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/)** (`92` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/feed/)
 - **[Animal and Plant Health Agency](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/)** (`85` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/feed/)
 - **[Department for Work and Pensions](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/)** (`85` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/feed/)
-- **[Marine Management Organisation](https://www.indexdata.org/united-kingdom/marine-management-organisation/)** (`66` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/marine-management-organisation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/marine-management-organisation/feed/)
+- **[Marine Management Organisation](https://www.indexdata.org/united-kingdom/marine-management-organisation/)** (`69` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/marine-management-organisation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/marine-management-organisation/feed/)
 - **[Intellectual Property Office](https://www.indexdata.org/united-kingdom/intellectual-property-office/)** (`55` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/intellectual-property-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/intellectual-property-office/feed/)
 - **[UK Visas and Immigration](https://www.indexdata.org/united-kingdom/uk-visas-and-immigration/)** (`53` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/uk-visas-and-immigration/) | [RSS Feed](https://www.indexdata.org/united-kingdom/uk-visas-and-immigration/feed/)
 - **[British Geological Survey](https://www.indexdata.org/united-kingdom/british-geological-survey/)** (`47` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/british-geological-survey/) | [RSS Feed](https://www.indexdata.org/united-kingdom/british-geological-survey/feed/)
@@ -151,7 +151,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 5,051)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 5,054)
 
 ### [HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
@@ -457,6 +457,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts
 ### [Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
 
+- `[`UK-JUD-133911`]` **[Courts and Tribunals Judiciary: Richmond FOR HAND DOWN](https://www.indexdata.org/courts-and-tribunals-judiciary-richmond-for-hand-down/)** — `2026-11-30` | `27 Pages`
 - `[`UK-JUD-133883`]` **[Courts and Tribunals Judiciary: Ngo v Guardian CA-2025-003218 – Respondent’s Replacement Skeleton Argument 20102026](https://www.indexdata.org/courts-and-tribunals-judiciary-ngo-v-guardian-ca-2025-003218-respondents-replacement-skeleton-argument-20102026/)** — `2026-11-28` | `24 Pages`
 - `[`UK-JUD-133882`]` **[Courts and Tribunals Judiciary: CA-2025-003218 – Appellant’s Replacement Skeleton Argument](https://www.indexdata.org/courts-and-tribunals-judiciary-ca-2025-003218-appellants-replacement-skeleton-argument/)** — `2026-11-28` | `23 Pages`
 - `[`UK-JUD-133879`]` **[Courts and Tribunals Judiciary: CA-2026-000160 – Secretary of State’s Replacement Skeleton Argument 16.10.26](https://www.indexdata.org/courts-and-tribunals-judiciary-ca-2026-000160-secretary-of-states-replacement-skeleton-argument-16-10-26/)** — `2026-11-28` | `24 Pages`
@@ -1257,7 +1258,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 - `[`UK-DGOV-4698a65d-1a3-302e3515-604`]` **[EU and EFTA countries approved to export animals and animal products to Great Britain — Animal by-products &#91;142/2011&#93;](https://www.indexdata.org/eu-and-efta-countries-approved-to-export-animals-and-animal-products-to-great-britain-animal-by-products-142-2011/)** — `2026-11-06` | `6 Pages`
 - `[`UK-DGOV-4698a65d-1a3-2b776f3f-fad`]` **[EU and EFTA countries approved to export animals and animal products to Great Britain — Bovine semen &#91;EUDN 2011/ 630&#93;](https://www.indexdata.org/eu-and-efta-countries-approved-to-export-animals-and-animal-products-to-great-britain-bovine-semen-eudn-2011-630/)** — `2026-11-06` | `5 Pages`
 - `[`UK-DGOV-4698a65d-1a3-2803644f-43b`]` **[EU and EFTA countries approved to export animals and animal products to Great Britain — Live ungulates &#91;EUR 2010/ 206&#93;](https://www.indexdata.org/eu-and-efta-countries-approved-to-export-animals-and-animal-products-to-great-britain-live-ungulates-eur-2010-206/)** — `2026-11-06` | `15 Pages`
-- `[`UK-DGOV-b7712d2e-deb-e0390bbf-94d`]` **[Animal health status of countries approved to export animals and animal products to Great Britain — Bovine Spongiform Encephalopathy (BSE) risk status](https://www.indexdata.org/animal-health-status-of-countries-approved-to-export-animals-and-animal-products-to-great-britain-bovine-spongiform-encephalopathy-bse-risk-status/)** — `2026-11-03` | `3 Pages`
 
 ### [British Geological Survey](https://www.indexdata.org/united-kingdom/british-geological-survey/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/british-geological-survey/](https://www.indexdata.org/united-kingdom/british-geological-survey/) | [RSS Feed](https://www.indexdata.org/united-kingdom/british-geological-survey/feed/)
@@ -1350,6 +1350,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/governmen
 ### [Home Office](https://www.indexdata.org/united-kingdom/home-office/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/home-office/](https://www.indexdata.org/united-kingdom/home-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/home-office/feed/)
 
+- `[`UK-GOV-ef604cc1-160a-483b-a3fa-d84aacd3f930-1`]` **[Licensing of crossbows and other controls — Consultation Options Assessment](https://www.indexdata.org/licensing-of-crossbows-and-other-controls-consultation-options-assessment/)** — `2026-11-30` | `36 Pages`
 - `[`UKSI-2026-1258`]` **[The Licensing Act 2003 (Permitted Temporary Activities) (Amendment) Order 2026](https://www.indexdata.org/the-licensing-act-2003-permitted-temporary-activities-amendment-order-2026/)** — `2026-11-26` | `20 Pages`
 - `[`UK-GOV-9f0c557d-302a-41f0-b6c7-b7a4c481e3df-2`]` **[Independent review of stalking legislation: report and response — Government response to the independent review of stalking legislation](https://www.indexdata.org/independent-review-of-stalking-legislation-report-and-response-government-response-to-the-independent-review-of-stalking-legislation/)** — `2026-11-26` | `18 Pages`
 - `[`UK-GOV-9f0c557d-302a-41f0-b6c7-b7a4c481e3df-1`]` **[Independent review of stalking legislation: report and response — Independent review of stalking legislation - Richard Wright KC](https://www.indexdata.org/independent-review-of-stalking-legislation-report-and-response-independent-review-of-stalking-legislation-richard-wright-kc/)** — `2026-11-26` | `79 Pages`
@@ -1614,6 +1615,19 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/nhs-engla
 - `[`UK-GOV-fa0d7da0-d7b6-460b-814b-5d0fd314dcd6-11`]` **[Cervical screening: colposcopy — Cervical screening: having a colposcopy (Urdu)](https://www.indexdata.org/cervical-screening-colposcopy-cervical-screening-having-a-colposcopy-urdu/)** — `2026-11-13` | `12 Pages`
 - `[`UK-GOV-fa0d7da0-d7b6-460b-814b-5d0fd314dcd6-10`]` **[Cervical screening: colposcopy — Cervical screening: having a colposcopy (Punjabi)](https://www.indexdata.org/cervical-screening-colposcopy-cervical-screening-having-a-colposcopy-punjabi/)** — `2026-11-13` | `12 Pages`
 
+### [Department for Energy Security and Net Zero](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/feed/)
+
+- `[`UK-GOV-eba9c5bb-9150-4c4d-bfc3-8990a5bfb837-2`]` **[Apply for the Heat Network Efficiency Scheme (HNES) Round 14 — Heat Network Efficiency Scheme (HNES): overview](https://www.indexdata.org/apply-for-the-heat-network-efficiency-scheme-hnes-round-14-heat-network-efficiency-scheme-hnes-overview/)** — `2026-11-30` | `16 Pages`
+- `[`UK-GOV-eba9c5bb-9150-4c4d-bfc3-8990a5bfb837-1`]` **[Apply for the Heat Network Efficiency Scheme (HNES) Round 14 — Heat Network Efficiency Scheme (HNES): guidance for applicants](https://www.indexdata.org/apply-for-the-heat-network-efficiency-scheme-hnes-round-14-heat-network-efficiency-scheme-hnes-guidance-for-applicants/)** — `2026-11-30` | `83 Pages`
+- `[`UK-GOV-bd49a24b-4348-4d3b-93cd-639e17c7e71b-1`]` **[Metrics to assess overheating risk in UK houses using home energy survey data — Metrics to assess overheating risk in UK houses based on home energy survey data](https://www.indexdata.org/metrics-to-assess-overheating-risk-in-uk-houses-using-home-energy-survey-data-metrics-to-assess-overheating-risk-in-uk-houses-based-on-home-energy-survey-data/)** — `2026-11-30` | `168 Pages`
+- `[`UK-GOV-9983d47a-5ffb-4c96-ab87-fee4e6a05f24-1`]` **[Global Whole Life Carbon Tracker](https://www.indexdata.org/global-whole-life-carbon-tracker/)** — `2026-11-30` | `115 Pages`
+- `[`UKSI-2026-1222`]` **[The Electricity (Individual Exemption from the Requirement for a Transmission Licence) (Dogger Bank A) (Amendment) Order 2026](https://www.indexdata.org/the-electricity-individual-exemption-from-the-requirement-for-a-transmission-licence-dogger-bank-a-amendment-order-2026/)** — `2026-11-18` | `2 Pages`
+- `[`UK-GOV-5e2e81e5-7631-11e4-a3cb-005056011aef-19`]` **[Oil and gas: inspection strategy and enforcement activity — The Offshore Environmental Civil Sanctions Regulations 2018 – Guidance Document (updated December 2020).](https://www.indexdata.org/oil-and-gas-inspection-strategy-and-enforcement-activity-the-offshore-environmental-civil-sanctions-regulations-2018-guidance-document-updated-december-2020/)** — `2026-11-13` | `25 Pages`
+- `[`UK-GOV-05d317a6-56f3-47cf-9a1f-7f2660ecd9fe-3`]` **[Voluntary carbon and nature markets: raising integrity — Voluntary carbon and nature markets: raising integrity - summary of responses](https://www.indexdata.org/voluntary-carbon-and-nature-markets-raising-integrity-voluntary-carbon-and-nature-markets-raising-integrity-summary-of-responses/)** — `2026-11-12` | `64 Pages`
+- `[`UK-GOV-05d317a6-56f3-47cf-9a1f-7f2660ecd9fe-2`]` **[Voluntary carbon and nature markets: raising integrity — Voluntary carbon and nature markets: raising integrity - government response](https://www.indexdata.org/voluntary-carbon-and-nature-markets-raising-integrity-voluntary-carbon-and-nature-markets-raising-integrity-government-response/)** — `2026-11-12` | `35 Pages`
+- `[`UK-GOV-05d317a6-56f3-47cf-9a1f-7f2660ecd9fe-1`]` **[Voluntary carbon and nature markets: raising integrity — Voluntary carbon and nature markets: raising integrity - consultation document](https://www.indexdata.org/voluntary-carbon-and-nature-markets-raising-integrity-voluntary-carbon-and-nature-markets-raising-integrity-consultation-document/)** — `2026-11-12` | `73 Pages`
+
 ### [Rochdale Borough Council](https://www.indexdata.org/united-kingdom/rochdale-borough-council/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/rochdale-borough-council/](https://www.indexdata.org/united-kingdom/rochdale-borough-council/) | [RSS Feed](https://www.indexdata.org/united-kingdom/rochdale-borough-council/feed/)
 
@@ -1626,18 +1640,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/rochdale-
 - `[`UK-DGOV-1ed5d69d-324-8b0ee362-0a1`]` **[Invitation to tender — Jan-Mar 2022 Invitation to Tender (pdf)](https://www.indexdata.org/invitation-to-tender-jan-mar-2022-invitation-to-tender-pdf/)** — `2026-11-05` | `2 Pages`
 - `[`UK-DGOV-1ed5d69d-324-78d5f123-700`]` **[Invitation to tender — Jan-Mar 2019 Invitation to Tender (pdf)](https://www.indexdata.org/invitation-to-tender-jan-mar-2019-invitation-to-tender-pdf/)** — `2026-11-05` | `2 Pages`
 - `[`UK-DGOV-1ed5d69d-324-645c7115-d65`]` **[Invitation to tender — Apr-Jun 2019 Invitation to Tender (pdf)](https://www.indexdata.org/invitation-to-tender-apr-jun-2019-invitation-to-tender-pdf/)** — `2026-11-05` | `2 Pages`
-
-### [Department for Energy Security and Net Zero](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/)
-Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-energy-security-and-net-zero/feed/)
-
-- `[`UK-GOV-eba9c5bb-9150-4c4d-bfc3-8990a5bfb837-1`]` **[Apply for the Heat Network Efficiency Scheme (HNES) Round 14 — Heat Network Efficiency Scheme (HNES): guidance for applicants](https://www.indexdata.org/apply-for-the-heat-network-efficiency-scheme-hnes-round-14-heat-network-efficiency-scheme-hnes-guidance-for-applicants/)** — `2026-11-30` | `83 Pages`
-- `[`UK-GOV-bd49a24b-4348-4d3b-93cd-639e17c7e71b-1`]` **[Metrics to assess overheating risk in UK houses using home energy survey data — Metrics to assess overheating risk in UK houses based on home energy survey data](https://www.indexdata.org/metrics-to-assess-overheating-risk-in-uk-houses-using-home-energy-survey-data-metrics-to-assess-overheating-risk-in-uk-houses-based-on-home-energy-survey-data/)** — `2026-11-30` | `168 Pages`
-- `[`UK-GOV-9983d47a-5ffb-4c96-ab87-fee4e6a05f24-1`]` **[Global Whole Life Carbon Tracker](https://www.indexdata.org/global-whole-life-carbon-tracker/)** — `2026-11-30` | `115 Pages`
-- `[`UKSI-2026-1222`]` **[The Electricity (Individual Exemption from the Requirement for a Transmission Licence) (Dogger Bank A) (Amendment) Order 2026](https://www.indexdata.org/the-electricity-individual-exemption-from-the-requirement-for-a-transmission-licence-dogger-bank-a-amendment-order-2026/)** — `2026-11-18` | `2 Pages`
-- `[`UK-GOV-5e2e81e5-7631-11e4-a3cb-005056011aef-19`]` **[Oil and gas: inspection strategy and enforcement activity — The Offshore Environmental Civil Sanctions Regulations 2018 – Guidance Document (updated December 2020).](https://www.indexdata.org/oil-and-gas-inspection-strategy-and-enforcement-activity-the-offshore-environmental-civil-sanctions-regulations-2018-guidance-document-updated-december-2020/)** — `2026-11-13` | `25 Pages`
-- `[`UK-GOV-05d317a6-56f3-47cf-9a1f-7f2660ecd9fe-3`]` **[Voluntary carbon and nature markets: raising integrity — Voluntary carbon and nature markets: raising integrity - summary of responses](https://www.indexdata.org/voluntary-carbon-and-nature-markets-raising-integrity-voluntary-carbon-and-nature-markets-raising-integrity-summary-of-responses/)** — `2026-11-12` | `64 Pages`
-- `[`UK-GOV-05d317a6-56f3-47cf-9a1f-7f2660ecd9fe-2`]` **[Voluntary carbon and nature markets: raising integrity — Voluntary carbon and nature markets: raising integrity - government response](https://www.indexdata.org/voluntary-carbon-and-nature-markets-raising-integrity-voluntary-carbon-and-nature-markets-raising-integrity-government-response/)** — `2026-11-12` | `35 Pages`
-- `[`UK-GOV-05d317a6-56f3-47cf-9a1f-7f2660ecd9fe-1`]` **[Voluntary carbon and nature markets: raising integrity — Voluntary carbon and nature markets: raising integrity - consultation document](https://www.indexdata.org/voluntary-carbon-and-nature-markets-raising-integrity-voluntary-carbon-and-nature-markets-raising-integrity-consultation-document/)** — `2026-11-12` | `73 Pages`
 
 ### [Department for Work and Pensions](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/feed/)
@@ -1788,14 +1790,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/gov-facil
 - `[`UK-GOV-ed54ea21-ecc0-468a-8e04-40cf5f988258-2`]` **[GFSL board and sub-committees terms of reference — Health, safety and sustainability committee terms of reference](https://www.indexdata.org/gfsl-board-and-sub-committees-terms-of-reference-health-safety-and-sustainability-committee-terms-of-reference/)** — `2026-11-17` | `4 Pages`
 - `[`UK-GOV-ed54ea21-ecc0-468a-8e04-40cf5f988258-1`]` **[GFSL board and sub-committees terms of reference — Remuneration committee terms of reference](https://www.indexdata.org/gfsl-board-and-sub-committees-terms-of-reference-remuneration-committee-terms-of-reference/)** — `2026-11-17` | `6 Pages`
 
-### [Legal Aid Agency](https://www.indexdata.org/united-kingdom/legal-aid-agency/)
-Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/legal-aid-agency/](https://www.indexdata.org/united-kingdom/legal-aid-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/legal-aid-agency/feed/)
-
-- `[`UK-GOV-c13b68df-f526-43ee-9d07-3a39a00b18c3-5`]` **[2027 Peer Reviewer Contract Procurement Process — 2027 Peer Reviewer Contract - Draft](https://www.indexdata.org/2027-peer-reviewer-contract-procurement-process-2027-peer-reviewer-contract-draft/)** — `2026-11-16` | `55 Pages`
-- `[`UK-GOV-030da3ab-e9c0-45e9-aa54-1a21bb02496c-8`]` **[Submit a Bulk Claim (SaBC) — Guide to the changes in reporting crime lower work](https://www.indexdata.org/submit-a-bulk-claim-sabc-guide-to-the-changes-in-reporting-crime-lower-work/)** — `2026-11-03` | `42 Pages`
-- `[`UK-GOV-030da3ab-e9c0-45e9-aa54-1a21bb02496c-7`]` **[Submit a Bulk Claim (SaBC) — Guidance for reporting crime lower work](https://www.indexdata.org/submit-a-bulk-claim-sabc-guidance-for-reporting-crime-lower-work/)** — `2026-11-03` | `136 Pages`
-- `[`UK-GOV-030da3ab-e9c0-45e9-aa54-1a21bb02496c-6`]` **[Submit a Bulk Claim (SaBC) — Guidance for Reporting Legal Help and Mediation Work on SaBC_V8.0_ 26 October 2026](https://www.indexdata.org/submit-a-bulk-claim-sabc-guidance-for-reporting-legal-help-and-mediation-work-on-sabc_v8-0_-26-october-2026/)** — `2026-11-03` | `191 Pages`
-
 ### [Northern Ireland Office](https://www.indexdata.org/united-kingdom/northern-ireland-office/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/northern-ireland-office/](https://www.indexdata.org/united-kingdom/northern-ireland-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/northern-ireland-office/feed/)
 
@@ -1880,6 +1874,12 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/independe
 
 - `[`UK-GOV-5d4db9b6-9b14-49eb-a7d2-99a1edfc78f7-2`]` **[An inspection of the UK-France Agreement on the Prevention of Dangerous Journeys (Operation Hillmore) (March – June 2026) — An inspection of the UK-France Agreement on the Prevention of Dangerous Journeys (Operation Hillmore) (March – June 2026) &#91;Large print&#93;](https://www.indexdata.org/an-inspection-of-the-uk-france-agreement-on-the-prevention-of-dangerous-journeys-operation-hillmore-march-june-2026-an-inspection-of-the-uk-france-agreement-on-the-prevention-o/)** — `2026-11-10` | `68 Pages`
 - `[`UK-GOV-5d4db9b6-9b14-49eb-a7d2-99a1edfc78f7-1`]` **[An inspection of the UK-France Agreement on the Prevention of Dangerous Journeys (Operation Hillmore) (March – June 2026)](https://www.indexdata.org/an-inspection-of-the-uk-france-agreement-on-the-prevention-of-dangerous-journeys-operation-hillmore-march-june-2026/)** — `2026-11-10` | `40 Pages`
+
+### [Legal Aid Agency](https://www.indexdata.org/united-kingdom/legal-aid-agency/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/legal-aid-agency/](https://www.indexdata.org/united-kingdom/legal-aid-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/legal-aid-agency/feed/)
+
+- `[`UK-GOV-c13b68df-f526-43ee-9d07-3a39a00b18c3-5`]` **[2027 Peer Reviewer Contract Procurement Process — 2027 Peer Reviewer Contract - Draft](https://www.indexdata.org/2027-peer-reviewer-contract-procurement-process-2027-peer-reviewer-contract-draft/)** — `2026-11-16` | `55 Pages`
+- `[`UK-GOV-030da3ab-e9c0-45e9-aa54-1a21bb02496c-8`]` **[Submit a Bulk Claim (SaBC) — Guide to the changes in reporting crime lower work](https://www.indexdata.org/submit-a-bulk-claim-sabc-guide-to-the-changes-in-reporting-crime-lower-work/)** — `2026-11-03` | `42 Pages`
 
 ### [Local Government Boundary Commission for England](https://www.indexdata.org/united-kingdom/local-government-boundary-commission-for-england/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/local-government-boundary-commission-for-england/](https://www.indexdata.org/united-kingdom/local-government-boundary-commission-for-england/) | [RSS Feed](https://www.indexdata.org/united-kingdom/local-government-boundary-commission-for-england/feed/)
