@@ -5,18 +5,18 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,207` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,210` across `171` issuing authorities  
 **Catalog Volumes:** [Part 1](united-nations.md) | **[Part 2 (Current)]** | [Part 3](united-nations-part-3.md) | [Part 4](united-nations-part-4.md) | [Part 5](united-nations-part-5.md)  
-**Last Automated Sync:** `2026-12-30 16:29 UTC`
+**Last Automated Sync:** `2026-12-30 17:51 UTC`
 
 ---
 
 ## Issuing Authorities in United Nations (171 Authorities)
 
-- **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,031` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
+- **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,033` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 - **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`554` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
 - **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`538` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
-- **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`518` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
+- **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`519` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
 - **[UN General Assembly (UNGA)](https://www.indexdata.org/united-nations/un-general-assembly-unga/)** (`462` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-general-assembly-unga/) | [RSS Feed](https://www.indexdata.org/united-nations/un-general-assembly-unga/feed/)
 - **[UN Security Council (UNSC)](https://www.indexdata.org/united-nations/un-security-council-unsc/)** (`348` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-security-council-unsc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-security-council-unsc/feed/)
 - **[UN Development Programme (UNDP)](https://www.indexdata.org/united-nations/un-development-programme-undp/)** (`283` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-development-programme-undp/) | [RSS Feed](https://www.indexdata.org/united-nations/un-development-programme-undp/feed/) | [Wikidata `Q161718`](https://www.wikidata.org/wiki/Q161718)
@@ -187,7 +187,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 7,207)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 7,210)
 
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
@@ -861,11 +861,12 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-a
 - `[`UN-A-81-84`]` **[Activities of the Ethics Office — note](https://www.indexdata.org/a-81-84-activities-of-the-ethics-office-note/)** — `2026-04-29` | `22 Pages`
 - `[`UN-A-81-6-Sect.-7`]` **[Proposed programme budget for 2027 — Part 3, — International justice and law — Section 7, — International Court of Justice](https://www.indexdata.org/a-81-6-sect-7-proposed-programme-budget-for-2027-part-3-international-justice-and-law-section-7-international-court-of-justice/)** — `2026-04-29` | `17 Pages`
 - `[`UN-A-80-726`]` **[Letter dated 28 April 2026 from the Permanent Representative of the Russian Federation to the United Nations addressed to the Secretary-General](https://www.indexdata.org/a-80-726-letter-dated-28-april-2026-from-the-permanent-representative-of-the-russian-federation-to-the-united-nations-addressed-to-the-secretary-general/)** — `2026-04-29` | `2 Pages`
-- `[`UN-A-HRC-62-46-Add.1`]` **[Visit to Colombia — report of the Independent Expert on Protection against Violence and Discrimination based on Sexual Orientation and Gender Identity, Graeme Reid](https://www.indexdata.org/a-hrc-62-46-add-1-visit-to-colombia-report-of-the-independent-expert-on-protection-against-violence-and-discrimination-based-on-sexual-orientation-and-gender-identity-graeme-reid/)** — `2026-04-28` | `21 Pages`
 
 ### [Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/human-rights-bodies/](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
 
+- `[`UN-CRC-C-101-1`]` **[Annotated provisional agenda — Committee on the Rights of the Child, 101st session, Geneva, 1-28 September 2026](https://www.indexdata.org/crc-c-101-1-annotated-provisional-agenda-committee-on-the-rights-of-the-child-101st-session-geneva-1-28-september-2026/)** — `2026-07-10` | `4 Pages`
+- `[`UN-CMW-C-42-2-Add.1`]` **[Report on follow-up to the concluding observations of the Committee on the Protection of the Rights of All Migrant Workers and Members of Their Families — addendum](https://www.indexdata.org/cmw-c-42-2-add-1-report-on-follow-up-to-the-concluding-observations-of-the-committee-on-the-protection-of-the-rights-of-all-migrant-workers-and-members-of-their-families-addendum/)** — `2026-07-10` | `7 Pages`
 - `[`UN-CRPD-C-SR.829`]` **[Summary record of the 829th meeting, held at the Palais Wilson, Geneva, on Tuesday, 17 March 2026 — Committee on the Rights of Persons with Disabilities, 34th session](https://www.indexdata.org/crpd-c-sr-829-summary-record-of-the-829th-meeting-held-at-the-palais-wilson-geneva-on-tuesday-17-march-2026-committee-on-the-rights-of-persons-with-disabilities-34th-session/)** — `2026-07-09` | `9 Pages`
 - `[`UN-CRPD-C-SR.827`]` **[Summary record of the 827th meeting, held at the Palais Wilson, Geneva, on Monday, 16 March 2026 — Committee on the Rights of Persons with Disabilities, 34th session](https://www.indexdata.org/crpd-c-sr-827-summary-record-of-the-827th-meeting-held-at-the-palais-wilson-geneva-on-monday-16-march-2026-committee-on-the-rights-of-persons-with-disabilities-34th-session/)** — `2026-07-09` | `10 Pages`
 - `[`UN-CMW-C-LSO-Q-2`]` **[List of issues in relation to the 2nd periodic report of Lesotho — Committee on the Protection of the Rights of All Migrant Workers and Members of Their Families](https://www.indexdata.org/cmw-c-lso-q-2-list-of-issues-in-relation-to-the-2nd-periodic-report-of-lesotho-committee-on-the-protection-of-the-rights-of-all-migrant-workers-and-members-of-their-families/)** — `2026-07-09` | `9 Pages`
@@ -1025,12 +1026,11 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/human-rig
 - `[`UN-CCPR-C-SR.4264`]` **[Summary record of the 4264th meeting, held at the Palais Wilson, Geneva, on Tuesday, 3 March 2026 — Human Rights Committee, 145th session](https://www.indexdata.org/ccpr-c-sr-4264-summary-record-of-the-4264th-meeting-held-at-the-palais-wilson-geneva-on-tuesday-3-march-2026-human-rights-committee-145th-session/)** — `2026-04-29` | `15 Pages`
 - `[`UN-CRPD-C-34-D-78-2020`]` **[Views adopted by the Committee under article 5 of the Optional Protocol, concerning communication No. 78/2020 — Committee on the Rights of Persons with Disabilities](https://www.indexdata.org/crpd-c-34-d-78-2020-views-adopted-by-the-committee-under-article-5-of-the-optional-protocol-concerning-communication-no-78-2020-committee-on-the-rights-of-persons-with-disabilities/)** — `2026-04-28` | `9 Pages`
 - `[`UN-CRPD-C-34-D-65-2019`]` **[Decision adopted by the Committee under article 2 of the Optional Protocol, concerning communication No. 65/2019 — Committee on the Rights of Persons with Disabilities](https://www.indexdata.org/crpd-c-34-d-65-2019-decision-adopted-by-the-committee-under-article-2-of-the-optional-protocol-concerning-communication-no-65-2019-committee-on-the-rights-of-persons-with-disabilities/)** — `2026-04-28` | `8 Pages`
-- `[`UN-CRC-C-OPSC-MYS-QPR-1`]` **[List of issues prior to submission of the report of Malaysia under article 12 (1) of the Optional Protocol to the Convention on the Rights of the Child on the Sale of Children, Child Prostitution and Child Pornography](https://www.indexdata.org/crc-c-opsc-mys-qpr-1-list-of-issues-prior-to-submission-of-the-report-of-malaysia-under-article-12-1-of-the-optional-protocol-to-the-convention-on-the-rights-of-the-child-on-the-sale-of-children/)** — `2026-04-28` | `6 Pages`
-- `[`UN-CCPR-C-BIH-QPR-4`]` **[List of issues prior to submission of the 4th periodic report of Bosnia and Herzegovina — Human Rights Committee](https://www.indexdata.org/ccpr-c-bih-qpr-4-list-of-issues-prior-to-submission-of-the-4th-periodic-report-of-bosnia-and-herzegovina-human-rights-committee/)** — `2026-04-28` | `5 Pages`
 
 ### [Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/economic-and-social-council/](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
 
+- `[`UN-E-2026-L.19`]` **[Report of the Committee of Experts on Public Administration on its 25th session — draft resolution](https://www.indexdata.org/e-2026-l-19-report-of-the-committee-of-experts-on-public-administration-on-its-25th-session-draft-resolution/)** — `2026-07-10` | `5 Pages`
 - `[`UN-E-2026-L.18`]` **[United Nations Inter-Agency Task Force on the Prevention and Control of Noncommunicable Diseases — draft resolution](https://www.indexdata.org/e-2026-l-18-united-nations-inter-agency-task-force-on-the-prevention-and-control-of-noncommunicable-diseases-draft-resolution/)** — `2026-07-09` | `2 Pages`
 - `[`UN-E-2026-L.16`]` **[Draft Ministerial Declaration of the High-Level Segment of the 2026 session of the Economic and Social Council and the High-Level Political Forum on Sustainable Development convened under the auspices of the Council](https://www.indexdata.org/e-2026-l-16-draft-ministerial-declaration-of-the-high-level-segment-of-the-2026-session-of-the-economic-and-social-council-and-the-high-level-political-forum-on-sustainable-development-convened-unde/)** — `2026-07-09` | `20 Pages`
 - `[`UN-E-ICEF-2026-P-L.13`]` **[Country programme document — United Nations Children's Fund : Viet Nam](https://www.indexdata.org/e-icef-2026-p-l-13-country-programme-document-united-nations-childrens-fund-viet-nam/)** — `2026-07-06` | `16 Pages`

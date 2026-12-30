@@ -5,18 +5,18 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,207` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,210` across `171` issuing authorities  
 **Catalog Volumes:** [Part 1](united-nations.md) | [Part 2](united-nations-part-2.md) | [Part 3](united-nations-part-3.md) | **[Part 4 (Current)]** | [Part 5](united-nations-part-5.md)  
-**Last Automated Sync:** `2026-12-30 16:29 UTC`
+**Last Automated Sync:** `2026-12-30 17:51 UTC`
 
 ---
 
 ## Issuing Authorities in United Nations (171 Authorities)
 
-- **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,031` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
+- **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,033` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 - **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`554` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
 - **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`538` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
-- **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`518` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
+- **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`519` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
 - **[UN General Assembly (UNGA)](https://www.indexdata.org/united-nations/un-general-assembly-unga/)** (`462` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-general-assembly-unga/) | [RSS Feed](https://www.indexdata.org/united-nations/un-general-assembly-unga/feed/)
 - **[UN Security Council (UNSC)](https://www.indexdata.org/united-nations/un-security-council-unsc/)** (`348` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-security-council-unsc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-security-council-unsc/feed/)
 - **[UN Development Programme (UNDP)](https://www.indexdata.org/united-nations/un-development-programme-undp/)** (`283` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-development-programme-undp/) | [RSS Feed](https://www.indexdata.org/united-nations/un-development-programme-undp/feed/) | [Wikidata `Q161718`](https://www.wikidata.org/wiki/Q161718)
@@ -187,11 +187,13 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 4,501–6,000 of 7,207)
+## Indexed Statutory & Regulatory Dossiers (Records 4,501–6,000 of 7,210)
 
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 
+- `[`UN-A-HRC-WG.6-52-SLE-2`]` **[Sierra Leone — compilation of information : &#91;Universal Periodic Review&#93;](https://www.indexdata.org/a-hrc-wg-6-52-sle-2-sierra-leone-compilation-of-information-universal-periodic-review/)** — `2026-02-03` | `11 Pages`
+- `[`UN-A-80-621`]` **[Budget performance for the period from 1 July 2024 to 30 June 2025 and budget for the period from 1 July 2026 to 30 June 2027 for the United Nations Mission in South Sudan — report of the Secretary-General](https://www.indexdata.org/a-80-621-budget-performance-for-the-period-from-1-july-2024-to-30-june-2025-and-budget-for-the-period-from-1-july-2026-to-30-june-2027-for-the-united-nations-mission-in-south-sudan-report/)** — `2026-02-03` | `63 Pages`
 - `[`UN-A-80-620`]` **[Activities of the United Nations System in implementing the United Nations Global Counter-Terrorism Strategy — report of the Secretary-General](https://www.indexdata.org/a-80-620-activities-of-the-united-nations-system-in-implementing-the-united-nations-global-counter-terrorism-strategy-report-of-the-secretary-general/)** — `2026-02-03` | `21 Pages`
 - `[`UN-A-80-619`]` **[Appointment of members of the Independent International Scientific Panel on Artificial Intelligence — note](https://www.indexdata.org/a-80-619-appointment-of-members-of-the-independent-international-scientific-panel-on-artificial-intelligence-note/)** — `2026-02-03` | `2 Pages`
 - `[`UN-A-80-616`]` **[Letter dated 2 February 2026 from the representatives of Brazil, Chile and Mexico to the United Nations addressed to the President of the General Assembly and the President of the Security Council](https://www.indexdata.org/a-80-616-letter-dated-2-february-2026-from-the-representatives-of-brazil-chile-and-mexico-to-the-united-nations-addressed-to-the-president-of-the-general-assembly-and-the-president-of-the-security/)** — `2026-02-03` | `12 Pages`
@@ -613,9 +615,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-a
 - `[`UN-A-C.4-79-SR.24`]` **[Summary record of the 24th meeting — Special Political and Decolonization Committee (4th Committee), held at Headquarters, New York, on Wednesday, 13 November 2024, General Assembly, 79th session](https://www.indexdata.org/a-c-4-79-sr-24-summary-record-of-the-24th-meeting-special-political-and-decolonization-committee-4th-committee-held-at-headquarters-new-york-on-wednesday-13-november-2024-general-as/)** — `2025-01-27` | `17 Pages`
 - `[`UN-A-C.3-79-SR.35`]` **[Summary record of the 35th meeting — 3rd Committee, held at Headquarters, New York, on Tuesday, 29 October 2024, General Assembly, 79th session](https://www.indexdata.org/a-c-3-79-sr-35-summary-record-of-the-35th-meeting-3rd-committee-held-at-headquarters-new-york-on-tuesday-29-october-2024-general-assembly-79th-session/)** — `2025-01-27` | `24 Pages`
 - `[`UN-A-C.3-79-SR.14`]` **[Summary record of the 14th meeting — 3rd Committee, held at Headquarters, New York, on Monday, 14 October 2024, General Assembly, 79th session](https://www.indexdata.org/a-c-3-79-sr-14-summary-record-of-the-14th-meeting-3rd-committee-held-at-headquarters-new-york-on-monday-14-october-2024-general-assembly-79th-session/)** — `2025-01-27` | `22 Pages`
-- `[`UN-A-79-755`]` **[Budget for the United Nations Support Office in Somalia for the period from 1 July 2025 to 30 June 2026 — report of the Secretary-General](https://www.indexdata.org/a-79-755-budget-for-the-united-nations-support-office-in-somalia-for-the-period-from-1-july-2025-to-30-june-2026-report-of-the-secretary-general/)** — `2025-01-27` | `42 Pages`
-- `[`UN-A-C.6-79-SR.8`]` **[Summary record of the 8th meeting — 6th Committee, held at Headquarters, New York, on Wednesday, 9 October 2024, General Assembly, 79th session](https://www.indexdata.org/a-c-6-79-sr-8-summary-record-of-the-8th-meeting-6th-committee-held-at-headquarters-new-york-on-wednesday-9-october-2024-general-assembly-79th-session/)** — `2025-01-24` | `22 Pages`
-- `[`UN-A-C.3-79-SR.21`]` **[Summary record of the 21st meeting — 3rd Committee, held at Headquarters, New York, on Friday, 18 October 2024, General Assembly, 79th session](https://www.indexdata.org/a-c-3-79-sr-21-summary-record-of-the-21st-meeting-3rd-committee-held-at-headquarters-new-york-on-friday-18-october-2024-general-assembly-79th-session/)** — `2025-01-24` | `11 Pages`
 
 ### [UN General Assembly (UNGA)](https://www.indexdata.org/united-nations/un-general-assembly-unga/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-general-assembly-unga/](https://www.indexdata.org/united-nations/un-general-assembly-unga/) | [RSS Feed](https://www.indexdata.org/united-nations/un-general-assembly-unga/feed/)
@@ -1517,6 +1516,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/united-na
 ### [Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/human-rights-bodies/](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
 
+- `[`UN-CAT-C-BFA-3`]` **[Third periodic report submitted by Burkina Faso under article 19 of the Convention, due in 2024 — Convention against Torture and Other Cruel, Inhuman or Degrading Treatment or Punishment](https://www.indexdata.org/cat-c-bfa-3-third-periodic-report-submitted-by-burkina-faso-under-article-19-of-the-convention-due-in-2024-convention-against-torture-and-other-cruel-inhuman-or-degrading-treatment-or-pu/)** — `2026-02-03` | `24 Pages`
 - `[`UN-CERD-C-SR.3181`]` **[Summary record (partial) of the 3181st meeting, held at the Palais Wilson, Geneva, on Wednesday, 26 November 2025 — Committee on the Elimination of Racial Discrimination, 116th session](https://www.indexdata.org/cerd-c-sr-3181-summary-record-partial-of-the-3181st-meeting-held-at-the-palais-wilson-geneva-on-wednesday-26-november-2025-committee-on-the-elimination-of-racial-discrimination-116t/)** — `2026-01-30` | `6 Pages`
 - `[`UN-CED-C-CHL-AI-1`]` **[Additional information submitted by Chile under article 29 (4) of the Convention — Committee on Enforced Disappearances](https://www.indexdata.org/ced-c-chl-ai-1-additional-information-submitted-by-chile-under-article-29-4-of-the-convention-committee-on-enforced-disappearances/)** — `2026-01-30` | `25 Pages`
 - `[`UN-CRPD-C-CHL-2-4`]` **[Combined 2nd to 4th periodic reports submitted by Chile under article 35 of the Convention pursuant to the optional reporting procedure, due in 2022 — Convention on the Rights of Persons with Disabilities](https://www.indexdata.org/crpd-c-chl-2-4-combined-2nd-to-4th-periodic-reports-submitted-by-chile-under-article-35-of-the-convention-pursuant-to-the-optional-reporting-procedure-due-in-2022-convention-on-the-rights/)** — `2026-01-29` | `44 Pages`

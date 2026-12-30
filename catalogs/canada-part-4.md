@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/canada/feed/](https://www.indexdata.org/canada/feed/)  
 **Wikidata Sovereign Entity:** [`Q16`](https://www.wikidata.org/wiki/Q16)  
 **Governing Open-Government Framework:** *Reproduction of Federal Law Order (SI/97-5)*  
-**Total Indexed Dossiers in Canada:** `5,465` across `38` issuing authorities  
+**Total Indexed Dossiers in Canada:** `5,467` across `38` issuing authorities  
 **Catalog Volumes:** [Part 1](canada.md) | [Part 2](canada-part-2.md) | [Part 3](canada-part-3.md) | **[Part 4 (Current)]**  
-**Last Automated Sync:** `2026-12-30 16:29 UTC`
+**Last Automated Sync:** `2026-12-30 17:51 UTC`
 
 ---
 
@@ -25,7 +25,7 @@
 - **[Government and Municipalities of Québec](https://www.indexdata.org/canada/government-and-municipalities-of-qu-bec/)** (`55` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-and-municipalities-of-qu-bec/) | [RSS Feed](https://www.indexdata.org/canada/government-and-municipalities-of-qu-bec/feed/)
 - **[Public Safety Canada](https://www.indexdata.org/canada/public-safety-canada/)** (`48` dossiers) — [Authority Archive](https://www.indexdata.org/canada/public-safety-canada/) | [RSS Feed](https://www.indexdata.org/canada/public-safety-canada/feed/)
 - **[Agriculture and Agri-Food Canada](https://www.indexdata.org/canada/agriculture-and-agri-food-canada/)** (`46` dossiers) — [Authority Archive](https://www.indexdata.org/canada/agriculture-and-agri-food-canada/) | [RSS Feed](https://www.indexdata.org/canada/agriculture-and-agri-food-canada/feed/)
-- **[Government of Yukon](https://www.indexdata.org/canada/government-of-yukon/)** (`38` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-yukon/) | [RSS Feed](https://www.indexdata.org/canada/government-of-yukon/feed/)
+- **[Government of Yukon](https://www.indexdata.org/canada/government-of-yukon/)** (`40` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-yukon/) | [RSS Feed](https://www.indexdata.org/canada/government-of-yukon/feed/)
 - **[Employment and Social Development Canada](https://www.indexdata.org/canada/employment-and-social-development-canada/)** (`37` dossiers) — [Authority Archive](https://www.indexdata.org/canada/employment-and-social-development-canada/) | [RSS Feed](https://www.indexdata.org/canada/employment-and-social-development-canada/feed/)
 - **[Fisheries and Oceans Canada](https://www.indexdata.org/canada/fisheries-and-oceans-canada/)** (`33` dossiers) — [Authority Archive](https://www.indexdata.org/canada/fisheries-and-oceans-canada/) | [RSS Feed](https://www.indexdata.org/canada/fisheries-and-oceans-canada/feed/)
 - **[Immigration, Refugees and Citizenship Canada](https://www.indexdata.org/canada/immigration-refugees-and-citizenship-canada/)** (`33` dossiers) — [Authority Archive](https://www.indexdata.org/canada/immigration-refugees-and-citizenship-canada/) | [RSS Feed](https://www.indexdata.org/canada/immigration-refugees-and-citizenship-canada/feed/)
@@ -54,11 +54,13 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 4,501–5,465 of 5,465)
+## Indexed Statutory & Regulatory Dossiers (Records 4,501–5,467 of 5,467)
 
 ### [Department of Justice Canada](https://www.indexdata.org/canada/department-of-justice-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-justice-canada/](https://www.indexdata.org/canada/department-of-justice-canada/) | [RSS Feed](https://www.indexdata.org/canada/department-of-justice-canada/feed/)
 
+- `[`S-24`]` **[Supplementary Retirement Benefits Act](https://www.indexdata.org/supplementary-retirement-benefits-act/)** — `2026-09-30` | `16 Pages`
+- `[`S-23.7`]` **[Supplementary Fiscal Equalization Payments 1982-87 Act](https://www.indexdata.org/supplementary-fiscal-equalization-payments-1982-87-act/)** — `2026-09-30` | `5 Pages`
 - `[`S-23.5`]` **[Succession to the Throne Act, 2013](https://www.indexdata.org/succession-to-the-throne-act-2013/)** — `2026-09-30` | `5 Pages`
 - `[`S-22`]` **[Statutory Instruments Act](https://www.indexdata.org/statutory-instruments-act/)** — `2026-09-30` | `21 Pages`
 - `[`S-21.5`]` **[Statutes Repeal Act](https://www.indexdata.org/statutes-repeal-act/)** — `2026-09-30` | `5 Pages`

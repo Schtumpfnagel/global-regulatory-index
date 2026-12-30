@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/canada/feed/](https://www.indexdata.org/canada/feed/)  
 **Wikidata Sovereign Entity:** [`Q16`](https://www.wikidata.org/wiki/Q16)  
 **Governing Open-Government Framework:** *Reproduction of Federal Law Order (SI/97-5)*  
-**Total Indexed Dossiers in Canada:** `5,465` across `38` issuing authorities  
+**Total Indexed Dossiers in Canada:** `5,467` across `38` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](canada-part-2.md) | [Part 3](canada-part-3.md) | [Part 4](canada-part-4.md)  
-**Last Automated Sync:** `2026-12-30 16:29 UTC`
+**Last Automated Sync:** `2026-12-30 17:51 UTC`
 
 ---
 
@@ -25,7 +25,7 @@
 - **[Government and Municipalities of Québec](https://www.indexdata.org/canada/government-and-municipalities-of-qu-bec/)** (`55` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-and-municipalities-of-qu-bec/) | [RSS Feed](https://www.indexdata.org/canada/government-and-municipalities-of-qu-bec/feed/)
 - **[Public Safety Canada](https://www.indexdata.org/canada/public-safety-canada/)** (`48` dossiers) — [Authority Archive](https://www.indexdata.org/canada/public-safety-canada/) | [RSS Feed](https://www.indexdata.org/canada/public-safety-canada/feed/)
 - **[Agriculture and Agri-Food Canada](https://www.indexdata.org/canada/agriculture-and-agri-food-canada/)** (`46` dossiers) — [Authority Archive](https://www.indexdata.org/canada/agriculture-and-agri-food-canada/) | [RSS Feed](https://www.indexdata.org/canada/agriculture-and-agri-food-canada/feed/)
-- **[Government of Yukon](https://www.indexdata.org/canada/government-of-yukon/)** (`38` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-yukon/) | [RSS Feed](https://www.indexdata.org/canada/government-of-yukon/feed/)
+- **[Government of Yukon](https://www.indexdata.org/canada/government-of-yukon/)** (`40` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-yukon/) | [RSS Feed](https://www.indexdata.org/canada/government-of-yukon/feed/)
 - **[Employment and Social Development Canada](https://www.indexdata.org/canada/employment-and-social-development-canada/)** (`37` dossiers) — [Authority Archive](https://www.indexdata.org/canada/employment-and-social-development-canada/) | [RSS Feed](https://www.indexdata.org/canada/employment-and-social-development-canada/feed/)
 - **[Fisheries and Oceans Canada](https://www.indexdata.org/canada/fisheries-and-oceans-canada/)** (`33` dossiers) — [Authority Archive](https://www.indexdata.org/canada/fisheries-and-oceans-canada/) | [RSS Feed](https://www.indexdata.org/canada/fisheries-and-oceans-canada/feed/)
 - **[Immigration, Refugees and Citizenship Canada](https://www.indexdata.org/canada/immigration-refugees-and-citizenship-canada/)** (`33` dossiers) — [Authority Archive](https://www.indexdata.org/canada/immigration-refugees-and-citizenship-canada/) | [RSS Feed](https://www.indexdata.org/canada/immigration-refugees-and-citizenship-canada/feed/)
@@ -54,7 +54,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 5,465)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 5,467)
 
 ### [Department of Justice Canada](https://www.indexdata.org/canada/department-of-justice-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-justice-canada/](https://www.indexdata.org/canada/department-of-justice-canada/) | [RSS Feed](https://www.indexdata.org/canada/department-of-justice-canada/feed/)
@@ -914,8 +914,6 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-jus
 - `[`SOR-80-310`]` **[Railway Costing Regulations](https://www.indexdata.org/railway-costing-regulations/)** — `2026-09-30` | `11 Pages`
 - `[`SOR-80-260`]` **[Golden Nematode Order](https://www.indexdata.org/golden-nematode-order/)** — `2026-09-30` | `3 Pages`
 - `[`SOR-80-217`]` **[National Parks of Canada Garbage Regulations](https://www.indexdata.org/national-parks-of-canada-garbage-regulations/)** — `2026-09-30` | `24 Pages`
-- `[`SOR-80-183`]` **[Ontario Soya-Bean Order](https://www.indexdata.org/ontario-soya-bean-order/)** — `2026-09-30` | `6 Pages`
-- `[`SOR-80-182`]` **[Livestock Pedigree Associations Winding-up Regulations](https://www.indexdata.org/livestock-pedigree-associations-winding-up-regulations/)** — `2026-09-30` | `15 Pages`
 
 ### [Transport Canada](https://www.indexdata.org/canada/transport-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/transport-canada/](https://www.indexdata.org/canada/transport-canada/) | [RSS Feed](https://www.indexdata.org/canada/transport-canada/feed/)
@@ -1546,6 +1544,20 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/government-of-nor
 - `[`CA-OPEN-a800e17b-5c79-f46b-532f-c119b2bb7b42`]` **[Mineral Tenure All](https://www.indexdata.org/mineral-tenure-all/)** — `2026-10-27` | `19 Pages`
 - `[`CA-OPEN-9e17b0bc-8ad5-07ad-601e-700183763829`]` **[Commissioner of Lands Administration Atlas Website](https://www.indexdata.org/commissioner-of-lands-administration-atlas-website/)** — `2026-10-27` | `26 Pages`
 
+### [Government of Yukon](https://www.indexdata.org/canada/government-of-yukon/)
+Canonical Authority Archive: [https://www.indexdata.org/canada/government-of-yukon/](https://www.indexdata.org/canada/government-of-yukon/) | [RSS Feed](https://www.indexdata.org/canada/government-of-yukon/feed/)
+
+- `[`CA-OPEN-7f813538-a095-4d45-bd9b`]` **[Ross River flood hazard maps - bathymetric data — Ross River technical report](https://www.indexdata.org/ross-river-flood-hazard-maps-bathymetric-data-ross-river-technical-report/)** — `2026-12-21` | `431 Pages`
+- `[`CA-OPEN-434bbaf8-cf2c-46a4-97b9`]` **[Mayo flood hazard maps - bathymetric data — Mayo technical report](https://www.indexdata.org/mayo-flood-hazard-maps-bathymetric-data-mayo-technical-report/)** — `2026-12-21` | `231 Pages`
+- `[`CA-OPEN-ea588a3a-e094-48c6-87ee`]` **[Old Crow flood hazard maps - bathymetric data — Old Crow technical report](https://www.indexdata.org/old-crow-flood-hazard-maps-bathymetric-data-old-crow-technical-report/)** — `2026-12-01` | `242 Pages`
+- `[`CA-OPEN-cd21f1a3-c90b-4305-a384`]` **[Teslin flood hazard maps — Brooks Brook AEP 5% with climate change flood hazard maps](https://www.indexdata.org/teslin-flood-hazard-maps-brooks-brook-aep-5-with-climate-change-flood-hazard-maps/)** — `2026-12-01` | `2 Pages`
+- `[`CA-OPEN-cc82eabd-c572-4af5-8615`]` **[Southern Lakes flood hazard maps - bathymetric data — Southern Lakes technical report](https://www.indexdata.org/southern-lakes-flood-hazard-maps-bathymetric-data-southern-lakes-technical-report/)** — `2026-12-01` | `191 Pages`
+- `[`CA-OPEN-9edaacbd-88a4-48ab-baa8`]` **[Upper Liard flood hazard maps - bathymetric data — Upper Liard technical report](https://www.indexdata.org/upper-liard-flood-hazard-maps-bathymetric-data-upper-liard-technical-report/)** — `2026-12-01` | `207 Pages`
+- `[`CA-OPEN-696ea9dd-0172-4434-b608`]` **[Dawson City/Klondike Valley flood hazard maps — Dawson City/Klondike Valley project summary](https://www.indexdata.org/dawson-city-klondike-valley-flood-hazard-maps-dawson-city-klondike-valley-project-summary/)** — `2026-12-01` | `5 Pages`
+- `[`CA-OPEN-1ba1bf92-2b25-424d-aa41`]` **[Upper Liard flood hazard maps — Upper Liard technical report](https://www.indexdata.org/upper-liard-flood-hazard-maps-upper-liard-technical-report/)** — `2026-12-01` | `87 Pages`
+- `[`CA-OPEN-1ad09367-d26e-455c-ba1e`]` **[Teslin flood hazard maps - bathymetric data — Teslin technical report](https://www.indexdata.org/teslin-flood-hazard-maps-bathymetric-data-teslin-technical-report/)** — `2026-12-01` | `435 Pages`
+- `[`CA-OPEN-036e1b84-0093-4c4e-b255`]` **[Southern Lakes flood hazard maps — Carcross AEP 0.5% with climate change flood hazard maps](https://www.indexdata.org/southern-lakes-flood-hazard-maps-carcross-aep-0-5-with-climate-change-flood-hazard-maps/)** — `2026-12-01` | `12 Pages`
+
 ### [Agriculture and Agri-Food Canada](https://www.indexdata.org/canada/agriculture-and-agri-food-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/agriculture-and-agri-food-canada/](https://www.indexdata.org/canada/agriculture-and-agri-food-canada/) | [RSS Feed](https://www.indexdata.org/canada/agriculture-and-agri-food-canada/feed/)
 
@@ -1558,18 +1570,6 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/agriculture-and-a
 - `[`SOR-94-789`]` **[Scientific or Technical Assistance Fees Order (Research Branch — Agriculture)](https://www.indexdata.org/scientific-or-technical-assistance-fees-order-research-branch-agriculture/)** — `2026-09-30` | `3 Pages`
 - `[`SOR-90-288`]` **[Meat Inspection Regulations, 1990](https://www.indexdata.org/meat-inspection-regulations-1990/)** — `2026-09-30` | `3 Pages`
 - `[`SOR-83-593`]` **[Feeds Regulations, 1983](https://www.indexdata.org/feeds-regulations-1983/)** — `2026-09-30` | `3 Pages`
-
-### [Government of Yukon](https://www.indexdata.org/canada/government-of-yukon/)
-Canonical Authority Archive: [https://www.indexdata.org/canada/government-of-yukon/](https://www.indexdata.org/canada/government-of-yukon/) | [RSS Feed](https://www.indexdata.org/canada/government-of-yukon/feed/)
-
-- `[`CA-OPEN-ea588a3a-e094-48c6-87ee`]` **[Old Crow flood hazard maps - bathymetric data — Old Crow technical report](https://www.indexdata.org/old-crow-flood-hazard-maps-bathymetric-data-old-crow-technical-report/)** — `2026-12-01` | `242 Pages`
-- `[`CA-OPEN-cd21f1a3-c90b-4305-a384`]` **[Teslin flood hazard maps — Brooks Brook AEP 5% with climate change flood hazard maps](https://www.indexdata.org/teslin-flood-hazard-maps-brooks-brook-aep-5-with-climate-change-flood-hazard-maps/)** — `2026-12-01` | `2 Pages`
-- `[`CA-OPEN-cc82eabd-c572-4af5-8615`]` **[Southern Lakes flood hazard maps - bathymetric data — Southern Lakes technical report](https://www.indexdata.org/southern-lakes-flood-hazard-maps-bathymetric-data-southern-lakes-technical-report/)** — `2026-12-01` | `191 Pages`
-- `[`CA-OPEN-9edaacbd-88a4-48ab-baa8`]` **[Upper Liard flood hazard maps - bathymetric data — Upper Liard technical report](https://www.indexdata.org/upper-liard-flood-hazard-maps-bathymetric-data-upper-liard-technical-report/)** — `2026-12-01` | `207 Pages`
-- `[`CA-OPEN-696ea9dd-0172-4434-b608`]` **[Dawson City/Klondike Valley flood hazard maps — Dawson City/Klondike Valley project summary](https://www.indexdata.org/dawson-city-klondike-valley-flood-hazard-maps-dawson-city-klondike-valley-project-summary/)** — `2026-12-01` | `5 Pages`
-- `[`CA-OPEN-1ba1bf92-2b25-424d-aa41`]` **[Upper Liard flood hazard maps — Upper Liard technical report](https://www.indexdata.org/upper-liard-flood-hazard-maps-upper-liard-technical-report/)** — `2026-12-01` | `87 Pages`
-- `[`CA-OPEN-1ad09367-d26e-455c-ba1e`]` **[Teslin flood hazard maps - bathymetric data — Teslin technical report](https://www.indexdata.org/teslin-flood-hazard-maps-bathymetric-data-teslin-technical-report/)** — `2026-12-01` | `435 Pages`
-- `[`CA-OPEN-036e1b84-0093-4c4e-b255`]` **[Southern Lakes flood hazard maps — Carcross AEP 0.5% with climate change flood hazard maps](https://www.indexdata.org/southern-lakes-flood-hazard-maps-carcross-aep-0-5-with-climate-change-flood-hazard-maps/)** — `2026-12-01` | `12 Pages`
 
 ### [Government of Nova Scotia](https://www.indexdata.org/canada/government-of-nova-scotia/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/government-of-nova-scotia/](https://www.indexdata.org/canada/government-of-nova-scotia/) | [RSS Feed](https://www.indexdata.org/canada/government-of-nova-scotia/feed/)

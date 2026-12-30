@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/canada/feed/](https://www.indexdata.org/canada/feed/)  
 **Wikidata Sovereign Entity:** [`Q16`](https://www.wikidata.org/wiki/Q16)  
 **Governing Open-Government Framework:** *Reproduction of Federal Law Order (SI/97-5)*  
-**Total Indexed Dossiers in Canada:** `5,465` across `38` issuing authorities  
+**Total Indexed Dossiers in Canada:** `5,467` across `38` issuing authorities  
 **Catalog Volumes:** [Part 1](canada.md) | [Part 2](canada-part-2.md) | **[Part 3 (Current)]** | [Part 4](canada-part-4.md)  
-**Last Automated Sync:** `2026-12-30 16:29 UTC`
+**Last Automated Sync:** `2026-12-30 17:51 UTC`
 
 ---
 
@@ -25,7 +25,7 @@
 - **[Government and Municipalities of Québec](https://www.indexdata.org/canada/government-and-municipalities-of-qu-bec/)** (`55` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-and-municipalities-of-qu-bec/) | [RSS Feed](https://www.indexdata.org/canada/government-and-municipalities-of-qu-bec/feed/)
 - **[Public Safety Canada](https://www.indexdata.org/canada/public-safety-canada/)** (`48` dossiers) — [Authority Archive](https://www.indexdata.org/canada/public-safety-canada/) | [RSS Feed](https://www.indexdata.org/canada/public-safety-canada/feed/)
 - **[Agriculture and Agri-Food Canada](https://www.indexdata.org/canada/agriculture-and-agri-food-canada/)** (`46` dossiers) — [Authority Archive](https://www.indexdata.org/canada/agriculture-and-agri-food-canada/) | [RSS Feed](https://www.indexdata.org/canada/agriculture-and-agri-food-canada/feed/)
-- **[Government of Yukon](https://www.indexdata.org/canada/government-of-yukon/)** (`38` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-yukon/) | [RSS Feed](https://www.indexdata.org/canada/government-of-yukon/feed/)
+- **[Government of Yukon](https://www.indexdata.org/canada/government-of-yukon/)** (`40` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-of-yukon/) | [RSS Feed](https://www.indexdata.org/canada/government-of-yukon/feed/)
 - **[Employment and Social Development Canada](https://www.indexdata.org/canada/employment-and-social-development-canada/)** (`37` dossiers) — [Authority Archive](https://www.indexdata.org/canada/employment-and-social-development-canada/) | [RSS Feed](https://www.indexdata.org/canada/employment-and-social-development-canada/feed/)
 - **[Fisheries and Oceans Canada](https://www.indexdata.org/canada/fisheries-and-oceans-canada/)** (`33` dossiers) — [Authority Archive](https://www.indexdata.org/canada/fisheries-and-oceans-canada/) | [RSS Feed](https://www.indexdata.org/canada/fisheries-and-oceans-canada/feed/)
 - **[Immigration, Refugees and Citizenship Canada](https://www.indexdata.org/canada/immigration-refugees-and-citizenship-canada/)** (`33` dossiers) — [Authority Archive](https://www.indexdata.org/canada/immigration-refugees-and-citizenship-canada/) | [RSS Feed](https://www.indexdata.org/canada/immigration-refugees-and-citizenship-canada/feed/)
@@ -54,11 +54,13 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 5,465)
+## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 5,467)
 
 ### [Department of Justice Canada](https://www.indexdata.org/canada/department-of-justice-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-justice-canada/](https://www.indexdata.org/canada/department-of-justice-canada/) | [RSS Feed](https://www.indexdata.org/canada/department-of-justice-canada/feed/)
 
+- `[`SOR-2002-36`]` **[Canadian Chicken Marketing Quota Regulations](https://www.indexdata.org/canadian-chicken-marketing-quota-regulations/)** — `2026-09-30` | `18 Pages`
+- `[`SOR-2002-359`]` **[Precursor Control Regulations](https://www.indexdata.org/precursor-control-regulations/)** — `2026-09-30` | `100 Pages`
 - `[`SOR-2002-351`]` **[Order Raising the Limit on the Amount that the Canadian Broadcasting Corporation may Expend Under a Lease or Other Rental Agreement](https://www.indexdata.org/order-raising-the-limit-on-the-amount-that-the-canadian-broadcasting-corporation-may-expend-under-a-lease-or-other-rental-agreement/)** — `2026-09-30` | `4 Pages`
 - `[`SOR-2002-35`]` **[Canadian Chicken Marketing Levies Order](https://www.indexdata.org/canadian-chicken-marketing-levies-order/)** — `2026-09-30` | `15 Pages`
 - `[`SOR-2002-348`]` **[Origin Regulations (Safeguard Measures in Respect of the People’s Republic of China)](https://www.indexdata.org/origin-regulations-safeguard-measures-in-respect-of-the-peoples-republic-of-china/)** — `2026-09-30` | `5 Pages`
@@ -1046,8 +1048,6 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-jus
 - `[`S-3`]` **[Salaries Act](https://www.indexdata.org/salaries-act/)** — `2026-09-30` | `14 Pages`
 - `[`S-27`]` **[Surplus Crown Assets Act](https://www.indexdata.org/surplus-crown-assets-act/)** — `2026-09-30` | `9 Pages`
 - `[`S-26`]` **[Supreme Court Act](https://www.indexdata.org/supreme-court-act/)** — `2026-09-30` | `38 Pages`
-- `[`S-24`]` **[Supplementary Retirement Benefits Act](https://www.indexdata.org/supplementary-retirement-benefits-act/)** — `2026-09-30` | `16 Pages`
-- `[`S-23.7`]` **[Supplementary Fiscal Equalization Payments 1982-87 Act](https://www.indexdata.org/supplementary-fiscal-equalization-payments-1982-87-act/)** — `2026-09-30` | `5 Pages`
 
 ### [Transport Canada](https://www.indexdata.org/canada/transport-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/transport-canada/](https://www.indexdata.org/canada/transport-canada/) | [RSS Feed](https://www.indexdata.org/canada/transport-canada/feed/)
