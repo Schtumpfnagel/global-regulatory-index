@@ -5,14 +5,14 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/south-korea/feed/](https://www.indexdata.org/south-korea/feed/)  
 **Wikidata Sovereign Entity:** [`Q884`](https://www.wikidata.org/wiki/Q884)  
 **Governing Open-Government Framework:** *Copyright Act Art. 7 & Art. 24-2 / KOGL Type 1*  
-**Total Indexed Dossiers in South Korea:** `69` across `7` issuing authorities  
-**Last Automated Sync:** `2026-12-30 01:07 UTC`
+**Total Indexed Dossiers in South Korea:** `70` across `7` issuing authorities  
+**Last Automated Sync:** `2026-12-30 02:05 UTC`
 
 ---
 
 ## Issuing Authorities in South Korea (7 Authorities)
 
-- **[Korea Institute for International Economic Policy (KIEP)](https://www.indexdata.org/south-korea/korea-institute-for-international-economic-policy-kiep/)** (`25` dossiers) — [Authority Archive](https://www.indexdata.org/south-korea/korea-institute-for-international-economic-policy-kiep/) | [RSS Feed](https://www.indexdata.org/south-korea/korea-institute-for-international-economic-policy-kiep/feed/)
+- **[Korea Institute for International Economic Policy (KIEP)](https://www.indexdata.org/south-korea/korea-institute-for-international-economic-policy-kiep/)** (`26` dossiers) — [Authority Archive](https://www.indexdata.org/south-korea/korea-institute-for-international-economic-policy-kiep/) | [RSS Feed](https://www.indexdata.org/south-korea/korea-institute-for-international-economic-policy-kiep/feed/)
 - **[Global Green Growth Institute (GGGI)](https://www.indexdata.org/south-korea/global-green-growth-institute-gggi/)** (`13` dossiers) — [Authority Archive](https://www.indexdata.org/south-korea/global-green-growth-institute-gggi/) | [RSS Feed](https://www.indexdata.org/south-korea/global-green-growth-institute-gggi/feed/)
 - **[Korea Development Institute (KDI)](https://www.indexdata.org/south-korea/korea-development-institute-kdi/)** (`12` dossiers) — [Authority Archive](https://www.indexdata.org/south-korea/korea-development-institute-kdi/) | [RSS Feed](https://www.indexdata.org/south-korea/korea-development-institute-kdi/feed/)
 - **[Korea Rural Economic Institute (KREI)](https://www.indexdata.org/south-korea/korea-rural-economic-institute-krei/)** (`7` dossiers) — [Authority Archive](https://www.indexdata.org/south-korea/korea-rural-economic-institute-krei/) | [RSS Feed](https://www.indexdata.org/south-korea/korea-rural-economic-institute-krei/feed/)
@@ -22,7 +22,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–69 of 69)
+## Indexed Statutory & Regulatory Dossiers (Records 1–70 of 70)
 
 ### [Korea Institute for International Economic Policy (KIEP)](https://www.indexdata.org/south-korea/korea-institute-for-international-economic-policy-kiep/)
 Canonical Authority Archive: [https://www.indexdata.org/south-korea/korea-institute-for-international-economic-policy-kiep/](https://www.indexdata.org/south-korea/korea-institute-for-international-economic-policy-kiep/) | [RSS Feed](https://www.indexdata.org/south-korea/korea-institute-for-international-economic-policy-kiep/feed/)
@@ -30,6 +30,7 @@ Canonical Authority Archive: [https://www.indexdata.org/south-korea/korea-instit
 - `[`KR-KIEP-10.11644-kiep.eaer.2026.30.4.475`]` **[When Services Complement Urbanization: Resource Dependence and Labor Productivity in Northeast China](https://www.indexdata.org/when-services-complement-urbanization-resource-dependence-and-labor-productivity-in-northeast-china/)** — `2026-12-30` | `28 Pages`
 - `[`KR-KIEP-10.11644-kiep.eaer.2026.30.4.474`]` **[The RMB？US Dollar Recognition Gap: Evidence from a Business Survey in China, Korea, and Japan](https://www.indexdata.org/the-rmb%ef%bc%9fus-dollar-recognition-gap-evidence-from-a-business-survey-in-china-korea-and-japan/)** — `2026-12-30` | `28 Pages`
 - `[`KR-KIEP-10.11644-kiep.eaer.2026.30.4.473`]` **[Asymmetric Moderation by Green and Governance？Compliance Orientations in the Digitalization？Labor Productivity Relationship: Evidence from Chinese A-Share-Listed SMEs](https://www.indexdata.org/asymmetric-moderation-by-green-and-governance%ef%bc%9fcompliance-orientations-in-the-digitalization%ef%bc%9flabor-productivity-relationship-evidence-from-chinese-a-share-listed-smes/)** — `2026-12-30` | `49 Pages`
+- `[`KR-KIEP-10.11644-kiep.eaer.2026.30.4.472`]` **[Nexus of FDI, Economic Complexity, and Urbanization in Asia: A New Insight from Dynamic Common Correlated Effects Estimation](https://www.indexdata.org/nexus-of-fdi-economic-complexity-and-urbanization-in-asia-a-new-insight-from-dynamic-common-correlated-effects-estimation/)** — `2026-12-30` | `34 Pages`
 - `[`KR-KIEP-10.11644-kiep.eaer.2026.30.3.471`]` **[Trade Channel, Financial Channel and Export Dynamics in Korea](https://www.indexdata.org/trade-channel-financial-channel-and-export-dynamics-in-korea/)** — `2026-09-30` | `23 Pages`
 - `[`KR-KIEP-10.11644-kiep.eaer.2026.30.3.470`]` **[Verifying and Ranking Safe-Haven Assets under Different Sources of Shocks: Evidence from a Quantile-Based Triple-Check Framework](https://www.indexdata.org/verifying-and-ranking-safe-haven-assets-under-different-sources-of-shocks-evidence-from-a-quantile-based-triple-check-framework/)** — `2026-09-30` | `41 Pages`
 - `[`KR-KIEP-10.11644-kiep.eaer.2026.30.3.469`]` **[Global Value Chains, Environmental Regulation, and Firm-Level Determinants of Carbon Productivity: Evidence from Chinese Firms](https://www.indexdata.org/global-value-chains-environmental-regulation-and-firm-level-determinants-of-carbon-productivity-evidence-from-chinese-firms/)** — `2026-09-30` | `26 Pages`
