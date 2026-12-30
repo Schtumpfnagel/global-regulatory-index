@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,882` across `270` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,883` across `270` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | **[Part 11 (Current)]** | [Part 12](united-states-part-12.md)  
-**Last Automated Sync:** `2026-12-30 19:47 UTC`
+**Last Automated Sync:** `2026-12-30 21:05 UTC`
 
 ---
 
@@ -17,7 +17,7 @@
 - **[Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)** (`1,897` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,202` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`929` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`656` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`657` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`547` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`321` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
@@ -286,11 +286,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 15,001–16,500 of 16,882)
+## Indexed Statutory & Regulatory Dossiers (Records 15,001–16,500 of 16,883)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
 
+- `[`2023-22951`]` **[Revocation of Colored Federal Airway Blue 3 (B-3) in Western Alaska](https://www.indexdata.org/revocation-of-colored-federal-airway-blue-3-b-3-in-western-alaska-2/)** — `2023-10-18` | `3 Pages`
 - `[`2023-22948`]` **[Amendment of Class E Airspace; Thomasville, GA](https://www.indexdata.org/amendment-of-class-e-airspace-thomasville-ga-2/)** — `2023-10-18` | `2 Pages`
 - `[`2023-22934`]` **[Establishment of Class E Airspace; Liberty, TX](https://www.indexdata.org/establishment-of-class-e-airspace-liberty-tx-2/)** — `2023-10-18` | `2 Pages`
 - `[`2023-22885`]` **[Airworthiness Directives; Airbus Defense and Space S.A. (Formerly Known as Construcciones Aeronauticas, S.A.) Airplanes](https://www.indexdata.org/airworthiness-directives-airbus-defense-and-space-s-a-formerly-known-as-construcciones-aeronauticas-s-a-airplanes-6/)** — `2023-10-18` | `4 Pages`
@@ -2078,11 +2079,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/treasury-d
 
 - `[`2023-17446`]` **[Coronavirus State and Local Fiscal Recovery Funds](https://www.indexdata.org/coronavirus-state-and-local-fiscal-recovery-funds/)** — `2023-09-20` | `52 Pages`
 - `[`2023-14550`]` **[Semiannual Agenda](https://www.indexdata.org/semiannual-agenda-3/)** — `2023-07-27` | `5 Pages`
-
-### [Agency for International Development](https://www.indexdata.org/united-states/agency-for-international-development/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/agency-for-international-development/](https://www.indexdata.org/united-states/agency-for-international-development/) | [RSS Feed](https://www.indexdata.org/united-states/agency-for-international-development/feed/)
-
-- `[`2023-13328`]` **[Implementation of the HAVANA Act of 2021](https://www.indexdata.org/implementation-of-the-havana-act-of-2021/)** — `2023-06-26` | `5 Pages`
 
 ### [Census Bureau](https://www.indexdata.org/united-states/census-bureau/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/census-bureau/](https://www.indexdata.org/united-states/census-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/census-bureau/feed/)
