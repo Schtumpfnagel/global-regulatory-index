@@ -5,8 +5,8 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/france/feed/](https://www.indexdata.org/france/feed/)  
 **Wikidata Sovereign Entity:** [`Q142`](https://www.wikidata.org/wiki/Q142)  
 **Governing Open-Government Framework:** *CRPA Art. L321-1 to L323-7 / Loi n° 2016-1321*  
-**Total Indexed Dossiers in France:** `1,177` across `22` issuing authorities  
-**Last Automated Sync:** `2026-12-30 13:53 UTC`
+**Total Indexed Dossiers in France:** `1,182` across `22` issuing authorities  
+**Last Automated Sync:** `2026-12-30 15:15 UTC`
 
 ---
 
@@ -25,8 +25,8 @@
 - **[National Cybersecurity Agency of France (Agence nationale de la sécurité des systèmes d'information - ANSSI)](https://www.indexdata.org/france/national-cybersecurity-agency-of-france-agence-nationale-de-la-s-curit-des-syst-mes-d-information-anssi/)** (`13` dossiers) — [Authority Archive](https://www.indexdata.org/france/national-cybersecurity-agency-of-france-agence-nationale-de-la-s-curit-des-syst-mes-d-information-anssi/) | [RSS Feed](https://www.indexdata.org/france/national-cybersecurity-agency-of-france-agence-nationale-de-la-s-curit-des-syst-mes-d-information-anssi/feed/)
 - **[French Alternative Energies and Atomic Energy Commission (CEA — Cité des Énergies)](https://www.indexdata.org/france/french-alternative-energies-and-atomic-energy-commission-cea-cit-des-nergies/)** (`12` dossiers) — [Authority Archive](https://www.indexdata.org/france/french-alternative-energies-and-atomic-energy-commission-cea-cit-des-nergies/) | [RSS Feed](https://www.indexdata.org/france/french-alternative-energies-and-atomic-energy-commission-cea-cit-des-nergies/feed/)
 - **[National Research Institute for Agriculture, Food and Environment (INRAE)](https://www.indexdata.org/france/national-research-institute-for-agriculture-food-and-environment-inrae/)** (`10` dossiers) — [Authority Archive](https://www.indexdata.org/france/national-research-institute-for-agriculture-food-and-environment-inrae/) | [RSS Feed](https://www.indexdata.org/france/national-research-institute-for-agriculture-food-and-environment-inrae/feed/)
+- **[French Anti-Doping Agency (Agence française de lutte contre le dopage - AFLD)](https://www.indexdata.org/france/french-anti-doping-agency-agence-fran-aise-de-lutte-contre-le-dopage-afld/)** (`9` dossiers) — [Authority Archive](https://www.indexdata.org/france/french-anti-doping-agency-agence-fran-aise-de-lutte-contre-le-dopage-afld/) | [RSS Feed](https://www.indexdata.org/france/french-anti-doping-agency-agence-fran-aise-de-lutte-contre-le-dopage-afld/feed/)
 - **[French National Institute for Research in Digital Science and Technology (Inria)](https://www.indexdata.org/france/french-national-institute-for-research-in-digital-science-and-technology-inria/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/france/french-national-institute-for-research-in-digital-science-and-technology-inria/) | [RSS Feed](https://www.indexdata.org/france/french-national-institute-for-research-in-digital-science-and-technology-inria/feed/)
-- **[French Anti-Doping Agency (Agence française de lutte contre le dopage - AFLD)](https://www.indexdata.org/france/french-anti-doping-agency-agence-fran-aise-de-lutte-contre-le-dopage-afld/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/france/french-anti-doping-agency-agence-fran-aise-de-lutte-contre-le-dopage-afld/) | [RSS Feed](https://www.indexdata.org/france/french-anti-doping-agency-agence-fran-aise-de-lutte-contre-le-dopage-afld/feed/)
 - **[Directorate of Legal and Administrative Information (Direction de l'information légale et administrative - DILA)](https://www.indexdata.org/france/directorate-of-legal-and-administrative-information-direction-de-l-information-l-gale-et-administrative-dila/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/france/directorate-of-legal-and-administrative-information-direction-de-l-information-l-gale-et-administrative-dila/) | [RSS Feed](https://www.indexdata.org/france/directorate-of-legal-and-administrative-information-direction-de-l-information-l-gale-et-administrative-dila/feed/)
 - **[French Research Institute for Exploitation of the Sea (Ifremer)](https://www.indexdata.org/france/french-research-institute-for-exploitation-of-the-sea-ifremer/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/france/french-research-institute-for-exploitation-of-the-sea-ifremer/) | [RSS Feed](https://www.indexdata.org/france/french-research-institute-for-exploitation-of-the-sea-ifremer/feed/)
 - **[International Centre for Advanced Mediterranean Agronomic Studies (CIHEAM)](https://www.indexdata.org/france/international-centre-for-advanced-mediterranean-agronomic-studies-ciheam/)** (`3` dossiers) — [Authority Archive](https://www.indexdata.org/france/international-centre-for-advanced-mediterranean-agronomic-studies-ciheam/) | [RSS Feed](https://www.indexdata.org/france/international-centre-for-advanced-mediterranean-agronomic-studies-ciheam/feed/)
@@ -37,7 +37,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,177 of 1,177)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,182 of 1,182)
 
 ### [Financial Markets Authority (Autorité des marchés financiers - AMF)](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/)
 Canonical Authority Archive: [https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/) | [RSS Feed](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/feed/)
@@ -1244,6 +1244,19 @@ Canonical Authority Archive: [https://www.indexdata.org/france/national-research
 - `[`FR-OA-W4384270811`]` **[Reference document with key concepts: Vision for building the network of living labs and research infrastructures for agroecology transition](https://www.indexdata.org/reference-document-with-key-concepts-vision-for-building-the-network-of-living-labs-and-research-infrastructures-for-agroecology-transition/)** — `2023-07-14` | `37 Pages`
 - `[`FR-OA-W4303644183`]` **[Definitions and a set of inclusion criteria for agroecology living labs, pertinent research infrastructures and their synergies](https://www.indexdata.org/definitions-and-a-set-of-inclusion-criteria-for-agroecology-living-labs-pertinent-research-infrastructures-and-their-synergies/)** — `2023-07-14` | `9 Pages`
 
+### [French Anti-Doping Agency (Agence française de lutte contre le dopage - AFLD)](https://www.indexdata.org/france/french-anti-doping-agency-agence-fran-aise-de-lutte-contre-le-dopage-afld/)
+Canonical Authority Archive: [https://www.indexdata.org/france/french-anti-doping-agency-agence-fran-aise-de-lutte-contre-le-dopage-afld/](https://www.indexdata.org/france/french-anti-doping-agency-agence-fran-aise-de-lutte-contre-le-dopage-afld/) | [RSS Feed](https://www.indexdata.org/france/french-anti-doping-agency-agence-fran-aise-de-lutte-contre-le-dopage-afld/feed/)
+
+- `[`FR-AFLD-19122`]` **[2026.12.28 – 2026-53 – Habilitation enquêteurs](https://www.indexdata.org/2026-12-28-2026-53-habilitation-enqueteurs/)** — `2026-12-30` | `2 Pages`
+- `[`FR-AFLD-19120`]` **[2026.12.28 – 2026-52 – Modalités de transport et de prélèvements des échantillons](https://www.indexdata.org/2026-12-28-2026-52-modalites-de-transport-et-de-prelevements-des-echantillons/)** — `2026-12-30` | `5 Pages`
+- `[`FR-AFLD-19116`]` **[2026.12.28 – 2026-50 – Escortes](https://www.indexdata.org/2026-12-28-2026-50-escortes/)** — `2026-12-30` | `2 Pages`
+- `[`FR-AFLD-19114`]` **[2026.12.28 – 2026-49 – Préleveurs coordonnateurs (PSCLAD)](https://www.indexdata.org/2026-12-28-2026-49-preleveurs-coordonnateurs-psclad/)** — `2026-12-30` | `3 Pages`
+- `[`FR-AFLD-19112`]` **[2026.12.28 – 2026-48 – Agrément des préleveurs](https://www.indexdata.org/2026-12-28-2026-48-agrement-des-preleveurs/)** — `2026-12-30` | `5 Pages`
+- `[`FR-AFLD-19083`]` **[2026.12.17 – 2026-41 – Programme annuel contrôles](https://www.indexdata.org/2026-12-17-2026-41-programme-annuel-controles/)** — `2026-12-18` | `5 Pages`
+- `[`FR-AFLD-19081`]` **[2026.12.17 – 2026-40 – Programme et plan annuels d’éducation](https://www.indexdata.org/2026-12-17-2026-40-programme-et-plan-annuels-deducation/)** — `2026-12-18` | `66 Pages`
+- `[`FR-AFLD-19068`]` **[2026.12.09 – Résumé de la décision 507473](https://www.indexdata.org/2026-12-09-resume-de-la-decision-507473/)** — `2026-12-09` | `10 Pages`
+- `[`FR-AFLD-18985`]` **[Liste RTP 5.10.2026](https://www.indexdata.org/liste-rtp-5-10-2026/)** — `2026-10-19` | `3 Pages`
+
 ### [French National Institute for Research in Digital Science and Technology (Inria)](https://www.indexdata.org/france/french-national-institute-for-research-in-digital-science-and-technology-inria/)
 Canonical Authority Archive: [https://www.indexdata.org/france/french-national-institute-for-research-in-digital-science-and-technology-inria/](https://www.indexdata.org/france/french-national-institute-for-research-in-digital-science-and-technology-inria/) | [RSS Feed](https://www.indexdata.org/france/french-national-institute-for-research-in-digital-science-and-technology-inria/feed/)
 
@@ -1252,14 +1265,6 @@ Canonical Authority Archive: [https://www.indexdata.org/france/french-national-i
 - `[`FR-OA-W4327666261`]` **[TA05-100: CHAracterizing Neutron Induced Errors on Ultra Low Power RISC-V SoCs for Deep Neural Networks (CHANEL-V)](https://www.indexdata.org/ta05-100-characterizing-neutron-induced-errors-on-ultra-low-power-risc-v-socs-for-deep-neural-networks-chanel-v/)** — `2023-03-15` | `4 Pages`
 - `[`FR-OA-W2540025118`]` **[Diagnosis in Infinite-State Probabilistic Systems (long version)](https://www.indexdata.org/diagnosis-in-infinite-state-probabilistic-systems-long-version/)** — `2016-06-01` | `29 Pages`
 - `[`FR-OA-W4302440061`]` **[D12.1: Heterogeneous and Auto-tuned Runtime System](https://www.indexdata.org/d12-1-heterogeneous-and-auto-tuned-runtime-system/)** — `2013-02-28` | `33 Pages`
-
-### [French Anti-Doping Agency (Agence française de lutte contre le dopage - AFLD)](https://www.indexdata.org/france/french-anti-doping-agency-agence-fran-aise-de-lutte-contre-le-dopage-afld/)
-Canonical Authority Archive: [https://www.indexdata.org/france/french-anti-doping-agency-agence-fran-aise-de-lutte-contre-le-dopage-afld/](https://www.indexdata.org/france/french-anti-doping-agency-agence-fran-aise-de-lutte-contre-le-dopage-afld/) | [RSS Feed](https://www.indexdata.org/france/french-anti-doping-agency-agence-fran-aise-de-lutte-contre-le-dopage-afld/feed/)
-
-- `[`FR-AFLD-19083`]` **[2026.12.17 – 2026-41 – Programme annuel contrôles](https://www.indexdata.org/2026-12-17-2026-41-programme-annuel-controles/)** — `2026-12-18` | `5 Pages`
-- `[`FR-AFLD-19081`]` **[2026.12.17 – 2026-40 – Programme et plan annuels d’éducation](https://www.indexdata.org/2026-12-17-2026-40-programme-et-plan-annuels-deducation/)** — `2026-12-18` | `66 Pages`
-- `[`FR-AFLD-19068`]` **[2026.12.09 – Résumé de la décision 507473](https://www.indexdata.org/2026-12-09-resume-de-la-decision-507473/)** — `2026-12-09` | `10 Pages`
-- `[`FR-AFLD-18985`]` **[Liste RTP 5.10.2026](https://www.indexdata.org/liste-rtp-5-10-2026/)** — `2026-10-19` | `3 Pages`
 
 ### [Directorate of Legal and Administrative Information (Direction de l'information légale et administrative - DILA)](https://www.indexdata.org/france/directorate-of-legal-and-administrative-information-direction-de-l-information-l-gale-et-administrative-dila/)
 Canonical Authority Archive: [https://www.indexdata.org/france/directorate-of-legal-and-administrative-information-direction-de-l-information-l-gale-et-administrative-dila/](https://www.indexdata.org/france/directorate-of-legal-and-administrative-information-direction-de-l-information-l-gale-et-administrative-dila/) | [RSS Feed](https://www.indexdata.org/france/directorate-of-legal-and-administrative-information-direction-de-l-information-l-gale-et-administrative-dila/feed/)
