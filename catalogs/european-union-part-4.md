@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/european-union/feed/](https://www.indexdata.org/european-union/feed/)  
 **Wikidata Sovereign Entity:** [`Q458`](https://www.wikidata.org/wiki/Q458)  
 **Governing Open-Government Framework:** *Commission Decision 2011/833/EU*  
-**Total Indexed Dossiers in European Union:** `6,626` across `38` issuing authorities  
+**Total Indexed Dossiers in European Union:** `6,627` across `38` issuing authorities  
 **Catalog Volumes:** [Part 1](european-union.md) | [Part 2](european-union-part-2.md) | [Part 3](european-union-part-3.md) | **[Part 4 (Current)]** | [Part 5](european-union-part-5.md)  
-**Last Automated Sync:** `2026-12-30 03:52 UTC`
+**Last Automated Sync:** `2026-12-30 05:04 UTC`
 
 ---
 
@@ -20,7 +20,7 @@
 - **[European Investment Fund (EIF)](https://www.indexdata.org/european-union/european-investment-fund-eif/)** (`447` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-investment-fund-eif/) | [RSS Feed](https://www.indexdata.org/european-union/european-investment-fund-eif/feed/)
 - **[European Securities and Markets Authority (ESMA)](https://www.indexdata.org/european-union/european-securities-and-markets-authority-esma/)** (`403` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/european-union/european-securities-and-markets-authority-esma/feed/) | [Wikidata `Q1377617`](https://www.wikidata.org/wiki/Q1377617)
 - **[European Food Safety Authority (EFSA)](https://www.indexdata.org/european-union/european-food-safety-authority-efsa/)** (`163` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/european-union/european-food-safety-authority-efsa/feed/) | [Wikidata `Q899683`](https://www.wikidata.org/wiki/Q899683)
-- **[European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/european-union/european-centre-for-disease-prevention-and-control-ecdc/)** (`145` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/european-union/european-centre-for-disease-prevention-and-control-ecdc/feed/) | [Wikidata `Q806640`](https://www.wikidata.org/wiki/Q806640)
+- **[European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/european-union/european-centre-for-disease-prevention-and-control-ecdc/)** (`146` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/european-union/european-centre-for-disease-prevention-and-control-ecdc/feed/) | [Wikidata `Q806640`](https://www.wikidata.org/wiki/Q806640)
 - **[European Medicines Agency (EMA)](https://www.indexdata.org/european-union/european-medicines-agency-ema/)** (`133` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-medicines-agency-ema/) | [RSS Feed](https://www.indexdata.org/european-union/european-medicines-agency-ema/feed/) | [Wikidata `Q130146`](https://www.wikidata.org/wiki/Q130146)
 - **[European Insurance and Occupational Pensions Authority (EIOPA)](https://www.indexdata.org/european-union/european-insurance-and-occupational-pensions-authority-eiopa/)** (`97` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-insurance-and-occupational-pensions-authority-eiopa/) | [RSS Feed](https://www.indexdata.org/european-union/european-insurance-and-occupational-pensions-authority-eiopa/feed/) | [Wikidata `Q1377613`](https://www.wikidata.org/wiki/Q1377613)
 - **[European Court of Auditors (ECA)](https://www.indexdata.org/european-union/european-court-of-auditors-eca/)** (`87` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-court-of-auditors-eca/) | [RSS Feed](https://www.indexdata.org/european-union/european-court-of-auditors-eca/feed/) | [Wikidata `Q8919`](https://www.wikidata.org/wiki/Q8919)
@@ -54,11 +54,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 4,501–6,000 of 6,626)
+## Indexed Statutory & Regulatory Dossiers (Records 4,501–6,000 of 6,627)
 
 ### [European Investment Bank (EIB)](https://www.indexdata.org/european-union/european-investment-bank-eib/)
 Canonical Authority Archive: [https://www.indexdata.org/european-union/european-investment-bank-eib/](https://www.indexdata.org/european-union/european-investment-bank-eib/) | [RSS Feed](https://www.indexdata.org/european-union/european-investment-bank-eib/feed/)
 
+- `[`EIB-EVT-2014_07_08_innvofin_luxembourg_presentation_en`]` **[EIB Policy Conference: 2014 07 08 Innvofin Luxembourg Presentation](https://www.indexdata.org/eib-policy-conference-2014-07-08-innvofin-luxembourg-presentation/)** — `2025-04-15` | `17 Pages`
 - `[`EIB-EVT-2014_06_23_european_financial_congress_programme_en`]` **[EIB Policy Conference: 2014 06 23 European Financial Congress Programme](https://www.indexdata.org/eib-policy-conference-2014-06-23-european-financial-congress-programme/)** — `2025-04-15` | `51 Pages`
 - `[`EIB-EVT-2014_03_24_investment_finance_in_croatia_scannapieco_revoltella_en`]` **[EIB Policy Conference: 2014 03 24 Investment Finance in Croatia Scannapieco Revoltella](https://www.indexdata.org/eib-policy-conference-2014-03-24-investment-finance-in-croatia-scannapieco-revoltella/)** — `2025-04-15` | `32 Pages`
 - `[`EIB-EVT-2014_03_12_luxembourg_sme_financing_enca_vinhas_de_souza_en`]` **[EIB Policy Conference: 2014 03 12 Luxembourg SME Financing Enca Vinhas de Souza](https://www.indexdata.org/eib-policy-conference-2014-03-12-luxembourg-sme-financing-enca-vinhas-de-souza/)** — `2025-04-15` | `28 Pages`
@@ -1549,7 +1550,6 @@ Canonical Authority Archive: [https://www.indexdata.org/european-union/european-
 - `[`EIB-ELENA-164-project-factsheet-atenea`]` **[EIB ELENA Factsheet: 164 Project Factsheet Atenea](https://www.indexdata.org/eib-elena-factsheet-164-project-factsheet-atenea/)** — `2025-03-10` | `2 Pages`
 - `[`EIB-ELENA-162-project-factsheet-marseille-public-rail-freight-service-spff`]` **[EIB ELENA Factsheet: 162 Project Factsheet Marseille Public Rail Freight Service Spff](https://www.indexdata.org/eib-elena-factsheet-162-project-factsheet-marseille-public-rail-freight-service-spff/)** — `2025-03-10` | `2 Pages`
 - `[`EIB-ELENA-161-project-factsheet-ida-viru-renovates`]` **[EIB ELENA Factsheet: 161 Project Factsheet ida Viru Renovates](https://www.indexdata.org/eib-elena-factsheet-161-project-factsheet-ida-viru-renovates/)** — `2025-03-10` | `3 Pages`
-- `[`EIB-ELENA-159-project-factsheet-its-cube`]` **[EIB ELENA Factsheet: 159 Project Factsheet its Cube](https://www.indexdata.org/eib-elena-factsheet-159-project-factsheet-its-cube/)** — `2025-03-10` | `2 Pages`
 
 ### [European Investment Fund (EIF)](https://www.indexdata.org/european-union/european-investment-fund-eif/)
 Canonical Authority Archive: [https://www.indexdata.org/european-union/european-investment-fund-eif/](https://www.indexdata.org/european-union/european-investment-fund-eif/) | [RSS Feed](https://www.indexdata.org/european-union/european-investment-fund-eif/feed/)
