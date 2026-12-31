@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,884` across `270` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,885` across `270` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md) | [Part 12](united-states-part-12.md)  
-**Last Automated Sync:** `2026-12-31 03:12 UTC`
+**Last Automated Sync:** `2026-12-31 04:14 UTC`
 
 ---
 
@@ -26,7 +26,7 @@
 - **[Nuclear Regulatory Commission](https://www.indexdata.org/united-states/nuclear-regulatory-commission/)** (`226` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/nuclear-regulatory-commission/) | [RSS Feed](https://www.indexdata.org/united-states/nuclear-regulatory-commission/feed/)
 - **[Agricultural Marketing Service](https://www.indexdata.org/united-states/agricultural-marketing-service/)** (`193` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/agricultural-marketing-service/) | [RSS Feed](https://www.indexdata.org/united-states/agricultural-marketing-service/feed/)
 - **[Centers for Medicare & Medicaid Services](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/)** (`181` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/) | [RSS Feed](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/feed/)
-- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`180` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
+- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`181` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
 - **[Office of the Secretary](https://www.indexdata.org/united-states/office-of-the-secretary/)** (`177` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/office-of-the-secretary/) | [RSS Feed](https://www.indexdata.org/united-states/office-of-the-secretary/feed/)
 - **[Pipeline and Hazardous Materials Safety Administration](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/)** (`165` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/) | [RSS Feed](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/feed/)
 - **[Education Department](https://www.indexdata.org/united-states/education-department/)** (`139` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/education-department/) | [RSS Feed](https://www.indexdata.org/united-states/education-department/feed/)
@@ -286,7 +286,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,884)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,885)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -580,6 +580,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/united-sta
 - `[`US-CHRG-119shrg65732`]` **[Joint Hearing, 119th Congress - THE FACES OF REPRESSION: PRISONERS, FAMILIES, AND COMMUNITIES TARGETED BY THE CCP](https://www.indexdata.org/joint-hearing-119th-congress-the-faces-of-repression-prisoners-families-and-communities-targeted-by-the-ccp/)** — `2026-12-01` | `59 Pages`
 - `[`US-CHRG-119shrg65553`]` **[S. Hrg. 119-546 - LEVELING THE PLAYING FIELD: RESTORING AMERICA'S EDGE IN GENERIC DRUG MANUFACTURING](https://www.indexdata.org/s-hrg-119-546-leveling-the-playing-field-restoring-americas-edge-in-generic-drug-manufacturing/)** — `2026-12-01` | `97 Pages`
 - `[`US-CHRG-119shrg64456`]` **[S. Hrg. 119-514 - LEGISLATIVE HEARING TO RECEIVE TESTIMONY ON S. 2098, S. 1055 AND S. 699](https://www.indexdata.org/s-hrg-119-514-legislative-hearing-to-receive-testimony-on-s-2098-s-1055-and-s-699/)** — `2026-12-01` | `60 Pages`
+- `[`US-CHRG-119shrg64091`]` **[S. Hrg. 119-462 - ARCTIC FROST: A MODERN WATERGATE](https://www.indexdata.org/s-hrg-119-462-arctic-frost-a-modern-watergate/)** — `2026-12-01` | `57 Pages`
 - `[`US-CHRG-119shrg64064`]` **[S. Hrg. 119-451 - IMPEACHMENT: HOLDING ROGUE JUDGES ACCOUNTABLE](https://www.indexdata.org/s-hrg-119-451-impeachment-holding-rogue-judges-accountable/)** — `2026-12-01` | `77 Pages`
 - `[`US-CHRG-119shrg62689`]` **[S. Hrg. 119-278 - BUILDING A 21ST CENTURY VA HEALTH CARE SYSTEM: ASSESSING EFFORTS TO RESTRUCTURE THE VETERANS HEALTH ADMINISTRATION](https://www.indexdata.org/s-hrg-119-278-building-a-21st-century-va-health-care-system-assessing-efforts-to-restructure-the-veterans-health-administration/)** — `2026-12-01` | `93 Pages`
 - `[`US-CDOC-119sdoc9`]` **[S. Doc. 119-9 - NATIONAL DEBATE TOPIC FOR HIGH SCHOOLS, 2026 - 2027](https://www.indexdata.org/s-doc-119-9-national-debate-topic-for-high-schools-2026-2027/)** — `2026-12-01` | `34 Pages`
@@ -1774,16 +1775,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/internatio
 - `[`US-FRPI-2026-24723`]` **[Investigations; Determinations, Modifications, and Rulings, etc.: Certain Balloon Dilation Devices, Systems, and Components Thereof](https://www.indexdata.org/investigations-determinations-modifications-and-rulings-etc-certain-balloon-dilation-devices-systems-and-components-thereof/)** — `2026-12-04` | `5 Pages`
 - `[`US-FRPI-2026-24722`]` **[Investigations; Determinations, Modifications, and Rulings, etc.: Oil Country Tubular Goods from Austria, Taiwan, and United Arab Emirates](https://www.indexdata.org/investigations-determinations-modifications-and-rulings-etc-oil-country-tubular-goods-from-austria-taiwan-and-united-arab-emirates/)** — `2026-12-04` | `6 Pages`
 
-### [State Department](https://www.indexdata.org/united-states/state-department/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/state-department/](https://www.indexdata.org/united-states/state-department/) | [RSS Feed](https://www.indexdata.org/united-states/state-department/feed/)
-
-- `[`2026-26072`]` **[Reexport Retransfer Exemption and General Licenses](https://www.indexdata.org/reexport-retransfer-exemption-and-general-licenses/)** — `2026-12-22` | `3 Pages`
-- `[`US-FRPI-2026-24419`]` **[Culturally Significant Objects Imported for Exhibition: Pablo Bronstein: The Temple of Solomon and its Principal Contents](https://www.indexdata.org/culturally-significant-objects-imported-for-exhibition-pablo-bronstein-the-temple-of-solomon-and-its-principal-contents/)** — `2026-12-01` | `2 Pages`
-- `[`US-FR-2026-23317`]` **[Pilot for Online Version of Application for a U.S. Passport (Form DS-11)](https://www.indexdata.org/pilot-for-online-version-of-application-for-a-u-s-passport-form-ds-11/)** — `2026-11-14` | `3 Pages`
-- `[`US-FRPI-2026-23240`]` **[Designation as Terrorist or Global Terrorist: Los Lorenzanas](https://www.indexdata.org/designation-as-terrorist-or-global-terrorist-los-lorenzanas/)** — `2026-11-13` | `2 Pages`
-- `[`US-FRPI-2026-23317`]` **[Pilot for Online Version of Application for a U.S. Passport](https://www.indexdata.org/pilot-for-online-version-of-application-for-a-u-s-passport/)** — `2026-11-12` | `7 Pages`
-- `[`US-FRPI-2026-22875`]` **[Agency Information Collection Activities; Proposals, Submissions, and Approvals: Improving Customer Experience (OMB Circular A-11, Section 280 Implementation)](https://www.indexdata.org/agency-information-collection-activities-proposals-submissions-and-approvals-improving-customer-experience-omb-circular-a-11-section-280-implementation/)** — `2026-11-09` | `4 Pages`
-
 ### [Comptroller of the Currency](https://www.indexdata.org/united-states/comptroller-of-the-currency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/comptroller-of-the-currency/](https://www.indexdata.org/united-states/comptroller-of-the-currency/) | [RSS Feed](https://www.indexdata.org/united-states/comptroller-of-the-currency/feed/)
 
@@ -1846,6 +1837,15 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/national-w
 - `[`US-DOC-NOAA-77467`]` **[Toward development of machine learning version of Real-Time Mesoscale Analysis (RTMA)](https://www.indexdata.org/toward-development-of-machine-learning-version-of-real-time-mesoscale-analysis-rtma/)** — `2026-11-30` | `27 Pages`
 - `[`US-DOC-NOAA-73913`]` **[Development towards an initial version of the Global Constituent Data Assimilation System (GCDAS)](https://www.indexdata.org/development-towards-an-initial-version-of-the-global-constituent-data-assimilation-system-gcdas/)** — `2026-11-30` | `33 Pages`
 - `[`US-DOC-NOAA-74091`]` **[A weather-regime-dependent metric for verifying spread-error relationship : Ensemble Performance Index for High-Impact Weather (EPI4HIW)](https://www.indexdata.org/a-weather-regime-dependent-metric-for-verifying-spread-error-relationship-ensemble-performance-index-for-high-impact-weather-epi4hiw/)** — `2026-11-23` | `30 Pages`
+
+### [State Department](https://www.indexdata.org/united-states/state-department/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/state-department/](https://www.indexdata.org/united-states/state-department/) | [RSS Feed](https://www.indexdata.org/united-states/state-department/feed/)
+
+- `[`2026-26072`]` **[Reexport Retransfer Exemption and General Licenses](https://www.indexdata.org/reexport-retransfer-exemption-and-general-licenses/)** — `2026-12-22` | `3 Pages`
+- `[`US-FRPI-2026-24419`]` **[Culturally Significant Objects Imported for Exhibition: Pablo Bronstein: The Temple of Solomon and its Principal Contents](https://www.indexdata.org/culturally-significant-objects-imported-for-exhibition-pablo-bronstein-the-temple-of-solomon-and-its-principal-contents/)** — `2026-12-01` | `2 Pages`
+- `[`US-FR-2026-23317`]` **[Pilot for Online Version of Application for a U.S. Passport (Form DS-11)](https://www.indexdata.org/pilot-for-online-version-of-application-for-a-u-s-passport-form-ds-11/)** — `2026-11-14` | `3 Pages`
+- `[`US-FRPI-2026-23240`]` **[Designation as Terrorist or Global Terrorist: Los Lorenzanas](https://www.indexdata.org/designation-as-terrorist-or-global-terrorist-los-lorenzanas/)** — `2026-11-13` | `2 Pages`
+- `[`US-FRPI-2026-23317`]` **[Pilot for Online Version of Application for a U.S. Passport](https://www.indexdata.org/pilot-for-online-version-of-application-for-a-u-s-passport/)** — `2026-11-12` | `7 Pages`
 
 ### [U.S. Customs and Border Protection](https://www.indexdata.org/united-states/u-s-customs-and-border-protection/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-customs-and-border-protection/](https://www.indexdata.org/united-states/u-s-customs-and-border-protection/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-customs-and-border-protection/feed/)
