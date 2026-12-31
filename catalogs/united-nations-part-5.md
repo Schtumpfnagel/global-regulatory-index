@@ -5,15 +5,15 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,216` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,217` across `171` issuing authorities  
 **Catalog Volumes:** [Part 1](united-nations.md) | [Part 2](united-nations-part-2.md) | [Part 3](united-nations-part-3.md) | [Part 4](united-nations-part-4.md) | **[Part 5 (Current)]**  
-**Last Automated Sync:** `2026-12-31 15:08 UTC`
+**Last Automated Sync:** `2026-12-31 16:05 UTC`
 
 ---
 
 ## Issuing Authorities in United Nations (171 Authorities)
 
-- **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,034` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
+- **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,035` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 - **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`555` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
 - **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`538` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
 - **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`519` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
@@ -187,7 +187,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 6,001–7,216 of 7,216)
+## Indexed Statutory & Regulatory Dossiers (Records 6,001–7,217 of 7,217)
 
 ### [UN Development Programme (UNDP)](https://www.indexdata.org/united-nations/un-development-programme-undp/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-development-programme-undp/](https://www.indexdata.org/united-nations/un-development-programme-undp/) | [RSS Feed](https://www.indexdata.org/united-nations/un-development-programme-undp/feed/)
@@ -418,6 +418,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-develo
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 
+- `[`UN-A-C.4-79-SR.24`]` **[Summary record of the 24th meeting — Special Political and Decolonization Committee (4th Committee), held at Headquarters, New York, on Wednesday, 13 November 2024, General Assembly, 79th session](https://www.indexdata.org/a-c-4-79-sr-24-summary-record-of-the-24th-meeting-special-political-and-decolonization-committee-4th-committee-held-at-headquarters-new-york-on-wednesday-13-november-2024-general-as/)** — `2025-01-27` | `17 Pages`
 - `[`UN-A-C.3-79-SR.35`]` **[Summary record of the 35th meeting — 3rd Committee, held at Headquarters, New York, on Tuesday, 29 October 2024, General Assembly, 79th session](https://www.indexdata.org/a-c-3-79-sr-35-summary-record-of-the-35th-meeting-3rd-committee-held-at-headquarters-new-york-on-tuesday-29-october-2024-general-assembly-79th-session/)** — `2025-01-27` | `24 Pages`
 - `[`UN-A-C.3-79-SR.14`]` **[Summary record of the 14th meeting — 3rd Committee, held at Headquarters, New York, on Monday, 14 October 2024, General Assembly, 79th session](https://www.indexdata.org/a-c-3-79-sr-14-summary-record-of-the-14th-meeting-3rd-committee-held-at-headquarters-new-york-on-monday-14-october-2024-general-assembly-79th-session/)** — `2025-01-27` | `22 Pages`
 - `[`UN-A-79-755`]` **[Budget for the United Nations Support Office in Somalia for the period from 1 July 2025 to 30 June 2026 — report of the Secretary-General](https://www.indexdata.org/a-79-755-budget-for-the-united-nations-support-office-in-somalia-for-the-period-from-1-july-2025-to-30-june-2026-report-of-the-secretary-general/)** — `2025-01-27` | `42 Pages`

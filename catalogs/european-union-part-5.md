@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/european-union/feed/](https://www.indexdata.org/european-union/feed/)  
 **Wikidata Sovereign Entity:** [`Q458`](https://www.wikidata.org/wiki/Q458)  
 **Governing Open-Government Framework:** *Commission Decision 2011/833/EU*  
-**Total Indexed Dossiers in European Union:** `6,643` across `38` issuing authorities  
+**Total Indexed Dossiers in European Union:** `6,653` across `38` issuing authorities  
 **Catalog Volumes:** [Part 1](european-union.md) | [Part 2](european-union-part-2.md) | [Part 3](european-union-part-3.md) | [Part 4](european-union-part-4.md) | **[Part 5 (Current)]**  
-**Last Automated Sync:** `2026-12-31 15:08 UTC`
+**Last Automated Sync:** `2026-12-31 16:05 UTC`
 
 ---
 
@@ -18,7 +18,7 @@
 - **[Council of the European Union](https://www.indexdata.org/european-union/council-of-the-european-union/)** (`648` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/council-of-the-european-union/) | [RSS Feed](https://www.indexdata.org/european-union/council-of-the-european-union/feed/)
 - **[European Parliament and Council of the EU](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-eu/)** (`646` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-eu/) | [RSS Feed](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-eu/feed/)
 - **[European Investment Fund (EIF)](https://www.indexdata.org/european-union/european-investment-fund-eif/)** (`447` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-investment-fund-eif/) | [RSS Feed](https://www.indexdata.org/european-union/european-investment-fund-eif/feed/)
-- **[European Securities and Markets Authority (ESMA)](https://www.indexdata.org/european-union/european-securities-and-markets-authority-esma/)** (`413` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/european-union/european-securities-and-markets-authority-esma/feed/) | [Wikidata `Q1377617`](https://www.wikidata.org/wiki/Q1377617)
+- **[European Securities and Markets Authority (ESMA)](https://www.indexdata.org/european-union/european-securities-and-markets-authority-esma/)** (`423` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/european-union/european-securities-and-markets-authority-esma/feed/) | [Wikidata `Q1377617`](https://www.wikidata.org/wiki/Q1377617)
 - **[European Food Safety Authority (EFSA)](https://www.indexdata.org/european-union/european-food-safety-authority-efsa/)** (`169` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/european-union/european-food-safety-authority-efsa/feed/) | [Wikidata `Q899683`](https://www.wikidata.org/wiki/Q899683)
 - **[European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/european-union/european-centre-for-disease-prevention-and-control-ecdc/)** (`146` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/european-union/european-centre-for-disease-prevention-and-control-ecdc/feed/) | [Wikidata `Q806640`](https://www.wikidata.org/wiki/Q806640)
 - **[European Medicines Agency (EMA)](https://www.indexdata.org/european-union/european-medicines-agency-ema/)** (`133` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-medicines-agency-ema/) | [RSS Feed](https://www.indexdata.org/european-union/european-medicines-agency-ema/feed/) | [Wikidata `Q130146`](https://www.wikidata.org/wiki/Q130146)
@@ -54,11 +54,13 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 6,001–6,643 of 6,643)
+## Indexed Statutory & Regulatory Dossiers (Records 6,001–6,653 of 6,653)
 
 ### [European Investment Fund (EIF)](https://www.indexdata.org/european-union/european-investment-fund-eif/)
 Canonical Authority Archive: [https://www.indexdata.org/european-union/european-investment-fund-eif/](https://www.indexdata.org/european-union/european-investment-fund-eif/) | [RSS Feed](https://www.indexdata.org/european-union/european-investment-fund-eif/feed/)
 
+- `[`EIF-GOV-ro-eif-transparency-policy`]` **[Ro EIF Transparency Policy](https://www.indexdata.org/ro-eif-transparency-policy/)** — `2025-03-14` | `17 Pages`
+- `[`EIF-GOV-lt-eif-transparency-policy`]` **[Lt EIF Transparency Policy](https://www.indexdata.org/lt-eif-transparency-policy/)** — `2025-03-14` | `15 Pages`
 - `[`EIF-GOV-it-eif-transparency-policy`]` **[It EIF Transparency Policy](https://www.indexdata.org/it-eif-transparency-policy/)** — `2025-03-14` | `18 Pages`
 - `[`EIF-GOV-fr-eif-transparency-policy`]` **[Fr EIF Transparency Policy](https://www.indexdata.org/fr-eif-transparency-policy/)** — `2025-03-14` | `18 Pages`
 - `[`EIF-REG-eibg-emas-environmental-policy`]` **[EIB Group Emas Environmental Policy](https://www.indexdata.org/eib-group-emas-environmental-policy/)** — `2025-03-04` | `2 Pages`
@@ -393,9 +395,127 @@ Canonical Authority Archive: [https://www.indexdata.org/european-union/european-
 - `[`EIF-REC-2-se-pilot-ceoi-annex-i`]` **[EIF Corporate Record: 2 se Pilot Call for Expression of Interest Annex i](https://www.indexdata.org/eif-corporate-record-2-se-pilot-call-for-expression-of-interest-annex-i/)** — `2024-10-01` | `9 Pages`
 - `[`EIF-REC-07_fei_flyer_rsi_en`]` **[EIF Corporate Record: 07 fei Flyer rsi](https://www.indexdata.org/eif-corporate-record-07-fei-flyer-rsi/)** — `2024-10-01` | `2 Pages`
 
+### [European Investment Bank (EIB)](https://www.indexdata.org/european-union/european-investment-bank-eib/)
+Canonical Authority Archive: [https://www.indexdata.org/european-union/european-investment-bank-eib/](https://www.indexdata.org/european-union/european-investment-bank-eib/) | [RSS Feed](https://www.indexdata.org/european-union/european-investment-bank-eib/feed/)
+
+- `[`EIB-ELENA-project-factsheet-manchsester-lcdu`]` **[EIB ELENA Factsheet: Project Factsheet Manchsester Lcdu](https://www.indexdata.org/eib-elena-factsheet-project-factsheet-manchsester-lcdu/)** — `2025-04-02` | `2 Pages`
+- `[`EIB-ELENA-elena-completed-purmerend-en`]` **[ELENA Completed Purmerend](https://www.indexdata.org/elena-completed-purmerend/)** — `2025-04-02` | `3 Pages`
+- `[`EIB-ELENA-elena-completed-project-factsheet-faber-en`]` **[ELENA Completed Project Factsheet Faber](https://www.indexdata.org/elena-completed-project-factsheet-faber/)** — `2025-04-02` | `3 Pages`
+- `[`EIB-ELENA-elena-completed-dafni-en`]` **[ELENA Completed Dafni](https://www.indexdata.org/elena-completed-dafni/)** — `2025-04-02` | `2 Pages`
+- `[`EIB-ELENA-100-project-factsheet-eb-a-platform-cmzrb`]` **[EIB ELENA Factsheet: 100 Project Factsheet eb a Platform Cmzrb](https://www.indexdata.org/eib-elena-factsheet-100-project-factsheet-eb-a-platform-cmzrb/)** — `2025-03-24` | `2 Pages`
+- `[`EIB-ELENA-south-east-energy-factsheet`]` **[EIB ELENA Factsheet: South East Energy Factsheet](https://www.indexdata.org/eib-elena-factsheet-south-east-energy-factsheet/)** — `2025-03-10` | `2 Pages`
+- `[`EIB-ELENA-172-project-factsheet-g-ee-jiu-valley`]` **[EIB ELENA Factsheet: 172 Project Factsheet g ee jiu Valley](https://www.indexdata.org/eib-elena-factsheet-172-project-factsheet-g-ee-jiu-valley/)** — `2025-03-10` | `2 Pages`
+- `[`EIB-ELENA-170-project-factsheet-collectivites-performance`]` **[EIB ELENA Factsheet: 170 Project Factsheet Collectivites Performance](https://www.indexdata.org/eib-elena-factsheet-170-project-factsheet-collectivites-performance/)** — `2025-03-10` | `2 Pages`
+- `[`EIB-ELENA-168-project-factsheet-husf-energy-project-2030`]` **[EIB ELENA Factsheet: 168 Project Factsheet Husf Energy Project 2030](https://www.indexdata.org/eib-elena-factsheet-168-project-factsheet-husf-energy-project-2030/)** — `2025-03-10` | `2 Pages`
+- `[`EIB-ELENA-166-project-factsheet-eeef-ta-facility`]` **[EIB ELENA Factsheet: 166 Project Factsheet Eeef ta Facility](https://www.indexdata.org/eib-elena-factsheet-166-project-factsheet-eeef-ta-facility/)** — `2025-03-10` | `3 Pages`
+- `[`EIB-ELENA-165-project-factsheet-energy-bydgoszcz`]` **[EIB ELENA Factsheet: 165 Project Factsheet Energy Bydgoszcz](https://www.indexdata.org/eib-elena-factsheet-165-project-factsheet-energy-bydgoszcz/)** — `2025-03-10` | `3 Pages`
+- `[`EIB-ELENA-164-project-factsheet-atenea`]` **[EIB ELENA Factsheet: 164 Project Factsheet Atenea](https://www.indexdata.org/eib-elena-factsheet-164-project-factsheet-atenea/)** — `2025-03-10` | `2 Pages`
+- `[`EIB-ELENA-162-project-factsheet-marseille-public-rail-freight-service-spff`]` **[EIB ELENA Factsheet: 162 Project Factsheet Marseille Public Rail Freight Service Spff](https://www.indexdata.org/eib-elena-factsheet-162-project-factsheet-marseille-public-rail-freight-service-spff/)** — `2025-03-10` | `2 Pages`
+- `[`EIB-ELENA-161-project-factsheet-ida-viru-renovates`]` **[EIB ELENA Factsheet: 161 Project Factsheet ida Viru Renovates](https://www.indexdata.org/eib-elena-factsheet-161-project-factsheet-ida-viru-renovates/)** — `2025-03-10` | `3 Pages`
+- `[`EIB-ELENA-159-project-factsheet-its-cube`]` **[EIB ELENA Factsheet: 159 Project Factsheet its Cube](https://www.indexdata.org/eib-elena-factsheet-159-project-factsheet-its-cube/)** — `2025-03-10` | `2 Pages`
+- `[`EIB-ELENA-158-project-factsheet-wien-geopost`]` **[EIB ELENA Factsheet: 158 Project Factsheet Wien Geopost](https://www.indexdata.org/eib-elena-factsheet-158-project-factsheet-wien-geopost/)** — `2025-03-10` | `2 Pages`
+- `[`EIB-ELENA-157-project-factsheet-za-green`]` **[EIB ELENA Factsheet: 157 Project Factsheet za Green](https://www.indexdata.org/eib-elena-factsheet-157-project-factsheet-za-green/)** — `2025-03-10` | `2 Pages`
+- `[`EIB-ELENA-155-project-factsheet-innofin-energy-4-central-macedonia`]` **[EIB ELENA Factsheet: 155 Project Factsheet Innofin Energy 4 Central Macedonia](https://www.indexdata.org/eib-elena-factsheet-155-project-factsheet-innofin-energy-4-central-macedonia/)** — `2025-03-10` | `2 Pages`
+- `[`EIB-ELENA-154-project-factsheet-mazovia4eewave`]` **[EIB ELENA Factsheet: 154 Project Factsheet Mazovia4eewave](https://www.indexdata.org/eib-elena-factsheet-154-project-factsheet-mazovia4eewave/)** — `2025-03-10` | `2 Pages`
+- `[`EIB-ELENA-153-project-factsheet-styria`]` **[EIB ELENA Factsheet: 153 Project Factsheet Styria](https://www.indexdata.org/eib-elena-factsheet-153-project-factsheet-styria/)** — `2025-03-10` | `2 Pages`
+- `[`EIB-ELENA-152-project-factsheet-pablo`]` **[EIB ELENA Factsheet: 152 Project Factsheet Pablo](https://www.indexdata.org/eib-elena-factsheet-152-project-factsheet-pablo/)** — `2025-03-10` | `3 Pages`
+- `[`EIB-ELENA-151-project-factsheet-a-better-climate-for-piastow`]` **[EIB ELENA Factsheet: 151 Project Factsheet a Better Climate for Piastow](https://www.indexdata.org/eib-elena-factsheet-151-project-factsheet-a-better-climate-for-piastow/)** — `2025-03-10` | `2 Pages`
+- `[`EIB-ELENA-150-project-factsheet-murina`]` **[EIB ELENA Factsheet: 150 Project Factsheet Murina](https://www.indexdata.org/eib-elena-factsheet-150-project-factsheet-murina/)** — `2025-03-10` | `2 Pages`
+- `[`EIB-ELENA-149-project-factsheet-project-development-of-integrated-energy-efficiency-renovations`]` **[EIB ELENA Factsheet: 149 Project Factsheet Project Development of Integrated Energy Efficiency Renovations](https://www.indexdata.org/eib-elena-factsheet-149-project-factsheet-project-development-of-integrated-energy-efficiency-renovations/)** — `2025-03-10` | `2 Pages`
+- `[`EIB-ELENA-147-project-factsheet-improving-energy-efficiency-in-multi-family-residential-buildings-in-the-gzm-metropolis`]` **[EIB ELENA Factsheet: 147 Project Factsheet Improving Energy Efficiency in Multi Family Residential Buildings in the gzm Metropolis](https://www.indexdata.org/eib-elena-factsheet-147-project-factsheet-improving-energy-efficiency-in-multi-family-residential-buildings-in-the-gzm-metropolis/)** — `2025-03-10` | `2 Pages`
+- `[`EIB-ELENA-146-project-factsheet-gdansk-eco-synergy`]` **[EIB ELENA Factsheet: 146 Project Factsheet Gdansk eco Synergy](https://www.indexdata.org/eib-elena-factsheet-146-project-factsheet-gdansk-eco-synergy/)** — `2025-03-10` | `2 Pages`
+- `[`EIB-ELENA-143-project-factsheet-energogrants`]` **[EIB ELENA Factsheet: 143 Project Factsheet Energogrants](https://www.indexdata.org/eib-elena-factsheet-143-project-factsheet-energogrants/)** — `2025-03-07` | `3 Pages`
+- `[`EIB-ELENA-142-project-factsheet-ns-real-estate-energy-transition`]` **[EIB ELENA Factsheet: 142 Project Factsheet ns Real Estate Energy Transition](https://www.indexdata.org/eib-elena-factsheet-142-project-factsheet-ns-real-estate-energy-transition/)** — `2025-03-07` | `2 Pages`
+- `[`EIB-ELENA-141-project-factsheet-fr-eln-premiere-metropole-a-energie-positive`]` **[EIB ELENA Factsheet: 141 Project Factsheet fr eln Premiere Metropole a Energie Positive](https://www.indexdata.org/eib-elena-factsheet-141-project-factsheet-fr-eln-premiere-metropole-a-energie-positive/)** — `2025-03-07` | `3 Pages`
+- `[`EIB-ELENA-136-project-factsheet-teppi`]` **[EIB ELENA Factsheet: 136 Project Factsheet Teppi](https://www.indexdata.org/eib-elena-factsheet-136-project-factsheet-teppi/)** — `2025-03-06` | `3 Pages`
+- `[`EIB-ELENA-135-project-factsheet-bos4ee`]` **[EIB ELENA Factsheet: 135 Project Factsheet Bos4ee](https://www.indexdata.org/eib-elena-factsheet-135-project-factsheet-bos4ee/)** — `2025-03-06` | `2 Pages`
+- `[`EIB-ELENA-133-project-factsheet-penergy`]` **[EIB ELENA Factsheet: 133 Project Factsheet Penergy](https://www.indexdata.org/eib-elena-factsheet-133-project-factsheet-penergy/)** — `2025-03-06` | `2 Pages`
+- `[`EIB-ELENA-131-project-factsheet-smee-pb`]` **[EIB ELENA Factsheet: 131 Project Factsheet Smee pb](https://www.indexdata.org/eib-elena-factsheet-131-project-factsheet-smee-pb/)** — `2025-03-06` | `2 Pages`
+- `[`EIB-ELENA-130-cefur_factsheet_en`]` **[EIB ELENA Factsheet: 130 Cefur Factsheet](https://www.indexdata.org/eib-elena-factsheet-130-cefur-factsheet/)** — `2025-03-06` | `2 Pages`
+- `[`EIB-ELENA-129-project-factsheet-ff-hrs`]` **[EIB ELENA Factsheet: 129 Project Factsheet ff hrs](https://www.indexdata.org/eib-elena-factsheet-129-project-factsheet-ff-hrs/)** — `2025-03-06` | `2 Pages`
+- `[`EIB-ELENA-87-project-factsheet-agc`]` **[EIB ELENA Factsheet: 87 Project Factsheet agc](https://www.indexdata.org/eib-elena-factsheet-87-project-factsheet-agc/)** — `2025-03-05` | `2 Pages`
+- `[`EIB-ELENA-86-project-factsheet-jnip-ee`]` **[EIB ELENA Factsheet: 86 Project Factsheet Jnip ee](https://www.indexdata.org/eib-elena-factsheet-86-project-factsheet-jnip-ee/)** — `2025-03-05` | `2 Pages`
+- `[`EIB-ELENA-78-project-factsheet-rmo`]` **[EIB ELENA Factsheet: 78 Project Factsheet rmo](https://www.indexdata.org/eib-elena-factsheet-78-project-factsheet-rmo/)** — `2025-03-05` | `2 Pages`
+- `[`EIB-ELENA-120-project-factsheet-eemland-model-large-scale-zero-energy-renovations`]` **[EIB ELENA Factsheet: 120 Project Factsheet Eemland Model Large Scale Zero Energy Renovations](https://www.indexdata.org/eib-elena-factsheet-120-project-factsheet-eemland-model-large-scale-zero-energy-renovations/)** — `2025-03-05` | `2 Pages`
+- `[`EIB-ELENA-119-project-factsheet-interact-in-crete`]` **[EIB ELENA Factsheet: 119 Project Factsheet Interact in Crete](https://www.indexdata.org/eib-elena-factsheet-119-project-factsheet-interact-in-crete/)** — `2025-03-05` | `2 Pages`
+- `[`EIB-ELENA-project-factsheet-ing-ref-en`]` **[EIB ELENA Factsheet: Project Factsheet ing ref](https://www.indexdata.org/eib-elena-factsheet-project-factsheet-ing-ref/)** — `2025-03-04` | `2 Pages`
+- `[`EIB-ELENA-project-factsheet-improving-energy-efficiency-in-the-region-of-south-aegean`]` **[EIB ELENA Factsheet: Project Factsheet Improving Energy Efficiency in the Region of South Aegean](https://www.indexdata.org/eib-elena-factsheet-project-factsheet-improving-energy-efficiency-in-the-region-of-south-aegean/)** — `2025-03-04` | `2 Pages`
+- `[`EIB-ELENA-project-factsheet-energy-eficiency-financing-eeffcb-en`]` **[EIB ELENA Factsheet: Project Factsheet Energy Eficiency Financing Eeffcb](https://www.indexdata.org/eib-elena-factsheet-project-factsheet-energy-eficiency-financing-eeffcb/)** — `2025-03-04` | `2 Pages`
+- `[`EIB-ELENA-kapos-grid-factsheet-en`]` **[EIB ELENA Factsheet: Kapos Grid Factsheet](https://www.indexdata.org/eib-elena-factsheet-kapos-grid-factsheet/)** — `2025-03-04` | `2 Pages`
+- `[`EIB-ELENA-84-project-factsheet-litgoven`]` **[EIB ELENA Factsheet: 84 Project Factsheet Litgoven](https://www.indexdata.org/eib-elena-factsheet-84-project-factsheet-litgoven/)** — `2025-03-04` | `2 Pages`
+- `[`EIB-ELENA-83-project-factsheet-energy-efficiency-by-getin`]` **[EIB ELENA Factsheet: 83 Project Factsheet Energy Efficiency by Getin](https://www.indexdata.org/eib-elena-factsheet-83-project-factsheet-energy-efficiency-by-getin/)** — `2025-03-04` | `2 Pages`
+- `[`EIB-ELENA-82-project-factsheet-gieep`]` **[EIB ELENA Factsheet: 82 Project Factsheet Gieep](https://www.indexdata.org/eib-elena-factsheet-82-project-factsheet-gieep/)** — `2025-03-04` | `2 Pages`
+- `[`EIB-ELENA-80-project-factsheet-energy-efficiency-in-social-housing-frederikshavn-housing-association`]` **[EIB ELENA Factsheet: 80 Project Factsheet Energy Efficiency in Social Housing Frederikshavn Housing Association](https://www.indexdata.org/eib-elena-factsheet-80-project-factsheet-energy-efficiency-in-social-housing-frederikshavn-housing-association/)** — `2025-03-04` | `2 Pages`
+- `[`EIB-ELENA-79-project-factsheet-renowatt`]` **[EIB ELENA Factsheet: 79 Project Factsheet Renowatt](https://www.indexdata.org/eib-elena-factsheet-79-project-factsheet-renowatt/)** — `2025-03-04` | `2 Pages`
+- `[`EIB-ELENA-76-project-factsheet-green-revolution-of-wealth-in-salento-grows`]` **[EIB ELENA Factsheet: 76 Project Factsheet Green Revolution of Wealth in Salento Grows](https://www.indexdata.org/eib-elena-factsheet-76-project-factsheet-green-revolution-of-wealth-in-salento-grows/)** — `2025-03-04` | `3 Pages`
+- `[`EIB-ELENA-75-project-factsheet-efficiency-for-berlin-properties`]` **[EIB ELENA Factsheet: 75 Project Factsheet Efficiency for Berlin Properties](https://www.indexdata.org/eib-elena-factsheet-75-project-factsheet-efficiency-for-berlin-properties/)** — `2025-03-04` | `2 Pages`
+- `[`EIB-ELENA-73-project-factsheet-aster`]` **[EIB ELENA Factsheet: 73 Project Factsheet Aster](https://www.indexdata.org/eib-elena-factsheet-73-project-factsheet-aster/)** — `2025-03-04` | `2 Pages`
+- `[`EIB-ELENA-68-project-factsheet-flemish-energy-saving-programme-initiative-flespi`]` **[EIB ELENA Factsheet: 68 Project Factsheet Flemish Energy Saving Programme Initiative Flespi](https://www.indexdata.org/eib-elena-factsheet-68-project-factsheet-flemish-energy-saving-programme-initiative-flespi/)** — `2025-03-04` | `2 Pages`
+- `[`EIB-ELENA-65-project-factsheet-inddheat`]` **[EIB ELENA Factsheet: 65 Project Factsheet Inddheat](https://www.indexdata.org/eib-elena-factsheet-65-project-factsheet-inddheat/)** — `2025-03-04` | `2 Pages`
+- `[`EIB-ELENA-48-project-factsheet-hello`]` **[EIB ELENA Factsheet: 48 Project Factsheet Hello](https://www.indexdata.org/eib-elena-factsheet-48-project-factsheet-hello/)** — `2025-03-04` | `2 Pages`
+- `[`EIB-ELENA-somacyl_project_factsheet_en`]` **[EIB ELENA Factsheet: Somacyl Project Factsheet](https://www.indexdata.org/eib-elena-factsheet-somacyl-project-factsheet/)** — `2025-03-03` | `2 Pages`
+- `[`EIB-ELENA-scmc_factsheet_en`]` **[EIB ELENA Factsheet: Scmc Factsheet](https://www.indexdata.org/eib-elena-factsheet-scmc-factsheet/)** — `2025-03-03` | `2 Pages`
+- `[`EIB-ELENA-project-factsheet-rotterdam-renovation-fund-en`]` **[EIB ELENA Factsheet: Project Factsheet Rotterdam Renovation Fund](https://www.indexdata.org/eib-elena-factsheet-project-factsheet-rotterdam-renovation-fund/)** — `2025-03-03` | `2 Pages`
+- `[`EIB-ELENA-project-factsheet-amica-e`]` **[EIB ELENA Factsheet: Project Factsheet Amica e](https://www.indexdata.org/eib-elena-factsheet-project-factsheet-amica-e/)** — `2025-03-03` | `2 Pages`
+- `[`EIB-ELENA-padova_project_factsheet_en`]` **[EIB ELENA Factsheet: Padova Project Factsheet](https://www.indexdata.org/eib-elena-factsheet-padova-project-factsheet/)** — `2025-03-03` | `2 Pages`
+- `[`EIB-ELENA-elena_mel_project_factsheet_en`]` **[ELENA mel Project Factsheet](https://www.indexdata.org/elena-mel-project-factsheet/)** — `2025-03-03` | `2 Pages`
+- `[`EIB-ELENA-elena-project-factsheet-pm4pm`]` **[ELENA Project Factsheet Pm4pm](https://www.indexdata.org/elena-project-factsheet-pm4pm/)** — `2025-03-03` | `3 Pages`
+- `[`EIB-ELENA-elena-completed-zeb-en`]` **[ELENA Completed zeb](https://www.indexdata.org/elena-completed-zeb/)** — `2025-03-03` | `2 Pages`
+- `[`EIB-ELENA-elena-completed-southern-denmark`]` **[ELENA Completed Southern Denmark](https://www.indexdata.org/elena-completed-southern-denmark/)** — `2025-03-03` | `2 Pages`
+- `[`EIB-ELENA-elena-completed-sepr-en`]` **[ELENA Completed Sepr](https://www.indexdata.org/elena-completed-sepr/)** — `2025-03-03` | `2 Pages`
+- `[`EIB-ELENA-elena-completed-renew-en`]` **[ELENA Completed Renew](https://www.indexdata.org/elena-completed-renew/)** — `2025-03-03` | `2 Pages`
+- `[`EIB-ELENA-elena-completed-reit-wales-en`]` **[ELENA Completed Reit Wales](https://www.indexdata.org/elena-completed-reit-wales/)** — `2025-03-03` | `3 Pages`
+- `[`EIB-ELENA-elena-completed-prosper-en`]` **[ELENA Completed Prosper](https://www.indexdata.org/elena-completed-prosper/)** — `2025-03-03` | `2 Pages`
+- `[`EIB-ELENA-elena-completed-project-factsheet-greener-rx-en`]` **[ELENA Completed Project Factsheet Greener rx](https://www.indexdata.org/elena-completed-project-factsheet-greener-rx/)** — `2025-03-03` | `2 Pages`
+- `[`EIB-ELENA-elena-completed-pass-renovation-en`]` **[ELENA Completed Pass Renovation](https://www.indexdata.org/elena-completed-pass-renovation/)** — `2025-03-03` | `3 Pages`
+- `[`EIB-ELENA-elena-completed-newlight-en`]` **[ELENA Completed Newlight](https://www.indexdata.org/elena-completed-newlight/)** — `2025-03-03` | `2 Pages`
+- `[`EIB-ELENA-elena-completed-ineeco`]` **[ELENA Completed Ineeco](https://www.indexdata.org/elena-completed-ineeco/)** — `2025-03-03` | `2 Pages`
+- `[`EIB-ELENA-elena-completed-fuensanta-en`]` **[ELENA Completed Fuensanta](https://www.indexdata.org/elena-completed-fuensanta/)** — `2025-03-03` | `2 Pages`
+- `[`EIB-ELENA-elena-completed-eol-en`]` **[ELENA Completed eol](https://www.indexdata.org/elena-completed-eol/)** — `2025-03-03` | `2 Pages`
+- `[`EIB-ELENA-elena-completed-ecoap-en`]` **[ELENA Completed Ecoap](https://www.indexdata.org/elena-completed-ecoap/)** — `2025-03-03` | `2 Pages`
+- `[`EIB-ELENA-elena-completed-ceicad-en`]` **[ELENA Completed Ceicad](https://www.indexdata.org/elena-completed-ceicad/)** — `2025-03-03` | `2 Pages`
+- `[`EIB-ELENA-elena-completed-cedepi-en`]` **[ELENA Completed Cedepi](https://www.indexdata.org/elena-completed-cedepi/)** — `2025-03-03` | `2 Pages`
+- `[`EIB-ELENA-elena-completed-birmingham-energy-savers-pathway-en`]` **[ELENA Completed Birmingham Energy Savers Pathway](https://www.indexdata.org/elena-completed-birmingham-energy-savers-pathway/)** — `2025-03-03` | `2 Pages`
+- `[`EIB-ELENA-elena-completed-aarhus-ltr-en`]` **[ELENA Completed Aarhus ltr](https://www.indexdata.org/elena-completed-aarhus-ltr/)** — `2025-03-03` | `2 Pages`
+- `[`EIB-ELENA-completed-project-factsheet-erasmus-towards-a-sustainable-2020-campus`]` **[EIB ELENA Factsheet: Completed Project Factsheet Erasmus Towards a Sustainable 2020 Campus](https://www.indexdata.org/eib-elena-factsheet-completed-project-factsheet-erasmus-towards-a-sustainable-2020-campus/)** — `2025-03-03` | `2 Pages`
+- `[`EIB-ELENA-aarhus_aa_project_factsheet_en`]` **[EIB ELENA Factsheet: Aarhus aa Project Factsheet](https://www.indexdata.org/eib-elena-factsheet-aarhus-aa-project-factsheet/)** — `2025-03-03` | `2 Pages`
+- `[`EIB-ELENA-85-project-factsheet-sweu`]` **[EIB ELENA Factsheet: 85 Project Factsheet Sweu](https://www.indexdata.org/eib-elena-factsheet-85-project-factsheet-sweu/)** — `2025-03-03` | `2 Pages`
+- `[`EIB-ELENA-74-project-factsheet-depo`]` **[EIB ELENA Factsheet: 74 Project Factsheet Depo](https://www.indexdata.org/eib-elena-factsheet-74-project-factsheet-depo/)** — `2025-03-03` | `2 Pages`
+- `[`EIB-ELENA-71-project-factsheet-the-capital-region-energy-investment-programme-rheip`]` **[EIB ELENA Factsheet: 71 Project Factsheet the Capital Region Energy Investment Programme Rheip](https://www.indexdata.org/eib-elena-factsheet-71-project-factsheet-the-capital-region-energy-investment-programme-rheip/)** — `2025-03-03` | `2 Pages`
+- `[`EIB-ELENA-70-project-factsheet-district-6-energy-efficiency-for-public-buildings-d6eebp`]` **[EIB ELENA Factsheet: 70 Project Factsheet District 6 Energy Efficiency for Public Buildings D6eebp](https://www.indexdata.org/eib-elena-factsheet-70-project-factsheet-district-6-energy-efficiency-for-public-buildings-d6eebp/)** — `2025-03-03` | `2 Pages`
+- `[`EIB-ELENA-69-project-factsheet-energy-efficient-reconstruction-of-public-lighting-republeec`]` **[EIB ELENA Factsheet: 69 Project Factsheet Energy Efficient Reconstruction of Public Lighting Republeec](https://www.indexdata.org/eib-elena-factsheet-69-project-factsheet-energy-efficient-reconstruction-of-public-lighting-republeec/)** — `2025-03-03` | `2 Pages`
+- `[`EIB-ELENA-67-project-factsheet-tebb`]` **[EIB ELENA Factsheet: 67 Project Factsheet Tebb](https://www.indexdata.org/eib-elena-factsheet-67-project-factsheet-tebb/)** — `2025-03-03` | `3 Pages`
+- `[`EIB-ELENA-66-project-factsheet-protheus`]` **[EIB ELENA Factsheet: 66 Project Factsheet Protheus](https://www.indexdata.org/eib-elena-factsheet-66-project-factsheet-protheus/)** — `2025-03-03` | `2 Pages`
+- `[`EIB-ELENA-63-project-factsheet-codeso`]` **[EIB ELENA Factsheet: 63 Project Factsheet Codeso](https://www.indexdata.org/eib-elena-factsheet-63-project-factsheet-codeso/)** — `2025-03-03` | `2 Pages`
+- `[`EIB-ELENA-62-project-factsheet-cheshire-east-energy-programme`]` **[EIB ELENA Factsheet: 62 Project Factsheet Cheshire East Energy Programme](https://www.indexdata.org/eib-elena-factsheet-62-project-factsheet-cheshire-east-energy-programme/)** — `2025-03-03` | `2 Pages`
+- `[`EIB-ELENA-61-project-factsheet-govder`]` **[EIB ELENA Factsheet: 61 Project Factsheet Govder](https://www.indexdata.org/eib-elena-factsheet-61-project-factsheet-govder/)** — `2025-03-03` | `2 Pages`
+- `[`EIB-ELENA-60-project-factsheet-ecorenov`]` **[EIB ELENA Factsheet: 60 Project Factsheet Ecorenov](https://www.indexdata.org/eib-elena-factsheet-60-project-factsheet-ecorenov/)** — `2025-03-03` | `2 Pages`
+- `[`EIB-ELENA-56-project-factsheet-eeef`]` **[EIB ELENA Factsheet: 56 Project Factsheet Eeef](https://www.indexdata.org/eib-elena-factsheet-56-project-factsheet-eeef/)** — `2025-03-03` | `2 Pages`
+- `[`EIB-ELENA-55-project-factsheet-energy-accelerator-en`]` **[EIB ELENA Factsheet: 55 Project Factsheet Energy Accelerator](https://www.indexdata.org/eib-elena-factsheet-55-project-factsheet-energy-accelerator/)** — `2025-03-03` | `2 Pages`
+- `[`EIB-ELENA-54-project-factsheet-leuven`]` **[EIB ELENA Factsheet: 54 Project Factsheet Leuven](https://www.indexdata.org/eib-elena-factsheet-54-project-factsheet-leuven/)** — `2025-03-03` | `2 Pages`
+- `[`EIB-ELENA-52-project-factsheet-epirus`]` **[EIB ELENA Factsheet: 52 Project Factsheet Epirus](https://www.indexdata.org/eib-elena-factsheet-52-project-factsheet-epirus/)** — `2025-03-03` | `2 Pages`
+- `[`EIB-ELENA-51-project-factsheet-tipp`]` **[EIB ELENA Factsheet: 51 Project Factsheet Tipp](https://www.indexdata.org/eib-elena-factsheet-51-project-factsheet-tipp/)** — `2025-03-03` | `2 Pages`
+- `[`EIB-ELENA-50-projectfactsheet-artee`]` **[EIB ELENA Factsheet: 50 Projectfactsheet Artee](https://www.indexdata.org/eib-elena-factsheet-50-projectfactsheet-artee/)** — `2025-03-03` | `2 Pages`
+- `[`EIB-ELENA-49-project-factsheet-uefa`]` **[EIB ELENA Factsheet: 49 Project Factsheet Uefa](https://www.indexdata.org/eib-elena-factsheet-49-project-factsheet-uefa/)** — `2025-03-03` | `2 Pages`
+- `[`EIB-ELENA-47-project-factsheet-ee-bratislava`]` **[EIB ELENA Factsheet: 47 Project Factsheet ee Bratislava](https://www.indexdata.org/eib-elena-factsheet-47-project-factsheet-ee-bratislava/)** — `2025-03-03` | `2 Pages`
+- `[`EIB-ELENA-elena-completed-spis-en`]` **[ELENA Completed Spis](https://www.indexdata.org/elena-completed-spis/)** — `2025-02-28` | `2 Pages`
+- `[`EIB-ELENA-elena-completed-refit-en`]` **[ELENA Completed Refit](https://www.indexdata.org/elena-completed-refit/)** — `2025-02-28` | `2 Pages`
+- `[`EIB-ELENA-elena-completed-rediba-en`]` **[ELENA Completed Rediba](https://www.indexdata.org/elena-completed-rediba/)** — `2025-02-28` | `2 Pages`
+- `[`EIB-ELENA-elena-completed-province-milan-en`]` **[ELENA Completed Province Milan](https://www.indexdata.org/elena-completed-province-milan/)** — `2025-02-28` | `2 Pages`
+- `[`EIB-ELENA-elena-completed-modena-en`]` **[ELENA Completed Modena](https://www.indexdata.org/elena-completed-modena/)** — `2025-02-28` | `2 Pages`
+- `[`EIB-ELENA-elena-completed-madev-en`]` **[ELENA Completed Madev](https://www.indexdata.org/elena-completed-madev/)** — `2025-02-28` | `3 Pages`
+- `[`EIB-ELENA-elena-completed-green-net-en`]` **[ELENA Completed Green net](https://www.indexdata.org/elena-completed-green-net/)** — `2025-02-28` | `2 Pages`
+- `[`EIB-ELENA-elena-completed-electrobus-en`]` **[ELENA Completed Electrobus](https://www.indexdata.org/elena-completed-electrobus/)** — `2025-02-28` | `2 Pages`
+- `[`EIB-ELENA-elena-completed-decentralised-energy-en`]` **[ELENA Completed Decentralised Energy](https://www.indexdata.org/elena-completed-decentralised-energy/)** — `2025-02-28` | `2 Pages`
+- `[`EIB-ELENA-elena-completed-cpe-ecoles-en`]` **[ELENA Completed cpe Ecoles](https://www.indexdata.org/elena-completed-cpe-ecoles/)** — `2025-02-28` | `3 Pages`
+- `[`EIB-ELENA-elena-completed-chieti-towards-2020-en`]` **[ELENA Completed Chieti Towards 2020](https://www.indexdata.org/elena-completed-chieti-towards-2020/)** — `2025-02-28` | `2 Pages`
+- `[`EIB-ELENA-elena-completed-brite-en`]` **[ELENA Completed Brite](https://www.indexdata.org/elena-completed-brite/)** — `2025-02-28` | `2 Pages`
+- `[`EIB-DOC-mdb-viewpoint-local-currency-finance-en`]` **[EIB Policy Document: Multilateral Development Banks (MDB) Viewpoint Local Currency Finance](https://www.indexdata.org/eib-policy-document-multilateral-development-banks-mdb-viewpoint-local-currency-finance/)** — `2025-02-04` | `5 Pages`
+
 ### [European Food Safety Authority (EFSA)](https://www.indexdata.org/european-union/european-food-safety-authority-efsa/)
 Canonical Authority Archive: [https://www.indexdata.org/european-union/european-food-safety-authority-efsa/](https://www.indexdata.org/european-union/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/european-union/european-food-safety-authority-efsa/feed/)
 
+- `[`EFSA-CELLAR-33558768-0485-11F0-9503-01AA75ED71A1`]` **[Prolonged cross-border multi-serovar Salmonella outbreak linked to consumption of sprouted seeds.](https://www.indexdata.org/prolonged-cross-border-multi-serovar-salmonella-outbreak-linked-to-consumption-of-sprouted-seeds/)** — `2025-03-18` | `25 Pages`
 - `[`EFSA-CELLAR-DC56CEF4-F575-11EF-B7DB-01AA75ED71A1`]` **[Statement of revenue and expenditure for the 2025 financial year – European Food Safety Authority (EFSA)](https://www.indexdata.org/statement-of-revenue-and-expenditure-for-the-2025-financial-year-european-food-safety-authority-efsa/)** — `2025-02-28` | `7 Pages`
 - `[`EFSA-CELLAR-57B197EC-F575-11EF-B7DB-01AA75ED71A1`]` **[Statement of revenue and expenditure for the 2024 financial year – European Food Safety Authority (EFSA) – amending budget No 3](https://www.indexdata.org/statement-of-revenue-and-expenditure-for-the-2024-financial-year-european-food-safety-authority-efsa-amending-budget-no-3/)** — `2025-02-28` | `5 Pages`
 - `[`EFSA-CELLAR-3C7B3CE9-E764-11EF-B5E9-01AA75ED71A1`]` **[The European food risk assessment fellowship programme. Series 7, 2023-2024.](https://www.indexdata.org/the-european-food-risk-assessment-fellowship-programme-series-7-2023-2024/)** — `2025-02-07` | `138 Pages`
@@ -508,118 +628,6 @@ Canonical Authority Archive: [https://www.indexdata.org/european-union/european-
 - `[`EFSA-KJ-1261829`]` **[PCDD/F, PCB, PBDE and PAH in Digestates from three Biogas Plants in Finland](https://www.indexdata.org/pcdd-f-pcb-pbde-and-pah-in-digestates-from-three-biogas-plants-in-finland/)** — `2011-08-21` | `4 Pages`
 - `[`EFSA-KJ-2643339`]` **[Trends and Sources of Zoonoses and Zoonotic Agents in Humans, Foodstuffs, Animals and Feedingstuffs Report 2008](https://www.indexdata.org/trends-and-sources-of-zoonoses-and-zoonotic-agents-in-humans-foodstuffs-animals-and-feedingstuffs-report-2008/)** — `2009-07-05` | `215 Pages`
 
-### [European Investment Bank (EIB)](https://www.indexdata.org/european-union/european-investment-bank-eib/)
-Canonical Authority Archive: [https://www.indexdata.org/european-union/european-investment-bank-eib/](https://www.indexdata.org/european-union/european-investment-bank-eib/) | [RSS Feed](https://www.indexdata.org/european-union/european-investment-bank-eib/feed/)
-
-- `[`EIB-ELENA-south-east-energy-factsheet`]` **[EIB ELENA Factsheet: South East Energy Factsheet](https://www.indexdata.org/eib-elena-factsheet-south-east-energy-factsheet/)** — `2025-03-10` | `2 Pages`
-- `[`EIB-ELENA-172-project-factsheet-g-ee-jiu-valley`]` **[EIB ELENA Factsheet: 172 Project Factsheet g ee jiu Valley](https://www.indexdata.org/eib-elena-factsheet-172-project-factsheet-g-ee-jiu-valley/)** — `2025-03-10` | `2 Pages`
-- `[`EIB-ELENA-170-project-factsheet-collectivites-performance`]` **[EIB ELENA Factsheet: 170 Project Factsheet Collectivites Performance](https://www.indexdata.org/eib-elena-factsheet-170-project-factsheet-collectivites-performance/)** — `2025-03-10` | `2 Pages`
-- `[`EIB-ELENA-168-project-factsheet-husf-energy-project-2030`]` **[EIB ELENA Factsheet: 168 Project Factsheet Husf Energy Project 2030](https://www.indexdata.org/eib-elena-factsheet-168-project-factsheet-husf-energy-project-2030/)** — `2025-03-10` | `2 Pages`
-- `[`EIB-ELENA-166-project-factsheet-eeef-ta-facility`]` **[EIB ELENA Factsheet: 166 Project Factsheet Eeef ta Facility](https://www.indexdata.org/eib-elena-factsheet-166-project-factsheet-eeef-ta-facility/)** — `2025-03-10` | `3 Pages`
-- `[`EIB-ELENA-165-project-factsheet-energy-bydgoszcz`]` **[EIB ELENA Factsheet: 165 Project Factsheet Energy Bydgoszcz](https://www.indexdata.org/eib-elena-factsheet-165-project-factsheet-energy-bydgoszcz/)** — `2025-03-10` | `3 Pages`
-- `[`EIB-ELENA-164-project-factsheet-atenea`]` **[EIB ELENA Factsheet: 164 Project Factsheet Atenea](https://www.indexdata.org/eib-elena-factsheet-164-project-factsheet-atenea/)** — `2025-03-10` | `2 Pages`
-- `[`EIB-ELENA-162-project-factsheet-marseille-public-rail-freight-service-spff`]` **[EIB ELENA Factsheet: 162 Project Factsheet Marseille Public Rail Freight Service Spff](https://www.indexdata.org/eib-elena-factsheet-162-project-factsheet-marseille-public-rail-freight-service-spff/)** — `2025-03-10` | `2 Pages`
-- `[`EIB-ELENA-161-project-factsheet-ida-viru-renovates`]` **[EIB ELENA Factsheet: 161 Project Factsheet ida Viru Renovates](https://www.indexdata.org/eib-elena-factsheet-161-project-factsheet-ida-viru-renovates/)** — `2025-03-10` | `3 Pages`
-- `[`EIB-ELENA-159-project-factsheet-its-cube`]` **[EIB ELENA Factsheet: 159 Project Factsheet its Cube](https://www.indexdata.org/eib-elena-factsheet-159-project-factsheet-its-cube/)** — `2025-03-10` | `2 Pages`
-- `[`EIB-ELENA-158-project-factsheet-wien-geopost`]` **[EIB ELENA Factsheet: 158 Project Factsheet Wien Geopost](https://www.indexdata.org/eib-elena-factsheet-158-project-factsheet-wien-geopost/)** — `2025-03-10` | `2 Pages`
-- `[`EIB-ELENA-157-project-factsheet-za-green`]` **[EIB ELENA Factsheet: 157 Project Factsheet za Green](https://www.indexdata.org/eib-elena-factsheet-157-project-factsheet-za-green/)** — `2025-03-10` | `2 Pages`
-- `[`EIB-ELENA-155-project-factsheet-innofin-energy-4-central-macedonia`]` **[EIB ELENA Factsheet: 155 Project Factsheet Innofin Energy 4 Central Macedonia](https://www.indexdata.org/eib-elena-factsheet-155-project-factsheet-innofin-energy-4-central-macedonia/)** — `2025-03-10` | `2 Pages`
-- `[`EIB-ELENA-154-project-factsheet-mazovia4eewave`]` **[EIB ELENA Factsheet: 154 Project Factsheet Mazovia4eewave](https://www.indexdata.org/eib-elena-factsheet-154-project-factsheet-mazovia4eewave/)** — `2025-03-10` | `2 Pages`
-- `[`EIB-ELENA-153-project-factsheet-styria`]` **[EIB ELENA Factsheet: 153 Project Factsheet Styria](https://www.indexdata.org/eib-elena-factsheet-153-project-factsheet-styria/)** — `2025-03-10` | `2 Pages`
-- `[`EIB-ELENA-152-project-factsheet-pablo`]` **[EIB ELENA Factsheet: 152 Project Factsheet Pablo](https://www.indexdata.org/eib-elena-factsheet-152-project-factsheet-pablo/)** — `2025-03-10` | `3 Pages`
-- `[`EIB-ELENA-151-project-factsheet-a-better-climate-for-piastow`]` **[EIB ELENA Factsheet: 151 Project Factsheet a Better Climate for Piastow](https://www.indexdata.org/eib-elena-factsheet-151-project-factsheet-a-better-climate-for-piastow/)** — `2025-03-10` | `2 Pages`
-- `[`EIB-ELENA-150-project-factsheet-murina`]` **[EIB ELENA Factsheet: 150 Project Factsheet Murina](https://www.indexdata.org/eib-elena-factsheet-150-project-factsheet-murina/)** — `2025-03-10` | `2 Pages`
-- `[`EIB-ELENA-149-project-factsheet-project-development-of-integrated-energy-efficiency-renovations`]` **[EIB ELENA Factsheet: 149 Project Factsheet Project Development of Integrated Energy Efficiency Renovations](https://www.indexdata.org/eib-elena-factsheet-149-project-factsheet-project-development-of-integrated-energy-efficiency-renovations/)** — `2025-03-10` | `2 Pages`
-- `[`EIB-ELENA-147-project-factsheet-improving-energy-efficiency-in-multi-family-residential-buildings-in-the-gzm-metropolis`]` **[EIB ELENA Factsheet: 147 Project Factsheet Improving Energy Efficiency in Multi Family Residential Buildings in the gzm Metropolis](https://www.indexdata.org/eib-elena-factsheet-147-project-factsheet-improving-energy-efficiency-in-multi-family-residential-buildings-in-the-gzm-metropolis/)** — `2025-03-10` | `2 Pages`
-- `[`EIB-ELENA-146-project-factsheet-gdansk-eco-synergy`]` **[EIB ELENA Factsheet: 146 Project Factsheet Gdansk eco Synergy](https://www.indexdata.org/eib-elena-factsheet-146-project-factsheet-gdansk-eco-synergy/)** — `2025-03-10` | `2 Pages`
-- `[`EIB-ELENA-143-project-factsheet-energogrants`]` **[EIB ELENA Factsheet: 143 Project Factsheet Energogrants](https://www.indexdata.org/eib-elena-factsheet-143-project-factsheet-energogrants/)** — `2025-03-07` | `3 Pages`
-- `[`EIB-ELENA-142-project-factsheet-ns-real-estate-energy-transition`]` **[EIB ELENA Factsheet: 142 Project Factsheet ns Real Estate Energy Transition](https://www.indexdata.org/eib-elena-factsheet-142-project-factsheet-ns-real-estate-energy-transition/)** — `2025-03-07` | `2 Pages`
-- `[`EIB-ELENA-141-project-factsheet-fr-eln-premiere-metropole-a-energie-positive`]` **[EIB ELENA Factsheet: 141 Project Factsheet fr eln Premiere Metropole a Energie Positive](https://www.indexdata.org/eib-elena-factsheet-141-project-factsheet-fr-eln-premiere-metropole-a-energie-positive/)** — `2025-03-07` | `3 Pages`
-- `[`EIB-ELENA-136-project-factsheet-teppi`]` **[EIB ELENA Factsheet: 136 Project Factsheet Teppi](https://www.indexdata.org/eib-elena-factsheet-136-project-factsheet-teppi/)** — `2025-03-06` | `3 Pages`
-- `[`EIB-ELENA-135-project-factsheet-bos4ee`]` **[EIB ELENA Factsheet: 135 Project Factsheet Bos4ee](https://www.indexdata.org/eib-elena-factsheet-135-project-factsheet-bos4ee/)** — `2025-03-06` | `2 Pages`
-- `[`EIB-ELENA-133-project-factsheet-penergy`]` **[EIB ELENA Factsheet: 133 Project Factsheet Penergy](https://www.indexdata.org/eib-elena-factsheet-133-project-factsheet-penergy/)** — `2025-03-06` | `2 Pages`
-- `[`EIB-ELENA-131-project-factsheet-smee-pb`]` **[EIB ELENA Factsheet: 131 Project Factsheet Smee pb](https://www.indexdata.org/eib-elena-factsheet-131-project-factsheet-smee-pb/)** — `2025-03-06` | `2 Pages`
-- `[`EIB-ELENA-130-cefur_factsheet_en`]` **[EIB ELENA Factsheet: 130 Cefur Factsheet](https://www.indexdata.org/eib-elena-factsheet-130-cefur-factsheet/)** — `2025-03-06` | `2 Pages`
-- `[`EIB-ELENA-129-project-factsheet-ff-hrs`]` **[EIB ELENA Factsheet: 129 Project Factsheet ff hrs](https://www.indexdata.org/eib-elena-factsheet-129-project-factsheet-ff-hrs/)** — `2025-03-06` | `2 Pages`
-- `[`EIB-ELENA-87-project-factsheet-agc`]` **[EIB ELENA Factsheet: 87 Project Factsheet agc](https://www.indexdata.org/eib-elena-factsheet-87-project-factsheet-agc/)** — `2025-03-05` | `2 Pages`
-- `[`EIB-ELENA-86-project-factsheet-jnip-ee`]` **[EIB ELENA Factsheet: 86 Project Factsheet Jnip ee](https://www.indexdata.org/eib-elena-factsheet-86-project-factsheet-jnip-ee/)** — `2025-03-05` | `2 Pages`
-- `[`EIB-ELENA-78-project-factsheet-rmo`]` **[EIB ELENA Factsheet: 78 Project Factsheet rmo](https://www.indexdata.org/eib-elena-factsheet-78-project-factsheet-rmo/)** — `2025-03-05` | `2 Pages`
-- `[`EIB-ELENA-120-project-factsheet-eemland-model-large-scale-zero-energy-renovations`]` **[EIB ELENA Factsheet: 120 Project Factsheet Eemland Model Large Scale Zero Energy Renovations](https://www.indexdata.org/eib-elena-factsheet-120-project-factsheet-eemland-model-large-scale-zero-energy-renovations/)** — `2025-03-05` | `2 Pages`
-- `[`EIB-ELENA-119-project-factsheet-interact-in-crete`]` **[EIB ELENA Factsheet: 119 Project Factsheet Interact in Crete](https://www.indexdata.org/eib-elena-factsheet-119-project-factsheet-interact-in-crete/)** — `2025-03-05` | `2 Pages`
-- `[`EIB-ELENA-project-factsheet-ing-ref-en`]` **[EIB ELENA Factsheet: Project Factsheet ing ref](https://www.indexdata.org/eib-elena-factsheet-project-factsheet-ing-ref/)** — `2025-03-04` | `2 Pages`
-- `[`EIB-ELENA-project-factsheet-improving-energy-efficiency-in-the-region-of-south-aegean`]` **[EIB ELENA Factsheet: Project Factsheet Improving Energy Efficiency in the Region of South Aegean](https://www.indexdata.org/eib-elena-factsheet-project-factsheet-improving-energy-efficiency-in-the-region-of-south-aegean/)** — `2025-03-04` | `2 Pages`
-- `[`EIB-ELENA-project-factsheet-energy-eficiency-financing-eeffcb-en`]` **[EIB ELENA Factsheet: Project Factsheet Energy Eficiency Financing Eeffcb](https://www.indexdata.org/eib-elena-factsheet-project-factsheet-energy-eficiency-financing-eeffcb/)** — `2025-03-04` | `2 Pages`
-- `[`EIB-ELENA-kapos-grid-factsheet-en`]` **[EIB ELENA Factsheet: Kapos Grid Factsheet](https://www.indexdata.org/eib-elena-factsheet-kapos-grid-factsheet/)** — `2025-03-04` | `2 Pages`
-- `[`EIB-ELENA-84-project-factsheet-litgoven`]` **[EIB ELENA Factsheet: 84 Project Factsheet Litgoven](https://www.indexdata.org/eib-elena-factsheet-84-project-factsheet-litgoven/)** — `2025-03-04` | `2 Pages`
-- `[`EIB-ELENA-83-project-factsheet-energy-efficiency-by-getin`]` **[EIB ELENA Factsheet: 83 Project Factsheet Energy Efficiency by Getin](https://www.indexdata.org/eib-elena-factsheet-83-project-factsheet-energy-efficiency-by-getin/)** — `2025-03-04` | `2 Pages`
-- `[`EIB-ELENA-82-project-factsheet-gieep`]` **[EIB ELENA Factsheet: 82 Project Factsheet Gieep](https://www.indexdata.org/eib-elena-factsheet-82-project-factsheet-gieep/)** — `2025-03-04` | `2 Pages`
-- `[`EIB-ELENA-80-project-factsheet-energy-efficiency-in-social-housing-frederikshavn-housing-association`]` **[EIB ELENA Factsheet: 80 Project Factsheet Energy Efficiency in Social Housing Frederikshavn Housing Association](https://www.indexdata.org/eib-elena-factsheet-80-project-factsheet-energy-efficiency-in-social-housing-frederikshavn-housing-association/)** — `2025-03-04` | `2 Pages`
-- `[`EIB-ELENA-79-project-factsheet-renowatt`]` **[EIB ELENA Factsheet: 79 Project Factsheet Renowatt](https://www.indexdata.org/eib-elena-factsheet-79-project-factsheet-renowatt/)** — `2025-03-04` | `2 Pages`
-- `[`EIB-ELENA-76-project-factsheet-green-revolution-of-wealth-in-salento-grows`]` **[EIB ELENA Factsheet: 76 Project Factsheet Green Revolution of Wealth in Salento Grows](https://www.indexdata.org/eib-elena-factsheet-76-project-factsheet-green-revolution-of-wealth-in-salento-grows/)** — `2025-03-04` | `3 Pages`
-- `[`EIB-ELENA-75-project-factsheet-efficiency-for-berlin-properties`]` **[EIB ELENA Factsheet: 75 Project Factsheet Efficiency for Berlin Properties](https://www.indexdata.org/eib-elena-factsheet-75-project-factsheet-efficiency-for-berlin-properties/)** — `2025-03-04` | `2 Pages`
-- `[`EIB-ELENA-73-project-factsheet-aster`]` **[EIB ELENA Factsheet: 73 Project Factsheet Aster](https://www.indexdata.org/eib-elena-factsheet-73-project-factsheet-aster/)** — `2025-03-04` | `2 Pages`
-- `[`EIB-ELENA-68-project-factsheet-flemish-energy-saving-programme-initiative-flespi`]` **[EIB ELENA Factsheet: 68 Project Factsheet Flemish Energy Saving Programme Initiative Flespi](https://www.indexdata.org/eib-elena-factsheet-68-project-factsheet-flemish-energy-saving-programme-initiative-flespi/)** — `2025-03-04` | `2 Pages`
-- `[`EIB-ELENA-65-project-factsheet-inddheat`]` **[EIB ELENA Factsheet: 65 Project Factsheet Inddheat](https://www.indexdata.org/eib-elena-factsheet-65-project-factsheet-inddheat/)** — `2025-03-04` | `2 Pages`
-- `[`EIB-ELENA-48-project-factsheet-hello`]` **[EIB ELENA Factsheet: 48 Project Factsheet Hello](https://www.indexdata.org/eib-elena-factsheet-48-project-factsheet-hello/)** — `2025-03-04` | `2 Pages`
-- `[`EIB-ELENA-somacyl_project_factsheet_en`]` **[EIB ELENA Factsheet: Somacyl Project Factsheet](https://www.indexdata.org/eib-elena-factsheet-somacyl-project-factsheet/)** — `2025-03-03` | `2 Pages`
-- `[`EIB-ELENA-scmc_factsheet_en`]` **[EIB ELENA Factsheet: Scmc Factsheet](https://www.indexdata.org/eib-elena-factsheet-scmc-factsheet/)** — `2025-03-03` | `2 Pages`
-- `[`EIB-ELENA-project-factsheet-rotterdam-renovation-fund-en`]` **[EIB ELENA Factsheet: Project Factsheet Rotterdam Renovation Fund](https://www.indexdata.org/eib-elena-factsheet-project-factsheet-rotterdam-renovation-fund/)** — `2025-03-03` | `2 Pages`
-- `[`EIB-ELENA-project-factsheet-amica-e`]` **[EIB ELENA Factsheet: Project Factsheet Amica e](https://www.indexdata.org/eib-elena-factsheet-project-factsheet-amica-e/)** — `2025-03-03` | `2 Pages`
-- `[`EIB-ELENA-padova_project_factsheet_en`]` **[EIB ELENA Factsheet: Padova Project Factsheet](https://www.indexdata.org/eib-elena-factsheet-padova-project-factsheet/)** — `2025-03-03` | `2 Pages`
-- `[`EIB-ELENA-elena_mel_project_factsheet_en`]` **[ELENA mel Project Factsheet](https://www.indexdata.org/elena-mel-project-factsheet/)** — `2025-03-03` | `2 Pages`
-- `[`EIB-ELENA-elena-project-factsheet-pm4pm`]` **[ELENA Project Factsheet Pm4pm](https://www.indexdata.org/elena-project-factsheet-pm4pm/)** — `2025-03-03` | `3 Pages`
-- `[`EIB-ELENA-elena-completed-zeb-en`]` **[ELENA Completed zeb](https://www.indexdata.org/elena-completed-zeb/)** — `2025-03-03` | `2 Pages`
-- `[`EIB-ELENA-elena-completed-southern-denmark`]` **[ELENA Completed Southern Denmark](https://www.indexdata.org/elena-completed-southern-denmark/)** — `2025-03-03` | `2 Pages`
-- `[`EIB-ELENA-elena-completed-sepr-en`]` **[ELENA Completed Sepr](https://www.indexdata.org/elena-completed-sepr/)** — `2025-03-03` | `2 Pages`
-- `[`EIB-ELENA-elena-completed-renew-en`]` **[ELENA Completed Renew](https://www.indexdata.org/elena-completed-renew/)** — `2025-03-03` | `2 Pages`
-- `[`EIB-ELENA-elena-completed-reit-wales-en`]` **[ELENA Completed Reit Wales](https://www.indexdata.org/elena-completed-reit-wales/)** — `2025-03-03` | `3 Pages`
-- `[`EIB-ELENA-elena-completed-prosper-en`]` **[ELENA Completed Prosper](https://www.indexdata.org/elena-completed-prosper/)** — `2025-03-03` | `2 Pages`
-- `[`EIB-ELENA-elena-completed-project-factsheet-greener-rx-en`]` **[ELENA Completed Project Factsheet Greener rx](https://www.indexdata.org/elena-completed-project-factsheet-greener-rx/)** — `2025-03-03` | `2 Pages`
-- `[`EIB-ELENA-elena-completed-pass-renovation-en`]` **[ELENA Completed Pass Renovation](https://www.indexdata.org/elena-completed-pass-renovation/)** — `2025-03-03` | `3 Pages`
-- `[`EIB-ELENA-elena-completed-newlight-en`]` **[ELENA Completed Newlight](https://www.indexdata.org/elena-completed-newlight/)** — `2025-03-03` | `2 Pages`
-- `[`EIB-ELENA-elena-completed-ineeco`]` **[ELENA Completed Ineeco](https://www.indexdata.org/elena-completed-ineeco/)** — `2025-03-03` | `2 Pages`
-- `[`EIB-ELENA-elena-completed-fuensanta-en`]` **[ELENA Completed Fuensanta](https://www.indexdata.org/elena-completed-fuensanta/)** — `2025-03-03` | `2 Pages`
-- `[`EIB-ELENA-elena-completed-eol-en`]` **[ELENA Completed eol](https://www.indexdata.org/elena-completed-eol/)** — `2025-03-03` | `2 Pages`
-- `[`EIB-ELENA-elena-completed-ecoap-en`]` **[ELENA Completed Ecoap](https://www.indexdata.org/elena-completed-ecoap/)** — `2025-03-03` | `2 Pages`
-- `[`EIB-ELENA-elena-completed-ceicad-en`]` **[ELENA Completed Ceicad](https://www.indexdata.org/elena-completed-ceicad/)** — `2025-03-03` | `2 Pages`
-- `[`EIB-ELENA-elena-completed-cedepi-en`]` **[ELENA Completed Cedepi](https://www.indexdata.org/elena-completed-cedepi/)** — `2025-03-03` | `2 Pages`
-- `[`EIB-ELENA-elena-completed-birmingham-energy-savers-pathway-en`]` **[ELENA Completed Birmingham Energy Savers Pathway](https://www.indexdata.org/elena-completed-birmingham-energy-savers-pathway/)** — `2025-03-03` | `2 Pages`
-- `[`EIB-ELENA-elena-completed-aarhus-ltr-en`]` **[ELENA Completed Aarhus ltr](https://www.indexdata.org/elena-completed-aarhus-ltr/)** — `2025-03-03` | `2 Pages`
-- `[`EIB-ELENA-completed-project-factsheet-erasmus-towards-a-sustainable-2020-campus`]` **[EIB ELENA Factsheet: Completed Project Factsheet Erasmus Towards a Sustainable 2020 Campus](https://www.indexdata.org/eib-elena-factsheet-completed-project-factsheet-erasmus-towards-a-sustainable-2020-campus/)** — `2025-03-03` | `2 Pages`
-- `[`EIB-ELENA-aarhus_aa_project_factsheet_en`]` **[EIB ELENA Factsheet: Aarhus aa Project Factsheet](https://www.indexdata.org/eib-elena-factsheet-aarhus-aa-project-factsheet/)** — `2025-03-03` | `2 Pages`
-- `[`EIB-ELENA-85-project-factsheet-sweu`]` **[EIB ELENA Factsheet: 85 Project Factsheet Sweu](https://www.indexdata.org/eib-elena-factsheet-85-project-factsheet-sweu/)** — `2025-03-03` | `2 Pages`
-- `[`EIB-ELENA-74-project-factsheet-depo`]` **[EIB ELENA Factsheet: 74 Project Factsheet Depo](https://www.indexdata.org/eib-elena-factsheet-74-project-factsheet-depo/)** — `2025-03-03` | `2 Pages`
-- `[`EIB-ELENA-71-project-factsheet-the-capital-region-energy-investment-programme-rheip`]` **[EIB ELENA Factsheet: 71 Project Factsheet the Capital Region Energy Investment Programme Rheip](https://www.indexdata.org/eib-elena-factsheet-71-project-factsheet-the-capital-region-energy-investment-programme-rheip/)** — `2025-03-03` | `2 Pages`
-- `[`EIB-ELENA-70-project-factsheet-district-6-energy-efficiency-for-public-buildings-d6eebp`]` **[EIB ELENA Factsheet: 70 Project Factsheet District 6 Energy Efficiency for Public Buildings D6eebp](https://www.indexdata.org/eib-elena-factsheet-70-project-factsheet-district-6-energy-efficiency-for-public-buildings-d6eebp/)** — `2025-03-03` | `2 Pages`
-- `[`EIB-ELENA-69-project-factsheet-energy-efficient-reconstruction-of-public-lighting-republeec`]` **[EIB ELENA Factsheet: 69 Project Factsheet Energy Efficient Reconstruction of Public Lighting Republeec](https://www.indexdata.org/eib-elena-factsheet-69-project-factsheet-energy-efficient-reconstruction-of-public-lighting-republeec/)** — `2025-03-03` | `2 Pages`
-- `[`EIB-ELENA-67-project-factsheet-tebb`]` **[EIB ELENA Factsheet: 67 Project Factsheet Tebb](https://www.indexdata.org/eib-elena-factsheet-67-project-factsheet-tebb/)** — `2025-03-03` | `3 Pages`
-- `[`EIB-ELENA-66-project-factsheet-protheus`]` **[EIB ELENA Factsheet: 66 Project Factsheet Protheus](https://www.indexdata.org/eib-elena-factsheet-66-project-factsheet-protheus/)** — `2025-03-03` | `2 Pages`
-- `[`EIB-ELENA-63-project-factsheet-codeso`]` **[EIB ELENA Factsheet: 63 Project Factsheet Codeso](https://www.indexdata.org/eib-elena-factsheet-63-project-factsheet-codeso/)** — `2025-03-03` | `2 Pages`
-- `[`EIB-ELENA-62-project-factsheet-cheshire-east-energy-programme`]` **[EIB ELENA Factsheet: 62 Project Factsheet Cheshire East Energy Programme](https://www.indexdata.org/eib-elena-factsheet-62-project-factsheet-cheshire-east-energy-programme/)** — `2025-03-03` | `2 Pages`
-- `[`EIB-ELENA-61-project-factsheet-govder`]` **[EIB ELENA Factsheet: 61 Project Factsheet Govder](https://www.indexdata.org/eib-elena-factsheet-61-project-factsheet-govder/)** — `2025-03-03` | `2 Pages`
-- `[`EIB-ELENA-60-project-factsheet-ecorenov`]` **[EIB ELENA Factsheet: 60 Project Factsheet Ecorenov](https://www.indexdata.org/eib-elena-factsheet-60-project-factsheet-ecorenov/)** — `2025-03-03` | `2 Pages`
-- `[`EIB-ELENA-56-project-factsheet-eeef`]` **[EIB ELENA Factsheet: 56 Project Factsheet Eeef](https://www.indexdata.org/eib-elena-factsheet-56-project-factsheet-eeef/)** — `2025-03-03` | `2 Pages`
-- `[`EIB-ELENA-55-project-factsheet-energy-accelerator-en`]` **[EIB ELENA Factsheet: 55 Project Factsheet Energy Accelerator](https://www.indexdata.org/eib-elena-factsheet-55-project-factsheet-energy-accelerator/)** — `2025-03-03` | `2 Pages`
-- `[`EIB-ELENA-54-project-factsheet-leuven`]` **[EIB ELENA Factsheet: 54 Project Factsheet Leuven](https://www.indexdata.org/eib-elena-factsheet-54-project-factsheet-leuven/)** — `2025-03-03` | `2 Pages`
-- `[`EIB-ELENA-52-project-factsheet-epirus`]` **[EIB ELENA Factsheet: 52 Project Factsheet Epirus](https://www.indexdata.org/eib-elena-factsheet-52-project-factsheet-epirus/)** — `2025-03-03` | `2 Pages`
-- `[`EIB-ELENA-51-project-factsheet-tipp`]` **[EIB ELENA Factsheet: 51 Project Factsheet Tipp](https://www.indexdata.org/eib-elena-factsheet-51-project-factsheet-tipp/)** — `2025-03-03` | `2 Pages`
-- `[`EIB-ELENA-50-projectfactsheet-artee`]` **[EIB ELENA Factsheet: 50 Projectfactsheet Artee](https://www.indexdata.org/eib-elena-factsheet-50-projectfactsheet-artee/)** — `2025-03-03` | `2 Pages`
-- `[`EIB-ELENA-49-project-factsheet-uefa`]` **[EIB ELENA Factsheet: 49 Project Factsheet Uefa](https://www.indexdata.org/eib-elena-factsheet-49-project-factsheet-uefa/)** — `2025-03-03` | `2 Pages`
-- `[`EIB-ELENA-47-project-factsheet-ee-bratislava`]` **[EIB ELENA Factsheet: 47 Project Factsheet ee Bratislava](https://www.indexdata.org/eib-elena-factsheet-47-project-factsheet-ee-bratislava/)** — `2025-03-03` | `2 Pages`
-- `[`EIB-ELENA-elena-completed-spis-en`]` **[ELENA Completed Spis](https://www.indexdata.org/elena-completed-spis/)** — `2025-02-28` | `2 Pages`
-- `[`EIB-ELENA-elena-completed-refit-en`]` **[ELENA Completed Refit](https://www.indexdata.org/elena-completed-refit/)** — `2025-02-28` | `2 Pages`
-- `[`EIB-ELENA-elena-completed-rediba-en`]` **[ELENA Completed Rediba](https://www.indexdata.org/elena-completed-rediba/)** — `2025-02-28` | `2 Pages`
-- `[`EIB-ELENA-elena-completed-province-milan-en`]` **[ELENA Completed Province Milan](https://www.indexdata.org/elena-completed-province-milan/)** — `2025-02-28` | `2 Pages`
-- `[`EIB-ELENA-elena-completed-modena-en`]` **[ELENA Completed Modena](https://www.indexdata.org/elena-completed-modena/)** — `2025-02-28` | `2 Pages`
-- `[`EIB-ELENA-elena-completed-madev-en`]` **[ELENA Completed Madev](https://www.indexdata.org/elena-completed-madev/)** — `2025-02-28` | `3 Pages`
-- `[`EIB-ELENA-elena-completed-green-net-en`]` **[ELENA Completed Green net](https://www.indexdata.org/elena-completed-green-net/)** — `2025-02-28` | `2 Pages`
-- `[`EIB-ELENA-elena-completed-electrobus-en`]` **[ELENA Completed Electrobus](https://www.indexdata.org/elena-completed-electrobus/)** — `2025-02-28` | `2 Pages`
-- `[`EIB-ELENA-elena-completed-decentralised-energy-en`]` **[ELENA Completed Decentralised Energy](https://www.indexdata.org/elena-completed-decentralised-energy/)** — `2025-02-28` | `2 Pages`
-- `[`EIB-ELENA-elena-completed-cpe-ecoles-en`]` **[ELENA Completed cpe Ecoles](https://www.indexdata.org/elena-completed-cpe-ecoles/)** — `2025-02-28` | `3 Pages`
-- `[`EIB-ELENA-elena-completed-chieti-towards-2020-en`]` **[ELENA Completed Chieti Towards 2020](https://www.indexdata.org/elena-completed-chieti-towards-2020/)** — `2025-02-28` | `2 Pages`
-- `[`EIB-ELENA-elena-completed-brite-en`]` **[ELENA Completed Brite](https://www.indexdata.org/elena-completed-brite/)** — `2025-02-28` | `2 Pages`
-- `[`EIB-DOC-mdb-viewpoint-local-currency-finance-en`]` **[EIB Policy Document: Multilateral Development Banks (MDB) Viewpoint Local Currency Finance](https://www.indexdata.org/eib-policy-document-multilateral-development-banks-mdb-viewpoint-local-currency-finance/)** — `2025-02-04` | `5 Pages`
-
 ### [European Insurance and Occupational Pensions Authority (EIOPA)](https://www.indexdata.org/european-union/european-insurance-and-occupational-pensions-authority-eiopa/)
 Canonical Authority Archive: [https://www.indexdata.org/european-union/european-insurance-and-occupational-pensions-authority-eiopa/](https://www.indexdata.org/european-union/european-insurance-and-occupational-pensions-authority-eiopa/) | [RSS Feed](https://www.indexdata.org/european-union/european-insurance-and-occupational-pensions-authority-eiopa/feed/)
 
@@ -715,6 +723,13 @@ Canonical Authority Archive: [https://www.indexdata.org/european-union/european-
 - `[`ECDC-DOC-DATA-PROTECTION-NOTICE-TESSY`]` **[Data protection notice for TESSy](https://www.indexdata.org/data-protection-notice-for-tessy/)** — `2023-10-19` | `3 Pages`
 - `[`ECDC-DOC-POLICY-DATA-SUBMISSION-ACCESS-AND-USE-DATA-WITHI`]` **[Policy on data submission, access and the use of data within TESSy, 2015](https://www.indexdata.org/policy-on-data-submission-access-and-the-use-of-data-within-tessy-2015/)** — `2023-08-16` | `8 Pages`
 
+### [European Environment Agency (EEA)](https://www.indexdata.org/european-union/european-environment-agency-eea/)
+Canonical Authority Archive: [https://www.indexdata.org/european-union/european-environment-agency-eea/](https://www.indexdata.org/european-union/european-environment-agency-eea/) | [RSS Feed](https://www.indexdata.org/european-union/european-environment-agency-eea/feed/)
+
+- `[`EEA-RPT-PWIEPA97B0F2`]` **[EEA Report: Preventing Waste in Europe Progress and Challenges with a Focus on Food Waste](https://www.indexdata.org/eea-report-preventing-waste-in-europe-progress-and-challenges-with-a-focus-on-food-waste/)** — `2025-03-31` | `98 Pages`
+- `[`EEA-RPT-MT220254601A7`]` **[EEA Report: Maritime Transport 2025](https://www.indexdata.org/eea-report-maritime-transport-2025/)** — `2025-02-03` | `190 Pages`
+- `[`EEA-RPT-SPD2220253FF90C`]` **[EEA Report: Single Programming Document 2025 2027](https://www.indexdata.org/eea-report-single-programming-document-2025-2027/)** — `2024-12-09` | `109 Pages`
+
 ### [European Medicines Agency (EMA)](https://www.indexdata.org/european-union/european-medicines-agency-ema/)
 Canonical Authority Archive: [https://www.indexdata.org/european-union/european-medicines-agency-ema/](https://www.indexdata.org/european-union/european-medicines-agency-ema/) | [RSS Feed](https://www.indexdata.org/european-union/european-medicines-agency-ema/feed/)
 
@@ -728,16 +743,15 @@ Canonical Authority Archive: [https://www.indexdata.org/european-union/european-
 - `[`ECA-SP-9553C110-3021`]` **[CEI – External experts in geo-blocking, EU law and U digital single market (notice - pdf format)](https://www.indexdata.org/cei-external-experts-in-geo-blocking-eu-law-and-u-digital-single-market-notice-pdf-format/)** — `2024-01-09` | `18 Pages`
 - `[`ECA-SP-9553C110-3017`]` **[CEI 828 - General information](https://www.indexdata.org/cei-828-general-information/)** — `2023-08-02` | `7 Pages`
 
-### [European Environment Agency (EEA)](https://www.indexdata.org/european-union/european-environment-agency-eea/)
-Canonical Authority Archive: [https://www.indexdata.org/european-union/european-environment-agency-eea/](https://www.indexdata.org/european-union/european-environment-agency-eea/) | [RSS Feed](https://www.indexdata.org/european-union/european-environment-agency-eea/feed/)
-
-- `[`EEA-RPT-MT220254601A7`]` **[EEA Report: Maritime Transport 2025](https://www.indexdata.org/eea-report-maritime-transport-2025/)** — `2025-02-03` | `190 Pages`
-- `[`EEA-RPT-SPD2220253FF90C`]` **[EEA Report: Single Programming Document 2025 2027](https://www.indexdata.org/eea-report-single-programming-document-2025-2027/)** — `2024-12-09` | `109 Pages`
-
 ### [European Commission](https://www.indexdata.org/european-union/european-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/european-union/european-commission/](https://www.indexdata.org/european-union/european-commission/) | [RSS Feed](https://www.indexdata.org/european-union/european-commission/feed/)
 
 - `[`CELEX-02024R2215-20261026`]` **[Commission Implementing Regulation (EU) 2024/2215 of 6 September 2024 establishing, pursuant to Regulation (EU) 2024/573 of the European Parliament and of the Council, minimum requirements for the issuance of certificates to natural and legal persons and the conditions for the mutual recognition of such certificates, as regards stationary refrigeration, air conditioning and heat pump equipment, organic Rankine cycles and refrigeration units of refrigerated trucks, refrigerated trailers, refrigerated light-duty vehicles, intermodal containers and train wagons containing fluorinated greenhouse gases or their alternatives, and repealing Commission Implementing Regulation (EU) 2015/2067 (Text with EEA relevance)](https://www.indexdata.org/commission-implementing-regulation-eu-2024-2215-of-6-september-2024-establishing-pursuant-to-regulation-eu-2024-573-of-the-european-parliament-and-of-the-council-minimum-requirements-for-the-iss/)** — `2024-10-26` | `20 Pages`
+
+### [European Securities and Markets Authority (ESMA)](https://www.indexdata.org/european-union/european-securities-and-markets-authority-esma/)
+Canonical Authority Archive: [https://www.indexdata.org/european-union/european-securities-and-markets-authority-esma/](https://www.indexdata.org/european-union/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/european-union/european-securities-and-markets-authority-esma/feed/)
+
+- `[`ESMA-CELLAR-AAAA7955-0B85-11`]` **[Using artificial intelligence for investing : what you should consider.](https://www.indexdata.org/using-artificial-intelligence-for-investing-what-you-should-consider/)** — `2025-03-27` | `2 Pages`
 
 ---
 

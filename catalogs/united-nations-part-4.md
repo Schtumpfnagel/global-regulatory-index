@@ -5,15 +5,15 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,216` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,217` across `171` issuing authorities  
 **Catalog Volumes:** [Part 1](united-nations.md) | [Part 2](united-nations-part-2.md) | [Part 3](united-nations-part-3.md) | **[Part 4 (Current)]** | [Part 5](united-nations-part-5.md)  
-**Last Automated Sync:** `2026-12-31 15:08 UTC`
+**Last Automated Sync:** `2026-12-31 16:05 UTC`
 
 ---
 
 ## Issuing Authorities in United Nations (171 Authorities)
 
-- **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,034` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
+- **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,035` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 - **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`555` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
 - **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`538` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
 - **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`519` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
@@ -187,7 +187,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 4,501–6,000 of 7,216)
+## Indexed Statutory & Regulatory Dossiers (Records 4,501–6,000 of 7,217)
 
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
@@ -612,7 +612,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-a
 - `[`UN-A-C.4-79-SR.27`]` **[Summary record of the 27th meeting — Special Political and Decolonization Committee (4th Committee), held at Headquarters, New York, on Monday, 18 November 2024, General Assembly, 79th session](https://www.indexdata.org/a-c-4-79-sr-27-summary-record-of-the-27th-meeting-special-political-and-decolonization-committee-4th-committee-held-at-headquarters-new-york-on-monday-18-november-2024-general-assem/)** — `2025-01-28` | `13 Pages`
 - `[`UN-A-79-L.53`]` **[International Day of Peaceful Coexistence — draft resolution](https://www.indexdata.org/a-79-l-53-international-day-of-peaceful-coexistence-draft-resolution/)** — `2025-01-28` | `2 Pages`
 - `[`UN-A-79-L.52`]` **[International Day for Judicial Well-being — draft resolution](https://www.indexdata.org/a-79-l-52-international-day-for-judicial-well-being-draft-resolution/)** — `2025-01-28` | `2 Pages`
-- `[`UN-A-C.4-79-SR.24`]` **[Summary record of the 24th meeting — Special Political and Decolonization Committee (4th Committee), held at Headquarters, New York, on Wednesday, 13 November 2024, General Assembly, 79th session](https://www.indexdata.org/a-c-4-79-sr-24-summary-record-of-the-24th-meeting-special-political-and-decolonization-committee-4th-committee-held-at-headquarters-new-york-on-wednesday-13-november-2024-general-as/)** — `2025-01-27` | `17 Pages`
 
 ### [UN General Assembly (UNGA)](https://www.indexdata.org/united-nations/un-general-assembly-unga/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-general-assembly-unga/](https://www.indexdata.org/united-nations/un-general-assembly-unga/) | [RSS Feed](https://www.indexdata.org/united-nations/un-general-assembly-unga/feed/)
@@ -891,6 +890,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-genera
 ### [Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/economic-and-social-council/](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
 
+- `[`UN-E-CN.5-2026-L.4`]` **[Advancing social development and social justice through coordinated, equitable and inclusive policies — draft resolution](https://www.indexdata.org/e-cn-5-2026-l-4-advancing-social-development-and-social-justice-through-coordinated-equitable-and-inclusive-policies-draft-resolution/)** — `2026-02-03` | `9 Pages`
 - `[`UN-E-C.16-2026-5`]` **[Three key pillars for public administration transformation — note](https://www.indexdata.org/e-c-16-2026-5-three-key-pillars-for-public-administration-transformation-note/)** — `2026-01-30` | `15 Pages`
 - `[`UN-E-C.16-2026-2`]` **[Transformative actions for a sustainable future for all — note](https://www.indexdata.org/e-c-16-2026-2-transformative-actions-for-a-sustainable-future-for-all-note/)** — `2026-01-30` | `14 Pages`
 - `[`UN-E-C.19-2026-L.1`]` **[Proposed organization of work — Permanent Forum on Indigenous Issues, 25th session, New York, 20 April–1 May 2026 : note](https://www.indexdata.org/e-c-19-2026-l-1-proposed-organization-of-work-permanent-forum-on-indigenous-issues-25th-session-new-york-20-april-1-may-2026-note/)** — `2026-01-29` | `3 Pages`

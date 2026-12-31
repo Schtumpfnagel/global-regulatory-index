@@ -5,15 +5,15 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,216` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,217` across `171` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-nations-part-2.md) | [Part 3](united-nations-part-3.md) | [Part 4](united-nations-part-4.md) | [Part 5](united-nations-part-5.md)  
-**Last Automated Sync:** `2026-12-31 15:08 UTC`
+**Last Automated Sync:** `2026-12-31 16:05 UTC`
 
 ---
 
 ## Issuing Authorities in United Nations (171 Authorities)
 
-- **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,034` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
+- **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,035` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 - **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`555` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
 - **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`538` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
 - **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`519` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
@@ -187,13 +187,14 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 7,216)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 7,217)
 
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 
 - `[`UN-A-HRC-64-49-Add.1`]` **[Prison overcrowding — report of the Special Rapporteur on Torture and Other Cruel, Inhuman or Degrading Treatment or Punishment, Pau Pérez-Sales : addendum](https://www.indexdata.org/a-hrc-64-49-add-1-prison-overcrowding-report-of-the-special-rapporteur-on-torture-and-other-cruel-inhuman-or-degrading-treatment-or-punishment-pau-perez-sales-addendum/)** — `2026-12-29` | `16 Pages`
 - `[`UN-A-81-552`]` **[Letter dated 29 December 2026 from the Chargé d'affaires a.i. of the Permanent Mission of Ukraine to the United Nations addressed to the Secretary-General](https://www.indexdata.org/a-81-552-letter-dated-29-december-2026-from-the-charge-daffaires-a-i-of-the-permanent-mission-of-ukraine-to-the-united-nations-addressed-to-the-secretary-general/)** — `2026-12-29` | `2 Pages`
+- `[`UN-A-81-549`]` **[Letter dated 28 December 2026 from the President of the Security Council addressed to the President of the General Assembly](https://www.indexdata.org/a-81-549-letter-dated-28-december-2026-from-the-president-of-the-security-council-addressed-to-the-president-of-the-general-assembly/)** — `2026-12-29` | `2 Pages`
 - `[`UN-A-80-PV.69-Resumption-1`]` **[General Assembly official records, 80th session — 69th plenary meeting, Tuesday, 30 December 2025, New York](https://www.indexdata.org/a-80-pv-69-resumption-1-general-assembly-official-records-80th-session-69th-plenary-meeting-tuesday-30-december-2025-new-york/)** — `2026-12-29` | `8 Pages`
 - `[`UN-A-81-548`]` **[Letter dated 28 December 2026 from the Permanent Representative of Cuba to the United Nations addressed to the Secretary-General](https://www.indexdata.org/a-81-548-letter-dated-28-december-2026-from-the-permanent-representative-of-cuba-to-the-united-nations-addressed-to-the-secretary-general/)** — `2026-12-28` | `2 Pages`
 - `[`UN-A-C.5-81-L.13`]` **[Financing of the International Residual Mechanism for Criminal Tribunals — draft resolution](https://www.indexdata.org/a-c-5-81-l-13-financing-of-the-international-residual-mechanism-for-criminal-tribunals-draft-resolution/)** — `2026-12-26` | `3 Pages`
@@ -1099,7 +1100,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-a
 - `[`UN-A-81-168`]` **[Promotion of a democratic and equitable international order — note](https://www.indexdata.org/a-81-168-promotion-of-a-democratic-and-equitable-international-order-note/)** — `2026-07-13` | `15 Pages`
 - `[`UN-A-81-167`]` **[Situation of human rights defenders — note](https://www.indexdata.org/a-81-167-situation-of-human-rights-defenders-note/)** — `2026-07-13` | `22 Pages`
 - `[`UN-A-81-166`]` **[Independence of judges and lawyers — note](https://www.indexdata.org/a-81-166-independence-of-judges-and-lawyers-note/)** — `2026-07-13` | `23 Pages`
-- `[`UN-A-81-164`]` **[Elimination of discrimination against persons affected by leprosy (Hansen's disease) and their family members — note](https://www.indexdata.org/a-81-164-elimination-of-discrimination-against-persons-affected-by-leprosy-hansens-disease-and-their-family-members-note/)** — `2026-07-13` | `22 Pages`
 
 ### [Security Council](https://www.indexdata.org/united-nations/security-council/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/security-council/](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)

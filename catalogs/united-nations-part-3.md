@@ -5,15 +5,15 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,216` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,217` across `171` issuing authorities  
 **Catalog Volumes:** [Part 1](united-nations.md) | [Part 2](united-nations-part-2.md) | **[Part 3 (Current)]** | [Part 4](united-nations-part-4.md) | [Part 5](united-nations-part-5.md)  
-**Last Automated Sync:** `2026-12-31 15:08 UTC`
+**Last Automated Sync:** `2026-12-31 16:05 UTC`
 
 ---
 
 ## Issuing Authorities in United Nations (171 Authorities)
 
-- **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,034` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
+- **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,035` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 - **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`555` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
 - **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`538` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
 - **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`519` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
@@ -187,7 +187,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 7,216)
+## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 7,217)
 
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
@@ -1414,6 +1414,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/human-rig
 ### [Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/economic-and-social-council/](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
 
+- `[`UN-E-C.19-2026-L.7`]` **[Recommendations of the Permanent Forum on Indigenous Issues — discussion on the six mandated areas of the Permanent Forum (economic and social development, culture, environment, education, health and human rights), with reference to the United Nations Declaration on the Rights of Indigenous Peoples and the 2030 Agenda for Sustainable Development (item 4)](https://www.indexdata.org/e-c-19-2026-l-7-recommendations-of-the-permanent-forum-on-indigenous-issues-discussion-on-the-six-mandated-areas-of-the-permanent-forum-economic-and-social-development-culture-environme/)** — `2026-04-28` | `3 Pages`
 - `[`UN-E-HLPF-2026-5`]` **[Compilation of main messages for the 2026 voluntary national reviews — note](https://www.indexdata.org/e-hlpf-2026-5-compilation-of-main-messages-for-the-2026-voluntary-national-reviews-note/)** — `2026-04-27` | `49 Pages`
 - `[`UN-E-HLPF-2026-3-Add.4`]` **[Report on the 13th Asia-Pacific Forum on Sustainable Development — note](https://www.indexdata.org/e-hlpf-2026-3-add-4-report-on-the-13th-asia-pacific-forum-on-sustainable-development-note/)** — `2026-04-27` | `17 Pages`
 - `[`UN-E-HLPF-2026-3-Add.2`]` **[Regional contribution on the implementation of the 2030 Agenda for Sustainable Development in Latin America and the Caribbean — note](https://www.indexdata.org/e-hlpf-2026-3-add-2-regional-contribution-on-the-implementation-of-the-2030-agenda-for-sustainable-development-in-latin-america-and-the-caribbean-note/)** — `2026-04-27` | `14 Pages`
@@ -1524,7 +1525,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/economic-
 - `[`UN-E-C.19-2026-4`]` **[Indigenous Peoples and artificial intelligence — note](https://www.indexdata.org/e-c-19-2026-4-indigenous-peoples-and-artificial-intelligence-note/)** — `2026-02-05` | `19 Pages`
 - `[`UN-E-ICEF-2026-1-Rev.1`]` **[Provisional annotated agenda, timetable and organization of work — United Nations Children's Fund Executive Board, 1st regular session 2026, 10-13 February 2026](https://www.indexdata.org/e-icef-2026-1-rev-1-provisional-annotated-agenda-timetable-and-organization-of-work-united-nations-childrens-fund-executive-board-1st-regular-session-2026-10-13-february-2026/)** — `2026-02-04` | `10 Pages`
 - `[`UN-E-CN.5-2026-L.5`]` **[Social dimensions of the New Partnership for Africa's Development — draft resolution](https://www.indexdata.org/e-cn-5-2026-l-5-social-dimensions-of-the-new-partnership-for-africas-development-draft-resolution/)** — `2026-02-03` | `16 Pages`
-- `[`UN-E-CN.5-2026-L.4`]` **[Advancing social development and social justice through coordinated, equitable and inclusive policies — draft resolution](https://www.indexdata.org/e-cn-5-2026-l-4-advancing-social-development-and-social-justice-through-coordinated-equitable-and-inclusive-policies-draft-resolution/)** — `2026-02-03` | `9 Pages`
 
 ### [Programmes and Funds](https://www.indexdata.org/united-nations/programmes-and-funds/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/programmes-and-funds/](https://www.indexdata.org/united-nations/programmes-and-funds/) | [RSS Feed](https://www.indexdata.org/united-nations/programmes-and-funds/feed/)

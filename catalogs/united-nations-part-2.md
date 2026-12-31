@@ -5,15 +5,15 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,216` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,217` across `171` issuing authorities  
 **Catalog Volumes:** [Part 1](united-nations.md) | **[Part 2 (Current)]** | [Part 3](united-nations-part-3.md) | [Part 4](united-nations-part-4.md) | [Part 5](united-nations-part-5.md)  
-**Last Automated Sync:** `2026-12-31 15:08 UTC`
+**Last Automated Sync:** `2026-12-31 16:05 UTC`
 
 ---
 
 ## Issuing Authorities in United Nations (171 Authorities)
 
-- **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,034` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
+- **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,035` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 - **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`555` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
 - **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`538` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
 - **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`519` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
@@ -187,11 +187,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 7,216)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 7,217)
 
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 
+- `[`UN-A-81-164`]` **[Elimination of discrimination against persons affected by leprosy (Hansen's disease) and their family members — note](https://www.indexdata.org/a-81-164-elimination-of-discrimination-against-persons-affected-by-leprosy-hansens-disease-and-their-family-members-note/)** — `2026-07-13` | `22 Pages`
 - `[`UN-A-81-163`]` **[Women, disarmament, non-proliferation and arms control — report of the Secretary-General](https://www.indexdata.org/a-81-163-women-disarmament-non-proliferation-and-arms-control-report-of-the-secretary-general/)** — `2026-07-13` | `17 Pages`
 - `[`UN-A-HRC-63-17`]` **[Report of the Working Group on the Universal Periodic Review — Singapore](https://www.indexdata.org/a-hrc-63-17-report-of-the-working-group-on-the-universal-periodic-review-singapore/)** — `2026-07-10` | `25 Pages`
 - `[`UN-A-HRC-63-14`]` **[Report of the Working Group on the Universal Periodic Review — Solomon Islands](https://www.indexdata.org/a-hrc-63-14-report-of-the-working-group-on-the-universal-periodic-review-solomon-islands/)** — `2026-07-10` | `21 Pages`
@@ -1161,7 +1162,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/economic-
 - `[`UN-E-C.19-2026-L.10`]` **[Recommendations of the Permanent Forum on Indigenous Issues — thematic dialogue on the financing of Indigenous Peoples' work and participation across the multilateral and regional system (item 5 (g))](https://www.indexdata.org/e-c-19-2026-l-10-recommendations-of-the-permanent-forum-on-indigenous-issues-thematic-dialogue-on-the-financing-of-indigenous-peoples-work-and-participation-across-the-multilateral-and-r/)** — `2026-04-29` | `3 Pages`
 - `[`UN-E-AC.51-2026-L.1-Rev.1`]` **[Status of documentation — Committee for Programme and Coordination, 66th session : note](https://www.indexdata.org/e-ac-51-2026-l-1-rev-1-status-of-documentation-committee-for-programme-and-coordination-66th-session-note/)** — `2026-04-29` | `5 Pages`
 - `[`UN-E-C.19-2026-L.8`]` **[Recommendations of the Permanent Forum on Indigenous Issues — dialogue on Indigenous platforms established within United Nations entities (item 5 (f))](https://www.indexdata.org/e-c-19-2026-l-8-recommendations-of-the-permanent-forum-on-indigenous-issues-dialogue-on-indigenous-platforms-established-within-united-nations-entities-item-5-f/)** — `2026-04-28` | `2 Pages`
-- `[`UN-E-C.19-2026-L.7`]` **[Recommendations of the Permanent Forum on Indigenous Issues — discussion on the six mandated areas of the Permanent Forum (economic and social development, culture, environment, education, health and human rights), with reference to the United Nations Declaration on the Rights of Indigenous Peoples and the 2030 Agenda for Sustainable Development (item 4)](https://www.indexdata.org/e-c-19-2026-l-7-recommendations-of-the-permanent-forum-on-indigenous-issues-discussion-on-the-six-mandated-areas-of-the-permanent-forum-economic-and-social-development-culture-environme/)** — `2026-04-28` | `3 Pages`
 
 ### [Security Council](https://www.indexdata.org/united-nations/security-council/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/security-council/](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
