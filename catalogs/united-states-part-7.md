@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,928` across `270` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,932` across `270` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | **[Part 7 (Current)]** | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md) | [Part 12](united-states-part-12.md)  
-**Last Automated Sync:** `2026-12-31 21:45 UTC`
+**Last Automated Sync:** `2026-12-31 23:01 UTC`
 
 ---
 
@@ -17,7 +17,7 @@
 - **[Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)** (`1,897` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,204` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`930` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`670` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`674` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`547` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`321` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
@@ -286,11 +286,15 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 9,001–10,500 of 16,928)
+## Indexed Statutory & Regulatory Dossiers (Records 9,001–10,500 of 16,932)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
 
+- `[`2025-04400`]` **[Amendment of VOR Federal Airways V-5, V-47, V-97, V-128, V-275, and V-517, and United States Area Navigation (RNAV) Route T-315, and Revocation of VOR Federal Airway V-19 in the Vicinity of Cincinnati, KY](https://www.indexdata.org/amendment-of-vor-federal-airways-v-5-v-47-v-97-v-128-v-275-and-v-517-and-united-states-area-navigation-rnav-route-t-315-and-revocation-of-vor-federal-airway-v-19-in-the-vicinity-of-cincinnati/)** — `2025-03-20` | `4 Pages`
+- `[`2025-04396`]` **[Establishment of Class E Airspace; Wickenburg, AZ](https://www.indexdata.org/establishment-of-class-e-airspace-wickenburg-az-3/)** — `2025-03-20` | `2 Pages`
+- `[`2025-04395`]` **[Amendment of Domestic Very High Frequency Omnidirectional Range (VOR) Federal Airways; Eastern United States](https://www.indexdata.org/amendment-of-domestic-very-high-frequency-omnidirectional-range-vor-federal-airways-eastern-united-states/)** — `2025-03-20` | `3 Pages`
+- `[`2025-04393`]` **[Establishment of United States Area Navigation Route Q-161 and Amendment of United States Area Navigation Routes Q-97, Q-133, Q-437, Q-439, Q-445, and Q-481; Eastern United States](https://www.indexdata.org/establishment-of-united-states-area-navigation-route-q-161-and-amendment-of-united-states-area-navigation-routes-q-97-q-133-q-437-q-439-q-445-and-q-481-eastern-united-states/)** — `2025-03-20` | `5 Pages`
 - `[`2025-04392`]` **[Establishment of Restricted Areas R-5305A, R-5305B, and R-5305C; Camp Lejeune, NC; and Restricted Areas R-5307A, R-5307B, and R-5307C; Cherry Point, NC](https://www.indexdata.org/establishment-of-restricted-areas-r-5305a-r-5305b-and-r-5305c-camp-lejeune-nc-and-restricted-areas-r-5307a-r-5307b-and-r-5307c-cherry-point-nc-5/)** — `2025-03-20` | `4 Pages`
 - `[`2025-04266`]` **[Establishment of Class E Airspace; Sunbury, NC](https://www.indexdata.org/establishment-of-class-e-airspace-sunbury-nc/)** — `2025-03-20` | `2 Pages`
 - `[`2025-04124`]` **[Establishment of Class E Airspace; Challis Airport, Challis, ID](https://www.indexdata.org/establishment-of-class-e-airspace-challis-airport-challis-id/)** — `2025-03-20` | `2 Pages`
@@ -667,9 +671,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-av
 - `[`2024-25615`]` **[Airworthiness Directives; Airbus Helicopters](https://www.indexdata.org/airworthiness-directives-airbus-helicopters-150/)** — `2024-11-05` | `5 Pages`
 - `[`2024-25465`]` **[Amendment of Class E Airspace; South Haven, MI](https://www.indexdata.org/amendment-of-class-e-airspace-south-haven-mi/)** — `2024-11-04` | `2 Pages`
 - `[`2024-25456`]` **[Amendment of Class E Airspace; Claremont, NH](https://www.indexdata.org/amendment-of-class-e-airspace-claremont-nh/)** — `2024-11-04` | `2 Pages`
-- `[`2024-25377`]` **[Airworthiness Directives; General Electric Company Engines](https://www.indexdata.org/airworthiness-directives-general-electric-company-engines-25/)** — `2024-11-01` | `3 Pages`
-- `[`2024-25369`]` **[Airworthiness Directives; ATR-GIE Avions de Transport Régional Airplanes](https://www.indexdata.org/airworthiness-directives-atr-gie-avions-de-transport-regional-airplanes-39/)** — `2024-11-01` | `4 Pages`
-- `[`2024-25368`]` **[Airworthiness Directives; ATR-GIE Avions de Transport Régional Airplanes](https://www.indexdata.org/airworthiness-directives-atr-gie-avions-de-transport-regional-airplanes-40/)** — `2024-11-01` | `4 Pages`
 
 ### [Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/environmental-protection-agency/](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
@@ -2131,11 +2132,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/comptrolle
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-crop-insurance-corporation/](https://www.indexdata.org/united-states/federal-crop-insurance-corporation/) | [RSS Feed](https://www.indexdata.org/united-states/federal-crop-insurance-corporation/feed/)
 
 - `[`2024-27225`]` **[Flax Revenue and Expanded Unit Options for Crop Insurance](https://www.indexdata.org/flax-revenue-and-expanded-unit-options-for-crop-insurance/)** — `2024-11-27` | `8 Pages`
-
-### [Federal Emergency Management Agency](https://www.indexdata.org/united-states/federal-emergency-management-agency/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-emergency-management-agency/](https://www.indexdata.org/united-states/federal-emergency-management-agency/) | [RSS Feed](https://www.indexdata.org/united-states/federal-emergency-management-agency/feed/)
-
-- `[`2024-25213`]` **[National Flood Insurance Program Installment Payment Plan](https://www.indexdata.org/national-flood-insurance-program-installment-payment-plan/)** — `2024-11-01` | `11 Pages`
 
 ### [Federal Financial Institutions Examination Council](https://www.indexdata.org/united-states/federal-financial-institutions-examination-council/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-financial-institutions-examination-council/](https://www.indexdata.org/united-states/federal-financial-institutions-examination-council/) | [RSS Feed](https://www.indexdata.org/united-states/federal-financial-institutions-examination-council/feed/)

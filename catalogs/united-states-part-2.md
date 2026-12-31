@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,928` across `270` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,932` across `270` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | **[Part 2 (Current)]** | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md) | [Part 12](united-states-part-12.md)  
-**Last Automated Sync:** `2026-12-31 21:45 UTC`
+**Last Automated Sync:** `2026-12-31 23:01 UTC`
 
 ---
 
@@ -17,7 +17,7 @@
 - **[Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)** (`1,897` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,204` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`930` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`670` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`674` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`547` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`321` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
@@ -286,7 +286,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 16,928)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 16,932)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -658,6 +658,10 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
 
+- `[`2026-23074`]` **[Airworthiness Directives; Dassault Aviation Airplanes](https://www.indexdata.org/airworthiness-directives-dassault-aviation-airplanes-70/)** — `2026-11-11` | `3 Pages`
+- `[`2026-23073`]` **[Standard Instrument Approach Procedures, and Takeoff Minimums and Obstacle Departure Procedures; Miscellaneous Amendments](https://www.indexdata.org/standard-instrument-approach-procedures-and-takeoff-minimums-and-obstacle-departure-procedures-miscellaneous-amendments-173/)** — `2026-11-11` | `2 Pages`
+- `[`2026-23072`]` **[Standard Instrument Approach Procedures, and Takeoff Minimums and Obstacle Departure Procedures; Miscellaneous Amendments](https://www.indexdata.org/standard-instrument-approach-procedures-and-takeoff-minimums-and-obstacle-departure-procedures-miscellaneous-amendments-174/)** — `2026-11-11` | `2 Pages`
+- `[`2026-23068`]` **[Airworthiness Directives; Diamond Aircraft Industries GmbH Airplanes](https://www.indexdata.org/airworthiness-directives-diamond-aircraft-industries-gmbh-airplanes-5/)** — `2026-11-11` | `3 Pages`
 - `[`2026-22953`]` **[Inspection Programs for Single-Engine Turbine-Powered Airplanes and Unmanned Aircraft; and Miscellaneous Maintenance-Related Updates](https://www.indexdata.org/inspection-programs-for-single-engine-turbine-powered-airplanes-and-unmanned-aircraft-and-miscellaneous-maintenance-related-updates-2/)** — `2026-11-10` | `11 Pages`
 - `[`2026-22951`]` **[Special Conditions: Gulfstream Aerospace Corporation, Model GVII-G400 Airplane; Flight Envelope Protection: Takeoff Stall Protection](https://www.indexdata.org/special-conditions-gulfstream-aerospace-corporation-model-gvii-g400-airplane-flight-envelope-protection-takeoff-stall-protection/)** — `2026-11-10` | `2 Pages`
 - `[`2026-22928`]` **[Airworthiness Directives; Leonardo S.p.a. Helicopters](https://www.indexdata.org/airworthiness-directives-leonardo-s-p-a-helicopters-58/)** — `2026-11-10` | `3 Pages`
@@ -808,8 +812,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-av
 - `[`2026-18850`]` **[Airworthiness Directives; Airbus Defence and Space GmbH Airplanes](https://www.indexdata.org/airworthiness-directives-airbus-defence-and-space-gmbh-airplanes/)** — `2026-09-15` | `3 Pages`
 - `[`2026-18848`]` **[Airworthiness Directives; Pilatus Aircraft Ltd. Airplanes](https://www.indexdata.org/airworthiness-directives-pilatus-aircraft-ltd-airplanes/)** — `2026-09-15` | `2 Pages`
 - `[`2026-18804`]` **[Modification of Class D and Class E Airspace Areas; Roberts Field/Redmond Municipal Airport, Redmond, OR](https://www.indexdata.org/modification-of-class-d-and-class-e-airspace-areas-roberts-field-redmond-municipal-airport-redmond-or/)** — `2026-09-15` | `3 Pages`
-- `[`2026-18799`]` **[Use of Certain Restricted Category Aircraft for the Transport of Firefighters for Wildfire Suppression](https://www.indexdata.org/use-of-certain-restricted-category-aircraft-for-the-transport-of-firefighters-for-wildfire-suppression/)** — `2026-09-14` | `6 Pages`
-- `[`2026-18796`]` **[Airworthiness Directives; Airbus SAS Airplanes](https://www.indexdata.org/airworthiness-directives-airbus-sas-airplanes-15/)** — `2026-09-14` | `4 Pages`
 
 ### [United States Senate](https://www.indexdata.org/united-states/united-states-senate/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/united-states-senate/](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
@@ -1386,31 +1388,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-av
 - `[`US-DOT-ROSAP-94166`]` **[Analysis of Kiosk-Based Remote Exams for Aeromedical Certification: Proof of Concept and Preliminary Diagnostic Performance Studies](https://www.indexdata.org/analysis-of-kiosk-based-remote-exams-for-aeromedical-certification-proof-of-concept-and-preliminary-diagnostic-performance-studies/)** — `2026-10-26` | `49 Pages`
 - `[`US-DOT-ROSAP-94160`]` **[ATC Data Link Testbed External Interface Definitions](https://www.indexdata.org/atc-data-link-testbed-external-interface-definitions/)** — `2026-10-26` | `67 Pages`
 
-### [Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-communications-commission/](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
-
-- `[`2026-22833`]` **[Television Broadcasting Services Odessa, Texas](https://www.indexdata.org/television-broadcasting-services-odessa-texas/)** — `2026-11-08` | `2 Pages`
-- `[`2026-22601`]` **[Video Relay Service Improvements; Incarcerated People's Communication Services; Implementation of the Martha Wright-Reed Act; Rates for Interstate Inmate Calling Services; Access to Video Conferencing](https://www.indexdata.org/video-relay-service-improvements-incarcerated-peoples-communication-services-implementation-of-the-martha-wright-reed-act-rates-for-interstate-inmate-calling-services-access-to-video-conferencin/)** — `2026-11-05` | `4 Pages`
-- `[`2026-22600`]` **[Modernizing Spectrum Sharing for Satellite Broadband](https://www.indexdata.org/modernizing-spectrum-sharing-for-satellite-broadband-3/)** — `2026-11-05` | `2 Pages`
-- `[`2026-22408`]` **[Review of the Commission's Broadcast and Cable Equal Employment Opportunity Rules and Policies; Delete, Delete, Delete](https://www.indexdata.org/review-of-the-commissions-broadcast-and-cable-equal-employment-opportunity-rules-and-policies-delete-delete-delete/)** — `2026-11-03` | `2 Pages`
-- `[`2026-22337`]` **[Unleashing the Power of Unlicensed Ultra-Wideband Devices; Petition of Robert Bosch LLC for Amendment of the Part 15 Subpart F Ultra-Wideband Rules; and Petition of Alliance for Automative Innovation et al. To Amend Part 15 of the FCC's Rules To Permit the Operation of Certain Ultra-Wideband Devices](https://www.indexdata.org/unleashing-the-power-of-unlicensed-ultra-wideband-devices-petition-of-robert-bosch-llc-for-amendment-of-the-part-15-subpart-f-ultra-wideband-rules-and-petition-of-alliance-for-automative-innovation/)** — `2026-10-31` | `14 Pages`
-- `[`2026-22334`]` **[Reducing Barriers to Network Improvements and Service Changes, Accelerating Network Modernization; Correction](https://www.indexdata.org/reducing-barriers-to-network-improvements-and-service-changes-accelerating-network-modernization-correction/)** — `2026-10-31` | `3 Pages`
-- `[`2026-22037`]` **[Upper C-Band (3.98-4.2 GHz); Expanding Flexible Use of the 3.7 to 4.2 GHz Band](https://www.indexdata.org/upper-c-band-3-98-4-2-ghz-expanding-flexible-use-of-the-3-7-to-4-2-ghz-band-3/)** — `2026-10-29` | `3 Pages`
-- `[`2026-21821`]` **[Enhancing the Ability of Consumers To Control the Robocalls](https://www.indexdata.org/enhancing-the-ability-of-consumers-to-control-the-robocalls/)** — `2026-10-24` | `6 Pages`
-- `[`2026-21820`]` **[Modernizing the Ability of Consumers To Control Robocalls](https://www.indexdata.org/modernizing-the-ability-of-consumers-to-control-robocalls/)** — `2026-10-24` | `5 Pages`
-- `[`2026-21818`]` **[Space Modernization for the 21st Century](https://www.indexdata.org/space-modernization-for-the-21st-century-3/)** — `2026-10-24` | `15 Pages`
-- `[`2026-21808`]` **[Closed Captioning of Video Programming](https://www.indexdata.org/closed-captioning-of-video-programming/)** — `2026-10-24` | `5 Pages`
-- `[`2026-21347`]` **[Modernizing the Commission's National Environmental Policy Act Rules](https://www.indexdata.org/modernizing-the-commissions-national-environmental-policy-act-rules/)** — `2026-10-19` | `8 Pages`
-- `[`2026-21324`]` **[Upper C-Band (3.98-4.2 GHz); Expanding Flexible Use of the 3.7 to 4.2 GHz Band](https://www.indexdata.org/upper-c-band-3-98-4-2-ghz-expanding-flexible-use-of-the-3-7-to-4-2-ghz-band/)** — `2026-10-19` | `2 Pages`
-- `[`2026-21260`]` **[Television Broadcasting Services Des Moines, Iowa](https://www.indexdata.org/television-broadcasting-services-des-moines-iowa/)** — `2026-10-19` | `2 Pages`
-- `[`2026-20464`]` **[Radio Broadcasting Services; Selmer, Tennessee](https://www.indexdata.org/radio-broadcasting-services-selmer-tennessee/)** — `2026-10-06` | `2 Pages`
-- `[`2026-20362`]` **[Wireline Competition Bureau and Office of Economics and Analytics Adopt 2026 Mandatory Data Collection for Incarcerated People's Communications Services](https://www.indexdata.org/wireline-competition-bureau-and-office-of-economics-and-analytics-adopt-2026-mandatory-data-collection-for-incarcerated-peoples-communications-services/)** — `2026-10-05` | `8 Pages`
-- `[`2026-20192`]` **[&#91;WC Docket Nos. 25-208, 25-209; FCC 26-19; FR ID 370342&#93; Reducing Barriers to Network Improvements and Service Changes, Accelerating Network Modernization](https://www.indexdata.org/wc-docket-nos-25-208-25-209-fcc-26-19-fr-id-370342-reducing-barriers-to-network-improvements-and-service-changes-accelerating-network-modernization/)** — `2026-10-01` | `7 Pages`
-- `[`2026-20038`]` **[Television Broadcasting Services Savannah, Georgia](https://www.indexdata.org/television-broadcasting-services-savannah-georgia/)** — `2026-09-30` | `2 Pages`
-- `[`2026-19311`]` **[Reinstatement of Radio Non-Duplication Rule for Commercial FM Stations; Correction](https://www.indexdata.org/reinstatement-of-radio-non-duplication-rule-for-commercial-fm-stations-correction/)** — `2026-09-22` | `2 Pages`
-- `[`2026-18780`]` **[Promoting Fair and Open Competitive Bidding in the E-Rate Program; Schools and Libraries Universal Service Support Mechanism](https://www.indexdata.org/promoting-fair-and-open-competitive-bidding-in-the-e-rate-program-schools-and-libraries-universal-service-support-mechanism/)** — `2026-09-14` | `2 Pages`
-- `[`2026-18778`]` **[Review of the Commission's Assessment and Collection of Regulatory Fees for Fiscal Year 2026](https://www.indexdata.org/review-of-the-commissions-assessment-and-collection-of-regulatory-fees-for-fiscal-year-2026/)** — `2026-09-14` | `50 Pages`
-
 ### [National Oceanic and Atmospheric Administration (NOAA)](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration-noaa/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration-noaa/](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration-noaa/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration-noaa/feed/)
 
@@ -1458,6 +1435,29 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-geolog
 - `[`US-DOI-USGS-fs20263026`]` **[Global Fiducials Library](https://www.indexdata.org/global-fiducials-library/)** — `2026-10-14` | `2 Pages`
 - `[`US-DOI-USGS-dr1233`]` **[Terrain-based map of mélange and intact rock at the junction of Coastal and Central Belt rocks of the Franciscan Complex between Gualala and Ukiah, northern California Coast Ranges](https://www.indexdata.org/terrain-based-map-of-melange-and-intact-rock-at-the-junction-of-coastal-and-central-belt-rocks-of-the-franciscan-complex-between-gualala-and-ukiah-northern-california-coast-ranges/)** — `2026-10-14` | `28 Pages`
 - `[`US-DOI-USGS-dr1234`]` **[Range-wide population trend analysis for greater sage-grouse ( Centrocercus urophasianus )—Updated 1960–2025](https://www.indexdata.org/range-wide-population-trend-analysis-for-greater-sage-grouse-centrocercus-urophasianus-updated-1960-2025/)** — `2026-10-09` | `56 Pages`
+
+### [Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-communications-commission/](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
+
+- `[`2026-22833`]` **[Television Broadcasting Services Odessa, Texas](https://www.indexdata.org/television-broadcasting-services-odessa-texas/)** — `2026-11-08` | `2 Pages`
+- `[`2026-22601`]` **[Video Relay Service Improvements; Incarcerated People's Communication Services; Implementation of the Martha Wright-Reed Act; Rates for Interstate Inmate Calling Services; Access to Video Conferencing](https://www.indexdata.org/video-relay-service-improvements-incarcerated-peoples-communication-services-implementation-of-the-martha-wright-reed-act-rates-for-interstate-inmate-calling-services-access-to-video-conferencin/)** — `2026-11-05` | `4 Pages`
+- `[`2026-22600`]` **[Modernizing Spectrum Sharing for Satellite Broadband](https://www.indexdata.org/modernizing-spectrum-sharing-for-satellite-broadband-3/)** — `2026-11-05` | `2 Pages`
+- `[`2026-22408`]` **[Review of the Commission's Broadcast and Cable Equal Employment Opportunity Rules and Policies; Delete, Delete, Delete](https://www.indexdata.org/review-of-the-commissions-broadcast-and-cable-equal-employment-opportunity-rules-and-policies-delete-delete-delete/)** — `2026-11-03` | `2 Pages`
+- `[`2026-22337`]` **[Unleashing the Power of Unlicensed Ultra-Wideband Devices; Petition of Robert Bosch LLC for Amendment of the Part 15 Subpart F Ultra-Wideband Rules; and Petition of Alliance for Automative Innovation et al. To Amend Part 15 of the FCC's Rules To Permit the Operation of Certain Ultra-Wideband Devices](https://www.indexdata.org/unleashing-the-power-of-unlicensed-ultra-wideband-devices-petition-of-robert-bosch-llc-for-amendment-of-the-part-15-subpart-f-ultra-wideband-rules-and-petition-of-alliance-for-automative-innovation/)** — `2026-10-31` | `14 Pages`
+- `[`2026-22334`]` **[Reducing Barriers to Network Improvements and Service Changes, Accelerating Network Modernization; Correction](https://www.indexdata.org/reducing-barriers-to-network-improvements-and-service-changes-accelerating-network-modernization-correction/)** — `2026-10-31` | `3 Pages`
+- `[`2026-22037`]` **[Upper C-Band (3.98-4.2 GHz); Expanding Flexible Use of the 3.7 to 4.2 GHz Band](https://www.indexdata.org/upper-c-band-3-98-4-2-ghz-expanding-flexible-use-of-the-3-7-to-4-2-ghz-band-3/)** — `2026-10-29` | `3 Pages`
+- `[`2026-21821`]` **[Enhancing the Ability of Consumers To Control the Robocalls](https://www.indexdata.org/enhancing-the-ability-of-consumers-to-control-the-robocalls/)** — `2026-10-24` | `6 Pages`
+- `[`2026-21820`]` **[Modernizing the Ability of Consumers To Control Robocalls](https://www.indexdata.org/modernizing-the-ability-of-consumers-to-control-robocalls/)** — `2026-10-24` | `5 Pages`
+- `[`2026-21818`]` **[Space Modernization for the 21st Century](https://www.indexdata.org/space-modernization-for-the-21st-century-3/)** — `2026-10-24` | `15 Pages`
+- `[`2026-21808`]` **[Closed Captioning of Video Programming](https://www.indexdata.org/closed-captioning-of-video-programming/)** — `2026-10-24` | `5 Pages`
+- `[`2026-21347`]` **[Modernizing the Commission's National Environmental Policy Act Rules](https://www.indexdata.org/modernizing-the-commissions-national-environmental-policy-act-rules/)** — `2026-10-19` | `8 Pages`
+- `[`2026-21324`]` **[Upper C-Band (3.98-4.2 GHz); Expanding Flexible Use of the 3.7 to 4.2 GHz Band](https://www.indexdata.org/upper-c-band-3-98-4-2-ghz-expanding-flexible-use-of-the-3-7-to-4-2-ghz-band/)** — `2026-10-19` | `2 Pages`
+- `[`2026-21260`]` **[Television Broadcasting Services Des Moines, Iowa](https://www.indexdata.org/television-broadcasting-services-des-moines-iowa/)** — `2026-10-19` | `2 Pages`
+- `[`2026-20464`]` **[Radio Broadcasting Services; Selmer, Tennessee](https://www.indexdata.org/radio-broadcasting-services-selmer-tennessee/)** — `2026-10-06` | `2 Pages`
+- `[`2026-20362`]` **[Wireline Competition Bureau and Office of Economics and Analytics Adopt 2026 Mandatory Data Collection for Incarcerated People's Communications Services](https://www.indexdata.org/wireline-competition-bureau-and-office-of-economics-and-analytics-adopt-2026-mandatory-data-collection-for-incarcerated-peoples-communications-services/)** — `2026-10-05` | `8 Pages`
+- `[`2026-20192`]` **[&#91;WC Docket Nos. 25-208, 25-209; FCC 26-19; FR ID 370342&#93; Reducing Barriers to Network Improvements and Service Changes, Accelerating Network Modernization](https://www.indexdata.org/wc-docket-nos-25-208-25-209-fcc-26-19-fr-id-370342-reducing-barriers-to-network-improvements-and-service-changes-accelerating-network-modernization/)** — `2026-10-01` | `7 Pages`
+- `[`2026-20038`]` **[Television Broadcasting Services Savannah, Georgia](https://www.indexdata.org/television-broadcasting-services-savannah-georgia/)** — `2026-09-30` | `2 Pages`
+- `[`2026-19311`]` **[Reinstatement of Radio Non-Duplication Rule for Commercial FM Stations; Correction](https://www.indexdata.org/reinstatement-of-radio-non-duplication-rule-for-commercial-fm-stations-correction/)** — `2026-09-22` | `2 Pages`
 
 ### [U.S. Department of Transportation (USDOT)](https://www.indexdata.org/united-states/u-s-department-of-transportation-usdot/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-department-of-transportation-usdot/](https://www.indexdata.org/united-states/u-s-department-of-transportation-usdot/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-department-of-transportation-usdot/feed/)
