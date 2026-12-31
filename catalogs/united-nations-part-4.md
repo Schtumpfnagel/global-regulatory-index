@@ -5,16 +5,16 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,215` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,216` across `171` issuing authorities  
 **Catalog Volumes:** [Part 1](united-nations.md) | [Part 2](united-nations-part-2.md) | [Part 3](united-nations-part-3.md) | **[Part 4 (Current)]** | [Part 5](united-nations-part-5.md)  
-**Last Automated Sync:** `2026-12-31 13:55 UTC`
+**Last Automated Sync:** `2026-12-31 15:08 UTC`
 
 ---
 
 ## Issuing Authorities in United Nations (171 Authorities)
 
 - **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,034` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
-- **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`554` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
+- **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`555` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
 - **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`538` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
 - **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`519` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
 - **[UN General Assembly (UNGA)](https://www.indexdata.org/united-nations/un-general-assembly-unga/)** (`462` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-general-assembly-unga/) | [RSS Feed](https://www.indexdata.org/united-nations/un-general-assembly-unga/feed/)
@@ -187,7 +187,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 4,501–6,000 of 7,215)
+## Indexed Statutory & Regulatory Dossiers (Records 4,501–6,000 of 7,216)
 
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
@@ -613,7 +613,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-a
 - `[`UN-A-79-L.53`]` **[International Day of Peaceful Coexistence — draft resolution](https://www.indexdata.org/a-79-l-53-international-day-of-peaceful-coexistence-draft-resolution/)** — `2025-01-28` | `2 Pages`
 - `[`UN-A-79-L.52`]` **[International Day for Judicial Well-being — draft resolution](https://www.indexdata.org/a-79-l-52-international-day-for-judicial-well-being-draft-resolution/)** — `2025-01-28` | `2 Pages`
 - `[`UN-A-C.4-79-SR.24`]` **[Summary record of the 24th meeting — Special Political and Decolonization Committee (4th Committee), held at Headquarters, New York, on Wednesday, 13 November 2024, General Assembly, 79th session](https://www.indexdata.org/a-c-4-79-sr-24-summary-record-of-the-24th-meeting-special-political-and-decolonization-committee-4th-committee-held-at-headquarters-new-york-on-wednesday-13-november-2024-general-as/)** — `2025-01-27` | `17 Pages`
-- `[`UN-A-C.3-79-SR.35`]` **[Summary record of the 35th meeting — 3rd Committee, held at Headquarters, New York, on Tuesday, 29 October 2024, General Assembly, 79th session](https://www.indexdata.org/a-c-3-79-sr-35-summary-record-of-the-35th-meeting-3rd-committee-held-at-headquarters-new-york-on-tuesday-29-october-2024-general-assembly-79th-session/)** — `2025-01-27` | `24 Pages`
 
 ### [UN General Assembly (UNGA)](https://www.indexdata.org/united-nations/un-general-assembly-unga/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-general-assembly-unga/](https://www.indexdata.org/united-nations/un-general-assembly-unga/) | [RSS Feed](https://www.indexdata.org/united-nations/un-general-assembly-unga/feed/)
@@ -1515,6 +1514,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/united-na
 ### [Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/human-rights-bodies/](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
 
+- `[`UN-CERD-C-GC-39`]` **[Joint general recommendation No. 39 (2025) of the Committee on the Elimination of Racial Discrimination and general comment No. 8 (2025) of the Committee on the Protection of the Rights of All Migrant Workers and Members of Their Families on thematic guidelines for eradicating xenophobia towards migrants and others perceived as such](https://www.indexdata.org/cerd-c-gc-39-joint-general-recommendation-no-39-2025-of-the-committee-on-the-elimination-of-racial-discrimination-and-general-comment-no-8-2025-of-the-committee-on-the-protection-of-the-rights/)** — `2026-02-03` | `20 Pages`
 - `[`UN-CERD-C-GC-38`]` **[Joint general recommendation No. 38 (2025) of the Committee on the Elimination of Racial Discrimination and general comment No. 7 (2025) of the Committee on the Protection of the Rights of All Migrant Workers and Members of Their Families on general guidelines for eradicating xenophobia towards migrants and others perceived as such](https://www.indexdata.org/cerd-c-gc-38-joint-general-recommendation-no-38-2025-of-the-committee-on-the-elimination-of-racial-discrimination-and-general-comment-no-7-2025-of-the-committee-on-the-protection-of-the-rights/)** — `2026-02-03` | `21 Pages`
 - `[`UN-CAT-C-BFA-3`]` **[Third periodic report submitted by Burkina Faso under article 19 of the Convention, due in 2024 — Convention against Torture and Other Cruel, Inhuman or Degrading Treatment or Punishment](https://www.indexdata.org/cat-c-bfa-3-third-periodic-report-submitted-by-burkina-faso-under-article-19-of-the-convention-due-in-2024-convention-against-torture-and-other-cruel-inhuman-or-degrading-treatment-or-pu/)** — `2026-02-03` | `24 Pages`
 - `[`UN-CERD-C-SR.3181`]` **[Summary record (partial) of the 3181st meeting, held at the Palais Wilson, Geneva, on Wednesday, 26 November 2025 — Committee on the Elimination of Racial Discrimination, 116th session](https://www.indexdata.org/cerd-c-sr-3181-summary-record-partial-of-the-3181st-meeting-held-at-the-palais-wilson-geneva-on-wednesday-26-november-2025-committee-on-the-elimination-of-racial-discrimination-116t/)** — `2026-01-30` | `6 Pages`

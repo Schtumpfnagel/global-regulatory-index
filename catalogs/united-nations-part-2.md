@@ -5,16 +5,16 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,215` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,216` across `171` issuing authorities  
 **Catalog Volumes:** [Part 1](united-nations.md) | **[Part 2 (Current)]** | [Part 3](united-nations-part-3.md) | [Part 4](united-nations-part-4.md) | [Part 5](united-nations-part-5.md)  
-**Last Automated Sync:** `2026-12-31 13:55 UTC`
+**Last Automated Sync:** `2026-12-31 15:08 UTC`
 
 ---
 
 ## Issuing Authorities in United Nations (171 Authorities)
 
 - **[General Assembly](https://www.indexdata.org/united-nations/general-assembly/)** (`3,034` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
-- **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`554` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
+- **[Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)** (`555` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)
 - **[Human Rights Bodies](https://www.indexdata.org/united-nations/human-rights-bodies/)** (`538` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/human-rights-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/human-rights-bodies/feed/)
 - **[Security Council](https://www.indexdata.org/united-nations/security-council/)** (`519` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
 - **[UN General Assembly (UNGA)](https://www.indexdata.org/united-nations/un-general-assembly-unga/)** (`462` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-general-assembly-unga/) | [RSS Feed](https://www.indexdata.org/united-nations/un-general-assembly-unga/feed/)
@@ -187,11 +187,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 7,215)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 7,216)
 
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 
+- `[`UN-A-81-163`]` **[Women, disarmament, non-proliferation and arms control — report of the Secretary-General](https://www.indexdata.org/a-81-163-women-disarmament-non-proliferation-and-arms-control-report-of-the-secretary-general/)** — `2026-07-13` | `17 Pages`
 - `[`UN-A-HRC-63-17`]` **[Report of the Working Group on the Universal Periodic Review — Singapore](https://www.indexdata.org/a-hrc-63-17-report-of-the-working-group-on-the-universal-periodic-review-singapore/)** — `2026-07-10` | `25 Pages`
 - `[`UN-A-HRC-63-14`]` **[Report of the Working Group on the Universal Periodic Review — Solomon Islands](https://www.indexdata.org/a-hrc-63-14-report-of-the-working-group-on-the-universal-periodic-review-solomon-islands/)** — `2026-07-10` | `21 Pages`
 - `[`UN-A-HRC-63-10`]` **[Report of the Working Group on the Universal Periodic Review — Denmark](https://www.indexdata.org/a-hrc-63-10-report-of-the-working-group-on-the-universal-periodic-review-denmark/)** — `2026-07-10` | `26 Pages`
@@ -1024,7 +1025,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/human-rig
 - `[`UN-CRC-C-OPSC-ROU-1`]` **[Report submitted by Romania under article 12 (1) of the Optional Protocol to the Convention on the Rights of the Child on the Sale of Children, Child Prostitution and Child Pornography, due in 2003](https://www.indexdata.org/crc-c-opsc-rou-1-report-submitted-by-romania-under-article-12-1-of-the-optional-protocol-to-the-convention-on-the-rights-of-the-child-on-the-sale-of-children-child-prostitution-and-child-pornogra/)** — `2026-04-29` | `36 Pages`
 - `[`UN-CRC-C-BLZ-3-4`]` **[Combined 3rd and 4th periodic reports submitted by Belize under article 44 of the Convention, due in 2007 — Convention on the Rights of the Child](https://www.indexdata.org/crc-c-blz-3-4-combined-3rd-and-4th-periodic-reports-submitted-by-belize-under-article-44-of-the-convention-due-in-2007-convention-on-the-rights-of-the-child/)** — `2026-04-29` | `41 Pages`
 - `[`UN-CCPR-C-SR.4264`]` **[Summary record of the 4264th meeting, held at the Palais Wilson, Geneva, on Tuesday, 3 March 2026 — Human Rights Committee, 145th session](https://www.indexdata.org/ccpr-c-sr-4264-summary-record-of-the-4264th-meeting-held-at-the-palais-wilson-geneva-on-tuesday-3-march-2026-human-rights-committee-145th-session/)** — `2026-04-29` | `15 Pages`
-- `[`UN-CRPD-C-34-D-78-2020`]` **[Views adopted by the Committee under article 5 of the Optional Protocol, concerning communication No. 78/2020 — Committee on the Rights of Persons with Disabilities](https://www.indexdata.org/crpd-c-34-d-78-2020-views-adopted-by-the-committee-under-article-5-of-the-optional-protocol-concerning-communication-no-78-2020-committee-on-the-rights-of-persons-with-disabilities/)** — `2026-04-28` | `9 Pages`
 
 ### [Economic and Social Council](https://www.indexdata.org/united-nations/economic-and-social-council/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/economic-and-social-council/](https://www.indexdata.org/united-nations/economic-and-social-council/) | [RSS Feed](https://www.indexdata.org/united-nations/economic-and-social-council/feed/)

@@ -5,8 +5,8 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/france/feed/](https://www.indexdata.org/france/feed/)  
 **Wikidata Sovereign Entity:** [`Q142`](https://www.wikidata.org/wiki/Q142)  
 **Governing Open-Government Framework:** *CRPA Art. L321-1 to L323-7 / Loi n° 2016-1321*  
-**Total Indexed Dossiers in France:** `1,198` across `22` issuing authorities  
-**Last Automated Sync:** `2026-12-31 13:55 UTC`
+**Total Indexed Dossiers in France:** `1,200` across `22` issuing authorities  
+**Last Automated Sync:** `2026-12-31 15:08 UTC`
 
 ---
 
@@ -21,7 +21,7 @@
 - **[French National Centre for Scientific Research (CNRS)](https://www.indexdata.org/france/french-national-centre-for-scientific-research-cnrs/)** (`29` dossiers) — [Authority Archive](https://www.indexdata.org/france/french-national-centre-for-scientific-research-cnrs/) | [RSS Feed](https://www.indexdata.org/france/french-national-centre-for-scientific-research-cnrs/feed/)
 - **[Interministerial Digital Directorate (Direction interministérielle du numérique - DINUM)](https://www.indexdata.org/france/interministerial-digital-directorate-direction-interminist-rielle-du-num-rique-dinum/)** (`24` dossiers) — [Authority Archive](https://www.indexdata.org/france/interministerial-digital-directorate-direction-interminist-rielle-du-num-rique-dinum/) | [RSS Feed](https://www.indexdata.org/france/interministerial-digital-directorate-direction-interminist-rielle-du-num-rique-dinum/feed/)
 - **[French Institute of Oriental Archaeology (IFAO)](https://www.indexdata.org/france/french-institute-of-oriental-archaeology-ifao/)** (`23` dossiers) — [Authority Archive](https://www.indexdata.org/france/french-institute-of-oriental-archaeology-ifao/) | [RSS Feed](https://www.indexdata.org/france/french-institute-of-oriental-archaeology-ifao/feed/)
-- **[French Anti-Doping Agency (Agence française de lutte contre le dopage - AFLD)](https://www.indexdata.org/france/french-anti-doping-agency-agence-fran-aise-de-lutte-contre-le-dopage-afld/)** (`18` dossiers) — [Authority Archive](https://www.indexdata.org/france/french-anti-doping-agency-agence-fran-aise-de-lutte-contre-le-dopage-afld/) | [RSS Feed](https://www.indexdata.org/france/french-anti-doping-agency-agence-fran-aise-de-lutte-contre-le-dopage-afld/feed/)
+- **[French Anti-Doping Agency (Agence française de lutte contre le dopage - AFLD)](https://www.indexdata.org/france/french-anti-doping-agency-agence-fran-aise-de-lutte-contre-le-dopage-afld/)** (`20` dossiers) — [Authority Archive](https://www.indexdata.org/france/french-anti-doping-agency-agence-fran-aise-de-lutte-contre-le-dopage-afld/) | [RSS Feed](https://www.indexdata.org/france/french-anti-doping-agency-agence-fran-aise-de-lutte-contre-le-dopage-afld/feed/)
 - **[French Polar Institute Paul-Émile Victor (Institut polaire français Paul-Émile Victor - IPEV)](https://www.indexdata.org/france/french-polar-institute-paul-mile-victor-institut-polaire-fran-ais-paul-mile-victor-ipev/)** (`17` dossiers) — [Authority Archive](https://www.indexdata.org/france/french-polar-institute-paul-mile-victor-institut-polaire-fran-ais-paul-mile-victor-ipev/) | [RSS Feed](https://www.indexdata.org/france/french-polar-institute-paul-mile-victor-institut-polaire-fran-ais-paul-mile-victor-ipev/feed/)
 - **[National Cybersecurity Agency of France (Agence nationale de la sécurité des systèmes d'information - ANSSI)](https://www.indexdata.org/france/national-cybersecurity-agency-of-france-agence-nationale-de-la-s-curit-des-syst-mes-d-information-anssi/)** (`13` dossiers) — [Authority Archive](https://www.indexdata.org/france/national-cybersecurity-agency-of-france-agence-nationale-de-la-s-curit-des-syst-mes-d-information-anssi/) | [RSS Feed](https://www.indexdata.org/france/national-cybersecurity-agency-of-france-agence-nationale-de-la-s-curit-des-syst-mes-d-information-anssi/feed/)
 - **[French Alternative Energies and Atomic Energy Commission (CEA — Cité des Énergies)](https://www.indexdata.org/france/french-alternative-energies-and-atomic-energy-commission-cea-cit-des-nergies/)** (`12` dossiers) — [Authority Archive](https://www.indexdata.org/france/french-alternative-energies-and-atomic-energy-commission-cea-cit-des-nergies/) | [RSS Feed](https://www.indexdata.org/france/french-alternative-energies-and-atomic-energy-commission-cea-cit-des-nergies/feed/)
@@ -37,7 +37,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,198 of 1,198)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,200 of 1,200)
 
 ### [Financial Markets Authority (Autorité des marchés financiers - AMF)](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/)
 Canonical Authority Archive: [https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/) | [RSS Feed](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/feed/)
@@ -1186,6 +1186,8 @@ Canonical Authority Archive: [https://www.indexdata.org/france/french-institute-
 ### [French Anti-Doping Agency (Agence française de lutte contre le dopage - AFLD)](https://www.indexdata.org/france/french-anti-doping-agency-agence-fran-aise-de-lutte-contre-le-dopage-afld/)
 Canonical Authority Archive: [https://www.indexdata.org/france/french-anti-doping-agency-agence-fran-aise-de-lutte-contre-le-dopage-afld/](https://www.indexdata.org/france/french-anti-doping-agency-agence-fran-aise-de-lutte-contre-le-dopage-afld/) | [RSS Feed](https://www.indexdata.org/france/french-anti-doping-agency-agence-fran-aise-de-lutte-contre-le-dopage-afld/feed/)
 
+- `[`FR-AFLD-19135`]` **[Décision n° 2026-58 du 31 décembre 2026 – Délégation de signature de la Présidente](https://www.indexdata.org/decision-n-2026-58-du-31-decembre-2026-delegation-de-signature-de-la-presidente/)** — `2026-12-31` | `4 Pages`
+- `[`FR-AFLD-19134`]` **[Décision n° 2026-58 du 31 décembre 2026 – Délégation de signature de la Présidente](https://www.indexdata.org/decision-n-2026-58-du-31-decembre-2026-delegation-de-signature-de-la-presidente-2/)** — `2026-12-31` | `4 Pages`
 - `[`FR-AFLD-19128`]` **[2026.12.28 – 2026-56 – Conformité](https://www.indexdata.org/2026-12-28-2026-56-conformite/)** — `2026-12-30` | `11 Pages`
 - `[`FR-AFLD-19126`]` **[2026.12.28 – 2026-55 – Agrément éducateurs](https://www.indexdata.org/2026-12-28-2026-55-agrement-educateurs/)** — `2026-12-30` | `4 Pages`
 - `[`FR-AFLD-19124`]` **[2026.12.28 – 2026-54 – Programme éducation](https://www.indexdata.org/2026-12-28-2026-54-programme-education/)** — `2026-12-30` | `2 Pages`
