@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/european-union/feed/](https://www.indexdata.org/european-union/feed/)  
 **Wikidata Sovereign Entity:** [`Q458`](https://www.wikidata.org/wiki/Q458)  
 **Governing Open-Government Framework:** *Commission Decision 2011/833/EU*  
-**Total Indexed Dossiers in European Union:** `6,633` across `38` issuing authorities  
+**Total Indexed Dossiers in European Union:** `6,643` across `38` issuing authorities  
 **Catalog Volumes:** [Part 1](european-union.md) | [Part 2](european-union-part-2.md) | [Part 3](european-union-part-3.md) | [Part 4](european-union-part-4.md) | **[Part 5 (Current)]**  
-**Last Automated Sync:** `2026-12-31 12:36 UTC`
+**Last Automated Sync:** `2026-12-31 13:55 UTC`
 
 ---
 
@@ -18,7 +18,7 @@
 - **[Council of the European Union](https://www.indexdata.org/european-union/council-of-the-european-union/)** (`648` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/council-of-the-european-union/) | [RSS Feed](https://www.indexdata.org/european-union/council-of-the-european-union/feed/)
 - **[European Parliament and Council of the EU](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-eu/)** (`646` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-eu/) | [RSS Feed](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-eu/feed/)
 - **[European Investment Fund (EIF)](https://www.indexdata.org/european-union/european-investment-fund-eif/)** (`447` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-investment-fund-eif/) | [RSS Feed](https://www.indexdata.org/european-union/european-investment-fund-eif/feed/)
-- **[European Securities and Markets Authority (ESMA)](https://www.indexdata.org/european-union/european-securities-and-markets-authority-esma/)** (`403` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/european-union/european-securities-and-markets-authority-esma/feed/) | [Wikidata `Q1377617`](https://www.wikidata.org/wiki/Q1377617)
+- **[European Securities and Markets Authority (ESMA)](https://www.indexdata.org/european-union/european-securities-and-markets-authority-esma/)** (`413` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/european-union/european-securities-and-markets-authority-esma/feed/) | [Wikidata `Q1377617`](https://www.wikidata.org/wiki/Q1377617)
 - **[European Food Safety Authority (EFSA)](https://www.indexdata.org/european-union/european-food-safety-authority-efsa/)** (`169` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/european-union/european-food-safety-authority-efsa/feed/) | [Wikidata `Q899683`](https://www.wikidata.org/wiki/Q899683)
 - **[European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/european-union/european-centre-for-disease-prevention-and-control-ecdc/)** (`146` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/european-union/european-centre-for-disease-prevention-and-control-ecdc/feed/) | [Wikidata `Q806640`](https://www.wikidata.org/wiki/Q806640)
 - **[European Medicines Agency (EMA)](https://www.indexdata.org/european-union/european-medicines-agency-ema/)** (`133` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-medicines-agency-ema/) | [RSS Feed](https://www.indexdata.org/european-union/european-medicines-agency-ema/feed/) | [Wikidata `Q130146`](https://www.wikidata.org/wiki/Q130146)
@@ -54,11 +54,13 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 6,001–6,633 of 6,633)
+## Indexed Statutory & Regulatory Dossiers (Records 6,001–6,643 of 6,643)
 
 ### [European Investment Fund (EIF)](https://www.indexdata.org/european-union/european-investment-fund-eif/)
 Canonical Authority Archive: [https://www.indexdata.org/european-union/european-investment-fund-eif/](https://www.indexdata.org/european-union/european-investment-fund-eif/) | [RSS Feed](https://www.indexdata.org/european-union/european-investment-fund-eif/feed/)
 
+- `[`EIF-GOV-it-eif-transparency-policy`]` **[It EIF Transparency Policy](https://www.indexdata.org/it-eif-transparency-policy/)** — `2025-03-14` | `18 Pages`
+- `[`EIF-GOV-fr-eif-transparency-policy`]` **[Fr EIF Transparency Policy](https://www.indexdata.org/fr-eif-transparency-policy/)** — `2025-03-14` | `18 Pages`
 - `[`EIF-REG-eibg-emas-environmental-policy`]` **[EIB Group Emas Environmental Policy](https://www.indexdata.org/eib-group-emas-environmental-policy/)** — `2025-03-04` | `2 Pages`
 - `[`EIF-CALL-si-segip-equity-main-call`]` **[EIF InvestEU Mandate: Si Segip Equity Main Call](https://www.indexdata.org/eif-investeu-mandate-si-segip-equity-main-call/)** — `2025-03-04` | `24 Pages`
 - `[`EIF-GOV-signed-minutes-eif-board-of-directors-minutes-20241212-en`]` **[Signed Minutes EIF Board of Directors Minutes 20241212](https://www.indexdata.org/signed-minutes-eif-board-of-directors-minutes-20241212/)** — `2025-02-12` | `13 Pages`
@@ -509,6 +511,14 @@ Canonical Authority Archive: [https://www.indexdata.org/european-union/european-
 ### [European Investment Bank (EIB)](https://www.indexdata.org/european-union/european-investment-bank-eib/)
 Canonical Authority Archive: [https://www.indexdata.org/european-union/european-investment-bank-eib/](https://www.indexdata.org/european-union/european-investment-bank-eib/) | [RSS Feed](https://www.indexdata.org/european-union/european-investment-bank-eib/feed/)
 
+- `[`EIB-ELENA-south-east-energy-factsheet`]` **[EIB ELENA Factsheet: South East Energy Factsheet](https://www.indexdata.org/eib-elena-factsheet-south-east-energy-factsheet/)** — `2025-03-10` | `2 Pages`
+- `[`EIB-ELENA-172-project-factsheet-g-ee-jiu-valley`]` **[EIB ELENA Factsheet: 172 Project Factsheet g ee jiu Valley](https://www.indexdata.org/eib-elena-factsheet-172-project-factsheet-g-ee-jiu-valley/)** — `2025-03-10` | `2 Pages`
+- `[`EIB-ELENA-170-project-factsheet-collectivites-performance`]` **[EIB ELENA Factsheet: 170 Project Factsheet Collectivites Performance](https://www.indexdata.org/eib-elena-factsheet-170-project-factsheet-collectivites-performance/)** — `2025-03-10` | `2 Pages`
+- `[`EIB-ELENA-168-project-factsheet-husf-energy-project-2030`]` **[EIB ELENA Factsheet: 168 Project Factsheet Husf Energy Project 2030](https://www.indexdata.org/eib-elena-factsheet-168-project-factsheet-husf-energy-project-2030/)** — `2025-03-10` | `2 Pages`
+- `[`EIB-ELENA-166-project-factsheet-eeef-ta-facility`]` **[EIB ELENA Factsheet: 166 Project Factsheet Eeef ta Facility](https://www.indexdata.org/eib-elena-factsheet-166-project-factsheet-eeef-ta-facility/)** — `2025-03-10` | `3 Pages`
+- `[`EIB-ELENA-165-project-factsheet-energy-bydgoszcz`]` **[EIB ELENA Factsheet: 165 Project Factsheet Energy Bydgoszcz](https://www.indexdata.org/eib-elena-factsheet-165-project-factsheet-energy-bydgoszcz/)** — `2025-03-10` | `3 Pages`
+- `[`EIB-ELENA-164-project-factsheet-atenea`]` **[EIB ELENA Factsheet: 164 Project Factsheet Atenea](https://www.indexdata.org/eib-elena-factsheet-164-project-factsheet-atenea/)** — `2025-03-10` | `2 Pages`
+- `[`EIB-ELENA-162-project-factsheet-marseille-public-rail-freight-service-spff`]` **[EIB ELENA Factsheet: 162 Project Factsheet Marseille Public Rail Freight Service Spff](https://www.indexdata.org/eib-elena-factsheet-162-project-factsheet-marseille-public-rail-freight-service-spff/)** — `2025-03-10` | `2 Pages`
 - `[`EIB-ELENA-161-project-factsheet-ida-viru-renovates`]` **[EIB ELENA Factsheet: 161 Project Factsheet ida Viru Renovates](https://www.indexdata.org/eib-elena-factsheet-161-project-factsheet-ida-viru-renovates/)** — `2025-03-10` | `3 Pages`
 - `[`EIB-ELENA-159-project-factsheet-its-cube`]` **[EIB ELENA Factsheet: 159 Project Factsheet its Cube](https://www.indexdata.org/eib-elena-factsheet-159-project-factsheet-its-cube/)** — `2025-03-10` | `2 Pages`
 - `[`EIB-ELENA-158-project-factsheet-wien-geopost`]` **[EIB ELENA Factsheet: 158 Project Factsheet Wien Geopost](https://www.indexdata.org/eib-elena-factsheet-158-project-factsheet-wien-geopost/)** — `2025-03-10` | `2 Pages`
