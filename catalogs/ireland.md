@@ -5,8 +5,8 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/ireland/feed/](https://www.indexdata.org/ireland/feed/)  
 **Wikidata Sovereign Entity:** [`Q27`](https://www.wikidata.org/wiki/Q27)  
 **Governing Open-Government Framework:** *PSI License / CC BY 4.0 / Oireachtas Open Data PSI Licence (S.I. No. 279/2005, S.I. No. 525/2015 & S.I. No. 376/2021)*  
-**Total Indexed Dossiers in Ireland:** `319` across `42` issuing authorities  
-**Last Automated Sync:** `2026-12-31 10:07 UTC`
+**Total Indexed Dossiers in Ireland:** `320` across `42` issuing authorities  
+**Last Automated Sync:** `2026-12-31 11:15 UTC`
 
 ---
 
@@ -27,10 +27,10 @@
 - **[Minister for Finance](https://www.indexdata.org/ireland/minister-for-finance/)** (`8` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/minister-for-finance/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-finance/feed/)
 - **[Minister for Health](https://www.indexdata.org/ireland/minister-for-health/)** (`8` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/minister-for-health/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-health/feed/)
 - **[National Treasury Management Agency (NTMA)](https://www.indexdata.org/ireland/national-treasury-management-agency-ntma/)** (`8` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/national-treasury-management-agency-ntma/) | [RSS Feed](https://www.indexdata.org/ireland/national-treasury-management-agency-ntma/feed/)
+- **[Minister for Climate, Energy and the Environment](https://www.indexdata.org/ireland/minister-for-climate-energy-and-the-environment/)** (`7` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/minister-for-climate-energy-and-the-environment/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-climate-energy-and-the-environment/feed/)
 - **[Minister for Housing, Local Government and Heritage](https://www.indexdata.org/ireland/minister-for-housing-local-government-and-heritage/)** (`7` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/minister-for-housing-local-government-and-heritage/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-housing-local-government-and-heritage/feed/)
 - **[The Pensions Authority](https://www.indexdata.org/ireland/the-pensions-authority/)** (`7` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/the-pensions-authority/) | [RSS Feed](https://www.indexdata.org/ireland/the-pensions-authority/feed/)
 - **[Department of Agriculture and Fisheries](https://www.indexdata.org/ireland/department-of-agriculture-and-fisheries/)** (`6` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/department-of-agriculture-and-fisheries/) | [RSS Feed](https://www.indexdata.org/ireland/department-of-agriculture-and-fisheries/feed/)
-- **[Minister for Climate, Energy and the Environment](https://www.indexdata.org/ireland/minister-for-climate-energy-and-the-environment/)** (`6` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/minister-for-climate-energy-and-the-environment/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-climate-energy-and-the-environment/feed/)
 - **[Minister for Culture, Communications and Sport](https://www.indexdata.org/ireland/minister-for-culture-communications-and-sport/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/minister-for-culture-communications-and-sport/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-culture-communications-and-sport/feed/)
 - **[Minister for Social Protection](https://www.indexdata.org/ireland/minister-for-social-protection/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/minister-for-social-protection/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-social-protection/feed/)
 - **[Minister for Transport](https://www.indexdata.org/ireland/minister-for-transport/)** (`5` dossiers) — [Authority Archive](https://www.indexdata.org/ireland/minister-for-transport/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-transport/feed/)
@@ -57,7 +57,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–319 of 319)
+## Indexed Statutory & Regulatory Dossiers (Records 1–320 of 320)
 
 ### [The Arts Council](https://www.indexdata.org/ireland/the-arts-council/)
 Canonical Authority Archive: [https://www.indexdata.org/ireland/the-arts-council/](https://www.indexdata.org/ireland/the-arts-council/) | [RSS Feed](https://www.indexdata.org/ireland/the-arts-council/feed/)
@@ -357,6 +357,17 @@ Canonical Authority Archive: [https://www.indexdata.org/ireland/national-treasur
 - `[`IE-NTMA-carbon-fund-annual-report-2025`]` **[Carbon Fund Annual Report 2025](https://www.indexdata.org/carbon-fund-annual-report-2025/)** — `2026-07-08` | `14 Pages`
 - `[`IE-NTMA-ntma-climate-strategy-2026-final`]` **[NTMA Climate Strategy 2026 final](https://www.indexdata.org/ntma-climate-strategy-2026-final/)** — `2026-07-01` | `13 Pages`
 
+### [Minister for Climate, Energy and the Environment](https://www.indexdata.org/ireland/minister-for-climate-energy-and-the-environment/)
+Canonical Authority Archive: [https://www.indexdata.org/ireland/minister-for-climate-energy-and-the-environment/](https://www.indexdata.org/ireland/minister-for-climate-energy-and-the-environment/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-climate-energy-and-the-environment/feed/)
+
+- `[`IE-BILL-2026-126`]` **[Electricity Regulation (Amendment) (No. 4) Bill 2026](https://www.indexdata.org/electricity-regulation-amendment-no-4-bill-2026/)** — `2026-12-31` | `24 Pages`
+- `[`IE-ACT-2026-47`]` **[Gas Safety and Miscellaneous Amendments Act 2026](https://www.indexdata.org/gas-safety-and-miscellaneous-amendments-act-2026/)** — `2026-12-23` | `44 Pages`
+- `[`IE-ACT-2026-36`]` **[Development (Strategic Gas Reserve) Act 2026](https://www.indexdata.org/development-strategic-gas-reserve-act-2026/)** — `2026-07-23` | `32 Pages`
+- `[`IE-ACT-2026-14`]` **[Air Pollution (Amendment) Act 2026](https://www.indexdata.org/air-pollution-amendment-act-2026/)** — `2026-06-18` | `46 Pages`
+- `[`IE-ACT-2026-6`]` **[National Oil Reserves Agency (Amendment) Act 2026](https://www.indexdata.org/national-oil-reserves-agency-amendment-act-2026/)** — `2026-03-26` | `6 Pages`
+- `[`IE-ACT-2026-5`]` **[Environment (Miscellaneous Provisions) Act 2026](https://www.indexdata.org/environment-miscellaneous-provisions-act-2026/)** — `2026-03-12` | `34 Pages`
+- `[`IE-ACT-2025-12`]` **[Electricity (Supply) (Amendment) Act 2025](https://www.indexdata.org/electricity-supply-amendment-act-2025/)** — `2025-11-20` | `7 Pages`
+
 ### [Minister for Housing, Local Government and Heritage](https://www.indexdata.org/ireland/minister-for-housing-local-government-and-heritage/)
 Canonical Authority Archive: [https://www.indexdata.org/ireland/minister-for-housing-local-government-and-heritage/](https://www.indexdata.org/ireland/minister-for-housing-local-government-and-heritage/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-housing-local-government-and-heritage/feed/)
 
@@ -388,16 +399,6 @@ Canonical Authority Archive: [https://www.indexdata.org/ireland/department-of-ag
 - `[`IE-MARINE-10793-405`]` **[Papers Presented to the 7th Session of the EIFAC Working Party on Eel](https://www.indexdata.org/papers-presented-to-the-7th-session-of-the-eifac-working-party-on-eel/)** — `2011-07-06` | `83 Pages`
 - `[`IE-MARINE-10793-397`]` **[The Effects of Drainage on the Trimblestown River](https://www.indexdata.org/the-effects-of-drainage-on-the-trimblestown-river/)** — `2011-07-06` | `21 Pages`
 - `[`IE-MARINE-10793-396`]` **[Pelagic Eggs and Young Stages of Fishes Taken on the South Coast of Ireland in 1967](https://www.indexdata.org/pelagic-eggs-and-young-stages-of-fishes-taken-on-the-south-coast-of-ireland-in-1967/)** — `2011-07-01` | `35 Pages`
-
-### [Minister for Climate, Energy and the Environment](https://www.indexdata.org/ireland/minister-for-climate-energy-and-the-environment/)
-Canonical Authority Archive: [https://www.indexdata.org/ireland/minister-for-climate-energy-and-the-environment/](https://www.indexdata.org/ireland/minister-for-climate-energy-and-the-environment/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-climate-energy-and-the-environment/feed/)
-
-- `[`IE-ACT-2026-47`]` **[Gas Safety and Miscellaneous Amendments Act 2026](https://www.indexdata.org/gas-safety-and-miscellaneous-amendments-act-2026/)** — `2026-12-23` | `44 Pages`
-- `[`IE-ACT-2026-36`]` **[Development (Strategic Gas Reserve) Act 2026](https://www.indexdata.org/development-strategic-gas-reserve-act-2026/)** — `2026-07-23` | `32 Pages`
-- `[`IE-ACT-2026-14`]` **[Air Pollution (Amendment) Act 2026](https://www.indexdata.org/air-pollution-amendment-act-2026/)** — `2026-06-18` | `46 Pages`
-- `[`IE-ACT-2026-6`]` **[National Oil Reserves Agency (Amendment) Act 2026](https://www.indexdata.org/national-oil-reserves-agency-amendment-act-2026/)** — `2026-03-26` | `6 Pages`
-- `[`IE-ACT-2026-5`]` **[Environment (Miscellaneous Provisions) Act 2026](https://www.indexdata.org/environment-miscellaneous-provisions-act-2026/)** — `2026-03-12` | `34 Pages`
-- `[`IE-ACT-2025-12`]` **[Electricity (Supply) (Amendment) Act 2025](https://www.indexdata.org/electricity-supply-amendment-act-2025/)** — `2025-11-20` | `7 Pages`
 
 ### [Minister for Culture, Communications and Sport](https://www.indexdata.org/ireland/minister-for-culture-communications-and-sport/)
 Canonical Authority Archive: [https://www.indexdata.org/ireland/minister-for-culture-communications-and-sport/](https://www.indexdata.org/ireland/minister-for-culture-communications-and-sport/) | [RSS Feed](https://www.indexdata.org/ireland/minister-for-culture-communications-and-sport/feed/)
