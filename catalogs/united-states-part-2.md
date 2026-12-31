@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,883` across `270` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,884` across `270` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | **[Part 2 (Current)]** | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md) | [Part 12](united-states-part-12.md)  
-**Last Automated Sync:** `2026-12-30 23:18 UTC`
+**Last Automated Sync:** `2026-12-31 00:23 UTC`
 
 ---
 
@@ -41,7 +41,7 @@
 - **[Federal Railroad Administration](https://www.indexdata.org/united-states/federal-railroad-administration/)** (`106` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-railroad-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-railroad-administration/feed/)
 - **[Homeland Security Department](https://www.indexdata.org/united-states/homeland-security-department/)** (`105` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/homeland-security-department/) | [RSS Feed](https://www.indexdata.org/united-states/homeland-security-department/feed/)
 - **[Consumer Financial Protection Bureau](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/)** (`101` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/feed/)
-- **[U.S. Department of Energy (DOE)](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/)** (`98` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/feed/)
+- **[U.S. Department of Energy (DOE)](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/)** (`99` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/feed/)
 - **[Federal Energy Regulatory Commission](https://www.indexdata.org/united-states/federal-energy-regulatory-commission/)** (`94` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-energy-regulatory-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-energy-regulatory-commission/feed/)
 - **[Surface Mining Reclamation and Enforcement Office](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/)** (`90` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/) | [RSS Feed](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/feed/)
 - **[National Credit Union Administration](https://www.indexdata.org/united-states/national-credit-union-administration/)** (`89` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-credit-union-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-credit-union-administration/feed/)
@@ -286,7 +286,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 16,883)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 16,884)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -816,7 +816,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-av
 - `[`2026-18559`]` **[Airworthiness Directives; Rolls-Royce Deutschland Ltd & Co KG Engines](https://www.indexdata.org/airworthiness-directives-rolls-royce-deutschland-ltd-co-kg-engines-7/)** — `2026-09-11` | `4 Pages`
 - `[`2026-18522`]` **[Airworthiness Directives; Bell Textron Canada Limited Helicopters](https://www.indexdata.org/airworthiness-directives-bell-textron-canada-limited-helicopters-4/)** — `2026-09-10` | `3 Pages`
 - `[`2026-18520`]` **[Airworthiness Directives; Dassault Aviation Airplanes](https://www.indexdata.org/airworthiness-directives-dassault-aviation-airplanes-6/)** — `2026-09-10` | `4 Pages`
-- `[`2026-18468`]` **[Airworthiness Directives; Bell Textron Canada Limited Helicopters](https://www.indexdata.org/airworthiness-directives-bell-textron-canada-limited-helicopters-5/)** — `2026-09-10` | `4 Pages`
 
 ### [United States Senate](https://www.indexdata.org/united-states/united-states-senate/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/united-states-senate/](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
@@ -1407,6 +1406,30 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-co
 - `[`2026-18535`]` **[Protecting Against National Security Threats to the Communications Supply Chain Through the Equipment Authorization Program](https://www.indexdata.org/protecting-against-national-security-threats-to-the-communications-supply-chain-through-the-equipment-authorization-program/)** — `2026-09-11` | `4 Pages`
 - `[`2026-18478`]` **[Telecommunications Relay Service ASCII Format Requirement](https://www.indexdata.org/telecommunications-relay-service-ascii-format-requirement/)** — `2026-09-10` | `3 Pages`
 
+### [Federal Aviation Administration (FAA)](https://www.indexdata.org/united-states/federal-aviation-administration-faa/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration-faa/](https://www.indexdata.org/united-states/federal-aviation-administration-faa/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration-faa/feed/)
+
+- `[`US-DOT-ROSAP-94373`]` **[Guidance for Selection of Proper Asphalt Binder Grade](https://www.indexdata.org/guidance-for-selection-of-proper-asphalt-binder-grade/)** — `2026-11-09` | `41 Pages`
+- `[`US-DOT-ROSAP-94372`]` **[Verification Test of the Remote Maintenance Monitoring System (RMMS) Interface Control Document Database Tool (ICDDT) Version Beta 2.06 Letter of Findings](https://www.indexdata.org/verification-test-of-the-remote-maintenance-monitoring-system-rmms-interface-control-document-database-tool-icddt-version-beta-2-06-letter-of-findings/)** — `2026-11-09` | `5 Pages`
+- `[`US-DOT-ROSAP-94371`]` **[Verification Test of the Maintenance Management System (MMS) Version A04 Letter of Findings](https://www.indexdata.org/verification-test-of-the-maintenance-management-system-mms-version-a04-letter-of-findings/)** — `2026-11-09` | `38 Pages`
+- `[`US-DOT-ROSAP-94370`]` **[Verification Test of the Interim Monitor and Control Software (IMCS) Version R07.32 Letter of Findings](https://www.indexdata.org/verification-test-of-the-interim-monitor-and-control-software-imcs-version-r07-32-letter-of-findings/)** — `2026-11-09` | `7 Pages`
+- `[`US-DOT-ROSAP-93318`]` **[What Aircrews Should Know About Their Occupational Exposure to Ionizing Radiation, 2026 Edition](https://www.indexdata.org/what-aircrews-should-know-about-their-occupational-exposure-to-ionizing-radiation-2026-edition/)** — `2026-11-09` | `23 Pages`
+- `[`US-DOT-ROSAP-94261`]` **[Icing Characteristics of Low Altitude, Supercooled Layer Clouds](https://www.indexdata.org/icing-characteristics-of-low-altitude-supercooled-layer-clouds/)** — `2026-11-03` | `73 Pages`
+- `[`US-DOT-ROSAP-94255`]` **[A Sensitivity Study of Aircraft Evacuation Times regarding Seat-to-Aisle Time and Operational Variations](https://www.indexdata.org/a-sensitivity-study-of-aircraft-evacuation-times-regarding-seat-to-aisle-time-and-operational-variations/)** — `2026-11-03` | `50 Pages`
+- `[`US-DOT-ROSAP-94245`]` **[Mini-NASPAC Test Plan](https://www.indexdata.org/mini-naspac-test-plan/)** — `2026-11-03` | `7 Pages`
+- `[`US-DOT-ROSAP-94243`]` **[Reduced Approach Lighting Systems (ALS) Configuration Simulation Testing](https://www.indexdata.org/reduced-approach-lighting-systems-als-configuration-simulation-testing/)** — `2026-11-03` | `40 Pages`
+- `[`US-DOT-ROSAP-94242`]` **[Impact Damage Characterization and Damage Tolerance of Composite Sandwich Airframe Structures - Phase II](https://www.indexdata.org/impact-damage-characterization-and-damage-tolerance-of-composite-sandwich-airframe-structures-phase-ii/)** — `2026-11-03` | `87 Pages`
+- `[`US-DOT-ROSAP-94241`]` **[Effect of Residual and Intercycle Ice Accretions on Airfoil Performance](https://www.indexdata.org/effect-of-residual-and-intercycle-ice-accretions-on-airfoil-performance/)** — `2026-11-03` | `55 Pages`
+- `[`US-DOT-ROSAP-94172`]` **[Field Evaluation of Whole Airliner Decontamination Technologies for Narrow-Body Aircraft &#91;2026&#93;](https://www.indexdata.org/field-evaluation-of-whole-airliner-decontamination-technologies-for-narrow-body-aircraft-2026/)** — `2026-10-29` | `17 Pages`
+- `[`US-DOT-ROSAP-94171`]` **[Field Evaluation of Whole Airliner Decontamination Technologies - Wide-Body Aircraft With Dual-Use Application for Railcars &#91;2026&#93;](https://www.indexdata.org/field-evaluation-of-whole-airliner-decontamination-technologies-wide-body-aircraft-with-dual-use-application-for-railcars-2026/)** — `2026-10-29` | `20 Pages`
+- `[`US-DOT-ROSAP-94170`]` **[Report to the FAA on the Airliner Cabin Environment](https://www.indexdata.org/report-to-the-faa-on-the-airliner-cabin-environment/)** — `2026-10-29` | `111 Pages`
+- `[`US-DOT-ROSAP-94169`]` **[Bleed-Air Sensing: Wireless Sensor Networks in Mock-up Cabin](https://www.indexdata.org/bleed-air-sensing-wireless-sensor-networks-in-mock-up-cabin/)** — `2026-10-29` | `19 Pages`
+- `[`US-DOT-ROSAP-94168`]` **[Bleed Air Contaminant Particulate Measurements &#91;Presentation&#93;](https://www.indexdata.org/bleed-air-contaminant-particulate-measurements-presentation/)** — `2026-10-29` | `17 Pages`
+- `[`US-DOT-ROSAP-58420`]` **[Field Evaluation of Whole Airliner Decontamination Technologies - Wide-Body Aircraft with Dual-Use Application for Railcars](https://www.indexdata.org/field-evaluation-of-whole-airliner-decontamination-technologies-wide-body-aircraft-with-dual-use-application-for-railcars/)** — `2026-10-29` | `20 Pages`
+- `[`US-DOT-ROSAP-58419`]` **[Field Evaluation of Whole Airliner Decontamination Technologies for Narrow-Body Aircraft](https://www.indexdata.org/field-evaluation-of-whole-airliner-decontamination-technologies-for-narrow-body-aircraft/)** — `2026-10-29` | `16 Pages`
+- `[`US-DOT-ROSAP-94166`]` **[Analysis of Kiosk-Based Remote Exams for Aeromedical Certification: Proof of Concept and Preliminary Diagnostic Performance Studies](https://www.indexdata.org/analysis-of-kiosk-based-remote-exams-for-aeromedical-certification-proof-of-concept-and-preliminary-diagnostic-performance-studies/)** — `2026-10-26` | `49 Pages`
+- `[`US-DOT-ROSAP-94160`]` **[ATC Data Link Testbed External Interface Definitions](https://www.indexdata.org/atc-data-link-testbed-external-interface-definitions/)** — `2026-10-26` | `67 Pages`
+
 ### [National Oceanic and Atmospheric Administration (NOAA)](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration-noaa/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration-noaa/](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration-noaa/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration-noaa/feed/)
 
@@ -1430,29 +1453,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/national-o
 - `[`US-DOC-NOAA-77433`]` **[In Sandy Substrates, Tidal Inundation Stimulates Plant Biomass Production Across Species: Implications for Wetland Restoration](https://www.indexdata.org/in-sandy-substrates-tidal-inundation-stimulates-plant-biomass-production-across-species-implications-for-wetland-restoration/)** — `2026-10-30` | `12 Pages`
 - `[`US-DOC-NOAA-77432`]` **[Evaluating spatial and temporal dynamics of cold- and warm-adapted fish in a changing Long Island Sound](https://www.indexdata.org/evaluating-spatial-and-temporal-dynamics-of-cold-and-warm-adapted-fish-in-a-changing-long-island-sound/)** — `2026-10-30` | `13 Pages`
 - `[`US-DOC-NOAA-77431`]` **[Evaluating species at risk in data‐limited fisheries: A productivity-susceptibility analysis for marine aquarium fish](https://www.indexdata.org/evaluating-species-at-risk-in-data%e2%80%90limited-fisheries-a-productivity-susceptibility-analysis-for-marine-aquarium-fish/)** — `2026-10-30` | `18 Pages`
-
-### [Federal Aviation Administration (FAA)](https://www.indexdata.org/united-states/federal-aviation-administration-faa/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration-faa/](https://www.indexdata.org/united-states/federal-aviation-administration-faa/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration-faa/feed/)
-
-- `[`US-DOT-ROSAP-94372`]` **[Verification Test of the Remote Maintenance Monitoring System (RMMS) Interface Control Document Database Tool (ICDDT) Version Beta 2.06 Letter of Findings](https://www.indexdata.org/verification-test-of-the-remote-maintenance-monitoring-system-rmms-interface-control-document-database-tool-icddt-version-beta-2-06-letter-of-findings/)** — `2026-11-09` | `5 Pages`
-- `[`US-DOT-ROSAP-94371`]` **[Verification Test of the Maintenance Management System (MMS) Version A04 Letter of Findings](https://www.indexdata.org/verification-test-of-the-maintenance-management-system-mms-version-a04-letter-of-findings/)** — `2026-11-09` | `38 Pages`
-- `[`US-DOT-ROSAP-94370`]` **[Verification Test of the Interim Monitor and Control Software (IMCS) Version R07.32 Letter of Findings](https://www.indexdata.org/verification-test-of-the-interim-monitor-and-control-software-imcs-version-r07-32-letter-of-findings/)** — `2026-11-09` | `7 Pages`
-- `[`US-DOT-ROSAP-93318`]` **[What Aircrews Should Know About Their Occupational Exposure to Ionizing Radiation, 2026 Edition](https://www.indexdata.org/what-aircrews-should-know-about-their-occupational-exposure-to-ionizing-radiation-2026-edition/)** — `2026-11-09` | `23 Pages`
-- `[`US-DOT-ROSAP-94261`]` **[Icing Characteristics of Low Altitude, Supercooled Layer Clouds](https://www.indexdata.org/icing-characteristics-of-low-altitude-supercooled-layer-clouds/)** — `2026-11-03` | `73 Pages`
-- `[`US-DOT-ROSAP-94255`]` **[A Sensitivity Study of Aircraft Evacuation Times regarding Seat-to-Aisle Time and Operational Variations](https://www.indexdata.org/a-sensitivity-study-of-aircraft-evacuation-times-regarding-seat-to-aisle-time-and-operational-variations/)** — `2026-11-03` | `50 Pages`
-- `[`US-DOT-ROSAP-94245`]` **[Mini-NASPAC Test Plan](https://www.indexdata.org/mini-naspac-test-plan/)** — `2026-11-03` | `7 Pages`
-- `[`US-DOT-ROSAP-94243`]` **[Reduced Approach Lighting Systems (ALS) Configuration Simulation Testing](https://www.indexdata.org/reduced-approach-lighting-systems-als-configuration-simulation-testing/)** — `2026-11-03` | `40 Pages`
-- `[`US-DOT-ROSAP-94242`]` **[Impact Damage Characterization and Damage Tolerance of Composite Sandwich Airframe Structures - Phase II](https://www.indexdata.org/impact-damage-characterization-and-damage-tolerance-of-composite-sandwich-airframe-structures-phase-ii/)** — `2026-11-03` | `87 Pages`
-- `[`US-DOT-ROSAP-94241`]` **[Effect of Residual and Intercycle Ice Accretions on Airfoil Performance](https://www.indexdata.org/effect-of-residual-and-intercycle-ice-accretions-on-airfoil-performance/)** — `2026-11-03` | `55 Pages`
-- `[`US-DOT-ROSAP-94172`]` **[Field Evaluation of Whole Airliner Decontamination Technologies for Narrow-Body Aircraft &#91;2026&#93;](https://www.indexdata.org/field-evaluation-of-whole-airliner-decontamination-technologies-for-narrow-body-aircraft-2026/)** — `2026-10-29` | `17 Pages`
-- `[`US-DOT-ROSAP-94171`]` **[Field Evaluation of Whole Airliner Decontamination Technologies - Wide-Body Aircraft With Dual-Use Application for Railcars &#91;2026&#93;](https://www.indexdata.org/field-evaluation-of-whole-airliner-decontamination-technologies-wide-body-aircraft-with-dual-use-application-for-railcars-2026/)** — `2026-10-29` | `20 Pages`
-- `[`US-DOT-ROSAP-94170`]` **[Report to the FAA on the Airliner Cabin Environment](https://www.indexdata.org/report-to-the-faa-on-the-airliner-cabin-environment/)** — `2026-10-29` | `111 Pages`
-- `[`US-DOT-ROSAP-94169`]` **[Bleed-Air Sensing: Wireless Sensor Networks in Mock-up Cabin](https://www.indexdata.org/bleed-air-sensing-wireless-sensor-networks-in-mock-up-cabin/)** — `2026-10-29` | `19 Pages`
-- `[`US-DOT-ROSAP-94168`]` **[Bleed Air Contaminant Particulate Measurements &#91;Presentation&#93;](https://www.indexdata.org/bleed-air-contaminant-particulate-measurements-presentation/)** — `2026-10-29` | `17 Pages`
-- `[`US-DOT-ROSAP-58420`]` **[Field Evaluation of Whole Airliner Decontamination Technologies - Wide-Body Aircraft with Dual-Use Application for Railcars](https://www.indexdata.org/field-evaluation-of-whole-airliner-decontamination-technologies-wide-body-aircraft-with-dual-use-application-for-railcars/)** — `2026-10-29` | `20 Pages`
-- `[`US-DOT-ROSAP-58419`]` **[Field Evaluation of Whole Airliner Decontamination Technologies for Narrow-Body Aircraft](https://www.indexdata.org/field-evaluation-of-whole-airliner-decontamination-technologies-for-narrow-body-aircraft/)** — `2026-10-29` | `16 Pages`
-- `[`US-DOT-ROSAP-94166`]` **[Analysis of Kiosk-Based Remote Exams for Aeromedical Certification: Proof of Concept and Preliminary Diagnostic Performance Studies](https://www.indexdata.org/analysis-of-kiosk-based-remote-exams-for-aeromedical-certification-proof-of-concept-and-preliminary-diagnostic-performance-studies/)** — `2026-10-26` | `49 Pages`
-- `[`US-DOT-ROSAP-94160`]` **[ATC Data Link Testbed External Interface Definitions](https://www.indexdata.org/atc-data-link-testbed-external-interface-definitions/)** — `2026-10-26` | `67 Pages`
 
 ### [U.S. Department of Transportation (USDOT)](https://www.indexdata.org/united-states/u-s-department-of-transportation-usdot/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-department-of-transportation-usdot/](https://www.indexdata.org/united-states/u-s-department-of-transportation-usdot/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-department-of-transportation-usdot/feed/)

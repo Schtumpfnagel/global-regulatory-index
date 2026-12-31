@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,883` across `270` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,884` across `270` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | **[Part 4 (Current)]** | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md) | [Part 12](united-states-part-12.md)  
-**Last Automated Sync:** `2026-12-30 23:18 UTC`
+**Last Automated Sync:** `2026-12-31 00:23 UTC`
 
 ---
 
@@ -41,7 +41,7 @@
 - **[Federal Railroad Administration](https://www.indexdata.org/united-states/federal-railroad-administration/)** (`106` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-railroad-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-railroad-administration/feed/)
 - **[Homeland Security Department](https://www.indexdata.org/united-states/homeland-security-department/)** (`105` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/homeland-security-department/) | [RSS Feed](https://www.indexdata.org/united-states/homeland-security-department/feed/)
 - **[Consumer Financial Protection Bureau](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/)** (`101` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/feed/)
-- **[U.S. Department of Energy (DOE)](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/)** (`98` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/feed/)
+- **[U.S. Department of Energy (DOE)](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/)** (`99` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/feed/)
 - **[Federal Energy Regulatory Commission](https://www.indexdata.org/united-states/federal-energy-regulatory-commission/)** (`94` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-energy-regulatory-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-energy-regulatory-commission/feed/)
 - **[Surface Mining Reclamation and Enforcement Office](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/)** (`90` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/) | [RSS Feed](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/feed/)
 - **[National Credit Union Administration](https://www.indexdata.org/united-states/national-credit-union-administration/)** (`89` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-credit-union-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-credit-union-administration/feed/)
@@ -286,7 +286,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 4,501–6,000 of 16,883)
+## Indexed Statutory & Regulatory Dossiers (Records 4,501–6,000 of 16,884)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
@@ -652,6 +652,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-av
 ### [Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/environmental-protection-agency/](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
 
+- `[`2026-10207`]` **[Air Plan Approval; FL; Emissions Reporting Requirements and Permitting Forms](https://www.indexdata.org/air-plan-approval-fl-emissions-reporting-requirements-and-permitting-forms-2/)** — `2026-05-21` | `3 Pages`
 - `[`2026-10161`]` **[Significant New Use Rules on Certain Chemical Substances (26-2); Extension of Comment Period](https://www.indexdata.org/significant-new-use-rules-on-certain-chemical-substances-26-2-extension-of-comment-period/)** — `2026-05-21` | `2 Pages`
 - `[`2026-10086`]` **[Extending the Compliance Deadline for the PFOA and PFOS Maximum Contaminant Levels](https://www.indexdata.org/extending-the-compliance-deadline-for-the-pfoa-and-pfos-maximum-contaminant-levels/)** — `2026-05-20` | `24 Pages`
 - `[`2026-10085`]` **[Rescission of Regulatory Determinations and Removal of Related Provisions for Four PFAS Substances (PFHxS, PFNA, HFPO-DA (GenX), and the Mixture of These Three PFAS Plus PFBS)](https://www.indexdata.org/rescission-of-regulatory-determinations-and-removal-of-related-provisions-for-four-pfas-substances-pfhxs-pfna-hfpo-da-genx-and-the-mixture-of-these-three-pfas-plus-pfbs/)** — `2026-05-20` | `13 Pages`
@@ -1465,23 +1466,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-ra
 - `[`2026-08021`]` **[Amendments to the Federal Railroad Administration's Procedures for Service of Documents in Railroad Safety Enforcement Proceedings](https://www.indexdata.org/amendments-to-the-federal-railroad-administrations-procedures-for-service-of-documents-in-railroad-safety-enforcement-proceedings/)** — `2026-04-24` | `10 Pages`
 - `[`2026-01549`]` **[Reflectorization of Rail Freight Rolling Stock; Codifying Existing Waivers](https://www.indexdata.org/reflectorization-of-rail-freight-rolling-stock-codifying-existing-waivers/)** — `2026-01-27` | `18 Pages`
 
-### [Commerce Department](https://www.indexdata.org/united-states/commerce-department/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/commerce-department/](https://www.indexdata.org/united-states/commerce-department/) | [RSS Feed](https://www.indexdata.org/united-states/commerce-department/feed/)
-
-- `[`2026-08622`]` **[Amending the Department of Commerce's Regulations Implementing the HAVANA Act](https://www.indexdata.org/amending-the-department-of-commerces-regulations-implementing-the-havana-act/)** — `2026-05-04` | `3 Pages`
-- `[`2026-07535`]` **[Eliminating Outdated Regulation Related to Reports on Exports of Technology](https://www.indexdata.org/eliminating-outdated-regulation-related-to-reports-on-exports-of-technology/)** — `2026-04-17` | `2 Pages`
-- `[`2026-07477`]` **[Rescinding Portions of Department of Commerce Title VI Regulations To Conform More Closely With the Statutory Text and To Implement Executive Order 14281](https://www.indexdata.org/rescinding-portions-of-department-of-commerce-title-vi-regulations-to-conform-more-closely-with-the-statutory-text-and-to-implement-executive-order-14281/)** — `2026-04-16` | `8 Pages`
-- `[`2026-07431`]` **[Removing Redundant, Obsolete, and Inefficient Provisions From the Regulations Governing Restrictions on Lobbying](https://www.indexdata.org/removing-redundant-obsolete-and-inefficient-provisions-from-the-regulations-governing-restrictions-on-lobbying/)** — `2026-04-16` | `2 Pages`
-- `[`2026-07427`]` **[Removing Outdated Language From Regulatory Definitions of “United States”](https://www.indexdata.org/removing-outdated-language-from-regulatory-definitions-of-united-states/)** — `2026-04-16` | `2 Pages`
-- `[`2026-06382`]` **[Commerce Acquisition Regulation; Minor Amendments](https://www.indexdata.org/commerce-acquisition-regulation-minor-amendments/)** — `2026-04-02` | `3 Pages`
-- `[`2026-04352`]` **[Updating and Streamlining the Department of Commerce's Privacy Act Regulations; Correction](https://www.indexdata.org/updating-and-streamlining-the-department-of-commerces-privacy-act-regulations-correction/)** — `2026-03-05` | `2 Pages`
-- `[`2026-03080`]` **[Updating and Streamlining the Department of Commerce's Privacy Act Regulations](https://www.indexdata.org/updating-and-streamlining-the-department-of-commerces-privacy-act-regulations/)** — `2026-02-17` | `4 Pages`
-- `[`2026-00808`]` **[Removing an Obsolete, One-Time Reporting Requirement From the Regulations Governing the Use of Supplies in Emergency Relief Work](https://www.indexdata.org/removing-an-obsolete-one-time-reporting-requirement-from-the-regulations-governing-the-use-of-supplies-in-emergency-relief-work/)** — `2026-01-16` | `2 Pages`
-- `[`2026-00696`]` **[Updating and Streamlining the Regulations Governing the Handling and Settlement of Claims Under the Federal Tort Claims Act](https://www.indexdata.org/updating-and-streamlining-the-regulations-governing-the-handling-and-settlement-of-claims-under-the-federal-tort-claims-act/)** — `2026-01-15` | `4 Pages`
-- `[`2026-00691`]` **[Survey of International Trade in Services Between U.S. and Foreign Persons and Surveys of Direct Investment](https://www.indexdata.org/survey-of-international-trade-in-services-between-u-s-and-foreign-persons-and-surveys-of-direct-investment/)** — `2026-01-15` | `4 Pages`
-- `[`2026-00690`]` **[Removing Obsolete Regulations Establishing Procedures for a Voluntary Labeling Program for Household Appliances and Equipment To Effect Energy Conservation](https://www.indexdata.org/removing-obsolete-regulations-establishing-procedures-for-a-voluntary-labeling-program-for-household-appliances-and-equipment-to-effect-energy-conservation/)** — `2026-01-15` | `2 Pages`
-- `[`2026-00689`]` **[Removing Outdated and Overly-Prescriptive Regulations Governing the Use of Penalty Mail in the Location and Recovery of Missing Children](https://www.indexdata.org/removing-outdated-and-overly-prescriptive-regulations-governing-the-use-of-penalty-mail-in-the-location-and-recovery-of-missing-children/)** — `2026-01-15` | `2 Pages`
-
 ### [Foreign Assets Control Office](https://www.indexdata.org/united-states/foreign-assets-control-office/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/foreign-assets-control-office/](https://www.indexdata.org/united-states/foreign-assets-control-office/) | [RSS Feed](https://www.indexdata.org/united-states/foreign-assets-control-office/feed/)
 
@@ -1549,6 +1533,22 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/surface-mi
 - `[`2026-01570`]` **[Rescission of Portions of Permanent Program Performance Standards Related to Siltation Structures](https://www.indexdata.org/rescission-of-portions-of-permanent-program-performance-standards-related-to-siltation-structures/)** — `2026-01-27` | `2 Pages`
 - `[`2026-00875`]` **[Wyoming Regulatory Program](https://www.indexdata.org/wyoming-regulatory-program-2/)** — `2026-01-16` | `3 Pages`
 - `[`2026-00701`]` **[Pennsylvania Regulatory Program](https://www.indexdata.org/pennsylvania-regulatory-program/)** — `2026-01-15` | `11 Pages`
+
+### [Commerce Department](https://www.indexdata.org/united-states/commerce-department/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/commerce-department/](https://www.indexdata.org/united-states/commerce-department/) | [RSS Feed](https://www.indexdata.org/united-states/commerce-department/feed/)
+
+- `[`2026-08622`]` **[Amending the Department of Commerce's Regulations Implementing the HAVANA Act](https://www.indexdata.org/amending-the-department-of-commerces-regulations-implementing-the-havana-act/)** — `2026-05-04` | `3 Pages`
+- `[`2026-07535`]` **[Eliminating Outdated Regulation Related to Reports on Exports of Technology](https://www.indexdata.org/eliminating-outdated-regulation-related-to-reports-on-exports-of-technology/)** — `2026-04-17` | `2 Pages`
+- `[`2026-07477`]` **[Rescinding Portions of Department of Commerce Title VI Regulations To Conform More Closely With the Statutory Text and To Implement Executive Order 14281](https://www.indexdata.org/rescinding-portions-of-department-of-commerce-title-vi-regulations-to-conform-more-closely-with-the-statutory-text-and-to-implement-executive-order-14281/)** — `2026-04-16` | `8 Pages`
+- `[`2026-07431`]` **[Removing Redundant, Obsolete, and Inefficient Provisions From the Regulations Governing Restrictions on Lobbying](https://www.indexdata.org/removing-redundant-obsolete-and-inefficient-provisions-from-the-regulations-governing-restrictions-on-lobbying/)** — `2026-04-16` | `2 Pages`
+- `[`2026-07427`]` **[Removing Outdated Language From Regulatory Definitions of “United States”](https://www.indexdata.org/removing-outdated-language-from-regulatory-definitions-of-united-states/)** — `2026-04-16` | `2 Pages`
+- `[`2026-06382`]` **[Commerce Acquisition Regulation; Minor Amendments](https://www.indexdata.org/commerce-acquisition-regulation-minor-amendments/)** — `2026-04-02` | `3 Pages`
+- `[`2026-04352`]` **[Updating and Streamlining the Department of Commerce's Privacy Act Regulations; Correction](https://www.indexdata.org/updating-and-streamlining-the-department-of-commerces-privacy-act-regulations-correction/)** — `2026-03-05` | `2 Pages`
+- `[`2026-03080`]` **[Updating and Streamlining the Department of Commerce's Privacy Act Regulations](https://www.indexdata.org/updating-and-streamlining-the-department-of-commerces-privacy-act-regulations/)** — `2026-02-17` | `4 Pages`
+- `[`2026-00808`]` **[Removing an Obsolete, One-Time Reporting Requirement From the Regulations Governing the Use of Supplies in Emergency Relief Work](https://www.indexdata.org/removing-an-obsolete-one-time-reporting-requirement-from-the-regulations-governing-the-use-of-supplies-in-emergency-relief-work/)** — `2026-01-16` | `2 Pages`
+- `[`2026-00696`]` **[Updating and Streamlining the Regulations Governing the Handling and Settlement of Claims Under the Federal Tort Claims Act](https://www.indexdata.org/updating-and-streamlining-the-regulations-governing-the-handling-and-settlement-of-claims-under-the-federal-tort-claims-act/)** — `2026-01-15` | `4 Pages`
+- `[`2026-00691`]` **[Survey of International Trade in Services Between U.S. and Foreign Persons and Surveys of Direct Investment](https://www.indexdata.org/survey-of-international-trade-in-services-between-u-s-and-foreign-persons-and-surveys-of-direct-investment/)** — `2026-01-15` | `4 Pages`
+- `[`2026-00690`]` **[Removing Obsolete Regulations Establishing Procedures for a Voluntary Labeling Program for Household Appliances and Equipment To Effect Energy Conservation](https://www.indexdata.org/removing-obsolete-regulations-establishing-procedures-for-a-voluntary-labeling-program-for-household-appliances-and-equipment-to-effect-energy-conservation/)** — `2026-01-15` | `2 Pages`
 
 ### [Housing and Urban Development Department](https://www.indexdata.org/united-states/housing-and-urban-development-department/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/housing-and-urban-development-department/](https://www.indexdata.org/united-states/housing-and-urban-development-department/) | [RSS Feed](https://www.indexdata.org/united-states/housing-and-urban-development-department/feed/)

@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `5,095` across `136` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `5,100` across `136` issuing authorities  
 **Catalog Volumes:** [Part 1](united-kingdom.md) | **[Part 2 (Current)]** | [Part 3](united-kingdom-part-3.md) | [Part 4](united-kingdom-part-4.md)  
-**Last Automated Sync:** `2026-12-30 23:18 UTC`
+**Last Automated Sync:** `2026-12-31 00:23 UTC`
 
 ---
 
@@ -35,9 +35,9 @@
 - **[Animal and Plant Health Agency](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/)** (`86` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/feed/)
 - **[Department for Work and Pensions](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/)** (`85` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/feed/)
 - **[Marine Management Organisation](https://www.indexdata.org/united-kingdom/marine-management-organisation/)** (`69` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/marine-management-organisation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/marine-management-organisation/feed/)
+- **[UK Visas and Immigration](https://www.indexdata.org/united-kingdom/uk-visas-and-immigration/)** (`58` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/uk-visas-and-immigration/) | [RSS Feed](https://www.indexdata.org/united-kingdom/uk-visas-and-immigration/feed/)
 - **[Intellectual Property Office](https://www.indexdata.org/united-kingdom/intellectual-property-office/)** (`55` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/intellectual-property-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/intellectual-property-office/feed/)
 - **[Competition and Markets Authority](https://www.indexdata.org/united-kingdom/competition-and-markets-authority/)** (`54` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/competition-and-markets-authority/) | [RSS Feed](https://www.indexdata.org/united-kingdom/competition-and-markets-authority/feed/)
-- **[UK Visas and Immigration](https://www.indexdata.org/united-kingdom/uk-visas-and-immigration/)** (`53` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/uk-visas-and-immigration/) | [RSS Feed](https://www.indexdata.org/united-kingdom/uk-visas-and-immigration/feed/)
 - **[British Geological Survey](https://www.indexdata.org/united-kingdom/british-geological-survey/)** (`47` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/british-geological-survey/) | [RSS Feed](https://www.indexdata.org/united-kingdom/british-geological-survey/feed/)
 - **[Foreign, Commonwealth & Development Office](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/)** (`45` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/feed/)
 - **[Offshore Petroleum Regulator for Environment and Decommissioning](https://www.indexdata.org/united-kingdom/offshore-petroleum-regulator-for-environment-and-decommissioning/)** (`34` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/offshore-petroleum-regulator-for-environment-and-decommissioning/) | [RSS Feed](https://www.indexdata.org/united-kingdom/offshore-petroleum-regulator-for-environment-and-decommissioning/feed/)
@@ -152,7 +152,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 5,095)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 5,100)
 
 ### [HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
@@ -454,6 +454,11 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts
 ### [Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
 
+- `[`UK-JUD-134028`]` **[Courts and Tribunals Judiciary: Business and Property Work at Central London County Court Annex A Directions Template](https://www.indexdata.org/courts-and-tribunals-judiciary-business-and-property-work-at-central-london-county-court-annex-a-directions-template/)** — `2026-12-01` | `5 Pages`
+- `[`UK-JUD-134027`]` **[Courts and Tribunals Judiciary: Business and Property Work at Central London County Court Annex C Claim for an Order Extending Time for Registering a Charge](https://www.indexdata.org/courts-and-tribunals-judiciary-business-and-property-work-at-central-london-county-court-annex-c-claim-for-an-order-extending-time-for-registering-a-charge/)** — `2026-12-01` | `2 Pages`
+- `[`UK-JUD-134026`]` **[Courts and Tribunals Judiciary: Business and Property Work at Central London County Court Annex B Skeleton Argument protocol](https://www.indexdata.org/courts-and-tribunals-judiciary-business-and-property-work-at-central-london-county-court-annex-b-skeleton-argument-protocol/)** — `2026-12-01` | `2 Pages`
+- `[`UK-JUD-134023`]` **[Courts and Tribunals Judiciary: R v Daniel Watkis Sentencing Remarks 1.12.26](https://www.indexdata.org/courts-and-tribunals-judiciary-r-v-daniel-watkis-sentencing-remarks-1-12-26/)** — `2026-12-01` | `4 Pages`
+- `[`UK-JUD-134007`]` **[Courts and Tribunals Judiciary: AJC Newsletter – Autumn 2026](https://www.indexdata.org/courts-and-tribunals-judiciary-ajc-newsletter-autumn-2026/)** — `2026-12-01` | `8 Pages`
 - `[`UK-JUD-134003`]` **[Courts and Tribunals Judiciary: Article 604 ruling](https://www.indexdata.org/courts-and-tribunals-judiciary-article-604-ruling/)** — `2026-12-01` | `3 Pages`
 - `[`UK-JUD-134001`]` **[Courts and Tribunals Judiciary: KUCZMIEROWSKI HAND DOWN](https://www.indexdata.org/courts-and-tribunals-judiciary-kuczmierowski-hand-down/)** — `2026-12-01` | `44 Pages`
 - `[`UK-JUD-133999`]` **[Courts and Tribunals Judiciary: AC-2025-LDS-000109 R (CLR) v DPP_Final Judgment of Hill J](https://www.indexdata.org/courts-and-tribunals-judiciary-ac-2025-lds-000109-r-clr-v-dpp_final-judgment-of-hill-j/)** — `2026-12-01` | `25 Pages`
@@ -833,9 +838,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-govern
 - `[`UK-GOV-44a6ef55-e643-49c3-b191-b0ac8f9eee88-21`]` **[Higher education mental health implementation taskforce — HE-NHS Partnerships](https://www.indexdata.org/higher-education-mental-health-implementation-taskforce-he-nhs-partnerships/)** — `2026-11-05` | `5 Pages`
 - `[`UK-GOV-44a6ef55-e643-49c3-b191-b0ac8f9eee88-20`]` **[Higher education mental health implementation taskforce — UCAS Applications](https://www.indexdata.org/higher-education-mental-health-implementation-taskforce-ucas-applications/)** — `2026-11-05` | `3 Pages`
 - `[`UK-GOV-44a6ef55-e643-49c3-b191-b0ac8f9eee88-2`]` **[Higher education mental health implementation taskforce — 18 July 2023 meeting notes](https://www.indexdata.org/higher-education-mental-health-implementation-taskforce-18-july-2023-meeting-notes/)** — `2026-11-05` | `4 Pages`
-- `[`UK-GOV-99208b90-aada-43fa-b185-e10b66bfb79b-4`]` **[Animal Sentience Committee — Government response to the Animal Sentience Committee's Animals (Low Welfare Activities Abroad) Act report](https://www.indexdata.org/animal-sentience-committee-government-response-to-the-animal-sentience-committees-animals-low-welfare-activities-abroad-act-report/)** — `2026-11-03` | `5 Pages`
-- `[`UK-GOV-99208b90-aada-43fa-b185-e10b66bfb79b-3`]` **[Animal Sentience Committee — Government response to the Animal Sentience Committee's assessment of the Veterinary Medicines Regulations (2013) revisions](https://www.indexdata.org/animal-sentience-committee-government-response-to-the-animal-sentience-committees-assessment-of-the-veterinary-medicines-regulations-2013-revisions/)** — `2026-11-03` | `5 Pages`
-- `[`UK-GOV-99208b90-aada-43fa-b185-e10b66bfb79b-2`]` **[Animal Sentience Committee — register of members’ interests](https://www.indexdata.org/animal-sentience-committee-register-of-members-interests/)** — `2026-11-03` | `5 Pages`
 
 ### [Ministry of Defence](https://www.indexdata.org/united-kingdom/ministry-of-defence/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/ministry-of-defence/](https://www.indexdata.org/united-kingdom/ministry-of-defence/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-defence/feed/)
@@ -1038,7 +1040,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/ministry-
 - `[`UK-GOV-fbde7972-d190-4944-a4aa-ba5a5b2aca6f-1`]` **[Application to vote by proxy for anonymous electors — Application to vote by proxy in England for anonymous electors](https://www.indexdata.org/application-to-vote-by-proxy-for-anonymous-electors-application-to-vote-by-proxy-in-england-for-anonymous-electors/)** — `2026-11-03` | `2 Pages`
 - `[`UK-GOV-ad5caeb0-aee4-4d72-9152-8efcb7e24278-3`]` **[Apply to vote by proxy due to employment - paper form — Application to vote by proxy in Wales due to employment](https://www.indexdata.org/apply-to-vote-by-proxy-due-to-employment-paper-form-application-to-vote-by-proxy-in-wales-due-to-employment/)** — `2026-11-03` | `5 Pages`
 - `[`UK-GOV-ad5caeb0-aee4-4d72-9152-8efcb7e24278-2`]` **[Apply to vote by proxy due to employment - paper form — Application to vote by proxy in Scotland due to employment](https://www.indexdata.org/apply-to-vote-by-proxy-due-to-employment-paper-form-application-to-vote-by-proxy-in-scotland-due-to-employment/)** — `2026-11-03` | `5 Pages`
-- `[`UK-GOV-ad5caeb0-aee4-4d72-9152-8efcb7e24278-1`]` **[Apply to vote by proxy due to employment - paper form — Application to vote by proxy in England due to employment](https://www.indexdata.org/apply-to-vote-by-proxy-due-to-employment-paper-form-application-to-vote-by-proxy-in-england-due-to-employment/)** — `2026-11-03` | `5 Pages`
 
 ### [Department for Transport](https://www.indexdata.org/united-kingdom/department-for-transport/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-transport/](https://www.indexdata.org/united-kingdom/department-for-transport/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-transport/feed/)
@@ -1147,7 +1148,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 - `[`UK-GOV-b7041601-62b5-4851-8514-bdde5ca29486-3`]` **[Sustainability leadership and climate action plans in education — United Learning Trust’s sustainability journey](https://www.indexdata.org/sustainability-leadership-and-climate-action-plans-in-education-united-learning-trusts-sustainability-journey/)** — `2026-11-03` | `3 Pages`
 - `[`UK-GOV-b7041601-62b5-4851-8514-bdde5ca29486-2`]` **[Sustainability leadership and climate action plans in education — University of Reading’s sustainability strategy statement](https://www.indexdata.org/sustainability-leadership-and-climate-action-plans-in-education-university-of-readings-sustainability-strategy-statement/)** — `2026-11-03` | `2 Pages`
 - `[`UK-GOV-b7041601-62b5-4851-8514-bdde5ca29486-1`]` **[Sustainability leadership and climate action plans in education — Upper Batley High School’s sustainability journey](https://www.indexdata.org/sustainability-leadership-and-climate-action-plans-in-education-upper-batley-high-schools-sustainability-journey/)** — `2026-11-03` | `2 Pages`
-- `[`UK-GOV-a235aa29-80b5-4cb0-a578-f0c0d4194172-1`]` **[Children in need census 2027 to 2028: specification — Children in need census 2027 to 2028: business and technical specification](https://www.indexdata.org/children-in-need-census-2027-to-2028-specification-children-in-need-census-2027-to-2028-business-and-technical-specification/)** — `2026-11-03` | `44 Pages`
 
 ### [HM Land Registry](https://www.indexdata.org/united-kingdom/hm-land-registry/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-land-registry/](https://www.indexdata.org/united-kingdom/hm-land-registry/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-land-registry/feed/)
