@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/european-union/feed/](https://www.indexdata.org/european-union/feed/)  
 **Wikidata Sovereign Entity:** [`Q458`](https://www.wikidata.org/wiki/Q458)  
 **Governing Open-Government Framework:** *Commission Decision 2011/833/EU*  
-**Total Indexed Dossiers in European Union:** `6,663` across `38` issuing authorities  
+**Total Indexed Dossiers in European Union:** `6,665` across `38` issuing authorities  
 **Catalog Volumes:** [Part 1](european-union.md) | [Part 2](european-union-part-2.md) | [Part 3](european-union-part-3.md) | [Part 4](european-union-part-4.md) | **[Part 5 (Current)]**  
-**Last Automated Sync:** `2026-12-31 17:47 UTC`
+**Last Automated Sync:** `2026-12-31 19:11 UTC`
 
 ---
 
@@ -19,7 +19,7 @@
 - **[European Parliament and Council of the EU](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-eu/)** (`646` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-eu/) | [RSS Feed](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-eu/feed/)
 - **[European Investment Fund (EIF)](https://www.indexdata.org/european-union/european-investment-fund-eif/)** (`447` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-investment-fund-eif/) | [RSS Feed](https://www.indexdata.org/european-union/european-investment-fund-eif/feed/)
 - **[European Securities and Markets Authority (ESMA)](https://www.indexdata.org/european-union/european-securities-and-markets-authority-esma/)** (`433` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/european-union/european-securities-and-markets-authority-esma/feed/) | [Wikidata `Q1377617`](https://www.wikidata.org/wiki/Q1377617)
-- **[European Food Safety Authority (EFSA)](https://www.indexdata.org/european-union/european-food-safety-authority-efsa/)** (`169` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/european-union/european-food-safety-authority-efsa/feed/) | [Wikidata `Q899683`](https://www.wikidata.org/wiki/Q899683)
+- **[European Food Safety Authority (EFSA)](https://www.indexdata.org/european-union/european-food-safety-authority-efsa/)** (`171` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/european-union/european-food-safety-authority-efsa/feed/) | [Wikidata `Q899683`](https://www.wikidata.org/wiki/Q899683)
 - **[European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/european-union/european-centre-for-disease-prevention-and-control-ecdc/)** (`146` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/european-union/european-centre-for-disease-prevention-and-control-ecdc/feed/) | [Wikidata `Q806640`](https://www.wikidata.org/wiki/Q806640)
 - **[European Medicines Agency (EMA)](https://www.indexdata.org/european-union/european-medicines-agency-ema/)** (`133` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-medicines-agency-ema/) | [RSS Feed](https://www.indexdata.org/european-union/european-medicines-agency-ema/feed/) | [Wikidata `Q130146`](https://www.wikidata.org/wiki/Q130146)
 - **[European Insurance and Occupational Pensions Authority (EIOPA)](https://www.indexdata.org/european-union/european-insurance-and-occupational-pensions-authority-eiopa/)** (`97` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-insurance-and-occupational-pensions-authority-eiopa/) | [RSS Feed](https://www.indexdata.org/european-union/european-insurance-and-occupational-pensions-authority-eiopa/feed/) | [Wikidata `Q1377613`](https://www.wikidata.org/wiki/Q1377613)
@@ -54,7 +54,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 6,001–6,663 of 6,663)
+## Indexed Statutory & Regulatory Dossiers (Records 6,001–6,665 of 6,665)
 
 ### [European Investment Fund (EIF)](https://www.indexdata.org/european-union/european-investment-fund-eif/)
 Canonical Authority Archive: [https://www.indexdata.org/european-union/european-investment-fund-eif/](https://www.indexdata.org/european-union/european-investment-fund-eif/) | [RSS Feed](https://www.indexdata.org/european-union/european-investment-fund-eif/feed/)
@@ -526,6 +526,7 @@ Canonical Authority Archive: [https://www.indexdata.org/european-union/european-
 Canonical Authority Archive: [https://www.indexdata.org/european-union/european-food-safety-authority-efsa/](https://www.indexdata.org/european-union/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/european-union/european-food-safety-authority-efsa/feed/)
 
 - `[`EFSA-CELLAR-33558768-0485-11F0-9503-01AA75ED71A1`]` **[Prolonged cross-border multi-serovar Salmonella outbreak linked to consumption of sprouted seeds.](https://www.indexdata.org/prolonged-cross-border-multi-serovar-salmonella-outbreak-linked-to-consumption-of-sprouted-seeds/)** — `2025-03-18` | `25 Pages`
+- `[`EFSA-OA-W7235440069`]` **[Additional Deliverable AD6.7 - Risk assessment to support and promote efficient overall protection of biodiversity - collaborative approaches for effectiveness and resource efficiency - WP 6 – Task 6.4](https://www.indexdata.org/additional-deliverable-ad6-7-risk-assessment-to-support-and-promote-efficient-overall-protection-of-biodiversity-collaborative-approaches-for-effectiveness-and-resource-efficiency-wp-6-2/)** — `2025-03-14` | `73 Pages`
 - `[`EFSA-CELLAR-DC56CEF4-F575-11EF-B7DB-01AA75ED71A1`]` **[Statement of revenue and expenditure for the 2025 financial year – European Food Safety Authority (EFSA)](https://www.indexdata.org/statement-of-revenue-and-expenditure-for-the-2025-financial-year-european-food-safety-authority-efsa/)** — `2025-02-28` | `7 Pages`
 - `[`EFSA-CELLAR-57B197EC-F575-11EF-B7DB-01AA75ED71A1`]` **[Statement of revenue and expenditure for the 2024 financial year – European Food Safety Authority (EFSA) – amending budget No 3](https://www.indexdata.org/statement-of-revenue-and-expenditure-for-the-2024-financial-year-european-food-safety-authority-efsa-amending-budget-no-3/)** — `2025-02-28` | `5 Pages`
 - `[`EFSA-CELLAR-3C7B3CE9-E764-11EF-B5E9-01AA75ED71A1`]` **[The European food risk assessment fellowship programme. Series 7, 2023-2024.](https://www.indexdata.org/the-european-food-risk-assessment-fellowship-programme-series-7-2023-2024/)** — `2025-02-07` | `138 Pages`
@@ -606,6 +607,7 @@ Canonical Authority Archive: [https://www.indexdata.org/european-union/european-
 - `[`EFSA-KJ-4683351`]` **[In vitro and in vivo effects of ammonium chloride on Xylella fastidiosa subsp. pauca infecting olives](https://www.indexdata.org/in-vitro-and-in-vivo-effects-of-ammonium-chloride-on-xylella-fastidiosa-subsp-pauca-infecting-olives/)** — `2021-04-19` | `5 Pages`
 - `[`EFSA-KJ-4682970`]` **[Xylella fastidiosa field detection combining Loop-Mediated Isothermal Amplification (LAMP) with Long-read Nanopore sequencing](https://www.indexdata.org/xylella-fastidiosa-field-detection-combining-loop-mediated-isothermal-amplification-lamp-with-long-read-nanopore-sequencing/)** — `2021-04-19` | `5 Pages`
 - `[`EFSA-KJ-4682803`]` **[Xylella fastidiosa is not detected yet in Jordan: survey results](https://www.indexdata.org/xylella-fastidiosa-is-not-detected-yet-in-jordan-survey-results/)** — `2021-04-19` | `5 Pages`
+- `[`EFSA-KJ-4682166`]` **[Integrated IoT monitoring system and data science platform to monitor plant conditions under biotic and abiotic factors](https://www.indexdata.org/integrated-iot-monitoring-system-and-data-science-platform-to-monitor-plant-conditions-under-biotic-and-abiotic-factors/)** — `2021-04-19` | `6 Pages`
 - `[`EFSA-KJ-4682103`]` **[An improved delimiting survey approach for Xylella fastidiosa](https://www.indexdata.org/an-improved-delimiting-survey-approach-for-xylella-fastidiosa/)** — `2021-04-19` | `5 Pages`
 - `[`EFSA-KJ-4680854`]` **[Population fluctuation of predominant sharpshooters and spittlebugs in olive orchards of Southeastern Brazil](https://www.indexdata.org/population-fluctuation-of-predominant-sharpshooters-and-spittlebugs-in-olive-orchards-of-southeastern-brazil/)** — `2021-04-19` | `5 Pages`
 - `[`EFSA-KJ-4680847`]` **[Transmission of Xylella fastidiosa subsp. pauca to olive trees by sharpshooters and spittlebugs common in Brazilian orchards](https://www.indexdata.org/transmission-of-xylella-fastidiosa-subsp-pauca-to-olive-trees-by-sharpshooters-and-spittlebugs-common-in-brazilian-orchards/)** — `2021-04-19` | `5 Pages`

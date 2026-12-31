@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,927` across `270` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,928` across `270` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md) | [Part 12](united-states-part-12.md)  
-**Last Automated Sync:** `2026-12-31 17:47 UTC`
+**Last Automated Sync:** `2026-12-31 19:11 UTC`
 
 ---
 
@@ -57,7 +57,7 @@
 - **[State Department](https://www.indexdata.org/united-states/state-department/)** (`81` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/state-department/) | [RSS Feed](https://www.indexdata.org/united-states/state-department/feed/)
 - **[Centers for Disease Control and Prevention (CDC)](https://www.indexdata.org/united-states/centers-for-disease-control-and-prevention-cdc/)** (`73` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/centers-for-disease-control-and-prevention-cdc/) | [RSS Feed](https://www.indexdata.org/united-states/centers-for-disease-control-and-prevention-cdc/feed/)
 - **[Federal Aviation Administration (FAA)](https://www.indexdata.org/united-states/federal-aviation-administration-faa/)** (`70` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-aviation-administration-faa/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration-faa/feed/)
-- **[United States Congress](https://www.indexdata.org/united-states/united-states-congress/)** (`68` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-congress/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-congress/feed/)
+- **[United States Congress](https://www.indexdata.org/united-states/united-states-congress/)** (`69` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-congress/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-congress/feed/)
 - **[Federal Trade Commission](https://www.indexdata.org/united-states/federal-trade-commission/)** (`67` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-trade-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-trade-commission/feed/)
 - **[Occupational Safety and Health Administration](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/)** (`66` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/) | [RSS Feed](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/feed/)
 - **[Health and Human Services Department](https://www.indexdata.org/united-states/health-and-human-services-department/)** (`64` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/health-and-human-services-department/) | [RSS Feed](https://www.indexdata.org/united-states/health-and-human-services-department/feed/)
@@ -286,7 +286,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,927)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,928)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -1759,16 +1759,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-de
 - `[`US-FRPI-2026-25188`]` **[Meetings; Sunshine Act](https://www.indexdata.org/meetings-sunshine-act-25/)** — `2026-12-09` | `2 Pages`
 - `[`US-FR-2026-24372`]` **[Request for Information Regarding Information Technology Exams](https://www.indexdata.org/request-for-information-regarding-information-technology-exams/)** — `2026-12-01` | `4 Pages`
 
-### [Federal Reserve System](https://www.indexdata.org/united-states/federal-reserve-system/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-reserve-system/](https://www.indexdata.org/united-states/federal-reserve-system/) | [RSS Feed](https://www.indexdata.org/united-states/federal-reserve-system/feed/)
-
-- `[`2026-25722`]` **[Regulation D: Reserve Requirements of Depository Institutions](https://www.indexdata.org/regulation-d-reserve-requirements-of-depository-institutions-12/)** — `2026-12-17` | `2 Pages`
-- `[`2026-25721`]` **[Regulation A: Extensions of Credit by Federal Reserve Banks](https://www.indexdata.org/regulation-a-extensions-of-credit-by-federal-reserve-banks-10/)** — `2026-12-17` | `2 Pages`
-- `[`US-FRPI-2026-24886`]` **[Meetings; Sunshine Act](https://www.indexdata.org/meetings-sunshine-act-23/)** — `2026-12-04` | `3 Pages`
-- `[`US-FRPI-2026-24417`]` **[Formations of, Acquisitions by, and Mergers of Bank Holding Companies](https://www.indexdata.org/formations-of-acquisitions-by-and-mergers-of-bank-holding-companies/)** — `2026-12-01` | `2 Pages`
-- `[`US-FRPI-2026-24363`]` **[Change in Bank Control: Acquisitions of Shares of a Bank or Bank Holding Company](https://www.indexdata.org/change-in-bank-control-acquisitions-of-shares-of-a-bank-or-bank-holding-company/)** — `2026-11-30` | `3 Pages`
-- `[`2026-23060`]` **[Federal Reserve Bank Capital Stock](https://www.indexdata.org/federal-reserve-bank-capital-stock-4/)** — `2026-11-11` | `2 Pages`
-
 ### [Foreign Assets Control Office](https://www.indexdata.org/united-states/foreign-assets-control-office/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/foreign-assets-control-office/](https://www.indexdata.org/united-states/foreign-assets-control-office/) | [RSS Feed](https://www.indexdata.org/united-states/foreign-assets-control-office/feed/)
 
@@ -1797,6 +1787,15 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/comptrolle
 - `[`US-FR-2026-24344`]` **[Appraisals for Higher-Priced Mortgage Loans Exemption Threshold](https://www.indexdata.org/appraisals-for-higher-priced-mortgage-loans-exemption-threshold-6/)** — `2026-11-28` | `5 Pages`
 - `[`2026-24344`]` **[Appraisals for Higher-Priced Mortgage Loans Exemption Threshold](https://www.indexdata.org/appraisals-for-higher-priced-mortgage-loans-exemption-threshold-5/)** — `2026-11-28` | `5 Pages`
 - `[`US-FRPI-2026-24344`]` **[Appraisals for Higher-Priced Mortgage Loans Exemption Threshold](https://www.indexdata.org/appraisals-for-higher-priced-mortgage-loans-exemption-threshold-4/)** — `2026-11-25` | `15 Pages`
+
+### [Federal Reserve System](https://www.indexdata.org/united-states/federal-reserve-system/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-reserve-system/](https://www.indexdata.org/united-states/federal-reserve-system/) | [RSS Feed](https://www.indexdata.org/united-states/federal-reserve-system/feed/)
+
+- `[`2026-25722`]` **[Regulation D: Reserve Requirements of Depository Institutions](https://www.indexdata.org/regulation-d-reserve-requirements-of-depository-institutions-12/)** — `2026-12-17` | `2 Pages`
+- `[`2026-25721`]` **[Regulation A: Extensions of Credit by Federal Reserve Banks](https://www.indexdata.org/regulation-a-extensions-of-credit-by-federal-reserve-banks-10/)** — `2026-12-17` | `2 Pages`
+- `[`US-FRPI-2026-24886`]` **[Meetings; Sunshine Act](https://www.indexdata.org/meetings-sunshine-act-23/)** — `2026-12-04` | `3 Pages`
+- `[`US-FRPI-2026-24417`]` **[Formations of, Acquisitions by, and Mergers of Bank Holding Companies](https://www.indexdata.org/formations-of-acquisitions-by-and-mergers-of-bank-holding-companies/)** — `2026-12-01` | `2 Pages`
+- `[`US-FRPI-2026-24363`]` **[Change in Bank Control: Acquisitions of Shares of a Bank or Bank Holding Company](https://www.indexdata.org/change-in-bank-control-acquisitions-of-shares-of-a-bank-or-bank-holding-company/)** — `2026-11-30` | `3 Pages`
 
 ### [Homeland Security Department](https://www.indexdata.org/united-states/homeland-security-department/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/homeland-security-department/](https://www.indexdata.org/united-states/homeland-security-department/) | [RSS Feed](https://www.indexdata.org/united-states/homeland-security-department/feed/)
@@ -1842,6 +1841,15 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-custom
 - `[`2026-24487`]` **[Extension of Import Restrictions Imposed on Archaeological and Ethnological Material of Bolivia](https://www.indexdata.org/extension-of-import-restrictions-imposed-on-archaeological-and-ethnological-material-of-bolivia/)** — `2026-12-03` | `3 Pages`
 - `[`2026-23795`]` **[Extension of Import Restrictions Imposed on Archaeological and Ethnological Material of Egypt](https://www.indexdata.org/extension-of-import-restrictions-imposed-on-archaeological-and-ethnological-material-of-egypt/)** — `2026-11-21` | `3 Pages`
 - `[`2026-23724`]` **[Extension of Import Restrictions Imposed on Archaeological and Ethnological Material of Greece](https://www.indexdata.org/extension-of-import-restrictions-imposed-on-archaeological-and-ethnological-material-of-greece/)** — `2026-11-20` | `3 Pages`
+
+### [United States Congress](https://www.indexdata.org/united-states/united-states-congress/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/united-states-congress/](https://www.indexdata.org/united-states/united-states-congress/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-congress/feed/)
+
+- `[`US-PLAW-119publ156`]` **[Public Law 119 - 156 - Setting Consumer Standards for Lithium-Ion Batteries Act](https://www.indexdata.org/public-law-119-156-setting-consumer-standards-for-lithium-ion-batteries-act/)** — `2026-12-01` | `2 Pages`
+- `[`US-PLAW-119publ143`]` **[Public Law 119 - 143 - Common Cents Act](https://www.indexdata.org/public-law-119-143-common-cents-act/)** — `2026-12-01` | `6 Pages`
+- `[`US-PLAW-119publ101`]` **[Public Law 119 - 101 - 21st Century ROAD to Housing Act](https://www.indexdata.org/public-law-119-101-21st-century-road-to-housing-act/)** — `2026-12-01` | `140 Pages`
+- `[`US-CPRT-119JPRT63022`]` **[JOINT COMMITTEE PRINT 119TH CONGRESSCONGRESSIONAL-EXECUTIVE COMMISSION ON CHINA ANNUAL REPORT 2026](https://www.indexdata.org/joint-committee-print-119th-congresscongressional-executive-commission-on-china-annual-report-2026/)** — `2026-12-01` | `215 Pages`
+- `[`US-CDOC-119tdoc9`]` **[Treaty Doc. 119-9 - NATIONAL DEBATE TOPIC FOR HIGH SCHOOLS, 2026 - 2027](https://www.indexdata.org/treaty-doc-119-9-national-debate-topic-for-high-schools-2026-2027/)** — `2026-12-01` | `34 Pages`
 
 ### [Alcohol and Tobacco Tax and Trade Bureau](https://www.indexdata.org/united-states/alcohol-and-tobacco-tax-and-trade-bureau/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/alcohol-and-tobacco-tax-and-trade-bureau/](https://www.indexdata.org/united-states/alcohol-and-tobacco-tax-and-trade-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/alcohol-and-tobacco-tax-and-trade-bureau/feed/)
@@ -1914,14 +1922,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-depart
 - `[`US-FR-2026-26491`]` **[Agency Information Collection Activities; Submission for OMB Review; Comment Request; Multiple Departmental Offices Information Collection Requests](https://www.indexdata.org/agency-information-collection-activities-submission-for-omb-review-comment-request-multiple-departmental-offices-information-collection-requests/)** — `2026-12-29` | `2 Pages`
 - `[`US-FR-2026-25265`]` **[Agency Information Collection Activities; Submission for OMB Review; Comment Request; U.S. Business Income Tax Returns and Related Forms, Schedules, Attachments, and Published Guidance](https://www.indexdata.org/agency-information-collection-activities-submission-for-omb-review-comment-request-u-s-business-income-tax-returns-and-related-forms-schedules-attachments-and-published-guidance/)** — `2026-12-11` | `2 Pages`
 - `[`US-FRPI-2026-23560`]` **[Agency Information Collection Activities; Proposals, Submissions, and Approvals: Claims Processing and Other Purposes under the Terrorism Risk Insurance Program](https://www.indexdata.org/agency-information-collection-activities-proposals-submissions-and-approvals-claims-processing-and-other-purposes-under-the-terrorism-risk-insurance-program/)** — `2026-11-18` | `12 Pages`
-
-### [United States Congress](https://www.indexdata.org/united-states/united-states-congress/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/united-states-congress/](https://www.indexdata.org/united-states/united-states-congress/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-congress/feed/)
-
-- `[`US-PLAW-119publ156`]` **[Public Law 119 - 156 - Setting Consumer Standards for Lithium-Ion Batteries Act](https://www.indexdata.org/public-law-119-156-setting-consumer-standards-for-lithium-ion-batteries-act/)** — `2026-12-01` | `2 Pages`
-- `[`US-PLAW-119publ143`]` **[Public Law 119 - 143 - Common Cents Act](https://www.indexdata.org/public-law-119-143-common-cents-act/)** — `2026-12-01` | `6 Pages`
-- `[`US-PLAW-119publ101`]` **[Public Law 119 - 101 - 21st Century ROAD to Housing Act](https://www.indexdata.org/public-law-119-101-21st-century-road-to-housing-act/)** — `2026-12-01` | `140 Pages`
-- `[`US-CDOC-119tdoc9`]` **[Treaty Doc. 119-9 - NATIONAL DEBATE TOPIC FOR HIGH SCHOOLS, 2026 - 2027](https://www.indexdata.org/treaty-doc-119-9-national-debate-topic-for-high-schools-2026-2027/)** — `2026-12-01` | `34 Pages`
 
 ### [Agriculture Department](https://www.indexdata.org/united-states/agriculture-department/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/agriculture-department/](https://www.indexdata.org/united-states/agriculture-department/) | [RSS Feed](https://www.indexdata.org/united-states/agriculture-department/feed/)
