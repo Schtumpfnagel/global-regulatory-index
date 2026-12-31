@@ -5,8 +5,8 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/philippines/feed/](https://www.indexdata.org/philippines/feed/)  
 **Wikidata Sovereign Entity:** [`Q928`](https://www.wikidata.org/wiki/Q928)  
 **Governing Open-Government Framework:** *R.A. 8293 § 176.1 & Open Data Philippines Policy*  
-**Total Indexed Dossiers in Philippines:** `985` across `13` issuing authorities  
-**Last Automated Sync:** `2026-12-31 06:50 UTC`
+**Total Indexed Dossiers in Philippines:** `987` across `13` issuing authorities  
+**Last Automated Sync:** `2026-12-31 07:44 UTC`
 
 ---
 
@@ -17,7 +17,7 @@
 - **[National Privacy Commission](https://www.indexdata.org/philippines/national-privacy-commission/)** (`93` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/national-privacy-commission/) | [RSS Feed](https://www.indexdata.org/philippines/national-privacy-commission/feed/)
 - **[Maritime Industry Authority](https://www.indexdata.org/philippines/maritime-industry-authority/)** (`82` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/maritime-industry-authority/) | [RSS Feed](https://www.indexdata.org/philippines/maritime-industry-authority/feed/)
 - **[Commission on Human Rights](https://www.indexdata.org/philippines/commission-on-human-rights/)** (`68` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/commission-on-human-rights/) | [RSS Feed](https://www.indexdata.org/philippines/commission-on-human-rights/feed/)
-- **[Board of Investments](https://www.indexdata.org/philippines/board-of-investments/)** (`56` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/board-of-investments/) | [RSS Feed](https://www.indexdata.org/philippines/board-of-investments/feed/)
+- **[Board of Investments](https://www.indexdata.org/philippines/board-of-investments/)** (`58` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/board-of-investments/) | [RSS Feed](https://www.indexdata.org/philippines/board-of-investments/feed/)
 - **[Government Procurement Policy Board](https://www.indexdata.org/philippines/government-procurement-policy-board/)** (`52` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/government-procurement-policy-board/) | [RSS Feed](https://www.indexdata.org/philippines/government-procurement-policy-board/feed/)
 - **[Cooperative Development Authority](https://www.indexdata.org/philippines/cooperative-development-authority/)** (`47` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/cooperative-development-authority/) | [RSS Feed](https://www.indexdata.org/philippines/cooperative-development-authority/feed/)
 - **[Philippine Carabao Center](https://www.indexdata.org/philippines/philippine-carabao-center/)** (`4` dossiers) — [Authority Archive](https://www.indexdata.org/philippines/philippine-carabao-center/) | [RSS Feed](https://www.indexdata.org/philippines/philippine-carabao-center/feed/)
@@ -28,7 +28,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–985 of 985)
+## Indexed Statutory & Regulatory Dossiers (Records 1–987 of 987)
 
 ### [Department of Agriculture](https://www.indexdata.org/philippines/department-of-agriculture/)
 Canonical Authority Archive: [https://www.indexdata.org/philippines/department-of-agriculture/](https://www.indexdata.org/philippines/department-of-agriculture/) | [RSS Feed](https://www.indexdata.org/philippines/department-of-agriculture/feed/)
@@ -875,6 +875,8 @@ Canonical Authority Archive: [https://www.indexdata.org/philippines/commission-o
 ### [Board of Investments](https://www.indexdata.org/philippines/board-of-investments/)
 Canonical Authority Archive: [https://www.indexdata.org/philippines/board-of-investments/](https://www.indexdata.org/philippines/board-of-investments/) | [RSS Feed](https://www.indexdata.org/philippines/board-of-investments/feed/)
 
+- `[`PH-BOI-21095`]` **[BOI 2026 2nd edition Citizens Charter](https://www.indexdata.org/boi-2026-2nd-edition-citizens-charter/)** — `2026-12-31` | `135 Pages`
+- `[`PH-BOI-21090`]` **[Implementing Guidelines of Executive Order No 121 s2026 entitled Electric Vehicle Incentive Strategy Program](https://www.indexdata.org/implementing-guidelines-of-executive-order-no-121-s2026-entitled-electric-vehicle-incentive-strategy-program/)** — `2026-12-31` | `19 Pages`
 - `[`PH-BOI-21026`]` **[RD 2026 Nov Trust-rotated](https://www.indexdata.org/rd-2026-nov-trust-rotated/)** — `2026-12-10` | `11 Pages`
 - `[`PH-BOI-21025`]` **[RD 2026 Nov Regular-rotated](https://www.indexdata.org/rd-2026-nov-regular-rotated/)** — `2026-12-10` | `11 Pages`
 - `[`PH-BOI-21021`]` **[2025-APP 1st changes](https://www.indexdata.org/2025-app-1st-changes/)** — `2026-12-10` | `9 Pages`
