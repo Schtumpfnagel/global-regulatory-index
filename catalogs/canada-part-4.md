@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/canada/feed/](https://www.indexdata.org/canada/feed/)  
 **Wikidata Sovereign Entity:** [`Q16`](https://www.wikidata.org/wiki/Q16)  
 **Governing Open-Government Framework:** *Reproduction of Federal Law Order (SI/97-5)*  
-**Total Indexed Dossiers in Canada:** `5,468` across `39` issuing authorities  
+**Total Indexed Dossiers in Canada:** `5,469` across `39` issuing authorities  
 **Catalog Volumes:** [Part 1](canada.md) | [Part 2](canada-part-2.md) | [Part 3](canada-part-3.md) | **[Part 4 (Current)]**  
-**Last Automated Sync:** `2026-12-31 16:05 UTC`
+**Last Automated Sync:** `2026-12-31 16:30 UTC`
 
 ---
 
@@ -20,7 +20,7 @@
 - **[Natural Resources Canada](https://www.indexdata.org/canada/natural-resources-canada/)** (`152` dossiers) — [Authority Archive](https://www.indexdata.org/canada/natural-resources-canada/) | [RSS Feed](https://www.indexdata.org/canada/natural-resources-canada/feed/)
 - **[Health Canada](https://www.indexdata.org/canada/health-canada/)** (`84` dossiers) — [Authority Archive](https://www.indexdata.org/canada/health-canada/) | [RSS Feed](https://www.indexdata.org/canada/health-canada/feed/)
 - **[Innovation, Science and Economic Development Canada](https://www.indexdata.org/canada/innovation-science-and-economic-development-canada/)** (`82` dossiers) — [Authority Archive](https://www.indexdata.org/canada/innovation-science-and-economic-development-canada/) | [RSS Feed](https://www.indexdata.org/canada/innovation-science-and-economic-development-canada/feed/)
-- **[Environment and Climate Change Canada](https://www.indexdata.org/canada/environment-and-climate-change-canada/)** (`74` dossiers) — [Authority Archive](https://www.indexdata.org/canada/environment-and-climate-change-canada/) | [RSS Feed](https://www.indexdata.org/canada/environment-and-climate-change-canada/feed/)
+- **[Environment and Climate Change Canada](https://www.indexdata.org/canada/environment-and-climate-change-canada/)** (`75` dossiers) — [Authority Archive](https://www.indexdata.org/canada/environment-and-climate-change-canada/) | [RSS Feed](https://www.indexdata.org/canada/environment-and-climate-change-canada/feed/)
 - **[Global Affairs Canada](https://www.indexdata.org/canada/global-affairs-canada/)** (`62` dossiers) — [Authority Archive](https://www.indexdata.org/canada/global-affairs-canada/) | [RSS Feed](https://www.indexdata.org/canada/global-affairs-canada/feed/)
 - **[Government and Municipalities of Québec](https://www.indexdata.org/canada/government-and-municipalities-of-qu-bec/)** (`55` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-and-municipalities-of-qu-bec/) | [RSS Feed](https://www.indexdata.org/canada/government-and-municipalities-of-qu-bec/feed/)
 - **[Public Safety Canada](https://www.indexdata.org/canada/public-safety-canada/)** (`48` dossiers) — [Authority Archive](https://www.indexdata.org/canada/public-safety-canada/) | [RSS Feed](https://www.indexdata.org/canada/public-safety-canada/feed/)
@@ -55,7 +55,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 4,501–5,468 of 5,468)
+## Indexed Statutory & Regulatory Dossiers (Records 4,501–5,469 of 5,469)
 
 ### [Department of Justice Canada](https://www.indexdata.org/canada/department-of-justice-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-justice-canada/](https://www.indexdata.org/canada/department-of-justice-canada/) | [RSS Feed](https://www.indexdata.org/canada/department-of-justice-canada/feed/)
@@ -798,6 +798,7 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/government-and-mu
 ### [Transport Canada](https://www.indexdata.org/canada/transport-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/transport-canada/](https://www.indexdata.org/canada/transport-canada/) | [RSS Feed](https://www.indexdata.org/canada/transport-canada/feed/)
 
+- `[`S-25.5`]` **[Supporting Vulnerable Seniors and Strengthening Canada’s Economy Act](https://www.indexdata.org/supporting-vulnerable-seniors-and-strengthening-canadas-economy-act/)** — `2026-09-30` | `11 Pages`
 - `[`S-15.8`]` **[Sports Pool and Loto Canada Winding-Up Act](https://www.indexdata.org/sports-pool-and-loto-canada-winding-up-act/)** — `2026-09-30` | `5 Pages`
 - `[`S-15`]` **[Special Import Measures Act](https://www.indexdata.org/special-import-measures-act/)** — `2026-09-30` | `168 Pages`
 - `[`S-12.55`]` **[Softwood Lumber Products Export Charge Act, 2006](https://www.indexdata.org/softwood-lumber-products-export-charge-act-2006/)** — `2026-09-30` | `98 Pages`

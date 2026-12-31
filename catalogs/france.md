@@ -5,14 +5,14 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/france/feed/](https://www.indexdata.org/france/feed/)  
 **Wikidata Sovereign Entity:** [`Q142`](https://www.wikidata.org/wiki/Q142)  
 **Governing Open-Government Framework:** *CRPA Art. L321-1 to L323-7 / Loi n° 2016-1321*  
-**Total Indexed Dossiers in France:** `1,200` across `22` issuing authorities  
-**Last Automated Sync:** `2026-12-31 16:05 UTC`
+**Total Indexed Dossiers in France:** `1,202` across `22` issuing authorities  
+**Last Automated Sync:** `2026-12-31 16:30 UTC`
 
 ---
 
 ## Issuing Authorities in France (22 Authorities)
 
-- **[Financial Markets Authority (Autorité des marchés financiers - AMF)](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/)** (`793` dossiers) — [Authority Archive](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/) | [RSS Feed](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/feed/)
+- **[Financial Markets Authority (Autorité des marchés financiers - AMF)](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/)** (`795` dossiers) — [Authority Archive](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/) | [RSS Feed](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/feed/)
 - **[French Agricultural Research Centre for International Development (CIRAD)](https://www.indexdata.org/france/french-agricultural-research-centre-for-international-development-cirad/)** (`96` dossiers) — [Authority Archive](https://www.indexdata.org/france/french-agricultural-research-centre-for-international-development-cirad/) | [RSS Feed](https://www.indexdata.org/france/french-agricultural-research-centre-for-international-development-cirad/feed/)
 - **[Ministry of Higher Education and Research — Recherche Data Gouv](https://www.indexdata.org/france/ministry-of-higher-education-and-research-recherche-data-gouv/)** (`45` dossiers) — [Authority Archive](https://www.indexdata.org/france/ministry-of-higher-education-and-research-recherche-data-gouv/) | [RSS Feed](https://www.indexdata.org/france/ministry-of-higher-education-and-research-recherche-data-gouv/feed/)
 - **[Banque de France](https://www.indexdata.org/france/banque-de-france/)** (`35` dossiers) — [Authority Archive](https://www.indexdata.org/france/banque-de-france/) | [RSS Feed](https://www.indexdata.org/france/banque-de-france/feed/)
@@ -37,11 +37,13 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,200 of 1,200)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,202 of 1,202)
 
 ### [Financial Markets Authority (Autorité des marchés financiers - AMF)](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/)
 Canonical Authority Archive: [https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/) | [RSS Feed](https://www.indexdata.org/france/financial-markets-authority-autorit-des-march-s-financiers-amf/feed/)
 
+- `[`FR-INFOFI-084099_20261231`]` **[LDC : Acquisition of LNF Holding (HappyVore) by LDC Group, alongside the management team. — Inside Information](https://www.indexdata.org/ldc-acquisition-of-lnf-holding-happyvore-by-ldc-group-alongside-the-management-team-inside-information/)** — `2026-12-31` | `2 Pages`
+- `[`FR-INFOFI-082827_20261231`]` **[Notification and public disclosure of transactions by persons discharging managerial responsibilities and persons closely associated with them - IRATA LLC — Acquisition or disposal of the issuer's own shares](https://www.indexdata.org/notification-and-public-disclosure-of-transactions-by-persons-discharging-managerial-responsibilities-and-persons-closely-associated-with-them-irata-llc-acquisition-or-disposal-of-the-issu-2/)** — `2026-12-31` | `3 Pages`
 - `[`FR-INFOFI-170715_20261230`]` **[Inside Information / Other news releases](https://www.indexdata.org/inside-information-other-news-releases-120/)** — `2026-12-30` | `2 Pages`
 - `[`FR-INFOFI-170713_20261230`]` **[Inside Information / Other news releases](https://www.indexdata.org/inside-information-other-news-releases-119/)** — `2026-12-30` | `2 Pages`
 - `[`FR-INFOFI-170709_20261230`]` **[Inside Information / Operations of the issuer (acquisitions, sales...)](https://www.indexdata.org/inside-information-operations-of-the-issuer-acquisitions-sales-10/)** — `2026-12-30` | `3 Pages`

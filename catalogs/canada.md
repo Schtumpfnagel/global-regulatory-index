@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/canada/feed/](https://www.indexdata.org/canada/feed/)  
 **Wikidata Sovereign Entity:** [`Q16`](https://www.wikidata.org/wiki/Q16)  
 **Governing Open-Government Framework:** *Reproduction of Federal Law Order (SI/97-5)*  
-**Total Indexed Dossiers in Canada:** `5,468` across `39` issuing authorities  
+**Total Indexed Dossiers in Canada:** `5,469` across `39` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](canada-part-2.md) | [Part 3](canada-part-3.md) | [Part 4](canada-part-4.md)  
-**Last Automated Sync:** `2026-12-31 16:05 UTC`
+**Last Automated Sync:** `2026-12-31 16:30 UTC`
 
 ---
 
@@ -20,7 +20,7 @@
 - **[Natural Resources Canada](https://www.indexdata.org/canada/natural-resources-canada/)** (`152` dossiers) — [Authority Archive](https://www.indexdata.org/canada/natural-resources-canada/) | [RSS Feed](https://www.indexdata.org/canada/natural-resources-canada/feed/)
 - **[Health Canada](https://www.indexdata.org/canada/health-canada/)** (`84` dossiers) — [Authority Archive](https://www.indexdata.org/canada/health-canada/) | [RSS Feed](https://www.indexdata.org/canada/health-canada/feed/)
 - **[Innovation, Science and Economic Development Canada](https://www.indexdata.org/canada/innovation-science-and-economic-development-canada/)** (`82` dossiers) — [Authority Archive](https://www.indexdata.org/canada/innovation-science-and-economic-development-canada/) | [RSS Feed](https://www.indexdata.org/canada/innovation-science-and-economic-development-canada/feed/)
-- **[Environment and Climate Change Canada](https://www.indexdata.org/canada/environment-and-climate-change-canada/)** (`74` dossiers) — [Authority Archive](https://www.indexdata.org/canada/environment-and-climate-change-canada/) | [RSS Feed](https://www.indexdata.org/canada/environment-and-climate-change-canada/feed/)
+- **[Environment and Climate Change Canada](https://www.indexdata.org/canada/environment-and-climate-change-canada/)** (`75` dossiers) — [Authority Archive](https://www.indexdata.org/canada/environment-and-climate-change-canada/) | [RSS Feed](https://www.indexdata.org/canada/environment-and-climate-change-canada/feed/)
 - **[Global Affairs Canada](https://www.indexdata.org/canada/global-affairs-canada/)** (`62` dossiers) — [Authority Archive](https://www.indexdata.org/canada/global-affairs-canada/) | [RSS Feed](https://www.indexdata.org/canada/global-affairs-canada/feed/)
 - **[Government and Municipalities of Québec](https://www.indexdata.org/canada/government-and-municipalities-of-qu-bec/)** (`55` dossiers) — [Authority Archive](https://www.indexdata.org/canada/government-and-municipalities-of-qu-bec/) | [RSS Feed](https://www.indexdata.org/canada/government-and-municipalities-of-qu-bec/feed/)
 - **[Public Safety Canada](https://www.indexdata.org/canada/public-safety-canada/)** (`48` dossiers) — [Authority Archive](https://www.indexdata.org/canada/public-safety-canada/) | [RSS Feed](https://www.indexdata.org/canada/public-safety-canada/feed/)
@@ -55,7 +55,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 5,468)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 5,469)
 
 ### [Department of Justice Canada](https://www.indexdata.org/canada/department-of-justice-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-justice-canada/](https://www.indexdata.org/canada/department-of-justice-canada/) | [RSS Feed](https://www.indexdata.org/canada/department-of-justice-canada/feed/)
@@ -914,7 +914,6 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/department-of-jus
 - `[`SOR-80-325`]` **[Trident Aircraft Ltd. Regulations](https://www.indexdata.org/trident-aircraft-ltd-regulations/)** — `2026-09-30` | `6 Pages`
 - `[`SOR-80-310`]` **[Railway Costing Regulations](https://www.indexdata.org/railway-costing-regulations/)** — `2026-09-30` | `11 Pages`
 - `[`SOR-80-260`]` **[Golden Nematode Order](https://www.indexdata.org/golden-nematode-order/)** — `2026-09-30` | `3 Pages`
-- `[`SOR-80-217`]` **[National Parks of Canada Garbage Regulations](https://www.indexdata.org/national-parks-of-canada-garbage-regulations/)** — `2026-09-30` | `24 Pages`
 
 ### [Transport Canada](https://www.indexdata.org/canada/transport-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/transport-canada/](https://www.indexdata.org/canada/transport-canada/) | [RSS Feed](https://www.indexdata.org/canada/transport-canada/feed/)
@@ -1497,6 +1496,7 @@ Canonical Authority Archive: [https://www.indexdata.org/canada/employment-and-so
 ### [Environment and Climate Change Canada](https://www.indexdata.org/canada/environment-and-climate-change-canada/)
 Canonical Authority Archive: [https://www.indexdata.org/canada/environment-and-climate-change-canada/](https://www.indexdata.org/canada/environment-and-climate-change-canada/) | [RSS Feed](https://www.indexdata.org/canada/environment-and-climate-change-canada/feed/)
 
+- `[`CA-OPEN-44dbd58f-1cfb-4697-9103`]` **[Guidance Document for the Masked Name Regulations — guidance-masked-name-regulations-en.pdf](https://www.indexdata.org/guidance-document-for-the-masked-name-regulations-guidance-masked-name-regulations-en-pdf/)** — `2026-12-29` | `84 Pages`
 - `[`CA-OPEN-b8cf9a0f-bbb3-469c-b743`]` **[Federal Plastics Registry - 2024 data — FederalPlasticsRegistry-AnnualReport-2024-Data.pdf](https://www.indexdata.org/federal-plastics-registry-2024-data-federalplasticsregistry-annualreport-2024-data-pdf/)** — `2026-12-24` | `37 Pages`
 - `[`CA-OPEN-b8c79d2f-3bd7-4f26-8102`]` **[Eastern Waterfowl Survey (EWS25) — CWS_EWS25_ProtocolDataDictionary.pdf](https://www.indexdata.org/eastern-waterfowl-survey-ews25-cws_ews25_protocoldatadictionary-pdf/)** — `2026-12-01` | `13 Pages`
 - `[`CA-OPEN-fb7dd0e4-2feb-4fc1-96e7`]` **[Planning Map for Public EV Charging Infrastructure — CORRIDOR MAP user guide 2026.pdf](https://www.indexdata.org/planning-map-for-public-ev-charging-infrastructure-corridor-map-user-guide-2026-pdf/)** — `2026-11-01` | `2 Pages`
