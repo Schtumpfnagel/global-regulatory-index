@@ -5,15 +5,15 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `5,173` across `137` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `5,181` across `137` issuing authorities  
 **Catalog Volumes:** [Part 1](united-kingdom.md) | [Part 2](united-kingdom-part-2.md) | [Part 3](united-kingdom-part-3.md) | **[Part 4 (Current)]**  
-**Last Automated Sync:** `2026-12-31 19:11 UTC`
+**Last Automated Sync:** `2026-12-31 20:18 UTC`
 
 ---
 
 ## Issuing Authorities in United Kingdom (137 Authorities)
 
-- **[HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)** (`607` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
+- **[HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)** (`615` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
 - **[HM Government Legislation](https://www.indexdata.org/united-kingdom/hm-government-legislation/)** (`501` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-government-legislation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government-legislation/feed/)
 - **[Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)** (`364` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
 - **[HM Treasury](https://www.indexdata.org/united-kingdom/hm-treasury/)** (`322` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-treasury/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-treasury/feed/)
@@ -153,11 +153,15 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 4,501–5,173 of 5,173)
+## Indexed Statutory & Regulatory Dossiers (Records 4,501–5,181 of 5,181)
 
 ### [HM Government Legislation](https://www.indexdata.org/united-kingdom/hm-government-legislation/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-government-legislation/](https://www.indexdata.org/united-kingdom/hm-government-legislation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government-legislation/feed/)
 
+- `[`UKPGA-2025-3`]` **[Financial Assistance to Ukraine Act 2025](https://www.indexdata.org/financial-assistance-to-ukraine-act-2025/)** — `2025-01-16` | `6 Pages`
+- `[`UKPGA-2025-2`]` **[Commonwealth Parliamentary Association and International Committee of the Red Cross (Status) Act 2025](https://www.indexdata.org/commonwealth-parliamentary-association-and-international-committee-of-the-red-cross-status-act-2025/)** — `2025-01-16` | `12 Pages`
+- `[`UKPGA-2025-1`]` **[Lords Spiritual (Women) Act 2015 (Extension) Act 2025](https://www.indexdata.org/lords-spiritual-women-act-2015-extension-act-2025/)** — `2025-01-16` | `6 Pages`
+- `[`UKSI-2025-39`]` **[The Council Tax Reduction Schemes (Prescribed Requirements) (England) (Amendment) Regulations 2025](https://www.indexdata.org/the-council-tax-reduction-schemes-prescribed-requirements-england-amendment-regulations-2025/)** — `2025-01-15` | `8 Pages`
 - `[`UKSI-2025-8`]` **[The Council Tax (Demand Notices and Prescribed Classes of Dwellings) (England) (Amendment) Regulations 2025](https://www.indexdata.org/the-council-tax-demand-notices-and-prescribed-classes-of-dwellings-england-amendment-regulations-2025/)** — `2025-01-07` | `4 Pages`
 - `[`UKSI-2025-11`]` **[The Public Lending Right Scheme 1982 (Commencement of Variation) Order 2025](https://www.indexdata.org/the-public-lending-right-scheme-1982-commencement-of-variation-order-2025/)** — `2025-01-07` | `2 Pages`
 - `[`UKSI-2024-1384`]` **[The Net Zero Teesside (Correction) Order 2024](https://www.indexdata.org/the-net-zero-teesside-correction-order-2024/)** — `2024-12-20` | `8 Pages`
@@ -314,6 +318,8 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-govern
 ### [HM Treasury](https://www.indexdata.org/united-kingdom/hm-treasury/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-treasury/](https://www.indexdata.org/united-kingdom/hm-treasury/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-treasury/feed/)
 
+- `[`UKSI-2025-30`]` **[The Financial Services and Markets Act 2000 (Ring-fenced Bodies, Core Activities, Excluded Activities and Prohibitions) (Amendment) Order 2025](https://www.indexdata.org/the-financial-services-and-markets-act-2000-ring-fenced-bodies-core-activities-excluded-activities-and-prohibitions-amendment-order-2025/)** — `2025-01-13` | `20 Pages`
+- `[`UKSI-2025-29`]` **[The Short Selling Regulations 2025](https://www.indexdata.org/the-short-selling-regulations-2025/)** — `2025-01-13` | `32 Pages`
 - `[`UKSI-2025-26`]` **[The Free Zone (Customs Site No. 1 Forth) Designation Order 2025](https://www.indexdata.org/the-free-zone-customs-site-no-1-forth-designation-order-2025/)** — `2025-01-13` | `4 Pages`
 - `[`UKSI-2025-22`]` **[The Financial Services and Markets Act 2000 (Designated Activities) (Supervision and Enforcement) Regulations 2025](https://www.indexdata.org/the-financial-services-and-markets-act-2000-designated-activities-supervision-and-enforcement-regulations-2025/)** — `2025-01-13` | `12 Pages`
 - `[`UKSI-2025-20`]` **[The Customs (Safety and Security Procedures) Regulations 2025](https://www.indexdata.org/the-customs-safety-and-security-procedures-regulations-2025/)** — `2025-01-09` | `4 Pages`
@@ -435,6 +441,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-treasu
 ### [Ministry of Housing, Communities and Local Government](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/ministry-of-housing-communities-and-local-government/feed/)
 
+- `[`UKSI-2025-37`]` **[The Town and Country Planning (Northwood Headquarters) Special Development Order 2025](https://www.indexdata.org/the-town-and-country-planning-northwood-headquarters-special-development-order-2025/)** — `2025-01-14` | `20 Pages`
 - `[`UKSI-2025-34`]` **[The Gloucestershire (Electoral Changes) Order 2025](https://www.indexdata.org/the-gloucestershire-electoral-changes-order-2025/)** — `2025-01-10` | `8 Pages`
 - `[`UKSI-2025-33`]` **[The Oxfordshire (Electoral Changes) Order 2025](https://www.indexdata.org/the-oxfordshire-electoral-changes-order-2025/)** — `2025-01-10` | `12 Pages`
 - `[`UKSI-2025-5`]` **[The Rent Officers (Housing Benefit and Universal Credit Functions) (Modification) Order 2025](https://www.indexdata.org/the-rent-officers-housing-benefit-and-universal-credit-functions-modification-order-2025/)** — `2025-01-06` | `2 Pages`
@@ -501,6 +508,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/ministry-
 ### [Home Office](https://www.indexdata.org/united-kingdom/home-office/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/home-office/](https://www.indexdata.org/united-kingdom/home-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/home-office/feed/)
 
+- `[`UKSI-2025-36`]` **[The Firearms (Variation of Fees) Order 2025](https://www.indexdata.org/the-firearms-variation-of-fees-order-2025/)** — `2025-01-14` | `4 Pages`
 - `[`UKSI-2024-1369`]` **[The Misuse of Drugs and Misuse of Drugs (Designation) (England and Wales and Scotland) (Amendment) (No. 2) Regulations 2024](https://www.indexdata.org/the-misuse-of-drugs-and-misuse-of-drugs-designation-england-and-wales-and-scotland-amendment-no-2-regulations-2024/)** — `2024-12-19` | `8 Pages`
 - `[`UKSI-2024-1355`]` **[The Police, Crime, Sentencing and Courts Act 2022 (Youth Rehabilitation Order With Intensive Supervision and Surveillance) Piloting (Amendment) Regulations 2024](https://www.indexdata.org/the-police-crime-sentencing-and-courts-act-2022-youth-rehabilitation-order-with-intensive-supervision-and-surveillance-piloting-amendment-regulations-2024/)** — `2024-12-16` | `2 Pages`
 - `[`UKSI-2024-1331`]` **[The Home Detention Curfew and Requisite and Minimum Custodial Periods (Amendment) Order 2024](https://www.indexdata.org/the-home-detention-curfew-and-requisite-and-minimum-custodial-periods-amendment-order-2024/)** — `2024-12-12` | `4 Pages`
