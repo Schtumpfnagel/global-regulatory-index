@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,885` across `270` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,886` across `270` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md) | [Part 12](united-states-part-12.md)  
-**Last Automated Sync:** `2026-12-31 04:14 UTC`
+**Last Automated Sync:** `2026-12-31 05:34 UTC`
 
 ---
 
@@ -57,8 +57,8 @@
 - **[State Department](https://www.indexdata.org/united-states/state-department/)** (`81` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/state-department/) | [RSS Feed](https://www.indexdata.org/united-states/state-department/feed/)
 - **[Centers for Disease Control and Prevention (CDC)](https://www.indexdata.org/united-states/centers-for-disease-control-and-prevention-cdc/)** (`73` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/centers-for-disease-control-and-prevention-cdc/) | [RSS Feed](https://www.indexdata.org/united-states/centers-for-disease-control-and-prevention-cdc/feed/)
 - **[Federal Aviation Administration (FAA)](https://www.indexdata.org/united-states/federal-aviation-administration-faa/)** (`70` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-aviation-administration-faa/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration-faa/feed/)
+- **[United States Congress](https://www.indexdata.org/united-states/united-states-congress/)** (`68` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-congress/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-congress/feed/)
 - **[Federal Trade Commission](https://www.indexdata.org/united-states/federal-trade-commission/)** (`67` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-trade-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-trade-commission/feed/)
-- **[United States Congress](https://www.indexdata.org/united-states/united-states-congress/)** (`67` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-congress/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-congress/feed/)
 - **[Occupational Safety and Health Administration](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/)** (`66` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/) | [RSS Feed](https://www.indexdata.org/united-states/occupational-safety-and-health-administration/feed/)
 - **[Health and Human Services Department](https://www.indexdata.org/united-states/health-and-human-services-department/)** (`64` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/health-and-human-services-department/) | [RSS Feed](https://www.indexdata.org/united-states/health-and-human-services-department/feed/)
 - **[Small Business Administration](https://www.indexdata.org/united-states/small-business-administration/)** (`64` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/small-business-administration/) | [RSS Feed](https://www.indexdata.org/united-states/small-business-administration/feed/)
@@ -286,7 +286,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,885)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,886)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -1745,16 +1745,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-re
 - `[`US-FRPI-2026-24363`]` **[Change in Bank Control: Acquisitions of Shares of a Bank or Bank Holding Company](https://www.indexdata.org/change-in-bank-control-acquisitions-of-shares-of-a-bank-or-bank-holding-company/)** — `2026-11-30` | `3 Pages`
 - `[`2026-23060`]` **[Federal Reserve Bank Capital Stock](https://www.indexdata.org/federal-reserve-bank-capital-stock-4/)** — `2026-11-11` | `2 Pages`
 
-### [Food and Nutrition Administration](https://www.indexdata.org/united-states/food-and-nutrition-administration/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/food-and-nutrition-administration/](https://www.indexdata.org/united-states/food-and-nutrition-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-nutrition-administration/feed/)
-
-- `[`US-FRPI-2026-26010`]` **[Strengthening Integrity and Reducing Retailer Fraud in the Supplemental Nutrition Assistance Program](https://www.indexdata.org/strengthening-integrity-and-reducing-retailer-fraud-in-the-supplemental-nutrition-assistance-program/)** — `2026-12-21` | `145 Pages`
-- `[`2026-24643`]` **[Proposed Rule: Child Nutrition Programs: Aligning Program Requirements With the 2025-2030 Dietary Guidelines for Americans](https://www.indexdata.org/proposed-rule-child-nutrition-programs-aligning-program-requirements-with-the-2025-2030-dietary-guidelines-for-americans/)** — `2026-12-04` | `57 Pages`
-- `[`US-FR-2026-22944`]` **[Modification to Work Requirements for Able-Bodied Adults](https://www.indexdata.org/modification-to-work-requirements-for-able-bodied-adults-2/)** — `2026-11-10` | `16 Pages`
-- `[`2026-22944`]` **[Modification to Work Requirements for Able-Bodied Adults](https://www.indexdata.org/modification-to-work-requirements-for-able-bodied-adults/)** — `2026-11-10` | `16 Pages`
-- `[`2026-22936`]` **[Supplemental Nutrition Assistance Program: Reforming Categorical Eligibility](https://www.indexdata.org/supplemental-nutrition-assistance-program-reforming-categorical-eligibility/)** — `2026-11-10` | `12 Pages`
-- `[`US-FRPI-2026-22876`]` **[The Emergency Food Assistance Program Availability of Foods for Fiscal Year 2027](https://www.indexdata.org/the-emergency-food-assistance-program-availability-of-foods-for-fiscal-year-2027/)** — `2026-11-09` | `5 Pages`
-
 ### [Foreign Assets Control Office](https://www.indexdata.org/united-states/foreign-assets-control-office/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/foreign-assets-control-office/](https://www.indexdata.org/united-states/foreign-assets-control-office/) | [RSS Feed](https://www.indexdata.org/united-states/foreign-assets-control-office/feed/)
 
@@ -1801,6 +1791,15 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-de
 - `[`US-FRPI-2026-25432`]` **[Meetings; Sunshine Act](https://www.indexdata.org/meetings-sunshine-act-29/)** — `2026-12-11` | `2 Pages`
 - `[`US-FRPI-2026-25188`]` **[Meetings; Sunshine Act](https://www.indexdata.org/meetings-sunshine-act-25/)** — `2026-12-09` | `2 Pages`
 - `[`US-FR-2026-24372`]` **[Request for Information Regarding Information Technology Exams](https://www.indexdata.org/request-for-information-regarding-information-technology-exams/)** — `2026-12-01` | `4 Pages`
+
+### [Food and Nutrition Administration](https://www.indexdata.org/united-states/food-and-nutrition-administration/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/food-and-nutrition-administration/](https://www.indexdata.org/united-states/food-and-nutrition-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-nutrition-administration/feed/)
+
+- `[`US-FRPI-2026-26010`]` **[Strengthening Integrity and Reducing Retailer Fraud in the Supplemental Nutrition Assistance Program](https://www.indexdata.org/strengthening-integrity-and-reducing-retailer-fraud-in-the-supplemental-nutrition-assistance-program/)** — `2026-12-21` | `145 Pages`
+- `[`2026-24643`]` **[Proposed Rule: Child Nutrition Programs: Aligning Program Requirements With the 2025-2030 Dietary Guidelines for Americans](https://www.indexdata.org/proposed-rule-child-nutrition-programs-aligning-program-requirements-with-the-2025-2030-dietary-guidelines-for-americans/)** — `2026-12-04` | `57 Pages`
+- `[`US-FR-2026-22944`]` **[Modification to Work Requirements for Able-Bodied Adults](https://www.indexdata.org/modification-to-work-requirements-for-able-bodied-adults-2/)** — `2026-11-10` | `16 Pages`
+- `[`2026-22944`]` **[Modification to Work Requirements for Able-Bodied Adults](https://www.indexdata.org/modification-to-work-requirements-for-able-bodied-adults/)** — `2026-11-10` | `16 Pages`
+- `[`2026-22936`]` **[Supplemental Nutrition Assistance Program: Reforming Categorical Eligibility](https://www.indexdata.org/supplemental-nutrition-assistance-program-reforming-categorical-eligibility/)** — `2026-11-10` | `12 Pages`
 
 ### [Homeland Security Department](https://www.indexdata.org/united-states/homeland-security-department/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/homeland-security-department/](https://www.indexdata.org/united-states/homeland-security-department/) | [RSS Feed](https://www.indexdata.org/united-states/homeland-security-department/feed/)
@@ -1930,6 +1929,14 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/pension-be
 - `[`2026-24434`]` **[Annual Financial and Actuarial Information Reporting](https://www.indexdata.org/annual-financial-and-actuarial-information-reporting/)** — `2026-12-02` | `6 Pages`
 - `[`2026-24270`]` **[Reportable Events and Certain Other Notification Requirements](https://www.indexdata.org/reportable-events-and-certain-other-notification-requirements/)** — `2026-11-28` | `8 Pages`
 
+### [United States Congress](https://www.indexdata.org/united-states/united-states-congress/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/united-states-congress/](https://www.indexdata.org/united-states/united-states-congress/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-congress/feed/)
+
+- `[`US-PLAW-119publ156`]` **[Public Law 119 - 156 - Setting Consumer Standards for Lithium-Ion Batteries Act](https://www.indexdata.org/public-law-119-156-setting-consumer-standards-for-lithium-ion-batteries-act/)** — `2026-12-01` | `2 Pages`
+- `[`US-PLAW-119publ143`]` **[Public Law 119 - 143 - Common Cents Act](https://www.indexdata.org/public-law-119-143-common-cents-act/)** — `2026-12-01` | `6 Pages`
+- `[`US-PLAW-119publ101`]` **[Public Law 119 - 101 - 21st Century ROAD to Housing Act](https://www.indexdata.org/public-law-119-101-21st-century-road-to-housing-act/)** — `2026-12-01` | `140 Pages`
+- `[`US-CDOC-119tdoc9`]` **[Treaty Doc. 119-9 - NATIONAL DEBATE TOPIC FOR HIGH SCHOOLS, 2026 - 2027](https://www.indexdata.org/treaty-doc-119-9-national-debate-topic-for-high-schools-2026-2027/)** — `2026-12-01` | `34 Pages`
+
 ### [Agriculture Department](https://www.indexdata.org/united-states/agriculture-department/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/agriculture-department/](https://www.indexdata.org/united-states/agriculture-department/) | [RSS Feed](https://www.indexdata.org/united-states/agriculture-department/feed/)
 
@@ -2006,13 +2013,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-fish-a
 - `[`US-FR-2026-24572`]` **[Foreign Endangered Species; Receipt of Permit Applications](https://www.indexdata.org/foreign-endangered-species-receipt-of-permit-applications/)** — `2026-12-03` | `2 Pages`
 - `[`US-FR-2026-23615`]` **[Aquatic Nuisance Species Task Force Meeting](https://www.indexdata.org/aquatic-nuisance-species-task-force-meeting/)** — `2026-11-19` | `2 Pages`
 - `[`US-FRPI-2026-23561`]` **[Agency Information Collection Activities; Proposals, Submissions, and Approvals: Big Cat Public Safety Act](https://www.indexdata.org/agency-information-collection-activities-proposals-submissions-and-approvals-big-cat-public-safety-act/)** — `2026-11-18` | `14 Pages`
-
-### [United States Congress](https://www.indexdata.org/united-states/united-states-congress/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/united-states-congress/](https://www.indexdata.org/united-states/united-states-congress/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-congress/feed/)
-
-- `[`US-PLAW-119publ156`]` **[Public Law 119 - 156 - Setting Consumer Standards for Lithium-Ion Batteries Act](https://www.indexdata.org/public-law-119-156-setting-consumer-standards-for-lithium-ion-batteries-act/)** — `2026-12-01` | `2 Pages`
-- `[`US-PLAW-119publ143`]` **[Public Law 119 - 143 - Common Cents Act](https://www.indexdata.org/public-law-119-143-common-cents-act/)** — `2026-12-01` | `6 Pages`
-- `[`US-CDOC-119tdoc9`]` **[Treaty Doc. 119-9 - NATIONAL DEBATE TOPIC FOR HIGH SCHOOLS, 2026 - 2027](https://www.indexdata.org/treaty-doc-119-9-national-debate-topic-for-high-schools-2026-2027/)** — `2026-12-01` | `34 Pages`
 
 ### [Agricultural Marketing Service](https://www.indexdata.org/united-states/agricultural-marketing-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/agricultural-marketing-service/](https://www.indexdata.org/united-states/agricultural-marketing-service/) | [RSS Feed](https://www.indexdata.org/united-states/agricultural-marketing-service/feed/)
