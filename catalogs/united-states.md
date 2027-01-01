@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,973` across `270` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,979` across `270` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md) | [Part 12](united-states-part-12.md)  
-**Last Automated Sync:** `2027-01-01 17:02 UTC`
+**Last Automated Sync:** `2027-01-01 18:01 UTC`
 
 ---
 
@@ -43,12 +43,12 @@
 - **[Consumer Financial Protection Bureau](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/)** (`101` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/feed/)
 - **[U.S. Department of Energy (DOE)](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/)** (`99` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/feed/)
 - **[Federal Energy Regulatory Commission](https://www.indexdata.org/united-states/federal-energy-regulatory-commission/)** (`94` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-energy-regulatory-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-energy-regulatory-commission/feed/)
+- **[State of Hawaii — Department of Land and Natural Resources](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/)** (`91` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/) | [RSS Feed](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/feed/)
 - **[Surface Mining Reclamation and Enforcement Office](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/)** (`90` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/) | [RSS Feed](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/feed/)
 - **[National Credit Union Administration](https://www.indexdata.org/united-states/national-credit-union-administration/)** (`89` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-credit-union-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-credit-union-administration/feed/)
 - **[Consumer Product Safety Commission](https://www.indexdata.org/united-states/consumer-product-safety-commission/)** (`88` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/consumer-product-safety-commission/) | [RSS Feed](https://www.indexdata.org/united-states/consumer-product-safety-commission/feed/)
 - **[National Aeronautics and Space Administration](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration/)** (`87` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration/feed/)
 - **[Housing and Urban Development Department](https://www.indexdata.org/united-states/housing-and-urban-development-department/)** (`85` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/housing-and-urban-development-department/) | [RSS Feed](https://www.indexdata.org/united-states/housing-and-urban-development-department/feed/)
-- **[State of Hawaii — Department of Land and Natural Resources](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/)** (`85` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/) | [RSS Feed](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/feed/)
 - **[Defense Acquisition Regulations System](https://www.indexdata.org/united-states/defense-acquisition-regulations-system/)** (`84` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/defense-acquisition-regulations-system/) | [RSS Feed](https://www.indexdata.org/united-states/defense-acquisition-regulations-system/feed/)
 - **[National Aeronautics and Space Administration (NASA)](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/)** (`84` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/) | [RSS Feed](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/feed/)
 - **[Federal Motor Carrier Safety Administration](https://www.indexdata.org/united-states/federal-motor-carrier-safety-administration/)** (`82` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-motor-carrier-safety-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-motor-carrier-safety-administration/feed/)
@@ -286,7 +286,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,973)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,979)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -826,6 +826,61 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/national-m
 - `[`US-DOC-NOAA-74403`]` **[Estimating perception bias for the North Atlantic right whale sighting surveys (NARWSS)](https://www.indexdata.org/estimating-perception-bias-for-the-north-atlantic-right-whale-sighting-surveys-narwss/)** — `2026-11-24` | `20 Pages`
 - `[`US-DOC-NOAA-74390`]` **[Estimating abundance using a density spatial model : The Gulf of Maine humpback whale stock as a case study](https://www.indexdata.org/estimating-abundance-using-a-density-spatial-model-the-gulf-of-maine-humpback-whale-stock-as-a-case-study/)** — `2026-11-17` | `45 Pages`
 
+### [State of Hawaii — Department of Land and Natural Resources](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/) | [RSS Feed](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/feed/)
+
+- `[`US-HI-DLNR-41357`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — J-1](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-j-1/)** — `2027-01-01` | `8 Pages`
+- `[`US-HI-DLNR-41356`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — H-1](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-h-1/)** — `2027-01-01` | `8 Pages`
+- `[`US-HI-DLNR-41355`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — D-6](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-d-6-2/)** — `2027-01-01` | `11 Pages`
+- `[`US-HI-DLNR-41354`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — D-5](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-d-5-2/)** — `2027-01-01` | `4 Pages`
+- `[`US-HI-DLNR-41353`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — D-4](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-d-4-3/)** — `2027-01-01` | `7 Pages`
+- `[`US-HI-DLNR-41351`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — D-3](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-d-3-2/)** — `2027-01-01` | `7 Pages`
+- `[`US-HI-DLNR-41324`]` **[2026 DLNR Annual Report-web copy](https://www.indexdata.org/2026-dlnr-annual-report-web-copy-2/)** — `2027-01-01` | `68 Pages`
+- `[`US-HI-DLNR-41321`]` **[2026 DLNR Annual Report-web copy](https://www.indexdata.org/2026-dlnr-annual-report-web-copy/)** — `2027-01-01` | `68 Pages`
+- `[`US-HI-DLNR-41315`]` **[2026_DLNR_Annual_Report-web copy](https://www.indexdata.org/2026_dlnr_annual_report-web-copy/)** — `2027-01-01` | `68 Pages`
+- `[`US-HI-DLNR-41073`]` **[DLNR-2027-Organizational-Chart](https://www.indexdata.org/dlnr-2027-organizational-chart/)** — `2026-12-01` | `62 Pages`
+- `[`US-HI-DLNR-41071`]` **[V-AT-12-10-26](https://www.indexdata.org/v-at-12-10-26/)** — `2026-12-01` | `5 Pages`
+- `[`US-HI-DLNR-41070`]` **[VIII-AT-12-10-26](https://www.indexdata.org/viii-at-12-10-26/)** — `2026-12-01` | `3 Pages`
+- `[`US-HI-DLNR-41069`]` **[VI-AT-12-10-26](https://www.indexdata.org/vi-at-12-10-26/)** — `2026-12-01` | `4 Pages`
+- `[`US-HI-DLNR-41047`]` **[Minutes-261113](https://www.indexdata.org/minutes-261113/)** — `2026-12-01` | `11 Pages`
+- `[`US-HI-DLNR-41038`]` **[D-8T-12-11-26](https://www.indexdata.org/d-8t-12-11-26/)** — `2026-12-01` | `5 Pages`
+- `[`US-HI-DLNR-41031`]` **[C-1T-12-11-26](https://www.indexdata.org/c-1t-12-11-26/)** — `2026-12-01` | `2 Pages`
+- `[`US-HI-DLNR-41029`]` **[D-17T-12-10-26](https://www.indexdata.org/d-17t-12-10-26/)** — `2026-12-01` | `2 Pages`
+- `[`US-HI-DLNR-41028`]` **[D-9T-12-10-26](https://www.indexdata.org/d-9t-12-10-26/)** — `2026-12-01` | `3 Pages`
+- `[`US-HI-DLNR-41026`]` **[C-1T-12-10-26](https://www.indexdata.org/c-1t-12-10-26/)** — `2026-12-01` | `2 Pages`
+- `[`US-HI-DLNR-41024`]` **[Agenda-261211b](https://www.indexdata.org/agenda-261211b/)** — `2026-12-01` | `7 Pages`
+- `[`US-HI-DLNR-41021`]` **[D-2T-12-10-26](https://www.indexdata.org/d-2t-12-10-26/)** — `2026-12-01` | `2 Pages`
+- `[`US-HI-DLNR-41020`]` **[D-8T-12-10-26](https://www.indexdata.org/d-8t-12-10-26/)** — `2026-12-01` | `10 Pages`
+- `[`US-HI-DLNR-41018`]` **[D-4T-12-10-26](https://www.indexdata.org/d-4t-12-10-26/)** — `2026-12-01` | `2 Pages`
+- `[`US-HI-DLNR-41017`]` **[D-14T-12-10-26](https://www.indexdata.org/d-14t-12-10-26/)** — `2026-12-01` | `3 Pages`
+- `[`US-HI-DLNR-41011`]` **[H-1T-12-09-26-2](https://www.indexdata.org/h-1t-12-09-26-2/)** — `2026-12-01` | `8 Pages`
+- `[`US-HI-DLNR-41010`]` **[D-2T-12-09-26](https://www.indexdata.org/d-2t-12-09-26/)** — `2026-12-01` | `4 Pages`
+- `[`US-HI-DLNR-41009`]` **[H-1T-12-09-26-1](https://www.indexdata.org/h-1t-12-09-26-1/)** — `2026-12-01` | `7 Pages`
+- `[`US-HI-DLNR-41007`]` **[H-1T-12-09-26](https://www.indexdata.org/h-1t-12-09-26/)** — `2026-12-01` | `7 Pages`
+- `[`US-HI-DLNR-41005`]` **[H-1T-12-08-26-2](https://www.indexdata.org/h-1t-12-08-26-2/)** — `2026-12-01` | `17 Pages`
+- `[`US-HI-DLNR-41004`]` **[H-1T-12-08-26-1](https://www.indexdata.org/h-1t-12-08-26-1/)** — `2026-12-01` | `25 Pages`
+- `[`US-HI-DLNR-41002`]` **[Agenda-261211a](https://www.indexdata.org/agenda-261211a/)** — `2026-12-01` | `7 Pages`
+- `[`US-HI-DLNR-40998`]` **[H-1T-12-08-26](https://www.indexdata.org/h-1t-12-08-26/)** — `2026-12-01` | `25 Pages`
+- `[`US-HI-DLNR-40989`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — D-7a](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-d-7a/)** — `2026-12-01` | `8 Pages`
+- `[`US-HI-DLNR-40988`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — D-11a](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-d-11a/)** — `2026-12-01` | `10 Pages`
+- `[`US-HI-DLNR-40987`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — D-3a](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-d-3a/)** — `2026-12-01` | `6 Pages`
+- `[`US-HI-DLNR-40985`]` **[L-1T-12-05-26](https://www.indexdata.org/l-1t-12-05-26/)** — `2026-12-01` | `4 Pages`
+- `[`US-HI-DLNR-40984`]` **[H-1T-12-05-26](https://www.indexdata.org/h-1t-12-05-26/)** — `2026-12-01` | `4 Pages`
+- `[`US-HI-DLNR-40964`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — D-4](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-d-4-2/)** — `2026-12-01` | `8 Pages`
+- `[`US-HI-DLNR-40962`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — D-16](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-d-16/)** — `2026-12-01` | `6 Pages`
+- `[`US-HI-DLNR-40961`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — D-15](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-d-15/)** — `2026-12-01` | `5 Pages`
+- `[`US-HI-DLNR-40960`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — D-14](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-d-14/)** — `2026-12-01` | `12 Pages`
+- `[`US-HI-DLNR-40959`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — D-13](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-d-13/)** — `2026-12-01` | `8 Pages`
+- `[`US-HI-DLNR-40958`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — D-12](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-d-12/)** — `2026-12-01` | `7 Pages`
+- `[`US-HI-DLNR-40927`]` **[Agenda-261211](https://www.indexdata.org/agenda-261211/)** — `2026-12-01` | `7 Pages`
+- `[`US-HI-DLNR-40925`]` **[E-1-EXHIBIT-A](https://www.indexdata.org/e-1-exhibit-a/)** — `2026-12-01` | `3 Pages`
+- `[`US-HI-DLNR-40897`]` **[Agenda-261210](https://www.indexdata.org/agenda-261210/)** — `2026-12-01` | `4 Pages`
+- `[`US-HI-DLNR-40894`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — Item-VIII-A](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-item-viii-a/)** — `2026-12-01` | `43 Pages`
+- `[`US-HI-DLNR-40893`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — Item-VI-A-7](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-item-vi-a-7/)** — `2026-12-01` | `2 Pages`
+- `[`US-HI-DLNR-40892`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — Item-V-A](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-item-v-a/)** — `2026-12-01` | `9 Pages`
+- `[`US-HI-DLNR-40891`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — Item-IX-A](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-item-ix-a/)** — `2026-12-01` | `3 Pages`
+- `[`US-HI-DLNR-40890`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — Item-III](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-item-iii/)** — `2026-12-01` | `3 Pages`
+
 ### [National Aeronautics and Space Administration (NASA)](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/) | [RSS Feed](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/feed/)
 
@@ -930,55 +985,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-av
 - `[`2026-23397`]` **[Modernizing to Electronic Payments](https://www.indexdata.org/modernizing-to-electronic-payments/)** — `2026-11-17` | `10 Pages`
 - `[`2026-23372`]` **[Airworthiness Directives; Daher Aircraft, SAS](https://www.indexdata.org/airworthiness-directives-daher-aircraft-sas/)** — `2026-11-17` | `4 Pages`
 
-### [State of Hawaii — Department of Land and Natural Resources](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/) | [RSS Feed](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/feed/)
-
-- `[`US-HI-DLNR-41324`]` **[2026 DLNR Annual Report-web copy](https://www.indexdata.org/2026-dlnr-annual-report-web-copy-2/)** — `2027-01-01` | `68 Pages`
-- `[`US-HI-DLNR-41321`]` **[2026 DLNR Annual Report-web copy](https://www.indexdata.org/2026-dlnr-annual-report-web-copy/)** — `2027-01-01` | `68 Pages`
-- `[`US-HI-DLNR-41315`]` **[2026_DLNR_Annual_Report-web copy](https://www.indexdata.org/2026_dlnr_annual_report-web-copy/)** — `2027-01-01` | `68 Pages`
-- `[`US-HI-DLNR-41073`]` **[DLNR-2027-Organizational-Chart](https://www.indexdata.org/dlnr-2027-organizational-chart/)** — `2026-12-01` | `62 Pages`
-- `[`US-HI-DLNR-41071`]` **[V-AT-12-10-26](https://www.indexdata.org/v-at-12-10-26/)** — `2026-12-01` | `5 Pages`
-- `[`US-HI-DLNR-41070`]` **[VIII-AT-12-10-26](https://www.indexdata.org/viii-at-12-10-26/)** — `2026-12-01` | `3 Pages`
-- `[`US-HI-DLNR-41069`]` **[VI-AT-12-10-26](https://www.indexdata.org/vi-at-12-10-26/)** — `2026-12-01` | `4 Pages`
-- `[`US-HI-DLNR-41047`]` **[Minutes-261113](https://www.indexdata.org/minutes-261113/)** — `2026-12-01` | `11 Pages`
-- `[`US-HI-DLNR-41038`]` **[D-8T-12-11-26](https://www.indexdata.org/d-8t-12-11-26/)** — `2026-12-01` | `5 Pages`
-- `[`US-HI-DLNR-41031`]` **[C-1T-12-11-26](https://www.indexdata.org/c-1t-12-11-26/)** — `2026-12-01` | `2 Pages`
-- `[`US-HI-DLNR-41029`]` **[D-17T-12-10-26](https://www.indexdata.org/d-17t-12-10-26/)** — `2026-12-01` | `2 Pages`
-- `[`US-HI-DLNR-41028`]` **[D-9T-12-10-26](https://www.indexdata.org/d-9t-12-10-26/)** — `2026-12-01` | `3 Pages`
-- `[`US-HI-DLNR-41026`]` **[C-1T-12-10-26](https://www.indexdata.org/c-1t-12-10-26/)** — `2026-12-01` | `2 Pages`
-- `[`US-HI-DLNR-41024`]` **[Agenda-261211b](https://www.indexdata.org/agenda-261211b/)** — `2026-12-01` | `7 Pages`
-- `[`US-HI-DLNR-41021`]` **[D-2T-12-10-26](https://www.indexdata.org/d-2t-12-10-26/)** — `2026-12-01` | `2 Pages`
-- `[`US-HI-DLNR-41020`]` **[D-8T-12-10-26](https://www.indexdata.org/d-8t-12-10-26/)** — `2026-12-01` | `10 Pages`
-- `[`US-HI-DLNR-41018`]` **[D-4T-12-10-26](https://www.indexdata.org/d-4t-12-10-26/)** — `2026-12-01` | `2 Pages`
-- `[`US-HI-DLNR-41017`]` **[D-14T-12-10-26](https://www.indexdata.org/d-14t-12-10-26/)** — `2026-12-01` | `3 Pages`
-- `[`US-HI-DLNR-41011`]` **[H-1T-12-09-26-2](https://www.indexdata.org/h-1t-12-09-26-2/)** — `2026-12-01` | `8 Pages`
-- `[`US-HI-DLNR-41010`]` **[D-2T-12-09-26](https://www.indexdata.org/d-2t-12-09-26/)** — `2026-12-01` | `4 Pages`
-- `[`US-HI-DLNR-41009`]` **[H-1T-12-09-26-1](https://www.indexdata.org/h-1t-12-09-26-1/)** — `2026-12-01` | `7 Pages`
-- `[`US-HI-DLNR-41007`]` **[H-1T-12-09-26](https://www.indexdata.org/h-1t-12-09-26/)** — `2026-12-01` | `7 Pages`
-- `[`US-HI-DLNR-41005`]` **[H-1T-12-08-26-2](https://www.indexdata.org/h-1t-12-08-26-2/)** — `2026-12-01` | `17 Pages`
-- `[`US-HI-DLNR-41004`]` **[H-1T-12-08-26-1](https://www.indexdata.org/h-1t-12-08-26-1/)** — `2026-12-01` | `25 Pages`
-- `[`US-HI-DLNR-41002`]` **[Agenda-261211a](https://www.indexdata.org/agenda-261211a/)** — `2026-12-01` | `7 Pages`
-- `[`US-HI-DLNR-40998`]` **[H-1T-12-08-26](https://www.indexdata.org/h-1t-12-08-26/)** — `2026-12-01` | `25 Pages`
-- `[`US-HI-DLNR-40989`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — D-7a](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-d-7a/)** — `2026-12-01` | `8 Pages`
-- `[`US-HI-DLNR-40988`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — D-11a](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-d-11a/)** — `2026-12-01` | `10 Pages`
-- `[`US-HI-DLNR-40987`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — D-3a](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-d-3a/)** — `2026-12-01` | `6 Pages`
-- `[`US-HI-DLNR-40985`]` **[L-1T-12-05-26](https://www.indexdata.org/l-1t-12-05-26/)** — `2026-12-01` | `4 Pages`
-- `[`US-HI-DLNR-40984`]` **[H-1T-12-05-26](https://www.indexdata.org/h-1t-12-05-26/)** — `2026-12-01` | `4 Pages`
-- `[`US-HI-DLNR-40964`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — D-4](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-d-4-2/)** — `2026-12-01` | `8 Pages`
-- `[`US-HI-DLNR-40962`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — D-16](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-d-16/)** — `2026-12-01` | `6 Pages`
-- `[`US-HI-DLNR-40961`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — D-15](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-d-15/)** — `2026-12-01` | `5 Pages`
-- `[`US-HI-DLNR-40960`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — D-14](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-d-14/)** — `2026-12-01` | `12 Pages`
-- `[`US-HI-DLNR-40959`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — D-13](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-d-13/)** — `2026-12-01` | `8 Pages`
-- `[`US-HI-DLNR-40958`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — D-12](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-d-12/)** — `2026-12-01` | `7 Pages`
-- `[`US-HI-DLNR-40927`]` **[Agenda-261211](https://www.indexdata.org/agenda-261211/)** — `2026-12-01` | `7 Pages`
-- `[`US-HI-DLNR-40925`]` **[E-1-EXHIBIT-A](https://www.indexdata.org/e-1-exhibit-a/)** — `2026-12-01` | `3 Pages`
-- `[`US-HI-DLNR-40897`]` **[Agenda-261210](https://www.indexdata.org/agenda-261210/)** — `2026-12-01` | `4 Pages`
-- `[`US-HI-DLNR-40894`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — Item-VIII-A](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-item-viii-a/)** — `2026-12-01` | `43 Pages`
-- `[`US-HI-DLNR-40893`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — Item-VI-A-7](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-item-vi-a-7/)** — `2026-12-01` | `2 Pages`
-- `[`US-HI-DLNR-40892`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — Item-V-A](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-item-v-a/)** — `2026-12-01` | `9 Pages`
-- `[`US-HI-DLNR-40891`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — Item-IX-A](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-item-ix-a/)** — `2026-12-01` | `3 Pages`
-- `[`US-HI-DLNR-40890`]` **[State of Hawaii — Department of Land and Natural Resources (DLNR) — Item-III](https://www.indexdata.org/state-of-hawaii-department-of-land-and-natural-resources-dlnr-item-iii/)** — `2026-12-01` | `3 Pages`
-
 ### [Federal Aviation Administration (FAA)](https://www.indexdata.org/united-states/federal-aviation-administration-faa/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration-faa/](https://www.indexdata.org/united-states/federal-aviation-administration-faa/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration-faa/feed/)
 
@@ -1024,8 +1030,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-av
 - `[`US-FR-2026-23525`]` **[Accepted Means of Compliance; Airworthiness Standards: Normal Category Airplanes](https://www.indexdata.org/accepted-means-of-compliance-airworthiness-standards-normal-category-airplanes-2/)** — `2026-11-18` | `17 Pages`
 - `[`US-DOT-ROSAP-94444`]` **[Maintenance Data Terminal Second Invitation for Bid Integration Test Letter of Findings &#91;July 1990&#93;](https://www.indexdata.org/maintenance-data-terminal-second-invitation-for-bid-integration-test-letter-of-findings-july-1990/)** — `2026-11-16` | `6 Pages`
 - `[`US-DOT-ROSAP-94440`]` **[Maintenance Data Terminal Second Invitation for Bid Evaluation Test Letter of Findings &#91;April 1990&#93;](https://www.indexdata.org/maintenance-data-terminal-second-invitation-for-bid-evaluation-test-letter-of-findings-april-1990/)** — `2026-11-16` | `11 Pages`
-- `[`US-FR-2026-23198`]` **[Airworthiness Directives; The Boeing Company Airplanes](https://www.indexdata.org/airworthiness-directives-the-boeing-company-airplanes-311/)** — `2026-11-13` | `4 Pages`
-- `[`US-FR-2026-23194`]` **[Amendment of Class C Airspace; Laughlin Air Force Base, Del Rio, TX](https://www.indexdata.org/amendment-of-class-c-airspace-laughlin-air-force-base-del-rio-tx-2/)** — `2026-11-13` | `3 Pages`
 
 ### [National Oceanic and Atmospheric Administration (NOAA)](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration-noaa/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration-noaa/](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration-noaa/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration-noaa/feed/)
@@ -1525,22 +1529,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/national-c
 - `[`US-HHS-CDC-51440`]` **[The statistical design of the Health Household-Interview Survey](https://www.indexdata.org/the-statistical-design-of-the-health-household-interview-survey/)** — `2026-11-13` | `45 Pages`
 - `[`US-HHS-CDC-51246`]` **[Volume-of X-ray visits: United States, July 1960-June 1961](https://www.indexdata.org/volume-of-x-ray-visits-united-states-july-1960-june-1961/)** — `2026-11-13` | `61 Pages`
 
-### [National Highway Traffic Safety Administration (NHTSA)](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration-nhtsa/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/national-highway-traffic-safety-administration-nhtsa/](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration-nhtsa/) | [RSS Feed](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration-nhtsa/feed/)
-
-- `[`US-DOT-ROSAP-94854`]` **[Summary of Motor Vehicle Traffic Crashes: 2024 Data](https://www.indexdata.org/summary-of-motor-vehicle-traffic-crashes-2024-data/)** — `2026-12-29` | `12 Pages`
-- `[`US-DOT-ROSAP-94797`]` **[Early Estimates of Motor Vehicle Traffic Fatalities and Fatality Rate by Sub-Categories For the First Half (January-June) of 2026 &#91;Traffic Safety Facts&#93;](https://www.indexdata.org/early-estimates-of-motor-vehicle-traffic-fatalities-and-fatality-rate-by-sub-categories-for-the-first-half-january-june-of-2026-traffic-safety-facts/)** — `2026-12-23` | `10 Pages`
-- `[`US-DOT-ROSAP-94753`]` **[Special Crash Investigations: On-Site Child Restraint System Crash Investigation; Vehicle: 2005 Toyota Highlander; Location: Michigan; Date: June 2023](https://www.indexdata.org/special-crash-investigations-on-site-child-restraint-system-crash-investigation-vehicle-2005-toyota-highlander-location-michigan-date-june-2023/)** — `2026-12-16` | `55 Pages`
-- `[`US-DOT-ROSAP-94752`]` **[Motorcycle Crashes in the 2025 Crash Investigation Sampling System &#91;Traffic Safety Facts&#93;](https://www.indexdata.org/motorcycle-crashes-in-the-2025-crash-investigation-sampling-system-traffic-safety-facts/)** — `2026-12-16` | `11 Pages`
-- `[`US-DOT-ROSAP-94748`]` **[Special Crash Investigations: On-Site Child Restraint System Crash Investigation; Vehicle: 2017 Chevrolet Trax; Location: Illinois; Date: April 2023](https://www.indexdata.org/special-crash-investigations-on-site-child-restraint-system-crash-investigation-vehicle-2017-chevrolet-trax-location-illinois-date-april-2023/)** — `2026-12-15` | `127 Pages`
-- `[`US-DOT-ROSAP-94747`]` **[Special Crash Investigations: On-Site Rollover Crash Investigation; Vehicle: 2020 Toyota Corolla; Location: Nevada; Crash Date: November 2022](https://www.indexdata.org/special-crash-investigations-on-site-rollover-crash-investigation-vehicle-2020-toyota-corolla-location-nevada-crash-date-november-2022/)** — `2026-12-15` | `89 Pages`
-- `[`US-DOT-ROSAP-94746`]` **[Special Crash Investigations: On-Site Rollover Crash Investigation; Vehicle: 2019 Volvo XC60; Location: California; Crash Date: October 2022](https://www.indexdata.org/special-crash-investigations-on-site-rollover-crash-investigation-vehicle-2019-volvo-xc60-location-california-crash-date-october-2022/)** — `2026-12-15` | `65 Pages`
-- `[`US-DOT-ROSAP-94745`]` **[Special Crash Investigations: On-Site Ambulance Crash Investigation; Vehicle: 2019 Ford E-350 Type III Ambulance; Location: Pennsylvania; Crash Date: February 2024](https://www.indexdata.org/special-crash-investigations-on-site-ambulance-crash-investigation-vehicle-2019-ford-e-350-type-iii-ambulance-location-pennsylvania-crash-date-february-2024/)** — `2026-12-15` | `51 Pages`
-- `[`US-FR-2026-25266`]` **[Wabash National Corporation, Receipt of Petition for Decision of Inconsequential Noncompliance](https://www.indexdata.org/wabash-national-corporation-receipt-of-petition-for-decision-of-inconsequential-noncompliance/)** — `2026-12-11` | `3 Pages`
-- `[`US-FRPI-2026-23239`]` **[Federal Motor Vehicle Safety Standard: Modernization of FMVSS No. 108 to Accommodate Automated Driving Systems-Equipped Vehicles](https://www.indexdata.org/federal-motor-vehicle-safety-standard-modernization-of-fmvss-no-108-to-accommodate-automated-driving-systems-equipped-vehicles/)** — `2026-11-13` | `4 Pages`
-- `[`US-FRPI-2026-23238`]` **[Agency Information Collection Activities; Proposals, Submissions, and Approvals: Temporary Exemption from Motor Vehicle Safety and Bumper Standards](https://www.indexdata.org/agency-information-collection-activities-proposals-submissions-and-approvals-temporary-exemption-from-motor-vehicle-safety-and-bumper-standards/)** — `2026-11-13` | `11 Pages`
-- `[`US-DOT-ROSAP-94375`]` **[Characterization Testing of Crash Imminent Braking in Rear-End and Oncoming Crash Scenarios](https://www.indexdata.org/characterization-testing-of-crash-imminent-braking-in-rear-end-and-oncoming-crash-scenarios/)** — `2026-11-13` | `63 Pages`
-
 ### [National Institute for Occupational Safety and Health (NIOSH)](https://www.indexdata.org/united-states/national-institute-for-occupational-safety-and-health-niosh/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-institute-for-occupational-safety-and-health-niosh/](https://www.indexdata.org/united-states/national-institute-for-occupational-safety-and-health-niosh/) | [RSS Feed](https://www.indexdata.org/united-states/national-institute-for-occupational-safety-and-health-niosh/feed/)
 
@@ -1604,6 +1592,21 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/food-and-d
 - `[`2026-24517`]` **[Uniform Compliance Date for Food Labeling Regulations](https://www.indexdata.org/uniform-compliance-date-for-food-labeling-regulations-3/)** — `2026-12-03` | `2 Pages`
 - `[`2026-24009`]` **[VIAVI Solutions; Filing of Color Additive Petition](https://www.indexdata.org/viavi-solutions-filing-of-color-additive-petition/)** — `2026-11-25` | `2 Pages`
 
+### [National Highway Traffic Safety Administration (NHTSA)](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration-nhtsa/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/national-highway-traffic-safety-administration-nhtsa/](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration-nhtsa/) | [RSS Feed](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration-nhtsa/feed/)
+
+- `[`US-DOT-ROSAP-94854`]` **[Summary of Motor Vehicle Traffic Crashes: 2024 Data](https://www.indexdata.org/summary-of-motor-vehicle-traffic-crashes-2024-data/)** — `2026-12-29` | `12 Pages`
+- `[`US-DOT-ROSAP-94797`]` **[Early Estimates of Motor Vehicle Traffic Fatalities and Fatality Rate by Sub-Categories For the First Half (January-June) of 2026 &#91;Traffic Safety Facts&#93;](https://www.indexdata.org/early-estimates-of-motor-vehicle-traffic-fatalities-and-fatality-rate-by-sub-categories-for-the-first-half-january-june-of-2026-traffic-safety-facts/)** — `2026-12-23` | `10 Pages`
+- `[`US-DOT-ROSAP-94753`]` **[Special Crash Investigations: On-Site Child Restraint System Crash Investigation; Vehicle: 2005 Toyota Highlander; Location: Michigan; Date: June 2023](https://www.indexdata.org/special-crash-investigations-on-site-child-restraint-system-crash-investigation-vehicle-2005-toyota-highlander-location-michigan-date-june-2023/)** — `2026-12-16` | `55 Pages`
+- `[`US-DOT-ROSAP-94752`]` **[Motorcycle Crashes in the 2025 Crash Investigation Sampling System &#91;Traffic Safety Facts&#93;](https://www.indexdata.org/motorcycle-crashes-in-the-2025-crash-investigation-sampling-system-traffic-safety-facts/)** — `2026-12-16` | `11 Pages`
+- `[`US-DOT-ROSAP-94748`]` **[Special Crash Investigations: On-Site Child Restraint System Crash Investigation; Vehicle: 2017 Chevrolet Trax; Location: Illinois; Date: April 2023](https://www.indexdata.org/special-crash-investigations-on-site-child-restraint-system-crash-investigation-vehicle-2017-chevrolet-trax-location-illinois-date-april-2023/)** — `2026-12-15` | `127 Pages`
+- `[`US-DOT-ROSAP-94747`]` **[Special Crash Investigations: On-Site Rollover Crash Investigation; Vehicle: 2020 Toyota Corolla; Location: Nevada; Crash Date: November 2022](https://www.indexdata.org/special-crash-investigations-on-site-rollover-crash-investigation-vehicle-2020-toyota-corolla-location-nevada-crash-date-november-2022/)** — `2026-12-15` | `89 Pages`
+- `[`US-DOT-ROSAP-94746`]` **[Special Crash Investigations: On-Site Rollover Crash Investigation; Vehicle: 2019 Volvo XC60; Location: California; Crash Date: October 2022](https://www.indexdata.org/special-crash-investigations-on-site-rollover-crash-investigation-vehicle-2019-volvo-xc60-location-california-crash-date-october-2022/)** — `2026-12-15` | `65 Pages`
+- `[`US-DOT-ROSAP-94745`]` **[Special Crash Investigations: On-Site Ambulance Crash Investigation; Vehicle: 2019 Ford E-350 Type III Ambulance; Location: Pennsylvania; Crash Date: February 2024](https://www.indexdata.org/special-crash-investigations-on-site-ambulance-crash-investigation-vehicle-2019-ford-e-350-type-iii-ambulance-location-pennsylvania-crash-date-february-2024/)** — `2026-12-15` | `51 Pages`
+- `[`US-FR-2026-25266`]` **[Wabash National Corporation, Receipt of Petition for Decision of Inconsequential Noncompliance](https://www.indexdata.org/wabash-national-corporation-receipt-of-petition-for-decision-of-inconsequential-noncompliance/)** — `2026-12-11` | `3 Pages`
+- `[`US-FRPI-2026-23239`]` **[Federal Motor Vehicle Safety Standard: Modernization of FMVSS No. 108 to Accommodate Automated Driving Systems-Equipped Vehicles](https://www.indexdata.org/federal-motor-vehicle-safety-standard-modernization-of-fmvss-no-108-to-accommodate-automated-driving-systems-equipped-vehicles/)** — `2026-11-13` | `4 Pages`
+- `[`US-FRPI-2026-23238`]` **[Agency Information Collection Activities; Proposals, Submissions, and Approvals: Temporary Exemption from Motor Vehicle Safety and Bumper Standards](https://www.indexdata.org/agency-information-collection-activities-proposals-submissions-and-approvals-temporary-exemption-from-motor-vehicle-safety-and-bumper-standards/)** — `2026-11-13` | `11 Pages`
+
 ### [Internal Revenue Service](https://www.indexdata.org/united-states/internal-revenue-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/internal-revenue-service/](https://www.indexdata.org/united-states/internal-revenue-service/) | [RSS Feed](https://www.indexdata.org/united-states/internal-revenue-service/feed/)
 
@@ -1630,18 +1633,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-citize
 - `[`US-FR-2026-25758`]` **[Termination of the Designation of Sudan for Temporary Protected Status](https://www.indexdata.org/termination-of-the-designation-of-sudan-for-temporary-protected-status/)** — `2026-12-17` | `6 Pages`
 - `[`US-FRPI-2026-25758`]` **[Temporary Protected Status: Sudan; Termination of Designation](https://www.indexdata.org/temporary-protected-status-sudan-termination-of-designation/)** — `2026-12-16` | `19 Pages`
 - `[`US-FRPI-2026-25329`]` **[Temporary Protected Status: Lebanon; Termination of Designation](https://www.indexdata.org/temporary-protected-status-lebanon-termination-of-designation/)** — `2026-12-10` | `21 Pages`
-
-### [Centers for Medicare & Medicaid Services (CMS)](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services-cms/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services-cms/](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services-cms/) | [RSS Feed](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services-cms/feed/)
-
-- `[`US-FRPI-2026-25858`]` **[Guidance: Medicare Program; Inflation Reduction Act Medicare Drug Price Negotiation Program](https://www.indexdata.org/guidance-medicare-program-inflation-reduction-act-medicare-drug-price-negotiation-program/)** — `2026-12-17` | `2 Pages`
-- `[`US-FR-2026-25627`]` **[Agency Information Collection Activities: Proposed Collection; Comment Request](https://www.indexdata.org/agency-information-collection-activities-proposed-collection-comment-request/)** — `2026-12-16` | `2 Pages`
-- `[`US-FRPI-2026-23960`]` **[Medicare Program: Contract Year 2028 Policy and Technical Changes to the Medicare Advantage Program, Medicare Prescription Drug Benefit Program, and Programs of All Inclusive Care for the Elderly](https://www.indexdata.org/medicare-program-contract-year-2028-policy-and-technical-changes-to-the-medicare-advantage-program-medicare-prescription-drug-benefit-program-and-programs-of-all-inclusive-care-for-the-elderly/)** — `2026-11-21` | `868 Pages`
-- `[`US-FRPI-2026-23604`]` **[Medicare Program: Calendar Year 2027 Part A Premiums for the Uninsured Aged and for Certain Disabled Individuals Who Have Exhausted Other Entitlement](https://www.indexdata.org/medicare-program-calendar-year-2027-part-a-premiums-for-the-uninsured-aged-and-for-certain-disabled-individuals-who-have-exhausted-other-entitlement/)** — `2026-11-17` | `10 Pages`
-- `[`US-FRPI-2026-23603`]` **[Medicare Program: CY 2027 Inpatient Hospital Deductible and Hospital and Extended Care Services Coinsurance Amounts](https://www.indexdata.org/medicare-program-cy-2027-inpatient-hospital-deductible-and-hospital-and-extended-care-services-coinsurance-amounts/)** — `2026-11-17` | `12 Pages`
-- `[`US-FRPI-2026-23601`]` **[Medicare Program: Medicare Part B Monthly Actuarial Rates, Premium Rates, and Annual Deductible beginning January 1, 2027](https://www.indexdata.org/medicare-program-medicare-part-b-monthly-actuarial-rates-premium-rates-and-annual-deductible-beginning-january-1-2027/)** — `2026-11-17` | `29 Pages`
-- `[`US-FRPI-2026-23461`]` **[Medicare, Medicaid, and Marketplace Programs: Comprehensive Regulations to Uncover Suspicious Healthcare](https://www.indexdata.org/medicare-medicaid-and-marketplace-programs-comprehensive-regulations-to-uncover-suspicious-healthcare/)** — `2026-11-16` | `545 Pages`
-- `[`US-FRPI-2026-23237`]` **[Privacy Act; Matching Program](https://www.indexdata.org/privacy-act-matching-program/)** — `2026-11-13` | `5 Pages`
 
 ### [Consumer Financial Protection Bureau (CFPB)](https://www.indexdata.org/united-states/consumer-financial-protection-bureau-cfpb/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/consumer-financial-protection-bureau-cfpb/](https://www.indexdata.org/united-states/consumer-financial-protection-bureau-cfpb/) | [RSS Feed](https://www.indexdata.org/united-states/consumer-financial-protection-bureau-cfpb/feed/)
@@ -1678,6 +1669,17 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/postal-ser
 - `[`2026-24269`]` **[International Competitive Services Product and Price Changes](https://www.indexdata.org/international-competitive-services-product-and-price-changes-2/)** — `2026-11-28` | `10 Pages`
 - `[`2026-23917`]` **[International Proof of Delivery Service](https://www.indexdata.org/international-proof-of-delivery-service/)** — `2026-11-24` | `3 Pages`
 - `[`2026-23595`]` **[Domestic Competitive Products Pricing and Mailing Standards Changes](https://www.indexdata.org/domestic-competitive-products-pricing-and-mailing-standards-changes-7/)** — `2026-11-19` | `7 Pages`
+
+### [Centers for Medicare & Medicaid Services (CMS)](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services-cms/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services-cms/](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services-cms/) | [RSS Feed](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services-cms/feed/)
+
+- `[`US-FRPI-2026-25858`]` **[Guidance: Medicare Program; Inflation Reduction Act Medicare Drug Price Negotiation Program](https://www.indexdata.org/guidance-medicare-program-inflation-reduction-act-medicare-drug-price-negotiation-program/)** — `2026-12-17` | `2 Pages`
+- `[`US-FR-2026-25627`]` **[Agency Information Collection Activities: Proposed Collection; Comment Request](https://www.indexdata.org/agency-information-collection-activities-proposed-collection-comment-request/)** — `2026-12-16` | `2 Pages`
+- `[`US-FRPI-2026-23960`]` **[Medicare Program: Contract Year 2028 Policy and Technical Changes to the Medicare Advantage Program, Medicare Prescription Drug Benefit Program, and Programs of All Inclusive Care for the Elderly](https://www.indexdata.org/medicare-program-contract-year-2028-policy-and-technical-changes-to-the-medicare-advantage-program-medicare-prescription-drug-benefit-program-and-programs-of-all-inclusive-care-for-the-elderly/)** — `2026-11-21` | `868 Pages`
+- `[`US-FRPI-2026-23604`]` **[Medicare Program: Calendar Year 2027 Part A Premiums for the Uninsured Aged and for Certain Disabled Individuals Who Have Exhausted Other Entitlement](https://www.indexdata.org/medicare-program-calendar-year-2027-part-a-premiums-for-the-uninsured-aged-and-for-certain-disabled-individuals-who-have-exhausted-other-entitlement/)** — `2026-11-17` | `10 Pages`
+- `[`US-FRPI-2026-23603`]` **[Medicare Program: CY 2027 Inpatient Hospital Deductible and Hospital and Extended Care Services Coinsurance Amounts](https://www.indexdata.org/medicare-program-cy-2027-inpatient-hospital-deductible-and-hospital-and-extended-care-services-coinsurance-amounts/)** — `2026-11-17` | `12 Pages`
+- `[`US-FRPI-2026-23601`]` **[Medicare Program: Medicare Part B Monthly Actuarial Rates, Premium Rates, and Annual Deductible beginning January 1, 2027](https://www.indexdata.org/medicare-program-medicare-part-b-monthly-actuarial-rates-premium-rates-and-annual-deductible-beginning-january-1-2027/)** — `2026-11-17` | `29 Pages`
+- `[`US-FRPI-2026-23461`]` **[Medicare, Medicaid, and Marketplace Programs: Comprehensive Regulations to Uncover Suspicious Healthcare](https://www.indexdata.org/medicare-medicaid-and-marketplace-programs-comprehensive-regulations-to-uncover-suspicious-healthcare/)** — `2026-11-16` | `545 Pages`
 
 ### [Education Department](https://www.indexdata.org/united-states/education-department/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/education-department/](https://www.indexdata.org/united-states/education-department/) | [RSS Feed](https://www.indexdata.org/united-states/education-department/feed/)
@@ -1965,13 +1967,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-tr
 - `[`US-FR-2026-25402`]` **[Sunshine Act Meeting Notice](https://www.indexdata.org/sunshine-act-meeting-notice/)** — `2026-12-12` | `2 Pages`
 - `[`US-FRPI-2026-25402`]` **[Meetings; Sunshine Act](https://www.indexdata.org/meetings-sunshine-act-27/)** — `2026-12-10` | `2 Pages`
 
-### [Foreign Assets Control Office](https://www.indexdata.org/united-states/foreign-assets-control-office/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/foreign-assets-control-office/](https://www.indexdata.org/united-states/foreign-assets-control-office/) | [RSS Feed](https://www.indexdata.org/united-states/foreign-assets-control-office/feed/)
-
-- `[`US-FRPI-2026-25667`]` **[Sanctions Action](https://www.indexdata.org/sanctions-action/)** — `2026-12-16` | `6 Pages`
-- `[`US-FR-2026-23196`]` **[Publication of Russian Harmful Foreign Activities Sanctions Regulations Web General Licenses 55F and 115D](https://www.indexdata.org/publication-of-russian-harmful-foreign-activities-sanctions-regulations-web-general-licenses-55f-and-115d-2/)** — `2026-11-13` | `2 Pages`
-- `[`US-FR-2026-23195`]` **[Publication of a Cuba Sanctions Regulations Web General License](https://www.indexdata.org/publication-of-a-cuba-sanctions-regulations-web-general-license-2/)** — `2026-11-13` | `2 Pages`
-
 ### [Labor Department](https://www.indexdata.org/united-states/labor-department/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/labor-department/](https://www.indexdata.org/united-states/labor-department/) | [RSS Feed](https://www.indexdata.org/united-states/labor-department/feed/)
 
@@ -2222,6 +2217,11 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/financial-
 Canonical Authority Archive: [https://www.indexdata.org/united-states/food-safety-and-inspection-service/](https://www.indexdata.org/united-states/food-safety-and-inspection-service/) | [RSS Feed](https://www.indexdata.org/united-states/food-safety-and-inspection-service/feed/)
 
 - `[`2026-26549`]` **[Uniform Compliance Date for Food Labeling Regulations](https://www.indexdata.org/uniform-compliance-date-for-food-labeling-regulations-4/)** — `2026-12-30` | `2 Pages`
+
+### [Foreign Assets Control Office](https://www.indexdata.org/united-states/foreign-assets-control-office/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/foreign-assets-control-office/](https://www.indexdata.org/united-states/foreign-assets-control-office/) | [RSS Feed](https://www.indexdata.org/united-states/foreign-assets-control-office/feed/)
+
+- `[`US-FRPI-2026-25667`]` **[Sanctions Action](https://www.indexdata.org/sanctions-action/)** — `2026-12-16` | `6 Pages`
 
 ### [Forest Service](https://www.indexdata.org/united-states/forest-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/forest-service/](https://www.indexdata.org/united-states/forest-service/) | [RSS Feed](https://www.indexdata.org/united-states/forest-service/feed/)
