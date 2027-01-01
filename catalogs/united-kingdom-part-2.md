@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `5,186` across `137` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `5,191` across `137` issuing authorities  
 **Catalog Volumes:** [Part 1](united-kingdom.md) | **[Part 2 (Current)]** | [Part 3](united-kingdom-part-3.md) | [Part 4](united-kingdom-part-4.md)  
-**Last Automated Sync:** `2027-01-01 22:01 UTC`
+**Last Automated Sync:** `2027-01-01 23:02 UTC`
 
 ---
 
@@ -38,7 +38,7 @@
 - **[Marine Management Organisation](https://www.indexdata.org/united-kingdom/marine-management-organisation/)** (`69` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/marine-management-organisation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/marine-management-organisation/feed/)
 - **[Intellectual Property Office](https://www.indexdata.org/united-kingdom/intellectual-property-office/)** (`55` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/intellectual-property-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/intellectual-property-office/feed/)
 - **[Competition and Markets Authority](https://www.indexdata.org/united-kingdom/competition-and-markets-authority/)** (`54` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/competition-and-markets-authority/) | [RSS Feed](https://www.indexdata.org/united-kingdom/competition-and-markets-authority/feed/)
-- **[British Geological Survey](https://www.indexdata.org/united-kingdom/british-geological-survey/)** (`47` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/british-geological-survey/) | [RSS Feed](https://www.indexdata.org/united-kingdom/british-geological-survey/feed/)
+- **[British Geological Survey](https://www.indexdata.org/united-kingdom/british-geological-survey/)** (`52` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/british-geological-survey/) | [RSS Feed](https://www.indexdata.org/united-kingdom/british-geological-survey/feed/)
 - **[Offshore Petroleum Regulator for Environment and Decommissioning](https://www.indexdata.org/united-kingdom/offshore-petroleum-regulator-for-environment-and-decommissioning/)** (`47` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/offshore-petroleum-regulator-for-environment-and-decommissioning/) | [RSS Feed](https://www.indexdata.org/united-kingdom/offshore-petroleum-regulator-for-environment-and-decommissioning/feed/)
 - **[Foreign, Commonwealth & Development Office](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/)** (`45` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/feed/)
 - **[HM Land Registry](https://www.indexdata.org/united-kingdom/hm-land-registry/)** (`29` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-land-registry/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-land-registry/feed/)
@@ -153,11 +153,13 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 5,186)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 5,191)
 
 ### [HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
 
+- `[`UK-GOV-f6c323d7-8c9c-4bbe-846d-9117ac3e46f4-1`]` **[94 Leatham Crescent, Featherstone, Pontefract, WF7 5DR:MAN/00DB/MRA/2026/0155 — WF7 5DR_MAN/00DB/MRA/2026/0155_Decision](https://www.indexdata.org/94-leatham-crescent-featherstone-pontefract-wf7-5drman-00db-mra-2026-0155-wf7-5dr_man-00db-mra-2026-0155_decision/)** — `2026-12-03` | `7 Pages`
+- `[`UK-GOV-ede5f934-fbac-42c6-9b1f-6521ac413168-1`]` **[R Begum v The Governing Body of Harbinger Primary School: 6019919/2024 — R Begum v The Governing Body of Harbinger Primary School: 6019919/2024 - Judgment](https://www.indexdata.org/r-begum-v-the-governing-body-of-harbinger-primary-school-6019919-2024-r-begum-v-the-governing-body-of-harbinger-primary-school-6019919-2024-judgment/)** — `2026-12-03` | `2 Pages`
 - `[`UK-GOV-e92fb4b5-e1e8-466e-bb34-50128626bcea-1`]` **[65 Cowley Road, Walton, Liverpool,L4 5SY:MAN/00BY/MRA/2026/0250 — L4 5SY_MAN/00BY/MRA/2026/0250_Decision](https://www.indexdata.org/65-cowley-road-walton-liverpooll4-5syman-00by-mra-2026-0250-l4-5sy_man-00by-mra-2026-0250_decision/)** — `2026-12-03` | `8 Pages`
 - `[`UK-GOV-e0a1253f-7a5e-435d-b887-d53e3963a899-1`]` **[39 Albert Road, Morley, Leeds,West Yorkshire, LS27 8JX:MAN/00DA/MRA/2026/0222 — LS27 8JX_MAN/00DA/MRA/2026/0222_Decision](https://www.indexdata.org/39-albert-road-morley-leedswest-yorkshire-ls27-8jxman-00da-mra-2026-0222-ls27-8jx_man-00da-mra-2026-0222_decision/)** — `2026-12-03` | `11 Pages`
 - `[`UK-GOV-dae1f0e8-3c11-4bc1-a715-6bbc809f1690-1`]` **[16 The Hayes, Birmingham, B31 3QG: BIR/00CN/MDT/2025/0002 — B31 3QG_ BIR/00CN/MDT/2025/0002_Decision](https://www.indexdata.org/16-the-hayes-birmingham-b31-3qg-bir-00cn-mdt-2025-0002-b31-3qg_-bir-00cn-mdt-2025-0002_decision/)** — `2026-12-03` | `5 Pages`
@@ -449,11 +451,12 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts
 - `[`UK-GOV-7607c0d4-25ad-4f10-a2f7-9a5fb257a2b9-2`]` **[Mrs S Dickinson v Sally Salon Services Ltd: 8003047/2025 — Mrs S Dickinson v Sally Salon Services Ltd: 8003047/2025 - Reconsideration](https://www.indexdata.org/mrs-s-dickinson-v-sally-salon-services-ltd-8003047-2025-mrs-s-dickinson-v-sally-salon-services-ltd-8003047-2025-reconsideration/)** — `2026-11-05` | `5 Pages`
 - `[`UK-GOV-7607c0d4-25ad-4f10-a2f7-9a5fb257a2b9-1`]` **[Mrs S Dickinson v Sally Salon Services Ltd: 8003047/2025 — Mrs S Dickinson v Sally Salon Services Ltd: 8003047/2025 - Preliminary](https://www.indexdata.org/mrs-s-dickinson-v-sally-salon-services-ltd-8003047-2025-mrs-s-dickinson-v-sally-salon-services-ltd-8003047-2025-preliminary/)** — `2026-11-05` | `9 Pages`
 - `[`UK-GOV-495ffd8c-3575-409d-af02-97c20e392d85-1`]` **[Mx A O’Reilly v XBP Europe Ltd: 6016826/2025 — Mx A O’Reilly v XBP Europe Ltd: 6016826/2025 - Judgment with Reasons](https://www.indexdata.org/mx-a-oreilly-v-xbp-europe-ltd-6016826-2025-mx-a-oreilly-v-xbp-europe-ltd-6016826-2025-judgment-with-reasons/)** — `2026-11-05` | `5 Pages`
-- `[`UK-GOV-1a1b9afc-cf79-45c3-be21-451b3f76973c-1`]` **[Flat 30, 249 High Road, Chadwell Heath, Essex, RM6 6AS: LON/00AB/MRA/2026/0245 — RM6 6AS_LON/00AB/MRA/2026/0245_Decision](https://www.indexdata.org/flat-30-249-high-road-chadwell-heath-essex-rm6-6as-lon-00ab-mra-2026-0245-rm6-6as_lon-00ab-mra-2026-0245_decision/)** — `2026-11-05` | `7 Pages`
 
 ### [Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
 
+- `[`UK-JUD-134096`]` **[Courts and Tribunals Judiciary: Shell v PUS 3](https://www.indexdata.org/courts-and-tribunals-judiciary-shell-v-pus-3/)** — `2026-12-03` | `13 Pages`
+- `[`UK-JUD-134086`]` **[Courts and Tribunals Judiciary: R -v- Venables and Cloake](https://www.indexdata.org/courts-and-tribunals-judiciary-r-v-venables-and-cloake/)** — `2026-12-03` | `13 Pages`
 - `[`UK-JUD-134065`]` **[Courts and Tribunals Judiciary: Davies -ac- Wwch Grwner El Fawrhydi Dros Ogledd-Orllewin Cymru](https://www.indexdata.org/courts-and-tribunals-judiciary-davies-ac-wwch-grwner-el-fawrhydi-dros-ogledd-orllewin-cymru/)** — `2026-12-02` | `8 Pages`
 - `[`UK-JUD-134062`]` **[Courts and Tribunals Judiciary: Davies -v- His Majesty’s Senior Coroner for North West Wales](https://www.indexdata.org/courts-and-tribunals-judiciary-davies-v-his-majestys-senior-coroner-for-north-west-wales/)** — `2026-12-02` | `8 Pages`
 - `[`UK-JUD-134059`]` **[Courts and Tribunals Judiciary: R -v- Mears and Parfrey](https://www.indexdata.org/courts-and-tribunals-judiciary-r-v-mears-and-parfrey/)** — `2026-12-02` | `15 Pages`
@@ -1700,15 +1703,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/building-
 - `[`UK-GOV-a2cf3e7a-e9e6-45a0-8ba5-32c057afd949-2`]` **[Resources for communications network providers — 23 June 2020: Market Engagement Event Slide Deck](https://www.indexdata.org/resources-for-communications-network-providers-23-june-2020-market-engagement-event-slide-deck/)** — `2026-11-18` | `41 Pages`
 - `[`UK-GOV-a2cf3e7a-e9e6-45a0-8ba5-32c057afd949-1`]` **[Resources for communications network providers — February 2020: Market engagement presentation](https://www.indexdata.org/resources-for-communications-network-providers-february-2020-market-engagement-presentation/)** — `2026-11-18` | `37 Pages`
 
-### [Cabinet Office](https://www.indexdata.org/united-kingdom/cabinet-office/)
-Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/cabinet-office/](https://www.indexdata.org/united-kingdom/cabinet-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/cabinet-office/feed/)
-
-- `[`UKSI-2026-1186`]` **[The Withdrawal Agreement (Windsor Framework and Governance) (Amendment) Regulations 2026](https://www.indexdata.org/the-withdrawal-agreement-windsor-framework-and-governance-amendment-regulations-2026/)** — `2026-11-11` | `5 Pages`
-- `[`UK-GOV-8cb56210-606c-4b0c-b821-b09eaf25a972-9`]` **[Update on the Government response to the Humble Address motion — Letter to Chair of the Intelligence and Security Committee - 5 November 2026](https://www.indexdata.org/update-on-the-government-response-to-the-humble-address-motion-letter-to-chair-of-the-intelligence-and-security-committee-5-november-2026/)** — `2026-11-05` | `3 Pages`
-- `[`UK-GOV-8cb56210-606c-4b0c-b821-b09eaf25a972-11`]` **[Update on the Government response to the Humble Address motion — Letter to Chair of the Foreign Affairs Committee - 5 November 2026](https://www.indexdata.org/update-on-the-government-response-to-the-humble-address-motion-letter-to-chair-of-the-foreign-affairs-committee-5-november-2026/)** — `2026-11-05` | `2 Pages`
-- `[`UK-GOV-8cb56210-606c-4b0c-b821-b09eaf25a972-10`]` **[Update on the Government response to the Humble Address motion — Letter to Chair of the Public Administration and Constitutional Affairs Committee - 5 November 2026](https://www.indexdata.org/update-on-the-government-response-to-the-humble-address-motion-letter-to-chair-of-the-public-administration-and-constitutional-affairs-committee-5-november-2026/)** — `2026-11-05` | `2 Pages`
-- `[`UK-GOV-0b34fefe-e127-4bcc-8966-47a3c19b1ff4-1`]` **[Cabinet Secretary's Objectives 2026-27 — Cabinet Secretary's Objectives 2026-27 (updated)](https://www.indexdata.org/cabinet-secretarys-objectives-2026-27-cabinet-secretarys-objectives-2026-27-updated/)** — `2026-11-05` | `6 Pages`
-
 ### [Civil Nuclear Police Authority](https://www.indexdata.org/united-kingdom/civil-nuclear-police-authority/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/civil-nuclear-police-authority/](https://www.indexdata.org/united-kingdom/civil-nuclear-police-authority/) | [RSS Feed](https://www.indexdata.org/united-kingdom/civil-nuclear-police-authority/feed/)
 
@@ -1781,6 +1775,14 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/uk-parlia
 - `[`UK-GOV-b6a87318-664f-4d48-a602-761fdbfe491f-1`]` **[Employer’s application for a determination where a trade union and employer have not entered into an access agreement — Application under section 70ZE of Trade Union and Labour Relations (Consolidation) Act 1992](https://www.indexdata.org/employers-application-for-a-determination-where-a-trade-union-and-employer-have-not-entered-into-an-access-agreement-application-under-section-70ze-of-trade-union-and-labour-relatio/)** — `2026-11-09` | `6 Pages`
 - `[`UK-GOV-4448d334-c76f-4f5f-a207-daf23e3071b0-2`]` **[Complaint that a party has breached a statutory access agreement, or a third party has taken steps to prevent access — Response to a complaint under section 70ZH of the Trade Union and Labour Relations (Consolidation) Act 1992](https://www.indexdata.org/complaint-that-a-party-has-breached-a-statutory-access-agreement-or-a-third-party-has-taken-steps-to-prevent-access-response-to-a-complaint-under-section-70zh-of-the-trade-union-and-labour/)** — `2026-11-09` | `5 Pages`
 
+### [Cabinet Office](https://www.indexdata.org/united-kingdom/cabinet-office/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/cabinet-office/](https://www.indexdata.org/united-kingdom/cabinet-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/cabinet-office/feed/)
+
+- `[`UKSI-2026-1186`]` **[The Withdrawal Agreement (Windsor Framework and Governance) (Amendment) Regulations 2026](https://www.indexdata.org/the-withdrawal-agreement-windsor-framework-and-governance-amendment-regulations-2026/)** — `2026-11-11` | `5 Pages`
+- `[`UK-GOV-8cb56210-606c-4b0c-b821-b09eaf25a972-9`]` **[Update on the Government response to the Humble Address motion — Letter to Chair of the Intelligence and Security Committee - 5 November 2026](https://www.indexdata.org/update-on-the-government-response-to-the-humble-address-motion-letter-to-chair-of-the-intelligence-and-security-committee-5-november-2026/)** — `2026-11-05` | `3 Pages`
+- `[`UK-GOV-8cb56210-606c-4b0c-b821-b09eaf25a972-11`]` **[Update on the Government response to the Humble Address motion — Letter to Chair of the Foreign Affairs Committee - 5 November 2026](https://www.indexdata.org/update-on-the-government-response-to-the-humble-address-motion-letter-to-chair-of-the-foreign-affairs-committee-5-november-2026/)** — `2026-11-05` | `2 Pages`
+- `[`UK-GOV-8cb56210-606c-4b0c-b821-b09eaf25a972-10`]` **[Update on the Government response to the Humble Address motion — Letter to Chair of the Public Administration and Constitutional Affairs Committee - 5 November 2026](https://www.indexdata.org/update-on-the-government-response-to-the-humble-address-motion-letter-to-chair-of-the-public-administration-and-constitutional-affairs-committee-5-november-2026/)** — `2026-11-05` | `2 Pages`
+
 ### [Gov Facility Services Limited](https://www.indexdata.org/united-kingdom/gov-facility-services-limited/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/gov-facility-services-limited/](https://www.indexdata.org/united-kingdom/gov-facility-services-limited/) | [RSS Feed](https://www.indexdata.org/united-kingdom/gov-facility-services-limited/feed/)
 
@@ -1813,6 +1815,13 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/uk-parlia
 - `[`UK-GOV-6267a880-f968-4447-8aca-206d9176d589-1`]` **[RPC meeting minutes, 11 May 2026 — May 2026 minutes](https://www.indexdata.org/rpc-meeting-minutes-11-may-2026-may-2026-minutes/)** — `2026-11-19` | `2 Pages`
 - `[`UK-GOV-68c25b11-325a-43a4-87a4-b7e98433664b-1`]` **[RPC opinion: The Persistent Organic Pollutants (Amendment) Regulations 2026 — RPC Opinion: persistent organic pollutants OA](https://www.indexdata.org/rpc-opinion-the-persistent-organic-pollutants-amendment-regulations-2026-rpc-opinion-persistent-organic-pollutants-oa/)** — `2026-11-12` | `9 Pages`
 
+### [Advisory Council on the Misuse of Drugs](https://www.indexdata.org/united-kingdom/advisory-council-on-the-misuse-of-drugs/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/advisory-council-on-the-misuse-of-drugs/](https://www.indexdata.org/united-kingdom/advisory-council-on-the-misuse-of-drugs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/advisory-council-on-the-misuse-of-drugs/feed/)
+
+- `[`UK-GOV-ecf4d506-6e59-4bd6-bfc2-93e92935ff7b-1`]` **[Extending the prescribing responsibilities of physiotherapists — Proposal to extend the prescribing responsibilities of physiotherapists](https://www.indexdata.org/extending-the-prescribing-responsibilities-of-physiotherapists-proposal-to-extend-the-prescribing-responsibilities-of-physiotherapists/)** — `2026-12-03` | `4 Pages`
+- `[`UK-GOV-d43fa030-25ba-44a9-8c9b-8adc754d26e7-1`]` **[Extending the responsibilities of ODPs regarding controlled drugs — Advice on a proposal to extend the responsibilities of operating department practitioners regarding controlled drug medicines](https://www.indexdata.org/extending-the-responsibilities-of-odps-regarding-controlled-drugs-advice-on-a-proposal-to-extend-the-responsibilities-of-operating-department-practitioners-regarding-controlled-drug-medicine/)** — `2026-12-03` | `3 Pages`
+- `[`UK-GOV-932e316a-9cf7-400e-9829-6a3164ae94df-1`]` **[Extending the medicines responsibilities of paramedics — Proposal to extend the medicines responsibilities of paramedics](https://www.indexdata.org/extending-the-medicines-responsibilities-of-paramedics-proposal-to-extend-the-medicines-responsibilities-of-paramedics/)** — `2026-12-03` | `4 Pages`
+
 ### [Border Force](https://www.indexdata.org/united-kingdom/border-force/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/border-force/](https://www.indexdata.org/united-kingdom/border-force/) | [RSS Feed](https://www.indexdata.org/united-kingdom/border-force/feed/)
 
@@ -1841,13 +1850,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/marine-ac
 - `[`UK-GOV-f4b0f049-570f-47f5-a18a-a9db67be4e8a-1`]` **[Foundering of the sailing yacht Bayesian with the loss of seven lives — MAIB investigation report 22-2026: Bayesian](https://www.indexdata.org/foundering-of-the-sailing-yacht-bayesian-with-the-loss-of-seven-lives-maib-investigation-report-22-2026-bayesian/)** — `2026-11-19` | `145 Pages`
 - `[`UK-GOV-45206d41-30de-4988-8a6b-ef5f1ca88ddc-1`]` **[Is your vessel vulnerable to the effects of extreme weather? — Printable PDF version](https://www.indexdata.org/is-your-vessel-vulnerable-to-the-effects-of-extreme-weather-printable-pdf-version/)** — `2026-11-19` | `2 Pages`
 
-### [Rochdale Borough Council](https://www.indexdata.org/united-kingdom/rochdale-borough-council/)
-Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/rochdale-borough-council/](https://www.indexdata.org/united-kingdom/rochdale-borough-council/) | [RSS Feed](https://www.indexdata.org/united-kingdom/rochdale-borough-council/feed/)
-
-- `[`UK-DGOV-d7acc439-f74-81cc7537-b23`]` **[Contract Register — STAR council contracts registers data fields explained (pdf)](https://www.indexdata.org/contract-register-star-council-contracts-registers-data-fields-explained-pdf/)** — `2026-11-05` | `3 Pages`
-- `[`UK-DGOV-1ed5d69d-324-f69b6337-910`]` **[Invitation to tender — Apr-Jun 2016 Invitation to Tender (pdf)](https://www.indexdata.org/invitation-to-tender-apr-jun-2016-invitation-to-tender-pdf/)** — `2026-11-05` | `4 Pages`
-- `[`UK-DGOV-1ed5d69d-324-e513e6ec-4d3`]` **[Invitation to tender — Oct-Dec 2022 Invitation to Tender (pdf)](https://www.indexdata.org/invitation-to-tender-oct-dec-2022-invitation-to-tender-pdf/)** — `2026-11-05` | `2 Pages`
-
 ### [Secretary of State for Transport](https://www.indexdata.org/united-kingdom/secretary-of-state-for-transport/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/secretary-of-state-for-transport/](https://www.indexdata.org/united-kingdom/secretary-of-state-for-transport/) | [RSS Feed](https://www.indexdata.org/united-kingdom/secretary-of-state-for-transport/feed/)
 
@@ -1868,12 +1870,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/uk-health
 - `[`UK-GOV-5f54c4a2-7631-11e4-a3cb-005056011aef-1`]` **[Complete routine immunisation schedule — Complete routine immunisation schedule from 1 September 2026 (print version)](https://www.indexdata.org/complete-routine-immunisation-schedule-complete-routine-immunisation-schedule-from-1-september-2026-print-version/)** — `2026-11-30` | `2 Pages`
 - `[`UK-GOV-d446c753-58da-49a4-bdfc-4dfc01d72d12-1`]` **[Vaccinations for older adults — Guide to vaccinations for adults over 65](https://www.indexdata.org/vaccinations-for-older-adults-guide-to-vaccinations-for-adults-over-65/)** — `2026-11-19` | `20 Pages`
 - `[`UK-GOV-d91e113f-f694-476e-9aab-6b5222169394-1`]` **[UK Field Epidemiology Training Programme (UKFETP) — UK Field Epidemiology Training Programme Prospectus 2027](https://www.indexdata.org/uk-field-epidemiology-training-programme-ukfetp-uk-field-epidemiology-training-programme-prospectus-2027/)** — `2026-11-17` | `24 Pages`
-
-### [Advisory Council on the Misuse of Drugs](https://www.indexdata.org/united-kingdom/advisory-council-on-the-misuse-of-drugs/)
-Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/advisory-council-on-the-misuse-of-drugs/](https://www.indexdata.org/united-kingdom/advisory-council-on-the-misuse-of-drugs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/advisory-council-on-the-misuse-of-drugs/feed/)
-
-- `[`UK-GOV-d43fa030-25ba-44a9-8c9b-8adc754d26e7-1`]` **[Extending the responsibilities of ODPs regarding controlled drugs — Advice on a proposal to extend the responsibilities of operating department practitioners regarding controlled drug medicines](https://www.indexdata.org/extending-the-responsibilities-of-odps-regarding-controlled-drugs-advice-on-a-proposal-to-extend-the-responsibilities-of-operating-department-practitioners-regarding-controlled-drug-medicine/)** — `2026-12-03` | `3 Pages`
-- `[`UK-GOV-932e316a-9cf7-400e-9829-6a3164ae94df-1`]` **[Extending the medicines responsibilities of paramedics — Proposal to extend the medicines responsibilities of paramedics](https://www.indexdata.org/extending-the-medicines-responsibilities-of-paramedics-proposal-to-extend-the-medicines-responsibilities-of-paramedics/)** — `2026-12-03` | `4 Pages`
 
 ### [Companies House](https://www.indexdata.org/united-kingdom/companies-house/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/companies-house/](https://www.indexdata.org/united-kingdom/companies-house/) | [RSS Feed](https://www.indexdata.org/united-kingdom/companies-house/feed/)
