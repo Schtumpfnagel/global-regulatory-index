@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,217` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,219` across `171` issuing authorities  
 **Catalog Volumes:** [Part 1](united-nations.md) | [Part 2](united-nations-part-2.md) | [Part 3](united-nations-part-3.md) | [Part 4](united-nations-part-4.md) | **[Part 5 (Current)]**  
-**Last Automated Sync:** `2027-01-01 18:01 UTC`
+**Last Automated Sync:** `2027-01-01 18:44 UTC`
 
 ---
 
@@ -21,7 +21,7 @@
 - **[UN Security Council (UNSC)](https://www.indexdata.org/united-nations/un-security-council-unsc/)** (`348` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-security-council-unsc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-security-council-unsc/feed/)
 - **[UN Development Programme (UNDP)](https://www.indexdata.org/united-nations/un-development-programme-undp/)** (`283` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-development-programme-undp/) | [RSS Feed](https://www.indexdata.org/united-nations/un-development-programme-undp/feed/) | [Wikidata `Q161718`](https://www.wikidata.org/wiki/Q161718)
 - **[UN Human Rights Council & Treaty Bodies](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/)** (`270` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/feed/)
-- **[UN High Commissioner for Refugees (UNHCR)](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/)** (`246` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/) | [RSS Feed](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/feed/) | [Wikidata `Q132551`](https://www.wikidata.org/wiki/Q132551)
+- **[UN High Commissioner for Refugees (UNHCR)](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/)** (`248` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/) | [RSS Feed](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/feed/) | [Wikidata `Q132551`](https://www.wikidata.org/wiki/Q132551)
 - **[United Nations Secretariat](https://www.indexdata.org/united-nations/united-nations-secretariat/)** (`197` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/united-nations-secretariat/) | [RSS Feed](https://www.indexdata.org/united-nations/united-nations-secretariat/feed/)
 - **[UN Economic and Social Council (ECOSOC)](https://www.indexdata.org/united-nations/un-economic-and-social-council-ecosoc/)** (`100` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-economic-and-social-council-ecosoc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-economic-and-social-council-ecosoc/feed/)
 - **[UN Trade and Development (UNCTAD)](https://www.indexdata.org/united-nations/un-trade-and-development-unctad/)** (`97` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-trade-and-development-unctad/) | [RSS Feed](https://www.indexdata.org/united-nations/un-trade-and-development-unctad/feed/) | [Wikidata `Q182000`](https://www.wikidata.org/wiki/Q182000)
@@ -187,7 +187,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 6,001–7,217 of 7,217)
+## Indexed Statutory & Regulatory Dossiers (Records 6,001–7,219 of 7,219)
 
 ### [UN Development Programme (UNDP)](https://www.indexdata.org/united-nations/un-development-programme-undp/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-development-programme-undp/](https://www.indexdata.org/united-nations/un-development-programme-undp/) | [RSS Feed](https://www.indexdata.org/united-nations/un-development-programme-undp/feed/)
@@ -651,6 +651,8 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/un-high-c
 - `[`UNHCR-HDX-218`]` **[Iraq - Profiling of South and Central Governorates - 2016](https://www.indexdata.org/iraq-profiling-of-south-and-central-governorates-2016/)** — `2023-12-08` | `38 Pages`
 - `[`UNHCR-HDX-949`]` **[Panama - Darien Border Protection Monitoring, 2022 - 2023](https://www.indexdata.org/panama-darien-border-protection-monitoring-2022-2023/)** — `2023-11-14` | `181 Pages`
 - `[`UNHCR-HDX-961`]` **[Romania - Multi-Sector Needs Assessment (MSNA) - 2022](https://www.indexdata.org/romania-multi-sector-needs-assessment-msna-2022/)** — `2023-10-26` | `5 Pages`
+- `[`UNHCR-HDX-983`]` **[Pakistan - End User Survey of Non-Food Items - 2023](https://www.indexdata.org/pakistan-end-user-survey-of-non-food-items-2023/)** — `2023-09-29` | `5 Pages`
+- `[`UNHCR-HDX-981`]` **[India - Post-Distribution Monitoring of Cash-Based Intervention - 2022](https://www.indexdata.org/india-post-distribution-monitoring-of-cash-based-intervention-2022/)** — `2023-09-27` | `5 Pages`
 - `[`UNHCR-HDX-976`]` **[Montenegro - Access to Fundamental Socio-Economic Rights for Ukrainian Temporary Protection holders, 2023](https://www.indexdata.org/montenegro-access-to-fundamental-socio-economic-rights-for-ukrainian-temporary-protection-holders-2023/)** — `2023-09-22` | `37 Pages`
 - `[`UNHCR-HDX-973`]` **[Kyrgyzstan - Post-Distribution Monitoring of Cash-Based Intervention 2022](https://www.indexdata.org/kyrgyzstan-post-distribution-monitoring-of-cash-based-intervention-2022/)** — `2023-09-22` | `5 Pages`
 - `[`UNHCR-HDX-972`]` **[Kazakhstan - Post-Distribution Monitoring of Cash-Based Intervention 2022](https://www.indexdata.org/kazakhstan-post-distribution-monitoring-of-cash-based-intervention-2022/)** — `2023-09-22` | `5 Pages`
