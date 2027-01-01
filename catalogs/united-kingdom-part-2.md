@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `5,181` across `137` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `5,185` across `137` issuing authorities  
 **Catalog Volumes:** [Part 1](united-kingdom.md) | **[Part 2 (Current)]** | [Part 3](united-kingdom-part-3.md) | [Part 4](united-kingdom-part-4.md)  
-**Last Automated Sync:** `2026-12-31 23:01 UTC`
+**Last Automated Sync:** `2027-01-01 00:05 UTC`
 
 ---
 
@@ -34,7 +34,7 @@
 - **[Department for Environment, Food & Rural Affairs](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/)** (`93` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/feed/)
 - **[Animal and Plant Health Agency](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/)** (`86` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/feed/)
 - **[Department for Work and Pensions](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/)** (`85` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/feed/)
-- **[UK Visas and Immigration](https://www.indexdata.org/united-kingdom/uk-visas-and-immigration/)** (`79` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/uk-visas-and-immigration/) | [RSS Feed](https://www.indexdata.org/united-kingdom/uk-visas-and-immigration/feed/)
+- **[UK Visas and Immigration](https://www.indexdata.org/united-kingdom/uk-visas-and-immigration/)** (`83` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/uk-visas-and-immigration/) | [RSS Feed](https://www.indexdata.org/united-kingdom/uk-visas-and-immigration/feed/)
 - **[Marine Management Organisation](https://www.indexdata.org/united-kingdom/marine-management-organisation/)** (`69` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/marine-management-organisation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/marine-management-organisation/feed/)
 - **[Intellectual Property Office](https://www.indexdata.org/united-kingdom/intellectual-property-office/)** (`55` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/intellectual-property-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/intellectual-property-office/feed/)
 - **[Competition and Markets Authority](https://www.indexdata.org/united-kingdom/competition-and-markets-authority/)** (`54` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/competition-and-markets-authority/) | [RSS Feed](https://www.indexdata.org/united-kingdom/competition-and-markets-authority/feed/)
@@ -153,11 +153,14 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 5,181)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 5,185)
 
 ### [HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
 
+- `[`UK-GOV-e0a1253f-7a5e-435d-b887-d53e3963a899-1`]` **[39 Albert Road, Morley, Leeds,West Yorkshire, LS27 8JX:MAN/00DA/MRA/2026/0222 — LS27 8JX_MAN/00DA/MRA/2026/0222_Decision](https://www.indexdata.org/39-albert-road-morley-leedswest-yorkshire-ls27-8jxman-00da-mra-2026-0222-ls27-8jx_man-00da-mra-2026-0222_decision/)** — `2026-12-03` | `11 Pages`
+- `[`UK-GOV-dae1f0e8-3c11-4bc1-a715-6bbc809f1690-1`]` **[16 The Hayes, Birmingham, B31 3QG: BIR/00CN/MDT/2025/0002 — B31 3QG_ BIR/00CN/MDT/2025/0002_Decision](https://www.indexdata.org/16-the-hayes-birmingham-b31-3qg-bir-00cn-mdt-2025-0002-b31-3qg_-bir-00cn-mdt-2025-0002_decision/)** — `2026-12-03` | `5 Pages`
+- `[`UK-GOV-ca8fd108-f1b5-4958-9d1d-39d8ace421c1-2`]` **[24A Berriman Road, London N7 7PS: LON/00AU/F77/2026/0205](https://www.indexdata.org/24a-berriman-road-london-n7-7ps-lon-00au-f77-2026-0205/)** — `2026-12-03` | `5 Pages`
 - `[`UK-GOV-b39026d5-7b70-4654-9e9a-327dad11cbfa-1`]` **[17 Susie Cooper Drive, Stoke-on-Trent, England ST6 3PG: BIR/00GL/MNR/2026/0160 — ST6 3PG_BIR/00GL/MNR/2026/0160_Decision](https://www.indexdata.org/17-susie-cooper-drive-stoke-on-trent-england-st6-3pg-bir-00gl-mnr-2026-0160-st6-3pg_bir-00gl-mnr-2026-0160_decision/)** — `2026-12-03` | `8 Pages`
 - `[`UK-GOV-88b03cdc-f6c9-4dc6-b6b3-b858354dba85-1`]` **[7 Quayside, Prince Street, Madeley, Telford, Shropshire TF7 4EP: BIR/00GF/MNR/2026/0145 — TF7 4EP_BIR/00GF/MNR/2026/0145_Decision](https://www.indexdata.org/7-quayside-prince-street-madeley-telford-shropshire-tf7-4ep-bir-00gf-mnr-2026-0145-tf7-4ep_bir-00gf-mnr-2026-0145_decision/)** — `2026-12-03` | `5 Pages`
 - `[`UK-GOV-7bca399b-0ab8-45a2-bca6-80def4d81063-1`]` **[Flat 49 Becketts House, 2-14 Ilford Hill, Ilford, IG1 2JG: LON/00BC/MRA/2026/0351 — IG1 2JG_LON/00BC/MRA/2026/0351_Decision](https://www.indexdata.org/flat-49-becketts-house-2-14-ilford-hill-ilford-ig1-2jg-lon-00bc-mra-2026-0351-ig1-2jg_lon-00bc-mra-2026-0351_decision/)** — `2026-12-03` | `5 Pages`
@@ -1652,18 +1655,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/planning-
 - `[`UK-GOV-5eb94152-fa4b-46fc-afba-bc40f06195e3-92`]` **[Community infrastructure levy notice under Regulation 117, 118 or 119 decisions — APP/A2470/L/24/3346994 Decision date: 23 October 2024](https://www.indexdata.org/community-infrastructure-levy-notice-under-regulation-117-118-or-119-decisions-app-a2470-l-24-3346994-decision-date-23-october-2024/)** — `2026-11-18` | `4 Pages`
 - `[`UK-GOV-5eb94152-fa4b-46fc-afba-bc40f06195e3-91`]` **[Community infrastructure levy notice under Regulation 117, 118 or 119 decisions — APP/R3650/L/24/3347198 Decision date: 23 October 2024](https://www.indexdata.org/community-infrastructure-levy-notice-under-regulation-117-118-or-119-decisions-app-r3650-l-24-3347198-decision-date-23-october-2024/)** — `2026-11-18` | `2 Pages`
 
-### [Rochdale Borough Council](https://www.indexdata.org/united-kingdom/rochdale-borough-council/)
-Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/rochdale-borough-council/](https://www.indexdata.org/united-kingdom/rochdale-borough-council/) | [RSS Feed](https://www.indexdata.org/united-kingdom/rochdale-borough-council/feed/)
-
-- `[`UK-DGOV-d7acc439-f74-81cc7537-b23`]` **[Contract Register — STAR council contracts registers data fields explained (pdf)](https://www.indexdata.org/contract-register-star-council-contracts-registers-data-fields-explained-pdf/)** — `2026-11-05` | `3 Pages`
-- `[`UK-DGOV-1ed5d69d-324-f69b6337-910`]` **[Invitation to tender — Apr-Jun 2016 Invitation to Tender (pdf)](https://www.indexdata.org/invitation-to-tender-apr-jun-2016-invitation-to-tender-pdf/)** — `2026-11-05` | `4 Pages`
-- `[`UK-DGOV-1ed5d69d-324-e513e6ec-4d3`]` **[Invitation to tender — Oct-Dec 2022 Invitation to Tender (pdf)](https://www.indexdata.org/invitation-to-tender-oct-dec-2022-invitation-to-tender-pdf/)** — `2026-11-05` | `2 Pages`
-- `[`UK-DGOV-1ed5d69d-324-bae69797-068`]` **[Invitation to tender — Oct-Dec 2015 Invitation to Tender (pdf)](https://www.indexdata.org/invitation-to-tender-oct-dec-2015-invitation-to-tender-pdf/)** — `2026-11-05` | `4 Pages`
-- `[`UK-DGOV-1ed5d69d-324-ba27cfae-347`]` **[Invitation to tender — Oct-Dec 2016 Invitation to Tender (pdf)](https://www.indexdata.org/invitation-to-tender-oct-dec-2016-invitation-to-tender-pdf/)** — `2026-11-05` | `4 Pages`
-- `[`UK-DGOV-1ed5d69d-324-b8ff13a6-e86`]` **[Invitation to tender — Oct-Dec 2019 Invitation to Tender (pdf)](https://www.indexdata.org/invitation-to-tender-oct-dec-2019-invitation-to-tender-pdf/)** — `2026-11-05` | `2 Pages`
-- `[`UK-DGOV-1ed5d69d-324-8b0ee362-0a1`]` **[Invitation to tender — Jan-Mar 2022 Invitation to Tender (pdf)](https://www.indexdata.org/invitation-to-tender-jan-mar-2022-invitation-to-tender-pdf/)** — `2026-11-05` | `2 Pages`
-- `[`UK-DGOV-1ed5d69d-324-78d5f123-700`]` **[Invitation to tender — Jan-Mar 2019 Invitation to Tender (pdf)](https://www.indexdata.org/invitation-to-tender-jan-mar-2019-invitation-to-tender-pdf/)** — `2026-11-05` | `2 Pages`
-
 ### [UK Parliament — Committee on Fuel Poverty](https://www.indexdata.org/united-kingdom/uk-parliament-committee-on-fuel-poverty/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/uk-parliament-committee-on-fuel-poverty/](https://www.indexdata.org/united-kingdom/uk-parliament-committee-on-fuel-poverty/) | [RSS Feed](https://www.indexdata.org/united-kingdom/uk-parliament-committee-on-fuel-poverty/feed/)
 
@@ -1805,6 +1796,14 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/northern-
 - `[`UK-GOV-93825179-2b29-42c4-9804-a28f68589d9f-1`]` **[Section 75 Equality Screening Form for Northern Ireland Office Consultation: Non-jury trial Provisions under the Justice and Security (Northern Ireland) Act 2007 — Section 75 Equality Screening Form: Non-Jury Trial Provisions under the Justice and Security (Northern Ireland) Act 2007](https://www.indexdata.org/section-75-equality-screening-form-for-northern-ireland-office-consultation-non-jury-trial-provisions-under-the-justice-and-security-northern-ireland-act-2007-section-75-equality-screenin/)** — `2026-11-16` | `23 Pages`
 - `[`UK-GOV-8110b05d-a585-40a1-b0fb-af932175067d-1`]` **[NIO launches consultation on the use of non-jury trials in Northern Ireland — Consultation: Non-Jury Trials Justice and Security (Northern Ireland) Act 2007](https://www.indexdata.org/nio-launches-consultation-on-the-use-of-non-jury-trials-in-northern-ireland-consultation-non-jury-trials-justice-and-security-northern-ireland-act-2007/)** — `2026-11-16` | `29 Pages`
 
+### [Rochdale Borough Council](https://www.indexdata.org/united-kingdom/rochdale-borough-council/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/rochdale-borough-council/](https://www.indexdata.org/united-kingdom/rochdale-borough-council/) | [RSS Feed](https://www.indexdata.org/united-kingdom/rochdale-borough-council/feed/)
+
+- `[`UK-DGOV-d7acc439-f74-81cc7537-b23`]` **[Contract Register — STAR council contracts registers data fields explained (pdf)](https://www.indexdata.org/contract-register-star-council-contracts-registers-data-fields-explained-pdf/)** — `2026-11-05` | `3 Pages`
+- `[`UK-DGOV-1ed5d69d-324-f69b6337-910`]` **[Invitation to tender — Apr-Jun 2016 Invitation to Tender (pdf)](https://www.indexdata.org/invitation-to-tender-apr-jun-2016-invitation-to-tender-pdf/)** — `2026-11-05` | `4 Pages`
+- `[`UK-DGOV-1ed5d69d-324-e513e6ec-4d3`]` **[Invitation to tender — Oct-Dec 2022 Invitation to Tender (pdf)](https://www.indexdata.org/invitation-to-tender-oct-dec-2022-invitation-to-tender-pdf/)** — `2026-11-05` | `2 Pages`
+- `[`UK-DGOV-1ed5d69d-324-bae69797-068`]` **[Invitation to tender — Oct-Dec 2015 Invitation to Tender (pdf)](https://www.indexdata.org/invitation-to-tender-oct-dec-2015-invitation-to-tender-pdf/)** — `2026-11-05` | `4 Pages`
+
 ### [Teaching Regulation Agency](https://www.indexdata.org/united-kingdom/teaching-regulation-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/teaching-regulation-agency/](https://www.indexdata.org/united-kingdom/teaching-regulation-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/teaching-regulation-agency/feed/)
 
@@ -1870,6 +1869,12 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/uk-health
 - `[`UK-GOV-d446c753-58da-49a4-bdfc-4dfc01d72d12-1`]` **[Vaccinations for older adults — Guide to vaccinations for adults over 65](https://www.indexdata.org/vaccinations-for-older-adults-guide-to-vaccinations-for-adults-over-65/)** — `2026-11-19` | `20 Pages`
 - `[`UK-GOV-d91e113f-f694-476e-9aab-6b5222169394-1`]` **[UK Field Epidemiology Training Programme (UKFETP) — UK Field Epidemiology Training Programme Prospectus 2027](https://www.indexdata.org/uk-field-epidemiology-training-programme-ukfetp-uk-field-epidemiology-training-programme-prospectus-2027/)** — `2026-11-17` | `24 Pages`
 
+### [Advisory Council on the Misuse of Drugs](https://www.indexdata.org/united-kingdom/advisory-council-on-the-misuse-of-drugs/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/advisory-council-on-the-misuse-of-drugs/](https://www.indexdata.org/united-kingdom/advisory-council-on-the-misuse-of-drugs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/advisory-council-on-the-misuse-of-drugs/feed/)
+
+- `[`UK-GOV-d43fa030-25ba-44a9-8c9b-8adc754d26e7-1`]` **[Extending the responsibilities of ODPs regarding controlled drugs — Advice on a proposal to extend the responsibilities of operating department practitioners regarding controlled drug medicines](https://www.indexdata.org/extending-the-responsibilities-of-odps-regarding-controlled-drugs-advice-on-a-proposal-to-extend-the-responsibilities-of-operating-department-practitioners-regarding-controlled-drug-medicine/)** — `2026-12-03` | `3 Pages`
+- `[`UK-GOV-932e316a-9cf7-400e-9829-6a3164ae94df-1`]` **[Extending the medicines responsibilities of paramedics — Proposal to extend the medicines responsibilities of paramedics](https://www.indexdata.org/extending-the-medicines-responsibilities-of-paramedics-proposal-to-extend-the-medicines-responsibilities-of-paramedics/)** — `2026-12-03` | `4 Pages`
+
 ### [Companies House](https://www.indexdata.org/united-kingdom/companies-house/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/companies-house/](https://www.indexdata.org/united-kingdom/companies-house/) | [RSS Feed](https://www.indexdata.org/united-kingdom/companies-house/feed/)
 
@@ -1899,11 +1904,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/youth-jus
 
 - `[`UK-GOV-7d69c19f-cde5-4cbe-a83e-58603f72b057-2`]` **[What to do if your child has a knife or weapon — What to do if your child has a knife or weapon: print ready version](https://www.indexdata.org/what-to-do-if-your-child-has-a-knife-or-weapon-what-to-do-if-your-child-has-a-knife-or-weapon-print-ready-version/)** — `2026-11-13` | `13 Pages`
 - `[`UK-GOV-7d69c19f-cde5-4cbe-a83e-58603f72b057-1`]` **[What to do if your child has a knife or weapon — Quick reference guide](https://www.indexdata.org/what-to-do-if-your-child-has-a-knife-or-weapon-quick-reference-guide/)** — `2026-11-13` | `2 Pages`
-
-### [Advisory Council on the Misuse of Drugs](https://www.indexdata.org/united-kingdom/advisory-council-on-the-misuse-of-drugs/)
-Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/advisory-council-on-the-misuse-of-drugs/](https://www.indexdata.org/united-kingdom/advisory-council-on-the-misuse-of-drugs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/advisory-council-on-the-misuse-of-drugs/feed/)
-
-- `[`UK-GOV-932e316a-9cf7-400e-9829-6a3164ae94df-1`]` **[Extending the medicines responsibilities of paramedics — Proposal to extend the medicines responsibilities of paramedics](https://www.indexdata.org/extending-the-medicines-responsibilities-of-paramedics-proposal-to-extend-the-medicines-responsibilities-of-paramedics/)** — `2026-12-03` | `4 Pages`
 
 ### [Building Safety Regulator](https://www.indexdata.org/united-kingdom/building-safety-regulator/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/building-safety-regulator/](https://www.indexdata.org/united-kingdom/building-safety-regulator/) | [RSS Feed](https://www.indexdata.org/united-kingdom/building-safety-regulator/feed/)

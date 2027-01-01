@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `5,181` across `137` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `5,185` across `137` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-kingdom-part-2.md) | [Part 3](united-kingdom-part-3.md) | [Part 4](united-kingdom-part-4.md)  
-**Last Automated Sync:** `2026-12-31 23:01 UTC`
+**Last Automated Sync:** `2027-01-01 00:05 UTC`
 
 ---
 
@@ -34,7 +34,7 @@
 - **[Department for Environment, Food & Rural Affairs](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/)** (`93` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/feed/)
 - **[Animal and Plant Health Agency](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/)** (`86` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/feed/)
 - **[Department for Work and Pensions](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/)** (`85` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/feed/)
-- **[UK Visas and Immigration](https://www.indexdata.org/united-kingdom/uk-visas-and-immigration/)** (`79` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/uk-visas-and-immigration/) | [RSS Feed](https://www.indexdata.org/united-kingdom/uk-visas-and-immigration/feed/)
+- **[UK Visas and Immigration](https://www.indexdata.org/united-kingdom/uk-visas-and-immigration/)** (`83` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/uk-visas-and-immigration/) | [RSS Feed](https://www.indexdata.org/united-kingdom/uk-visas-and-immigration/feed/)
 - **[Marine Management Organisation](https://www.indexdata.org/united-kingdom/marine-management-organisation/)** (`69` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/marine-management-organisation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/marine-management-organisation/feed/)
 - **[Intellectual Property Office](https://www.indexdata.org/united-kingdom/intellectual-property-office/)** (`55` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/intellectual-property-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/intellectual-property-office/feed/)
 - **[Competition and Markets Authority](https://www.indexdata.org/united-kingdom/competition-and-markets-authority/)** (`54` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/competition-and-markets-authority/) | [RSS Feed](https://www.indexdata.org/united-kingdom/competition-and-markets-authority/feed/)
@@ -153,7 +153,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 5,181)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 5,185)
 
 ### [HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
@@ -463,9 +463,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts
 - `[`UK-GOV-f6c323d7-8c9c-4bbe-846d-9117ac3e46f4-1`]` **[94 Leatham Crescent, Featherstone, Pontefract, WF7 5DR:MAN/00DB/MRA/2026/0155 — WF7 5DR_MAN/00DB/MRA/2026/0155_Decision](https://www.indexdata.org/94-leatham-crescent-featherstone-pontefract-wf7-5drman-00db-mra-2026-0155-wf7-5dr_man-00db-mra-2026-0155_decision/)** — `2026-12-03` | `7 Pages`
 - `[`UK-GOV-ede5f934-fbac-42c6-9b1f-6521ac413168-1`]` **[R Begum v The Governing Body of Harbinger Primary School: 6019919/2024 — R Begum v The Governing Body of Harbinger Primary School: 6019919/2024 - Judgment](https://www.indexdata.org/r-begum-v-the-governing-body-of-harbinger-primary-school-6019919-2024-r-begum-v-the-governing-body-of-harbinger-primary-school-6019919-2024-judgment/)** — `2026-12-03` | `2 Pages`
 - `[`UK-GOV-e92fb4b5-e1e8-466e-bb34-50128626bcea-1`]` **[65 Cowley Road, Walton, Liverpool,L4 5SY:MAN/00BY/MRA/2026/0250 — L4 5SY_MAN/00BY/MRA/2026/0250_Decision](https://www.indexdata.org/65-cowley-road-walton-liverpooll4-5syman-00by-mra-2026-0250-l4-5sy_man-00by-mra-2026-0250_decision/)** — `2026-12-03` | `8 Pages`
-- `[`UK-GOV-e0a1253f-7a5e-435d-b887-d53e3963a899-1`]` **[39 Albert Road, Morley, Leeds,West Yorkshire, LS27 8JX:MAN/00DA/MRA/2026/0222 — LS27 8JX_MAN/00DA/MRA/2026/0222_Decision](https://www.indexdata.org/39-albert-road-morley-leedswest-yorkshire-ls27-8jxman-00da-mra-2026-0222-ls27-8jx_man-00da-mra-2026-0222_decision/)** — `2026-12-03` | `11 Pages`
-- `[`UK-GOV-dae1f0e8-3c11-4bc1-a715-6bbc809f1690-1`]` **[16 The Hayes, Birmingham, B31 3QG: BIR/00CN/MDT/2025/0002 — B31 3QG_ BIR/00CN/MDT/2025/0002_Decision](https://www.indexdata.org/16-the-hayes-birmingham-b31-3qg-bir-00cn-mdt-2025-0002-b31-3qg_-bir-00cn-mdt-2025-0002_decision/)** — `2026-12-03` | `5 Pages`
-- `[`UK-GOV-ca8fd108-f1b5-4958-9d1d-39d8ace421c1-2`]` **[24A Berriman Road, London N7 7PS: LON/00AU/F77/2026/0205](https://www.indexdata.org/24a-berriman-road-london-n7-7ps-lon-00au-f77-2026-0205/)** — `2026-12-03` | `5 Pages`
 
 ### [Courts and Tribunals Judiciary](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/) | [RSS Feed](https://www.indexdata.org/united-kingdom/courts-and-tribunals-judiciary/feed/)
@@ -945,6 +942,10 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-govern
 ### [UK Visas and Immigration](https://www.indexdata.org/united-kingdom/uk-visas-and-immigration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/uk-visas-and-immigration/](https://www.indexdata.org/united-kingdom/uk-visas-and-immigration/) | [RSS Feed](https://www.indexdata.org/united-kingdom/uk-visas-and-immigration/feed/)
 
+- `[`UK-GOV-b82fa26c-83ac-4cde-b4f1-2938b1d6ec7d-1`]` **[Sponsor a Skilled Worker — Workers and Temporary Workers: sponsor a skilled worker](https://www.indexdata.org/sponsor-a-skilled-worker-workers-and-temporary-workers-sponsor-a-skilled-worker/)** — `2027-01-01` | `77 Pages`
+- `[`UK-GOV-a946056d-3521-4113-a47e-2b390da51ff4-1`]` **[Dependent family members in work routes: caseworker guidance](https://www.indexdata.org/dependent-family-members-in-work-routes-caseworker-guidance/)** — `2027-01-01` | `40 Pages`
+- `[`UK-GOV-440007d7-cf82-4fa9-ba0c-4992cbbe2cd9-1`]` **[Sponsor a worker: sponsor guidance part 2 — Workers and Temporary Workers: guidance for sponsors part 2: sponsor a worker](https://www.indexdata.org/sponsor-a-worker-sponsor-guidance-part-2-workers-and-temporary-workers-guidance-for-sponsors-part-2-sponsor-a-worker/)** — `2027-01-01` | `75 Pages`
+- `[`UK-GOV-26ef909b-33f7-42c5-9dd4-dd9f4b97e8d5-1`]` **[Workers and Temporary Workers: guidance for sponsors part 3: sponsor duties and compliance](https://www.indexdata.org/workers-and-temporary-workers-guidance-for-sponsors-part-3-sponsor-duties-and-compliance/)** — `2027-01-01` | `71 Pages`
 - `[`UK-GOV-f960917f-f33f-4218-973a-5afad2638bfb-9`]` **[Powers and operational procedure: caseworker guidance — Identifying people at risk](https://www.indexdata.org/powers-and-operational-procedure-caseworker-guidance-identifying-people-at-risk/)** — `2026-12-31` | `40 Pages`
 - `[`UK-GOV-f960917f-f33f-4218-973a-5afad2638bfb-8`]` **[Powers and operational procedure: caseworker guidance — Enforcement visits: safety and personal protection](https://www.indexdata.org/powers-and-operational-procedure-caseworker-guidance-enforcement-visits-safety-and-personal-protection/)** — `2026-12-31` | `34 Pages`
 - `[`UK-GOV-f960917f-f33f-4218-973a-5afad2638bfb-7`]` **[Powers and operational procedure: caseworker guidance — Enforcement visits](https://www.indexdata.org/powers-and-operational-procedure-caseworker-guidance-enforcement-visits/)** — `2026-12-31` | `35 Pages`
@@ -1806,12 +1807,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/veterinar
 - `[`UK-GOV-5fea0731-7631-11e4-a3cb-005056011aef-9`]` **[Our governance - Veterinary Medicines Directorate — VMD Management Board meeting minutes March 2022](https://www.indexdata.org/our-governance-veterinary-medicines-directorate-vmd-management-board-meeting-minutes-march-2022/)** — `2026-12-18` | `2 Pages`
 - `[`UK-GOV-5fea0731-7631-11e4-a3cb-005056011aef-8`]` **[Our governance - Veterinary Medicines Directorate — VMD Management Board meeting minutes December 2021](https://www.indexdata.org/our-governance-veterinary-medicines-directorate-vmd-management-board-meeting-minutes-december-2021/)** — `2026-12-18` | `2 Pages`
 
-### [Advisory Council on the Misuse of Drugs](https://www.indexdata.org/united-kingdom/advisory-council-on-the-misuse-of-drugs/)
-Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/advisory-council-on-the-misuse-of-drugs/](https://www.indexdata.org/united-kingdom/advisory-council-on-the-misuse-of-drugs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/advisory-council-on-the-misuse-of-drugs/feed/)
-
-- `[`UK-GOV-ecf4d506-6e59-4bd6-bfc2-93e92935ff7b-1`]` **[Extending the prescribing responsibilities of physiotherapists — Proposal to extend the prescribing responsibilities of physiotherapists](https://www.indexdata.org/extending-the-prescribing-responsibilities-of-physiotherapists-proposal-to-extend-the-prescribing-responsibilities-of-physiotherapists/)** — `2026-12-03` | `4 Pages`
-- `[`UK-GOV-d43fa030-25ba-44a9-8c9b-8adc754d26e7-1`]` **[Extending the responsibilities of ODPs regarding controlled drugs — Advice on a proposal to extend the responsibilities of operating department practitioners regarding controlled drug medicines](https://www.indexdata.org/extending-the-responsibilities-of-odps-regarding-controlled-drugs-advice-on-a-proposal-to-extend-the-responsibilities-of-operating-department-practitioners-regarding-controlled-drug-medicine/)** — `2026-12-03` | `3 Pages`
-
 ### [Building Safety Regulator](https://www.indexdata.org/united-kingdom/building-safety-regulator/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/building-safety-regulator/](https://www.indexdata.org/united-kingdom/building-safety-regulator/) | [RSS Feed](https://www.indexdata.org/united-kingdom/building-safety-regulator/feed/)
 
@@ -1883,6 +1878,11 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/rochdale-
 
 - `[`UK-DGOV-b7e5bb16-dc4-ffbf1014-2b8`]` **[Council Spending — July 2024 Council Spend (pdf)](https://www.indexdata.org/council-spending-july-2024-council-spend-pdf/)** — `2026-12-15` | `373 Pages`
 - `[`UK-DGOV-b7e5bb16-dc4-ff1137b4-f38`]` **[Council Spending — November 2018 Council Spend over £500 (pdf)](https://www.indexdata.org/council-spending-november-2018-council-spend-over-500-pdf/)** — `2026-12-15` | `476 Pages`
+
+### [Advisory Council on the Misuse of Drugs](https://www.indexdata.org/united-kingdom/advisory-council-on-the-misuse-of-drugs/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/advisory-council-on-the-misuse-of-drugs/](https://www.indexdata.org/united-kingdom/advisory-council-on-the-misuse-of-drugs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/advisory-council-on-the-misuse-of-drugs/feed/)
+
+- `[`UK-GOV-ecf4d506-6e59-4bd6-bfc2-93e92935ff7b-1`]` **[Extending the prescribing responsibilities of physiotherapists — Proposal to extend the prescribing responsibilities of physiotherapists](https://www.indexdata.org/extending-the-prescribing-responsibilities-of-physiotherapists-proposal-to-extend-the-prescribing-responsibilities-of-physiotherapists/)** — `2026-12-03` | `4 Pages`
 
 ### [Certification Officer](https://www.indexdata.org/united-kingdom/certification-officer/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/certification-officer/](https://www.indexdata.org/united-kingdom/certification-officer/) | [RSS Feed](https://www.indexdata.org/united-kingdom/certification-officer/feed/)

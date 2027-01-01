@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,932` across `270` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,935` across `270` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md) | [Part 12](united-states-part-12.md)  
-**Last Automated Sync:** `2026-12-31 23:01 UTC`
+**Last Automated Sync:** `2027-01-01 00:05 UTC`
 
 ---
 
@@ -25,7 +25,7 @@
 - **[Energy Department](https://www.indexdata.org/united-states/energy-department/)** (`261` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/energy-department/) | [RSS Feed](https://www.indexdata.org/united-states/energy-department/feed/)
 - **[Nuclear Regulatory Commission](https://www.indexdata.org/united-states/nuclear-regulatory-commission/)** (`227` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/nuclear-regulatory-commission/) | [RSS Feed](https://www.indexdata.org/united-states/nuclear-regulatory-commission/feed/)
 - **[Agricultural Marketing Service](https://www.indexdata.org/united-states/agricultural-marketing-service/)** (`193` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/agricultural-marketing-service/) | [RSS Feed](https://www.indexdata.org/united-states/agricultural-marketing-service/feed/)
-- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`190` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
+- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`193` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
 - **[Centers for Medicare & Medicaid Services](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/)** (`181` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/) | [RSS Feed](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/feed/)
 - **[Office of the Secretary](https://www.indexdata.org/united-states/office-of-the-secretary/)** (`177` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/office-of-the-secretary/) | [RSS Feed](https://www.indexdata.org/united-states/office-of-the-secretary/feed/)
 - **[Pipeline and Hazardous Materials Safety Administration](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/)** (`165` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/) | [RSS Feed](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/feed/)
@@ -286,7 +286,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,932)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,935)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -605,7 +605,10 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/united-sta
 - `[`US-CDOC-119sdoc9`]` **[S. Doc. 119-9 - NATIONAL DEBATE TOPIC FOR HIGH SCHOOLS, 2026 - 2027](https://www.indexdata.org/s-doc-119-9-national-debate-topic-for-high-schools-2026-2027/)** — `2026-12-01` | `34 Pages`
 - `[`US-CDOC-119sdoc1`]` **[S. Doc. 119-1 - STANDING RULES, ORDERS LAWS, AND RESOLUTIONS AFFECTING THE BUSINESS &#91;TEXT NOT AVAILABLE, REFER TO PDF&#93;](https://www.indexdata.org/s-doc-119-1-standing-rules-orders-laws-and-resolutions-affecting-the-business-text-not-available-refer-to-pdf/)** — `2026-12-01` | `812 Pages`
 - `[`US-BILLS-119sres993is`]` **[S. Res. 993 (IS) - Amending the Standing Rules of the Senate to provide for special procedures relating to consideration of bipartisan bills.](https://www.indexdata.org/s-res-993-is-amending-the-standing-rules-of-the-senate-to-provide-for-special-procedures-relating-to-consideration-of-bipartisan-bills/)** — `2026-12-01` | `9 Pages`
+- `[`US-BILLS-119sres983ats`]` **[S. Res. 983 (ATS) - Remembering the December 6, 2019, terrorist attack at Naval Air Station Pensacola and commemorating those who lost their lives, and those who were injured, in the line of duty.](https://www.indexdata.org/s-res-983-ats-remembering-the-december-6-2019-terrorist-attack-at-naval-air-station-pensacola-and-commemorating-those-who-lost-their-lives-and-those-who-were-injured-in-the-line-of-duty/)** — `2026-12-01` | `4 Pages`
 - `[`US-BILLS-119sres979pcs`]` **[S. Res. 979 (PCS) - Authorizing the en bloc consideration in Executive Session of certain nominations on the Executive Calendar.](https://www.indexdata.org/s-res-979-pcs-authorizing-the-en-bloc-consideration-in-executive-session-of-certain-nominations-on-the-executive-calendar/)** — `2026-12-01` | `20 Pages`
+- `[`US-BILLS-119sres948ats`]` **[S. Res. 948 (ATS) - Commending and congratulating Texas A&M University for 150 years of service to the State of Texas and the United States.](https://www.indexdata.org/s-res-948-ats-commending-and-congratulating-texas-am-university-for-150-years-of-service-to-the-state-of-texas-and-the-united-states/)** — `2026-12-01` | `10 Pages`
+- `[`US-BILLS-119sres787is`]` **[S. Res. 787 (IS) - Celebrating the historic anniversary of the June 24, 2022, decision of the Supreme Court of the United States in Dobbs v. Jackson Women’s Health Organization.](https://www.indexdata.org/s-res-787-is-celebrating-the-historic-anniversary-of-the-june-24-2022-decision-of-the-supreme-court-of-the-united-states-in-dobbs-v-jackson-womens-health-organization/)** — `2026-12-01` | `4 Pages`
 - `[`US-BILLS-119sres716is`]` **[S. Res. 716 (IS) - Expressing the sense of the Senate regarding critical elements of the United States policy towards the People's Republic of China.](https://www.indexdata.org/s-res-716-is-expressing-the-sense-of-the-senate-regarding-critical-elements-of-the-united-states-policy-towards-the-peoples-republic-of-china/)** — `2026-12-01` | `8 Pages`
 - `[`US-BILLS-119sres1012ats`]` **[S. Res. 1012 (ATS) - Honoring the courage and humanitarian legacy of Archbishop Damaskinos of Athens during the Holocaust.](https://www.indexdata.org/s-res-1012-ats-honoring-the-courage-and-humanitarian-legacy-of-archbishop-damaskinos-of-athens-during-the-holocaust/)** — `2026-12-01` | `5 Pages`
 - `[`US-BILLS-119sjres222cps`]` **[S.J. Res. 222 (CPS) - Providing for the appointment of Rachel Brand, James F. Dicke II, Hope Eccles, and Christine Udvar-Hazy, and the reappointment of Denise O’Leary and Franklin D. Raines, as citizen regents of the Board of Regents of the Smithsonian Institution.](https://www.indexdata.org/s-j-res-222-cps-providing-for-the-appointment-of-rachel-brand-james-f-dicke-ii-hope-eccles-and-christine-udvar-hazy-and-the-reappointment-of-denise-oleary-and-franklin-d-raines-a/)** — `2026-12-01` | `3 Pages`
@@ -749,7 +752,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-depart
 - `[`US-DOE-OSTI-3739883`]` **[Dopant adsorption as a function of bulk concentration at a near 42º (100) twist grain boundary in SrTiO 3](https://www.indexdata.org/dopant-adsorption-as-a-function-of-bulk-concentration-at-a-near-42o-100-twist-grain-boundary-in-srtio-3/)** — `2026-11-13` | `17 Pages`
 - `[`US-DOE-OSTI-17428272`]` **[Scalable Online Constrained State Estimation for Digital Twin Applications in Water Distribution Systems](https://www.indexdata.org/scalable-online-constrained-state-estimation-for-digital-twin-applications-in-water-distribution-systems/)** — `2026-11-13` | `31 Pages`
 - `[`US-DOE-OSTI-17428214`]` **[Intrinsically disordered regions facilitate Mlp1–Nab2 recognition in mRNA quality control](https://www.indexdata.org/intrinsically-disordered-regions-facilitate-mlp1-nab2-recognition-in-mrna-quality-control/)** — `2026-11-13` | `14 Pages`
-- `[`US-DOE-OSTI-17428068`]` **[A systematic method for designing aging-resilient nuclear balance-of-plant systems: Theoretical foundations](https://www.indexdata.org/a-systematic-method-for-designing-aging-resilient-nuclear-balance-of-plant-systems-theoretical-foundations/)** — `2026-11-11` | `9 Pages`
 
 ### [National Marine Fisheries Service (NOAA Fisheries)](https://www.indexdata.org/united-states/national-marine-fisheries-service-noaa-fisheries/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-marine-fisheries-service-noaa-fisheries/](https://www.indexdata.org/united-states/national-marine-fisheries-service-noaa-fisheries/) | [RSS Feed](https://www.indexdata.org/united-states/national-marine-fisheries-service-noaa-fisheries/feed/)
@@ -1650,18 +1652,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/consumer-f
 - `[`US-FRPI-2026-24346`]` **[Truth in Lending (Regulation Z)](https://www.indexdata.org/truth-in-lending-regulation-z-4/)** — `2026-11-25` | `24 Pages`
 - `[`US-FRPI-2026-24345`]` **[Consumer Leasing (Regulation M)](https://www.indexdata.org/consumer-leasing-regulation-m-4/)** — `2026-11-25` | `15 Pages`
 
-### [Drug Enforcement Administration](https://www.indexdata.org/united-states/drug-enforcement-administration/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/drug-enforcement-administration/](https://www.indexdata.org/united-states/drug-enforcement-administration/) | [RSS Feed](https://www.indexdata.org/united-states/drug-enforcement-administration/feed/)
-
-- `[`US-FRPI-2026-24916`]` **[Withdrawal of Temporary Placement of Mitragynine Pseudoindoxyl in Schedule I](https://www.indexdata.org/withdrawal-of-temporary-placement-of-mitragynine-pseudoindoxyl-in-schedule-i/)** — `2026-12-04` | `3 Pages`
-- `[`US-FRPI-2026-24915`]` **[Schedules of Controlled Substances: Temporary Placement of MGM-15 and MGM-16 in Schedule I](https://www.indexdata.org/schedules-of-controlled-substances-temporary-placement-of-mgm-15-and-mgm-16-in-schedule-i-2/)** — `2026-12-04` | `24 Pages`
-- `[`US-FRPI-2026-24914`]` **[Schedules of Controlled Substances: Temporary Placement of 7-Hydroxymitragynine and Mitragynine Pseudoindoxyl Above a Specified Threshold in Schedule I](https://www.indexdata.org/schedules-of-controlled-substances-temporary-placement-of-7-hydroxymitragynine-and-mitragynine-pseudoindoxyl-above-a-specified-threshold-in-schedule-i-2/)** — `2026-12-04` | `41 Pages`
-- `[`US-FRPI-2026-24913`]` **[Withdrawal of Notice of Intent to Temporarily Place 7-Hydroxymitragynine Above a Specified Threshold in Schedule I](https://www.indexdata.org/withdrawal-of-notice-of-intent-to-temporarily-place-7-hydroxymitragynine-above-a-specified-threshold-in-schedule-i/)** — `2026-12-04` | `4 Pages`
-- `[`2026-24421`]` **[Special Registrations for Telemedicine and Limited State Telemedicine Registrations](https://www.indexdata.org/special-registrations-for-telemedicine-and-limited-state-telemedicine-registrations-3/)** — `2026-12-02` | `73 Pages`
-- `[`US-FRPI-2026-24421`]` **[Special Registrations for Telemedicine and Limited State Telemedicine Registrations](https://www.indexdata.org/special-registrations-for-telemedicine-and-limited-state-telemedicine-registrations-2/)** — `2026-11-30` | `201 Pages`
-- `[`US-FR-2026-23075`]` **[Schedules of Controlled Substances: Placement of Oveporexton in Schedule IV](https://www.indexdata.org/schedules-of-controlled-substances-placement-of-oveporexton-in-schedule-iv-3/)** — `2026-11-11` | `7 Pages`
-- `[`2026-23075`]` **[Schedules of Controlled Substances: Placement of Oveporexton in Schedule IV](https://www.indexdata.org/schedules-of-controlled-substances-placement-of-oveporexton-in-schedule-iv-2/)** — `2026-11-11` | `7 Pages`
-
 ### [Postal Service](https://www.indexdata.org/united-states/postal-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/postal-service/](https://www.indexdata.org/united-states/postal-service/) | [RSS Feed](https://www.indexdata.org/united-states/postal-service/feed/)
 
@@ -1738,6 +1728,16 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/consumer-f
 - `[`2026-25161`]` **[Fair Credit Reporting Act Disclosures](https://www.indexdata.org/fair-credit-reporting-act-disclosures-3/)** — `2026-12-10` | `2 Pages`
 - `[`2026-24346`]` **[Truth in Lending (Regulation Z)](https://www.indexdata.org/truth-in-lending-regulation-z-5/)** — `2026-11-28` | `6 Pages`
 - `[`2026-24345`]` **[Consumer Leasing (Regulation M)](https://www.indexdata.org/consumer-leasing-regulation-m-5/)** — `2026-11-28` | `4 Pages`
+
+### [Drug Enforcement Administration](https://www.indexdata.org/united-states/drug-enforcement-administration/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/drug-enforcement-administration/](https://www.indexdata.org/united-states/drug-enforcement-administration/) | [RSS Feed](https://www.indexdata.org/united-states/drug-enforcement-administration/feed/)
+
+- `[`US-FRPI-2026-24916`]` **[Withdrawal of Temporary Placement of Mitragynine Pseudoindoxyl in Schedule I](https://www.indexdata.org/withdrawal-of-temporary-placement-of-mitragynine-pseudoindoxyl-in-schedule-i/)** — `2026-12-04` | `3 Pages`
+- `[`US-FRPI-2026-24915`]` **[Schedules of Controlled Substances: Temporary Placement of MGM-15 and MGM-16 in Schedule I](https://www.indexdata.org/schedules-of-controlled-substances-temporary-placement-of-mgm-15-and-mgm-16-in-schedule-i-2/)** — `2026-12-04` | `24 Pages`
+- `[`US-FRPI-2026-24914`]` **[Schedules of Controlled Substances: Temporary Placement of 7-Hydroxymitragynine and Mitragynine Pseudoindoxyl Above a Specified Threshold in Schedule I](https://www.indexdata.org/schedules-of-controlled-substances-temporary-placement-of-7-hydroxymitragynine-and-mitragynine-pseudoindoxyl-above-a-specified-threshold-in-schedule-i-2/)** — `2026-12-04` | `41 Pages`
+- `[`US-FRPI-2026-24913`]` **[Withdrawal of Notice of Intent to Temporarily Place 7-Hydroxymitragynine Above a Specified Threshold in Schedule I](https://www.indexdata.org/withdrawal-of-notice-of-intent-to-temporarily-place-7-hydroxymitragynine-above-a-specified-threshold-in-schedule-i/)** — `2026-12-04` | `4 Pages`
+- `[`2026-24421`]` **[Special Registrations for Telemedicine and Limited State Telemedicine Registrations](https://www.indexdata.org/special-registrations-for-telemedicine-and-limited-state-telemedicine-registrations-3/)** — `2026-12-02` | `73 Pages`
+- `[`US-FRPI-2026-24421`]` **[Special Registrations for Telemedicine and Limited State Telemedicine Registrations](https://www.indexdata.org/special-registrations-for-telemedicine-and-limited-state-telemedicine-registrations-2/)** — `2026-11-30` | `201 Pages`
 
 ### [Equal Employment Opportunity Commission](https://www.indexdata.org/united-states/equal-employment-opportunity-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/equal-employment-opportunity-commission/](https://www.indexdata.org/united-states/equal-employment-opportunity-commission/) | [RSS Feed](https://www.indexdata.org/united-states/equal-employment-opportunity-commission/feed/)

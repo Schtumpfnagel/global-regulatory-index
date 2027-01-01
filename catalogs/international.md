@@ -4,15 +4,15 @@
 **Canonical Jurisdiction Archive Hub:** [https://www.indexdata.org/international/](https://www.indexdata.org/international/)  
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/international/feed/](https://www.indexdata.org/international/feed/)  
 **Governing Open-Government Framework:** *WB OA Policy / CC BY 3.0 IGO & CC BY 4.0*  
-**Total Indexed Dossiers in International:** `916` across `28` issuing authorities  
-**Last Automated Sync:** `2026-12-31 23:01 UTC`
+**Total Indexed Dossiers in International:** `921` across `28` issuing authorities  
+**Last Automated Sync:** `2027-01-01 00:05 UTC`
 
 ---
 
 ## Issuing Authorities in International (28 Authorities)
 
 - **[World Bank](https://www.indexdata.org/international/world-bank/)** (`364` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/) | [Wikidata `Q7164`](https://www.wikidata.org/wiki/Q7164)
-- **[Food and Agriculture Organization (FAO)](https://www.indexdata.org/international/food-and-agriculture-organization-fao/)** (`302` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao/feed/) | [Wikidata `Q82151`](https://www.wikidata.org/wiki/Q82151)
+- **[Food and Agriculture Organization (FAO)](https://www.indexdata.org/international/food-and-agriculture-organization-fao/)** (`307` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao/feed/) | [Wikidata `Q82151`](https://www.wikidata.org/wiki/Q82151)
 - **[Organisation for Economic Co-operation and Development (OECD)](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/)** (`125` dossiers) — [Authority Archive](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/) | [RSS Feed](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/feed/) | [Wikidata `Q41550`](https://www.wikidata.org/wiki/Q41550)
 - **[Food and Agriculture Organization (FAO) — FAO Council](https://www.indexdata.org/international/food-and-agriculture-organization-fao-fao-council/)** (`25` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao-fao-council/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao-fao-council/feed/)
 - **[World Intellectual Property Organization (WIPO)](https://www.indexdata.org/international/world-intellectual-property-organization-wipo/)** (`24` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-intellectual-property-organization-wipo/) | [RSS Feed](https://www.indexdata.org/international/world-intellectual-property-organization-wipo/feed/) | [Wikidata `Q177773`](https://www.wikidata.org/wiki/Q177773)
@@ -42,7 +42,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–916 of 916)
+## Indexed Statutory & Regulatory Dossiers (Records 1–921 of 921)
 
 ### [World Bank](https://www.indexdata.org/international/world-bank/)
 Canonical Authority Archive: [https://www.indexdata.org/international/world-bank/](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/)
@@ -416,14 +416,19 @@ Canonical Authority Archive: [https://www.indexdata.org/international/world-bank
 Canonical Authority Archive: [https://www.indexdata.org/international/food-and-agriculture-organization-fao/](https://www.indexdata.org/international/food-and-agriculture-organization-fao/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao/feed/)
 
 - `[`FAO-CE3149EN`]` **[Sustainable plant production and protection](https://www.indexdata.org/sustainable-plant-production-and-protection-2/)** — `2026-12-31` | `46 Pages`
+- `[`FAO-CE2755EN`]` **[Using GEDI data for FAO forest classification](https://www.indexdata.org/using-gedi-data-for-fao-forest-classification/)** — `2026-12-30` | `5 Pages`
 - `[`FAO-CE3131EN`]` **[Global forest products facts and figures 2025](https://www.indexdata.org/global-forest-products-facts-and-figures-2025/)** — `2026-12-29` | `44 Pages`
 - `[`FAO-CE3116EN`]` **[When every day counts](https://www.indexdata.org/when-every-day-counts/)** — `2026-12-29` | `52 Pages`
 - `[`FAO-CE1718EN`]` **[Report of the sixth meeting of the Agreement on Port State Measures Open-Ended Technical Working Group on Information Exchange. Jeju Island, Republic of Korea, 8-12 June 2026](https://www.indexdata.org/report-of-the-sixth-meeting-of-the-agreement-on-port-state-measures-open-ended-technical-working-group-on-information-exchange-jeju-island-republic-of-korea-8-12-june-2026/)** — `2026-12-29` | `15 Pages`
+- `[`FAO-CE3080EN`]` **[Agrifood implications of the 2026 Middle East conflict for Mexico](https://www.indexdata.org/agrifood-implications-of-the-2026-middle-east-conflict-for-mexico/)** — `2026-12-24` | `39 Pages`
+- `[`FAO-CE3020EN`]` **[Anticipatory action results in Gaza Province](https://www.indexdata.org/anticipatory-action-results-in-gaza-province/)** — `2026-12-24` | `2 Pages`
 - `[`FAO-CE2590EN`]` **[Eastern Africa Resilience Programme of Work 2027–2030](https://www.indexdata.org/eastern-africa-resilience-programme-of-work-2027-2030/)** — `2026-12-24` | `48 Pages`
 - `[`FAO-CE3028EN`]` **[Belize coconut industry development strategy and road map 2026–2028](https://www.indexdata.org/belize-coconut-industry-development-strategy-and-road-map-2026-2028/)** — `2026-12-23` | `74 Pages`
+- `[`FAO-CE2756EN`]` **[GLOBAL FOREST RESOURCES ASSESSMENT REMOTE SENSING SURVEY 2025](https://www.indexdata.org/global-forest-resources-assessment-remote-sensing-survey-2025/)** — `2026-12-23` | `33 Pages`
 - `[`FAO-CE3111EN`]` **[Seasonal precipitation predictions: January–June 2027](https://www.indexdata.org/seasonal-precipitation-predictions-january-june-2027/)** — `2026-12-22` | `10 Pages`
 - `[`FAO-CE2916EN`]` **[Agrifood implications of the 2026 Middle East conflict for Jamaica](https://www.indexdata.org/agrifood-implications-of-the-2026-middle-east-conflict-for-jamaica/)** — `2026-12-22` | `28 Pages`
 - `[`FAO-CE2683EN`]` **[Promoting climate finance for transforming agrifood systems in the Near East and North Africa region](https://www.indexdata.org/promoting-climate-finance-for-transforming-agrifood-systems-in-the-near-east-and-north-africa-region/)** — `2026-12-22` | `176 Pages`
+- `[`FAO-CE3030EN`]` **[Earth observation for monitoring and evaluation of the Global Environment Facility Food Systems Integrated Program](https://www.indexdata.org/earth-observation-for-monitoring-and-evaluation-of-the-global-environment-facility-food-systems-integrated-program/)** — `2026-12-18` | `67 Pages`
 - `[`FAO-CE3015EN`]` **[Promoting the mainstreaming of biodiversity and the protection of ecosystem services through regenerative and deforestation-free livestock practices in the provinces of Manabí, Pichincha, and Morona Santiago](https://www.indexdata.org/promoting-the-mainstreaming-of-biodiversity-and-the-protection-of-ecosystem-services-through-regenerative-and-deforestation-free-livestock-practices-in-the-provinces-of-manabi-pichincha-and-morona-s/)** — `2026-12-18` | `264 Pages`
 - `[`FAO-CE3001EN`]` **[Living Wage Initiatives in Banana-Producing Countries. Progress and Lessons Learned on Risk-Based Approaches and Responsible Purchasing Practices](https://www.indexdata.org/living-wage-initiatives-in-banana-producing-countries-progress-and-lessons-learned-on-risk-based-approaches-and-responsible-purchasing-practices/)** — `2026-12-18` | `6 Pages`
 - `[`FAO-CE3000EN`]` **[Geopolitical Dynamics, Security Risks and Shipping Disruptions. Implications for Banana Trade](https://www.indexdata.org/geopolitical-dynamics-security-risks-and-shipping-disruptions-implications-for-banana-trade/)** — `2026-12-18` | `6 Pages`
