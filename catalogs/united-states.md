@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,952` across `270` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,954` across `270` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md) | [Part 12](united-states-part-12.md)  
-**Last Automated Sync:** `2027-01-01 06:04 UTC`
+**Last Automated Sync:** `2027-01-01 07:04 UTC`
 
 ---
 
@@ -17,7 +17,7 @@
 - **[Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)** (`1,897` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,204` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`930` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`684` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`685` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`547` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`321` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
@@ -50,7 +50,7 @@
 - **[Housing and Urban Development Department](https://www.indexdata.org/united-states/housing-and-urban-development-department/)** (`85` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/housing-and-urban-development-department/) | [RSS Feed](https://www.indexdata.org/united-states/housing-and-urban-development-department/feed/)
 - **[Defense Acquisition Regulations System](https://www.indexdata.org/united-states/defense-acquisition-regulations-system/)** (`84` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/defense-acquisition-regulations-system/) | [RSS Feed](https://www.indexdata.org/united-states/defense-acquisition-regulations-system/feed/)
 - **[National Aeronautics and Space Administration (NASA)](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/)** (`84` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/) | [RSS Feed](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/feed/)
-- **[State of Hawaii — Department of Land and Natural Resources](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/)** (`83` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/) | [RSS Feed](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/feed/)
+- **[State of Hawaii — Department of Land and Natural Resources](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/)** (`84` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/) | [RSS Feed](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/feed/)
 - **[Federal Motor Carrier Safety Administration](https://www.indexdata.org/united-states/federal-motor-carrier-safety-administration/)** (`82` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-motor-carrier-safety-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-motor-carrier-safety-administration/feed/)
 - **[Commodity Futures Trading Commission](https://www.indexdata.org/united-states/commodity-futures-trading-commission/)** (`81` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/commodity-futures-trading-commission/) | [RSS Feed](https://www.indexdata.org/united-states/commodity-futures-trading-commission/feed/)
 - **[Land Management Bureau](https://www.indexdata.org/united-states/land-management-bureau/)** (`81` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/land-management-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/land-management-bureau/feed/)
@@ -286,11 +286,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,952)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,954)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 
+- `[`US-CRPT-119hrpt912`]` **[H. Rept. 119-912](https://www.indexdata.org/h-rept-119-912/)** — `2027-01-01` | `35 Pages`
 - `[`US-CRPT-119hrpt792`]` **[H. Rept. 119-792](https://www.indexdata.org/h-rept-119-792/)** — `2027-01-01` | `32 Pages`
 - `[`US-CDOC-119hdoc164`]` **[H. Doc. 119-164 - THE 2026 ANNUAL REPORT OF THE BOARDS OF TRUSTEES OF THE FEDERAL HOSPITAL INSURANCE AND FEDERAL SUPPLEMENTARY MEDICAL INSURANCE TRUST FUNDS](https://www.indexdata.org/h-doc-119-164-the-2026-annual-report-of-the-boards-of-trustees-of-the-federal-hospital-insurance-and-federal-supplementary-medical-insurance-trust-funds/)** — `2027-01-01` | `271 Pages`
 - `[`US-CDOC-119hdoc160`]` **[H. Doc. 119-160 - THE PROCEEDINGS OF THE 125TH NATIONAL CONVENTION OF THE VETERANS OF FOREIGN WARS OF THE UNITED STATES](https://www.indexdata.org/h-doc-119-160-the-proceedings-of-the-125th-national-convention-of-the-veterans-of-foreign-wars-of-the-united-states/)** — `2027-01-01` | `264 Pages`
@@ -931,11 +932,11 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-av
 - `[`2026-23372`]` **[Airworthiness Directives; Daher Aircraft, SAS](https://www.indexdata.org/airworthiness-directives-daher-aircraft-sas/)** — `2026-11-17` | `4 Pages`
 - `[`2026-23198`]` **[Airworthiness Directives; The Boeing Company Airplanes](https://www.indexdata.org/airworthiness-directives-the-boeing-company-airplanes-312/)** — `2026-11-13` | `4 Pages`
 - `[`2026-23194`]` **[Amendment of Class C Airspace; Laughlin Air Force Base, Del Rio, TX](https://www.indexdata.org/amendment-of-class-c-airspace-laughlin-air-force-base-del-rio-tx/)** — `2026-11-13` | `3 Pages`
-- `[`2026-23134`]` **[Airworthiness Directives; The Boeing Company Airplanes](https://www.indexdata.org/airworthiness-directives-the-boeing-company-airplanes-313/)** — `2026-11-13` | `3 Pages`
 
 ### [State of Hawaii — Department of Land and Natural Resources](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/) | [RSS Feed](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/feed/)
 
+- `[`US-HI-DLNR-41321`]` **[2026 DLNR Annual Report-web copy](https://www.indexdata.org/2026-dlnr-annual-report-web-copy/)** — `2027-01-01` | `68 Pages`
 - `[`US-HI-DLNR-41315`]` **[2026_DLNR_Annual_Report-web copy](https://www.indexdata.org/2026_dlnr_annual_report-web-copy/)** — `2027-01-01` | `68 Pages`
 - `[`US-HI-DLNR-41073`]` **[DLNR-2027-Organizational-Chart](https://www.indexdata.org/dlnr-2027-organizational-chart/)** — `2026-12-01` | `62 Pages`
 - `[`US-HI-DLNR-41071`]` **[V-AT-12-10-26](https://www.indexdata.org/v-at-12-10-26/)** — `2026-12-01` | `5 Pages`
@@ -1826,15 +1827,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/national-w
 - `[`US-DOC-NOAA-73913`]` **[Development towards an initial version of the Global Constituent Data Assimilation System (GCDAS)](https://www.indexdata.org/development-towards-an-initial-version-of-the-global-constituent-data-assimilation-system-gcdas/)** — `2026-11-30` | `33 Pages`
 - `[`US-DOC-NOAA-74091`]` **[A weather-regime-dependent metric for verifying spread-error relationship : Ensemble Performance Index for High-Impact Weather (EPI4HIW)](https://www.indexdata.org/a-weather-regime-dependent-metric-for-verifying-spread-error-relationship-ensemble-performance-index-for-high-impact-weather-epi4hiw/)** — `2026-11-23` | `30 Pages`
 
-### [State Department](https://www.indexdata.org/united-states/state-department/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/state-department/](https://www.indexdata.org/united-states/state-department/) | [RSS Feed](https://www.indexdata.org/united-states/state-department/feed/)
-
-- `[`2026-26072`]` **[Reexport Retransfer Exemption and General Licenses](https://www.indexdata.org/reexport-retransfer-exemption-and-general-licenses/)** — `2026-12-22` | `3 Pages`
-- `[`US-FRPI-2026-24419`]` **[Culturally Significant Objects Imported for Exhibition: Pablo Bronstein: The Temple of Solomon and its Principal Contents](https://www.indexdata.org/culturally-significant-objects-imported-for-exhibition-pablo-bronstein-the-temple-of-solomon-and-its-principal-contents/)** — `2026-12-01` | `2 Pages`
-- `[`US-FR-2026-23317`]` **[Pilot for Online Version of Application for a U.S. Passport (Form DS-11)](https://www.indexdata.org/pilot-for-online-version-of-application-for-a-u-s-passport-form-ds-11/)** — `2026-11-14` | `3 Pages`
-- `[`US-FRPI-2026-23240`]` **[Designation as Terrorist or Global Terrorist: Los Lorenzanas](https://www.indexdata.org/designation-as-terrorist-or-global-terrorist-los-lorenzanas/)** — `2026-11-13` | `2 Pages`
-- `[`US-FRPI-2026-23317`]` **[Pilot for Online Version of Application for a U.S. Passport](https://www.indexdata.org/pilot-for-online-version-of-application-for-a-u-s-passport/)** — `2026-11-12` | `7 Pages`
-
 ### [U.S. Customs and Border Protection](https://www.indexdata.org/united-states/u-s-customs-and-border-protection/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-customs-and-border-protection/](https://www.indexdata.org/united-states/u-s-customs-and-border-protection/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-customs-and-border-protection/feed/)
 
@@ -1908,6 +1900,14 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/pension-be
 - `[`2026-26334`]` **[Allocation of Assets in Single-Employer Plans; Valuation of Benefits and Assets; Expected Retirement Age; Missing Participants Mortality Assumption](https://www.indexdata.org/allocation-of-assets-in-single-employer-plans-valuation-of-benefits-and-assets-expected-retirement-age-missing-participants-mortality-assumption-3/)** — `2026-12-24` | `4 Pages`
 - `[`2026-24434`]` **[Annual Financial and Actuarial Information Reporting](https://www.indexdata.org/annual-financial-and-actuarial-information-reporting/)** — `2026-12-02` | `6 Pages`
 - `[`2026-24270`]` **[Reportable Events and Certain Other Notification Requirements](https://www.indexdata.org/reportable-events-and-certain-other-notification-requirements/)** — `2026-11-28` | `8 Pages`
+
+### [State Department](https://www.indexdata.org/united-states/state-department/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/state-department/](https://www.indexdata.org/united-states/state-department/) | [RSS Feed](https://www.indexdata.org/united-states/state-department/feed/)
+
+- `[`2026-26072`]` **[Reexport Retransfer Exemption and General Licenses](https://www.indexdata.org/reexport-retransfer-exemption-and-general-licenses/)** — `2026-12-22` | `3 Pages`
+- `[`US-FRPI-2026-24419`]` **[Culturally Significant Objects Imported for Exhibition: Pablo Bronstein: The Temple of Solomon and its Principal Contents](https://www.indexdata.org/culturally-significant-objects-imported-for-exhibition-pablo-bronstein-the-temple-of-solomon-and-its-principal-contents/)** — `2026-12-01` | `2 Pages`
+- `[`US-FR-2026-23317`]` **[Pilot for Online Version of Application for a U.S. Passport (Form DS-11)](https://www.indexdata.org/pilot-for-online-version-of-application-for-a-u-s-passport-form-ds-11/)** — `2026-11-14` | `3 Pages`
+- `[`US-FRPI-2026-23240`]` **[Designation as Terrorist or Global Terrorist: Los Lorenzanas](https://www.indexdata.org/designation-as-terrorist-or-global-terrorist-los-lorenzanas/)** — `2026-11-13` | `2 Pages`
 
 ### [U.S. Department of the Treasury](https://www.indexdata.org/united-states/u-s-department-of-the-treasury/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-department-of-the-treasury/](https://www.indexdata.org/united-states/u-s-department-of-the-treasury/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-department-of-the-treasury/feed/)
