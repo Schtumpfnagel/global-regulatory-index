@@ -4,15 +4,15 @@
 **Canonical Jurisdiction Archive Hub:** [https://www.indexdata.org/international/](https://www.indexdata.org/international/)  
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/international/feed/](https://www.indexdata.org/international/feed/)  
 **Governing Open-Government Framework:** *WB OA Policy / CC BY 3.0 IGO & CC BY 4.0*  
-**Total Indexed Dossiers in International:** `921` across `28` issuing authorities  
-**Last Automated Sync:** `2027-01-01 02:04 UTC`
+**Total Indexed Dossiers in International:** `922` across `28` issuing authorities  
+**Last Automated Sync:** `2027-01-01 02:26 UTC`
 
 ---
 
 ## Issuing Authorities in International (28 Authorities)
 
 - **[World Bank](https://www.indexdata.org/international/world-bank/)** (`364` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/) | [Wikidata `Q7164`](https://www.wikidata.org/wiki/Q7164)
-- **[Food and Agriculture Organization (FAO)](https://www.indexdata.org/international/food-and-agriculture-organization-fao/)** (`307` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao/feed/) | [Wikidata `Q82151`](https://www.wikidata.org/wiki/Q82151)
+- **[Food and Agriculture Organization (FAO)](https://www.indexdata.org/international/food-and-agriculture-organization-fao/)** (`308` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao/feed/) | [Wikidata `Q82151`](https://www.wikidata.org/wiki/Q82151)
 - **[Organisation for Economic Co-operation and Development (OECD)](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/)** (`125` dossiers) — [Authority Archive](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/) | [RSS Feed](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/feed/) | [Wikidata `Q41550`](https://www.wikidata.org/wiki/Q41550)
 - **[Food and Agriculture Organization (FAO) — FAO Council](https://www.indexdata.org/international/food-and-agriculture-organization-fao-fao-council/)** (`25` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao-fao-council/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao-fao-council/feed/)
 - **[World Intellectual Property Organization (WIPO)](https://www.indexdata.org/international/world-intellectual-property-organization-wipo/)** (`24` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-intellectual-property-organization-wipo/) | [RSS Feed](https://www.indexdata.org/international/world-intellectual-property-organization-wipo/feed/) | [Wikidata `Q177773`](https://www.wikidata.org/wiki/Q177773)
@@ -42,7 +42,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–921 of 921)
+## Indexed Statutory & Regulatory Dossiers (Records 1–922 of 922)
 
 ### [World Bank](https://www.indexdata.org/international/world-bank/)
 Canonical Authority Archive: [https://www.indexdata.org/international/world-bank/](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/)
@@ -416,6 +416,7 @@ Canonical Authority Archive: [https://www.indexdata.org/international/world-bank
 Canonical Authority Archive: [https://www.indexdata.org/international/food-and-agriculture-organization-fao/](https://www.indexdata.org/international/food-and-agriculture-organization-fao/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao/feed/)
 
 - `[`FAO-CE3149EN`]` **[Sustainable plant production and protection](https://www.indexdata.org/sustainable-plant-production-and-protection-2/)** — `2026-12-31` | `46 Pages`
+- `[`FAO-CE2412EN`]` **[Reducing agricultural pollution in the Pacific](https://www.indexdata.org/reducing-agricultural-pollution-in-the-pacific/)** — `2026-12-31` | `9 Pages`
 - `[`FAO-CE2755EN`]` **[Using GEDI data for FAO forest classification](https://www.indexdata.org/using-gedi-data-for-fao-forest-classification/)** — `2026-12-30` | `5 Pages`
 - `[`FAO-CE3131EN`]` **[Global forest products facts and figures 2025](https://www.indexdata.org/global-forest-products-facts-and-figures-2025/)** — `2026-12-29` | `44 Pages`
 - `[`FAO-CE3116EN`]` **[When every day counts](https://www.indexdata.org/when-every-day-counts/)** — `2026-12-29` | `52 Pages`
