@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,942` across `270` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,946` across `270` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md) | [Part 12](united-states-part-12.md)  
-**Last Automated Sync:** `2027-01-01 02:26 UTC`
+**Last Automated Sync:** `2027-01-01 03:44 UTC`
 
 ---
 
@@ -24,7 +24,7 @@
 - **[Internal Revenue Service](https://www.indexdata.org/united-states/internal-revenue-service/)** (`268` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/internal-revenue-service/) | [RSS Feed](https://www.indexdata.org/united-states/internal-revenue-service/feed/)
 - **[Energy Department](https://www.indexdata.org/united-states/energy-department/)** (`261` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/energy-department/) | [RSS Feed](https://www.indexdata.org/united-states/energy-department/feed/)
 - **[Nuclear Regulatory Commission](https://www.indexdata.org/united-states/nuclear-regulatory-commission/)** (`227` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/nuclear-regulatory-commission/) | [RSS Feed](https://www.indexdata.org/united-states/nuclear-regulatory-commission/feed/)
-- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`194` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
+- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`197` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
 - **[Agricultural Marketing Service](https://www.indexdata.org/united-states/agricultural-marketing-service/)** (`193` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/agricultural-marketing-service/) | [RSS Feed](https://www.indexdata.org/united-states/agricultural-marketing-service/feed/)
 - **[Centers for Medicare & Medicaid Services](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/)** (`181` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/) | [RSS Feed](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/feed/)
 - **[Office of the Secretary](https://www.indexdata.org/united-states/office-of-the-secretary/)** (`177` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/office-of-the-secretary/) | [RSS Feed](https://www.indexdata.org/united-states/office-of-the-secretary/feed/)
@@ -50,8 +50,8 @@
 - **[Housing and Urban Development Department](https://www.indexdata.org/united-states/housing-and-urban-development-department/)** (`85` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/housing-and-urban-development-department/) | [RSS Feed](https://www.indexdata.org/united-states/housing-and-urban-development-department/feed/)
 - **[Defense Acquisition Regulations System](https://www.indexdata.org/united-states/defense-acquisition-regulations-system/)** (`84` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/defense-acquisition-regulations-system/) | [RSS Feed](https://www.indexdata.org/united-states/defense-acquisition-regulations-system/feed/)
 - **[National Aeronautics and Space Administration (NASA)](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/)** (`84` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/) | [RSS Feed](https://www.indexdata.org/united-states/national-aeronautics-and-space-administration-nasa/feed/)
+- **[State of Hawaii — Department of Land and Natural Resources](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/)** (`83` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/) | [RSS Feed](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/feed/)
 - **[Federal Motor Carrier Safety Administration](https://www.indexdata.org/united-states/federal-motor-carrier-safety-administration/)** (`82` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-motor-carrier-safety-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-motor-carrier-safety-administration/feed/)
-- **[State of Hawaii — Department of Land and Natural Resources](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/)** (`82` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/) | [RSS Feed](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/feed/)
 - **[Commodity Futures Trading Commission](https://www.indexdata.org/united-states/commodity-futures-trading-commission/)** (`81` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/commodity-futures-trading-commission/) | [RSS Feed](https://www.indexdata.org/united-states/commodity-futures-trading-commission/feed/)
 - **[Land Management Bureau](https://www.indexdata.org/united-states/land-management-bureau/)** (`81` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/land-management-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/land-management-bureau/feed/)
 - **[State Department](https://www.indexdata.org/united-states/state-department/)** (`81` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/state-department/) | [RSS Feed](https://www.indexdata.org/united-states/state-department/feed/)
@@ -286,7 +286,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,942)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,946)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -581,6 +581,9 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-
 ### [United States Senate](https://www.indexdata.org/united-states/united-states-senate/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/united-states-senate/](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
 
+- `[`US-CHRG-119shrg64163`]` **[S. Hrg. 119-479 - HAGUE, LILLY, AND FARZAD NOMINATIONS](https://www.indexdata.org/s-hrg-119-479-hague-lilly-and-farzad-nominations/)** — `2027-01-01` | `85 Pages`
+- `[`US-CHRG-119shrg63836`]` **[S. Hrg. 119-416 - FOREIGN DEPENDENCE: HOW CHINA CAPTURED AMERICA'S DRUG SUPPLY](https://www.indexdata.org/s-hrg-119-416-foreign-dependence-how-china-captured-americas-drug-supply/)** — `2027-01-01` | `95 Pages`
+- `[`US-CHRG-119shrg63505`]` **[S. Hrg. 119-382 - THE SECOND AMENDMENT](https://www.indexdata.org/s-hrg-119-382-the-second-amendment/)** — `2027-01-01` | `85 Pages`
 - `[`US-CRPT-119srpt185`]` **[S. Rept. 119-185](https://www.indexdata.org/s-rept-119-185/)** — `2026-12-01` | `6 Pages`
 - `[`US-CRPT-119srpt184`]` **[S. Rept. 119-184](https://www.indexdata.org/s-rept-119-184/)** — `2026-12-01` | `11 Pages`
 - `[`US-CRPT-119srpt183`]` **[S. Rept. 119-183](https://www.indexdata.org/s-rept-119-183/)** — `2026-12-01` | `9 Pages`
@@ -970,12 +973,11 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-av
 - `[`US-FR-2026-23194`]` **[Amendment of Class C Airspace; Laughlin Air Force Base, Del Rio, TX](https://www.indexdata.org/amendment-of-class-c-airspace-laughlin-air-force-base-del-rio-tx-2/)** — `2026-11-13` | `3 Pages`
 - `[`US-DOT-ROSAP-94289`]` **[Human Factors and Safety Considerations for Automatic Takeoff Capabilities and Operations in General Aviation Aircraft: A Review of the Literature](https://www.indexdata.org/human-factors-and-safety-considerations-for-automatic-takeoff-capabilities-and-operations-in-general-aviation-aircraft-a-review-of-the-literature/)** — `2026-11-13` | `34 Pages`
 - `[`US-FRPI-2026-23116`]` **[Airworthiness Directives: General Electric Company Engines](https://www.indexdata.org/airworthiness-directives-general-electric-company-engines-40/)** — `2026-11-12` | `6 Pages`
-- `[`US-FRPI-2026-23111`]` **[Agency Information Collection Activities; Proposals, Submissions, and Approvals: Noise Certification Standards for Subsonic Jet Airplanes and Subsonic Transport Category Large Airplanes](https://www.indexdata.org/agency-information-collection-activities-proposals-submissions-and-approvals-noise-certification-standards-for-subsonic-jet-airplanes-and-subsonic-transport-category-large-airplanes/)** — `2026-11-12` | `3 Pages`
-- `[`US-DOT-ROSAP-94369`]` **[Verification Test of the Maintenance Management System (MMS) Version A03.45 Letter of Findings](https://www.indexdata.org/verification-test-of-the-maintenance-management-system-mms-version-a03-45-letter-of-findings/)** — `2026-11-12` | `4 Pages`
 
 ### [State of Hawaii — Department of Land and Natural Resources](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/) | [RSS Feed](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/feed/)
 
+- `[`US-HI-DLNR-41315`]` **[2026_DLNR_Annual_Report-web copy](https://www.indexdata.org/2026_dlnr_annual_report-web-copy/)** — `2027-01-01` | `68 Pages`
 - `[`US-HI-DLNR-41073`]` **[DLNR-2027-Organizational-Chart](https://www.indexdata.org/dlnr-2027-organizational-chart/)** — `2026-12-01` | `62 Pages`
 - `[`US-HI-DLNR-41071`]` **[V-AT-12-10-26](https://www.indexdata.org/v-at-12-10-26/)** — `2026-12-01` | `5 Pages`
 - `[`US-HI-DLNR-41070`]` **[VIII-AT-12-10-26](https://www.indexdata.org/viii-at-12-10-26/)** — `2026-12-01` | `3 Pages`
@@ -1450,25 +1452,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/national-c
 - `[`2026-23281`]` **[Nondiscrimination Requirements](https://www.indexdata.org/nondiscrimination-requirements-2/)** — `2026-11-14` | `3 Pages`
 - `[`2026-23280`]` **[Registration of Mortgage Loan Originators](https://www.indexdata.org/registration-of-mortgage-loan-originators/)** — `2026-11-14` | `3 Pages`
 
-### [U.S. Food and Drug Administration (FDA)](https://www.indexdata.org/united-states/u-s-food-and-drug-administration-fda/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-food-and-drug-administration-fda/](https://www.indexdata.org/united-states/u-s-food-and-drug-administration-fda/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-food-and-drug-administration-fda/feed/)
-
-- `[`US-FRPI-2026-26622`]` **[Guidance: Animal Drug User Fees and Fee Waivers and Reductions](https://www.indexdata.org/guidance-animal-drug-user-fees-and-fee-waivers-and-reductions/)** — `2026-12-30` | `7 Pages`
-- `[`US-FRPI-2026-26620`]` **[Request for Information: Patient-Level Data for Drugs and Biological Products Submissions Containing Real-World Data and Real-World Evidence](https://www.indexdata.org/request-for-information-patient-level-data-for-drugs-and-biological-products-submissions-containing-real-world-data-and-real-world-evidence/)** — `2026-12-30` | `4 Pages`
-- `[`US-FR-2026-26226`]` **[Medical Devices; General and Plastic Surgery Devices; Classification of the Anal Fistula Closure Device](https://www.indexdata.org/medical-devices-general-and-plastic-surgery-devices-classification-of-the-anal-fistula-closure-device-2/)** — `2026-12-23` | `4 Pages`
-- `[`US-FR-2026-25972`]` **[Responsibilities of Sponsors and Investigators for Clinical Investigations of Drugs and Biological Products](https://www.indexdata.org/responsibilities-of-sponsors-and-investigators-for-clinical-investigations-of-drugs-and-biological-products-2/)** — `2026-12-19` | `33 Pages`
-- `[`US-FRPI-2026-25972`]` **[Responsibilities of Sponsors and Investigators for Clinical Investigations of Drugs and Biological Products](https://www.indexdata.org/responsibilities-of-sponsors-and-investigators-for-clinical-investigations-of-drugs-and-biological-products/)** — `2026-12-18` | `109 Pages`
-- `[`US-FRPI-2026-25665`]` **[Medical Devices: Exemptions from Premarket Notification: Class II Devices](https://www.indexdata.org/medical-devices-exemptions-from-premarket-notification-class-ii-devices/)** — `2026-12-16` | `12 Pages`
-- `[`US-FRPI-2026-25310`]` **[Agency Information Collection Activities; Proposals, Submissions, and Approvals: Standardized Reporting Forms for Food and Drug Administration Federally Funded Public Health Projects and Agreements](https://www.indexdata.org/agency-information-collection-activities-proposals-submissions-and-approvals-standardized-reporting-forms-for-food-and-drug-administration-federally-funded-public-health-projects-and-agreements/)** — `2026-12-11` | `6 Pages`
-- `[`US-FRPI-2026-25309`]` **[Agency Information Collection Activities; Proposals, Submissions, and Approvals: Imports and Electronic Import Entries](https://www.indexdata.org/agency-information-collection-activities-proposals-submissions-and-approvals-imports-and-electronic-import-entries/)** — `2026-12-11` | `5 Pages`
-- `[`US-FRPI-2026-24727`]` **[Final Debarment Order: Donald Nchamukong](https://www.indexdata.org/final-debarment-order-donald-nchamukong/)** — `2026-12-04` | `6 Pages`
-- `[`US-FRPI-2026-24604`]` **[Medical Devices: Hematology and Pathology Devices; Classification of the Automated Cell-Locating Device for Bone Marrow Aspirate](https://www.indexdata.org/medical-devices-hematology-and-pathology-devices-classification-of-the-automated-cell-locating-device-for-bone-marrow-aspirate/)** — `2026-12-03` | `7 Pages`
-- `[`US-FRPI-2026-24603`]` **[Licenses; Exemptions, Applications, Amendments, etc.: AstraZeneca AB; Determination That the License for Andexxa (Coagulation Factor Xa (recombinant), Inactivated-zhzo) Was Revoked for Reasons of Safety, Purity or Potency](https://www.indexdata.org/licenses-exemptions-applications-amendments-etc-astrazeneca-ab-determination-that-the-license-for-andexxa-coagulation-factor-xa-recombinant-inactivated-zhzo-was-revoked-for-reasons-of-safe/)** — `2026-12-03` | `4 Pages`
-- `[`US-FRPI-2026-24602`]` **[Medical Devices: General and Plastic Surgery Devices; Classification of the Table Mounted Miniaturized Electromechanical Surgical System](https://www.indexdata.org/medical-devices-general-and-plastic-surgery-devices-classification-of-the-table-mounted-miniaturized-electromechanical-surgical-system/)** — `2026-12-03` | `10 Pages`
-- `[`US-FRPI-2026-24479`]` **[Request for Information: Section 505(b)(2) Applications Proposing Nonprescription Use](https://www.indexdata.org/request-for-information-section-505b2-applications-proposing-nonprescription-use/)** — `2026-12-02` | `11 Pages`
-- `[`US-FRPI-2026-24478`]` **[Guidance: E6(R3) Good Clinical Practice: Annex 2; International Council for Harmonisation](https://www.indexdata.org/guidance-e6r3-good-clinical-practice-annex-2-international-council-for-harmonisation/)** — `2026-12-02` | `7 Pages`
-- `[`US-FRPI-2026-23112`]` **[Revocation of the Color Additive Listing for Use of Orange B on Casings or Surfaces of Frankfurters and Sausages; Confirmation of Effective Date](https://www.indexdata.org/revocation-of-the-color-additive-listing-for-use-of-orange-b-on-casings-or-surfaces-of-frankfurters-and-sausages-confirmation-of-effective-date/)** — `2026-11-12` | `3 Pages`
-
 ### [Federal Energy Regulatory Commission](https://www.indexdata.org/united-states/federal-energy-regulatory-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-energy-regulatory-commission/](https://www.indexdata.org/united-states/federal-energy-regulatory-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-energy-regulatory-commission/feed/)
 
@@ -1504,6 +1487,24 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/industry-a
 - `[`US-FRPI-2026-24367`]` **[Determination: RETN US LLC, Case No. ICTS-2025-006](https://www.indexdata.org/determination-retn-us-llc-case-no-icts-2025-006/)** — `2026-11-27` | `3 Pages`
 - `[`2026-23999`]` **[Additions to the Entity List](https://www.indexdata.org/additions-to-the-entity-list-8/)** — `2026-11-25` | `3 Pages`
 - `[`US-FRPI-2026-23529`]` **[Addressing Remote Access to Advanced Semiconductors](https://www.indexdata.org/addressing-remote-access-to-advanced-semiconductors/)** — `2026-11-16` | `117 Pages`
+
+### [U.S. Food and Drug Administration (FDA)](https://www.indexdata.org/united-states/u-s-food-and-drug-administration-fda/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-food-and-drug-administration-fda/](https://www.indexdata.org/united-states/u-s-food-and-drug-administration-fda/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-food-and-drug-administration-fda/feed/)
+
+- `[`US-FRPI-2026-26622`]` **[Guidance: Animal Drug User Fees and Fee Waivers and Reductions](https://www.indexdata.org/guidance-animal-drug-user-fees-and-fee-waivers-and-reductions/)** — `2026-12-30` | `7 Pages`
+- `[`US-FRPI-2026-26620`]` **[Request for Information: Patient-Level Data for Drugs and Biological Products Submissions Containing Real-World Data and Real-World Evidence](https://www.indexdata.org/request-for-information-patient-level-data-for-drugs-and-biological-products-submissions-containing-real-world-data-and-real-world-evidence/)** — `2026-12-30` | `4 Pages`
+- `[`US-FR-2026-26226`]` **[Medical Devices; General and Plastic Surgery Devices; Classification of the Anal Fistula Closure Device](https://www.indexdata.org/medical-devices-general-and-plastic-surgery-devices-classification-of-the-anal-fistula-closure-device-2/)** — `2026-12-23` | `4 Pages`
+- `[`US-FR-2026-25972`]` **[Responsibilities of Sponsors and Investigators for Clinical Investigations of Drugs and Biological Products](https://www.indexdata.org/responsibilities-of-sponsors-and-investigators-for-clinical-investigations-of-drugs-and-biological-products-2/)** — `2026-12-19` | `33 Pages`
+- `[`US-FRPI-2026-25972`]` **[Responsibilities of Sponsors and Investigators for Clinical Investigations of Drugs and Biological Products](https://www.indexdata.org/responsibilities-of-sponsors-and-investigators-for-clinical-investigations-of-drugs-and-biological-products/)** — `2026-12-18` | `109 Pages`
+- `[`US-FRPI-2026-25665`]` **[Medical Devices: Exemptions from Premarket Notification: Class II Devices](https://www.indexdata.org/medical-devices-exemptions-from-premarket-notification-class-ii-devices/)** — `2026-12-16` | `12 Pages`
+- `[`US-FRPI-2026-25310`]` **[Agency Information Collection Activities; Proposals, Submissions, and Approvals: Standardized Reporting Forms for Food and Drug Administration Federally Funded Public Health Projects and Agreements](https://www.indexdata.org/agency-information-collection-activities-proposals-submissions-and-approvals-standardized-reporting-forms-for-food-and-drug-administration-federally-funded-public-health-projects-and-agreements/)** — `2026-12-11` | `6 Pages`
+- `[`US-FRPI-2026-25309`]` **[Agency Information Collection Activities; Proposals, Submissions, and Approvals: Imports and Electronic Import Entries](https://www.indexdata.org/agency-information-collection-activities-proposals-submissions-and-approvals-imports-and-electronic-import-entries/)** — `2026-12-11` | `5 Pages`
+- `[`US-FRPI-2026-24727`]` **[Final Debarment Order: Donald Nchamukong](https://www.indexdata.org/final-debarment-order-donald-nchamukong/)** — `2026-12-04` | `6 Pages`
+- `[`US-FRPI-2026-24604`]` **[Medical Devices: Hematology and Pathology Devices; Classification of the Automated Cell-Locating Device for Bone Marrow Aspirate](https://www.indexdata.org/medical-devices-hematology-and-pathology-devices-classification-of-the-automated-cell-locating-device-for-bone-marrow-aspirate/)** — `2026-12-03` | `7 Pages`
+- `[`US-FRPI-2026-24603`]` **[Licenses; Exemptions, Applications, Amendments, etc.: AstraZeneca AB; Determination That the License for Andexxa (Coagulation Factor Xa (recombinant), Inactivated-zhzo) Was Revoked for Reasons of Safety, Purity or Potency](https://www.indexdata.org/licenses-exemptions-applications-amendments-etc-astrazeneca-ab-determination-that-the-license-for-andexxa-coagulation-factor-xa-recombinant-inactivated-zhzo-was-revoked-for-reasons-of-safe/)** — `2026-12-03` | `4 Pages`
+- `[`US-FRPI-2026-24602`]` **[Medical Devices: General and Plastic Surgery Devices; Classification of the Table Mounted Miniaturized Electromechanical Surgical System](https://www.indexdata.org/medical-devices-general-and-plastic-surgery-devices-classification-of-the-table-mounted-miniaturized-electromechanical-surgical-system/)** — `2026-12-03` | `10 Pages`
+- `[`US-FRPI-2026-24479`]` **[Request for Information: Section 505(b)(2) Applications Proposing Nonprescription Use](https://www.indexdata.org/request-for-information-section-505b2-applications-proposing-nonprescription-use/)** — `2026-12-02` | `11 Pages`
+- `[`US-FRPI-2026-24478`]` **[Guidance: E6(R3) Good Clinical Practice: Annex 2; International Council for Harmonisation](https://www.indexdata.org/guidance-e6r3-good-clinical-practice-annex-2-international-council-for-harmonisation/)** — `2026-12-02` | `7 Pages`
 
 ### [U.S. Environmental Protection Agency (EPA)](https://www.indexdata.org/united-states/u-s-environmental-protection-agency-epa/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-environmental-protection-agency-epa/](https://www.indexdata.org/united-states/u-s-environmental-protection-agency-epa/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-environmental-protection-agency-epa/feed/)
@@ -2105,12 +2106,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-depart
 - `[`US-FRPI-2026-25135`]` **[Medicare and Medicaid Programs: Hospital Condition of Participation: Prohibiting Sex Rejecting Procedures for Children; Extension of Timeline for Publication of Final Rule](https://www.indexdata.org/medicare-and-medicaid-programs-hospital-condition-of-participation-prohibiting-sex-rejecting-procedures-for-children-extension-of-timeline-for-publication-of-final-rule/)** — `2026-12-08` | `3 Pages`
 - `[`US-FRPI-2026-23429`]` **[HIPAA Privacy Rule: Changes to Support Coordinated Care and Individual Engagement and Reduce Regulatory Burdens](https://www.indexdata.org/hipaa-privacy-rule-changes-to-support-coordinated-care-and-individual-engagement-and-reduce-regulatory-burdens/)** — `2026-11-18` | `363 Pages`
 
-### [U.S. General Services Administration (GSA)](https://www.indexdata.org/united-states/u-s-general-services-administration-gsa/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-general-services-administration-gsa/](https://www.indexdata.org/united-states/u-s-general-services-administration-gsa/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-general-services-administration-gsa/feed/)
-
-- `[`US-FR-2026-25971`]` **[Federal Management Regulation; Disposition of Federal Firearms](https://www.indexdata.org/federal-management-regulation-disposition-of-federal-firearms/)** — `2026-12-19` | `3 Pages`
-- `[`US-FRPI-2026-23110`]` **[Performance Review Board Members](https://www.indexdata.org/performance-review-board-members-2/)** — `2026-11-12` | `3 Pages`
-
 ### [U.S. Maritime Administration (MARAD)](https://www.indexdata.org/united-states/u-s-maritime-administration-marad/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-maritime-administration-marad/](https://www.indexdata.org/united-states/u-s-maritime-administration-marad/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-maritime-administration-marad/feed/)
 
@@ -2343,6 +2338,11 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-depart
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-department-of-veterans-affairs-va/](https://www.indexdata.org/united-states/u-s-department-of-veterans-affairs-va/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-department-of-veterans-affairs-va/feed/)
 
 - `[`US-FRPI-2026-26124`]` **[Hearings, Meetings, Proceedings, etc.: Joint Brain, Behavioral, and Mental Health and Medical Health Scientific Merit Review Board, Federal Register](https://www.indexdata.org/hearings-meetings-proceedings-etc-joint-brain-behavioral-and-mental-health-and-medical-health-scientific-merit-review-board-federal-register/)** — `2026-12-22` | `2 Pages`
+
+### [U.S. General Services Administration (GSA)](https://www.indexdata.org/united-states/u-s-general-services-administration-gsa/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-general-services-administration-gsa/](https://www.indexdata.org/united-states/u-s-general-services-administration-gsa/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-general-services-administration-gsa/feed/)
+
+- `[`US-FR-2026-25971`]` **[Federal Management Regulation; Disposition of Federal Firearms](https://www.indexdata.org/federal-management-regulation-disposition-of-federal-firearms/)** — `2026-12-19` | `3 Pages`
 
 ### [U.S. Government Accountability Office (GAO)](https://www.indexdata.org/united-states/u-s-government-accountability-office-gao/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-government-accountability-office-gao/](https://www.indexdata.org/united-states/u-s-government-accountability-office-gao/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-government-accountability-office-gao/feed/)
