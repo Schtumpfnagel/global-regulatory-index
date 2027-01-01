@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,946` across `270` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,952` across `270` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | **[Part 5 (Current)]** | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md) | [Part 12](united-states-part-12.md)  
-**Last Automated Sync:** `2027-01-01 04:53 UTC`
+**Last Automated Sync:** `2027-01-01 06:04 UTC`
 
 ---
 
@@ -17,14 +17,14 @@
 - **[Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)** (`1,897` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,204` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`930` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`680` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`684` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`547` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`321` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
 - **[Internal Revenue Service](https://www.indexdata.org/united-states/internal-revenue-service/)** (`268` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/internal-revenue-service/) | [RSS Feed](https://www.indexdata.org/united-states/internal-revenue-service/feed/)
 - **[Energy Department](https://www.indexdata.org/united-states/energy-department/)** (`261` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/energy-department/) | [RSS Feed](https://www.indexdata.org/united-states/energy-department/feed/)
 - **[Nuclear Regulatory Commission](https://www.indexdata.org/united-states/nuclear-regulatory-commission/)** (`227` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/nuclear-regulatory-commission/) | [RSS Feed](https://www.indexdata.org/united-states/nuclear-regulatory-commission/feed/)
-- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`197` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
+- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`199` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
 - **[Agricultural Marketing Service](https://www.indexdata.org/united-states/agricultural-marketing-service/)** (`193` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/agricultural-marketing-service/) | [RSS Feed](https://www.indexdata.org/united-states/agricultural-marketing-service/feed/)
 - **[Centers for Medicare & Medicaid Services](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/)** (`181` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/) | [RSS Feed](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/feed/)
 - **[Office of the Secretary](https://www.indexdata.org/united-states/office-of-the-secretary/)** (`177` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/office-of-the-secretary/) | [RSS Feed](https://www.indexdata.org/united-states/office-of-the-secretary/feed/)
@@ -286,11 +286,13 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 6,001–7,500 of 16,946)
+## Indexed Statutory & Regulatory Dossiers (Records 6,001–7,500 of 16,952)
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
 
+- `[`2026-01098`]` **[Establishment of Class E Airspace; Birch Creek Airport, Birch Creek, AK](https://www.indexdata.org/establishment-of-class-e-airspace-birch-creek-airport-birch-creek-ak-2/)** — `2026-01-21` | `2 Pages`
+- `[`2026-01094`]` **[Airworthiness Directives; CFM International, S.A. Engines](https://www.indexdata.org/airworthiness-directives-cfm-international-s-a-engines-5/)** — `2026-01-21` | `3 Pages`
 - `[`2026-01051`]` **[Airworthiness Directives; Pilatus Aircraft Ltd. Airplanes](https://www.indexdata.org/airworthiness-directives-pilatus-aircraft-ltd-airplanes-12/)** — `2026-01-21` | `4 Pages`
 - `[`2026-01049`]` **[Airworthiness Directives; Leonardo S.p.A. Helicopters](https://www.indexdata.org/airworthiness-directives-leonardo-s-p-a-helicopters-20/)** — `2026-01-21` | `3 Pages`
 - `[`2026-01048`]` **[Airworthiness Directives; Baykar Piaggio Aerospace S.p.A. (Type Certificate Previously Held by Piaggio Aviation S.p.A.) Airplanes](https://www.indexdata.org/airworthiness-directives-baykar-piaggio-aerospace-s-p-a-type-certificate-previously-held-by-piaggio-aviation-s-p-a-airplanes-4/)** — `2026-01-21` | `3 Pages`
@@ -650,8 +652,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-av
 - `[`2025-14830`]` **[Airworthiness Directives; Bombardier, Inc., Airplanes](https://www.indexdata.org/airworthiness-directives-bombardier-inc-airplanes-30/)** — `2025-08-05` | `4 Pages`
 - `[`2025-14815`]` **[Airworthiness Directives; BAE SYSTEMS (Operations) Limited Airplanes](https://www.indexdata.org/airworthiness-directives-bae-systems-operations-limited-airplanes-2/)** — `2025-08-05` | `2 Pages`
 - `[`2025-14779`]` **[Special Conditions: Sikorsky Model S-61A, S-61L, and S-61N (Including Those Modified by Supplemental Type Certificate (STC) No. SH640NE) Helicopters; Overload Protection Device in a Hoist](https://www.indexdata.org/special-conditions-sikorsky-model-s-61a-s-61l-and-s-61n-including-those-modified-by-supplemental-type-certificate-stc-no-sh640ne-helicopters-overload-protection-device-in-a-hoist/)** — `2025-08-05` | `4 Pages`
-- `[`2025-14713`]` **[Special Conditions: CFM International, LEAP-1B Engine Model; Incorporation of Woven Composite Fan Blades](https://www.indexdata.org/special-conditions-cfm-international-leap-1b-engine-model-incorporation-of-woven-composite-fan-blades/)** — `2025-08-04` | `3 Pages`
-- `[`2025-14711`]` **[Special Conditions: CFM International, LEAP-1A and -1C Engine Models; Incorporation of Woven Composite Fan Blades](https://www.indexdata.org/special-conditions-cfm-international-leap-1a-and-1c-engine-models-incorporation-of-woven-composite-fan-blades/)** — `2025-08-04` | `4 Pages`
 
 ### [Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/environmental-protection-agency/](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
@@ -920,6 +920,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/environmen
 ### [Coast Guard](https://www.indexdata.org/united-states/coast-guard/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guard/](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 
+- `[`2026-01070`]` **[Fixed and Moving Safety Zone; Vicinity of the M/V ZHEN HUA 24; Houston Ship Channel and Morgan's Point, TX](https://www.indexdata.org/fixed-and-moving-safety-zone-vicinity-of-the-m-v-zhen-hua-24-houston-ship-channel-and-morgans-point-tx/)** — `2026-01-21` | `3 Pages`
 - `[`2026-01064`]` **[Safety Zone; Philippine Sea, Pacific Ocean, Guam](https://www.indexdata.org/safety-zone-philippine-sea-pacific-ocean-guam/)** — `2026-01-21` | `3 Pages`
 - `[`2026-00932`]` **[Drawbridge Operation Regulation; Atlantic Intracoastal Waterway, Fort Lauderdale, FL](https://www.indexdata.org/drawbridge-operation-regulation-atlantic-intracoastal-waterway-fort-lauderdale-fl/)** — `2026-01-20` | `4 Pages`
 - `[`2026-00931`]` **[Drawbridge Operation Regulation; Atlantic Intracoastal Waterway, North Myrtle Beach, SC](https://www.indexdata.org/drawbridge-operation-regulation-atlantic-intracoastal-waterway-north-myrtle-beach-sc/)** — `2026-01-20` | `3 Pages`
@@ -1022,6 +1023,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/coast-guar
 ### [National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
 
+- `[`2026-01083`]` **[Fisheries of the Exclusive Economic Zone Off Alaska; Pacific Cod by Catcher Vessels Using Trawl Gear in the Central Regulatory Area of the Gulf of Alaska](https://www.indexdata.org/fisheries-of-the-exclusive-economic-zone-off-alaska-pacific-cod-by-catcher-vessels-using-trawl-gear-in-the-central-regulatory-area-of-the-gulf-of-alaska-3/)** — `2026-01-21` | `2 Pages`
 - `[`2026-01044`]` **[Deep Seabed Mining: Revisions to Regulations for Exploration License and Commercial Recovery Permit Applications](https://www.indexdata.org/deep-seabed-mining-revisions-to-regulations-for-exploration-license-and-commercial-recovery-permit-applications/)** — `2026-01-21` | `36 Pages`
 - `[`2026-00848`]` **[Atlantic Highly Migratory Species; Atlantic Bluefin Tuna Fisheries; Closure of the General Category January Through March Fishery for 2026](https://www.indexdata.org/atlantic-highly-migratory-species-atlantic-bluefin-tuna-fisheries-closure-of-the-general-category-january-through-march-fishery-for-2026/)** — `2026-01-16` | `2 Pages`
 - `[`2026-00815`]` **[Eliminating Redundant Regulatory Part Related to Public Information and Disclosure](https://www.indexdata.org/eliminating-redundant-regulatory-part-related-to-public-information-and-disclosure/)** — `2026-01-16` | `2 Pages`
@@ -1223,37 +1225,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/food-and-d
 - `[`2025-14967`]` **[Requirements for Additional Traceability Records for Certain Foods: Compliance Date Extension](https://www.indexdata.org/requirements-for-additional-traceability-records-for-certain-foods-compliance-date-extension/)** — `2025-08-07` | `5 Pages`
 - `[`2025-14949`]` **[Food Standards of Identity Modernization; Pasteurized Orange Juice](https://www.indexdata.org/food-standards-of-identity-modernization-pasteurized-orange-juice-2/)** — `2025-08-06` | `8 Pages`
 
-### [Surface Mining Reclamation and Enforcement Office](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/) | [RSS Feed](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/feed/)
-
-- `[`2026-00875`]` **[Wyoming Regulatory Program](https://www.indexdata.org/wyoming-regulatory-program-2/)** — `2026-01-16` | `3 Pages`
-- `[`2026-00701`]` **[Pennsylvania Regulatory Program](https://www.indexdata.org/pennsylvania-regulatory-program/)** — `2026-01-15` | `11 Pages`
-- `[`2026-00577`]` **[Texas Regulatory Program](https://www.indexdata.org/texas-regulatory-program/)** — `2026-01-14` | `4 Pages`
-- `[`2025-23264`]` **[North Dakota Reclamation Plan](https://www.indexdata.org/north-dakota-reclamation-plan/)** — `2025-12-18` | `3 Pages`
-- `[`2025-21791`]` **[West Virginia Regulatory Program](https://www.indexdata.org/west-virginia-regulatory-program-3/)** — `2025-12-03` | `10 Pages`
-- `[`2025-21782`]` **[West Virginia Regulatory Program](https://www.indexdata.org/west-virginia-regulatory-program-5/)** — `2025-12-03` | `14 Pages`
-- `[`2025-21450`]` **[General Reclamation Requirements](https://www.indexdata.org/general-reclamation-requirements-2/)** — `2025-11-28` | `2 Pages`
-- `[`2025-21449`]` **[Applicability of Federal Regulations Implementing the Surface Mining Control and Reclamation Act of 1977](https://www.indexdata.org/applicability-of-federal-regulations-implementing-the-surface-mining-control-and-reclamation-act-of-1977/)** — `2025-11-28` | `3 Pages`
-- `[`2025-21444`]` **[Rescission of Portions of Permanent Program Performance Standards Regulating Subsidence Controls for Underground Mines](https://www.indexdata.org/rescission-of-portions-of-permanent-program-performance-standards-regulating-subsidence-controls-for-underground-mines-2/)** — `2025-11-28` | `3 Pages`
-- `[`2025-21443`]` **[Rescission of Fee Rates](https://www.indexdata.org/rescission-of-fee-rates/)** — `2025-11-28` | `3 Pages`
-- `[`2025-21442`]` **[Certification and Noncoal Reclamation](https://www.indexdata.org/certification-and-noncoal-reclamation/)** — `2025-11-28` | `3 Pages`
-- `[`2025-21441`]` **[Rescission of Portions of Permanent Program Performance Standards Related to Siltation Structures](https://www.indexdata.org/rescission-of-portions-of-permanent-program-performance-standards-related-to-siltation-structures-2/)** — `2025-11-28` | `3 Pages`
-- `[`2025-21440`]` **[Backfilling and Grading](https://www.indexdata.org/backfilling-and-grading-2/)** — `2025-11-28` | `3 Pages`
-- `[`2025-20835`]` **[Scope of Federal Regulations Implementing the Surface Mining Control and Reclamation Act of 1977](https://www.indexdata.org/scope-of-federal-regulations-implementing-the-surface-mining-control-and-reclamation-act-of-1977/)** — `2025-11-24` | `3 Pages`
-- `[`2025-20831`]` **[Prior Balance Replacement Funds](https://www.indexdata.org/prior-balance-replacement-funds/)** — `2025-11-24` | `4 Pages`
-- `[`2025-20830`]` **[Prior Balance Replacement Funds](https://www.indexdata.org/prior-balance-replacement-funds-2/)** — `2025-11-24` | `2 Pages`
-- `[`2025-20828`]` **[Prior Balance Replacement Funds](https://www.indexdata.org/prior-balance-replacement-funds-3/)** — `2025-11-24` | `3 Pages`
-- `[`2025-20827`]` **[Prior Balance Replacement Funds](https://www.indexdata.org/prior-balance-replacement-funds-4/)** — `2025-11-24` | `3 Pages`
-- `[`2025-20826`]` **[Minimum Program Make Up Funds](https://www.indexdata.org/minimum-program-make-up-funds/)** — `2025-11-24` | `3 Pages`
-- `[`2025-20825`]` **[Grants for Certified States and Indian Tribes](https://www.indexdata.org/grants-for-certified-states-and-indian-tribes/)** — `2025-11-24` | `3 Pages`
-- `[`2025-20019`]` **[Ohio Regulatory Program](https://www.indexdata.org/ohio-regulatory-program-2/)** — `2025-11-17` | `4 Pages`
-- `[`2025-20018`]` **[Kentucky Regulatory Program](https://www.indexdata.org/kentucky-regulatory-program-2/)** — `2025-11-17` | `3 Pages`
-- `[`2025-15985`]` **[Montana Regulatory Program](https://www.indexdata.org/montana-regulatory-program-8/)** — `2025-08-21` | `2 Pages`
-- `[`2025-14722`]` **[Montana Regulatory Program](https://www.indexdata.org/montana-regulatory-program-9/)** — `2025-08-04` | `3 Pages`
-- `[`2025-14720`]` **[Montana Regulatory Program](https://www.indexdata.org/montana-regulatory-program-10/)** — `2025-08-04` | `3 Pages`
-- `[`2025-14719`]` **[Montana Regulatory Program](https://www.indexdata.org/montana-regulatory-program-11/)** — `2025-08-04` | `2 Pages`
-- `[`2025-14718`]` **[Montana Regulatory Program](https://www.indexdata.org/montana-regulatory-program-12/)** — `2025-08-04` | `3 Pages`
-
 ### [Internal Revenue Service](https://www.indexdata.org/united-states/internal-revenue-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/internal-revenue-service/](https://www.indexdata.org/united-states/internal-revenue-service/) | [RSS Feed](https://www.indexdata.org/united-states/internal-revenue-service/feed/)
 
@@ -1282,6 +1253,33 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/internal-r
 - `[`2025-16866`]` **[Disclosure of Returns and Return Information in Connection With Written Contracts or Agreements for the Acquisition of Property or Services for Tax Administration Purposes; Withdrawal](https://www.indexdata.org/disclosure-of-returns-and-return-information-in-connection-with-written-contracts-or-agreements-for-the-acquisition-of-property-or-services-for-tax-administration-purposes-withdrawal/)** — `2025-09-03` | `2 Pages`
 - `[`2025-15750`]` **[Returns Relating to Sales or Exchanges of Certain Partnership Interests](https://www.indexdata.org/returns-relating-to-sales-or-exchanges-of-certain-partnership-interests-2/)** — `2025-08-19` | `4 Pages`
 - `[`2025-14883`]` **[Determination of Line of Business for Purposes of No-Additional-Cost Service and Qualified Employee Discount Fringe Benefits](https://www.indexdata.org/determination-of-line-of-business-for-purposes-of-no-additional-cost-service-and-qualified-employee-discount-fringe-benefits/)** — `2025-08-06` | `6 Pages`
+
+### [Surface Mining Reclamation and Enforcement Office](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/) | [RSS Feed](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/feed/)
+
+- `[`2026-00875`]` **[Wyoming Regulatory Program](https://www.indexdata.org/wyoming-regulatory-program-2/)** — `2026-01-16` | `3 Pages`
+- `[`2026-00701`]` **[Pennsylvania Regulatory Program](https://www.indexdata.org/pennsylvania-regulatory-program/)** — `2026-01-15` | `11 Pages`
+- `[`2026-00577`]` **[Texas Regulatory Program](https://www.indexdata.org/texas-regulatory-program/)** — `2026-01-14` | `4 Pages`
+- `[`2025-23264`]` **[North Dakota Reclamation Plan](https://www.indexdata.org/north-dakota-reclamation-plan/)** — `2025-12-18` | `3 Pages`
+- `[`2025-21791`]` **[West Virginia Regulatory Program](https://www.indexdata.org/west-virginia-regulatory-program-3/)** — `2025-12-03` | `10 Pages`
+- `[`2025-21782`]` **[West Virginia Regulatory Program](https://www.indexdata.org/west-virginia-regulatory-program-5/)** — `2025-12-03` | `14 Pages`
+- `[`2025-21450`]` **[General Reclamation Requirements](https://www.indexdata.org/general-reclamation-requirements-2/)** — `2025-11-28` | `2 Pages`
+- `[`2025-21449`]` **[Applicability of Federal Regulations Implementing the Surface Mining Control and Reclamation Act of 1977](https://www.indexdata.org/applicability-of-federal-regulations-implementing-the-surface-mining-control-and-reclamation-act-of-1977/)** — `2025-11-28` | `3 Pages`
+- `[`2025-21444`]` **[Rescission of Portions of Permanent Program Performance Standards Regulating Subsidence Controls for Underground Mines](https://www.indexdata.org/rescission-of-portions-of-permanent-program-performance-standards-regulating-subsidence-controls-for-underground-mines-2/)** — `2025-11-28` | `3 Pages`
+- `[`2025-21443`]` **[Rescission of Fee Rates](https://www.indexdata.org/rescission-of-fee-rates/)** — `2025-11-28` | `3 Pages`
+- `[`2025-21442`]` **[Certification and Noncoal Reclamation](https://www.indexdata.org/certification-and-noncoal-reclamation/)** — `2025-11-28` | `3 Pages`
+- `[`2025-21441`]` **[Rescission of Portions of Permanent Program Performance Standards Related to Siltation Structures](https://www.indexdata.org/rescission-of-portions-of-permanent-program-performance-standards-related-to-siltation-structures-2/)** — `2025-11-28` | `3 Pages`
+- `[`2025-21440`]` **[Backfilling and Grading](https://www.indexdata.org/backfilling-and-grading-2/)** — `2025-11-28` | `3 Pages`
+- `[`2025-20835`]` **[Scope of Federal Regulations Implementing the Surface Mining Control and Reclamation Act of 1977](https://www.indexdata.org/scope-of-federal-regulations-implementing-the-surface-mining-control-and-reclamation-act-of-1977/)** — `2025-11-24` | `3 Pages`
+- `[`2025-20831`]` **[Prior Balance Replacement Funds](https://www.indexdata.org/prior-balance-replacement-funds/)** — `2025-11-24` | `4 Pages`
+- `[`2025-20830`]` **[Prior Balance Replacement Funds](https://www.indexdata.org/prior-balance-replacement-funds-2/)** — `2025-11-24` | `2 Pages`
+- `[`2025-20828`]` **[Prior Balance Replacement Funds](https://www.indexdata.org/prior-balance-replacement-funds-3/)** — `2025-11-24` | `3 Pages`
+- `[`2025-20827`]` **[Prior Balance Replacement Funds](https://www.indexdata.org/prior-balance-replacement-funds-4/)** — `2025-11-24` | `3 Pages`
+- `[`2025-20826`]` **[Minimum Program Make Up Funds](https://www.indexdata.org/minimum-program-make-up-funds/)** — `2025-11-24` | `3 Pages`
+- `[`2025-20825`]` **[Grants for Certified States and Indian Tribes](https://www.indexdata.org/grants-for-certified-states-and-indian-tribes/)** — `2025-11-24` | `3 Pages`
+- `[`2025-20019`]` **[Ohio Regulatory Program](https://www.indexdata.org/ohio-regulatory-program-2/)** — `2025-11-17` | `4 Pages`
+- `[`2025-20018`]` **[Kentucky Regulatory Program](https://www.indexdata.org/kentucky-regulatory-program-2/)** — `2025-11-17` | `3 Pages`
+- `[`2025-15985`]` **[Montana Regulatory Program](https://www.indexdata.org/montana-regulatory-program-8/)** — `2025-08-21` | `2 Pages`
 
 ### [Drug Enforcement Administration](https://www.indexdata.org/united-states/drug-enforcement-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/drug-enforcement-administration/](https://www.indexdata.org/united-states/drug-enforcement-administration/) | [RSS Feed](https://www.indexdata.org/united-states/drug-enforcement-administration/feed/)
@@ -1887,6 +1885,14 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/comptrolle
 - `[`2025-20199`]` **[Rescission of OCC Guidelines Establishing Standards for Recovery Planning by Certain Large Insured National Banks, Insured Federal Savings Associations, and Insured Federal Branches](https://www.indexdata.org/rescission-of-occ-guidelines-establishing-standards-for-recovery-planning-by-certain-large-insured-national-banks-insured-federal-savings-associations-and-insured-federal-branches-2/)** — `2025-11-18` | `4 Pages`
 - `[`2025-19711`]` **[Unsafe or Unsound Practices, Matters Requiring Attention](https://www.indexdata.org/unsafe-or-unsound-practices-matters-requiring-attention-2/)** — `2025-10-30` | `15 Pages`
 
+### [Employment and Training Administration](https://www.indexdata.org/united-states/employment-and-training-administration/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/employment-and-training-administration/](https://www.indexdata.org/united-states/employment-and-training-administration/) | [RSS Feed](https://www.indexdata.org/united-states/employment-and-training-administration/feed/)
+
+- `[`2026-01117`]` **[Wagner-Peyser Act Staffing, Delay of Merit Staffing Compliance Date](https://www.indexdata.org/wagner-peyser-act-staffing-delay-of-merit-staffing-compliance-date/)** — `2026-01-21` | `3 Pages`
+- `[`2025-19365`]` **[Adverse Effect Wage Rate Methodology for the Temporary Employment of H-2A Nonimmigrants in Non-Range Occupations in the United States](https://www.indexdata.org/adverse-effect-wage-rate-methodology-for-the-temporary-employment-of-h-2a-nonimmigrants-in-non-range-occupations-in-the-united-states/)** — `2025-10-02` | `50 Pages`
+- `[`2025-16771`]` **[Rescission of Workforce Investment Act Regulations](https://www.indexdata.org/rescission-of-workforce-investment-act-regulations/)** — `2025-09-02` | `2 Pages`
+- `[`2025-16645`]` **[Federal-State Unemployment Compensation (UC) Program; Data Availability](https://www.indexdata.org/federal-state-unemployment-compensation-uc-program-data-availability-2/)** — `2025-08-29` | `6 Pages`
+
 ### [Health and Human Services Department](https://www.indexdata.org/united-states/health-and-human-services-department/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/health-and-human-services-department/](https://www.indexdata.org/united-states/health-and-human-services-department/) | [RSS Feed](https://www.indexdata.org/united-states/health-and-human-services-department/feed/)
 
@@ -1948,13 +1954,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/copyright-
 - `[`2025-21935`]` **[Determination of Rates and Terms for Digital Performance of Sound Recordings and Making of Ephemeral Copies To Facilitate Those Performances (Web VI)](https://www.indexdata.org/determination-of-rates-and-terms-for-digital-performance-of-sound-recordings-and-making-of-ephemeral-copies-to-facilitate-those-performances-web-vi-5/)** — `2025-12-04` | `6 Pages`
 - `[`2025-21695`]` **[Cost of Living Adjustment to Royalty Rates and Terms for Making and Distributing Phonorecords](https://www.indexdata.org/cost-of-living-adjustment-to-royalty-rates-and-terms-for-making-and-distributing-phonorecords/)** — `2025-12-01` | `2 Pages`
 - `[`2025-21579`]` **[Cost of Living Adjustment to Public Broadcasters Compulsory License Royalty Rate](https://www.indexdata.org/cost-of-living-adjustment-to-public-broadcasters-compulsory-license-royalty-rate/)** — `2025-11-28` | `2 Pages`
-
-### [Employment and Training Administration](https://www.indexdata.org/united-states/employment-and-training-administration/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/employment-and-training-administration/](https://www.indexdata.org/united-states/employment-and-training-administration/) | [RSS Feed](https://www.indexdata.org/united-states/employment-and-training-administration/feed/)
-
-- `[`2025-19365`]` **[Adverse Effect Wage Rate Methodology for the Temporary Employment of H-2A Nonimmigrants in Non-Range Occupations in the United States](https://www.indexdata.org/adverse-effect-wage-rate-methodology-for-the-temporary-employment-of-h-2a-nonimmigrants-in-non-range-occupations-in-the-united-states/)** — `2025-10-02` | `50 Pages`
-- `[`2025-16771`]` **[Rescission of Workforce Investment Act Regulations](https://www.indexdata.org/rescission-of-workforce-investment-act-regulations/)** — `2025-09-02` | `2 Pages`
-- `[`2025-16645`]` **[Federal-State Unemployment Compensation (UC) Program; Data Availability](https://www.indexdata.org/federal-state-unemployment-compensation-uc-program-data-availability-2/)** — `2025-08-29` | `6 Pages`
 
 ### [Engineers Corps](https://www.indexdata.org/united-states/engineers-corps/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/engineers-corps/](https://www.indexdata.org/united-states/engineers-corps/) | [RSS Feed](https://www.indexdata.org/united-states/engineers-corps/feed/)
@@ -2197,6 +2196,11 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/rural-util
 Canonical Authority Archive: [https://www.indexdata.org/united-states/social-security-administration/](https://www.indexdata.org/united-states/social-security-administration/) | [RSS Feed](https://www.indexdata.org/united-states/social-security-administration/feed/)
 
 - `[`2025-17560`]` **[Extension of Expiration Dates for 13 Body System Listings](https://www.indexdata.org/extension-of-expiration-dates-for-13-body-system-listings/)** — `2025-09-11` | `2 Pages`
+
+### [Tennessee Valley Authority](https://www.indexdata.org/united-states/tennessee-valley-authority/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/tennessee-valley-authority/](https://www.indexdata.org/united-states/tennessee-valley-authority/) | [RSS Feed](https://www.indexdata.org/united-states/tennessee-valley-authority/feed/)
+
+- `[`2026-01092`]` **[Implementation of the National Environmental Policy Act](https://www.indexdata.org/implementation-of-the-national-environmental-policy-act-2/)** — `2026-01-21` | `17 Pages`
 
 ### [Treasury Department](https://www.indexdata.org/united-states/treasury-department/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/treasury-department/](https://www.indexdata.org/united-states/treasury-department/) | [RSS Feed](https://www.indexdata.org/united-states/treasury-department/feed/)
