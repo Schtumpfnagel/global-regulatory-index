@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `5,185` across `137` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `5,186` across `137` issuing authorities  
 **Catalog Volumes:** [Part 1](united-kingdom.md) | **[Part 2 (Current)]** | [Part 3](united-kingdom-part-3.md) | [Part 4](united-kingdom-part-4.md)  
-**Last Automated Sync:** `2027-01-01 00:05 UTC`
+**Last Automated Sync:** `2027-01-01 01:05 UTC`
 
 ---
 
@@ -34,7 +34,7 @@
 - **[Department for Environment, Food & Rural Affairs](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/)** (`93` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-environment-food-rural-affairs/feed/)
 - **[Animal and Plant Health Agency](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/)** (`86` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/animal-and-plant-health-agency/feed/)
 - **[Department for Work and Pensions](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/)** (`85` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-work-and-pensions/feed/)
-- **[UK Visas and Immigration](https://www.indexdata.org/united-kingdom/uk-visas-and-immigration/)** (`83` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/uk-visas-and-immigration/) | [RSS Feed](https://www.indexdata.org/united-kingdom/uk-visas-and-immigration/feed/)
+- **[UK Visas and Immigration](https://www.indexdata.org/united-kingdom/uk-visas-and-immigration/)** (`84` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/uk-visas-and-immigration/) | [RSS Feed](https://www.indexdata.org/united-kingdom/uk-visas-and-immigration/feed/)
 - **[Marine Management Organisation](https://www.indexdata.org/united-kingdom/marine-management-organisation/)** (`69` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/marine-management-organisation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/marine-management-organisation/feed/)
 - **[Intellectual Property Office](https://www.indexdata.org/united-kingdom/intellectual-property-office/)** (`55` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/intellectual-property-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/intellectual-property-office/feed/)
 - **[Competition and Markets Authority](https://www.indexdata.org/united-kingdom/competition-and-markets-authority/)** (`54` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/competition-and-markets-authority/) | [RSS Feed](https://www.indexdata.org/united-kingdom/competition-and-markets-authority/feed/)
@@ -153,11 +153,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 5,185)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 5,186)
 
 ### [HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
 
+- `[`UK-GOV-e92fb4b5-e1e8-466e-bb34-50128626bcea-1`]` **[65 Cowley Road, Walton, Liverpool,L4 5SY:MAN/00BY/MRA/2026/0250 — L4 5SY_MAN/00BY/MRA/2026/0250_Decision](https://www.indexdata.org/65-cowley-road-walton-liverpooll4-5syman-00by-mra-2026-0250-l4-5sy_man-00by-mra-2026-0250_decision/)** — `2026-12-03` | `8 Pages`
 - `[`UK-GOV-e0a1253f-7a5e-435d-b887-d53e3963a899-1`]` **[39 Albert Road, Morley, Leeds,West Yorkshire, LS27 8JX:MAN/00DA/MRA/2026/0222 — LS27 8JX_MAN/00DA/MRA/2026/0222_Decision](https://www.indexdata.org/39-albert-road-morley-leedswest-yorkshire-ls27-8jxman-00da-mra-2026-0222-ls27-8jx_man-00da-mra-2026-0222_decision/)** — `2026-12-03` | `11 Pages`
 - `[`UK-GOV-dae1f0e8-3c11-4bc1-a715-6bbc809f1690-1`]` **[16 The Hayes, Birmingham, B31 3QG: BIR/00CN/MDT/2025/0002 — B31 3QG_ BIR/00CN/MDT/2025/0002_Decision](https://www.indexdata.org/16-the-hayes-birmingham-b31-3qg-bir-00cn-mdt-2025-0002-b31-3qg_-bir-00cn-mdt-2025-0002_decision/)** — `2026-12-03` | `5 Pages`
 - `[`UK-GOV-ca8fd108-f1b5-4958-9d1d-39d8ace421c1-2`]` **[24A Berriman Road, London N7 7PS: LON/00AU/F77/2026/0205](https://www.indexdata.org/24a-berriman-road-london-n7-7ps-lon-00au-f77-2026-0205/)** — `2026-12-03` | `5 Pages`
@@ -1796,14 +1797,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/northern-
 - `[`UK-GOV-93825179-2b29-42c4-9804-a28f68589d9f-1`]` **[Section 75 Equality Screening Form for Northern Ireland Office Consultation: Non-jury trial Provisions under the Justice and Security (Northern Ireland) Act 2007 — Section 75 Equality Screening Form: Non-Jury Trial Provisions under the Justice and Security (Northern Ireland) Act 2007](https://www.indexdata.org/section-75-equality-screening-form-for-northern-ireland-office-consultation-non-jury-trial-provisions-under-the-justice-and-security-northern-ireland-act-2007-section-75-equality-screenin/)** — `2026-11-16` | `23 Pages`
 - `[`UK-GOV-8110b05d-a585-40a1-b0fb-af932175067d-1`]` **[NIO launches consultation on the use of non-jury trials in Northern Ireland — Consultation: Non-Jury Trials Justice and Security (Northern Ireland) Act 2007](https://www.indexdata.org/nio-launches-consultation-on-the-use-of-non-jury-trials-in-northern-ireland-consultation-non-jury-trials-justice-and-security-northern-ireland-act-2007/)** — `2026-11-16` | `29 Pages`
 
-### [Rochdale Borough Council](https://www.indexdata.org/united-kingdom/rochdale-borough-council/)
-Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/rochdale-borough-council/](https://www.indexdata.org/united-kingdom/rochdale-borough-council/) | [RSS Feed](https://www.indexdata.org/united-kingdom/rochdale-borough-council/feed/)
-
-- `[`UK-DGOV-d7acc439-f74-81cc7537-b23`]` **[Contract Register — STAR council contracts registers data fields explained (pdf)](https://www.indexdata.org/contract-register-star-council-contracts-registers-data-fields-explained-pdf/)** — `2026-11-05` | `3 Pages`
-- `[`UK-DGOV-1ed5d69d-324-f69b6337-910`]` **[Invitation to tender — Apr-Jun 2016 Invitation to Tender (pdf)](https://www.indexdata.org/invitation-to-tender-apr-jun-2016-invitation-to-tender-pdf/)** — `2026-11-05` | `4 Pages`
-- `[`UK-DGOV-1ed5d69d-324-e513e6ec-4d3`]` **[Invitation to tender — Oct-Dec 2022 Invitation to Tender (pdf)](https://www.indexdata.org/invitation-to-tender-oct-dec-2022-invitation-to-tender-pdf/)** — `2026-11-05` | `2 Pages`
-- `[`UK-DGOV-1ed5d69d-324-bae69797-068`]` **[Invitation to tender — Oct-Dec 2015 Invitation to Tender (pdf)](https://www.indexdata.org/invitation-to-tender-oct-dec-2015-invitation-to-tender-pdf/)** — `2026-11-05` | `4 Pages`
-
 ### [Teaching Regulation Agency](https://www.indexdata.org/united-kingdom/teaching-regulation-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/teaching-regulation-agency/](https://www.indexdata.org/united-kingdom/teaching-regulation-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/teaching-regulation-agency/feed/)
 
@@ -1847,6 +1840,13 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/marine-ac
 - `[`UK-GOV-c89a8046-f345-45ff-acec-1b9180808dfe-1`]` **[Loss of 16 containers from the refrigerated cargo ship Baltic Klipper — MAIB investigation report 23-2026: Baltic Klipper](https://www.indexdata.org/loss-of-16-containers-from-the-refrigerated-cargo-ship-baltic-klipper-maib-investigation-report-23-2026-baltic-klipper/)** — `2026-12-02` | `24 Pages`
 - `[`UK-GOV-f4b0f049-570f-47f5-a18a-a9db67be4e8a-1`]` **[Foundering of the sailing yacht Bayesian with the loss of seven lives — MAIB investigation report 22-2026: Bayesian](https://www.indexdata.org/foundering-of-the-sailing-yacht-bayesian-with-the-loss-of-seven-lives-maib-investigation-report-22-2026-bayesian/)** — `2026-11-19` | `145 Pages`
 - `[`UK-GOV-45206d41-30de-4988-8a6b-ef5f1ca88ddc-1`]` **[Is your vessel vulnerable to the effects of extreme weather? — Printable PDF version](https://www.indexdata.org/is-your-vessel-vulnerable-to-the-effects-of-extreme-weather-printable-pdf-version/)** — `2026-11-19` | `2 Pages`
+
+### [Rochdale Borough Council](https://www.indexdata.org/united-kingdom/rochdale-borough-council/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/rochdale-borough-council/](https://www.indexdata.org/united-kingdom/rochdale-borough-council/) | [RSS Feed](https://www.indexdata.org/united-kingdom/rochdale-borough-council/feed/)
+
+- `[`UK-DGOV-d7acc439-f74-81cc7537-b23`]` **[Contract Register — STAR council contracts registers data fields explained (pdf)](https://www.indexdata.org/contract-register-star-council-contracts-registers-data-fields-explained-pdf/)** — `2026-11-05` | `3 Pages`
+- `[`UK-DGOV-1ed5d69d-324-f69b6337-910`]` **[Invitation to tender — Apr-Jun 2016 Invitation to Tender (pdf)](https://www.indexdata.org/invitation-to-tender-apr-jun-2016-invitation-to-tender-pdf/)** — `2026-11-05` | `4 Pages`
+- `[`UK-DGOV-1ed5d69d-324-e513e6ec-4d3`]` **[Invitation to tender — Oct-Dec 2022 Invitation to Tender (pdf)](https://www.indexdata.org/invitation-to-tender-oct-dec-2022-invitation-to-tender-pdf/)** — `2026-11-05` | `2 Pages`
 
 ### [Secretary of State for Transport](https://www.indexdata.org/united-kingdom/secretary-of-state-for-transport/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/secretary-of-state-for-transport/](https://www.indexdata.org/united-kingdom/secretary-of-state-for-transport/) | [RSS Feed](https://www.indexdata.org/united-kingdom/secretary-of-state-for-transport/feed/)

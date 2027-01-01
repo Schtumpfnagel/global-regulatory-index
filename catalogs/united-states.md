@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,935` across `270` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,936` across `270` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md) | [Part 12](united-states-part-12.md)  
-**Last Automated Sync:** `2027-01-01 00:05 UTC`
+**Last Automated Sync:** `2027-01-01 01:05 UTC`
 
 ---
 
@@ -24,8 +24,8 @@
 - **[Internal Revenue Service](https://www.indexdata.org/united-states/internal-revenue-service/)** (`268` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/internal-revenue-service/) | [RSS Feed](https://www.indexdata.org/united-states/internal-revenue-service/feed/)
 - **[Energy Department](https://www.indexdata.org/united-states/energy-department/)** (`261` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/energy-department/) | [RSS Feed](https://www.indexdata.org/united-states/energy-department/feed/)
 - **[Nuclear Regulatory Commission](https://www.indexdata.org/united-states/nuclear-regulatory-commission/)** (`227` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/nuclear-regulatory-commission/) | [RSS Feed](https://www.indexdata.org/united-states/nuclear-regulatory-commission/feed/)
+- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`194` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
 - **[Agricultural Marketing Service](https://www.indexdata.org/united-states/agricultural-marketing-service/)** (`193` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/agricultural-marketing-service/) | [RSS Feed](https://www.indexdata.org/united-states/agricultural-marketing-service/feed/)
-- **[United States Senate](https://www.indexdata.org/united-states/united-states-senate/)** (`193` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/united-states-senate/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-senate/feed/)
 - **[Centers for Medicare & Medicaid Services](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/)** (`181` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/) | [RSS Feed](https://www.indexdata.org/united-states/centers-for-medicare-medicaid-services/feed/)
 - **[Office of the Secretary](https://www.indexdata.org/united-states/office-of-the-secretary/)** (`177` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/office-of-the-secretary/) | [RSS Feed](https://www.indexdata.org/united-states/office-of-the-secretary/feed/)
 - **[Pipeline and Hazardous Materials Safety Administration](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/)** (`165` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/) | [RSS Feed](https://www.indexdata.org/united-states/pipeline-and-hazardous-materials-safety-administration/feed/)
@@ -286,7 +286,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,935)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,936)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -609,6 +609,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/united-sta
 - `[`US-BILLS-119sres979pcs`]` **[S. Res. 979 (PCS) - Authorizing the en bloc consideration in Executive Session of certain nominations on the Executive Calendar.](https://www.indexdata.org/s-res-979-pcs-authorizing-the-en-bloc-consideration-in-executive-session-of-certain-nominations-on-the-executive-calendar/)** — `2026-12-01` | `20 Pages`
 - `[`US-BILLS-119sres948ats`]` **[S. Res. 948 (ATS) - Commending and congratulating Texas A&M University for 150 years of service to the State of Texas and the United States.](https://www.indexdata.org/s-res-948-ats-commending-and-congratulating-texas-am-university-for-150-years-of-service-to-the-state-of-texas-and-the-united-states/)** — `2026-12-01` | `10 Pages`
 - `[`US-BILLS-119sres787is`]` **[S. Res. 787 (IS) - Celebrating the historic anniversary of the June 24, 2022, decision of the Supreme Court of the United States in Dobbs v. Jackson Women’s Health Organization.](https://www.indexdata.org/s-res-787-is-celebrating-the-historic-anniversary-of-the-june-24-2022-decision-of-the-supreme-court-of-the-united-states-in-dobbs-v-jackson-womens-health-organization/)** — `2026-12-01` | `4 Pages`
+- `[`US-BILLS-119sres738ats`]` **[S. Res. 738 (ATS) - Recognizing the significance of Jewish American Heritage Month and calling on elected officials and civil society leaders to counter antisemitism.](https://www.indexdata.org/s-res-738-ats-recognizing-the-significance-of-jewish-american-heritage-month-and-calling-on-elected-officials-and-civil-society-leaders-to-counter-antisemitism/)** — `2026-12-01` | `8 Pages`
 - `[`US-BILLS-119sres716is`]` **[S. Res. 716 (IS) - Expressing the sense of the Senate regarding critical elements of the United States policy towards the People's Republic of China.](https://www.indexdata.org/s-res-716-is-expressing-the-sense-of-the-senate-regarding-critical-elements-of-the-united-states-policy-towards-the-peoples-republic-of-china/)** — `2026-12-01` | `8 Pages`
 - `[`US-BILLS-119sres1012ats`]` **[S. Res. 1012 (ATS) - Honoring the courage and humanitarian legacy of Archbishop Damaskinos of Athens during the Holocaust.](https://www.indexdata.org/s-res-1012-ats-honoring-the-courage-and-humanitarian-legacy-of-archbishop-damaskinos-of-athens-during-the-holocaust/)** — `2026-12-01` | `5 Pages`
 - `[`US-BILLS-119sjres222cps`]` **[S.J. Res. 222 (CPS) - Providing for the appointment of Rachel Brand, James F. Dicke II, Hope Eccles, and Christine Udvar-Hazy, and the reappointment of Denise O’Leary and Franklin D. Raines, as citizen regents of the Board of Regents of the Smithsonian Institution.](https://www.indexdata.org/s-j-res-222-cps-providing-for-the-appointment-of-rachel-brand-james-f-dicke-ii-hope-eccles-and-christine-udvar-hazy-and-the-reappointment-of-denise-oleary-and-franklin-d-raines-a/)** — `2026-12-01` | `3 Pages`
@@ -1899,14 +1900,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/internatio
 - `[`US-FRPI-2026-24369`]` **[United States-Mexico-Canada Agreement: Binational Panel Review](https://www.indexdata.org/united-states-mexico-canada-agreement-binational-panel-review/)** — `2026-11-30` | `2 Pages`
 - `[`US-FR-2026-23402`]` **[Wood Mouldings and Millwork Products From the People's Republic of China: Final Results of Antidumping Duty Administrative Review; 2024-2025](https://www.indexdata.org/wood-mouldings-and-millwork-products-from-the-peoples-republic-of-china-final-results-of-antidumping-duty-administrative-review-2024-2025/)** — `2026-11-17` | `3 Pages`
 
-### [Land Management Bureau](https://www.indexdata.org/united-states/land-management-bureau/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/land-management-bureau/](https://www.indexdata.org/united-states/land-management-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/land-management-bureau/feed/)
-
-- `[`US-FRPI-2026-25904`]` **[Regulations for Grazing Administration, Exclusive of Alaska](https://www.indexdata.org/regulations-for-grazing-administration-exclusive-of-alaska/)** — `2026-12-17` | `171 Pages`
-- `[`US-FRPI-2026-23559`]` **[Realty Action: Recreation and Public Purposes Act Classification and Conveyance of Public Land in Kane County, UT](https://www.indexdata.org/realty-action-recreation-and-public-purposes-act-classification-and-conveyance-of-public-land-in-kane-county-ut/)** — `2026-11-18` | `5 Pages`
-- `[`US-FR-2026-23399`]` **[Draft Environmental Assessment, Public Hearing, and Request for Comment on the Maximum Economic Recovery and Fair Market Value for the Falkirk Mining Company Proposed Federal Coal Lease-By-Application and Mining Plan for NDMT106782389, McLean County, ND](https://www.indexdata.org/draft-environmental-assessment-public-hearing-and-request-for-comment-on-the-maximum-economic-recovery-and-fair-market-value-for-the-falkirk-mining-company-proposed-federal-coal-lease-by-application/)** — `2026-11-17` | `2 Pages`
-- `[`US-FR-2026-23080`]` **[Direct Sale of Public Land for Affordable Housing Purposes in Clark County, Nevada](https://www.indexdata.org/direct-sale-of-public-land-for-affordable-housing-purposes-in-clark-county-nevada/)** — `2026-11-11` | `4 Pages`
-
 ### [Pension Benefit Guaranty Corporation](https://www.indexdata.org/united-states/pension-benefit-guaranty-corporation/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/pension-benefit-guaranty-corporation/](https://www.indexdata.org/united-states/pension-benefit-guaranty-corporation/) | [RSS Feed](https://www.indexdata.org/united-states/pension-benefit-guaranty-corporation/feed/)
 
@@ -1971,6 +1964,13 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/labor-depa
 - `[`2026-26468`]` **[Joint Employer Status Under the Fair Labor Standards Act, Family and Medical Leave Act, and Migrant and Seasonal Agricultural Worker Protection Act](https://www.indexdata.org/joint-employer-status-under-the-fair-labor-standards-act-family-and-medical-leave-act-and-migrant-and-seasonal-agricultural-worker-protection-act-2/)** — `2026-12-29` | `76 Pages`
 - `[`US-FRPI-2026-24201`]` **[Agency Information Collection Activities; Proposals, Submissions, and Approvals: Safety Program for Surface Mobile Equipment](https://www.indexdata.org/agency-information-collection-activities-proposals-submissions-and-approvals-safety-program-for-surface-mobile-equipment/)** — `2026-11-27` | `3 Pages`
 - `[`US-FRPI-2026-24200`]` **[Agency Information Collection Activities; Proposals, Submissions, and Approvals: Safety Defects; Examination, Correction, and Records](https://www.indexdata.org/agency-information-collection-activities-proposals-submissions-and-approvals-safety-defects-examination-correction-and-records/)** — `2026-11-27` | `3 Pages`
+
+### [Land Management Bureau](https://www.indexdata.org/united-states/land-management-bureau/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/land-management-bureau/](https://www.indexdata.org/united-states/land-management-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/land-management-bureau/feed/)
+
+- `[`US-FRPI-2026-25904`]` **[Regulations for Grazing Administration, Exclusive of Alaska](https://www.indexdata.org/regulations-for-grazing-administration-exclusive-of-alaska/)** — `2026-12-17` | `171 Pages`
+- `[`US-FRPI-2026-23559`]` **[Realty Action: Recreation and Public Purposes Act Classification and Conveyance of Public Land in Kane County, UT](https://www.indexdata.org/realty-action-recreation-and-public-purposes-act-classification-and-conveyance-of-public-land-in-kane-county-ut/)** — `2026-11-18` | `5 Pages`
+- `[`US-FR-2026-23399`]` **[Draft Environmental Assessment, Public Hearing, and Request for Comment on the Maximum Economic Recovery and Fair Market Value for the Falkirk Mining Company Proposed Federal Coal Lease-By-Application and Mining Plan for NDMT106782389, McLean County, ND](https://www.indexdata.org/draft-environmental-assessment-public-hearing-and-request-for-comment-on-the-maximum-economic-recovery-and-fair-market-value-for-the-falkirk-mining-company-proposed-federal-coal-lease-by-application/)** — `2026-11-17` | `2 Pages`
 
 ### [National Institutes of Health (NIH)](https://www.indexdata.org/united-states/national-institutes-of-health-nih/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-institutes-of-health-nih/](https://www.indexdata.org/united-states/national-institutes-of-health-nih/) | [RSS Feed](https://www.indexdata.org/united-states/national-institutes-of-health-nih/feed/)
