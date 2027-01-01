@@ -6,7 +6,7 @@
 **Wikidata Sovereign Entity:** [`Q159`](https://www.wikidata.org/wiki/Q159)  
 **Governing Open-Government Framework:** *Civil Code Art. 1259(6) / Federal Law No. 8-FZ / Open Data Standard v3.0*  
 **Total Indexed Dossiers in Russia:** `40` across `3` issuing authorities  
-**Last Automated Sync:** `2027-01-01 11:40 UTC`
+**Last Automated Sync:** `2027-01-01 12:56 UTC`
 
 ---
 
