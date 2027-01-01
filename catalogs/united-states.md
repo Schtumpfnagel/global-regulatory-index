@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,936` across `270` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,940` across `270` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-states-part-2.md) | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md) | [Part 12](united-states-part-12.md)  
-**Last Automated Sync:** `2027-01-01 01:05 UTC`
+**Last Automated Sync:** `2027-01-01 02:04 UTC`
 
 ---
 
@@ -17,7 +17,7 @@
 - **[Environmental Protection Agency](https://www.indexdata.org/united-states/environmental-protection-agency/)** (`1,897` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/environmental-protection-agency/) | [RSS Feed](https://www.indexdata.org/united-states/environmental-protection-agency/feed/)
 - **[Coast Guard](https://www.indexdata.org/united-states/coast-guard/)** (`1,204` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/coast-guard/) | [RSS Feed](https://www.indexdata.org/united-states/coast-guard/feed/)
 - **[National Oceanic and Atmospheric Administration](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/)** (`930` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-oceanic-and-atmospheric-administration/feed/)
-- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`674` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
+- **[U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)** (`678` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 - **[Federal Communications Commission](https://www.indexdata.org/united-states/federal-communications-commission/)** (`547` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-communications-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-communications-commission/feed/)
 - **[Food and Drug Administration](https://www.indexdata.org/united-states/food-and-drug-administration/)** (`321` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/food-and-drug-administration/) | [RSS Feed](https://www.indexdata.org/united-states/food-and-drug-administration/feed/)
 - **[Fish and Wildlife Service](https://www.indexdata.org/united-states/fish-and-wildlife-service/)** (`282` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/fish-and-wildlife-service/) | [RSS Feed](https://www.indexdata.org/united-states/fish-and-wildlife-service/feed/)
@@ -286,11 +286,15 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,936)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 16,940)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
 
+- `[`US-BILLS-119hr11615ih`]` **[H.R. 11615 (IH) - Mental Health Matters Act](https://www.indexdata.org/h-r-11615-ih-mental-health-matters-act/)** — `2027-01-01` | `66 Pages`
+- `[`US-BILLS-119hr11614ih`]` **[H.R. 11614 (IH) - National Public Health Act](https://www.indexdata.org/h-r-11614-ih-national-public-health-act/)** — `2027-01-01` | `4 Pages`
+- `[`US-BILLS-119hr11613ih`]` **[H.R. 11613 (IH) - Assault Weapons Excise Act](https://www.indexdata.org/h-r-11613-ih-assault-weapons-excise-act/)** — `2027-01-01` | `7 Pages`
+- `[`US-BILLS-119hr11605ih`]` **[H.R. 11605 (IH) - Immigration Medical Integrity Act](https://www.indexdata.org/h-r-11605-ih-immigration-medical-integrity-act/)** — `2027-01-01` | `30 Pages`
 - `[`US-CRPT-119hrpt933`]` **[H. Rept. 119-933](https://www.indexdata.org/h-rept-119-933/)** — `2026-12-01` | `3 Pages`
 - `[`US-CRPT-119hrpt932`]` **[H. Rept. 119-932](https://www.indexdata.org/h-rept-119-932/)** — `2026-12-01` | `3 Pages`
 - `[`US-CRPT-119hrpt931`]` **[H. Rept. 119-931](https://www.indexdata.org/h-rept-119-931/)** — `2026-12-01` | `22 Pages`
@@ -918,7 +922,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-av
 - `[`US-DOT-ROSAP-94369`]` **[Verification Test of the Maintenance Management System (MMS) Version A03.45 Letter of Findings](https://www.indexdata.org/verification-test-of-the-maintenance-management-system-mms-version-a03-45-letter-of-findings/)** — `2026-11-12` | `4 Pages`
 - `[`US-DOT-ROSAP-94360`]` **[Page Changes to ARTS IIIA Program Coding Specifications Volume II of III for ARTS IIIA Final Approach Spacing Tool Phase 1 Configuration Control Decisions (CCD) T1S712 and T1629S Case Files CD300-CPT-003A and CD300-AR3A-003 A3.05](https://www.indexdata.org/page-changes-to-arts-iiia-program-coding-specifications-volume-ii-of-iii-for-arts-iiia-final-approach-spacing-tool-phase-1-configuration-control-decisions-ccd-t1s712-and-t1629s-case-files-cd300-cpt/)** — `2026-11-12` | `65 Pages`
 - `[`US-DOT-ROSAP-94359`]` **[Page Changes to ARTS III Program Coding Specifications Volume I of III for ARTS III Final Approach Spacing Tool Phase 1 Configuration Control Decisions (CCD) T15712 and T16295 Case Files CD300-CPT-003A and CD300-AR3A-003 A3.05](https://www.indexdata.org/page-changes-to-arts-iii-program-coding-specifications-volume-i-of-iii-for-arts-iii-final-approach-spacing-tool-phase-1-configuration-control-decisions-ccd-t15712-and-t16295-case-files-cd300-cpt-003/)** — `2026-11-12` | `71 Pages`
-- `[`US-DOT-ROSAP-94349`]` **[FAA Technical Center Traffic Management Advisor (TMA) Functional and Non-Interference Demonstration Plan (Denver Configuration)](https://www.indexdata.org/faa-technical-center-traffic-management-advisor-tma-functional-and-non-interference-demonstration-plan-denver-configuration/)** — `2026-11-12` | `35 Pages`
 
 ### [Federal Aviation Administration](https://www.indexdata.org/united-states/federal-aviation-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-aviation-administration/](https://www.indexdata.org/united-states/federal-aviation-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-aviation-administration/feed/)
@@ -1180,7 +1183,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/executive-
 - `[`US-FR-2026-23348`]` **[Veterans Day, 2026](https://www.indexdata.org/veterans-day-2026/)** — `2026-11-14` | `2 Pages`
 - `[`US-FRPI-2026-23349`]` **[Wildfire Suppression Activities, U.S.; Presidential Determination (Presidential Determination No. 2027-03 of November 10, 2026)](https://www.indexdata.org/wildfire-suppression-activities-u-s-presidential-determination-presidential-determination-no-2027-03-of-november-10-2026/)** — `2026-11-13` | `2 Pages`
 - `[`US-FRPI-2026-23348`]` **[Special Observances: Veterans Day (Proc. 11081)](https://www.indexdata.org/special-observances-veterans-day-proc-11081/)** — `2026-11-13` | `3 Pages`
-- `[`US-FR-2026-23113`]` **[Establishment of the Oval Office National Monument](https://www.indexdata.org/establishment-of-the-oval-office-national-monument/)** — `2026-11-11` | `2 Pages`
 
 ### [U.S. Nuclear Regulatory Commission (NRC)](https://www.indexdata.org/united-states/u-s-nuclear-regulatory-commission-nrc/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-nuclear-regulatory-commission-nrc/](https://www.indexdata.org/united-states/u-s-nuclear-regulatory-commission-nrc/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-nuclear-regulatory-commission-nrc/feed/)
@@ -1267,7 +1269,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-geolog
 - `[`US-DOI-USGS-fs20263027`]` **[EDMAP—Training the next generation of geologic mappers](https://www.indexdata.org/edmap-training-the-next-generation-of-geologic-mappers/)** — `2026-11-17` | `2 Pages`
 - `[`US-DOI-USGS-sir20265051`]` **[Karst Hydrologic Processes in Carbonate Fensters of the Western Great Smoky Mountains, Tennessee, 2017–18](https://www.indexdata.org/karst-hydrologic-processes-in-carbonate-fensters-of-the-western-great-smoky-mountains-tennessee-2017-18/)** — `2026-11-13` | `76 Pages`
 - `[`US-DOI-USGS-pp1842CC`]` **[The effects of management practices on grassland birds—Vesper Sparrow ( Pooecetes gramineus )](https://www.indexdata.org/the-effects-of-management-practices-on-grassland-birds-vesper-sparrow-pooecetes-gramineus/)** — `2026-11-13` | `74 Pages`
-- `[`US-DOI-USGS-sir20265049`]` **[Analysis of groundwater geochemistry in the Lansing, Michigan, area](https://www.indexdata.org/analysis-of-groundwater-geochemistry-in-the-lansing-michigan-area/)** — `2026-11-12` | `36 Pages`
 
 ### [Federal Highway Administration (FHWA)](https://www.indexdata.org/united-states/federal-highway-administration-fhwa/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-highway-administration-fhwa/](https://www.indexdata.org/united-states/federal-highway-administration-fhwa/) | [RSS Feed](https://www.indexdata.org/united-states/federal-highway-administration-fhwa/feed/)
@@ -1760,16 +1761,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-de
 - `[`US-FRPI-2026-25188`]` **[Meetings; Sunshine Act](https://www.indexdata.org/meetings-sunshine-act-25/)** — `2026-12-09` | `2 Pages`
 - `[`US-FR-2026-24372`]` **[Request for Information Regarding Information Technology Exams](https://www.indexdata.org/request-for-information-regarding-information-technology-exams/)** — `2026-12-01` | `4 Pages`
 
-### [Foreign Assets Control Office](https://www.indexdata.org/united-states/foreign-assets-control-office/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/foreign-assets-control-office/](https://www.indexdata.org/united-states/foreign-assets-control-office/) | [RSS Feed](https://www.indexdata.org/united-states/foreign-assets-control-office/feed/)
-
-- `[`US-FRPI-2026-25667`]` **[Sanctions Action](https://www.indexdata.org/sanctions-action/)** — `2026-12-16` | `6 Pages`
-- `[`US-FR-2026-23196`]` **[Publication of Russian Harmful Foreign Activities Sanctions Regulations Web General Licenses 55F and 115D](https://www.indexdata.org/publication-of-russian-harmful-foreign-activities-sanctions-regulations-web-general-licenses-55f-and-115d-2/)** — `2026-11-13` | `2 Pages`
-- `[`US-FR-2026-23195`]` **[Publication of a Cuba Sanctions Regulations Web General License](https://www.indexdata.org/publication-of-a-cuba-sanctions-regulations-web-general-license-2/)** — `2026-11-13` | `2 Pages`
-- `[`2026-23196`]` **[Publication of Russian Harmful Foreign Activities Sanctions Regulations Web General Licenses 55F and 115D](https://www.indexdata.org/publication-of-russian-harmful-foreign-activities-sanctions-regulations-web-general-licenses-55f-and-115d/)** — `2026-11-13` | `2 Pages`
-- `[`2026-23195`]` **[Publication of a Cuba Sanctions Regulations Web General License](https://www.indexdata.org/publication-of-a-cuba-sanctions-regulations-web-general-license/)** — `2026-11-13` | `2 Pages`
-- `[`US-FR-C1-2026-22802`]` **[Notice of OFAC Sanctions Actions](https://www.indexdata.org/notice-of-ofac-sanctions-actions/)** — `2026-11-11` | `2 Pages`
-
 ### [United States Coast Guard (USCG)](https://www.indexdata.org/united-states/united-states-coast-guard-uscg/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/united-states-coast-guard-uscg/](https://www.indexdata.org/united-states/united-states-coast-guard-uscg/) | [RSS Feed](https://www.indexdata.org/united-states/united-states-coast-guard-uscg/feed/)
 
@@ -1797,6 +1788,15 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-re
 - `[`US-FRPI-2026-24886`]` **[Meetings; Sunshine Act](https://www.indexdata.org/meetings-sunshine-act-23/)** — `2026-12-04` | `3 Pages`
 - `[`US-FRPI-2026-24417`]` **[Formations of, Acquisitions by, and Mergers of Bank Holding Companies](https://www.indexdata.org/formations-of-acquisitions-by-and-mergers-of-bank-holding-companies/)** — `2026-12-01` | `2 Pages`
 - `[`US-FRPI-2026-24363`]` **[Change in Bank Control: Acquisitions of Shares of a Bank or Bank Holding Company](https://www.indexdata.org/change-in-bank-control-acquisitions-of-shares-of-a-bank-or-bank-holding-company/)** — `2026-11-30` | `3 Pages`
+
+### [Foreign Assets Control Office](https://www.indexdata.org/united-states/foreign-assets-control-office/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/foreign-assets-control-office/](https://www.indexdata.org/united-states/foreign-assets-control-office/) | [RSS Feed](https://www.indexdata.org/united-states/foreign-assets-control-office/feed/)
+
+- `[`US-FRPI-2026-25667`]` **[Sanctions Action](https://www.indexdata.org/sanctions-action/)** — `2026-12-16` | `6 Pages`
+- `[`US-FR-2026-23196`]` **[Publication of Russian Harmful Foreign Activities Sanctions Regulations Web General Licenses 55F and 115D](https://www.indexdata.org/publication-of-russian-harmful-foreign-activities-sanctions-regulations-web-general-licenses-55f-and-115d-2/)** — `2026-11-13` | `2 Pages`
+- `[`US-FR-2026-23195`]` **[Publication of a Cuba Sanctions Regulations Web General License](https://www.indexdata.org/publication-of-a-cuba-sanctions-regulations-web-general-license-2/)** — `2026-11-13` | `2 Pages`
+- `[`2026-23196`]` **[Publication of Russian Harmful Foreign Activities Sanctions Regulations Web General Licenses 55F and 115D](https://www.indexdata.org/publication-of-russian-harmful-foreign-activities-sanctions-regulations-web-general-licenses-55f-and-115d/)** — `2026-11-13` | `2 Pages`
+- `[`2026-23195`]` **[Publication of a Cuba Sanctions Regulations Web General License](https://www.indexdata.org/publication-of-a-cuba-sanctions-regulations-web-general-license/)** — `2026-11-13` | `2 Pages`
 
 ### [Homeland Security Department](https://www.indexdata.org/united-states/homeland-security-department/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/homeland-security-department/](https://www.indexdata.org/united-states/homeland-security-department/) | [RSS Feed](https://www.indexdata.org/united-states/homeland-security-department/feed/)
