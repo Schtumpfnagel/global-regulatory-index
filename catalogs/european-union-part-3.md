@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/european-union/feed/](https://www.indexdata.org/european-union/feed/)  
 **Wikidata Sovereign Entity:** [`Q458`](https://www.wikidata.org/wiki/Q458)  
 **Governing Open-Government Framework:** *Commission Decision 2011/833/EU*  
-**Total Indexed Dossiers in European Union:** `6,682` across `38` issuing authorities  
+**Total Indexed Dossiers in European Union:** `6,683` across `38` issuing authorities  
 **Catalog Volumes:** [Part 1](european-union.md) | [Part 2](european-union-part-2.md) | **[Part 3 (Current)]** | [Part 4](european-union-part-4.md) | [Part 5](european-union-part-5.md)  
-**Last Automated Sync:** `2027-01-02 07:25 UTC`
+**Last Automated Sync:** `2027-01-02 08:38 UTC`
 
 ---
 
@@ -19,7 +19,7 @@
 - **[European Parliament and Council of the EU](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-eu/)** (`646` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-eu/) | [RSS Feed](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-eu/feed/)
 - **[European Investment Fund (EIF)](https://www.indexdata.org/european-union/european-investment-fund-eif/)** (`447` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-investment-fund-eif/) | [RSS Feed](https://www.indexdata.org/european-union/european-investment-fund-eif/feed/)
 - **[European Securities and Markets Authority (ESMA)](https://www.indexdata.org/european-union/european-securities-and-markets-authority-esma/)** (`443` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/european-union/european-securities-and-markets-authority-esma/feed/) | [Wikidata `Q1377617`](https://www.wikidata.org/wiki/Q1377617)
-- **[European Food Safety Authority (EFSA)](https://www.indexdata.org/european-union/european-food-safety-authority-efsa/)** (`178` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/european-union/european-food-safety-authority-efsa/feed/) | [Wikidata `Q899683`](https://www.wikidata.org/wiki/Q899683)
+- **[European Food Safety Authority (EFSA)](https://www.indexdata.org/european-union/european-food-safety-authority-efsa/)** (`179` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/european-union/european-food-safety-authority-efsa/feed/) | [Wikidata `Q899683`](https://www.wikidata.org/wiki/Q899683)
 - **[European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/european-union/european-centre-for-disease-prevention-and-control-ecdc/)** (`146` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/european-union/european-centre-for-disease-prevention-and-control-ecdc/feed/) | [Wikidata `Q806640`](https://www.wikidata.org/wiki/Q806640)
 - **[European Medicines Agency (EMA)](https://www.indexdata.org/european-union/european-medicines-agency-ema/)** (`133` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-medicines-agency-ema/) | [RSS Feed](https://www.indexdata.org/european-union/european-medicines-agency-ema/feed/) | [Wikidata `Q130146`](https://www.wikidata.org/wiki/Q130146)
 - **[European Insurance and Occupational Pensions Authority (EIOPA)](https://www.indexdata.org/european-union/european-insurance-and-occupational-pensions-authority-eiopa/)** (`97` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-insurance-and-occupational-pensions-authority-eiopa/) | [RSS Feed](https://www.indexdata.org/european-union/european-insurance-and-occupational-pensions-authority-eiopa/feed/) | [Wikidata `Q1377613`](https://www.wikidata.org/wiki/Q1377613)
@@ -54,7 +54,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 6,682)
+## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 6,683)
 
 ### [European Investment Bank (EIB)](https://www.indexdata.org/european-union/european-investment-bank-eib/)
 Canonical Authority Archive: [https://www.indexdata.org/european-union/european-investment-bank-eib/](https://www.indexdata.org/european-union/european-investment-bank-eib/) | [RSS Feed](https://www.indexdata.org/european-union/european-investment-bank-eib/feed/)
@@ -956,7 +956,6 @@ Canonical Authority Archive: [https://www.indexdata.org/european-union/european-
 - `[`EIB-EVT-20150323_brussels_agriculture_rural_development_financing_agriculture_and_the_rural_economy_en`]` **[EIB Policy Conference: 20150323 Brussels Agriculture Rural Development Financing Agriculture and the Rural Economy](https://www.indexdata.org/eib-policy-conference-20150323-brussels-agriculture-rural-development-financing-agriculture-and-the-rural-economy/)** — `2025-04-15` | `4 Pages`
 - `[`EIB-EVT-20150323_brussels_agriculture_rural_development_financing_a_growing_forest_sector_en`]` **[EIB Policy Conference: 20150323 Brussels Agriculture Rural Development Financing a Growing Forest Sector](https://www.indexdata.org/eib-policy-conference-20150323-brussels-agriculture-rural-development-financing-a-growing-forest-sector/)** — `2025-04-15` | `4 Pages`
 - `[`EIB-EVT-20150323_brussels_agriculture_rural_development_financial_backing_en`]` **[EIB Policy Conference: 20150323 Brussels Agriculture Rural Development Financial Backing](https://www.indexdata.org/eib-policy-conference-20150323-brussels-agriculture-rural-development-financial-backing/)** — `2025-04-15` | `4 Pages`
-- `[`EIB-EVT-20150319_berlin_investment_partner_neighbouring_countries_ruettgers_en`]` **[EIB Policy Conference: 20150319 Berlin Investment Partner Neighbouring Countries Ruettgers](https://www.indexdata.org/eib-policy-conference-20150319-berlin-investment-partner-neighbouring-countries-ruettgers/)** — `2025-04-15` | `26 Pages`
 
 ### [European Commission](https://www.indexdata.org/european-union/european-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/european-union/european-commission/](https://www.indexdata.org/european-union/european-commission/) | [RSS Feed](https://www.indexdata.org/european-union/european-commission/feed/)
@@ -1554,6 +1553,17 @@ Canonical Authority Archive: [https://www.indexdata.org/european-union/european-
 - `[`EFSA-OA-W4410055985`]` **[Identifying human toxicodynamic variability: A systematic evidence map of the current knowledge](https://www.indexdata.org/identifying-human-toxicodynamic-variability-a-systematic-evidence-map-of-the-current-knowledge/)** — `2025-05-03` | `24 Pages`
 - `[`EFSA-OA-W7235575481`]` **[Additional Deliverable AD6.7 - Risk assessment to support and promote efficient overall protection of biodiversity - collaborative approaches for effectiveness and resource efficiency - WP 6 – Task 6.4](https://www.indexdata.org/additional-deliverable-ad6-7-risk-assessment-to-support-and-promote-efficient-overall-protection-of-biodiversity-collaborative-approaches-for-effectiveness-and-resource-efficiency-wp-6/)** — `2025-04-30` | `71 Pages`
 
+### [European Securities and Markets Authority (ESMA)](https://www.indexdata.org/european-union/european-securities-and-markets-authority-esma/)
+Canonical Authority Archive: [https://www.indexdata.org/european-union/european-securities-and-markets-authority-esma/](https://www.indexdata.org/european-union/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/european-union/european-securities-and-markets-authority-esma/feed/)
+
+- `[`ESMA-CELLAR-F53B76C3-CBFB-11`]` **[Statement of revenue and expenditure for the 2025 financial year – European Securities and Markets Authority (ESMA) – amending budget No 1](https://www.indexdata.org/statement-of-revenue-and-expenditure-for-the-2025-financial-year-european-securities-and-markets-authority-esma-amending-budget-no-1/)** — `2025-11-28` | `5 Pages`
+- `[`ESMA-CELLAR-728CFAF1-B941-11`]` **[Supervisory expectations for the management body.](https://www.indexdata.org/supervisory-expectations-for-the-management-body/)** — `2025-11-06` | `2 Pages`
+- `[`ESMA-CELLAR-FF22056A-9F38-11`]` **[Crowdfunding in the EU 2024.](https://www.indexdata.org/crowdfunding-in-the-eu-2024/)** — `2025-09-30` | `14 Pages`
+- `[`ESMA-CELLAR-409C9AEE-9F3A-11`]` **[EU securities prospectuses 2024.](https://www.indexdata.org/eu-securities-prospectuses-2024/)** — `2025-09-30` | `24 Pages`
+- `[`ESMA-CELLAR-3FA6C598-9DB9-11`]` **[AI in EU investment funds : adoption, strategies, portfolio exposures.](https://www.indexdata.org/ai-in-eu-investment-funds-adoption-strategies-portfolio-exposures/)** — `2025-09-29` | `17 Pages`
+- `[`ESMA-CELLAR-9E9835AC-4864-11`]` **[Annual report 2024.](https://www.indexdata.org/annual-report-2024-2/)** — `2025-06-13` | `110 Pages`
+- `[`ESMA-CELLAR-022FEB1E-3BCB-11`]` **[WHO is ESMA.](https://www.indexdata.org/who-is-esma/)** — `2025-05-27` | `2 Pages`
+
 ### [European Central Bank (ECB)](https://www.indexdata.org/european-union/european-central-bank-ecb/)
 Canonical Authority Archive: [https://www.indexdata.org/european-union/european-central-bank-ecb/](https://www.indexdata.org/european-union/european-central-bank-ecb/) | [RSS Feed](https://www.indexdata.org/european-union/european-central-bank-ecb/feed/)
 
@@ -1573,16 +1583,6 @@ Canonical Authority Archive: [https://www.indexdata.org/european-union/european-
 - `[`ECDC-DOC-ZOONOTIC-INFLUENZA-VIRUS-REPORTING-PROTOCOL`]` **[Reporting protocol for zoonotic influenza virus](https://www.indexdata.org/reporting-protocol-for-zoonotic-influenza-virus/)** — `2025-09-24` | `25 Pages`
 - `[`ECDC-DOC-HELICSWINNET-HWN`]` **[HelicsWin.Net (HWN)](https://www.indexdata.org/helicswin-net-hwn/)** — `2025-08-22` | `234 Pages`
 - `[`ECDC-DOC-TOOLS-AND-METHODS-PROMOTING-VACCINATION-ACCEPTAN`]` **[Tools and methods for promoting vaccination acceptance and uptake: a social and behavioural science approach](https://www.indexdata.org/tools-and-methods-for-promoting-vaccination-acceptance-and-uptake-a-social-and-behavioural-science-approach-2/)** — `2025-04-28` | `40 Pages`
-
-### [European Securities and Markets Authority (ESMA)](https://www.indexdata.org/european-union/european-securities-and-markets-authority-esma/)
-Canonical Authority Archive: [https://www.indexdata.org/european-union/european-securities-and-markets-authority-esma/](https://www.indexdata.org/european-union/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/european-union/european-securities-and-markets-authority-esma/feed/)
-
-- `[`ESMA-CELLAR-728CFAF1-B941-11`]` **[Supervisory expectations for the management body.](https://www.indexdata.org/supervisory-expectations-for-the-management-body/)** — `2025-11-06` | `2 Pages`
-- `[`ESMA-CELLAR-FF22056A-9F38-11`]` **[Crowdfunding in the EU 2024.](https://www.indexdata.org/crowdfunding-in-the-eu-2024/)** — `2025-09-30` | `14 Pages`
-- `[`ESMA-CELLAR-409C9AEE-9F3A-11`]` **[EU securities prospectuses 2024.](https://www.indexdata.org/eu-securities-prospectuses-2024/)** — `2025-09-30` | `24 Pages`
-- `[`ESMA-CELLAR-3FA6C598-9DB9-11`]` **[AI in EU investment funds : adoption, strategies, portfolio exposures.](https://www.indexdata.org/ai-in-eu-investment-funds-adoption-strategies-portfolio-exposures/)** — `2025-09-29` | `17 Pages`
-- `[`ESMA-CELLAR-9E9835AC-4864-11`]` **[Annual report 2024.](https://www.indexdata.org/annual-report-2024-2/)** — `2025-06-13` | `110 Pages`
-- `[`ESMA-CELLAR-022FEB1E-3BCB-11`]` **[WHO is ESMA.](https://www.indexdata.org/who-is-esma/)** — `2025-05-27` | `2 Pages`
 
 ### [European Banking Authority (EBA)](https://www.indexdata.org/european-union/european-banking-authority-eba/)
 Canonical Authority Archive: [https://www.indexdata.org/european-union/european-banking-authority-eba/](https://www.indexdata.org/european-union/european-banking-authority-eba/) | [RSS Feed](https://www.indexdata.org/european-union/european-banking-authority-eba/feed/)

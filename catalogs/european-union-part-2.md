@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/european-union/feed/](https://www.indexdata.org/european-union/feed/)  
 **Wikidata Sovereign Entity:** [`Q458`](https://www.wikidata.org/wiki/Q458)  
 **Governing Open-Government Framework:** *Commission Decision 2011/833/EU*  
-**Total Indexed Dossiers in European Union:** `6,682` across `38` issuing authorities  
+**Total Indexed Dossiers in European Union:** `6,683` across `38` issuing authorities  
 **Catalog Volumes:** [Part 1](european-union.md) | **[Part 2 (Current)]** | [Part 3](european-union-part-3.md) | [Part 4](european-union-part-4.md) | [Part 5](european-union-part-5.md)  
-**Last Automated Sync:** `2027-01-02 07:25 UTC`
+**Last Automated Sync:** `2027-01-02 08:38 UTC`
 
 ---
 
@@ -19,7 +19,7 @@
 - **[European Parliament and Council of the EU](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-eu/)** (`646` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-eu/) | [RSS Feed](https://www.indexdata.org/european-union/european-parliament-and-council-of-the-eu/feed/)
 - **[European Investment Fund (EIF)](https://www.indexdata.org/european-union/european-investment-fund-eif/)** (`447` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-investment-fund-eif/) | [RSS Feed](https://www.indexdata.org/european-union/european-investment-fund-eif/feed/)
 - **[European Securities and Markets Authority (ESMA)](https://www.indexdata.org/european-union/european-securities-and-markets-authority-esma/)** (`443` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-securities-and-markets-authority-esma/) | [RSS Feed](https://www.indexdata.org/european-union/european-securities-and-markets-authority-esma/feed/) | [Wikidata `Q1377617`](https://www.wikidata.org/wiki/Q1377617)
-- **[European Food Safety Authority (EFSA)](https://www.indexdata.org/european-union/european-food-safety-authority-efsa/)** (`178` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/european-union/european-food-safety-authority-efsa/feed/) | [Wikidata `Q899683`](https://www.wikidata.org/wiki/Q899683)
+- **[European Food Safety Authority (EFSA)](https://www.indexdata.org/european-union/european-food-safety-authority-efsa/)** (`179` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/european-union/european-food-safety-authority-efsa/feed/) | [Wikidata `Q899683`](https://www.wikidata.org/wiki/Q899683)
 - **[European Centre for Disease Prevention and Control (ECDC)](https://www.indexdata.org/european-union/european-centre-for-disease-prevention-and-control-ecdc/)** (`146` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-centre-for-disease-prevention-and-control-ecdc/) | [RSS Feed](https://www.indexdata.org/european-union/european-centre-for-disease-prevention-and-control-ecdc/feed/) | [Wikidata `Q806640`](https://www.wikidata.org/wiki/Q806640)
 - **[European Medicines Agency (EMA)](https://www.indexdata.org/european-union/european-medicines-agency-ema/)** (`133` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-medicines-agency-ema/) | [RSS Feed](https://www.indexdata.org/european-union/european-medicines-agency-ema/feed/) | [Wikidata `Q130146`](https://www.wikidata.org/wiki/Q130146)
 - **[European Insurance and Occupational Pensions Authority (EIOPA)](https://www.indexdata.org/european-union/european-insurance-and-occupational-pensions-authority-eiopa/)** (`97` dossiers) — [Authority Archive](https://www.indexdata.org/european-union/european-insurance-and-occupational-pensions-authority-eiopa/) | [RSS Feed](https://www.indexdata.org/european-union/european-insurance-and-occupational-pensions-authority-eiopa/feed/) | [Wikidata `Q1377613`](https://www.wikidata.org/wiki/Q1377613)
@@ -54,11 +54,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 6,682)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 6,683)
 
 ### [European Commission](https://www.indexdata.org/european-union/european-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/european-union/european-commission/](https://www.indexdata.org/european-union/european-commission/) | [RSS Feed](https://www.indexdata.org/european-union/european-commission/feed/)
 
+- `[`CELEX-32026R1749`]` **[Commission Implementing Regulation (EU) 2026/1749 of 20 July 2026 amending Implementing Regulation (EU) 2017/2470 as regards the conditions of use of the novel food galacto-oligosaccharide](https://www.indexdata.org/commission-implementing-regulation-eu-2026-1749-of-20-july-2026-amending-implementing-regulation-eu-2017-2470-as-regards-the-conditions-of-use-of-the-novel-food-galacto-oligosaccharide/)** — `2026-07-20` | `7 Pages`
 - `[`CELEX-32026R1740`]` **[Commission Implementing Regulation (EU) 2026/1740 of 20 July 2026 correcting Implementing Regulation (EU) 2025/2621 as regards Annexes I and IV thereto](https://www.indexdata.org/commission-implementing-regulation-eu-2026-1740-of-20-july-2026-correcting-implementing-regulation-eu-2025-2621-as-regards-annexes-i-and-iv-thereto/)** — `2026-07-20` | `1913 Pages`
 - `[`CELEX-32026R1712`]` **[Commission Implementing Regulation (EU) 2026/1712 of 20 July 2026 amending and correcting Implementing Regulation (EU) 2020/1097 as regards the terms of the authorisation of lutein-rich and lutein/zeaxanthin extracts from Tagetes erecta as feed additives for poultry (except turkeys) for fattening and laying and for minor poultry species for fattening and laying and amending Implementing Regulation (EU) 2025/1928 as regards the terms of the authorisation of lutein-rich extract of Tagetes erecta L. for turkeys for fattening](https://www.indexdata.org/commission-implementing-regulation-eu-2026-1712-of-20-july-2026-amending-and-correcting-implementing-regulation-eu-2020-1097-as-regards-the-terms-of-the-authorisation-of-lutein-rich-and/)** — `2026-07-20` | `6 Pages`
 - `[`CELEX-32026D1750`]` **[Commission Implementing Decision (EU) 2026/1750 of 20 July 2026 on harmonised standards EN 17476:2021 on LPG vapour pressure appliances incorporating a horizontal cartridge in the chassis and EN 497:2022 on multi purpose boiling burners for outdoor use drafted in support of Regulation (EU) 2016/426 of the European Parliament and the Council](https://www.indexdata.org/commission-implementing-decision-eu-2026-1750-of-20-july-2026-on-harmonised-standards-en-174762021-on-lpg-vapour-pressure-appliances-incorporating-a-horizontal-cartridge-in-the-chassis-an/)** — `2026-07-20` | `3 Pages`
@@ -1500,7 +1501,6 @@ Canonical Authority Archive: [https://www.indexdata.org/european-union/european-
 - `[`ESMA-CELLAR-DDF4539D-E850-11`]` **[Finfluencers : tips for responsible promotion](https://www.indexdata.org/finfluencers-tips-for-responsible-promotion-2/)** — `2025-12-23` | `2 Pages`
 - `[`ESMA-CELLAR-CFFF05FB-E850-11`]` **[Finfluencers : tips for responsible promotion](https://www.indexdata.org/finfluencers-tips-for-responsible-promotion-3/)** — `2025-12-23` | `2 Pages`
 - `[`ESMA-CELLAR-0DFD288D-E077-11`]` **[Finfluencers : tips for responsible promotion](https://www.indexdata.org/finfluencers-tips-for-responsible-promotion-4/)** — `2025-12-23` | `2 Pages`
-- `[`ESMA-CELLAR-F53B76C3-CBFB-11`]` **[Statement of revenue and expenditure for the 2025 financial year – European Securities and Markets Authority (ESMA) – amending budget No 1](https://www.indexdata.org/statement-of-revenue-and-expenditure-for-the-2025-financial-year-european-securities-and-markets-authority-esma-amending-budget-no-1/)** — `2025-11-28` | `5 Pages`
 
 ### [European Food Safety Authority (EFSA)](https://www.indexdata.org/european-union/european-food-safety-authority-efsa/)
 Canonical Authority Archive: [https://www.indexdata.org/european-union/european-food-safety-authority-efsa/](https://www.indexdata.org/european-union/european-food-safety-authority-efsa/) | [RSS Feed](https://www.indexdata.org/european-union/european-food-safety-authority-efsa/feed/)
