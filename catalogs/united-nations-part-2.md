@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-nations/feed/](https://www.indexdata.org/united-nations/feed/)  
 **Wikidata Sovereign Entity:** [`Q1065`](https://www.wikidata.org/wiki/Q1065)  
 **Governing Open-Government Framework:** *UN Administrative Instruction ST/AI/189/Add.9/Rev.2*  
-**Total Indexed Dossiers in United Nations:** `7,219` across `171` issuing authorities  
+**Total Indexed Dossiers in United Nations:** `7,220` across `171` issuing authorities  
 **Catalog Volumes:** [Part 1](united-nations.md) | **[Part 2 (Current)]** | [Part 3](united-nations-part-3.md) | [Part 4](united-nations-part-4.md) | [Part 5](united-nations-part-5.md)  
-**Last Automated Sync:** `2027-01-02 00:24 UTC`
+**Last Automated Sync:** `2027-01-02 01:39 UTC`
 
 ---
 
@@ -21,7 +21,7 @@
 - **[UN Security Council (UNSC)](https://www.indexdata.org/united-nations/un-security-council-unsc/)** (`348` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-security-council-unsc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-security-council-unsc/feed/)
 - **[UN Development Programme (UNDP)](https://www.indexdata.org/united-nations/un-development-programme-undp/)** (`283` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-development-programme-undp/) | [RSS Feed](https://www.indexdata.org/united-nations/un-development-programme-undp/feed/) | [Wikidata `Q161718`](https://www.wikidata.org/wiki/Q161718)
 - **[UN Human Rights Council & Treaty Bodies](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/)** (`270` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/) | [RSS Feed](https://www.indexdata.org/united-nations/un-human-rights-council-treaty-bodies/feed/)
-- **[UN High Commissioner for Refugees (UNHCR)](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/)** (`248` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/) | [RSS Feed](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/feed/) | [Wikidata `Q132551`](https://www.wikidata.org/wiki/Q132551)
+- **[UN High Commissioner for Refugees (UNHCR)](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/)** (`249` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/) | [RSS Feed](https://www.indexdata.org/united-nations/un-high-commissioner-for-refugees-unhcr/feed/) | [Wikidata `Q132551`](https://www.wikidata.org/wiki/Q132551)
 - **[United Nations Secretariat](https://www.indexdata.org/united-nations/united-nations-secretariat/)** (`197` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/united-nations-secretariat/) | [RSS Feed](https://www.indexdata.org/united-nations/united-nations-secretariat/feed/)
 - **[UN Economic and Social Council (ECOSOC)](https://www.indexdata.org/united-nations/un-economic-and-social-council-ecosoc/)** (`100` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-economic-and-social-council-ecosoc/) | [RSS Feed](https://www.indexdata.org/united-nations/un-economic-and-social-council-ecosoc/feed/)
 - **[UN Trade and Development (UNCTAD)](https://www.indexdata.org/united-nations/un-trade-and-development-unctad/)** (`97` dossiers) — [Authority Archive](https://www.indexdata.org/united-nations/un-trade-and-development-unctad/) | [RSS Feed](https://www.indexdata.org/united-nations/un-trade-and-development-unctad/feed/) | [Wikidata `Q182000`](https://www.wikidata.org/wiki/Q182000)
@@ -187,11 +187,12 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 7,219)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 7,220)
 
 ### [General Assembly](https://www.indexdata.org/united-nations/general-assembly/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/general-assembly/](https://www.indexdata.org/united-nations/general-assembly/) | [RSS Feed](https://www.indexdata.org/united-nations/general-assembly/feed/)
 
+- `[`UN-A-81-166`]` **[Independence of judges and lawyers — note](https://www.indexdata.org/a-81-166-independence-of-judges-and-lawyers-note/)** — `2026-07-13` | `23 Pages`
 - `[`UN-A-81-164`]` **[Elimination of discrimination against persons affected by leprosy (Hansen's disease) and their family members — note](https://www.indexdata.org/a-81-164-elimination-of-discrimination-against-persons-affected-by-leprosy-hansens-disease-and-their-family-members-note/)** — `2026-07-13` | `22 Pages`
 - `[`UN-A-81-163`]` **[Women, disarmament, non-proliferation and arms control — report of the Secretary-General](https://www.indexdata.org/a-81-163-women-disarmament-non-proliferation-and-arms-control-report-of-the-secretary-general/)** — `2026-07-13` | `17 Pages`
 - `[`UN-A-HRC-63-17`]` **[Report of the Working Group on the Universal Periodic Review — Singapore](https://www.indexdata.org/a-hrc-63-17-report-of-the-working-group-on-the-universal-periodic-review-singapore/)** — `2026-07-10` | `25 Pages`
@@ -1161,7 +1162,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-nations/economic-
 - `[`UN-E-C.19-2026-L.9`]` **[Recommendations of the Permanent Forum on Indigenous Issues — dialogue with United Nations agencies, funds and programmes (item 5 (c))](https://www.indexdata.org/e-c-19-2026-l-9-recommendations-of-the-permanent-forum-on-indigenous-issues-dialogue-with-united-nations-agencies-funds-and-programmes-item-5-c/)** — `2026-04-29` | `2 Pages`
 - `[`UN-E-C.19-2026-L.10`]` **[Recommendations of the Permanent Forum on Indigenous Issues — thematic dialogue on the financing of Indigenous Peoples' work and participation across the multilateral and regional system (item 5 (g))](https://www.indexdata.org/e-c-19-2026-l-10-recommendations-of-the-permanent-forum-on-indigenous-issues-thematic-dialogue-on-the-financing-of-indigenous-peoples-work-and-participation-across-the-multilateral-and-r/)** — `2026-04-29` | `3 Pages`
 - `[`UN-E-AC.51-2026-L.1-Rev.1`]` **[Status of documentation — Committee for Programme and Coordination, 66th session : note](https://www.indexdata.org/e-ac-51-2026-l-1-rev-1-status-of-documentation-committee-for-programme-and-coordination-66th-session-note/)** — `2026-04-29` | `5 Pages`
-- `[`UN-E-C.19-2026-L.8`]` **[Recommendations of the Permanent Forum on Indigenous Issues — dialogue on Indigenous platforms established within United Nations entities (item 5 (f))](https://www.indexdata.org/e-c-19-2026-l-8-recommendations-of-the-permanent-forum-on-indigenous-issues-dialogue-on-indigenous-platforms-established-within-united-nations-entities-item-5-f/)** — `2026-04-28` | `2 Pages`
 
 ### [Security Council](https://www.indexdata.org/united-nations/security-council/)
 Canonical Authority Archive: [https://www.indexdata.org/united-nations/security-council/](https://www.indexdata.org/united-nations/security-council/) | [RSS Feed](https://www.indexdata.org/united-nations/security-council/feed/)
