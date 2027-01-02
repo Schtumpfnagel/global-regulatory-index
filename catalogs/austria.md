@@ -6,7 +6,7 @@
 **Wikidata Sovereign Entity:** [`Q40`](https://www.wikidata.org/wiki/Q40)  
 **Governing Open-Government Framework:** *UrhG § 7 / IWG 2022 / CC BY 4.0*  
 **Total Indexed Dossiers in Austria:** `285` across `27` issuing authorities  
-**Last Automated Sync:** `2027-01-02 09:52 UTC`
+**Last Automated Sync:** `2027-01-02 11:00 UTC`
 
 ---
 
