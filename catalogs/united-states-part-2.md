@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-states/feed/](https://www.indexdata.org/united-states/feed/)  
 **Wikidata Sovereign Entity:** [`Q30`](https://www.wikidata.org/wiki/Q30)  
 **Governing Open-Government Framework:** *17 U.S.C. § 105*  
-**Total Indexed Dossiers in United States:** `16,979` across `270` issuing authorities  
+**Total Indexed Dossiers in United States:** `16,980` across `270` issuing authorities  
 **Catalog Volumes:** [Part 1](united-states.md) | **[Part 2 (Current)]** | [Part 3](united-states-part-3.md) | [Part 4](united-states-part-4.md) | [Part 5](united-states-part-5.md) | [Part 6](united-states-part-6.md) | [Part 7](united-states-part-7.md) | [Part 8](united-states-part-8.md) | [Part 9](united-states-part-9.md) | [Part 10](united-states-part-10.md) | [Part 11](united-states-part-11.md) | [Part 12](united-states-part-12.md)  
-**Last Automated Sync:** `2027-01-02 06:00 UTC`
+**Last Automated Sync:** `2027-01-02 06:59 UTC`
 
 ---
 
@@ -41,7 +41,7 @@
 - **[Federal Railroad Administration](https://www.indexdata.org/united-states/federal-railroad-administration/)** (`106` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-railroad-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-railroad-administration/feed/)
 - **[Homeland Security Department](https://www.indexdata.org/united-states/homeland-security-department/)** (`105` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/homeland-security-department/) | [RSS Feed](https://www.indexdata.org/united-states/homeland-security-department/feed/)
 - **[Consumer Financial Protection Bureau](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/)** (`101` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/) | [RSS Feed](https://www.indexdata.org/united-states/consumer-financial-protection-bureau/feed/)
-- **[U.S. Department of Energy (DOE)](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/)** (`99` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/feed/)
+- **[U.S. Department of Energy (DOE)](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/)** (`100` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-department-of-energy-doe/feed/)
 - **[Federal Energy Regulatory Commission](https://www.indexdata.org/united-states/federal-energy-regulatory-commission/)** (`94` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/federal-energy-regulatory-commission/) | [RSS Feed](https://www.indexdata.org/united-states/federal-energy-regulatory-commission/feed/)
 - **[State of Hawaii — Department of Land and Natural Resources](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/)** (`91` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/) | [RSS Feed](https://www.indexdata.org/united-states/state-of-hawaii-department-of-land-and-natural-resources/feed/)
 - **[Surface Mining Reclamation and Enforcement Office](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/)** (`90` dossiers) — [Authority Archive](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/) | [RSS Feed](https://www.indexdata.org/united-states/surface-mining-reclamation-and-enforcement-office/feed/)
@@ -286,7 +286,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 16,979)
+## Indexed Statutory & Regulatory Dossiers (Records 1,501–3,000 of 16,980)
 
 ### [U.S. House of Representatives](https://www.indexdata.org/united-states/u-s-house-of-representatives/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/u-s-house-of-representatives/](https://www.indexdata.org/united-states/u-s-house-of-representatives/) | [RSS Feed](https://www.indexdata.org/united-states/u-s-house-of-representatives/feed/)
@@ -1630,6 +1630,20 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/nuclear-re
 - `[`2026-19963`]` **[NRC Modernization: Rulemaking Procedure, Federal Advisory Committee Act Alignment, Access, and Security; Correction and Confirmation of Effective Date](https://www.indexdata.org/nrc-modernization-rulemaking-procedure-federal-advisory-committee-act-alignment-access-and-security-correction-and-confirmation-of-effective-date/)** — `2026-09-30` | `2 Pages`
 - `[`2026-19568`]` **[Regulatory Enhancements for Reactor Licensing, Decommissioning, and Operational Oversight](https://www.indexdata.org/regulatory-enhancements-for-reactor-licensing-decommissioning-and-operational-oversight/)** — `2026-09-24` | `89 Pages`
 
+### [National Highway Traffic Safety Administration (NHTSA)](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration-nhtsa/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/national-highway-traffic-safety-administration-nhtsa/](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration-nhtsa/) | [RSS Feed](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration-nhtsa/feed/)
+
+- `[`US-FRPI-2026-23238`]` **[Agency Information Collection Activities; Proposals, Submissions, and Approvals: Temporary Exemption from Motor Vehicle Safety and Bumper Standards](https://www.indexdata.org/agency-information-collection-activities-proposals-submissions-and-approvals-temporary-exemption-from-motor-vehicle-safety-and-bumper-standards/)** — `2026-11-13` | `11 Pages`
+- `[`US-DOT-ROSAP-94375`]` **[Characterization Testing of Crash Imminent Braking in Rear-End and Oncoming Crash Scenarios](https://www.indexdata.org/characterization-testing-of-crash-imminent-braking-in-rear-end-and-oncoming-crash-scenarios/)** — `2026-11-13` | `63 Pages`
+- `[`US-DOT-ROSAP-94374`]` **[Early Estimates of Motor Vehicle Traffic Fatalities and Fatality Rate for the First Half (January-June) of 2026 &#91;Traffic Safety Facts&#93;](https://www.indexdata.org/early-estimates-of-motor-vehicle-traffic-fatalities-and-fatality-rate-for-the-first-half-january-june-of-2026-traffic-safety-facts/)** — `2026-11-10` | `6 Pages`
+- `[`US-DOT-ROSAP-94268`]` **[Consumer Guide to Uniform Tire Quality Grading &#91;2026&#93;](https://www.indexdata.org/consumer-guide-to-uniform-tire-quality-grading-2026/)** — `2026-11-04` | `292 Pages`
+- `[`US-DOT-ROSAP-94265`]` **[Effects of an Ignition Interlock Device Data-Enhanced Counseling Program on DUI Recidivism &#91;Traffic Tech&#93;](https://www.indexdata.org/effects-of-an-ignition-interlock-device-data-enhanced-counseling-program-on-dui-recidivism-traffic-tech/)** — `2026-11-03` | `3 Pages`
+- `[`US-DOT-ROSAP-94264`]` **[Effects of an Ignition Interlock Device Data-Enhanced Counseling Program on DUI Recidivism](https://www.indexdata.org/effects-of-an-ignition-interlock-device-data-enhanced-counseling-program-on-dui-recidivism/)** — `2026-11-03` | `27 Pages`
+- `[`US-DOT-ROSAP-94263`]` **[Examination of State Legislation Related to Novice Drivers (2017-2021)](https://www.indexdata.org/examination-of-state-legislation-related-to-novice-drivers-2017-2021/)** — `2026-11-03` | `73 Pages`
+- `[`US-DOT-ROSAP-94262`]` **[Examination of State Legislation Related To Novice Drivers (2017-2021) &#91;Traffic Tech&#93;](https://www.indexdata.org/examination-of-state-legislation-related-to-novice-drivers-2017-2021-traffic-tech/)** — `2026-11-03` | `3 Pages`
+- `[`US-DOT-ROSAP-94167`]` **[Evaluation of the FMVSS No. 111 Rearview Image Requirements in Mitigating Backover Crashes](https://www.indexdata.org/evaluation-of-the-fmvss-no-111-rearview-image-requirements-in-mitigating-backover-crashes/)** — `2026-10-27` | `47 Pages`
+- `[`US-DOT-ROSAP-94165`]` **[Test Track Evaluation of FCW and BSW Installed on Motorcycles](https://www.indexdata.org/test-track-evaluation-of-fcw-and-bsw-installed-on-motorcycles/)** — `2026-10-26` | `63 Pages`
+
 ### [National Credit Union Administration](https://www.indexdata.org/united-states/national-credit-union-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/national-credit-union-administration/](https://www.indexdata.org/united-states/national-credit-union-administration/) | [RSS Feed](https://www.indexdata.org/united-states/national-credit-union-administration/feed/)
 
@@ -1642,19 +1656,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/national-c
 - `[`2026-21089`]` **[Central Liquidity Facility](https://www.indexdata.org/central-liquidity-facility/)** — `2026-10-15` | `9 Pages`
 - `[`2026-21088`]` **[Powers of Federal Credit Unions](https://www.indexdata.org/powers-of-federal-credit-unions/)** — `2026-10-15` | `3 Pages`
 - `[`2026-21087`]` **[Corporate Credit Unions; Fidelity Bond and Insurance Coverage for Federally Insured Credit Unions](https://www.indexdata.org/corporate-credit-unions-fidelity-bond-and-insurance-coverage-for-federally-insured-credit-unions/)** — `2026-10-15` | `4 Pages`
-
-### [National Highway Traffic Safety Administration (NHTSA)](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration-nhtsa/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/national-highway-traffic-safety-administration-nhtsa/](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration-nhtsa/) | [RSS Feed](https://www.indexdata.org/united-states/national-highway-traffic-safety-administration-nhtsa/feed/)
-
-- `[`US-DOT-ROSAP-94375`]` **[Characterization Testing of Crash Imminent Braking in Rear-End and Oncoming Crash Scenarios](https://www.indexdata.org/characterization-testing-of-crash-imminent-braking-in-rear-end-and-oncoming-crash-scenarios/)** — `2026-11-13` | `63 Pages`
-- `[`US-DOT-ROSAP-94374`]` **[Early Estimates of Motor Vehicle Traffic Fatalities and Fatality Rate for the First Half (January-June) of 2026 &#91;Traffic Safety Facts&#93;](https://www.indexdata.org/early-estimates-of-motor-vehicle-traffic-fatalities-and-fatality-rate-for-the-first-half-january-june-of-2026-traffic-safety-facts/)** — `2026-11-10` | `6 Pages`
-- `[`US-DOT-ROSAP-94268`]` **[Consumer Guide to Uniform Tire Quality Grading &#91;2026&#93;](https://www.indexdata.org/consumer-guide-to-uniform-tire-quality-grading-2026/)** — `2026-11-04` | `292 Pages`
-- `[`US-DOT-ROSAP-94265`]` **[Effects of an Ignition Interlock Device Data-Enhanced Counseling Program on DUI Recidivism &#91;Traffic Tech&#93;](https://www.indexdata.org/effects-of-an-ignition-interlock-device-data-enhanced-counseling-program-on-dui-recidivism-traffic-tech/)** — `2026-11-03` | `3 Pages`
-- `[`US-DOT-ROSAP-94264`]` **[Effects of an Ignition Interlock Device Data-Enhanced Counseling Program on DUI Recidivism](https://www.indexdata.org/effects-of-an-ignition-interlock-device-data-enhanced-counseling-program-on-dui-recidivism/)** — `2026-11-03` | `27 Pages`
-- `[`US-DOT-ROSAP-94263`]` **[Examination of State Legislation Related to Novice Drivers (2017-2021)](https://www.indexdata.org/examination-of-state-legislation-related-to-novice-drivers-2017-2021/)** — `2026-11-03` | `73 Pages`
-- `[`US-DOT-ROSAP-94262`]` **[Examination of State Legislation Related To Novice Drivers (2017-2021) &#91;Traffic Tech&#93;](https://www.indexdata.org/examination-of-state-legislation-related-to-novice-drivers-2017-2021-traffic-tech/)** — `2026-11-03` | `3 Pages`
-- `[`US-DOT-ROSAP-94167`]` **[Evaluation of the FMVSS No. 111 Rearview Image Requirements in Mitigating Backover Crashes](https://www.indexdata.org/evaluation-of-the-fmvss-no-111-rearview-image-requirements-in-mitigating-backover-crashes/)** — `2026-10-27` | `47 Pages`
-- `[`US-DOT-ROSAP-94165`]` **[Test Track Evaluation of FCW and BSW Installed on Motorcycles](https://www.indexdata.org/test-track-evaluation-of-fcw-and-bsw-installed-on-motorcycles/)** — `2026-10-26` | `63 Pages`
 
 ### [Securities and Exchange Commission](https://www.indexdata.org/united-states/securities-and-exchange-commission/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/securities-and-exchange-commission/](https://www.indexdata.org/united-states/securities-and-exchange-commission/) | [RSS Feed](https://www.indexdata.org/united-states/securities-and-exchange-commission/feed/)
@@ -2011,12 +2012,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-la
 - `[`2026-21078`]` **[Meaning of Terms as Used in This Subchapter; Representation Proceedings; National Consultation Rights and Consultation Rights on Government-Wide Rules or Regulations; Miscellaneous and General Requirements](https://www.indexdata.org/meaning-of-terms-as-used-in-this-subchapter-representation-proceedings-national-consultation-rights-and-consultation-rights-on-government-wide-rules-or-regulations-miscellaneous-and-general-require/)** — `2026-10-15` | `9 Pages`
 - `[`2026-21077`]` **[Amendment to Memorandum Describing the Authority and Assigned Responsibilities of the General Counsel of the Federal Labor Relations Authority](https://www.indexdata.org/amendment-to-memorandum-describing-the-authority-and-assigned-responsibilities-of-the-general-counsel-of-the-federal-labor-relations-authority/)** — `2026-10-15` | `3 Pages`
 
-### [Federal Procurement Policy Office](https://www.indexdata.org/united-states/federal-procurement-policy-office/)
-Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-procurement-policy-office/](https://www.indexdata.org/united-states/federal-procurement-policy-office/) | [RSS Feed](https://www.indexdata.org/united-states/federal-procurement-policy-office/feed/)
-
-- `[`2026-19162`]` **[Federal Acquisition Regulation: Revolutionary FAR Overhaul Parts 8, 12, 13, 15, 38, 44, and 51](https://www.indexdata.org/federal-acquisition-regulation-revolutionary-far-overhaul-parts-8-12-13-15-38-44-and-51/)** — `2026-09-18` | `69 Pages`
-- `[`2026-19160`]` **[Federal Acquisition Regulation: Revolutionary Federal Acquisition Regulation Overhaul Parts 16, 17, and 35](https://www.indexdata.org/federal-acquisition-regulation-revolutionary-federal-acquisition-regulation-overhaul-parts-16-17-and-35/)** — `2026-09-18` | `56 Pages`
-
 ### [General Services Administration](https://www.indexdata.org/united-states/general-services-administration/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/general-services-administration/](https://www.indexdata.org/united-states/general-services-administration/) | [RSS Feed](https://www.indexdata.org/united-states/general-services-administration/feed/)
 
@@ -2138,6 +2133,11 @@ Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-me
 Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-motor-carrier-safety-administration/](https://www.indexdata.org/united-states/federal-motor-carrier-safety-administration/) | [RSS Feed](https://www.indexdata.org/united-states/federal-motor-carrier-safety-administration/feed/)
 
 - `[`2026-20325`]` **[Clarification to the Applicability of Emergency Exemptions; Response to Petitions for Reconsideration](https://www.indexdata.org/clarification-to-the-applicability-of-emergency-exemptions-response-to-petitions-for-reconsideration/)** — `2026-10-05` | `5 Pages`
+
+### [Federal Procurement Policy Office](https://www.indexdata.org/united-states/federal-procurement-policy-office/)
+Canonical Authority Archive: [https://www.indexdata.org/united-states/federal-procurement-policy-office/](https://www.indexdata.org/united-states/federal-procurement-policy-office/) | [RSS Feed](https://www.indexdata.org/united-states/federal-procurement-policy-office/feed/)
+
+- `[`2026-19162`]` **[Federal Acquisition Regulation: Revolutionary FAR Overhaul Parts 8, 12, 13, 15, 38, 44, and 51](https://www.indexdata.org/federal-acquisition-regulation-revolutionary-far-overhaul-parts-8-12-13-15-38-44-and-51/)** — `2026-09-18` | `69 Pages`
 
 ### [Fiscal Service](https://www.indexdata.org/united-states/fiscal-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-states/fiscal-service/](https://www.indexdata.org/united-states/fiscal-service/) | [RSS Feed](https://www.indexdata.org/united-states/fiscal-service/feed/)
