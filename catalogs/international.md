@@ -4,15 +4,15 @@
 **Canonical Jurisdiction Archive Hub:** [https://www.indexdata.org/international/](https://www.indexdata.org/international/)  
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/international/feed/](https://www.indexdata.org/international/feed/)  
 **Governing Open-Government Framework:** *WB OA Policy / CC BY 3.0 IGO & CC BY 4.0*  
-**Total Indexed Dossiers in International:** `922` across `28` issuing authorities  
-**Last Automated Sync:** `2027-01-02 00:01 UTC`
+**Total Indexed Dossiers in International:** `923` across `28` issuing authorities  
+**Last Automated Sync:** `2027-01-02 00:24 UTC`
 
 ---
 
 ## Issuing Authorities in International (28 Authorities)
 
 - **[World Bank](https://www.indexdata.org/international/world-bank/)** (`364` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/) | [Wikidata `Q7164`](https://www.wikidata.org/wiki/Q7164)
-- **[Food and Agriculture Organization (FAO)](https://www.indexdata.org/international/food-and-agriculture-organization-fao/)** (`308` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao/feed/) | [Wikidata `Q82151`](https://www.wikidata.org/wiki/Q82151)
+- **[Food and Agriculture Organization (FAO)](https://www.indexdata.org/international/food-and-agriculture-organization-fao/)** (`309` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao/feed/) | [Wikidata `Q82151`](https://www.wikidata.org/wiki/Q82151)
 - **[Organisation for Economic Co-operation and Development (OECD)](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/)** (`125` dossiers) — [Authority Archive](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/) | [RSS Feed](https://www.indexdata.org/international/organisation-for-economic-co-operation-and-development-oecd/feed/) | [Wikidata `Q41550`](https://www.wikidata.org/wiki/Q41550)
 - **[Food and Agriculture Organization (FAO) — FAO Council](https://www.indexdata.org/international/food-and-agriculture-organization-fao-fao-council/)** (`25` dossiers) — [Authority Archive](https://www.indexdata.org/international/food-and-agriculture-organization-fao-fao-council/) | [RSS Feed](https://www.indexdata.org/international/food-and-agriculture-organization-fao-fao-council/feed/)
 - **[World Intellectual Property Organization (WIPO)](https://www.indexdata.org/international/world-intellectual-property-organization-wipo/)** (`24` dossiers) — [Authority Archive](https://www.indexdata.org/international/world-intellectual-property-organization-wipo/) | [RSS Feed](https://www.indexdata.org/international/world-intellectual-property-organization-wipo/feed/) | [Wikidata `Q177773`](https://www.wikidata.org/wiki/Q177773)
@@ -42,7 +42,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–922 of 922)
+## Indexed Statutory & Regulatory Dossiers (Records 1–923 of 923)
 
 ### [World Bank](https://www.indexdata.org/international/world-bank/)
 Canonical Authority Archive: [https://www.indexdata.org/international/world-bank/](https://www.indexdata.org/international/world-bank/) | [RSS Feed](https://www.indexdata.org/international/world-bank/feed/)
@@ -429,6 +429,7 @@ Canonical Authority Archive: [https://www.indexdata.org/international/food-and-a
 - `[`FAO-CE3111EN`]` **[Seasonal precipitation predictions: January–June 2027](https://www.indexdata.org/seasonal-precipitation-predictions-january-june-2027/)** — `2026-12-22` | `10 Pages`
 - `[`FAO-CE2916EN`]` **[Agrifood implications of the 2026 Middle East conflict for Jamaica](https://www.indexdata.org/agrifood-implications-of-the-2026-middle-east-conflict-for-jamaica/)** — `2026-12-22` | `28 Pages`
 - `[`FAO-CE2683EN`]` **[Promoting climate finance for transforming agrifood systems in the Near East and North Africa region](https://www.indexdata.org/promoting-climate-finance-for-transforming-agrifood-systems-in-the-near-east-and-north-africa-region/)** — `2026-12-22` | `176 Pages`
+- `[`FAO-CE3044EN`]` **[Report of the Eleventh Meeting of the Regional Fishery Body Secretariats’ Network](https://www.indexdata.org/report-of-the-eleventh-meeting-of-the-regional-fishery-body-secretariats-network/)** — `2026-12-21` | `24 Pages`
 - `[`FAO-CE3030EN`]` **[Earth observation for monitoring and evaluation of the Global Environment Facility Food Systems Integrated Program](https://www.indexdata.org/earth-observation-for-monitoring-and-evaluation-of-the-global-environment-facility-food-systems-integrated-program/)** — `2026-12-18` | `67 Pages`
 - `[`FAO-CE3015EN`]` **[Promoting the mainstreaming of biodiversity and the protection of ecosystem services through regenerative and deforestation-free livestock practices in the provinces of Manabí, Pichincha, and Morona Santiago](https://www.indexdata.org/promoting-the-mainstreaming-of-biodiversity-and-the-protection-of-ecosystem-services-through-regenerative-and-deforestation-free-livestock-practices-in-the-provinces-of-manabi-pichincha-and-morona-s/)** — `2026-12-18` | `264 Pages`
 - `[`FAO-CE3001EN`]` **[Living Wage Initiatives in Banana-Producing Countries. Progress and Lessons Learned on Risk-Based Approaches and Responsible Purchasing Practices](https://www.indexdata.org/living-wage-initiatives-in-banana-producing-countries-progress-and-lessons-learned-on-risk-based-approaches-and-responsible-purchasing-practices/)** — `2026-12-18` | `6 Pages`

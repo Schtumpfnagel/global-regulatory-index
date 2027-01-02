@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `5,191` across `137` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `5,192` across `137` issuing authorities  
 **Catalog Volumes:** [Part 1](united-kingdom.md) | [Part 2](united-kingdom-part-2.md) | **[Part 3 (Current)]** | [Part 4](united-kingdom-part-4.md)  
-**Last Automated Sync:** `2027-01-02 00:01 UTC`
+**Last Automated Sync:** `2027-01-02 00:24 UTC`
 
 ---
 
@@ -38,7 +38,7 @@
 - **[Marine Management Organisation](https://www.indexdata.org/united-kingdom/marine-management-organisation/)** (`69` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/marine-management-organisation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/marine-management-organisation/feed/)
 - **[Intellectual Property Office](https://www.indexdata.org/united-kingdom/intellectual-property-office/)** (`55` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/intellectual-property-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/intellectual-property-office/feed/)
 - **[Competition and Markets Authority](https://www.indexdata.org/united-kingdom/competition-and-markets-authority/)** (`54` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/competition-and-markets-authority/) | [RSS Feed](https://www.indexdata.org/united-kingdom/competition-and-markets-authority/feed/)
-- **[British Geological Survey](https://www.indexdata.org/united-kingdom/british-geological-survey/)** (`52` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/british-geological-survey/) | [RSS Feed](https://www.indexdata.org/united-kingdom/british-geological-survey/feed/)
+- **[British Geological Survey](https://www.indexdata.org/united-kingdom/british-geological-survey/)** (`53` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/british-geological-survey/) | [RSS Feed](https://www.indexdata.org/united-kingdom/british-geological-survey/feed/)
 - **[Offshore Petroleum Regulator for Environment and Decommissioning](https://www.indexdata.org/united-kingdom/offshore-petroleum-regulator-for-environment-and-decommissioning/)** (`47` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/offshore-petroleum-regulator-for-environment-and-decommissioning/) | [RSS Feed](https://www.indexdata.org/united-kingdom/offshore-petroleum-regulator-for-environment-and-decommissioning/feed/)
 - **[Foreign, Commonwealth & Development Office](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/)** (`45` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/feed/)
 - **[HM Land Registry](https://www.indexdata.org/united-kingdom/hm-land-registry/)** (`29` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-land-registry/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-land-registry/feed/)
@@ -153,7 +153,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 5,191)
+## Indexed Statutory & Regulatory Dossiers (Records 3,001–4,500 of 5,192)
 
 ### [HM Government Legislation](https://www.indexdata.org/united-kingdom/hm-government-legislation/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-government-legislation/](https://www.indexdata.org/united-kingdom/hm-government-legislation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government-legislation/feed/)
@@ -502,7 +502,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-govern
 - `[`UKSI-2025-131`]` **[The Leasehold and Freehold Reform Act 2024 (Commencement No. 3) Regulations 2025](https://www.indexdata.org/the-leasehold-and-freehold-reform-act-2024-commencement-no-3-regulations-2025/)** — `2025-02-06` | `2 Pages`
 - `[`UKSI-2025-121`]` **[The Exempt Charities Order 2025](https://www.indexdata.org/the-exempt-charities-order-2025/)** — `2025-02-05` | `2 Pages`
 - `[`UKSI-2025-120`]` **[The Judicial Committee (Cayman Islands) Order 2025](https://www.indexdata.org/the-judicial-committee-cayman-islands-order-2025/)** — `2025-02-05` | `2 Pages`
-- `[`UKSI-2025-116`]` **[The West Burton Solar Project Order 2025](https://www.indexdata.org/the-west-burton-solar-project-order-2025/)** — `2025-01-24` | `204 Pages`
 
 ### [HM Treasury](https://www.indexdata.org/united-kingdom/hm-treasury/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-treasury/](https://www.indexdata.org/united-kingdom/hm-treasury/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-treasury/feed/)
@@ -1692,6 +1691,16 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/british-g
 - `[`UK-DGOV-5b97702b-c55-aabf183b-2c3`]` **[EU Project Report: SiteChar - Characterisation of European CO2 storage, Final Report — Resource locator](https://www.indexdata.org/eu-project-report-sitechar-characterisation-of-european-co2-storage-final-report-resource-locator/)** — `2026-10-30` | `31 Pages`
 - `[`UK-DGOV-091eaae6-318-d8707634-386`]` **[EU Project Report: The RISCS Guide - A guide to potential impacts of leakage from CO2 storage — Resource locator](https://www.indexdata.org/eu-project-report-the-riscs-guide-a-guide-to-potential-impacts-of-leakage-from-co2-storage-resource-locator/)** — `2026-10-30` | `70 Pages`
 
+### [HM Government](https://www.indexdata.org/united-kingdom/hm-government/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-government/](https://www.indexdata.org/united-kingdom/hm-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government/feed/)
+
+- `[`UK-GOV-44a6ef55-e643-49c3-b191-b0ac8f9eee88-2`]` **[Higher education mental health implementation taskforce — 18 July 2023 meeting notes](https://www.indexdata.org/higher-education-mental-health-implementation-taskforce-18-july-2023-meeting-notes/)** — `2026-11-05` | `4 Pages`
+- `[`UK-GOV-99208b90-aada-43fa-b185-e10b66bfb79b-4`]` **[Animal Sentience Committee — Government response to the Animal Sentience Committee's Animals (Low Welfare Activities Abroad) Act report](https://www.indexdata.org/animal-sentience-committee-government-response-to-the-animal-sentience-committees-animals-low-welfare-activities-abroad-act-report/)** — `2026-11-03` | `5 Pages`
+- `[`UK-GOV-99208b90-aada-43fa-b185-e10b66bfb79b-3`]` **[Animal Sentience Committee — Government response to the Animal Sentience Committee's assessment of the Veterinary Medicines Regulations (2013) revisions](https://www.indexdata.org/animal-sentience-committee-government-response-to-the-animal-sentience-committees-assessment-of-the-veterinary-medicines-regulations-2013-revisions/)** — `2026-11-03` | `5 Pages`
+- `[`UK-GOV-99208b90-aada-43fa-b185-e10b66bfb79b-2`]` **[Animal Sentience Committee — register of members’ interests](https://www.indexdata.org/animal-sentience-committee-register-of-members-interests/)** — `2026-11-03` | `5 Pages`
+- `[`UK-GOV-99208b90-aada-43fa-b185-e10b66bfb79b-1`]` **[Animal Sentience Committee — Animal Sentience Committee’s terms of reference](https://www.indexdata.org/animal-sentience-committee-animal-sentience-committees-terms-of-reference/)** — `2026-11-03` | `24 Pages`
+- `[`UK-GOV-0690cc11-3ca3-481e-81e7-8d4df51fa6dd-5`]` **[National Maternity and Neonatal Taskforce — National Maternity and Neonatal Taskforce: September 2026 meeting note](https://www.indexdata.org/national-maternity-and-neonatal-taskforce-national-maternity-and-neonatal-taskforce-september-2026-meeting-note/)** — `2026-11-03` | `5 Pages`
+
 ### [Department for Business, Innovation, Science and Trade](https://www.indexdata.org/united-kingdom/department-for-business-innovation-science-and-trade/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/department-for-business-innovation-science-and-trade/](https://www.indexdata.org/united-kingdom/department-for-business-innovation-science-and-trade/) | [RSS Feed](https://www.indexdata.org/united-kingdom/department-for-business-innovation-science-and-trade/feed/)
 
@@ -1700,15 +1709,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/departmen
 - `[`UK-GOV-9004953c-87ec-4439-9619-9f814512335a-2`]` **[Designated standards: radio equipment — Designated standards: radio equipment – notice of publication, 21 January 2026](https://www.indexdata.org/designated-standards-radio-equipment-designated-standards-radio-equipment-notice-of-publication-21-january-2026/)** — `2026-11-03` | `28 Pages`
 - `[`UK-GOV-9004953c-87ec-4439-9619-9f814512335a-1`]` **[Designated standards: radio equipment — Designated standards: radio equipment – notice of publication, 3 November 2026](https://www.indexdata.org/designated-standards-radio-equipment-designated-standards-radio-equipment-notice-of-publication-3-november-2026/)** — `2026-11-03` | `32 Pages`
 - `[`UKSI-2026-1129`]` **[The Code of Practice (Access and Unfair Practices During the Recognition and Derecognition Process) Order 2026](https://www.indexdata.org/the-code-of-practice-access-and-unfair-practices-during-the-recognition-and-derecognition-process-order-2026/)** — `2026-10-26` | `4 Pages`
-
-### [HM Government](https://www.indexdata.org/united-kingdom/hm-government/)
-Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-government/](https://www.indexdata.org/united-kingdom/hm-government/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-government/feed/)
-
-- `[`UK-GOV-99208b90-aada-43fa-b185-e10b66bfb79b-4`]` **[Animal Sentience Committee — Government response to the Animal Sentience Committee's Animals (Low Welfare Activities Abroad) Act report](https://www.indexdata.org/animal-sentience-committee-government-response-to-the-animal-sentience-committees-animals-low-welfare-activities-abroad-act-report/)** — `2026-11-03` | `5 Pages`
-- `[`UK-GOV-99208b90-aada-43fa-b185-e10b66bfb79b-3`]` **[Animal Sentience Committee — Government response to the Animal Sentience Committee's assessment of the Veterinary Medicines Regulations (2013) revisions](https://www.indexdata.org/animal-sentience-committee-government-response-to-the-animal-sentience-committees-assessment-of-the-veterinary-medicines-regulations-2013-revisions/)** — `2026-11-03` | `5 Pages`
-- `[`UK-GOV-99208b90-aada-43fa-b185-e10b66bfb79b-2`]` **[Animal Sentience Committee — register of members’ interests](https://www.indexdata.org/animal-sentience-committee-register-of-members-interests/)** — `2026-11-03` | `5 Pages`
-- `[`UK-GOV-99208b90-aada-43fa-b185-e10b66bfb79b-1`]` **[Animal Sentience Committee — Animal Sentience Committee’s terms of reference](https://www.indexdata.org/animal-sentience-committee-animal-sentience-committees-terms-of-reference/)** — `2026-11-03` | `24 Pages`
-- `[`UK-GOV-0690cc11-3ca3-481e-81e7-8d4df51fa6dd-5`]` **[National Maternity and Neonatal Taskforce — National Maternity and Neonatal Taskforce: September 2026 meeting note](https://www.indexdata.org/national-maternity-and-neonatal-taskforce-national-maternity-and-neonatal-taskforce-september-2026-meeting-note/)** — `2026-11-03` | `5 Pages`
 
 ### [Maritime and Coastguard Agency](https://www.indexdata.org/united-kingdom/maritime-and-coastguard-agency/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/maritime-and-coastguard-agency/](https://www.indexdata.org/united-kingdom/maritime-and-coastguard-agency/) | [RSS Feed](https://www.indexdata.org/united-kingdom/maritime-and-coastguard-agency/feed/)

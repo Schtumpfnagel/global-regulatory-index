@@ -5,9 +5,9 @@
 **Jurisdiction RSS Syndication Feed:** [https://www.indexdata.org/united-kingdom/feed/](https://www.indexdata.org/united-kingdom/feed/)  
 **Wikidata Sovereign Entity:** [`Q145`](https://www.wikidata.org/wiki/Q145)  
 **Governing Open-Government Framework:** *Open Government Licence v3.0 (OGL v3.0)*  
-**Total Indexed Dossiers in United Kingdom:** `5,191` across `137` issuing authorities  
+**Total Indexed Dossiers in United Kingdom:** `5,192` across `137` issuing authorities  
 **Catalog Volumes:** **[Part 1 (Current)]** | [Part 2](united-kingdom-part-2.md) | [Part 3](united-kingdom-part-3.md) | [Part 4](united-kingdom-part-4.md)  
-**Last Automated Sync:** `2027-01-02 00:01 UTC`
+**Last Automated Sync:** `2027-01-02 00:24 UTC`
 
 ---
 
@@ -38,7 +38,7 @@
 - **[Marine Management Organisation](https://www.indexdata.org/united-kingdom/marine-management-organisation/)** (`69` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/marine-management-organisation/) | [RSS Feed](https://www.indexdata.org/united-kingdom/marine-management-organisation/feed/)
 - **[Intellectual Property Office](https://www.indexdata.org/united-kingdom/intellectual-property-office/)** (`55` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/intellectual-property-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/intellectual-property-office/feed/)
 - **[Competition and Markets Authority](https://www.indexdata.org/united-kingdom/competition-and-markets-authority/)** (`54` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/competition-and-markets-authority/) | [RSS Feed](https://www.indexdata.org/united-kingdom/competition-and-markets-authority/feed/)
-- **[British Geological Survey](https://www.indexdata.org/united-kingdom/british-geological-survey/)** (`52` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/british-geological-survey/) | [RSS Feed](https://www.indexdata.org/united-kingdom/british-geological-survey/feed/)
+- **[British Geological Survey](https://www.indexdata.org/united-kingdom/british-geological-survey/)** (`53` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/british-geological-survey/) | [RSS Feed](https://www.indexdata.org/united-kingdom/british-geological-survey/feed/)
 - **[Offshore Petroleum Regulator for Environment and Decommissioning](https://www.indexdata.org/united-kingdom/offshore-petroleum-regulator-for-environment-and-decommissioning/)** (`47` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/offshore-petroleum-regulator-for-environment-and-decommissioning/) | [RSS Feed](https://www.indexdata.org/united-kingdom/offshore-petroleum-regulator-for-environment-and-decommissioning/feed/)
 - **[Foreign, Commonwealth & Development Office](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/)** (`45` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/feed/)
 - **[HM Land Registry](https://www.indexdata.org/united-kingdom/hm-land-registry/)** (`29` dossiers) — [Authority Archive](https://www.indexdata.org/united-kingdom/hm-land-registry/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-land-registry/feed/)
@@ -153,7 +153,7 @@
 
 ---
 
-## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 5,191)
+## Indexed Statutory & Regulatory Dossiers (Records 1–1,500 of 5,192)
 
 ### [HM Courts & Tribunals Service](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/) | [RSS Feed](https://www.indexdata.org/united-kingdom/hm-courts-tribunals-service/feed/)
@@ -1363,6 +1363,7 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/british-g
 
 - `[`UK-DGOV-fd4d6d4d-4c5-2e37f316-cbc`]` **[Airborne geophysical data from HiRES1 project — IR/03/112 - The High Resolution Airborne Resource and Environmental Survey- (Phase 1) (HiRES-1): background, data processing and dissemination and future prospects - Report](https://www.indexdata.org/airborne-geophysical-data-from-hires1-project-ir-03-112-the-high-resolution-airborne-resource-and-environmental-survey-phase-1-hires-1-background-data-processing-and-dissemination-a-10/)** — `2027-01-01` | `36 Pages`
 - `[`UK-DGOV-c043db10-4db-1eca6987-6c0`]` **[EU Project Report: RISC - Research into Impacts and Safety in CO2 Storage, Final Report — Resource locator](https://www.indexdata.org/eu-project-report-risc-research-into-impacts-and-safety-in-co2-storage-final-report-resource-locator-10/)** — `2027-01-01` | `42 Pages`
+- `[`UK-DGOV-9da9a6f0-023-71391ef6-3ae`]` **[Local and moment magnitudes of Preston New Road seismicity, 2018-2019 (NERC Grant NE/R018006/1) — Published Paper](https://www.indexdata.org/local-and-moment-magnitudes-of-preston-new-road-seismicity-2018-2019-nerc-grant-ne-r018006-1-published-paper-9/)** — `2027-01-01` | `32 Pages`
 - `[`UK-DGOV-87be3d18-4cc-70710ead-4af`]` **[Pan-European Geo-Constraints Map for suction bucket foundations — Pan-European Catalogue of Key Parameters for Offshore Wind Farm Siting – v2](https://www.indexdata.org/pan-european-geo-constraints-map-for-suction-bucket-foundations-pan-european-catalogue-of-key-parameters-for-offshore-wind-farm-siting-v2-4/)** — `2027-01-01` | `42 Pages`
 - `[`UK-DGOV-70b78c87-05e-d2378f05-764`]` **[Photos, XRF elements, total N and C, and isotopic data (d18O, d13C) from Deep Sea Drilling Project Site 225 cores, central Red Sea — Deep Sea Drilling project Report](https://www.indexdata.org/photos-xrf-elements-total-n-and-c-and-isotopic-data-d18o-d13c-from-deep-sea-drilling-project-site-225-cores-central-red-sea-deep-sea-drilling-project-report-8/)** — `2027-01-01` | `56 Pages`
 - `[`UK-DGOV-5b97702b-c55-4292aece-b7c`]` **[EU Project Report: SiteChar - Characterisation of European CO2 storage, Final Report — Resource locator](https://www.indexdata.org/eu-project-report-sitechar-characterisation-of-european-co2-storage-final-report-resource-locator-8/)** — `2027-01-01` | `31 Pages`
@@ -1515,22 +1516,6 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/law-commi
 - `[`UK-LAWCOM-5358`]` **[Law Commission: LC Summary of SI Recommendation 67 briefing paper](https://www.indexdata.org/law-commission-lc-summary-of-si-recommendation-67-briefing-paper/)** — `2026-12-08` | `2 Pages`
 - `[`UK-LAWCOM-5356`]` **[Law Commission: Summary of SI Recommendation 67 briefing paper -CY](https://www.indexdata.org/law-commission-summary-of-si-recommendation-67-briefing-paper-cy/)** — `2026-12-08` | `2 Pages`
 
-### [National Audit Office](https://www.indexdata.org/united-kingdom/national-audit-office/)
-Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/national-audit-office/](https://www.indexdata.org/united-kingdom/national-audit-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/national-audit-office/feed/)
-
-- `[`UK-NAO-63414`]` **[National Audit Office: nao annual report and accounts 2025 26](https://www.indexdata.org/national-audit-office-nao-annual-report-and-accounts-2025-26/)** — `2026-12-24` | `149 Pages`
-- `[`UK-NAO-64931`]` **[National Audit Office: nao board minutes 03 11 26](https://www.indexdata.org/national-audit-office-nao-board-minutes-03-11-26/)** — `2026-12-21` | `6 Pages`
-- `[`UK-NAO-64930`]` **[National Audit Office: nao board agenda 03 11 26](https://www.indexdata.org/national-audit-office-nao-board-agenda-03-11-26/)** — `2026-12-21` | `2 Pages`
-- `[`UK-NAO-64908`]` **[National Audit Office: candidate pack analyst December 2026](https://www.indexdata.org/national-audit-office-candidate-pack-analyst-december-2026/)** — `2026-12-16` | `14 Pages`
-- `[`UK-NAO-64900`]` **[National Audit Office: dhsc do 2025 26](https://www.indexdata.org/national-audit-office-dhsc-do-2025-26/)** — `2026-12-14` | `25 Pages`
-- `[`UK-NAO-64889`]` **[National Audit Office: digital patient records and nhs productivity summary](https://www.indexdata.org/national-audit-office-digital-patient-records-and-nhs-productivity-summary/)** — `2026-12-10` | `11 Pages`
-- `[`UK-NAO-64888`]` **[National Audit Office: digital patient records and nhs productivity](https://www.indexdata.org/national-audit-office-digital-patient-records-and-nhs-productivity/)** — `2026-12-10` | `48 Pages`
-- `[`UK-NAO-64841`]` **[National Audit Office: Planning for provider failure in the higher education market summary](https://www.indexdata.org/national-audit-office-planning-for-provider-failure-in-the-higher-education-market-summary/)** — `2026-12-08` | `11 Pages`
-- `[`UK-NAO-64840`]` **[National Audit Office: Planning for provider failure in the higher education market](https://www.indexdata.org/national-audit-office-planning-for-provider-failure-in-the-higher-education-market/)** — `2026-12-08` | `56 Pages`
-- `[`UK-NAO-64825`]` **[National Audit Office: cabinet office do 2025 26](https://www.indexdata.org/national-audit-office-cabinet-office-do-2025-26/)** — `2026-12-07` | `28 Pages`
-- `[`UK-NAO-64816`]` **[National Audit Office: sgn 06](https://www.indexdata.org/national-audit-office-sgn-06/)** — `2026-12-04` | `8 Pages`
-- `[`UK-NAO-64812`]` **[National Audit Office: moj do 2025 26](https://www.indexdata.org/national-audit-office-moj-do-2025-26/)** — `2026-12-03` | `20 Pages`
-
 ### [Foreign, Commonwealth & Development Office](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/foreign-commonwealth-development-office/feed/)
 
@@ -1560,6 +1545,21 @@ Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/high-spee
 - `[`UK-GOV-eb26beaa-8d7b-40cc-b8f9-015f385d5088-3`]` **[SEI reports for new significant environmental effects on HS2 — Princes Risborough to Aylesbury (PRA) Rail Line Underpass Footpaths](https://www.indexdata.org/sei-reports-for-new-significant-environmental-effects-on-hs2-princes-risborough-to-aylesbury-pra-rail-line-underpass-footpaths/)** — `2026-12-21` | `16 Pages`
 - `[`UK-GOV-8523e387-0638-4ada-8d89-71c1b0ac532e-3`]` **[Department for Transport Leeds Station Enhancements — Developer and Local Planning Authority Safeguarding Q&A](https://www.indexdata.org/department-for-transport-leeds-station-enhancements-developer-and-local-planning-authority-safeguarding-qa/)** — `2026-12-11` | `6 Pages`
 - `[`UK-GOV-d476ea44-4c8e-4a01-bc97-57d801c00e7b-1`]` **[HS2 Phase One planning forum: heritage subgroup meeting minutes 2026 — HS2 Phase One planning forum heritage subgroup minutes: 17 November 2026](https://www.indexdata.org/hs2-phase-one-planning-forum-heritage-subgroup-meeting-minutes-2026-hs2-phase-one-planning-forum-heritage-subgroup-minutes-17-november-2026/)** — `2026-12-08` | `4 Pages`
+
+### [National Audit Office](https://www.indexdata.org/united-kingdom/national-audit-office/)
+Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/national-audit-office/](https://www.indexdata.org/united-kingdom/national-audit-office/) | [RSS Feed](https://www.indexdata.org/united-kingdom/national-audit-office/feed/)
+
+- `[`UK-NAO-63414`]` **[National Audit Office: nao annual report and accounts 2025 26](https://www.indexdata.org/national-audit-office-nao-annual-report-and-accounts-2025-26/)** — `2026-12-24` | `149 Pages`
+- `[`UK-NAO-64931`]` **[National Audit Office: nao board minutes 03 11 26](https://www.indexdata.org/national-audit-office-nao-board-minutes-03-11-26/)** — `2026-12-21` | `6 Pages`
+- `[`UK-NAO-64930`]` **[National Audit Office: nao board agenda 03 11 26](https://www.indexdata.org/national-audit-office-nao-board-agenda-03-11-26/)** — `2026-12-21` | `2 Pages`
+- `[`UK-NAO-64908`]` **[National Audit Office: candidate pack analyst December 2026](https://www.indexdata.org/national-audit-office-candidate-pack-analyst-december-2026/)** — `2026-12-16` | `14 Pages`
+- `[`UK-NAO-64900`]` **[National Audit Office: dhsc do 2025 26](https://www.indexdata.org/national-audit-office-dhsc-do-2025-26/)** — `2026-12-14` | `25 Pages`
+- `[`UK-NAO-64889`]` **[National Audit Office: digital patient records and nhs productivity summary](https://www.indexdata.org/national-audit-office-digital-patient-records-and-nhs-productivity-summary/)** — `2026-12-10` | `11 Pages`
+- `[`UK-NAO-64888`]` **[National Audit Office: digital patient records and nhs productivity](https://www.indexdata.org/national-audit-office-digital-patient-records-and-nhs-productivity/)** — `2026-12-10` | `48 Pages`
+- `[`UK-NAO-64841`]` **[National Audit Office: Planning for provider failure in the higher education market summary](https://www.indexdata.org/national-audit-office-planning-for-provider-failure-in-the-higher-education-market-summary/)** — `2026-12-08` | `11 Pages`
+- `[`UK-NAO-64840`]` **[National Audit Office: Planning for provider failure in the higher education market](https://www.indexdata.org/national-audit-office-planning-for-provider-failure-in-the-higher-education-market/)** — `2026-12-08` | `56 Pages`
+- `[`UK-NAO-64825`]` **[National Audit Office: cabinet office do 2025 26](https://www.indexdata.org/national-audit-office-cabinet-office-do-2025-26/)** — `2026-12-07` | `28 Pages`
+- `[`UK-NAO-64816`]` **[National Audit Office: sgn 06](https://www.indexdata.org/national-audit-office-sgn-06/)** — `2026-12-04` | `8 Pages`
 
 ### [Privy Council](https://www.indexdata.org/united-kingdom/privy-council/)
 Canonical Authority Archive: [https://www.indexdata.org/united-kingdom/privy-council/](https://www.indexdata.org/united-kingdom/privy-council/) | [RSS Feed](https://www.indexdata.org/united-kingdom/privy-council/feed/)
